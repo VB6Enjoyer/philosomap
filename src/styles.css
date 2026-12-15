@@ -1,0 +1,355 @@
+:root {
+  --background: #0e1117;
+  --panel: #161b24;
+  --panel-translucent: rgba(22, 27, 36, 0.98);
+  --panel-border: #262e3b;
+  --text: #e8e6e1;
+  --text-muted: #9aa0aa;
+  --link: #e0b84f;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--sans);
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+}
+
+.status {
+  padding: 2rem;
+  font-family: var(--serif);
+}
+
+.app {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.map-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.app-header {
+  position: absolute;
+  z-index: 1;
+  top: 1rem;
+  left: 1.25rem;
+  pointer-events: none;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: normal;
+  font-size: 1.75rem;
+  letter-spacing: 0.02em;
+}
+
+.app-header p {
+  margin: 0.25rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Legend */
+
+.legend {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  max-width: 15rem;
+  padding: 0.6rem 0.9rem;
+  background: rgba(22, 27, 36, 0.92);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.legend summary {
+  cursor: pointer;
+  font-family: var(--serif);
+  font-size: 0.95rem;
+}
+
+.legend h4 {
+  margin: 0.6rem 0 0.25rem;
+  color: var(--text-muted);
+  font-weight: normal;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.legend ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  line-height: 1.6;
+}
+
+.era-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  margin: 0 0.5rem 0 0.4rem;
+}
+
+/* Drawer */
+
+.drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(26rem, 100%);
+  overflow-y: auto;
+  padding: 1.5rem 1.5rem 3rem;
+  /* Not fully opaque on purpose: in Chromium an opaque scrolling panel spanning the
+     map's full width (the mobile bottom sheet) stopped the WebGL canvas above it from
+     being drawn. */
+  background: var(--panel-translucent);
+  border-left: 1px solid var(--panel-border);
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+}
+
+.drawer-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.drawer-close:hover,
+.drawer-close:focus-visible {
+  background: var(--panel-border);
+  color: var(--text);
+}
+
+.details h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: normal;
+  font-size: 1.6rem;
+}
+
+.details h3 {
+  margin: 1.5rem 0 0.5rem;
+  color: var(--text-muted);
+  font-weight: normal;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.details-header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding-right: 2rem;
+}
+
+.portrait {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.eyebrow,
+.native-name,
+.lifespan {
+  margin: 0.15rem 0 0;
+  color: var(--text-muted);
+}
+
+.native-name {
+  font-family: var(--serif);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1rem;
+  margin: 1.25rem 0 0;
+  font-size: 0.9rem;
+}
+
+.facts dt {
+  color: var(--text-muted);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.capitalized {
+  text-transform: capitalize;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.summary {
+  margin: 1.25rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.ideas {
+  margin: 0;
+}
+
+.ideas div + div {
+  margin-top: 0.75rem;
+}
+
+.ideas dt {
+  font-weight: 600;
+}
+
+.ideas dd {
+  margin: 0.2rem 0 0;
+  line-height: 1.5;
+  color: #cfccc6;
+}
+
+.works,
+.members {
+  margin: 0;
+  padding-left: 1.1rem;
+  line-height: 1.6;
+}
+
+.relation-group + .relation-group {
+  margin-top: 1rem;
+}
+
+.relation-group h4 {
+  margin: 0 0 0.4rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.relation-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.relation + .relation {
+  margin-top: 0.6rem;
+}
+
+.relation-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.relation-swatch {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.confidence {
+  margin-left: auto;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  border: 1px solid var(--panel-border);
+  color: var(--text-muted);
+}
+
+.confidence-contested {
+  border-style: dotted;
+}
+
+.confidence-traditional,
+.confidence-scholarly {
+  border-style: dashed;
+}
+
+.relation-note {
+  margin: 0.25rem 0 0 1.1rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.relation-sources {
+  margin: 0.15rem 0 0 1.1rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.not-found {
+  margin-top: 2.5rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .drawer {
+    top: auto;
+    height: 65%;
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--panel-border);
+  }
+
+  .legend {
+    display: none;
+  }
+}

@@ -1,0 +1,56 @@
+import type { Era } from './data/schema.ts';
+import { CONFIDENCE_LEGEND, RELATION_STYLES, eraColor } from './map/theme.ts';
+
+const LINE_LENGTH = 28;
+
+/** Key to the map's colours and line styles. */
+export function Legend({ eras }: { eras: Era[] }) {
+  return (
+    <details className="legend" open>
+      <summary>Legend</summary>
+      <h4>Relations</h4>
+      <ul>
+        {Object.entries(RELATION_STYLES).map(([type, style]) => (
+          <li key={type}>
+            <LineSample color={style.color} />
+            {style.label}
+          </li>
+        ))}
+      </ul>
+      <h4>Certainty</h4>
+      <ul>
+        {CONFIDENCE_LEGEND.map((style) => (
+          <li key={style.label}>
+            <LineSample color="#c9c6bf" dash={style.dash} gap={style.gap} />
+            {style.label}
+          </li>
+        ))}
+      </ul>
+      <h4>Era</h4>
+      <ul>
+        {eras.map((era, position) => (
+          <li key={era.id}>
+            <span className="era-dot" style={{ backgroundColor: eraColor(position) }} />
+            {era.name}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+function LineSample({ color, dash = 1, gap = 0 }: { color: string; dash?: number; gap?: number }) {
+  return (
+    <svg width={LINE_LENGTH} height="8" aria-hidden="true" className="line-sample">
+      <line
+        x1="0"
+        y1="4"
+        x2={LINE_LENGTH}
+        y2="4"
+        stroke={color}
+        strokeWidth="2"
+        strokeDasharray={gap > 0 ? `${dash} ${gap}` : undefined}
+      />
+    </svg>
+  );
+}
