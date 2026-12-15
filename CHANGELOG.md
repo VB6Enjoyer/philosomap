@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The project is released into the public domain under the Unlicense (`UNLICENSE`).
 - Greek dataset in `data/`: 30 thinkers from Thales to Archimedes and 13 schools, with sourced relations.
 - Interactive map (`src/map/MapCanvas.tsx`, Sigma.js): pan and zoom, initials portraits coloured by era, curved parallel edges, line style by certainty, and hovering or selecting a thinker highlights their connections.
-- Map positions are computed at build time with ForceAtlas2 (`src/data/layout.ts`) and saved in `graph.json`, so the map looks the same on every load.
+- Map positions are computed at build time with ForceAtlas2 (`src/data/layout.ts`) and saved in `graph.json`, so the map looks the same on every load. Groups with no relations between them, such as the Greek, Chinese and Indian traditions, are laid out separately and placed side by side.
 - Details drawer (`src/details/`): origin, dates, era, schools, summary, key ideas, works and grouped relations with notes and sources; schools list their members. On narrow screens it becomes a bottom sheet.
 - Deep links: `#/thinker/plato` and `#/school/stoic` open the drawer and centre the map on the thinker; browser back and forward work.
 - Collapsible legend (`src/Legend.tsx`) for relation colours, certainty line styles and eras.
