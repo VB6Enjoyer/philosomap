@@ -1,0 +1,51 @@
+id: foucault
+name: Michel Foucault
+native_name: Paul-Michel Foucault
+kind: philosopher
+tier: 2
+born: { year: 1926 }
+died: { year: 1984 }
+origin: { place: Poitiers, modern_country: France }
+eras: [contemporary]
+fields: [history, politics, philosophy-of-science, epistemology]
+wikidata: Q44272
+summary: >-
+  A surgeon's son from Poitiers who studied at the École normale supérieure, wrote histories of
+  madness, medicine, prisons and sexuality, and held a chair at the Collège de France from 1970
+  until his death. He studied how forms of knowledge and power produce the very subjects they
+  describe, and how discipline and surveillance spread from prisons to schools, barracks and
+  hospitals.
+key_ideas:
+  - title: Power and knowledge
+    text: Power is not only repressive but productive; it works through the knowledge that classifies, measures and normalizes people.
+  - title: Discipline
+    text: Modern societies govern by training bodies and keeping them visible, as in the prison designed so inmates never know when they are watched.
+  - title: Genealogy
+    text: The history of our concepts and institutions shows them to be contingent, not necessary, and so open to change.
+  - title: Biopower
+    text: Since the eighteenth century, states have taken the life, health and reproduction of populations as their object.
+works:
+  - { title: History of Madness, date: { year: 1961 } }
+  - { title: The Order of Things, date: { year: 1966 } }
+  - { title: The Archaeology of Knowledge, date: { year: 1969 } }
+  - { title: Discipline and Punish, date: { year: 1975 } }
+  - { title: 'The History of Sexuality, vol. 1', date: { year: 1976 } }
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Modelled his histories on Nietzsche's genealogy, which seeks the accidents and struggles behind what seems timeless.
+    sources:
+      - Foucault, Nietzsche, Genealogy, History (1971)
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Said in his last interview that Heidegger had always been for him the essential philosopher, and Nietzsche the one who won out.
+    sources:
+      - Foucault, The Return of Morality, interview (1984)
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: Took Bentham's Panopticon as the diagram of disciplinary power, the model for institutions that control by surveillance.
+    sources:
+      - Foucault, Discipline and Punish (1975), part 3, ch. 3

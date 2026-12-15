@@ -1,0 +1,56 @@
+id: russell
+name: Bertrand Russell
+native_name: Bertrand Arthur William Russell
+kind: philosopher
+tier: 1
+born: { year: 1872 }
+died: { year: 1970 }
+origin: { place: Trellech, modern_country: United Kingdom }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, mathematics, epistemology, metaphysics, philosophy-of-language, politics]
+wikidata: Q33760
+summary: >-
+  A grandson of a prime minister, orphaned young and raised by his grandmother, who wrote Principia
+  Mathematica with Whitehead to ground mathematics in logic. Jailed in 1918 for opposing the First
+  World War and again at eighty-nine at a nuclear disarmament protest, he wrote widely for the
+  public and won the Nobel Prize in Literature in 1950.
+key_ideas:
+  - title: Russell's paradox
+    text: The set of all sets that are not members of themselves both is and is not a member of itself, so naive set theory is inconsistent.
+  - title: Theory of descriptions
+    text: A phrase like the present King of France is not a name but disguised quantification, so sentences using it can be meaningful though nothing answers to it.
+  - title: Acquaintance and description
+    text: All knowledge of things rests on what we are directly acquainted with; the rest is known only by description.
+works:
+  - { title: The Principles of Mathematics, date: { year: 1903 } }
+  - { title: On Denoting, date: { year: 1905 } }
+  - { title: Principia Mathematica, date: { year: 1910 } }
+  - { title: The Problems of Philosophy, date: { year: 1912 } }
+  - { title: A History of Western Philosophy, date: { year: 1945 } }
+relations:
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: Discovered Frege's work late, wrote to him in 1902 about the paradox that wrecked his system, and gave him an appendix in The Principles of Mathematics.
+    sources:
+      - Russell, The Principles of Mathematics (1903), appendix A
+      - Russell, letter to Frege (16 June 1902)
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: Argued in his first book on philosophy that Leibniz's metaphysics follows from his logic of subject and predicate.
+    sources:
+      - Russell, A Critical Exposition of the Philosophy of Leibniz (1900)
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: Mill was his secular godfather, and reading Mill's Autobiography as a youth led him to give up belief in God.
+    sources:
+      - Russell, Autobiography, vol. 1 (1967), ch. 2
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: Abandoned Hegelian idealism around 1898 and later argued that almost all of Hegel's doctrines are false.
+    sources:
+      - Russell, A History of Western Philosophy (1945), ch. 22

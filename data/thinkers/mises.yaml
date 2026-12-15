@@ -1,0 +1,50 @@
+id: mises
+name: Ludwig von Mises
+native_name: Ludwig Heinrich Edler von Mises
+kind: economist
+tier: 2
+born: { year: 1881 }
+died: { year: 1973 }
+origin: { place: Lviv, modern_country: Ukraine }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, politics, philosophy-of-science]
+wikidata: Q84233
+summary: >-
+  A Lemberg-born economist who studied under Böhm-Bawerk in Vienna, advised the Austrian Chamber of
+  Commerce and ran a private seminar, then left for Geneva in 1934 and New York in 1940. He argued
+  that rational economic calculation is impossible under socialism without market prices, explained
+  booms and busts by credit expansion, and grounded economics in praxeology, reasoning a priori from
+  the fact that humans act.
+key_ideas:
+  - title: Economic calculation
+    text: Without private ownership of the means of production there are no market prices for them, so a socialist planner cannot tell which uses are economical.
+  - title: Praxeology
+    text: Economics deduces its theorems from the self-evident fact that people act purposefully to improve their situation.
+  - title: The business cycle
+    text: Credit expansion pushes interest below its natural level, inducing investments that later prove unsustainable and must be liquidated.
+works:
+  - { title: The Theory of Money and Credit, date: { year: 1912 } }
+  - { title: Economic Calculation in the Socialist Commonwealth, date: { year: 1920 } }
+  - { title: Socialism, date: { year: 1922 } }
+  - { title: Liberalism, date: { year: 1927 } }
+  - { title: Human Action, date: { year: 1949 } }
+relations:
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: Attended Böhm-Bawerk's seminar at the University of Vienna from 1905 to 1913.
+    sources:
+      - Mises, Notes and Recollections (written 1940)
+  - type: influenced_by
+    target: carl-menger
+    confidence: documented
+    note: Said that reading Menger's Principles in 1903 made him an economist.
+    sources:
+      - Mises, Notes and Recollections (written 1940)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Wrote a full-length critique of socialism, from its economics to its theory of history and class.
+    sources:
+      - Mises, Socialism (1922)

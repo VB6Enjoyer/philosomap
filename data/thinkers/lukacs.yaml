@@ -1,0 +1,55 @@
+id: lukacs
+name: Georg Lukács
+native_name: Lukács György
+kind: philosopher
+tier: 3
+born: { year: 1885 }
+died: { year: 1971 }
+origin: { place: Budapest, modern_country: Hungary }
+eras: [contemporary]
+schools: [marxist]
+fields: [aesthetics, politics, literature]
+wikidata: Q151523
+summary: >-
+  The son of a Budapest banker who studied in Germany among Simmel's and Weber's circles, joined the
+  Hungarian Communist Party in 1918 and served as a commissar in the brief Soviet Republic of 1919.
+  History and Class Consciousness revived the Hegelian side of Marx with its account of reification;
+  he later disowned it under party pressure and turned mainly to literary theory and aesthetics.
+key_ideas:
+  - title: Reification
+    text: Under capitalism relations between people take on the appearance of relations between things, governed by calculation.
+  - title: Class consciousness
+    text: The proletariat, grasping society as a whole, can become both the subject and object of history.
+  - title: Realism
+    text: Great novels show individuals within the totality of their society, not as isolated fragments.
+works:
+  - { title: Soul and Form, date: { year: 1910 } }
+  - { title: The Theory of the Novel, date: { year: 1916 } }
+  - { title: History and Class Consciousness, date: { year: 1923 } }
+  - { title: The Historical Novel, date: { year: 1937 } }
+  - { title: The Destruction of Reason, date: { year: 1954 } }
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Read Marx through Hegel's concepts of totality and of history as subject coming to self-consciousness.
+    sources:
+      - Lukács, History and Class Consciousness (1923)
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Built his account of reification on Marx's analysis of commodity fetishism.
+    sources:
+      - Lukács, History and Class Consciousness (1923), Reification and the Consciousness of the Proletariat
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: Belonged to Weber's Heidelberg circle before the war and drew on his account of rationalization.
+    sources:
+      - Lukács, History and Class Consciousness (1923), Reification and the Consciousness of the Proletariat
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: Treated Nietzsche as a founder of the irrationalism that prepared the way for fascism.
+    sources:
+      - Lukács, The Destruction of Reason (1954), ch. 3

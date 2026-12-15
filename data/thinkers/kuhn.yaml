@@ -1,0 +1,40 @@
+id: kuhn
+name: Thomas Kuhn
+native_name: Thomas Samuel Kuhn
+kind: philosopher
+tier: 2
+born: { year: 1922 }
+died: { year: 1996 }
+origin: { place: Cincinnati, modern_country: United States }
+eras: [contemporary]
+fields: [philosophy-of-science, history]
+wikidata: Q184980
+summary: >-
+  A Harvard-trained physicist who turned to the history of science while teaching a course for
+  non-scientists. In The Structure of Scientific Revolutions he argued that science alternates
+  between normal research within a paradigm and revolutions that replace it, and that rival
+  paradigms cannot be judged by a fully neutral standard.
+key_ideas:
+  - title: Paradigms
+    text: A scientific community works within shared exemplary achievements that fix its problems, methods and standards.
+  - title: Revolutions
+    text: When anomalies pile up, a crisis can end in a new paradigm, a change more like a conversion than a proof.
+  - title: Incommensurability
+    text: Rival paradigms use terms differently and value different things, so there is no neutral language in which to compare them point by point.
+works:
+  - { title: The Copernican Revolution, date: { year: 1957 } }
+  - { title: The Structure of Scientific Revolutions, date: { year: 1962 } }
+  - { title: The Essential Tension, date: { year: 1977 } }
+relations:
+  - type: debated
+    target: popper
+    confidence: documented
+    note: Debated Popper in London in 1965 over whether science advances by refutation or mostly by solving puzzles within a paradigm.
+    sources:
+      - Lakatos and Musgrave (eds.), Criticism and the Growth of Knowledge (1970)
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: Explains how paradigms guide research without explicit rules by appeal to Wittgenstein's family resemblances.
+    sources:
+      - Kuhn, The Structure of Scientific Revolutions (1962), ch. 5

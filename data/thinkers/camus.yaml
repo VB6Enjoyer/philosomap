@@ -1,0 +1,49 @@
+id: camus
+name: Albert Camus
+native_name: Albert Camus
+kind: writer
+tier: 2
+born: { year: 1913 }
+died: { year: 1960 }
+origin: { place: Dréan, modern_country: Algeria }
+eras: [contemporary]
+fields: [ethics, politics, literature]
+wikidata: Q34670
+summary: >-
+  Born poor in French Algeria, his father killed in the First World War, he edited the Resistance
+  paper Combat and won the Nobel Prize in Literature in 1957, three years before he died in a car
+  crash. He held that life is absurd, a demand for meaning met by a silent world, and that the right
+  response is revolt with limits, which rule out murder in history's name; he denied being an
+  existentialist.
+key_ideas:
+  - title: The absurd
+    text: The absurd is born of the confrontation between the human need for meaning and the unreasonable silence of the world.
+  - title: Sisyphus
+    text: The struggle itself toward the heights is enough to fill a man's heart; one must imagine Sisyphus happy.
+  - title: Revolt with limits
+    text: Rebellion affirms a shared human dignity, so it cannot justify murdering others in the name of a future paradise.
+works:
+  - { title: The Stranger, date: { year: 1942 } }
+  - { title: The Myth of Sisyphus, date: { year: 1942 } }
+  - { title: The Plague, date: { year: 1947 } }
+  - { title: The Rebel, date: { year: 1951 } }
+  - { title: The Fall, date: { year: 1956 } }
+relations:
+  - type: critiqued
+    target: kierkegaard
+    confidence: documented
+    note: Called Kierkegaard's leap of faith a philosophical suicide that escapes the absurd instead of living with it.
+    sources:
+      - Camus, The Myth of Sisyphus (1942), Philosophical Suicide
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Took Nietzsche's diagnosis of nihilism as the starting point of The Rebel, while faulting the uses made of him.
+    sources:
+      - Camus, The Rebel (1951), Nietzsche and Nihilism
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Treated Marx's prophecy of a classless end of history as a secular faith that licensed terror.
+    sources:
+      - Camus, The Rebel (1951), part 3

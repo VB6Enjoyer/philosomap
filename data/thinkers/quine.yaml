@@ -1,0 +1,51 @@
+id: quine
+name: Willard Van Orman Quine
+native_name: Willard Van Orman Quine
+alt_names: [W. V. O. Quine]
+kind: philosopher
+tier: 2
+born: { year: 1908 }
+died: { year: 2000 }
+origin: { place: Akron, modern_country: United States }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-language, epistemology, metaphysics]
+wikidata: Q214969
+summary: >-
+  An Ohio-born logician who spent almost his whole career at Harvard, after a European tour in
+  1932–1933 on which he met Carnap and the Vienna Circle. He rejected the line between analytic and
+  empirical truths, argued that our beliefs face experience only as a whole, and recast the theory of
+  knowledge as part of natural science.
+key_ideas:
+  - title: Two dogmas
+    text: There is no sharp line between truths of meaning and truths of fact, and no statement is confirmed or refuted in isolation.
+  - title: Web of belief
+    text: Our beliefs form a web touching experience only at the edges; any of them can be revised, even logic, if enough is changed elsewhere.
+  - title: Ontological commitment
+    text: To be is to be the value of a variable; a theory is committed to what its quantifiers range over.
+  - title: Indeterminacy of translation
+    text: All the evidence about a speaker's behaviour can fit incompatible translation manuals equally well.
+works:
+  - { title: On What There Is, date: { year: 1948 } }
+  - { title: Two Dogmas of Empiricism, date: { year: 1951 } }
+  - { title: Word and Object, date: { year: 1960 } }
+  - { title: Epistemology Naturalized, date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: carnap
+    confidence: documented
+    note: Called Carnap the dominant figure in philosophy from the 1930s and his own greatest teacher.
+    sources:
+      - Quine, Homage to Rudolf Carnap (1970)
+  - type: critiqued
+    target: carnap
+    confidence: documented
+    note: Aimed Two Dogmas of Empiricism at Carnap's distinction between analytic and synthetic truths.
+    sources:
+      - Quine, Two Dogmas of Empiricism (1951)
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: Wrote his doctoral thesis on Principia Mathematica and called Russell's books the ones that drew him to philosophy.
+    sources:
+      - Quine, The Time of My Life (1985)

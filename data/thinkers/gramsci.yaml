@@ -1,0 +1,46 @@
+id: gramsci
+name: Antonio Gramsci
+native_name: Antonio Gramsci
+kind: philosopher
+tier: 2
+born: { year: 1891 }
+died: { year: 1937 }
+origin: { place: Ales, modern_country: Italy }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, history]
+wikidata: Q83003
+summary: >-
+  A Sardinian who studied linguistics at Turin, edited the factory-council paper L'Ordine Nuovo and
+  led the Italian Communist Party until Mussolini's regime imprisoned him in 1926. In the notebooks
+  he filled in prison he argued that ruling classes rule less by force than by hegemony, the consent
+  produced through culture, schools and the church, which a workers' movement must contest.
+key_ideas:
+  - title: Hegemony
+    text: A ruling class holds power by making its view of the world common sense, so that the ruled consent.
+  - title: War of position
+    text: Where civil society is strong, revolution requires a long struggle for hegemony before any frontal attack on the state.
+  - title: Organic intellectuals
+    text: Every class produces its own intellectuals, who give it awareness of its function; workers need theirs.
+works:
+  - { title: Prison Notebooks, date: { year: 1929 } }
+  - { title: Letters from Prison, date: { year: 1947 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Called Marxism the philosophy of praxis and reworked it to explain why revolution failed in the West.
+    sources:
+      - Gramsci, Prison Notebooks (written 1929–1935)
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: Cast the revolutionary party as a modern Prince that must create a new collective will.
+    sources:
+      - Gramsci, Prison Notebooks, The Modern Prince
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: Credited Lenin with advancing the theory and practice of hegemony.
+    sources:
+      - Gramsci, Prison Notebooks (written 1929–1935)
