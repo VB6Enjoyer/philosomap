@@ -1,0 +1,33 @@
+id: simplicius
+name: Simplicius
+native_name: Σιμπλίκιος
+alt_names: [Simplicius of Cilicia]
+kind: philosopher
+tier: 3
+born: { year: 480, circa: true }
+died: { year: 560, circa: true }
+origin: { place: Cilicia, modern_country: Turkey }
+eras: [late-antiquity]
+schools: [neoplatonist]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q351518
+summary: >-
+  One of the last pagan philosophers, who left Athens after Justinian cut off the Platonic school's
+  teaching in 529. His long commentaries on Aristotle preserve many fragments of the Presocratics
+  that would otherwise be lost.
+works:
+  - { title: Commentary on Aristotle's Physics }
+  - { title: Commentary on Aristotle's On the Heavens }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Wrote detailed commentaries on Aristotle, reading him as in harmony with Plato.
+    sources:
+      - Simplicius, Commentary on Aristotle's Physics
+  - type: critiqued
+    target: john-philoponus
+    confidence: documented
+    note: Attacked Philoponus at length for denying the eternity of the world and the heavens' special nature.
+    sources:
+      - Simplicius, Commentary on Aristotle's On the Heavens

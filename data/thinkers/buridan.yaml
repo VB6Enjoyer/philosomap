@@ -1,0 +1,38 @@
+id: buridan
+name: Jean Buridan
+native_name: Iohannes Buridanus
+alt_names: [John Buridan]
+kind: philosopher
+tier: 3
+born: { year: 1301, circa: true }
+died: { year: 1361, circa: true }
+origin: { place: Béthune, modern_country: France }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, natural-philosophy, philosophy-of-language, ethics]
+wikidata: Q275500
+summary: >-
+  A master of arts in Paris who, unusually, never moved on to theology and spent his career teaching
+  logic and natural philosophy. He developed the theory of impetus to explain motion, and his logic
+  was studied across Europe for two centuries.
+key_ideas:
+  - title: Impetus
+    text: A mover gives a projectile an impetus proportional to its speed and matter, which keeps it moving until resistance wears it down.
+works:
+  - { title: Summulae de Dialectica }
+  - { title: Questions on Aristotle's Physics }
+relations:
+  - type: influenced_by
+    target: ockham
+    confidence: scholarly
+    note: Shares Ockham's nominalist view of universals, though he develops it independently.
+    sources:
+      - J. Zupko, John Buridan (2003)
+  - type: influenced_by
+    target: john-philoponus
+    confidence: contested
+    note: >-
+      His impetus resembles Philoponus' impressed force; whether the idea reached him through Arabic
+      writers or was found again is disputed.
+    sources:
+      - R. Sorabji (ed.), Philoponus and the Rejection of Aristotelian Science (1987)

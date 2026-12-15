@@ -1,0 +1,37 @@
+id: maimonides
+name: Maimonides
+native_name: משה בן מימון
+alt_names: [Moses ben Maimon, Rambam, Moses Maimonides]
+kind: philosopher
+tier: 2
+born: { year: 1138, circa: true }
+died: { year: 1204 }
+origin: { place: Córdoba, modern_country: Spain }
+eras: [medieval]
+fields: [philosophy-of-religion, metaphysics, ethics, law]
+wikidata: Q127398
+summary: >-
+  The leading Jewish legal scholar of the Middle Ages, who fled Almohad Spain and became a court
+  physician in Cairo. His Guide for the Perplexed, written in Arabic, shows readers torn between the
+  Torah and Aristotle how to read scripture so that the two agree.
+key_ideas:
+  - title: Negative attributes
+    text: We can say only what God is not; positive descriptions wrongly liken him to creatures.
+  - title: Creation undecided by reason
+    text: Neither the eternity of the world nor its creation can be demonstrated, so we may accept creation on the authority of scripture.
+works:
+  - { title: Mishneh Torah, date: { year: 1180 } }
+  - { title: The Guide for the Perplexed, date: { year: 1190, circa: true } }
+relations:
+  - type: influenced_by
+    target: al-farabi
+    confidence: documented
+    note: Told his translator to read al-Fārābī above all, whose works on logic were "all fine flour".
+    sources:
+      - Maimonides, letter to Samuel ibn Tibbon
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Called Aristotle's intellect the summit of human knowledge short of prophecy.
+    sources:
+      - Maimonides, letter to Samuel ibn Tibbon

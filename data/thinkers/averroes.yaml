@@ -1,0 +1,53 @@
+id: averroes
+name: Averroes
+native_name: ابن رشد
+alt_names: [Ibn Rushd, Abū al-Walīd ibn Rushd, The Commentator]
+kind: philosopher
+tier: 2
+born: { year: 1126 }
+died: { year: 1198 }
+origin: { place: Córdoba, modern_country: Spain }
+eras: [medieval]
+schools: [falsafa]
+fields: [metaphysics, philosophy-of-mind, philosophy-of-religion, law]
+wikidata: Q39837
+summary: >-
+  A judge and physician from Córdoba whose commentaries on Aristotle, written for the caliph, earned
+  him the Latin title of "the Commentator". He defended philosophy against al-Ghazālī and argued that
+  Islamic law commands those able to do so to study it.
+key_ideas:
+  - title: Philosophy is commanded
+    text: Scripture calls on believers to reflect on creation, and demonstration is the best form of reflection.
+  - title: One truth
+    text: Truth does not contradict truth; where scripture seems to conflict with proof, it should be read figuratively.
+  - title: One intellect
+    text: The material intellect is one for all humans, a view that caused a storm in Paris.
+works:
+  - { title: The Decisive Treatise, date: { year: 1178, circa: true } }
+  - { title: The Incoherence of the Incoherence, date: { year: 1180, circa: true } }
+  - { title: Long Commentary on Aristotle's On the Soul }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Wrote short, middle and long commentaries on nearly all of Aristotle, aiming to recover his true views.
+    sources:
+      - Averroes, Long Commentary on Aristotle's Metaphysics
+  - type: critiqued
+    target: al-ghazali
+    confidence: documented
+    note: Answered The Incoherence of the Philosophers point by point.
+    sources:
+      - Averroes, The Incoherence of the Incoherence
+  - type: critiqued
+    target: avicenna
+    confidence: documented
+    note: Blamed Avicenna for the departures from Aristotle that left philosophy open to al-Ghazālī's attack.
+    sources:
+      - Averroes, The Incoherence of the Incoherence
+  - type: influenced_by
+    target: ibn-tufayl
+    confidence: traditional
+    note: Ibn Ṭufayl is said to have introduced him to the caliph and urged him to write his commentaries.
+    sources:
+      - ʿAbd al-Wāḥid al-Marrākushī, al-Muʿjib

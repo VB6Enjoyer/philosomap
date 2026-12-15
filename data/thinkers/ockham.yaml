@@ -1,0 +1,41 @@
+id: ockham
+name: William of Ockham
+native_name: Gulielmus de Ockham
+alt_names: [William of Occam, Occam, The Venerable Inceptor]
+kind: philosopher
+tier: 2
+born: { year: 1287, circa: true }
+died: { year: 1347 }
+origin: { place: Ockham, modern_country: United Kingdom }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, metaphysics, philosophy-of-language, politics, epistemology]
+wikidata: Q43936
+summary: >-
+  An English Franciscan who studied at Oxford and was summoned to the papal court to answer charges of
+  heresy, then fled to the emperor's protection. He held that only individuals exist and pared back
+  the entities philosophers posit, and he wrote against papal claims to secular power.
+key_ideas:
+  - title: Nominalism
+    text: Universals are signs in the mind that stand for many individuals; nothing outside the mind is universal.
+  - title: Ockham's razor
+    text: Plurality should not be posited without necessity.
+  - title: Limits of papal power
+    text: The pope has no authority over the rights and liberties that people hold by nature.
+works:
+  - { title: Summa of Logic, date: { year: 1323, circa: true } }
+  - { title: Ordinatio }
+  - { title: Short Discourse on Tyrannical Government }
+relations:
+  - type: critiqued
+    target: duns-scotus
+    confidence: documented
+    note: Argued at length against Scotus' common nature, concluding that every thing outside the mind is singular.
+    sources:
+      - William of Ockham, Ordinatio I d.2 q.6
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Wrote commentaries on Aristotle's logic and physics, reading him as a fellow nominalist.
+    sources:
+      - William of Ockham, Exposition of the Physics

@@ -1,0 +1,45 @@
+id: boethius
+name: Boethius
+native_name: Anicius Manlius Severinus Boethius
+kind: philosopher
+tier: 2
+born: { year: 477, circa: true }
+died: { year: 524, circa: true }
+origin: { place: Rome, modern_country: Italy }
+eras: [late-antiquity]
+schools: [christian-platonist]
+fields: [logic, metaphysics, ethics, philosophy-of-religion]
+wikidata: Q102851
+summary: >-
+  A Roman senator and minister of the Ostrogothic king Theoderic who set out to translate all of
+  Plato and Aristotle into Latin. Accused of treason, he wrote the Consolation of Philosophy in
+  prison before his execution. For six centuries his translations were nearly all of Aristotle the
+  Latin West knew.
+key_ideas:
+  - title: Fortune's wheel
+    text: Fortune gives and takes away by nature, so true happiness lies only in the good that cannot be lost.
+  - title: Eternity and foreknowledge
+    text: God sees all of time at once in an eternal present, so his knowledge of our choices does not force them.
+works:
+  - { title: The Consolation of Philosophy, date: { year: 524, circa: true } }
+  - { title: Commentaries on Porphyry's Isagoge }
+  - { title: Theological Tractates }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Translated Aristotle's logical works into Latin and commented on them.
+    sources:
+      - Boethius, Commentaries on Aristotle's Categories and On Interpretation
+  - type: influenced_by
+    target: porphyry
+    confidence: documented
+    note: Translated Porphyry's Isagoge and wrote two commentaries on it, passing its questions about universals to the Middle Ages.
+    sources:
+      - Boethius, Second Commentary on Porphyry's Isagoge
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Says in his treatise on the Trinity that he is developing seeds sown by Augustine.
+    sources:
+      - Boethius, On the Trinity, preface
