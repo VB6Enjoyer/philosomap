@@ -1,0 +1,36 @@
+# Philosomap
+
+An interactive map of human thought. Each thinker is a node; edges show who taught, influenced,
+critiqued, collaborated with or debated whom, each with its sources and a confidence level.
+
+Status: early development. See [the development plan](docs/PLAN.md).
+
+## Development
+
+Requires Node.js 22.18 or later (the data scripts run TypeScript directly).
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+| Command              | What it does                                     |
+| -------------------- | ------------------------------------------------ |
+| `npm run dev`        | Compile the data and start the dev server        |
+| `npm run build`      | Compile the data and build the site into `dist/` |
+| `npm run check:data` | Validate `data/` without writing anything        |
+| `npm test`           | Run the test suite                               |
+| `npm run typecheck`  | Type-check the app and scripts                   |
+
+## Adding thinkers
+
+The dataset lives in `data/` as one YAML file per thinker and per school. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for the format and the sourcing rules.
+
+## License
+
+Code and data are released into the public domain under [the Unlicense](UNLICENSE). Contributions
+must be free of copyright claims too; see CONTRIBUTING.md.

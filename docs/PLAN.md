@@ -108,7 +108,7 @@ works:
 image:
   file: aristotle.webp
   source: https://commons.wikimedia.org/wiki/File:...
-  license: Public domain
+  license: public-domain
   credit: Roman copy after Lysippos
 relations:
   - type: studied_under
@@ -146,7 +146,7 @@ The same validation runs in CI, so a broken data PR cannot merge.
 | Graph model     | **graphology**                            | Sigma's data layer; has ForceAtlas2 layout, shortest paths and community detection |
 | Schema          | Zod                                       | One schema used by the validator, the build script and the app's types             |
 | Tests           | Vitest (data + logic), Playwright (smoke) | Validator and graph logic get unit tests; one end-to-end test opens a drawer       |
-| Hosting         | GitHub Pages or Vercel                    | Static site, free, deploys from `main`                                             |
+| Hosting         | Vercel                                    | Static site, free, deploys from `main`                                             |
 
 I recommend Sigma over Cytoscape.js and React Flow because both of those slow down at a few thousand
 image nodes, and the stated goal is to go down to minor thinkers. Cytoscape would be quicker for the
@@ -210,7 +210,7 @@ This is what makes growing the dataset fast.
   "influenced by" (P737), "student of" (P1066) and "student" (P802) claims into a **draft** YAML file
   marked `status: draft`. Drafts are hidden from the map until a human reviews them. Wikidata's
   influence claims are noisy, so they are suggestions only.
-- **Image fetcher:** downloads a portrait from Wikimedia Commons, records its license and credit, and
+- **Image fetcher:** downloads a public-domain or CC0 portrait from Wikimedia Commons, records its credit, and
   resizes it to WebP.
 - Review checklist for data PRs: sources present, confidence justified, summary written in our own
   words (no pasted Wikipedia text: its license would bind the whole dataset).
@@ -333,7 +333,7 @@ School-level relation: Stoicism `debated` Epicureanism (rival Athenian schools, 
 | ------------------------------------ | ------------------------------------------------------------------------------------ |
 | Data curation is slow                | Wikidata importer for drafts; waves of ~30–80 thinkers; review checklist             |
 | Edges become subjective or one-sided | Required `note` and `sources`; confidence levels; relation notes describe, not judge |
-| Portrait licensing (living thinkers) | Only Commons images with recorded license; initials avatar otherwise                 |
+| Portrait licensing (living thinkers) | Only public-domain or CC0 images; initials avatar otherwise                          |
 | Hairball at scale                    | Tiers + level of detail, filters, focus mode, timeline layout, precomputed layout    |
 | Layout jumps when data grows         | Seed new layout runs from saved positions                                            |
 | Uncertain ancient dates              | `circa`, `floruit` and ranges in the schema; display "c." and "fl."                  |
@@ -341,10 +341,11 @@ School-level relation: Stoicism `debated` Epicureanism (rival Athenian schools, 
 
 ---
 
-## 7. Open decisions
+## 7. Decisions
 
-1. **Renderer:** Sigma.js (recommended) or Cytoscape.js.
-2. **Language:** English only at first, or English and Spanish from the start.
-3. **Licensing:** code license (e.g. MIT) and data license (e.g. CC BY-SA 4.0) if the project will be
-   public and open to contributions.
-4. **Hosting:** GitHub Pages or Vercel.
+1. **Renderer:** Sigma.js.
+2. **Language:** English only; translations may come later.
+3. **License:** code and data are public domain under the Unlicense. Nothing may be taken from a
+   source that claims copyright: summaries are written in our own words, and portraits must be
+   public domain or CC0.
+4. **Hosting:** Vercel.

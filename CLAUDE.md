@@ -1,13 +1,18 @@
 ## Overview
 
-<!-- TODO: one or two lines on what this project is and its stack. -->
+Philosomap: an interactive map of thinkers and how they relate (taught, influenced, critiqued,
+collaborated, debated). Vite + React + TypeScript, Sigma.js for the map, Zod schemas. The dataset is
+hand-written YAML under `data/`, compiled to `public/graph.json`. Plan: `docs/PLAN.md`; data rules:
+`CONTRIBUTING.md`.
 
 ## Commands
 
-<!-- TODO: fill in per project; Claude runs these before pushing. -->
-
 - Install: `npm install`
+- Dev server: `npm run dev`
+- Build: `npm run build` (compiles data, then the app into `dist/`)
+- Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`)
 - Test: `npm test`
+- Typecheck: `npm run typecheck`
 - Lint commits: `npm run lint:commits`
 - Format: `npm run format` (fix) or `npm run format:check` (verify); also run on commit and in CI
 - Slash commands: `/changelog` drafts `[Unreleased]` entries, `/pr` writes the PR title and description
