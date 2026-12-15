@@ -1,0 +1,57 @@
+id: mencius
+name: Mencius
+native_name: 孟子
+alt_names: [Mengzi, Meng Ke]
+kind: philosopher
+tier: 2
+born: { year: -372, circa: true }
+died: { year: -289, circa: true }
+origin: { place: Zou, modern_country: China }
+eras: [classical-chinese]
+schools: [confucian]
+fields: [ethics, politics]
+wikidata: Q188903
+summary: >-
+  The most influential Confucian after Confucius, who travelled between the courts of the warring
+  states urging rulers to govern humanely. He argued that human nature is good, and that a ruler who
+  oppresses his people loses Heaven's mandate.
+key_ideas:
+  - title: Human nature is good
+    text: >-
+      Everyone has sprouts of compassion, shame, deference and a sense of right and wrong; anyone
+      seeing a child about to fall into a well would feel alarm.
+  - title: The people matter most
+    text: The people come first, the state second and the ruler last; a tyrant may rightly be overthrown.
+works:
+  - { title: Mencius }
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: Says that what he wishes above all is to learn from Confucius.
+    sources:
+      - Mencius 2A2
+  - type: influenced_by
+    target: zisi
+    confidence: traditional
+    note: Sima Qian reports that he studied with disciples of Zisi.
+    sources:
+      - Sima Qian, Records of the Grand Historian 74
+  - type: critiqued
+    target: mozi
+    confidence: documented
+    note: Denounced Mozi's impartial care as denying one's father.
+    sources:
+      - Mencius 3B9, 7A26
+  - type: critiqued
+    target: yang-zhu
+    confidence: documented
+    note: Denounced Yang Zhu's "each for himself" as denying one's ruler.
+    sources:
+      - Mencius 3B9, 7A26
+  - type: debated
+    target: gaozi
+    confidence: documented
+    note: Argued with Gaozi over whether human nature is good, using images of willow wood and flowing water.
+    sources:
+      - Mencius 6A1–6
