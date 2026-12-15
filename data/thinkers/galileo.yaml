@@ -1,0 +1,47 @@
+id: galileo
+name: Galileo Galilei
+native_name: Galileo Galilei
+alt_names: [Galileo]
+kind: scientist
+tier: 2
+born: { year: 1564 }
+died: { year: 1642 }
+origin: { place: Pisa, modern_country: Italy }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, philosophy-of-science]
+wikidata: Q307
+summary: >-
+  A professor at Pisa and Padua who turned the new telescope on the sky and found moons around Jupiter
+  and phases of Venus. He founded a mathematical science of motion and was condemned by the Roman
+  Inquisition in 1633 for defending the motion of the earth.
+key_ideas:
+  - title: The book of nature
+    text: Nature is written in the language of mathematics, in triangles, circles and other figures.
+  - title: Primary and secondary qualities
+    text: Shape, number and motion belong to bodies; tastes, colours and smells exist only in the perceiver.
+  - title: Relativity of motion
+    text: Shared motion cannot be detected from within, as on a ship sailing smoothly, so a moving earth is no objection.
+works:
+  - { title: The Starry Messenger, date: { year: 1610 } }
+  - { title: The Assayer, date: { year: 1623 } }
+  - { title: Dialogue Concerning the Two Chief World Systems, date: { year: 1632 } }
+  - { title: Two New Sciences, date: { year: 1638 } }
+relations:
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: Defended the Copernican system against the Ptolemaic in his Dialogue.
+    sources:
+      - Galileo, Dialogue Concerning the Two Chief World Systems
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: His Dialogue gives Aristotle's physics to the slow-witted Simplicio and refutes it point by point.
+    sources:
+      - Galileo, Dialogue Concerning the Two Chief World Systems
+  - type: influenced_by
+    target: archimedes
+    confidence: documented
+    note: Calls Archimedes "most divine" and modelled his mathematical physics on him.
+    sources:
+      - Galileo, On Motion (De motu)

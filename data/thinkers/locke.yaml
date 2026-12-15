@@ -1,0 +1,50 @@
+id: locke
+name: John Locke
+native_name: John Locke
+kind: philosopher
+tier: 1
+born: { year: 1632 }
+died: { year: 1704 }
+origin: { place: Wrington, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [empiricist]
+fields: [epistemology, politics, philosophy-of-mind, philosophy-of-language, economics]
+wikidata: Q9353
+summary: >-
+  An Oxford physician and adviser to the Earl of Shaftesbury who went into exile in Holland and
+  returned after the Revolution of 1688. He traced all ideas to experience, argued that government
+  rests on the consent of the governed to protect their natural rights, and called for religious
+  toleration.
+key_ideas:
+  - title: The blank slate
+    text: The mind starts without innate ideas; all its materials come from sensation and reflection.
+  - title: Property
+    text: Each person owns themselves, and by mixing their labour with unowned things makes them their own.
+  - title: Consent and resistance
+    text: Government exists to protect life, liberty and estate; one that violates them may be resisted.
+  - title: Toleration
+    text: The magistrate's power concerns civil interests only and cannot compel belief.
+works:
+  - { title: A Letter Concerning Toleration, date: { year: 1689 } }
+  - { title: Two Treatises of Government, date: { year: 1689 } }
+  - { title: An Essay Concerning Human Understanding, date: { year: 1689 } }
+  - { title: Some Thoughts Concerning Education, date: { year: 1693 } }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: traditional
+    note: Lady Masham reported that reading Descartes first gave him a taste for philosophy, though he rejected innate ideas.
+    sources:
+      - Damaris Masham, letter to Jean Le Clerc (1705)
+  - type: influenced_by
+    target: pufendorf
+    confidence: documented
+    note: Recommended Pufendorf's natural law as the best book of its kind for a gentleman's education.
+    sources:
+      - Locke, Some Thoughts Concerning Education §186
+  - type: influenced_by
+    target: gassendi
+    confidence: scholarly
+    note: His empiricism and corpuscular view of matter parallel Gassendi's, whose works he read in France.
+    sources:
+      - R. Woolhouse, Locke, A Biography (2007)

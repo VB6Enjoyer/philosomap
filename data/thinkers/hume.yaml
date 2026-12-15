@@ -1,0 +1,55 @@
+id: hume
+name: David Hume
+native_name: David Hume
+kind: philosopher
+tier: 1
+born: { year: 1711 }
+died: { year: 1776 }
+origin: { place: Edinburgh, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [empiricist, scottish-enlightenment]
+fields: [epistemology, ethics, philosophy-of-religion, philosophy-of-mind, economics, history]
+wikidata: Q37160
+summary: >-
+  A Scottish philosopher who was twice denied a professorship and became famous instead as a
+  historian of England. He aimed at a science of human nature and found that much of what we believe
+  rests on custom and feeling rather than reason, including causation itself.
+key_ideas:
+  - title: The problem of induction
+    text: No argument shows that the future will resemble the past; we expect it from custom.
+  - title: Is and ought
+    text: No conclusion about what ought to be follows from premises only about what is.
+  - title: Reason and passion
+    text: Reason is, and ought only to be, the slave of the passions.
+  - title: Money
+    text: An increase in money raises prices, and trade balances itself as specie flows between nations.
+works:
+  - { title: A Treatise of Human Nature, date: { year: 1739 } }
+  - { title: An Enquiry Concerning Human Understanding, date: { year: 1748 } }
+  - { title: Political Discourses, date: { year: 1752 } }
+  - { title: Dialogues Concerning Natural Religion, date: { year: 1779 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: Names Locke first among the English philosophers who began to put the science of man on a new footing.
+    sources:
+      - Hume, A Treatise of Human Nature, introduction
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: Took over Berkeley's attack on abstract ideas, calling it one of the greatest discoveries of recent years.
+    sources:
+      - Hume, A Treatise of Human Nature 1.1.7
+  - type: influenced_by
+    target: hutcheson
+    confidence: documented
+    note: Sent Hutcheson drafts of his moral philosophy and shared his view that morals rest on sentiment.
+    sources:
+      - Hume, letters to Hutcheson (1739–40)
+  - type: influenced_by
+    target: bayle
+    confidence: scholarly
+    note: Read Bayle closely while writing the Treatise and drew on his sceptical arguments.
+    sources:
+      - R. Popkin, The High Road to Pyrrhonism (1980)

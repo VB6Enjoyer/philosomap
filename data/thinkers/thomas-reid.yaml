@@ -1,0 +1,37 @@
+id: thomas-reid
+name: Thomas Reid
+native_name: Thomas Reid
+kind: philosopher
+tier: 3
+born: { year: 1710 }
+died: { year: 1796 }
+origin: { place: Strachan, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [epistemology, philosophy-of-mind, ethics]
+wikidata: Q316347
+summary: >-
+  A minister and professor at Aberdeen and then Glasgow, where he succeeded Adam Smith. He traced
+  Hume's scepticism to the "way of ideas" and defended principles of common sense that all people
+  must take for granted.
+key_ideas:
+  - title: Common sense
+    text: Some beliefs, such as that the external world exists, are first principles we cannot help holding.
+  - title: Direct realism
+    text: In perception we are aware of things themselves, not of ideas standing between us and them.
+works:
+  - { title: An Inquiry into the Human Mind, date: { year: 1764 } }
+  - { title: Essays on the Intellectual Powers of Man, date: { year: 1785 } }
+relations:
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: Argued that Hume's scepticism follows from a false theory of ideas shared by Descartes, Locke and Berkeley.
+    sources:
+      - Reid, An Inquiry into the Human Mind, dedication and I.7
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Rejected Locke's account of personal identity with the example of the brave officer.
+    sources:
+      - Reid, Essays on the Intellectual Powers of Man III.6

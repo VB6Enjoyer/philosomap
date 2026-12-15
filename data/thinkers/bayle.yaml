@@ -1,0 +1,37 @@
+id: bayle
+name: Pierre Bayle
+native_name: Pierre Bayle
+kind: philosopher
+tier: 3
+born: { year: 1647 }
+died: { year: 1706 }
+origin: { place: Carla-Bayle, modern_country: France }
+eras: [early-modern]
+fields: [epistemology, philosophy-of-religion, politics, history]
+wikidata: Q214816
+summary: >-
+  A French Protestant who taught in exile in Rotterdam. His Historical and Critical Dictionary,
+  whose footnotes swallow its articles, turned sceptical criticism on every system, and he argued
+  that even atheists should be tolerated.
+key_ideas:
+  - title: Toleration of conscience
+    text: Persecution is wrong because each person must follow their conscience, even an erring one.
+  - title: Reason and faith
+    text: Reason cannot reconcile evil with a good and omnipotent God; faith must stand without its support.
+works:
+  - { title: Various Thoughts on the Comet, date: { year: 1682 } }
+  - { title: Philosophical Commentary, date: { year: 1686 } }
+  - { title: Historical and Critical Dictionary, date: { year: 1697 } }
+relations:
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: His long Dictionary article on Spinoza called his system the most absurd hypothesis imaginable.
+    sources:
+      - Bayle, Historical and Critical Dictionary, "Spinoza"
+  - type: influenced_by
+    target: sextus-empiricus
+    confidence: documented
+    note: Presents Pyrrhonism sympathetically in his article on Pyrrho.
+    sources:
+      - Bayle, Historical and Critical Dictionary, "Pyrrho"

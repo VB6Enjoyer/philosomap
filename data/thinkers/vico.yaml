@@ -1,0 +1,43 @@
+id: vico
+name: Giambattista Vico
+native_name: Giambattista Vico
+alt_names: [Giovanni Battista Vico]
+kind: philosopher
+tier: 2
+born: { year: 1668 }
+died: { year: 1744 }
+origin: { place: Naples, modern_country: Italy }
+eras: [early-modern]
+fields: [history, philosophy-of-language, epistemology, law]
+wikidata: Q178709
+summary: >-
+  A professor of rhetoric at Naples, poor and little read in his lifetime, who argued that we can
+  truly know only what we have made. Since humans made history, a science of it is possible, and he
+  traced how every nation passes through ages of gods, heroes and men.
+key_ideas:
+  - title: Verum factum
+    text: The true and the made are convertible; we know with certainty only what we ourselves have made.
+  - title: Cycles of history
+    text: Nations pass through divine, heroic and human ages, then may fall back into barbarism and begin again.
+works:
+  - { title: On the Study Methods of Our Time, date: { year: 1709 } }
+  - { title: The New Science, date: { year: 1725 } }
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Argued that Descartes' method neglects rhetoric, prudence and history, which cannot be known geometrically.
+    sources:
+      - Vico, On the Study Methods of Our Time
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: Named Bacon among his four authors, alongside Plato, Tacitus and Grotius.
+    sources:
+      - Vico, Autobiography
+  - type: influenced_by
+    target: grotius
+    confidence: documented
+    note: Named Grotius as one of his four authors for uniting philosophy and philology in a system of universal law.
+    sources:
+      - Vico, Autobiography

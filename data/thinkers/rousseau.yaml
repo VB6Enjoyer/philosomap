@@ -1,0 +1,49 @@
+id: rousseau
+name: Jean-Jacques Rousseau
+native_name: Jean-Jacques Rousseau
+alt_names: [Rousseau]
+kind: philosopher
+tier: 1
+born: { year: 1712 }
+died: { year: 1778 }
+origin: { place: Geneva, modern_country: Switzerland }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [politics, ethics, philosophy-of-religion, aesthetics]
+wikidata: Q6527
+summary: >-
+  A self-taught watchmaker's son from Geneva who won fame by arguing that the arts and sciences had
+  corrupted morals. He held that people are naturally good and made wicked by society, and his
+  Social Contract and Emile, both condemned in 1762, shaped revolutionary politics and modern
+  education.
+key_ideas:
+  - title: Natural goodness
+    text: People in the state of nature are peaceful and compassionate; inequality and vice come from society.
+  - title: General will
+    text: A legitimate state is one in which citizens obey laws they give themselves, expressing the general will.
+  - title: Amour-propre
+    text: Comparing ourselves with others breeds a self-love that makes us live in their opinion.
+works:
+  - { title: Discourse on the Origin of Inequality, date: { year: 1755 } }
+  - { title: The Social Contract, date: { year: 1762 } }
+  - { title: Emile, date: { year: 1762 } }
+  - { title: Confessions, date: { year: 1782 } }
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: Argued that Hobbes projected the passions of social man into the state of nature.
+    sources:
+      - Rousseau, Discourse on the Origin of Inequality I
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Rejected Locke's maxim that children should be reasoned with.
+    sources:
+      - Rousseau, Emile II
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Called Plato's Republic the finest treatise on education ever written.
+    sources:
+      - Rousseau, Emile I

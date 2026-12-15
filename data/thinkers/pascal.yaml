@@ -1,0 +1,44 @@
+id: pascal
+name: Blaise Pascal
+native_name: Blaise Pascal
+kind: philosopher
+tier: 2
+born: { year: 1623 }
+died: { year: 1662 }
+origin: { place: Clermont-Ferrand, modern_country: France }
+eras: [early-modern]
+fields: [philosophy-of-religion, mathematics, epistemology, natural-philosophy]
+wikidata: Q1290
+summary: >-
+  A mathematical prodigy who built a calculating machine, founded probability theory with Fermat
+  and showed by experiment that a vacuum exists. After a religious experience in 1654 he defended
+  Jansenist Christianity, leaving notes for an apology that were published as the Pensées.
+key_ideas:
+  - title: The wager
+    text: If God exists the believer gains infinitely, and if not loses little, so reason counsels betting on God.
+  - title: The heart
+    text: The heart has its reasons, which reason does not know.
+  - title: Thinking reed
+    text: Humans are the weakest thing in nature, but a thinking reed, and know that they die.
+works:
+  - { title: The Provincial Letters, date: { year: 1657 } }
+  - { title: Pensées, date: { year: 1670 } }
+relations:
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: Discusses Montaigne at length and borrows many of his phrases, while turning his scepticism toward faith.
+    sources:
+      - Pascal, Conversation with M. de Sacy
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Wrote that he could not forgive Descartes for needing God only to set the world in motion.
+    sources:
+      - Pascal, Pensées (Lafuma 1001)
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Defended the Jansenists' Augustinian theology of grace and fallen human nature.
+    sources:
+      - Pascal, Writings on Grace

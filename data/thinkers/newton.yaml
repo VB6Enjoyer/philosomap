@@ -1,0 +1,45 @@
+id: newton
+name: Isaac Newton
+native_name: Isaac Newton
+alt_names: [Sir Isaac Newton]
+kind: scientist
+tier: 2
+born: { year: 1642 }
+died: { year: 1727 }
+origin: { place: Woolsthorpe, modern_country: United Kingdom }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, philosophy-of-science]
+wikidata: Q935
+summary: >-
+  A Cambridge professor, later Master of the Mint, who invented calculus and showed that the same law
+  of gravitation governs falling apples and orbiting planets. His Principia became the model of
+  science for the Enlightenment, and he spent as many years on theology and alchemy.
+key_ideas:
+  - title: Universal gravitation
+    text: Every body attracts every other with a force proportional to their masses and inversely to the square of their distance.
+  - title: No hypotheses
+    text: Natural philosophy should infer causes from phenomena and not feign hypotheses about what cannot be observed.
+works:
+  - { title: Principia Mathematica, date: { year: 1687 } }
+  - { title: Opticks, date: { year: 1704 } }
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Showed that Descartes' vortices cannot account for the observed motions of the planets.
+    sources:
+      - Newton, Principia, Book II, final scholium
+      - Newton, De gravitatione
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: Credits Galileo with discovering the first two laws of motion and the parabolic path of projectiles.
+    sources:
+      - Newton, Principia, scholium to the laws of motion
+  - type: debated
+    target: leibniz
+    confidence: documented
+    note: Disputed with Leibniz over who invented calculus and, through Samuel Clarke, over space, time and God.
+    sources:
+      - The Leibniz–Clarke Correspondence (1715–16)
+      - Newton, Account of the Commercium Epistolicum (1715)

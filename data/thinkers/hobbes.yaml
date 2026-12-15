@@ -1,0 +1,52 @@
+id: hobbes
+name: Thomas Hobbes
+native_name: Thomas Hobbes
+kind: philosopher
+tier: 1
+born: { year: 1588 }
+died: { year: 1679 }
+origin: { place: 'Westport, Malmesbury', modern_country: United Kingdom }
+eras: [early-modern]
+schools: [empiricist]
+fields: [politics, ethics, philosophy-of-mind, philosophy-of-language]
+wikidata: Q37621
+summary: >-
+  A tutor to aristocrats who lived through the English Civil War and built a political science on
+  materialism. Without a common power, he argued, life is a war of all against all, so rational
+  people would agree to an absolute sovereign to keep the peace.
+key_ideas:
+  - title: State of nature
+    text: Without government, life would be solitary, poor, nasty, brutish and short.
+  - title: Social contract
+    text: People transfer their right to govern themselves to a sovereign who can protect them all.
+  - title: Materialism
+    text: Everything that exists is body in motion, and thought is motion in the brain.
+works:
+  - { title: De Cive, date: { year: 1642 } }
+  - { title: Leviathan, date: { year: 1651 } }
+  - { title: De Corpore, date: { year: 1655 } }
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Wrote the third set of objections to the Meditations, denying that the mind is an immaterial thing.
+    sources:
+      - Descartes, Meditations, Third Objections and Replies (1641)
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Blamed Aristotle's "vain philosophy" and its talk of separated essences for confusing church and state.
+    sources:
+      - Hobbes, Leviathan 46
+  - type: influenced_by
+    target: galileo
+    confidence: traditional
+    note: Visited Galileo in 1636 and took up his mechanical view of motion.
+    sources:
+      - John Aubrey, Brief Lives
+  - type: influenced_by
+    target: francis-bacon
+    confidence: traditional
+    note: Worked as Bacon's amanuensis, taking down his thoughts in his garden.
+    sources:
+      - John Aubrey, Brief Lives

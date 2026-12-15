@@ -1,0 +1,37 @@
+id: hutcheson
+name: Francis Hutcheson
+native_name: Francis Hutcheson
+kind: philosopher
+tier: 3
+born: { year: 1694 }
+died: { year: 1746 }
+origin: { place: Drumalig, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [ethics, aesthetics, politics]
+wikidata: Q316367
+summary: >-
+  An Ulster Presbyterian who became professor of moral philosophy at Glasgow and lectured in English
+  rather than Latin. He developed Shaftesbury's moral sense into a system and first used the phrase
+  "the greatest happiness for the greatest numbers".
+key_ideas:
+  - title: Greatest happiness
+    text: The best action procures the greatest happiness for the greatest numbers.
+  - title: Benevolence
+    text: We approve of actions from disinterested benevolence, which self-love cannot explain.
+works:
+  - { title: An Inquiry into the Original of Our Ideas of Beauty and Virtue, date: { year: 1725 } }
+  - { title: A System of Moral Philosophy, date: { year: 1755 } }
+relations:
+  - type: influenced_by
+    target: shaftesbury
+    confidence: documented
+    note: His first book announces on its title page that it defends Shaftesbury's principles.
+    sources:
+      - Hutcheson, An Inquiry into the Original of Our Ideas of Beauty and Virtue, title page
+  - type: critiqued
+    target: mandeville
+    confidence: documented
+    note: Wrote his Inquiry and a series of letters against the selfish morality of The Fable of the Bees.
+    sources:
+      - Hutcheson, Observations on the Fable of the Bees (1726)

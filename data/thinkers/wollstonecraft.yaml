@@ -1,0 +1,34 @@
+id: wollstonecraft
+name: Mary Wollstonecraft
+native_name: Mary Wollstonecraft
+kind: philosopher
+tier: 2
+born: { year: 1759 }
+died: { year: 1797 }
+origin: { place: London, modern_country: United Kingdom }
+eras: [early-modern]
+fields: [politics, ethics]
+wikidata: Q101638
+summary: >-
+  A London writer, teacher and translator who answered Burke within weeks of his Reflections and then
+  wrote the founding work of liberal feminism. She argued that women seem weak only because they are
+  educated to please, and should be educated to reason.
+key_ideas:
+  - title: Education of women
+    text: Women share the same reason as men and should be educated and judged by the same standard of virtue.
+works:
+  - { title: A Vindication of the Rights of Men, date: { year: 1790 } }
+  - { title: A Vindication of the Rights of Woman, date: { year: 1792 } }
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: Answered Rousseau's view in Emile that women should be educated only to please men.
+    sources:
+      - Wollstonecraft, A Vindication of the Rights of Woman 5
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: Published the first reply to Burke's Reflections, accusing him of defending property over the rights of the poor.
+    sources:
+      - Wollstonecraft, A Vindication of the Rights of Men

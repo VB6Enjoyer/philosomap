@@ -1,0 +1,47 @@
+id: berkeley
+name: George Berkeley
+native_name: George Berkeley
+alt_names: [Bishop Berkeley]
+kind: philosopher
+tier: 2
+born: { year: 1685 }
+died: { year: 1753 }
+origin: { place: Kilkenny, modern_country: Ireland }
+eras: [early-modern]
+schools: [empiricist]
+fields: [metaphysics, epistemology, philosophy-of-science]
+wikidata: Q82049
+summary: >-
+  An Irish philosopher, later bishop of Cloyne, who argued in his twenties that matter does not exist
+  apart from being perceived. He thought this defeated scepticism and atheism together, since the
+  order of our ideas shows God's constant activity.
+key_ideas:
+  - title: To be is to be perceived
+    text: Sensible things are collections of ideas, and ideas exist only in minds.
+  - title: Against abstract ideas
+    text: We cannot frame an idea of a triangle that is neither scalene nor isosceles; general words work without abstract ideas.
+works:
+  - { title: An Essay towards a New Theory of Vision, date: { year: 1709 } }
+  - { title: A Treatise Concerning the Principles of Human Knowledge, date: { year: 1710 } }
+  - { title: Three Dialogues between Hylas and Philonous, date: { year: 1713 } }
+  - { title: The Analyst, date: { year: 1734 } }
+relations:
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Attacked Locke's abstract ideas and his material substance as the roots of scepticism.
+    sources:
+      - Berkeley, Principles of Human Knowledge, introduction
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: Argued that Newton's fluxions rest on "ghosts of departed quantities" and that absolute space is unintelligible.
+    sources:
+      - Berkeley, The Analyst (1734)
+      - Berkeley, De Motu (1721)
+  - type: influenced_by
+    target: malebranche
+    confidence: scholarly
+    note: Shares Malebranche's view that God is the only true cause, though he rejects vision in God.
+    sources:
+      - A. A. Luce, Berkeley and Malebranche (1934)
