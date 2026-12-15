@@ -106,7 +106,11 @@ export function MapCanvas({
   timeline,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [sigma, setSigma] = useState<MapSigma | null>(null);
+  // Paired with the graph it draws: when the graph changes, the old renderer is
+  // killed in the same commit in which the effects below still see it, so it
+  // only counts as current while its graph does.
+  const [renderer, setRenderer] = useState<{ graph: MapGraph; sigma: MapSigma } | null>(null);
+  const sigma = renderer?.graph === graph ? renderer.sigma : null;
   const hoveredRef = useRef<string | null>(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
@@ -137,10 +141,10 @@ export function MapCanvas({
     });
     instance.on('clickNode', ({ node }) => onSelectRef.current(node));
     instance.on('clickStage', () => onSelectRef.current(null));
-    setSigma(instance);
+    setRenderer({ graph, sigma: instance });
     return () => {
       instance.kill();
-      setSigma(null);
+      setRenderer(null);
     };
   }, [graph]);
 
