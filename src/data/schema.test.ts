@@ -1,0 +1,93 @@
+import { describe, expect, it } from 'vitest';
+import { thinkerSchema } from './schema.ts';
+
+const minimalThinker = {
+  id: 'zeno-of-elea',
+  name: 'Zeno of Elea',
+  kind: 'philosopher',
+  tier: 2,
+  eras: ['presocratic'],
+  summary: 'Defended Parmenides with paradoxes.',
+};
+
+const validRelation = {
+  type: 'studied_under',
+  target: 'parmenides',
+  confidence: 'documented',
+  note: 'Pupil of Parmenides.',
+  sources: ['Plato, Parmenides 127b'],
+};
+
+function parseThinker(overrides: Record<string, unknown>) {
+  return thinkerSchema.safeParse({ ...minimalThinker, ...overrides });
+}
+
+describe('thinkerSchema', () => {
+  it('accepts a thinker with only the required fields and fills in empty lists', () => {
+    const result = thinkerSchema.parse(minimalThinker);
+
+    expect(result).toMatchObject({ schools: [], fields: [], relations: [], works: [] });
+  });
+
+  it('accepts BCE years as negative numbers with an uncertainty flag', () => {
+    expect(parseThinker({ born: { year: -490, circa: true } }).success).toBe(true);
+  });
+
+  it('rejects year zero', () => {
+    expect(parseThinker({ born: { year: 0 } }).success).toBe(false);
+  });
+
+  it('rejects unknown keys so typos are caught', () => {
+    expect(parseThinker({ borne: { year: -490 } }).success).toBe(false);
+  });
+
+  it('rejects an ID that is not a lowercase slug', () => {
+    expect(parseThinker({ id: 'Zeno_of_Elea' }).success).toBe(false);
+  });
+
+  it('rejects a tier outside 1 to 4', () => {
+    expect(parseThinker({ tier: 5 }).success).toBe(false);
+  });
+
+  it('accepts a complete relation', () => {
+    expect(parseThinker({ relations: [validRelation] }).success).toBe(true);
+  });
+
+  it('rejects a relation without sources', () => {
+    expect(parseThinker({ relations: [{ ...validRelation, sources: [] }] }).success).toBe(false);
+  });
+
+  it('rejects an unknown relation type', () => {
+    expect(parseThinker({ relations: [{ ...validRelation, type: 'admired' }] }).success).toBe(
+      false,
+    );
+  });
+
+  it('rejects an unknown confidence level', () => {
+    expect(parseThinker({ relations: [{ ...validRelation, confidence: 'certain' }] }).success).toBe(
+      false,
+    );
+  });
+
+  it('accepts a public-domain image', () => {
+    const image = {
+      file: 'zeno-of-elea.webp',
+      source: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
+      license: 'public-domain',
+      credit: 'Unknown artist',
+    };
+
+    expect(parseThinker({ image }).success).toBe(true);
+  });
+
+  it('rejects an image under a license that keeps copyright', () => {
+    const image = {
+      file: 'zeno-of-elea.webp',
+      source: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
+      license: 'cc-by-sa',
+      credit: 'Someone',
+    };
+
+    expect(parseThinker({ image }).success).toBe(false);
+  });
+});

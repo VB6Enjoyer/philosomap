@@ -1,0 +1,41 @@
+id: plato
+name: Plato
+native_name: Πλάτων
+kind: philosopher
+tier: 1
+born: { year: -428, circa: true }
+died: { year: -348, circa: true }
+origin: { place: Athens, modern_country: Greece }
+eras: [classical-greek]
+schools: [academy]
+fields: [metaphysics, epistemology, ethics, politics, aesthetics]
+wikidata: Q859
+summary: >-
+  Follower of Socrates who wrote philosophy as dialogues, most with Socrates as the main speaker.
+  Founded the Academy in Athens, where Aristotle studied for twenty years.
+key_ideas:
+  - title: Theory of Forms
+    text: >-
+      Beyond changing, perceptible things are unchanging Forms, such as Justice or Equality itself,
+      which are what knowledge is really about.
+  - title: The tripartite soul
+    text: The soul has reason, spirit and appetite; it is just when reason rules the other two.
+  - title: Philosopher-rulers
+    text: A city will be just only when those who know the good govern it.
+works:
+  - { title: Apology }
+  - { title: Phaedo }
+  - { title: Symposium }
+  - { title: Republic }
+  - { title: Theaetetus }
+  - { title: Timaeus }
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: >-
+      One of Socrates' circle until his execution; present at his trial and the author of its best
+      known account.
+    sources:
+      - Plato, Apology 34a and 38b
+      - Diogenes Laërtius, Lives of the Eminent Philosophers III.6
