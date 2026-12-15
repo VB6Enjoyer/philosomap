@@ -1,0 +1,83 @@
+import { describe, expect, it } from 'vitest';
+import { compileGraph } from '../data/compile.ts';
+import { indexGraph } from '../data/graphIndex.ts';
+import { makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
+import { normalizeForSearch, searchEntities } from './search.ts';
+
+const index = indexGraph(
+  compileGraph(
+    makeDataset({
+      thinkers: [
+        makeThinker('diogenes-of-sinope', {
+          name: 'Diogenes of Sinope',
+          native_name: 'Διογένης ὁ Σινωπεύς',
+          alt_names: ['Diogenes the Cynic'],
+          tier: 2,
+        }),
+        makeThinker('zeno-of-citium', { name: 'Zeno of Citium', tier: 2 }),
+        makeThinker('zeno-of-elea', { name: 'Zeno of Elea', tier: 3 }),
+        makeThinker('plato', { name: 'Plato', tier: 1 }),
+      ],
+      schools: [makeSchool('cynic', { name: 'Cynics' })],
+    }),
+  ),
+);
+
+const ids = (query: string) => searchEntities(index, query).map((result) => result.id);
+
+describe('normalizeForSearch', () => {
+  it('drops accents, breathing marks and case', () => {
+    expect(normalizeForSearch('Διογένης ὁ Σινωπεύς')).toBe('διογενησ ο σινωπευσ');
+  });
+});
+
+describe('searchEntities', () => {
+  it('returns nothing for a blank query', () => {
+    expect(searchEntities(index, '   ')).toEqual([]);
+  });
+
+  it('finds a thinker by any word of their name, ignoring case', () => {
+    expect(ids('SINOPE')).toEqual(['diogenes-of-sinope']);
+  });
+
+  it('finds a thinker by native name without accents', () => {
+    expect(searchEntities(index, 'διογενης')).toEqual([
+      {
+        kind: 'thinker',
+        id: 'diogenes-of-sinope',
+        name: 'Diogenes of Sinope',
+        matchedAlias: 'Διογένης ὁ Σινωπεύς',
+      },
+    ]);
+  });
+
+  it('reports the alternate name that matched', () => {
+    expect(searchEntities(index, 'the cynic')[0]?.matchedAlias).toBe('Diogenes the Cynic');
+  });
+
+  it('finds schools', () => {
+    expect(searchEntities(index, 'cyn')).toContainEqual({
+      kind: 'school',
+      id: 'cynic',
+      name: 'Cynics',
+    });
+  });
+
+  it('leaves out kinds that were not asked for', () => {
+    expect(
+      searchEntities(index, 'cyn', { kinds: ['thinker'] }).map((result) => result.kind),
+    ).toEqual(['thinker']);
+  });
+
+  it('ranks more canonical thinkers first among equal matches', () => {
+    expect(ids('zeno')).toEqual(['zeno-of-citium', 'zeno-of-elea']);
+  });
+
+  it('ranks names that start with the query above names that only contain it', () => {
+    expect(ids('o')).toEqual(['diogenes-of-sinope', 'zeno-of-citium', 'zeno-of-elea', 'plato']);
+  });
+
+  it('returns at most the requested number of results', () => {
+    expect(searchEntities(index, 'zeno', { limit: 1 })).toHaveLength(1);
+  });
+});
