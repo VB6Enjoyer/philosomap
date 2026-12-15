@@ -153,12 +153,19 @@ export interface GraphEdge extends Relation {
   symmetric: boolean;
 }
 
+export interface Position {
+  x: number;
+  y: number;
+}
+
 /** The compiled `public/graph.json`. Nodes carry no relations; edges hold them all. */
 export interface Graph {
   eras: Era[];
   thinkers: Omit<Thinker, 'relations'>[];
   schools: Omit<School, 'relations'>[];
   edges: GraphEdge[];
+  /** Map position of every thinker, computed at build time. */
+  positions: Record<string, Position>;
 }
 
 export function isSymmetricRelation(type: RelationType): boolean {

@@ -1,10 +1,12 @@
 import { relationKey } from './integrity.ts';
+import { computeLayout } from './layout.ts';
 import { isSymmetricRelation, type Dataset, type Graph, type GraphEdge } from './schema.ts';
 
 /**
  * Turns a consistent dataset into the graph the app loads: relations move out of
- * the node records into one edge list. Output is sorted so the generated file is
- * the same for the same input, whatever order the files were read in.
+ * the node records into one edge list, and every thinker gets a map position.
+ * Output is sorted so the generated file is the same for the same input, whatever
+ * order the files were read in.
  */
 export function compileGraph({ eras, thinkers, schools }: Dataset): Graph {
   const edges: GraphEdge[] = [...thinkers, ...schools].flatMap((entity) =>
@@ -16,11 +18,14 @@ export function compileGraph({ eras, thinkers, schools }: Dataset): Graph {
     })),
   );
 
+  const sortedThinkers = sortById(thinkers.map(({ relations: _relations, ...thinker }) => thinker));
+  const sortedEdges = sortById(edges);
   return {
     eras,
-    thinkers: sortById(thinkers.map(({ relations: _relations, ...thinker }) => thinker)),
+    thinkers: sortedThinkers,
     schools: sortById(schools.map(({ relations: _relations, ...school }) => school)),
-    edges: sortById(edges),
+    edges: sortedEdges,
+    positions: computeLayout(sortedThinkers, sortedEdges),
   };
 }
 
