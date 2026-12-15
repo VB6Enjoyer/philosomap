@@ -17,9 +17,9 @@ import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
 import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
-import { DIMMED_OPACITY, LABEL_COLOR } from './theme.ts';
-import { centuryTicks, yearToX, type TimelineLayout } from './timeline.ts';
-import { inset, visibleArea } from './visibleArea.ts';
+import { DIMMED_OPACITY, LABEL_COLOR, TIMELINE_NODE_SCALE } from './theme.ts';
+import { centuryTicks, OPENING_PIXELS_PER_UNIT, yearToX, type TimelineLayout } from './timeline.ts';
+import { inset, visibleArea, type Rect } from './visibleArea.ts';
 
 interface MapCanvasProps {
   graph: MapGraph;
@@ -91,6 +91,8 @@ const MAX_GROUP_RATIO = 1.2;
  */
 const FIT_MARGINS = { top: 60, right: 150, bottom: 60, left: 60 };
 const CAMERA_ANIMATION_MS = 500;
+/** Nodes drawn smaller than this, in pixels, have no label until hovered. */
+const NETWORK_LABEL_SIZE_THRESHOLD = 10;
 const LAYOUT_ANIMATION_MS = 700;
 
 /** The WebGL map. Sigma owns the canvas; React creates it, feeds it state and tears it down. */
@@ -118,14 +120,18 @@ export function MapCanvas({
   const highlightRef = useRef(() => {});
   const frameIdsRef = useRef(frameIds);
   frameIdsRef.current = frameIds;
-  const frame = (instance: MapSigma) =>
-    fitCamera(
-      instance,
-      frameIdsRef.current,
-      obstacleRefs.map((ref) => ref.current?.getBoundingClientRect() ?? null),
-    );
+  const frame = (instance: MapSigma) => {
+    const ids = frameIdsRef.current;
+    // A single thinker on the timeline is shown at the scale its rows are made for.
+    if (timeline && ids.length === 1) openAtScale(instance, ids, obstacleRects(obstacleRefs));
+    else fitCamera(instance, ids, obstacleRects(obstacleRefs));
+  };
   const frameRef = useRef(frame);
   frameRef.current = frame;
+  // Read when a layout animation ends, which may be after later renders.
+  const openingIdsRef = useRef(timeline?.openingIds ?? []);
+  openingIdsRef.current = timeline?.openingIds ?? [];
+  const nodeScale = timeline ? TIMELINE_NODE_SCALE : 1;
 
   useEffect(() => {
     const container = containerRef.current;
@@ -163,21 +169,37 @@ export function MapCanvas({
 
   useEffect(() => {
     if (!sigma) return;
-    const settled = graph.everyNode((id, attributes) => {
+    const targets: Record<string, { x: number; y: number; size: number }> = {};
+    graph.forEachNode((id, attributes) => {
       const target = positions[id];
-      return !target || (target.x === attributes.x && target.y === attributes.y);
+      if (target) targets[id] = { ...target, size: attributes.baseSize * nodeScale };
+    });
+    const settled = graph.everyNode((id, attributes) => {
+      const target = targets[id];
+      return (
+        !target ||
+        (target.x === attributes.x && target.y === attributes.y && target.size === attributes.size)
+      );
     });
     if (settled) return;
-    const targets = Object.fromEntries(
-      Object.entries(positions).map(([id, { x, y }]) => [id, { x, y }]),
-    );
     return animateNodes(graph, targets, { duration: LAYOUT_ANIMATION_MS }, () => {
       // Process the final positions now, so the camera fits where nodes ended up.
       sigma.refresh();
       if (frameIdsRef.current.length > 0) frameRef.current(sigma);
-      else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
+      else if (openingIdsRef.current.length > 0) {
+        openAtScale(sigma, openingIdsRef.current, obstacleRects(obstacleRefs));
+      } else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
     });
-  }, [sigma, graph, positions]);
+  }, [sigma, graph, positions, nodeScale, obstacleRefs]);
+
+  const isTimeline = timeline !== null;
+  useEffect(() => {
+    if (!sigma) return;
+    // The timeline's rows leave room for every label at a fixed size, so nodes
+    // keep their size when zooming and every label is drawn.
+    sigma.setSetting('zoomToSizeRatioFunction', isTimeline ? () => 1 : Math.sqrt);
+    sigma.setSetting('labelRenderedSizeThreshold', isTimeline ? 0 : NETWORK_LABEL_SIZE_THRESHOLD);
+  }, [sigma, isTimeline]);
 
   return (
     <>
@@ -197,7 +219,7 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
       settings: {
         // Sizes in screen pixels; sigma 4 defaults to graph units, which depend on the layout's scale.
         itemSizesReference: 'screen',
-        labelRenderedSizeThreshold: 10,
+        labelRenderedSizeThreshold: NETWORK_LABEL_SIZE_THRESHOLD,
         stagePadding: 60,
       },
       styles: {
@@ -300,6 +322,10 @@ function highlight(
   );
 }
 
+function obstacleRects(refs: readonly RefObject<HTMLElement | null>[]): (DOMRect | null)[] {
+  return refs.map((ref) => ref.current?.getBoundingClientRect() ?? null);
+}
+
 /**
  * Moves the camera so the given nodes fill the part of the map the obstacles
  * leave visible. A single node is zoomed in on instead.
@@ -334,8 +360,40 @@ function fitCamera(
     ratio = Math.min(Math.max(needed, MIN_GROUP_RATIO), MAX_GROUP_RATIO);
   }
 
-  // With the camera centred on the group, find where the target screen point falls;
-  // shifting the camera by the opposite amount puts the group's middle on that point.
+  moveCamera(sigma, middle, ratio, area);
+}
+
+/**
+ * Centres the given nodes in the visible area at the timeline's opening zoom,
+ * however much of them that shows.
+ */
+function openAtScale(
+  sigma: MapSigma,
+  nodeIds: readonly string[],
+  obstacles: readonly (DOMRect | null)[],
+): void {
+  const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
+  if (points.length === 0) return;
+  const xs = points.map((point) => point.x);
+  const ys = points.map((point) => point.y);
+  const middle = {
+    x: (Math.min(...xs) + Math.max(...xs)) / 2,
+    y: (Math.min(...ys) + Math.max(...ys)) / 2,
+  };
+  // Measure one layout unit on screen at ratio 1; on screen it scales with 1 / ratio.
+  const cameraState = { ...sigma.getCamera().getState(), ratio: 1 };
+  const origin = sigma.graphToViewport({ x: 0, y: 0 }, { cameraState });
+  const unit = sigma.graphToViewport({ x: 1, y: 0 }, { cameraState });
+  const ratio = Math.hypot(unit.x - origin.x, unit.y - origin.y) / OPENING_PIXELS_PER_UNIT;
+  const container = sigma.getContainer().getBoundingClientRect();
+  moveCamera(sigma, middle, ratio, visibleArea(container, obstacles));
+}
+
+/** Animates the camera to `ratio` with `middle` (framed graph coordinates) at the centre of `area`. */
+function moveCamera(sigma: MapSigma, middle: Position, ratio: number, area: Rect): void {
+  const camera = sigma.getCamera();
+  // With the camera centred on the point, find where the target screen point falls;
+  // shifting the camera by the opposite amount puts the point on the target.
   const centred = { ...camera.getState(), ...middle, ratio };
   const target = { x: area.left + area.width / 2, y: area.top + area.height / 2 };
   const targetInGraph = sigma.viewportToFramedGraph(target, { cameraState: centred });

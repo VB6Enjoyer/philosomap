@@ -59,6 +59,12 @@ export const CONFIDENCE_LEGEND = [
 /** Index = tier (1 = canonical … 4 = minor); canonical thinkers are drawn largest. */
 const NODE_SIZE_BY_TIER = [0, 22, 16, 12, 9] as const;
 
+/**
+ * The timeline packs thinkers into rows, so nodes are drawn smaller there; the
+ * order of tiers is kept.
+ */
+export const TIMELINE_NODE_SCALE = 0.6;
+
 export function nodeSize(tier: number): number {
   return NODE_SIZE_BY_TIER[tier] ?? NODE_SIZE_BY_TIER[4];
 }

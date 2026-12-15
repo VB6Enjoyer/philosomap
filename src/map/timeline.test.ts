@@ -86,6 +86,24 @@ describe('timelineLayout', () => {
     ]);
   });
 
+  it('names the thinkers of the era that began last, for the camera to open on', () => {
+    const traditions = compileGraph(
+      makeDataset({
+        eras: [
+          { id: 'classical-greek', name: 'Classical Greek' },
+          { id: 'classical-chinese', name: 'Classical Chinese' },
+        ],
+        thinkers: [
+          makeThinker('confucius', { born: { year: -551 }, eras: ['classical-chinese'] }),
+          makeThinker('socrates', { born: { year: -470 } }),
+          makeThinker('plato', { born: { year: -428 } }),
+        ],
+      }),
+    );
+
+    expect(timelineLayout(traditions).openingIds).toEqual(['plato', 'socrates']);
+  });
+
   it('starts each lane at its earliest thinker', () => {
     expect(layout.lanes[1]?.startX).toBeCloseTo(yearToX(-428), 1);
   });
@@ -96,6 +114,27 @@ describe('timelineLayout', () => {
 
   it('puts close contemporaries of one school on separate rows', () => {
     expect(position('speusippus')?.y).not.toBe(position('xenocrates')?.y);
+  });
+
+  it('lets thinkers share a row only when the earlier one’s label has room', () => {
+    const lane = (firstName: string) =>
+      timelineLayout(
+        compileGraph(
+          makeDataset({
+            thinkers: [
+              makeThinker('first', { name: firstName, born: { year: -500 }, schools: ['academy'] }),
+              makeThinker('second', { born: { year: -300 }, schools: ['academy'] }),
+            ],
+            schools: [makeSchool('academy')],
+          }),
+        ),
+      ).positions;
+
+    const short = lane('Ion');
+    const long = lane('Theophrastus of Eresus the Younger');
+
+    expect(short.first?.y).toBe(short.second?.y);
+    expect(long.first?.y).not.toBe(long.second?.y);
   });
 
   it('places undated thinkers at their lane’s average year', () => {

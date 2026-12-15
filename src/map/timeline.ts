@@ -22,6 +22,11 @@ export interface TimelineLayout {
   lanes: TimelineLane[];
   /** Earliest and latest year placed, for drawing the axis. */
   yearRange: { first: number; last: number };
+  /**
+   * Thinkers of the era that began last, sorted by ID. The whole timeline is too
+   * long to read at once, so the camera opens on them.
+   */
+  openingIds: string[];
 }
 
 export const UNAFFILIATED_LANE = 'unaffiliated';
@@ -34,10 +39,21 @@ export const UNAFFILIATED_LANE = 'unaffiliated';
 const REFERENCE_YEAR = 2100;
 const X_SCALE = 2500;
 
-/** Thinkers closer than this along x share a lane but get separate rows. */
-const MIN_ROW_GAP = 45;
-const ROW_HEIGHT = 18;
-const LANE_GAP = 14;
+/**
+ * The zoom the timeline opens at, in screen pixels per layout unit. The whole
+ * span is far too long to read on one screen, so rows and labels are sized for
+ * this zoom, and the camera opens there instead of fitting everything.
+ */
+export const OPENING_PIXELS_PER_UNIT = 0.7;
+
+/**
+ * Room a thinker takes along x: the node, then its label to the right. A thinker
+ * who would start inside someone else's room goes on another row of the lane.
+ */
+const NODE_ROOM = 40;
+const LABEL_ROOM_PER_CHARACTER = 11;
+const ROW_HEIGHT = 40;
+const LANE_GAP = 24;
 
 /** Typical age at a thinker's floruit and death, to estimate a birth year. */
 const AGE_AT_FLORUIT = 40;
@@ -85,6 +101,7 @@ export function timelineLayout(graph: Graph): TimelineLayout {
     const years = members.map((thinker) => ({
       id: thinker.id,
       year: estimatedBirthYear(thinker) ?? laneAverage,
+      room: NODE_ROOM + LABEL_ROOM_PER_CHARACTER * thinker.name.length,
     }));
     const firstYear = Math.min(...years.map(({ year }) => year));
     const earliest = members[years.findIndex(({ year }) => year === firstYear)];
@@ -121,7 +138,21 @@ export function timelineLayout(graph: Graph): TimelineLayout {
     positions,
     lanes: timelineLanes,
     yearRange: { first: Math.min(...allYears), last: Math.max(...allYears) },
+    openingIds: latestEraIds(graph.thinkers, overallAverage),
   };
+}
+
+/** IDs of the thinkers in the era whose earliest member was born last. */
+function latestEraIds(thinkers: readonly ThinkerRecord[], fallbackYear: number): string[] {
+  const eras = groupBy(thinkers, (thinker) => thinker.eras[0] ?? '');
+  let latest: { start: number; members: ThinkerRecord[] } | undefined;
+  for (const members of eras.values()) {
+    const start = Math.min(
+      ...members.map((thinker) => estimatedBirthYear(thinker) ?? fallbackYear),
+    );
+    if (!latest || start > latest.start) latest = { start, members };
+  }
+  return (latest?.members ?? []).map((thinker) => thinker.id).sort();
 }
 
 /** Whole centuries from just before `first` to just after `last`, skipping the missing year 0. */
@@ -133,18 +164,18 @@ export function centuryTicks(first: number, last: number): number[] {
   return ticks;
 }
 
-/** Row index per thinker: each goes in the first row where nobody is within MIN_ROW_GAP. */
-function packRows(years: { id: string; year: number }[]): Map<string, number> {
+/** Row index per thinker: each goes in the first row where it starts after the last one's room. */
+function packRows(years: { id: string; year: number; room: number }[]): Map<string, number> {
   const rowEnds: number[] = [];
   const rows = new Map<string, number>();
   const sorted = [...years].sort(
     (left, right) => left.year - right.year || left.id.localeCompare(right.id),
   );
-  for (const { id, year } of sorted) {
+  for (const { id, year, room } of sorted) {
     const x = yearToX(year);
-    let row = rowEnds.findIndex((end) => x - end >= MIN_ROW_GAP);
+    let row = rowEnds.findIndex((end) => x >= end);
     if (row === -1) row = rowEnds.length;
-    rowEnds[row] = x;
+    rowEnds[row] = x + room;
     rows.set(id, row);
   }
   return rows;

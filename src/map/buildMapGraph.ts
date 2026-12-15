@@ -7,7 +7,10 @@ import { CONFIDENCE_STYLES, RELATION_STYLES, eraColor, nodeSize } from './theme.
 export interface MapNodeAttributes {
   x: number;
   y: number;
+  /** Drawn radius, which the canvas scales by layout. */
   size: number;
+  /** Radius in the network layout, from the thinker's tier. */
+  baseSize: number;
   label: string;
   color: string;
   image: string;
@@ -47,6 +50,7 @@ export function buildMapGraph(graph: Graph): MapGraph {
     mapGraph.addNode(thinker.id, {
       ...position,
       size: nodeSize(thinker.tier),
+      baseSize: nodeSize(thinker.tier),
       label: thinker.name,
       color,
       image: portraitUrl(thinker, color),
