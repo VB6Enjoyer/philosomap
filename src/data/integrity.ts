@@ -1,0 +1,160 @@
+/**
+ * Checks that span more than one file: references between thinkers, schools and
+ * eras, duplicated relations, and impossible dates. Each file has already passed
+ * its own schema by the time these run.
+ */
+import { isSymmetricRelation, type Dataset, type Relation, type Thinker } from './schema.ts';
+
+export interface Issue {
+  level: 'error' | 'warning';
+  /** ID of the thinker or school the issue belongs to. */
+  entity: string;
+  message: string;
+}
+
+/** Returns every problem found; an empty array means the dataset is consistent. */
+export function checkIntegrity(dataset: Dataset): Issue[] {
+  return [
+    ...checkUniqueIds(dataset),
+    ...checkEraReferences(dataset),
+    ...checkSchoolReferences(dataset),
+    ...checkRelations(dataset),
+    ...checkLifespans(dataset.thinkers),
+  ];
+}
+
+function checkUniqueIds({ eras, thinkers, schools }: Dataset): Issue[] {
+  const issues: Issue[] = [];
+  const seenEras = new Set<string>();
+  for (const era of eras) {
+    if (seenEras.has(era.id)) {
+      issues.push({ level: 'error', entity: era.id, message: `era "${era.id}" is defined twice` });
+    }
+    seenEras.add(era.id);
+  }
+  // Thinkers and schools share one namespace because relations can target either.
+  const seenNodes = new Set<string>();
+  for (const { id } of [...thinkers, ...schools]) {
+    if (seenNodes.has(id)) {
+      issues.push({
+        level: 'error',
+        entity: id,
+        message: `ID "${id}" is used by more than one thinker or school`,
+      });
+    }
+    seenNodes.add(id);
+  }
+  return issues;
+}
+
+function checkEraReferences({ eras, thinkers, schools }: Dataset): Issue[] {
+  const eraIds = new Set(eras.map((era) => era.id));
+  return [...thinkers, ...schools].flatMap((entity) =>
+    entity.eras
+      .filter((era) => !eraIds.has(era))
+      .map((era): Issue => ({
+        level: 'error',
+        entity: entity.id,
+        message: `unknown era "${era}"`,
+      })),
+  );
+}
+
+function checkSchoolReferences({ thinkers, schools }: Dataset): Issue[] {
+  const schoolIds = new Set(schools.map((school) => school.id));
+  return thinkers.flatMap((thinker) =>
+    thinker.schools
+      .filter((school) => !schoolIds.has(school))
+      .map((school): Issue => ({
+        level: 'error',
+        entity: thinker.id,
+        message: `unknown school "${school}"`,
+      })),
+  );
+}
+
+function checkRelations({ thinkers, schools }: Dataset): Issue[] {
+  const issues: Issue[] = [];
+  const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
+  const nodeIds = new Set([...thinkersById.keys(), ...schools.map((school) => school.id)]);
+  const seenRelations = new Set<string>();
+
+  for (const entity of [...thinkers, ...schools]) {
+    for (const relation of entity.relations) {
+      const targetIssue = checkTarget(entity.id, relation, nodeIds);
+      if (targetIssue) {
+        issues.push(targetIssue);
+        continue;
+      }
+      const key = relationKey(entity.id, relation);
+      if (seenRelations.has(key)) {
+        issues.push(duplicateIssue(entity.id, relation));
+        continue;
+      }
+      seenRelations.add(key);
+      const ageIssue = checkTeacherAge(thinkersById.get(entity.id), relation, thinkersById);
+      if (ageIssue) issues.push(ageIssue);
+    }
+  }
+  return issues;
+}
+
+function checkTarget(source: string, relation: Relation, nodeIds: Set<string>): Issue | undefined {
+  if (relation.target === source) {
+    return { level: 'error', entity: source, message: `${relation.type} relation targets itself` };
+  }
+  if (!nodeIds.has(relation.target)) {
+    return {
+      level: 'error',
+      entity: source,
+      message: `${relation.type} relation targets unknown ID "${relation.target}"`,
+    };
+  }
+  return undefined;
+}
+
+function duplicateIssue(source: string, relation: Relation): Issue {
+  const where = isSymmetricRelation(relation.type)
+    ? 'is recorded more than once (symmetric relations belong on one side only)'
+    : 'is recorded more than once';
+  return {
+    level: 'error',
+    entity: source,
+    message: `${relation.type} relation with "${relation.target}" ${where}`,
+  };
+}
+
+/** Symmetric relations get the same key whichever side recorded them. */
+export function relationKey(source: string, relation: Pick<Relation, 'type' | 'target'>): string {
+  const ends = isSymmetricRelation(relation.type)
+    ? [source, relation.target].sort()
+    : [source, relation.target];
+  return `${ends[0]}:${relation.type}:${ends[1]}`;
+}
+
+/** A student born before their teacher is possible but usually a data-entry mistake. */
+function checkTeacherAge(
+  student: Thinker | undefined,
+  relation: Relation,
+  thinkersById: Map<string, Thinker>,
+): Issue | undefined {
+  if (relation.type !== 'studied_under') return undefined;
+  const teacher = thinkersById.get(relation.target);
+  if (!student?.born || !teacher?.born) return undefined;
+  if (student.born.year >= teacher.born.year) return undefined;
+  return {
+    level: 'warning',
+    entity: student.id,
+    message: `born before their teacher "${teacher.id}" (${student.born.year} vs ${teacher.born.year})`,
+  };
+}
+
+function checkLifespans(thinkers: Thinker[]): Issue[] {
+  return thinkers
+    .filter((thinker) => thinker.born && thinker.died && thinker.died.year < thinker.born.year)
+    .map((thinker): Issue => ({
+      level: 'error',
+      entity: thinker.id,
+      message: `died (${thinker.died?.year}) before being born (${thinker.born?.year})`,
+    }));
+}
