@@ -52,8 +52,37 @@ describe('timelineLayout', () => {
 
   it('orders lanes by their earliest member', () => {
     expect(layout.lanes.map((lane) => [lane.id, lane.label])).toEqual([
-      [UNAFFILIATED_LANE, 'No school'],
+      [`${UNAFFILIATED_LANE}:classical-greek`, 'No school'],
       ['academy', 'Academy'],
+    ]);
+  });
+
+  it('keeps the lanes of each era together, in the order the eras are listed', () => {
+    const traditions = compileGraph(
+      makeDataset({
+        eras: [
+          { id: 'classical-greek', name: 'Classical Greek' },
+          { id: 'classical-chinese', name: 'Classical Chinese' },
+        ],
+        thinkers: [
+          makeThinker('confucius', {
+            born: { year: -551 },
+            eras: ['classical-chinese'],
+            schools: ['confucian'],
+          }),
+          makeThinker('laozi', { floruit: { year: -500 }, eras: ['classical-chinese'] }),
+          makeThinker('socrates', { born: { year: -470 } }),
+          makeThinker('plato', { born: { year: -428 }, schools: ['academy'] }),
+        ],
+        schools: [makeSchool('academy'), makeSchool('confucian', { eras: ['classical-chinese'] })],
+      }),
+    );
+
+    expect(timelineLayout(traditions).lanes.map((lane) => lane.id)).toEqual([
+      `${UNAFFILIATED_LANE}:classical-greek`,
+      'academy',
+      'confucian',
+      `${UNAFFILIATED_LANE}:classical-chinese`,
     ]);
   });
 

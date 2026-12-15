@@ -8,7 +8,7 @@ import type { Graph, Position } from '../data/schema.ts';
 type ThinkerRecord = Graph['thinkers'][number];
 
 export interface TimelineLane {
-  /** School ID, or UNAFFILIATED_LANE. */
+  /** School ID, or UNAFFILIATED_LANE and an era ID, e.g. `unaffiliated:hellenistic`. */
   id: string;
   label: string;
   /** Vertical centre of the lane, in graph coordinates. */
@@ -58,17 +58,27 @@ export function estimatedBirthYear(
 }
 
 /**
- * Lays thinkers out by estimated birth year, in lanes ordered by when each
- * school's first member was born. A thinker in several schools goes in the lane
- * of the first one listed. Thinkers with no dates at all get the average year
- * of their lane, or of everyone.
+ * Lays thinkers out by estimated birth year, one lane per school. Lanes are
+ * grouped by the era of their earliest member, in the order eras are listed, so
+ * traditions with no links between them (Greece, China, India) are not
+ * interleaved; within an era they follow the birth of their first member.
+ * Thinkers with no school share a lane per era. A thinker in several schools
+ * goes in the lane of the first one listed. Thinkers with no dates at all get
+ * the average year of their lane, or of everyone.
  */
 export function timelineLayout(graph: Graph): TimelineLayout {
   const schoolNames = new Map(graph.schools.map((school) => [school.id, school.name]));
   const knownYears = graph.thinkers.flatMap((thinker) => estimatedBirthYear(thinker) ?? []);
   const overallAverage = average(knownYears) ?? 0;
 
-  const lanes = groupBy(graph.thinkers, (thinker) => thinker.schools[0] ?? UNAFFILIATED_LANE);
+  const eraOrder = new Map(graph.eras.map((era, index) => [era.id, index]));
+  const eraIndex = (thinker: Graph['thinkers'][number]) =>
+    eraOrder.get(thinker.eras[0] ?? '') ?? eraOrder.size;
+
+  const lanes = groupBy(
+    graph.thinkers,
+    (thinker) => thinker.schools[0] ?? `${UNAFFILIATED_LANE}:${thinker.eras[0] ?? ''}`,
+  );
   const placedLanes = [...lanes].map(([laneId, members]) => {
     const laneAverage =
       average(members.flatMap((thinker) => estimatedBirthYear(thinker) ?? [])) ?? overallAverage;
@@ -76,18 +86,22 @@ export function timelineLayout(graph: Graph): TimelineLayout {
       id: thinker.id,
       year: estimatedBirthYear(thinker) ?? laneAverage,
     }));
-    return { laneId, years, rows: packRows(years) };
+    const firstYear = Math.min(...years.map(({ year }) => year));
+    const earliest = members[years.findIndex(({ year }) => year === firstYear)];
+    const era = earliest ? eraIndex(earliest) : eraOrder.size;
+    return { laneId, years, firstYear, era, rows: packRows(years) };
   });
   placedLanes.sort(
     (left, right) =>
-      Math.min(...left.years.map(({ year }) => year)) -
-        Math.min(...right.years.map(({ year }) => year)) || left.laneId.localeCompare(right.laneId),
+      left.era - right.era ||
+      left.firstYear - right.firstYear ||
+      left.laneId.localeCompare(right.laneId),
   );
 
   const positions: Record<string, Position> = {};
   const timelineLanes: TimelineLane[] = [];
   let top = 0;
-  for (const { laneId, years, rows } of placedLanes) {
+  for (const { laneId, years, firstYear, rows } of placedLanes) {
     const rowCount = Math.max(...rows.values()) + 1;
     for (const { id, year } of years) {
       // Sigma draws larger y higher up, so lanes go downwards from 0.
@@ -97,7 +111,7 @@ export function timelineLayout(graph: Graph): TimelineLayout {
       id: laneId,
       label: schoolNames.get(laneId) ?? 'No school',
       y: -(top + ((rowCount - 1) * ROW_HEIGHT) / 2),
-      startX: round(yearToX(Math.min(...years.map(({ year }) => year)))),
+      startX: round(yearToX(firstYear)),
     });
     top += rowCount * ROW_HEIGHT + LANE_GAP;
   }
