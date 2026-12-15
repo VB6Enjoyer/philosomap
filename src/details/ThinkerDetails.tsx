@@ -1,9 +1,10 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { Thinker } from '../data/schema.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
-import { avatarDataUrl, initials } from '../map/avatar.ts';
+import { portraitUrl } from '../map/portrait.ts';
 import { eraColor } from '../map/theme.ts';
 import { EntityLink } from './EntityLink.tsx';
+import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
 
 interface ThinkerDetailsProps {
@@ -19,7 +20,7 @@ export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
   return (
     <article className="details">
       <header className="details-header">
-        <img className="portrait" src={avatarDataUrl(initials(thinker.name), color)} alt="" />
+        <img className="portrait" src={portraitUrl(thinker, color)} alt="" />
         <div>
           <h2>{thinker.name}</h2>
           {thinker.native_name && <p className="native-name">{thinker.native_name}</p>}
@@ -99,6 +100,8 @@ export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
       )}
 
       <RelationList index={index} entityId={thinker.id} />
+
+      {thinker.image && <PortraitCredit image={thinker.image} />}
     </article>
   );
 }

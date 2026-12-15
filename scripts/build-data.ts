@@ -1,21 +1,24 @@
 /**
- * Validates the YAML files under data/ and compiles them into public/graph.json.
+ * Validates the YAML files under data/ and compiles them into public/graph.json,
+ * copying the portraits that published thinkers use from data/images/ to public/images/.
  *
  * Usage: node scripts/build-data.ts [--check]
- *   --check  validate only; do not write graph.json (used in CI)
+ *   --check  validate only; write nothing (used in CI)
  *
  * Exits with status 1 if any file is invalid or the dataset is inconsistent.
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
-import { isDraft } from '../src/data/schema.ts';
+import { isDraft, type Graph } from '../src/data/schema.ts';
 import { loadDataset } from './data/load.ts';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const OUTPUT_FILE = path.join(ROOT_DIR, 'public', 'graph.json');
+const IMAGES_DIR = path.join(DATA_DIR, 'images');
+const OUTPUT_IMAGES_DIR = path.join(ROOT_DIR, 'public', 'images');
 
 const checkOnly = process.argv.includes('--check');
 
@@ -48,4 +51,17 @@ if (checkOnly) {
   await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
   await writeFile(OUTPUT_FILE, `${JSON.stringify(graph, null, 2)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, OUTPUT_FILE)}: ${summary}.`);
+  const imageCount = await copyImages(graph.thinkers);
+  console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
+}
+
+/** Replaces public/images/ with the portraits of the thinkers on the map; drafts' stay out. */
+async function copyImages(thinkers: Graph['thinkers']): Promise<number> {
+  await rm(OUTPUT_IMAGES_DIR, { recursive: true, force: true });
+  await mkdir(OUTPUT_IMAGES_DIR, { recursive: true });
+  const files = thinkers.flatMap((thinker) => (thinker.image ? [thinker.image.file] : []));
+  await Promise.all(
+    files.map((file) => copyFile(path.join(IMAGES_DIR, file), path.join(OUTPUT_IMAGES_DIR, file))),
+  );
+  return files.length;
 }

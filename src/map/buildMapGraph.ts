@@ -1,7 +1,7 @@
 /** Converts the compiled graph into the graphology graph that sigma draws. */
 import { MultiGraph } from 'graphology';
 import type { Graph, GraphEdge, RelationType } from '../data/schema.ts';
-import { avatarDataUrl, initials } from './avatar.ts';
+import { portraitUrl } from './portrait.ts';
 import { CONFIDENCE_STYLES, RELATION_STYLES, eraColor, nodeSize } from './theme.ts';
 
 export interface MapNodeAttributes {
@@ -49,7 +49,7 @@ export function buildMapGraph(graph: Graph): MapGraph {
       size: nodeSize(thinker.tier),
       label: thinker.name,
       color,
-      image: avatarDataUrl(initials(thinker.name), color),
+      image: portraitUrl(thinker, color),
     });
   }
 
