@@ -34,6 +34,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Focus mode: show only the selected thinker and those within 1, 2 or 3 relations of them; selecting another thinker moves the focus.
 - Path finder (`src/explore/PathPanel.tsx`): the shortest chain of relations between two thinkers, listed step by step ("Diogenes critiqued Plato, who influenced Euclid…") and lit up on the map. It respects the active filters, so with "Documented only" every step is a documented relation.
 - Timeline layout (`src/map/timeline.ts`): toggle between the network and a timeline where x is the (estimated) birth year, compressed for antiquity, and each school gets its own lane, with century gridlines and lane labels.
+- Draft thinkers: a file with `status: draft` is validated but left off the map, and `npm run build:data` lists drafts awaiting review. A published thinker may not link to a draft or keep `TODO` placeholders (`src/data/integrity.ts`).
+- `npm run import -- <Q-id>` (`scripts/import-wikidata.ts`) starts a draft thinker from their Wikidata item: names, dates, birthplace, kind, fields and era, with Wikidata's "student of" and "influenced by" claims as relations to review. It refuses thinkers already in the dataset.
+- Review checklist for drafts and data PRs in `CONTRIBUTING.md` ("Reviewing a draft") and the PR template.
 - `npm run fetch:image -- <thinker-id>` (`scripts/fetch-image.ts`) downloads a thinker's portrait from Wikimedia Commons (their Wikidata image, or `--file`) into `data/images/` and records its source and credit in their file. It refuses anything that is not public domain or CC0.
 - Portraits on the map and in the drawer (`src/map/portrait.ts`, `src/details/PortraitCredit.tsx`) for thinkers whose file records an image, with the artist, license and a source link under the drawer; others keep their initials. `npm run build:data` copies the portraits into `public/images/`.
 

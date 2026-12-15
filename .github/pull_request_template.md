@@ -40,3 +40,4 @@ None.
 - [ ] `CHANGELOG.md` updated under `[Unreleased]` (or label `skip-changelog` applied)
 - [ ] Tests and lint pass
 - [ ] PR is small and single-purpose
+- [ ] Data changes pass the review checklist in `CONTRIBUTING.md` (own-words summaries, sourced relations, justified confidence)

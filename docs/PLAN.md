@@ -206,12 +206,14 @@ Citium.
 
 This is what makes growing the dataset fast.
 
-- **Wikidata importer** (`npm run import -- Q868`): pulls name, dates, places, image, and the
+- **Wikidata importer** (`npm run import -- Q868`): reads the item from `Special:EntityData`, which
+  is cached and not rate-limited like the API, and pulls name, dates, places, image, and the
   "influenced by" (P737), "student of" (P1066) and "student" (P802) claims into a **draft** YAML file
   marked `status: draft`. Drafts are hidden from the map until a human reviews them. Wikidata's
   influence claims are noisy, so they are suggestions only.
-- **Image fetcher:** downloads a public-domain or CC0 portrait from Wikimedia Commons, records its credit, and
-  resizes it to WebP.
+- **Image fetcher:** downloads a public-domain or CC0 portrait from Wikimedia Commons and records its credit.
+  It keeps the JPEG or PNG thumbnail Commons serves (about 330 pixels wide, 20–60 kB) rather than
+  converting to WebP, which would need an image-processing dependency.
 - Review checklist for data PRs: sources present, confidence justified, summary written in our own
   words (no pasted Wikipedia text: its license would bind the whole dataset).
 

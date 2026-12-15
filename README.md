@@ -17,14 +17,16 @@ npm install
 npm run dev
 ```
 
-| Command                  | What it does                                               |
-| ------------------------ | ---------------------------------------------------------- |
-| `npm run dev`            | Compile the data and start the dev server                  |
-| `npm run build`          | Compile the data and build the site into `dist/`           |
-| `npm run check:data`     | Validate `data/` without writing anything                  |
-| `npm run report:missing` | List thinkers missing optional metadata, such as portraits |
-| `npm test`               | Run the test suite                                         |
-| `npm run typecheck`      | Type-check the app and scripts                             |
+| Command                       | What it does                                               |
+| ----------------------------- | ---------------------------------------------------------- |
+| `npm run dev`                 | Compile the data and start the dev server                  |
+| `npm run build`               | Compile the data and build the site into `dist/`           |
+| `npm run check:data`          | Validate `data/` without writing anything                  |
+| `npm run report:missing`      | List thinkers missing optional metadata, such as portraits |
+| `npm run import -- <Q-id>`    | Start a draft thinker from their Wikidata item             |
+| `npm run fetch:image -- <id>` | Add a public-domain portrait from Wikimedia Commons        |
+| `npm test`                    | Run the test suite                                         |
+| `npm run typecheck`           | Type-check the app and scripts                             |
 
 ## Adding thinkers
 
