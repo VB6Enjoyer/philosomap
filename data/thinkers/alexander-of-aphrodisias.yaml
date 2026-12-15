@@ -1,0 +1,37 @@
+id: alexander-of-aphrodisias
+name: Alexander of Aphrodisias
+native_name: Ἀλέξανδρος ὁ Ἀφροδισιεύς
+kind: philosopher
+tier: 3
+floruit: { year: 200, circa: true }
+origin: { place: Aphrodisias, modern_country: Turkey }
+eras: [roman-imperial]
+schools: [peripatetic]
+fields: [metaphysics, logic, philosophy-of-mind]
+wikidata: Q317146
+summary: >-
+  The most respected ancient commentator on Aristotle, appointed to a public chair of Aristotelian
+  philosophy by the emperors Septimius Severus and Caracalla. His commentaries were read by later
+  Greek, Arabic and Latin philosophers.
+key_ideas:
+  - title: Against fate
+    text: Some things are genuinely up to us, which the Stoic chain of causes would rule out.
+  - title: The intellect
+    text: The active intellect that makes thought possible is identical with the divine first cause.
+works:
+  - { title: On Fate }
+  - { title: On the Soul }
+  - { title: Commentary on Aristotle's Metaphysics }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Wrote detailed commentaries on Aristotle's works and defended his views.
+    sources:
+      - Alexander of Aphrodisias, Commentary on Aristotle's Prior Analytics I
+  - type: critiqued
+    target: stoic
+    confidence: documented
+    note: Wrote On Fate against Stoic determinism, dedicating it to the emperors who appointed him.
+    sources:
+      - Alexander of Aphrodisias, On Fate

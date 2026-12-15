@@ -1,0 +1,62 @@
+id: cicero
+name: Cicero
+native_name: Marcus Tullius Cicero
+alt_names: [Marcus Tullius Cicero, Tully]
+kind: philosopher
+tier: 2
+born: { year: -106 }
+died: { year: -43 }
+origin: { place: Arpinum, modern_country: Italy }
+eras: [hellenistic]
+schools: [academy]
+fields: [ethics, politics, epistemology, philosophy-of-religion, rhetoric, law]
+wikidata: Q1541
+summary: >-
+  Rome's greatest orator and a consul who wrote most of his philosophy in the last years of the
+  Republic, after being pushed out of politics. In dialogues weighing the schools against each other
+  he made Latin a language of philosophy, coining terms such as qualitas, and was killed on Mark
+  Antony's orders.
+key_ideas:
+  - title: Natural law
+    text: True law is right reason in agreement with nature, the same in Rome and Athens, which no senate can repeal.
+  - title: The Academic method
+    text: Argue for and against each view and accept what seems most probable, without claiming certainty.
+works:
+  - { title: On the Republic }
+  - { title: Academica, date: { year: -45 } }
+  - { title: On the Ends of Good and Evil, date: { year: -45 } }
+  - { title: Tusculan Disputations, date: { year: -45 } }
+  - { title: On the Nature of the Gods, date: { year: -45 } }
+  - { title: On Duties, date: { year: -44 } }
+relations:
+  - type: studied_under
+    target: philo-of-larissa
+    confidence: documented
+    note: Heard Philo in Rome in 88 BCE and was won over to the Academy.
+    sources:
+      - Cicero, Brutus 306
+  - type: studied_under
+    target: antiochus-of-ascalon
+    confidence: documented
+    note: Attended Antiochus' lectures in Athens in 79 BCE, though he stayed with Philo's Academy.
+    sources:
+      - Cicero, Brutus 315
+  - type: studied_under
+    target: posidonius
+    confidence: documented
+    note: Studied with Posidonius on Rhodes and later asked him to write up the story of his consulship.
+    sources:
+      - Plutarch, Life of Cicero 4
+  - type: influenced_by
+    target: panaetius
+    confidence: documented
+    note: Says he followed Panaetius' book on appropriate action in the first two books of On Duties.
+    sources:
+      - Cicero, On Duties III.7
+  - type: critiqued
+    target: epicurus
+    confidence: documented
+    note: Set out Epicurus' ethics and theology in order to refute them.
+    sources:
+      - Cicero, On the Ends of Good and Evil I–II
+      - Cicero, On the Nature of the Gods I

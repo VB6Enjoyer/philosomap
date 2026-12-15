@@ -1,0 +1,42 @@
+id: porphyry
+name: Porphyry
+native_name: Πορφύριος
+alt_names: [Porphyry of Tyre, Malchus]
+kind: philosopher
+tier: 2
+born: { year: 234, circa: true }
+died: { year: 305, circa: true }
+origin: { place: Tyre, modern_country: Lebanon }
+eras: [roman-imperial]
+schools: [neoplatonist]
+fields: [logic, metaphysics, philosophy-of-religion]
+wikidata: Q203445
+summary: >-
+  Plotinus' pupil, biographer and editor, who arranged his writings into the Enneads. His short
+  introduction to Aristotle's logic, the Isagoge, became a standard textbook for over a thousand
+  years and raised the medieval problem of universals.
+key_ideas:
+  - title: The problem of universals
+    text: >-
+      Do genera and species exist on their own or only in the mind, and if they exist, are they
+      bodies, and are they separate from things? He raised the questions and left them open.
+  - title: Harmony of Plato and Aristotle
+    text: Aristotle's logic can serve as an introduction to Platonist philosophy.
+works:
+  - { title: Isagoge }
+  - { title: Life of Plotinus }
+  - { title: On Abstinence from Animal Food }
+  - { title: Against the Christians (fragments) }
+relations:
+  - type: studied_under
+    target: plotinus
+    confidence: documented
+    note: Joined Plotinus' circle in Rome in 263 and later edited his works.
+    sources:
+      - Porphyry, Life of Plotinus 4–5
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Wrote the Isagoge as an introduction to Aristotle's Categories and commented on it.
+    sources:
+      - Porphyry, Isagoge

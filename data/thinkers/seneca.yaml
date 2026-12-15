@@ -1,0 +1,47 @@
+id: seneca
+name: Seneca
+native_name: Lucius Annaeus Seneca
+alt_names: [Seneca the Younger, Lucius Annaeus Seneca]
+kind: philosopher
+tier: 2
+born: { year: -4, circa: true }
+died: { year: 65 }
+origin: { place: Corduba, modern_country: Spain }
+eras: [roman-imperial]
+schools: [stoic]
+fields: [ethics, natural-philosophy, politics, literature]
+wikidata: Q2054
+summary: >-
+  A Stoic writer and tragedian from Córdoba who became tutor and then adviser to the emperor Nero.
+  His letters on how to live, written in retirement, are among the most read works of Stoicism;
+  accused of a plot against Nero, he was ordered to take his own life.
+key_ideas:
+  - title: The shortness of life
+    text: Life is long enough if we use it well; we waste it on busyness and on other people's ends.
+  - title: Anger
+    text: Anger is a choice and a kind of madness; it can be prevented by delaying and examining our judgements.
+works:
+  - { title: Letters to Lucilius }
+  - { title: On Anger }
+  - { title: On the Shortness of Life }
+  - { title: On Benefits }
+  - { title: Natural Questions }
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: Ends many of his early letters with a saying of Epicurus, taking good advice from a rival school.
+    sources:
+      - Seneca, Letters to Lucilius 2–29
+  - type: influenced_by
+    target: posidonius
+    confidence: documented
+    note: Discusses and often follows Posidonius on the origins of civilization and the liberal arts.
+    sources:
+      - Seneca, Letters to Lucilius 88 and 90
+  - type: critiqued
+    target: chrysippus
+    confidence: documented
+    note: Mocks Chrysippus' allegory of the three Graces as trivial in a book about benefits.
+    sources:
+      - Seneca, On Benefits I.3–4

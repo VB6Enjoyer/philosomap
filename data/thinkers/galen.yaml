@@ -1,0 +1,45 @@
+id: galen
+name: Galen
+native_name: Γαληνός
+alt_names: [Galen of Pergamon, Claudius Galenus, Aelius Galenus]
+kind: scientist
+tier: 3
+born: { year: 129 }
+died: { year: 216, circa: true }
+origin: { place: Pergamon, modern_country: Turkey }
+eras: [roman-imperial]
+schools: []
+fields: [natural-philosophy, logic, philosophy-of-mind]
+wikidata: Q8778
+summary: >-
+  A physician from Pergamon who treated gladiators, then emperors in Rome, and whose writings ruled
+  medicine for over a thousand years. He insisted that a good doctor must also be a philosopher,
+  trained in logic and in the study of nature.
+key_ideas:
+  - title: The best doctor is a philosopher
+    text: Medicine needs logic, knowledge of nature and good character, which philosophy provides.
+  - title: Evidence from dissection
+    text: Claims about the body must be tested by anatomy; dissection showed that the brain, not the heart, governs nerves.
+works:
+  - { title: On the Doctrines of Hippocrates and Plato }
+  - { title: On the Natural Faculties }
+  - { title: That the Best Physician Is Also a Philosopher }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Defended Plato's division of the soul into reason, spirit and appetite.
+    sources:
+      - Galen, On the Doctrines of Hippocrates and Plato
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: Built his logic and biology largely on Aristotle's.
+    sources:
+      - R. J. Hankinson (ed.), The Cambridge Companion to Galen (2008)
+  - type: critiqued
+    target: chrysippus
+    confidence: documented
+    note: Argued at length, from anatomy and from Chrysippus' own words, against his view that the mind sits in the heart.
+    sources:
+      - Galen, On the Doctrines of Hippocrates and Plato II–V

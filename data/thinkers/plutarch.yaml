@@ -1,0 +1,46 @@
+id: plutarch
+name: Plutarch
+native_name: Πλούταρχος
+alt_names: [Plutarch of Chaeronea, Lucius Mestrius Plutarchus]
+kind: philosopher
+tier: 2
+born: { year: 46, circa: true }
+died: { year: 120, circa: true }
+origin: { place: Chaeronea, modern_country: Greece }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [ethics, philosophy-of-religion, history]
+wikidata: Q41523
+summary: >-
+  A Platonist from a small town in Boeotia who served as a priest at Delphi. His paired lives of
+  Greeks and Romans were read for centuries, and his essays range from ethics to religion to
+  polemics against the Stoics and Epicureans.
+key_ideas:
+  - title: Character in action
+    text: Biography shows virtue and vice in action, so readers can model their lives on it.
+works:
+  - { title: Parallel Lives }
+  - { title: Moralia }
+  - { title: On Stoic Self-Contradictions }
+  - { title: Against Colotes }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Wrote as a Platonist, including commentaries on Plato's dialogues.
+    sources:
+      - Plutarch, Platonic Questions
+      - Plutarch, On the Generation of the Soul in the Timaeus
+  - type: critiqued
+    target: chrysippus
+    confidence: documented
+    note: Collected passages where Chrysippus and the Stoics contradict themselves.
+    sources:
+      - Plutarch, On Stoic Self-Contradictions
+  - type: critiqued
+    target: epicurus
+    confidence: documented
+    note: Argued that Epicurus' philosophy makes even a pleasant life impossible.
+    sources:
+      - Plutarch, Against Colotes
+      - Plutarch, That Epicurus Actually Makes a Pleasant Life Impossible

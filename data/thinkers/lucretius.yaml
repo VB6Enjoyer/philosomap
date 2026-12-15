@@ -1,0 +1,54 @@
+id: lucretius
+name: Lucretius
+native_name: Titus Lucretius Carus
+alt_names: [Titus Lucretius Carus]
+kind: philosopher
+tier: 2
+born: { year: -99, circa: true }
+died: { year: -55, circa: true }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [natural-philosophy, ethics, literature]
+wikidata: Q47154
+summary: >-
+  Roman poet who set out Epicurus' philosophy in six books of Latin verse, to free his readers from
+  the fear of the gods and of death. Almost nothing is known of his life; the poem was nearly lost
+  until a manuscript was found in 1417.
+key_ideas:
+  - title: Atoms and void
+    text: Everything is made of atoms moving in empty space; nothing comes from nothing, and nothing returns to nothing.
+  - title: Death is nothing to us
+    text: The mind dies with the body, so there is no one left to suffer after death.
+works:
+  - { title: On the Nature of Things }
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: Praises Epicurus as the man who freed humanity and presents the poem as his teaching.
+    sources:
+      - Lucretius, On the Nature of Things III.1–30, V.1–54
+  - type: influenced_by
+    target: empedocles
+    confidence: scholarly
+    note: Empedocles' poem on nature was his model for writing philosophy in verse.
+    sources:
+      - D. N. Sedley, Lucretius and the Transformation of Greek Wisdom (1998)
+  - type: critiqued
+    target: heraclitus
+    confidence: documented
+    note: Rejects Heraclitus' theory that everything is made of fire.
+    sources:
+      - Lucretius, On the Nature of Things I.635–704
+  - type: critiqued
+    target: empedocles
+    confidence: documented
+    note: Admires Empedocles as a poet but rejects his four elements.
+    sources:
+      - Lucretius, On the Nature of Things I.705–829
+  - type: critiqued
+    target: anaxagoras
+    confidence: documented
+    note: Rejects Anaxagoras' idea that every substance holds tiny parts of every other.
+    sources:
+      - Lucretius, On the Nature of Things I.830–920
