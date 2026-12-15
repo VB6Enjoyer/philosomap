@@ -1,8 +1,8 @@
 {
-  "name": "claude-project-template",
-  "version": "1.0.0",
+  "name": "philosomap",
+  "version": "0.0.0",
   "private": true,
-  "description": "Template repository with Conventional Commits, Keep a Changelog and PR conventions for Claude Code.",
+  "description": "An interactive map of human thought: philosophers and the relations between them.",
   "scripts": {
     "lint:commits": "commitlint --from origin/main --to HEAD --verbose",
     "prepare": "husky",
@@ -11,7 +11,7 @@
     "lint": "npm run format:check"
   },
   "keywords": [],
-  "license": "UNLICENSED",
+  "license": "Unlicense",
   "type": "commonjs",
   "engines": {
     "node": ">=20"
