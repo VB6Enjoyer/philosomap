@@ -1,12 +1,13 @@
+import type { Ref } from 'react';
 import type { Era } from './data/schema.ts';
 import { CONFIDENCE_LEGEND, RELATION_STYLES, eraColor } from './map/theme.ts';
 
 const LINE_LENGTH = 28;
 
 /** Key to the map's colours and line styles. */
-export function Legend({ eras }: { eras: Era[] }) {
+export function Legend({ eras, ref }: { eras: Era[]; ref?: Ref<HTMLDetailsElement> }) {
   return (
-    <details className="legend" open>
+    <details ref={ref} className="legend" open>
       <summary>Legend</summary>
       <h4>Relations</h4>
       <ul>

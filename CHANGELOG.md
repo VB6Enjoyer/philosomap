@@ -29,5 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Deep links: `#/thinker/plato` and `#/school/stoic` open the drawer and centre the map on the thinker; browser back and forward work.
 - Collapsible legend (`src/Legend.tsx`) for relation colours, certainty line styles and eras.
 - `npm run report:missing` (`scripts/report-missing.ts`) lists thinkers still missing a Wikidata ID, portrait, native name, origin, dates or key ideas, so they can be filled in by hand.
+- Search (`src/explore/SearchBox.tsx`): find thinkers and schools by name, alternate name or native spelling, ignoring case and accents (`διογενης` finds Diogenes); arrow keys and Enter pick a result.
+- Filters (`src/explore/FilterPanel.tsx`): narrow the map by era, school, field, kind, relation type and certainty (any, not contested, documented only).
+- Focus mode: show only the selected thinker and those within 1, 2 or 3 relations of them; selecting another thinker moves the focus.
+- Path finder (`src/explore/PathPanel.tsx`): the shortest chain of relations between two thinkers, listed step by step ("Diogenes critiqued Plato, who influenced Euclid…") and lit up on the map. It respects the active filters, so with "Documented only" every step is a documented relation.
+- Timeline layout (`src/map/timeline.ts`): toggle between the network and a timeline where x is the (estimated) birth year, compressed for antiquity, and each school gets its own lane, with century gridlines and lane labels.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main

@@ -1,0 +1,133 @@
+import type { Ref } from 'react';
+import type { GraphIndex } from './data/graphIndex.ts';
+import { countActiveFilters, type Filters } from './explore/filters.ts';
+import { FilterPanel } from './explore/FilterPanel.tsx';
+import type { PathStep } from './explore/path.ts';
+import { PathPanel } from './explore/PathPanel.tsx';
+import { SearchBox } from './explore/SearchBox.tsx';
+import type { Selection } from './route.ts';
+
+export type LayoutMode = 'constellation' | 'timeline';
+export type OpenPanel = 'filters' | 'path' | null;
+
+/** Steps offered by focus mode; 0 turns it off. */
+const FOCUS_DEPTHS = [0, 1, 2, 3] as const;
+
+const LAYOUTS: { mode: LayoutMode; label: string }[] = [
+  { mode: 'constellation', label: 'Network' },
+  { mode: 'timeline', label: 'Timeline' },
+];
+
+interface ControlsProps {
+  ref?: Ref<HTMLDivElement>;
+  index: GraphIndex;
+  onSelect: (selection: Selection) => void;
+  layout: LayoutMode;
+  onLayoutChange: (layout: LayoutMode) => void;
+  panel: OpenPanel;
+  onPanelChange: (panel: OpenPanel) => void;
+  filters: Filters;
+  onFiltersChange: (filters: Filters) => void;
+  shownCount: number;
+  focusDepth: number;
+  onFocusDepthChange: (depth: number) => void;
+  /** Focus mode needs a selected thinker to centre on. */
+  canFocus: boolean;
+  pathEnds: { fromId: string | null; toId: string | null };
+  onPathEndsChange: (fromId: string | null, toId: string | null) => void;
+  path: PathStep[] | null | undefined;
+  /** Whether filters or focus mode hide part of the map. */
+  narrowed: boolean;
+}
+
+/** Title, search, the toolbar and whichever tool panel is open, stacked top left. */
+export function Controls(props: ControlsProps) {
+  const { index, panel, onPanelChange, filters } = props;
+  const filterCount = countActiveFilters(filters);
+  const togglePanel = (name: Exclude<OpenPanel, null>) =>
+    onPanelChange(panel === name ? null : name);
+
+  return (
+    <div ref={props.ref} className="controls">
+      <header className="app-header">
+        <h1>Philosomap</h1>
+        <p>
+          {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
+        </p>
+      </header>
+      <SearchBox
+        index={index}
+        label="Search thinkers and schools"
+        placeholder="Search thinkers and schools…"
+        onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
+      />
+      <div className="toolbar" role="toolbar" aria-label="Map tools">
+        <div className="segmented" role="group" aria-label="Layout">
+          {LAYOUTS.map(({ mode, label }) => (
+            <button
+              key={mode}
+              type="button"
+              aria-pressed={props.layout === mode}
+              onClick={() => props.onLayoutChange(mode)}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <button
+          type="button"
+          className="tool-button"
+          aria-expanded={panel === 'filters'}
+          onClick={() => togglePanel('filters')}
+        >
+          Filters{filterCount > 0 && ` (${filterCount})`}
+        </button>
+        <button
+          type="button"
+          className="tool-button"
+          aria-expanded={panel === 'path'}
+          onClick={() => togglePanel('path')}
+        >
+          Path
+        </button>
+        <div
+          className="segmented"
+          role="group"
+          aria-label="Focus: steps from the selected thinker"
+          title={props.canFocus ? undefined : 'Select a thinker to focus on'}
+        >
+          <span className="segmented-label">Focus</span>
+          {FOCUS_DEPTHS.map((depth) => (
+            <button
+              key={depth}
+              type="button"
+              disabled={!props.canFocus}
+              aria-pressed={props.canFocus && props.focusDepth === depth}
+              onClick={() => props.onFocusDepthChange(depth)}
+            >
+              {depth === 0 ? 'Off' : depth}
+            </button>
+          ))}
+        </div>
+      </div>
+      {panel === 'filters' && (
+        <FilterPanel
+          index={index}
+          filters={filters}
+          onChange={props.onFiltersChange}
+          shownCount={props.shownCount}
+        />
+      )}
+      {panel === 'path' && (
+        <PathPanel
+          index={index}
+          fromId={props.pathEnds.fromId}
+          toId={props.pathEnds.toId}
+          onChangeEnds={props.onPathEndsChange}
+          path={props.path}
+          narrowed={props.narrowed}
+        />
+      )}
+    </div>
+  );
+}
