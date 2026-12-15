@@ -15,7 +15,8 @@
     "prepare": "husky",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lint": "npm run format:check && npm run typecheck"
+    "lint": "npm run format:check && npm run typecheck",
+    "report:missing": "node scripts/report-missing.ts"
   },
   "keywords": [],
   "license": "Unlicense",

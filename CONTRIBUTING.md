@@ -64,3 +64,10 @@ copyright over it:
   living or recently living people do not. Leave `image` out if there is no free portrait; the map will
   fall back to the thinker's initials.
 - Cite sources as references (author, work, passage), not as quotations.
+
+## Filling in gaps
+
+Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
+every thinker still lacking a Wikidata ID, a portrait, a native name, an origin, dates or key ideas.
+Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
+because many ancient thinkers wrote nothing.

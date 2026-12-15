@@ -11,6 +11,7 @@ hand-written YAML under `data/`, compiled to `public/graph.json`. Plan: `docs/PL
 - Dev server: `npm run dev`
 - Build: `npm run build` (compiles data, then the app into `dist/`)
 - Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`)
+- Missing metadata: `npm run report:missing [field]` lists thinkers lacking a Wikidata ID, portrait, etc.
 - Test: `npm test`
 - Typecheck: `npm run typecheck`
 - Lint commits: `npm run lint:commits`

@@ -28,5 +28,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Details drawer (`src/details/`): origin, dates, era, schools, summary, key ideas, works and grouped relations with notes and sources; schools list their members. On narrow screens it becomes a bottom sheet.
 - Deep links: `#/thinker/plato` and `#/school/stoic` open the drawer and centre the map on the thinker; browser back and forward work.
 - Collapsible legend (`src/Legend.tsx`) for relation colours, certainty line styles and eras.
+- `npm run report:missing` (`scripts/report-missing.ts`) lists thinkers still missing a Wikidata ID, portrait, native name, origin, dates or key ideas, so they can be filled in by hand.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main
