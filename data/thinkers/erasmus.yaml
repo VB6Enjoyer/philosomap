@@ -1,0 +1,50 @@
+id: erasmus
+name: Erasmus
+native_name: Desiderius Erasmus Roterodamus
+alt_names: [Erasmus of Rotterdam, Desiderius Erasmus]
+kind: philosopher
+tier: 1
+born: { year: 1466, circa: true }
+died: { year: 1536 }
+origin: { place: Rotterdam, modern_country: Netherlands }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [ethics, philosophy-of-religion, literature]
+wikidata: Q43499
+summary: >-
+  The most famous scholar of his age, who moved across Europe writing, editing and corresponding.
+  He published the first printed Greek New Testament, satirized the clergy in The Praise of Folly,
+  and called for a simple "philosophy of Christ". He wanted the Church reformed but would not
+  break with it.
+key_ideas:
+  - title: Philosophy of Christ
+    text: True religion lies in an inward life of charity, not in ceremonies or theological subtleties.
+  - title: Free will
+    text: Scripture is obscure on free will, so peace and modesty are better than dogmatic assertion.
+  - title: Against war
+    text: War is sweet only to those who have not tried it.
+works:
+  - { title: The Praise of Folly, date: { year: 1511 } }
+  - { title: Novum Instrumentum, date: { year: 1516 } }
+  - { title: The Education of a Christian Prince, date: { year: 1516 } }
+  - { title: On Free Will, date: { year: 1524 } }
+relations:
+  - type: influenced_by
+    target: lorenzo-valla
+    confidence: documented
+    note: Found and published Valla's notes on the New Testament, which inspired his own Greek edition.
+    sources:
+      - Erasmus, preface to Lorenzo Valla's Annotations on the New Testament (1505)
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: Close friends who translated Lucian together; Erasmus wrote The Praise of Folly in More's house and dedicated it to him.
+    sources:
+      - Erasmus, The Praise of Folly, dedicatory letter to More
+  - type: debated
+    target: martin-luther
+    confidence: documented
+    note: Defended free will against Luther, who replied that the will is in bondage to sin or to God.
+    sources:
+      - Erasmus, On Free Will (1524)
+      - Luther, On the Bondage of the Will (1525)

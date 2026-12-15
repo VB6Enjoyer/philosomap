@@ -1,0 +1,37 @@
+id: albertus-magnus
+name: Albertus Magnus
+native_name: Albertus Magnus
+alt_names: [Albert the Great, Albert of Cologne, Saint Albert]
+kind: philosopher
+tier: 2
+born: { year: 1200, circa: true }
+died: { year: 1280 }
+origin: { place: Lauingen, modern_country: Germany }
+eras: [medieval]
+schools: [scholastic]
+fields: [natural-philosophy, metaphysics, philosophy-of-religion]
+wikidata: Q60059
+summary: >-
+  A Dominican friar who taught in Paris and Cologne and set out to make all of Aristotle intelligible
+  to Latin readers. His paraphrases ranged over logic, metaphysics, plants, animals and minerals, and
+  he urged that nature be studied through its own causes.
+key_ideas:
+  - title: Natural causes
+    text: In natural science we ask not how God could act by miracle but what nature does by its own causes.
+works:
+  - { title: On Plants }
+  - { title: On Animals }
+  - { title: Commentary on the Metaphysics }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Paraphrased and commented on nearly the whole Aristotelian corpus.
+    sources:
+      - Albertus Magnus, Physics I.1
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: Read Aristotle largely through Avicenna, whom he cites constantly.
+    sources:
+      - Albertus Magnus, Commentary on the Metaphysics

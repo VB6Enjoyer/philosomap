@@ -1,0 +1,41 @@
+id: feuerbach
+name: Ludwig Feuerbach
+native_name: Ludwig Andreas Feuerbach
+kind: philosopher
+tier: 2
+born: { year: 1804 }
+died: { year: 1872 }
+origin: { place: Landshut, modern_country: Germany }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [philosophy-of-religion, metaphysics, ethics]
+wikidata: Q76422
+summary: >-
+  A student of Hegel at Berlin whose anonymous attack on personal immortality closed the way to a
+  university career, and who lived for decades in rural Bavaria on his wife's share of a porcelain
+  factory. He argued that God is human nature projected outward and worshipped as a separate being,
+  and that philosophy must begin from the sensuous, embodied human being.
+key_ideas:
+  - title: Theology is anthropology
+    text: In worshipping God, humans worship their own nature, its love, reason and will, made into a being outside them.
+  - title: Hegel turned around
+    text: Being is the subject and thought the predicate; Hegel's philosophy was theology in disguise.
+  - title: Sensuousness
+    text: The real is what is given to the senses, and the self exists only in relation to a You.
+works:
+  - { title: Thoughts on Death and Immortality, date: { year: 1830 } }
+  - { title: The Essence of Christianity, date: { year: 1841 } }
+  - { title: Principles of the Philosophy of the Future, date: { year: 1843 } }
+relations:
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: Left theology at Heidelberg to attend Hegel's lectures in Berlin from 1824 to 1826.
+    sources:
+      - Marx W. Wartofsky, Feuerbach (1977)
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: Broke with his teacher in print, treating speculative philosophy as the last refuge of theology.
+    sources:
+      - Feuerbach, Towards a Critique of Hegel's Philosophy (1839)

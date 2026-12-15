@@ -64,3 +64,60 @@ copyright over it:
   living or recently living people do not. Leave `image` out if there is no free portrait; the map will
   fall back to the thinker's initials.
 - Cite sources as references (author, work, passage), not as quotations.
+
+## Filling in gaps
+
+Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
+every thinker still lacking a Wikidata ID, a portrait, a native name, an origin, dates or key ideas.
+Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
+because many ancient thinkers wrote nothing.
+
+## Importing from Wikidata
+
+`npm run import -- Q1541` starts a new thinker from their Wikidata item (the Q-number in the item's
+URL). It writes `data/thinkers/<id>.yaml` with `status: draft`, so the thinker stays off the map until
+reviewed. Options:
+
+- `--id <slug>`: the file name and ID; defaults to the English name (`cicero`).
+- `--era <era-id>`: defaults to the era of the thinker born nearest in time, which is only a guess.
+- `--tier <1-4>`: defaults to 3.
+- `--force`: import even if a thinker with the same name exists. Without it, the importer refuses and
+  suggests adding `wikidata:` to the existing file instead.
+
+The draft holds facts from Wikidata (names, dates, birthplace, occupations, fields) and turns its
+"student of" and "influenced by" claims into relations, but only to thinkers already in the dataset
+_with a `wikidata` ID_. The other people Wikidata names are listed in comments at the top of the file.
+Wikidata's influence claims are often loose, so every imported relation is a suggestion: its note and
+sources are `TODO` placeholders, and the checker rejects a published file that still has any.
+
+Wikimedia asks automated clients to identify themselves. Set `WIKIMEDIA_USER_AGENT` (for example
+`philosomap-importer/0.1 (you@example.com)`) to add your contact; the default carries none.
+
+## Adding a portrait
+
+`npm run fetch:image -- plato` downloads the image on Plato's Wikidata item from Wikimedia Commons,
+saves it as `data/images/plato.jpg` and fills in `image` (source page, license and credit) in his file.
+Pass `--file "<Commons file name>"` to choose another file from Commons; any file
+already recorded is replaced. The script refuses files that are not public domain or CC0. Check that
+the picture shows the right person: Wikidata's choice is sometimes a coin, a manuscript or a namesake.
+
+## Reviewing a draft
+
+Before removing `status: draft`, go through the file:
+
+- [ ] **Summary and key ideas are in your own words**, two or three sentences, with no text copied
+      from Wikipedia or any other source.
+- [ ] **Every relation has a real source** (author, work, passage) and a note saying what the link was.
+      Delete the relations you cannot source; a missing edge is better than a wrong one.
+- [ ] **Confidence is justified** by those sources (see the table above). Wikidata's claims default to
+      `scholarly`; lower them to `traditional` or `contested` where that fits.
+- [ ] **Relations are on the right side** (the student, the one influenced, the critic) and the type
+      fits: being influenced is not the same as being taught.
+- [ ] People listed in the header comments who are in the dataset under another name, or should be,
+      are linked or noted for a later import.
+- [ ] `era`, `tier`, `kind`, `fields` and `schools` fit the thinker; the era is a guess.
+- [ ] `alt_names` are names people actually search for; drop odd transliterations. `native_name` is
+      the name in the thinker's own language and script.
+- [ ] Dates and `circa` match a reliable source.
+- [ ] No `TODO` is left, the header comments are deleted, then `status: draft` is removed.
+- [ ] `npm run check:data` passes.

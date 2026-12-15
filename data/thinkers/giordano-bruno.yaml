@@ -1,0 +1,50 @@
+id: giordano-bruno
+name: Giordano Bruno
+native_name: Giordano Bruno
+alt_names: [Filippo Bruno, The Nolan]
+kind: philosopher
+tier: 2
+born: { year: 1548 }
+died: { year: 1600 }
+origin: { place: Nola, modern_country: Italy }
+eras: [renaissance]
+fields: [metaphysics, natural-philosophy, philosophy-of-religion]
+wikidata: Q36330
+summary: >-
+  A Dominican who fled his order and wandered from Geneva to Paris, London and Wittenberg. He taught
+  that the universe is infinite, filled with countless suns and worlds, and was burned in Rome as a
+  heretic in 1600.
+key_ideas:
+  - title: Infinite worlds
+    text: An infinite God makes an infinite universe, with innumerable suns orbited by inhabited earths.
+  - title: One substance
+    text: Matter and form, the many and the one, are aspects of a single living substance.
+works:
+  - { title: The Ash Wednesday Supper, date: { year: 1584 } }
+  - { title: 'Cause, Principle and Unity', date: { year: 1584 } }
+  - { title: On the Infinite Universe and Worlds, date: { year: 1584 } }
+relations:
+  - type: influenced_by
+    target: nicholas-of-cusa
+    confidence: documented
+    note: Calls him "the divine Cusanus" and takes up his coincidence of opposites and centreless universe.
+    sources:
+      - Bruno, Cause, Principle and Unity V
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: Defended the moving earth and went beyond Copernicus by removing the sphere of fixed stars.
+    sources:
+      - Bruno, The Ash Wednesday Supper
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: Quotes Lucretius at length in support of an infinite universe.
+    sources:
+      - Bruno, On the Immense
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Attacked Aristotle's finite cosmos and his arguments against the void and other worlds.
+    sources:
+      - Bruno, On the Infinite Universe and Worlds

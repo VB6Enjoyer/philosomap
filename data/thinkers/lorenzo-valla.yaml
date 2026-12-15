@@ -1,0 +1,39 @@
+id: lorenzo-valla
+name: Lorenzo Valla
+native_name: Lorenzo Valla
+alt_names: [Laurentius Valla]
+kind: philosopher
+tier: 3
+born: { year: 1407, circa: true }
+died: { year: 1457 }
+origin: { place: Rome, modern_country: Italy }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-language, logic, ethics]
+wikidata: Q214115
+summary: >-
+  A combative humanist who proved from its language that the Donation of Constantine, the basis of
+  papal claims to rule the West, was a forgery. He applied the same philology to the Latin Bible and
+  attacked scholastic logic for distorting ordinary speech.
+key_ideas:
+  - title: Philology as critique
+    text: A text's language reveals its date, so forgeries betray themselves through anachronism.
+  - title: Common usage
+    text: Philosophy should follow how words are actually used rather than invent technical terms.
+works:
+  - { title: On Pleasure, date: { year: 1431 } }
+  - { title: On the Donation of Constantine, date: { year: 1440 } }
+  - { title: Dialectical Disputations }
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Reduced Aristotle's ten categories to three and rejected much of his logic as needless.
+    sources:
+      - Lorenzo Valla, Dialectical Disputations I
+  - type: critiqued
+    target: boethius
+    confidence: documented
+    note: Attacked Boethius' definition of a person and his Latin terms for the categories.
+    sources:
+      - Lorenzo Valla, Dialectical Disputations I

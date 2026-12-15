@@ -1,0 +1,61 @@
+id: popper
+name: Karl Popper
+native_name: Karl Raimund Popper
+kind: philosopher
+tier: 1
+born: { year: 1902 }
+died: { year: 1994 }
+origin: { place: Vienna, modern_country: Austria }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology, politics]
+wikidata: Q81244
+summary: >-
+  A Viennese schoolteacher whose first book, a critique of the Vienna Circle, appeared in 1934; he
+  spent the Second World War teaching in New Zealand and then taught at the London School of
+  Economics. He argued that scientific theories can never be verified, only tested and falsified,
+  and that an open society is one whose policies can be criticized and corrected.
+key_ideas:
+  - title: Falsifiability
+    text: A theory is scientific only if some possible observation could refute it.
+  - title: Conjectures and refutations
+    text: Knowledge grows not by induction from observations but by bold guesses exposed to severe tests.
+  - title: The open society
+    text: Plato, Hegel and Marx offered closed societies built on claims to know history's course; the alternative is institutions that let bad rulers be removed without bloodshed.
+  - title: Poverty of historicism
+    text: History has no laws of development that permit large-scale prediction, so society should be reformed piecemeal, by trial and error.
+works:
+  - { title: The Logic of Scientific Discovery, date: { year: 1934 } }
+  - { title: The Open Society and Its Enemies, date: { year: 1945 } }
+  - { title: The Poverty of Historicism, date: { year: 1957 } }
+  - { title: Conjectures and Refutations, date: { year: 1963 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Accepted Hume's argument that induction cannot be justified, and built his account of science around it.
+    sources:
+      - 'Popper, Objective Knowledge (1972), ch. 1'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: Devoted the first volume of The Open Society to Plato's ideal state as a programme for a closed, tribal society.
+    sources:
+      - Popper, The Open Society and Its Enemies (1945), vol. 1
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: Treated Hegel as the source of modern historicism and a servant of Prussian absolutism.
+    sources:
+      - Popper, The Open Society and Its Enemies (1945), vol. 2, ch. 12
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Respected Marx's concern for the oppressed but argued that his prophecies of history were unscientific.
+    sources:
+      - Popper, The Open Society and Its Enemies (1945), vol. 2
+  - type: debated
+    target: carnap
+    confidence: documented
+    note: Rejected the Vienna Circle's verification criterion and Carnap's inductive logic; Carnap replied in the same volume.
+    sources:
+      - Popper, The Demarcation between Science and Metaphysics, in Schilpp (ed.), The Philosophy of Rudolf Carnap (1963)

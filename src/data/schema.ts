@@ -85,6 +85,11 @@ export const imageSchema = z.strictObject({
 
 export const thinkerSchema = z.strictObject({
   id: idSchema,
+  /**
+   * `draft` marks a file that still needs a human review (e.g. fresh from the
+   * Wikidata importer). Drafts are validated but left off the map.
+   */
+  status: z.literal('draft').optional(),
   name: nonEmptyText,
   native_name: nonEmptyText.optional(),
   alt_names: z.array(nonEmptyText).default([]),
@@ -134,6 +139,9 @@ export const erasFileSchema = z.array(eraSchema).min(1);
 
 export type HistoricalDate = z.infer<typeof historicalDateSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
+export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
+export type ThinkerKind = (typeof THINKER_KINDS)[number];
+export type Field = (typeof FIELDS)[number];
 export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
 export type School = z.infer<typeof schoolSchema>;
@@ -153,14 +161,25 @@ export interface GraphEdge extends Relation {
   symmetric: boolean;
 }
 
+export interface Position {
+  x: number;
+  y: number;
+}
+
 /** The compiled `public/graph.json`. Nodes carry no relations; edges hold them all. */
 export interface Graph {
   eras: Era[];
   thinkers: Omit<Thinker, 'relations'>[];
   schools: Omit<School, 'relations'>[];
   edges: GraphEdge[];
+  /** Map position of every thinker, computed at build time. */
+  positions: Record<string, Position>;
 }
 
 export function isSymmetricRelation(type: RelationType): boolean {
   return (SYMMETRIC_RELATION_TYPES as readonly RelationType[]).includes(type);
+}
+
+export function isDraft(thinker: Pick<Thinker, 'status'>): boolean {
+  return thinker.status === 'draft';
 }

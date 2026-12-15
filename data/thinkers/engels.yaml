@@ -1,0 +1,49 @@
+id: engels
+name: Friedrich Engels
+native_name: Friedrich Engels
+kind: philosopher
+tier: 2
+born: { year: 1820 }
+died: { year: 1895 }
+origin: { place: Barmen, modern_country: Germany }
+eras: [nineteenth-century]
+schools: [young-hegelian, marxist]
+fields: [politics, economics, history, philosophy-of-science]
+wikidata: Q34787
+summary: >-
+  The son of a Rhineland textile manufacturer, sent to work at the family's Manchester mill, where
+  he gathered the material for The Condition of the Working Class in England. He was Marx's
+  lifelong collaborator and financial support, presented their doctrine as scientific socialism,
+  and edited the second and third volumes of Capital after Marx's death.
+key_ideas:
+  - title: Scientific socialism
+    text: Socialism is not an ideal to be invented but the outcome of laws of history that the materialist conception reveals.
+  - title: Withering away of the state
+    text: Once classes are abolished the state is not abolished by decree but withers away, giving place to the administration of things.
+  - title: Dialectics of nature
+    text: The dialectical laws Hegel found in thought also govern nature and its history.
+works:
+  - { title: The Condition of the Working Class in England, date: { year: 1845 } }
+  - { title: Anti-Dühring, date: { year: 1878 } }
+  - { title: 'Socialism: Utopian and Scientific', date: { year: 1880 } }
+  - { title: 'The Origin of the Family, Private Property and the State', date: { year: 1884 } }
+  - { title: Ludwig Feuerbach and the End of Classical German Philosophy, date: { year: 1886 } }
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Began as a Young Hegelian in Berlin and later described Marxism as the heir of Hegel's dialectic.
+    sources:
+      - Engels, Ludwig Feuerbach and the End of Classical German Philosophy (1886)
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: Recalled that on the appearance of The Essence of Christianity "we all became at once Feuerbachians".
+    sources:
+      - Engels, Ludwig Feuerbach and the End of Classical German Philosophy (1886), part 1
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: Counted Saint-Simon among the utopian socialists, crediting him with the idea that rule over people would become the administration of things.
+    sources:
+      - 'Engels, Socialism: Utopian and Scientific (1880), part 1'

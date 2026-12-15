@@ -1,0 +1,239 @@
+/**
+ * Build-time layout for the map: ForceAtlas2 over thinkers and the relations
+ * between them, so the browser loads finished positions instead of computing them
+ * (and the map looks the same on every visit).
+ *
+ * Traditions with no links to each other (Greece, China, India) are laid out one
+ * at a time and then placed side by side. Laid out together, the largest group
+ * pushes the smaller ones outward against ForceAtlas2's gravity, crushing them.
+ * Finally, nodes that would overlap when drawn are pushed apart.
+ */
+import Graph from 'graphology';
+import forceAtlas2 from 'graphology-layout-forceatlas2';
+import { nodeSize } from './nodeSize.ts';
+import type { GraphEdge, Position, Thinker } from './schema.ts';
+
+/** Enough for ForceAtlas2 to settle a graph of a few hundred nodes. */
+const LAYOUT_ITERATIONS = 500;
+/** Higher than ForceAtlas2's default so labels of neighbouring thinkers do not collide. */
+const SCALING_RATIO = 12;
+/** Starting x spreads thinkers by date so the layout begins roughly chronological. */
+const YEARS_PER_UNIT = 10;
+/** Starting y comes from the ID, so it is deterministic but not correlated with anything. */
+const INITIAL_Y_SPREAD = 50;
+const POSITION_DECIMALS = 2;
+/** Space between separate groups, as a share of the largest group's height. */
+const GROUP_GAP_RATIO = 0.15;
+/** Keeps a gap between groups even when the largest is a single thinker. */
+const MIN_GROUP_GAP = 20;
+
+/**
+ * Screen area, in pixels, that the whole map is fitted into when it opens (a
+ * laptop window minus the panels). Node sizes are in pixels, so this sets how
+ * much room they need in layout units.
+ */
+export const FIT_AREA = { width: 1000, height: 640 };
+/**
+ * Pushing nodes apart widens the map, which shrinks their room on screen a little;
+ * asking for slightly more room than they need makes up for it.
+ */
+const OVERLAP_SAFETY = 1.05;
+/** Empty space kept between neighbouring nodes, in pixels. */
+const NODE_MARGIN_PX = 4;
+/** Enough passes for a few hundred nodes; each pass resolves most remaining overlaps. */
+const MAX_OVERLAP_PASSES = 500;
+
+type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
+
+interface Box {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
+/**
+ * Returns a position for every thinker. Deterministic: the same thinkers and edges
+ * always produce the same positions. Relations involving schools are ignored,
+ * because schools are not drawn as nodes.
+ */
+export function computeLayout(
+  thinkers: LayoutThinker[],
+  edges: Pick<GraphEdge, 'source' | 'target'>[],
+): Record<string, Position> {
+  const graph = new Graph({ type: 'undirected' });
+  for (const thinker of thinkers) {
+    graph.addNode(thinker.id, initialPosition(thinker));
+  }
+  for (const { source, target } of edges) {
+    if (graph.hasNode(source) && graph.hasNode(target)) graph.mergeEdge(source, target);
+  }
+
+  const groups = connectedGroups(graph).map((ids) => layOutGroup(graph, ids));
+  const tiers = new Map(thinkers.map((thinker) => [thinker.id, thinker.tier]));
+  const spread = removeOverlaps(packGroups(groups), tiers);
+  const positions: Record<string, Position> = {};
+  for (const [id, { x, y }] of Object.entries(spread)) {
+    positions[id] = { x: round(x), y: round(y) };
+  }
+  return positions;
+}
+
+/**
+ * Pushes apart nodes that would overlap with the whole map fitted into FIT_AREA,
+ * given each node's drawn radius. Each overlapping pair moves apart along the
+ * line between them, half the missing distance each, until no pair overlaps.
+ * Deterministic: pairs are visited in ID order.
+ */
+function removeOverlaps(
+  positions: Record<string, Position>,
+  tiers: ReadonlyMap<string, number>,
+): Record<string, Position> {
+  const nodes = Object.keys(positions)
+    .sort()
+    .map((id) => ({ ...(positions[id] as Position), id, radius: nodeSize(tiers.get(id) ?? 0) }));
+
+  for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
+    const unitsPerPixel = fittedUnitsPerPixel(nodes) * OVERLAP_SAFETY;
+    let moved = false;
+    for (const [index, first] of nodes.entries()) {
+      for (const second of nodes.slice(index + 1)) {
+        const needed = (first.radius + second.radius + NODE_MARGIN_PX) * unitsPerPixel;
+        const dx = second.x - first.x;
+        const dy = second.y - first.y;
+        const distance = Math.hypot(dx, dy);
+        if (distance >= needed) continue;
+        // Nodes on the very same spot are separated along x.
+        const [unitX, unitY] = distance > 0 ? [dx / distance, dy / distance] : [1, 0];
+        const push = (needed - distance) / 2;
+        first.x -= unitX * push;
+        first.y -= unitY * push;
+        second.x += unitX * push;
+        second.y += unitY * push;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+}
+
+/** Layout units per screen pixel when all the positions are fitted into FIT_AREA. */
+function fittedUnitsPerPixel(positions: readonly Position[]): number {
+  const box = boundingBox(
+    Object.fromEntries(positions.map((position, index) => [index, position])),
+  );
+  return Math.max(box.width / FIT_AREA.width, box.height / FIT_AREA.height) || 1;
+}
+
+/** Groups of thinkers linked by relations, largest first; ties go to the smallest ID. */
+function connectedGroups(graph: Graph): string[][] {
+  const seen = new Set<string>();
+  const groups: string[][] = [];
+  graph.forEachNode((start) => {
+    if (seen.has(start)) return;
+    const group: string[] = [];
+    const queue = [start];
+    seen.add(start);
+    while (queue.length > 0) {
+      const id = queue.shift() as string;
+      group.push(id);
+      graph.forEachNeighbor(id, (neighbour) => {
+        if (seen.has(neighbour)) return;
+        seen.add(neighbour);
+        queue.push(neighbour);
+      });
+    }
+    groups.push(group.sort());
+  });
+  return groups.sort(
+    (first, second) =>
+      second.length - first.length || (first[0] as string).localeCompare(second[0] as string),
+  );
+}
+
+/** Runs ForceAtlas2 on one group alone and returns its members' positions. */
+function layOutGroup(graph: Graph, ids: string[]): Record<string, Position> {
+  const members = new Set(ids);
+  const group = graph.copy();
+  for (const id of graph.nodes()) {
+    if (!members.has(id)) group.dropNode(id);
+  }
+  if (group.size > 0) {
+    forceAtlas2.assign(group, {
+      iterations: LAYOUT_ITERATIONS,
+      settings: { ...forceAtlas2.inferSettings(group), scalingRatio: SCALING_RATIO },
+    });
+  }
+  const positions: Record<string, Position> = {};
+  group.forEachNode((id, { x, y }) => {
+    positions[id] = { x, y };
+  });
+  return positions;
+}
+
+/**
+ * Moves the groups so they do not overlap: the first (largest) on the left, the
+ * others in columns to its right, each column no taller than the first group.
+ */
+function packGroups(groups: Record<string, Position>[]): Record<string, Position> {
+  const boxes = groups.map(boundingBox);
+  const main = boxes[0];
+  if (!main) return {};
+  const gap = Math.max(main.height * GROUP_GAP_RATIO, MIN_GROUP_GAP);
+
+  const packed: Record<string, Position> = {};
+  let columnLeft = main.left + main.width + gap;
+  let columnTop = main.top;
+  let columnWidth = 0;
+  groups.forEach((group, index) => {
+    const box = boxes[index] as Box;
+    let target = { left: box.left, top: box.top };
+    if (index > 0) {
+      const columnIsFull = columnTop > main.top && columnTop + box.height > main.top + main.height;
+      if (columnIsFull) {
+        columnLeft += columnWidth + gap;
+        columnTop = main.top;
+        columnWidth = 0;
+      }
+      target = { left: columnLeft, top: columnTop };
+      columnTop += box.height + gap;
+      columnWidth = Math.max(columnWidth, box.width);
+    }
+    for (const [id, { x, y }] of Object.entries(group)) {
+      packed[id] = { x: x - box.left + target.left, y: y - box.top + target.top };
+    }
+  });
+  return packed;
+}
+
+function boundingBox(positions: Record<string, Position>): Box {
+  const xs = Object.values(positions).map(({ x }) => x);
+  const ys = Object.values(positions).map(({ y }) => y);
+  const left = Math.min(...xs);
+  const top = Math.min(...ys);
+  return { left, top, width: Math.max(...xs) - left, height: Math.max(...ys) - top };
+}
+
+function initialPosition(thinker: LayoutThinker): Position {
+  const year = thinker.born?.year ?? thinker.floruit?.year ?? thinker.died?.year ?? 0;
+  return {
+    x: year / YEARS_PER_UNIT,
+    y: (hashToUnitInterval(thinker.id) - 0.5) * 2 * INITIAL_Y_SPREAD,
+  };
+}
+
+/** FNV-1a hash of the string, scaled to [0, 1). */
+function hashToUnitInterval(text: string): number {
+  let hash = 0x811c9dc5;
+  for (let index = 0; index < text.length; index++) {
+    hash ^= text.charCodeAt(index);
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return (hash >>> 0) / 2 ** 32;
+}
+
+function round(value: number): number {
+  const factor = 10 ** POSITION_DECIMALS;
+  return Math.round(value * factor) / factor;
+}

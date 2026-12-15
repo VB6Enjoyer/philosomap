@@ -1,0 +1,45 @@
+id: domingo-de-soto
+name: Domingo de Soto
+native_name: Domingo de Soto
+alt_names: [Dominicus Soto]
+kind: philosopher
+tier: 3
+born: { year: 1494 }
+died: { year: 1560 }
+origin: { place: Segovia, modern_country: Spain }
+eras: [renaissance]
+schools: [school-of-salamanca]
+fields: [law, natural-philosophy, economics, ethics]
+wikidata: Q1237514
+summary: >-
+  A Dominican colleague of Vitoria at Salamanca and Charles V's theologian at the Council of Trent.
+  He wrote a major treatise on justice and law, defended the freedom of the poor to beg and move,
+  and stated that falling bodies accelerate uniformly over time.
+key_ideas:
+  - title: Uniform acceleration
+    text: A body in free fall gains speed uniformly with time, a rule later made exact by Galileo.
+  - title: Freedom of the poor
+    text: The poor may not be confined to their home towns; the right to move and ask for help is natural.
+works:
+  - { title: Deliberation on the Cause of the Poor, date: { year: 1545 } }
+  - { title: Questions on Aristotle's Physics, date: { year: 1551 } }
+  - { title: On Justice and Law, date: { year: 1553 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Organised On Justice and Law around Aquinas' questions on law and justice.
+    sources:
+      - Domingo de Soto, On Justice and Law
+  - type: influenced_by
+    target: vitoria
+    confidence: scholarly
+    note: Developed Vitoria's lectures on the rights of the Indians and the law of nations as his colleague.
+    sources:
+      - M. Grice-Hutchinson, The School of Salamanca (1952)
+  - type: influenced_by
+    target: buridan
+    confidence: scholarly
+    note: His account of falling bodies builds on the Parisian theory of impetus and the calculators' kinematics.
+    sources:
+      - W. A. Wallace, Domingo de Soto and the Early Galileo (2004)

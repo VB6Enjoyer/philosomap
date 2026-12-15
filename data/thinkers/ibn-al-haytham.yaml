@@ -1,0 +1,31 @@
+id: ibn-al-haytham
+name: Ibn al-Haytham
+native_name: ابن الهيثم
+alt_names: [Alhazen, Alhacen, Abū ʿAlī al-Ḥasan ibn al-Haytham]
+kind: scientist
+tier: 3
+born: { year: 965, circa: true }
+died: { year: 1040, circa: true }
+origin: { place: Basra, modern_country: Iraq }
+eras: [medieval]
+fields: [natural-philosophy, mathematics, philosophy-of-science]
+wikidata: Q11104
+summary: >-
+  A mathematician and physicist who worked in Cairo. His Book of Optics showed that we see because
+  light travels from objects into the eye, and tested its claims with controlled experiments. In Latin
+  translation it was the standard text on optics until Kepler.
+key_ideas:
+  - title: Intromission
+    text: Vision happens when rays from every point of an object enter the eye, not when the eye sends rays out.
+  - title: Doubt and test
+    text: A seeker of truth should doubt authorities, even Ptolemy, and check their claims by reason and experiment.
+works:
+  - { title: Book of Optics, date: { year: 1021, circa: true } }
+  - { title: Doubts concerning Ptolemy }
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: Wrote a commentary on the premises of Euclid's Elements and built on Euclid's geometrical optics.
+    sources:
+      - Ibn al-Haytham, Commentary on the Premises of Euclid's Elements

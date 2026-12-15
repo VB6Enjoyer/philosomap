@@ -1,0 +1,63 @@
+id: aristotle
+name: Aristotle
+native_name: Ἀριστοτέλης
+kind: philosopher
+tier: 1
+born: { year: -384 }
+died: { year: -322 }
+origin: { place: Stagira, modern_country: Greece }
+eras: [classical-greek]
+schools: [peripatetic]
+fields: [metaphysics, logic, ethics, politics, natural-philosophy, aesthetics, rhetoric]
+wikidata: Q868
+summary: >-
+  Studied at Plato's Academy for twenty years, tutored the young Alexander of Macedon, then founded
+  the Lyceum in Athens. Wrote on nearly every subject of his time and invented formal logic.
+key_ideas:
+  - title: Substance and form
+    text: >-
+      Individual things are the primary realities; each is matter organised by a form, and the form
+      does not exist apart from the things that have it.
+  - title: Four causes
+    text: To explain something, give its matter, its form, what produced it and what it is for.
+  - title: Happiness as activity
+    text: >-
+      The human good is a life of rational activity in accordance with virtue; virtues of character
+      lie in a mean between excess and deficiency.
+  - title: The syllogism
+    text: The first formal system of logic, describing which inferences are valid by their form alone.
+works:
+  - { title: Organon }
+  - { title: Physics }
+  - { title: Metaphysics }
+  - { title: On the Soul }
+  - { title: Nicomachean Ethics }
+  - { title: Politics }
+  - { title: Poetics }
+image:
+  file: aristotle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg
+  license: public-domain
+  credit: After Lysippos; Jastrow (2006)
+relations:
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: Member of the Academy for about twenty years, until Plato's death.
+    sources:
+      - Diogenes Laërtius, Lives of the Eminent Philosophers V.1–2
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: >-
+      Rejects Forms existing separately from things, and a single Form of the Good that could guide
+      action.
+    sources:
+      - Aristotle, Metaphysics I.9 and XIII–XIV
+      - Aristotle, Nicomachean Ethics I.6
+  - type: critiqued
+    target: parmenides
+    confidence: documented
+    note: Answers the Eleatic denial of change by distinguishing what a thing is from what it can become.
+    sources:
+      - Aristotle, Physics I.2–3 and I.8

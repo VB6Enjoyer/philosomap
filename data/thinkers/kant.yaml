@@ -1,0 +1,59 @@
+id: kant
+name: Immanuel Kant
+native_name: Immanuel Kant
+kind: philosopher
+tier: 1
+born: { year: 1724 }
+died: { year: 1804 }
+origin: { place: Königsberg, modern_country: Russia }
+eras: [early-modern]
+fields: [epistemology, metaphysics, ethics, aesthetics, politics]
+wikidata: Q9312
+summary: >-
+  A professor at Königsberg who rarely left the city and whose Critique of Pure Reason, published at
+  fifty-seven, transformed philosophy. He argued that space, time and causation are forms the mind
+  brings to experience, and grounded morality in a law that reason gives itself.
+key_ideas:
+  - title: Copernican turn
+    text: Instead of our knowledge conforming to objects, objects of experience conform to the forms of our knowledge.
+  - title: Categorical imperative
+    text: Act only on a maxim you could will to be a universal law, and treat humanity never merely as a means.
+  - title: Enlightenment
+    text: Enlightenment is the exit from self-incurred immaturity; dare to use your own understanding.
+works:
+  - { title: Critique of Pure Reason, date: { year: 1781 } }
+  - { title: Groundwork of the Metaphysics of Morals, date: { year: 1785 } }
+  - { title: Critique of Practical Reason, date: { year: 1788 } }
+  - { title: Critique of Judgment, date: { year: 1790 } }
+  - { title: Perpetual Peace, date: { year: 1795 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Said that Hume's analysis of causation first interrupted his dogmatic slumber.
+    sources:
+      - Kant, Prolegomena to Any Future Metaphysics, preface
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: Wrote that Rousseau set him right and taught him to honour human beings.
+    sources:
+      - Kant, Remarks in the Observations on the Feeling of the Beautiful and Sublime (1764–65)
+  - type: critiqued
+    target: leibniz
+    confidence: documented
+    note: Argued that Leibniz intellectualized appearances, confusing concepts of the understanding with sensible objects.
+    sources:
+      - Kant, Critique of Pure Reason, Amphiboly of the Concepts of Reflection
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: Explained the origin of the solar system "according to Newtonian principles" in an early work.
+    sources:
+      - Kant, Universal Natural History and Theory of the Heavens (1755)
+  - type: critiqued
+    target: fichte
+    confidence: documented
+    note: Publicly disowned Fichte's Science of Knowledge as an untenable system that was no part of the critical philosophy.
+    sources:
+      - Kant, Declaration concerning Fichte's Wissenschaftslehre (1799)

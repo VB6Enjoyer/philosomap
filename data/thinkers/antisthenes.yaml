@@ -1,0 +1,33 @@
+id: antisthenes
+name: Antisthenes
+native_name: Ἀντισθένης
+kind: philosopher
+tier: 3
+born: { year: -446, circa: true }
+died: { year: -366, circa: true }
+origin: { place: Athens, modern_country: Greece }
+eras: [classical-greek]
+schools: [socratic, cynic]
+fields: [ethics, logic, rhetoric]
+summary: >-
+  Pupil of Gorgias, then devoted follower of Socrates, whose toughness and indifference to comfort he
+  admired. Later regarded as the founder of Cynicism.
+key_ideas:
+  - title: Virtue is enough
+    text: Virtue is sufficient for happiness and can be taught; it needs only the strength of a Socrates.
+  - title: Against pleasure
+    text: He would rather go mad than feel pleasure.
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: Present at Socrates' death and a speaker in Xenophon's Socratic works.
+    sources:
+      - Plato, Phaedo 59b
+      - Xenophon, Symposium
+  - type: studied_under
+    target: gorgias
+    confidence: traditional
+    note: Said to have studied rhetoric with Gorgias before he followed Socrates.
+    sources:
+      - Diogenes Laërtius, Lives of the Eminent Philosophers VI.1–2

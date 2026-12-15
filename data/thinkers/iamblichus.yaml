@@ -1,0 +1,42 @@
+id: iamblichus
+name: Iamblichus
+native_name: Ἰάμβλιχος
+alt_names: [Iamblichus of Chalcis]
+kind: philosopher
+tier: 3
+born: { year: 245, circa: true }
+died: { year: 325, circa: true }
+origin: { place: Chalcis, modern_country: Syria }
+eras: [late-antiquity]
+schools: [neoplatonist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q310916
+summary: >-
+  A Syrian Neoplatonist who taught that the soul cannot rise to the divine by reason alone. He
+  defended theurgy, ritual that works through divine power, and set the curriculum of Plato's
+  dialogues that later Neoplatonists followed.
+key_ideas:
+  - title: Theurgy
+    text: Union with the gods comes through divinely given rites, since the embodied soul is too weak to reach them by thought.
+works:
+  - { title: On the Mysteries }
+  - { title: On the Pythagorean Life }
+relations:
+  - type: studied_under
+    target: porphyry
+    confidence: traditional
+    note: Eunapius says he studied with Porphyry, whose views he later challenged.
+    sources:
+      - Eunapius, Lives of the Philosophers and Sophists
+  - type: critiqued
+    target: porphyry
+    confidence: documented
+    note: Wrote On the Mysteries as a reply to Porphyry's doubts about ritual and divination.
+    sources:
+      - Iamblichus, On the Mysteries
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: Presented Pythagoras as the founder of true philosophy in a ten-book work on Pythagoreanism.
+    sources:
+      - Iamblichus, On the Pythagorean Life

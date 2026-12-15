@@ -1,0 +1,39 @@
+id: gorgias
+name: Gorgias
+native_name: Γοργίας
+kind: philosopher
+tier: 3
+born: { year: -483, circa: true }
+died: { year: -375, circa: true }
+origin: { place: Leontini, modern_country: Italy }
+eras: [classical-greek]
+schools: [sophist]
+fields: [rhetoric, epistemology]
+summary: >-
+  Sicilian orator whose embassy to Athens in 427 BCE made his ornate style famous. Taught rhetoric
+  rather than virtue, and wrote a deliberately outrageous treatise denying that anything exists.
+key_ideas:
+  - title: Nothing exists
+    text: >-
+      Nothing exists; if it did, it could not be known; if it could be known, it could not be
+      communicated.
+  - title: The power of speech
+    text: Speech is a mighty lord that can stir and calm emotions like a drug acts on the body.
+works:
+  - { title: 'On What Is Not, or On Nature (paraphrases)' }
+  - { title: Encomium of Helen }
+relations:
+  - type: studied_under
+    target: empedocles
+    confidence: traditional
+    note: Later tradition calls him a pupil of Empedocles.
+    sources:
+      - Diogenes Laërtius, Lives of the Eminent Philosophers VIII.58
+  - type: critiqued
+    target: parmenides
+    confidence: scholarly
+    note: >-
+      His argument that nothing exists turns Eleatic reasoning about being against itself, and is
+      widely read as a parody of it.
+    sources:
+      - Sextus Empiricus, Against the Logicians I.65–87

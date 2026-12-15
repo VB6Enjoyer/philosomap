@@ -1,0 +1,50 @@
+id: dewey
+name: John Dewey
+native_name: John Dewey
+kind: philosopher
+tier: 2
+born: { year: 1859 }
+died: { year: 1952 }
+origin: { place: Burlington, modern_country: United States }
+eras: [contemporary]
+schools: [pragmatist]
+fields: [epistemology, ethics, politics, aesthetics, psychology]
+wikidata: Q131805
+summary: >-
+  A Vermont grocer's son who founded the Laboratory School at the University of Chicago and taught
+  at Columbia for a quarter of a century. He treated ideas as instruments for solving problems,
+  education as growth through experience, and democracy as a way of life of shared inquiry rather
+  than only a form of government.
+key_ideas:
+  - title: Instrumentalism
+    text: Ideas are tools for resolving problematic situations; they are tested by whether they work when acted on.
+  - title: Education as growth
+    text: Children learn by doing and inquiring, and schools should be small communities, not places of passive recitation.
+  - title: Democracy as a way of life
+    text: Democracy is more than voting; it is a mode of associated living in which everyone takes part in shared inquiry.
+works:
+  - { title: The School and Society, date: { year: 1899 } }
+  - { title: Democracy and Education, date: { year: 1916 } }
+  - { title: Human Nature and Conduct, date: { year: 1922 } }
+  - { title: Experience and Nature, date: { year: 1925 } }
+  - { title: The Public and Its Problems, date: { year: 1927 } }
+  - { title: Art as Experience, date: { year: 1934 } }
+relations:
+  - type: studied_under
+    target: peirce
+    confidence: documented
+    note: Took Peirce's course in logic as a graduate student at Johns Hopkins, though he appreciated him only later.
+    sources:
+      - 'Robert B. Westbrook, John Dewey and American Democracy (1991)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Said that his early Hegelianism left a permanent deposit in his thinking.
+    sources:
+      - Dewey, From Absolutism to Experimentalism (1930)
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: Credits James's Principles of Psychology with turning his thinking toward a biological, experimental account of mind.
+    sources:
+      - Dewey, From Absolutism to Experimentalism (1930)

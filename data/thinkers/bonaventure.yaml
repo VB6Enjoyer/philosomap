@@ -1,0 +1,44 @@
+id: bonaventure
+name: Bonaventure
+native_name: Bonaventura
+alt_names: [Giovanni di Fidanza, Saint Bonaventure, The Seraphic Doctor]
+kind: theologian
+tier: 2
+born: { year: 1221, circa: true }
+died: { year: 1274 }
+origin: { place: Bagnoregio, modern_country: Italy }
+eras: [medieval]
+schools: [scholastic, christian-platonist]
+fields: [philosophy-of-religion, metaphysics, epistemology]
+wikidata: Q43746
+summary: >-
+  A Franciscan master in Paris alongside Aquinas, then minister general of his order. Against the
+  rising tide of Aristotelianism he held that all knowledge leads back to God and that reason alone
+  can prove the world had a beginning.
+key_ideas:
+  - title: Illumination
+    text: Certain knowledge requires the light of the eternal ideas in the mind.
+  - title: The ladder of creation
+    text: The soul rises to God by seeing his traces in things, his image in itself and his light above it.
+works:
+  - { title: The Journey of the Mind into God, date: { year: 1259 } }
+  - { title: Collations on the Six Days, date: { year: 1273 } }
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Follows Augustine on divine illumination and the inward path to God.
+    sources:
+      - Bonaventure, The Journey of the Mind into God
+  - type: influenced_by
+    target: pseudo-dionysius
+    confidence: documented
+    note: Ends his Journey with Dionysius' mystical darkness and cites him as a guide.
+    sources:
+      - Bonaventure, The Journey of the Mind into God VII
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Faulted Aristotle for rejecting the Platonic ideas and holding the world eternal.
+    sources:
+      - Bonaventure, Collations on the Six Days VI

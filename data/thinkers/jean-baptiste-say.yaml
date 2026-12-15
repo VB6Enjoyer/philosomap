@@ -1,0 +1,42 @@
+id: jean-baptiste-say
+name: Jean-Baptiste Say
+native_name: Jean-Baptiste Say
+kind: economist
+tier: 2
+born: { year: 1767 }
+died: { year: 1832 }
+origin: { place: Lyon, modern_country: France }
+eras: [nineteenth-century]
+schools: [classical-economics, french-liberal-school]
+fields: [economics, politics]
+wikidata: Q13513
+summary: >-
+  A merchant's son who read The Wealth of Nations as a clerk, was removed from the Tribunate when he
+  would not bend his economics to Napoleon's policy, and ran a cotton mill before holding France's
+  first chairs of political economy. He set out Smith's ideas as a system and argued that
+  production creates the means to buy other products.
+key_ideas:
+  - title: Law of markets
+    text: Products are paid for with products; a glut of some goods means a shortage of others, so production as a whole cannot outrun demand.
+  - title: The entrepreneur
+    text: The entrepreneur who combines land, labour and capital and bears the risk is a distinct agent of production.
+  - title: Value as utility
+    text: Production creates utility, not matter, and the value of things rests on their usefulness to those who want them.
+works:
+  - { title: A Treatise on Political Economy, date: { year: 1803 } }
+  - { title: Catechism of Political Economy, date: { year: 1815 } }
+  - { title: Letters to Mr Malthus, date: { year: 1820 } }
+  - { title: Complete Course of Practical Political Economy, date: { year: 1828 } }
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Credits The Wealth of Nations with founding the science, while faulting its disorder, which his Treatise set out to correct.
+    sources:
+      - Say, A Treatise on Political Economy, introduction
+  - type: debated
+    target: malthus
+    confidence: documented
+    note: Answered Malthus's case that a general glut of goods was possible in a series of public letters.
+    sources:
+      - Say, Letters to Mr Malthus (1820)

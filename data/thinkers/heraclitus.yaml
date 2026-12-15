@@ -1,0 +1,39 @@
+id: heraclitus
+name: Heraclitus
+native_name: Ἡράκλειτος
+kind: philosopher
+tier: 2
+born: { year: -535, circa: true }
+died: { year: -475, circa: true }
+origin: { place: Ephesus, modern_country: Turkey }
+eras: [presocratic]
+fields: [metaphysics, epistemology]
+summary: >-
+  Aristocrat of Ephesus known in antiquity as "the obscure" for his compressed, paradoxical sayings.
+  Saw the world as a unity of opposites held together by constant change.
+key_ideas:
+  - title: Logos
+    text: An underlying rational order governs all things, though most people fail to grasp it.
+  - title: Flux
+    text: >-
+      Everything changes; you cannot step into the same river twice, since other waters keep flowing
+      on.
+  - title: Unity of opposites
+    text: Opposites such as day and night or war and peace depend on each other and form one whole.
+  - title: Fire
+    text: The world is an ever-living fire, kindling and going out in measures.
+works:
+  - { title: On Nature (fragments) }
+relations:
+  - type: critiqued
+    target: pythagoras
+    confidence: documented
+    note: Named Pythagoras as an example of much learning that does not bring understanding.
+    sources:
+      - Heraclitus, fragments B40 and B129 (Diels–Kranz)
+  - type: critiqued
+    target: xenophanes
+    confidence: documented
+    note: Named Xenophanes, with Hesiod and Pythagoras, among those whose learning did not make them wise.
+    sources:
+      - Heraclitus, fragment B40 (Diels–Kranz)

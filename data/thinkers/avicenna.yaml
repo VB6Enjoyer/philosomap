@@ -1,0 +1,41 @@
+id: avicenna
+name: Avicenna
+native_name: ابن سينا
+alt_names: [Ibn Sīnā, Ibn Sina, Abū ʿAlī al-Ḥusayn ibn Sīnā]
+kind: philosopher
+tier: 2
+born: { year: 980, circa: true }
+died: { year: 1037 }
+origin: { place: 'Afshana, near Bukhara', modern_country: Uzbekistan }
+eras: [medieval]
+schools: [falsafa]
+fields: [metaphysics, logic, philosophy-of-mind, natural-philosophy]
+wikidata: Q8011
+summary: >-
+  A Persian physician and philosopher whose Canon of Medicine was taught for six centuries. His
+  encyclopedic Healing recast Aristotle into a system of his own, and his distinction between essence
+  and existence became central to both Islamic and Latin metaphysics.
+key_ideas:
+  - title: Essence and existence
+    text: What a thing is does not include that it is; only God's essence is to exist.
+  - title: The flying man
+    text: A man created in mid-air, touching nothing, would still know that he exists, so the self is not the body.
+  - title: The necessary existent
+    text: Contingent things need a cause, and the chain must end in a being that exists necessarily through itself.
+works:
+  - { title: The Book of Healing }
+  - { title: The Canon of Medicine, date: { year: 1025 } }
+  - { title: Pointers and Reminders }
+relations:
+  - type: influenced_by
+    target: al-farabi
+    confidence: documented
+    note: Says he read Aristotle's Metaphysics forty times without understanding it until a book by al-Fārābī opened it to him.
+    sources:
+      - Avicenna, Autobiography
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Organized his Healing along the lines of Aristotle's works, while departing from him freely.
+    sources:
+      - Avicenna, The Book of Healing

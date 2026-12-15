@@ -1,0 +1,51 @@
+id: herbert-spencer
+name: Herbert Spencer
+native_name: Herbert Spencer
+kind: philosopher
+tier: 2
+born: { year: 1820 }
+died: { year: 1903 }
+origin: { place: Derby, modern_country: United Kingdom }
+eras: [nineteenth-century]
+fields: [ethics, politics, philosophy-of-science, psychology]
+wikidata: Q144535
+summary: >-
+  A largely self-taught railway engineer and sub-editor at The Economist who, without a university
+  post, wrote a many-volume Synthetic Philosophy spanning biology, psychology, sociology and ethics.
+  He coined the phrase survival of the fittest, treated evolution as a universal law, and argued for
+  a law of equal freedom that confines government to protecting it.
+key_ideas:
+  - title: Law of equal freedom
+    text: Every person is free to do whatever they will, provided they do not infringe the equal freedom of any other.
+  - title: Universal evolution
+    text: Everything from the solar system to society evolves from simple, uniform states to complex, differentiated ones.
+  - title: Militant and industrial societies
+    text: Societies organized for war rest on compulsion; those organized for production rest on voluntary cooperation and contract.
+  - title: The right to ignore the state
+    text: A citizen who asks nothing of the state may rightfully decline its protection and refuse to support it.
+works:
+  - { title: Social Statics, date: { year: 1851 } }
+  - { title: The Principles of Psychology, date: { year: 1855 } }
+  - { title: First Principles, date: { year: 1862 } }
+  - { title: The Principles of Biology, date: { year: 1864 } }
+  - { title: The Man Versus the State, date: { year: 1884 } }
+relations:
+  - type: influenced_by
+    target: hodgskin
+    confidence: scholarly
+    note: Worked alongside Hodgskin at The Economist, whose review of Social Statics praised it; their views on natural rights and the state ran close.
+    sources:
+      - David Stack, Nature and Artifice (1998)
+  - type: critiqued
+    target: comte
+    confidence: documented
+    note: Rejected Comte's classification of the sciences and denied being his follower.
+    sources:
+      - Spencer, Reasons for Dissenting from the Philosophy of M. Comte (1864)
+  - type: debated
+    target: john-stuart-mill
+    confidence: documented
+    note: Argued with Mill over whether the inconceivability of a proposition's negation is the test of its truth; each replied to the other in print.
+    sources:
+      - Mill, A System of Logic, book 2, ch. 7 (later editions)
+      - Spencer, Mill versus Hamilton, The Test of Truth (1865)

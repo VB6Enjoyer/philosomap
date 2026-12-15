@@ -1,0 +1,78 @@
+id: hegel
+name: Georg Wilhelm Friedrich Hegel
+native_name: Georg Wilhelm Friedrich Hegel
+alt_names: [Hegel]
+kind: philosopher
+tier: 1
+born: { year: 1770 }
+died: { year: 1831 }
+origin: { place: Stuttgart, modern_country: Germany }
+eras: [nineteenth-century]
+schools: [german-idealist]
+fields: [metaphysics, logic, politics, aesthetics, philosophy-of-religion, history]
+wikidata: Q9235
+summary: >-
+  A Tübingen seminary graduate who worked as a tutor, newspaper editor and headmaster before his
+  Phenomenology of Spirit appeared in 1807, and who held the chair at Berlin from 1818 until his
+  death. He described reality as spirit coming to know itself through history, each position
+  undone by its own contradictions and kept in a richer one.
+key_ideas:
+  - title: Dialectic
+    text: A concept thought through passes into its opposite, and the contradiction is overcome in a richer concept that preserves the truth of both.
+  - title: The rational is actual
+    text: What is rational is actual and what is actual is rational; philosophy comprehends its own time in thought.
+  - title: Recognition
+    text: Self-consciousness exists only in being recognized by another, which leads to the struggle of master and servant.
+  - title: History as freedom
+    text: World history is the progress of the consciousness of freedom, from one being free, to some, to all.
+works:
+  - { title: Phenomenology of Spirit, date: { year: 1807 } }
+  - { title: Science of Logic, date: { year: 1812 } }
+  - { title: Encyclopaedia of the Philosophical Sciences, date: { year: 1817 } }
+  - { title: Elements of the Philosophy of Right, date: { year: 1820 } }
+  - { title: Lectures on the Philosophy of History, date: { year: 1837 } }
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Took Kant's antinomies as the discovery that reason falls into contradiction, while rejecting his unknowable thing in itself.
+    sources:
+      - Hegel, Science of Logic, introduction
+      - Hegel, Faith and Knowledge (1802)
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: His first book compared Fichte's system with Schelling's and judged Fichte's one-sidedly subjective.
+    sources:
+      - Hegel, The Difference Between Fichte's and Schelling's System of Philosophy (1801)
+  - type: collaborated
+    target: schelling
+    confidence: documented
+    note: Friends since their student days at Tübingen; together they edited the Critical Journal of Philosophy at Jena.
+    sources:
+      - Hegel and Schelling (eds.), Critical Journal of Philosophy (1802–1803)
+  - type: critiqued
+    target: schelling
+    confidence: scholarly
+    note: The Phenomenology's preface mocks an absolute that is like the night in which all cows are black; Schelling took it as aimed at him, and their friendship ended.
+    sources:
+      - Hegel, Phenomenology of Spirit, preface
+      - Hegel, letter to Schelling (1 May 1807)
+  - type: influenced_by
+    target: heraclitus
+    confidence: documented
+    note: Said there was no proposition of Heraclitus he had not taken into his Logic.
+    sources:
+      - Hegel, Lectures on the History of Philosophy, on Heraclitus
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: Held that to begin philosophy one must first be a Spinozist, though substance must also be grasped as subject.
+    sources:
+      - Hegel, Lectures on the History of Philosophy, on Spinoza
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Names Smith, Say and Ricardo as the founders of political economy, which finds the laws behind the mass of individual choices in civil society.
+    sources:
+      - Hegel, Elements of the Philosophy of Right, §189

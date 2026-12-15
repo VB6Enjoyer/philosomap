@@ -1,0 +1,36 @@
+id: marcus-aurelius
+name: Marcus Aurelius
+native_name: Marcus Aurelius Antoninus
+kind: philosopher
+tier: 2
+born: { year: 121 }
+died: { year: 180 }
+origin: { place: Rome, modern_country: Italy }
+eras: [roman-imperial]
+schools: [stoic]
+fields: [ethics]
+wikidata: Q1430
+summary: >-
+  Roman emperor from 161 to 180, much of it spent at war on the Danube frontier and through a great
+  plague. In private notebooks, written in Greek and never meant for publication, he reminded
+  himself how a Stoic should live.
+key_ideas:
+  - title: The view from above
+    text: Seen against the whole of time and the cosmos, fame and worldly troubles shrink to nothing.
+  - title: Working for others
+    text: We are made for cooperation, like the hands or the eyelids, so acting against others is unnatural.
+works:
+  - { title: Meditations }
+relations:
+  - type: influenced_by
+    target: epictetus
+    confidence: documented
+    note: Thanks his teacher Rusticus for lending him Epictetus' discourses, and quotes them often.
+    sources:
+      - Marcus Aurelius, Meditations I.7
+  - type: influenced_by
+    target: heraclitus
+    confidence: documented
+    note: Quotes Heraclitus on the constant change of all things.
+    sources:
+      - Marcus Aurelius, Meditations IV.46

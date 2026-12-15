@@ -1,0 +1,439 @@
+import { layerImage } from '@sigma/node-image';
+import { useEffect, useRef, useState, type RefObject } from 'react';
+import type { Attributes } from 'graphology-types';
+import Sigma, { DEFAULT_STYLES } from 'sigma';
+import type { PrimitivesDeclaration } from 'sigma/types';
+import {
+  extremityArrow,
+  layerDashed,
+  layerFill,
+  pathCurved,
+  pathLine,
+  sdfCircle,
+} from 'sigma/rendering';
+import { animateNodes } from 'sigma/utils';
+import type { Position } from '../data/schema.ts';
+import type { Visible } from '../explore/filters.ts';
+import type { PathStep } from '../explore/path.ts';
+import { formatDate } from '../format/dates.ts';
+import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
+import { DIMMED_OPACITY, LABEL_COLOR, TIMELINE_NODE_SCALE } from './theme.ts';
+import { centuryTicks, OPENING_PIXELS_PER_UNIT, yearToX, type TimelineLayout } from './timeline.ts';
+import { inset, visibleArea, type Rect } from './visibleArea.ts';
+
+interface MapCanvasProps {
+  graph: MapGraph;
+  /** Thinker whose neighbourhood stays lit, or null for none. */
+  selectedId: string | null;
+  onSelect: (thinkerId: string | null) => void;
+  /** Panels drawn over the map (drawer, controls); the camera fits nodes into the space they leave. */
+  obstacleRefs: readonly RefObject<HTMLElement | null>[];
+  /** Thinkers and relations to draw; the rest are hidden. */
+  visible: Visible;
+  /** A chain of relations to light up instead of the selection's neighbourhood. */
+  path: PathStep[] | null;
+  /** Where every node should be; changing it animates the nodes there. */
+  positions: Record<string, Position>;
+  /** Nodes the camera should fit whenever this list changes; empty leaves the camera alone. */
+  frameIds: readonly string[];
+  /** Draws the year axis and lane labels when the timeline layout is shown. */
+  timeline: TimelineLayout | null;
+}
+
+const ARROW = extremityArrow();
+const CURVED = pathCurved();
+const LINE = pathLine();
+
+const PRIMITIVES = {
+  // Layers read display data, not graph attributes: custom values must be
+  // declared as variables here and bound to attributes in the styles below.
+  nodes: {
+    shapes: [sdfCircle()],
+    layers: [layerFill(), layerImage({ drawingMode: 'image' })],
+    variables: { image: { type: 'string' as const, default: '' } },
+  },
+  edges: {
+    paths: [LINE, CURVED],
+    variables: {
+      dashSize: { type: 'number' as const, default: 0 },
+      gapSize: { type: 'number' as const, default: 0 },
+    },
+    extremities: [ARROW],
+    layers: [
+      layerDashed({
+        dashSize: { attribute: 'dashSize', mode: 'pixels' },
+        gapSize: { attribute: 'gapSize', mode: 'pixels' },
+        // Start every pattern at the source, so solid lines (one huge dash) have no gap.
+        align: 0,
+      }),
+    ],
+  },
+} satisfies PrimitivesDeclaration;
+
+type MapSigma = Sigma<
+  MapNodeAttributes,
+  MapEdgeAttributes,
+  Attributes,
+  {},
+  {},
+  {},
+  typeof PRIMITIVES
+>;
+
+const HIGHLIGHTED_EDGE_SIZE_FACTOR = 1.8;
+/** Zoom when focusing on one thinker; groups get whatever zoom fits them. */
+const SINGLE_NODE_RATIO = 0.6;
+const MIN_GROUP_RATIO = 0.3;
+const MAX_GROUP_RATIO = 1.2;
+/**
+ * Space kept between fitted nodes and the edge of the visible area, in pixels.
+ * More on the right, where labels are drawn.
+ */
+const FIT_MARGINS = { top: 60, right: 150, bottom: 60, left: 60 };
+const CAMERA_ANIMATION_MS = 500;
+/** Nodes drawn smaller than this, in pixels, have no label until hovered. */
+const NETWORK_LABEL_SIZE_THRESHOLD = 10;
+const LAYOUT_ANIMATION_MS = 700;
+
+/** The WebGL map. Sigma owns the canvas; React creates it, feeds it state and tears it down. */
+export function MapCanvas({
+  graph,
+  selectedId,
+  onSelect,
+  obstacleRefs,
+  visible,
+  path,
+  positions,
+  frameIds,
+  timeline,
+}: MapCanvasProps) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  // Paired with the graph it draws: when the graph changes, the old renderer is
+  // killed in the same commit in which the effects below still see it, so it
+  // only counts as current while its graph does.
+  const [renderer, setRenderer] = useState<{ graph: MapGraph; sigma: MapSigma } | null>(null);
+  const sigma = renderer?.graph === graph ? renderer.sigma : null;
+  const hoveredRef = useRef<string | null>(null);
+  const onSelectRef = useRef(onSelect);
+  onSelectRef.current = onSelect;
+  // Sigma's event handlers are bound once, so they read the latest props through refs.
+  const highlightRef = useRef(() => {});
+  const frameIdsRef = useRef(frameIds);
+  frameIdsRef.current = frameIds;
+  const frame = (instance: MapSigma) => {
+    const ids = frameIdsRef.current;
+    // A single thinker on the timeline is shown at the scale its rows are made for.
+    if (timeline && ids.length === 1) openAtScale(instance, ids, obstacleRects(obstacleRefs));
+    else fitCamera(instance, ids, obstacleRects(obstacleRefs));
+  };
+  const frameRef = useRef(frame);
+  frameRef.current = frame;
+  // Read when a layout animation ends, which may be after later renders.
+  const openingIdsRef = useRef(timeline?.openingIds ?? []);
+  openingIdsRef.current = timeline?.openingIds ?? [];
+  const nodeScale = timeline ? TIMELINE_NODE_SCALE : 1;
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+    const instance = createSigma(graph, container);
+    instance.on('enterNode', ({ node }) => {
+      hoveredRef.current = node;
+      highlightRef.current();
+    });
+    instance.on('leaveNode', () => {
+      hoveredRef.current = null;
+      highlightRef.current();
+    });
+    instance.on('clickNode', ({ node }) => onSelectRef.current(node));
+    instance.on('clickStage', () => onSelectRef.current(null));
+    setRenderer({ graph, sigma: instance });
+    return () => {
+      instance.kill();
+      setRenderer(null);
+    };
+  }, [graph]);
+
+  useEffect(() => {
+    if (!sigma) return;
+    hideAllBut(sigma, graph, visible);
+    highlightRef.current = () =>
+      highlight(sigma, graph, visible, hoveredRef.current, path, selectedId);
+    highlightRef.current();
+  }, [sigma, graph, visible, path, selectedId]);
+
+  const frameKey = frameIds.join(' ');
+  useEffect(() => {
+    if (sigma && frameKey) frameRef.current(sigma);
+  }, [sigma, frameKey]);
+
+  useEffect(() => {
+    if (!sigma) return;
+    const targets: Record<string, { x: number; y: number; size: number }> = {};
+    graph.forEachNode((id, attributes) => {
+      const target = positions[id];
+      if (target) targets[id] = { ...target, size: attributes.baseSize * nodeScale };
+    });
+    const settled = graph.everyNode((id, attributes) => {
+      const target = targets[id];
+      return (
+        !target ||
+        (target.x === attributes.x && target.y === attributes.y && target.size === attributes.size)
+      );
+    });
+    if (settled) return;
+    return animateNodes(graph, targets, { duration: LAYOUT_ANIMATION_MS }, () => {
+      // Process the final positions now, so the camera fits where nodes ended up.
+      sigma.refresh();
+      if (frameIdsRef.current.length > 0) frameRef.current(sigma);
+      else if (openingIdsRef.current.length > 0) {
+        openAtScale(sigma, openingIdsRef.current, obstacleRects(obstacleRefs));
+      } else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
+    });
+  }, [sigma, graph, positions, nodeScale, obstacleRefs]);
+
+  const isTimeline = timeline !== null;
+  useEffect(() => {
+    if (!sigma) return;
+    // The timeline's rows leave room for every label at a fixed size, so nodes
+    // keep their size when zooming and every label is drawn.
+    sigma.setSetting('zoomToSizeRatioFunction', isTimeline ? () => 1 : Math.sqrt);
+    sigma.setSetting('labelRenderedSizeThreshold', isTimeline ? 0 : NETWORK_LABEL_SIZE_THRESHOLD);
+  }, [sigma, isTimeline]);
+
+  return (
+    <>
+      {/* Before the canvas, so gridlines and labels are drawn behind the nodes. */}
+      {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} />}
+      <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
+    </>
+  );
+}
+
+function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
+  return new Sigma<MapNodeAttributes, MapEdgeAttributes, Attributes, {}, {}, {}, typeof PRIMITIVES>(
+    graph,
+    container,
+    {
+      primitives: PRIMITIVES,
+      settings: {
+        // Sizes in screen pixels; sigma 4 defaults to graph units, which depend on the layout's scale.
+        itemSizesReference: 'screen',
+        labelRenderedSizeThreshold: NETWORK_LABEL_SIZE_THRESHOLD,
+        stagePadding: 60,
+      },
+      styles: {
+        nodes: [
+          DEFAULT_STYLES.nodes,
+          {
+            image: { attribute: 'image' },
+            labelColor: LABEL_COLOR,
+            labelFont: "Georgia, 'Times New Roman', serif",
+            labelSize: 14,
+            backdropColor: '#1b2230',
+            backdropShadowColor: 'rgba(0, 0, 0, 0.6)',
+            cursor: 'pointer',
+            opacity: (_attributes, state, graphState) =>
+              graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 1,
+            labelVisibility: (_attributes, state, graphState) =>
+              state.isHovered || (graphState.hasHighlighted && state.isHighlighted)
+                ? 'visible'
+                : graphState.hasHighlighted
+                  ? 'hidden'
+                  : 'auto',
+          },
+        ],
+        edges: [
+          DEFAULT_STYLES.edges,
+          {
+            head: { attribute: 'head' },
+            dashSize: { attribute: 'dashSize' },
+            gapSize: { attribute: 'gapSize' },
+            parallelPath: CURVED.name,
+            size: (attributes, state) =>
+              state.isHighlighted
+                ? attributes.size * HIGHLIGHTED_EDGE_SIZE_FACTOR
+                : attributes.size,
+            opacity: (_attributes, state, graphState) =>
+              graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 0.85,
+          },
+        ],
+      },
+    },
+  );
+}
+
+function hideAllBut(sigma: MapSigma, graph: MapGraph, visible: Visible): void {
+  const visibleEdges = new Set(visible.edges.map((edge) => edge.id));
+  sigma.setNodesState(graph.nodes(), { isHidden: false });
+  sigma.setEdgesState(graph.edges(), { isHidden: false });
+  sigma.setNodesState(
+    graph.filterNodes((id) => !visible.thinkers.has(id)),
+    { isHidden: true },
+  );
+  sigma.setEdgesState(
+    graph.filterEdges((id) => !visibleEdges.has(id)),
+    { isHidden: true },
+  );
+}
+
+/**
+ * Lights up, in order of precedence: the hovered thinker's neighbourhood, the
+ * path, or the selected thinker's neighbourhood. Everything else is dimmed.
+ * Only visible relations count.
+ */
+function highlight(
+  sigma: MapSigma,
+  graph: MapGraph,
+  visible: Visible,
+  hoveredId: string | null,
+  path: PathStep[] | null,
+  selectedId: string | null,
+): void {
+  const litNodes = new Set<string>();
+  const litEdges = new Set<string>();
+  const lightNeighbourhood = (id: string) => {
+    if (!visible.thinkers.has(id)) return;
+    litNodes.add(id);
+    for (const edge of visible.edges) {
+      if (edge.source !== id && edge.target !== id) continue;
+      litEdges.add(edge.id);
+      litNodes.add(edge.source).add(edge.target);
+    }
+  };
+
+  if (hoveredId) lightNeighbourhood(hoveredId);
+  else if (path && path.length > 0) {
+    for (const step of path) {
+      litNodes.add(step.from).add(step.to);
+      litEdges.add(step.edge.id);
+    }
+  } else if (selectedId) lightNeighbourhood(selectedId);
+
+  sigma.setNodesState(graph.nodes(), { isHighlighted: false });
+  sigma.setEdgesState(graph.edges(), { isHighlighted: false });
+  sigma.setNodesState(
+    [...litNodes].filter((id) => graph.hasNode(id)),
+    { isHighlighted: true },
+  );
+  sigma.setEdgesState(
+    [...litEdges].filter((id) => graph.hasEdge(id)),
+    { isHighlighted: true },
+  );
+}
+
+function obstacleRects(refs: readonly RefObject<HTMLElement | null>[]): (DOMRect | null)[] {
+  return refs.map((ref) => ref.current?.getBoundingClientRect() ?? null);
+}
+
+/**
+ * Moves the camera so the given nodes fill the part of the map the obstacles
+ * leave visible. A single node is zoomed in on instead.
+ */
+function fitCamera(
+  sigma: MapSigma,
+  nodeIds: readonly string[],
+  obstacles: readonly (DOMRect | null)[],
+): void {
+  const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
+  if (points.length === 0) return;
+  const camera = sigma.getCamera();
+  const container = sigma.getContainer().getBoundingClientRect();
+  const area = inset(visibleArea(container, obstacles), FIT_MARGINS);
+
+  const xs = points.map((point) => point.x);
+  const ys = points.map((point) => point.y);
+  const low = { x: Math.min(...xs), y: Math.min(...ys) };
+  const high = { x: Math.max(...xs), y: Math.max(...ys) };
+  const middle = { x: (low.x + high.x) / 2, y: (low.y + high.y) / 2 };
+
+  let ratio = Math.min(camera.ratio, SINGLE_NODE_RATIO);
+  if (points.length > 1) {
+    // Measure the group on screen at ratio 1; its size on screen scales with 1 / ratio.
+    const cameraState = { ...camera.getState(), ...middle, ratio: 1 };
+    const lowOnScreen = sigma.framedGraphToViewport(low, { cameraState });
+    const highOnScreen = sigma.framedGraphToViewport(high, { cameraState });
+    const needed = Math.max(
+      Math.abs(highOnScreen.x - lowOnScreen.x) / Math.max(area.width, 1),
+      Math.abs(highOnScreen.y - lowOnScreen.y) / Math.max(area.height, 1),
+    );
+    ratio = Math.min(Math.max(needed, MIN_GROUP_RATIO), MAX_GROUP_RATIO);
+  }
+
+  moveCamera(sigma, middle, ratio, area);
+}
+
+/**
+ * Centres the given nodes in the visible area at the timeline's opening zoom,
+ * however much of them that shows.
+ */
+function openAtScale(
+  sigma: MapSigma,
+  nodeIds: readonly string[],
+  obstacles: readonly (DOMRect | null)[],
+): void {
+  const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
+  if (points.length === 0) return;
+  const xs = points.map((point) => point.x);
+  const ys = points.map((point) => point.y);
+  const middle = {
+    x: (Math.min(...xs) + Math.max(...xs)) / 2,
+    y: (Math.min(...ys) + Math.max(...ys)) / 2,
+  };
+  // Measure one layout unit on screen at ratio 1; on screen it scales with 1 / ratio.
+  const cameraState = { ...sigma.getCamera().getState(), ratio: 1 };
+  const origin = sigma.graphToViewport({ x: 0, y: 0 }, { cameraState });
+  const unit = sigma.graphToViewport({ x: 1, y: 0 }, { cameraState });
+  const ratio = Math.hypot(unit.x - origin.x, unit.y - origin.y) / OPENING_PIXELS_PER_UNIT;
+  const container = sigma.getContainer().getBoundingClientRect();
+  moveCamera(sigma, middle, ratio, visibleArea(container, obstacles));
+}
+
+/** Animates the camera to `ratio` with `middle` (framed graph coordinates) at the centre of `area`. */
+function moveCamera(sigma: MapSigma, middle: Position, ratio: number, area: Rect): void {
+  const camera = sigma.getCamera();
+  // With the camera centred on the point, find where the target screen point falls;
+  // shifting the camera by the opposite amount puts the point on the target.
+  const centred = { ...camera.getState(), ...middle, ratio };
+  const target = { x: area.left + area.width / 2, y: area.top + area.height / 2 };
+  const targetInGraph = sigma.viewportToFramedGraph(target, { cameraState: centred });
+  void camera.animate(
+    { x: 2 * middle.x - targetInGraph.x, y: 2 * middle.y - targetInGraph.y, ratio },
+    { duration: CAMERA_ANIMATION_MS },
+  );
+}
+
+/** Century gridlines and school lane labels that follow the camera. */
+function TimelineAxis({ sigma, timeline }: { sigma: MapSigma; timeline: TimelineLayout }) {
+  const [, redraw] = useState(0);
+  useEffect(() => {
+    const onRender = () => redraw((count) => count + 1);
+    sigma.on('afterRender', onRender);
+    return () => {
+      sigma.off('afterRender', onRender);
+    };
+  }, [sigma]);
+
+  const ticks = centuryTicks(timeline.yearRange.first, timeline.yearRange.last);
+  return (
+    <div className="timeline-axis" aria-hidden="true">
+      {ticks.map((year) => (
+        <div
+          key={year}
+          className="timeline-tick"
+          style={{ left: sigma.graphToViewport({ x: yearToX(year), y: 0 }).x }}
+        >
+          <span>{formatDate({ year })}</span>
+        </div>
+      ))}
+      {timeline.lanes.map((lane) => {
+        const anchor = sigma.graphToViewport({ x: lane.startX, y: lane.y });
+        return (
+          <div key={lane.id} className="timeline-lane" style={{ left: anchor.x, top: anchor.y }}>
+            {lane.label}
+          </div>
+        );
+      })}
+    </div>
+  );
+}

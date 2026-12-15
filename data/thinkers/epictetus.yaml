@@ -1,0 +1,52 @@
+id: epictetus
+name: Epictetus
+native_name: Ἐπίκτητος
+alt_names: [Epictetus of Hierapolis]
+kind: philosopher
+tier: 2
+born: { year: 50, circa: true }
+died: { year: 135, circa: true }
+origin: { place: Hierapolis, modern_country: Turkey }
+eras: [roman-imperial]
+schools: [stoic]
+fields: [ethics]
+wikidata: Q183144
+summary: >-
+  Born a slave and lame, he studied Stoicism while still enslaved, was later freed, and taught in
+  Nicopolis after Domitian banished philosophers from Rome. He wrote nothing; his pupil Arrian
+  recorded his talks.
+key_ideas:
+  - title: What is up to us
+    text: >-
+      Some things are up to us (our judgements, desires and choices) and others are not (body,
+      property, reputation); freedom lies in caring only about the first.
+  - title: Judgements, not things
+    text: People are disturbed not by things but by their judgements about things.
+works:
+  - { title: Discourses (recorded by Arrian) }
+  - { title: Handbook (Enchiridion) }
+relations:
+  - type: studied_under
+    target: musonius-rufus
+    confidence: documented
+    note: Recalls in his talks how his teacher Rufus tested and corrected him.
+    sources:
+      - Epictetus, Discourses I.7.32, I.9.29–30
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: Holds up Socrates as the model of a philosopher, the one who cared for nothing but his choices.
+    sources:
+      - Epictetus, Discourses I.9, IV.1
+  - type: influenced_by
+    target: diogenes-of-sinope
+    confidence: documented
+    note: Presents Diogenes as the ideal Cynic, free because he wanted nothing that could be taken away.
+    sources:
+      - Epictetus, Discourses III.22, III.24
+  - type: critiqued
+    target: epicurus
+    confidence: documented
+    note: Argued that Epicurus' own conduct, caring for others, contradicts his denial of natural fellowship.
+    sources:
+      - Epictetus, Discourses I.23, II.20

@@ -1,0 +1,50 @@
+id: ricardo
+name: David Ricardo
+native_name: David Ricardo
+kind: economist
+tier: 2
+born: { year: 1772 }
+died: { year: 1823 }
+origin: { place: London, modern_country: United Kingdom }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics, politics]
+wikidata: Q160270
+summary: >-
+  The son of a Sephardic stockbroker who made a fortune on the exchange, came across The Wealth of
+  Nations on a holiday in Bath, and retired to write economics and sit in Parliament. He reasoned
+  from a few abstract premises to laws of rent, wages and profit, and showed that two countries can
+  both gain from trade when each specializes in what it produces at least relative cost.
+key_ideas:
+  - title: Comparative advantage
+    text: A country gains from trade by exporting what it makes at least relative cost, even if it makes everything more cheaply than its partner.
+  - title: Differential rent
+    text: Rent is paid for the better land because the worst land in use yields no rent; it rises as population pushes cultivation outward.
+  - title: Labour and value
+    text: The relative value of goods is governed mainly by the quantity of labour needed to produce them.
+works:
+  - { title: The High Price of Bullion, date: { year: 1810 } }
+  - {
+      title: Essay on the Influence of a Low Price of Corn on the Profits of Stock,
+      date: { year: 1815 },
+    }
+  - { title: On the Principles of Political Economy and Taxation, date: { year: 1817 } }
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Wrote his Principles largely as a correction of Smith's account of value, rent and wages.
+    sources:
+      - Ricardo, On the Principles of Political Economy and Taxation, preface
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: Credits Malthus, with Edward West, for the true doctrine of rent, and adopted his principle of population.
+    sources:
+      - Ricardo, On the Principles of Political Economy and Taxation, preface
+  - type: influenced_by
+    target: jean-baptiste-say
+    confidence: documented
+    note: Praises Say in his preface and accepts his law of markets against the possibility of a general glut.
+    sources:
+      - Ricardo, On the Principles of Political Economy and Taxation, preface and ch. 21

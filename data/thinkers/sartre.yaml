@@ -1,0 +1,63 @@
+id: sartre
+name: Jean-Paul Sartre
+native_name: Jean-Paul Sartre
+kind: philosopher
+tier: 1
+born: { year: 1905 }
+died: { year: 1980 }
+origin: { place: Paris, modern_country: France }
+eras: [contemporary]
+schools: [existentialist, phenomenologist]
+fields: [metaphysics, ethics, politics, literature]
+wikidata: Q9364
+summary: >-
+  A Parisian philosopher, novelist and playwright who studied Husserl in Berlin in 1933–1934, was a
+  prisoner of war in 1940, and after the Liberation became the most famous intellectual in France.
+  He held that human beings have no given nature and are condemned to be free, later tried to join
+  existentialism to Marxism, and in 1964 declined the Nobel Prize in Literature.
+key_ideas:
+  - title: Existence precedes essence
+    text: There is no human nature given in advance; a person first exists and then defines themselves by what they do.
+  - title: Condemned to be free
+    text: We cannot escape choosing, and we are responsible for everything we do.
+  - title: Bad faith
+    text: Pretending to be a thing with a fixed nature, to escape the anguish of freedom, is self-deception.
+  - title: The look
+    text: Under another's gaze I become an object, which is why the other is both necessary and a threat to me.
+works:
+  - { title: Nausea, date: { year: 1938 } }
+  - { title: Being and Nothingness, date: { year: 1943 } }
+  - { title: No Exit, date: { year: 1944 } }
+  - { title: Existentialism Is a Humanism, date: { year: 1946 } }
+  - { title: Critique of Dialectical Reason, date: { year: 1960 } }
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: Studied Husserl at the French Institute in Berlin and wrote his first philosophical essays as a critical phenomenologist.
+    sources:
+      - Sartre, The Transcendence of the Ego (1936)
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Built Being and Nothingness largely on Heidegger's analysis of existence, which he had read in captivity.
+    sources:
+      - Sartre, Being and Nothingness (1943)
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Called Marxism the unsurpassable philosophy of our time and existentialism an enclave within it.
+    sources:
+      - Sartre, Search for a Method (1957)
+  - type: collaborated
+    target: beauvoir
+    confidence: documented
+    note: Companions from 1929 until his death; they read each other's manuscripts and founded the review Les Temps modernes together in 1945.
+    sources:
+      - Beauvoir, The Prime of Life (1960)
+  - type: debated
+    target: camus
+    confidence: documented
+    note: Broke with Camus in 1952 after Les Temps modernes savaged The Rebel and Sartre replied to Camus's protest in print.
+    sources:
+      - Sartre, Reply to Albert Camus, Les Temps modernes (August 1952)

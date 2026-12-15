@@ -1,0 +1,44 @@
+id: marsilio-ficino
+name: Marsilio Ficino
+native_name: Marsilio Ficino
+alt_names: [Marsilius Ficinus]
+kind: philosopher
+tier: 2
+born: { year: 1433 }
+died: { year: 1499 }
+origin: { place: Figline Valdarno, modern_country: Italy }
+eras: [renaissance]
+schools: [renaissance-platonist]
+fields: [metaphysics, philosophy-of-religion, philosophy-of-mind, aesthetics]
+wikidata: Q192374
+summary: >-
+  A priest and physician who, under Medici patronage, made the first complete Latin translation of
+  Plato and then of Plotinus. He defended the immortality of the soul, coined the phrase "Platonic
+  love", and gave Renaissance Europe its picture of Plato.
+key_ideas:
+  - title: Platonic love
+    text: Love between friends is a desire for beauty that leads the soul upward to God.
+  - title: The soul at the centre
+    text: The soul is the bond of the universe, linking the bodily and the divine.
+works:
+  - { title: Platonic Theology, date: { year: 1474 } }
+  - { title: Commentary on Plato's Symposium, date: { year: 1469 } }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Translated all of Plato's dialogues into Latin, printed in 1484.
+    sources:
+      - Marsilio Ficino, Platonis Opera Omnia (1484), preface
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: Translated and commented on the Enneads, calling Plotinus the best guide to Plato.
+    sources:
+      - Marsilio Ficino, Plotini Enneades (1492), preface
+  - type: influenced_by
+    target: gemistus-pletho
+    confidence: traditional
+    note: Says Cosimo de' Medici conceived the Florentine Academy after hearing Pletho lecture during the Council of Florence.
+    sources:
+      - Marsilio Ficino, Plotini Enneades (1492), preface

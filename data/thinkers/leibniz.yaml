@@ -1,0 +1,60 @@
+id: leibniz
+name: Gottfried Wilhelm Leibniz
+native_name: Gottfried Wilhelm Leibniz
+alt_names: [Leibnitz, Gottfried Leibniz]
+kind: philosopher
+tier: 1
+born: { year: 1646 }
+died: { year: 1716 }
+origin: { place: Leipzig, modern_country: Germany }
+eras: [early-modern]
+schools: [rationalist]
+fields: [metaphysics, logic, mathematics, philosophy-of-religion, philosophy-of-mind]
+wikidata: Q9047
+summary: >-
+  A librarian and court counsellor in Hanover with interests in nearly everything, who invented
+  calculus independently of Newton and dreamed of a universal logical language. His metaphysics
+  pictures the world as made of simple, mind-like substances in a harmony set by God.
+key_ideas:
+  - title: Monads
+    text: Reality consists of simple, indivisible substances, each mirroring the whole universe from its own point of view.
+  - title: Best of all possible worlds
+    text: God chose to create the best world possible, so evil is part of a greater good.
+  - title: Sufficient reason
+    text: Nothing happens without a reason why it is so and not otherwise.
+works:
+  - { title: Discourse on Metaphysics, date: { year: 1686 } }
+  - { title: New Essays on Human Understanding, date: { year: 1704 } }
+  - { title: Theodicy, date: { year: 1710 } }
+  - { title: Monadology, date: { year: 1714 } }
+relations:
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Answered Locke's Essay chapter by chapter, defending innate ideas.
+    sources:
+      - Leibniz, New Essays on Human Understanding
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Argued that Descartes mistook the quantity conserved in collisions, which is force and not quantity of motion.
+    sources:
+      - Leibniz, Brief Demonstration of a Notable Error of Descartes (1686)
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: Met Spinoza in 1676 and later wrote critical notes on the Ethics, rejecting his necessitarianism.
+    sources:
+      - Leibniz, Theodicy §173
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: Wrote to Hobbes in 1670 praising his work on body and motion, which shaped his early physics.
+    sources:
+      - Leibniz, letter to Hobbes (1670)
+  - type: critiqued
+    target: bayle
+    confidence: documented
+    note: Wrote the Theodicy largely as a reply to Bayle's doubts about reconciling evil with God's goodness.
+    sources:
+      - Leibniz, Theodicy, preface

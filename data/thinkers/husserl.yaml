@@ -1,0 +1,47 @@
+id: husserl
+name: Edmund Husserl
+native_name: Edmund Gustav Albrecht Husserl
+kind: philosopher
+tier: 2
+born: { year: 1859 }
+died: { year: 1938 }
+origin: { place: Prostějov, modern_country: Czech Republic }
+eras: [contemporary]
+schools: [phenomenologist]
+fields: [epistemology, metaphysics, philosophy-of-mind, logic]
+wikidata: Q58586
+summary: >-
+  A Moravian-born mathematician who turned to philosophy under Franz Brentano in Vienna and taught
+  at Göttingen and Freiburg. He founded phenomenology as a rigorous science of consciousness,
+  describing experiences as they present themselves after setting aside whether their objects
+  exist; in his last years Nazi laws barred him, as a Jew by birth, from his university.
+key_ideas:
+  - title: Intentionality
+    text: Consciousness is always consciousness of something; each act is directed at an object in a particular way.
+  - title: Epoché
+    text: By bracketing the natural belief in the world's existence, one can describe exactly how things are given to consciousness.
+  - title: To the things themselves
+    text: Philosophy must go back from theories to what is actually given in experience.
+  - title: Lifeworld
+    text: The sciences rest on the pre-scientific world of everyday experience, which they forget.
+works:
+  - { title: Logical Investigations, date: { year: 1900 } }
+  - { title: Ideas Pertaining to a Pure Phenomenology, date: { year: 1913 } }
+  - { title: Cartesian Meditations, date: { year: 1931 } }
+  - {
+      title: The Crisis of European Sciences and Transcendental Phenomenology,
+      date: { year: 1936 },
+    }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: Presented phenomenology as a radicalized Cartesianism, beginning again from the ego's own experience.
+    sources:
+      - Husserl, Cartesian Meditations (1931), introduction
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: Attacked psychologism, the view of Mill and others that the laws of logic are laws of psychology.
+    sources:
+      - Husserl, Logical Investigations, vol. 1, Prolegomena to Pure Logic (1900)

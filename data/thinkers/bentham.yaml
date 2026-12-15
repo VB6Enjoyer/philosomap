@@ -1,0 +1,41 @@
+id: bentham
+name: Jeremy Bentham
+native_name: Jeremy Bentham
+kind: philosopher
+tier: 2
+born: { year: 1748 }
+died: { year: 1832 }
+origin: { place: London, modern_country: United Kingdom }
+eras: [nineteenth-century]
+schools: [utilitarian]
+fields: [ethics, law, politics, economics]
+wikidata: Q60887
+summary: >-
+  A London lawyer who never practised, preferring to draft codes of law and plans for prisons, poor
+  relief and parliamentary reform. He held that the right action or law is the one that produces the
+  greatest happiness, and that pleasures and pains can be measured and summed to judge it.
+key_ideas:
+  - title: Principle of utility
+    text: Pain and pleasure govern what we do and fix what we ought to do; an action is approved as it tends to increase or diminish happiness.
+  - title: Felicific calculus
+    text: Pleasures and pains can be weighed by their intensity, duration, certainty, nearness and extent, and summed over everyone affected.
+  - title: Nonsense upon stilts
+    text: Natural rights are fictions; rights are created by law, and law should be judged by its consequences.
+works:
+  - { title: A Fragment on Government, date: { year: 1776 } }
+  - { title: Defence of Usury, date: { year: 1787 } }
+  - { title: An Introduction to the Principles of Morals and Legislation, date: { year: 1789 } }
+  - { title: Panopticon, date: { year: 1791 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Says that on reading the third book of Hume's Treatise he felt as if scales had fallen from his eyes, and learned to call utility the test of virtue.
+    sources:
+      - Bentham, A Fragment on Government, ch. 1, note
+  - type: influenced_by
+    target: beccaria
+    confidence: scholarly
+    note: Took Beccaria's On Crimes and Punishments as the model for a criminal law judged by its effects, and its phrase about the greatest happiness shared among the greatest number anticipates his principle.
+    sources:
+      - H. L. A. Hart, Essays on Bentham (1982)

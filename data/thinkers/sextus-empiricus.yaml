@@ -1,0 +1,49 @@
+id: sextus-empiricus
+name: Sextus Empiricus
+native_name: Σέξτος Ἐμπειρικός
+kind: philosopher
+tier: 2
+floruit: { year: 200, circa: true }
+eras: [roman-imperial]
+schools: [pyrrhonist]
+fields: [epistemology, logic]
+wikidata: Q236594
+summary: >-
+  A Pyrrhonist and physician whose books are the only complete surviving account of ancient
+  scepticism. Rediscovered in the 16th century, they shaped the sceptical crisis of early modern
+  philosophy, from Montaigne to Descartes.
+key_ideas:
+  - title: Suspension and tranquillity
+    text: >-
+      Opposing arguments of equal force leads to suspending judgement, and peace of mind follows
+      "like a shadow".
+  - title: Living by appearances
+    text: The sceptic lives by how things appear, by nature, custom and the arts, without holding beliefs about how they really are.
+works:
+  - { title: Outlines of Pyrrhonism }
+  - { title: Against the Professors }
+relations:
+  - type: influenced_by
+    target: pyrrho
+    confidence: documented
+    note: Calls his scepticism Pyrrhonian, after Pyrrho, who seemed to practise it most fully.
+    sources:
+      - Sextus Empiricus, Outlines of Pyrrhonism I.7
+  - type: influenced_by
+    target: aenesidemus
+    confidence: documented
+    note: Sets out the Ten Modes and the modes against causal explanation from Aenesidemus.
+    sources:
+      - Sextus Empiricus, Outlines of Pyrrhonism I.36–163, I.180–186
+  - type: critiqued
+    target: carneades
+    confidence: documented
+    note: Argued that Carneades' Academy was not truly sceptical, since it held that things are non-apprehensible.
+    sources:
+      - Sextus Empiricus, Outlines of Pyrrhonism I.226–231
+  - type: critiqued
+    target: stoic
+    confidence: documented
+    note: Attacked Stoic logic and the Stoic criterion of truth in detail.
+    sources:
+      - Sextus Empiricus, Against the Logicians

@@ -1,0 +1,40 @@
+/**
+ * Finds optional thinker metadata that has not been filled in yet, so it can be
+ * added by hand later. Computed from the data rather than recorded in it, so the
+ * list can never go stale.
+ */
+import type { Thinker } from './schema.ts';
+
+export const METADATA_CHECKS = {
+  wikidata: (thinker: Thinker) => thinker.wikidata !== undefined,
+  image: (thinker: Thinker) => thinker.image !== undefined,
+  native_name: (thinker: Thinker) => thinker.native_name !== undefined,
+  origin: (thinker: Thinker) => thinker.origin !== undefined,
+  dates: (thinker: Thinker) =>
+    thinker.born !== undefined || thinker.died !== undefined || thinker.floruit !== undefined,
+  key_ideas: (thinker: Thinker) => thinker.key_ideas.length > 0,
+  // `works` is left out on purpose: many ancient thinkers (Socrates, Thales) wrote
+  // nothing, so an empty list is usually the right answer rather than a gap.
+} as const;
+
+export type MetadataField = keyof typeof METADATA_CHECKS;
+
+export interface MissingMetadata {
+  id: string;
+  name: string;
+  missing: MetadataField[];
+}
+
+const FIELDS = Object.keys(METADATA_CHECKS) as MetadataField[];
+
+/** Thinkers that lack at least one optional field, sorted by ID. */
+export function findMissingMetadata(thinkers: Thinker[]): MissingMetadata[] {
+  return thinkers
+    .map((thinker) => ({
+      id: thinker.id,
+      name: thinker.name,
+      missing: FIELDS.filter((field) => !METADATA_CHECKS[field](thinker)),
+    }))
+    .filter((entry) => entry.missing.length > 0)
+    .sort((left, right) => left.id.localeCompare(right.id));
+}

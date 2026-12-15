@@ -1,0 +1,59 @@
+id: han-feizi
+name: Han Feizi
+native_name: 韓非
+alt_names: [Han Fei, Han Fei Tzu]
+kind: philosopher
+tier: 2
+born: { year: -280, circa: true }
+died: { year: -233 }
+origin: { place: state of Han, modern_country: China }
+eras: [classical-chinese]
+schools: [legalist]
+fields: [politics, law]
+wikidata: Q28959
+summary: >-
+  A prince of the small state of Han who wrote the fullest statement of Legalist thought. Sent as an
+  envoy to Qin, whose king admired his writings, he was imprisoned through the intrigues of Li Si and
+  died there.
+key_ideas:
+  - title: Law, technique and position
+    text: >-
+      A ruler needs clear laws for the people, techniques for controlling his ministers and the power
+      of his position; any one alone fails.
+  - title: Self-interest
+    text: People act from self-interest, so order depends on rewards and punishments, not on appeals to virtue.
+  - title: Changing times
+    text: Methods must suit present conditions; praising the ancient kings is like waiting by a stump for another rabbit to run into it.
+works:
+  - { title: Han Feizi }
+relations:
+  - type: studied_under
+    target: xunzi
+    confidence: traditional
+    note: Sima Qian says Han Fei and Li Si both studied under Xunzi.
+    sources:
+      - Sima Qian, Records of the Grand Historian 63
+  - type: influenced_by
+    target: shang-yang
+    confidence: documented
+    note: Combines Shang Yang's emphasis on law with Shen Buhai's techniques of control.
+    sources:
+      - Han Feizi, ch. 43 ("Fixing the Standards")
+  - type: influenced_by
+    target: shen-buhai
+    confidence: documented
+    note: Discusses and adopts Shen Buhai's techniques for managing officials.
+    sources:
+      - Han Feizi, ch. 43 ("Fixing the Standards")
+  - type: influenced_by
+    target: shen-dao
+    confidence: documented
+    note: Defends and develops Shen Dao's doctrine of power through position.
+    sources:
+      - Han Feizi, ch. 40 ("Objections to Positional Power")
+  - type: influenced_by
+    target: laozi
+    confidence: scholarly
+    note: The book includes the earliest commentaries on the Laozi; whether Han Fei wrote them is debated.
+    sources:
+      - Han Feizi, ch. 20–21 ("Explaining Laozi", "Illustrating Laozi")

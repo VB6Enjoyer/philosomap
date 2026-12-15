@@ -1,0 +1,87 @@
+id: aquinas
+name: Thomas Aquinas
+native_name: Thomas de Aquino
+alt_names: [Saint Thomas Aquinas, The Angelic Doctor, Thomas of Aquino]
+kind: philosopher
+tier: 1
+born: { year: 1225, circa: true }
+died: { year: 1274 }
+origin: { place: Roccasecca, modern_country: Italy }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-religion, ethics, politics, law, philosophy-of-mind]
+wikidata: Q9438
+summary: >-
+  A Dominican friar who taught in Paris, Naples and Rome. He joined Aristotle's philosophy to
+  Christian theology in a system of great clarity, arguing that faith and reason cannot conflict
+  because both come from God. His Summa Theologiae became the standard of Catholic thought.
+key_ideas:
+  - title: Five ways
+    text: God's existence can be shown from motion, causation, contingency, degrees of perfection and the order of nature.
+  - title: Natural law
+    text: Reason can discover the basic goods of human nature, and just human laws derive from them.
+  - title: Being and essence
+    text: In every creature its existence is distinct from its essence; in God alone they are the same.
+  - title: Double effect
+    text: An act with a good aim and a foreseen bad side effect may be permitted, as in killing in self-defence.
+works:
+  - { title: On Being and Essence, date: { year: 1255, circa: true } }
+  - { title: Summa contra Gentiles, date: { year: 1265, circa: true } }
+  - { title: Summa Theologiae, date: { year: 1274 } }
+relations:
+  - type: studied_under
+    target: albertus-magnus
+    confidence: documented
+    note: Followed Albert from Paris to Cologne and studied with him for several years.
+    sources:
+      - William of Tocco, Life of Saint Thomas Aquinas
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Calls Aristotle simply "the Philosopher" and commented on twelve of his works.
+    sources:
+      - Aquinas, Summa Theologiae
+      - Aquinas, Commentary on the Metaphysics
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Augustine is his most cited theological authority.
+    sources:
+      - Aquinas, Summa Theologiae
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: Takes the distinction between essence and existence from Avicenna, whom he cites by name.
+    sources:
+      - Aquinas, On Being and Essence
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: Engages "Rabbi Moses" on the names of God and on whether creation can be proved.
+    sources:
+      - Aquinas, Summa Theologiae I q.13; I q.46
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: Commented on Boethius' theological treatises and adopted his definition of a person.
+    sources:
+      - Aquinas, Commentary on Boethius' On the Trinity
+      - Aquinas, Summa Theologiae I q.29 a.1
+  - type: critiqued
+    target: averroes
+    confidence: documented
+    note: Argued against the Averroist claim that there is one intellect for all humans.
+    sources:
+      - Aquinas, On the Unity of the Intellect against the Averroists (1270)
+  - type: critiqued
+    target: ibn-gabirol
+    confidence: documented
+    note: Rejected Avicebron's view that spiritual substances are composed of matter.
+    sources:
+      - Aquinas, On Separate Substances
+  - type: critiqued
+    target: siger-of-brabant
+    confidence: scholarly
+    note: His treatise on the unity of the intellect targets the Paris Averroists, of whom Siger was the leading figure.
+    sources:
+      - R. Dales, The Problem of the Rational Soul in the Thirteenth Century (1995)

@@ -70,4 +70,21 @@ describe('compileGraph', () => {
       compileGraph(makeDataset({ thinkers: [aristotle, socrates, plato] })),
     );
   });
+
+  it('leaves drafts and their relations off the map', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('zeno'),
+        makeThinker('cleanthes', {
+          status: 'draft',
+          relations: [makeRelation('studied_under', 'zeno')],
+        }),
+      ],
+    });
+    const graph = compileGraph(dataset);
+
+    expect(graph.thinkers.map((thinker) => thinker.id)).toEqual(['zeno']);
+    expect(graph.edges).toEqual([]);
+    expect(Object.keys(graph.positions)).toEqual(['zeno']);
+  });
 });

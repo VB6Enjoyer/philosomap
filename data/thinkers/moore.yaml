@@ -1,0 +1,60 @@
+id: moore
+name: G. E. Moore
+native_name: George Edward Moore
+kind: philosopher
+tier: 2
+born: { year: 1873 }
+died: { year: 1958 }
+origin: { place: London, modern_country: United Kingdom }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, epistemology, metaphysics]
+wikidata: Q295386
+summary: >-
+  A Cambridge philosopher who, with Russell, led the break with British idealism and whose Principia
+  Ethica became a creed for the Bloomsbury group. He defended common sense, held up his hands to
+  prove the existence of an external world, and argued that goodness is a simple property that
+  cannot be defined in natural terms.
+key_ideas:
+  - title: Naturalistic fallacy
+    text: Good cannot be defined as pleasure or any natural property; for any such definition it remains an open question whether that thing is good.
+  - title: Defence of common sense
+    text: We know with certainty many ordinary truths, such as that the earth has existed for many years, more surely than any philosophical premise against them.
+  - title: Proof of an external world
+    text: Here is one hand, and here is another; so external objects exist.
+works:
+  - { title: The Refutation of Idealism, date: { year: 1903 } }
+  - { title: Principia Ethica, date: { year: 1903 } }
+  - { title: A Defence of Common Sense, date: { year: 1925 } }
+  - { title: Proof of an External World, date: { year: 1939 } }
+relations:
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: Led the Cambridge revolt against idealism around 1898, with Russell, by his own account, following close behind.
+    sources:
+      - Russell, My Philosophical Development (1959), ch. 5
+  - type: influenced_by
+    target: sidgwick
+    confidence: documented
+    note: Studied under Sidgwick at Cambridge and built Principia Ethica on The Methods of Ethics while rejecting its hedonism.
+    sources:
+      - Moore, Principia Ethica (1903), chs. 1 and 3
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: Took Mill's proof of utility as the textbook case of the naturalistic fallacy.
+    sources:
+      - Moore, Principia Ethica (1903), ch. 3
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: Rejected Spencer's evolutionary ethics, which equates the more evolved with the better.
+    sources:
+      - Moore, Principia Ethica (1903), ch. 2
+  - type: critiqued
+    target: berkeley
+    confidence: documented
+    note: Attacked the idealist principle that to be is to be perceived.
+    sources:
+      - Moore, The Refutation of Idealism (1903)

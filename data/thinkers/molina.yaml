@@ -1,0 +1,39 @@
+id: molina
+name: Luis de Molina
+native_name: Luis de Molina
+alt_names: [Ludovicus Molina]
+kind: philosopher
+tier: 2
+born: { year: 1535 }
+died: { year: 1600 }
+origin: { place: Cuenca, modern_country: Spain }
+eras: [renaissance]
+schools: [school-of-salamanca]
+fields: [philosophy-of-religion, metaphysics, economics, law]
+wikidata: Q436077
+summary: >-
+  A Jesuit who taught at Coimbra and Évora. To reconcile human freedom with God's foreknowledge he
+  proposed "middle knowledge", sparking a bitter dispute with the Dominicans. His treatise on justice
+  and law analysed prices, money and contracts in detail.
+key_ideas:
+  - title: Middle knowledge
+    text: God knows what every free creature would do in any circumstance, and chooses which circumstances to create.
+  - title: Market price
+    text: The just price is the common price set by buyers and sellers, which changes with scarcity and demand.
+works:
+  - { title: Concordia, date: { year: 1588 } }
+  - { title: On Justice and Law, date: { year: 1593 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Wrote the Concordia as an extended commentary on articles of Aquinas' Summa about God's knowledge and grace.
+    sources:
+      - Molina, Concordia (on Summa Theologiae I q.14 a.13)
+  - type: debated
+    target: banez
+    confidence: documented
+    note: Clashed with Báñez over grace and free will, a dispute the pope finally left unresolved in 1607.
+    sources:
+      - Molina, Concordia
+      - Báñez, Apologia of the Dominican Friars (1595)

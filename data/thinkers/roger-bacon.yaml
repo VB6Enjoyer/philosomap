@@ -1,0 +1,35 @@
+id: roger-bacon
+name: Roger Bacon
+native_name: Rogerus Baconus
+alt_names: [Doctor Mirabilis]
+kind: scientist
+tier: 3
+born: { year: 1219, circa: true }
+died: { year: 1292, circa: true }
+origin: { place: Ilchester, modern_country: United Kingdom }
+eras: [medieval]
+schools: [scholastic]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-language, mathematics]
+wikidata: Q171677
+summary: >-
+  An English Franciscan who lectured on Aristotle in Paris and then, at the pope's request, sent him
+  a vast program for reforming learning. He called for the study of languages, mathematics, optics
+  and "experimental science" to test what reasoning claims.
+key_ideas:
+  - title: Experimental science
+    text: Without experience nothing can be known with sufficient certainty; argument concludes but does not settle doubt.
+works:
+  - { title: Opus maius, date: { year: 1267 } }
+relations:
+  - type: influenced_by
+    target: grosseteste
+    confidence: documented
+    note: Praises Grosseteste for knowing the sciences through mathematics and follows his optics.
+    sources:
+      - Roger Bacon, Opus maius
+  - type: influenced_by
+    target: ibn-al-haytham
+    confidence: documented
+    note: His treatise on optics draws heavily on Alhazen's Book of Optics.
+    sources:
+      - Roger Bacon, Opus maius V (Perspectiva)

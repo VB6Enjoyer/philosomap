@@ -1,0 +1,59 @@
+id: augustine
+name: Augustine
+native_name: Aurelius Augustinus
+alt_names: [Augustine of Hippo, Saint Augustine]
+kind: philosopher
+tier: 1
+born: { year: 354 }
+died: { year: 430 }
+origin: { place: Thagaste, modern_country: Algeria }
+eras: [late-antiquity]
+schools: [christian-platonist]
+fields: [philosophy-of-religion, metaphysics, ethics, philosophy-of-mind, politics]
+wikidata: Q8018
+summary: >-
+  A teacher of rhetoric from North Africa who passed through Manichaeism and scepticism before
+  converting to Christianity in Milan in 386, later becoming bishop of Hippo. His Confessions invented
+  a new kind of inward autobiography, and his synthesis of Platonism and Christianity shaped Western
+  thought for a thousand years.
+key_ideas:
+  - title: Evil as privation
+    text: Evil is not a substance but a lack of good, as darkness is a lack of light.
+  - title: Certainty from doubt
+    text: Even if I am mistaken, I exist; one who does not exist cannot be mistaken.
+  - title: Two cities
+    text: History is the story of two communities, one founded on love of God and one on love of self.
+  - title: Time
+    text: Time exists in the mind, as memory of the past, attention to the present and expectation of the future.
+works:
+  - { title: Confessions, date: { year: 400, circa: true } }
+  - { title: On Free Choice of the Will }
+  - { title: On the Trinity }
+  - { title: The City of God, date: { year: 426 } }
+relations:
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: Reading "the books of the Platonists" led him to think of God and the soul as immaterial; he names Plotinus often.
+    sources:
+      - Augustine, Confessions VII.9–20
+      - Augustine, The City of God IX–X
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: Cicero's lost Hortensius, read at nineteen, first turned him to philosophy.
+    sources:
+      - Augustine, Confessions III.4
+  - type: critiqued
+    target: academy
+    confidence: documented
+    note: Argued against the Academic sceptics' claim that nothing can be known.
+    sources:
+      - Augustine, Against the Academicians
+  - type: critiqued
+    target: pelagius
+    confidence: documented
+    note: Opposed Pelagius' view that people can live without sin by their own will, insisting on the need for grace.
+    sources:
+      - Augustine, On Nature and Grace
+      - Augustine, On the Spirit and the Letter

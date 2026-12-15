@@ -1,0 +1,60 @@
+id: adam-smith
+name: Adam Smith
+native_name: Adam Smith
+kind: economist
+tier: 1
+born: { year: 1723 }
+died: { year: 1790 }
+origin: { place: Kirkcaldy, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [scottish-enlightenment, classical-economics]
+fields: [economics, ethics, politics, philosophy-of-mind]
+wikidata: Q9381
+summary: >-
+  A professor of moral philosophy at Glasgow who became a tutor to a young duke on a tour of France,
+  then spent a decade writing The Wealth of Nations. He explained morality by sympathy and the
+  impartial spectator, and wealth by the division of labour and free exchange.
+key_ideas:
+  - title: The impartial spectator
+    text: We judge our own conduct by imagining how an impartial spectator would view it.
+  - title: Division of labour
+    text: Specializing in narrow tasks multiplies productivity, limited only by the extent of the market.
+  - title: The invisible hand
+    text: Each person pursuing their own gain is led to promote the public good, which was no part of their intention.
+  - title: Natural liberty
+    text: Once preferences and restraints are removed, the obvious and simple system of natural liberty establishes itself.
+works:
+  - { title: The Theory of Moral Sentiments, date: { year: 1759 } }
+  - { title: The Wealth of Nations, date: { year: 1776 } }
+relations:
+  - type: studied_under
+    target: hutcheson
+    confidence: documented
+    note: Studied under Hutcheson at Glasgow and later called him "the never to be forgotten Dr Hutcheson".
+    sources:
+      - Adam Smith, letter to Archibald Davidson (1787)
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: His closest friend; Smith built on Hume's ethics of sympathy and his economic essays, and wrote a tribute at his death.
+    sources:
+      - Adam Smith, The Theory of Moral Sentiments IV.1.2
+      - Adam Smith, letter to William Strahan (1776)
+  - type: critiqued
+    target: mandeville
+    confidence: documented
+    note: Counted Mandeville's system among the "licentious" ones for erasing the distinction between vice and virtue.
+    sources:
+      - Adam Smith, The Theory of Moral Sentiments VII.ii.4
+  - type: influenced_by
+    target: quesnay
+    confidence: documented
+    note: Met Quesnay in Paris and judged the physiocratic system, despite its errors, the nearest approach to the truth yet published.
+    sources:
+      - Adam Smith, The Wealth of Nations IV.9
+  - type: influenced_by
+    target: cantillon
+    confidence: documented
+    note: Cites "Mr Cantillon" on the wages of labour.
+    sources:
+      - Adam Smith, The Wealth of Nations I.8

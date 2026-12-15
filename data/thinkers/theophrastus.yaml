@@ -1,0 +1,30 @@
+id: theophrastus
+name: Theophrastus
+native_name: Θεόφραστος
+kind: philosopher
+tier: 3
+born: { year: -371, circa: true }
+died: { year: -287, circa: true }
+origin: { place: Eresos, modern_country: Greece }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [natural-philosophy, logic, ethics]
+summary: >-
+  Aristotle's closest colleague and his successor as head of the Lyceum for over thirty years.
+  Founded the systematic study of plants and wrote the first history of earlier philosophers' views.
+key_ideas:
+  - title: Botany
+    text: Classified and described plants by their parts, growth and uses, in the way Aristotle treated animals.
+  - title: Doubts about teleology
+    text: Questioned whether everything in nature really has a purpose, as Aristotle held.
+works:
+  - { title: Enquiry into Plants }
+  - { title: Characters }
+  - { title: On the Senses }
+relations:
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: Aristotle's pupil and colleague, chosen to succeed him as head of the Lyceum.
+    sources:
+      - Diogenes Laërtius, Lives of the Eminent Philosophers V.36

@@ -1,0 +1,49 @@
+id: emerson
+name: Ralph Waldo Emerson
+native_name: Ralph Waldo Emerson
+kind: philosopher
+tier: 2
+born: { year: 1803 }
+died: { year: 1882 }
+origin: { place: Boston, modern_country: United States }
+eras: [nineteenth-century]
+schools: [transcendentalist]
+fields: [ethics, metaphysics, philosophy-of-religion, literature]
+wikidata: Q48226
+summary: >-
+  A Unitarian minister who left the pulpit, travelled to Europe to meet Coleridge and Carlyle, and
+  settled in Concord as a lecturer and essayist. He urged self-reliance and a direct relation to
+  nature and the divine, unmediated by church or tradition, and became the centre of the New
+  England Transcendentalists.
+key_ideas:
+  - title: Self-reliance
+    text: Trust yourself; whoso would be a man must be a nonconformist, and a foolish consistency is the hobgoblin of little minds.
+  - title: The Over-Soul
+    text: Each person shares in a universal mind, and intuition gives direct access to it.
+  - title: Nature as symbol
+    text: Natural facts are symbols of spiritual facts; nature is the language through which spirit speaks.
+works:
+  - { title: Nature, date: { year: 1836 } }
+  - { title: The American Scholar, date: { year: 1837 } }
+  - { title: Divinity School Address, date: { year: 1838 } }
+  - { title: 'Essays: First Series', date: { year: 1841 } }
+  - { title: Representative Men, date: { year: 1850 } }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Opens his gallery of great men with Plato, of whom he says that out of him come all things still written and debated among thinkers.
+    sources:
+      - 'Emerson, Representative Men (1850), "Plato; or, the Philosopher"'
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: Recalled that reading the Essays as a young man felt as if he had written the book himself in a former life.
+    sources:
+      - 'Emerson, Representative Men (1850), "Montaigne; or, the Skeptic"'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: Took the name transcendental from Kant's use of it for forms the mind brings to experience, though he knew Kant mostly through Coleridge.
+    sources:
+      - Emerson, The Transcendentalist (1842)

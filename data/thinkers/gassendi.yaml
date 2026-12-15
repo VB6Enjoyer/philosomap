@@ -1,0 +1,35 @@
+id: gassendi
+name: Pierre Gassendi
+native_name: Pierre Gassend
+alt_names: [Petrus Gassendus]
+kind: philosopher
+tier: 3
+born: { year: 1592 }
+died: { year: 1655 }
+origin: { place: Champtercier, modern_country: France }
+eras: [early-modern]
+fields: [natural-philosophy, epistemology, ethics]
+wikidata: Q192315
+summary: >-
+  A priest, astronomer and professor of mathematics in Paris who revived the atomism and ethics of
+  Epicurus in a Christian form. He was a leading empiricist critic of Descartes and helped make
+  atomism respectable in the new science.
+key_ideas:
+  - title: Christian atomism
+    text: The world is made of atoms moving in a void, but God created them and set them in motion.
+works:
+  - { title: Objections to Descartes' Meditations (Fifth Objections), date: { year: 1641 } }
+  - { title: Syntagma Philosophicum, date: { year: 1658 } }
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: Spent decades restoring Epicurus' atomism and ethics, purged of their denial of providence.
+    sources:
+      - Gassendi, Syntagma Philosophicum
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Wrote the longest set of objections to the Meditations, pressing an empiricist case against innate ideas.
+    sources:
+      - Descartes, Meditations, Fifth Objections and Replies (1641)

@@ -1,0 +1,90 @@
+id: marx
+name: Karl Marx
+native_name: Karl Marx
+kind: philosopher
+tier: 1
+born: { year: 1818 }
+died: { year: 1883 }
+origin: { place: Trier, modern_country: Germany }
+eras: [nineteenth-century]
+schools: [young-hegelian, marxist]
+fields: [economics, politics, history]
+wikidata: Q9061
+summary: >-
+  A lawyer's son from Trier who wrote his doctorate on Democritus and Epicurus, edited a radical
+  newspaper until it was banned, and lived from 1849 in exile in London, much of the time supported
+  by Engels. He explained history by the development of production and the struggle of classes, and
+  argued in Capital that profit is unpaid labour taken from workers.
+key_ideas:
+  - title: Historical materialism
+    text: The way a society produces its livelihood shapes its law, politics and ideas; it is not consciousness that determines being but social being that determines consciousness.
+  - title: Class struggle
+    text: The history of all hitherto existing society is the history of class struggles.
+  - title: Surplus value
+    text: Workers sell their capacity to labour for less than the value their labour produces; the difference is the source of profit.
+  - title: Changing the world
+    text: Philosophers have only interpreted the world in various ways; the point is to change it.
+works:
+  - { title: Economic and Philosophic Manuscripts, date: { year: 1844 } }
+  - { title: Theses on Feuerbach, date: { year: 1845 } }
+  - { title: The Poverty of Philosophy, date: { year: 1847 } }
+  - { title: The Communist Manifesto, date: { year: 1848 } }
+  - { title: A Contribution to the Critique of Political Economy, date: { year: 1859 } }
+  - { title: 'Capital, vol. 1', date: { year: 1867 } }
+  - { title: Critique of the Gotha Programme, date: { year: 1875 } }
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Called himself a pupil of Hegel whose dialectic, standing on its head, had to be turned right side up.
+    sources:
+      - Marx, Capital, vol. 1, afterword to the second German edition (1873)
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: Credited Feuerbach with the first positive critique of Hegel and took over his account of religion as human self-alienation.
+    sources:
+      - Marx, Economic and Philosophic Manuscripts (1844), preface
+  - type: critiqued
+    target: feuerbach
+    confidence: documented
+    note: Faulted Feuerbach's materialism for treating humans as objects of contemplation rather than as practical, social activity.
+    sources:
+      - Marx, Theses on Feuerbach (1845)
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: His doctoral dissertation sided with Epicurus's swerving atoms, as a principle of freedom, against Democritus's determinism.
+    sources:
+      - Marx, The Difference Between the Democritean and Epicurean Philosophy of Nature (1841)
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: Built his theory of value and surplus value on Ricardo's labour theory, which he called the high point of classical economics.
+    sources:
+      - Marx, Capital, vol. 1, ch. 1
+      - Marx, Theories of Surplus Value, part 2
+  - type: influenced_by
+    target: hodgskin
+    confidence: documented
+    note: Cites Hodgskin's Labour Defended as an early case that capital's profits come from labour.
+    sources:
+      - Marx, Theories of Surplus Value, part 3
+  - type: critiqued
+    target: proudhon
+    confidence: documented
+    note: Answered Proudhon's Philosophy of Poverty with a book-length attack on his economics and his use of Hegel.
+    sources:
+      - Marx, The Poverty of Philosophy (1847)
+  - type: critiqued
+    target: stirner
+    confidence: documented
+    note: Devoted the longest part of The German Ideology, written with Engels, to a mocking critique of "Saint Max".
+    sources:
+      - Marx and Engels, The German Ideology (written 1845–1846)
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: Partners for forty years, from The Holy Family and The Communist Manifesto to Engels's editing of Capital after Marx's death.
+    sources:
+      - Marx and Engels, The Communist Manifesto (1848)

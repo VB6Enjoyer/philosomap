@@ -1,0 +1,38 @@
+id: antiochus-of-ascalon
+name: Antiochus of Ascalon
+native_name: Ἀντίοχος ὁ Ἀσκαλωνίτης
+kind: philosopher
+tier: 3
+born: { year: -130, circa: true }
+died: { year: -68, circa: true }
+origin: { place: Ascalon, modern_country: Israel }
+eras: [hellenistic]
+schools: [academy]
+fields: [epistemology, ethics]
+wikidata: Q320042
+summary: >-
+  Broke with the sceptical Academy and claimed to restore the "Old Academy" of Plato's first
+  successors, which he held agreed in substance with Aristotle and the Stoics. Cicero heard him in
+  Athens in 79 BCE.
+key_ideas:
+  - title: One tradition
+    text: Plato, the Peripatetics and the Stoics taught the same doctrine in different words.
+relations:
+  - type: studied_under
+    target: philo-of-larissa
+    confidence: documented
+    note: Studied under Philo for many years before turning against him.
+    sources:
+      - Cicero, Academica II.69
+  - type: critiqued
+    target: philo-of-larissa
+    confidence: documented
+    note: Wrote the Sosus against the new views in Philo's books, breaking with his teacher.
+    sources:
+      - Cicero, Academica II.11–12
+  - type: influenced_by
+    target: stoic
+    confidence: documented
+    note: Took over much of Stoic epistemology and ethics, holding that Zeno had only corrected the Old Academy.
+    sources:
+      - Cicero, Academica I.35–43

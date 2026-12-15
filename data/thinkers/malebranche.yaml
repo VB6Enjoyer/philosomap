@@ -1,0 +1,37 @@
+id: malebranche
+name: Nicolas Malebranche
+native_name: Nicolas Malebranche
+kind: philosopher
+tier: 3
+born: { year: 1638 }
+died: { year: 1715 }
+origin: { place: Paris, modern_country: France }
+eras: [early-modern]
+schools: [rationalist]
+fields: [metaphysics, epistemology, philosophy-of-religion, philosophy-of-mind]
+wikidata: Q309818
+summary: >-
+  An Oratorian priest who became a Cartesian after reading Descartes' treatise on man. He combined
+  Descartes with Augustine, holding that God is the only true cause and that we see all things in
+  God.
+key_ideas:
+  - title: Occasionalism
+    text: Created things have no causal power; God acts on the occasion of events in the world.
+  - title: Vision in God
+    text: We perceive bodies through ideas that exist in God's mind, not in our own.
+works:
+  - { title: The Search after Truth, date: { year: 1674 } }
+  - { title: Dialogues on Metaphysics, date: { year: 1688 } }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: His biographer says reading Descartes' Treatise on Man in 1664 made his heart pound and turned him to philosophy.
+    sources:
+      - Y. M. André, La vie du R. P. Malebranche (1886)
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Grounds his doctrine of vision in God in Augustine's teaching on divine illumination.
+    sources:
+      - Malebranche, The Search after Truth III.2.6

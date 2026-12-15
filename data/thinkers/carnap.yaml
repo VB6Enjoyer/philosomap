@@ -1,0 +1,57 @@
+id: carnap
+name: Rudolf Carnap
+native_name: Rudolf Carnap
+kind: philosopher
+tier: 2
+born: { year: 1891 }
+died: { year: 1970 }
+origin: { place: Ronsdorf, modern_country: Germany }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-science, philosophy-of-language, epistemology]
+wikidata: Q76519
+summary: >-
+  A student of Frege at Jena who became a leading member of the Vienna Circle and left Prague for
+  the United States in 1935. He tried to reconstruct knowledge from experience with the tools of
+  logic, rejected metaphysics as cognitively meaningless, and treated the choice of a language as a
+  practical matter.
+key_ideas:
+  - title: Elimination of metaphysics
+    text: Sentences that can be neither verified by experience nor shown true by logic say nothing, however much feeling they express.
+  - title: Logical construction
+    text: The concepts of science can be built up step by step from elementary experiences by logical definition.
+  - title: Principle of tolerance
+    text: In logic there are no morals; everyone may build their own language, provided they state its rules clearly.
+works:
+  - { title: The Logical Structure of the World, date: { year: 1928 } }
+  - {
+      title: The Elimination of Metaphysics through Logical Analysis of Language,
+      date: { year: 1932 },
+    }
+  - { title: The Logical Syntax of Language, date: { year: 1934 } }
+  - { title: Meaning and Necessity, date: { year: 1947 } }
+relations:
+  - type: studied_under
+    target: frege
+    confidence: documented
+    note: Attended Frege's lectures on concept-script at Jena from 1910 to 1914, one of a handful of students.
+    sources:
+      - Carnap, Intellectual Autobiography, in Schilpp (ed.), The Philosophy of Rudolf Carnap (1963)
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: Took from Russell's Our Knowledge of the External World the programme of constructing the world logically from experience.
+    sources:
+      - Carnap, Intellectual Autobiography, in Schilpp (ed.), The Philosophy of Rudolf Carnap (1963)
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: Read the Tractatus line by line with the Vienna Circle and met Wittgenstein in 1927–1929.
+    sources:
+      - Carnap, Intellectual Autobiography, in Schilpp (ed.), The Philosophy of Rudolf Carnap (1963)
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: Took Heidegger's sentence "the nothing itself nothings" as his chief example of a pseudo-statement.
+    sources:
+      - Carnap, The Elimination of Metaphysics through Logical Analysis of Language (1932)

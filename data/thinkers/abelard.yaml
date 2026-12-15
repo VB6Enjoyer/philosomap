@@ -1,0 +1,47 @@
+id: abelard
+name: Peter Abelard
+native_name: Petrus Abaelardus
+alt_names: [Pierre Abélard, Abailard]
+kind: philosopher
+tier: 2
+born: { year: 1079 }
+died: { year: 1142 }
+origin: { place: Le Pallet, modern_country: France }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, philosophy-of-language, ethics, philosophy-of-religion]
+wikidata: Q4295
+summary: >-
+  The most brilliant logician of the twelfth century, whose teaching drew students to Paris. His
+  affair with Héloïse, his castration and his condemnations are told in his own autobiography. He
+  held that universals are words, not things, and that sin lies in intention.
+key_ideas:
+  - title: Universals as words
+    text: Only individuals exist; a universal is a word that applies to many things because of a real likeness among them.
+  - title: Intention
+    text: An act is good or bad by the intention behind it, not by the act itself.
+  - title: Yes and No
+    text: Setting conflicting authorities side by side forces the reader to resolve them by reason.
+works:
+  - { title: Story of My Calamities, date: { year: 1132, circa: true } }
+  - { title: Sic et Non }
+  - { title: 'Ethics, or Know Thyself' }
+relations:
+  - type: studied_under
+    target: william-of-champeaux
+    confidence: documented
+    note: Studied dialectic under William in Paris.
+    sources:
+      - Abelard, Story of My Calamities
+  - type: critiqued
+    target: william-of-champeaux
+    confidence: documented
+    note: Says he forced William to abandon his realism about universals.
+    sources:
+      - Abelard, Story of My Calamities
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: Built his logic on Boethius' translations and commentaries, the main logical texts available to him.
+    sources:
+      - Abelard, Logica Ingredientibus

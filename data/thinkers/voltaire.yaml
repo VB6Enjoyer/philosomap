@@ -1,0 +1,52 @@
+id: voltaire
+name: Voltaire
+native_name: François-Marie Arouet
+alt_names: [François-Marie Arouet]
+kind: writer
+tier: 2
+born: { year: 1694 }
+died: { year: 1778 }
+origin: { place: Paris, modern_country: France }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [philosophy-of-religion, politics, history, literature]
+wikidata: Q9068
+summary: >-
+  The most famous writer of the French Enlightenment, poet, dramatist, historian and campaigner. After
+  exile in England he popularized Newton and Locke in France, and from his estate near Geneva he
+  waged a long war of satire against fanaticism and judicial cruelty.
+key_ideas:
+  - title: Crush the infamous
+    text: Religious fanaticism and persecution are the great evils of history and must be fought.
+  - title: Against optimism
+    text: The Lisbon earthquake refutes the claim that all is for the best; we must cultivate our garden.
+works:
+  - { title: Letters on the English, date: { year: 1733 } }
+  - { title: Candide, date: { year: 1759 } }
+  - { title: Treatise on Tolerance, date: { year: 1763 } }
+  - { title: Philosophical Dictionary, date: { year: 1764 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: Praised Locke as the first to give a modest, natural history of the soul.
+    sources:
+      - Voltaire, Letters on the English 13
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: Wrote a popular exposition of Newton's physics and championed it against the Cartesians.
+    sources:
+      - Voltaire, Elements of the Philosophy of Newton (1738)
+  - type: critiqued
+    target: leibniz
+    confidence: documented
+    note: Satirized Leibniz's optimism through Pangloss, who insists all is for the best.
+    sources:
+      - Voltaire, Candide
+  - type: critiqued
+    target: pascal
+    confidence: documented
+    note: Took the side of humanity against "that sublime misanthrope", answering the Pensées remark by remark.
+    sources:
+      - Voltaire, Letters on the English 25

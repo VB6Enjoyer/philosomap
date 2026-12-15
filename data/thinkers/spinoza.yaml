@@ -1,0 +1,53 @@
+id: spinoza
+name: Baruch Spinoza
+native_name: Benedictus de Spinoza
+alt_names: [Benedict de Spinoza, Bento de Espinosa, Spinoza]
+kind: philosopher
+tier: 1
+born: { year: 1632 }
+died: { year: 1677 }
+origin: { place: Amsterdam, modern_country: Netherlands }
+eras: [early-modern]
+schools: [rationalist]
+fields: [metaphysics, ethics, politics, philosophy-of-religion, philosophy-of-mind]
+wikidata: Q35802
+summary: >-
+  A lens grinder from Amsterdam's Portuguese Jewish community, which expelled him in 1656. His
+  Ethics, set out in geometric order, identifies God with nature, and his political treatise defends
+  freedom of thought and reads scripture as a historical document.
+key_ideas:
+  - title: God or nature
+    text: There is one substance with infinite attributes, which can be called God or nature.
+  - title: Freedom
+    text: Nothing is contingent; freedom means understanding the necessity of things and acting from one's own nature.
+  - title: Freedom to philosophize
+    text: The purpose of the state is freedom, and it must let each person think what they will and say what they think.
+works:
+  - { title: Principles of Cartesian Philosophy, date: { year: 1663 } }
+  - { title: Theological-Political Treatise, date: { year: 1670 } }
+  - { title: Ethics, date: { year: 1677 } }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: Published an exposition of Descartes' Principles in geometric form before going beyond him.
+    sources:
+      - Spinoza, Principles of Cartesian Philosophy
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: Mocked Descartes' account of mind and body meeting in the pineal gland as more occult than any occult quality.
+    sources:
+      - Spinoza, Ethics V, preface
+  - type: critiqued
+    target: maimonides
+    confidence: documented
+    note: Rejected Maimonides' view that scripture must be read so as to agree with reason.
+    sources:
+      - Spinoza, Theological-Political Treatise 7
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: Explained that he differs from Hobbes by keeping natural right "always intact" under the state.
+    sources:
+      - Spinoza, letter 50 to Jarig Jelles

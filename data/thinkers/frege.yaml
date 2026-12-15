@@ -1,0 +1,56 @@
+id: frege
+name: Gottlob Frege
+native_name: Friedrich Ludwig Gottlob Frege
+kind: philosopher
+tier: 2
+born: { year: 1848 }
+died: { year: 1925 }
+origin: { place: Wismar, modern_country: Germany }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-language, mathematics]
+wikidata: Q60028
+summary: >-
+  A mathematics professor at Jena whose work was little read in his lifetime. He invented modern
+  quantified logic, tried to derive arithmetic from logic alone, and distinguished the sense of an
+  expression from its reference; a letter from Russell in 1902 showed that his system contained a
+  contradiction.
+key_ideas:
+  - title: Quantified logic
+    text: A formal notation with variables and quantifiers can express any argument in mathematics without gaps.
+  - title: Logicism
+    text: Arithmetic is part of logic; numbers can be defined, and its laws proved, from purely logical principles.
+  - title: Sense and reference
+    text: The morning star and the evening star refer to the same planet but have different senses, which is why their identity is news.
+  - title: Context principle
+    text: Ask for the meaning of a word only in the context of a sentence.
+works:
+  - { title: Begriffsschrift, date: { year: 1879 } }
+  - { title: The Foundations of Arithmetic, date: { year: 1884 } }
+  - { title: On Sense and Reference, date: { year: 1892 } }
+  - { title: Basic Laws of Arithmetic, date: { year: 1893 } }
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: Presents his concept-script as a step toward Leibniz's idea of a universal characteristic.
+    sources:
+      - Frege, Begriffsschrift (1879), preface
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: Ridiculed Mill's view that arithmetic consists of generalizations from observed pebbles and gingerbread.
+    sources:
+      - Frege, The Foundations of Arithmetic (1884), §§7–11
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: Agreed with Kant that geometry is synthetic a priori, but argued against him that arithmetic is analytic.
+    sources:
+      - Frege, The Foundations of Arithmetic (1884), §§88–89
+  - type: critiqued
+    target: husserl
+    confidence: documented
+    note: Reviewed Husserl's Philosophy of Arithmetic harshly for confusing numbers with mental ideas.
+    sources:
+      - Frege, review of Husserl's Philosophy of Arithmetic (1894)

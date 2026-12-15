@@ -1,0 +1,40 @@
+id: duns-scotus
+name: John Duns Scotus
+native_name: Ioannes Duns Scotus
+alt_names: [Duns Scotus, The Subtle Doctor]
+kind: philosopher
+tier: 2
+born: { year: 1266, circa: true }
+died: { year: 1308 }
+origin: { place: Duns, modern_country: United Kingdom }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-religion, ethics, philosophy-of-mind]
+wikidata: Q190089
+summary: >-
+  A Scottish Franciscan who taught at Oxford, Paris and Cologne and was called "the Subtle Doctor"
+  for the intricacy of his arguments. He held that "being" means the same of God and creatures and
+  that the will, not the intellect, is the higher power.
+key_ideas:
+  - title: Univocity of being
+    text: The word "being" has a single meaning whether said of God or creatures; otherwise we could know nothing of God.
+  - title: Haecceity
+    text: Each individual has a "thisness" that makes it this thing and no other.
+  - title: Primacy of the will
+    text: The will is free to choose even against what the intellect presents as best.
+works:
+  - { title: Ordinatio }
+  - { title: Treatise on the First Principle }
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: Takes from Avicenna the idea of a common nature, neither universal nor singular in itself.
+    sources:
+      - Duns Scotus, Ordinatio II d.3 p.1 q.1
+  - type: critiqued
+    target: aquinas
+    confidence: scholarly
+    note: Rejected Aquinas' doctrine of analogy and his account of individuation by matter.
+    sources:
+      - R. Cross, Duns Scotus (1999)

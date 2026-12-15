@@ -1,0 +1,36 @@
+id: las-casas
+name: Bartolomé de las Casas
+native_name: Bartolomé de las Casas
+alt_names: [Bartolome de las Casas, Las Casas]
+kind: theologian
+tier: 3
+born: { year: 1484 }
+died: { year: 1566 }
+origin: { place: Seville, modern_country: Spain }
+eras: [renaissance]
+fields: [politics, ethics, history]
+wikidata: Q207416
+summary: >-
+  A settler and slaveholder in the Caribbean who renounced his encomienda in 1514, became a Dominican
+  friar and spent fifty years denouncing the conquest. His accounts of its cruelty and his lobbying
+  shaped the New Laws of 1542.
+key_ideas:
+  - title: One humanity
+    text: All peoples are rational and free; the Indians may be won to the faith only by persuasion, never by force.
+works:
+  - { title: A Short Account of the Destruction of the Indies, date: { year: 1552 } }
+  - { title: In Defence of the Indians, date: { year: 1551, circa: true } }
+relations:
+  - type: debated
+    target: sepulveda
+    confidence: documented
+    note: Argued against Sepúlveda before a royal junta at Valladolid over whether the conquest was just.
+    sources:
+      - Las Casas, In Defence of the Indians
+      - Domingo de Soto, summary of the Valladolid debate (1552)
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Grounds his case on Aquinas' teaching on unbelievers, dominion and just war.
+    sources:
+      - Las Casas, In Defence of the Indians

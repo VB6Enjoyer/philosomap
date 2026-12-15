@@ -1,0 +1,39 @@
+id: john-philoponus
+name: John Philoponus
+native_name: Ἰωάννης ὁ Φιλόπονος
+alt_names: [John the Grammarian]
+kind: philosopher
+tier: 3
+born: { year: 490, circa: true }
+died: { year: 570, circa: true }
+origin: { place: Alexandria, modern_country: Egypt }
+eras: [late-antiquity]
+schools: [neoplatonist]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q317632
+summary: >-
+  A Christian commentator in the Alexandrian Neoplatonist school who turned Aristotle's own tools
+  against him. He argued that the world had a beginning and that a thrown body keeps moving because of
+  a force given to it, an early form of the theory of impetus.
+key_ideas:
+  - title: Impressed force
+    text: A projectile keeps moving because the thrower gives it an internal force, not because the air pushes it.
+  - title: The world began
+    text: An infinite past is impossible, so the world must have been created.
+works:
+  - { title: Against Proclus on the Eternity of the World, date: { year: 529 } }
+  - { title: Against Aristotle on the Eternity of the World (fragments) }
+relations:
+  - type: critiqued
+    target: proclus
+    confidence: documented
+    note: Answered Proclus' eighteen arguments for an eternal world one by one.
+    sources:
+      - John Philoponus, Against Proclus on the Eternity of the World
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Rejected Aristotle's eternal world, his fifth element and his account of projectile motion.
+    sources:
+      - John Philoponus, Against Aristotle on the Eternity of the World
+      - John Philoponus, Commentary on Aristotle's Physics IV and VI

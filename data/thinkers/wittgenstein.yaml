@@ -1,0 +1,55 @@
+id: wittgenstein
+name: Ludwig Wittgenstein
+native_name: Ludwig Josef Johann Wittgenstein
+kind: philosopher
+tier: 1
+born: { year: 1889 }
+died: { year: 1951 }
+origin: { place: Vienna, modern_country: Austria }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-language, logic, philosophy-of-mind, epistemology]
+wikidata: Q9391
+summary: >-
+  The youngest son of one of Vienna's richest families, who came to Cambridge to study with Russell,
+  finished the Tractatus as a soldier in the First World War, and then gave philosophy up to teach
+  in village schools. Back at Cambridge from 1929, he dropped his early picture of language for a
+  view of meaning as use within forms of life.
+key_ideas:
+  - title: Picture theory
+    text: A proposition is a logical picture of a possible fact; what cannot be pictured, such as ethics, can only be shown.
+  - title: Silence
+    text: Whereof one cannot speak, thereof one must be silent.
+  - title: Meaning as use
+    text: The meaning of a word is its use in a language game, a practice embedded in a form of life.
+  - title: Private language
+    text: A language whose words referred to what only the speaker could know would have no criteria of correctness, so it is impossible.
+works:
+  - { title: Tractatus Logico-Philosophicus, date: { year: 1921 } }
+  - { title: Philosophical Investigations, date: { year: 1953 } }
+  - { title: On Certainty, date: { year: 1969 } }
+relations:
+  - type: studied_under
+    target: russell
+    confidence: documented
+    note: Came to Cambridge in 1911 to study with Russell, who soon treated him as an equal and his successor in logic.
+    sources:
+      - 'Ray Monk, Ludwig Wittgenstein: The Duty of Genius (1990)'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: Credits the great works of Frege and the writings of his friend Russell for much of the stimulus to his thought.
+    sources:
+      - Wittgenstein, Tractatus Logico-Philosophicus (1921), preface
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Read Schopenhauer in his youth and held a version of his idealism before turning to Frege.
+    sources:
+      - Georg Henrik von Wright, Biographical Sketch, in Norman Malcolm, Ludwig Wittgenstein (1958)
+  - type: critiqued
+    target: augustine
+    confidence: documented
+    note: Opens the Investigations with Augustine's account of learning words by ostension, as the picture of language he means to dismantle.
+    sources:
+      - Wittgenstein, Philosophical Investigations (1953), §1
