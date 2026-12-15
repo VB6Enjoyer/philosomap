@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { computeLayout } from './layout.ts';
+import { computeLayout, FIT_AREA } from './layout.ts';
+import { nodeSize } from './nodeSize.ts';
 
 const thinkers = [
-  { id: 'socrates', born: { year: -470 } },
-  { id: 'plato', born: { year: -428 } },
-  { id: 'aristotle', born: { year: -384 } },
-  { id: 'melissus', floruit: { year: -441 } },
+  { id: 'socrates', tier: 1, born: { year: -470 } },
+  { id: 'plato', tier: 1, born: { year: -428 } },
+  { id: 'aristotle', tier: 1, born: { year: -384 } },
+  { id: 'melissus', tier: 3, floruit: { year: -441 } },
 ];
 const edges = [
   { source: 'plato', target: 'socrates' },
@@ -42,9 +43,9 @@ describe('computeLayout', () => {
 
   it('lays out a separate group the same as it would be alone, not squeezed by the others', () => {
     const chinese = [
-      { id: 'confucius', born: { year: -551 } },
-      { id: 'mencius', born: { year: -372 } },
-      { id: 'xunzi', born: { year: -310 } },
+      { id: 'confucius', tier: 1, born: { year: -551 } },
+      { id: 'mencius', tier: 1, born: { year: -372 } },
+      { id: 'xunzi', tier: 1, born: { year: -310 } },
     ];
     const chineseEdges = [
       { source: 'mencius', target: 'confucius' },
@@ -64,9 +65,9 @@ describe('computeLayout', () => {
   it('lays out separate groups of thinkers side by side without overlapping', () => {
     const islands = [
       ...thinkers,
-      { id: 'confucius', born: { year: -551 } },
-      { id: 'mencius', born: { year: -372 } },
-      { id: 'xunzi', born: { year: -310 } },
+      { id: 'confucius', tier: 1, born: { year: -551 } },
+      { id: 'mencius', tier: 1, born: { year: -372 } },
+      { id: 'xunzi', tier: 1, born: { year: -310 } },
     ];
     const islandEdges = [
       ...edges,
@@ -97,5 +98,31 @@ describe('computeLayout', () => {
 
   it('handles a dataset with no relations', () => {
     expect(Object.keys(computeLayout(thinkers, []))).toHaveLength(4);
+  });
+
+  it('keeps nodes from overlapping when the whole map is fitted to the screen', () => {
+    // One teacher with many students: ForceAtlas2 alone packs the students closer than they are wide.
+    const ids = Array.from({ length: 150 }, (_, index) => `thinker-${index}`);
+    const crowd = ids.map((id, index) => ({ id, tier: 1, born: { year: -400 + index } }));
+    const links = ids.slice(1).map((source) => ({ source, target: 'thinker-0' }));
+    const positions = computeLayout(crowd, links);
+
+    const xs = Object.values(positions).map(({ x }) => x);
+    const ys = Object.values(positions).map(({ y }) => y);
+    const unitsPerPixel = Math.max(
+      (Math.max(...xs) - Math.min(...xs)) / FIT_AREA.width,
+      (Math.max(...ys) - Math.min(...ys)) / FIT_AREA.height,
+    );
+    let closest = Infinity;
+    for (const [index, first] of ids.entries()) {
+      for (const second of ids.slice(index + 1)) {
+        const gap = Math.hypot(
+          positions[first]!.x - positions[second]!.x,
+          positions[first]!.y - positions[second]!.y,
+        );
+        closest = Math.min(closest, gap / unitsPerPixel);
+      }
+    }
+    expect(closest).toBeGreaterThanOrEqual(2 * nodeSize(1));
   });
 });

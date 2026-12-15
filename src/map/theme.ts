@@ -1,6 +1,8 @@
 /** Colours and sizes shared by the map and its legend. */
 import type { RelationType } from '../data/schema.ts';
 
+export { nodeSize } from '../data/nodeSize.ts';
+
 export const BACKGROUND_COLOR = '#0e1117';
 export const LABEL_COLOR = '#e8e6e1';
 export const DIMMED_OPACITY = 0.12;
@@ -56,15 +58,8 @@ export const CONFIDENCE_LEGEND = [
   { ...DOTTED, label: 'Contested' },
 ] as const;
 
-/** Index = tier (1 = canonical … 4 = minor); canonical thinkers are drawn largest. */
-const NODE_SIZE_BY_TIER = [0, 22, 16, 12, 9] as const;
-
 /**
  * The timeline packs thinkers into rows, so nodes are drawn smaller there; the
  * order of tiers is kept.
  */
 export const TIMELINE_NODE_SCALE = 0.6;
-
-export function nodeSize(tier: number): number {
-  return NODE_SIZE_BY_TIER[tier] ?? NODE_SIZE_BY_TIER[4];
-}
