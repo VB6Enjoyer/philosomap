@@ -1,0 +1,47 @@
+id: benjamin-constant
+name: Benjamin Constant
+native_name: Henri-Benjamin Constant de Rebecque
+kind: philosopher
+tier: 2
+born: { year: 1767 }
+died: { year: 1830 }
+origin: { place: Lausanne, modern_country: Switzerland }
+eras: [nineteenth-century]
+schools: [french-liberal-school]
+fields: [politics, philosophy-of-religion, literature]
+wikidata: Q123089
+summary: >-
+  A Swiss-born writer educated at Erlangen and Edinburgh who was Madame de Staël's companion,
+  opposed Napoleon and then drafted the constitution of his Hundred Days. He distinguished the
+  liberty of the ancients, a share in collective power, from that of the moderns, a protected
+  private life, and wrote the novel Adolphe.
+key_ideas:
+  - title: Ancient and modern liberty
+    text: The ancients were free as citizens but subject to the community in private life; modern liberty is the peaceful enjoyment of private independence.
+  - title: Limited sovereignty
+    text: No sovereignty, of one man or of the people, is unlimited; individual rights lie beyond the reach of any authority.
+  - title: Conquest and commerce
+    text: Commerce has replaced war as the way to get what one wants, so conquest is an anachronism in modern Europe.
+works:
+  - { title: The Spirit of Conquest and Usurpation, date: { year: 1814 } }
+  - {
+      title: Principles of Politics Applicable to All Representative Governments,
+      date: { year: 1815 },
+    }
+  - { title: Adolphe, date: { year: 1816 } }
+  - { title: The Liberty of the Ancients Compared with that of the Moderns, date: { year: 1819 } }
+  - { title: On Religion, date: { year: 1824 } }
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: Blamed Rousseau's unlimited sovereignty of the people for lending itself to every kind of despotism.
+    sources:
+      - Constant, Principles of Politics (1815), ch. 1
+      - Constant, The Liberty of the Ancients Compared with that of the Moderns (1819)
+  - type: influenced_by
+    target: montesquieu
+    confidence: scholarly
+    note: Developed Montesquieu's contrast between ancient republics of virtue and modern societies of commerce.
+    sources:
+      - Biancamaria Fontana, Benjamin Constant and the Post-Revolutionary Mind (1991)

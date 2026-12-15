@@ -1,0 +1,42 @@
+id: bohm-bawerk
+name: Eugen von Böhm-Bawerk
+native_name: Eugen von Böhm-Bawerk
+alt_names: [Böhm-Bawerk]
+kind: economist
+tier: 3
+born: { year: 1851 }
+died: { year: 1914 }
+origin: { place: Brno, modern_country: Czech Republic }
+eras: [nineteenth-century]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q311535
+summary: >-
+  A jurist from Brno who took up Menger's economics, taught at Innsbruck and Vienna, and served three
+  times as Austria's finance minister. He explained interest by the higher value people place on
+  present goods than on future ones and by the greater yield of roundabout methods of production,
+  and wrote the best-known critique of Marx's theory of value.
+key_ideas:
+  - title: Time preference
+    text: Present goods are generally worth more than future goods of the same kind and number; interest is the premium on the present.
+  - title: Roundabout production
+    text: Producing first tools and intermediate goods takes longer but yields more, which is why capital earns a return.
+  - title: Against the exploitation theory
+    text: Interest is not taken from workers; it reflects the time that passes between input and output, which any economy must pay for.
+works:
+  - { title: Capital and Interest, date: { year: 1884 } }
+  - { title: Karl Marx and the Close of His System, date: { year: 1896 } }
+  - { title: Control or Economic Law?, date: { year: 1914 } }
+relations:
+  - type: influenced_by
+    target: carl-menger
+    confidence: documented
+    note: Never studied under Menger in person but became his foremost follower through the Principles, and presented the school to English readers.
+    sources:
+      - Böhm-Bawerk, The Austrian Economists, Annals of the American Academy of Political and Social Science 1 (1891)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Argued that the third volume of Capital contradicts the labour theory of value of the first.
+    sources:
+      - Böhm-Bawerk, Karl Marx and the Close of His System (1896)

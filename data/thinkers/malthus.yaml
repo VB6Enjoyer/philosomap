@@ -1,0 +1,49 @@
+id: malthus
+name: Thomas Robert Malthus
+native_name: Thomas Robert Malthus
+alt_names: [Malthus]
+kind: economist
+tier: 2
+born: { year: 1766 }
+died: { year: 1834 }
+origin: { place: Westcott, modern_country: United Kingdom }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics, politics]
+wikidata: Q13526
+summary: >-
+  A Cambridge-educated clergyman who became Britain's first professor of political economy, at the
+  East India Company's college. He argued that population tends to outrun the food supply, so that
+  misery and vice hold it back unless people delay marriage, and against Ricardo he defended the
+  possibility of a general glut.
+key_ideas:
+  - title: Principle of population
+    text: Unchecked, population grows geometrically while food grows at most arithmetically.
+  - title: Checks to population
+    text: Population is held down by positive checks such as famine and disease, or by preventive ones such as later marriage.
+  - title: Effective demand
+    text: If too much is saved and too little spent, goods may find no buyers and production stalls.
+works:
+  - { title: An Essay on the Principle of Population, date: { year: 1798 } }
+  - { title: An Inquiry into the Nature and Progress of Rent, date: { year: 1815 } }
+  - { title: Principles of Political Economy, date: { year: 1820 } }
+relations:
+  - type: critiqued
+    target: godwin
+    confidence: documented
+    note: Wrote his Essay to answer Godwin's hopes of human perfectibility, arguing that population pressure would undo any society of equality.
+    sources:
+      - Malthus, An Essay on the Principle of Population (1798), chs. 10–15
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Built on Smith's account of wages and the wealth of nations, while asking why it so rarely raised the condition of the poor.
+    sources:
+      - Malthus, An Essay on the Principle of Population (1798), ch. 16
+  - type: debated
+    target: ricardo
+    confidence: documented
+    note: Close friends who disagreed for a decade over rent, value, the Corn Laws and gluts, in letters and in print.
+    sources:
+      - Ricardo, letters to Malthus (1811–1823)
+      - Malthus, Principles of Political Economy (1820)

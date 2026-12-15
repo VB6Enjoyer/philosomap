@@ -1,0 +1,45 @@
+id: hodgskin
+name: Thomas Hodgskin
+native_name: Thomas Hodgskin
+kind: economist
+tier: 4
+born: { year: 1787 }
+died: { year: 1869 }
+origin: { place: Chatham, modern_country: United Kingdom }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q2594969
+summary: >-
+  A naval lieutenant dismissed for protesting against harsh discipline, who turned to journalism and
+  helped found the London Mechanics' Institute. He argued that capital's profit was taken from labour
+  through legal privilege, defended natural property rights against those made by legislation, and
+  later wrote for The Economist.
+key_ideas:
+  - title: Labour defended
+    text: Capital is only stored or coexisting labour; its claim to profit is a toll imposed by law.
+  - title: Natural and artificial property
+    text: Property arising from one's own labour is natural; property created and allotted by legislators is artificial and unjust.
+works:
+  - { title: An Essay on Naval Discipline, date: { year: 1813 } }
+  - { title: Labour Defended against the Claims of Capital, date: { year: 1825 } }
+  - { title: Popular Political Economy, date: { year: 1827 } }
+  - { title: The Natural and Artificial Right of Property Contrasted, date: { year: 1832 } }
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Built his case on Smith's account of labour as the source of wealth and of the natural order of free exchange.
+    sources:
+      - Hodgskin, Popular Political Economy (1827)
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: Turned Ricardo's labour theory of value against the claims of capital.
+    sources:
+      - Hodgskin, Labour Defended against the Claims of Capital (1825)
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: Attacked Bentham's view that property is a creation of law, arguing that property made by law is how idlers live off labour.
+    sources:
+      - Hodgskin, The Natural and Artificial Right of Property Contrasted (1832)

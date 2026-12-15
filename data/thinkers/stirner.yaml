@@ -1,0 +1,40 @@
+id: stirner
+name: Max Stirner
+native_name: Max Stirner
+alt_names: [Johann Kaspar Schmidt]
+kind: philosopher
+tier: 2
+born: { year: 1806 }
+died: { year: 1856 }
+origin: { place: Bayreuth, modern_country: Germany }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [ethics, politics]
+wikidata: Q76725
+summary: >-
+  The pen name of Johann Kaspar Schmidt, a teacher at a Berlin girls' school who drank with the
+  Young Hegelians at Hippel's wine bar. His one major book attacked God, humanity, the state and
+  morality alike as spooks that rule the individual, and proposed a union of egoists in their place.
+key_ideas:
+  - title: The unique one
+    text: I am not a specimen of humanity or a bearer of rights but unique; I set my cause on nothing but myself.
+  - title: Spooks
+    text: God, Man, the state, morality and right are fixed ideas that people serve as if they were above them.
+  - title: Union of egoists
+    text: In place of state and society, individuals can form voluntary unions that each uses for their own ends and may leave.
+works:
+  - { title: The False Principle of Our Education, date: { year: 1842 } }
+  - { title: The Unique and Its Property, date: { year: 1844 } }
+relations:
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: Attended Hegel's lectures at Berlin in the late 1820s.
+    sources:
+      - 'John Henry Mackay, Max Stirner: His Life and His Work (1898)'
+  - type: critiqued
+    target: feuerbach
+    confidence: documented
+    note: Argued that Feuerbach had only replaced God with Man, a new spook to which the individual is again sacrificed.
+    sources:
+      - Stirner, The Unique and Its Property (1844), part 1

@@ -1,0 +1,41 @@
+id: godwin
+name: William Godwin
+native_name: William Godwin
+kind: philosopher
+tier: 3
+born: { year: 1756 }
+died: { year: 1836 }
+origin: { place: Wisbech, modern_country: United Kingdom }
+eras: [early-modern]
+schools: [anarchist]
+fields: [politics, ethics, literature]
+wikidata: Q188569
+summary: >-
+  A dissenting minister who lost his faith and turned writer, and whose Enquiry Concerning Political
+  Justice made him famous in the 1790s. He argued that reason and candid discussion would make
+  government unnecessary, and married Mary Wollstonecraft, who died after the birth of their
+  daughter, the future Mary Shelley.
+key_ideas:
+  - title: Government as a passing evil
+    text: Government rests on opinion; as reason spreads, people will govern themselves and government will wither.
+  - title: Private judgement
+    text: Each person must act on their own judgement of what justice requires; promises and laws cannot override it.
+  - title: Perfectibility
+    text: Human beings can improve without limit, because vice comes from error and error yields to truth.
+works:
+  - { title: An Enquiry Concerning Political Justice, date: { year: 1793 } }
+  - { title: 'Things as They Are; or, The Adventures of Caleb Williams', date: { year: 1794 } }
+  - { title: Memoirs of the Author of A Vindication of the Rights of Woman, date: { year: 1798 } }
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: Drew on Rousseau's account of how society corrupts, while rejecting his trust in a legislator and the general will.
+    sources:
+      - Mark Philp, Godwin's Political Justice (1986)
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: documented
+    note: Married her in 1797 and, after her death, wrote her memoir and published her unfinished works.
+    sources:
+      - Godwin, Memoirs of the Author of A Vindication of the Rights of Woman (1798)
