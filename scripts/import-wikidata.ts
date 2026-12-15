@@ -14,7 +14,7 @@ import { existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { format } from 'prettier';
+import { formatYaml } from './data/formatYaml.ts';
 import { idSchema, type Thinker } from '../src/data/schema.ts';
 import { normalizeForSearch } from '../src/explore/search.ts';
 import { loadDataset } from './data/load.ts';
@@ -100,7 +100,7 @@ async function main(): Promise<void> {
     itemLabels: await fetchNames(peopleOutsideDataset(entity, thinkerIdsByItem)),
     importedOn: new Date().toISOString().slice(0, 10),
   });
-  const yaml = await format(renderDraft(draft), { parser: 'yaml', filepath: file });
+  const yaml = await formatYaml(renderDraft(draft), file);
   await writeFile(file, yaml, { flag: 'wx' });
 
   console.log(
