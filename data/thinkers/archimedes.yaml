@@ -1,0 +1,32 @@
+id: archimedes
+name: Archimedes
+native_name: Ἀρχιμήδης
+kind: mathematician
+tier: 3
+born: { year: -287, circa: true }
+died: { year: -212 }
+origin: { place: Syracuse, modern_country: Italy }
+eras: [hellenistic]
+fields: [mathematics, natural-philosophy]
+summary: >-
+  Mathematician and engineer of Syracuse, killed when the Romans took the city. Found areas and
+  volumes by methods close to calculus, and founded statics and hydrostatics.
+key_ideas:
+  - title: Method of exhaustion
+    text: >-
+      Approximate a curved figure with ever finer polygons, bounding its size from above and below.
+  - title: Mathematics of nature
+    text: The law of the lever and the principle of buoyancy show physical behaviour derived by proof.
+works:
+  - { title: On the Sphere and Cylinder }
+  - { title: Measurement of a Circle }
+  - { title: On Floating Bodies }
+  - { title: The Method of Mechanical Theorems }
+  - { title: The Sand Reckoner }
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: scholarly
+    note: Works within the geometry of Euclid's Elements, which he takes as the starting point of his proofs.
+    sources:
+      - Archimedes, On the Sphere and Cylinder

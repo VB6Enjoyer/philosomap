@@ -1,0 +1,31 @@
+id: euclid
+name: Euclid
+native_name: Εὐκλείδης
+kind: mathematician
+tier: 3
+floruit: { year: -300, circa: true }
+eras: [hellenistic]
+fields: [mathematics]
+summary: >-
+  Mathematician who worked in Alexandria. His Elements built geometry and number theory as a chain of
+  proofs from a few definitions and postulates, the model of rigorous reasoning for two millennia.
+key_ideas:
+  - title: Axiomatic method
+    text: Start from definitions, postulates and common notions, and prove everything else from them.
+  - title: The parallel postulate
+    text: >-
+      His fifth postulate, about parallel lines, looked less obvious than the others; attempts to
+      prove it eventually led to non-Euclidean geometry.
+works:
+  - { title: Elements }
+  - { title: Data }
+  - { title: Optics }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: traditional
+    note: >-
+      Proclus calls him a Platonist and reads the Elements as leading up to the Platonic solids; how
+      far this reflects Euclid's own views is unclear.
+    sources:
+      - Proclus, Commentary on the First Book of Euclid's Elements, prologue
