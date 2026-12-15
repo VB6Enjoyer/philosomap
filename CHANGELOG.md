@@ -22,5 +22,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `CI` workflow (`.github/workflows/ci.yml`) that validates data, type-checks, tests and builds every PR.
 - `README.md`, `CONTRIBUTING.md` (data format and sourcing rules) and the development plan in `docs/PLAN.md`.
 - The project is released into the public domain under the Unlicense (`UNLICENSE`).
+- Greek dataset in `data/`: 30 thinkers from Thales to Archimedes and 13 schools, with sourced relations.
+- Interactive map (`src/map/MapCanvas.tsx`, Sigma.js): pan and zoom, initials portraits coloured by era, curved parallel edges, line style by certainty, and hovering or selecting a thinker highlights their connections.
+- Map positions are computed at build time with ForceAtlas2 (`src/data/layout.ts`) and saved in `graph.json`, so the map looks the same on every load.
+- Details drawer (`src/details/`): origin, dates, era, schools, summary, key ideas, works and grouped relations with notes and sources; schools list their members. On narrow screens it becomes a bottom sheet.
+- Deep links: `#/thinker/plato` and `#/school/stoic` open the drawer and centre the map on the thinker; browser back and forward work.
+- Collapsible legend (`src/Legend.tsx`) for relation colours, certainty line styles and eras.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main
