@@ -34,5 +34,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Focus mode: show only the selected thinker and those within 1, 2 or 3 relations of them; selecting another thinker moves the focus.
 - Path finder (`src/explore/PathPanel.tsx`): the shortest chain of relations between two thinkers, listed step by step ("Diogenes critiqued Plato, who influenced Euclid…") and lit up on the map. It respects the active filters, so with "Documented only" every step is a documented relation.
 - Timeline layout (`src/map/timeline.ts`): toggle between the network and a timeline where x is the (estimated) birth year, compressed for antiquity, and each school gets its own lane, with century gridlines and lane labels.
+- `npm run fetch:image -- <thinker-id>` (`scripts/fetch-image.ts`) downloads a thinker's portrait from Wikimedia Commons (their Wikidata image, or `--file`) into `data/images/` and records its source and credit in their file. It refuses anything that is not public domain or CC0.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main

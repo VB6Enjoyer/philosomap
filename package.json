@@ -17,7 +17,8 @@
     "format:check": "prettier --check .",
     "lint": "npm run format:check && npm run typecheck",
     "report:missing": "node scripts/report-missing.ts",
-    "import": "node scripts/import-wikidata.ts"
+    "import": "node scripts/import-wikidata.ts",
+    "fetch:image": "node scripts/fetch-image.ts"
   },
   "keywords": [],
   "license": "Unlicense",
