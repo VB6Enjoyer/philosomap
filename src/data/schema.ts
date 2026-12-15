@@ -134,6 +134,7 @@ export const erasFileSchema = z.array(eraSchema).min(1);
 
 export type HistoricalDate = z.infer<typeof historicalDateSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
+export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
 export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
 export type School = z.infer<typeof schoolSchema>;
