@@ -22,6 +22,7 @@ const ERA_COLORS = [
   '#4b62c4', // indigo
   '#b8508f', // magenta
   '#3a9fc4', // sky
+  '#3aa35c', // emerald
 ] as const;
 
 export function eraColor(eraIndex: number): string {
