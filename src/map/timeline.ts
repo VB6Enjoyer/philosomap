@@ -1,0 +1,156 @@
+/**
+ * Timeline layout: x is when a thinker lived, y groups them into one lane per
+ * school. Computed in the browser because it is cheap and depends on nothing
+ * but the dataset.
+ */
+import type { Graph, Position } from '../data/schema.ts';
+
+type ThinkerRecord = Graph['thinkers'][number];
+
+export interface TimelineLane {
+  /** School ID, or UNAFFILIATED_LANE. */
+  id: string;
+  label: string;
+  /** Vertical centre of the lane, in graph coordinates. */
+  y: number;
+  /** x of the lane's earliest thinker, where its label ends. */
+  startX: number;
+}
+
+export interface TimelineLayout {
+  positions: Record<string, Position>;
+  lanes: TimelineLane[];
+  /** Earliest and latest year placed, for drawing the axis. */
+  yearRange: { first: number; last: number };
+}
+
+export const UNAFFILIATED_LANE = 'unaffiliated';
+
+/**
+ * x = -X_SCALE × ln(REFERENCE_YEAR − year): every year gets less room the
+ * further back it is, so sparse antiquity does not take up most of the axis.
+ * Around 400 BCE one year is about one unit wide; around 1900, about twelve.
+ */
+const REFERENCE_YEAR = 2100;
+const X_SCALE = 2500;
+
+/** Thinkers closer than this along x share a lane but get separate rows. */
+const MIN_ROW_GAP = 45;
+const ROW_HEIGHT = 18;
+const LANE_GAP = 14;
+
+/** Typical age at a thinker's floruit and death, to estimate a birth year. */
+const AGE_AT_FLORUIT = 40;
+const AGE_AT_DEATH = 65;
+
+export function yearToX(year: number): number {
+  return -X_SCALE * Math.log(REFERENCE_YEAR - year);
+}
+
+/** Birth year, or an estimate from the floruit or death; undefined with no dates at all. */
+export function estimatedBirthYear(
+  thinker: Pick<ThinkerRecord, 'born' | 'floruit' | 'died'>,
+): number | undefined {
+  if (thinker.born) return thinker.born.year;
+  if (thinker.floruit) return thinker.floruit.year - AGE_AT_FLORUIT;
+  if (thinker.died) return thinker.died.year - AGE_AT_DEATH;
+  return undefined;
+}
+
+/**
+ * Lays thinkers out by estimated birth year, in lanes ordered by when each
+ * school's first member was born. A thinker in several schools goes in the lane
+ * of the first one listed. Thinkers with no dates at all get the average year
+ * of their lane, or of everyone.
+ */
+export function timelineLayout(graph: Graph): TimelineLayout {
+  const schoolNames = new Map(graph.schools.map((school) => [school.id, school.name]));
+  const knownYears = graph.thinkers.flatMap((thinker) => estimatedBirthYear(thinker) ?? []);
+  const overallAverage = average(knownYears) ?? 0;
+
+  const lanes = groupBy(graph.thinkers, (thinker) => thinker.schools[0] ?? UNAFFILIATED_LANE);
+  const placedLanes = [...lanes].map(([laneId, members]) => {
+    const laneAverage =
+      average(members.flatMap((thinker) => estimatedBirthYear(thinker) ?? [])) ?? overallAverage;
+    const years = members.map((thinker) => ({
+      id: thinker.id,
+      year: estimatedBirthYear(thinker) ?? laneAverage,
+    }));
+    return { laneId, years, rows: packRows(years) };
+  });
+  placedLanes.sort(
+    (left, right) =>
+      Math.min(...left.years.map(({ year }) => year)) -
+        Math.min(...right.years.map(({ year }) => year)) || left.laneId.localeCompare(right.laneId),
+  );
+
+  const positions: Record<string, Position> = {};
+  const timelineLanes: TimelineLane[] = [];
+  let top = 0;
+  for (const { laneId, years, rows } of placedLanes) {
+    const rowCount = Math.max(...rows.values()) + 1;
+    for (const { id, year } of years) {
+      // Sigma draws larger y higher up, so lanes go downwards from 0.
+      positions[id] = { x: round(yearToX(year)), y: -(top + (rows.get(id) ?? 0) * ROW_HEIGHT) };
+    }
+    timelineLanes.push({
+      id: laneId,
+      label: schoolNames.get(laneId) ?? 'No school',
+      y: -(top + ((rowCount - 1) * ROW_HEIGHT) / 2),
+      startX: round(yearToX(Math.min(...years.map(({ year }) => year)))),
+    });
+    top += rowCount * ROW_HEIGHT + LANE_GAP;
+  }
+
+  const allYears = placedLanes.flatMap(({ years }) => years.map(({ year }) => year));
+  return {
+    positions,
+    lanes: timelineLanes,
+    yearRange: { first: Math.min(...allYears), last: Math.max(...allYears) },
+  };
+}
+
+/** Whole centuries from just before `first` to just after `last`, skipping the missing year 0. */
+export function centuryTicks(first: number, last: number): number[] {
+  const ticks: number[] = [];
+  for (let century = Math.floor(first / 100); century <= Math.ceil(last / 100); century++) {
+    ticks.push(century === 0 ? 1 : century * 100);
+  }
+  return ticks;
+}
+
+/** Row index per thinker: each goes in the first row where nobody is within MIN_ROW_GAP. */
+function packRows(years: { id: string; year: number }[]): Map<string, number> {
+  const rowEnds: number[] = [];
+  const rows = new Map<string, number>();
+  const sorted = [...years].sort(
+    (left, right) => left.year - right.year || left.id.localeCompare(right.id),
+  );
+  for (const { id, year } of sorted) {
+    const x = yearToX(year);
+    let row = rowEnds.findIndex((end) => x - end >= MIN_ROW_GAP);
+    if (row === -1) row = rowEnds.length;
+    rowEnds[row] = x;
+    rows.set(id, row);
+  }
+  return rows;
+}
+
+function groupBy<Item>(items: readonly Item[], keyOf: (item: Item) => string): Map<string, Item[]> {
+  const groups = new Map<string, Item[]>();
+  for (const item of items) {
+    const key = keyOf(item);
+    groups.set(key, [...(groups.get(key) ?? []), item]);
+  }
+  return groups;
+}
+
+function average(values: number[]): number | undefined {
+  return values.length === 0
+    ? undefined
+    : values.reduce((sum, value) => sum + value, 0) / values.length;
+}
+
+function round(value: number): number {
+  return Math.round(value * 100) / 100;
+}

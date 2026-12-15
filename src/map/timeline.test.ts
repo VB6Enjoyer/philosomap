@@ -1,0 +1,90 @@
+import { describe, expect, it } from 'vitest';
+import { compileGraph } from '../data/compile.ts';
+import { makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
+import {
+  centuryTicks,
+  estimatedBirthYear,
+  timelineLayout,
+  UNAFFILIATED_LANE,
+  yearToX,
+} from './timeline.ts';
+
+describe('yearToX', () => {
+  it('places later years further right', () => {
+    expect(yearToX(-400)).toBeLessThan(yearToX(-300));
+  });
+
+  it('gives a century in antiquity less room than a recent century', () => {
+    expect(yearToX(-300) - yearToX(-400)).toBeLessThan(yearToX(1900) - yearToX(1800));
+  });
+});
+
+describe('estimatedBirthYear', () => {
+  it('uses the birth year when known', () => {
+    expect(estimatedBirthYear({ born: { year: -428 }, died: { year: -348 } })).toBe(-428);
+  });
+
+  it('estimates from the floruit, then from the death', () => {
+    expect(estimatedBirthYear({ floruit: { year: -300 } })).toBe(-340);
+    expect(estimatedBirthYear({ died: { year: -270 } })).toBe(-335);
+  });
+
+  it('returns undefined with no dates', () => {
+    expect(estimatedBirthYear({})).toBeUndefined();
+  });
+});
+
+describe('timelineLayout', () => {
+  const graph = compileGraph(
+    makeDataset({
+      thinkers: [
+        makeThinker('socrates', { born: { year: -470 } }),
+        makeThinker('plato', { born: { year: -428 }, schools: ['academy'] }),
+        makeThinker('speusippus', { born: { year: -408 }, schools: ['academy'] }),
+        makeThinker('xenocrates', { born: { year: -396 }, schools: ['academy'] }),
+        makeThinker('anonymous', { schools: ['academy'] }),
+      ],
+      schools: [makeSchool('academy', { name: 'Academy' })],
+    }),
+  );
+  const layout = timelineLayout(graph);
+  const position = (id: string) => layout.positions[id];
+
+  it('orders lanes by their earliest member', () => {
+    expect(layout.lanes.map((lane) => [lane.id, lane.label])).toEqual([
+      [UNAFFILIATED_LANE, 'No school'],
+      ['academy', 'Academy'],
+    ]);
+  });
+
+  it('starts each lane at its earliest thinker', () => {
+    expect(layout.lanes[1]?.startX).toBeCloseTo(yearToX(-428), 1);
+  });
+
+  it('places thinkers by birth year', () => {
+    expect(position('socrates')?.x).toBeCloseTo(yearToX(-470), 1);
+  });
+
+  it('puts close contemporaries of one school on separate rows', () => {
+    expect(position('speusippus')?.y).not.toBe(position('xenocrates')?.y);
+  });
+
+  it('places undated thinkers at their lane’s average year', () => {
+    expect(position('anonymous')?.x).toBeCloseTo(yearToX((-428 - 408 - 396) / 3), 1);
+  });
+
+  it('reports the span of years placed', () => {
+    expect(layout.yearRange.first).toBe(-470);
+    expect(layout.yearRange.last).toBe(-396);
+  });
+});
+
+describe('centuryTicks', () => {
+  it('covers the range in whole centuries', () => {
+    expect(centuryTicks(-470, -396)).toEqual([-500, -400, -300]);
+  });
+
+  it('labels the start of the era as year 1, since there is no year 0', () => {
+    expect(centuryTicks(-50, 50)).toEqual([-100, 1, 100]);
+  });
+});
