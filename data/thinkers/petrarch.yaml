@@ -1,0 +1,47 @@
+id: petrarch
+name: Petrarch
+native_name: Francesco Petrarca
+alt_names: [Francesco Petrarca]
+kind: writer
+tier: 2
+born: { year: 1304 }
+died: { year: 1374 }
+origin: { place: Arezzo, modern_country: Italy }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [ethics, literature]
+wikidata: Q1401
+summary: >-
+  A poet and scholar often called the father of humanism. He hunted for lost Latin manuscripts,
+  rediscovered letters of Cicero, and argued that moral philosophy should make people better rather
+  than train them in scholastic disputation.
+key_ideas:
+  - title: Eloquence and virtue
+    text: It is better to will the good than to know the truth, and eloquence moves the will where logic cannot.
+  - title: A dark age
+    text: The centuries after Rome were a time of darkness, to be ended by reviving ancient learning.
+works:
+  - { title: Secretum, date: { year: 1347, circa: true } }
+  - { title: On His Own Ignorance and That of Many Others, date: { year: 1367 } }
+  - { title: Canzoniere }
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Wrote the Secretum as a dialogue with Augustine and opened the Confessions at the top of Mont Ventoux.
+    sources:
+      - Petrarch, Secretum
+      - Petrarch, Familiares IV.1
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: Took Cicero as his model of style and found a lost collection of his letters at Verona in 1345.
+    sources:
+      - Petrarch, Familiares XXIV.3–4
+  - type: critiqued
+    target: averroes
+    confidence: documented
+    note: Attacked the Aristotelians of his day and their master Averroes as enemies of faith and good letters.
+    sources:
+      - Petrarch, On His Own Ignorance and That of Many Others
+      - Petrarch, Seniles V.2

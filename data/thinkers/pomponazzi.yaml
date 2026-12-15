@@ -1,0 +1,43 @@
+id: pomponazzi
+name: Pietro Pomponazzi
+native_name: Pietro Pomponazzi
+alt_names: [Petrus Pomponatius]
+kind: philosopher
+tier: 3
+born: { year: 1462 }
+died: { year: 1525 }
+origin: { place: Mantua, modern_country: Italy }
+eras: [renaissance]
+fields: [philosophy-of-mind, natural-philosophy, ethics]
+wikidata: Q318787
+summary: >-
+  A professor at Padua and Bologna who argued that, on Aristotle's principles, the soul cannot be
+  shown to survive the body. He accepted immortality as an article of faith, but his book was burned
+  in Venice and caused a long controversy.
+key_ideas:
+  - title: The mortal soul
+    text: The human soul always thinks through images and so depends on the body; reason cannot prove it immortal.
+  - title: Virtue for its own sake
+    text: Morality does not need rewards after death, since virtue is its own reward.
+works:
+  - { title: On the Immortality of the Soul, date: { year: 1516 } }
+  - { title: On Incantations }
+relations:
+  - type: critiqued
+    target: aquinas
+    confidence: documented
+    note: Argued that Aquinas' proofs of the soul's immortality fail on Aristotle's own terms.
+    sources:
+      - Pomponazzi, On the Immortality of the Soul 8
+  - type: critiqued
+    target: averroes
+    confidence: documented
+    note: Rejected Averroes' single intellect for all humans as both false and contrary to Aristotle.
+    sources:
+      - Pomponazzi, On the Immortality of the Soul 4
+  - type: influenced_by
+    target: alexander-of-aphrodisias
+    confidence: scholarly
+    note: His mortalist reading of Aristotle revives the position of Alexander of Aphrodisias.
+    sources:
+      - M. Pine, Pietro Pomponazzi, Radical Philosopher of the Renaissance (1986)

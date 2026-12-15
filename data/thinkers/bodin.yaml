@@ -1,0 +1,44 @@
+id: bodin
+name: Jean Bodin
+native_name: Jean Bodin
+kind: philosopher
+tier: 2
+born: { year: 1530 }
+died: { year: 1596 }
+origin: { place: Angers, modern_country: France }
+eras: [renaissance]
+fields: [politics, law, economics, history]
+wikidata: Q190944
+summary: >-
+  A French jurist who gave the first systematic theory of sovereignty during the wars of religion.
+  He also explained the price inflation of his century by the influx of American silver, an early
+  statement of the quantity theory of money.
+key_ideas:
+  - title: Sovereignty
+    text: Every state needs an absolute and perpetual power to make law, bound only by divine and natural law.
+  - title: Money and prices
+    text: Prices rise mainly because gold and silver have become abundant, not because coins have been debased.
+works:
+  - { title: Response to the Paradoxes of Malestroit, date: { year: 1568 } }
+  - { title: Six Books of the Commonwealth, date: { year: 1576 } }
+relations:
+  - type: critiqued
+    target: machiavelli
+    confidence: documented
+    note: Condemned Machiavelli in his preface for making impiety and injustice the foundations of the state.
+    sources:
+      - Bodin, Six Books of the Commonwealth, preface
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Rejected Aristotle's classification of constitutions, since sovereignty cannot be mixed.
+    sources:
+      - Bodin, Six Books of the Commonwealth II.1
+  - type: influenced_by
+    target: azpilcueta
+    confidence: contested
+    note: >-
+      Azpilcueta linked American treasure to rising prices twelve years earlier; whether Bodin knew his
+      work is disputed.
+    sources:
+      - M. Grice-Hutchinson, The School of Salamanca (1952)

@@ -1,0 +1,46 @@
+id: suarez
+name: Francisco Suárez
+native_name: Francisco Suárez
+alt_names: [Francisco Suarez, Doctor Eximius]
+kind: philosopher
+tier: 2
+born: { year: 1548 }
+died: { year: 1617 }
+origin: { place: Granada, modern_country: Spain }
+eras: [renaissance]
+schools: [school-of-salamanca]
+fields: [metaphysics, law, politics, philosophy-of-religion]
+wikidata: Q316339
+summary: >-
+  A Jesuit who studied at Salamanca and taught at Coimbra, the last great scholastic. His
+  Metaphysical Disputations, the first systematic metaphysics not arranged as a commentary on
+  Aristotle, were used in Protestant and Catholic universities alike, and Descartes and Leibniz read
+  them.
+key_ideas:
+  - title: Political authority
+    text: Power comes from God to the community as a whole, which transfers it to rulers; it can be reclaimed from a tyrant.
+  - title: Essence and existence
+    text: A thing's existence is not really distinct from its essence; the difference lies only in how we think of it.
+works:
+  - { title: Metaphysical Disputations, date: { year: 1597 } }
+  - { title: On Laws and God the Lawgiver, date: { year: 1612 } }
+  - { title: Defence of the Faith, date: { year: 1613 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Takes Aquinas as his principal authority in theology and law.
+    sources:
+      - Suárez, On Laws and God the Lawgiver
+  - type: critiqued
+    target: aquinas
+    confidence: documented
+    note: Rejected the real distinction between essence and existence that Thomists attributed to Aquinas.
+    sources:
+      - Suárez, Metaphysical Disputations 31
+  - type: influenced_by
+    target: duns-scotus
+    confidence: documented
+    note: Engages Scotus at length and adopts parts of his views on individuation and distinctions.
+    sources:
+      - Suárez, Metaphysical Disputations 5–7

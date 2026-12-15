@@ -1,0 +1,43 @@
+id: martin-luther
+name: Martin Luther
+native_name: Martin Luther
+kind: theologian
+tier: 2
+born: { year: 1483 }
+died: { year: 1546 }
+origin: { place: Eisleben, modern_country: Germany }
+eras: [renaissance]
+fields: [philosophy-of-religion, ethics, politics]
+wikidata: Q9554
+summary: >-
+  An Augustinian friar and professor at Wittenberg whose protest against indulgences in 1517 began
+  the Reformation. He taught that sinners are justified by faith alone, that scripture outranks
+  popes and councils, and that every believer is a priest.
+key_ideas:
+  - title: Justification by faith
+    text: No one earns salvation by works; God declares the sinner righteous through faith in Christ.
+  - title: Two kingdoms
+    text: God rules the world through the gospel in the church and through the sword in civil government.
+works:
+  - { title: Ninety-five Theses, date: { year: 1517 } }
+  - { title: On the Freedom of a Christian, date: { year: 1520 } }
+  - { title: On the Bondage of the Will, date: { year: 1525 } }
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Found his doctrine of grace in Augustine's anti-Pelagian writings and lectured on them.
+    sources:
+      - Luther, Preface to the Complete Edition of Luther's Latin Writings (1545)
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Declared that the whole of Aristotle is to theology as darkness is to light.
+    sources:
+      - Luther, Disputation against Scholastic Theology (1517), thesis 50
+  - type: influenced_by
+    target: ockham
+    confidence: scholarly
+    note: Trained in the Ockhamist theology of Gabriel Biel, which shaped his views even as he rejected it.
+    sources:
+      - H. Oberman, The Harvest of Medieval Theology (1963)

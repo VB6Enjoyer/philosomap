@@ -1,0 +1,52 @@
+id: machiavelli
+name: Niccolò Machiavelli
+native_name: Niccolò di Bernardo dei Machiavelli
+alt_names: [Machiavelli, Nicholas Machiavel]
+kind: philosopher
+tier: 1
+born: { year: 1469 }
+died: { year: 1527 }
+origin: { place: Florence, modern_country: Italy }
+eras: [renaissance]
+fields: [politics, history]
+wikidata: Q1399
+summary: >-
+  A Florentine diplomat and secretary of the republic who, after the Medici returned and had him
+  tortured and exiled, wrote about power as it is rather than as it ought to be. The Prince advises
+  rulers to be feared rather than loved when they must choose; the Discourses on Livy defend free
+  republics.
+key_ideas:
+  - title: Effectual truth
+    text: Those who model politics on imagined republics learn their ruin rather than their preservation.
+  - title: Virtù and fortune
+    text: Fortune governs half our affairs, but a ruler's energy and skill can master the rest.
+  - title: Liberty from conflict
+    text: The quarrels between nobles and people, properly channelled, made Rome free and great.
+works:
+  - { title: The Prince, date: { year: 1513 } }
+  - { title: Discourses on Livy, date: { year: 1517, circa: true } }
+  - { title: Florentine Histories, date: { year: 1525 } }
+relations:
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: Copied out the whole of Lucretius' poem by hand as a young man; the manuscript survives in the Vatican.
+    sources:
+      - S. Bertelli, "Noterelle machiavelliane", Rivista storica italiana 73 (1961)
+      - A. Brown, The Return of Lucretius to Renaissance Florence (2010)
+  - type: influenced_by
+    target: xenophon
+    confidence: documented
+    note: Holds up Xenophon's Education of Cyrus as a model for princes and cites it repeatedly.
+    sources:
+      - Machiavelli, The Prince 14
+      - Machiavelli, Discourses on Livy III.20–22
+  - type: critiqued
+    target: cicero
+    confidence: scholarly
+    note: >-
+      His advice that a prince should be both lion and fox, and should not always keep faith, inverts
+      Cicero's teaching in On Duties.
+    sources:
+      - Machiavelli, The Prince 18
+      - Q. Skinner, Machiavelli (1981)
