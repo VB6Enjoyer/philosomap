@@ -10,6 +10,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
+import { isDraft } from '../src/data/schema.ts';
 import { loadDataset } from './data/load.ts';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
@@ -32,6 +33,11 @@ const errorCount = problems.length + issues.filter((issue) => issue.level === 'e
 if (errorCount > 0) {
   console.error(`\n${errorCount} error(s); graph.json was not written.`);
   process.exit(1);
+}
+
+const drafts = dataset.thinkers.filter(isDraft).map((thinker) => thinker.id);
+if (drafts.length > 0) {
+  console.log(`${drafts.length} draft(s) awaiting review, left off the map: ${drafts.join(', ')}.`);
 }
 
 const graph = compileGraph(dataset);

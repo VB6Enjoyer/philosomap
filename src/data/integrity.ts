@@ -3,7 +3,13 @@
  * eras, duplicated relations, and impossible dates. Each file has already passed
  * its own schema by the time these run.
  */
-import { isSymmetricRelation, type Dataset, type Relation, type Thinker } from './schema.ts';
+import {
+  isDraft,
+  isSymmetricRelation,
+  type Dataset,
+  type Relation,
+  type Thinker,
+} from './schema.ts';
 
 export interface Issue {
   level: 'error' | 'warning';
@@ -20,6 +26,8 @@ export function checkIntegrity(dataset: Dataset): Issue[] {
     ...checkSchoolReferences(dataset),
     ...checkRelations(dataset),
     ...checkLifespans(dataset.thinkers),
+    ...checkLinksToDrafts(dataset),
+    ...checkPlaceholders(dataset.thinkers),
   ];
 }
 
@@ -157,4 +165,54 @@ function checkLifespans(thinkers: Thinker[]): Issue[] {
       entity: thinker.id,
       message: `died (${thinker.died?.year}) before being born (${thinker.born?.year})`,
     }));
+}
+
+/** A published file must not point at a draft: the relation would vanish from the map unnoticed. */
+function checkLinksToDrafts({ thinkers, schools }: Dataset): Issue[] {
+  const draftIds = new Set(thinkers.filter(isDraft).map((thinker) => thinker.id));
+  const published = [...thinkers.filter((thinker) => !isDraft(thinker)), ...schools];
+  return published.flatMap((entity) =>
+    entity.relations
+      .filter((relation) => draftIds.has(relation.target))
+      .map((relation): Issue => ({
+        level: 'error',
+        entity: entity.id,
+        message: `${relation.type} relation targets the draft "${relation.target}"; review and publish it first`,
+      })),
+  );
+}
+
+/** Marks a placeholder the Wikidata importer leaves for a human to fill in. */
+export const PLACEHOLDER = 'TODO';
+const PLACEHOLDER_PATTERN = new RegExp(`\\b${PLACEHOLDER}\\b`);
+
+/** Published thinkers must have every placeholder replaced; drafts may keep them. */
+function checkPlaceholders(thinkers: Thinker[]): Issue[] {
+  return thinkers
+    .filter((thinker) => !isDraft(thinker))
+    .flatMap((thinker): Issue[] => {
+      const places = placeholderLocations(thinker);
+      if (places.length === 0) return [];
+      return [
+        {
+          level: 'error',
+          entity: thinker.id,
+          message: `still has ${PLACEHOLDER} placeholders in ${places.join(', ')}; finish the review or mark it \`status: draft\``,
+        },
+      ];
+    });
+}
+
+function placeholderLocations(thinker: Thinker): string[] {
+  const has = (text: string) => PLACEHOLDER_PATTERN.test(text);
+  const places: string[] = [];
+  if (has(thinker.summary)) places.push('summary');
+  if (thinker.key_ideas.some((idea) => has(idea.title) || has(idea.text))) places.push('key ideas');
+  if (thinker.works.some((work) => has(work.title))) places.push('works');
+  for (const relation of thinker.relations) {
+    if (has(relation.note) || relation.sources.some(has)) {
+      places.push(`${relation.type} ${relation.target}`);
+    }
+  }
+  return places;
 }

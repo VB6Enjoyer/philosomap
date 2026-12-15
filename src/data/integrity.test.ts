@@ -152,4 +152,71 @@ describe('checkIntegrity', () => {
       expect.objectContaining({ level: 'error', entity: 'plato' }),
     ]);
   });
+
+  it('reports a published thinker that links to a draft', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('chrysippus', { status: 'draft' }),
+        makeThinker('carneades', { relations: [makeRelation('critiqued', 'chrysippus')] }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({
+        level: 'error',
+        entity: 'carneades',
+        message: expect.stringContaining('draft "chrysippus"'),
+      }),
+    ]);
+  });
+
+  it('lets a draft link to anyone', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('zeno'),
+        makeThinker('cleanthes', {
+          status: 'draft',
+          relations: [makeRelation('studied_under', 'zeno')],
+        }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
+
+  it('reports every placeholder left in a published thinker', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('zeno'),
+        makeThinker('cleanthes', {
+          summary: 'TODO: write a summary.',
+          relations: [makeRelation('studied_under', 'zeno', { sources: ['TODO: cite a source'] })],
+        }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({
+        level: 'error',
+        entity: 'cleanthes',
+        message: expect.stringContaining('summary, studied_under zeno'),
+      }),
+    ]);
+  });
+
+  it('allows placeholders in drafts', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('cleanthes', { status: 'draft', summary: 'TODO: write a summary.' })],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
+
+  it('does not mistake words that contain the placeholder for it', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('mystic', { summary: 'Wrote on the TODOS of being.' })],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
 });

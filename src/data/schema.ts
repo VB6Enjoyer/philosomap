@@ -85,6 +85,11 @@ export const imageSchema = z.strictObject({
 
 export const thinkerSchema = z.strictObject({
   id: idSchema,
+  /**
+   * `draft` marks a file that still needs a human review (e.g. fresh from the
+   * Wikidata importer). Drafts are validated but left off the map.
+   */
+  status: z.literal('draft').optional(),
   name: nonEmptyText,
   native_name: nonEmptyText.optional(),
   alt_names: z.array(nonEmptyText).default([]),
@@ -171,4 +176,8 @@ export interface Graph {
 
 export function isSymmetricRelation(type: RelationType): boolean {
   return (SYMMETRIC_RELATION_TYPES as readonly RelationType[]).includes(type);
+}
+
+export function isDraft(thinker: Pick<Thinker, 'status'>): boolean {
+  return thinker.status === 'draft';
 }
