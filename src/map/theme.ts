@@ -13,23 +13,25 @@ export const NODE_LABEL_FONT = `${NODE_LABEL_SIZE}px ${NODE_LABEL_FONT_FAMILY}`;
 
 /**
  * One colour per era, in chronological order. Eras beyond the list reuse it from
- * the start; extend it when the dataset reaches that far.
+ * the start; extend it when the dataset reaches that far. The colours were
+ * chosen to stay apart from one another and readable under white initials;
+ * theme.test.ts checks both, so a new colour must pass it too.
  */
-const ERA_COLORS = [
-  '#b5713a', // bronze
-  '#3f74b8', // aegean blue
-  '#8556b8', // violet
-  '#2f8f82', // teal
-  '#b84a5a', // rose
-  '#5f8f34', // olive
-  '#a8821f', // ochre
-  '#4b62c4', // indigo
-  '#b8508f', // magenta
-  '#3a9fc4', // sky
-  '#3aa35c', // emerald
-  '#a8c43c', // lime
-  '#d9553a', // vermilion
-  '#e39a2a', // saffron
+export const ERA_COLORS = [
+  '#bc7a74', // terracotta
+  '#557fd9', // cornflower blue
+  '#8557b7', // violet
+  '#36897e', // teal
+  '#af3d53', // crimson
+  '#528517', // leaf green
+  '#8f7b42', // khaki
+  '#3d5db9', // indigo
+  '#b95698', // magenta
+  '#359fc1', // sky
+  '#0ba769', // jade
+  '#8c9c0f', // olive
+  '#bd580f', // burnt orange
+  '#d28100', // saffron
 ] as const;
 
 export function eraColor(eraIndex: number): string {
