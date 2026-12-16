@@ -1,5 +1,6 @@
 /** Path finder: the shortest chain of relations between two thinkers. */
-import { CONFIDENCE_LEVELS, type GraphEdge } from '../data/schema.ts';
+import type { GraphEdge } from '../data/schema.ts';
+import { CONFIDENCE_LEVELS } from '../data/vocabulary.ts';
 
 export interface PathStep {
   from: string;
