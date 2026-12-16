@@ -1,0 +1,53 @@
+id: turing
+name: Alan Turing
+native_name: Alan Mathison Turing
+kind: mathematician
+tier: 2
+born: { year: 1912 }
+died: { year: 1954 }
+origin: { place: London, modern_country: United Kingdom }
+eras: [contemporary]
+fields: [mathematics, logic, philosophy-of-mind]
+wikidata: Q7251
+summary: >-
+  A London-born mathematician who defined computability with his abstract machine in 1936, led the
+  breaking of German naval codes at Bletchley Park, and designed early computers. Prosecuted in 1952
+  for homosexuality and made to undergo hormone treatment, he died two years later. He proposed
+  replacing the question whether machines can think with a test of whether their conversation can be
+  told from a human's.
+key_ideas:
+  - title: The universal machine
+    text: A single machine that reads and writes symbols on a tape, following a table of rules, can compute anything that can be computed.
+  - title: Undecidability
+    text: No machine can decide, for every program, whether it will ever halt.
+  - title: The imitation game
+    text: If a machine's answers cannot be told from a person's in conversation, there is no good reason to deny that it thinks.
+works:
+  - { title: On Computable Numbers, date: { year: 1936 } }
+  - { title: Computing Machinery and Intelligence, date: { year: 1950 } }
+  - { title: The Chemical Basis of Morphogenesis, date: { year: 1952 } }
+relations:
+  - type: influenced_by
+    target: hilbert
+    confidence: documented
+    note: Wrote On Computable Numbers to settle Hilbert's decision problem, showing that no general method decides every mathematical statement.
+    sources:
+      - Turing, On Computable Numbers, with an Application to the Entscheidungsproblem (1936)
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: Cites Gödel's incompleteness results and adapts his method to machines.
+    sources:
+      - Turing, On Computable Numbers (1936)
+  - type: debated
+    target: wittgenstein
+    confidence: documented
+    note: Attended Wittgenstein's 1939 lectures on the foundations of mathematics and argued with him there about contradiction and proof.
+    sources:
+      - "Cora Diamond (ed.), Wittgenstein's Lectures on the Foundations of Mathematics, Cambridge 1939 (1976)"
+  - type: critiqued
+    target: ada-lovelace
+    confidence: documented
+    note: Answered Lady Lovelace's objection that a machine can do only what we order it to do and so originates nothing.
+    sources:
+      - Turing, Computing Machinery and Intelligence (1950), section 6

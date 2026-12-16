@@ -233,6 +233,7 @@ islands, and that is accurate).
 | W6   | 19th century                 | Hegel, Stirner, Marx, Engels, Mill, Proudhon, Bastiat, Spooner, Tucker, Nietzsche, Menger   |
 | W7   | 20th–21st century            | Ortega y Gasset, Nock, Mises, Hayek, Wittgenstein, Popper, Rothbard, Sowell, Nozick, Huemer |
 | W8   | Non-philosopher contributors | Freud, Borges, and others whose ideas fed into philosophy                                   |
+| W9   | Asia after antiquity         | Xuanzang, Zhu Xi, Wang Yangming, Dōgen, Śaṅkara, Dharmakīrti, Nishida, Ambedkar             |
 
 W3 matters structurally: the Islamic and Jewish commentators are the bridge that carries Greek
 philosophy into the Latin West. Without them the graph has a misleading gap.

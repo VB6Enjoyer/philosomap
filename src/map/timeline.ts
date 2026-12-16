@@ -24,7 +24,9 @@ export interface TimelineLayout {
   yearRange: { first: number; last: number };
   /**
    * Thinkers of the era that began last, sorted by ID. The whole timeline is too
-   * long to read at once, so the camera opens on them.
+   * long to read at once, so the camera opens on them. Those in lanes that began
+   * in an earlier era are left out, so the view lands on the block of lanes the
+   * era started instead of the gap between them and older lanes.
    */
   openingIds: string[];
 }
@@ -91,10 +93,7 @@ export function timelineLayout(graph: Graph): TimelineLayout {
   const eraIndex = (thinker: Graph['thinkers'][number]) =>
     eraOrder.get(thinker.eras[0] ?? '') ?? eraOrder.size;
 
-  const lanes = groupBy(
-    graph.thinkers,
-    (thinker) => thinker.schools[0] ?? `${UNAFFILIATED_LANE}:${thinker.eras[0] ?? ''}`,
-  );
+  const lanes = groupBy(graph.thinkers, laneIdOf);
   const placedLanes = [...lanes].map(([laneId, members]) => {
     const laneAverage =
       average(members.flatMap((thinker) => estimatedBirthYear(thinker) ?? [])) ?? overallAverage;
@@ -134,16 +133,29 @@ export function timelineLayout(graph: Graph): TimelineLayout {
   }
 
   const allYears = placedLanes.flatMap(({ years }) => years.map(({ year }) => year));
+  const laneEras = new Map(placedLanes.map(({ laneId, era }) => [laneId, era]));
+  const latest = latestEraMembers(graph.thinkers, overallAverage);
+  const inNewLanes = latest.filter(
+    (thinker) => laneEras.get(laneIdOf(thinker)) === eraIndex(thinker),
+  );
   return {
     positions,
     lanes: timelineLanes,
     yearRange: { first: Math.min(...allYears), last: Math.max(...allYears) },
-    openingIds: latestEraIds(graph.thinkers, overallAverage),
+    openingIds: (inNewLanes.length > 0 ? inNewLanes : latest).map((thinker) => thinker.id).sort(),
   };
 }
 
-/** IDs of the thinkers in the era whose earliest member was born last. */
-function latestEraIds(thinkers: readonly ThinkerRecord[], fallbackYear: number): string[] {
+/** The lane a thinker goes in: their first school, or the no-school lane of their first era. */
+function laneIdOf(thinker: ThinkerRecord): string {
+  return thinker.schools[0] ?? `${UNAFFILIATED_LANE}:${thinker.eras[0] ?? ''}`;
+}
+
+/** Thinkers of the era whose earliest member was born last. */
+function latestEraMembers(
+  thinkers: readonly ThinkerRecord[],
+  fallbackYear: number,
+): ThinkerRecord[] {
   const eras = groupBy(thinkers, (thinker) => thinker.eras[0] ?? '');
   let latest: { start: number; members: ThinkerRecord[] } | undefined;
   for (const members of eras.values()) {
@@ -152,7 +164,7 @@ function latestEraIds(thinkers: readonly ThinkerRecord[], fallbackYear: number):
     );
     if (!latest || start > latest.start) latest = { start, members };
   }
-  return (latest?.members ?? []).map((thinker) => thinker.id).sort();
+  return latest?.members ?? [];
 }
 
 /** Whole centuries from just before `first` to just after `last`, skipping the missing year 0. */
@@ -162,6 +174,37 @@ export function centuryTicks(first: number, last: number): number[] {
     ticks.push(century === 0 ? 1 : century * 100);
   }
   return ticks;
+}
+
+/**
+ * The ticks to draw when some lie too close together on screen, as where the
+ * axis compresses antiquity. Rounder years win: millennia (with 1 CE, which
+ * stands for the year zero), then half-millennia, then centuries; among equals,
+ * the earlier year.
+ *
+ * @param ticks Years with their x on screen, in pixels.
+ * @param minGap Least distance, in pixels, between two kept ticks.
+ * @returns The kept years, in the order of `ticks`.
+ */
+export function spacedTicks(
+  ticks: readonly { year: number; x: number }[],
+  minGap: number,
+): number[] {
+  const byRoundness = [...ticks].sort(
+    (left, right) => roundness(left.year) - roundness(right.year) || left.year - right.year,
+  );
+  const kept: { year: number; x: number }[] = [];
+  for (const tick of byRoundness) {
+    if (kept.every((other) => Math.abs(other.x - tick.x) >= minGap)) kept.push(tick);
+  }
+  const keptYears = new Set(kept.map((tick) => tick.year));
+  return ticks.filter((tick) => keptYears.has(tick.year)).map((tick) => tick.year);
+}
+
+/** 0 for the roundest years; higher numbers give way to lower ones. */
+function roundness(year: number): number {
+  if (year === 1 || year % 1000 === 0) return 0;
+  return year % 500 === 0 ? 1 : 2;
 }
 
 /** Row index per thinker: each goes in the first row where it starts after the last one's room. */

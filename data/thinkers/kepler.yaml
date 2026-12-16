@@ -1,0 +1,40 @@
+id: kepler
+name: Johannes Kepler
+native_name: Johannes Kepler
+kind: scientist
+tier: 2
+born: { year: 1571 }
+died: { year: 1630 }
+origin: { place: Weil der Stadt, modern_country: Germany }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics]
+wikidata: Q8963
+summary: >-
+  A Württemberg astronomer trained for the Lutheran ministry who became Tycho Brahe's assistant in
+  Prague, inherited his observations and succeeded him as imperial mathematician. Working through
+  Tycho's data on Mars, he found that planets move in ellipses at speeds set by their distance from
+  the sun, and sought the geometric harmony he believed God had built into the cosmos.
+key_ideas:
+  - title: Planetary laws
+    text: Planets move in ellipses with the sun at one focus, sweep equal areas in equal times, and their periods are fixed by their distances.
+  - title: Physical astronomy
+    text: Astronomy should explain the motions of the planets by a force from the sun, not only describe them geometrically.
+  - title: Harmony of the world
+    text: The cosmos is built on geometric proportions that mirror musical harmonies.
+works:
+  - { title: Mysterium Cosmographicum, date: { year: 1596 } }
+  - { title: Astronomia Nova, date: { year: 1609 } }
+  - { title: Harmonices Mundi, date: { year: 1619 } }
+relations:
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: Wrote his first book to defend the Copernican system and explain why it has the planets it has.
+    sources:
+      - Kepler, Mysterium Cosmographicum (1596)
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Fitted the planetary orbits between the five regular solids of Plato's Timaeus.
+    sources:
+      - Kepler, Mysterium Cosmographicum (1596)

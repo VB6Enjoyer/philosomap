@@ -1,0 +1,45 @@
+id: freud
+name: Sigmund Freud
+native_name: Sigmund Freud
+kind: psychologist
+tier: 1
+born: { year: 1856 }
+died: { year: 1939 }
+origin: { place: Příbor, modern_country: Czech Republic }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind, philosophy-of-religion]
+wikidata: Q9215
+summary: >-
+  A Moravian-born Viennese neurologist who, treating hysteria with Josef Breuer, developed the talking
+  cure into psychoanalysis, and fled to London after the Nazi annexation of Austria in 1938. He held
+  that much of mental life is unconscious and driven by repressed wishes, chiefly sexual, which
+  surface in dreams, slips and symptoms, and that civilization rests on renouncing instinct.
+key_ideas:
+  - title: The unconscious
+    text: Most of the mind's activity is hidden from consciousness, and repressed wishes shape thought and behaviour from there.
+  - title: Id, ego and superego
+    text: The mind is divided between instinctual drives, an organizing self that deals with reality, and an internalized conscience.
+  - title: Dreams as wish fulfilment
+    text: Dreams express disguised wishes, and interpreting them is the royal road to the unconscious.
+  - title: Civilization and its discontents
+    text: Civilized life demands the repression of aggression and desire, and the price is lasting unhappiness and guilt.
+works:
+  - { title: The Interpretation of Dreams, date: { year: 1899 } }
+  - { title: Three Essays on the Theory of Sexuality, date: { year: 1905 } }
+  - { title: The Ego and the Id, date: { year: 1923 } }
+  - { title: The Future of an Illusion, date: { year: 1927 } }
+  - { title: Civilization and Its Discontents, date: { year: 1930 } }
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Acknowledged that Schopenhauer had anticipated his theory of repression, though he said he read him late.
+    sources:
+      - Freud, On the History of the Psycho-Analytic Movement (1914)
+      - Freud, An Autobiographical Study (1925)
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Wrote that Nietzsche's guesses often agree with the findings of psychoanalysis, and that he long avoided reading him to keep his mind unencumbered.
+    sources:
+      - Freud, An Autobiographical Study (1925)

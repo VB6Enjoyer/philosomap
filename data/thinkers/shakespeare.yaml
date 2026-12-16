@@ -1,0 +1,41 @@
+id: shakespeare
+name: William Shakespeare
+native_name: William Shakespeare
+kind: writer
+tier: 2
+born: { year: 1564 }
+died: { year: 1616 }
+origin: { place: Stratford-upon-Avon, modern_country: United Kingdom }
+eras: [renaissance]
+fields: [literature, ethics, politics]
+wikidata: Q692
+summary: >-
+  A glover's son from Stratford who became an actor, poet and shareholder in a London theatre
+  company, and wrote some thirty-seven plays between about 1590 and 1613. His tragedies and histories
+  stage questions of power, legitimacy, conscience and the self through characters who think aloud,
+  and they have been a common stock of examples for moral and political thought ever since.
+key_ideas:
+  - title: The self in soliloquy
+    text: Characters such as Hamlet deliberate aloud, showing a mind divided between thought and action.
+  - title: Order and its breakdown
+    text: When rightful rule is overturned, the disorder spreads through family, state and nature.
+works:
+  - { title: Richard III, date: { year: 1593, circa: true } }
+  - { title: Julius Caesar, date: { year: 1599 } }
+  - { title: Hamlet, date: { year: 1600, circa: true } }
+  - { title: King Lear, date: { year: 1606, circa: true } }
+  - { title: The Tempest, date: { year: 1611 } }
+relations:
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: Gonzalo's speech on an ideal commonwealth in The Tempest closely follows Florio's 1603 translation of Montaigne's Of Cannibals.
+    sources:
+      - Shakespeare, The Tempest (1611), act 2, scene 1
+  - type: influenced_by
+    target: plutarch
+    confidence: documented
+    note: Drew the plots of his Roman plays from North's translation of Plutarch's Lives.
+    sources:
+      - Shakespeare, Julius Caesar (1599)
+      - Shakespeare, Antony and Cleopatra (1607)

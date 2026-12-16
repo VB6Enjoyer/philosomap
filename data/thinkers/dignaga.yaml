@@ -1,0 +1,47 @@
+id: dignaga
+name: Dignāga
+native_name: दिग्नाग
+kind: philosopher
+tier: 3
+born: { year: 480, circa: true }
+died: { year: 540, circa: true }
+origin: { place: Kanchipuram, modern_country: India }
+eras: [later-indian]
+schools: [pramana]
+fields: [epistemology, logic, philosophy-of-language]
+wikidata: Q558272
+summary: >-
+  A Buddhist monk from near Kāñcī in south India who founded the Buddhist school of epistemology and
+  logic. He recognized only perception and inference as means of knowledge, defined perception as
+  free of all concepts, and explained word meaning by exclusion, so that "cow" means what is not
+  non-cow. His logic reshaped debate among all Indian schools.
+key_ideas:
+  - title: Two means of knowledge
+    text: Only perception, which grasps bare particulars, and inference, which works with general concepts, give knowledge.
+  - title: Exclusion
+    text: Words do not refer to real universals; they mean by excluding everything other than what they name.
+  - title: Three marks of a good reason
+    text: A valid reason must be present in the subject, present in similar cases and absent from dissimilar ones.
+works:
+  - { title: Investigation of the Object, date: { year: 500, circa: true } }
+  - { title: Wheel of Reasons, date: { year: 510, circa: true } }
+  - { title: Compendium of Valid Cognition, date: { year: 530, circa: true } }
+relations:
+  - type: influenced_by
+    target: vasubandhu
+    confidence: scholarly
+    note: His Investigation of the Object develops Vasubandhu's Yogācāra argument that we do not perceive external objects.
+    sources:
+      - Masaaki Hattori, Dignāga, On Perception (1968)
+  - type: influenced_by
+    target: bhartrhari
+    confidence: scholarly
+    note: His theory of meaning by exclusion draws on Bhartṛhari's philosophy of language, which he quotes.
+    sources:
+      - Masaaki Hattori, Dignāga, On Perception (1968)
+  - type: critiqued
+    target: nyaya
+    confidence: documented
+    note: Attacked the Nyāya definitions of perception and inference in his main work.
+    sources:
+      - Dignāga, Compendium of Valid Cognition, chapters 1–2

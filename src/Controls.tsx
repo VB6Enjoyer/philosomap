@@ -38,6 +38,8 @@ interface ControlsProps {
   path: PathStep[] | null | undefined;
   /** Whether filters or focus mode hide part of the map. */
   narrowed: boolean;
+  /** Visible thinkers the network leaves out until the camera zooms in. */
+  hiddenByZoom: number;
 }
 
 /** Title, search, the toolbar and whichever tool panel is open, stacked top left. */
@@ -54,6 +56,9 @@ export function Controls(props: ControlsProps) {
         <p>
           {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
         </p>
+        {props.hiddenByZoom > 0 && (
+          <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
+        )}
       </header>
       <SearchBox
         index={index}

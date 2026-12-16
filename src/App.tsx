@@ -63,6 +63,7 @@ function MapView({ index }: { index: GraphIndex }) {
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const [focusDepth, setFocusDepth] = useState(0);
   const [pathEnds, setPathEnds] = useState<PathEnds>({ fromId: null, toId: null });
+  const [hiddenByZoom, setHiddenByZoom] = useState(0);
 
   const filtered = useMemo(() => applyFilters(index.graph, filters), [index, filters]);
   const focusId =
@@ -110,6 +111,7 @@ function MapView({ index }: { index: GraphIndex }) {
         positions={layout === 'timeline' ? timeline.positions : index.graph.positions}
         frameIds={frameIds}
         timeline={layout === 'timeline' ? timeline : null}
+        onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
         ref={controlsRef}
@@ -129,6 +131,7 @@ function MapView({ index }: { index: GraphIndex }) {
         onPathEndsChange={(fromId, toId) => setPathEnds({ fromId, toId })}
         path={path}
         narrowed={countActiveFilters(filters) > 0 || focusId !== null}
+        hiddenByZoom={hiddenByZoom}
       />
       <Legend ref={legendRef} eras={index.graph.eras} />
       {selection && (

@@ -1,0 +1,49 @@
+id: dante
+name: Dante Alighieri
+native_name: Dante Alighieri
+kind: writer
+tier: 2
+born: { year: 1265 }
+died: { year: 1321 }
+origin: { place: Florence, modern_country: Italy }
+eras: [medieval]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q1067
+summary: >-
+  A Florentine poet and politician who served as one of the city's priors, was exiled in 1302 when
+  his party lost power, and spent his last twenty years wandering northern Italy. In the Divine
+  Comedy he journeys through hell, purgatory and heaven, giving poetic form to scholastic theology
+  and ethics, and in On Monarchy he argued that emperor and pope draw their authority separately
+  from God.
+key_ideas:
+  - title: Two guides
+    text: Humans have two ends, happiness in this life and in the next; the emperor guides them to the first by philosophy, the pope to the second by revelation.
+  - title: The moral order of the afterlife
+    text: Each sin and virtue finds its fitting place and consequence, ordered after Aristotle's ethics and Christian theology.
+  - title: The vernacular
+    text: The language people speak at home is worthy of the highest poetry and learning.
+works:
+  - { title: Vita Nuova, date: { year: 1294, circa: true } }
+  - { title: De vulgari eloquentia, date: { year: 1305, circa: true } }
+  - { title: Convivio, date: { year: 1307, circa: true } }
+  - { title: Monarchia, date: { year: 1313, circa: true } }
+  - { title: Divine Comedy, date: { year: 1320 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Places Aristotle in limbo as the master of those who know, and orders the sins of hell by his Ethics.
+    sources:
+      - Dante, Inferno, cantos 4 and 11
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Makes Aquinas his guide among the wise in the heaven of the sun.
+    sources:
+      - Dante, Paradiso, cantos 10–13
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: Says he turned to Boethius's Consolation for comfort after Beatrice's death and so came to love philosophy.
+    sources:
+      - Dante, Convivio, book 2, chapter 12

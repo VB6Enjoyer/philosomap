@@ -12,6 +12,8 @@ export interface MapNodeAttributes {
   /** Radius in the network layout, from the thinker's tier. */
   baseSize: number;
   label: string;
+  /** 1 = canonical … 4 = minor; zoomed out, the network draws only the lower tiers. */
+  tier: number;
   color: string;
   image: string;
 }
@@ -52,6 +54,7 @@ export function buildMapGraph(graph: Graph): MapGraph {
       size: nodeSize(thinker.tier),
       baseSize: nodeSize(thinker.tier),
       label: thinker.name,
+      tier: thinker.tier,
       color,
       image: portraitUrl(thinker, color),
     });

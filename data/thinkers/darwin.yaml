@@ -1,0 +1,42 @@
+id: darwin
+name: Charles Darwin
+native_name: Charles Robert Darwin
+kind: scientist
+tier: 1
+born: { year: 1809 }
+died: { year: 1882 }
+origin: { place: Shrewsbury, modern_country: United Kingdom }
+eras: [nineteenth-century]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q1035
+summary: >-
+  A Shrewsbury doctor's son who gave up medicine and the church for natural history, sailed five
+  years on HMS Beagle, and gathered evidence for two decades before publishing On the Origin of
+  Species in 1859. He explained the variety and fit of living things by descent with modification
+  through natural selection, without design, and later traced human mental and moral faculties to
+  the same process.
+key_ideas:
+  - title: Natural selection
+    text: Variations that help an organism survive and reproduce are passed on more often, so species change gradually without any designer.
+  - title: Common descent
+    text: All living things are related as branches of a single tree of life.
+  - title: The moral sense
+    text: Conscience grew out of the social instincts of animals, sharpened by intellect, language and habit.
+works:
+  - { title: The Voyage of the Beagle, date: { year: 1839 } }
+  - { title: On the Origin of Species, date: { year: 1859 } }
+  - { title: The Descent of Man, date: { year: 1871 } }
+  - { title: The Expression of the Emotions in Man and Animals, date: { year: 1872 } }
+relations:
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: Reading Malthus on population in 1838 gave him, he wrote, a theory by which to work, the struggle for existence that selects favourable variations.
+    sources:
+      - Darwin, Autobiography (written 1876)
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: Adopted Spencer's phrase survival of the fittest from the fifth edition of the Origin, as more accurate than natural selection.
+    sources:
+      - Darwin, On the Origin of Species, 5th edition (1869), ch. 4

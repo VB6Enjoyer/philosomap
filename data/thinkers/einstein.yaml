@@ -1,0 +1,41 @@
+id: einstein
+name: Albert Einstein
+native_name: Albert Einstein
+kind: scientist
+tier: 1
+born: { year: 1879 }
+died: { year: 1955 }
+origin: { place: Ulm, modern_country: Germany }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q937
+summary: >-
+  An Ulm-born physicist who, as a clerk at the Swiss patent office in 1905, published special
+  relativity and the light-quantum hypothesis, completed general relativity in 1915, and left Nazi
+  Germany for Princeton in 1933. He held that the laws of physics are the same for every observer
+  while space and time are not, and never accepted quantum mechanics as a complete account of
+  reality.
+key_ideas:
+  - title: Relativity
+    text: Simultaneity, lengths and durations depend on the observer's motion; only the laws of physics and the speed of light are the same for all.
+  - title: Curved spacetime
+    text: Gravity is not a force but the curvature of spacetime by mass and energy.
+  - title: An incomplete quantum theory
+    text: God does not play dice; a complete theory would describe reality independently of measurement.
+works:
+  - { title: On the Electrodynamics of Moving Bodies, date: { year: 1905 } }
+  - { title: The Foundation of the General Theory of Relativity, date: { year: 1916 } }
+  - { title: 'Relativity: The Special and General Theory', date: { year: 1917 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Wrote that reading Hume's Treatise shortly before he found special relativity helped him question the absolute notion of time.
+    sources:
+      - Einstein, letter to Moritz Schlick (14 December 1915)
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: Said he believed in Spinoza's God, who reveals himself in the lawful harmony of what exists, not in a God who concerns himself with human fates.
+    sources:
+      - Einstein, telegram to Rabbi Herbert Goldstein (1929)

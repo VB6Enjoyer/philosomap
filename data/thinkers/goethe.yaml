@@ -1,0 +1,48 @@
+id: goethe
+name: Johann Wolfgang von Goethe
+native_name: Johann Wolfgang von Goethe
+kind: writer
+tier: 2
+born: { year: 1749 }
+died: { year: 1832 }
+origin: { place: Frankfurt, modern_country: Germany }
+eras: [early-modern]
+fields: [literature, natural-philosophy, aesthetics]
+wikidata: Q5879
+summary: >-
+  A Frankfurt lawyer's son who became famous at twenty-five with The Sorrows of Young Werther, then
+  spent his life at the court of Weimar as minister, theatre director, poet and naturalist. Besides
+  Faust he wrote on the metamorphosis of plants and against Newton's theory of colour, seeking a
+  science that stays close to what is seen and treats nature as a living whole.
+key_ideas:
+  - title: Metamorphosis
+    text: The parts of a plant are variations of a single form, the leaf, transformed as the plant grows.
+  - title: A science of seeing
+    text: Colour must be studied as it appears to the eye, not reduced to rays measured in a darkened room.
+  - title: Striving
+    text: Whoever keeps striving can be redeemed; restless activity, not contentment, is the human condition.
+works:
+  - { title: The Sorrows of Young Werther, date: { year: 1774 } }
+  - { title: The Metamorphosis of Plants, date: { year: 1790 } }
+  - { title: "Wilhelm Meister's Apprenticeship", date: { year: 1796 } }
+  - { title: 'Faust, Part One', date: { year: 1808 } }
+  - { title: Theory of Colours, date: { year: 1810 } }
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: Wrote that Spinoza's Ethics calmed his passions and opened a wide, free view over the sensible and moral world.
+    sources:
+      - 'Goethe, Poetry and Truth, part 3, book 14 (1814)'
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: Attacked Newton's account of white light as a mixture of coloured rays in the polemical part of his colour theory.
+    sources:
+      - Goethe, Theory of Colours (1810), polemical part
+  - type: collaborated
+    target: schopenhauer
+    confidence: documented
+    note: Worked with the young Schopenhauer on colour experiments in Weimar in 1813–1814; Schopenhauer then published a theory of his own that departed from Goethe's.
+    sources:
+      - Schopenhauer, On Vision and Colours (1816)

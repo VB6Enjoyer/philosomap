@@ -1,0 +1,44 @@
+id: wang-chong
+name: Wang Chong
+native_name: 王充
+kind: philosopher
+tier: 3
+born: { year: 27 }
+died: { year: 97, circa: true }
+origin: { place: Shangyu, modern_country: China }
+eras: [later-east-asian]
+fields: [natural-philosophy, epistemology, philosophy-of-religion]
+wikidata: Q319329
+summary: >-
+  A scholar from a poor family who studied in the capital Luoyang, held minor posts, and spent his
+  later years writing the Lunheng, a long attack on the beliefs of his time. He held that heaven
+  acts without purpose, that portents and ghosts are delusions, and that claims, even those of the
+  sages, must be tested against evidence and experience.
+key_ideas:
+  - title: Heaven acts without intent
+    text: Heaven and earth produce things spontaneously, without purpose, so natural events are not rewards or punishments.
+  - title: No ghosts
+    text: Since consciousness depends on the body, the dead do not become ghosts and cannot harm the living.
+  - title: Test every claim
+    text: Statements must be checked against evidence and experience, whatever their authority.
+works:
+  - { title: Lunheng (Balanced Inquiries), date: { year: 80, circa: true } }
+relations:
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: Devoted a chapter to pointing out contradictions and weak arguments in the sayings of Confucius.
+    sources:
+      - Wang Chong, Lunheng, chapter Questioning Confucius
+  - type: critiqued
+    target: mencius
+    confidence: documented
+    note: Criticized Mencius for inconsistencies in his arguments and conduct.
+    sources:
+      - Wang Chong, Lunheng, chapter Criticisms of Mencius
+  - type: critiqued
+    target: han-feizi
+    confidence: documented
+    note: Attacked Han Feizi for valuing law and force while despising learning and moral cultivation.
+    sources:
+      - Wang Chong, Lunheng, chapter Against Han Fei

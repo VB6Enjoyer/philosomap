@@ -6,6 +6,10 @@ export { nodeSize } from '../data/nodeSize.ts';
 export const BACKGROUND_COLOR = '#0e1117';
 export const LABEL_COLOR = '#e8e6e1';
 export const DIMMED_OPACITY = 0.12;
+export const NODE_LABEL_FONT_FAMILY = "Georgia, 'Times New Roman', serif";
+export const NODE_LABEL_SIZE = 14;
+/** The same, as a CSS font shorthand for measuring labels. */
+export const NODE_LABEL_FONT = `${NODE_LABEL_SIZE}px ${NODE_LABEL_FONT_FAMILY}`;
 
 /**
  * One colour per era, in chronological order. Eras beyond the list reuse it from
@@ -24,6 +28,8 @@ const ERA_COLORS = [
   '#3a9fc4', // sky
   '#3aa35c', // emerald
   '#a8c43c', // lime
+  '#d9553a', // vermilion
+  '#e39a2a', // saffron
 ] as const;
 
 export function eraColor(eraIndex: number): string {
