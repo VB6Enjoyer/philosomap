@@ -3,6 +3,7 @@ import { compileGraph } from '../data/compile.ts';
 import { makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
 import {
   centuryTicks,
+  spacedTicks,
   estimatedBirthYear,
   timelineLayout,
   UNAFFILIATED_LANE,
@@ -209,5 +210,34 @@ describe('centuryTicks', () => {
 
   it('labels the start of the era as year 1, since there is no year 0', () => {
     expect(centuryTicks(-50, 50)).toEqual([-100, 1, 100]);
+  });
+});
+
+describe('spacedTicks', () => {
+  const at = (years: number[], step: number) => years.map((year, i) => ({ year, x: i * step }));
+
+  it('keeps every tick when they are far enough apart', () => {
+    expect(spacedTicks(at([1700, 1800, 1900], 100), 50)).toEqual([1700, 1800, 1900]);
+  });
+
+  it('drops ticks crowding a rounder year, so compressed centuries do not overlap', () => {
+    const ticks = at([-800, -700, -600, -500, -400, -300, -200, -100, 1], 10);
+    expect(spacedTicks(ticks, 50)).toEqual([-500, 1]);
+  });
+
+  it('prefers millennia, then half-millennia, then centuries', () => {
+    const ticks = [
+      { year: 900, x: 0 },
+      { year: 1000, x: 30 },
+      { year: 1100, x: 60 },
+      { year: 1400, x: 90 },
+      { year: 1500, x: 120 },
+    ];
+    expect(spacedTicks(ticks, 50)).toEqual([1000, 1500]);
+  });
+
+  it('returns the kept years in order along the axis', () => {
+    const ticks = at([1, 100, 200, 300, 400, 500], 60);
+    expect(spacedTicks(ticks, 50)).toEqual([1, 100, 200, 300, 400, 500]);
   });
 });

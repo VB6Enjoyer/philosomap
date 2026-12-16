@@ -18,7 +18,16 @@ import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
 import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
 import { DIMMED_OPACITY, LABEL_COLOR, TIMELINE_NODE_SCALE } from './theme.ts';
-import { centuryTicks, OPENING_PIXELS_PER_UNIT, yearToX, type TimelineLayout } from './timeline.ts';
+import { placeLabels, type Box } from './labelPlacement.ts';
+import { textWidth } from './textWidth.ts';
+import {
+  centuryTicks,
+  OPENING_PIXELS_PER_UNIT,
+  spacedTicks,
+  UNAFFILIATED_LANE,
+  yearToX,
+  type TimelineLayout,
+} from './timeline.ts';
 import { inset, visibleArea, type Rect } from './visibleArea.ts';
 
 interface MapCanvasProps {
@@ -94,6 +103,12 @@ const CAMERA_ANIMATION_MS = 500;
 /** Nodes drawn smaller than this, in pixels, have no label until hovered. */
 const NETWORK_LABEL_SIZE_THRESHOLD = 10;
 const LAYOUT_ANIMATION_MS = 700;
+/** Least distance between century gridlines, so their year labels never touch. */
+const MIN_TICK_SPACING = 64;
+/** Lane labels as styled by `.timeline-lane`: 0.8rem italic serif, ending 1.5rem left of the lane. */
+const LANE_LABEL_FONT = "italic 12.8px Georgia, 'Times New Roman', serif";
+const LANE_LABEL_OFFSET = 24;
+const LANE_LABEL_HEIGHT = 18;
 
 /** The WebGL map. Sigma owns the canvas; React creates it, feeds it state and tears it down. */
 export function MapCanvas({
@@ -414,26 +429,57 @@ function TimelineAxis({ sigma, timeline }: { sigma: MapSigma; timeline: Timeline
     };
   }, [sigma]);
 
-  const ticks = centuryTicks(timeline.yearRange.first, timeline.yearRange.last);
+  const ticks = centuryTicks(timeline.yearRange.first, timeline.yearRange.last).map((year) => ({
+    year,
+    x: sigma.graphToViewport({ x: yearToX(year), y: 0 }).x,
+  }));
+  const shownYears = new Set(spacedTicks(ticks, MIN_TICK_SPACING));
+  const lanes = timeline.lanes.map((lane) => ({
+    ...lane,
+    anchor: sigma.graphToViewport({ x: lane.startX, y: lane.y }),
+  }));
+  const shownLanes = placeLabels(
+    // School lanes before the catch-all "No school" ones.
+    [...lanes]
+      .sort((left, right) => Number(isUnaffiliated(left.id)) - Number(isUnaffiliated(right.id)))
+      .map((lane) => ({ id: lane.id, box: laneLabelBox(lane.label, lane.anchor) })),
+  );
   return (
     <div className="timeline-axis" aria-hidden="true">
-      {ticks.map((year) => (
-        <div
-          key={year}
-          className="timeline-tick"
-          style={{ left: sigma.graphToViewport({ x: yearToX(year), y: 0 }).x }}
-        >
-          <span>{formatDate({ year })}</span>
-        </div>
-      ))}
-      {timeline.lanes.map((lane) => {
-        const anchor = sigma.graphToViewport({ x: lane.startX, y: lane.y });
-        return (
-          <div key={lane.id} className="timeline-lane" style={{ left: anchor.x, top: anchor.y }}>
+      {ticks
+        .filter((tick) => shownYears.has(tick.year))
+        .map(({ year, x }) => (
+          <div key={year} className="timeline-tick" style={{ left: x }}>
+            <span>{formatDate({ year })}</span>
+          </div>
+        ))}
+      {lanes
+        .filter((lane) => shownLanes.has(lane.id))
+        .map((lane) => (
+          <div
+            key={lane.id}
+            className="timeline-lane"
+            style={{ left: lane.anchor.x, top: lane.anchor.y }}
+          >
             {lane.label}
           </div>
-        );
-      })}
+        ))}
     </div>
   );
+}
+
+function isUnaffiliated(laneId: string): boolean {
+  return laneId.startsWith(`${UNAFFILIATED_LANE}:`);
+}
+
+/** Where a lane label is drawn: to the left of its anchor, centred on it (see `.timeline-lane`). */
+function laneLabelBox(label: string, anchor: Position): Box {
+  const right = anchor.x - LANE_LABEL_OFFSET;
+  const halfHeight = LANE_LABEL_HEIGHT / 2;
+  return {
+    left: right - textWidth(label, LANE_LABEL_FONT),
+    top: anchor.y - halfHeight,
+    right,
+    bottom: anchor.y + halfHeight,
+  };
 }

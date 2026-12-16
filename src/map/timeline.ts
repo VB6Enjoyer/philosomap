@@ -176,6 +176,37 @@ export function centuryTicks(first: number, last: number): number[] {
   return ticks;
 }
 
+/**
+ * The ticks to draw when some lie too close together on screen, as where the
+ * axis compresses antiquity. Rounder years win: millennia (with 1 CE, which
+ * stands for the year zero), then half-millennia, then centuries; among equals,
+ * the earlier year.
+ *
+ * @param ticks Years with their x on screen, in pixels.
+ * @param minGap Least distance, in pixels, between two kept ticks.
+ * @returns The kept years, in the order of `ticks`.
+ */
+export function spacedTicks(
+  ticks: readonly { year: number; x: number }[],
+  minGap: number,
+): number[] {
+  const byRoundness = [...ticks].sort(
+    (left, right) => roundness(left.year) - roundness(right.year) || left.year - right.year,
+  );
+  const kept: { year: number; x: number }[] = [];
+  for (const tick of byRoundness) {
+    if (kept.every((other) => Math.abs(other.x - tick.x) >= minGap)) kept.push(tick);
+  }
+  const keptYears = new Set(kept.map((tick) => tick.year));
+  return ticks.filter((tick) => keptYears.has(tick.year)).map((tick) => tick.year);
+}
+
+/** 0 for the roundest years; higher numbers give way to lower ones. */
+function roundness(year: number): number {
+  if (year === 1 || year % 1000 === 0) return 0;
+  return year % 500 === 0 ? 1 : 2;
+}
+
 /** Row index per thinker: each goes in the first row where it starts after the last one's room. */
 function packRows(years: { id: string; year: number; room: number }[]): Map<string, number> {
   const rowEnds: number[] = [];
