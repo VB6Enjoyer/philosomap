@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Data schema for thinkers, schools and eras in `src/data/schema.ts`: relation types, confidence levels, BCE dates and public-domain-only portraits.
 - `npm run build:data` and `npm run check:data` (`scripts/build-data.ts`) validate `data/` and compile it into `public/graph.json`, reporting invalid files, broken references, duplicated relations and impossible dates.
 - Seed dataset in `data/`: Socrates, Plato, the Socratic circle and the Academy.
-- App shell (`src/App.tsx`, Vite + React) that loads the compiled graph.
+- App shell (`src/App.tsx`, Vite + React) that loads the compiled graph. The page starts downloading `graph.json` alongside its code (`index.html`), and the browser bundle leaves out zod, since the data is already checked when it is built (`src/data/vocabulary.ts`).
 - `CI` workflow (`.github/workflows/ci.yml`) that validates data, type-checks, tests and builds every PR.
 - `README.md`, `CONTRIBUTING.md` (data format and sourcing rules) and the development plan in `docs/PLAN.md`.
 - The project is released into the public domain under the Unlicense (`UNLICENSE`).
