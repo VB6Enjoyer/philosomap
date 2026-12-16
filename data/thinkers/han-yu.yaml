@@ -1,0 +1,47 @@
+id: han-yu
+name: Han Yu
+native_name: 韓愈
+kind: philosopher
+tier: 3
+born: { year: 768 }
+died: { year: 824 }
+origin: { place: Heyang, modern_country: China }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [ethics, politics, literature]
+wikidata: Q318998
+summary: >-
+  A Tang dynasty official and master of prose who championed the plain ancient style of writing, and
+  was exiled to the far south in 819 for protesting the emperor's veneration of a relic of the
+  Buddha. He defended Confucian ethics against Buddhism and Daoism and traced a line of transmission
+  of the Way from the ancient sages to Mencius, the model for later Neo-Confucians.
+key_ideas:
+  - title: The transmission of the Way
+    text: The Way passed from the sage kings to Confucius and Mencius, and was lost after Mencius.
+  - title: Against withdrawal
+    text: Buddhism and Daoism teach people to abandon family and state, and so undermine the social order.
+  - title: Three grades of nature
+    text: Human nature comes in superior, middle and inferior grades; only the middle can be moved either way.
+works:
+  - { title: Discourse on Teachers, date: { year: 802, circa: true } }
+  - { title: Essentials of the Way, date: { year: 805, circa: true } }
+  - { title: Memorial on the Bone of the Buddha, date: { year: 819 } }
+relations:
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: Placed Mencius at the end of the true transmission of the Way and made him the model of Confucian orthodoxy.
+    sources:
+      - Han Yu, Essentials of the Way
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: Protested the court's veneration of a finger bone of the Buddha, calling him a foreigner who knew nothing of the duties of ruler and subject or father and son.
+    sources:
+      - Han Yu, Memorial on the Bone of the Buddha (819)
+  - type: critiqued
+    target: laozi
+    confidence: documented
+    note: Attacked Laozi for belittling humaneness and righteousness and for a Way that leaves society behind.
+    sources:
+      - Han Yu, Essentials of the Way

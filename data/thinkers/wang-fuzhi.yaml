@@ -1,0 +1,44 @@
+id: wang-fuzhi
+name: Wang Fuzhi
+native_name: 王夫之
+alt_names: [Wang Chuanshan]
+kind: philosopher
+tier: 3
+born: { year: 1619 }
+died: { year: 1692 }
+origin: { place: Hengyang, modern_country: China }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, history, politics]
+wikidata: Q714374
+summary: >-
+  A Ming loyalist who fought against the Manchu conquest and then lived in hiding in the hills of
+  Hunan for forty years, writing works that were published only in the nineteenth century. He held
+  that principle exists only in vital energy and the Way only in concrete things, and read history
+  as change driven by circumstances rather than a return to antiquity.
+key_ideas:
+  - title: The Way in things
+    text: There is no Way apart from concrete things; when things change, their Way changes with them.
+  - title: Principle in qi
+    text: Principle is the pattern of vital energy, not something prior to or above it.
+  - title: History changes
+    text: Institutions fit their times, so the ancient system cannot simply be restored.
+works:
+  - {
+      title: Commentary on Master Zhang's Correcting the Unenlightened,
+      date: { year: 1685, circa: true },
+    }
+  - { title: On Reading the Comprehensive Mirror, date: { year: 1691 } }
+relations:
+  - type: influenced_by
+    target: zhang-zai
+    confidence: documented
+    note: Took up Zhang Zai's philosophy of vital energy and wrote a commentary on his Correcting the Unenlightened.
+    sources:
+      - Wang Fuzhi, Commentary on Master Zhang's Correcting the Unenlightened (1685)
+  - type: critiqued
+    target: wang-yangming
+    confidence: scholarly
+    note: Blamed the inward turn of Wang Yangming's school for the empty talk he thought had weakened the Ming.
+    sources:
+      - Alison Harley Black, Man and Nature in the Philosophical Thought of Wang Fu-chih (1989)

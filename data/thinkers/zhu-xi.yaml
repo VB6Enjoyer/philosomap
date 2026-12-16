@@ -1,0 +1,55 @@
+id: zhu-xi
+name: Zhu Xi
+native_name: 朱熹
+alt_names: [Zhuzi, Chu Hsi]
+kind: philosopher
+tier: 2
+born: { year: 1130 }
+died: { year: 1200 }
+origin: { place: Youxi, modern_country: China }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics, epistemology, politics]
+wikidata: Q9397
+summary: >-
+  A Song dynasty scholar and sometime official who spent most of his life teaching and writing, and
+  whose teachings were proscribed shortly before his death. He brought the ideas of Zhou Dunyi,
+  Zhang Zai and the Cheng brothers into one system of principle and vital energy, and grouped the
+  Four Books whose texts, with his commentaries, were the basis of the civil service examinations
+  from 1313 to 1905.
+key_ideas:
+  - title: Principle and qi
+    text: Every thing has its principle, which makes it what it is, and its vital energy, which gives it form; neither exists without the other.
+  - title: Investigate things, extend knowledge
+    text: By studying things and books one by one, a person comes at last to understand the principle of all things.
+  - title: The Four Books
+    text: The Great Learning, the Analects, the Mencius and the Doctrine of the Mean are the core of Confucian learning.
+works:
+  - { title: Reflections on Things at Hand, date: { year: 1175 } }
+  - { title: Collected Commentaries on the Four Books, date: { year: 1190 } }
+  - { title: Classified Conversations of Master Zhu, date: { year: 1270 } }
+relations:
+  - type: influenced_by
+    target: cheng-yi
+    confidence: documented
+    note: Built his system on Cheng Yi's teaching of principle and the investigation of things, which is why the school is called Cheng–Zhu.
+    sources:
+      - Zhu Xi and Lü Zuqian, Reflections on Things at Hand (1175)
+  - type: influenced_by
+    target: zhou-dunyi
+    confidence: documented
+    note: Wrote a commentary on Zhou Dunyi's Explanation of the Diagram of the Supreme Polarity and placed him at the head of the Neo-Confucian line.
+    sources:
+      - Zhu Xi, Commentary on the Explanation of the Diagram of the Supreme Polarity
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: Made the Mencius one of the Four Books and wrote the commentary through which it was studied for seven centuries.
+    sources:
+      - Zhu Xi, Collected Commentaries on the Four Books (1190)
+  - type: debated
+    target: lu-jiuyuan
+    confidence: documented
+    note: Met Lu Jiuyuan at the Goose Lake Temple in 1175 to argue whether learning should begin with study of things or with the original mind.
+    sources:
+      - Huang Zongxi and Quan Zuwang, Records of Song and Yuan Scholars

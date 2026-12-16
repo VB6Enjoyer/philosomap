@@ -1,0 +1,40 @@
+id: wang-bi
+name: Wang Bi
+native_name: 王弼
+kind: philosopher
+tier: 3
+born: { year: 226 }
+died: { year: 249 }
+origin: { place: Shanyang, modern_country: China }
+eras: [later-east-asian]
+schools: [xuanxue]
+fields: [metaphysics, philosophy-of-language]
+wikidata: Q459865
+summary: >-
+  A prodigy who wrote commentaries on the Laozi and the Book of Changes that became standard for
+  centuries, and died of illness at twenty-three. He read both books as pointing to nonbeing as the
+  root from which all beings arise, and held that words and images are tools for grasping meaning,
+  to be forgotten once the meaning is grasped.
+key_ideas:
+  - title: Nonbeing as root
+    text: All things with form and name arise from what has neither, which is their root and source.
+  - title: Forget the words
+    text: Images exist to convey meaning and words to explain images; once the meaning is grasped, both can be left behind.
+  - title: The sage embodies nonbeing
+    text: Confucius embodied nonbeing and so did not speak of it, while Laozi, who spoke of it, had not wholly done so.
+works:
+  - { title: Commentary on the Laozi, date: { year: 245, circa: true } }
+  - { title: Commentary on the Book of Changes, date: { year: 249, circa: true } }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: Wrote the commentary on the Laozi through which the text was read for centuries.
+    sources:
+      - Wang Bi, Commentary on the Laozi
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: Took Zhuangzi's image of forgetting the fish trap once the fish is caught to explain how words relate to meaning.
+    sources:
+      - Wang Bi, General Remarks on the Book of Changes, Clarifying the Images
