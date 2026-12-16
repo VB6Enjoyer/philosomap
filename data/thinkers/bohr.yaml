@@ -1,0 +1,41 @@
+id: bohr
+name: Niels Bohr
+native_name: Niels Henrik David Bohr
+kind: scientist
+tier: 3
+born: { year: 1885 }
+died: { year: 1962 }
+origin: { place: Copenhagen, modern_country: Denmark }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, epistemology]
+wikidata: Q7085
+summary: >-
+  A Copenhagen physicist who gave the first quantum model of the atom in 1913 and made his institute
+  the centre of the new quantum mechanics; he escaped occupied Denmark in 1943. He held that quantum
+  phenomena need complementary descriptions, such as wave and particle, that exclude each other yet
+  are both required, and that physics concerns what we can say about nature.
+key_ideas:
+  - title: Complementarity
+    text: Some descriptions of the same object are mutually exclusive in any one experiment, yet all are needed for a full account.
+  - title: What we can say
+    text: It is wrong to think the task of physics is to find out how nature is; physics concerns what we can say about nature.
+works:
+  - { title: On the Constitution of Atoms and Molecules, date: { year: 1913 } }
+  - {
+      title: The Quantum Postulate and the Recent Development of Atomic Theory,
+      date: { year: 1928 },
+    }
+  - { title: Atomic Physics and Human Knowledge, date: { year: 1958 } }
+relations:
+  - type: debated
+    target: einstein
+    confidence: documented
+    note: Answered Einstein's thought experiments against quantum mechanics at the Solvay conferences and after, in a debate that lasted until Einstein's death.
+    sources:
+      - Bohr, Discussion with Einstein on Epistemological Problems in Atomic Physics, in Schilpp (ed.), Albert Einstein, Philosopher-Scientist (1949)
+  - type: influenced_by
+    target: kierkegaard
+    confidence: contested
+    note: Admired Kierkegaard as a student; some historians trace complementarity partly to him, through Bohr's teacher Harald Høffding, while others find no real link.
+    sources:
+      - 'Jan Faye, Niels Bohr: His Heritage and Legacy (1991)'

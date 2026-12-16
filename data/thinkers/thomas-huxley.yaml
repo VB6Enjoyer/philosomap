@@ -1,0 +1,48 @@
+id: thomas-huxley
+name: Thomas Henry Huxley
+native_name: Thomas Henry Huxley
+kind: scientist
+tier: 3
+born: { year: 1825 }
+died: { year: 1895 }
+origin: { place: Ealing, modern_country: United Kingdom }
+eras: [nineteenth-century]
+fields: [natural-philosophy, ethics, philosophy-of-religion]
+wikidata: Q184366
+summary: >-
+  A largely self-taught naval surgeon turned anatomist who defended Darwin so fiercely in public
+  debate that he was called Darwin's bulldog. He coined the word agnostic for one who holds that the
+  existence of God cannot be known, and argued that ethics consists in resisting, not imitating, the
+  cosmic process of evolution.
+key_ideas:
+  - title: Agnosticism
+    text: One should not claim to know what one has no evidence for; on God and immortality the honest answer is that we do not know.
+  - title: Evolution and ethics
+    text: Social progress means checking the cosmic struggle for existence, not copying it.
+  - title: Man's place in nature
+    text: Humans differ from the great apes less than the apes differ from lower monkeys.
+works:
+  - { title: "Evidence as to Man's Place in Nature", date: { year: 1863 } }
+  - { title: Hume, date: { year: 1879 } }
+  - { title: Agnosticism, date: { year: 1889 } }
+  - { title: Evolution and Ethics, date: { year: 1893 } }
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: Wrote to Darwin on reading the Origin that he was prepared to go to the stake for it, and became its leading public defender.
+    sources:
+      - Huxley, letter to Darwin (23 November 1859)
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Wrote a book on Hume and took from him the agnostic limits he set on knowledge.
+    sources:
+      - Huxley, Hume (1879)
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: Rejected Spencer's case for minimal government, and his attempt to draw ethics from evolution.
+    sources:
+      - Huxley, Administrative Nihilism (1871)
+      - Huxley, Evolution and Ethics (1893)

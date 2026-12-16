@@ -1,0 +1,46 @@
+id: hilbert
+name: David Hilbert
+native_name: David Hilbert
+kind: mathematician
+tier: 3
+born: { year: 1862 }
+died: { year: 1943 }
+origin: { place: Königsberg, modern_country: Russia }
+eras: [contemporary]
+fields: [mathematics, logic]
+wikidata: Q41585
+summary: >-
+  A Königsberg-born mathematician who made Göttingen the world centre of mathematics, set much of the
+  twentieth century's agenda with twenty-three problems in 1900, and rebuilt geometry on axioms. His
+  programme sought to secure mathematics by proving with finite methods that its formal systems are
+  consistent; Gödel's theorems showed this could not be done as hoped.
+key_ideas:
+  - title: The axiomatic method
+    text: A theory is a system of axioms whose consequences hold whatever its terms are taken to mean, provided the axioms are consistent.
+  - title: "Hilbert's programme"
+    text: Mathematics should be formalized and its consistency proved by finitary means beyond doubt.
+  - title: We must know
+    text: There is no ignorabimus in mathematics; we must know, and we will know.
+works:
+  - { title: Foundations of Geometry, date: { year: 1899 } }
+  - { title: Mathematical Problems, date: { year: 1900 } }
+  - { title: On the Infinite, date: { year: 1926 } }
+relations:
+  - type: debated
+    target: frege
+    confidence: documented
+    note: Argued with Frege by letter over whether axioms must be true of a fixed subject matter or only consistent.
+    sources:
+      - Frege and Hilbert, correspondence (1899–1900)
+  - type: influenced_by
+    target: cantor
+    confidence: documented
+    note: Defended set theory, declaring that no one shall expel us from the paradise Cantor has created.
+    sources:
+      - Hilbert, On the Infinite (1926)
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Took the epigraph of his Foundations of Geometry from Kant on knowledge beginning with intuitions, proceeding to concepts and ending with ideas.
+    sources:
+      - Hilbert, Foundations of Geometry (1899), epigraph

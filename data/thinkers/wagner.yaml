@@ -1,0 +1,47 @@
+id: wagner
+name: Richard Wagner
+native_name: Wilhelm Richard Wagner
+kind: writer
+tier: 3
+born: { year: 1813 }
+died: { year: 1883 }
+origin: { place: Leipzig, modern_country: Germany }
+eras: [nineteenth-century]
+fields: [aesthetics, politics, literature]
+wikidata: Q1511
+summary: >-
+  A Leipzig-born composer who took part in the Dresden uprising of 1849, fled into exile, and later
+  built his own festival theatre at Bayreuth with the patronage of King Ludwig II of Bavaria. In his
+  theoretical writings he called for a total work of art uniting music, poetry and drama; his essays
+  also include virulent antisemitism.
+key_ideas:
+  - title: The total work of art
+    text: Music, poetry, drama and staging should merge into one work, as he believed they did in Greek tragedy.
+  - title: Art and revolution
+    text: Art degraded into a commodity can be renewed only by a revolution that frees humanity.
+works:
+  - { title: Art and Revolution, date: { year: 1849 } }
+  - { title: The Artwork of the Future, date: { year: 1849 } }
+  - { title: Opera and Drama, date: { year: 1851 } }
+  - { title: Tristan und Isolde, date: { year: 1865 } }
+  - { title: The Ring of the Nibelung, date: { year: 1876 } }
+relations:
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: Dedicated The Artwork of the Future to Feuerbach and adopted his idea that art and religion express human nature.
+    sources:
+      - Wagner, The Artwork of the Future (1849), dedication
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Read The World as Will and Representation in 1854 and counted it the great event of his life; it shaped Tristan und Isolde and his later view of music.
+    sources:
+      - Wagner, My Life (1870–1880)
+      - Wagner, Beethoven (1870)
+  - type: collaborated
+    target: bakunin
+    confidence: documented
+    note: Befriended Bakunin in Dresden and took part with him in the May uprising of 1849.
+    sources:
+      - Wagner, My Life (1870–1880)
