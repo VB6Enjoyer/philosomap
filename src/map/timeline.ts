@@ -24,7 +24,9 @@ export interface TimelineLayout {
   yearRange: { first: number; last: number };
   /**
    * Thinkers of the era that began last, sorted by ID. The whole timeline is too
-   * long to read at once, so the camera opens on them.
+   * long to read at once, so the camera opens on them. Those in lanes that began
+   * in an earlier era are left out, so the view lands on the block of lanes the
+   * era started instead of the gap between them and older lanes.
    */
   openingIds: string[];
 }
@@ -91,10 +93,7 @@ export function timelineLayout(graph: Graph): TimelineLayout {
   const eraIndex = (thinker: Graph['thinkers'][number]) =>
     eraOrder.get(thinker.eras[0] ?? '') ?? eraOrder.size;
 
-  const lanes = groupBy(
-    graph.thinkers,
-    (thinker) => thinker.schools[0] ?? `${UNAFFILIATED_LANE}:${thinker.eras[0] ?? ''}`,
-  );
+  const lanes = groupBy(graph.thinkers, laneIdOf);
   const placedLanes = [...lanes].map(([laneId, members]) => {
     const laneAverage =
       average(members.flatMap((thinker) => estimatedBirthYear(thinker) ?? [])) ?? overallAverage;
@@ -134,16 +133,29 @@ export function timelineLayout(graph: Graph): TimelineLayout {
   }
 
   const allYears = placedLanes.flatMap(({ years }) => years.map(({ year }) => year));
+  const laneEras = new Map(placedLanes.map(({ laneId, era }) => [laneId, era]));
+  const latest = latestEraMembers(graph.thinkers, overallAverage);
+  const inNewLanes = latest.filter(
+    (thinker) => laneEras.get(laneIdOf(thinker)) === eraIndex(thinker),
+  );
   return {
     positions,
     lanes: timelineLanes,
     yearRange: { first: Math.min(...allYears), last: Math.max(...allYears) },
-    openingIds: latestEraIds(graph.thinkers, overallAverage),
+    openingIds: (inNewLanes.length > 0 ? inNewLanes : latest).map((thinker) => thinker.id).sort(),
   };
 }
 
-/** IDs of the thinkers in the era whose earliest member was born last. */
-function latestEraIds(thinkers: readonly ThinkerRecord[], fallbackYear: number): string[] {
+/** The lane a thinker goes in: their first school, or the no-school lane of their first era. */
+function laneIdOf(thinker: ThinkerRecord): string {
+  return thinker.schools[0] ?? `${UNAFFILIATED_LANE}:${thinker.eras[0] ?? ''}`;
+}
+
+/** Thinkers of the era whose earliest member was born last. */
+function latestEraMembers(
+  thinkers: readonly ThinkerRecord[],
+  fallbackYear: number,
+): ThinkerRecord[] {
   const eras = groupBy(thinkers, (thinker) => thinker.eras[0] ?? '');
   let latest: { start: number; members: ThinkerRecord[] } | undefined;
   for (const members of eras.values()) {
@@ -152,7 +164,7 @@ function latestEraIds(thinkers: readonly ThinkerRecord[], fallbackYear: number):
     );
     if (!latest || start > latest.start) latest = { start, members };
   }
-  return (latest?.members ?? []).map((thinker) => thinker.id).sort();
+  return latest?.members ?? [];
 }
 
 /** Whole centuries from just before `first` to just after `last`, skipping the missing year 0. */

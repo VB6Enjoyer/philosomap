@@ -104,6 +104,61 @@ describe('timelineLayout', () => {
     expect(timelineLayout(traditions).openingIds).toEqual(['plato', 'socrates']);
   });
 
+  it('opens on the lanes that began in the last era, leaving out members of older lanes', () => {
+    const eras = [
+      { id: 'hellenistic', name: 'Hellenistic' },
+      { id: 'roman-imperial', name: 'Roman Imperial' },
+    ];
+    const stoicsAndRomans = compileGraph(
+      makeDataset({
+        eras,
+        thinkers: [
+          makeThinker('zeno-of-citium', {
+            born: { year: -334 },
+            eras: ['hellenistic'],
+            schools: ['stoa'],
+          }),
+          makeThinker('seneca', {
+            born: { year: -4 },
+            eras: ['roman-imperial'],
+            schools: ['stoa'],
+          }),
+          makeThinker('plutarch', { born: { year: 46 }, eras: ['roman-imperial'] }),
+        ],
+        schools: [makeSchool('stoa', { eras: ['hellenistic', 'roman-imperial'] })],
+      }),
+    );
+
+    expect(timelineLayout(stoicsAndRomans).openingIds).toEqual(['plutarch']);
+  });
+
+  it('opens on the whole last era when all its members sit in older lanes', () => {
+    const eras = [
+      { id: 'hellenistic', name: 'Hellenistic' },
+      { id: 'roman-imperial', name: 'Roman Imperial' },
+    ];
+    const stoics = compileGraph(
+      makeDataset({
+        eras,
+        thinkers: [
+          makeThinker('zeno-of-citium', {
+            born: { year: -334 },
+            eras: ['hellenistic'],
+            schools: ['stoa'],
+          }),
+          makeThinker('seneca', {
+            born: { year: -4 },
+            eras: ['roman-imperial'],
+            schools: ['stoa'],
+          }),
+        ],
+        schools: [makeSchool('stoa', { eras: ['hellenistic', 'roman-imperial'] })],
+      }),
+    );
+
+    expect(timelineLayout(stoics).openingIds).toEqual(['seneca']);
+  });
+
   it('starts each lane at its earliest thinker', () => {
     expect(layout.lanes[1]?.startX).toBeCloseTo(yearToX(-428), 1);
   });
