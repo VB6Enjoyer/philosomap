@@ -24,6 +24,8 @@ const ERA_COLORS = [
   '#3a9fc4', // sky
   '#3aa35c', // emerald
   '#a8c43c', // lime
+  '#d9553a', // vermilion
+  '#e39a2a', // saffron
 ] as const;
 
 export function eraColor(eraIndex: number): string {
