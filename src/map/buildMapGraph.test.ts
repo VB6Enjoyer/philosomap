@@ -52,6 +52,11 @@ describe('buildMapGraph', () => {
     );
   });
 
+  it("records each thinker's tier, which decides when the map draws it", () => {
+    const mapGraph = buildMapGraph(compiled());
+    expect(mapGraph.getNodeAttribute('protagoras', 'tier')).toBe(3);
+  });
+
   it('leaves out relations that involve a school', () => {
     expect(buildMapGraph(compiled()).size).toBe(3);
   });
