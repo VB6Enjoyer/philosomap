@@ -3,11 +3,18 @@
  * `graph.json` the app loads. See CONTRIBUTING.md for how to fill them in.
  */
 import { z } from 'zod';
+import {
+  CONFIDENCE_LEVELS,
+  FIELDS,
+  ID_PATTERN,
+  IMAGE_LICENSES,
+  RELATION_TYPES,
+  SYMMETRIC_RELATION_TYPES,
+  THINKER_KINDS,
+} from './vocabulary.ts';
 
 /** Lowercase, hyphen-separated slug, e.g. `zeno-of-elea`. Also the file name. */
-export const idSchema = z
-  .string()
-  .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'must be a lowercase, hyphen-separated slug');
+export const idSchema = z.string().regex(ID_PATTERN, 'must be a lowercase, hyphen-separated slug');
 
 /**
  * A year in the proleptic Julian/Gregorian sense: negative is BCE and there is
@@ -21,48 +28,16 @@ export const historicalDateSchema = z.strictObject({
   circa: z.boolean().optional(),
 });
 
-export const THINKER_KINDS = [
-  'philosopher',
-  'mathematician',
-  'scientist',
-  'economist',
-  'writer',
-  'psychologist',
-  'theologian',
-  'statesman',
-] as const;
-
-export const FIELDS = [
-  'metaphysics',
-  'epistemology',
-  'logic',
-  'ethics',
-  'politics',
-  'aesthetics',
-  'rhetoric',
-  'natural-philosophy',
-  'philosophy-of-mind',
-  'philosophy-of-religion',
-  'philosophy-of-science',
-  'philosophy-of-language',
-  'mathematics',
-  'economics',
-  'law',
-  'psychology',
-  'literature',
-  'history',
-] as const;
-
-/** Relations drawn with an arrow, from the acting thinker to the target. */
-export const DIRECTED_RELATION_TYPES = ['studied_under', 'influenced_by', 'critiqued'] as const;
-/** Relations with no direction; recorded once, on either side. */
-export const SYMMETRIC_RELATION_TYPES = ['collaborated', 'debated'] as const;
-export const RELATION_TYPES = [...DIRECTED_RELATION_TYPES, ...SYMMETRIC_RELATION_TYPES] as const;
-
-export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;
-
-/** Only material free of copyright claims may enter the dataset. */
-export const IMAGE_LICENSES = ['public-domain', 'cc0'] as const;
+export {
+  CONFIDENCE_LEVELS,
+  DIRECTED_RELATION_TYPES,
+  FIELDS,
+  ID_PATTERN,
+  IMAGE_LICENSES,
+  RELATION_TYPES,
+  SYMMETRIC_RELATION_TYPES,
+  THINKER_KINDS,
+} from './vocabulary.ts';
 
 const nonEmptyText = z.string().trim().min(1);
 
@@ -78,7 +53,8 @@ export const relationSchema = z.strictObject({
 export const imageSchema = z.strictObject({
   /** File name inside `data/images/`. */
   file: z.string().regex(/^[a-z0-9-]+\.(webp|jpg|png)$/, 'must be a slug with .webp, .jpg or .png'),
-  source: z.url(),
+  /** The file's page on Commons. Only https, since the drawer and the pages link to it. */
+  source: z.url({ protocol: /^https$/ }),
   license: z.enum(IMAGE_LICENSES),
   credit: nonEmptyText,
 });
@@ -154,8 +130,19 @@ export interface Dataset {
   schools: School[];
 }
 
+/** What only the details drawer shows of a thinker: compiled into `details.json`. */
+export type ThinkerText = Pick<Thinker, 'summary' | 'key_ideas' | 'works'>;
+/** What only the details drawer shows of a school. */
+export type SchoolText = Pick<School, 'summary'>;
+/** What only the details drawer shows of a relation. */
+export type RelationText = Pick<Relation, 'note' | 'sources'>;
+
+/** A thinker as the map needs them: no relations and no drawer text. */
+export type MapThinker = Omit<Thinker, 'relations' | keyof ThinkerText>;
+export type MapSchool = Omit<School, 'relations' | keyof SchoolText>;
+
 /** A relation lifted out of its file, with the ID of the entity that recorded it. */
-export interface GraphEdge extends Relation {
+export interface GraphEdge extends Omit<Relation, keyof RelationText> {
   id: string;
   source: string;
   symmetric: boolean;
@@ -166,14 +153,25 @@ export interface Position {
   y: number;
 }
 
-/** The compiled `public/graph.json`. Nodes carry no relations; edges hold them all. */
+/**
+ * The compiled `public/graph.json`: what the map, search, filters and path
+ * finder need. Nodes carry no relations; edges hold them all. The text only the
+ * drawer shows is in `Details`, so the map can draw before it arrives.
+ */
 export interface Graph {
   eras: Era[];
-  thinkers: Omit<Thinker, 'relations'>[];
-  schools: Omit<School, 'relations'>[];
+  thinkers: MapThinker[];
+  schools: MapSchool[];
   edges: GraphEdge[];
   /** Map position of every thinker, computed at build time. */
   positions: Record<string, Position>;
+}
+
+/** The compiled `public/details.json`: the drawer's text, by thinker, school and edge ID. */
+export interface Details {
+  thinkers: Record<string, ThinkerText>;
+  schools: Record<string, SchoolText>;
+  edges: Record<string, RelationText>;
 }
 
 export function isSymmetricRelation(type: RelationType): boolean {

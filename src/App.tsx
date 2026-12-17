@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
 import type { Graph } from './data/schema.ts';
 import { Controls, type LayoutMode, type OpenPanel } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
+import { useDetails } from './details/useDetails.ts';
 import {
   applyFilters,
   countActiveFilters,
@@ -11,6 +13,7 @@ import {
   type Visible,
 } from './explore/filters.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
+import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
@@ -27,11 +30,7 @@ export function App() {
   const [state, setState] = useState<LoadState>({ status: 'loading' });
 
   useEffect(() => {
-    fetch('/graph.json')
-      .then((response) => {
-        if (!response.ok) throw new Error(`graph.json: HTTP ${response.status}`);
-        return response.json() as Promise<Graph>;
-      })
+    fetchJson<Graph>('/graph.json')
       .then((graph) => setState({ status: 'loaded', index: indexGraph(graph) }))
       .catch((error: unknown) =>
         setState({
@@ -55,7 +54,11 @@ export function App() {
 function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
+  const details = useDetails();
   const [selection, select] = useHashSelection();
+  useEffect(() => {
+    document.title = pageTitle(index, selection);
+  }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
   const [layout, setLayout] = useState<LayoutMode>('constellation');
@@ -135,7 +138,13 @@ function MapView({ index }: { index: GraphIndex }) {
       />
       <Legend ref={legendRef} eras={index.graph.eras} />
       {selection && (
-        <Drawer ref={drawerRef} index={index} selection={selection} onClose={closeDrawer} />
+        <Drawer
+          ref={drawerRef}
+          index={index}
+          selection={selection}
+          details={details}
+          onClose={closeDrawer}
+        />
       )}
     </div>
   );

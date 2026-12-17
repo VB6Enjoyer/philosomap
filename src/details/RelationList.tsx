@@ -2,10 +2,19 @@ import type { GraphIndex } from '../data/graphIndex.ts';
 import { CONFIDENCE_STYLES, RELATION_STYLES } from '../map/theme.ts';
 import { EntityLink } from './EntityLink.tsx';
 import { groupRelations } from './relations.ts';
+import type { DetailsState } from './useDetails.ts';
+
+interface RelationListProps {
+  index: GraphIndex;
+  entityId: string;
+  /** Each relation's note and sources, shown once loaded. */
+  details: DetailsState;
+}
 
 /** Every relation of one thinker or school, grouped and described from its side. */
-export function RelationList({ index, entityId }: { index: GraphIndex; entityId: string }) {
+export function RelationList({ index, entityId, details }: RelationListProps) {
   const groups = groupRelations(index.graph.edges, entityId);
+  const texts = details.status === 'loaded' ? details.details.edges : {};
   if (groups.length === 0) return null;
 
   return (
@@ -28,8 +37,12 @@ export function RelationList({ index, entityId }: { index: GraphIndex; entityId:
                     {CONFIDENCE_STYLES[edge.confidence].label}
                   </span>
                 </div>
-                <p className="relation-note">{edge.note}</p>
-                <p className="relation-sources">{edge.sources.join('; ')}</p>
+                {texts[edge.id] && (
+                  <>
+                    <p className="relation-note">{texts[edge.id]?.note}</p>
+                    <p className="relation-sources">{texts[edge.id]?.sources.join('; ')}</p>
+                  </>
+                )}
               </li>
             ))}
           </ul>

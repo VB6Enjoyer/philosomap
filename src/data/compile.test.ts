@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { compileGraph } from './compile.ts';
+import { compileDetails, compileGraph } from './compile.ts';
 import { makeDataset, makeRelation, makeSchool, makeThinker } from './testing/factories.ts';
 
 describe('compileGraph', () => {
@@ -10,7 +10,14 @@ describe('compileGraph', () => {
     });
 
     expect(compileGraph(dataset).edges).toEqual([
-      { id: 'plato:studied_under:socrates', source: 'plato', symmetric: false, ...relation },
+      {
+        id: 'plato:studied_under:socrates',
+        source: 'plato',
+        symmetric: false,
+        type: 'studied_under',
+        target: 'socrates',
+        confidence: relation.confidence,
+      },
     ]);
   });
 
@@ -59,6 +66,29 @@ describe('compileGraph', () => {
     }
   });
 
+  it('leaves the text only the drawer shows out of the map data', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('socrates'),
+        makeThinker('plato', {
+          key_ideas: [{ title: 'Forms', text: 'Things copy unchanging Forms.' }],
+          works: [{ title: 'Republic' }],
+          relations: [makeRelation('studied_under', 'socrates')],
+        }),
+      ],
+      schools: [makeSchool('academy')],
+    });
+    const graph = compileGraph(dataset);
+
+    for (const thinker of graph.thinkers) {
+      for (const field of ['summary', 'key_ideas', 'works'])
+        expect(thinker).not.toHaveProperty(field);
+    }
+    expect(graph.schools[0]).not.toHaveProperty('summary');
+    expect(graph.edges[0]).not.toHaveProperty('note');
+    expect(graph.edges[0]).not.toHaveProperty('sources');
+  });
+
   it('produces the same output whatever order the files were read in', () => {
     const socrates = makeThinker('socrates');
     const plato = makeThinker('plato', { relations: [makeRelation('studied_under', 'socrates')] });
@@ -86,5 +116,60 @@ describe('compileGraph', () => {
     expect(graph.thinkers.map((thinker) => thinker.id)).toEqual(['zeno']);
     expect(graph.edges).toEqual([]);
     expect(Object.keys(graph.positions)).toEqual(['zeno']);
+  });
+});
+
+describe('compileDetails', () => {
+  it("collects each thinker's summary, key ideas and works by ID", () => {
+    const keyIdeas = [{ title: 'Forms', text: 'Things copy unchanging Forms.' }];
+    const works = [{ title: 'Republic' }];
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('plato', { summary: 'Founded the Academy.', key_ideas: keyIdeas, works }),
+      ],
+    });
+
+    expect(compileDetails(dataset).thinkers).toEqual({
+      plato: { summary: 'Founded the Academy.', key_ideas: keyIdeas, works },
+    });
+  });
+
+  it("collects each school's summary by ID", () => {
+    const dataset = makeDataset({
+      schools: [makeSchool('stoicism', { summary: 'Virtue suffices.' })],
+    });
+
+    expect(compileDetails(dataset).schools).toEqual({ stoicism: { summary: 'Virtue suffices.' } });
+  });
+
+  it("keys each relation's note and sources by the ID of its edge on the map", () => {
+    const relation = makeRelation('studied_under', 'socrates', {
+      note: 'Plato was among his followers.',
+      sources: ['Apology 34a'],
+    });
+    const dataset = makeDataset({
+      thinkers: [makeThinker('socrates'), makeThinker('plato', { relations: [relation] })],
+    });
+    const [edge] = compileGraph(dataset).edges;
+
+    expect(compileDetails(dataset).edges).toEqual({
+      [edge?.id ?? '']: { note: 'Plato was among his followers.', sources: ['Apology 34a'] },
+    });
+  });
+
+  it('leaves out drafts and their relations', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('zeno'),
+        makeThinker('cleanthes', {
+          status: 'draft',
+          relations: [makeRelation('studied_under', 'zeno')],
+        }),
+      ],
+    });
+    const details = compileDetails(dataset);
+
+    expect(Object.keys(details.thinkers)).toEqual(['zeno']);
+    expect(details.edges).toEqual({});
   });
 });

@@ -3,16 +3,18 @@ import type { GraphIndex } from '../data/graphIndex.ts';
 import type { Selection } from '../route.ts';
 import { SchoolDetails } from './SchoolDetails.tsx';
 import { ThinkerDetails } from './ThinkerDetails.tsx';
+import type { DetailsState } from './useDetails.ts';
 
 interface DrawerProps {
   index: GraphIndex;
   selection: Selection;
+  details: DetailsState;
   onClose: () => void;
   ref?: Ref<HTMLElement>;
 }
 
 /** Side panel with everything known about the selected thinker or school. */
-export function Drawer({ index, selection, onClose, ref }: DrawerProps) {
+export function Drawer({ index, selection, details, onClose, ref }: DrawerProps) {
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === 'Escape') onClose();
@@ -26,18 +28,20 @@ export function Drawer({ index, selection, onClose, ref }: DrawerProps) {
       <button type="button" className="drawer-close" onClick={onClose} aria-label="Close details">
         ×
       </button>
-      <DrawerContent index={index} selection={selection} />
+      <DrawerContent index={index} selection={selection} details={details} />
     </aside>
   );
 }
 
-function DrawerContent({ index, selection }: { index: GraphIndex; selection: Selection }) {
+function DrawerContent({ index, selection, details }: Omit<DrawerProps, 'onClose' | 'ref'>) {
   if (selection.kind === 'thinker') {
     const thinker = index.thinkers.get(selection.id);
-    if (thinker) return <ThinkerDetails key={thinker.id} index={index} thinker={thinker} />;
+    if (thinker)
+      return <ThinkerDetails key={thinker.id} index={index} thinker={thinker} details={details} />;
   } else {
     const school = index.schools.get(selection.id);
-    if (school) return <SchoolDetails key={school.id} index={index} school={school} />;
+    if (school)
+      return <SchoolDetails key={school.id} index={index} school={school} details={details} />;
   }
   return (
     <p className="not-found">

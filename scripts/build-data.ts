@@ -1,24 +1,30 @@
 /**
- * Validates the YAML files under data/ and compiles them into public/graph.json,
- * copying the portraits that published thinkers use from data/images/ to public/images/.
+ * Validates the YAML files under data/ and compiles them into public/graph.json
+ * (what the map needs) and public/details.json (the drawer's text), writes a static
+ * page per thinker and school with an index and an About page (scripts/pages/), copying the portraits that published thinkers use from data/images/ to public/images/.
  *
  * Usage: node scripts/build-data.ts [--check]
  *   --check  validate only; write nothing (used in CI)
  *
  * Exits with status 1 if any file is invalid or the dataset is inconsistent.
  */
-import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { compileGraph } from '../src/data/compile.ts';
+import { compileDetails, compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
 import { isDraft, type Graph } from '../src/data/schema.ts';
 import { loadDataset } from './data/load.ts';
+import { siteOrigin } from './pages/siteOrigin.ts';
+import { writePages } from './pages/write.ts';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
-const OUTPUT_FILE = path.join(ROOT_DIR, 'public', 'graph.json');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const OUTPUT_FILE = path.join(PUBLIC_DIR, 'graph.json');
+const DETAILS_FILE = path.join(PUBLIC_DIR, 'details.json');
+const ABOUT_FILE = path.join(ROOT_DIR, 'pages', 'about.html');
 const IMAGES_DIR = path.join(DATA_DIR, 'images');
-const OUTPUT_IMAGES_DIR = path.join(ROOT_DIR, 'public', 'images');
+const OUTPUT_IMAGES_DIR = path.join(PUBLIC_DIR, 'images');
 
 const checkOnly = process.argv.includes('--check');
 
@@ -51,6 +57,15 @@ if (checkOnly) {
   await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
   await writeFile(OUTPUT_FILE, `${JSON.stringify(graph, null, 2)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, OUTPUT_FILE)}: ${summary}.`);
+  const details = compileDetails(dataset);
+  await writeFile(DETAILS_FILE, `${JSON.stringify(details, null, 2)}\n`);
+  console.log(`Wrote ${path.relative(ROOT_DIR, DETAILS_FILE)}.`);
+  const pageCount = await writePages(
+    { graph, details, origin: siteOrigin() },
+    PUBLIC_DIR,
+    await readFile(ABOUT_FILE, 'utf8'),
+  );
+  console.log(`Wrote ${pageCount} static pages under ${path.relative(ROOT_DIR, PUBLIC_DIR)}.`);
   const imageCount = await copyImages(graph.thinkers);
   console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
 }

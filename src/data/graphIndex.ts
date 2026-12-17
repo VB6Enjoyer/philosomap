@@ -1,10 +1,10 @@
-import type { Era, Graph, School, Thinker } from './schema.ts';
+import type { Era, Graph, MapSchool, MapThinker } from './schema.ts';
 
 /** Lookups over the compiled graph, built once after it loads. */
 export interface GraphIndex {
   graph: Graph;
-  thinkers: Map<string, Omit<Thinker, 'relations'>>;
-  schools: Map<string, Omit<School, 'relations'>>;
+  thinkers: Map<string, MapThinker>;
+  schools: Map<string, MapSchool>;
   eras: Map<string, Era>;
   /** Position of each era in chronological order, used for colour. */
   eraOrder: Map<string, number>;

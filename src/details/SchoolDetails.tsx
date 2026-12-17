@@ -1,14 +1,18 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
-import type { School } from '../data/schema.ts';
+import type { MapSchool } from '../data/schema.ts';
+import { DetailsNotice } from './DetailsNotice.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { RelationList } from './RelationList.tsx';
+import type { DetailsState } from './useDetails.ts';
 
 interface SchoolDetailsProps {
   index: GraphIndex;
-  school: Omit<School, 'relations'>;
+  school: MapSchool;
+  details: DetailsState;
 }
 
-export function SchoolDetails({ index, school }: SchoolDetailsProps) {
+export function SchoolDetails({ index, school, details }: SchoolDetailsProps) {
+  const text = details.status === 'loaded' ? details.details.schools[school.id] : undefined;
   const members = index.graph.thinkers.filter((thinker) => thinker.schools.includes(school.id));
   const eraNames = school.eras.map((era) => index.eras.get(era)?.name ?? era);
 
@@ -22,7 +26,8 @@ export function SchoolDetails({ index, school }: SchoolDetailsProps) {
         </div>
       </header>
 
-      <p className="summary">{school.summary}</p>
+      <DetailsNotice details={details} />
+      {text && <p className="summary">{text.summary}</p>}
 
       {members.length > 0 && (
         <section>
@@ -37,7 +42,7 @@ export function SchoolDetails({ index, school }: SchoolDetailsProps) {
         </section>
       )}
 
-      <RelationList index={index} entityId={school.id} />
+      <RelationList index={index} entityId={school.id} details={details} />
     </article>
   );
 }

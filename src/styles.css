@@ -340,6 +340,14 @@ a:focus-visible {
   font-style: italic;
 }
 
+.site-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  pointer-events: auto;
+}
+
 /* Legend */
 
 .legend {
@@ -613,6 +621,12 @@ a:focus-visible {
 .not-found {
   margin-top: 2.5rem;
   color: var(--text-muted);
+}
+
+.details-notice {
+  margin: 1.25rem 0 0;
+  color: var(--text-muted);
+  font-style: italic;
 }
 
 @media (max-width: 640px) {

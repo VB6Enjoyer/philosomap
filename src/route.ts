@@ -2,7 +2,7 @@
  * Deep links: the URL hash names what the drawer shows, e.g. `#/thinker/plato`,
  * so any view can be shared or bookmarked.
  */
-import { idSchema } from './data/schema.ts';
+import { ID_PATTERN } from './data/vocabulary.ts';
 
 export type EntityKind = 'thinker' | 'school';
 
@@ -18,7 +18,7 @@ export function parseHash(hash: string): Selection | null {
   const match = HASH_PATTERN.exec(hash);
   if (!match) return null;
   const [, kind, id] = match;
-  if (!idSchema.safeParse(id).success) return null;
+  if (!ID_PATTERN.test(id ?? '')) return null;
   return { kind: kind as EntityKind, id: id as string };
 }
 

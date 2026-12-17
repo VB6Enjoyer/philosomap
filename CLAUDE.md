@@ -2,15 +2,15 @@
 
 Philosomap: an interactive map of thinkers and how they relate (taught, influenced, critiqued,
 collaborated, debated). Vite + React + TypeScript, Sigma.js for the map, Zod schemas. The dataset is
-hand-written YAML under `data/`, compiled to `public/graph.json`. Plan: `docs/PLAN.md`; data rules:
+hand-written YAML under `data/`, compiled to `public/graph.json` (the map) and `public/details.json` (the drawer's text). Plan: `docs/PLAN.md`; data rules:
 `CONTRIBUTING.md`.
 
 ## Commands
 
 - Install: `npm install`
 - Dev server: `npm run dev`
-- Build: `npm run build` (compiles data, then the app into `dist/`)
-- Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`)
+- Build: `npm run build` (compiles data, draws the link-preview images with `npm run build:previews`, then builds the app into `dist/`)
+- Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`, `public/details.json` and the static pages from `scripts/pages/`; the About text is `pages/about.html`)
 - Missing metadata: `npm run report:missing [field]` lists thinkers lacking a Wikidata ID, portrait, etc.
 - Authoring: `npm run import -- <Q-id>` writes a draft thinker from Wikidata; `npm run fetch:image -- <id>` adds a public-domain portrait from Commons
 - Test: `npm test`
