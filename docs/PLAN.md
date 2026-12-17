@@ -241,10 +241,21 @@ philosophy into the Latin West. Without them the graph has a misleading gap.
 
 ### Phase 5: Scale and polish
 
-- **Level of detail:** at low zoom, show only tier 1–2 thinkers and school clusters; reveal minor
-  thinkers as you zoom in.
+Done:
+
+- **Level of detail:** at low zoom the network shows only tier 1–2 thinkers and reveals tiers 3 and
+  4 as you zoom in; names that would overlap are left out. School clusters were left out: a school's
+  members are scattered across the network, so a single label has no clear place.
+- Mobile layout: the drawer becomes a bottom sheet (built in phase 3).
+- Era colours chosen to stay distinct and readable under white initials, checked by a test.
+- Faster first load: zod stays out of the browser bundle, `graph.json` downloads alongside the code,
+  and the drawer's text moved to `details.json`, loaded once the map is up.
+- Text pages for every thinker and school, an index and an About page, readable without the map.
+
+Still to do:
+
 - Performance budget: smooth panning at 3,000 nodes on a mid-range laptop.
-- Mobile layout (drawer becomes a bottom sheet).
+- Share-preview images per thinker (needs absolute URLs and an image renderer at build time).
 - Optional bilingual content (English/Spanish).
 - Optional desktop build (Tauri) for offline use.
 
