@@ -10,8 +10,6 @@ function edge(source: string, type: GraphEdge['type'], target: string): GraphEdg
     type,
     symmetric: type === 'collaborated' || type === 'debated',
     confidence: 'documented',
-    note: 'A note.',
-    sources: ['A source'],
   };
 }
 

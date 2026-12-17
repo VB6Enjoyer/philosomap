@@ -131,7 +131,8 @@ relations:
 2. **Check integrity across files:** every `target` and `school` exists, no duplicate IDs, no
    duplicated symmetric edges, death after birth, and a warning when a student was born long before
    their teacher.
-3. **Compile** everything into one `public/graph.json` that the app loads.
+3. **Compile** everything into `public/graph.json`, what the map needs to draw, and
+   `public/details.json`, the drawer's text, which the app loads once the map is up.
 
 The same validation runs in CI, so a broken data PR cannot merge.
 

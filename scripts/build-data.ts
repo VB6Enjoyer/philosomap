@@ -1,6 +1,6 @@
 /**
- * Validates the YAML files under data/ and compiles them into public/graph.json,
- * copying the portraits that published thinkers use from data/images/ to public/images/.
+ * Validates the YAML files under data/ and compiles them into public/graph.json
+ * (what the map needs) and public/details.json (the drawer's text), copying the portraits that published thinkers use from data/images/ to public/images/.
  *
  * Usage: node scripts/build-data.ts [--check]
  *   --check  validate only; write nothing (used in CI)
@@ -9,7 +9,7 @@
  */
 import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { compileGraph } from '../src/data/compile.ts';
+import { compileDetails, compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
 import { isDraft, type Graph } from '../src/data/schema.ts';
 import { loadDataset } from './data/load.ts';
@@ -17,6 +17,7 @@ import { loadDataset } from './data/load.ts';
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const OUTPUT_FILE = path.join(ROOT_DIR, 'public', 'graph.json');
+const DETAILS_FILE = path.join(ROOT_DIR, 'public', 'details.json');
 const IMAGES_DIR = path.join(DATA_DIR, 'images');
 const OUTPUT_IMAGES_DIR = path.join(ROOT_DIR, 'public', 'images');
 
@@ -51,6 +52,8 @@ if (checkOnly) {
   await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
   await writeFile(OUTPUT_FILE, `${JSON.stringify(graph, null, 2)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, OUTPUT_FILE)}: ${summary}.`);
+  await writeFile(DETAILS_FILE, `${JSON.stringify(compileDetails(dataset), null, 2)}\n`);
+  console.log(`Wrote ${path.relative(ROOT_DIR, DETAILS_FILE)}.`);
   const imageCount = await copyImages(graph.thinkers);
   console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
 }

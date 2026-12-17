@@ -129,8 +129,19 @@ export interface Dataset {
   schools: School[];
 }
 
+/** What only the details drawer shows of a thinker: compiled into `details.json`. */
+export type ThinkerText = Pick<Thinker, 'summary' | 'key_ideas' | 'works'>;
+/** What only the details drawer shows of a school. */
+export type SchoolText = Pick<School, 'summary'>;
+/** What only the details drawer shows of a relation. */
+export type RelationText = Pick<Relation, 'note' | 'sources'>;
+
+/** A thinker as the map needs them: no relations and no drawer text. */
+export type MapThinker = Omit<Thinker, 'relations' | keyof ThinkerText>;
+export type MapSchool = Omit<School, 'relations' | keyof SchoolText>;
+
 /** A relation lifted out of its file, with the ID of the entity that recorded it. */
-export interface GraphEdge extends Relation {
+export interface GraphEdge extends Omit<Relation, keyof RelationText> {
   id: string;
   source: string;
   symmetric: boolean;
@@ -141,14 +152,25 @@ export interface Position {
   y: number;
 }
 
-/** The compiled `public/graph.json`. Nodes carry no relations; edges hold them all. */
+/**
+ * The compiled `public/graph.json`: what the map, search, filters and path
+ * finder need. Nodes carry no relations; edges hold them all. The text only the
+ * drawer shows is in `Details`, so the map can draw before it arrives.
+ */
 export interface Graph {
   eras: Era[];
-  thinkers: Omit<Thinker, 'relations'>[];
-  schools: Omit<School, 'relations'>[];
+  thinkers: MapThinker[];
+  schools: MapSchool[];
   edges: GraphEdge[];
   /** Map position of every thinker, computed at build time. */
   positions: Record<string, Position>;
+}
+
+/** The compiled `public/details.json`: the drawer's text, by thinker, school and edge ID. */
+export interface Details {
+  thinkers: Record<string, ThinkerText>;
+  schools: Record<string, SchoolText>;
+  edges: Record<string, RelationText>;
 }
 
 export function isSymmetricRelation(type: RelationType): boolean {

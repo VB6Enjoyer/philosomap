@@ -1,18 +1,22 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
-import type { Thinker } from '../data/schema.ts';
+import type { MapThinker } from '../data/schema.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { portraitUrl } from '../map/portrait.ts';
 import { eraColor } from '../map/theme.ts';
+import { DetailsNotice } from './DetailsNotice.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
+import type { DetailsState } from './useDetails.ts';
 
 interface ThinkerDetailsProps {
   index: GraphIndex;
-  thinker: Omit<Thinker, 'relations'>;
+  thinker: MapThinker;
+  details: DetailsState;
 }
 
-export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
+export function ThinkerDetails({ index, thinker, details }: ThinkerDetailsProps) {
+  const text = details.status === 'loaded' ? details.details.thinkers[thinker.id] : undefined;
   const lifespan = formatLifespan(thinker);
   const color = eraColor(index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
   const eraNames = thinker.eras.map((era) => index.eras.get(era)?.name ?? era);
@@ -69,13 +73,14 @@ export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
         </ul>
       )}
 
-      <p className="summary">{thinker.summary}</p>
+      <DetailsNotice details={details} />
+      {text && <p className="summary">{text.summary}</p>}
 
-      {thinker.key_ideas.length > 0 && (
+      {text && text.key_ideas.length > 0 && (
         <section>
           <h3>Key ideas</h3>
           <dl className="ideas">
-            {thinker.key_ideas.map((idea) => (
+            {text.key_ideas.map((idea) => (
               <div key={idea.title}>
                 <dt>{idea.title}</dt>
                 <dd>{idea.text}</dd>
@@ -85,11 +90,11 @@ export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
         </section>
       )}
 
-      {thinker.works.length > 0 && (
+      {text && text.works.length > 0 && (
         <section>
           <h3>Works</h3>
           <ul className="works">
-            {thinker.works.map((work) => (
+            {text.works.map((work) => (
               <li key={work.title}>
                 <cite>{work.title}</cite>
                 {work.date && ` (${formatDate(work.date)})`}
@@ -99,7 +104,7 @@ export function ThinkerDetails({ index, thinker }: ThinkerDetailsProps) {
         </section>
       )}
 
-      <RelationList index={index} entityId={thinker.id} />
+      <RelationList index={index} entityId={thinker.id} details={details} />
 
       {thinker.image && <PortraitCredit image={thinker.image} />}
     </article>
