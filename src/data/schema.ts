@@ -53,7 +53,8 @@ export const relationSchema = z.strictObject({
 export const imageSchema = z.strictObject({
   /** File name inside `data/images/`. */
   file: z.string().regex(/^[a-z0-9-]+\.(webp|jpg|png)$/, 'must be a slug with .webp, .jpg or .png'),
-  source: z.url(),
+  /** The file's page on Commons. Only https, since the drawer and the pages link to it. */
+  source: z.url({ protocol: /^https$/ }),
   license: z.enum(IMAGE_LICENSES),
   credit: nonEmptyText,
 });

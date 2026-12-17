@@ -90,4 +90,15 @@ describe('thinkerSchema', () => {
 
     expect(parseThinker({ image }).success).toBe(false);
   });
+
+  it('rejects an image source that is not an https link, since the app links to it', () => {
+    const image = {
+      file: 'zeno-of-elea.webp',
+      source: 'javascript:alert(1)',
+      license: 'public-domain',
+      credit: 'Unknown artist',
+    };
+
+    expect(parseThinker({ image }).success).toBe(false);
+  });
 });
