@@ -1,0 +1,44 @@
+/**
+ * Draws the image link previews show for every thinker and school page, and one
+ * for the site, into public/previews/, from the graph.json and details.json that
+ * `npm run build:data` wrote. Part of `npm run build`; the dev server does not
+ * need the images.
+ *
+ * Usage: node scripts/build-previews.ts
+ */
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { Details, Graph } from '../src/data/schema.ts';
+import { SITE_PREVIEW_PATH, schoolPreviewPath, thinkerPreviewPath } from './pages/render.ts';
+import { cardSvg, schoolCard, siteCard, thinkerCard, type PreviewCard } from './previews/card.ts';
+import { svgToPng } from './previews/png.ts';
+
+const PUBLIC_DIR = path.resolve(import.meta.dirname, '..', 'public');
+const PREVIEWS_DIR = path.join(PUBLIC_DIR, 'previews');
+
+const site = {
+  graph: JSON.parse(await readFile(path.join(PUBLIC_DIR, 'graph.json'), 'utf8')) as Graph,
+  details: JSON.parse(await readFile(path.join(PUBLIC_DIR, 'details.json'), 'utf8')) as Details,
+};
+
+const cards: [string, PreviewCard][] = [
+  [SITE_PREVIEW_PATH, siteCard(site)],
+  ...site.graph.thinkers.map(({ id }): [string, PreviewCard] => [
+    thinkerPreviewPath(id),
+    thinkerCard(site, id),
+  ]),
+  ...site.graph.schools.map(({ id }): [string, PreviewCard] => [
+    schoolPreviewPath(id),
+    schoolCard(site, id),
+  ]),
+];
+
+await rm(PREVIEWS_DIR, { recursive: true, force: true });
+for (const [urlPath, card] of cards) {
+  const file = path.join(PUBLIC_DIR, urlPath);
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, svgToPng(cardSvg(card)));
+}
+console.log(
+  `Wrote ${cards.length} preview images to ${path.relative(process.cwd(), PREVIEWS_DIR)}.`,
+);

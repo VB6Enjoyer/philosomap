@@ -29,7 +29,7 @@ export async function writePages(
   );
   const pages: [string, string][] = [
     [INDEX_PAGE_PATH, renderIndexPage(site)],
-    [ABOUT_PAGE_PATH, renderAboutPage(aboutHtml)],
+    [ABOUT_PAGE_PATH, renderAboutPage(site, aboutHtml)],
     ...site.graph.thinkers.map(({ id }): [string, string] => [
       thinkerPagePath(id),
       renderThinkerPage(site, id),

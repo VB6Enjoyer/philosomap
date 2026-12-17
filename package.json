@@ -5,7 +5,8 @@
   "description": "An interactive map of human thought: philosophers and the relations between them.",
   "scripts": {
     "dev": "npm run build:data && vite",
-    "build": "npm run build:data && vite build",
+    "build": "npm run build:data && npm run build:previews && vite build",
+    "build:previews": "node scripts/build-previews.ts",
     "preview": "vite preview",
     "build:data": "node scripts/build-data.ts",
     "check:data": "node scripts/build-data.ts --check",
@@ -29,6 +30,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
+    "@resvg/resvg-js": "2.6.2",
     "@types/node": "22.20.8",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",

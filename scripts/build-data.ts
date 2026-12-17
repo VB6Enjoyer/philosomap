@@ -14,6 +14,7 @@ import { compileDetails, compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
 import { isDraft, type Graph } from '../src/data/schema.ts';
 import { loadDataset } from './data/load.ts';
+import { siteOrigin } from './pages/siteOrigin.ts';
 import { writePages } from './pages/write.ts';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
@@ -60,7 +61,7 @@ if (checkOnly) {
   await writeFile(DETAILS_FILE, `${JSON.stringify(details, null, 2)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, DETAILS_FILE)}.`);
   const pageCount = await writePages(
-    { graph, details },
+    { graph, details, origin: siteOrigin() },
     PUBLIC_DIR,
     await readFile(ABOUT_FILE, 'utf8'),
   );

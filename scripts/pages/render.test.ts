@@ -7,10 +7,20 @@ import {
   makeThinker,
 } from '../../src/data/testing/factories.ts';
 import type { Dataset } from '../../src/data/schema.ts';
-import { renderAboutPage, renderIndexPage, renderSchoolPage, renderThinkerPage } from './render.ts';
+import {
+  mapPreviewTags,
+  renderAboutPage,
+  renderIndexPage,
+  renderSchoolPage,
+  renderThinkerPage,
+} from './render.ts';
 
 function siteOf(dataset: Dataset) {
-  return { graph: compileGraph(dataset), details: compileDetails(dataset) };
+  return {
+    graph: compileGraph(dataset),
+    details: compileDetails(dataset),
+    origin: 'https://example.org',
+  };
 }
 
 const site = siteOf(
@@ -63,6 +73,17 @@ describe('renderThinkerPage', () => {
     expect(page).toContain('<a href="/thinkers/socrates/">Socrates</a>');
     expect(page).toContain('Followed him in Athens.');
     expect(page).toContain('Apology 34a');
+  });
+
+  it('gives link previews the thinker\u2019s card image, at its full address', () => {
+    expect(page).toContain(
+      '<meta property="og:image" content="https://example.org/previews/thinkers/plato.png">',
+    );
+    expect(page).toContain('<meta name="twitter:card" content="summary_large_image">');
+  });
+
+  it('names its full address as the canonical one', () => {
+    expect(page).toContain('<link rel="canonical" href="https://example.org/thinkers/plato/">');
   });
 
   it('links to the thinker on the map', () => {
@@ -124,9 +145,24 @@ describe('renderIndexPage', () => {
 
 describe('renderAboutPage', () => {
   it('wraps the About text in the site\u2019s page', () => {
-    const page = renderAboutPage('<h1>About</h1><p>Open data.</p>');
+    const page = renderAboutPage(site, '<h1>About</h1><p>Open data.</p>');
 
     expect(page).toContain('<title>About · Philosomap</title>');
+    expect(page).toContain(
+      '<meta property="og:image" content="https://example.org/previews/site.png">',
+    );
     expect(page).toContain('<p>Open data.</p>');
+  });
+});
+
+describe('mapPreviewTags', () => {
+  it('gives the map\u2019s own page the site card and its full address', () => {
+    const tags = mapPreviewTags('https://example.org');
+
+    expect(tags).toContain(
+      '<meta property="og:image" content="https://example.org/previews/site.png">',
+    );
+    expect(tags).toContain('<link rel="canonical" href="https://example.org/">');
+    expect(tags).toContain('<meta property="og:title" content="Philosomap">');
   });
 });

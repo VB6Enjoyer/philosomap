@@ -251,11 +251,11 @@ Done:
 - Faster first load: zod stays out of the browser bundle, `graph.json` downloads alongside the code,
   and the drawer's text moved to `details.json`, loaded once the map is up.
 - Text pages for every thinker and school, an index and an About page, readable without the map.
+- Link-preview images for every page, drawn at build time.
 
 Still to do:
 
 - Performance budget: smooth panning at 3,000 nodes on a mid-range laptop.
-- Share-preview images per thinker (needs absolute URLs and an image renderer at build time).
 - Optional bilingual content (English/Spanish).
 - Optional desktop build (Tauri) for offline use.
 
