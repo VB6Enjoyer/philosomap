@@ -6,11 +6,18 @@ import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import type { Selection } from './route.ts';
-import { FOCUS_DEPTHS, type LayoutMode, type NodeSizing, type OpenPanel } from './view.ts';
+import {
+  FOCUS_DEPTHS,
+  LINEAGE_GENERATIONS,
+  type LayoutMode,
+  type NodeSizing,
+  type OpenPanel,
+} from './view.ts';
 
 const LAYOUTS: { mode: LayoutMode; label: string }[] = [
   { mode: 'constellation', label: 'Network' },
   { mode: 'timeline', label: 'Timeline' },
+  { mode: 'lineage', label: 'Lineage' },
 ];
 
 const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
@@ -28,6 +35,12 @@ interface ControlsProps {
   onSelect: (selection: Selection) => void;
   layout: LayoutMode;
   onLayoutChange: (layout: LayoutMode) => void;
+  /** The lineage layout needs a selected thinker to centre on. */
+  canShowLineage: boolean;
+  /** Name of the thinker whose lineage is shown, or null when it is not. */
+  lineageName: string | null;
+  generations: number;
+  onGenerationsChange: (generations: number) => void;
   sizing: NodeSizing;
   onSizingChange: (sizing: NodeSizing) => void;
   panel: OpenPanel;
@@ -62,6 +75,11 @@ export function Controls(props: ControlsProps) {
         <p>
           {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
         </p>
+        {props.lineageName && (
+          <p className="zoom-hint">
+            Those {props.lineageName} learned from above; those who learned from them below
+          </p>
+        )}
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
@@ -82,6 +100,12 @@ export function Controls(props: ControlsProps) {
             <button
               key={mode}
               type="button"
+              disabled={mode === 'lineage' && !props.canShowLineage}
+              title={
+                mode === 'lineage' && !props.canShowLineage
+                  ? 'Select a thinker to see their lineage'
+                  : undefined
+              }
               aria-pressed={props.layout === mode}
               onClick={() => props.onLayoutChange(mode)}
             >
@@ -119,25 +143,41 @@ export function Controls(props: ControlsProps) {
         >
           Path
         </button>
-        <div
-          className="segmented"
-          role="group"
-          aria-label="Focus: steps from the selected thinker"
-          title={props.canFocus ? undefined : 'Select a thinker to focus on'}
-        >
-          <span className="segmented-label">Focus</span>
-          {FOCUS_DEPTHS.map((depth) => (
-            <button
-              key={depth}
-              type="button"
-              disabled={!props.canFocus}
-              aria-pressed={props.canFocus && props.focusDepth === depth}
-              onClick={() => props.onFocusDepthChange(depth)}
-            >
-              {depth === 0 ? 'Off' : depth}
-            </button>
-          ))}
-        </div>
+        {props.layout === 'lineage' ? (
+          <div className="segmented" role="group" aria-label="Generations shown each way">
+            <span className="segmented-label">Generations</span>
+            {LINEAGE_GENERATIONS.map((count) => (
+              <button
+                key={count}
+                type="button"
+                aria-pressed={props.generations === count}
+                onClick={() => props.onGenerationsChange(count)}
+              >
+                {count}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <div
+            className="segmented"
+            role="group"
+            aria-label="Focus: steps from the selected thinker"
+            title={props.canFocus ? undefined : 'Select a thinker to focus on'}
+          >
+            <span className="segmented-label">Focus</span>
+            {FOCUS_DEPTHS.map((depth) => (
+              <button
+                key={depth}
+                type="button"
+                disabled={!props.canFocus}
+                aria-pressed={props.canFocus && props.focusDepth === depth}
+                onClick={() => props.onFocusDepthChange(depth)}
+              >
+                {depth === 0 ? 'Off' : depth}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
       {panel === 'filters' && (
         <FilterPanel

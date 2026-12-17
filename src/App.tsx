@@ -6,19 +6,21 @@ import { Controls } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
+import { lineage } from './explore/lineage.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
 import { influenceSizes } from './map/influence.ts';
+import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
-import { timelineLayout } from './map/timeline.ts';
+import { estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
 import { useMapLocation } from './useMapLocation.ts';
-import type { MapViewState, OpenPanel } from './view.ts';
+import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
 
 type LoadState =
   | { status: 'loading' }
@@ -57,6 +59,10 @@ export function App() {
 function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
+  const birthYears = useMemo(
+    () => new Map(index.graph.thinkers.map((thinker) => [thinker.id, estimatedBirthYear(thinker)])),
+    [index],
+  );
   const details = useDetails();
   const { selection, select, view, setView } = useMapLocation(index.graph);
   useEffect(() => {
@@ -64,19 +70,29 @@ function MapView({ index }: { index: GraphIndex }) {
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const { layout, sizing, panel, filters, focusDepth, pathEnds } = view;
+  const { layout, sizing, panel, filters, focusDepth, generations, pathEnds } = view;
   const updateView = (changes: Partial<MapViewState>) =>
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
 
   const filtered = useMemo(() => applyFilters(index.graph, filters), [index, filters]);
-  const focusId =
-    focusDepth > 0 && selectedThinker && filtered.thinkers.has(selectedThinker)
-      ? selectedThinker
-      : null;
+  const shownThinker =
+    selectedThinker && filtered.thinkers.has(selectedThinker) ? selectedThinker : null;
+  // The lineage layout is of the selected thinker; with none, the network stands in.
+  const shownLayout: LayoutMode = layout === 'lineage' && !shownThinker ? 'constellation' : layout;
+  const lineageOf = shownLayout === 'lineage' ? shownThinker : null;
+  const shownLineage = useMemo(
+    () => (lineageOf ? lineage(filtered, lineageOf, generations) : null),
+    [filtered, lineageOf, generations],
+  );
+  const lineagePositions = useMemo(
+    () => shownLineage && lineageLayout(shownLineage, (id) => birthYears.get(id)),
+    [shownLineage, birthYears],
+  );
+  const focusId = shownLayout !== 'lineage' && focusDepth > 0 ? shownThinker : null;
   const visible = useMemo(
-    () => (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
-    [filtered, focusId, focusDepth],
+    () => shownLineage ?? (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
+    [shownLineage, filtered, focusId, focusDepth],
   );
   const sizes = useMemo(
     () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
@@ -87,8 +103,8 @@ function MapView({ index }: { index: GraphIndex }) {
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
   const frameIds = useMemo(
-    () => cameraTargets(path, focusId ? visible : null, selectedThinker),
-    [path, focusId, visible, selectedThinker],
+    () => cameraTargets(path, shownLineage || focusId ? visible : null, selectedThinker),
+    [path, shownLineage, focusId, visible, selectedThinker],
   );
 
   const selectThinker = useCallback(
@@ -110,22 +126,32 @@ function MapView({ index }: { index: GraphIndex }) {
     <div className="app">
       <MapCanvas
         graph={mapGraph}
-        selectedId={selectedThinker}
+        // The lineage is lit as a whole, not just the selected thinker's neighbours.
+        selectedId={lineageOf ? null : selectedThinker}
         onSelect={selectThinker}
         obstacleRefs={obstacleRefs}
         visible={visible}
         path={path ?? null}
-        positions={layout === 'timeline' ? timeline.positions : index.graph.positions}
+        positions={
+          shownLayout === 'timeline'
+            ? timeline.positions
+            : (lineagePositions ?? index.graph.positions)
+        }
         sizes={sizes}
         frameIds={frameIds}
-        timeline={layout === 'timeline' ? timeline : null}
+        timeline={shownLayout === 'timeline' ? timeline : null}
+        lineage={lineageOf !== null}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
         ref={controlsRef}
         index={index}
         onSelect={select}
-        layout={layout}
+        layout={shownLayout}
+        canShowLineage={selectedThinker !== null}
+        lineageName={lineageOf ? (index.thinkers.get(lineageOf)?.name ?? lineageOf) : null}
+        generations={generations}
+        onGenerationsChange={(next) => updateView({ generations: next })}
         onLayoutChange={(next) => updateView({ layout: next })}
         sizing={sizing}
         onSizingChange={(next) => updateView({ sizing: next })}
@@ -140,7 +166,7 @@ function MapView({ index }: { index: GraphIndex }) {
         pathEnds={pathEnds}
         onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
-        narrowed={countActiveFilters(filters) > 0 || focusId !== null}
+        narrowed={countActiveFilters(filters) > 0 || focusId !== null || lineageOf !== null}
         hiddenByZoom={hiddenByZoom}
       />
       <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />

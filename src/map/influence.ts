@@ -4,13 +4,13 @@
  * mattered most within the current filters rather than overall.
  */
 import type { GraphEdge, RelationType } from '../data/schema.ts';
+import { LEARNING_RELATION_TYPES } from '../data/vocabulary.ts';
 
 /** No smaller than the smallest tier, so every circle stays easy to click. */
 export const MIN_INFLUENCE_SIZE = 9;
 export const MAX_INFLUENCE_SIZE = 28;
 
-/** Relations recorded on the learner's side; their target is the one who passed ideas on. */
-const LEARNED_FROM: ReadonlySet<RelationType> = new Set(['studied_under', 'influenced_by']);
+const LEARNED_FROM: ReadonlySet<RelationType> = new Set(LEARNING_RELATION_TYPES);
 
 /** How many distinct thinkers each thinker taught or influenced, over `edges`. */
 export function influenceCounts(edges: Iterable<GraphEdge>): Map<string, number> {

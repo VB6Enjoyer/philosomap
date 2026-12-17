@@ -12,6 +12,7 @@ const NARROWED: MapViewState = viewWith({
   layout: 'timeline',
   sizing: 'influence',
   focusDepth: 2,
+  generations: 3,
   filters: {
     eras: new Set(['hellenistic', 'classical-greek']),
     schools: new Set(['stoicism']),
@@ -29,6 +30,10 @@ describe('viewQuery', () => {
 
   it('writes only what differs from the default view', () => {
     expect(viewQuery(viewWith({ layout: 'timeline' }))).toBe('layout=timeline');
+  });
+
+  it('writes the lineage layout and its generations', () => {
+    expect(viewQuery(viewWith({ layout: 'lineage', generations: 1 }))).toBe('layout=lineage&gen=1');
   });
 
   it('writes sizing by influence', () => {
@@ -80,7 +85,7 @@ describe('parseView', () => {
   });
 
   it('falls back to the default for an unknown layout, sizing, focus depth or certainty', () => {
-    expect(parseView('layout=spiral&size=huge&focus=9&certainty=sure')).toEqual(DEFAULT_VIEW);
+    expect(parseView('layout=spiral&size=huge&focus=9&gen=0&certainty=sure')).toEqual(DEFAULT_VIEW);
   });
 
   it('drops filter values outside the vocabulary', () => {

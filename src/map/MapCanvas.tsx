@@ -57,6 +57,8 @@ interface MapCanvasProps {
   frameIds: readonly string[];
   /** Draws the year axis and lane labels when the timeline layout is shown. */
   timeline: TimelineLayout | null;
+  /** Whether the lineage layout is shown: like the timeline, its rows show every tier. */
+  lineage: boolean;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
 }
@@ -146,6 +148,7 @@ export function MapCanvas({
   sizes,
   frameIds,
   timeline,
+  lineage,
   onHiddenByZoomChange,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -162,10 +165,10 @@ export function MapCanvas({
   // Which thinkers and labels to draw depends on the camera, so it is redone after every render.
   const updateDetailRef = useRef(() => {});
   const hiddenCountRef = useRef<number | null>(null);
-  const isTimeline = timeline !== null;
+  const drawsRows = timeline !== null || lineage;
   updateDetailRef.current = () => {
     if (!sigma) return;
-    const hiddenCount = updateDetail(sigma, graph, visible, isTimeline);
+    const hiddenCount = updateDetail(sigma, graph, visible, drawsRows);
     if (hiddenCount === hiddenCountRef.current) return;
     hiddenCountRef.current = hiddenCount;
     onHiddenByZoomChange(hiddenCount);
@@ -251,14 +254,14 @@ export function MapCanvas({
 
   useEffect(() => {
     if (!sigma) return;
-    // The timeline's rows leave room for every label at the opening zoom, so
-    // nodes keep their size when zooming.
-    sigma.setSetting('zoomToSizeRatioFunction', isTimeline ? () => 1 : Math.sqrt);
-  }, [sigma, isTimeline]);
+    // Rows leave room for every label at the zoom they open at, so nodes keep
+    // their size when zooming.
+    sigma.setSetting('zoomToSizeRatioFunction', drawsRows ? () => 1 : Math.sqrt);
+  }, [sigma, drawsRows]);
 
   useEffect(() => {
     updateDetailRef.current();
-  }, [sigma, graph, visible, isTimeline, path, selectedId]);
+  }, [sigma, graph, visible, drawsRows, path, selectedId]);
 
   return (
     <>
@@ -329,7 +332,7 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
 
 /**
  * Leaves out minor thinkers when the network is zoomed out, and picks the labels
- * that fit without overlapping. The timeline shows every tier.
+ * that fit without overlapping. Row layouts (timeline, lineage) show every tier.
  *
  * @returns How many visible thinkers the zoom leaves out.
  */
@@ -337,9 +340,9 @@ function updateDetail(
   sigma: MapSigma,
   graph: MapGraph,
   visible: Visible,
-  isTimeline: boolean,
+  drawsRows: boolean,
 ): number {
-  const maxTier = isTimeline
+  const maxTier = drawsRows
     ? Number.POSITIVE_INFINITY
     : maxTierShown(sigma.getCamera().ratio, visible.thinkers.size);
   const zoomHidden = hiddenByZoom(
@@ -371,7 +374,7 @@ function updateDetail(
     });
   });
   const labelled = chooseNodeLabels(drawn, {
-    minRadius: isTimeline ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
+    minRadius: drawsRows ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
     viewport: sigma.getDimensions(),
   });
   syncNodeState(sigma, graph.nodes(), 'hasLabelRoom', labelled);

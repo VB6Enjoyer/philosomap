@@ -1,6 +1,6 @@
 /**
  * The map view a link carries besides the selection: layout, sizing, filters,
- * focus depth and path, as a query after the route, e.g.
+ * focus depth, lineage generations and path, as a query after the route, e.g.
  * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
  * differs from the default view is written, so plain links stay plain.
  */
@@ -13,7 +13,7 @@ import {
   type Filters,
 } from './explore/filters.ts';
 
-export const LAYOUT_MODES = ['constellation', 'timeline'] as const;
+export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage'] as const;
 export type LayoutMode = (typeof LAYOUT_MODES)[number];
 export type OpenPanel = 'filters' | 'path' | null;
 
@@ -23,6 +23,9 @@ export type NodeSizing = (typeof NODE_SIZINGS)[number];
 
 /** Steps offered by focus mode; 0 turns it off. */
 export const FOCUS_DEPTHS = [0, 1, 2, 3] as const;
+
+/** Generations the lineage layout can show each way from the thinker. */
+export const LINEAGE_GENERATIONS = [1, 2, 3] as const;
 
 export interface PathEnds {
   fromId: string | null;
@@ -36,6 +39,8 @@ export interface MapViewState {
   panel: OpenPanel;
   filters: Filters;
   focusDepth: number;
+  /** Generations the lineage layout shows each way. */
+  generations: number;
   pathEnds: PathEnds;
 }
 
@@ -45,6 +50,7 @@ export const DEFAULT_VIEW: MapViewState = {
   panel: null,
   filters: NO_FILTERS,
   focusDepth: 0,
+  generations: 2,
   pathEnds: { fromId: null, toId: null },
 };
 
@@ -65,6 +71,7 @@ export function viewQuery(view: MapViewState): string {
   if (view.layout !== DEFAULT_VIEW.layout) params.push(['layout', view.layout]);
   if (view.sizing !== DEFAULT_VIEW.sizing) params.push(['size', view.sizing]);
   if (view.focusDepth !== DEFAULT_VIEW.focusDepth) params.push(['focus', String(view.focusDepth)]);
+  if (view.generations !== DEFAULT_VIEW.generations) params.push(['gen', String(view.generations)]);
   for (const [key, name] of LIST_PARAMS) {
     const values: ReadonlySet<string> = view.filters[key];
     if (values.size > 0) params.push([name, joinList([...values].sort())]);
@@ -93,6 +100,7 @@ export function parseView(query: string): MapViewState | null {
     sizing: oneOf(NODE_SIZINGS, params.get('size')) ?? DEFAULT_VIEW.sizing,
     panel: hasPath ? 'path' : DEFAULT_VIEW.panel,
     focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
+    generations: oneOf(LINEAGE_GENERATIONS, Number(params.get('gen'))) ?? DEFAULT_VIEW.generations,
     filters: {
       eras: new Set(list('era').filter(isId)),
       schools: new Set(list('school').filter(isId)),
