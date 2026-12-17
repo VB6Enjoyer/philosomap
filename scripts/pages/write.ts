@@ -4,12 +4,14 @@ import path from 'node:path';
 import {
   ABOUT_PAGE_PATH,
   INDEX_PAGE_PATH,
+  schoolPagePath,
+  thinkerPagePath,
+} from '../../src/textPages.ts';
+import {
   renderAboutPage,
   renderIndexPage,
   renderSchoolPage,
   renderThinkerPage,
-  schoolPagePath,
-  thinkerPagePath,
   type Site,
 } from './render.ts';
 

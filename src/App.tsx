@@ -18,7 +18,10 @@ import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
+import { MapUnavailable } from './MapUnavailable.tsx';
 import { timelineLayout } from './map/timeline.ts';
+import { supportsWebGl2 } from './map/webgl.ts';
+import { parseHash } from './route.ts';
 import { useHashSelection } from './useHashSelection.ts';
 
 type LoadState =
@@ -28,8 +31,11 @@ type LoadState =
 
 export function App() {
   const [state, setState] = useState<LoadState>({ status: 'loading' });
+  // Checked once: sigma cannot draw without it, and would otherwise throw on mount.
+  const [canDrawMap] = useState(supportsWebGl2);
 
   useEffect(() => {
+    if (!canDrawMap) return;
     fetchJson<Graph>('/graph.json')
       .then((graph) => setState({ status: 'loaded', index: indexGraph(graph) }))
       .catch((error: unknown) =>
@@ -38,8 +44,9 @@ export function App() {
           message: error instanceof Error ? error.message : String(error),
         }),
       );
-  }, []);
+  }, [canDrawMap]);
 
+  if (!canDrawMap) return <MapUnavailable selection={parseHash(window.location.hash)} />;
   if (state.status === 'loading') return <p className="status">Loading the map…</p>;
   if (state.status === 'failed') {
     return (
