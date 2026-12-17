@@ -2,16 +2,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
 import type { Graph } from './data/schema.ts';
-import { Controls, type LayoutMode, type OpenPanel } from './Controls.tsx';
+import { Controls } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
-import {
-  applyFilters,
-  countActiveFilters,
-  NO_FILTERS,
-  type Filters,
-  type Visible,
-} from './explore/filters.ts';
+import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
@@ -22,7 +16,8 @@ import { MapUnavailable } from './MapUnavailable.tsx';
 import { timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
-import { useHashSelection } from './useHashSelection.ts';
+import { useMapLocation } from './useMapLocation.ts';
+import type { MapViewState, OpenPanel } from './view.ts';
 
 type LoadState =
   | { status: 'loading' }
@@ -62,17 +57,15 @@ function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
   const details = useDetails();
-  const [selection, select] = useHashSelection();
+  const { selection, select, view, setView } = useMapLocation(index.graph);
   useEffect(() => {
     document.title = pageTitle(index, selection);
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const [layout, setLayout] = useState<LayoutMode>('constellation');
-  const [panel, setPanel] = useState<OpenPanel>(null);
-  const [filters, setFilters] = useState<Filters>(NO_FILTERS);
-  const [focusDepth, setFocusDepth] = useState(0);
-  const [pathEnds, setPathEnds] = useState<PathEnds>({ fromId: null, toId: null });
+  const { layout, panel, filters, focusDepth, pathEnds } = view;
+  const updateView = (changes: Partial<MapViewState>) =>
+    setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
 
   const filtered = useMemo(() => applyFilters(index.graph, filters), [index, filters]);
@@ -100,9 +93,8 @@ function MapView({ index }: { index: GraphIndex }) {
   const closeDrawer = useCallback(() => select(null), [select]);
   const openPanel = (next: OpenPanel) => {
     if (next === 'path' && !pathEnds.fromId && selectedThinker) {
-      setPathEnds({ fromId: selectedThinker, toId: pathEnds.toId });
-    }
-    setPanel(next);
+      updateView({ panel: next, pathEnds: { fromId: selectedThinker, toId: pathEnds.toId } });
+    } else updateView({ panel: next });
   };
   const drawerRef = useRef<HTMLElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
@@ -128,17 +120,17 @@ function MapView({ index }: { index: GraphIndex }) {
         index={index}
         onSelect={select}
         layout={layout}
-        onLayoutChange={setLayout}
+        onLayoutChange={(next) => updateView({ layout: next })}
         panel={panel}
         onPanelChange={openPanel}
         filters={filters}
-        onFiltersChange={setFilters}
+        onFiltersChange={(next) => updateView({ filters: next })}
         shownCount={visible.thinkers.size}
         focusDepth={focusDepth}
-        onFocusDepthChange={setFocusDepth}
+        onFocusDepthChange={(depth) => updateView({ focusDepth: depth })}
         canFocus={selectedThinker !== null}
         pathEnds={pathEnds}
-        onPathEndsChange={(fromId, toId) => setPathEnds({ fromId, toId })}
+        onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
         narrowed={countActiveFilters(filters) > 0 || focusId !== null}
         hiddenByZoom={hiddenByZoom}
@@ -155,11 +147,6 @@ function MapView({ index }: { index: GraphIndex }) {
       )}
     </div>
   );
-}
-
-interface PathEnds {
-  fromId: string | null;
-  toId: string | null;
 }
 
 /** What the camera should show: the path, else the focused neighbourhood, else the selection. */

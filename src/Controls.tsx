@@ -6,12 +6,7 @@ import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import type { Selection } from './route.ts';
-
-export type LayoutMode = 'constellation' | 'timeline';
-export type OpenPanel = 'filters' | 'path' | null;
-
-/** Steps offered by focus mode; 0 turns it off. */
-const FOCUS_DEPTHS = [0, 1, 2, 3] as const;
+import { FOCUS_DEPTHS, type LayoutMode, type OpenPanel } from './view.ts';
 
 const LAYOUTS: { mode: LayoutMode; label: string }[] = [
   { mode: 'constellation', label: 'Network' },

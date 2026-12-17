@@ -1,0 +1,141 @@
+/**
+ * The map view a link carries besides the selection: layout, filters, focus
+ * depth and path, as a query after the route, e.g.
+ * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
+ * differs from the default view is written, so plain links stay plain.
+ */
+import type { Graph } from './data/schema.ts';
+import { FIELDS, ID_PATTERN, RELATION_TYPES, THINKER_KINDS } from './data/vocabulary.ts';
+import {
+  CERTAINTY_THRESHOLDS,
+  NO_FILTERS,
+  type CertaintyThreshold,
+  type Filters,
+} from './explore/filters.ts';
+
+export const LAYOUT_MODES = ['constellation', 'timeline'] as const;
+export type LayoutMode = (typeof LAYOUT_MODES)[number];
+export type OpenPanel = 'filters' | 'path' | null;
+
+/** Steps offered by focus mode; 0 turns it off. */
+export const FOCUS_DEPTHS = [0, 1, 2, 3] as const;
+
+export interface PathEnds {
+  fromId: string | null;
+  toId: string | null;
+}
+
+export interface MapViewState {
+  layout: LayoutMode;
+  /** The open tool panel. Links carry it only as a path, which opens the path panel. */
+  panel: OpenPanel;
+  filters: Filters;
+  focusDepth: number;
+  pathEnds: PathEnds;
+}
+
+export const DEFAULT_VIEW: MapViewState = {
+  layout: 'constellation',
+  panel: null,
+  filters: NO_FILTERS,
+  focusDepth: 0,
+  pathEnds: { fromId: null, toId: null },
+};
+
+/** The filters written as lists, with the query parameter each is written under. */
+const LIST_PARAMS = [
+  ['eras', 'era'],
+  ['schools', 'school'],
+  ['fields', 'field'],
+  ['kinds', 'kind'],
+  ['relationTypes', 'relation'],
+] as const satisfies readonly (readonly [keyof Filters, string])[];
+
+const LIST_SEPARATOR = ',';
+
+/** The query naming how `view` differs from the default view; empty when it does not. */
+export function viewQuery(view: MapViewState): string {
+  const params: [string, string][] = [];
+  if (view.layout !== DEFAULT_VIEW.layout) params.push(['layout', view.layout]);
+  if (view.focusDepth !== DEFAULT_VIEW.focusDepth) params.push(['focus', String(view.focusDepth)]);
+  for (const [key, name] of LIST_PARAMS) {
+    const values: ReadonlySet<string> = view.filters[key];
+    if (values.size > 0) params.push([name, joinList([...values].sort())]);
+  }
+  if (view.filters.minimumCertainty !== NO_FILTERS.minimumCertainty) {
+    params.push(['certainty', view.filters.minimumCertainty]);
+  }
+  const { fromId, toId } = view.pathEnds;
+  if (view.panel === 'path' && fromId && toId) params.push(['path', joinList([fromId, toId])]);
+  return params.map(([name, value]) => `${name}=${value}`).join('&');
+}
+
+/**
+ * The view a link's query names, or null when it names none. Values that could
+ * not come from the app (an unknown layout, a field outside the vocabulary, a
+ * malformed ID) are dropped, leaving the default in their place.
+ */
+export function parseView(query: string): MapViewState | null {
+  if (query === '') return null;
+  const params = new URLSearchParams(query);
+  const list = (name: string) => (params.get(name) ?? '').split(LIST_SEPARATOR).filter(Boolean);
+  const path = list('path').filter(isId);
+  const hasPath = path.length === 2;
+  return {
+    layout: oneOf(LAYOUT_MODES, params.get('layout')) ?? DEFAULT_VIEW.layout,
+    panel: hasPath ? 'path' : DEFAULT_VIEW.panel,
+    focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
+    filters: {
+      eras: new Set(list('era').filter(isId)),
+      schools: new Set(list('school').filter(isId)),
+      fields: new Set(list('field').flatMap((field) => oneOf(FIELDS, field) ?? [])),
+      kinds: new Set(list('kind').flatMap((kind) => oneOf(THINKER_KINDS, kind) ?? [])),
+      relationTypes: new Set(list('relation').flatMap((type) => oneOf(RELATION_TYPES, type) ?? [])),
+      minimumCertainty: certaintyThreshold(params.get('certainty')) ?? NO_FILTERS.minimumCertainty,
+    },
+    pathEnds: hasPath ? { fromId: path[0]!, toId: path[1]! } : DEFAULT_VIEW.pathEnds,
+  };
+}
+
+/**
+ * `view` without the eras, schools and path ends the dataset lacks, so an old
+ * link to a renamed entry shows the map rather than an empty one.
+ */
+export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
+  const eras = new Set(graph.eras.map(({ id }) => id));
+  const schools = new Set(graph.schools.map(({ id }) => id));
+  const thinkers = new Set(graph.thinkers.map(({ id }) => id));
+  const { fromId, toId } = view.pathEnds;
+  const pathIsKnown =
+    fromId !== null && toId !== null && thinkers.has(fromId) && thinkers.has(toId);
+  const pathIsNamed = view.panel === 'path' && (fromId !== null || toId !== null);
+  return {
+    ...view,
+    filters: {
+      ...view.filters,
+      eras: new Set([...view.filters.eras].filter((id) => eras.has(id))),
+      schools: new Set([...view.filters.schools].filter((id) => schools.has(id))),
+    },
+    ...(pathIsNamed && !pathIsKnown
+      ? { panel: DEFAULT_VIEW.panel, pathEnds: DEFAULT_VIEW.pathEnds }
+      : {}),
+  };
+}
+
+function joinList(values: readonly string[]): string {
+  return values.map(encodeURIComponent).join(LIST_SEPARATOR);
+}
+
+function isId(value: string): boolean {
+  return ID_PATTERN.test(value);
+}
+
+function oneOf<T>(allowed: readonly T[], value: unknown): T | undefined {
+  return allowed.find((item) => item === value);
+}
+
+function certaintyThreshold(value: string | null): CertaintyThreshold | undefined {
+  return value !== null && Object.hasOwn(CERTAINTY_THRESHOLDS, value)
+    ? (value as CertaintyThreshold)
+    : undefined;
+}
