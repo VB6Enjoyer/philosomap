@@ -12,6 +12,12 @@ import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
+import {
+  ABOUT_PAGE_PATH,
+  INDEX_PAGE_PATH,
+  schoolPagePath,
+  thinkerPagePath,
+} from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
 
 export interface Site {
@@ -22,20 +28,10 @@ export interface Site {
 }
 
 const SITE_NAME = 'Philosomap';
-export const INDEX_PAGE_PATH = '/thinkers/';
-export const ABOUT_PAGE_PATH = '/about/';
 const MAP_DESCRIPTION =
   'An interactive map of human thought: who taught, influenced and criticized whom, from the Presocratics to today, with sources for every link.';
 const ABOUT_DESCRIPTION =
   'What Philosomap is, how to read the map, what its confidence levels mean and where its data comes from.';
-
-export function thinkerPagePath(id: string): string {
-  return `/thinkers/${id}/`;
-}
-
-export function schoolPagePath(id: string): string {
-  return `/schools/${id}/`;
-}
 
 /** Where `build:previews` writes each page's link-preview image. */
 export function thinkerPreviewPath(id: string): string {
