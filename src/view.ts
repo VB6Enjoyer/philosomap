@@ -1,6 +1,6 @@
 /**
  * The map view a link carries besides the selection: layout, sizing, filters,
- * focus depth, lineage generations and path, as a query after the route, e.g.
+ * focus depth, lineage generations, time slider year and path, as a query after the route, e.g.
  * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
  * differs from the default view is written, so plain links stay plain.
  */
@@ -41,6 +41,8 @@ export interface MapViewState {
   focusDepth: number;
   /** Generations the lineage layout shows each way. */
   generations: number;
+  /** The time slider's year, negative before the common era; null when the slider is closed. */
+  year: number | null;
   pathEnds: PathEnds;
 }
 
@@ -51,6 +53,7 @@ export const DEFAULT_VIEW: MapViewState = {
   filters: NO_FILTERS,
   focusDepth: 0,
   generations: 2,
+  year: null,
   pathEnds: { fromId: null, toId: null },
 };
 
@@ -72,6 +75,7 @@ export function viewQuery(view: MapViewState): string {
   if (view.sizing !== DEFAULT_VIEW.sizing) params.push(['size', view.sizing]);
   if (view.focusDepth !== DEFAULT_VIEW.focusDepth) params.push(['focus', String(view.focusDepth)]);
   if (view.generations !== DEFAULT_VIEW.generations) params.push(['gen', String(view.generations)]);
+  if (view.year !== null) params.push(['year', String(view.year)]);
   for (const [key, name] of LIST_PARAMS) {
     const values: ReadonlySet<string> = view.filters[key];
     if (values.size > 0) params.push([name, joinList([...values].sort())]);
@@ -101,6 +105,7 @@ export function parseView(query: string): MapViewState | null {
     panel: hasPath ? 'path' : DEFAULT_VIEW.panel,
     focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
     generations: oneOf(LINEAGE_GENERATIONS, Number(params.get('gen'))) ?? DEFAULT_VIEW.generations,
+    year: wholeNumber(params.get('year')) ?? DEFAULT_VIEW.year,
     filters: {
       eras: new Set(list('era').filter(isId)),
       schools: new Set(list('school').filter(isId)),
@@ -140,6 +145,12 @@ export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
 
 function joinList(values: readonly string[]): string {
   return values.map(encodeURIComponent).join(LIST_SEPARATOR);
+}
+
+function wholeNumber(value: string | null): number | undefined {
+  if (value === null || value.trim() === '') return undefined;
+  const number = Number(value);
+  return Number.isSafeInteger(number) ? number : undefined;
 }
 
 function isId(value: string): boolean {

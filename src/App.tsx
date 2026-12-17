@@ -7,6 +7,8 @@ import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { lineage } from './explore/lineage.ts';
+import { TimeBar } from './explore/TimeBar.tsx';
+import { bornBy, latestBorn } from './explore/yearSlider.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
@@ -21,6 +23,9 @@ import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
+
+/** How many of the most recently born thinkers the timeline keeps in view while the slider moves. */
+const TIMELINE_FOLLOW_COUNT = 6;
 
 type LoadState =
   | { status: 'loading' }
@@ -70,7 +75,7 @@ function MapView({ index }: { index: GraphIndex }) {
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const { layout, sizing, panel, filters, focusDepth, generations, pathEnds } = view;
+  const { layout, sizing, panel, filters, focusDepth, generations, year, pathEnds } = view;
   const updateView = (changes: Partial<MapViewState>) =>
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
@@ -90,9 +95,26 @@ function MapView({ index }: { index: GraphIndex }) {
     [shownLineage, birthYears],
   );
   const focusId = shownLayout !== 'lineage' && focusDepth > 0 ? shownThinker : null;
-  const visible = useMemo(
+  // Lineage and focus are worked out before the time slider applies, so the
+  // camera and the lineage's rows stay put while thinkers appear.
+  const arranged = useMemo(
     () => shownLineage ?? (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
     [shownLineage, filtered, focusId, focusDepth],
+  );
+  const visible = useMemo(
+    () => (year === null ? arranged : bornBy(arranged, birthYears, year)),
+    [arranged, birthYears, year],
+  );
+  // With the time slider open, the timeline looks at those born last by its year.
+  const shownTimeline = useMemo(
+    () =>
+      year === null
+        ? timeline
+        : {
+            ...timeline,
+            openingIds: latestBorn(visible.thinkers, birthYears, TIMELINE_FOLLOW_COUNT),
+          },
+    [timeline, year, visible, birthYears],
   );
   const sizes = useMemo(
     () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
@@ -103,8 +125,8 @@ function MapView({ index }: { index: GraphIndex }) {
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
   const frameIds = useMemo(
-    () => cameraTargets(path, shownLineage || focusId ? visible : null, selectedThinker),
-    [path, shownLineage, focusId, visible, selectedThinker],
+    () => cameraTargets(path, shownLineage || focusId ? arranged : null, selectedThinker),
+    [path, shownLineage, focusId, arranged, selectedThinker],
   );
 
   const selectThinker = useCallback(
@@ -120,7 +142,8 @@ function MapView({ index }: { index: GraphIndex }) {
   const drawerRef = useRef<HTMLElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
   const legendRef = useRef<HTMLDetailsElement>(null);
-  const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef], []);
+  const timeBarRef = useRef<HTMLElement>(null);
+  const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef, timeBarRef], []);
 
   return (
     <div className="app">
@@ -139,8 +162,9 @@ function MapView({ index }: { index: GraphIndex }) {
         }
         sizes={sizes}
         frameIds={frameIds}
-        timeline={shownLayout === 'timeline' ? timeline : null}
+        timeline={shownLayout === 'timeline' ? shownTimeline : null}
         lineage={lineageOf !== null}
+        year={year}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
@@ -155,6 +179,8 @@ function MapView({ index }: { index: GraphIndex }) {
         onLayoutChange={(next) => updateView({ layout: next })}
         sizing={sizing}
         onSizingChange={(next) => updateView({ sizing: next })}
+        timeShown={year !== null}
+        onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
         panel={panel}
         onPanelChange={openPanel}
         filters={filters}
@@ -170,6 +196,15 @@ function MapView({ index }: { index: GraphIndex }) {
         hiddenByZoom={hiddenByZoom}
       />
       <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />
+      {year !== null && (
+        <TimeBar
+          ref={timeBarRef}
+          year={year}
+          range={timeline.yearRange}
+          onYearChange={(next) => updateView({ year: next })}
+          onClose={() => updateView({ year: null })}
+        />
+      )}
       {selection && (
         <Drawer
           ref={drawerRef}

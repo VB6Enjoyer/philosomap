@@ -43,6 +43,9 @@ interface ControlsProps {
   onGenerationsChange: (generations: number) => void;
   sizing: NodeSizing;
   onSizingChange: (sizing: NodeSizing) => void;
+  /** Whether the time slider is open. */
+  timeShown: boolean;
+  onTimeToggle: () => void;
   panel: OpenPanel;
   onPanelChange: (panel: OpenPanel) => void;
   filters: Filters;
@@ -142,6 +145,14 @@ export function Controls(props: ControlsProps) {
           onClick={() => togglePanel('path')}
         >
           Path
+        </button>
+        <button
+          type="button"
+          className="tool-button"
+          aria-expanded={props.timeShown}
+          onClick={props.onTimeToggle}
+        >
+          Years
         </button>
         {props.layout === 'lineage' ? (
           <div className="segmented" role="group" aria-label="Generations shown each way">

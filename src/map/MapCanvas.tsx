@@ -59,6 +59,8 @@ interface MapCanvasProps {
   timeline: TimelineLayout | null;
   /** Whether the lineage layout is shown: like the timeline, its rows show every tier. */
   lineage: boolean;
+  /** The time slider's year, marked on the timeline's axis; null when the slider is closed. */
+  year: number | null;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
 }
@@ -149,6 +151,7 @@ export function MapCanvas({
   frameIds,
   timeline,
   lineage,
+  year,
   onHiddenByZoomChange,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -253,6 +256,16 @@ export function MapCanvas({
   }, [sigma, graph, positions, sizes, nodeScale, obstacleRefs]);
 
   useEffect(() => {
+    if (!sigma || !timeline || year === null) return;
+    // Follow the time slider: once its year leaves the screen, look at those born last by then.
+    const container = sigma.getContainer().getBoundingClientRect();
+    const area = visibleArea(container, obstacleRects(obstacleRefs));
+    const yearX = sigma.graphToViewport({ x: yearToX(year), y: 0 }).x;
+    if (yearX >= area.left && yearX <= area.left + area.width) return;
+    openAtScale(sigma, timeline.openingIds, obstacleRects(obstacleRefs));
+  }, [sigma, timeline, year, obstacleRefs]);
+
+  useEffect(() => {
     if (!sigma) return;
     // Rows leave room for every label at the zoom they open at, so nodes keep
     // their size when zooming.
@@ -266,7 +279,7 @@ export function MapCanvas({
   return (
     <>
       {/* Before the canvas, so gridlines and labels are drawn behind the nodes. */}
-      {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} />}
+      {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} year={year} />}
       <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
     </>
   );
@@ -559,8 +572,16 @@ function moveCamera(sigma: MapSigma, middle: Position, ratio: number, area: Rect
   );
 }
 
-/** Century gridlines and school lane labels that follow the camera. */
-function TimelineAxis({ sigma, timeline }: { sigma: MapSigma; timeline: TimelineLayout }) {
+/** Century gridlines, school lane labels and the time slider's year, following the camera. */
+function TimelineAxis({
+  sigma,
+  timeline,
+  year,
+}: {
+  sigma: MapSigma;
+  timeline: TimelineLayout;
+  year: number | null;
+}) {
   const [, redraw] = useState(0);
   useEffect(() => {
     const onRender = () => redraw((count) => count + 1);
@@ -587,6 +608,12 @@ function TimelineAxis({ sigma, timeline }: { sigma: MapSigma; timeline: Timeline
   );
   return (
     <div className="timeline-axis" aria-hidden="true">
+      {year !== null && (
+        <div
+          className="timeline-year"
+          style={{ left: sigma.graphToViewport({ x: yearToX(year), y: 0 }).x }}
+        />
+      )}
       {ticks
         .filter((tick) => shownYears.has(tick.year))
         .map(({ year, x }) => (

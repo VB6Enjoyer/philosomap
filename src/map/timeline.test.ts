@@ -7,6 +7,7 @@ import {
   estimatedBirthYear,
   timelineLayout,
   UNAFFILIATED_LANE,
+  xToYear,
   yearToX,
 } from './timeline.ts';
 
@@ -239,5 +240,11 @@ describe('spacedTicks', () => {
   it('returns the kept years in order along the axis', () => {
     const ticks = at([1, 100, 200, 300, 400, 500], 60);
     expect(spacedTicks(ticks, 50)).toEqual([1, 100, 200, 300, 400, 500]);
+  });
+});
+
+describe('xToYear', () => {
+  it('undoes yearToX', () => {
+    expect(xToYear(yearToX(-428))).toBeCloseTo(-428);
   });
 });

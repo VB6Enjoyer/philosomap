@@ -13,6 +13,7 @@ const NARROWED: MapViewState = viewWith({
   sizing: 'influence',
   focusDepth: 2,
   generations: 3,
+  year: -350,
   filters: {
     eras: new Set(['hellenistic', 'classical-greek']),
     schools: new Set(['stoicism']),
@@ -34,6 +35,10 @@ describe('viewQuery', () => {
 
   it('writes the lineage layout and its generations', () => {
     expect(viewQuery(viewWith({ layout: 'lineage', generations: 1 }))).toBe('layout=lineage&gen=1');
+  });
+
+  it('writes the year of the time slider, negative before the common era', () => {
+    expect(viewQuery(viewWith({ year: -350 }))).toBe('year=-350');
   });
 
   it('writes sizing by influence', () => {
@@ -86,6 +91,14 @@ describe('parseView', () => {
 
   it('falls back to the default for an unknown layout, sizing, focus depth or certainty', () => {
     expect(parseView('layout=spiral&size=huge&focus=9&gen=0&certainty=sure')).toEqual(DEFAULT_VIEW);
+  });
+
+  it('ignores a year that is not a whole number', () => {
+    expect(parseView('year=1650.5')).toEqual(DEFAULT_VIEW);
+  });
+
+  it('ignores an empty year', () => {
+    expect(parseView('year=')).toEqual(DEFAULT_VIEW);
   });
 
   it('drops filter values outside the vocabulary', () => {

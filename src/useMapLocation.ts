@@ -3,12 +3,14 @@ import type { Graph } from './data/schema.ts';
 import { parseLocation, toHash, type Selection } from './route.ts';
 import { DEFAULT_VIEW, keepKnownView, viewQuery, type MapViewState } from './view.ts';
 
+const ADDRESS_UPDATE_DELAY_MS = 250;
+
 interface MapLocationState {
   selection: Selection | null;
   /** Opens `selection` in the drawer as a new history entry, so back returns to the last one. */
   select: (selection: Selection | null) => void;
   view: MapViewState;
-  /** Changes the view in place: the URL follows, but no history entry is added. */
+  /** Changes the view in place: the URL follows once it settles, but no history entry is added. */
   setView: (update: (view: MapViewState) => MapViewState) => void;
 }
 
@@ -37,10 +39,15 @@ export function useMapLocation(graph: Graph): MapLocationState {
   }, [graph]);
 
   useEffect(() => {
-    const hash = toHash(selection, view);
-    if (!sameHash(window.location.hash, hash)) {
-      window.history.replaceState(window.history.state, '', hash);
-    }
+    // Waits for the view to settle: the time slider changes it many times a
+    // second, and browsers refuse to rewrite the address that often.
+    const timer = window.setTimeout(() => {
+      const hash = toHash(selection, view);
+      if (!sameHash(window.location.hash, hash)) {
+        window.history.replaceState(window.history.state, '', hash);
+      }
+    }, ADDRESS_UPDATE_DELAY_MS);
+    return () => window.clearTimeout(timer);
   }, [selection, view]);
 
   const select = useCallback((next: Selection | null) => {
