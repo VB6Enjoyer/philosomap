@@ -13,6 +13,7 @@ import {
   type Visible,
 } from './explore/filters.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
+import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
@@ -55,6 +56,9 @@ function MapView({ index }: { index: GraphIndex }) {
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
   const details = useDetails();
   const [selection, select] = useHashSelection();
+  useEffect(() => {
+    document.title = pageTitle(index, selection);
+  }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
   const [layout, setLayout] = useState<LayoutMode>('constellation');

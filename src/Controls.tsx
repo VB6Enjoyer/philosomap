@@ -59,6 +59,10 @@ export function Controls(props: ControlsProps) {
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
+        <nav className="site-links" aria-label="Pages">
+          <a href="/thinkers/">All thinkers</a>
+          <a href="/about/">About</a>
+        </nav>
       </header>
       <SearchBox
         index={index}
