@@ -10,6 +10,7 @@ function viewWith(overrides: Partial<MapViewState>): MapViewState {
 
 const NARROWED: MapViewState = viewWith({
   layout: 'timeline',
+  sizing: 'influence',
   focusDepth: 2,
   filters: {
     eras: new Set(['hellenistic', 'classical-greek']),
@@ -28,6 +29,10 @@ describe('viewQuery', () => {
 
   it('writes only what differs from the default view', () => {
     expect(viewQuery(viewWith({ layout: 'timeline' }))).toBe('layout=timeline');
+  });
+
+  it('writes sizing by influence', () => {
+    expect(viewQuery(viewWith({ sizing: 'influence' }))).toBe('size=influence');
   });
 
   it('writes the values of a filter sorted and comma-separated', () => {
@@ -74,8 +79,8 @@ describe('parseView', () => {
     expect(parseView('era=a-era%2Cb-era')?.filters.eras).toEqual(new Set(['a-era', 'b-era']));
   });
 
-  it('falls back to the default for an unknown layout, focus depth or certainty', () => {
-    expect(parseView('layout=spiral&focus=9&certainty=sure')).toEqual(DEFAULT_VIEW);
+  it('falls back to the default for an unknown layout, sizing, focus depth or certainty', () => {
+    expect(parseView('layout=spiral&size=huge&focus=9&certainty=sure')).toEqual(DEFAULT_VIEW);
   });
 
   it('drops filter values outside the vocabulary', () => {

@@ -1,11 +1,25 @@
 import type { Ref } from 'react';
 import type { Era } from './data/schema.ts';
 import { CONFIDENCE_LEGEND, RELATION_STYLES, eraColor } from './map/theme.ts';
+import type { NodeSizing } from './view.ts';
 
 const LINE_LENGTH = 28;
 
+const SIZE_MEANINGS: Record<NodeSizing, string> = {
+  rank: 'Larger circles are more canonical thinkers.',
+  influence: 'Larger circles taught or influenced more of the thinkers shown.',
+};
+
 /** Key to the map's colours and line styles. */
-export function Legend({ eras, ref }: { eras: Era[]; ref?: Ref<HTMLDetailsElement> }) {
+export function Legend({
+  eras,
+  sizing,
+  ref,
+}: {
+  eras: Era[];
+  sizing: NodeSizing;
+  ref?: Ref<HTMLDetailsElement>;
+}) {
   return (
     <details ref={ref} className="legend" open>
       <summary>Legend</summary>
@@ -27,6 +41,8 @@ export function Legend({ eras, ref }: { eras: Era[]; ref?: Ref<HTMLDetailsElemen
           </li>
         ))}
       </ul>
+      <h4>Size</h4>
+      <p className="legend-note">{SIZE_MEANINGS[sizing]}</p>
       <h4>Era</h4>
       <ul>
         {eras.map((era, position) => (

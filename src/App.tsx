@@ -11,6 +11,7 @@ import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
+import { influenceSizes } from './map/influence.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
 import { timelineLayout } from './map/timeline.ts';
@@ -63,7 +64,7 @@ function MapView({ index }: { index: GraphIndex }) {
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const { layout, panel, filters, focusDepth, pathEnds } = view;
+  const { layout, sizing, panel, filters, focusDepth, pathEnds } = view;
   const updateView = (changes: Partial<MapViewState>) =>
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
@@ -76,6 +77,10 @@ function MapView({ index }: { index: GraphIndex }) {
   const visible = useMemo(
     () => (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
     [filtered, focusId, focusDepth],
+  );
+  const sizes = useMemo(
+    () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
+    [sizing, visible],
   );
   const path = useMemo(() => {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
@@ -111,6 +116,7 @@ function MapView({ index }: { index: GraphIndex }) {
         visible={visible}
         path={path ?? null}
         positions={layout === 'timeline' ? timeline.positions : index.graph.positions}
+        sizes={sizes}
         frameIds={frameIds}
         timeline={layout === 'timeline' ? timeline : null}
         onHiddenByZoomChange={setHiddenByZoom}
@@ -121,6 +127,8 @@ function MapView({ index }: { index: GraphIndex }) {
         onSelect={select}
         layout={layout}
         onLayoutChange={(next) => updateView({ layout: next })}
+        sizing={sizing}
+        onSizingChange={(next) => updateView({ sizing: next })}
         panel={panel}
         onPanelChange={openPanel}
         filters={filters}
@@ -135,7 +143,7 @@ function MapView({ index }: { index: GraphIndex }) {
         narrowed={countActiveFilters(filters) > 0 || focusId !== null}
         hiddenByZoom={hiddenByZoom}
       />
-      <Legend ref={legendRef} eras={index.graph.eras} />
+      <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />
       {selection && (
         <Drawer
           ref={drawerRef}

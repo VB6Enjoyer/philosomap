@@ -6,11 +6,20 @@ import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import type { Selection } from './route.ts';
-import { FOCUS_DEPTHS, type LayoutMode, type OpenPanel } from './view.ts';
+import { FOCUS_DEPTHS, type LayoutMode, type NodeSizing, type OpenPanel } from './view.ts';
 
 const LAYOUTS: { mode: LayoutMode; label: string }[] = [
   { mode: 'constellation', label: 'Network' },
   { mode: 'timeline', label: 'Timeline' },
+];
+
+const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
+  { sizing: 'rank', label: 'Rank', description: 'Canonical thinkers largest' },
+  {
+    sizing: 'influence',
+    label: 'Influence',
+    description: 'By how many of the thinkers shown each taught or influenced',
+  },
 ];
 
 interface ControlsProps {
@@ -19,6 +28,8 @@ interface ControlsProps {
   onSelect: (selection: Selection) => void;
   layout: LayoutMode;
   onLayoutChange: (layout: LayoutMode) => void;
+  sizing: NodeSizing;
+  onSizingChange: (sizing: NodeSizing) => void;
   panel: OpenPanel;
   onPanelChange: (panel: OpenPanel) => void;
   filters: Filters;
@@ -73,6 +84,20 @@ export function Controls(props: ControlsProps) {
               type="button"
               aria-pressed={props.layout === mode}
               onClick={() => props.onLayoutChange(mode)}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <div className="segmented" role="group" aria-label="Circle size">
+          <span className="segmented-label">Size</span>
+          {SIZINGS.map(({ sizing, label, description }) => (
+            <button
+              key={sizing}
+              type="button"
+              title={description}
+              aria-pressed={props.sizing === sizing}
+              onClick={() => props.onSizingChange(sizing)}
             >
               {label}
             </button>

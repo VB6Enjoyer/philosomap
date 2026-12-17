@@ -51,6 +51,8 @@ interface MapCanvasProps {
   path: PathStep[] | null;
   /** Where every node should be; changing it animates the nodes there. */
   positions: Record<string, Position>;
+  /** Radius for each node in place of its tier's, or null for tier sizes; changes are animated. */
+  sizes: Readonly<Record<string, number>> | null;
   /** Nodes the camera should fit whenever this list changes; empty leaves the camera alone. */
   frameIds: readonly string[];
   /** Draws the year axis and lane labels when the timeline layout is shown. */
@@ -141,6 +143,7 @@ export function MapCanvas({
   visible,
   path,
   positions,
+  sizes,
   frameIds,
   timeline,
   onHiddenByZoomChange,
@@ -222,25 +225,29 @@ export function MapCanvas({
     const targets: Record<string, { x: number; y: number; size: number }> = {};
     graph.forEachNode((id, attributes) => {
       const target = positions[id];
-      if (target) targets[id] = { ...target, size: attributes.baseSize * nodeScale };
+      const size = (sizes?.[id] ?? attributes.baseSize) * nodeScale;
+      if (target) targets[id] = { ...target, size };
     });
-    const settled = graph.everyNode((id, attributes) => {
+    const moves = graph.someNode((id, attributes) => {
       const target = targets[id];
-      return (
-        !target ||
-        (target.x === attributes.x && target.y === attributes.y && target.size === attributes.size)
-      );
+      return target !== undefined && (target.x !== attributes.x || target.y !== attributes.y);
     });
-    if (settled) return;
+    const resizes = graph.someNode((id, attributes) => {
+      const target = targets[id];
+      return target !== undefined && target.size !== attributes.size;
+    });
+    if (!moves && !resizes) return;
     return animateNodes(graph, targets, { duration: LAYOUT_ANIMATION_MS }, () => {
       // Process the final positions now, so the camera fits where nodes ended up.
       sigma.refresh();
+      // Only resized: the camera stays where the reader left it.
+      if (!moves) return;
       if (frameIdsRef.current.length > 0) frameRef.current(sigma);
       else if (openingIdsRef.current.length > 0) {
         openAtScale(sigma, openingIdsRef.current, obstacleRects(obstacleRefs));
       } else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
     });
-  }, [sigma, graph, positions, nodeScale, obstacleRefs]);
+  }, [sigma, graph, positions, sizes, nodeScale, obstacleRefs]);
 
   useEffect(() => {
     if (!sigma) return;
