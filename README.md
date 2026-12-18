@@ -30,7 +30,7 @@ npm run dev
 
 ## Adding thinkers
 
-The dataset lives in `data/` as one YAML file per thinker and per school. See
+The dataset lives in `data/` as one YAML file per thinker, school and concept. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for the format and the sourcing rules.
 
 ## License

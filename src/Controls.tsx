@@ -47,6 +47,11 @@ interface ControlsProps {
   onGenerationsChange: (generations: number) => void;
   sizing: NodeSizing;
   onSizingChange: (sizing: NodeSizing) => void;
+  /** Whether concepts are drawn among the thinkers. */
+  conceptsShown: boolean;
+  onConceptsToggle: () => void;
+  /** Concepts are on, but the layout shown leaves them out. */
+  conceptsLeftOut: boolean;
   /** Whether the time slider is open. */
   timeShown: boolean;
   onTimeToggle: () => void;
@@ -89,6 +94,7 @@ export function Controls(props: ControlsProps) {
         <h1>Philosomap</h1>
         <p>
           {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
+          {index.graph.concepts.length > 0 && ` · ${index.graph.concepts.length} concepts`}
         </p>
         {props.lineageName && (
           <p className="zoom-hint">
@@ -101,6 +107,9 @@ export function Controls(props: ControlsProps) {
             {props.unplacedCount === 1 ? 'is' : 'are'} left out
           </p>
         )}
+        {props.conceptsLeftOut && (
+          <p className="zoom-hint">Concepts show on the network and the timeline</p>
+        )}
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
@@ -111,8 +120,8 @@ export function Controls(props: ControlsProps) {
       </header>
       <SearchBox
         index={index}
-        label="Search thinkers and schools"
-        placeholder="Search thinkers and schools…"
+        label="Search thinkers, schools and concepts"
+        placeholder="Search thinkers, schools and concepts…"
         onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
       />
       <div className="toolbar" role="toolbar" aria-label="Map tools">
@@ -171,6 +180,15 @@ export function Controls(props: ControlsProps) {
           onClick={props.onTimeToggle}
         >
           Years
+        </button>
+        <button
+          type="button"
+          className="tool-button"
+          title="Ideas such as natural law, drawn as squares among the thinkers linked to them"
+          aria-pressed={props.conceptsShown}
+          onClick={props.onConceptsToggle}
+        >
+          Concepts
         </button>
         <button
           type="button"

@@ -1,7 +1,7 @@
 /** Colours and sizes shared by the map and its legend. */
-import type { RelationType } from '../data/schema.ts';
+import type { ConceptRole, RelationType } from '../data/schema.ts';
 
-export { nodeSize } from '../data/nodeSize.ts';
+export { CONCEPT_NODE_SIZE, nodeSize } from '../data/nodeSize.ts';
 
 export const BACKGROUND_COLOR = '#0e1117';
 export const LABEL_COLOR = '#e8e6e1';
@@ -44,6 +44,16 @@ export const RELATION_STYLES: Record<RelationType, { color: string; label: strin
   critiqued: { color: '#e0605a', label: 'Critic → criticized' },
   collaborated: { color: '#5fc28a', label: 'Collaborated' },
   debated: { color: '#c98be0', label: 'Debated' },
+};
+
+/** Concepts are squares in parchment, apart from the era colours of thinkers. */
+export const CONCEPT_COLOR = '#d8ccb0';
+
+/** Links between thinkers and concepts, by the thinker's part in the concept. */
+export const CONCEPT_ROLE_STYLES: Record<ConceptRole, { color: string; label: string }> = {
+  originated: { color: '#efe3c4', label: 'Originated' },
+  developed: { color: '#9d937d', label: 'Developed' },
+  critiqued: { color: '#e0605a', label: 'Criticized' },
 };
 
 /**

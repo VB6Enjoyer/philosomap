@@ -32,6 +32,8 @@ export interface TimelineLayout {
 }
 
 export const UNAFFILIATED_LANE = 'unaffiliated';
+/** The band of concepts above the lanes of thinkers. */
+export const CONCEPT_LANE = 'concepts';
 
 /**
  * x = -X_SCALE × ln(REFERENCE_YEAR − year): every year gets less room the
@@ -148,6 +150,40 @@ export function timelineLayout(graph: Graph): TimelineLayout {
     lanes: timelineLanes,
     yearRange: { first: Math.min(...allYears), last: Math.max(...allYears) },
     openingIds: (inNewLanes.length > 0 ? inNewLanes : latest).map((thinker) => thinker.id).sort(),
+  };
+}
+
+/**
+ * Places concepts in a band above the lanes of thinkers, each at the year it
+ * arose, on as many rows as keep their names apart.
+ */
+export function conceptBand(concepts: readonly { id: string; name: string; year: number }[]): {
+  positions: Record<string, Position>;
+  lane: TimelineLane | null;
+} {
+  if (concepts.length === 0) return { positions: {}, lane: null };
+  const rows = packRows(
+    concepts.map(({ id, name, year }) => ({
+      id,
+      year,
+      room: NODE_ROOM + LABEL_ROOM_PER_CHARACTER * name.length,
+    })),
+  );
+  // The lanes of thinkers start at 0 and go down; the band starts a lane gap above.
+  const rowY = (row: number) => LANE_GAP + (row + 1) * ROW_HEIGHT;
+  const positions: Record<string, Position> = {};
+  for (const { id, year } of concepts) {
+    positions[id] = { x: round(yearToX(year)), y: rowY(rows.get(id) ?? 0) };
+  }
+  const rowCount = Math.max(...rows.values()) + 1;
+  return {
+    positions,
+    lane: {
+      id: CONCEPT_LANE,
+      label: 'Concepts',
+      y: (rowY(0) + rowY(rowCount - 1)) / 2,
+      startX: round(yearToX(Math.min(...concepts.map(({ year }) => year)))),
+    },
   };
 }
 

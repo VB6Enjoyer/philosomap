@@ -252,6 +252,9 @@ Done:
   and the drawer's text moved to `details.json`, loaded once the map is up.
 - Text pages for every thinker and school, an index and an About page, readable without the map.
 - Link-preview images for every page, drawn at build time.
+- **Concept nodes:** ideas such as natural law or spontaneous order, drawn as squares among the
+  thinkers who originated, developed or criticized them, behind a Concepts toggle; each link is
+  sourced like a relation.
 
 Still to do:
 
@@ -261,8 +264,6 @@ Still to do:
 
 ### Later ideas (not planned yet)
 
-- **Concept nodes:** ideas such as "natural law" or "spontaneous order" as nodes that thinkers link
-  to, giving a second map of ideas over the map of people.
 - A web form for suggesting thinkers and edges that opens a PR.
 
 ---

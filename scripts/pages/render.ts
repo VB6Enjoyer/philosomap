@@ -1,12 +1,17 @@
 /**
- * Static HTML pages: one per thinker and per school, an index of them all and
+ * Static HTML pages: one per thinker, school and concept, an index of them all and
  * an About page. They carry the drawer's text as plain HTML, so screen readers,
  * search engines and link previews can read it without running the map. Each
- * page links to the same thinker or school on the map.
+ * page links to the same thinker, school or concept on the map.
  *
  * Every piece of data goes through `escapeMarkup`; the About text is ours and is
  * inserted as written.
  */
+import {
+  groupConceptLinks,
+  groupThinkerConcepts,
+  type ConceptLinkGroup,
+} from '../../src/details/conceptLinks.ts';
 import { groupRelations } from '../../src/details/relations.ts';
 import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
@@ -15,6 +20,7 @@ import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
   INDEX_PAGE_PATH,
+  conceptPagePath,
   schoolPagePath,
   thinkerPagePath,
 } from '../../src/textPages.ts';
@@ -40,6 +46,10 @@ export function thinkerPreviewPath(id: string): string {
 
 export function schoolPreviewPath(id: string): string {
   return `/previews/schools/${id}.png`;
+}
+
+export function conceptPreviewPath(id: string): string {
+  return `/previews/concepts/${id}.png`;
 }
 
 /** The preview image of the index, the About page and the map itself. */
@@ -117,7 +127,7 @@ ${portrait}<h1>${escapeMarkup(thinker.name)}</h1>
 ${thinker.native_name ? `<p class="native-name">${escapeMarkup(thinker.native_name)}</p>\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${keyIdeas}${works}${relations(site, id)}</article>`,
+${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(graph.conceptLinks, id))}</article>`,
   });
 }
 
@@ -148,7 +158,29 @@ ${members.length > 0 ? section('Members', `<ul class="columns">${members.map((me
   });
 }
 
-/** Every thinker by era, from the earliest born, then every school. */
+/** The page of one concept: its summary and the thinkers who originated, developed or criticized it. */
+export function renderConceptPage(site: Site, id: string): string {
+  const { graph, details } = site;
+  const concept = graph.concepts.find((candidate) => candidate.id === id);
+  const text = details.concepts[id];
+  if (!concept || !text) throw new Error(`No concept "${id}" to write a page for`);
+
+  return layout(site, {
+    path: conceptPagePath(id),
+    image: conceptPreviewPath(id),
+    title: concept.name,
+    description: text.summary,
+    type: 'article',
+    main: `<article>
+<p class="eyebrow">Concept</p>
+<h1>${escapeMarkup(concept.name)}</h1>
+${concept.alt_names.length > 0 ? `<p class="native-name">Also ${escapeMarkup(concept.alt_names.join(', '))}</p>\n` : ''}${mapLink('concept', concept.id, concept.name)}
+<p class="summary">${escapeMarkup(text.summary)}</p>
+${conceptLinks(site, 'Thinkers', groupConceptLinks(graph.conceptLinks, id))}</article>`,
+  });
+}
+
+/** Every thinker by era, from the earliest born, then every school and concept. */
 export function renderIndexPage(site: Site): string {
   const { graph } = site;
   const eras = graph.eras
@@ -162,6 +194,7 @@ export function renderIndexPage(site: Site): string {
     }))
     .filter(({ thinkers }) => thinkers.length > 0);
   const schools = [...graph.schools].sort((left, right) => compareNames(left.name, right.name));
+  const concepts = [...graph.concepts].sort((left, right) => compareNames(left.name, right.name));
 
   return layout(site, {
     path: INDEX_PAGE_PATH,
@@ -185,7 +218,7 @@ ${eras
   )
   .join(
     '',
-  )}${section('Schools', `<ul class="columns">${schools.map((school) => `<li>${entityLink(graph, school.id)}</li>`).join('')}</ul>`)}`,
+  )}${section('Schools', `<ul class="columns">${schools.map((school) => `<li>${entityLink(graph, school.id)}</li>`).join('')}</ul>`)}${concepts.length > 0 ? section('Concepts', `<ul class="columns">${concepts.map((concept) => `<li>${entityLink(graph, concept.id)}</li>`).join('')}</ul>`) : ''}`,
   });
 }
 
@@ -213,6 +246,32 @@ function relations({ graph, details }: Site, id: string): string {
             .map(({ otherId, edge }) => {
               const text = details.edges[edge.id];
               return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[edge.confidence].label}</span>${
+                text
+                  ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
+                  : ''
+              }</li>`;
+            })
+            .join('')}</ul>`,
+      )
+      .join(''),
+  );
+}
+
+function conceptLinks(
+  { graph, details }: Site,
+  heading: string,
+  groups: ConceptLinkGroup[],
+): string {
+  if (groups.length === 0) return '';
+  return section(
+    heading,
+    groups
+      .map(
+        (group) =>
+          `<h3>${escapeMarkup(group.label)}</h3><ul class="relations">${group.entries
+            .map(({ otherId, link }) => {
+              const text = details.conceptLinks[link.id];
+              return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[link.confidence].label}</span>${
                 text
                   ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
                   : ''
@@ -318,12 +377,14 @@ function mapLink(kind: EntityKind, id: string, name: string): string {
   return `<p><a class="map-link" href="/${toHash({ kind, id })}">See ${escapeMarkup(name)} on the map</a></p>`;
 }
 
-/** A link to a thinker's or school's page; plain text if the ID is unknown. */
+/** A link to a thinker's, school's or concept's page; plain text if the ID is unknown. */
 function entityLink(graph: Graph, id: string): string {
   const thinker = graph.thinkers.find((candidate) => candidate.id === id);
   if (thinker) return `<a href="${thinkerPagePath(id)}">${escapeMarkup(thinker.name)}</a>`;
   const school = graph.schools.find((candidate) => candidate.id === id);
   if (school) return `<a href="${schoolPagePath(id)}">${escapeMarkup(school.name)}</a>`;
+  const concept = graph.concepts.find((candidate) => candidate.id === id);
+  if (concept) return `<a href="${conceptPagePath(id)}">${escapeMarkup(concept.name)}</a>`;
   return escapeMarkup(id);
 }
 

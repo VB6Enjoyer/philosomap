@@ -3,6 +3,8 @@ import type { MapThinker } from '../data/schema.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { portraitUrl } from '../map/portrait.ts';
 import { eraColor } from '../map/theme.ts';
+import { ConceptLinkList } from './ConceptLinkList.tsx';
+import { groupThinkerConcepts } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
@@ -105,6 +107,13 @@ export function ThinkerDetails({ index, thinker, details }: ThinkerDetailsProps)
       )}
 
       <RelationList index={index} entityId={thinker.id} details={details} />
+
+      <ConceptLinkList
+        index={index}
+        title="Concepts"
+        groups={groupThinkerConcepts(index.graph.conceptLinks, thinker.id)}
+        details={details}
+      />
 
       {thinker.image && <PortraitCredit image={thinker.image} />}
     </article>

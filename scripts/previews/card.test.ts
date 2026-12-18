@@ -1,8 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
-import { makeDataset, makeSchool, makeThinker } from '../../src/data/testing/factories.ts';
-import { ERA_COLORS } from '../../src/map/theme.ts';
-import { cardSvg, schoolCard, siteCard, thinkerCard, wrapLines } from './card.ts';
+import {
+  makeConcept,
+  makeDataset,
+  makeSchool,
+  makeThinker,
+} from '../../src/data/testing/factories.ts';
+import { CONCEPT_COLOR, ERA_COLORS } from '../../src/map/theme.ts';
+import { cardSvg, conceptCard, schoolCard, siteCard, thinkerCard, wrapLines } from './card.ts';
 
 const dataset = makeDataset({
   thinkers: [
@@ -15,6 +20,12 @@ const dataset = makeDataset({
     }),
   ],
   schools: [makeSchool('stoicism', { name: 'Stoicism', summary: 'Virtue is the only good.' })],
+  concepts: [
+    makeConcept('cosmopolitanism', ['zeno'], {
+      name: 'Cosmopolitanism',
+      summary: 'Every person is a citizen of the world.',
+    }),
+  ],
 });
 const site = { graph: compileGraph(dataset), details: compileDetails(dataset) };
 
@@ -58,6 +69,18 @@ describe('schoolCard', () => {
       title: 'Stoicism',
       meta: 'School · Classical Greek',
       text: 'Virtue is the only good.',
+    });
+  });
+});
+
+describe('conceptCard', () => {
+  it('shows the concept\u2019s name, its thinkers and summary in the concept colour', () => {
+    expect(conceptCard(site, 'cosmopolitanism')).toEqual({
+      title: 'Cosmopolitanism',
+      meta: 'Concept · Zeno of Citium',
+      text: 'Every person is a citizen of the world.',
+      badge: 'C',
+      color: CONCEPT_COLOR,
     });
   });
 });

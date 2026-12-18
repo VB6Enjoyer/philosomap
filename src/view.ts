@@ -1,6 +1,7 @@
 /**
- * The map view a link carries besides the selection: layout, sizing, filters,
- * focus depth, lineage generations, time slider year, path and guided tour step, as a query after the route, e.g.
+ * The map view a link carries besides the selection: layout, sizing, concepts,
+ * filters, focus depth, lineage generations, time slider year, path and guided
+ * tour step, as a query after the route, e.g.
  * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
  * differs from the default view is written, so plain links stay plain.
  */
@@ -41,6 +42,8 @@ export interface TourPosition {
 export interface MapViewState {
   layout: LayoutMode;
   sizing: NodeSizing;
+  /** Whether concepts are drawn among the thinkers. */
+  concepts: boolean;
   /** The open tool panel. Links carry it only as a path or a tour, which open their panels. */
   panel: OpenPanel;
   filters: Filters;
@@ -57,6 +60,7 @@ export interface MapViewState {
 export const DEFAULT_VIEW: MapViewState = {
   layout: 'constellation',
   sizing: 'rank',
+  concepts: false,
   panel: null,
   filters: NO_FILTERS,
   focusDepth: 0,
@@ -76,12 +80,15 @@ const LIST_PARAMS = [
 ] as const satisfies readonly (readonly [keyof Filters, string])[];
 
 const LIST_SEPARATOR = ',';
+/** The value of `concepts` in a link that shows them. */
+const CONCEPTS_SHOWN = 'on';
 
 /** The query naming how `view` differs from the default view; empty when it does not. */
 export function viewQuery(view: MapViewState): string {
   const params: [string, string][] = [];
   if (view.layout !== DEFAULT_VIEW.layout) params.push(['layout', view.layout]);
   if (view.sizing !== DEFAULT_VIEW.sizing) params.push(['size', view.sizing]);
+  if (view.concepts) params.push(['concepts', CONCEPTS_SHOWN]);
   if (view.focusDepth !== DEFAULT_VIEW.focusDepth) params.push(['focus', String(view.focusDepth)]);
   if (view.generations !== DEFAULT_VIEW.generations) params.push(['gen', String(view.generations)]);
   if (view.year !== null) params.push(['year', String(view.year)]);
@@ -114,6 +121,7 @@ export function parseView(query: string): MapViewState | null {
   return {
     layout: oneOf(LAYOUT_MODES, params.get('layout')) ?? DEFAULT_VIEW.layout,
     sizing: oneOf(NODE_SIZINGS, params.get('size')) ?? DEFAULT_VIEW.sizing,
+    concepts: params.get('concepts') === CONCEPTS_SHOWN,
     panel: hasPath ? 'path' : tour ? 'tours' : DEFAULT_VIEW.panel,
     focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
     generations: oneOf(LINEAGE_GENERATIONS, Number(params.get('gen'))) ?? DEFAULT_VIEW.generations,

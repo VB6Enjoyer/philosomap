@@ -1,5 +1,5 @@
 import { layerImage } from '@sigma/node-image';
-import { useEffect, useRef, useState, type RefObject } from 'react';
+import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import type { Attributes } from 'graphology-types';
 import Sigma, { DEFAULT_STYLES } from 'sigma';
 import type { PrimitivesDeclaration } from 'sigma/types';
@@ -10,9 +10,11 @@ import {
   pathCurved,
   pathLine,
   sdfCircle,
+  sdfSquare,
 } from 'sigma/rendering';
 import { animateNodes } from 'sigma/utils';
 import type { Position } from '../data/schema.ts';
+import type { ConceptOverlay } from '../explore/concepts.ts';
 import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
@@ -52,6 +54,8 @@ interface MapCanvasProps {
   obstacleRefs: readonly RefObject<HTMLElement | null>[];
   /** Thinkers and relations to draw; the rest are hidden. */
   visible: Visible;
+  /** Concepts to draw among the thinkers, with their links; null for none. */
+  concepts: ConceptOverlay | null;
   /** A chain of relations to light up instead of the selection's neighbourhood. */
   path: PathStep[] | null;
   /** Where every node should be; changing it animates the nodes there. */
@@ -76,6 +80,8 @@ interface MapCanvasProps {
   onHiddenByZoomChange: (count: number) => void;
 }
 
+/** Rounding of a concept square's corners, as a share of its half-width. */
+const CONCEPT_CORNER_RADIUS = 0.12;
 const ARROW = extremityArrow();
 const CURVED = pathCurved();
 const LINE = pathLine();
@@ -84,7 +90,8 @@ const PRIMITIVES = {
   // Layers read display data, not graph attributes: custom values must be
   // declared as variables here and bound to attributes in the styles below.
   nodes: {
-    shapes: [sdfCircle()],
+    // Thinkers are circles; concepts, squares with softened corners.
+    shapes: [sdfCircle(), sdfSquare({ cornerRadius: CONCEPT_CORNER_RADIUS })],
     layers: [layerFill(), layerImage({ drawingMode: 'image' })],
     variables: { image: { type: 'string' as const, default: '' } },
   },
@@ -169,6 +176,7 @@ export function MapCanvas({
   onSelect,
   obstacleRefs,
   visible,
+  concepts,
   path,
   positions,
   sizes,
@@ -195,13 +203,21 @@ export function MapCanvas({
   // Which thinkers and labels to draw depends on the camera, so it is redone after every render.
   const updateDetailRef = useRef(() => {});
   const hiddenCountRef = useRef<number | null>(null);
+  const drawn = useMemo(() => drawnOf(visible, concepts), [visible, concepts]);
   const drawsRows = timeline !== null || lineage;
   // Rows and the geography layout open at a scale with room for every label,
   // so their nodes keep their size when zooming and each may have a label.
   const keepsNodeSize = drawsRows || geography;
   updateDetailRef.current = () => {
     if (!sigma) return;
-    const hiddenCount = updateDetail(sigma, graph, visible, drawsRows, keepsNodeSize);
+    const hiddenCount = updateDetail(
+      sigma,
+      graph,
+      drawn,
+      visible.thinkers.size,
+      drawsRows,
+      keepsNodeSize,
+    );
     if (hiddenCount === hiddenCountRef.current) return;
     hiddenCountRef.current = hiddenCount;
     onHiddenByZoomChange(hiddenCount);
@@ -253,11 +269,11 @@ export function MapCanvas({
 
   useEffect(() => {
     if (!sigma) return;
-    hideAllBut(sigma, graph, visible);
+    hideAllBut(sigma, graph, drawn);
     highlightRef.current = () =>
-      highlight(sigma, graph, visible, hoveredRef.current, path, selectedId);
+      highlight(sigma, graph, drawn, hoveredRef.current, path, selectedId);
     highlightRef.current();
-  }, [sigma, graph, visible, path, selectedId]);
+  }, [sigma, graph, drawn, path, selectedId]);
 
   const frameKey = frameIds.join(' ');
   useEffect(() => {
@@ -315,7 +331,7 @@ export function MapCanvas({
 
   useEffect(() => {
     updateDetailRef.current();
-  }, [sigma, graph, visible, drawsRows, keepsNodeSize, path, selectedId]);
+  }, [sigma, graph, drawn, visible, drawsRows, keepsNodeSize, path, selectedId]);
 
   return (
     <>
@@ -349,6 +365,7 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
         DEFAULT_STYLES.nodes,
         {
           image: { attribute: 'image' },
+          shape: { attribute: 'shape' },
           labelColor: LABEL_COLOR,
           labelFont: NODE_LABEL_FONT_FAMILY,
           labelSize: NODE_LABEL_SIZE,
@@ -391,18 +408,20 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
  * that fit without overlapping. Row layouts (timeline, lineage) show every
  * tier. Where nodes keep their size, small ones may have labels too.
  *
+ * @param thinkerCount How many thinkers are drawn: how crowded the map is, concepts aside.
  * @returns How many visible thinkers the zoom leaves out.
  */
 function updateDetail(
   sigma: MapSigma,
   graph: MapGraph,
-  visible: Visible,
+  drawn: Drawn,
+  thinkerCount: number,
   drawsRows: boolean,
   keepsNodeSize: boolean,
 ): number {
   const maxTier = drawsRows
     ? Number.POSITIVE_INFINITY
-    : maxTierShown(sigma.getCamera().ratio, visible.thinkers.size);
+    : maxTierShown(sigma.getCamera().ratio, thinkerCount);
   const zoomHidden = hiddenByZoom(
     graph.mapNodes((id, attributes) => ({ id, tier: attributes.tier })),
     maxTier,
@@ -416,13 +435,13 @@ function updateDetail(
     ),
   );
 
-  const drawn: LabelledNode[] = [];
+  const onScreen: LabelledNode[] = [];
   graph.forEachNode((id, attributes) => {
-    if (!visible.thinkers.has(id) || zoomHidden.has(id)) return;
+    if (!drawn.nodes.has(id) || zoomHidden.has(id)) return;
     const data = sigma.getNodeDisplayData(id);
     if (!data) return;
     const { x, y } = sigma.framedGraphToViewport(data);
-    drawn.push({
+    onScreen.push({
       id,
       label: attributes.label,
       tier: attributes.tier,
@@ -431,14 +450,14 @@ function updateDetail(
       radius: sigma.scaleSize(data.size),
     });
   });
-  const labelled = chooseNodeLabels(drawn, {
+  const labelled = chooseNodeLabels(onScreen, {
     minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
     viewport: sigma.getDimensions(),
   });
   syncNodeState(sigma, graph.nodes(), 'hasLabelRoom', labelled);
 
   let hiddenCount = 0;
-  for (const id of visible.thinkers) if (zoomHidden.has(id)) hiddenCount++;
+  for (const id of drawn.nodes) if (zoomHidden.has(id)) hiddenCount++;
   return hiddenCount;
 }
 
@@ -477,12 +496,33 @@ function syncEdgeState(sigma: MapSigma, edges: readonly string[], hidden: readon
   if (turnOff.length > 0) sigma.setEdgesState(turnOff, { isZoomHidden: false });
 }
 
-function hideAllBut(sigma: MapSigma, graph: MapGraph, visible: Visible): void {
-  const visibleEdges = new Set(visible.edges.map((edge) => edge.id));
+/** What the map draws: the visible thinkers and relations, and any concepts shown among them. */
+interface Drawn {
+  nodes: ReadonlySet<string>;
+  edges: readonly { id: string; source: string; target: string }[];
+}
+
+function drawnOf(visible: Visible, concepts: ConceptOverlay | null): Drawn {
+  if (!concepts) return { nodes: visible.thinkers, edges: visible.edges };
+  return {
+    nodes: new Set([...visible.thinkers, ...concepts.concepts]),
+    edges: [
+      ...visible.edges,
+      ...concepts.links.map(({ id, thinker, concept }) => ({
+        id,
+        source: thinker,
+        target: concept,
+      })),
+    ],
+  };
+}
+
+function hideAllBut(sigma: MapSigma, graph: MapGraph, drawn: Drawn): void {
+  const visibleEdges = new Set(drawn.edges.map((edge) => edge.id));
   sigma.setNodesState(graph.nodes(), { isHidden: false });
   sigma.setEdgesState(graph.edges(), { isHidden: false });
   sigma.setNodesState(
-    graph.filterNodes((id) => !visible.thinkers.has(id)),
+    graph.filterNodes((id) => !drawn.nodes.has(id)),
     { isHidden: true },
   );
   sigma.setEdgesState(
@@ -492,14 +532,14 @@ function hideAllBut(sigma: MapSigma, graph: MapGraph, visible: Visible): void {
 }
 
 /**
- * Lights up, in order of precedence: the hovered thinker's neighbourhood, the
- * path, or the selected thinker's neighbourhood. Everything else is dimmed.
- * Only visible relations count.
+ * Lights up, in order of precedence: the hovered node's neighbourhood, the
+ * path, or the selected thinker's or concept's neighbourhood. Everything else is
+ * dimmed. Only the relations and concept links drawn count.
  */
 function highlight(
   sigma: MapSigma,
   graph: MapGraph,
-  visible: Visible,
+  drawn: Drawn,
   hoveredId: string | null,
   path: PathStep[] | null,
   selectedId: string | null,
@@ -507,9 +547,9 @@ function highlight(
   const litNodes = new Set<string>();
   const litEdges = new Set<string>();
   const lightNeighbourhood = (id: string) => {
-    if (!visible.thinkers.has(id)) return;
+    if (!drawn.nodes.has(id)) return;
     litNodes.add(id);
-    for (const edge of visible.edges) {
+    for (const edge of drawn.edges) {
       if (edge.source !== id && edge.target !== id) continue;
       litEdges.add(edge.id);
       litNodes.add(edge.source).add(edge.target);

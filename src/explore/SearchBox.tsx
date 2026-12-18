@@ -93,6 +93,7 @@ export function SearchBox({
               <span>{result.name}</span>
               {result.matchedAlias && <span className="search-alias">{result.matchedAlias}</span>}
               {result.kind === 'school' && <span className="search-kind">School</span>}
+              {result.kind === 'concept' && <span className="search-kind">Concept</span>}
             </li>
           ))}
         </ul>

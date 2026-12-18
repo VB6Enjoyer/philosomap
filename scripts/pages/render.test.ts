@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
 import {
+  makeConcept,
   makeDataset,
   makeRelation,
   makeSchool,
@@ -10,6 +11,7 @@ import type { Dataset } from '../../src/data/schema.ts';
 import {
   mapPreviewTags,
   renderAboutPage,
+  renderConceptPage,
   renderIndexPage,
   renderSchoolPage,
   renderThinkerPage,
@@ -52,6 +54,21 @@ const site = siteOf(
       makeThinker('confucius', { name: 'Confucius', eras: ['classical-chinese'] }),
     ],
     schools: [makeSchool('academy', { name: 'Platonic Academy', summary: 'Founded by Plato.' })],
+    concepts: [
+      makeConcept('forms', [], {
+        name: 'Theory of Forms',
+        summary: 'Things we see copy unchanging Forms.',
+        thinkers: [
+          {
+            thinker: 'plato',
+            role: 'originated',
+            confidence: 'documented',
+            note: 'Set out the Forms in the Republic.',
+            sources: ['Republic 514a'],
+          },
+        ],
+      }),
+    ],
   }),
 );
 
@@ -122,6 +139,42 @@ describe('renderSchoolPage', () => {
   });
 });
 
+describe('renderConceptPage', () => {
+  const page = renderConceptPage(site, 'forms');
+
+  it('titles the page with the concept and gives its summary', () => {
+    expect(page).toContain('<title>Theory of Forms · Philosomap</title>');
+    expect(page).toContain('Things we see copy unchanging Forms.');
+  });
+
+  it('lists its thinkers by role, each linking to their page, with the note and sources', () => {
+    expect(page).toContain('Originated by');
+    expect(page).toContain('<a href="/thinkers/plato/">Plato</a>');
+    expect(page).toContain('Set out the Forms in the Republic.');
+    expect(page).toContain('Republic 514a');
+  });
+
+  it('links to the concept on the map and gives link previews its card', () => {
+    expect(page).toContain('href="/#/concept/forms"');
+    expect(page).toContain(
+      '<meta property="og:image" content="https://example.org/previews/concepts/forms.png">',
+    );
+  });
+
+  it('fails clearly for an unknown concept', () => {
+    expect(() => renderConceptPage(site, 'nothing')).toThrow('nothing');
+  });
+});
+
+describe('renderThinkerPage on concepts', () => {
+  it('lists the concepts the thinker originated, linking to their pages', () => {
+    const page = renderThinkerPage(site, 'plato');
+
+    expect(page).toContain('<h3>Originated</h3>');
+    expect(page).toContain('<a href="/concepts/forms/">Theory of Forms</a>');
+  });
+});
+
 describe('renderIndexPage', () => {
   const page = renderIndexPage(site);
 
@@ -140,6 +193,10 @@ describe('renderIndexPage', () => {
 
   it('lists every school', () => {
     expect(page).toContain('<a href="/schools/academy/">Platonic Academy</a>');
+  });
+
+  it('lists every concept', () => {
+    expect(page).toContain('<a href="/concepts/forms/">Theory of Forms</a>');
   });
 });
 

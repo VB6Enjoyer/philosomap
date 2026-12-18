@@ -10,7 +10,7 @@ type SiteData = Pick<Site, 'graph' | 'details'>;
 import { escapeMarkup } from '../markup.ts';
 import { formatLifespan } from '../../src/format/dates.ts';
 import { initials } from '../../src/map/avatar.ts';
-import { BACKGROUND_COLOR, LABEL_COLOR, eraColor } from '../../src/map/theme.ts';
+import { BACKGROUND_COLOR, CONCEPT_COLOR, LABEL_COLOR, eraColor } from '../../src/map/theme.ts';
 
 export interface PreviewCard {
   title: string;
@@ -41,6 +41,8 @@ const SUBTITLE = { size: 32, lineHeight: 46 };
 const META = { size: 26, lineHeight: 40 };
 const BODY = { size: 27, lineHeight: 38, charsPerLine: 46, maxLines: 4 };
 const FOOTER_BASELINE = 580;
+/** Thinkers named on a concept card; more would overflow its one meta line. */
+const MAX_CARD_THINKERS = 2;
 
 export function thinkerCard({ graph, details }: SiteData, id: string): PreviewCard {
   const thinker = graph.thinkers.find((candidate) => candidate.id === id);
@@ -75,6 +77,25 @@ export function schoolCard({ graph, details }: SiteData, id: string): PreviewCar
     text: text.summary,
     badge: initials(school.name),
     color: eraColor(Math.max(eraIndex, 0)),
+  };
+}
+
+export function conceptCard({ graph, details }: SiteData, id: string): PreviewCard {
+  const concept = graph.concepts.find((candidate) => candidate.id === id);
+  const text = details.concepts[id];
+  if (!concept || !text) throw new Error(`No concept "${id}" to draw a card for`);
+  const thinkerNames = graph.conceptLinks
+    .filter((link) => link.concept === id && link.role !== 'critiqued')
+    .slice(0, MAX_CARD_THINKERS)
+    .map(
+      (link) => graph.thinkers.find((thinker) => thinker.id === link.thinker)?.name ?? link.thinker,
+    );
+  return {
+    title: concept.name,
+    meta: ['Concept', ...thinkerNames].join(' · '),
+    text: text.summary,
+    badge: initials(concept.name),
+    color: CONCEPT_COLOR,
   };
 }
 

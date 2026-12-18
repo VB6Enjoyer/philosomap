@@ -1,9 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import type { Graph, GraphEdge } from '../data/schema.ts';
 import { compileGraph } from '../data/compile.ts';
-import { makeDataset, makeRelation, makeSchool, makeThinker } from '../data/testing/factories.ts';
+import {
+  makeConcept,
+  makeDataset,
+  makeRelation,
+  makeSchool,
+  makeThinker,
+} from '../data/testing/factories.ts';
 import { buildMapGraph } from './buildMapGraph.ts';
-import { CONFIDENCE_STYLES } from './theme.ts';
+import { CONCEPT_ROLE_STYLES, CONFIDENCE_STYLES } from './theme.ts';
 
 function compiled(): Graph {
   return compileGraph(
@@ -101,10 +107,64 @@ describe('buildMapGraph', () => {
     ]);
   });
 
+  it('draws thinkers as circles', () => {
+    expect(buildMapGraph(compiled()).getNodeAttribute('plato', 'shape')).toBe('circle');
+  });
+
   it('fails clearly when a thinker has no position', () => {
     const graph = compiled();
     delete graph.positions.plato;
 
     expect(() => buildMapGraph(graph)).toThrow('no position for thinker "plato"');
+  });
+});
+
+describe('buildMapGraph concepts', () => {
+  function withConcepts(): Graph {
+    return compileGraph(
+      makeDataset({
+        thinkers: [makeThinker('aristotle'), makeThinker('aquinas'), makeThinker('hume')],
+        concepts: [
+          makeConcept('natural-law', ['aristotle', 'aquinas'], { name: 'Natural law' }),
+          makeConcept('custom', ['hume'], {
+            thinkers: [
+              {
+                thinker: 'hume',
+                role: 'critiqued',
+                confidence: 'documented',
+                note: 'A note.',
+                sources: ['A source'],
+              },
+            ],
+          }),
+        ],
+      }),
+    );
+  }
+
+  it('draws each concept as a square at its compiled position, named', () => {
+    const graph = withConcepts();
+    const mapGraph = buildMapGraph(graph);
+
+    expect(mapGraph.getNodeAttributes('natural-law')).toMatchObject({
+      ...graph.positions['natural-law'],
+      label: 'Natural law',
+      shape: 'square',
+    });
+  });
+
+  it('draws concepts at every zoom, ahead of any tier of thinker', () => {
+    expect(buildMapGraph(withConcepts()).getNodeAttribute('natural-law', 'tier')).toBe(0);
+  });
+
+  it('links each concept to its thinkers without arrowheads, coloured by their part in it', () => {
+    const mapGraph = buildMapGraph(withConcepts());
+
+    expect(mapGraph.hasEdge('concept:natural-law:aquinas')).toBe(true);
+    expect(mapGraph.isDirected('concept:natural-law:aquinas')).toBe(false);
+    expect(mapGraph.getEdgeAttributes('concept:custom:hume')).toMatchObject({
+      head: 'none',
+      color: CONCEPT_ROLE_STYLES.critiqued.color,
+    });
   });
 });

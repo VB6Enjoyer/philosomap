@@ -1,6 +1,7 @@
 import { useEffect, type Ref } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { Selection } from '../route.ts';
+import { ConceptDetails } from './ConceptDetails.tsx';
 import { SchoolDetails } from './SchoolDetails.tsx';
 import { ThinkerDetails } from './ThinkerDetails.tsx';
 import type { DetailsState } from './useDetails.ts';
@@ -13,7 +14,7 @@ interface DrawerProps {
   ref?: Ref<HTMLElement>;
 }
 
-/** Side panel with everything known about the selected thinker or school. */
+/** Side panel with everything known about the selected thinker, school or concept. */
 export function Drawer({ index, selection, details, onClose, ref }: DrawerProps) {
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -38,10 +39,14 @@ function DrawerContent({ index, selection, details }: Omit<DrawerProps, 'onClose
     const thinker = index.thinkers.get(selection.id);
     if (thinker)
       return <ThinkerDetails key={thinker.id} index={index} thinker={thinker} details={details} />;
-  } else {
+  } else if (selection.kind === 'school') {
     const school = index.schools.get(selection.id);
     if (school)
       return <SchoolDetails key={school.id} index={index} school={school} details={details} />;
+  } else {
+    const concept = index.concepts.get(selection.id);
+    if (concept)
+      return <ConceptDetails key={concept.id} index={index} concept={concept} details={details} />;
   }
   return (
     <p className="not-found">

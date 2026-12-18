@@ -1,4 +1,4 @@
-/** Name search over thinkers and schools, forgiving about case and accents. */
+/** Name search over thinkers, schools and concepts, forgiving about case and accents. */
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { EntityKind } from '../route.ts';
 
@@ -15,7 +15,7 @@ const DEFAULT_LIMIT = 8;
 export interface SearchOptions {
   /** Most results to return. */
   limit?: number;
-  /** Kinds of entity to include; both by default. */
+  /** Kinds of entity to include; all by default. */
   kinds?: readonly EntityKind[];
 }
 
@@ -31,14 +31,14 @@ export function normalizeForSearch(text: string): string {
 }
 
 /**
- * Thinkers and schools whose name, alternate names or native name contain the
- * query. Names that start with it come first, then names with a word that
+ * Thinkers, schools and concepts whose name, alternate names or native name
+ * contain the query. Names that start with it come first, then names with a word that
  * starts with it, then other matches; ties go to more canonical thinkers.
  */
 export function searchEntities(
   index: GraphIndex,
   query: string,
-  { limit = DEFAULT_LIMIT, kinds = ['thinker', 'school'] }: SearchOptions = {},
+  { limit = DEFAULT_LIMIT, kinds = ['thinker', 'school', 'concept'] }: SearchOptions = {},
 ): SearchResult[] {
   const needle = normalizeForSearch(query);
   if (!needle) return [];
@@ -52,6 +52,11 @@ export function searchEntities(
     ...index.graph.schools.map((school) => ({
       result: { kind: 'school' as const, id: school.id, name: school.name },
       aliases: [],
+      tier: Number.POSITIVE_INFINITY,
+    })),
+    ...index.graph.concepts.map((concept) => ({
+      result: { kind: 'concept' as const, id: concept.id, name: concept.name },
+      aliases: concept.alt_names,
       tier: Number.POSITIVE_INFINITY,
     })),
   ];

@@ -37,6 +37,10 @@ describe('viewQuery', () => {
     expect(viewQuery(viewWith({ layout: 'lineage', generations: 1 }))).toBe('layout=lineage&gen=1');
   });
 
+  it('writes that concepts are shown', () => {
+    expect(viewQuery(viewWith({ concepts: true }))).toBe('concepts=on');
+  });
+
   it('writes the geography layout', () => {
     expect(viewQuery(viewWith({ layout: 'geography' }))).toBe('layout=geography');
   });
@@ -108,6 +112,14 @@ describe('parseView', () => {
 
   it('ignores a malformed tour ID', () => {
     expect(parseView('tour=Not%20an%20ID')).toEqual(DEFAULT_VIEW);
+  });
+
+  it('reads that concepts are shown', () => {
+    expect(parseView('concepts=on')?.concepts).toBe(true);
+  });
+
+  it('leaves concepts hidden for any other value', () => {
+    expect(parseView('concepts=yes')?.concepts).toBe(false);
   });
 
   it('reads the geography layout', () => {
