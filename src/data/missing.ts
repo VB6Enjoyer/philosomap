@@ -10,6 +10,8 @@ export const METADATA_CHECKS = {
   image: (thinker: Thinker) => thinker.image !== undefined,
   native_name: (thinker: Thinker) => thinker.native_name !== undefined,
   origin: (thinker: Thinker) => thinker.origin !== undefined,
+  // Asked of a known origin only: without one there is nothing to locate.
+  coordinates: (thinker: Thinker) => !thinker.origin || thinker.origin.coordinates !== undefined,
   dates: (thinker: Thinker) =>
     thinker.born !== undefined || thinker.died !== undefined || thinker.floruit !== undefined,
   key_ideas: (thinker: Thinker) => thinker.key_ideas.length > 0,

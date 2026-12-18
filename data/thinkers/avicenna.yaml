@@ -6,7 +6,12 @@ kind: philosopher
 tier: 2
 born: { year: 980, circa: true }
 died: { year: 1037 }
-origin: { place: 'Afshana, near Bukhara', modern_country: Uzbekistan }
+origin:
+  {
+    place: 'Afshana, near Bukhara',
+    modern_country: Uzbekistan,
+    coordinates: { lat: 39.99, lon: 64.38 },
+  }
 eras: [medieval]
 schools: [falsafa]
 fields: [metaphysics, logic, philosophy-of-mind, natural-philosophy]

@@ -5,7 +5,12 @@ kind: writer
 tier: 2
 born: { year: 1564 }
 died: { year: 1616 }
-origin: { place: Stratford-upon-Avon, modern_country: United Kingdom }
+origin:
+  {
+    place: Stratford-upon-Avon,
+    modern_country: United Kingdom,
+    coordinates: { lat: 52.19, lon: -1.71 },
+  }
 eras: [renaissance]
 fields: [literature, ethics, politics]
 wikidata: Q692

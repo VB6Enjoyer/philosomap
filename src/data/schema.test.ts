@@ -113,6 +113,26 @@ const minimalTour = {
   ],
 };
 
+describe('thinkerSchema origin', () => {
+  const origin = (coordinates: unknown) => ({ place: 'Athens', coordinates });
+
+  it('accepts coordinates in degrees, south and west negative', () => {
+    expect(parseThinker({ origin: origin({ lat: -33.87, lon: -151.21 }) }).success).toBe(true);
+  });
+
+  it('rejects a latitude beyond the poles', () => {
+    expect(parseThinker({ origin: origin({ lat: 91, lon: 23.73 }) }).success).toBe(false);
+  });
+
+  it('rejects a longitude beyond the antimeridian', () => {
+    expect(parseThinker({ origin: origin({ lat: 37.98, lon: 181 }) }).success).toBe(false);
+  });
+
+  it('rejects coordinates missing a longitude', () => {
+    expect(parseThinker({ origin: origin({ lat: 37.98 }) }).success).toBe(false);
+  });
+});
+
 describe('tourSchema', () => {
   it('accepts a tour of two steps', () => {
     expect(tourSchema.safeParse(minimalTour).success).toBe(true);

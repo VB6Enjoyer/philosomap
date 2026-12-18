@@ -12,6 +12,7 @@ validates every file and reports broken references.
 | `data/schools/<id>.yaml`  | One school, tradition or movement                 |
 | `data/images/<file>`      | Portraits referenced by a thinker's `image.file`  |
 | `data/tours/<id>.yaml`    | One guided tour; the file name is the tour's `id` |
+| `data/geo/land.json`      | The coastlines drawn under the geography layout   |
 
 IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers and schools, because a
 relation can point at either.
@@ -94,7 +95,8 @@ copyright over it:
 ## Filling in gaps
 
 Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
-every thinker still lacking a Wikidata ID, a portrait, a native name, an origin, dates or key ideas.
+every thinker still lacking a Wikidata ID, a portrait, a native name, an origin or its coordinates,
+dates or key ideas.
 Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
 because many ancient thinkers wrote nothing.
 
@@ -126,6 +128,26 @@ saves it as `data/images/plato.jpg` and fills in `image` (source page, license a
 Pass `--file "<Commons file name>"` to choose another file from Commons; any file
 already recorded is replaced. The script refuses files that are not public domain or CC0. Check that
 the picture shows the right person: Wikidata's choice is sometimes a coin, a manuscript or a namesake.
+
+## Locating a birthplace
+
+The geography layout places each thinker at `origin.coordinates`, a latitude and longitude in
+degrees; thinkers born in the same place gather around it. Thinkers without coordinates are left out
+of that layout, and the map says how many.
+
+```yaml
+origin: { place: Athens, modern_country: Greece, coordinates: { lat: 37.98, lon: 23.73 } }
+```
+
+`npm run fetch:coordinates` fills them in from Wikidata for every thinker with an origin but no
+coordinates; pass IDs (`npm run fetch:coordinates -- plato`) to do only those. It uses the birthplace
+on the thinker's item whose name matches `origin.place`, or that lies within it, and reports the rest
+rather than guess. When the item names no birthplace, or a different one from the file, find the
+place's own item and pass it: `npm run fetch:coordinates -- pyrrho --place Q217667`. Check that it is
+the ancient city and not a modern district of the same name. Coordinates may also be written by hand.
+
+The coastlines are Natural Earth's 1:110m land, which is public domain. `npm run fetch:land`
+downloads it again into `data/geo/land.json`.
 
 ## Reviewing a draft
 

@@ -41,6 +41,12 @@ export {
 
 const nonEmptyText = z.string().trim().min(1);
 
+/** A point on Earth in decimal degrees; south and west are negative. */
+export const coordinatesSchema = z.strictObject({
+  lat: z.number().min(-90).max(90),
+  lon: z.number().min(-180).max(180),
+});
+
 export const relationSchema = z.strictObject({
   type: z.enum(RELATION_TYPES),
   /** ID of a thinker or a school. */
@@ -80,6 +86,8 @@ export const thinkerSchema = z.strictObject({
     .strictObject({
       place: nonEmptyText,
       modern_country: nonEmptyText.optional(),
+      /** Where `place` is, for the geography layout: from Wikidata (CC0) or by hand. */
+      coordinates: coordinatesSchema.optional(),
     })
     .optional(),
   eras: z.array(idSchema).min(1),
@@ -129,6 +137,7 @@ export const tourSchema = z.strictObject({
 });
 
 export type HistoricalDate = z.infer<typeof historicalDateSchema>;
+export type Coordinates = z.infer<typeof coordinatesSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
 export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
 export type ThinkerKind = (typeof THINKER_KINDS)[number];

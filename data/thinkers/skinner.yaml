@@ -5,7 +5,12 @@ kind: psychologist
 tier: 3
 born: { year: 1904 }
 died: { year: 1990 }
-origin: { place: Susquehanna Depot, modern_country: United States }
+origin:
+  {
+    place: Susquehanna Depot,
+    modern_country: United States,
+    coordinates: { lat: 41.94, lon: -75.6 },
+  }
 eras: [contemporary]
 fields: [psychology, philosophy-of-mind, ethics]
 wikidata: Q213195
