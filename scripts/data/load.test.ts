@@ -68,6 +68,31 @@ describe('loadDataset', () => {
     expect(dataset.tours.map((tour) => tour.id)).toEqual(['socratics']);
   });
 
+  it('loads concepts, one per file', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('thinkers/socrates.yaml', SOCRATES);
+    await writeDataFile(
+      'concepts/elenchus.yaml',
+      [
+        'id: elenchus',
+        'name: Elenchus',
+        'summary: Testing a claim by questions.',
+        'thinkers:',
+        '  - thinker: socrates',
+        '    role: originated',
+        '    confidence: traditional',
+        '    note: The method of the early dialogues.',
+        '    sources: [Plato, Apology 21b-23b]',
+        '',
+      ].join('\n'),
+    );
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([]);
+    expect(dataset.concepts.map((concept) => concept.id)).toEqual(['elenchus']);
+  });
+
   it('treats a missing tours directory as no tours', async () => {
     await writeDataFile('eras.yaml', ERAS);
 

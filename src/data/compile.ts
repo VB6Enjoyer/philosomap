@@ -1,8 +1,10 @@
 import { relationKey } from './integrity.ts';
-import { computeLayout } from './layout.ts';
+import { computeLayout, placeConcepts } from './layout.ts';
 import {
   isDraft,
   isSymmetricRelation,
+  type ConceptLink,
+  type ConceptText,
   type Dataset,
   type Details,
   type Graph,
@@ -15,7 +17,8 @@ import {
 
 /**
  * Turns a consistent dataset into the graph the app loads: relations move out of
- * the node records into one edge list, and every thinker gets a map position.
+ * the node records into one edge list, concepts' links into another, and every
+ * thinker gets a map position.
  * The text only the drawer shows is left out; `compileDetails` collects it.
  * Drafts, and relations to or from them, are left out.
  * Output is sorted so the generated file is the same for the same input, whatever
@@ -49,7 +52,13 @@ export function compileGraph(dataset: Dataset): Graph {
       dataset.schools.map(({ relations: _relations, summary: _summary, ...school }) => school),
     ),
     edges: sortedEdges,
-    positions: computeLayout(thinkers, sortedEdges),
+    concepts: sortById(
+      dataset.concepts.map(({ thinkers: _thinkers, summary: _summary, ...concept }) => concept),
+    ),
+    conceptLinks: sortById(
+      publishedConceptLinks(dataset).map(({ note: _note, sources: _sources, ...link }) => link),
+    ),
+    positions: positionsOf(thinkers, sortedEdges, publishedConceptLinks(dataset)),
     tours: sortById(dataset.tours),
   };
 }
@@ -69,7 +78,50 @@ export function compileDetails(dataset: Dataset): Details {
   for (const { id, relation } of sortById(publishedRelations(dataset))) {
     edges[id] = { note: relation.note, sources: relation.sources };
   }
-  return { thinkers, schools, edges };
+  const concepts: Record<string, ConceptText> = {};
+  for (const { id, summary } of sortById(dataset.concepts)) concepts[id] = { summary };
+  const conceptLinks: Record<string, RelationText> = {};
+  for (const { id, note, sources } of sortById(publishedConceptLinks(dataset))) {
+    conceptLinks[id] = { note, sources };
+  }
+  return { thinkers, schools, edges, concepts, conceptLinks };
+}
+
+/** Thinkers laid out by their relations, then each concept among its thinkers. */
+function positionsOf(
+  thinkers: Graph['thinkers'],
+  edges: GraphEdge[],
+  links: readonly ConceptLink[],
+): Graph['positions'] {
+  const positions = computeLayout(thinkers, edges);
+  const concepts = new Map<string, string[]>();
+  for (const { concept, thinker } of links) {
+    concepts.set(concept, [...(concepts.get(concept) ?? []), thinker]);
+  }
+  const placed = placeConcepts(
+    [...concepts].map(([id, linked]) => ({ id, thinkers: linked })),
+    thinkers,
+    positions,
+  );
+  return { ...positions, ...placed };
+}
+
+/** Every concept's links to published thinkers, each with the ID the map gives it. */
+function publishedConceptLinks(dataset: Dataset): (ConceptLink & RelationText)[] {
+  const draftIds = new Set(dataset.thinkers.filter(isDraft).map((thinker) => thinker.id));
+  return dataset.concepts.flatMap((concept) =>
+    concept.thinkers
+      .filter((link) => !draftIds.has(link.thinker))
+      .map((link) => ({
+        id: conceptLinkId(concept.id, link.thinker),
+        concept: concept.id,
+        ...link,
+      })),
+  );
+}
+
+export function conceptLinkId(conceptId: string, thinkerId: string): string {
+  return `concept:${conceptId}:${thinkerId}`;
 }
 
 function publishedThinkers({ thinkers }: Dataset): Dataset['thinkers'] {

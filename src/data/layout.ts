@@ -10,7 +10,7 @@
  */
 import Graph from 'graphology';
 import forceAtlas2 from 'graphology-layout-forceatlas2';
-import { nodeSize } from './nodeSize.ts';
+import { CONCEPT_NODE_SIZE, nodeSize } from './nodeSize.ts';
 import type { GraphEdge, Position, Thinker } from './schema.ts';
 
 /** Enough for ForceAtlas2 to settle a graph of a few hundred nodes. */
@@ -116,6 +116,57 @@ function removeOverlaps(
     if (!moved) break;
   }
   return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+}
+
+/** Spreads candidate spots evenly round a centre, as seeds sit in a sunflower. */
+const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
+/** Spots tried round a concept's centre before giving up on a clear one; far more than needed. */
+const MAX_CONCEPT_SPOTS = 5000;
+
+/**
+ * Places each concept at the middle of the thinkers linked to it or, when that
+ * spot would overlap a thinker or a concept placed before it, at the nearest
+ * clear spot on a spiral round it. Thinkers do not move, so turning concepts on
+ * leaves the map of people as it was. Deterministic: concepts go in ID order.
+ */
+export function placeConcepts(
+  concepts: readonly { id: string; thinkers: readonly string[] }[],
+  thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
+  positions: Readonly<Record<string, Position>>,
+): Record<string, Position> {
+  const unitsPerPixel = fittedUnitsPerPixel(Object.values(positions)) * OVERLAP_SAFETY;
+  const placed = thinkers.flatMap(({ id, tier }) => {
+    const position = positions[id];
+    return position ? [{ ...position, radius: nodeSize(tier) }] : [];
+  });
+  const isClear = (spot: Position) =>
+    placed.every(
+      (node) =>
+        Math.hypot(node.x - spot.x, node.y - spot.y) >=
+        (node.radius + CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel,
+    );
+
+  const conceptPositions: Record<string, Position> = {};
+  for (const concept of [...concepts].sort((left, right) => (left.id < right.id ? -1 : 1))) {
+    const linked = concept.thinkers.flatMap((id) => positions[id] ?? []);
+    if (linked.length === 0) continue;
+    const centre = {
+      x: linked.reduce((sum, { x }) => sum + x, 0) / linked.length,
+      y: linked.reduce((sum, { y }) => sum + y, 0) / linked.length,
+    };
+    const step = (CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel;
+    let spot = centre;
+    for (let index = 1; index < MAX_CONCEPT_SPOTS && !isClear(spot); index++) {
+      const radius = step * Math.sqrt(index);
+      spot = {
+        x: centre.x + radius * Math.cos(index * GOLDEN_ANGLE),
+        y: centre.y + radius * Math.sin(index * GOLDEN_ANGLE),
+      };
+    }
+    conceptPositions[concept.id] = { x: round(spot.x), y: round(spot.y) };
+    placed.push({ ...spot, radius: CONCEPT_NODE_SIZE });
+  }
+  return conceptPositions;
 }
 
 /** Layout units per screen pixel when all the positions are fitted into FIT_AREA. */

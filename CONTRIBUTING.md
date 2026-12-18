@@ -12,10 +12,11 @@ validates every file and reports broken references.
 | `data/schools/<id>.yaml`  | One school, tradition or movement                 |
 | `data/images/<file>`      | Portraits referenced by a thinker's `image.file`  |
 | `data/tours/<id>.yaml`    | One guided tour; the file name is the tour's `id` |
+| `data/concepts/<id>.yaml` | One idea and the thinkers linked to it            |
 | `data/geo/land.json`      | The coastlines drawn under the geography layout   |
 
-IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers and schools, because a
-relation can point at either.
+IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers, schools and concepts, so
+a link names exactly one of them.
 
 The full schema, with every allowed value, is in `src/data/schema.ts`. `data/thinkers/plato.yaml` is
 a complete example.
@@ -44,6 +45,40 @@ steps:
 Every step must name a published thinker (not a draft). Keep the text to two or three sentences,
 in your own words, and say nothing the thinkers' files and their sources do not support: a tour
 narrates what the map records. Tours are listed by the birth year of their first thinker.
+
+## Concepts
+
+A concept is an idea, such as natural law or emptiness, drawn on the map as a square among the
+thinkers linked to it. It has a `name`, optional `alt_names` and `fields`, a `summary` in your own
+words, and at least one entry in `thinkers`. Each link has a `role`, a `confidence`, a `note` and
+`sources`, judged like a relation's (see [Relations](#relations)):
+
+| Role         | The thinker                                    |
+| ------------ | ---------------------------------------------- |
+| `originated` | First set out the idea, or is credited with it |
+| `developed`  | Extended, systematized or applied it           |
+| `critiqued`  | Argued against it                              |
+
+```yaml
+id: theory-of-forms
+name: Theory of Forms
+alt_names: [Platonic Forms]
+fields: [metaphysics, epistemology]
+summary: >-
+  The view that beyond the changing things we see stand unchanging Forms, which those things share
+  in and which only thought can grasp.
+thinkers:
+  - thinker: plato
+    role: originated
+    confidence: documented
+    note: Has Socrates explain beautiful things by their sharing in the Beautiful itself.
+    sources:
+      - Plato, Phaedo 100b–e
+```
+
+Links live in the concept's file, not the thinkers', and must name published thinkers, each once.
+An idea someone held before it had a name can still be `originated` by them; say so in the note.
+Where the credit is uncertain or the evidence is a later report, lower the confidence.
 
 ## Dates
 

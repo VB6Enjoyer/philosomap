@@ -1,6 +1,6 @@
 /**
  * Checks that span more than one file: references between thinkers, schools,
- * eras and tours, duplicated relations, and impossible dates. Each file has already passed
+ * concepts, eras and tours, duplicated relations, and impossible dates. Each file has already passed
  * its own schema by the time these run.
  */
 import {
@@ -13,7 +13,7 @@ import {
 
 export interface Issue {
   level: 'error' | 'warning';
-  /** ID of the thinker, school or tour the issue belongs to. */
+  /** ID of the thinker, school, concept or tour the issue belongs to. */
   entity: string;
   message: string;
 }
@@ -29,10 +29,11 @@ export function checkIntegrity(dataset: Dataset): Issue[] {
     ...checkLinksToDrafts(dataset),
     ...checkPlaceholders(dataset.thinkers),
     ...checkTourSteps(dataset),
+    ...checkConceptLinks(dataset),
   ];
 }
 
-function checkUniqueIds({ eras, thinkers, schools }: Dataset): Issue[] {
+function checkUniqueIds({ eras, thinkers, schools, concepts }: Dataset): Issue[] {
   const issues: Issue[] = [];
   const seenEras = new Set<string>();
   for (const era of eras) {
@@ -41,14 +42,15 @@ function checkUniqueIds({ eras, thinkers, schools }: Dataset): Issue[] {
     }
     seenEras.add(era.id);
   }
-  // Thinkers and schools share one namespace because relations can target either.
+  // Thinkers and schools share one namespace because relations can target
+  // either; concepts join it because the map draws them among the thinkers.
   const seenNodes = new Set<string>();
-  for (const { id } of [...thinkers, ...schools]) {
+  for (const { id } of [...thinkers, ...schools, ...concepts]) {
     if (seenNodes.has(id)) {
       issues.push({
         level: 'error',
         entity: id,
-        message: `ID "${id}" is used by more than one thinker or school`,
+        message: `ID "${id}" is used by more than one thinker, school or concept`,
       });
     }
     seenNodes.add(id);
@@ -244,4 +246,23 @@ function checkTourSteps({ thinkers, tours }: Dataset): Issue[] {
       ];
     }),
   );
+}
+
+/** A concept's links must name published thinkers, each once. */
+function checkConceptLinks({ thinkers, concepts }: Dataset): Issue[] {
+  const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
+  return concepts.flatMap((concept) => {
+    const issues: Issue[] = [];
+    const seen = new Set<string>();
+    for (const { thinker: thinkerId } of concept.thinkers) {
+      const issue = (message: string): Issue => ({ level: 'error', entity: concept.id, message });
+      const thinker = thinkersById.get(thinkerId);
+      if (!thinker) issues.push(issue(`links to unknown thinker "${thinkerId}"`));
+      else if (isDraft(thinker)) {
+        issues.push(issue(`links to the draft "${thinkerId}"; review and publish it first`));
+      } else if (seen.has(thinkerId)) issues.push(issue(`links to "${thinkerId}" more than once`));
+      seen.add(thinkerId);
+    }
+    return issues;
+  });
 }

@@ -1,8 +1,10 @@
 /** Builders for valid records, so each test states only the fields it cares about. */
 import {
+  conceptSchema,
   schoolSchema,
   thinkerSchema,
   tourSchema,
+  type Concept,
   type Dataset,
   type Relation,
   type School,
@@ -47,6 +49,27 @@ export function makeRelation(
   };
 }
 
+/** A concept with one link per thinker named, each `developed` unless overridden. */
+export function makeConcept(
+  id: string,
+  thinkers: readonly string[],
+  overrides: Partial<Concept> = {},
+): Concept {
+  return conceptSchema.parse({
+    id,
+    name: id,
+    summary: `Summary of ${id}.`,
+    thinkers: thinkers.map((thinker) => ({
+      thinker,
+      role: 'developed',
+      confidence: 'documented',
+      note: 'A note.',
+      sources: ['A source'],
+    })),
+    ...overrides,
+  });
+}
+
 export function makeTour(id: string, overrides: Partial<Tour> = {}): Tour {
   return tourSchema.parse({
     id,
@@ -65,6 +88,7 @@ export function makeDataset(overrides: Partial<Dataset> = {}): Dataset {
     eras: [{ id: 'classical-greek', name: 'Classical Greek' }],
     thinkers: [],
     schools: [],
+    concepts: [],
     tours: [],
     ...overrides,
   };

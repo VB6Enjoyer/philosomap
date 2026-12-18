@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from './compile.ts';
 import {
+  makeConcept,
   makeDataset,
   makeRelation,
   makeSchool,
@@ -192,5 +193,66 @@ describe('compileGraph tours', () => {
     });
 
     expect(compileGraph(dataset).tours.map((tour) => tour.id)).toEqual(['academy', 'socratics']);
+  });
+});
+
+describe('compileGraph concepts', () => {
+  const dataset = makeDataset({
+    thinkers: [makeThinker('menger'), makeThinker('hayek')],
+    concepts: [
+      makeConcept('spontaneous-order', ['menger', 'hayek'], { fields: ['economics'] }),
+      makeConcept('catallaxy', ['hayek']),
+    ],
+  });
+
+  it('carries each concept without its summary or links, sorted by ID', () => {
+    expect(compileGraph(dataset).concepts).toEqual([
+      { id: 'catallaxy', name: 'catallaxy', alt_names: [], fields: [] },
+      { id: 'spontaneous-order', name: 'spontaneous-order', alt_names: [], fields: ['economics'] },
+    ]);
+  });
+
+  it('gives every concept a map position among the thinkers', () => {
+    const { positions } = compileGraph(dataset);
+
+    expect(Object.keys(positions).sort()).toEqual([
+      'catallaxy',
+      'hayek',
+      'menger',
+      'spontaneous-order',
+    ]);
+  });
+
+  it('lists each link apart from the relations, without its note and sources', () => {
+    const { conceptLinks, edges } = compileGraph(dataset);
+
+    expect(edges).toEqual([]);
+    expect(conceptLinks).toEqual([
+      {
+        id: 'concept:catallaxy:hayek',
+        concept: 'catallaxy',
+        thinker: 'hayek',
+        role: 'developed',
+        confidence: 'documented',
+      },
+      expect.objectContaining({ id: 'concept:spontaneous-order:hayek' }),
+      expect.objectContaining({ id: 'concept:spontaneous-order:menger' }),
+    ]);
+  });
+});
+
+describe('compileDetails concepts', () => {
+  it("collects each concept's summary and each link's note and sources", () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('hayek')],
+      concepts: [makeConcept('catallaxy', ['hayek'])],
+    });
+
+    const details = compileDetails(dataset);
+
+    expect(details.concepts).toEqual({ catallaxy: { summary: 'Summary of catallaxy.' } });
+    expect(details.conceptLinks).toEqual({
+      'concept:catallaxy:hayek': { note: 'A note.', sources: ['A source'] },
+    });
   });
 });

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkIntegrity } from './integrity.ts';
 import {
+  makeConcept,
   makeDataset,
   makeRelation,
   makeSchool,
@@ -261,6 +262,69 @@ describe('checkIntegrity on tours', () => {
 
     expect(checkIntegrity(dataset)).toEqual([
       expect.objectContaining({ level: 'error', entity: 'socratics' }),
+    ]);
+  });
+});
+
+describe('checkIntegrity on concepts', () => {
+  it('reports nothing for a concept linked to published thinkers', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('hayek'), makeThinker('menger')],
+      concepts: [makeConcept('spontaneous-order', ['menger', 'hayek'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
+
+  it('reports a link to an unknown thinker', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('hayek')],
+      concepts: [makeConcept('spontaneous-order', ['hayek', 'hayak'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      {
+        level: 'error',
+        entity: 'spontaneous-order',
+        message: 'links to unknown thinker "hayak"',
+      },
+    ]);
+  });
+
+  it('reports a link to a draft, which the map leaves out', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('hayek', { status: 'draft' })],
+      concepts: [makeConcept('spontaneous-order', ['hayek'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({ level: 'error', entity: 'spontaneous-order' }),
+    ]);
+  });
+
+  it('reports a thinker linked to the same concept twice', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('hayek')],
+      concepts: [makeConcept('spontaneous-order', ['hayek', 'hayek'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      {
+        level: 'error',
+        entity: 'spontaneous-order',
+        message: 'links to "hayek" more than once',
+      },
+    ]);
+  });
+
+  it('reports a concept ID shared with a thinker', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('stoicism')],
+      concepts: [makeConcept('stoicism', ['stoicism'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({ level: 'error', entity: 'stoicism' }),
     ]);
   });
 });

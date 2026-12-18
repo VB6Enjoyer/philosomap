@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { thinkerSchema, tourSchema } from './schema.ts';
+import { conceptSchema, thinkerSchema, tourSchema } from './schema.ts';
 
 const minimalThinker = {
   id: 'zeno-of-elea',
@@ -154,5 +154,41 @@ describe('tourSchema', () => {
     const steps = [...minimalTour.steps, { thinker: 'zeno-of-citium', txt: 'Zeno.' }];
 
     expect(tourSchema.safeParse({ ...minimalTour, steps }).success).toBe(false);
+  });
+});
+
+describe('conceptSchema', () => {
+  const link = {
+    thinker: 'hayek',
+    role: 'developed',
+    confidence: 'documented',
+    note: 'Made it the centre of his social theory.',
+    sources: ['Hayek, Law, Legislation and Liberty I (1973)'],
+  };
+  const concept = {
+    id: 'spontaneous-order',
+    name: 'Spontaneous order',
+    summary: 'Order that arises from many actions without a designer.',
+    thinkers: [link],
+  };
+
+  it('accepts a concept with a sourced link to a thinker', () => {
+    expect(conceptSchema.parse(concept).thinkers).toEqual([link]);
+  });
+
+  it('rejects a concept that links to no thinker', () => {
+    expect(conceptSchema.safeParse({ ...concept, thinkers: [] }).success).toBe(false);
+  });
+
+  it('rejects a link without a source', () => {
+    const unsourced = { ...concept, thinkers: [{ ...link, sources: [] }] };
+
+    expect(conceptSchema.safeParse(unsourced).success).toBe(false);
+  });
+
+  it('rejects a role outside the vocabulary', () => {
+    const invented = { ...concept, thinkers: [{ ...link, role: 'admired' }] };
+
+    expect(conceptSchema.safeParse(invented).success).toBe(false);
   });
 });
