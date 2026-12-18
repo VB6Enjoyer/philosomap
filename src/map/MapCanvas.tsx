@@ -17,6 +17,7 @@ import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
 import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
+import { OPENING_PIXELS_PER_UNIT as GEOGRAPHY_PIXELS_PER_UNIT } from './geography.ts';
 import { hiddenByZoom, maxTierShown } from './levelOfDetail.ts';
 import { chooseNodeLabels, type LabelledNode } from './nodeLabels.ts';
 import {
@@ -61,6 +62,10 @@ interface MapCanvasProps {
   lineage: boolean;
   /** The time slider's year, marked on the timeline's axis; null when the slider is closed. */
   year: number | null;
+  /** Whether the geography layout is shown: nodes keep their size when zooming, as on a map. */
+  geography: boolean;
+  /** Land outline drawn behind the geography layout, as SVG path data in map units; null for none. */
+  land: string | null;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
 }
@@ -152,6 +157,8 @@ export function MapCanvas({
   timeline,
   lineage,
   year,
+  geography,
+  land,
   onHiddenByZoomChange,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -169,9 +176,12 @@ export function MapCanvas({
   const updateDetailRef = useRef(() => {});
   const hiddenCountRef = useRef<number | null>(null);
   const drawsRows = timeline !== null || lineage;
+  // Rows and the geography layout open at a scale with room for every label,
+  // so their nodes keep their size when zooming and each may have a label.
+  const keepsNodeSize = drawsRows || geography;
   updateDetailRef.current = () => {
     if (!sigma) return;
-    const hiddenCount = updateDetail(sigma, graph, visible, drawsRows);
+    const hiddenCount = updateDetail(sigma, graph, visible, drawsRows, keepsNodeSize);
     if (hiddenCount === hiddenCountRef.current) return;
     hiddenCountRef.current = hiddenCount;
     onHiddenByZoomChange(hiddenCount);
@@ -180,9 +190,17 @@ export function MapCanvas({
   frameIdsRef.current = frameIds;
   const frame = (instance: MapSigma) => {
     const ids = frameIdsRef.current;
-    // A single thinker on the timeline is shown at the scale its rows are made for.
-    if (timeline && ids.length === 1) openAtScale(instance, ids, obstacleRects(obstacleRefs));
-    else fitCamera(instance, ids, obstacleRects(obstacleRefs));
+    const obstacles = obstacleRects(obstacleRefs);
+    // A single thinker is shown at the scale the layout is made for; the
+    // geography layout never zooms in closer than that, even on a group.
+    const scale = timeline ? OPENING_PIXELS_PER_UNIT : geography ? GEOGRAPHY_PIXELS_PER_UNIT : null;
+    if (scale !== null && ids.length === 1) openAtScale(instance, ids, obstacles, scale);
+    else {
+      const minRatio = geography
+        ? ratioAtScale(instance, GEOGRAPHY_PIXELS_PER_UNIT)
+        : MIN_GROUP_RATIO;
+      fitCamera(instance, ids, obstacles, minRatio);
+    }
   };
   const frameRef = useRef(frame);
   frameRef.current = frame;
@@ -250,7 +268,12 @@ export function MapCanvas({
       if (!moves) return;
       if (frameIdsRef.current.length > 0) frameRef.current(sigma);
       else if (openingIdsRef.current.length > 0) {
-        openAtScale(sigma, openingIdsRef.current, obstacleRects(obstacleRefs));
+        openAtScale(
+          sigma,
+          openingIdsRef.current,
+          obstacleRects(obstacleRefs),
+          OPENING_PIXELS_PER_UNIT,
+        );
       } else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
     });
   }, [sigma, graph, positions, sizes, nodeScale, obstacleRefs]);
@@ -262,24 +285,23 @@ export function MapCanvas({
     const area = visibleArea(container, obstacleRects(obstacleRefs));
     const yearX = sigma.graphToViewport({ x: yearToX(year), y: 0 }).x;
     if (yearX >= area.left && yearX <= area.left + area.width) return;
-    openAtScale(sigma, timeline.openingIds, obstacleRects(obstacleRefs));
+    openAtScale(sigma, timeline.openingIds, obstacleRects(obstacleRefs), OPENING_PIXELS_PER_UNIT);
   }, [sigma, timeline, year, obstacleRefs]);
 
   useEffect(() => {
     if (!sigma) return;
-    // Rows leave room for every label at the zoom they open at, so nodes keep
-    // their size when zooming.
-    sigma.setSetting('zoomToSizeRatioFunction', drawsRows ? () => 1 : Math.sqrt);
-  }, [sigma, drawsRows]);
+    sigma.setSetting('zoomToSizeRatioFunction', keepsNodeSize ? () => 1 : Math.sqrt);
+  }, [sigma, keepsNodeSize]);
 
   useEffect(() => {
     updateDetailRef.current();
-  }, [sigma, graph, visible, drawsRows, path, selectedId]);
+  }, [sigma, graph, visible, drawsRows, keepsNodeSize, path, selectedId]);
 
   return (
     <>
       {/* Before the canvas, so gridlines and labels are drawn behind the nodes. */}
       {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} year={year} />}
+      {sigma && land && <LandOutline sigma={sigma} path={land} />}
       <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
     </>
   );
@@ -344,8 +366,9 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
 }
 
 /**
- * Leaves out minor thinkers when the network is zoomed out, and picks the labels
- * that fit without overlapping. Row layouts (timeline, lineage) show every tier.
+ * Leaves out minor thinkers when the map is zoomed out, and picks the labels
+ * that fit without overlapping. Row layouts (timeline, lineage) show every
+ * tier. Where nodes keep their size, small ones may have labels too.
  *
  * @returns How many visible thinkers the zoom leaves out.
  */
@@ -354,6 +377,7 @@ function updateDetail(
   graph: MapGraph,
   visible: Visible,
   drawsRows: boolean,
+  keepsNodeSize: boolean,
 ): number {
   const maxTier = drawsRows
     ? Number.POSITIVE_INFINITY
@@ -387,7 +411,7 @@ function updateDetail(
     });
   });
   const labelled = chooseNodeLabels(drawn, {
-    minRadius: drawsRows ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
+    minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
     viewport: sigma.getDimensions(),
   });
   syncNodeState(sigma, graph.nodes(), 'hasLabelRoom', labelled);
@@ -497,12 +521,14 @@ function obstacleRects(refs: readonly RefObject<HTMLElement | null>[]): (DOMRect
 
 /**
  * Moves the camera so the given nodes fill the part of the map the obstacles
- * leave visible. A single node is zoomed in on instead.
+ * leave visible, zooming in no closer than `minRatio`. A single node is zoomed
+ * in on instead.
  */
 function fitCamera(
   sigma: MapSigma,
   nodeIds: readonly string[],
   obstacles: readonly (DOMRect | null)[],
+  minRatio: number,
 ): void {
   const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
   if (points.length === 0) return;
@@ -526,20 +552,21 @@ function fitCamera(
       Math.abs(highOnScreen.x - lowOnScreen.x) / Math.max(area.width, 1),
       Math.abs(highOnScreen.y - lowOnScreen.y) / Math.max(area.height, 1),
     );
-    ratio = Math.min(Math.max(needed, MIN_GROUP_RATIO), MAX_GROUP_RATIO);
+    ratio = Math.min(Math.max(needed, minRatio), MAX_GROUP_RATIO);
   }
 
   moveCamera(sigma, middle, ratio, area);
 }
 
 /**
- * Centres the given nodes in the visible area at the timeline's opening zoom,
- * however much of them that shows.
+ * Centres the given nodes in the visible area at `pixelsPerUnit`, however much
+ * of them that shows.
  */
 function openAtScale(
   sigma: MapSigma,
   nodeIds: readonly string[],
   obstacles: readonly (DOMRect | null)[],
+  pixelsPerUnit: number,
 ): void {
   const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
   if (points.length === 0) return;
@@ -549,13 +576,17 @@ function openAtScale(
     x: (Math.min(...xs) + Math.max(...xs)) / 2,
     y: (Math.min(...ys) + Math.max(...ys)) / 2,
   };
+  const container = sigma.getContainer().getBoundingClientRect();
+  moveCamera(sigma, middle, ratioAtScale(sigma, pixelsPerUnit), visibleArea(container, obstacles));
+}
+
+/** The camera ratio at which one layout unit is `pixelsPerUnit` pixels long on screen. */
+function ratioAtScale(sigma: MapSigma, pixelsPerUnit: number): number {
   // Measure one layout unit on screen at ratio 1; on screen it scales with 1 / ratio.
   const cameraState = { ...sigma.getCamera().getState(), ratio: 1 };
   const origin = sigma.graphToViewport({ x: 0, y: 0 }, { cameraState });
   const unit = sigma.graphToViewport({ x: 1, y: 0 }, { cameraState });
-  const ratio = Math.hypot(unit.x - origin.x, unit.y - origin.y) / OPENING_PIXELS_PER_UNIT;
-  const container = sigma.getContainer().getBoundingClientRect();
-  moveCamera(sigma, middle, ratio, visibleArea(container, obstacles));
+  return Math.hypot(unit.x - origin.x, unit.y - origin.y) / pixelsPerUnit;
 }
 
 /** Animates the camera to `ratio` with `middle` (framed graph coordinates) at the centre of `area`. */
@@ -633,6 +664,40 @@ function TimelineAxis({
           </div>
         ))}
     </div>
+  );
+}
+
+/** Map units measured to find how the camera maps them to the screen; large, so rounding does not show. */
+const TRANSFORM_SPAN = 10_000;
+
+/** The land, drawn in map units and moved with the camera by one SVG transform. */
+function LandOutline({ sigma, path }: { sigma: MapSigma; path: string }) {
+  const [, redraw] = useState(0);
+  useEffect(() => {
+    const onRender = () => redraw((count) => count + 1);
+    sigma.on('afterRender', onRender);
+    return () => {
+      sigma.off('afterRender', onRender);
+    };
+  }, [sigma]);
+
+  // Map units to screen pixels is affine (the camera does not rotate here), so
+  // three points fix it.
+  const origin = sigma.graphToViewport({ x: 0, y: 0 });
+  const east = sigma.graphToViewport({ x: TRANSFORM_SPAN, y: 0 });
+  const north = sigma.graphToViewport({ x: 0, y: TRANSFORM_SPAN });
+  const matrix = [
+    (east.x - origin.x) / TRANSFORM_SPAN,
+    (east.y - origin.y) / TRANSFORM_SPAN,
+    (north.x - origin.x) / TRANSFORM_SPAN,
+    (north.y - origin.y) / TRANSFORM_SPAN,
+    origin.x,
+    origin.y,
+  ];
+  return (
+    <svg className="land-outline" aria-hidden="true">
+      <path d={path} transform={`matrix(${matrix.join(' ')})`} />
+    </svg>
   );
 }
 

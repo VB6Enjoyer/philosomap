@@ -37,6 +37,10 @@ describe('viewQuery', () => {
     expect(viewQuery(viewWith({ layout: 'lineage', generations: 1 }))).toBe('layout=lineage&gen=1');
   });
 
+  it('writes the geography layout', () => {
+    expect(viewQuery(viewWith({ layout: 'geography' }))).toBe('layout=geography');
+  });
+
   it('writes the year of the time slider, negative before the common era', () => {
     expect(viewQuery(viewWith({ year: -350 }))).toBe('year=-350');
   });
@@ -104,6 +108,10 @@ describe('parseView', () => {
 
   it('ignores a malformed tour ID', () => {
     expect(parseView('tour=Not%20an%20ID')).toEqual(DEFAULT_VIEW);
+  });
+
+  it('reads the geography layout', () => {
+    expect(parseView('layout=geography')?.layout).toBe('geography');
   });
 
   it('reads commas written as %2C', () => {

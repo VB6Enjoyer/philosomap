@@ -21,6 +21,7 @@ const LAYOUTS: { mode: LayoutMode; label: string }[] = [
   { mode: 'constellation', label: 'Network' },
   { mode: 'timeline', label: 'Timeline' },
   { mode: 'lineage', label: 'Lineage' },
+  { mode: 'geography', label: 'Geography' },
 ];
 
 const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
@@ -65,6 +66,8 @@ interface ControlsProps {
   narrowed: boolean;
   /** Visible thinkers the network leaves out until the camera zooms in. */
   hiddenByZoom: number;
+  /** Thinkers the geography layout leaves out because their birthplace is not known. */
+  unplacedCount: number;
   /** Every guided tour, in the order to list them. */
   tours: readonly Tour[];
   tour: TourPosition | null;
@@ -90,6 +93,12 @@ export function Controls(props: ControlsProps) {
         {props.lineageName && (
           <p className="zoom-hint">
             Those {props.lineageName} learned from above; those who learned from them below
+          </p>
+        )}
+        {props.unplacedCount > 0 && (
+          <p className="zoom-hint">
+            {props.unplacedCount} without a known birthplace{' '}
+            {props.unplacedCount === 1 ? 'is' : 'are'} left out
           </p>
         )}
         {props.hiddenByZoom > 0 && (

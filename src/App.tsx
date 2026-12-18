@@ -15,10 +15,12 @@ import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
+import { geographyLayout, placedOnly } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
 import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
+import { useLandPath } from './map/useLandPath.ts';
 import { estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
@@ -65,6 +67,7 @@ export function App() {
 function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
+  const geography = useMemo(() => geographyLayout(index.graph.thinkers), [index]);
   const birthYears = useMemo(
     () => new Map(index.graph.thinkers.map((thinker) => [thinker.id, estimatedBirthYear(thinker)])),
     [index],
@@ -87,20 +90,33 @@ function MapView({ index }: { index: GraphIndex }) {
   // The lineage layout is of the selected thinker; with none, the network stands in.
   const shownLayout: LayoutMode = layout === 'lineage' && !shownThinker ? 'constellation' : layout;
   const lineageOf = shownLayout === 'lineage' ? shownThinker : null;
+  // The geography layout can only show thinkers whose birthplace is known.
+  const mappable = useMemo(
+    () => (shownLayout === 'geography' ? placedOnly(filtered, geography.placed) : filtered),
+    [shownLayout, filtered, geography],
+  );
+  const unplacedCount = filtered.thinkers.size - mappable.thinkers.size;
+  const land = useLandPath(shownLayout === 'geography');
   const shownLineage = useMemo(
-    () => (lineageOf ? lineage(filtered, lineageOf, generations) : null),
-    [filtered, lineageOf, generations],
+    () => (lineageOf ? lineage(mappable, lineageOf, generations) : null),
+    [mappable, lineageOf, generations],
   );
   const lineagePositions = useMemo(
     () => shownLineage && lineageLayout(shownLineage, (id) => birthYears.get(id)),
     [shownLineage, birthYears],
   );
-  const focusId = shownLayout !== 'lineage' && focusDepth > 0 ? shownThinker : null;
+  const focusId =
+    shownLayout !== 'lineage' &&
+    focusDepth > 0 &&
+    shownThinker &&
+    mappable.thinkers.has(shownThinker)
+      ? shownThinker
+      : null;
   // Lineage and focus are worked out before the time slider applies, so the
   // camera and the lineage's rows stay put while thinkers appear.
   const arranged = useMemo(
-    () => shownLineage ?? (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
-    [shownLineage, filtered, focusId, focusDepth],
+    () => shownLineage ?? (focusId ? neighbourhood(mappable, focusId, focusDepth) : mappable),
+    [shownLineage, mappable, focusId, focusDepth],
   );
   const visible = useMemo(
     () => (year === null ? arranged : bornBy(arranged, birthYears, year)),
@@ -125,9 +141,14 @@ function MapView({ index }: { index: GraphIndex }) {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
+  // A thinker the geography layout cannot place has nowhere for the camera to go.
+  const framedThinker =
+    shownLayout === 'geography' && selectedThinker && !geography.placed.has(selectedThinker)
+      ? null
+      : selectedThinker;
   const frameIds = useMemo(
-    () => cameraTargets(path, shownLineage || focusId ? arranged : null, selectedThinker),
-    [path, shownLineage, focusId, arranged, selectedThinker],
+    () => cameraTargets(path, shownLineage || focusId ? arranged : null, framedThinker),
+    [path, shownLineage, focusId, arranged, framedThinker],
   );
 
   const tours = useMemo(
@@ -167,13 +188,17 @@ function MapView({ index }: { index: GraphIndex }) {
         positions={
           shownLayout === 'timeline'
             ? timeline.positions
-            : (lineagePositions ?? index.graph.positions)
+            : shownLayout === 'geography'
+              ? geography.positions
+              : (lineagePositions ?? index.graph.positions)
         }
         sizes={sizes}
         frameIds={frameIds}
         timeline={shownLayout === 'timeline' ? shownTimeline : null}
         lineage={lineageOf !== null}
         year={year}
+        geography={shownLayout === 'geography'}
+        land={land}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
@@ -201,8 +226,14 @@ function MapView({ index }: { index: GraphIndex }) {
         pathEnds={pathEnds}
         onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
-        narrowed={countActiveFilters(filters) > 0 || focusId !== null || lineageOf !== null}
+        narrowed={
+          countActiveFilters(filters) > 0 ||
+          focusId !== null ||
+          lineageOf !== null ||
+          unplacedCount > 0
+        }
         hiddenByZoom={hiddenByZoom}
+        unplacedCount={unplacedCount}
         tours={tours}
         tour={tour}
         onTourStart={(next) => goTo(startTour(view, next))}

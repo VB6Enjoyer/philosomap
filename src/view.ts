@@ -13,7 +13,7 @@ import {
   type Filters,
 } from './explore/filters.ts';
 
-export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage'] as const;
+export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage', 'geography'] as const;
 export type LayoutMode = (typeof LAYOUT_MODES)[number];
 export type OpenPanel = 'filters' | 'path' | 'tours' | null;
 
