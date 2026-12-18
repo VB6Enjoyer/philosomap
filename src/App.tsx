@@ -8,6 +8,7 @@ import { useDetails } from './details/useDetails.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { lineage } from './explore/lineage.ts';
 import { TimeBar } from './explore/TimeBar.tsx';
+import { startTour, tourStep, toursInOrder, type TourMove } from './explore/tours.ts';
 import { bornBy, latestBorn } from './explore/yearSlider.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
@@ -75,7 +76,7 @@ function MapView({ index }: { index: GraphIndex }) {
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const { layout, sizing, panel, filters, focusDepth, generations, year, pathEnds } = view;
+  const { layout, sizing, panel, filters, focusDepth, generations, year, pathEnds, tour } = view;
   const updateView = (changes: Partial<MapViewState>) =>
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
@@ -128,6 +129,14 @@ function MapView({ index }: { index: GraphIndex }) {
     () => cameraTargets(path, shownLineage || focusId ? arranged : null, selectedThinker),
     [path, shownLineage, focusId, arranged, selectedThinker],
   );
+
+  const tours = useMemo(
+    () => toursInOrder(index.graph.tours, (id) => birthYears.get(id)),
+    [index, birthYears],
+  );
+  const activeTour = tour && index.graph.tours.find(({ id }) => id === tour.id);
+  // A tour step is one history entry holding both the thinker and the step.
+  const goTo = (move: TourMove) => select(move.selection, move.view);
 
   const selectThinker = useCallback(
     (id: string | null) => select(id ? { kind: 'thinker', id } : null),
@@ -194,6 +203,11 @@ function MapView({ index }: { index: GraphIndex }) {
         path={path}
         narrowed={countActiveFilters(filters) > 0 || focusId !== null || lineageOf !== null}
         hiddenByZoom={hiddenByZoom}
+        tours={tours}
+        tour={tour}
+        onTourStart={(next) => goTo(startTour(view, next))}
+        onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
+        onTourLeave={() => updateView({ tour: null })}
       />
       <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />
       {year !== null && (

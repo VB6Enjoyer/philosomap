@@ -1,10 +1,12 @@
 import type { Ref } from 'react';
 import type { GraphIndex } from './data/graphIndex.ts';
+import type { Tour } from './data/schema.ts';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
 import { FilterPanel } from './explore/FilterPanel.tsx';
 import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
+import { TourPanel } from './explore/TourPanel.tsx';
 import type { Selection } from './route.ts';
 import {
   FOCUS_DEPTHS,
@@ -12,6 +14,7 @@ import {
   type LayoutMode,
   type NodeSizing,
   type OpenPanel,
+  type TourPosition,
 } from './view.ts';
 
 const LAYOUTS: { mode: LayoutMode; label: string }[] = [
@@ -62,6 +65,12 @@ interface ControlsProps {
   narrowed: boolean;
   /** Visible thinkers the network leaves out until the camera zooms in. */
   hiddenByZoom: number;
+  /** Every guided tour, in the order to list them. */
+  tours: readonly Tour[];
+  tour: TourPosition | null;
+  onTourStart: (tour: Tour) => void;
+  onTourStep: (step: number) => void;
+  onTourLeave: () => void;
 }
 
 /** Title, search, the toolbar and whichever tool panel is open, stacked top left. */
@@ -154,6 +163,14 @@ export function Controls(props: ControlsProps) {
         >
           Years
         </button>
+        <button
+          type="button"
+          className="tool-button"
+          aria-expanded={panel === 'tours'}
+          onClick={() => togglePanel('tours')}
+        >
+          Tours
+        </button>
         {props.layout === 'lineage' ? (
           <div className="segmented" role="group" aria-label="Generations shown each way">
             <span className="segmented-label">Generations</span>
@@ -206,6 +223,16 @@ export function Controls(props: ControlsProps) {
           onChangeEnds={props.onPathEndsChange}
           path={props.path}
           narrowed={props.narrowed}
+        />
+      )}
+      {panel === 'tours' && (
+        <TourPanel
+          index={index}
+          tours={props.tours}
+          position={props.tour}
+          onStart={props.onTourStart}
+          onStep={props.onTourStep}
+          onLeave={props.onTourLeave}
         />
       )}
     </div>

@@ -1,6 +1,6 @@
 /**
  * The map view a link carries besides the selection: layout, sizing, filters,
- * focus depth, lineage generations, time slider year and path, as a query after the route, e.g.
+ * focus depth, lineage generations, time slider year, path and guided tour step, as a query after the route, e.g.
  * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
  * differs from the default view is written, so plain links stay plain.
  */
@@ -15,7 +15,7 @@ import {
 
 export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage'] as const;
 export type LayoutMode = (typeof LAYOUT_MODES)[number];
-export type OpenPanel = 'filters' | 'path' | null;
+export type OpenPanel = 'filters' | 'path' | 'tours' | null;
 
 /** What a thinker's circle size shows: their tier, or how many thinkers shown they taught or influenced. */
 export const NODE_SIZINGS = ['rank', 'influence'] as const;
@@ -32,10 +32,16 @@ export interface PathEnds {
   toId: string | null;
 }
 
+/** Where a guided tour is: its ID and the step shown, counted from zero. */
+export interface TourPosition {
+  id: string;
+  step: number;
+}
+
 export interface MapViewState {
   layout: LayoutMode;
   sizing: NodeSizing;
-  /** The open tool panel. Links carry it only as a path, which opens the path panel. */
+  /** The open tool panel. Links carry it only as a path or a tour, which open their panels. */
   panel: OpenPanel;
   filters: Filters;
   focusDepth: number;
@@ -44,6 +50,8 @@ export interface MapViewState {
   /** The time slider's year, negative before the common era; null when the slider is closed. */
   year: number | null;
   pathEnds: PathEnds;
+  /** The guided tour under way, or null when none is. */
+  tour: TourPosition | null;
 }
 
 export const DEFAULT_VIEW: MapViewState = {
@@ -55,6 +63,7 @@ export const DEFAULT_VIEW: MapViewState = {
   generations: 2,
   year: null,
   pathEnds: { fromId: null, toId: null },
+  tour: null,
 };
 
 /** The filters written as lists, with the query parameter each is written under. */
@@ -85,6 +94,8 @@ export function viewQuery(view: MapViewState): string {
   }
   const { fromId, toId } = view.pathEnds;
   if (view.panel === 'path' && fromId && toId) params.push(['path', joinList([fromId, toId])]);
+  // Steps count from one in links, as the tour panel numbers them.
+  if (view.tour) params.push(['tour', view.tour.id], ['step', String(view.tour.step + 1)]);
   return params.map(([name, value]) => `${name}=${value}`).join('&');
 }
 
@@ -99,10 +110,11 @@ export function parseView(query: string): MapViewState | null {
   const list = (name: string) => (params.get(name) ?? '').split(LIST_SEPARATOR).filter(Boolean);
   const path = list('path').filter(isId);
   const hasPath = path.length === 2;
+  const tour = linkedTour(params);
   return {
     layout: oneOf(LAYOUT_MODES, params.get('layout')) ?? DEFAULT_VIEW.layout,
     sizing: oneOf(NODE_SIZINGS, params.get('size')) ?? DEFAULT_VIEW.sizing,
-    panel: hasPath ? 'path' : DEFAULT_VIEW.panel,
+    panel: hasPath ? 'path' : tour ? 'tours' : DEFAULT_VIEW.panel,
     focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
     generations: oneOf(LINEAGE_GENERATIONS, Number(params.get('gen'))) ?? DEFAULT_VIEW.generations,
     year: wholeNumber(params.get('year')) ?? DEFAULT_VIEW.year,
@@ -115,12 +127,22 @@ export function parseView(query: string): MapViewState | null {
       minimumCertainty: certaintyThreshold(params.get('certainty')) ?? NO_FILTERS.minimumCertainty,
     },
     pathEnds: hasPath ? { fromId: path[0]!, toId: path[1]! } : DEFAULT_VIEW.pathEnds,
+    tour,
   };
 }
 
+/** The tour a link names, at its first step unless it names a later one. */
+function linkedTour(params: URLSearchParams): TourPosition | null {
+  const id = params.get('tour');
+  if (id === null || !isId(id)) return null;
+  const step = wholeNumber(params.get('step')) ?? 1;
+  return { id, step: Math.max(step, 1) - 1 };
+}
+
 /**
- * `view` without the eras, schools and path ends the dataset lacks, so an old
- * link to a renamed entry shows the map rather than an empty one.
+ * `view` without the eras, schools, path ends and tour the dataset lacks, so an
+ * old link to a renamed entry shows the map rather than an empty one. A step
+ * past the end of a tour that has since been shortened becomes its last step.
  */
 export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
   const eras = new Set(graph.eras.map(({ id }) => id));
@@ -140,7 +162,14 @@ export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
     ...(pathIsNamed && !pathIsKnown
       ? { panel: DEFAULT_VIEW.panel, pathEnds: DEFAULT_VIEW.pathEnds }
       : {}),
+    tour: knownTour(view.tour, graph),
   };
+}
+
+function knownTour(position: TourPosition | null, graph: Graph): TourPosition | null {
+  const tour = position && graph.tours.find(({ id }) => id === position.id);
+  if (!position || !tour) return null;
+  return { id: position.id, step: Math.min(position.step, tour.steps.length - 1) };
 }
 
 function joinList(values: readonly string[]): string {
