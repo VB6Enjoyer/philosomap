@@ -65,5 +65,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - `npm run fetch:image` (`scripts/commons/thinkerFile.ts`) now writes only the `image` entry of a thinker's file, instead of printing the whole file again and rewrapping its hand-folded summary and notes.
+- On short desktop windows the legend no longer grows up behind the toolbar (`src/legendFit.ts`, `src/Legend.tsx`): it takes only the room under the controls and scrolls if it needs more, and steps aside while a panel such as Filters fills that room.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main

@@ -488,6 +488,8 @@ a:focus-visible {
   border: 1px solid var(--panel-border);
   border-radius: 8px;
   font-size: 0.8rem;
+  /* Its height is capped to the room under the controls (legendFit.ts). */
+  overflow-y: auto;
 }
 
 .legend summary {

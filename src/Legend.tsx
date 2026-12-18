@@ -21,15 +21,24 @@ export function Legend({
   eras,
   sizing,
   concepts,
+  maxHeight,
   ref,
 }: {
   eras: Era[];
   sizing: NodeSizing;
   concepts: boolean;
+  /** Tallest it may be, scrolling beyond it; null hides it, undefined sets no limit. */
+  maxHeight: number | null | undefined;
   ref?: Ref<HTMLDetailsElement>;
 }) {
   return (
-    <details ref={ref} className="legend" open>
+    <details
+      ref={ref}
+      className="legend"
+      open
+      hidden={maxHeight === null}
+      style={maxHeight ? { maxHeight } : undefined}
+    >
       <summary>Legend</summary>
       <h4>Relations</h4>
       <ul>

@@ -15,6 +15,7 @@ import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
+import { useLegendMaxHeight } from './legendFit.ts';
 import { buildMapGraph } from './map/buildMapGraph.ts';
 import { geographyLayout, placedOnly, shownPlaces } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
@@ -245,6 +246,7 @@ function MapView({ index }: { index: GraphIndex }) {
   const legendRef = useRef<HTMLDetailsElement>(null);
   const timeBarRef = useRef<HTMLElement>(null);
   const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef, timeBarRef], []);
+  const legendHeight = useLegendMaxHeight(controlsRef, legendRef);
 
   return (
     <div className="app">
@@ -316,7 +318,13 @@ function MapView({ index }: { index: GraphIndex }) {
         onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
         onTourLeave={() => updateView({ tour: null })}
       />
-      <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} concepts={conceptsDrawn} />
+      <Legend
+        ref={legendRef}
+        eras={index.graph.eras}
+        sizing={sizing}
+        concepts={conceptsDrawn}
+        maxHeight={legendHeight}
+      />
       {year !== null && (
         <TimeBar
           ref={timeBarRef}
