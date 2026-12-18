@@ -59,4 +59,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Birthplace coordinates for 309 thinkers (`origin.coordinates` in `data/thinkers/`), from Wikidata (CC0). `npm run fetch:coordinates [-- <thinker-id>...]` (`scripts/fetch-coordinates.ts`) fills them in from the birthplace on a thinker's Wikidata item when its name matches the file's origin, or from a place given with `--place <Q-id>`; `npm run report:missing -- coordinates` lists the thinkers still without them. `npm run fetch:land` (`scripts/fetch-land.ts`) writes Natural Earth's public-domain coastlines to `data/geo/land.json`.
 - Portraits on the map and in the drawer (`src/map/portrait.ts`, `src/details/PortraitCredit.tsx`) for thinkers whose file records an image, with the artist, license and a source link under the drawer; others keep their initials. `npm run build:data` copies the portraits into `public/images/`.
 
+### Fixed
+
+- `npm run fetch:image` (`scripts/commons/thinkerFile.ts`) now writes only the `image` entry of a thinker's file, instead of printing the whole file again and rewrapping its hand-folded summary and notes.
+
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main
