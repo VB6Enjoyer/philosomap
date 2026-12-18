@@ -50,6 +50,7 @@ export function compileGraph(dataset: Dataset): Graph {
     ),
     edges: sortedEdges,
     positions: computeLayout(thinkers, sortedEdges),
+    tours: sortById(dataset.tours),
   };
 }
 

@@ -5,18 +5,44 @@ validates every file and reports broken references.
 
 ## Files
 
-| Path                      | Holds                                            |
-| ------------------------- | ------------------------------------------------ |
-| `data/eras.yaml`          | Periods, in chronological order                  |
-| `data/thinkers/<id>.yaml` | One thinker; the file name is the thinker's `id` |
-| `data/schools/<id>.yaml`  | One school, tradition or movement                |
-| `data/images/<file>`      | Portraits referenced by a thinker's `image.file` |
+| Path                      | Holds                                             |
+| ------------------------- | ------------------------------------------------- |
+| `data/eras.yaml`          | Periods, in chronological order                   |
+| `data/thinkers/<id>.yaml` | One thinker; the file name is the thinker's `id`  |
+| `data/schools/<id>.yaml`  | One school, tradition or movement                 |
+| `data/images/<file>`      | Portraits referenced by a thinker's `image.file`  |
+| `data/tours/<id>.yaml`    | One guided tour; the file name is the tour's `id` |
 
 IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers and schools, because a
 relation can point at either.
 
 The full schema, with every allowed value, is in `src/data/schema.ts`. `data/thinkers/plato.yaml` is
 a complete example.
+
+## Tours
+
+A guided tour walks from thinker to thinker, opening each in the drawer while the tour panel shows a
+few sentences about them. A tour has a `title`, a one-line `summary` for the list of tours, and at
+least two `steps`, each naming a `thinker` and the `text` to show:
+
+```yaml
+id: austrian-school
+title: The Austrian school
+summary: From Menger's theory of value in Vienna to Mises's seminar in New York.
+steps:
+  - thinker: carl-menger
+    text: >-
+      Carl Menger's Principles of Economics (1871) explained value by the importance people attach
+      to goods for their own ends, not by the labour that went into them.
+  - thinker: bohm-bawerk
+    text: >-
+      Böhm-Bawerk never studied under Menger in person but became his foremost follower through the
+      Principles.
+```
+
+Every step must name a published thinker (not a draft). Keep the text to two or three sentences,
+in your own words, and say nothing the thinkers' files and their sources do not support: a tour
+narrates what the map records. Tours are listed by the birth year of their first thinker.
 
 ## Dates
 

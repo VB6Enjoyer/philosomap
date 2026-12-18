@@ -1,6 +1,6 @@
 /**
- * Checks that span more than one file: references between thinkers, schools and
- * eras, duplicated relations, and impossible dates. Each file has already passed
+ * Checks that span more than one file: references between thinkers, schools,
+ * eras and tours, duplicated relations, and impossible dates. Each file has already passed
  * its own schema by the time these run.
  */
 import {
@@ -13,7 +13,7 @@ import {
 
 export interface Issue {
   level: 'error' | 'warning';
-  /** ID of the thinker or school the issue belongs to. */
+  /** ID of the thinker, school or tour the issue belongs to. */
   entity: string;
   message: string;
 }
@@ -28,6 +28,7 @@ export function checkIntegrity(dataset: Dataset): Issue[] {
     ...checkLifespans(dataset.thinkers),
     ...checkLinksToDrafts(dataset),
     ...checkPlaceholders(dataset.thinkers),
+    ...checkTourSteps(dataset),
   ];
 }
 
@@ -215,4 +216,32 @@ function placeholderLocations(thinker: Thinker): string[] {
     }
   }
   return places;
+}
+
+/** A tour step must open a thinker the map shows, or the tour would stop on nothing. */
+function checkTourSteps({ thinkers, tours }: Dataset): Issue[] {
+  const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
+  return tours.flatMap((tour) =>
+    tour.steps.flatMap((step, index): Issue[] => {
+      const thinker = thinkersById.get(step.thinker);
+      const stepNumber = index + 1;
+      if (!thinker) {
+        return [
+          {
+            level: 'error',
+            entity: tour.id,
+            message: `step ${stepNumber} names unknown thinker "${step.thinker}"`,
+          },
+        ];
+      }
+      if (!isDraft(thinker)) return [];
+      return [
+        {
+          level: 'error',
+          entity: tour.id,
+          message: `step ${stepNumber} names the draft "${step.thinker}"; review and publish it first`,
+        },
+      ];
+    }),
+  );
 }

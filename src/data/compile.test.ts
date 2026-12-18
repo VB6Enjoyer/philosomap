@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from './compile.ts';
-import { makeDataset, makeRelation, makeSchool, makeThinker } from './testing/factories.ts';
+import {
+  makeDataset,
+  makeRelation,
+  makeSchool,
+  makeThinker,
+  makeTour,
+} from './testing/factories.ts';
 
 describe('compileGraph', () => {
   it('turns each relation into an edge from the thinker that recorded it', () => {
@@ -171,5 +177,20 @@ describe('compileDetails', () => {
 
     expect(Object.keys(details.thinkers)).toEqual(['zeno']);
     expect(details.edges).toEqual({});
+  });
+});
+
+describe('compileGraph tours', () => {
+  it('carries the tours into the graph, sorted by ID', () => {
+    const steps = [
+      { thinker: 'socrates', text: 'Socrates.' },
+      { thinker: 'plato', text: 'Plato.' },
+    ];
+    const dataset = makeDataset({
+      thinkers: [makeThinker('socrates'), makeThinker('plato')],
+      tours: [makeTour('socratics', { steps }), makeTour('academy', { steps })],
+    });
+
+    expect(compileGraph(dataset).tours.map((tour) => tour.id)).toEqual(['academy', 'socratics']);
   });
 });

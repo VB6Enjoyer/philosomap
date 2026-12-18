@@ -14,6 +14,17 @@ eras: [classical-greek]
 summary: Questioned Athenians.
 `;
 
+const TOUR = `
+id: socratics
+title: The Socratics
+summary: Who learned from Socrates.
+steps:
+  - thinker: socrates
+    text: The teacher.
+  - thinker: plato
+    text: The pupil.
+`;
+
 let dataDir: string;
 
 beforeEach(async () => {
@@ -45,6 +56,40 @@ describe('loadDataset', () => {
     expect(dataset.eras.map((era) => era.id)).toEqual(['classical-greek']);
     expect(dataset.thinkers.map((thinker) => thinker.id)).toEqual(['socrates']);
     expect(dataset.schools.map((school) => school.id)).toEqual(['socratic']);
+  });
+
+  it('loads tours, one per file', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('tours/socratics.yaml', TOUR);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([]);
+    expect(dataset.tours.map((tour) => tour.id)).toEqual(['socratics']);
+  });
+
+  it('treats a missing tours directory as no tours', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([]);
+    expect(dataset.tours).toEqual([]);
+  });
+
+  it('reports a tour whose ID does not match the file name', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('tours/socratic-circle.yaml', TOUR);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([
+      {
+        file: 'tours/socratic-circle.yaml',
+        message: expect.stringContaining('expected "socratic-circle"'),
+      },
+    ]);
+    expect(dataset.tours).toEqual([]);
   });
 
   it('treats a missing schools directory as no schools', async () => {

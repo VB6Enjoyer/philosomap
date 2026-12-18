@@ -2,10 +2,12 @@
 import {
   schoolSchema,
   thinkerSchema,
+  tourSchema,
   type Dataset,
   type Relation,
   type School,
   type Thinker,
+  type Tour,
 } from '../schema.ts';
 
 export function makeThinker(id: string, overrides: Partial<Thinker> = {}): Thinker {
@@ -45,11 +47,25 @@ export function makeRelation(
   };
 }
 
+export function makeTour(id: string, overrides: Partial<Tour> = {}): Tour {
+  return tourSchema.parse({
+    id,
+    title: id,
+    summary: `Summary of ${id}.`,
+    steps: [
+      { thinker: 'socrates', text: 'Socrates.' },
+      { thinker: 'plato', text: 'Plato.' },
+    ],
+    ...overrides,
+  });
+}
+
 export function makeDataset(overrides: Partial<Dataset> = {}): Dataset {
   return {
     eras: [{ id: 'classical-greek', name: 'Classical Greek' }],
     thinkers: [],
     schools: [],
+    tours: [],
     ...overrides,
   };
 }

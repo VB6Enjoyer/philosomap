@@ -113,6 +113,21 @@ export const eraSchema = z.strictObject({
 
 export const erasFileSchema = z.array(eraSchema).min(1);
 
+/** One stop on a guided tour: the thinker the map opens on, and what to say about them. */
+export const tourStepSchema = z.strictObject({
+  thinker: idSchema,
+  text: nonEmptyText,
+});
+
+/** A guided tour: a short, narrated walk from thinker to thinker. */
+export const tourSchema = z.strictObject({
+  id: idSchema,
+  title: nonEmptyText,
+  /** One line for the list of tours. */
+  summary: nonEmptyText,
+  steps: z.array(tourStepSchema).min(2),
+});
+
 export type HistoricalDate = z.infer<typeof historicalDateSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
 export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
@@ -122,12 +137,15 @@ export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
 export type School = z.infer<typeof schoolSchema>;
 export type Era = z.infer<typeof eraSchema>;
+export type TourStep = z.infer<typeof tourStepSchema>;
+export type Tour = z.infer<typeof tourSchema>;
 
 /** Everything read from `data/`, after each file passed its schema. */
 export interface Dataset {
   eras: Era[];
   thinkers: Thinker[];
   schools: School[];
+  tours: Tour[];
 }
 
 /** What only the details drawer shows of a thinker: compiled into `details.json`. */
@@ -165,6 +183,8 @@ export interface Graph {
   edges: GraphEdge[];
   /** Map position of every thinker, computed at build time. */
   positions: Record<string, Position>;
+  /** Guided tours, kept here rather than in `Details` so a link to one opens at once. */
+  tours: Tour[];
 }
 
 /** The compiled `public/details.json`: the drawer's text, by thinker, school and edge ID. */

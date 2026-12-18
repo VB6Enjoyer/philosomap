@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { checkIntegrity } from './integrity.ts';
-import { makeDataset, makeRelation, makeSchool, makeThinker } from './testing/factories.ts';
+import {
+  makeDataset,
+  makeRelation,
+  makeSchool,
+  makeThinker,
+  makeTour,
+} from './testing/factories.ts';
 
 describe('checkIntegrity', () => {
   it('reports nothing for a consistent dataset', () => {
@@ -218,5 +224,43 @@ describe('checkIntegrity', () => {
     });
 
     expect(checkIntegrity(dataset)).toEqual([]);
+  });
+});
+
+describe('checkIntegrity on tours', () => {
+  const socratics = (thinkerIds: string[]) =>
+    makeTour('socratics', {
+      steps: thinkerIds.map((thinker) => ({ thinker, text: `About ${thinker}.` })),
+    });
+
+  it('reports nothing for a tour of published thinkers', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('socrates'), makeThinker('plato')],
+      tours: [socratics(['socrates', 'plato'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
+
+  it('reports a step naming an unknown thinker', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('socrates')],
+      tours: [socratics(['socrates', 'platon'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      { level: 'error', entity: 'socratics', message: 'step 2 names unknown thinker "platon"' },
+    ]);
+  });
+
+  it('reports a step naming a draft, which the map leaves out', () => {
+    const dataset = makeDataset({
+      thinkers: [makeThinker('socrates'), makeThinker('plato', { status: 'draft' })],
+      tours: [socratics(['socrates', 'plato'])],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({ level: 'error', entity: 'socratics' }),
+    ]);
   });
 });
