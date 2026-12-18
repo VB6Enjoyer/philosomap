@@ -379,6 +379,28 @@ a:focus-visible {
   vector-effect: non-scaling-stroke;
 }
 
+/* Birthplace names on the geography layout, behind the map's canvas; sized for placeLabelBox. */
+
+.place-labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.place-label {
+  position: absolute;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.75;
+}
+
 /* Timeline axis, drawn behind the map's canvas. */
 
 .timeline-axis {

@@ -25,6 +25,18 @@ export interface GeographyLayout {
   positions: Record<string, Position>;
   /** Thinkers with a known birthplace; the layout shows only these. */
   placed: ReadonlySet<string>;
+  /** Every birthplace, for labelling the map. */
+  places: Place[];
+}
+
+/** A birthplace on the map and the thinkers born there. */
+export interface Place {
+  /** The place's coordinates, as a key. */
+  id: string;
+  /** Every name the thinkers' files give it, the most used first, e.g. `Tokyo / Edo`. */
+  name: string;
+  /** IDs of the thinkers born there, the most canonical first. */
+  thinkers: string[];
 }
 
 /** Equirectangular: east to the right, north up (the map draws larger y higher). */
@@ -49,17 +61,35 @@ export function geographyLayout(thinkers: readonly MapThinker[]): GeographyLayou
   }
 
   const positions: Record<string, Position> = {};
-  for (const born of byPlace.values()) {
+  const places: Place[] = [];
+  for (const [id, born] of byPlace) {
     const centre = project(born[0]!.origin!.coordinates!);
-    [...born].sort(byImportance).forEach((thinker, index) => {
+    const ordered = [...born].sort(byImportance);
+    ordered.forEach((thinker, index) => {
       positions[thinker.id] = spiralPoint(centre, index);
+    });
+    places.push({
+      id,
+      name: placeName(born.map((thinker) => thinker.origin!.place)),
+      thinkers: ordered.map((thinker) => thinker.id),
     });
   }
 
   const placed = new Set(Object.keys(positions));
   const parking = middle(Object.values(positions));
   for (const thinker of thinkers) positions[thinker.id] ??= parking;
-  return { positions, placed };
+  return { positions, placed, places };
+}
+
+/**
+ * The places where a shown thinker was born, with only the shown thinkers,
+ * those where more were born first: the order in which their labels claim room.
+ */
+export function shownPlaces(places: readonly Place[], shown: ReadonlySet<string>): Place[] {
+  return places
+    .map((place) => ({ ...place, thinkers: place.thinkers.filter((id) => shown.has(id)) }))
+    .filter((place) => place.thinkers.length > 0)
+    .sort((left, right) => right.thinkers.length - left.thinkers.length);
 }
 
 /** `visible` without the thinkers the geography layout cannot place, and their relations. */
@@ -87,6 +117,24 @@ export function landPath(rings: readonly (readonly number[])[]): string {
       return `M${points.join('L')}Z`;
     })
     .join('');
+}
+
+/**
+ * A label for one spot from the names its thinkers' files give it: short, so
+ * `Qufu, state of Lu` becomes `Qufu`, and every name it went by, the most used first.
+ */
+function placeName(names: readonly string[]): string {
+  const counts = new Map<string, number>();
+  for (const name of names) {
+    const [short = name] = name.split(/\s*[,(]/);
+    counts.set(short, (counts.get(short) ?? 0) + 1);
+  }
+  return [...counts]
+    .sort(
+      ([leftName, left], [rightName, right]) => right - left || leftName.localeCompare(rightName),
+    )
+    .map(([name]) => name)
+    .join(' / ');
 }
 
 function byImportance(left: MapThinker, right: MapThinker): number {

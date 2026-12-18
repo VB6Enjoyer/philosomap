@@ -15,7 +15,7 @@ import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
-import { geographyLayout, placedOnly } from './map/geography.ts';
+import { geographyLayout, placedOnly, shownPlaces } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
 import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
@@ -133,6 +133,10 @@ function MapView({ index }: { index: GraphIndex }) {
           },
     [timeline, year, visible, birthYears],
   );
+  const places = useMemo(
+    () => (shownLayout === 'geography' ? shownPlaces(geography.places, visible.thinkers) : null),
+    [shownLayout, geography, visible],
+  );
   const sizes = useMemo(
     () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
     [sizing, visible],
@@ -199,6 +203,7 @@ function MapView({ index }: { index: GraphIndex }) {
         year={year}
         geography={shownLayout === 'geography'}
         land={land}
+        places={places}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls

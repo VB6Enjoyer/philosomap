@@ -17,9 +17,13 @@ import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
 import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
-import { OPENING_PIXELS_PER_UNIT as GEOGRAPHY_PIXELS_PER_UNIT } from './geography.ts';
+import {
+  OPENING_PIXELS_PER_UNIT as GEOGRAPHY_PIXELS_PER_UNIT,
+  UNITS_PER_DEGREE,
+  type Place,
+} from './geography.ts';
 import { hiddenByZoom, maxTierShown } from './levelOfDetail.ts';
-import { chooseNodeLabels, type LabelledNode } from './nodeLabels.ts';
+import { chooseNodeLabels, discBox, labelBox, type LabelledNode } from './nodeLabels.ts';
 import {
   DIMMED_OPACITY,
   LABEL_COLOR,
@@ -66,6 +70,8 @@ interface MapCanvasProps {
   geography: boolean;
   /** Land outline drawn behind the geography layout, as SVG path data in map units; null for none. */
   land: string | null;
+  /** Birthplaces to label on the geography layout, those to keep first when labels collide; null for none. */
+  places: readonly Place[] | null;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
 }
@@ -142,6 +148,19 @@ const MIN_TICK_SPACING = 64;
 const LANE_LABEL_FONT = "italic 12.8px Georgia, 'Times New Roman', serif";
 const LANE_LABEL_OFFSET = 24;
 const LANE_LABEL_HEIGHT = 18;
+/** Place labels as styled by `.place-label`: 10px semibold sans, upper case, 0.1em apart. */
+const PLACE_LABEL_FONT = "600 10px system-ui, -apple-system, 'Segoe UI', sans-serif";
+const PLACE_LABEL_LETTER_SPACING = 1;
+const PLACE_LABEL_HEIGHT = 12;
+/** Pixels between a place's lowest thinker and its label. */
+const PLACE_LABEL_OFFSET = 4;
+/** Pixels kept clear between two place labels. */
+const PLACE_LABEL_GAP = 8;
+/**
+ * Place labels wait for a regional zoom: zoomed out further, each city's
+ * thinkers cover far more than the city, and few labels find room.
+ */
+const MIN_PLACE_LABEL_PIXELS_PER_DEGREE = 12;
 
 /** The WebGL map. Sigma owns the canvas; React creates it, feeds it state and tears it down. */
 export function MapCanvas({
@@ -159,6 +178,7 @@ export function MapCanvas({
   year,
   geography,
   land,
+  places,
   onHiddenByZoomChange,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -302,6 +322,7 @@ export function MapCanvas({
       {/* Before the canvas, so gridlines and labels are drawn behind the nodes. */}
       {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} year={year} />}
       {sigma && land && <LandOutline sigma={sigma} path={land} />}
+      {sigma && places && <PlaceLabels sigma={sigma} places={places} />}
       <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
     </>
   );
@@ -699,6 +720,95 @@ function LandOutline({ sigma, path }: { sigma: MapSigma; path: string }) {
       <path d={path} transform={`matrix(${matrix.join(' ')})`} />
     </svg>
   );
+}
+
+/**
+ * Names the birthplaces under their thinkers, once zoomed in on a region. A
+ * label is left out when none of its thinkers is drawn at this zoom, or when it
+ * would overlap a thinker, a thinker's name, or the label of a place where more
+ * of the thinkers shown were born.
+ */
+function PlaceLabels({ sigma, places }: { sigma: MapSigma; places: readonly Place[] }) {
+  const [, redraw] = useState(0);
+  useEffect(() => {
+    const onRender = () => redraw((count) => count + 1);
+    sigma.on('afterRender', onRender);
+    return () => {
+      sigma.off('afterRender', onRender);
+    };
+  }, [sigma]);
+
+  const pixelsPerDegree =
+    sigma.graphToViewport({ x: UNITS_PER_DEGREE, y: 0 }).x -
+    sigma.graphToViewport({ x: 0, y: 0 }).x;
+  if (pixelsPerDegree < MIN_PLACE_LABEL_PIXELS_PER_DEGREE) return null;
+
+  const viewport = sigma.getDimensions();
+  const thinkerBoxes: Box[] = [];
+  const labels: { id: string; name: string; box: Box }[] = [];
+  for (const place of places) {
+    const drawn = place.thinkers.flatMap((id) => drawnThinker(sigma, id) ?? []);
+    if (drawn.length === 0) continue;
+    for (const thinker of drawn) {
+      thinkerBoxes.push(thinker.disc);
+      if (thinker.name) thinkerBoxes.push(thinker.name);
+    }
+    const box = placeLabelBox(
+      place.name,
+      drawn.map(({ disc }) => disc),
+    );
+    const onScreen =
+      box.right > 0 && box.left < viewport.width && box.bottom > 0 && box.top < viewport.height;
+    if (onScreen) labels.push({ id: place.id, name: place.name, box });
+  }
+  const shown = placeLabels(labels, { gap: PLACE_LABEL_GAP, obstacles: thinkerBoxes });
+  return (
+    <div className="place-labels" aria-hidden="true">
+      {labels
+        .filter((label) => shown.has(label.id))
+        .map(({ id, name, box }) => (
+          <div key={id} className="place-label" style={{ left: box.left, top: box.top }}>
+            {name}
+          </div>
+        ))}
+    </div>
+  );
+}
+
+/**
+ * The screen boxes of a thinker's circle and, when drawn, their name; null when
+ * the thinker is not drawn at this zoom.
+ */
+function drawnThinker(sigma: MapSigma, id: string): { disc: Box; name: Box | null } | null {
+  const state = sigma.getNodeState(id);
+  if (state.isZoomHidden && !state.isHighlighted) return null;
+  const data = sigma.getNodeDisplayData(id);
+  if (!data) return null;
+  const node = {
+    ...sigma.framedGraphToViewport(data),
+    radius: sigma.scaleSize(data.size),
+    label: sigma.getGraph().getNodeAttribute(id, 'label'),
+  };
+  // Generous: a name that may be drawn, hovered or lit up, keeps its room.
+  const named = state.hasLabelRoom || state.isHighlighted || state.isHovered;
+  return { disc: discBox(node), name: named ? labelBox(node) : null };
+}
+
+/** Where a place label is drawn: centred under the thinkers born there. */
+function placeLabelBox(name: string, thinkers: readonly Box[]): Box {
+  const text = name.toUpperCase();
+  const width = textWidth(text, PLACE_LABEL_FONT) + PLACE_LABEL_LETTER_SPACING * text.length;
+  const middle =
+    (Math.min(...thinkers.map(({ left }) => left)) +
+      Math.max(...thinkers.map(({ right }) => right))) /
+    2;
+  const top = Math.max(...thinkers.map(({ bottom }) => bottom)) + PLACE_LABEL_OFFSET;
+  return {
+    left: middle - width / 2,
+    top,
+    right: middle + width / 2,
+    bottom: top + PLACE_LABEL_HEIGHT,
+  };
 }
 
 function isUnaffiliated(laneId: string): boolean {

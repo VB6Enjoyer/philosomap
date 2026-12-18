@@ -2,10 +2,17 @@ import { describe, expect, it } from 'vitest';
 import { compileGraph } from '../data/compile.ts';
 import { makeDataset, makeRelation, makeThinker } from '../data/testing/factories.ts';
 import type { Coordinates } from '../data/schema.ts';
-import { geographyLayout, landPath, placedOnly, project, UNITS_PER_DEGREE } from './geography.ts';
+import {
+  geographyLayout,
+  landPath,
+  placedOnly,
+  project,
+  shownPlaces,
+  UNITS_PER_DEGREE,
+} from './geography.ts';
 
-function bornIn(id: string, coordinates: Coordinates | undefined, tier = 1) {
-  return makeThinker(id, { tier, origin: { place: 'Somewhere', coordinates } });
+function bornIn(id: string, coordinates: Coordinates | undefined, tier = 1, place = 'Somewhere') {
+  return makeThinker(id, { tier, origin: { place, coordinates } });
 }
 
 const ATHENS = { lat: 37.98, lon: 23.73 };
@@ -66,6 +73,64 @@ describe('geographyLayout', () => {
     const xs = [project(ATHENS).x, project(MILETUS).x];
     expect(positions.anonymous!.x).toBeGreaterThanOrEqual(Math.min(...xs));
     expect(positions.anonymous!.x).toBeLessThanOrEqual(Math.max(...xs));
+  });
+});
+
+describe('geographyLayout places', () => {
+  it("names each place after the birthplace in its thinkers' files, without a qualifier", () => {
+    const { places } = geographyLayout([
+      bornIn('confucius', { lat: 35.6, lon: 116.98 }, 1, 'Qufu, state of Lu'),
+    ]);
+
+    expect(places.map(({ name }) => name)).toEqual(['Qufu']);
+  });
+
+  it('gives every name a place goes by, the most used first', () => {
+    const { places } = geographyLayout([
+      bornIn('ogyu-sorai', { lat: 35.68, lon: 139.77 }, 2, 'Edo'),
+      bornIn('watsuji', { lat: 35.68, lon: 139.77 }, 2, 'Tokyo'),
+      bornIn('nishitani', { lat: 35.68, lon: 139.77 }, 2, 'Tokyo'),
+    ]);
+
+    expect(places.map(({ name }) => name)).toEqual(['Tokyo / Edo']);
+  });
+
+  it('lists the thinkers born in each place, the most canonical first', () => {
+    const { places } = geographyLayout([
+      bornIn('xenophon', ATHENS, 2, 'Athens'),
+      bornIn('socrates', ATHENS, 1, 'Athens'),
+      bornIn('thales', MILETUS, 1, 'Miletus'),
+      makeThinker('anonymous'),
+    ]);
+
+    expect(places.map(({ name, thinkers }) => [name, thinkers])).toEqual([
+      ['Athens', ['socrates', 'xenophon']],
+      ['Miletus', ['thales']],
+    ]);
+  });
+});
+
+describe('shownPlaces', () => {
+  const { places } = geographyLayout([
+    bornIn('thales', MILETUS, 1, 'Miletus'),
+    bornIn('socrates', ATHENS, 1, 'Athens'),
+    bornIn('plato', ATHENS, 1, 'Athens'),
+    bornIn('xenophon', ATHENS, 2, 'Athens'),
+    bornIn('anaximander', MILETUS, 1, 'Miletus'),
+  ]);
+
+  it('keeps only the thinkers shown, and the places where one was born', () => {
+    const shown = shownPlaces(places, new Set(['socrates', 'xenophon']));
+
+    expect(shown.map(({ name, thinkers }) => [name, thinkers])).toEqual([
+      ['Athens', ['socrates', 'xenophon']],
+    ]);
+  });
+
+  it('puts the places where more of the shown thinkers were born first', () => {
+    const shown = shownPlaces(places, new Set(['socrates', 'thales', 'anaximander']));
+
+    expect(shown.map(({ name }) => name)).toEqual(['Miletus', 'Athens']);
   });
 });
 

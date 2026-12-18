@@ -46,7 +46,8 @@ export function chooseNodeLabels(
   return placeLabels(candidates, { gap: LABEL_GAP, obstacles: nodes.map(discBox) });
 }
 
-function discBox(node: LabelledNode): Box {
+/** The screen box a node's disc covers. */
+export function discBox(node: Pick<LabelledNode, 'x' | 'y' | 'radius'>): Box {
   return {
     left: node.x - node.radius,
     top: node.y - node.radius,
@@ -56,7 +57,7 @@ function discBox(node: LabelledNode): Box {
 }
 
 /** Where sigma draws a node's label: to its right, centred vertically. */
-function labelBox(node: LabelledNode): Box {
+export function labelBox(node: Pick<LabelledNode, 'label' | 'x' | 'y' | 'radius'>): Box {
   const left = node.x + node.radius + LABEL_MARGIN;
   return {
     left,
