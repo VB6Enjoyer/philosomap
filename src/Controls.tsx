@@ -1,4 +1,4 @@
-import type { Ref } from 'react';
+import { useState, type Ref } from 'react';
 import type { GraphIndex } from './data/graphIndex.ts';
 import type { Tour } from './data/schema.ts';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
@@ -8,6 +8,7 @@ import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import { TourPanel } from './explore/TourPanel.tsx';
 import type { Selection } from './route.ts';
+import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import {
   FOCUS_DEPTHS,
   LINEAGE_GENERATIONS,
@@ -57,6 +58,10 @@ interface ControlsProps {
   onTimeToggle: () => void;
   panel: OpenPanel;
   onPanelChange: (panel: OpenPanel) => void;
+  /** Filled in as the thinker of a suggested relation when the form first opens. */
+  selectedThinker: string | null;
+  /** The thinker the drawer last asked the form to suggest a relation for. */
+  suggestPrefill: SuggestPrefill | null;
   filters: Filters;
   onFiltersChange: (filters: Filters) => void;
   shownCount: number;
@@ -87,6 +92,10 @@ export function Controls(props: ControlsProps) {
   const filterCount = countActiveFilters(filters);
   const togglePanel = (name: Exclude<OpenPanel, null>) =>
     onPanelChange(panel === name ? null : name);
+  // Once opened, the suggestion form stays mounted (hidden behind other panels)
+  // so a half-written suggestion survives a look at the filters or a path.
+  const [suggestStarted, setSuggestStarted] = useState(panel === 'suggest');
+  if (panel === 'suggest' && !suggestStarted) setSuggestStarted(true);
 
   return (
     <div ref={props.ref} className="controls">
@@ -116,6 +125,14 @@ export function Controls(props: ControlsProps) {
         <nav className="site-links" aria-label="Pages">
           <a href="/thinkers/">All thinkers</a>
           <a href="/about/">About</a>
+          <button
+            type="button"
+            className="link-button"
+            aria-expanded={panel === 'suggest'}
+            onClick={() => togglePanel('suggest')}
+          >
+            Suggest an addition
+          </button>
         </nav>
       </header>
       <SearchBox
@@ -260,6 +277,15 @@ export function Controls(props: ControlsProps) {
           onStart={props.onTourStart}
           onStep={props.onTourStep}
           onLeave={props.onTourLeave}
+        />
+      )}
+      {suggestStarted && (
+        <SuggestPanel
+          index={index}
+          selectedThinker={props.selectedThinker}
+          prefill={props.suggestPrefill}
+          hidden={panel !== 'suggest'}
+          onClose={() => onPanelChange(null)}
         />
       )}
     </div>

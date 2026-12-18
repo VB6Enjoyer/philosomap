@@ -15,9 +15,15 @@ interface ThinkerDetailsProps {
   index: GraphIndex;
   thinker: MapThinker;
   details: DetailsState;
+  onSuggestRelation: () => void;
 }
 
-export function ThinkerDetails({ index, thinker, details }: ThinkerDetailsProps) {
+export function ThinkerDetails({
+  index,
+  thinker,
+  details,
+  onSuggestRelation,
+}: ThinkerDetailsProps) {
   const text = details.status === 'loaded' ? details.details.thinkers[thinker.id] : undefined;
   const lifespan = formatLifespan(thinker);
   const color = eraColor(index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
@@ -114,6 +120,13 @@ export function ThinkerDetails({ index, thinker, details }: ThinkerDetailsProps)
         groups={groupThinkerConcepts(index.graph.conceptLinks, thinker.id)}
         details={details}
       />
+
+      <p className="suggest-prompt">
+        Know of a relation missing here?{' '}
+        <button type="button" className="link-button" onClick={onSuggestRelation}>
+          Suggest a relation
+        </button>
+      </p>
 
       {thinker.image && <PortraitCredit image={thinker.image} />}
     </article>

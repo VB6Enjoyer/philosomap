@@ -476,6 +476,132 @@ a:focus-visible {
   pointer-events: auto;
 }
 
+/* Suggestion form */
+
+.link-button {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  cursor: pointer;
+}
+
+.link-button:hover,
+.link-button:focus-visible,
+.link-button[aria-expanded='true'] {
+  text-decoration: underline;
+}
+
+.suggest-panel[hidden] {
+  display: none;
+}
+
+.suggest-header {
+  display: flex;
+  align-items: center;
+}
+
+.suggest-header h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: normal;
+}
+
+.suggest-header .text-button {
+  font-size: 1.2rem;
+}
+
+.suggest-kind {
+  margin-top: 0.6rem;
+}
+
+.suggest-field {
+  display: grid;
+  gap: 0.2rem;
+  margin-top: 0.6rem;
+  min-width: 0;
+}
+
+.suggest-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.suggest-hint {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+.suggest-field input,
+.suggest-field select,
+.suggest-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  /* At least 16px, so phones do not zoom in when a field is focused. */
+  font: inherit;
+  font-size: max(1rem, 16px);
+}
+
+.suggest-field textarea {
+  resize: vertical;
+}
+
+.suggest-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.panel .suggest-relation {
+  margin-top: 0.9rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--panel-border);
+}
+
+.suggest-relation > .text-button,
+.suggest-add {
+  display: block;
+  margin: 0.4rem 0 0;
+  padding-left: 0;
+}
+
+/* Off screen rather than display: none, which some bots check for. */
+.suggest-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.suggest-error {
+  margin: 0.75rem 0 0;
+  color: #e0605a;
+}
+
+.suggest-submit {
+  margin-top: 0.75rem;
+}
+
+.suggest-submit:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.suggest-prompt {
+  margin: 1.5rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
 /* Legend */
 
 .legend {
@@ -868,6 +994,19 @@ a:focus-visible {
 
   .app:has(.time-bar) .tour-step {
     bottom: 6rem;
+  }
+
+  /* The form needs the whole screen to type in; it covers the sheet until closed. */
+  .controls:has(.suggest-panel:not([hidden])) {
+    z-index: 5;
+  }
+
+  .suggest-panel {
+    position: fixed;
+    inset: 0;
+    border: none;
+    border-radius: 0;
+    background: var(--panel);
   }
 
   /* Room for the tallest the narration can be, so the sheet's last lines scroll clear of it. */

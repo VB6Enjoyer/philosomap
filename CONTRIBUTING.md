@@ -204,3 +204,37 @@ Before removing `status: draft`, go through the file:
 - [ ] Dates and `circa` match a reliable source.
 - [ ] No `TODO` is left, the header comments are deleted, then `status: draft` is removed.
 - [ ] `npm run check:data` passes.
+
+## Suggestions from readers
+
+Readers can suggest a relation or a missing thinker with the form on the site ("Suggest an
+addition" under the title, or "Suggest a relation" in a thinker's drawer). `api/suggest.ts`, a
+Vercel function, checks the suggestion against the schema and opens a pull request:
+
+- A **relation** is added to the end of the thinker's `relations:` in their file.
+- A **thinker** becomes a new `data/thinkers/<id>.yaml` with `status: draft`, so it stays off the map
+  until reviewed. A Wikidata ID the reader gives is recorded, not fetched; `npm run import` can fill
+  in the rest from it.
+
+Each pull request is labelled `suggestion` and `skip-changelog`, and is titled and committed in the
+Conventional Commits form the checks expect. Review it like any other data change, with the
+checklist under "Reviewing a draft": edit the branch as needed, or close it. Remove
+`skip-changelog` and add an entry if the change is worth one.
+
+### Setting it up
+
+The function needs a GitHub token to open pull requests, which open under the token owner's name.
+
+1. On GitHub, create a fine-grained personal access token (Settings → Developer settings →
+   Personal access tokens → Fine-grained tokens) limited to this repository, with **Contents** and
+   **Pull requests** set to read and write, and an expiry date you will remember to renew.
+2. In Vercel (Project → Settings → Environment Variables), add it as `SUGGESTIONS_GITHUB_TOKEN` for
+   Production, and for Preview to try the form on a preview deployment. Redeploy for it to take
+   effect.
+
+Without the token, the form answers that suggestions are not set up. The function refuses
+suggestions for thinkers that are drafts or missing, relations already recorded, and thinkers
+already in the dataset; it takes at most 5 suggestions an hour from one visitor and stops at 20 open
+suggestion pull requests until some are handled. A field hidden from people catches bots that fill
+in every field. Under `npm run dev` and `vite preview` there is no function, so the form says the
+service is not available.

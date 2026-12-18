@@ -255,6 +255,10 @@ Done:
 - **Concept nodes:** ideas such as natural law or spontaneous order, drawn as squares among the
   thinkers who originated, developed or criticized them, behind a Concepts toggle; each link is
   sourced like a relation.
+- **Suggestion form:** readers propose a relation or a missing thinker on the site; a Vercel function
+  (`api/suggest.ts`) checks it against the schema and opens a pull request, a new thinker as a
+  draft, with a honeypot, a per-visitor rate limit and a cap on open suggestions instead of a
+  CAPTCHA.
 
 Still to do:
 
@@ -264,7 +268,7 @@ Still to do:
 
 ### Later ideas (not planned yet)
 
-- A web form for suggesting thinkers and edges that opens a PR.
+- Fill in a suggested thinker's dates, names and portrait from the Wikidata ID the reader gives.
 
 ---
 

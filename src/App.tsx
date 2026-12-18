@@ -26,6 +26,7 @@ import { useLandPath } from './map/useLandPath.ts';
 import { conceptBand, estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
+import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
 
@@ -241,6 +242,11 @@ function MapView({ index }: { index: GraphIndex }) {
       updateView({ panel: next, pathEnds: { fromId: selectedThinker, toId: pathEnds.toId } });
     } else updateView({ panel: next });
   };
+  const [suggestPrefill, setSuggestPrefill] = useState<SuggestPrefill | null>(null);
+  const suggestRelation = (thinker: string) => {
+    setSuggestPrefill((current) => ({ thinker, at: (current?.at ?? 0) + 1 }));
+    updateView({ panel: 'suggest' });
+  };
   const drawerRef = useRef<HTMLElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
   const legendRef = useRef<HTMLDetailsElement>(null);
@@ -295,6 +301,8 @@ function MapView({ index }: { index: GraphIndex }) {
         onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
         panel={panel}
         onPanelChange={openPanel}
+        selectedThinker={selectedThinker}
+        suggestPrefill={suggestPrefill}
         filters={filters}
         onFiltersChange={(next) => updateView({ filters: next })}
         shownCount={visible.thinkers.size}
@@ -341,6 +349,7 @@ function MapView({ index }: { index: GraphIndex }) {
           selection={selection}
           details={details}
           onClose={closeDrawer}
+          onSuggestRelation={suggestRelation}
         />
       )}
     </div>

@@ -33,6 +33,10 @@ npm run dev
 The dataset lives in `data/` as one YAML file per thinker, school and concept. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for the format and the sourcing rules.
 
+Readers can also suggest a relation or a thinker through the form on the site, which opens a pull
+request for review. It needs a GitHub token set in Vercel; see "Suggestions from readers" in
+CONTRIBUTING.md and `.env.example`.
+
 ## License
 
 Code and data are released into the public domain under [the Unlicense](UNLICENSE). Contributions
