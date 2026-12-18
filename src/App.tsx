@@ -2,27 +2,30 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
 import type { Graph } from './data/schema.ts';
-import { Controls, type LayoutMode, type OpenPanel } from './Controls.tsx';
+import { Controls } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
-import {
-  applyFilters,
-  countActiveFilters,
-  NO_FILTERS,
-  type Filters,
-  type Visible,
-} from './explore/filters.ts';
+import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
+import { lineage } from './explore/lineage.ts';
+import { TimeBar } from './explore/TimeBar.tsx';
+import { bornBy, latestBorn } from './explore/yearSlider.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { buildMapGraph } from './map/buildMapGraph.ts';
+import { influenceSizes } from './map/influence.ts';
+import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
-import { timelineLayout } from './map/timeline.ts';
+import { estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
-import { useHashSelection } from './useHashSelection.ts';
+import { useMapLocation } from './useMapLocation.ts';
+import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
+
+/** How many of the most recently born thinkers the timeline keeps in view while the slider moves. */
+const TIMELINE_FOLLOW_COUNT = 6;
 
 type LoadState =
   | { status: 'loading' }
@@ -61,36 +64,69 @@ export function App() {
 function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
+  const birthYears = useMemo(
+    () => new Map(index.graph.thinkers.map((thinker) => [thinker.id, estimatedBirthYear(thinker)])),
+    [index],
+  );
   const details = useDetails();
-  const [selection, select] = useHashSelection();
+  const { selection, select, view, setView } = useMapLocation(index.graph);
   useEffect(() => {
     document.title = pageTitle(index, selection);
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
 
-  const [layout, setLayout] = useState<LayoutMode>('constellation');
-  const [panel, setPanel] = useState<OpenPanel>(null);
-  const [filters, setFilters] = useState<Filters>(NO_FILTERS);
-  const [focusDepth, setFocusDepth] = useState(0);
-  const [pathEnds, setPathEnds] = useState<PathEnds>({ fromId: null, toId: null });
+  const { layout, sizing, panel, filters, focusDepth, generations, year, pathEnds } = view;
+  const updateView = (changes: Partial<MapViewState>) =>
+    setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
 
   const filtered = useMemo(() => applyFilters(index.graph, filters), [index, filters]);
-  const focusId =
-    focusDepth > 0 && selectedThinker && filtered.thinkers.has(selectedThinker)
-      ? selectedThinker
-      : null;
+  const shownThinker =
+    selectedThinker && filtered.thinkers.has(selectedThinker) ? selectedThinker : null;
+  // The lineage layout is of the selected thinker; with none, the network stands in.
+  const shownLayout: LayoutMode = layout === 'lineage' && !shownThinker ? 'constellation' : layout;
+  const lineageOf = shownLayout === 'lineage' ? shownThinker : null;
+  const shownLineage = useMemo(
+    () => (lineageOf ? lineage(filtered, lineageOf, generations) : null),
+    [filtered, lineageOf, generations],
+  );
+  const lineagePositions = useMemo(
+    () => shownLineage && lineageLayout(shownLineage, (id) => birthYears.get(id)),
+    [shownLineage, birthYears],
+  );
+  const focusId = shownLayout !== 'lineage' && focusDepth > 0 ? shownThinker : null;
+  // Lineage and focus are worked out before the time slider applies, so the
+  // camera and the lineage's rows stay put while thinkers appear.
+  const arranged = useMemo(
+    () => shownLineage ?? (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
+    [shownLineage, filtered, focusId, focusDepth],
+  );
   const visible = useMemo(
-    () => (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
-    [filtered, focusId, focusDepth],
+    () => (year === null ? arranged : bornBy(arranged, birthYears, year)),
+    [arranged, birthYears, year],
+  );
+  // With the time slider open, the timeline looks at those born last by its year.
+  const shownTimeline = useMemo(
+    () =>
+      year === null
+        ? timeline
+        : {
+            ...timeline,
+            openingIds: latestBorn(visible.thinkers, birthYears, TIMELINE_FOLLOW_COUNT),
+          },
+    [timeline, year, visible, birthYears],
+  );
+  const sizes = useMemo(
+    () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
+    [sizing, visible],
   );
   const path = useMemo(() => {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
   const frameIds = useMemo(
-    () => cameraTargets(path, focusId ? visible : null, selectedThinker),
-    [path, focusId, visible, selectedThinker],
+    () => cameraTargets(path, shownLineage || focusId ? arranged : null, selectedThinker),
+    [path, shownLineage, focusId, arranged, selectedThinker],
   );
 
   const selectThinker = useCallback(
@@ -100,50 +136,75 @@ function MapView({ index }: { index: GraphIndex }) {
   const closeDrawer = useCallback(() => select(null), [select]);
   const openPanel = (next: OpenPanel) => {
     if (next === 'path' && !pathEnds.fromId && selectedThinker) {
-      setPathEnds({ fromId: selectedThinker, toId: pathEnds.toId });
-    }
-    setPanel(next);
+      updateView({ panel: next, pathEnds: { fromId: selectedThinker, toId: pathEnds.toId } });
+    } else updateView({ panel: next });
   };
   const drawerRef = useRef<HTMLElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
   const legendRef = useRef<HTMLDetailsElement>(null);
-  const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef], []);
+  const timeBarRef = useRef<HTMLElement>(null);
+  const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef, timeBarRef], []);
 
   return (
     <div className="app">
       <MapCanvas
         graph={mapGraph}
-        selectedId={selectedThinker}
+        // The lineage is lit as a whole, not just the selected thinker's neighbours.
+        selectedId={lineageOf ? null : selectedThinker}
         onSelect={selectThinker}
         obstacleRefs={obstacleRefs}
         visible={visible}
         path={path ?? null}
-        positions={layout === 'timeline' ? timeline.positions : index.graph.positions}
+        positions={
+          shownLayout === 'timeline'
+            ? timeline.positions
+            : (lineagePositions ?? index.graph.positions)
+        }
+        sizes={sizes}
         frameIds={frameIds}
-        timeline={layout === 'timeline' ? timeline : null}
+        timeline={shownLayout === 'timeline' ? shownTimeline : null}
+        lineage={lineageOf !== null}
+        year={year}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
         ref={controlsRef}
         index={index}
         onSelect={select}
-        layout={layout}
-        onLayoutChange={setLayout}
+        layout={shownLayout}
+        canShowLineage={selectedThinker !== null}
+        lineageName={lineageOf ? (index.thinkers.get(lineageOf)?.name ?? lineageOf) : null}
+        generations={generations}
+        onGenerationsChange={(next) => updateView({ generations: next })}
+        onLayoutChange={(next) => updateView({ layout: next })}
+        sizing={sizing}
+        onSizingChange={(next) => updateView({ sizing: next })}
+        timeShown={year !== null}
+        onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
         panel={panel}
         onPanelChange={openPanel}
         filters={filters}
-        onFiltersChange={setFilters}
+        onFiltersChange={(next) => updateView({ filters: next })}
         shownCount={visible.thinkers.size}
         focusDepth={focusDepth}
-        onFocusDepthChange={setFocusDepth}
+        onFocusDepthChange={(depth) => updateView({ focusDepth: depth })}
         canFocus={selectedThinker !== null}
         pathEnds={pathEnds}
-        onPathEndsChange={(fromId, toId) => setPathEnds({ fromId, toId })}
+        onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
-        narrowed={countActiveFilters(filters) > 0 || focusId !== null}
+        narrowed={countActiveFilters(filters) > 0 || focusId !== null || lineageOf !== null}
         hiddenByZoom={hiddenByZoom}
       />
-      <Legend ref={legendRef} eras={index.graph.eras} />
+      <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />
+      {year !== null && (
+        <TimeBar
+          ref={timeBarRef}
+          year={year}
+          range={timeline.yearRange}
+          onYearChange={(next) => updateView({ year: next })}
+          onClose={() => updateView({ year: null })}
+        />
+      )}
       {selection && (
         <Drawer
           ref={drawerRef}
@@ -155,11 +216,6 @@ function MapView({ index }: { index: GraphIndex }) {
       )}
     </div>
   );
-}
-
-interface PathEnds {
-  fromId: string | null;
-  toId: string | null;
 }
 
 /** What the camera should show: the path, else the focused neighbourhood, else the selection. */

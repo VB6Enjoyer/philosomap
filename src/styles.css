@@ -66,7 +66,7 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
-  width: min(22rem, calc(100% - 2.5rem));
+  width: min(25rem, calc(100% - 2.5rem));
   max-height: calc(100% - 2rem);
   pointer-events: none;
 }
@@ -311,6 +311,14 @@ a:focus-visible {
   white-space: nowrap;
 }
 
+.timeline-year {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 2px solid var(--link);
+  opacity: 0.6;
+}
+
 .timeline-lane {
   position: absolute;
   transform: translate(calc(-100% - 1.5rem), -50%);
@@ -393,6 +401,11 @@ a:focus-visible {
   align-items: center;
   gap: 0.5rem;
   line-height: 1.6;
+}
+
+.legend-note {
+  margin: 0;
+  line-height: 1.4;
 }
 
 .era-dot {
@@ -632,6 +645,41 @@ a:focus-visible {
   margin: 1.25rem 0 0;
   color: var(--text-muted);
   font-style: italic;
+}
+
+/* Time slider: a bar along the bottom, above the timeline's year labels. */
+
+.time-bar {
+  position: absolute;
+  z-index: 2;
+  bottom: 2.25rem;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: min(32rem, calc(100% - 2.5rem));
+  padding: 0.4rem 0.6rem;
+  transform: translateX(-50%);
+  background: var(--panel-translucent);
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.time-bar input[type='range'] {
+  flex: 1;
+  accent-color: var(--link);
+}
+
+.time-bar-year {
+  min-width: 5.5rem;
+  font-family: var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+
+.time-bar .text-button {
+  margin-left: 0;
+  font-size: 1.1rem;
 }
 
 @media (max-width: 640px) {

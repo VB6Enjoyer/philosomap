@@ -44,6 +44,11 @@ export const DIRECTED_RELATION_TYPES = ['studied_under', 'influenced_by', 'criti
 /** Relations with no direction; recorded once, on either side. */
 export const SYMMETRIC_RELATION_TYPES = ['collaborated', 'debated'] as const;
 export const RELATION_TYPES = [...DIRECTED_RELATION_TYPES, ...SYMMETRIC_RELATION_TYPES] as const;
+/**
+ * Relations through which ideas were passed on, recorded on the learner's side:
+ * their target taught or influenced their source.
+ */
+export const LEARNING_RELATION_TYPES = ['studied_under', 'influenced_by'] as const;
 
 export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;
 

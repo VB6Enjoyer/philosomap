@@ -65,6 +65,11 @@ export function yearToX(year: number): number {
   return -X_SCALE * Math.log(REFERENCE_YEAR - year);
 }
 
+/** The year at x; the inverse of yearToX. */
+export function xToYear(x: number): number {
+  return REFERENCE_YEAR - Math.exp(-x / X_SCALE);
+}
+
 /** Birth year, or an estimate from the floruit or death; undefined with no dates at all. */
 export function estimatedBirthYear(
   thinker: Pick<ThinkerRecord, 'born' | 'floruit' | 'died'>,
