@@ -668,6 +668,8 @@ a:focus-visible {
 
 .time-bar input[type='range'] {
   flex: 1;
+  /* Range inputs keep a built-in width otherwise, pushing the close button out of narrow bars. */
+  min-width: 0;
   accent-color: var(--link);
 }
 
@@ -693,5 +695,24 @@ a:focus-visible {
 
   .legend {
     display: none;
+  }
+
+  /* Over the bottom sheet rather than under it: there is no room between the
+     sheet and the controls, and the bottom of the screen is in reach of a thumb. */
+  .time-bar {
+    z-index: 4;
+    width: calc(100% - 1.5rem);
+    gap: 0.4rem;
+    /* Solid, so the sheet's text does not show through it. */
+    background: var(--panel);
+  }
+
+  .time-bar-year {
+    min-width: 4.5rem;
+  }
+
+  /* Lets the sheet's last lines scroll up clear of the time bar. */
+  .app:has(.time-bar) .drawer {
+    padding-bottom: 6.5rem;
   }
 }
