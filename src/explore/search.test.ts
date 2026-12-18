@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { compileGraph } from '../data/compile.ts';
 import { indexGraph } from '../data/graphIndex.ts';
-import { makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
+import { makeConcept, makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
 import { normalizeForSearch, searchEntities } from './search.ts';
 
 const index = indexGraph(
@@ -19,6 +19,12 @@ const index = indexGraph(
         makeThinker('plato', { name: 'Plato', tier: 1 }),
       ],
       schools: [makeSchool('cynic', { name: 'Cynics' })],
+      concepts: [
+        makeConcept('cosmopolitanism', ['diogenes-of-sinope'], {
+          name: 'Cosmopolitanism',
+          alt_names: ['World citizenship'],
+        }),
+      ],
     }),
   ),
 );
@@ -63,6 +69,15 @@ describe('searchEntities', () => {
     });
   });
 
+  it('finds concepts, by name or alternate name', () => {
+    expect(searchEntities(index, 'cosmo')).toContainEqual({
+      kind: 'concept',
+      id: 'cosmopolitanism',
+      name: 'Cosmopolitanism',
+    });
+    expect(ids('citizenship')).toEqual(['cosmopolitanism']);
+  });
+
   it('leaves out kinds that were not asked for', () => {
     expect(
       searchEntities(index, 'cyn', { kinds: ['thinker'] }).map((result) => result.kind),
@@ -74,7 +89,13 @@ describe('searchEntities', () => {
   });
 
   it('ranks names that start with the query above names that only contain it', () => {
-    expect(ids('o')).toEqual(['diogenes-of-sinope', 'zeno-of-citium', 'zeno-of-elea', 'plato']);
+    expect(ids('o')).toEqual([
+      'diogenes-of-sinope',
+      'zeno-of-citium',
+      'zeno-of-elea',
+      'plato',
+      'cosmopolitanism',
+    ]);
   });
 
   it('returns at most the requested number of results', () => {

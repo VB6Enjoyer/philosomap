@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { compileGraph } from '../data/compile.ts';
 import { makeDataset, makeSchool, makeThinker } from '../data/testing/factories.ts';
 import {
+  CONCEPT_LANE,
+  conceptBand,
   centuryTicks,
   spacedTicks,
   estimatedBirthYear,
@@ -246,5 +248,38 @@ describe('spacedTicks', () => {
 describe('xToYear', () => {
   it('undoes yearToX', () => {
     expect(xToYear(yearToX(-428))).toBeCloseTo(-428);
+  });
+});
+
+describe('conceptBand', () => {
+  it('places each concept at the year it arose, above the lanes of thinkers', () => {
+    const { positions } = conceptBand([{ id: 'natural-law', name: 'Natural law', year: -384 }]);
+
+    expect(positions['natural-law']!.x).toBeCloseTo(yearToX(-384), 1);
+    // Lanes of thinkers run downwards from 0; sigma draws larger y higher up.
+    expect(positions['natural-law']!.y).toBeGreaterThan(0);
+  });
+
+  it('puts concepts too close in time to share a row on rows of their own', () => {
+    const { positions } = conceptBand([
+      { id: 'natural-law', name: 'Natural law', year: -384 },
+      { id: 'virtue-ethics', name: 'Virtue ethics', year: -383 },
+    ]);
+
+    expect(positions['natural-law']!.y).not.toBe(positions['virtue-ethics']!.y);
+  });
+
+  it('labels the band as a lane beginning at its earliest concept', () => {
+    const { lane } = conceptBand([
+      { id: 'natural-law', name: 'Natural law', year: -384 },
+      { id: 'spontaneous-order', name: 'Spontaneous order', year: 1840 },
+    ]);
+
+    expect(lane).toMatchObject({ id: CONCEPT_LANE, label: 'Concepts' });
+    expect(lane!.startX).toBeCloseTo(yearToX(-384), 1);
+  });
+
+  it('has no lane when there are no concepts', () => {
+    expect(conceptBand([])).toEqual({ positions: {}, lane: null });
   });
 });

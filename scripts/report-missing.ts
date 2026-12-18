@@ -1,6 +1,6 @@
 /**
  * Lists thinkers whose optional metadata (Wikidata ID, portrait, native name,
- * origin, dates, key ideas) has not been filled in yet.
+ * origin and its coordinates, dates, key ideas) has not been filled in yet.
  *
  * Usage: node scripts/report-missing.ts [field]
  *   field  only list thinkers missing this field, e.g. `wikidata` or `image`

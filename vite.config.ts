@@ -15,6 +15,6 @@ function linkPreviewTags(): Plugin {
 export default defineConfig({
   plugins: [react(), linkPreviewTags()],
   test: {
-    include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'],
+    include: ['src/**/*.test.ts', 'scripts/**/*.test.ts', 'server/**/*.test.ts'],
   },
 });

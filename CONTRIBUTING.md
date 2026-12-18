@@ -5,18 +5,80 @@ validates every file and reports broken references.
 
 ## Files
 
-| Path                      | Holds                                            |
-| ------------------------- | ------------------------------------------------ |
-| `data/eras.yaml`          | Periods, in chronological order                  |
-| `data/thinkers/<id>.yaml` | One thinker; the file name is the thinker's `id` |
-| `data/schools/<id>.yaml`  | One school, tradition or movement                |
-| `data/images/<file>`      | Portraits referenced by a thinker's `image.file` |
+| Path                      | Holds                                             |
+| ------------------------- | ------------------------------------------------- |
+| `data/eras.yaml`          | Periods, in chronological order                   |
+| `data/thinkers/<id>.yaml` | One thinker; the file name is the thinker's `id`  |
+| `data/schools/<id>.yaml`  | One school, tradition or movement                 |
+| `data/images/<file>`      | Portraits referenced by a thinker's `image.file`  |
+| `data/tours/<id>.yaml`    | One guided tour; the file name is the tour's `id` |
+| `data/concepts/<id>.yaml` | One idea and the thinkers linked to it            |
+| `data/geo/land.json`      | The coastlines drawn under the geography layout   |
 
-IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers and schools, because a
-relation can point at either.
+IDs are lowercase slugs (`zeno-of-elea`) and are shared between thinkers, schools and concepts, so
+a link names exactly one of them.
 
 The full schema, with every allowed value, is in `src/data/schema.ts`. `data/thinkers/plato.yaml` is
 a complete example.
+
+## Tours
+
+A guided tour walks from thinker to thinker, opening each in the drawer while the tour panel shows a
+few sentences about them. A tour has a `title`, a one-line `summary` for the list of tours, and at
+least two `steps`, each naming a `thinker` and the `text` to show:
+
+```yaml
+id: austrian-school
+title: The Austrian school
+summary: From Menger's theory of value in Vienna to Mises's seminar in New York.
+steps:
+  - thinker: carl-menger
+    text: >-
+      Carl Menger's Principles of Economics (1871) explained value by the importance people attach
+      to goods for their own ends, not by the labour that went into them.
+  - thinker: bohm-bawerk
+    text: >-
+      Böhm-Bawerk never studied under Menger in person but became his foremost follower through the
+      Principles.
+```
+
+Every step must name a published thinker (not a draft). Keep the text to two or three sentences,
+in your own words, and say nothing the thinkers' files and their sources do not support: a tour
+narrates what the map records. Tours are listed by the birth year of their first thinker.
+
+## Concepts
+
+A concept is an idea, such as natural law or emptiness, drawn on the map as a square among the
+thinkers linked to it. It has a `name`, optional `alt_names` and `fields`, a `summary` in your own
+words, and at least one entry in `thinkers`. Each link has a `role`, a `confidence`, a `note` and
+`sources`, judged like a relation's (see [Relations](#relations)):
+
+| Role         | The thinker                                    |
+| ------------ | ---------------------------------------------- |
+| `originated` | First set out the idea, or is credited with it |
+| `developed`  | Extended, systematized or applied it           |
+| `critiqued`  | Argued against it                              |
+
+```yaml
+id: theory-of-forms
+name: Theory of Forms
+alt_names: [Platonic Forms]
+fields: [metaphysics, epistemology]
+summary: >-
+  The view that beyond the changing things we see stand unchanging Forms, which those things share
+  in and which only thought can grasp.
+thinkers:
+  - thinker: plato
+    role: originated
+    confidence: documented
+    note: Has Socrates explain beautiful things by their sharing in the Beautiful itself.
+    sources:
+      - Plato, Phaedo 100b–e
+```
+
+Links live in the concept's file, not the thinkers', and must name published thinkers, each once.
+An idea someone held before it had a name can still be `originated` by them; say so in the note.
+Where the credit is uncertain or the evidence is a later report, lower the confidence.
 
 ## Dates
 
@@ -68,7 +130,8 @@ copyright over it:
 ## Filling in gaps
 
 Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
-every thinker still lacking a Wikidata ID, a portrait, a native name, an origin, dates or key ideas.
+every thinker still lacking a Wikidata ID, a portrait, a native name, an origin or its coordinates,
+dates or key ideas.
 Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
 because many ancient thinkers wrote nothing.
 
@@ -101,6 +164,26 @@ Pass `--file "<Commons file name>"` to choose another file from Commons; any fil
 already recorded is replaced. The script refuses files that are not public domain or CC0. Check that
 the picture shows the right person: Wikidata's choice is sometimes a coin, a manuscript or a namesake.
 
+## Locating a birthplace
+
+The geography layout places each thinker at `origin.coordinates`, a latitude and longitude in
+degrees; thinkers born in the same place gather around it. Thinkers without coordinates are left out
+of that layout, and the map says how many.
+
+```yaml
+origin: { place: Athens, modern_country: Greece, coordinates: { lat: 37.98, lon: 23.73 } }
+```
+
+`npm run fetch:coordinates` fills them in from Wikidata for every thinker with an origin but no
+coordinates; pass IDs (`npm run fetch:coordinates -- plato`) to do only those. It uses the birthplace
+on the thinker's item whose name matches `origin.place`, or that lies within it, and reports the rest
+rather than guess. When the item names no birthplace, or a different one from the file, find the
+place's own item and pass it: `npm run fetch:coordinates -- pyrrho --place Q217667`. Check that it is
+the ancient city and not a modern district of the same name. Coordinates may also be written by hand.
+
+The coastlines are Natural Earth's 1:110m land, which is public domain. `npm run fetch:land`
+downloads it again into `data/geo/land.json`.
+
 ## Reviewing a draft
 
 Before removing `status: draft`, go through the file:
@@ -121,3 +204,37 @@ Before removing `status: draft`, go through the file:
 - [ ] Dates and `circa` match a reliable source.
 - [ ] No `TODO` is left, the header comments are deleted, then `status: draft` is removed.
 - [ ] `npm run check:data` passes.
+
+## Suggestions from readers
+
+Readers can suggest a relation or a missing thinker with the form on the site ("Suggest an
+addition" under the title, or "Suggest a relation" in a thinker's drawer). `api/suggest.ts`, a
+Vercel function, checks the suggestion against the schema and opens a pull request:
+
+- A **relation** is added to the end of the thinker's `relations:` in their file.
+- A **thinker** becomes a new `data/thinkers/<id>.yaml` with `status: draft`, so it stays off the map
+  until reviewed. A Wikidata ID the reader gives is recorded, not fetched; `npm run import` can fill
+  in the rest from it.
+
+Each pull request is labelled `suggestion` and `skip-changelog`, and is titled and committed in the
+Conventional Commits form the checks expect. Review it like any other data change, with the
+checklist under "Reviewing a draft": edit the branch as needed, or close it. Remove
+`skip-changelog` and add an entry if the change is worth one.
+
+### Setting it up
+
+The function needs a GitHub token to open pull requests, which open under the token owner's name.
+
+1. On GitHub, create a fine-grained personal access token (Settings → Developer settings →
+   Personal access tokens → Fine-grained tokens) limited to this repository, with **Contents** and
+   **Pull requests** set to read and write, and an expiry date you will remember to renew.
+2. In Vercel (Project → Settings → Environment Variables), add it as `SUGGESTIONS_GITHUB_TOKEN` for
+   Production, and for Preview to try the form on a preview deployment. Redeploy for it to take
+   effect.
+
+Without the token, the form answers that suggestions are not set up. The function refuses
+suggestions for thinkers that are drafts or missing, relations already recorded, and thinkers
+already in the dataset; it takes at most 5 suggestions an hour from one visitor and stops at 20 open
+suggestion pull requests until some are handled. A field hidden from people catches bots that fill
+in every field. Under `npm run dev` and `vite preview` there is no function, so the form says the
+service is not available.

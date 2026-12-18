@@ -50,7 +50,7 @@ if (drafts.length > 0) {
 }
 
 const graph = compileGraph(dataset);
-const summary = `${graph.thinkers.length} thinkers, ${graph.schools.length} schools, ${graph.edges.length} relations`;
+const summary = `${graph.thinkers.length} thinkers, ${graph.schools.length} schools, ${graph.edges.length} relations, ${graph.concepts.length} concepts, ${graph.tours.length} tours`;
 if (checkOnly) {
   console.log(`Data is valid: ${summary}.`);
 } else {

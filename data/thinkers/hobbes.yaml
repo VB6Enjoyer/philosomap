@@ -5,7 +5,12 @@ kind: philosopher
 tier: 1
 born: { year: 1588 }
 died: { year: 1679 }
-origin: { place: 'Westport, Malmesbury', modern_country: United Kingdom }
+origin:
+  {
+    place: 'Westport, Malmesbury',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.59, lon: -2.1 },
+  }
 eras: [early-modern]
 schools: [empiricist]
 fields: [politics, ethics, philosophy-of-mind, philosophy-of-language]

@@ -10,6 +10,10 @@ describe('textPagePath', () => {
     expect(textPagePath({ kind: 'school', id: 'stoicism' })).toBe('/schools/stoicism/');
   });
 
+  it('is the concept page for a concept', () => {
+    expect(textPagePath({ kind: 'concept', id: 'natural-law' })).toBe('/concepts/natural-law/');
+  });
+
   it('is the index of thinkers when nothing is selected', () => {
     expect(textPagePath(null)).toBe(INDEX_PAGE_PATH);
   });

@@ -4,11 +4,13 @@ import path from 'node:path';
 import {
   ABOUT_PAGE_PATH,
   INDEX_PAGE_PATH,
+  conceptPagePath,
   schoolPagePath,
   thinkerPagePath,
 } from '../../src/textPages.ts';
 import {
   renderAboutPage,
+  renderConceptPage,
   renderIndexPage,
   renderSchoolPage,
   renderThinkerPage,
@@ -16,7 +18,7 @@ import {
 } from './render.ts';
 
 /** Top-level folders the pages live in; each is replaced as a whole, so removed entries vanish. */
-const PAGE_FOLDERS = ['thinkers', 'schools', 'about'];
+const PAGE_FOLDERS = ['thinkers', 'schools', 'concepts', 'about'];
 
 /** @returns how many pages were written. */
 export async function writePages(
@@ -39,6 +41,10 @@ export async function writePages(
     ...site.graph.schools.map(({ id }): [string, string] => [
       schoolPagePath(id),
       renderSchoolPage(site, id),
+    ]),
+    ...site.graph.concepts.map(({ id }): [string, string] => [
+      conceptPagePath(id),
+      renderConceptPage(site, id),
     ]),
   ];
   await Promise.all(

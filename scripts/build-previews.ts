@@ -1,5 +1,5 @@
 /**
- * Draws the image link previews show for every thinker and school page, and one
+ * Draws the image link previews show for every thinker, school and concept page, and one
  * for the site, into public/previews/, from the graph.json and details.json that
  * `npm run build:data` wrote. Part of `npm run build`; the dev server does not
  * need the images.
@@ -9,8 +9,20 @@
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { Details, Graph } from '../src/data/schema.ts';
-import { SITE_PREVIEW_PATH, schoolPreviewPath, thinkerPreviewPath } from './pages/render.ts';
-import { cardSvg, schoolCard, siteCard, thinkerCard, type PreviewCard } from './previews/card.ts';
+import {
+  SITE_PREVIEW_PATH,
+  conceptPreviewPath,
+  schoolPreviewPath,
+  thinkerPreviewPath,
+} from './pages/render.ts';
+import {
+  cardSvg,
+  conceptCard,
+  schoolCard,
+  siteCard,
+  thinkerCard,
+  type PreviewCard,
+} from './previews/card.ts';
 import { svgToPng } from './previews/png.ts';
 
 const PUBLIC_DIR = path.resolve(import.meta.dirname, '..', 'public');
@@ -30,6 +42,10 @@ const cards: [string, PreviewCard][] = [
   ...site.graph.schools.map(({ id }): [string, PreviewCard] => [
     schoolPreviewPath(id),
     schoolCard(site, id),
+  ]),
+  ...site.graph.concepts.map(({ id }): [string, PreviewCard] => [
+    conceptPreviewPath(id),
+    conceptCard(site, id),
   ]),
 ];
 

@@ -1,5 +1,5 @@
-/** Records a portrait in a thinker's YAML file, keeping its comments and layout. */
-import { type Document, isMap, isScalar, parseDocument } from 'yaml';
+/** Records a portrait in a thinker's YAML file, keeping the rest of it as written. */
+import { Document, isMap, isScalar, parseDocument, type Pair } from 'yaml';
 import type { Thinker } from '../../src/data/schema.ts';
 
 type ThinkerImage = NonNullable<Thinker['image']>;
@@ -9,21 +9,37 @@ type ThinkerImage = NonNullable<Thinker['image']>;
  * before `relations` (or at the end), where the schema's field order puts it.
  */
 export function withImage(yamlText: string, image: ThinkerImage): string {
-  // Widened from Document.Parsed so that new, unparsed nodes can be added.
-  const document: Document = parseDocument(yamlText);
-  const root = document.contents;
+  const root = parseDocument(yamlText).contents;
   if (!isMap(root)) throw new Error('the thinker file is not a YAML mapping');
 
-  const node = document.createNode(image);
-  if (root.has('image')) {
-    root.set('image', node);
-    return document.toString({ lineWidth: 100 });
+  // Only the image's own text is written: printing the whole document again
+  // would rewrap the hand-folded text, so the rest of the file stays byte for byte.
+  const imageText = new Document({ image }).toString({ lineWidth: 0 });
+  const recorded = root.items.find((pair) => keyIs(pair, 'image'));
+  if (recorded) return replacePair(yamlText, recorded, imageText);
+
+  const relations = root.items.find((pair) => keyIs(pair, 'relations'));
+  const relationsStart = isScalar(relations?.key) ? relations.key.range?.[0] : undefined;
+  if (relationsStart !== undefined) {
+    return yamlText.slice(0, relationsStart) + imageText + yamlText.slice(relationsStart);
   }
-  const pair = document.createPair('image', node);
-  const relationsIndex = root.items.findIndex(
-    (item) => isScalar(item.key) && item.key.value === 'relations',
-  );
-  if (relationsIndex === -1) root.items.push(pair);
-  else root.items.splice(relationsIndex, 0, pair);
-  return document.toString({ lineWidth: 100 });
+  const ending = yamlText === '' || yamlText.endsWith('\n') ? '' : '\n';
+  return yamlText + ending + imageText;
+}
+
+function keyIs(pair: Pair, name: string): boolean {
+  return isScalar(pair.key) && pair.key.value === name;
+}
+
+/** Swaps a top-level pair's text, from its key to the end of its value, for `pairText`. */
+function replacePair(yamlText: string, pair: Pair, pairText: string): string {
+  const start = isScalar(pair.key) ? pair.key.range?.[0] : undefined;
+  const value = pair.value as { range?: [number, number, number] } | null;
+  const end = value?.range?.[1];
+  if (start === undefined || end === undefined) {
+    throw new Error('the recorded image could not be located in the file');
+  }
+  // A block value's end takes in its last line break; a flow or scalar value's does not.
+  const lineBreak = yamlText.slice(start, end).endsWith('\n') ? '\n' : '';
+  return yamlText.slice(0, start) + pairText.trimEnd() + lineBreak + yamlText.slice(end);
 }

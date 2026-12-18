@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { computeLayout, FIT_AREA } from './layout.ts';
-import { nodeSize } from './nodeSize.ts';
+import { computeLayout, FIT_AREA, placeConcepts } from './layout.ts';
+import { CONCEPT_NODE_SIZE, nodeSize } from './nodeSize.ts';
 
 const thinkers = [
   { id: 'socrates', tier: 1, born: { year: -470 } },
@@ -124,5 +124,66 @@ describe('computeLayout', () => {
       }
     }
     expect(closest).toBeGreaterThanOrEqual(2 * nodeSize(1));
+  });
+});
+
+describe('placeConcepts', () => {
+  const tiers = [
+    { id: 'menger', tier: 1 },
+    { id: 'hayek', tier: 1 },
+    { id: 'hume', tier: 1 },
+  ];
+  const positions = {
+    menger: { x: 0, y: 0 },
+    hayek: { x: 1000, y: 0 },
+    hume: { x: 500, y: 600 },
+  };
+  /** Layout units per pixel with the thinkers fitted to the screen, as the map opens. */
+  const unitsPerPixel = Math.max(1000 / FIT_AREA.width, 600 / FIT_AREA.height);
+  const pixelsBetween = (first: { x: number; y: number }, second: { x: number; y: number }) =>
+    Math.hypot(first.x - second.x, first.y - second.y) / unitsPerPixel;
+
+  it('places a concept among the thinkers linked to it', () => {
+    const placed = placeConcepts(
+      [{ id: 'spontaneous-order', thinkers: ['menger', 'hayek'] }],
+      tiers,
+      positions,
+    );
+
+    expect(placed['spontaneous-order']).toEqual({ x: 500, y: 0 });
+  });
+
+  it('keeps a concept clear of the thinker it sits on', () => {
+    const placed = placeConcepts([{ id: 'catallaxy', thinkers: ['hayek'] }], tiers, positions);
+
+    expect(pixelsBetween(placed.catallaxy!, positions.hayek)).toBeGreaterThanOrEqual(
+      nodeSize(1) + CONCEPT_NODE_SIZE,
+    );
+    expect(pixelsBetween(placed.catallaxy!, positions.hayek)).toBeLessThan(
+      3 * (nodeSize(1) + CONCEPT_NODE_SIZE),
+    );
+  });
+
+  it('keeps concepts of the same thinkers clear of each other', () => {
+    const placed = placeConcepts(
+      [
+        { id: 'catallaxy', thinkers: ['menger', 'hayek'] },
+        { id: 'spontaneous-order', thinkers: ['menger', 'hayek'] },
+      ],
+      tiers,
+      positions,
+    );
+
+    expect(pixelsBetween(placed.catallaxy!, placed['spontaneous-order']!)).toBeGreaterThanOrEqual(
+      2 * CONCEPT_NODE_SIZE,
+    );
+  });
+
+  it('returns the same positions for the same input', () => {
+    const concepts = [{ id: 'catallaxy', thinkers: ['hayek', 'hume'] }];
+
+    expect(placeConcepts(concepts, tiers, positions)).toEqual(
+      placeConcepts(concepts, tiers, positions),
+    );
   });
 });

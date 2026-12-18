@@ -6,14 +6,14 @@
 import { ID_PATTERN } from './data/vocabulary.ts';
 import { parseView, viewQuery, type MapViewState } from './view.ts';
 
-export type EntityKind = 'thinker' | 'school';
+export type EntityKind = 'thinker' | 'school' | 'concept';
 
 export interface Selection {
   kind: EntityKind;
   id: string;
 }
 
-const HASH_PATTERN = /^#\/(thinker|school)\/([^/]+)$/;
+const HASH_PATTERN = /^#\/(thinker|school|concept)\/([^/]+)$/;
 
 export interface MapLocation {
   selection: Selection | null;

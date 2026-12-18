@@ -5,24 +5,33 @@ import type { Graph } from './data/schema.ts';
 import { Controls } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
+import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { lineage } from './explore/lineage.ts';
 import { TimeBar } from './explore/TimeBar.tsx';
+import { startTour, tourStep, toursInOrder, type TourMove } from './explore/tours.ts';
 import { bornBy, latestBorn } from './explore/yearSlider.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
+import { useLegendMaxHeight } from './legendFit.ts';
 import { buildMapGraph } from './map/buildMapGraph.ts';
+import { geographyLayout, placedOnly, shownPlaces } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
 import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
-import { estimatedBirthYear, timelineLayout } from './map/timeline.ts';
+import { useLandPath } from './map/useLandPath.ts';
+import { conceptBand, estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
+import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
+
+/** Layouts that draw concepts: lineage and geography are about people alone. */
+const CONCEPT_LAYOUTS: ReadonlySet<LayoutMode> = new Set(['constellation', 'timeline']);
 
 /** How many of the most recently born thinkers the timeline keeps in view while the slider moves. */
 const TIMELINE_FOLLOW_COUNT = 6;
@@ -64,9 +73,21 @@ export function App() {
 function MapView({ index }: { index: GraphIndex }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
+  const geography = useMemo(() => geographyLayout(index.graph.thinkers), [index]);
   const birthYears = useMemo(
     () => new Map(index.graph.thinkers.map((thinker) => [thinker.id, estimatedBirthYear(thinker)])),
     [index],
+  );
+  const conceptTimeline = useMemo(
+    () =>
+      conceptBand(
+        index.graph.concepts.flatMap((concept) => {
+          const links = index.graph.conceptLinks.filter((link) => link.concept === concept.id);
+          const year = conceptYear(links, (id) => birthYears.get(id));
+          return year === undefined ? [] : [{ id: concept.id, name: concept.name, year }];
+        }),
+      ),
+    [index, birthYears],
   );
   const details = useDetails();
   const { selection, select, view, setView } = useMapLocation(index.graph);
@@ -74,8 +95,20 @@ function MapView({ index }: { index: GraphIndex }) {
     document.title = pageTitle(index, selection);
   }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
+  const selectedConcept = selection?.kind === 'concept' ? selection.id : null;
 
-  const { layout, sizing, panel, filters, focusDepth, generations, year, pathEnds } = view;
+  const {
+    layout,
+    sizing,
+    concepts,
+    panel,
+    filters,
+    focusDepth,
+    generations,
+    year,
+    pathEnds,
+    tour,
+  } = view;
   const updateView = (changes: Partial<MapViewState>) =>
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
@@ -86,27 +119,40 @@ function MapView({ index }: { index: GraphIndex }) {
   // The lineage layout is of the selected thinker; with none, the network stands in.
   const shownLayout: LayoutMode = layout === 'lineage' && !shownThinker ? 'constellation' : layout;
   const lineageOf = shownLayout === 'lineage' ? shownThinker : null;
+  // The geography layout can only show thinkers whose birthplace is known.
+  const mappable = useMemo(
+    () => (shownLayout === 'geography' ? placedOnly(filtered, geography.placed) : filtered),
+    [shownLayout, filtered, geography],
+  );
+  const unplacedCount = filtered.thinkers.size - mappable.thinkers.size;
+  const land = useLandPath(shownLayout === 'geography');
   const shownLineage = useMemo(
-    () => (lineageOf ? lineage(filtered, lineageOf, generations) : null),
-    [filtered, lineageOf, generations],
+    () => (lineageOf ? lineage(mappable, lineageOf, generations) : null),
+    [mappable, lineageOf, generations],
   );
   const lineagePositions = useMemo(
     () => shownLineage && lineageLayout(shownLineage, (id) => birthYears.get(id)),
     [shownLineage, birthYears],
   );
-  const focusId = shownLayout !== 'lineage' && focusDepth > 0 ? shownThinker : null;
+  const focusId =
+    shownLayout !== 'lineage' &&
+    focusDepth > 0 &&
+    shownThinker &&
+    mappable.thinkers.has(shownThinker)
+      ? shownThinker
+      : null;
   // Lineage and focus are worked out before the time slider applies, so the
   // camera and the lineage's rows stay put while thinkers appear.
   const arranged = useMemo(
-    () => shownLineage ?? (focusId ? neighbourhood(filtered, focusId, focusDepth) : filtered),
-    [shownLineage, filtered, focusId, focusDepth],
+    () => shownLineage ?? (focusId ? neighbourhood(mappable, focusId, focusDepth) : mappable),
+    [shownLineage, mappable, focusId, focusDepth],
   );
   const visible = useMemo(
     () => (year === null ? arranged : bornBy(arranged, birthYears, year)),
     [arranged, birthYears, year],
   );
   // With the time slider open, the timeline looks at those born last by its year.
-  const shownTimeline = useMemo(
+  const followedTimeline = useMemo(
     () =>
       year === null
         ? timeline
@@ -116,6 +162,33 @@ function MapView({ index }: { index: GraphIndex }) {
           },
     [timeline, year, visible, birthYears],
   );
+  // A selected concept is drawn with its thinkers even while the others are off.
+  const conceptOverlay = useMemo((): ConceptOverlay | null => {
+    if (!CONCEPT_LAYOUTS.has(shownLayout) || (!concepts && !selectedConcept)) return null;
+    // The timeline places only the concepts it can date.
+    const placeable =
+      shownLayout === 'timeline'
+        ? index.graph.conceptLinks.filter((link) => link.concept in conceptTimeline.positions)
+        : index.graph.conceptLinks;
+    const wanted = concepts ? null : new Set([selectedConcept as string]);
+    return shownConcepts(placeable, visible.thinkers, wanted);
+  }, [shownLayout, concepts, selectedConcept, index, conceptTimeline, visible]);
+  const conceptsDrawn = conceptOverlay !== null && conceptOverlay.concepts.size > 0;
+  const shownTimeline = useMemo(
+    () =>
+      conceptsDrawn && conceptTimeline.lane
+        ? { ...followedTimeline, lanes: [conceptTimeline.lane, ...followedTimeline.lanes] }
+        : followedTimeline,
+    [conceptsDrawn, conceptTimeline, followedTimeline],
+  );
+  const timelinePositions = useMemo(
+    () => ({ ...timeline.positions, ...conceptTimeline.positions }),
+    [timeline, conceptTimeline],
+  );
+  const places = useMemo(
+    () => (shownLayout === 'geography' ? shownPlaces(geography.places, visible.thinkers) : null),
+    [shownLayout, geography, visible],
+  );
   const sizes = useMemo(
     () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
     [sizing, visible],
@@ -124,14 +197,44 @@ function MapView({ index }: { index: GraphIndex }) {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
+  // A thinker the geography layout cannot place has nowhere for the camera to go.
+  const framedThinker =
+    shownLayout === 'geography' && selectedThinker && !geography.placed.has(selectedThinker)
+      ? null
+      : selectedThinker;
+  // A selected concept is framed with the thinkers drawn linked to it.
+  const framedConcept = useMemo(
+    () =>
+      selectedConcept && conceptOverlay?.concepts.has(selectedConcept)
+        ? [
+            selectedConcept,
+            ...conceptOverlay.links
+              .filter((link) => link.concept === selectedConcept)
+              .map((link) => link.thinker),
+          ]
+        : null,
+    [selectedConcept, conceptOverlay],
+  );
   const frameIds = useMemo(
-    () => cameraTargets(path, shownLineage || focusId ? arranged : null, selectedThinker),
-    [path, shownLineage, focusId, arranged, selectedThinker],
+    () =>
+      framedConcept && !path?.length
+        ? framedConcept
+        : cameraTargets(path, shownLineage || focusId ? arranged : null, framedThinker),
+    [framedConcept, path, shownLineage, focusId, arranged, framedThinker],
   );
 
-  const selectThinker = useCallback(
-    (id: string | null) => select(id ? { kind: 'thinker', id } : null),
-    [select],
+  const tours = useMemo(
+    () => toursInOrder(index.graph.tours, (id) => birthYears.get(id)),
+    [index, birthYears],
+  );
+  const activeTour = tour && index.graph.tours.find(({ id }) => id === tour.id);
+  // A tour step is one history entry holding both the thinker and the step.
+  const goTo = (move: TourMove) => select(move.selection, move.view);
+
+  const selectNode = useCallback(
+    (id: string | null) =>
+      select(id ? { kind: index.concepts.has(id) ? 'concept' : 'thinker', id } : null),
+    [select, index],
   );
   const closeDrawer = useCallback(() => select(null), [select]);
   const openPanel = (next: OpenPanel) => {
@@ -139,32 +242,44 @@ function MapView({ index }: { index: GraphIndex }) {
       updateView({ panel: next, pathEnds: { fromId: selectedThinker, toId: pathEnds.toId } });
     } else updateView({ panel: next });
   };
+  const [suggestPrefill, setSuggestPrefill] = useState<SuggestPrefill | null>(null);
+  const suggestRelation = (thinker: string) => {
+    setSuggestPrefill((current) => ({ thinker, at: (current?.at ?? 0) + 1 }));
+    updateView({ panel: 'suggest' });
+  };
   const drawerRef = useRef<HTMLElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
   const legendRef = useRef<HTMLDetailsElement>(null);
   const timeBarRef = useRef<HTMLElement>(null);
   const obstacleRefs = useMemo(() => [drawerRef, controlsRef, legendRef, timeBarRef], []);
+  const legendHeight = useLegendMaxHeight(controlsRef, legendRef);
 
   return (
     <div className="app">
       <MapCanvas
         graph={mapGraph}
         // The lineage is lit as a whole, not just the selected thinker's neighbours.
-        selectedId={lineageOf ? null : selectedThinker}
-        onSelect={selectThinker}
+        selectedId={lineageOf ? null : (selectedThinker ?? selectedConcept)}
+        onSelect={selectNode}
         obstacleRefs={obstacleRefs}
         visible={visible}
+        concepts={conceptOverlay}
         path={path ?? null}
         positions={
           shownLayout === 'timeline'
-            ? timeline.positions
-            : (lineagePositions ?? index.graph.positions)
+            ? timelinePositions
+            : shownLayout === 'geography'
+              ? geography.positions
+              : (lineagePositions ?? index.graph.positions)
         }
         sizes={sizes}
         frameIds={frameIds}
         timeline={shownLayout === 'timeline' ? shownTimeline : null}
         lineage={lineageOf !== null}
         year={year}
+        geography={shownLayout === 'geography'}
+        land={land}
+        places={places}
         onHiddenByZoomChange={setHiddenByZoom}
       />
       <Controls
@@ -179,10 +294,15 @@ function MapView({ index }: { index: GraphIndex }) {
         onLayoutChange={(next) => updateView({ layout: next })}
         sizing={sizing}
         onSizingChange={(next) => updateView({ sizing: next })}
+        conceptsShown={concepts}
+        onConceptsToggle={() => updateView({ concepts: !concepts })}
+        conceptsLeftOut={concepts && !CONCEPT_LAYOUTS.has(shownLayout)}
         timeShown={year !== null}
         onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
         panel={panel}
         onPanelChange={openPanel}
+        selectedThinker={selectedThinker}
+        suggestPrefill={suggestPrefill}
         filters={filters}
         onFiltersChange={(next) => updateView({ filters: next })}
         shownCount={visible.thinkers.size}
@@ -192,10 +312,27 @@ function MapView({ index }: { index: GraphIndex }) {
         pathEnds={pathEnds}
         onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
-        narrowed={countActiveFilters(filters) > 0 || focusId !== null || lineageOf !== null}
+        narrowed={
+          countActiveFilters(filters) > 0 ||
+          focusId !== null ||
+          lineageOf !== null ||
+          unplacedCount > 0
+        }
         hiddenByZoom={hiddenByZoom}
+        unplacedCount={unplacedCount}
+        tours={tours}
+        tour={tour}
+        onTourStart={(next) => goTo(startTour(view, next))}
+        onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
+        onTourLeave={() => updateView({ tour: null })}
       />
-      <Legend ref={legendRef} eras={index.graph.eras} sizing={sizing} />
+      <Legend
+        ref={legendRef}
+        eras={index.graph.eras}
+        sizing={sizing}
+        concepts={conceptsDrawn}
+        maxHeight={legendHeight}
+      />
       {year !== null && (
         <TimeBar
           ref={timeBarRef}
@@ -212,6 +349,7 @@ function MapView({ index }: { index: GraphIndex }) {
           selection={selection}
           details={details}
           onClose={closeDrawer}
+          onSuggestRelation={suggestRelation}
         />
       )}
     </div>

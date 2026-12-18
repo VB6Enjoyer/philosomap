@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { compileGraph } from './data/compile.ts';
-import { makeDataset, makeSchool, makeThinker } from './data/testing/factories.ts';
+import { makeDataset, makeSchool, makeThinker, makeTour } from './data/testing/factories.ts';
 import { NO_FILTERS } from './explore/filters.ts';
 import { DEFAULT_VIEW, keepKnownView, parseView, viewQuery, type MapViewState } from './view.ts';
 
@@ -37,12 +37,26 @@ describe('viewQuery', () => {
     expect(viewQuery(viewWith({ layout: 'lineage', generations: 1 }))).toBe('layout=lineage&gen=1');
   });
 
+  it('writes that concepts are shown', () => {
+    expect(viewQuery(viewWith({ concepts: true }))).toBe('concepts=on');
+  });
+
+  it('writes the geography layout', () => {
+    expect(viewQuery(viewWith({ layout: 'geography' }))).toBe('layout=geography');
+  });
+
   it('writes the year of the time slider, negative before the common era', () => {
     expect(viewQuery(viewWith({ year: -350 }))).toBe('year=-350');
   });
 
   it('writes sizing by influence', () => {
     expect(viewQuery(viewWith({ sizing: 'influence' }))).toBe('size=influence');
+  });
+
+  it('writes the tour and its step, counting steps from one', () => {
+    expect(viewQuery(viewWith({ tour: { id: 'socratics', step: 2 } }))).toBe(
+      'tour=socratics&step=3',
+    );
   });
 
   it('writes the values of a filter sorted and comma-separated', () => {
@@ -85,6 +99,33 @@ describe('parseView', () => {
     );
   });
 
+  it('opens the tours panel on the tour and step a link names', () => {
+    expect(parseView('tour=socratics&step=3')).toEqual(
+      viewWith({ panel: 'tours', tour: { id: 'socratics', step: 2 } }),
+    );
+  });
+
+  it('starts a tour at its first step when the link names no step or one below one', () => {
+    expect(parseView('tour=socratics')?.tour).toEqual({ id: 'socratics', step: 0 });
+    expect(parseView('tour=socratics&step=0')?.tour).toEqual({ id: 'socratics', step: 0 });
+  });
+
+  it('ignores a malformed tour ID', () => {
+    expect(parseView('tour=Not%20an%20ID')).toEqual(DEFAULT_VIEW);
+  });
+
+  it('reads that concepts are shown', () => {
+    expect(parseView('concepts=on')?.concepts).toBe(true);
+  });
+
+  it('leaves concepts hidden for any other value', () => {
+    expect(parseView('concepts=yes')?.concepts).toBe(false);
+  });
+
+  it('reads the geography layout', () => {
+    expect(parseView('layout=geography')?.layout).toBe('geography');
+  });
+
   it('reads commas written as %2C', () => {
     expect(parseView('era=a-era%2Cb-era')?.filters.eras).toEqual(new Set(['a-era', 'b-era']));
   });
@@ -121,6 +162,14 @@ describe('keepKnownView', () => {
     makeDataset({
       thinkers: [makeThinker('plato'), makeThinker('euclid')],
       schools: [makeSchool('academy')],
+      tours: [
+        makeTour('geometers', {
+          steps: [
+            { thinker: 'plato', text: 'Plato.' },
+            { thinker: 'euclid', text: 'Euclid.' },
+          ],
+        }),
+      ],
     }),
   );
 
@@ -150,5 +199,23 @@ describe('keepKnownView', () => {
     const view = viewWith({ panel: 'path', pathEnds: { fromId: 'plato', toId: 'nobody' } });
 
     expect(keepKnownView(view, graph)).toEqual(DEFAULT_VIEW);
+  });
+
+  it('keeps a known tour at its step', () => {
+    const view = viewWith({ panel: 'tours', tour: { id: 'geometers', step: 1 } });
+
+    expect(keepKnownView(view, graph)).toEqual(view);
+  });
+
+  it('drops an unknown tour, leaving the list of tours open', () => {
+    const view = viewWith({ panel: 'tours', tour: { id: 'gone', step: 0 } });
+
+    expect(keepKnownView(view, graph)).toEqual(viewWith({ panel: 'tours' }));
+  });
+
+  it('moves a step past the end of the tour to its last step', () => {
+    const view = viewWith({ panel: 'tours', tour: { id: 'geometers', step: 7 } });
+
+    expect(keepKnownView(view, graph).tour).toEqual({ id: 'geometers', step: 1 });
   });
 });

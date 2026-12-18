@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Graph } from './data/schema.ts';
+import { leaveTourUnlessOn } from './explore/tours.ts';
 import { parseLocation, toHash, type Selection } from './route.ts';
 import { DEFAULT_VIEW, keepKnownView, viewQuery, type MapViewState } from './view.ts';
 
@@ -7,8 +8,13 @@ const ADDRESS_UPDATE_DELAY_MS = 250;
 
 interface MapLocationState {
   selection: Selection | null;
-  /** Opens `selection` in the drawer as a new history entry, so back returns to the last one. */
-  select: (selection: Selection | null) => void;
+  /**
+   * Opens `selection` in the drawer as a new history entry, so back returns to
+   * the last one. With `view`, sets that view in the same entry, as a tour step
+   * does; without it, the view is kept, but opening a thinker other than the
+   * tour's step leaves the tour.
+   */
+  select: (selection: Selection | null, view?: MapViewState) => void;
   view: MapViewState;
   /** Changes the view in place: the URL follows once it settles, but no history entry is added. */
   setView: (update: (view: MapViewState) => MapViewState) => void;
@@ -17,7 +23,8 @@ interface MapLocationState {
 /**
  * The selection and the map view, kept in the URL hash so back/forward and
  * shared links work. A hash that names a view sets it; one that names only a
- * selection, like the links in the drawer, leaves the view as it is.
+ * selection, like the links in the drawer, leaves the view as it is, except
+ * that a tour ends unless the selection is its step's thinker.
  */
 export function useMapLocation(graph: Graph): MapLocationState {
   const [selection, setSelection] = useState(() => parseLocation(window.location.hash).selection);
@@ -29,10 +36,13 @@ export function useMapLocation(graph: Graph): MapLocationState {
 
   useEffect(() => {
     const syncFromHash = () => {
-      setSelection(parseLocation(window.location.hash).selection);
-      const next = linkedView(window.location.hash, graph);
+      const { selection: linkedSelection } = parseLocation(window.location.hash);
+      setSelection(linkedSelection);
+      const next =
+        linkedView(window.location.hash, graph) ??
+        leaveTourUnlessOn(viewRef.current, linkedSelection, graph.tours);
       // Rebuilding an equal view would only redraw the map and move the camera.
-      if (next && viewQuery(next) !== viewQuery(viewRef.current)) setViewState(next);
+      if (viewQuery(next) !== viewQuery(viewRef.current)) setViewState(next);
     };
     window.addEventListener('hashchange', syncFromHash);
     return () => window.removeEventListener('hashchange', syncFromHash);
@@ -50,9 +60,15 @@ export function useMapLocation(graph: Graph): MapLocationState {
     return () => window.clearTimeout(timer);
   }, [selection, view]);
 
-  const select = useCallback((next: Selection | null) => {
-    window.location.hash = toHash(next, viewRef.current);
-  }, []);
+  const select = useCallback(
+    (next: Selection | null, nextView?: MapViewState) => {
+      const current = viewRef.current;
+      // Closing the drawer keeps a tour going, so the map can be looked at around the step.
+      const view = nextView ?? (next ? leaveTourUnlessOn(current, next, graph.tours) : current);
+      window.location.hash = toHash(next, view);
+    },
+    [graph],
+  );
 
   return { selection, select, view, setView: setViewState };
 }

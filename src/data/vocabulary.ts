@@ -50,6 +50,12 @@ export const RELATION_TYPES = [...DIRECTED_RELATION_TYPES, ...SYMMETRIC_RELATION
  */
 export const LEARNING_RELATION_TYPES = ['studied_under', 'influenced_by'] as const;
 
+/**
+ * What a thinker did with a concept: put it forward first, worked it out or
+ * carried it further, or argued against it.
+ */
+export const CONCEPT_ROLES = ['originated', 'developed', 'critiqued'] as const;
+
 export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;
 
 /** Only material free of copyright claims may enter the dataset. */

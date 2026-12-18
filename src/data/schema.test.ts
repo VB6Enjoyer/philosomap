@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { thinkerSchema } from './schema.ts';
+import { conceptSchema, thinkerSchema, tourSchema } from './schema.ts';
 
 const minimalThinker = {
   id: 'zeno-of-elea',
@@ -100,5 +100,95 @@ describe('thinkerSchema', () => {
     };
 
     expect(parseThinker({ image }).success).toBe(false);
+  });
+});
+
+const minimalTour = {
+  id: 'socrates-to-the-stoics',
+  title: 'From Socrates to the Stoics',
+  summary: 'How a question in the agora became a school.',
+  steps: [
+    { thinker: 'socrates', text: 'It starts with Socrates.' },
+    { thinker: 'antisthenes', text: 'Antisthenes kept his toughness.' },
+  ],
+};
+
+describe('thinkerSchema origin', () => {
+  const origin = (coordinates: unknown) => ({ place: 'Athens', coordinates });
+
+  it('accepts coordinates in degrees, south and west negative', () => {
+    expect(parseThinker({ origin: origin({ lat: -33.87, lon: -151.21 }) }).success).toBe(true);
+  });
+
+  it('rejects a latitude beyond the poles', () => {
+    expect(parseThinker({ origin: origin({ lat: 91, lon: 23.73 }) }).success).toBe(false);
+  });
+
+  it('rejects a longitude beyond the antimeridian', () => {
+    expect(parseThinker({ origin: origin({ lat: 37.98, lon: 181 }) }).success).toBe(false);
+  });
+
+  it('rejects coordinates missing a longitude', () => {
+    expect(parseThinker({ origin: origin({ lat: 37.98 }) }).success).toBe(false);
+  });
+});
+
+describe('tourSchema', () => {
+  it('accepts a tour of two steps', () => {
+    expect(tourSchema.safeParse(minimalTour).success).toBe(true);
+  });
+
+  it('rejects a tour of a single step', () => {
+    const result = tourSchema.safeParse({ ...minimalTour, steps: minimalTour.steps.slice(0, 1) });
+
+    expect(result.success).toBe(false);
+  });
+
+  it('rejects a step without text', () => {
+    const steps = [...minimalTour.steps, { thinker: 'zeno-of-citium', text: '  ' }];
+
+    expect(tourSchema.safeParse({ ...minimalTour, steps }).success).toBe(false);
+  });
+
+  it('rejects unknown keys in a step so typos are caught', () => {
+    const steps = [...minimalTour.steps, { thinker: 'zeno-of-citium', txt: 'Zeno.' }];
+
+    expect(tourSchema.safeParse({ ...minimalTour, steps }).success).toBe(false);
+  });
+});
+
+describe('conceptSchema', () => {
+  const link = {
+    thinker: 'hayek',
+    role: 'developed',
+    confidence: 'documented',
+    note: 'Made it the centre of his social theory.',
+    sources: ['Hayek, Law, Legislation and Liberty I (1973)'],
+  };
+  const concept = {
+    id: 'spontaneous-order',
+    name: 'Spontaneous order',
+    summary: 'Order that arises from many actions without a designer.',
+    thinkers: [link],
+  };
+
+  it('accepts a concept with a sourced link to a thinker', () => {
+    expect(conceptSchema.parse(concept).thinkers).toEqual([link]);
+  });
+
+  it('rejects a concept that links to no thinker', () => {
+    expect(conceptSchema.safeParse({ ...concept, thinkers: [] }).success).toBe(false);
+  });
+
+  it('rejects a link without a source', () => {
+    const unsourced = { ...concept, thinkers: [{ ...link, sources: [] }] };
+
+    expect(conceptSchema.safeParse(unsourced).success).toBe(false);
+  });
+
+  it('rejects a role outside the vocabulary', () => {
+    const invented = { ...concept, thinkers: [{ ...link, role: 'admired' }] };
+
+    expect(conceptSchema.safeParse(invented).success).toBe(false);
   });
 });

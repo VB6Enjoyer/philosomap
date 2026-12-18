@@ -1,23 +1,28 @@
-import type { Ref } from 'react';
+import { useState, type Ref } from 'react';
 import type { GraphIndex } from './data/graphIndex.ts';
+import type { Tour } from './data/schema.ts';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
 import { FilterPanel } from './explore/FilterPanel.tsx';
 import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
+import { TourPanel } from './explore/TourPanel.tsx';
 import type { Selection } from './route.ts';
+import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import {
   FOCUS_DEPTHS,
   LINEAGE_GENERATIONS,
   type LayoutMode,
   type NodeSizing,
   type OpenPanel,
+  type TourPosition,
 } from './view.ts';
 
 const LAYOUTS: { mode: LayoutMode; label: string }[] = [
   { mode: 'constellation', label: 'Network' },
   { mode: 'timeline', label: 'Timeline' },
   { mode: 'lineage', label: 'Lineage' },
+  { mode: 'geography', label: 'Geography' },
 ];
 
 const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
@@ -43,11 +48,20 @@ interface ControlsProps {
   onGenerationsChange: (generations: number) => void;
   sizing: NodeSizing;
   onSizingChange: (sizing: NodeSizing) => void;
+  /** Whether concepts are drawn among the thinkers. */
+  conceptsShown: boolean;
+  onConceptsToggle: () => void;
+  /** Concepts are on, but the layout shown leaves them out. */
+  conceptsLeftOut: boolean;
   /** Whether the time slider is open. */
   timeShown: boolean;
   onTimeToggle: () => void;
   panel: OpenPanel;
   onPanelChange: (panel: OpenPanel) => void;
+  /** Filled in as the thinker of a suggested relation when the form first opens. */
+  selectedThinker: string | null;
+  /** The thinker the drawer last asked the form to suggest a relation for. */
+  suggestPrefill: SuggestPrefill | null;
   filters: Filters;
   onFiltersChange: (filters: Filters) => void;
   shownCount: number;
@@ -62,6 +76,14 @@ interface ControlsProps {
   narrowed: boolean;
   /** Visible thinkers the network leaves out until the camera zooms in. */
   hiddenByZoom: number;
+  /** Thinkers the geography layout leaves out because their birthplace is not known. */
+  unplacedCount: number;
+  /** Every guided tour, in the order to list them. */
+  tours: readonly Tour[];
+  tour: TourPosition | null;
+  onTourStart: (tour: Tour) => void;
+  onTourStep: (step: number) => void;
+  onTourLeave: () => void;
 }
 
 /** Title, search, the toolbar and whichever tool panel is open, stacked top left. */
@@ -70,6 +92,10 @@ export function Controls(props: ControlsProps) {
   const filterCount = countActiveFilters(filters);
   const togglePanel = (name: Exclude<OpenPanel, null>) =>
     onPanelChange(panel === name ? null : name);
+  // Once opened, the suggestion form stays mounted (hidden behind other panels)
+  // so a half-written suggestion survives a look at the filters or a path.
+  const [suggestStarted, setSuggestStarted] = useState(panel === 'suggest');
+  if (panel === 'suggest' && !suggestStarted) setSuggestStarted(true);
 
   return (
     <div ref={props.ref} className="controls">
@@ -77,11 +103,21 @@ export function Controls(props: ControlsProps) {
         <h1>Philosomap</h1>
         <p>
           {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
+          {index.graph.concepts.length > 0 && ` · ${index.graph.concepts.length} concepts`}
         </p>
         {props.lineageName && (
           <p className="zoom-hint">
             Those {props.lineageName} learned from above; those who learned from them below
           </p>
+        )}
+        {props.unplacedCount > 0 && (
+          <p className="zoom-hint">
+            {props.unplacedCount} without a known birthplace{' '}
+            {props.unplacedCount === 1 ? 'is' : 'are'} left out
+          </p>
+        )}
+        {props.conceptsLeftOut && (
+          <p className="zoom-hint">Concepts show on the network and the timeline</p>
         )}
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
@@ -89,12 +125,20 @@ export function Controls(props: ControlsProps) {
         <nav className="site-links" aria-label="Pages">
           <a href="/thinkers/">All thinkers</a>
           <a href="/about/">About</a>
+          <button
+            type="button"
+            className="link-button"
+            aria-expanded={panel === 'suggest'}
+            onClick={() => togglePanel('suggest')}
+          >
+            Suggest an addition
+          </button>
         </nav>
       </header>
       <SearchBox
         index={index}
-        label="Search thinkers and schools"
-        placeholder="Search thinkers and schools…"
+        label="Search thinkers, schools and concepts"
+        placeholder="Search thinkers, schools and concepts…"
         onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
       />
       <div className="toolbar" role="toolbar" aria-label="Map tools">
@@ -154,6 +198,23 @@ export function Controls(props: ControlsProps) {
         >
           Years
         </button>
+        <button
+          type="button"
+          className="tool-button"
+          title="Ideas such as natural law, drawn as squares among the thinkers linked to them"
+          aria-pressed={props.conceptsShown}
+          onClick={props.onConceptsToggle}
+        >
+          Concepts
+        </button>
+        <button
+          type="button"
+          className="tool-button"
+          aria-expanded={panel === 'tours'}
+          onClick={() => togglePanel('tours')}
+        >
+          Tours
+        </button>
         {props.layout === 'lineage' ? (
           <div className="segmented" role="group" aria-label="Generations shown each way">
             <span className="segmented-label">Generations</span>
@@ -206,6 +267,25 @@ export function Controls(props: ControlsProps) {
           onChangeEnds={props.onPathEndsChange}
           path={props.path}
           narrowed={props.narrowed}
+        />
+      )}
+      {panel === 'tours' && (
+        <TourPanel
+          index={index}
+          tours={props.tours}
+          position={props.tour}
+          onStart={props.onTourStart}
+          onStep={props.onTourStep}
+          onLeave={props.onTourLeave}
+        />
+      )}
+      {suggestStarted && (
+        <SuggestPanel
+          index={index}
+          selectedThinker={props.selectedThinker}
+          prefill={props.suggestPrefill}
+          hidden={panel !== 'suggest'}
+          onClose={() => onPanelChange(null)}
         />
       )}
     </div>

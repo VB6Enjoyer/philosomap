@@ -1,6 +1,12 @@
 import type { Ref } from 'react';
 import type { Era } from './data/schema.ts';
-import { CONFIDENCE_LEGEND, RELATION_STYLES, eraColor } from './map/theme.ts';
+import {
+  CONCEPT_COLOR,
+  CONCEPT_ROLE_STYLES,
+  CONFIDENCE_LEGEND,
+  RELATION_STYLES,
+  eraColor,
+} from './map/theme.ts';
 import type { NodeSizing } from './view.ts';
 
 const LINE_LENGTH = 28;
@@ -10,18 +16,29 @@ const SIZE_MEANINGS: Record<NodeSizing, string> = {
   influence: 'Larger circles taught or influenced more of the thinkers shown.',
 };
 
-/** Key to the map's colours and line styles. */
+/** Key to the map's colours and line styles, and to the concepts when they are drawn. */
 export function Legend({
   eras,
   sizing,
+  concepts,
+  maxHeight,
   ref,
 }: {
   eras: Era[];
   sizing: NodeSizing;
+  concepts: boolean;
+  /** Tallest it may be, scrolling beyond it; null hides it, undefined sets no limit. */
+  maxHeight: number | null | undefined;
   ref?: Ref<HTMLDetailsElement>;
 }) {
   return (
-    <details ref={ref} className="legend" open>
+    <details
+      ref={ref}
+      className="legend"
+      open
+      hidden={maxHeight === null}
+      style={maxHeight ? { maxHeight } : undefined}
+    >
       <summary>Legend</summary>
       <h4>Relations</h4>
       <ul>
@@ -32,6 +49,23 @@ export function Legend({
           </li>
         ))}
       </ul>
+      {concepts && (
+        <>
+          <h4>Concepts</h4>
+          <ul>
+            <li>
+              <span className="concept-square" style={{ backgroundColor: CONCEPT_COLOR }} />
+              An idea, among its thinkers
+            </li>
+            {Object.entries(CONCEPT_ROLE_STYLES).map(([role, style]) => (
+              <li key={role}>
+                <LineSample color={style.color} />
+                {style.label}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       <h4>Certainty</h4>
       <ul>
         {CONFIDENCE_LEGEND.map((style) => (

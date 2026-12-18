@@ -9,11 +9,12 @@ import path from 'node:path';
 import { parse, YAMLParseError } from 'yaml';
 import { prettifyError, type z } from 'zod';
 import {
+  conceptSchema,
   erasFileSchema,
   schoolSchema,
   thinkerSchema,
+  tourSchema,
   type Dataset,
-  type School,
   type Thinker,
 } from '../../src/data/schema.ts';
 
@@ -35,12 +36,14 @@ export async function loadDataset(dataDir: string): Promise<LoadResult> {
   const eras = (await loadFile(dataDir, 'eras.yaml', erasFileSchema, problems)) ?? [];
   const thinkers = await loadEntityDir(dataDir, 'thinkers', thinkerSchema, problems);
   const schools = await loadEntityDir(dataDir, 'schools', schoolSchema, problems);
+  const concepts = await loadEntityDir(dataDir, 'concepts', conceptSchema, problems);
+  const tours = await loadEntityDir(dataDir, 'tours', tourSchema, problems);
   problems.push(...findMissingImages(dataDir, thinkers));
-  return { dataset: { eras, thinkers, schools }, problems };
+  return { dataset: { eras, thinkers, schools, concepts, tours }, problems };
 }
 
 /** Loads every file in a directory of one-entity-per-file records. */
-async function loadEntityDir<Entity extends Thinker | School>(
+async function loadEntityDir<Entity extends { id: string }>(
   dataDir: string,
   dirName: string,
   schema: z.ZodType<Entity, unknown>,

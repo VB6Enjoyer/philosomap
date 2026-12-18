@@ -5,7 +5,12 @@ kind: writer
 tier: 2
 born: { year: 1853 }
 died: { year: 1932 }
-origin: { place: Santa Maria Capua Vetere, modern_country: Italy }
+origin:
+  {
+    place: Santa Maria Capua Vetere,
+    modern_country: Italy,
+    coordinates: { lat: 41.08, lon: 14.25 },
+  }
 eras: [contemporary]
 schools: [anarchist]
 fields: [politics, ethics]

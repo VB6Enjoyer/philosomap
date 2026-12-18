@@ -12,10 +12,14 @@ export function schoolPagePath(id: string): string {
   return `/schools/${id}/`;
 }
 
+export function conceptPagePath(id: string): string {
+  return `/concepts/${id}/`;
+}
+
+const PAGE_PATHS = { thinker: thinkerPagePath, school: schoolPagePath, concept: conceptPagePath };
+
 /** The text page showing what a map link selects, or the index of thinkers for none. */
 export function textPagePath(selection: Selection | null): string {
   if (!selection) return INDEX_PAGE_PATH;
-  return selection.kind === 'thinker'
-    ? thinkerPagePath(selection.id)
-    : schoolPagePath(selection.id);
+  return PAGE_PATHS[selection.kind](selection.id);
 }

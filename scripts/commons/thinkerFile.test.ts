@@ -42,6 +42,43 @@ describe('withImage', () => {
     expect(parse(withImage(before, IMAGE)).image).toEqual(IMAGE);
   });
 
+  it('replaces an image written on one line', () => {
+    const before = 'id: plato\nimage: { file: old.jpg }\nrelations: []\n';
+
+    const after = withImage(before, IMAGE);
+
+    expect(parse(after).image).toEqual(IMAGE);
+    expect(after.endsWith('\nrelations: []\n')).toBe(true);
+  });
+
+  describe('leaves the rest of the file as it was written', () => {
+    const text = [
+      'id: plato',
+      `note: ${'A long note that runs well past a hundred characters. '.repeat(3).trim()}`,
+      'summary: >-',
+      '  Wrote dialogues in which Socrates questions',
+      '  the Athenians.',
+    ].join('\n');
+
+    it('when adding an image', () => {
+      const before = `${text}\nrelations: []\n`;
+
+      const after = withImage(before, IMAGE);
+
+      expect(after.startsWith(`${text}\nimage:\n`)).toBe(true);
+      expect(after.endsWith('\nrelations: []\n')).toBe(true);
+    });
+
+    it('when replacing an image', () => {
+      const before = `${text}\nimage:\n  file: old.jpg\nrelations: []\n`;
+
+      const after = withImage(before, IMAGE);
+
+      expect(after.startsWith(`${text}\nimage:\n`)).toBe(true);
+      expect(after.endsWith('\nrelations: []\n')).toBe(true);
+    });
+  });
+
   it('refuses a file that is not a mapping', () => {
     expect(() => withImage('- plato\n', IMAGE)).toThrow('not a YAML mapping');
   });

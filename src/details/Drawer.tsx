@@ -1,6 +1,7 @@
 import { useEffect, type Ref } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { Selection } from '../route.ts';
+import { ConceptDetails } from './ConceptDetails.tsx';
 import { SchoolDetails } from './SchoolDetails.tsx';
 import { ThinkerDetails } from './ThinkerDetails.tsx';
 import type { DetailsState } from './useDetails.ts';
@@ -10,11 +11,20 @@ interface DrawerProps {
   selection: Selection;
   details: DetailsState;
   onClose: () => void;
+  /** Opens the suggestion form for a new relation of this thinker. */
+  onSuggestRelation: (thinker: string) => void;
   ref?: Ref<HTMLElement>;
 }
 
-/** Side panel with everything known about the selected thinker or school. */
-export function Drawer({ index, selection, details, onClose, ref }: DrawerProps) {
+/** Side panel with everything known about the selected thinker, school or concept. */
+export function Drawer({
+  index,
+  selection,
+  details,
+  onClose,
+  onSuggestRelation,
+  ref,
+}: DrawerProps) {
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === 'Escape') onClose();
@@ -28,20 +38,42 @@ export function Drawer({ index, selection, details, onClose, ref }: DrawerProps)
       <button type="button" className="drawer-close" onClick={onClose} aria-label="Close details">
         ×
       </button>
-      <DrawerContent index={index} selection={selection} details={details} />
+      <DrawerContent
+        index={index}
+        selection={selection}
+        details={details}
+        onSuggestRelation={onSuggestRelation}
+      />
     </aside>
   );
 }
 
-function DrawerContent({ index, selection, details }: Omit<DrawerProps, 'onClose' | 'ref'>) {
+function DrawerContent({
+  index,
+  selection,
+  details,
+  onSuggestRelation,
+}: Omit<DrawerProps, 'onClose' | 'ref'>) {
   if (selection.kind === 'thinker') {
     const thinker = index.thinkers.get(selection.id);
     if (thinker)
-      return <ThinkerDetails key={thinker.id} index={index} thinker={thinker} details={details} />;
-  } else {
+      return (
+        <ThinkerDetails
+          key={thinker.id}
+          index={index}
+          thinker={thinker}
+          details={details}
+          onSuggestRelation={() => onSuggestRelation(thinker.id)}
+        />
+      );
+  } else if (selection.kind === 'school') {
     const school = index.schools.get(selection.id);
     if (school)
       return <SchoolDetails key={school.id} index={index} school={school} details={details} />;
+  } else {
+    const concept = index.concepts.get(selection.id);
+    if (concept)
+      return <ConceptDetails key={concept.id} index={index} concept={concept} details={details} />;
   }
   return (
     <p className="not-found">

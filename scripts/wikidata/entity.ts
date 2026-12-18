@@ -42,6 +42,9 @@ export const PROPERTY = {
   dateOfDeath: 'P570',
   floruit: 'P1317',
   placeOfBirth: 'P19',
+  coordinates: 'P625',
+  /** The administrative area a place lies in, such as a district's city. */
+  locatedIn: 'P131',
   country: 'P17',
   image: 'P18',
   nativeName: 'P1559',

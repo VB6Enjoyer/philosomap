@@ -4,6 +4,7 @@
  */
 import { z } from 'zod';
 import {
+  CONCEPT_ROLES,
   CONFIDENCE_LEVELS,
   FIELDS,
   ID_PATTERN,
@@ -29,6 +30,7 @@ export const historicalDateSchema = z.strictObject({
 });
 
 export {
+  CONCEPT_ROLES,
   CONFIDENCE_LEVELS,
   DIRECTED_RELATION_TYPES,
   FIELDS,
@@ -40,6 +42,12 @@ export {
 } from './vocabulary.ts';
 
 const nonEmptyText = z.string().trim().min(1);
+
+/** A point on Earth in decimal degrees; south and west are negative. */
+export const coordinatesSchema = z.strictObject({
+  lat: z.number().min(-90).max(90),
+  lon: z.number().min(-180).max(180),
+});
 
 export const relationSchema = z.strictObject({
   type: z.enum(RELATION_TYPES),
@@ -80,6 +88,8 @@ export const thinkerSchema = z.strictObject({
     .strictObject({
       place: nonEmptyText,
       modern_country: nonEmptyText.optional(),
+      /** Where `place` is, for the geography layout: from Wikidata (CC0) or by hand. */
+      coordinates: coordinatesSchema.optional(),
     })
     .optional(),
   eras: z.array(idSchema).min(1),
@@ -106,6 +116,25 @@ export const schoolSchema = z.strictObject({
   relations: z.array(relationSchema).default([]),
 });
 
+/** A thinker's part in a concept, sourced like a relation between thinkers. */
+export const conceptLinkSchema = z.strictObject({
+  thinker: idSchema,
+  role: z.enum(CONCEPT_ROLES),
+  confidence: z.enum(CONFIDENCE_LEVELS),
+  note: nonEmptyText,
+  sources: z.array(nonEmptyText).min(1),
+});
+
+/** An idea that thinkers originated, developed or criticized, such as natural law. */
+export const conceptSchema = z.strictObject({
+  id: idSchema,
+  name: nonEmptyText,
+  alt_names: z.array(nonEmptyText).default([]),
+  fields: z.array(z.enum(FIELDS)).default([]),
+  summary: nonEmptyText,
+  thinkers: z.array(conceptLinkSchema).min(1),
+});
+
 export const eraSchema = z.strictObject({
   id: idSchema,
   name: nonEmptyText,
@@ -113,7 +142,23 @@ export const eraSchema = z.strictObject({
 
 export const erasFileSchema = z.array(eraSchema).min(1);
 
+/** One stop on a guided tour: the thinker the map opens on, and what to say about them. */
+export const tourStepSchema = z.strictObject({
+  thinker: idSchema,
+  text: nonEmptyText,
+});
+
+/** A guided tour: a short, narrated walk from thinker to thinker. */
+export const tourSchema = z.strictObject({
+  id: idSchema,
+  title: nonEmptyText,
+  /** One line for the list of tours. */
+  summary: nonEmptyText,
+  steps: z.array(tourStepSchema).min(2),
+});
+
 export type HistoricalDate = z.infer<typeof historicalDateSchema>;
+export type Coordinates = z.infer<typeof coordinatesSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
 export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
 export type ThinkerKind = (typeof THINKER_KINDS)[number];
@@ -121,25 +166,44 @@ export type Field = (typeof FIELDS)[number];
 export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
 export type School = z.infer<typeof schoolSchema>;
+export type ConceptRole = (typeof CONCEPT_ROLES)[number];
+export type Concept = z.infer<typeof conceptSchema>;
 export type Era = z.infer<typeof eraSchema>;
+export type TourStep = z.infer<typeof tourStepSchema>;
+export type Tour = z.infer<typeof tourSchema>;
 
 /** Everything read from `data/`, after each file passed its schema. */
 export interface Dataset {
   eras: Era[];
   thinkers: Thinker[];
   schools: School[];
+  concepts: Concept[];
+  tours: Tour[];
 }
 
 /** What only the details drawer shows of a thinker: compiled into `details.json`. */
 export type ThinkerText = Pick<Thinker, 'summary' | 'key_ideas' | 'works'>;
 /** What only the details drawer shows of a school. */
 export type SchoolText = Pick<School, 'summary'>;
-/** What only the details drawer shows of a relation. */
+/** What only the details drawer shows of a relation, or of a thinker's link to a concept. */
 export type RelationText = Pick<Relation, 'note' | 'sources'>;
+/** What only the details drawer shows of a concept. */
+export type ConceptText = Pick<Concept, 'summary'>;
 
 /** A thinker as the map needs them: no relations and no drawer text. */
 export type MapThinker = Omit<Thinker, 'relations' | keyof ThinkerText>;
 export type MapSchool = Omit<School, 'relations' | keyof SchoolText>;
+export type MapConcept = Omit<Concept, 'thinkers' | keyof ConceptText>;
+
+/** A thinker's link to a concept, lifted out of the concept's file. */
+export interface ConceptLink {
+  /** `concept:<concept>:<thinker>`, apart from the relations' IDs. */
+  id: string;
+  concept: string;
+  thinker: string;
+  role: ConceptRole;
+  confidence: Confidence;
+}
 
 /** A relation lifted out of its file, with the ID of the entity that recorded it. */
 export interface GraphEdge extends Omit<Relation, keyof RelationText> {
@@ -163,15 +227,22 @@ export interface Graph {
   thinkers: MapThinker[];
   schools: MapSchool[];
   edges: GraphEdge[];
-  /** Map position of every thinker, computed at build time. */
+  concepts: MapConcept[];
+  /** Kept apart from `edges`: the path finder, focus and lineage follow only relations between people. */
+  conceptLinks: ConceptLink[];
+  /** Network position of every thinker and concept, computed at build time. */
   positions: Record<string, Position>;
+  /** Guided tours, kept here rather than in `Details` so a link to one opens at once. */
+  tours: Tour[];
 }
 
-/** The compiled `public/details.json`: the drawer's text, by thinker, school and edge ID. */
+/** The compiled `public/details.json`: the drawer's text, by thinker, school, concept and link ID. */
 export interface Details {
   thinkers: Record<string, ThinkerText>;
   schools: Record<string, SchoolText>;
   edges: Record<string, RelationText>;
+  concepts: Record<string, ConceptText>;
+  conceptLinks: Record<string, RelationText>;
 }
 
 export function isSymmetricRelation(type: RelationType): boolean {

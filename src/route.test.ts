@@ -11,6 +11,10 @@ describe('parseHash', () => {
     expect(parseHash('#/school/academy')).toEqual({ kind: 'school', id: 'academy' });
   });
 
+  it('reads a concept link', () => {
+    expect(parseHash('#/concept/natural-law')).toEqual({ kind: 'concept', id: 'natural-law' });
+  });
+
   it('returns null for an empty hash', () => {
     expect(parseHash('')).toBeNull();
   });
