@@ -128,7 +128,10 @@ const PRIMITIVES = {
 interface MapNodeState {
   /** Left out at the current zoom (see levelOfDetail.ts); shown anyway when highlighted. */
   isZoomHidden: boolean;
-  /** Its label fits without overlapping a more important one. */
+  /**
+   * Its label fits without overlapping a more important one; while some
+   * thinkers are lit up, only they compete for room.
+   */
   hasLabelRoom: boolean;
 }
 interface MapEdgeState {
@@ -221,14 +224,13 @@ export function MapCanvas({
   const keepsNodeSize = drawsRows || geography;
   updateDetailRef.current = () => {
     if (!sigma) return;
-    const hiddenCount = updateDetail(
-      sigma,
-      graph,
-      drawn,
-      visible.thinkers.size,
+    const hiddenCount = updateDetail(sigma, graph, drawn, {
+      thinkerCount: visible.thinkers.size,
       drawsRows,
       keepsNodeSize,
-    );
+      litCentre: highlightCentre(hoveredRef.current, path, selectedId),
+      panels: obstacleRects(obstacleRefs),
+    });
     if (hiddenCount === hiddenCountRef.current) return;
     hiddenCountRef.current = hiddenCount;
     onHiddenByZoomChange(hiddenCount);
@@ -390,7 +392,9 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
           // Labels are chosen by updateDetail, not by sigma's own grid, so that none overlap.
           labelVisibility: (_attributes, state, graphState) => {
             if (state.isHovered) return 'visible';
-            if (graphState.hasHighlighted) return state.isHighlighted ? 'visible' : 'hidden';
+            if (graphState.hasHighlighted) {
+              return state.isHighlighted && state.hasLabelRoom ? 'visible' : 'hidden';
+            }
             return state.hasLabelRoom ? 'visible' : 'hidden';
           },
         },
@@ -414,21 +418,31 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
   });
 }
 
+interface DetailOptions {
+  /** How many thinkers are drawn: how crowded the map is, concepts aside. */
+  thinkerCount: number;
+  drawsRows: boolean;
+  keepsNodeSize: boolean;
+  /** The hovered or selected node whose neighbourhood is lit, if any. */
+  litCentre: string | null;
+  /** Panels drawn over the map (drawer, controls, legend, time bar), in page coordinates. */
+  panels: readonly (DOMRect | null)[];
+}
+
 /**
  * Leaves out minor thinkers when the map is zoomed out, and picks the labels
  * that fit without overlapping. Row layouts (timeline, lineage) show every
- * tier. Where nodes keep their size, small ones may have labels too.
+ * tier. Where nodes keep their size, small ones may have labels too. While
+ * thinkers are lit up, only their labels are drawn, and the one lit around
+ * keeps its name. No other name is drawn under a panel.
  *
- * @param thinkerCount How many thinkers are drawn: how crowded the map is, concepts aside.
  * @returns How many visible thinkers the zoom leaves out.
  */
 function updateDetail(
   sigma: MapSigma,
   graph: MapGraph,
   drawn: Drawn,
-  thinkerCount: number,
-  drawsRows: boolean,
-  keepsNodeSize: boolean,
+  { thinkerCount, drawsRows, keepsNodeSize, litCentre, panels }: DetailOptions,
 ): number {
   const maxTier = drawsRows
     ? Number.POSITIVE_INFINITY
@@ -447,29 +461,59 @@ function updateDetail(
   );
 
   const onScreen: LabelledNode[] = [];
+  const lit: LabelledNode[] = [];
   graph.forEachNode((id, attributes) => {
-    if (!drawn.nodes.has(id) || zoomHidden.has(id)) return;
+    if (!drawn.nodes.has(id)) return;
+    const isLit = sigma.getNodeState(id).isHighlighted;
+    if (zoomHidden.has(id) && !isLit) return;
     const data = sigma.getNodeDisplayData(id);
     if (!data) return;
     const { x, y } = sigma.framedGraphToViewport(data);
-    onScreen.push({
+    const node = {
       id,
       label: attributes.label,
       tier: attributes.tier,
       x,
       y,
       radius: sigma.scaleSize(data.size),
-    });
+    };
+    if (!zoomHidden.has(id)) onScreen.push(node);
+    if (isLit) lit.push(node);
   });
-  const labelled = chooseNodeLabels(onScreen, {
-    minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
-    viewport: sigma.getDimensions(),
-  });
+  const viewport = sigma.getDimensions();
+  const obstacles = panelBoxes(sigma.getContainer().getBoundingClientRect(), panels);
+  // Lit thinkers' names are drawn whatever their size, and the dimmed ones'
+  // are not drawn at all, so only the lit compete for room.
+  const labelled =
+    lit.length > 0
+      ? chooseNodeLabels(lit, {
+          minRadius: 0,
+          viewport,
+          obstacles,
+          kept: new Set(litCentre ? [litCentre] : []),
+        })
+      : chooseNodeLabels(onScreen, {
+          minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
+          viewport,
+          obstacles,
+        });
   syncNodeState(sigma, graph.nodes(), 'hasLabelRoom', labelled);
 
   let hiddenCount = 0;
   for (const id of drawn.nodes) if (zoomHidden.has(id)) hiddenCount++;
   return hiddenCount;
+}
+
+/** Panels' boxes relative to the map's container, where sigma's viewport coordinates start. */
+function panelBoxes(container: DOMRect, panels: readonly (DOMRect | null)[]): Box[] {
+  return panels
+    .filter((panel) => panel !== null)
+    .map((panel) => ({
+      left: panel.left - container.left,
+      top: panel.top - container.top,
+      right: panel.right - container.left,
+      bottom: panel.bottom - container.top,
+    }));
 }
 
 /**
@@ -557,6 +601,7 @@ function highlight(
 ): void {
   const litNodes = new Set<string>();
   const litEdges = new Set<string>();
+  const centre = highlightCentre(hoveredId, path, selectedId);
   const lightNeighbourhood = (id: string) => {
     if (!drawn.nodes.has(id)) return;
     litNodes.add(id);
@@ -567,13 +612,13 @@ function highlight(
     }
   };
 
-  if (hoveredId) lightNeighbourhood(hoveredId);
-  else if (path && path.length > 0) {
+  if (centre) lightNeighbourhood(centre);
+  else if (path) {
     for (const step of path) {
       litNodes.add(step.from).add(step.to);
       litEdges.add(step.edge.id);
     }
-  } else if (selectedId) lightNeighbourhood(selectedId);
+  }
 
   sigma.setNodesState(graph.nodes(), { isHighlighted: false });
   sigma.setEdgesState(graph.edges(), { isHighlighted: false });
@@ -585,6 +630,20 @@ function highlight(
     [...litEdges].filter((id) => graph.hasEdge(id)),
     { isHighlighted: true },
   );
+}
+
+/**
+ * The node whose neighbourhood is lit up: the hovered one, else the selected
+ * one unless a path is shown, which takes its place.
+ */
+function highlightCentre(
+  hoveredId: string | null,
+  path: PathStep[] | null,
+  selectedId: string | null,
+): string | null {
+  if (hoveredId) return hoveredId;
+  if (path && path.length > 0) return null;
+  return selectedId;
 }
 
 function obstacleRects(refs: readonly RefObject<HTMLElement | null>[]): (DOMRect | null)[] {
