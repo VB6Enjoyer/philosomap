@@ -66,6 +66,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- On phones, the thinker you open is now shown on the map instead of under the title (`src/styles.css`). While their sheet is open, the controls shrink to the title, the search box and one row of tools that scrolls sideways, and the sheet takes 55% of the screen instead of 65%, leaving a strip of map for the camera to centre them in. Closing the sheet brings back the counts, the page links and the wrapped toolbar.
 - Selecting or hovering a well-connected thinker no longer piles their neighbours' names on top of each other, which on phones covered the title and toolbar (`src/map/nodeLabels.ts`, `src/map/MapCanvas.tsx`). Lit-up thinkers now compete for room like the rest of the map: the selected or hovered thinker always keeps their name, and a neighbour whose name would overlap another is drawn without one until you zoom in or hover. No name is drawn under the drawer, the controls, the legend or the time bar.
 - `npm run fetch:image` (`scripts/commons/thinkerFile.ts`) now writes only the `image` entry of a thinker's file, instead of printing the whole file again and rewrapping its hand-folded summary and notes.
 - On short desktop windows the legend no longer grows up behind the toolbar (`src/legendFit.ts`, `src/Legend.tsx`): it takes only the room under the controls and scrolls if it needs more, and steps aside while a panel such as Filters fills that room.

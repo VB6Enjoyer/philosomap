@@ -937,7 +937,7 @@ a:focus-visible {
 @media (max-width: 640px) {
   .drawer {
     top: auto;
-    height: 65%;
+    height: 55%;
     width: 100%;
     border-left: none;
     border-top: 1px solid var(--panel-border);
@@ -945,6 +945,25 @@ a:focus-visible {
 
   .legend {
     display: none;
+  }
+
+  /* With a sheet open, the controls shrink to the title, the search and one row
+     of tools that scrolls sideways, leaving a strip of map between them and the
+     sheet for the camera to centre the selection in. Otherwise there is none,
+     and the selected thinker ends up under the title. */
+  .app:has(.drawer) .app-header p,
+  .app:has(.drawer) .site-links {
+    display: none;
+  }
+
+  .app:has(.drawer) .toolbar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .app:has(.drawer) .toolbar > * {
+    flex: none;
   }
 
   /* Over the bottom sheet rather than under it: there is no room between the
