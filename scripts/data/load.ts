@@ -17,6 +17,7 @@ import {
   type Dataset,
   type Thinker,
 } from '../../src/data/schema.ts';
+import { SMALL_IMAGES_FOLDER } from '../../src/map/portrait.ts';
 
 export interface LoadProblem {
   /** Path relative to the data directory. */
@@ -103,15 +104,21 @@ async function listFiles(dir: string): Promise<string[]> {
   }
 }
 
+/** Each portrait needs its full size and the small copy the map draws. */
 function findMissingImages(dataDir: string, thinkers: Thinker[]): LoadProblem[] {
-  return thinkers
-    .filter(
-      (thinker) => thinker.image && !existsSync(path.join(dataDir, 'images', thinker.image.file)),
-    )
-    .map((thinker) => ({
-      file: `thinkers/${thinker.id}${YAML_EXTENSION}`,
-      message: `image "images/${thinker.image?.file}" does not exist`,
-    }));
+  return thinkers.flatMap((thinker) => {
+    if (!thinker.image) return [];
+    const expected = [
+      `images/${thinker.image.file}`,
+      `images/${SMALL_IMAGES_FOLDER}/${thinker.image.file}`,
+    ];
+    return expected
+      .filter((file) => !existsSync(path.join(dataDir, file)))
+      .map((file) => ({
+        file: `thinkers/${thinker.id}${YAML_EXTENSION}`,
+        message: `image "${file}" does not exist; npm run fetch:image -- ${thinker.id} downloads it`,
+      }));
+  });
 }
 
 function isFileNotFound(error: unknown): error is NodeJS.ErrnoException {

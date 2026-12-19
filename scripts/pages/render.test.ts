@@ -51,7 +51,16 @@ const site = siteOf(
           }),
         ],
       }),
-      makeThinker('confucius', { name: 'Confucius', eras: ['classical-chinese'] }),
+      makeThinker('confucius', {
+        name: 'Confucius',
+        eras: ['classical-chinese'],
+        image: {
+          file: 'confucius.jpg',
+          source: 'https://commons.wikimedia.org/wiki/File:Confucius.jpg',
+          license: 'cc-by-sa-3.0-de',
+          credit: 'A photographer',
+        },
+      }),
     ],
     schools: [makeSchool('academy', { name: 'Platonic Academy', summary: 'Founded by Plato.' })],
     concepts: [
@@ -74,6 +83,14 @@ const site = siteOf(
 
 describe('renderThinkerPage', () => {
   const page = renderThinkerPage(site, 'plato');
+
+  it('credits a portrait with its licence, linked to the licence deed, and its source', () => {
+    expect(renderThinkerPage(site, 'confucius')).toContain(
+      '<figcaption>A photographer, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" ' +
+        'rel="license">CC BY-SA 3.0 DE</a> ' +
+        '(<a href="https://commons.wikimedia.org/wiki/File:Confucius.jpg">source</a>)</figcaption>',
+    );
+  });
 
   it('titles the page with the thinker\u2019s name and dates', () => {
     expect(page).toContain('<title>Plato (c. 428 – c. 348 BCE) · Philosomap</title>');

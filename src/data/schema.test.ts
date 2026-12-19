@@ -80,11 +80,22 @@ describe('thinkerSchema', () => {
     expect(parseThinker({ image }).success).toBe(true);
   });
 
-  it('rejects an image under a license that keeps copyright', () => {
+  it('accepts an image under CC BY-SA with its version', () => {
     const image = {
       file: 'zeno-of-elea.webp',
       source: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
-      license: 'cc-by-sa',
+      license: 'cc-by-sa-4.0',
+      credit: 'Someone',
+    };
+
+    expect(parseThinker({ image }).success).toBe(true);
+  });
+
+  it('rejects an image under a licence that forbids commercial use', () => {
+    const image = {
+      file: 'zeno-of-elea.webp',
+      source: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
+      license: 'cc-by-nc-4.0',
       credit: 'Someone',
     };
 

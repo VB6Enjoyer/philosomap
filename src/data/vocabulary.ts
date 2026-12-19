@@ -57,6 +57,3 @@ export const LEARNING_RELATION_TYPES = ['studied_under', 'influenced_by'] as con
 export const CONCEPT_ROLES = ['originated', 'developed', 'critiqued'] as const;
 
 export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;
-
-/** Only material free of copyright claims may enter the dataset. */
-export const IMAGE_LICENSES = ['public-domain', 'cc0'] as const;

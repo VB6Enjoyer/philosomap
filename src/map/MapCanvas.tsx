@@ -82,6 +82,9 @@ interface MapCanvasProps {
 
 /** Rounding of a concept square's corners, as a share of its half-width. */
 const CONCEPT_CORNER_RADIUS = 0.12;
+/** Largest a portrait is drawn into the map's texture: a circle at its biggest needs no more. */
+const MAP_TEXTURE_SIZE_PX = 128;
+
 const ARROW = extremityArrow();
 const CURVED = pathCurved();
 const LINE = pathLine();
@@ -92,7 +95,15 @@ const PRIMITIVES = {
   nodes: {
     // Thinkers are circles; concepts, squares with softened corners.
     shapes: [sdfCircle(), sdfSquare({ cornerRadius: CONCEPT_CORNER_RADIUS })],
-    layers: [layerFill(), layerImage({ drawingMode: 'image' })],
+    layers: [
+      layerFill(),
+      layerImage({
+        drawingMode: 'image',
+        // Every portrait shares one texture; at the default 512 px each, a few
+        // hundred need several 4096-pixel textures, too much memory for phones.
+        textureManagerOptions: { size: { mode: 'max', value: MAP_TEXTURE_SIZE_PX } },
+      }),
+    ],
     variables: { image: { type: 'string' as const, default: '' } },
   },
   edges: {

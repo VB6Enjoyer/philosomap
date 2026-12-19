@@ -8,11 +8,11 @@ import {
   CONFIDENCE_LEVELS,
   FIELDS,
   ID_PATTERN,
-  IMAGE_LICENSES,
   RELATION_TYPES,
   SYMMETRIC_RELATION_TYPES,
   THINKER_KINDS,
 } from './vocabulary.ts';
+import { isImageLicense, type ImageLicense } from './imageLicense.ts';
 
 /** Lowercase, hyphen-separated slug, e.g. `zeno-of-elea`. Also the file name. */
 export const idSchema = z.string().regex(ID_PATTERN, 'must be a lowercase, hyphen-separated slug');
@@ -35,7 +35,6 @@ export {
   DIRECTED_RELATION_TYPES,
   FIELDS,
   ID_PATTERN,
-  IMAGE_LICENSES,
   RELATION_TYPES,
   SYMMETRIC_RELATION_TYPES,
   THINKER_KINDS,
@@ -63,7 +62,11 @@ export const imageSchema = z.strictObject({
   file: z.string().regex(/^[a-z0-9-]+\.(webp|jpg|png)$/, 'must be a slug with .webp, .jpg or .png'),
   /** The file's page on Commons. Only https, since the drawer and the pages link to it. */
   source: z.url({ protocol: /^https$/ }),
-  license: z.enum(IMAGE_LICENSES),
+  /** `public-domain`, `cc0`, or a CC BY or CC BY-SA code such as `cc-by-sa-4.0`. */
+  license: z.custom<ImageLicense>(
+    (value) => typeof value === 'string' && isImageLicense(value),
+    'must be public-domain, cc0, or a CC BY or CC BY-SA licence code such as cc-by-sa-4.0',
+  ),
   credit: nonEmptyText,
 });
 

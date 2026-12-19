@@ -115,16 +115,20 @@ they do not judge who was right.
 
 ## Sourcing and copyright
 
-Everything in this repository is public domain, so nothing may come from a source that claims
-copyright over it:
+Everything in this repository except some portraits is public domain, so nothing may come from a
+source that claims copyright over it:
 
 - **Write summaries, key ideas and notes in your own words.** Do not paste text from Wikipedia,
   the Stanford Encyclopedia of Philosophy, books or other websites.
 - **Facts are fine** (dates, places, who taught whom), and so is data from Wikidata, which is CC0.
-- **Images must be `public-domain` or `cc0`**, with the original page in `image.source` and the
-  artist or object in `image.credit`. Ancient busts and old paintings usually qualify; most photos of
-  living or recently living people do not. Leave `image` out if there is no free portrait; the map will
-  fall back to the thinker's initials.
+- **Images must be `public-domain`, `cc0`, or CC BY or CC BY-SA** (written as Commons codes them,
+  with the version, e.g. `cc-by-4.0` or `cc-by-sa-3.0-de`), with the original page in
+  `image.source` and the artist or object in `image.credit`. Prefer public-domain or CC0 images:
+  ancient busts and old paintings usually qualify. Photos of modern thinkers are mostly CC BY or
+  CC BY-SA; those portraits keep their own licence, are not covered by the Unlicense, and are shown
+  with their credit and licence wherever they appear. Never use a licence that forbids commercial
+  use or changes (NC, ND). Leave `image` out if there is no usable portrait; the map will fall back
+  to the thinker's initials.
 - Cite sources as references (author, work, passage), not as quotations.
 
 ## Filling in gaps
@@ -159,10 +163,13 @@ Wikimedia asks automated clients to identify themselves. Set `WIKIMEDIA_USER_AGE
 ## Adding a portrait
 
 `npm run fetch:image -- plato` downloads the image on Plato's Wikidata item from Wikimedia Commons,
-saves it as `data/images/plato.jpg` and fills in `image` (source page, license and credit) in his file.
-Pass `--file "<Commons file name>"` to choose another file from Commons; any file
-already recorded is replaced. The script refuses files that are not public domain or CC0. Check that
-the picture shows the right person: Wikidata's choice is sometimes a coin, a manuscript or a namesake.
+saves it as `data/images/plato.jpg` (250 pixels wide) with a 120-pixel copy in
+`data/images/small/` for the map, and fills in `image` (source page, licence and credit) in his
+file. Pass `--file "<Commons file name>"` to choose another file from Commons; any file already
+recorded is replaced. The script refuses files that are not public domain, CC0, CC BY or CC BY-SA.
+When Wikidata's image is CC BY or CC BY-SA, look in the thinker's Commons category for a
+public-domain painting, engraving or photo first. Check that the picture shows the right person:
+Wikidata's choice is sometimes a coin, a manuscript, a statue of someone else or a namesake.
 
 ## Locating a birthplace
 
