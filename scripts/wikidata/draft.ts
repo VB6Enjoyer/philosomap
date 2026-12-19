@@ -56,11 +56,9 @@ const KIND_BY_OCCUPATION: readonly [ThinkerKind, readonly string[]][] = [
   // psychologist, psychoanalyst, psychiatrist
   ['psychologist', ['Q212980', 'Q3410028', 'Q211346']],
   ['theologian', ['Q1234713']],
-  // scientist, physicist, astronomer, chemist, biologist, physician, engineer, sociologist
-  [
-    'scientist',
-    ['Q901', 'Q169470', 'Q11063', 'Q593644', 'Q864503', 'Q39631', 'Q81096', 'Q2306091'],
-  ],
+  ['sociologist', ['Q2306091']],
+  // scientist, physicist, astronomer, chemist, biologist, physician, engineer
+  ['scientist', ['Q901', 'Q169470', 'Q11063', 'Q593644', 'Q864503', 'Q39631', 'Q81096']],
   // writer, poet, novelist, essayist, playwright, literary critic
   ['writer', ['Q36180', 'Q49757', 'Q6625963', 'Q11774202', 'Q214917', 'Q4263842']],
   // statesperson, politician

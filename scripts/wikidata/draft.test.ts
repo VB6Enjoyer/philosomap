@@ -102,6 +102,14 @@ describe('buildDraft', () => {
     expect(buildDraft({ ...input, entity: borges }).thinker.kind).toBe('writer');
   });
 
+  it('files a sociologist as a sociologist rather than a scientist', () => {
+    const weber = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item('Q901')), statement(item('Q2306091'))] },
+    });
+
+    expect(buildDraft({ ...input, entity: weber }).thinker.kind).toBe('sociologist');
+  });
+
   it('uses the floruit only when birth and death are unknown', () => {
     const euclid = makeEntity({ claims: { [PROPERTY.floruit]: [statement(time('-0300'))] } });
 
