@@ -191,7 +191,39 @@ describe('loadDataset', () => {
     const { problems } = await loadDataset(dataDir);
 
     expect(problems).toEqual([
-      { file: 'thinkers/socrates.yaml', message: 'image "images/socrates.webp" does not exist' },
+      {
+        file: 'thinkers/socrates.yaml',
+        message: expect.stringMatching(/^image "images\/socrates.webp" does not exist/),
+      },
+      {
+        file: 'thinkers/socrates.yaml',
+        message: expect.stringMatching(/^image "images\/small\/socrates.webp" does not exist/),
+      },
+    ]);
+  });
+
+  it('reports a portrait without the small copy the map draws', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('images/socrates.webp', 'image');
+    await writeDataFile(
+      'thinkers/socrates.yaml',
+      `${SOCRATES}image:
+  file: socrates.webp
+  source: https://commons.wikimedia.org/wiki/File:Socrates.jpg
+  license: public-domain
+  credit: Roman copy
+`,
+    );
+
+    const { problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([
+      {
+        file: 'thinkers/socrates.yaml',
+        message:
+          'image "images/small/socrates.webp" does not exist; ' +
+          'npm run fetch:image -- socrates downloads it',
+      },
     ]);
   });
 });

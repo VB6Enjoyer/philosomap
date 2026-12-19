@@ -212,7 +212,7 @@ This is what makes growing the dataset fast.
   "influenced by" (P737), "student of" (P1066) and "student" (P802) claims into a **draft** YAML file
   marked `status: draft`. Drafts are hidden from the map until a human reviews them. Wikidata's
   influence claims are noisy, so they are suggestions only.
-- **Image fetcher:** downloads a public-domain or CC0 portrait from Wikimedia Commons and records its credit.
+- **Image fetcher:** downloads a freely licensed portrait from Wikimedia Commons and records its credit and licence.
   It keeps the JPEG or PNG thumbnail Commons serves (about 330 pixels wide, 20–60 kB) rather than
   converting to WebP, which would need an image-processing dependency.
 - Review checklist for data PRs: sources present, confidence justified, summary written in our own
@@ -353,7 +353,7 @@ School-level relation: Stoicism `debated` Epicureanism (rival Athenian schools, 
 | ------------------------------------ | ------------------------------------------------------------------------------------ |
 | Data curation is slow                | Wikidata importer for drafts; waves of ~30–80 thinkers; review checklist             |
 | Edges become subjective or one-sided | Required `note` and `sources`; confidence levels; relation notes describe, not judge |
-| Portrait licensing (living thinkers) | Only public-domain or CC0 images; initials avatar otherwise                          |
+| Portrait licensing (living thinkers) | Public domain or CC0 first; CC BY/BY-SA credited with licence; else initials avatar  |
 | Hairball at scale                    | Tiers + level of detail, filters, focus mode, timeline layout, precomputed layout    |
 | Layout jumps when data grows         | Seed new layout runs from saved positions                                            |
 | Uncertain ancient dates              | `circa`, `floruit` and ranges in the schema; display "c." and "fl."                  |
@@ -366,6 +366,7 @@ School-level relation: Stoicism `debated` Epicureanism (rival Athenian schools, 
 1. **Renderer:** Sigma.js.
 2. **Language:** English only; translations may come later.
 3. **License:** code and data are public domain under the Unlicense. Nothing may be taken from a
-   source that claims copyright: summaries are written in our own words, and portraits must be
-   public domain or CC0.
+   source that claims copyright: summaries are written in our own words. Portraits are public
+   domain or CC0 where possible; CC BY and CC BY-SA portraits are allowed, keep their own licence
+   and are shown with their credit and licence.
 4. **Hosting:** Vercel.

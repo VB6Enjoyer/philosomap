@@ -24,7 +24,7 @@ npm run dev
 | `npm run check:data`          | Validate `data/` without writing anything                  |
 | `npm run report:missing`      | List thinkers missing optional metadata, such as portraits |
 | `npm run import -- <Q-id>`    | Start a draft thinker from their Wikidata item             |
-| `npm run fetch:image -- <id>` | Add a public-domain portrait from Wikimedia Commons        |
+| `npm run fetch:image -- <id>` | Add a freely licensed portrait from Wikimedia Commons      |
 | `npm test`                    | Run the test suite                                         |
 | `npm run typecheck`           | Type-check the app and scripts                             |
 
@@ -41,3 +41,7 @@ CONTRIBUTING.md and `.env.example`.
 
 Code and data are released into the public domain under [the Unlicense](UNLICENSE). Contributions
 must be free of copyright claims too; see CONTRIBUTING.md.
+
+The exception is portraits under CC BY or CC BY-SA in `data/images/`: they keep their own licence,
+recorded with the artist and source in each thinker's file and shown with every portrait. Most
+portraits are public domain or CC0.

@@ -1,13 +1,15 @@
 /**
- * Downloads a public-domain or CC0 portrait of a thinker from Wikimedia Commons
- * and records it, with its credit, in the thinker's file.
+ * Downloads a portrait of a thinker from Wikimedia Commons that is public
+ * domain or under CC0, CC BY or CC BY-SA, and records it, with its credit and
+ * licence, in the thinker's file.
  *
  * Usage: npm run fetch:image -- <thinker-id> [--file "<Commons file name>"]
  *   --file  the Commons file to use; defaults to the image on the thinker's Wikidata item
  *
- * Saves a thumbnail to data/images/<thinker-id>.<ext> and sets `image` in
+ * Saves a thumbnail to data/images/<thinker-id>.<ext>, and a smaller one for
+ * the map to data/images/small/, and sets `image` in
  * data/thinkers/<thinker-id>.yaml, replacing any portrait already there.
- * Refuses files under any other license. Exits with status 1 on failure.
+ * Refuses files under any other licence. Exits with status 1 on failure.
  */
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
@@ -16,7 +18,7 @@ import { parseArgs } from 'node:util';
 import { formatYaml } from './data/formatYaml.ts';
 import { parse } from 'yaml';
 import { thinkerSchema } from '../src/data/schema.ts';
-import { fetchImageInfo } from './commons/client.ts';
+import { MAP_THUMBNAIL_WIDTH, fetchImageInfo } from './commons/client.ts';
 import {
   creditLine,
   extensionFor,
@@ -25,6 +27,7 @@ import {
   normalizeFileName,
 } from './commons/imageInfo.ts';
 import { withImage } from './commons/thinkerFile.ts';
+import { SMALL_IMAGES_FOLDER } from '../src/map/portrait.ts';
 import { get } from './wikimedia/http.ts';
 import { fetchEntity } from './wikidata/client.ts';
 import { firstString, PROPERTY } from './wikidata/entity.ts';
@@ -32,7 +35,8 @@ import { firstString, PROPERTY } from './wikidata/entity.ts';
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const THINKERS_DIR = path.join(ROOT_DIR, 'data', 'thinkers');
 const IMAGES_DIR = path.join(ROOT_DIR, 'data', 'images');
-/** A 256-pixel thumbnail is far smaller; anything bigger is not what we asked for. */
+const SMALL_IMAGES_DIR = path.join(IMAGES_DIR, SMALL_IMAGES_FOLDER);
+/** A 250-pixel thumbnail is far smaller; anything bigger is not what we asked for. */
 const MAX_IMAGE_BYTES = 1_000_000;
 
 const { values, positionals } = parseArgs({
@@ -65,16 +69,21 @@ async function main(): Promise<void> {
   const license = freeLicense(info.extmetadata);
   if (!license) {
     throw new Error(
-      `File:${fileName} is licensed ${licenseName(info.extmetadata)}; only public-domain and CC0 ` +
-        `images may be used. Find another on ${info.descriptionurl} and pass --file.`,
+      `File:${fileName} is licensed ${licenseName(info.extmetadata)}; only public-domain, CC0, ` +
+        `CC BY and CC BY-SA images may be used. Find another on ${info.descriptionurl} and pass --file.`,
     );
   }
 
   const { bytes, extension } = await download(info.thumburl);
+  const small = await download((await fetchImageInfo(fileName, MAP_THUMBNAIL_WIDTH)).thumburl);
+  if (small.extension !== extension) {
+    throw new Error(`Commons served the two sizes of File:${fileName} in different formats.`);
+  }
   const imageFile = `${thinkerId}.${extension}`;
-  await mkdir(IMAGES_DIR, { recursive: true });
+  await mkdir(SMALL_IMAGES_DIR, { recursive: true });
   await removeOtherFormats(thinkerId, imageFile);
   await writeFile(path.join(IMAGES_DIR, imageFile), bytes);
+  await writeFile(path.join(SMALL_IMAGES_DIR, imageFile), small.bytes);
 
   const image = {
     file: imageFile,
@@ -85,7 +94,8 @@ async function main(): Promise<void> {
   const updated = await formatYaml(withImage(yamlText, image), thinkerFile);
   await writeFile(thinkerFile, updated);
   console.log(
-    `Saved data/images/${imageFile} (${Math.round(bytes.length / 1024)} kB, ${license}) and ` +
+    `Saved data/images/${imageFile} (${Math.round(bytes.length / 1024)} kB, ${license}), its ` +
+      `small copy (${Math.round(small.bytes.length / 1024)} kB) and ` +
       `recorded it in data/thinkers/${thinkerId}.yaml.\nCredit: ${image.credit}\n` +
       'Check that it is a portrait of the right person, then run npm run check:data.',
   );
@@ -115,10 +125,12 @@ async function download(url: string): Promise<{ bytes: Buffer; extension: string
   return { bytes, extension };
 }
 
-/** A new portrait may change format; the old file would linger unused. */
+/** A new portrait may change format; the old files would linger unused. */
 async function removeOtherFormats(thinkerId: string, keep: string): Promise<void> {
   for (const extension of ['jpg', 'png', 'webp']) {
     const file = `${thinkerId}.${extension}`;
-    if (file !== keep) await rm(path.join(IMAGES_DIR, file), { force: true });
+    if (file === keep) continue;
+    await rm(path.join(IMAGES_DIR, file), { force: true });
+    await rm(path.join(SMALL_IMAGES_DIR, file), { force: true });
   }
 }

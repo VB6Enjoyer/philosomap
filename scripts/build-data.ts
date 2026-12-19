@@ -13,6 +13,7 @@ import path from 'node:path';
 import { compileDetails, compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
 import { isDraft, type Graph } from '../src/data/schema.ts';
+import { SMALL_IMAGES_FOLDER } from '../src/map/portrait.ts';
 import { loadDataset } from './data/load.ts';
 import { siteOrigin } from './pages/siteOrigin.ts';
 import { writePages } from './pages/write.ts';
@@ -70,13 +71,17 @@ if (checkOnly) {
   console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
 }
 
-/** Replaces public/images/ with the portraits of the thinkers on the map; drafts' stay out. */
+/**
+ * Replaces public/images/ with the portraits of the thinkers on the map, full
+ * size and the small copies the map draws; drafts' stay out.
+ */
 async function copyImages(thinkers: Graph['thinkers']): Promise<number> {
   await rm(OUTPUT_IMAGES_DIR, { recursive: true, force: true });
-  await mkdir(OUTPUT_IMAGES_DIR, { recursive: true });
-  const files = thinkers.flatMap((thinker) => (thinker.image ? [thinker.image.file] : []));
+  await mkdir(path.join(OUTPUT_IMAGES_DIR, SMALL_IMAGES_FOLDER), { recursive: true });
+  const portraits = thinkers.flatMap((thinker) => (thinker.image ? [thinker.image.file] : []));
+  const files = portraits.flatMap((file) => [file, `${SMALL_IMAGES_FOLDER}/${file}`]);
   await Promise.all(
     files.map((file) => copyFile(path.join(IMAGES_DIR, file), path.join(OUTPUT_IMAGES_DIR, file))),
   );
-  return files.length;
+  return portraits.length;
 }

@@ -12,6 +12,7 @@ import {
   groupThinkerConcepts,
   type ConceptLinkGroup,
 } from '../../src/details/conceptLinks.ts';
+import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imageLicense.ts';
 import { groupRelations } from '../../src/details/relations.ts';
 import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
@@ -113,7 +114,7 @@ export function renderThinkerPage(site: Site, id: string): string {
         )
       : '';
   const portrait = thinker.image
-    ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(thinker.image.credit)}, ${escapeMarkup(thinker.image.license.replace('-', ' '))} (<a href="${escapeMarkup(thinker.image.source)}">source</a>)</figcaption></figure>`
+    ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(thinker.image.credit)}, ${licenseMarkup(thinker.image.license)} (<a href="${escapeMarkup(thinker.image.source)}">source</a>)</figcaption></figure>`
     : '';
 
   return layout(site, {
@@ -396,4 +397,11 @@ function sortYear(thinker: MapThinker): number {
 function compareNames(left: string, right: string): number {
   // A fixed locale, so the generated pages are the same on every machine.
   return left.localeCompare(right, 'en');
+}
+
+/** A portrait's licence as credits name it, linked to its deed when it has one. */
+function licenseMarkup(license: ImageLicense): string {
+  const label = escapeMarkup(licenseLabel(license));
+  const deed = licenseUrl(license);
+  return deed ? `<a href="${escapeMarkup(deed)}" rel="license">${label}</a>` : label;
 }

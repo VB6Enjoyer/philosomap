@@ -7,8 +7,10 @@ function node(id: string, x: number, y: number, extra: Partial<LabelledNode> = {
   return { id, label: id, tier: 2, x, y, radius: 12, ...extra };
 }
 
-function choose(nodes: LabelledNode[], minRadius = 0): string[] {
-  return [...chooseNodeLabels(nodes, { minRadius, viewport: VIEWPORT })].sort();
+function choose(nodes: LabelledNode[], minRadius = 0, kept: string[] = []): string[] {
+  return [
+    ...chooseNodeLabels(nodes, { minRadius, viewport: VIEWPORT, kept: new Set(kept) }),
+  ].sort();
 }
 
 describe('chooseNodeLabels', () => {
@@ -43,5 +45,39 @@ describe('chooseNodeLabels', () => {
 
   it('leaves out nodes whose label is off screen', () => {
     expect(choose([node('arcesilaus', 100, -100), node('carneades', 1200, 100)])).toEqual([]);
+  });
+
+  it('always labels a kept node, even over another node', () => {
+    const nodes = [
+      node('kant', 100, 100, { tier: 3, label: 'Immanuel Kant' }),
+      node('hume', 140, 100, { tier: 1 }),
+    ];
+    expect(choose(nodes, 0, ['kant'])).toEqual(['kant']);
+  });
+
+  it('gives a contested spot to a kept node over a more important tier', () => {
+    const nodes = [node('fichte', 100, 100, { tier: 3 }), node('hegel', 110, 105, { tier: 1 })];
+    expect(choose(nodes, 0, ['fichte'])).toEqual(['fichte']);
+  });
+
+  it('leaves out a label under an obstacle, such as a panel over the map', () => {
+    const panel = { left: 0, top: 0, right: 300, bottom: 150 };
+    const labels = chooseNodeLabels([node('hegel', 100, 100), node('fichte', 100, 300)], {
+      minRadius: 0,
+      viewport: VIEWPORT,
+      obstacles: [panel],
+    });
+    expect([...labels]).toEqual(['fichte']);
+  });
+
+  it('keeps a kept label even under an obstacle', () => {
+    const panel = { left: 0, top: 0, right: 300, bottom: 150 };
+    const labels = chooseNodeLabels([node('kant', 100, 100)], {
+      minRadius: 0,
+      viewport: VIEWPORT,
+      obstacles: [panel],
+      kept: new Set(['kant']),
+    });
+    expect([...labels]).toEqual(['kant']);
   });
 });
