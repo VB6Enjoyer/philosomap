@@ -1,0 +1,42 @@
+id: felix-varela
+name: Félix Varela
+kind: philosopher
+tier: 4
+born: { year: 1788 }
+died: { year: 1853 }
+origin: { place: Havana, modern_country: Cuba, coordinates: { lat: 23.14, lon: -82.36 } }
+eras: [nineteenth-century]
+fields: [epistemology, politics, philosophy-of-religion]
+wikidata: Q2702181
+summary: >-
+  A Havana priest who taught philosophy at the San Carlos seminary, replacing scholastic disputation
+  with modern experimental philosophy taught in Spanish. Elected to the Spanish Cortes, he proposed
+  the abolition of slavery and came to argue for Cuban independence, and after 1823 lived in exile
+  in New York, writing for Cubans and serving the city's Irish immigrants as a parish priest.
+key_ideas:
+  - title: Philosophy without authority
+    text: Truth is reached by observation and reasoning, not by deference to Aristotle or the schools, and students should learn to think rather than to repeat.
+  - title: Independence and abolition
+    text: Cuba should govern itself, and slavery is incompatible with both Christianity and a free society.
+works:
+  - { title: Lecciones de filosofía, date: { year: 1818 } }
+  - { title: Miscelánea filosófica, date: { year: 1819 } }
+  - { title: Cartas a Elpidio, date: { year: 1835 } }
+image:
+  file: felix-varela.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_V._Rev._Felix_Varela,_D.D.jpg
+  license: public-domain
+  credit: Attributed to Nagel & Weingartner
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: Built his lessons on the empiricism of Locke and his French followers in place of the scholastic textbooks.
+    sources:
+      - Medardo Vitier, Las ideas en Cuba (1938)
+  - type: influenced_by
+    target: descartes
+    confidence: scholarly
+    note: Adopted the Cartesian call to doubt received authority as the starting point of his reform of philosophy teaching.
+    sources:
+      - Medardo Vitier, Las ideas en Cuba (1938)

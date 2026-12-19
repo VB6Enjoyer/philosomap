@@ -1,0 +1,39 @@
+id: maturana
+name: Humberto Maturana
+kind: scientist
+tier: 3
+born: { year: 1928 }
+died: { year: 2021 }
+origin: { place: Santiago, modern_country: Chile, coordinates: { lat: -33.44, lon: -70.65 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, epistemology, philosophy-of-science]
+wikidata: Q376452
+summary: >-
+  A Chilean biologist who studied in London and at Harvard, worked at MIT on the frog's visual
+  system, and returned to the University of Chile. With his student Francisco Varela he defined the
+  living as autopoietic systems, and drew from biology an account of knowledge, language and love
+  that he taught for the rest of his life.
+key_ideas:
+  - title: Autopoiesis
+    text: A living being is a network of processes that continuously produces the components that make it up, and so makes itself.
+  - title: To live is to know
+    text: Cognition is not the representation of an outside world but the effective action of a living system in its domain of existence.
+  - title: Objectivity in parentheses
+    text: Everything said is said by an observer, so no one has privileged access to a reality independent of the observer.
+works:
+  - { title: De máquinas y seres vivos, date: { year: 1973 } }
+  - { title: Autopoiesis and Cognition, date: { year: 1980 } }
+  - { title: El árbol del conocimiento, date: { year: 1984 } }
+image:
+  file: maturana.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maturana.jpg
+  license: cc-by-sa-2.5
+  credit: No machine-readable author provided. Pillan assumed (based on copyright claims).
+relations:
+  - type: collaborated
+    target: francisco-varela
+    confidence: documented
+    note: Worked out the theory of autopoiesis with Varela and wrote with him its founding texts and a popular account of the biology of knowledge.
+    sources:
+      - Humberto Maturana and Francisco Varela, De máquinas y seres vivos (1973)
+      - Humberto Maturana and Francisco Varela, El árbol del conocimiento (1984)

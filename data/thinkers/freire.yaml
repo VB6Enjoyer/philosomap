@@ -1,0 +1,50 @@
+id: freire
+name: Paulo Freire
+kind: philosopher
+tier: 2
+born: { year: 1921 }
+died: { year: 1997 }
+origin: { place: Recife, modern_country: Brazil, coordinates: { lat: -8.05, lon: -34.88 } }
+eras: [contemporary]
+fields: [ethics, politics]
+wikidata: Q164797
+summary: >-
+  A Brazilian educator from Recife whose literacy campaigns among the rural poor led to his arrest
+  and exile after the 1964 military coup. In Chile he wrote Pedagogy of the Oppressed, which made
+  his method known worldwide; he later worked for the World Council of Churches in Geneva and, back
+  in Brazil, ran the schools of São Paulo.
+key_ideas:
+  - title: Against banking education
+    text: Teaching that deposits facts into passive students serves oppression; education should pose problems that teachers and students investigate together.
+  - title: Conscientization
+    text: Learning to read the word goes with learning to read the world, as the oppressed come to see their situation as changeable.
+  - title: Dialogue
+    text: No one liberates another and no one liberates themselves alone; people free themselves together, through dialogue.
+works:
+  - { title: Educação como prática da liberdade, date: { year: 1967 } }
+  - { title: Pedagogia do oprimido, date: { year: 1968 } }
+  - { title: Pedagogia da esperança, date: { year: 1992 } }
+image:
+  file: freire.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paulo_Freire_1977.jpg
+  license: cc-by-sa-3.0
+  credit: Slobodan Dimitro
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Draws on Marx for his analysis of oppression and his idea that consciousness changes through action on the world.
+    sources:
+      - Paulo Freire, Pedagogy of the Oppressed (1970)
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Reads the relation between oppressor and oppressed through Hegel's dialectic of master and slave.
+    sources:
+      - Paulo Freire, Pedagogy of the Oppressed (1970)
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: Cites The Wretched of the Earth on how the colonized internalize the image of the colonizer.
+    sources:
+      - Paulo Freire, Pedagogy of the Oppressed (1970)

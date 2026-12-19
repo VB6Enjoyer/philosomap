@@ -1,0 +1,55 @@
+id: bunge
+name: Mario Bunge
+kind: philosopher
+tier: 3
+born: { year: 1919 }
+died: { year: 2020 }
+origin:
+  { place: Florida Oeste, modern_country: Argentina, coordinates: { lat: -34.54, lon: -58.51 } }
+eras: [contemporary]
+fields: [philosophy-of-science, metaphysics, philosophy-of-mind, epistemology]
+wikidata: Q708853
+summary: >-
+  An Argentine physicist and philosopher who as a student founded a night school for workers, taught
+  in Buenos Aires until he left the country in 1963, and from 1966 worked at McGill University in
+  Montreal for half a century. His eight-volume Treatise on Basic Philosophy sets out a scientific
+  realism and an emergentist materialism, and he was a lifelong critic of pseudoscience.
+key_ideas:
+  - title: Scientific realism
+    text: The world exists independently of us and science, though fallible, gives us progressively truer knowledge of it.
+  - title: Emergent materialism
+    text: Everything real is material and changing, but systems have properties their parts lack, so the mind is a set of emergent brain processes rather than a separate substance.
+  - title: Philosophy as exact and scientific
+    text: Philosophy should be clear, systematic and consistent with science; obscure and anti-scientific doctrines and pseudosciences deserve open criticism.
+works:
+  - {
+      title: 'Causality: The Place of the Causal Principle in Modern Science',
+      date: { year: 1959 },
+    }
+  - { title: Scientific Research, date: { year: 1967 } }
+  - { title: Treatise on Basic Philosophy, date: { year: 1974 } }
+  - { title: 'Matter and Mind: A Philosophical Inquiry', date: { year: 2010 } }
+image:
+  file: bunge.jpg
+  source: https://commons.wikimedia.org/wiki/File:MarioBungesmall.jpg
+  license: cc-by-sa-3.0
+  credit: Prof. Mario Bunge
+relations:
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: Counted psychoanalysis among the pseudosciences, for its untestable hypotheses and indifference to experimental psychology.
+    sources:
+      - Mario Bunge and Rubén Ardila, Philosophy of Psychology (1987)
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: Treated Heidegger as the prime example of obscure philosophy, whose sentences he judged meaningless or false.
+    sources:
+      - Mario Bunge, Between Two Worlds, Memoirs of a Philosopher-Scientist (2016)
+  - type: influenced_by
+    target: russell
+    confidence: scholarly
+    note: Shared Russell's ideal of an exact philosophy built with logic and close to the sciences.
+    sources:
+      - Mario Bunge, Between Two Worlds, Memoirs of a Philosopher-Scientist (2016)

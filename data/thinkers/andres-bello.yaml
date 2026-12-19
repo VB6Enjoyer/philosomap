@@ -1,0 +1,47 @@
+id: andres-bello
+name: Andrés Bello
+kind: philosopher
+tier: 3
+born: { year: 1781 }
+died: { year: 1865 }
+origin: { place: Caracas, modern_country: Venezuela, coordinates: { lat: 10.51, lon: -66.91 } }
+eras: [nineteenth-century]
+fields: [epistemology, philosophy-of-language, law, literature]
+wikidata: Q439195
+summary: >-
+  A Caracas scholar who spent nineteen years in London, where among other work he helped James Mill
+  decipher Bentham's manuscripts, then settled in Chile, founded its national university and wrote
+  its Civil Code. His grammar of Spanish written for Americans and his posthumous Philosophy of the
+  Understanding shaped learning across Spanish America.
+key_ideas:
+  - title: A grammar for Americans
+    text: Spanish should stay one language across the new nations, described by its own usage rather than by the rules of Latin.
+  - title: The mind known through its operations
+    text: Philosophy should study perception, memory and judgement as they appear to us, as the British empiricists and the Scottish school did, without claiming to know the substance beneath them.
+  - title: Law as the frame of liberty
+    text: Codified law and stable institutions, more than revolutionary enthusiasm, let new republics secure freedom.
+works:
+  - {
+      title: Gramática de la lengua castellana destinada al uso de los americanos,
+      date: { year: 1847 },
+    }
+  - { title: Código Civil de Chile, date: { year: 1855 } }
+  - { title: Filosofía del entendimiento, date: { year: 1881 } }
+image:
+  file: andres-bello.jpg
+  source: https://commons.wikimedia.org/wiki/File:AndresBello.jpg
+  license: public-domain
+  credit: Raymond Monvoisin
+relations:
+  - type: influenced_by
+    target: thomas-reid
+    confidence: scholarly
+    note: His philosophy of mind follows the Scottish common-sense school in much of its method and vocabulary.
+    sources:
+      - Iván Jaksić, Andrés Bello, Scholarship and Nation-Building in Nineteenth-Century Latin America (2001)
+  - type: influenced_by
+    target: berkeley
+    confidence: scholarly
+    note: Discusses Berkeley's analysis of perception at length, accepting much of it while stopping short of his idealism.
+    sources:
+      - Iván Jaksić, Andrés Bello, Scholarship and Nation-Building in Nineteenth-Century Latin America (2001)

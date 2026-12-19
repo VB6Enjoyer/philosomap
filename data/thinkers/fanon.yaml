@@ -1,0 +1,44 @@
+id: fanon
+name: Frantz Fanon
+kind: philosopher
+tier: 2
+born: { year: 1925 }
+died: { year: 1961 }
+origin: { place: Fort-de-France, modern_country: France, coordinates: { lat: 14.6, lon: -61.07 } }
+eras: [contemporary]
+fields: [politics, psychology, ethics]
+wikidata: Q193670
+summary: >-
+  A psychiatrist from Martinique who fought for Free France, trained in Lyon and ran a hospital ward
+  in colonial Algeria, where he joined the independence struggle. His books on the psychology of
+  colonized peoples and on decolonization were read across Africa, the Americas and beyond. He died
+  of leukaemia at thirty-six.
+key_ideas:
+  - title: The colonized mind
+    text: Colonialism makes the colonized see themselves through the colonizer's eyes, an alienation that psychiatry must treat as social, not only individual.
+  - title: Decolonization is a new beginning
+    text: Decolonization replaces one kind of people with another and cannot be granted; it is won, and remakes those who win it.
+  - title: Against a new elite
+    text: A national bourgeoisie that merely takes the colonizer's place betrays independence; liberation must reach the peasants and the whole people.
+works:
+  - { title: 'Peau noire, masques blancs', date: { year: 1952 } }
+  - { title: L'an V de la révolution algérienne, date: { year: 1959 } }
+  - { title: Les damnés de la terre, date: { year: 1961 } }
+image:
+  file: fanon.webp
+  source: https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Rereads Hegel's struggle for recognition between master and slave for the case of the black man, to whom the master grants no reciprocal recognition.
+    sources:
+      - Frantz Fanon, Black Skin, White Masks (1952), ch. 7
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: Objected to Sartre's description of negritude as a passing moment in a dialectic, which denied black experience its own meaning.
+    sources:
+      - Frantz Fanon, Black Skin, White Masks (1952), ch. 5

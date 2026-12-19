@@ -1,0 +1,45 @@
+id: paz
+name: Octavio Paz
+kind: writer
+tier: 2
+born: { year: 1914 }
+died: { year: 1998 }
+origin: { place: Mixcoac, modern_country: Mexico, coordinates: { lat: 19.38, lon: -99.19 } }
+eras: [contemporary]
+fields: [literature, aesthetics, politics, history]
+wikidata: Q46739
+summary: >-
+  A Mexican poet and essayist, Nobel laureate in 1990, who served as a diplomat until he resigned as
+  ambassador to India over the 1968 Tlatelolco massacre. His Labyrinth of Solitude read Mexican
+  character and history through its masks and fiestas, and his reviews Plural and Vuelta made him
+  the leading liberal critic of authoritarian regimes, left and right.
+key_ideas:
+  - title: The labyrinth of solitude
+    text: Mexicans live behind masks of reserve that break open in the fiesta, a solitude born of a history of conquest and orphanhood they share with all modern people.
+  - title: Poetry as communion
+    text: The poem restores, for a moment, the unity of the self with others and with the world that modern life breaks.
+  - title: Criticism against the philanthropic ogre
+    text: The modern state, even when it claims to serve the people, tends to absorb society, and writers must keep their independence from it.
+works:
+  - { title: El laberinto de la soledad, date: { year: 1950 } }
+  - { title: El arco y la lira, date: { year: 1956 } }
+  - { title: El ogro filantrópico, date: { year: 1979 } }
+  - { title: Sor Juana Inés de la Cruz o las trampas de la fe, date: { year: 1982 } }
+image:
+  file: paz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paz0.jpg
+  license: public-domain
+  credit: No machine-readable author provided. Pintorpereza~commonswiki assumed (based on copyright claims).
+relations:
+  - type: influenced_by
+    target: sor-juana
+    confidence: documented
+    note: Wrote a long study of Sor Juana's life and work, reading her as a mind caught between learning and the orthodoxy of her time.
+    sources:
+      - Octavio Paz, Sor Juana Inés de la Cruz o las trampas de la fe (1982)
+  - type: influenced_by
+    target: ramos
+    confidence: scholarly
+    note: The Labyrinth of Solitude continues the inquiry into Mexican character that Ramos had begun, while rejecting his inferiority thesis.
+    sources:
+      - Enrique Krauze, Redentores, ideas y poder en América Latina (2011)

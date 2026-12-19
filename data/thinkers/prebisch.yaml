@@ -1,0 +1,52 @@
+id: prebisch
+name: Raúl Prebisch
+kind: economist
+tier: 3
+born: { year: 1901 }
+died: { year: 1986 }
+origin:
+  {
+    place: San Miguel de Tucumán,
+    modern_country: Argentina,
+    coordinates: { lat: -26.82, lon: -65.22 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q982374
+summary: >-
+  An Argentine economist who was the first manager of the Central Bank of Argentina, then led the
+  United Nations Economic Commission for Latin America from Santiago de Chile and founded UNCTAD.
+  His report of 1949 argued that the world economy was divided into an industrial centre and a
+  primary-producing periphery, and made the case for industrialization in Latin America.
+key_ideas:
+  - title: Centre and periphery
+    text: Technical progress spreads unevenly, so the industrial centres keep its fruits while the countries exporting raw materials fall behind.
+  - title: Declining terms of trade
+    text: Over time the prices of primary exports fall relative to manufactured imports, so trade alone will not close the gap between rich and poor countries.
+  - title: Industrialization by import substitution
+    text: Peripheral countries should build their own industry, with protection and planning, to capture the gains of technical progress.
+works:
+  - { title: Introducción a Keynes, date: { year: 1947 } }
+  - {
+      title: The Economic Development of Latin America and its Principal Problems,
+      date: { year: 1950 },
+    }
+  - { title: 'Capitalismo periférico: crisis y transformación', date: { year: 1981 } }
+image:
+  file: prebisch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raul_Prebisch_(cropped).tif
+  license: public-domain
+  credit: Unknown; Arquivo Nacional
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: Lectured and wrote an introduction to Keynes's General Theory for Spanish-speaking readers while developing his own ideas on the business cycle.
+    sources:
+      - Raúl Prebisch, Introducción a Keynes (1947)
+  - type: critiqued
+    target: ricardo
+    confidence: scholarly
+    note: His centre-periphery thesis challenges the classical view, going back to Ricardo, that every country gains from specializing in what it produces best.
+    sources:
+      - Edgar J. Dosman, The Life and Times of Raúl Prebisch, 1901–1986 (2008)

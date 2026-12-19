@@ -1,0 +1,39 @@
+id: ramos
+name: Samuel Ramos
+kind: philosopher
+tier: 3
+born: { year: 1897 }
+died: { year: 1959 }
+origin: { place: Zitácuaro, modern_country: Mexico, coordinates: { lat: 19.44, lon: -100.36 } }
+eras: [contemporary]
+fields: [ethics, psychology, history]
+wikidata: Q7412445
+summary: >-
+  A Mexican philosopher, a student of Caso, whose Profile of Man and Culture in Mexico started the
+  philosophical study of Mexican identity. He argued that a sense of inferiority inherited from the
+  conquest led Mexicans to imitate Europe and to hide behind bravado, and that only honest
+  self-knowledge could cure it.
+key_ideas:
+  - title: The inferiority complex
+    text: Mexicans compare themselves with Europe and feel lacking, and compensate with imitation in culture and aggressive pretence in everyday life.
+  - title: Self-knowledge as cure
+    text: Philosophy should help a people see its own character clearly, as psychoanalysis helps a patient.
+  - title: A new humanism
+    text: Against the worship of technique and the masses, culture should serve the full development of the person.
+works:
+  - { title: El perfil del hombre y la cultura en México, date: { year: 1934 } }
+  - { title: Hacia un nuevo humanismo, date: { year: 1940 } }
+  - { title: Historia de la filosofía en México, date: { year: 1943 } }
+relations:
+  - type: studied_under
+    target: caso
+    confidence: documented
+    note: Studied philosophy with Caso at the National University before breaking with his intuitionism.
+    sources:
+      - Patrick Romanell, Making of the Mexican Mind (1952)
+  - type: influenced_by
+    target: ortega-y-gasset
+    confidence: documented
+    note: Applies Ortega's idea that every life is seen from its own circumstance to the study of Mexican culture.
+    sources:
+      - Samuel Ramos, El perfil del hombre y la cultura en México (1934)

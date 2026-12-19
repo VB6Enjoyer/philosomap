@@ -1,0 +1,42 @@
+id: marti
+name: José Martí
+kind: writer
+tier: 2
+born: { year: 1853 }
+died: { year: 1895 }
+origin: { place: Havana, modern_country: Cuba, coordinates: { lat: 23.14, lon: -82.36 } }
+eras: [nineteenth-century]
+fields: [politics, literature, ethics]
+wikidata: Q103285
+summary: >-
+  A Cuban poet and journalist, sentenced to hard labour as a teenager for opposing Spanish rule and
+  deported to Spain, who spent most of his adult life in New York writing for papers across Spanish
+  America. He founded the Cuban Revolutionary Party to win independence without a military
+  dictatorship afterwards, and was killed in one of the first skirmishes of the war of 1895.
+key_ideas:
+  - title: Our America
+    text: The peoples of Spanish America must know and govern themselves by their own nature, not by imported books, and beware the expanding power of the United States.
+  - title: No hatred of races
+    text: There are no races, only humanity, and a republic must be built with all, for the good of all.
+works:
+  - { title: Ismaelillo, date: { year: 1882 } }
+  - { title: Nuestra América, date: { year: 1891 } }
+  - { title: Versos sencillos, date: { year: 1891 } }
+image:
+  file: marti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_retrato_hecho_en_M%C3%A9xico_1875.jpg
+  license: cc0
+  credit: Cuba. Secretaría de Instrucción Pública y Bellas Artes.
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: On Emerson's death wrote a long tribute to him as a seer who read the unity of nature and spirit.
+    sources:
+      - José Martí, Emerson (La Opinión Nacional, Caracas, 1882)
+  - type: influenced_by
+    target: bolivar
+    confidence: documented
+    note: Held up Bolívar as the founder whose unfinished work of American independence and union his generation had to complete.
+    sources:
+      - José Martí, Discurso en honor de Simón Bolívar (1893)

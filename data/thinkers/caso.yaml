@@ -1,0 +1,49 @@
+id: caso
+name: Antonio Caso
+kind: philosopher
+tier: 3
+born: { year: 1883 }
+died: { year: 1946 }
+origin: { place: Mexico City, modern_country: Mexico, coordinates: { lat: 19.35, lon: -99.14 } }
+eras: [contemporary]
+schools: [ateneo-de-la-juventud]
+fields: [ethics, metaphysics, philosophy-of-religion]
+wikidata: Q601364
+summary: >-
+  A Mexico City philosopher of the Ateneo de la Juventud whose lectures from 1909 broke the hold of
+  positivism on Mexican education. Rector of the National University, he taught most of the next
+  generation of Mexican philosophers and defended academic freedom against plans to make socialist
+  doctrine official in the university.
+key_ideas:
+  - title: Existence as economy, disinterest and charity
+    text: Life is governed by the economy of self-interest, but art shows disinterest and charity shows sacrifice, an order that biology cannot explain.
+  - title: Intuition beyond science
+    text: The deepest realities of value, beauty and goodness are grasped by intuition and lived action, not by scientific method alone.
+works:
+  - { title: 'La existencia como economía, como desinterés y como caridad', date: { year: 1916 } }
+  - { title: El problema de México y la ideología nacional, date: { year: 1924 } }
+  - { title: La persona humana y el estado totalitario, date: { year: 1941 } }
+image:
+  file: caso.png
+  source: https://commons.wikimedia.org/wiki/File:Antonio-caso.png
+  license: public-domain
+  credit: Unknown author; University of Mexico City
+relations:
+  - type: critiqued
+    target: comte
+    confidence: documented
+    note: Gave the Ateneo's 1909 lectures against the positivism that Barreda had made the doctrine of Mexican schools.
+    sources:
+      - Patrick Romanell, Making of the Mexican Mind (1952)
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: Drew on Bergson's intuition and vital impulse for his philosophy of existence as charity.
+    sources:
+      - Patrick Romanell, Making of the Mexican Mind (1952)
+  - type: collaborated
+    target: vasconcelos
+    confidence: documented
+    note: Founded the Ateneo de la Juventud with Vasconcelos, Henríquez Ureña and Alfonso Reyes in 1909.
+    sources:
+      - Patrick Romanell, Making of the Mexican Mind (1952)

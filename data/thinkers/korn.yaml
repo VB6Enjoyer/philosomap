@@ -1,0 +1,44 @@
+id: korn
+name: Alejandro Korn
+kind: philosopher
+tier: 3
+born: { year: 1860 }
+died: { year: 1936 }
+origin: { place: San Vicente, modern_country: Argentina, coordinates: { lat: -35.02, lon: -58.42 } }
+eras: [contemporary]
+fields: [ethics, metaphysics, history]
+wikidata: Q4714583
+summary: >-
+  A psychiatrist who ran the Melchor Romero asylum before becoming a professor of philosophy in
+  Buenos Aires and La Plata, and a leader of the University Reform of 1918. He led the Argentine
+  reaction against positivism, defending human freedom and the subjectivity of values, and wrote the
+  first history of philosophical ideas in Argentina.
+key_ideas:
+  - title: Creative freedom
+    text: Human life is a struggle to free ourselves from necessity, economic in our mastery of nature and ethical in our mastery of ourselves.
+  - title: Values are valuations
+    text: Values are not things in the world but the responses of a human will to it, and change with history.
+  - title: Ideas follow national history
+    text: Argentine thought can be read as a sequence of philosophies, scholastic, enlightened, romantic and positivist, each answering the needs of its time.
+works:
+  - { title: La libertad creadora, date: { year: 1922 } }
+  - { title: Axiología, date: { year: 1930 } }
+  - { title: Influencias filosóficas en la evolución nacional, date: { year: 1936 } }
+image:
+  file: korn.jpg
+  source: https://commons.wikimedia.org/wiki/File:DrAlejandroKorn.JPG
+  license: public-domain
+  credit: Source not listed
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Took Kant's critical philosophy as his starting point against positivism, holding that knowledge is shaped by the knowing subject.
+    sources:
+      - Alejandro Korn, La libertad creadora (1922)
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: Counted Bergson among the thinkers who freed his generation from positivism, and his idea of creative freedom echoes Bergson's.
+    sources:
+      - Alejandro Korn, Influencias filosóficas en la evolución nacional (1936)
