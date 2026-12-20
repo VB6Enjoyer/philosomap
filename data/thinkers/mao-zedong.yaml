@@ -1,0 +1,63 @@
+id: mao-zedong
+name: Mao Zedong
+native_name: 毛泽东
+alt_names: [Mao Tse-tung]
+kind: statesman
+tier: 2
+born: { year: 1893 }
+died: { year: 1976 }
+origin: { place: Shaoshan, modern_country: China, coordinates: { lat: 27.91, lon: 112.48 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, epistemology]
+wikidata: Q5816
+summary: >-
+  The leader of the Chinese Communist Party who won the civil war in 1949 and ruled the People's
+  Republic until his death. He adapted Marxism-Leninism to a peasant revolution and protracted
+  guerrilla war, and wrote on practice and contradiction. The Great Leap Forward caused a famine
+  that killed tens of millions, and the Cultural Revolution persecuted millions more.
+key_ideas:
+  - title: People's war
+    text: A revolution in an agrarian country is won by mobilizing the peasantry in a protracted war from rural bases that surround the cities.
+  - title: On contradiction
+    text: Every process is moved by contradictions, one of which is principal at each stage; analysis must find it and act on it.
+works:
+  - { title: On Guerrilla Warfare, date: { year: 1937 } }
+  - { title: On Practice, date: { year: 1937 } }
+  - { title: On Contradiction, date: { year: 1937 } }
+image:
+  file: mao-zedong.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg
+  license: public-domain
+  credit: Chen Zhengqing (1917–1966)
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Became a Marxist in 1920 and took Marxism as the guiding theory of the Chinese revolution.
+    sources:
+      - 'Edgar Snow, Red Star over China (1937)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: Built the Communist Party and its theory of revolution on Lenin's model, as Marxism-Leninism.
+    sources:
+      - Mao Zedong, On New Democracy (1940)
+  - type: influenced_by
+    target: sun-tzu
+    confidence: documented
+    note: Quoted Sunzi's maxim on knowing the enemy and oneself as a scientific truth of war.
+    sources:
+      - "Mao Zedong, Problems of Strategy in China's Revolutionary War (1936)"
+  - type: critiqued
+    target: hu-shih
+    confidence: documented
+    note: Launched the 1954–55 national campaign to criticize the thought of Hu Shih.
+    sources:
+      - 'Jerome B. Grieder, Hu Shih and the Chinese Renaissance (1970)'
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: Promoted the 1973–74 campaign to Criticize Lin Biao and Confucius, which attacked Confucius as a defender of slave-owning society.
+    sources:
+      - "Roderick MacFarquhar and Michael Schoenhals, Mao's Last Revolution (2006)"

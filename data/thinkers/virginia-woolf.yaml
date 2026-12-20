@@ -1,0 +1,41 @@
+id: virginia-woolf
+name: Virginia Woolf
+kind: writer
+tier: 2
+born: { year: 1882 }
+died: { year: 1941 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [literature, aesthetics, politics]
+wikidata: Q40909
+summary: >-
+  An English novelist and essayist, daughter of the critic Leslie Stephen and a centre of the
+  Bloomsbury Group, whose novels follow the stream of consciousness of their characters. In A Room of
+  One's Own she argued that women need money and a room of their own to write.
+key_ideas:
+  - title: A room of one's own
+    text: Intellectual freedom depends on material things; women have been kept from writing by poverty and the lack of private space.
+works:
+  - { title: Mrs Dalloway, date: { year: 1925 } }
+  - { title: To the Lighthouse, date: { year: 1927 } }
+  - { title: "A Room of One's Own", date: { year: 1929 } }
+  - { title: Three Guineas, date: { year: 1938 } }
+image:
+  file: virginia-woolf.jpg
+  source: https://commons.wikimedia.org/wiki/File:Virginia_Woolf_1927.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: moore
+    confidence: documented
+    note: Knew Moore through Bloomsbury and quoted his Principia Ethica in her first novel, where a Moore-like philosopher appears.
+    sources:
+      - Virginia Woolf, The Voyage Out (1915)
+      - 'S. P. Rosenbaum, Victorian Bloomsbury (1987)'
+  - type: influenced_by
+    target: montaigne
+    confidence: scholarly
+    note: Admired Montaigne as the first writer to record the soul's shifting moods, a model for her own essays.
+    sources:
+      - 'Virginia Woolf, "Montaigne", in The Common Reader (1925)'
