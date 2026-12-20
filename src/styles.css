@@ -156,6 +156,7 @@ a:focus-visible {
 }
 
 .tool-button[aria-expanded='true'],
+.tool-button[aria-pressed='true'],
 .segmented button[aria-pressed='true'],
 .chip[aria-pressed='true'] {
   background: var(--link);
