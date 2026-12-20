@@ -42,15 +42,15 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
   the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
   cites it (Mises? Bel?), and his years in the Communist Party.
-- **Douglas Stone** (born 1958; Wikidata Q119268895, very likely him: a lawyer with many library
-  records), of the Harvard Negotiation Project; _Difficult Conversations_ (1999, with Bruce Patton
-  and Sheila Heen), _Thanks for the Feedback_ (2014, with Heen). Leads: Roger Fisher, William Ury and
-  Chris Argyris, whose work his builds on; none is on the map yet.
 
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
   passage each.
+- **Douglas Stone, Roger Fisher, William Ury and Chris Argyris** are tied only to each other so far.
+  Leads: Argyris's debt to Kurt Lewin and John Dewey (Dewey is on the map) and his work with Donald
+  Schön; Fisher's and Ury's own teachers; Carl Rogers, whom _Difficult Conversations_ credits for its
+  work on listening. Stone's birthplace is unknown.
 - **Gary North**: no birthplace, since Wikidata gives both Horn Lake, Mississippi, and Los Angeles.
   Not recorded for want of a passage: his debt to Rushdoony (not on the map) and to Rothbard.
 - **Butler Shaffer → Robert LeFevre** (`influenced_by`, in `data/thinkers/shaffer.yaml`): cites the
