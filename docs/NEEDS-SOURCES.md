@@ -217,6 +217,15 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   (Mazdak's only image shows his execution). Check: Mazdak's debt to Mani and Adurfarnbag's to
   Adurbad (both scholarly). Leads for more: Tansar, Zadspram, Manushchihr, Maneckji Limji Hataria,
   K. R. Cama, Martin Haug and Farhang Mehr.
+- **Hindu wave**: Badarayana, Patanjali, Nammalvar, Allama Prabhu, Ramananda and Ravidas have
+  floruits; Badarayana's (c. 100 BC) and Patanjali's (c. AD 350) are midpoints of wide scholarly
+  ranges. Ravidas has no Wikidata ID; his and Vinoba Bhave's coordinates were entered by hand.
+  Badarayana, Patanjali, Allama Prabhu, Ramananda, Ravidas, Mirabai, Vallabha, Chaitanya and Vinoba
+  Bhave have no portrait. Check: the guru links of Kabir, Ravidas and Tulsidas to Ramananda and of
+  Mirabai to Ravidas (traditional, and doubted on dates); Chaitanya's place in Madhva's line
+  (contested); Tukaram's debt to Dnyaneshwar and Narayana Guru's to Shankara (scholarly). Leads for
+  more: Andal, Nathamuni, Vedanta Desika, Nimbarka, Namdev, Akka Mahadevi, Lalleshwari, Madhusudana
+  Sarasvati, Keshab Chandra Sen, Sarada Devi, Paramahansa Yogananda and Jiddu Krishnamurti.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
