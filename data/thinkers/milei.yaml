@@ -1,0 +1,57 @@
+id: milei
+name: Javier Milei
+alt_names: [Javier Gerardo Milei]
+kind: economist
+tier: 3
+born: { year: 1970 }
+origin:
+  { place: Buenos Aires, modern_country: Argentina, coordinates: { lat: -34.59, lon: -58.43 } }
+eras: [contemporary]
+schools: [austrian-school, anarcho-capitalist]
+fields: [economics, politics]
+wikidata: Q52395487
+summary: >-
+  An Argentine economist who taught macroeconomics and worked in private finance before becoming a
+  television commentator, a deputy and, in 2023, president of Argentina. He calls himself an
+  anarcho-capitalist in philosophy and a minarchist in practice, draws on Rothbard, Hayek and
+  Friedman, and has attacked the neoclassical theory of market failure as a pretext for state
+  intervention.
+key_ideas:
+  - title: Market failure as a fallacy
+    text: Monopoly prices and market failures, as neoclassical economics defines them, do not justify intervention; a firm that grows by serving customers better is a benefactor, not a failure.
+  - title: Inflation as theft
+    text: Inflation is always a monetary phenomenon and a tax by which the state takes from those who hold its money; the cure is to stop financing deficits by printing it.
+works:
+  - { title: 'Otra vez sopa: Maquinita, infleta y devaluta' }
+  - { title: El camino del libertario, date: { year: 2022 } }
+  - { title: 'Capitalismo, socialismo y la trampa neoclásica', date: { year: 2022 } }
+image:
+  file: milei.jpg
+  source: https://commons.wikimedia.org/wiki/File:Javier_Milei_en_el_Sal%C3%B3n_Blanco_2_(cropped).jpg
+  license: cc-by-2.0
+  credit: Cancillería Argentina
+relations:
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: Took his anarcho-capitalist convictions, by his own account, from reading Rothbard's essay on monopoly and competition around 2014.
+    sources:
+      - Javier Milei, Capitalismo, socialismo y la trampa neoclásica (2022)
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: Draws on Hayek's account of competition as a process of discovery in his case against antitrust policy.
+    sources:
+      - 'Hernán Fair, "Monopolios capitalistas y rol del Estado: Rothbard, Hayek y Friedman en El camino del libertario de Milei", Realidad Económica'
+  - type: influenced_by
+    target: milton-friedman
+    confidence: scholarly
+    note: Takes from Friedman the view that inflation is always and everywhere a monetary phenomenon.
+    sources:
+      - 'Hernán Fair, "Monopolios capitalistas y rol del Estado: Rothbard, Hayek y Friedman en El camino del libertario de Milei", Realidad Económica'
+  - type: collaborated
+    target: giacomini
+    confidence: documented
+    note: Wrote two books with Giacomini on Argentine inflation and the central bank before the two fell out.
+    sources:
+      - 'Javier Milei and Diego Giacomini, Otra vez sopa: Maquinita, infleta y devaluta'

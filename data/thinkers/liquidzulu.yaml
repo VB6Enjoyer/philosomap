@@ -1,0 +1,46 @@
+id: liquidzulu
+name: LiquidZulu
+kind: philosopher
+tier: 4
+floruit: { year: 2024 }
+eras: [contemporary]
+schools: [anarcho-capitalist]
+fields: [politics, law, ethics]
+summary: >-
+  The pseudonym of a Scottish YouTuber and essayist who argues for anarcho-capitalism in videos,
+  debates and free online courses. He calls his position anarcho-Objectivism: Rand's philosophy, he
+  holds, is the only sound basis for the Rothbardian theory of law, and that theory the only one
+  consistent with Objectivism, which commits Objectivists to rejecting the state Rand defended.
+key_ideas:
+  - title: Anarcho-Objectivism
+    text: Objectivist ethics, applied consistently to conflicts over scarce resources, yields the non-aggression principle and so rules out any state, even the limited one Rand herself defended.
+  - title: Law as a subset of ethics
+    text: Law is the part of ethics that says who ought to control a contested resource; a crime that ought to be committed is a contradiction.
+works:
+  - { title: 'Anarcho-Capitalism: Responding to the Critics' }
+  - { title: The Fundamentals of Libertarian Ethics }
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: Takes Objectivism as his philosophical foundation and argues that it is the only proper basis for anarcho-capitalist legal theory.
+    sources:
+      - 'LiquidZulu, "Anarcho-Capitalism: Responding to the Critics", https://liquidzulu.github.io/tik/, section "The Integration of Objectivism and Anarcho-Capitalism"'
+  - type: critiqued
+    target: ayn-rand
+    confidence: documented
+    note: Rejects Rand's claim that anarchy is a naive floating abstraction, answering her and Peikoff's case for a government monopoly of force.
+    sources:
+      - 'LiquidZulu, "Anarcho-Capitalism: Responding to the Critics", https://liquidzulu.github.io/tik/, section "The Objectivist Arguments Against Anarchism"'
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: Adopts Rothbard's definition of anarchism and his non-aggression theory of law.
+    sources:
+      - 'LiquidZulu, "Anarcho-Capitalism: Responding to the Critics", https://liquidzulu.github.io/tik/, section "The Rothbardian Definition as Identifying the Essential"'
+  - type: influenced_by
+    target: hoppe
+    confidence: documented
+    note: Grounds the non-aggression principle in Hoppe's argument that arguing at all presupposes the right to one's own body.
+    sources:
+      - 'LiquidZulu, "The Non-Aggression Principle", lesson 2 of The Fundamentals of Libertarian Ethics, https://liquidzulu.github.io/the-nap/'

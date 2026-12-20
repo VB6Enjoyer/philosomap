@@ -1,0 +1,39 @@
+id: bessen
+name: James Bessen
+kind: economist
+tier: 4
+born: { year: 1958 }
+eras: [contemporary]
+fields: [economics, law]
+wikidata: Q16730157
+summary: >-
+  An American economist at Boston University School of Law who came to the study of innovation after
+  writing and selling one of the first desktop-publishing programs. He studies how patents, skills
+  and new technology affect inventors, workers and firms, and argues that the patent system now taxes
+  more innovation than it rewards, above all in software.
+key_ideas:
+  - title: Patents as failed property
+    text: Patents work as property only when their boundaries are clear; vague claims, above all in software, turn them into a source of litigation risk rather than a reward for invention.
+  - title: Learning by doing
+    text: New technology raises wages only once workers have learned the skills it needs, which takes years of practice and is not captured by formal schooling.
+works:
+  - {
+      title: 'Patent Failure: How Judges, Bureaucrats, and Lawyers Put Innovators at Risk',
+      date: { year: 2008 },
+    }
+  - {
+      title: 'Learning by Doing: The Real Connection between Innovation, Wages, and Wealth',
+      date: { year: 2015 },
+    }
+image:
+  file: bessen.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Bessen.jpeg
+  license: cc-by-sa-3.0
+  credit: Luca Lucarini
+relations:
+  - type: collaborated
+    target: meurer
+    confidence: documented
+    note: Wrote Patent Failure together, measuring what patent disputes cost the firms that innovate.
+    sources:
+      - 'James Bessen and Michael J. Meurer, Patent Failure: How Judges, Bureaucrats, and Lawyers Put Innovators at Risk (Princeton University Press, 2008)'
