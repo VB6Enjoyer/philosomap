@@ -241,6 +241,13 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   to Wonhyo and Shantideva's to Nagarjuna (scholarly). Leads for more: Moggallana, Mahakashyapa,
   Asvaghosha, Naropa, Gampopa, Sakya Pandita, Jamgon Kongtrul, Sengzhao, Daoxin, Mazu, Uisang,
   Shinran's successors, Ikkyu, Ledi Sayadaw, Ajahn Chah, Anagarika Dharmapala and Daisaku Ikeda.
+- **Jain wave**: Parshvanatha, Kundakunda, Umaswati, Samantabhadra, Siddhasena and Haribhadra have
+  floruits, each the midpoint of a range of centuries; Samantabhadra has no Wikidata ID.
+  Parshvanatha is placed at Varanasi by tradition. Siddhasena, Samantabhadra, Haribhadra and
+  Hemachandra have no portrait. Check: Samantabhadra's link to Umaswati (traditional); Siddhasena's
+  debt to Dignaga, Haribhadra's stand against Dharmakirti, Hemachandra's debt to Haribhadra and
+  Rajchandra's to Kundakunda (scholarly). Leads for more: Bhadrabahu, Jinasena, Akalanka,
+  Vidyananda, Banarasidas, Acharya Bhikshu, Acharya Tulsi and Virchand Gandhi.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
