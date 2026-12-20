@@ -1,0 +1,50 @@
+id: apel
+name: Karl-Otto Apel
+native_name: Karl-Otto Apel
+kind: philosopher
+tier: 3
+born: { year: 1922 }
+died: { year: 2017 }
+origin: { place: Düsseldorf, modern_country: Germany, coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-language, epistemology]
+wikidata: Q58853
+summary: >-
+  A German philosopher at Kiel, Saarbrücken and Frankfurt who joined the hermeneutics of Heidegger,
+  the pragmatism of Peirce and the late Wittgenstein into a "transcendental pragmatics". He argued
+  that some norms cannot be denied without contradiction by anyone who argues at all, and with
+  Habermas founded discourse ethics.
+key_ideas:
+  - title: The communication community
+    text: Every argument appeals to an ideal, unlimited community of communication whose members are recognized as equal partners, and this a priori grounds ethics.
+  - title: Performative self-contradiction
+    text: A claim refutes itself when asserting it denies what any assertion presupposes, as in arguing that no one need be given reasons; such presuppositions are ultimately justified.
+works:
+  - { title: Dasein und Erkennen, date: { year: 1950 } }
+  - { title: Transformation der Philosophie, date: { year: 1973 } }
+  - { title: Der Denkweg von Charles S. Peirce, date: { year: 1975 } }
+  - { title: Diskurs und Verantwortung, date: { year: 1988 } }
+image:
+  file: apel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Koapel.jpg
+  license: cc-by-sa-4.0
+  credit: Adi Leite
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Wrote his dissertation on Heidegger's philosophy read as a theory of knowledge, the starting point of his hermeneutic turn.
+    sources:
+      - 'Karl-Otto Apel, Dasein und Erkennen: Eine erkenntnistheoretische Interpretation der Philosophie Martin Heideggers (1950)'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: Took from Peirce the idea of an unlimited community of inquirers, which he made the transcendental subject of knowledge and ethics.
+    sources:
+      - Karl-Otto Apel, Der Denkweg von Charles S. Peirce (1975)
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: Drew on the late Wittgenstein's language games and his argument against private language, while rejecting the relativism others drew from them.
+    sources:
+      - Karl-Otto Apel, Transformation der Philosophie (1973)
