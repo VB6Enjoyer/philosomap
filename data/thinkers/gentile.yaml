@@ -1,0 +1,43 @@
+id: gentile
+name: Giovanni Gentile
+kind: philosopher
+tier: 3
+born: { year: 1875 }
+died: { year: 1944 }
+origin: { place: Castelvetrano, modern_country: Italy, coordinates: { lat: 37.68, lon: 12.79 } }
+eras: [contemporary]
+fields: [metaphysics, politics, epistemology]
+wikidata: Q312295
+summary: >-
+  A Sicilian philosopher who worked with Croce on the revival of Italian idealism before breaking
+  with him over fascism. As Mussolini's minister of education he reformed Italian schools in 1923,
+  he drafted the philosophical part of The Doctrine of Fascism, and he was killed by partisans in
+  Florence.
+key_ideas:
+  - title: Actual idealism
+    text: Reality is nothing outside the present act of thinking, the pure act in which mind constitutes itself and its world.
+  - title: The ethical state
+    text: The individual's true will is realized in the state, which is not a limit on freedom but its fulfilment.
+works:
+  - { title: La filosofia di Marx, date: { year: 1899 } }
+  - { title: La riforma della dialettica hegeliana, date: { year: 1913 } }
+  - { title: Teoria generale dello spirito come atto puro, date: { year: 1916 } }
+  - { title: La dottrina del fascismo, date: { year: 1932 } }
+image:
+  file: gentile.png
+  source: https://commons.wikimedia.org/wiki/File:Giovanni_Gentile.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Rewrote Hegel's dialectic as the movement of the thinking act itself rather than of concepts already thought.
+    sources:
+      - Giovanni Gentile, La riforma della dialettica hegeliana (1913)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Read Marx's philosophy of praxis as a form of idealism and argued that it contradicted his materialism.
+    sources:
+      - Giovanni Gentile, La filosofia di Marx (1899)
