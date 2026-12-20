@@ -53,8 +53,8 @@ export const LEARNING_RELATION_TYPES = ['studied_under', 'influenced_by'] as con
 
 /**
  * What a thinker did with a concept: put it forward first, worked it out or
- * carried it further, or argued against it.
+ * carried it further, took it up as a premise of their own work, or argued against it.
  */
-export const CONCEPT_ROLES = ['originated', 'developed', 'critiqued'] as const;
+export const CONCEPT_ROLES = ['originated', 'developed', 'adopted', 'critiqued'] as const;
 
 export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;

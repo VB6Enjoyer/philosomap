@@ -159,7 +159,7 @@ ${members.length > 0 ? section('Members', `<ul class="columns">${members.map((me
   });
 }
 
-/** The page of one concept: its summary and the thinkers who originated, developed or criticized it. */
+/** The page of one concept: its summary and the thinkers linked to it, grouped by role. */
 export function renderConceptPage(site: Site, id: string): string {
   const { graph, details } = site;
   const concept = graph.concepts.find((candidate) => candidate.id === id);
