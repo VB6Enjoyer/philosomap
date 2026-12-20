@@ -1,6 +1,7 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapThinker } from '../data/schema.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
+import { kindLabel } from '../format/kind.ts';
 import { portraitUrl } from '../map/portrait.ts';
 import { eraColor } from '../map/theme.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
@@ -68,7 +69,7 @@ export function ThinkerDetails({
         {thinker.kind !== 'philosopher' && (
           <>
             <dt>Known as</dt>
-            <dd className="capitalized">{thinker.kind}</dd>
+            <dd>{kindLabel(thinker.kind)}</dd>
           </>
         )}
       </dl>

@@ -141,6 +141,17 @@ describe('renderThinkerPage', () => {
     expect(unsafePage).toContain('&lt;script&gt;alert(1)&lt;/script&gt; &amp; &quot;');
   });
 
+  it('names a thinker\u2019s kind in words', () => {
+    const popeSite = siteOf(
+      makeDataset({
+        eras: [{ id: 'classical-greek', name: 'Classical Greek' }],
+        thinkers: [makeThinker('gregory', { name: 'Gregory', kind: 'religious-leader' })],
+      }),
+    );
+
+    expect(renderThinkerPage(popeSite, 'gregory')).toContain('Religious leader');
+  });
+
   it('fails clearly for an unknown thinker', () => {
     expect(() => renderThinkerPage(site, 'nobody')).toThrow('nobody');
   });

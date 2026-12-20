@@ -5,7 +5,6 @@ import {
   FORM_LIMITS,
   buildRelationSuggestion,
   buildThinkerSuggestion,
-  kindLabel,
   parseSources,
   parseYear,
   type RelationDraft,
@@ -68,16 +67,6 @@ describe('parseYear', () => {
 
   it('refuses a year given as both negative and BCE', () => {
     expect(() => parseYear('-384 BCE')).toThrow('gives the era twice');
-  });
-});
-
-describe('kindLabel', () => {
-  it('capitalizes a one-word kind', () => {
-    expect(kindLabel('philosopher')).toBe('Philosopher');
-  });
-
-  it('spells a hyphenated kind as words', () => {
-    expect(kindLabel('religious-leader')).toBe('Religious leader');
   });
 });
 
