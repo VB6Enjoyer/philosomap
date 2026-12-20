@@ -42,6 +42,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
   the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
   cites it (Mises? Bel?), and his years in the Communist Party.
+- **Jakub Bożydar Wiśniewski**, Polish economist of the Austrian school, associated with the Mises
+  Institute; no Wikidata item. Leads: his own acknowledgements of Hoppe, Rothbard or Block, with
+  dates, birthplace and works.
 
 ## On the map, needing checks
 
@@ -58,7 +61,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   and the Austrian Method_) and to Kuehnelt-Leddihn and Jouvenel (_Democracy: The God That Failed_);
   Argyris's to Lewin and Dewey (_Action Science_, ch. 1); Kuehnelt-Leddihn's to Tocqueville
   (_Liberty or Equality_); Nisbet's to Tocqueville and Burke; Gentile's place on the anti-democracy
-  concept (_La dottrina del fascismo_). The works are right; the exact passages are not checked.
+  concept (_La dottrina del fascismo_); Rothbard's debt to Schoeck ("Freedom, Inequality,
+  Primitivism, and the Division of Labor", 1971), Schoeck's only tie; Kirzner's to Hayek
+  (_Competition and Entrepreneurship_, ch. 1). The works are right; the exact passages are not checked.
 - **Argumentation ethics** has no critics recorded yet. Lead: the symposium on Hoppe's argument in
   _Liberty_ (November 1988), where Rothbard's "Beyond Is and Ought" also appeared.
 - **Paul Lorenzen** and **Kurt Lewin** have one tie each; **Bertrand de Jouvenel** and **Erik von
