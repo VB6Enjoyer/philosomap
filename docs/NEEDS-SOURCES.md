@@ -128,6 +128,28 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   David Friedman and Milei. Kinsella's survey lists many more.
 - **Andrew Galambos** and **David K. Levine** have no portrait. Galambos's Free Enterprise
   Institute students (Harry Browne, Jay Snelson, Alvin Lowi) are not on the map.
+- **Australia and New Zealand wave**: John Anderson has no Wikidata ID and his birthplace
+  coordinates were entered by hand; Samuel Alexander, Mackie, Passmore, Smart, Place, Sylvan and
+  Frank Jackson have no portrait (Commons' one for Jackson did not look like him). Check: Anderson's
+  debt to Alexander's Gifford Lectures (cited to the SEP entry on Anderson), Mackie's study under
+  Anderson (same source), and Sylvan's critique of Passmore. Held back for want of a link to anyone
+  on the map: Arthur Prior, whose tense logic builds on Diodorus Cronus (not on the map), and
+  Epeli Hau'ofa ("Our Sea of Islands", 1993).
+- **Africa wave**: Zera Yacob, Walda Heywat, Amo, Kagame, Hountondji, Wiredu and Oruka have no
+  portrait; Walda Heywat has no birthplace. Check: the Nkrumah–Nyerere debate, cited to a _Journal of
+  Modern African Studies_ article whose author and year are not recorded; Wiredu's debt to Dewey
+  (cited to the IEP); Oruka's critique of Tempels (cited to the introduction of _Sage Philosophy_);
+  Hountondji's thesis on Husserl (cited to _The Struggle for Meaning_). Leads for more: Cheikh Anta
+  Diop, Sophie Oluwole, Mogobe Ramose and ubuntu, John Mbiti, Oyèrónkẹ́ Oyěwùmí, Souleymane Bachir
+  Diagne, Valentin-Yves Mudimbe, Marcus Garvey (Nkrumah's acknowledged inspiration).
+- **West Asia and North Africa wave**: Fakhr al-Din al-Razi, Mulla Sadra, Ibn Taymiyya and
+  al-Jabri have no portrait (Commons' image for Fakhr al-Din is calligraphy; Ibn Taymiyya has none);
+  Mir Damad's is a modern bust. Al-Afghani's birthplace follows Keddie (Asadabad, Iran), not
+  Wikidata, which puts it in Afghanistan. Check: Omar Khayyam's debt to Avicenna and Qutb's to Ibn
+  Taymiyya (both scholarly); Mulla Sadra's debt to Ibn Arabi (cited to the SEP); Shariati's link to
+  Fanon, whose letters and translations are disputed in detail. Several relations cite a primary
+  work without an edition or page. Leads for more: Miskawayh, Sabzavari, Allameh Tabatabai, Mohammed Arkoun, Hassan Hanafi, Fatima Mernissi, Ziya
+  Gökalp (his link, Durkheim, is not on the map) and Muhammad Iqbal (who could link to Bergson).
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

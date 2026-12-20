@@ -1,0 +1,33 @@
+id: mir-damad
+name: Mir Damad
+native_name: میرداماد
+kind: philosopher
+tier: 3
+born: { year: 1561 }
+died: { year: 1631 }
+origin: { place: Gorgan, modern_country: Iran, coordinates: { lat: 36.85, lon: 54.43 } }
+eras: [early-modern]
+schools: [school-of-isfahan, falsafa]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q3315763
+summary: >-
+  A Persian philosopher and Shi'i jurist at the Safavid court in Isfahan, called the Third Teacher
+  after Aristotle and al-Farabi. He reconciled the creation of the world with its eternity through a
+  doctrine of perpetual creation in a realm beyond time.
+key_ideas:
+  - title: Perpetual creation
+    text: Between the eternal and the temporal lies the perpetual, where the world is created out of God's eternity without being in time; so it is both created and without a temporal beginning.
+works:
+  - { title: Al-Qabasat (Firebrands) }
+image:
+  file: mir-damad.png
+  source: https://commons.wikimedia.org/wiki/File:Head_Statue_of_Mir_Damad%E2%80%93%D8%B3%D8%B1%D8%AF%DB%8C%D8%B3_%D9%85%DB%8C%D8%B1%D8%AF%D8%A7%D9%85%D8%A7%D8%AF.png
+  license: cc-by-sa-4.0
+  credit: Mhsheikholeslami
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: Built his metaphysics on Avicenna's, extending his distinction between eternity and time to solve the question of creation.
+    sources:
+      - Mir Damad, Al-Qabasat

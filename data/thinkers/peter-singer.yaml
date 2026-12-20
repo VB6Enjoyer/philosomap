@@ -1,0 +1,36 @@
+id: peter-singer
+name: Peter Singer
+kind: philosopher
+tier: 2
+born: { year: 1946 }
+origin: { place: Melbourne, modern_country: Australia, coordinates: { lat: -37.81, lon: 144.96 } }
+eras: [contemporary]
+schools: [utilitarian, analytic]
+fields: [ethics, politics]
+wikidata: Q211539
+summary: >-
+  An Australian philosopher at Monash and then Princeton, the most widely read utilitarian of his
+  time. He argued that the suffering of animals counts as much as like suffering in humans, that the
+  affluent are obliged to give much of their wealth to relieve poverty, and he helped found the
+  effective altruism movement.
+key_ideas:
+  - title: Speciesism
+    text: Favouring the interests of one's own species merely because it is one's own is a prejudice like racism; equal suffering deserves equal consideration.
+  - title: The drowning child
+    text: If we can prevent something very bad without sacrificing anything of comparable importance, we ought to, whether the person in need is in front of us or far away.
+works:
+  - { title: 'Famine, Affluence, and Morality', date: { year: 1972 } }
+  - { title: Animal Liberation, date: { year: 1975 } }
+  - { title: Practical Ethics, date: { year: 1979 } }
+image:
+  file: peter-singer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Singer_2017_(cropped).jpg
+  license: cc-by-2.0
+  credit: Ula Zarosa
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: Built his case for animals on Bentham's point that the question is not whether they can reason or talk, but whether they can suffer.
+    sources:
+      - Peter Singer, Animal Liberation (1975), ch. 1

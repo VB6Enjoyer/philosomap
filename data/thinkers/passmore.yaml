@@ -1,0 +1,26 @@
+id: passmore
+name: John Passmore
+kind: philosopher
+tier: 4
+born: { year: 1914 }
+died: { year: 2004 }
+origin: { place: Sydney, modern_country: Australia, coordinates: { lat: -33.87, lon: 151.21 } }
+eras: [contemporary]
+fields: [ethics, history]
+wikidata: Q4346643
+summary: >-
+  An Australian philosopher and historian of ideas at the Australian National University, best known
+  for his survey of modern philosophy and for one of the first philosophical books on the
+  environment, which argued that Western traditions already hold the resources to care for nature
+  without a new ethic.
+works:
+  - { title: A Hundred Years of Philosophy, date: { year: 1957 } }
+  - { title: The Perfectibility of Man, date: { year: 1970 } }
+  - { title: "Man's Responsibility for Nature", date: { year: 1974 } }
+relations:
+  - type: studied_under
+    target: john-anderson
+    confidence: documented
+    note: Studied and then taught at Sydney under Anderson before going to Otago and Canberra.
+    sources:
+      - John Passmore, Memoirs of a Semi-detached Australian (1997)

@@ -1,0 +1,43 @@
+id: tusi
+name: Nasir al-Din al-Tusi
+native_name: نصیرالدین طوسی
+alt_names: [Al-Tusi, Khwaja Nasir]
+kind: philosopher
+tier: 2
+born: { year: 1201 }
+died: { year: 1274 }
+origin: { place: Tus, modern_country: Iran, coordinates: { lat: 36.49, lon: 59.52 } }
+eras: [medieval]
+schools: [falsafa]
+fields: [metaphysics, ethics, mathematics, natural-philosophy]
+wikidata: Q302835
+summary: >-
+  A Persian polymath who served the Isma'ilis of Alamut and then the Mongol conqueror Hulagu, for
+  whom he built the observatory at Maragha. He revived Avicenna's philosophy against its theological
+  critics, wrote the most widely read Persian work on ethics, and devised the Tusi couple, used later
+  in astronomy.
+key_ideas:
+  - title: Ethics of the household and the city
+    text: Following the Greeks and Miskawayh, ethics runs from the governance of the self to the household and the city, each with its own virtues.
+works:
+  - { title: Akhlaq-i Nasiri (The Nasirean Ethics), date: { year: 1235 } }
+  - { title: Hall mushkilat al-Isharat }
+  - { title: Tajrid al-itiqad }
+image:
+  file: tusi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nasir_al-Din_Tusi.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: Wrote the standard commentary on Avicenna's Pointers and Reminders, restoring his philosophy against its critics.
+    sources:
+      - Nasir al-Din al-Tusi, Hall mushkilat al-Isharat
+  - type: critiqued
+    target: fakhr-al-din-razi
+    confidence: documented
+    note: Answered Fakhr al-Din al-Razi's objections to Avicenna point by point, saying his commentary was more an attack than an explanation.
+    sources:
+      - Nasir al-Din al-Tusi, Hall mushkilat al-Isharat

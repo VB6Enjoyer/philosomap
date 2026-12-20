@@ -1,0 +1,41 @@
+id: mbembe
+name: Achille Mbembe
+kind: philosopher
+tier: 3
+born: { year: 1957 }
+origin: { place: Otélé, modern_country: Cameroon, coordinates: { lat: 3.58, lon: 11.25 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q340234
+summary: >-
+  A Cameroonian historian and political theorist at the University of the Witwatersrand. He studied
+  the postcolonial state as a regime of excess and spectacle, and coined necropolitics for the power
+  to decide who may live and who must die, which he traced from the plantation and the colony to the
+  present.
+key_ideas:
+  - title: Necropolitics
+    text: Sovereignty is ultimately the power to decide who may live and who must die; colonies and plantations were where this power was exercised without limit.
+  - title: The postcolony
+    text: Postcolonial rule works through excess, display and the grotesque, binding rulers and ruled in a shared culture of power.
+works:
+  - { title: On the Postcolony, date: { year: 2001 } }
+  - { title: Critique of Black Reason, date: { year: 2013 } }
+  - { title: Necropolitics, date: { year: 2019 } }
+image:
+  file: mbembe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Achille_Mbembe_2.JPG
+  license: cc-by-sa-4.0
+  credit: Heike Huslage-Koch
+relations:
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: Extended Foucault's biopower, the power to make live, to the colonial power to make die.
+    sources:
+      - 'Achille Mbembe, "Necropolitics", Public Culture 15, no. 1 (2003)'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: Draws throughout on Fanon's account of colonial violence and the making of race.
+    sources:
+      - Achille Mbembe, Critique of Black Reason (2013)
