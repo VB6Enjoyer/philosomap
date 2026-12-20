@@ -232,6 +232,15 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Nanak's debt to Kabir (scholarly, and rejected by Sikh tradition) and Mardana's role (traditional).
   Leads for more: Bhai Mani Singh, Banda Singh Bahadur, Kahn Singh Nabha, Bhai Vir Singh and the
   Singh Sabha movement.
+- **Buddhist wave**: Sariputra, Ananda, Nagasena, Menander, Buddhaghosa, Shantideva,
+  Padmasambhava and Bodhidharma have floruits; Ananda has no Wikidata ID. Shantarakshita, Ananda,
+  Nagasena, Buddhaghosa, Marpa, Milarepa, Bodhidharma, Jinul and Menander have no birthplace
+  coordinates; those of Tsongkhapa, Linji, Saicho, Eisai and Hakuin were entered by hand. Ananda,
+  Ashoka, Buddhaghosa and Shantideva have no portrait. Check: Nagasena's dialogue with Menander and
+  Milarepa's training under Marpa (traditional); Dogen's meeting with Eisai (contested); Fazang's debt
+  to Wonhyo and Shantideva's to Nagarjuna (scholarly). Leads for more: Moggallana, Mahakashyapa,
+  Asvaghosha, Naropa, Gampopa, Sakya Pandita, Jamgon Kongtrul, Sengzhao, Daoxin, Mazu, Uisang,
+  Shinran's successors, Ikkyu, Ledi Sayadaw, Ajahn Chah, Anagarika Dharmapala and Daisaku Ikeda.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

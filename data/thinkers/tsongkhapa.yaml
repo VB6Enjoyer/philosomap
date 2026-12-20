@@ -1,0 +1,36 @@
+id: tsongkhapa
+name: Tsongkhapa
+native_name: ཙོང་ཁ་པ
+kind: philosopher
+tier: 2
+born: { year: 1357 }
+died: { year: 1419 }
+origin: { place: Tsongkha, modern_country: China, coordinates: { lat: 36.48, lon: 101.57 } }
+eras: [later-east-asian]
+schools: [vajrayana, madhyamaka]
+fields: [metaphysics, epistemology, ethics]
+wikidata: Q323439
+summary: >-
+  A Tibetan philosopher and reformer who founded the Gelug school, insisted on monastic discipline and
+  study, and read Madhyamaka through Chandrakirti as compatible with conventional truth and valid
+  knowledge. His Great Treatise on the Stages of the Path is the Gelug classic.
+works:
+  - { title: Lamrim Chenmo (Great Treatise on the Stages of the Path), date: { year: 1402 } }
+image:
+  file: tsongkhapa.webp
+  source: https://commons.wikimedia.org/wiki/File:%E0%BD%A2%E0%BE%97%E0%BD%BA%E0%BC%8B%E0%BD%99%E0%BD%BC%E0%BD%84%E0%BC%8B%E0%BD%81%E0%BC%8B%E0%BD%94%E0%BC%8D.webp
+  license: public-domain
+  credit: མི་གསལ།
+relations:
+  - type: influenced_by
+    target: chandrakirti
+    confidence: documented
+    note: Took Chandrakirti's Prasangika reading of Nagarjuna as the definitive Madhyamaka.
+    sources:
+      - Tsongkhapa, Ocean of Reasoning
+  - type: influenced_by
+    target: atisha
+    confidence: documented
+    note: Built his Great Treatise as an expansion of Atisha's Lamp for the Path.
+    sources:
+      - Tsongkhapa, Lamrim Chenmo (1402)
