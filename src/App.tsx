@@ -6,6 +6,7 @@ import { Controls } from './Controls.tsx';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
 import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
+import { conceptsWithoutConnections, withoutConnections } from './explore/connections.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { lineage } from './explore/lineage.ts';
 import { TimeBar } from './explore/TimeBar.tsx';
@@ -101,6 +102,7 @@ function MapView({ index }: { index: GraphIndex }) {
     layout,
     sizing,
     concepts,
+    connectionsHidden,
     panel,
     filters,
     focusDepth,
@@ -197,6 +199,19 @@ function MapView({ index }: { index: GraphIndex }) {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
+  // Hidden connections still show the selection's, so a click shows whom a thinker is tied to.
+  const connectedId = selectedThinker ?? selectedConcept;
+  const drawnVisible = useMemo(
+    () => (connectionsHidden ? withoutConnections(visible, connectedId, path ?? null) : visible),
+    [connectionsHidden, visible, connectedId, path],
+  );
+  const drawnConcepts = useMemo(
+    () =>
+      connectionsHidden && conceptOverlay
+        ? conceptsWithoutConnections(conceptOverlay, connectedId)
+        : conceptOverlay,
+    [connectionsHidden, conceptOverlay, connectedId],
+  );
   // A thinker the geography layout cannot place has nowhere for the camera to go.
   const framedThinker =
     shownLayout === 'geography' && selectedThinker && !geography.placed.has(selectedThinker)
@@ -262,8 +277,8 @@ function MapView({ index }: { index: GraphIndex }) {
         selectedId={lineageOf ? null : (selectedThinker ?? selectedConcept)}
         onSelect={selectNode}
         obstacleRefs={obstacleRefs}
-        visible={visible}
-        concepts={conceptOverlay}
+        visible={drawnVisible}
+        concepts={drawnConcepts}
         path={path ?? null}
         positions={
           shownLayout === 'timeline'
@@ -297,6 +312,8 @@ function MapView({ index }: { index: GraphIndex }) {
         conceptsShown={concepts}
         onConceptsToggle={() => updateView({ concepts: !concepts })}
         conceptsLeftOut={concepts && !CONCEPT_LAYOUTS.has(shownLayout)}
+        connectionsHidden={connectionsHidden}
+        onConnectionsToggle={() => updateView({ connectionsHidden: !connectionsHidden })}
         timeShown={year !== null}
         onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
         panel={panel}

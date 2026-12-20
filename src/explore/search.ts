@@ -20,7 +20,10 @@ export interface SearchOptions {
 }
 
 /** How well a name matched; lower is better. */
-const MATCH_RANK = { namePrefix: 0, wordPrefix: 1, substring: 2 } as const;
+const MATCH_RANK = { namePrefix: 0, wordPrefix: 1, everyWordPrefix: 2, substring: 3 } as const;
+
+/** Runs of anything but letters and digits: spaces, hyphens, periods, commas. */
+const WORD_SEPARATOR = /[^\p{L}\p{N}]+/u;
 
 /**
  * Lowercases and strips accents and breathing marks, so "Diogenes Laertius"
@@ -33,7 +36,9 @@ export function normalizeForSearch(text: string): string {
 /**
  * Thinkers, schools and concepts whose name, alternate names or native name
  * contain the query. Names that start with it come first, then names with a word that
- * starts with it, then other matches; ties go to more canonical thinkers.
+ * starts with it, then names where every word of the query starts some word of the name
+ * (so "David Beito" finds "David T. Beito"), then other matches; ties go to more
+ * canonical thinkers.
  */
 export function searchEntities(
   index: GraphIndex,
@@ -42,6 +47,7 @@ export function searchEntities(
 ): SearchResult[] {
   const needle = normalizeForSearch(query);
   if (!needle) return [];
+  const needleWords = splitWords(needle);
 
   const candidates = [
     ...index.graph.thinkers.map((thinker) => ({
@@ -64,7 +70,7 @@ export function searchEntities(
   const matches = candidates.flatMap(({ result, aliases, tier }) => {
     if (!kinds.includes(result.kind)) return [];
     const best = [result.name, ...aliases]
-      .map((name) => ({ name, rank: rankMatch(normalizeForSearch(name), needle) }))
+      .map((name) => ({ name, rank: rankMatch(normalizeForSearch(name), needle, needleWords) }))
       .filter((match): match is { name: string; rank: number } => match.rank !== undefined)
       .sort((left, right) => left.rank - right.rank)[0];
     if (!best) return [];
@@ -83,9 +89,20 @@ export function searchEntities(
     .map((match) => match.result);
 }
 
-function rankMatch(name: string, needle: string): number | undefined {
+function rankMatch(name: string, needle: string, needleWords: string[]): number | undefined {
   if (name.startsWith(needle)) return MATCH_RANK.namePrefix;
-  if (name.split(/[\s-]+/).some((word) => word.startsWith(needle))) return MATCH_RANK.wordPrefix;
+  const nameWords = splitWords(name);
+  if (nameWords.some((word) => word.startsWith(needle))) return MATCH_RANK.wordPrefix;
+  if (
+    needleWords.length > 0 &&
+    needleWords.every((needleWord) => nameWords.some((word) => word.startsWith(needleWord)))
+  ) {
+    return MATCH_RANK.everyWordPrefix;
+  }
   if (name.includes(needle)) return MATCH_RANK.substring;
   return undefined;
+}
+
+function splitWords(text: string): string[] {
+  return text.split(WORD_SEPARATOR).filter(Boolean);
 }

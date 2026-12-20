@@ -53,6 +53,9 @@ interface ControlsProps {
   onConceptsToggle: () => void;
   /** Concepts are on, but the layout shown leaves them out. */
   conceptsLeftOut: boolean;
+  /** Whether relations are left off the map, but for the selection's and a traced path's. */
+  connectionsHidden: boolean;
+  onConnectionsToggle: () => void;
   /** Whether the time slider is open. */
   timeShown: boolean;
   onTimeToggle: () => void;
@@ -206,6 +209,15 @@ export function Controls(props: ControlsProps) {
           onClick={props.onConceptsToggle}
         >
           Concepts
+        </button>
+        <button
+          type="button"
+          className="tool-button"
+          title="Leave relations off the map, except those of the thinker selected"
+          aria-pressed={props.connectionsHidden}
+          onClick={props.onConnectionsToggle}
+        >
+          Hide connections
         </button>
         <button
           type="button"

@@ -17,6 +17,7 @@ const index = indexGraph(
         makeThinker('zeno-of-citium', { name: 'Zeno of Citium', tier: 2 }),
         makeThinker('zeno-of-elea', { name: 'Zeno of Elea', tier: 3 }),
         makeThinker('plato', { name: 'Plato', tier: 1 }),
+        makeThinker('beito', { name: 'David T. Beito', tier: 4 }),
       ],
       schools: [makeSchool('cynic', { name: 'Cynics' })],
       concepts: [
@@ -84,6 +85,18 @@ describe('searchEntities', () => {
     ).toEqual(['thinker']);
   });
 
+  it('finds a name when the query skips a middle initial', () => {
+    expect(ids('David Beito')).toEqual(['beito']);
+  });
+
+  it('finds a name from its words in another order, ignoring punctuation', () => {
+    expect(ids('beito, david t')).toEqual(['beito']);
+  });
+
+  it('finds nothing when one of the query words matches no word of the name', () => {
+    expect(ids('David Hume')).toEqual([]);
+  });
+
   it('ranks more canonical thinkers first among equal matches', () => {
     expect(ids('zeno')).toEqual(['zeno-of-citium', 'zeno-of-elea']);
   });
@@ -94,6 +107,7 @@ describe('searchEntities', () => {
       'zeno-of-citium',
       'zeno-of-elea',
       'plato',
+      'beito',
       'cosmopolitanism',
     ]);
   });

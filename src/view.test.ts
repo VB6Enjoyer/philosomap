@@ -41,6 +41,10 @@ describe('viewQuery', () => {
     expect(viewQuery(viewWith({ concepts: true }))).toBe('concepts=on');
   });
 
+  it('writes that connections are hidden', () => {
+    expect(viewQuery(viewWith({ connectionsHidden: true }))).toBe('connections=off');
+  });
+
   it('writes the geography layout', () => {
     expect(viewQuery(viewWith({ layout: 'geography' }))).toBe('layout=geography');
   });
@@ -120,6 +124,14 @@ describe('parseView', () => {
 
   it('leaves concepts hidden for any other value', () => {
     expect(parseView('concepts=yes')?.concepts).toBe(false);
+  });
+
+  it('reads that connections are hidden', () => {
+    expect(parseView('connections=off')?.connectionsHidden).toBe(true);
+  });
+
+  it('leaves connections shown for any other value', () => {
+    expect(parseView('connections=no')?.connectionsHidden).toBe(false);
   });
 
   it('reads the geography layout', () => {

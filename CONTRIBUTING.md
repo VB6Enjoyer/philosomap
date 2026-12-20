@@ -135,9 +135,12 @@ source that claims copyright over it:
 
 Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
 every thinker still lacking a Wikidata ID, a portrait, a native name, an origin or its coordinates,
-dates or key ideas.
+dates or key ideas, and every thinker with no relation to or from anyone (`relations`).
 Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
 because many ancient thinkers wrote nothing.
+
+Thinkers held back or added thinly for want of sources, and claims still to check against the text
+they cite, are listed by hand in `docs/NEEDS-SOURCES.md`.
 
 ## Importing from Wikidata
 
