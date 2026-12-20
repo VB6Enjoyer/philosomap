@@ -1,0 +1,40 @@
+id: pius-xi
+name: Pope Pius XI
+alt_names: [Achille Ratti]
+kind: religious-leader
+tier: 4
+born: { year: 1857 }
+died: { year: 1939 }
+origin: { place: Desio, modern_country: Italy, coordinates: { lat: 45.62, lon: 9.22 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q42323
+summary: >-
+  A librarian and mountaineer, pope from 1922, who settled the Roman question with Mussolini in the
+  Lateran Treaty of 1929 and created Vatican City. His encyclicals named the principle of
+  subsidiarity and condemned Fascist statolatry, Nazism and communism.
+key_ideas:
+  - title: Subsidiarity
+    text: What individuals and smaller communities can do by their own effort should not be taken over by larger and higher bodies.
+works:
+  - { title: Quadragesimo anno, date: { year: 1931 } }
+  - { title: Non abbiamo bisogno, date: { year: 1931 } }
+  - { title: Mit brennender Sorge, date: { year: 1937 } }
+image:
+  file: pius-xi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pius_XI,_by_Nicola_Perscheid,_circa_1922_(retouched).jpg
+  license: public-domain
+  credit: Nicola Perscheid
+relations:
+  - type: influenced_by
+    target: leo-xiii
+    confidence: documented
+    note: Wrote Quadragesimo anno for the fortieth anniversary of Rerum novarum, restating and extending its teaching.
+    sources:
+      - Pius XI, Quadragesimo anno (1931)
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: Condemned the Fascist regime's claim to a monopoly over the education of the young and its worship of the state.
+    sources:
+      - Pius XI, Non abbiamo bisogno (1931)

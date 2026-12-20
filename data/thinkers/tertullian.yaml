@@ -1,0 +1,37 @@
+id: tertullian
+name: Tertullian
+alt_names: [Quintus Septimius Florens Tertullianus]
+kind: theologian
+tier: 3
+born: { year: 155, circa: true }
+died: { year: 220, circa: true }
+origin: { place: Carthage, modern_country: Tunisia, coordinates: { lat: 36.85, lon: 10.32 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, law]
+wikidata: Q174929
+summary: >-
+  A Christian writer of Carthage, the first to do theology in Latin, who gave the Western church
+  much of its vocabulary, "Trinity" and "person" among it. A fierce polemicist, he defended
+  Christians against Rome, attacked heretics and in later life joined the rigorist Montanist
+  movement.
+key_ideas:
+  - title: Athens and Jerusalem
+    text: What has Athens to do with Jerusalem, the Academy with the Church? Philosophy is the mother of heresies.
+  - title: One substance, three persons
+    text: God is one in substance and three in person, a formula that later councils made orthodox.
+works:
+  - { title: Apologeticus, date: { year: 197 } }
+  - { title: De praescriptione haereticorum, date: { year: 200, circa: true } }
+  - { title: Adversus Praxean, date: { year: 213, circa: true } }
+image:
+  file: tertullian.png
+  source: https://commons.wikimedia.org/wiki/File:Tertullian2.png
+  license: public-domain
+  credit: André Thevet
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Blamed heresy on philosophy and singled out "wretched Aristotle", who taught the heretics dialectic, an art of building up and pulling down.
+    sources:
+      - Tertullian, De praescriptione haereticorum 7

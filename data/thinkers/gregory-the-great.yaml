@@ -1,0 +1,34 @@
+id: gregory-the-great
+name: Pope Gregory I
+alt_names: [Gregory the Great, Saint Gregory]
+kind: religious-leader
+tier: 3
+born: { year: 540, circa: true }
+died: { year: 604 }
+origin: { place: Rome, modern_country: Italy, coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, ethics, politics]
+wikidata: Q42827
+summary: >-
+  A Roman aristocrat and prefect turned monk, pope from 590, who fed Rome through famine and plague,
+  negotiated with the Lombards and sent missionaries to the English. His Pastoral Rule taught
+  bishops how to govern, and his writings carried Augustine's thought to the medieval West.
+key_ideas:
+  - title: Servant of the servants of God
+    text: The bishop of Rome should style himself the servant of the servants of God; authority is a burden of care.
+works:
+  - { title: Moralia in Job, date: { year: 595, circa: true } }
+  - { title: Regula pastoralis (Pastoral Rule), date: { year: 590 } }
+  - { title: Dialogues, date: { year: 593 } }
+image:
+  file: gregory-the-great.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pope_Gregory_I_illustration.jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: scholarly
+    note: Read and popularized Augustine, through whom the Middle Ages received much of its theology of grace and of the two cities.
+    sources:
+      - 'R. A. Markus, Gregory the Great and His World (1997)'

@@ -1,0 +1,49 @@
+id: john-paul-ii
+name: Pope John Paul II
+native_name: Karol Wojtyła
+alt_names: [Karol Józef Wojtyła, Saint John Paul II]
+kind: religious-leader
+tier: 2
+born: { year: 1920 }
+died: { year: 2005 }
+origin: { place: Wadowice, modern_country: Poland, coordinates: { lat: 49.88, lon: 19.49 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q989
+summary: >-
+  A Polish actor, priest and philosophy professor at Lublin, who in 1978 became the first non-Italian
+  pope in over four centuries. His support for Solidarity helped bring down communism in Eastern
+  Europe; his philosophy joined Thomism with phenomenology in an ethics of the acting person.
+key_ideas:
+  - title: The acting person
+    text: A person is revealed and fulfilled in free action, by which one determines oneself; persons must never be used merely as means.
+  - title: Faith and reason
+    text: Faith and reason are like two wings on which the human spirit rises to the truth.
+works:
+  - { title: The Acting Person, date: { year: 1969 } }
+  - { title: Centesimus annus, date: { year: 1991 } }
+  - { title: Fides et ratio, date: { year: 1998 } }
+image:
+  file: john-paul-ii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_smile.jpg
+  license: cc-by-3.0-pl
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Held up Aquinas as the model of harmony between faith and reason.
+    sources:
+      - John Paul II, Fides et ratio (1998), §§43–44
+  - type: influenced_by
+    target: leo-xiii
+    confidence: documented
+    note: Wrote Centesimus annus for the centenary of Rerum novarum, rereading it after the fall of communism.
+    sources:
+      - John Paul II, Centesimus annus (1991)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Argued that Marxism's basic error was anthropological, treating the person as a mere element of the social organism.
+    sources:
+      - John Paul II, Centesimus annus (1991), §§13, 26

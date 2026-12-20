@@ -1,0 +1,33 @@
+id: boniface-viii
+name: Pope Boniface VIII
+alt_names: [Benedetto Caetani]
+kind: religious-leader
+tier: 4
+born: { year: 1230, circa: true }
+died: { year: 1303 }
+origin: { place: Anagni, modern_country: Italy, coordinates: { lat: 41.75, lon: 13.15 } }
+eras: [medieval]
+fields: [politics, law]
+wikidata: Q134646
+summary: >-
+  A canon lawyer, pope from 1294, who proclaimed the first Jubilee and clashed with Philip IV of
+  France over taxing the clergy. His bull Unam sanctam made the strongest claim of papal power over
+  kings; Philip's men seized him at Anagni, and he died weeks later.
+key_ideas:
+  - title: The two swords
+    text: Both swords, the spiritual and the temporal, belong to the church; the temporal is wielded for it by kings, at the priest's will.
+works:
+  - { title: Clericis laicos, date: { year: 1296 } }
+  - { title: Unam sanctam, date: { year: 1302 } }
+image:
+  file: boniface-viii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giotto,_bonifacio_VIII_proclama_il_giubileo_del_1300,_frammento_02.jpg
+  license: public-domain
+  credit: Giotto
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Closed Unam sanctam with a sentence drawn from Aquinas, that submission to the Roman pontiff is necessary for salvation.
+    sources:
+      - Boniface VIII, Unam sanctam (1302); Aquinas, Contra errores Graecorum 2.38

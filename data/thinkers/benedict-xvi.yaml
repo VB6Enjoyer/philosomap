@@ -1,0 +1,49 @@
+id: benedict-xvi
+name: Pope Benedict XVI
+native_name: Joseph Ratzinger
+alt_names: [Joseph Aloisius Ratzinger]
+kind: religious-leader
+tier: 2
+born: { year: 1927 }
+died: { year: 2022 }
+origin: { place: Marktl, modern_country: Germany, coordinates: { lat: 48.25, lon: 12.84 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, politics, ethics]
+wikidata: Q2494
+summary: >-
+  A German theologian, an adviser at the Second Vatican Council and for 24 years head of the
+  Congregation for the Doctrine of the Faith, who was pope from 2005 until 2013, when he became the
+  first pope in six centuries to resign. He warned of a "dictatorship of relativism" and argued
+  that faith needs reason and reason needs faith.
+key_ideas:
+  - title: Faith and reason
+    text: Faith without reason turns to fanaticism, and reason cut off from faith narrows to what can be measured; each corrects the other.
+works:
+  - { title: Introduction to Christianity, date: { year: 1968 } }
+  - { title: Deus caritas est, date: { year: 2005 } }
+  - { title: Regensburg lecture, date: { year: 2006 } }
+  - { title: Caritas in veritate, date: { year: 2009 } }
+image:
+  file: benedict-xvi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Papst_Benedikt_XVI_in_Berlin_2011.jpg
+  license: cc-by-sa-3.0
+  credit: WDKrause
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Wrote his doctoral dissertation on Augustine's idea of the church and called him his great teacher.
+    sources:
+      - 'Joseph Ratzinger, Volk und Haus Gottes in Augustins Lehre von der Kirche (1954)'
+  - type: influenced_by
+    target: bonaventure
+    confidence: documented
+    note: Wrote his habilitation thesis on Bonaventure's theology of history.
+    sources:
+      - 'Joseph Ratzinger, The Theology of History in St. Bonaventure (1959)'
+  - type: debated
+    target: habermas
+    confidence: documented
+    note: Discussed with Habermas in Munich in 2004 the moral foundations of the liberal state; both agreed that secular reason and religion must learn from each other.
+    sources:
+      - 'Jürgen Habermas and Joseph Ratzinger, The Dialectics of Secularization (2005)'

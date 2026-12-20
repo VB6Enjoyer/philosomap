@@ -150,6 +150,16 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Fanon, whose letters and translations are disputed in detail. Several relations cite a primary
   work without an edition or page. Leads for more: Miskawayh, Sabzavari, Allameh Tabatabai, Mohammed Arkoun, Hassan Hanafi, Fatima Mernissi, Ziya
   Gökalp (his link, Durkheim, is not on the map) and Muhammad Iqbal (who could link to Bergson).
+- **Christian wave (Jesus, apostles, Fathers, popes)**: Jesus, Peter and John rest on scripture,
+  so their dates are circa and the links to Jesus are traditional; the attribution of the Gospel of
+  John and Revelation to John is traditional. Jerome has no birthplace coordinates (Stridon is lost),
+  and the coordinates of Jesus (Nazareth), Justin, Tertullian, Basil and Ambrose were entered by
+  hand. Gregory VII and Pius IX have no relations of their own; Pope Francis has only Milei's
+  critique. Check: Leo XIII's critique of Marx (Rerum novarum does not name him); Basil's share in
+  the Philokalia of Origen (traditional); Athanasius's debt to Irenaeus and Gregory the Great's to
+  Augustine (scholarly); Innocent III's debt to Gregory VII (scholarly). Leads for more: Gregory of
+  Nazianzus, John Chrysostom, Cyril of Alexandria, Maximus the Confessor, John of Damascus, Gregory
+  Palamas, Leo the Great, Paul VI and John XXIII (Second Vatican Council).
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

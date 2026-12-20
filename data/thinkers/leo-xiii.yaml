@@ -1,0 +1,41 @@
+id: leo-xiii
+name: Pope Leo XIII
+alt_names: [Vincenzo Gioacchino Pecci]
+kind: religious-leader
+tier: 2
+born: { year: 1810 }
+died: { year: 1903 }
+origin: { place: Carpineto Romano, modern_country: Italy, coordinates: { lat: 41.6, lon: 13.08 } }
+eras: [nineteenth-century]
+schools: [scholastic]
+fields: [politics, economics, philosophy-of-religion]
+wikidata: Q43922
+summary: >-
+  Pope from 1878 to 1903, who revived the study of Thomas Aquinas as the Church's philosophy and,
+  in Rerum novarum, answered the social question of the industrial age. He defended private
+  property against socialism while insisting on just wages, workers' associations and the duties of
+  the state to the poor.
+key_ideas:
+  - title: The rights of labour
+    text: Private property is natural, but a wage must suffice to support a frugal and decent worker; workers may form associations, and the state must protect the weak.
+works:
+  - { title: Aeterni Patris, date: { year: 1879 } }
+  - { title: Rerum novarum, date: { year: 1891 } }
+image:
+  file: leo-xiii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Papa_Leone_XIII_(3x4_cropped).jpeg
+  license: public-domain
+  credit: Braun et Compagnie
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Called on Catholic schools to restore the philosophy of Aquinas, launching the Thomist revival.
+    sources:
+      - Leo XIII, Aeterni Patris (1879)
+  - type: critiqued
+    target: marx
+    confidence: scholarly
+    note: Rejected the socialist plan to abolish private property and its doctrine of inevitable class war, without naming Marx.
+    sources:
+      - Leo XIII, Rerum novarum (1891), §§4–15
