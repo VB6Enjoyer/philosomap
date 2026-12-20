@@ -202,6 +202,16 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Hamza's movement, Kamal Jumblatt's to Gandhi and the Báb's to al-Ahsa'i (all scholarly); al-Muqtana's
   place under Hamza (traditional). Leads for more: Mazdak, Kartir, Elchasai, Basilides, Bardaisan,
   the Mandaean scriptures, Nasir-i Khusraw, Shoghi Effendi and the Yazidi Sheikh Adi.
+- **Yazidi, Mandaean and Samaritan wave**: Sheikh Hasan, Hammad al-Dabbas and Amram Darah have no
+  Wikidata ID. The Samaritan figures and Dositheus rest on the Samaritan chronicles and the
+  Pseudo-Clementines, both legendary in part; their floruits are estimates. Sheikh Adi's birthplace
+  (Bayt Far) is placed at Baalbek, Simon Magus's (Gitta) only in Samaria, and Lamia Abbas Amara is
+  placed in Baghdad, though Wikidata gives Maysan. Sheikh Adi, Sheikh Hasan, Hammad, Dositheus, Baba
+  Rabba, Amram Darah and Marqah have no portrait. Abdul Jabbar Abdullah and Lamia Abbas Amara have
+  no relations yet. Check: Sheikh Adi's companionship with Abd al-Qadir and Sheikh Hasan's place as
+  his heir (traditional); Drower's debt to Lidzbarski (scholarly); Marqah's descent from Amram Darah
+  (traditional). Leads for more: Yahya Bihram, Rudolf Macuch, Abu al-Hasan al-Suri, Abu al-Fath,
+  Benyamim Tsedaka, Philip Kreyenbroek and the Yazidi Pir and Sheikh lineages.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

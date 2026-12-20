@@ -1,0 +1,46 @@
+id: hans-jonas
+name: Hans Jonas
+kind: philosopher
+tier: 2
+born: { year: 1903 }
+died: { year: 1993 }
+origin: { place: Mönchengladbach, modern_country: Germany, coordinates: { lat: 51.2, lon: 6.43 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, ethics, metaphysics]
+wikidata: Q57255
+summary: >-
+  A German-Jewish philosopher who first read Gnosticism, Mandaean and Manichaean texts included,
+  through Heidegger's existential categories, and later, in exile in Canada and New York, turned to
+  the philosophy of life and to an ethics of responsibility for a technological age.
+key_ideas:
+  - title: Imperative of responsibility
+    text: Act so that the effects of your action are compatible with the permanence of genuine human life on earth.
+works:
+  - { title: The Gnostic Religion, date: { year: 1958 } }
+  - { title: The Phenomenon of Life, date: { year: 1966 } }
+  - { title: The Imperative of Responsibility, date: { year: 1979 } }
+image:
+  file: hans-jonas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_(1983)_HSGH_022-001945_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: Wrote his dissertation on Gnosis under Heidegger at Marburg (1928).
+    sources:
+      - Hans Jonas, Memoirs (2008)
+  - type: studied_under
+    target: rudolf-bultmann
+    confidence: documented
+    note: Was Bultmann's student at Marburg; Bultmann wrote the preface to his Gnosis und spätantiker Geist.
+    sources:
+      - Hans Jonas, Gnosis und spätantiker Geist I (1934), preface by Rudolf Bultmann
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: Argued that Heidegger's existentialism shares the Gnostic estrangement from nature, and attacked its use in theology.
+    sources:
+      - 'Hans Jonas, "Gnosticism and Modern Nihilism", Social Research 19 (1952)'
+      - 'Hans Jonas, "Heidegger and Theology", Review of Metaphysics 18 (1964)'
