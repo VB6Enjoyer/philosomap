@@ -74,6 +74,22 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   itself. Check the preface says so, or replace the source.
 - **Butler Shaffer**, other influences named in the same summary but not recorded: Rothbard, Nock,
   Hayek and Mises. Each needs a passage in Shaffer's own writing.
+- **Walter Block, Richard D. Wolff and Gene Epstein**: the sites that would confirm these were out
+  of reach when they were added. Check:
+  - Block's path from socialism to Rand, Mises and Rothbard, cited to his chapter in _I Chose
+    Liberty_ (2010) from memory.
+  - The volume, issue and year of the Block–Milton Friedman letters in the _Journal of Libertarian
+    Studies_ (given as vol. 20, no. 3, 2006):
+    https://mises.org/journal-libertarian-studies/fanatical-not-reasonable-short-correspondence-between-walter-block-and-milton-friedman
+  - Block's falling-out with Hoppe and others around the Mises Institute over Israel: mentioned in
+    his summary, but no source is recorded.
+  - Block's online debates with David Friedman: not recorded for want of a citable record.
+  - The years and pages of the Soho Forum debates, Epstein against Wolff and against David Friedman:
+    https://www.thesohoforum.org/richard-wolff-vs-gene-epstein-bio and
+    https://www.thesohoforum.org/david-friedman-vs-gene-epstein-bios-1
+  - Who hosted the Wolff–David Friedman debate and when (given as 2020); the source is a discussion
+    thread, not the debate itself.
+  - Epstein's birthplace.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.

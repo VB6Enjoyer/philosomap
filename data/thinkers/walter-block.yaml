@@ -10,10 +10,11 @@ schools: [austrian-school, anarcho-capitalist]
 fields: [economics, ethics, politics]
 wikidata: Q27718
 summary: >-
-  An American economist at Loyola University New Orleans, an anarcho-capitalist of the Austrian
-  school, who took his doctorate at Columbia and was drawn into libertarianism by Rand and Rothbard.
-  His Defending the Undefendable argued that many reviled figures violate no one's rights, and he
-  has applied the non-aggression principle to roads, abortion and much else.
+  An American economist at Loyola University New Orleans who was a socialist as a student at
+  Brooklyn College, was won over to capitalism by Ayn Rand, then to Austrian economics by Mises and
+  to anarcho-capitalism by Rothbard. He took his doctorate at Columbia, and his Defending the
+  Undefendable argued that many reviled figures violate no one's rights. His defence of Israel later
+  set him at odds with Hoppe and others around the Mises Institute.
 key_ideas:
   - title: Defending the undefendable
     text: The pimp, the blackmailer and the slumlord are vilified, yet commit no aggression against anyone, and so ought not to be punished.
@@ -22,6 +23,7 @@ key_ideas:
 works:
   - { title: Defending the Undefendable, date: { year: 1976 } }
   - { title: The Privatization of Roads and Highways, date: { year: 2009 } }
+  - { title: The Classical Liberal Case for Israel, date: { year: 2021 } }
 image:
   file: walter-block.jpg
   source: https://commons.wikimedia.org/wiki/File:Walter_Block_(34807969945).jpg
@@ -29,8 +31,27 @@ image:
   credit: Gage Skidmore from Peoria, AZ, United States of America
 relations:
   - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: Left the socialism of his student years under the influence of Rand and her circle, his first step towards libertarianism.
+    sources:
+      - "Walter Block (ed.), I Chose Liberty: Autobiographies of Contemporary Libertarians (2010), Block's own chapter"
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: Came from Rand's Objectivism to Mises's economics, which made him an economist of the Austrian school.
+    sources:
+      - "Walter Block (ed.), I Chose Liberty: Autobiographies of Contemporary Libertarians (2010), Block's own chapter"
+  - type: influenced_by
     target: rothbard
     confidence: documented
     note: Took up Rothbard's anarcho-capitalism and natural-rights ethics, and edited a volume of essays in his honour.
     sources:
+      - "Walter Block (ed.), I Chose Liberty: Autobiographies of Contemporary Libertarians (2010), Block's own chapter"
       - 'Walter Block and Llewellyn H. Rockwell Jr. (eds.), Man, Economy, and Liberty: Essays in Honor of Murray N. Rothbard (1988)'
+  - type: debated
+    target: milton-friedman
+    confidence: documented
+    note: Argued in letters that Hayek's Road to Serfdom concedes too much to the state; Friedman defended Hayek and called Block's stand fanatical rather than reasonable.
+    sources:
+      - '"Fanatical, Not Reasonable: A Short Correspondence between Walter Block and Milton Friedman", Journal of Libertarian Studies 20, no. 3 (2006)'
