@@ -1,0 +1,39 @@
+id: nichiren
+name: Nichiren
+native_name: 日蓮
+kind: religious-leader
+tier: 3
+born: { year: 1222 }
+died: { year: 1282 }
+origin: { place: Kominato, modern_country: Japan, coordinates: { lat: 35.12, lon: 140.2 } }
+eras: [later-east-asian]
+schools: [buddhist]
+fields: [philosophy-of-religion, politics]
+wikidata: Q311478
+summary: >-
+  A Japanese monk who taught that only the Lotus Sutra saves in the latter age, and that chanting its
+  title is the whole of practice. He blamed Japan's disasters on rival schools, was exiled twice, and
+  founded the tradition behind Soka Gakkai and other modern movements.
+works:
+  - {
+      title: Rissho ankoku ron (On Establishing the Correct Teaching for the Peace of the Land),
+      date: { year: 1260 },
+    }
+image:
+  file: nichiren.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ryukoji-C7229.jpg
+  license: public-domain
+  credit: Fg2
+relations:
+  - type: critiqued
+    target: honen
+    confidence: documented
+    note: Blamed Honen's Pure Land teaching for turning people from the Lotus Sutra and bringing calamity on the country.
+    sources:
+      - Nichiren, Rissho ankoku ron (1260)
+  - type: influenced_by
+    target: zhiyi
+    confidence: documented
+    note: Trained in Tendai and built on Zhiyi's ranking of the Lotus Sutra above all teachings.
+    sources:
+      - Nichiren, Kaimoku sho (1272)

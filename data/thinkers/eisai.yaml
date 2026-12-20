@@ -1,0 +1,34 @@
+id: eisai
+name: Eisai
+native_name: 栄西
+alt_names: [Yosai]
+kind: religious-leader
+tier: 3
+born: { year: 1141 }
+died: { year: 1215 }
+origin: { place: Okayama, modern_country: Japan, coordinates: { lat: 34.75, lon: 133.7 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q366128
+summary: >-
+  A Tendai monk who went twice to Song China, received the Linji lineage and brought Rinzai Zen to
+  Japan, along with the custom of drinking tea, on which he wrote a treatise.
+works:
+  - {
+      title: Kozen gokoku ron (Promotion of Zen for the Protection of the Country),
+      date: { year: 1198 },
+    }
+  - { title: Kissa yojoki (Drinking Tea for Health), date: { year: 1211 } }
+image:
+  file: eisai.png
+  source: https://commons.wikimedia.org/wiki/File:Myoan-Eisai-Kennin-ji-Portrait.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: linji
+    confidence: documented
+    note: Received transmission in the Linji line in China in 1191 and founded Rinzai in Japan.
+    sources:
+      - Eisai, Kozen gokoku ron (1198)
