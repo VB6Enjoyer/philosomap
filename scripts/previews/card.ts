@@ -4,6 +4,7 @@
  * turned into PNG by `render.ts`, since link previews do not show SVG.
  */
 import type { Site } from '../pages/render.ts';
+import type { ConceptRole } from '../../src/data/schema.ts';
 
 /** What a card is drawn from; cards need no address. */
 type SiteData = Pick<Site, 'graph' | 'details'>;
@@ -43,6 +44,8 @@ const BODY = { size: 27, lineHeight: 38, charsPerLine: 46, maxLines: 4 };
 const FOOTER_BASELINE = 580;
 /** Thinkers named on a concept card; more would overflow its one meta line. */
 const MAX_CARD_THINKERS = 2;
+/** Roles named on a concept card: those behind the idea, not its critics or later adopters. */
+const CARD_ROLES: ReadonlySet<ConceptRole> = new Set(['originated', 'developed']);
 
 export function thinkerCard({ graph, details }: SiteData, id: string): PreviewCard {
   const thinker = graph.thinkers.find((candidate) => candidate.id === id);
@@ -85,7 +88,7 @@ export function conceptCard({ graph, details }: SiteData, id: string): PreviewCa
   const text = details.concepts[id];
   if (!concept || !text) throw new Error(`No concept "${id}" to draw a card for`);
   const thinkerNames = graph.conceptLinks
-    .filter((link) => link.concept === id && link.role !== 'critiqued')
+    .filter((link) => link.concept === id && CARD_ROLES.has(link.role))
     .slice(0, MAX_CARD_THINKERS)
     .map(
       (link) => graph.thinkers.find((thinker) => thinker.id === link.thinker)?.name ?? link.thinker,

@@ -16,6 +16,7 @@ export interface ConceptLinkGroup {
 const ROLE_LABELS: readonly { role: ConceptRole; byThinker: string; ofConcept: string }[] = [
   { role: 'originated', byThinker: 'Originated by', ofConcept: 'Originated' },
   { role: 'developed', byThinker: 'Developed by', ofConcept: 'Developed' },
+  { role: 'adopted', byThinker: 'Adopted by', ofConcept: 'Adopted' },
   { role: 'critiqued', byThinker: 'Criticized by', ofConcept: 'Criticized' },
 ];
 
@@ -33,7 +34,7 @@ export function groupConceptLinks(
   })).filter((group) => group.entries.length > 0);
 }
 
-/** The concepts one thinker originated, developed or criticized. */
+/** The concepts one thinker originated, developed, adopted or criticized. */
 export function groupThinkerConcepts(
   links: readonly ConceptLink[],
   thinkerId: string,

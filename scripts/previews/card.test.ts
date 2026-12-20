@@ -85,6 +85,29 @@ describe('conceptCard', () => {
   });
 });
 
+describe('conceptCard thinkers', () => {
+  const linkTo = (thinker: string, role: 'originated' | 'adopted') => ({
+    thinker,
+    role,
+    confidence: 'documented' as const,
+    note: 'A note.',
+    sources: ['A source'],
+  });
+  const withAdopter = makeDataset({
+    thinkers: [makeThinker('seneca', { name: 'Seneca' }), makeThinker('zeno', { name: 'Zeno' })],
+    concepts: [
+      makeConcept('virtue', [], {
+        thinkers: [linkTo('seneca', 'adopted'), linkTo('zeno', 'originated')],
+      }),
+    ],
+  });
+
+  it('names those who originated or developed a concept, not those who only adopted it', () => {
+    const adopterSite = { graph: compileGraph(withAdopter), details: compileDetails(withAdopter) };
+    expect(conceptCard(adopterSite, 'virtue').meta).toBe('Concept · Zeno');
+  });
+});
+
 describe('siteCard', () => {
   it('counts the thinkers and relations on the map', () => {
     expect(siteCard(site).text).toContain('1 thinkers');

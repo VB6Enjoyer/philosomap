@@ -57,6 +57,7 @@ words, and at least one entry in `thinkers`. Each link has a `role`, a `confiden
 | ------------ | ---------------------------------------------- |
 | `originated` | First set out the idea, or is credited with it |
 | `developed`  | Extended, systematized or applied it           |
+| `adopted`    | Took it up as a premise of their own work      |
 | `critiqued`  | Argued against it                              |
 
 ```yaml
@@ -78,7 +79,9 @@ thinkers:
 
 Links live in the concept's file, not the thinkers', and must name published thinkers, each once.
 An idea someone held before it had a name can still be `originated` by them; say so in the note.
-Where the credit is uncertain or the evidence is a later report, lower the confidence.
+Where the credit is uncertain or the evidence is a later report, lower the confidence. Keep
+`adopted` for thinkers whose own work rests on the idea, such as an economist who builds on
+subjective value, rather than everyone who agreed with it.
 
 ## Dates
 

@@ -10,6 +10,7 @@ const links = [
   link('natural-law', 'developed', 'aquinas'),
   link('natural-law', 'critiqued', 'bentham'),
   link('natural-law', 'originated', 'zeno-of-citium'),
+  link('natural-law', 'adopted', 'locke'),
   link('utilitarianism', 'originated', 'bentham'),
 ];
 
@@ -22,6 +23,7 @@ describe('groupConceptLinks', () => {
     expect(summarize(groupConceptLinks(links, 'natural-law'))).toEqual([
       ['Originated by', ['zeno-of-citium']],
       ['Developed by', ['aquinas']],
+      ['Adopted by', ['locke']],
       ['Criticized by', ['bentham']],
     ]);
   });
@@ -37,6 +39,10 @@ describe('groupThinkerConcepts', () => {
       ['Originated', ['utilitarianism']],
       ['Criticized', ['natural-law']],
     ]);
+  });
+
+  it('lists the concepts a thinker adopted', () => {
+    expect(summarize(groupThinkerConcepts(links, 'locke'))).toEqual([['Adopted', ['natural-law']]]);
   });
 
   it('is empty for a thinker linked to no concept', () => {

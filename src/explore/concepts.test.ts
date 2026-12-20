@@ -58,6 +58,10 @@ describe('conceptYear', () => {
     expect(conceptYear([link('x', 'hume', 'critiqued')], birthYear)).toBe(1711);
   });
 
+  it('leaves out those who only adopted it, who came after it arose', () => {
+    expect(conceptYear([link('x', 'aquinas', 'adopted')], birthYear)).toBeUndefined();
+  });
+
   it('is undefined when no linked thinker has a known birth year', () => {
     expect(conceptYear([link('x', 'anonymous', 'originated')], birthYear)).toBeUndefined();
   });

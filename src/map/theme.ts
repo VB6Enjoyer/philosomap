@@ -53,6 +53,7 @@ export const CONCEPT_COLOR = '#d8ccb0';
 export const CONCEPT_ROLE_STYLES: Record<ConceptRole, { color: string; label: string }> = {
   originated: { color: '#efe3c4', label: 'Originated' },
   developed: { color: '#9d937d', label: 'Developed' },
+  adopted: { color: '#6f6858', label: 'Adopted' },
   critiqued: { color: '#e0605a', label: 'Criticized' },
 };
 

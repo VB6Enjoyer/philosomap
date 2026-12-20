@@ -22,7 +22,7 @@ export function shownConcepts(
   return { concepts: new Set(shownLinks.map((link) => link.concept)), links: shownLinks };
 }
 
-/** Whose birth dates a concept, in order of preference. */
+/** Whose birth dates a concept, in order of preference; those who adopted it came later. */
 const DATING_ROLES: readonly ConceptRole[] = ['originated', 'developed', 'critiqued'];
 
 /**

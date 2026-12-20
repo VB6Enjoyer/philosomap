@@ -53,6 +53,17 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   work on listening. Stone's birthplace is unknown.
 - **Gary North**: no birthplace, since Wikidata gives both Horn Lake, Mississippi, and Los Angeles.
   Not recorded for want of a passage: his debt to Rushdoony (not on the map) and to Rothbard.
+- **Citations given from memory of the passage**, to check against the text: Hoppe's debts to
+  Habermas and Apel (_A Theory of Socialism and Capitalism_, ch. 7), to Lorenzen (_Economic Science
+  and the Austrian Method_) and to Kuehnelt-Leddihn and Jouvenel (_Democracy: The God That Failed_);
+  Argyris's to Lewin and Dewey (_Action Science_, ch. 1); Kuehnelt-Leddihn's to Tocqueville
+  (_Liberty or Equality_); Nisbet's to Tocqueville and Burke; Gentile's place on the anti-democracy
+  concept (_La dottrina del fascismo_). The works are right; the exact passages are not checked.
+- **Argumentation ethics** has no critics recorded yet. Lead: the symposium on Hoppe's argument in
+  _Liberty_ (November 1988), where Rothbard's "Beyond Is and Ought" also appeared.
+- **Paul Lorenzen** and **Kurt Lewin** have one tie each; **Bertrand de Jouvenel** and **Erik von
+  Kuehnelt-Leddihn** have no portrait. Leads: Lorenzen's work with Kamlah and its use by Habermas;
+  Lewin's teacher Carl Stumpf and his debt to Ernst Cassirer; Jouvenel in the Mont Pelerin Society.
 - **Butler Shaffer → Robert LeFevre** (`influenced_by`, in `data/thinkers/shaffer.yaml`): cites the
   preface of _Boundaries of Order_ (2009), on the strength of a summary rather than the preface
   itself. Check the preface says so, or replace the source.
