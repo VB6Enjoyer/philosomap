@@ -1,0 +1,42 @@
+id: burnham
+name: James Burnham
+kind: philosopher
+tier: 3
+born: { year: 1905 }
+died: { year: 1987 }
+origin: { place: Chicago, modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-science]
+wikidata: Q1240178
+summary: >-
+  An American philosopher at New York University who was a leading Trotskyist in the 1930s, broke
+  with Trotsky in 1940, and became one of the founders of postwar American conservatism at National
+  Review. He argued that a class of managers was replacing both capitalists and workers as the ruling
+  class, and that politics is always the rule of an elite.
+key_ideas:
+  - title: The managerial revolution
+    text: Neither capitalism nor socialism wins; control of production passes from owners to the managers and technicians who run it, in the West as in the Soviet Union and Nazi Germany.
+  - title: Elite theory
+    text: Every society is ruled by a minority, whatever its ideology says; liberty survives only where rival elites check one another and opposition is tolerated.
+works:
+  - { title: 'The Managerial Revolution: What Is Happening in the World', date: { year: 1941 } }
+  - { title: 'The Machiavellians: Defenders of Freedom', date: { year: 1943 } }
+  - { title: 'Suicide of the West', date: { year: 1964 } }
+image:
+  file: burnham.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Burnham_1927_Crop.jpg
+  license: public-domain
+  credit: Princeton University
+relations:
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: Read Machiavelli as the founder of a realist science of politics, and traced his line through Mosca, Sorel, Michels and Pareto.
+    sources:
+      - 'James Burnham, The Machiavellians: Defenders of Freedom (1943)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Argued that the end of capitalism leads not to a classless society, as Marx predicted, but to the rule of managers.
+    sources:
+      - 'James Burnham, The Managerial Revolution: What Is Happening in the World (1941)'

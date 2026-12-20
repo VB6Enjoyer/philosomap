@@ -45,6 +45,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Jakub Bożydar Wiśniewski**, Polish economist of the Austrian school, associated with the Mises
   Institute; no Wikidata item. Leads: his own acknowledgements of Hoppe, Rothbard or Block, with
   dates, birthplace and works.
+- **LiquidZulu**, pseudonym of a Scottish YouTuber and essayist who joins Rothbardian libertarianism
+  to Rand's Objectivism as "anarcho-objectivism"; no Wikidata item. His essays at
+  https://liquidzulu.github.io/ were out of reach when this list was written. Leads: the essays' own
+  citations of Rand, Rothbard, Hoppe and Kinsella; his interview with Sheldon Richman at the
+  Libertarian Institute (December 2025); Stephan Kinsella's post on his proposed debate with Dave
+  Smith (June 2026).
 
 ## On the map, needing checks
 
@@ -90,6 +96,25 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   - Who hosted the Wolff–David Friedman debate and when (given as 2020); the source is a discussion
     thread, not the debate itself.
   - Epstein's birthplace.
+- **Wave of Milei, Perón and others**, from web searches rather than the texts themselves. Check:
+  - The year of Milei's _Capitalismo, socialismo y la trampa neoclásica_ (given as 2022) and the
+    passage on his reading of Rothbard's essay on monopoly around 2014.
+  - The year, volume and pages of Hernán Fair's article in _Realidad Económica_, cited for Milei's
+    debts to Hayek and Friedman.
+  - The year of Milei and Giacomini's _Otra vez sopa_ and of their first book, _Maquinita, infleta y
+    devaluta_.
+  - The date of Kristoffer Hansen's Mises Wire article on Hoppe and Milei, and a recording or text of
+    Hoppe's 2024 talk. Not recorded: Milei's replies to Hoppe, for want of a primary source.
+  - Not recorded for want of a passage: Milei's debts to Alberdi, Huerta de Soto (not on the map)
+    and Benegas Lynch (not on the map).
+  - The date of Robespierre's dedication to Rousseau (given as c. 1789).
+  - The chapter of _Against Democracy_ that draws on Caplan (given as ch. 2).
+  - Mussolini's "La filosofia della forza" (given as _Il Pensiero Romagnolo_, 1908).
+  - The chapter title in _Seeing Like a State_ cited for Scott on Lenin (given as ch. 5).
+  - Ties waiting for thinkers not on the map: Burnham's to Mosca, Pareto, Michels, Sorel and Trotsky;
+    Mussolini's to Sorel and Pareto; Scott's to Pierre Clastres.
+- **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
+  birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.
