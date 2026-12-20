@@ -1,0 +1,33 @@
+id: moses-mendelssohn
+name: Moses Mendelssohn
+kind: philosopher
+tier: 3
+born: { year: 1729 }
+died: { year: 1786 }
+origin: { place: Dessau, modern_country: Germany, coordinates: { lat: 51.83, lon: 12.25 } }
+eras: [early-modern]
+fields: [metaphysics, aesthetics, philosophy-of-religion, politics]
+wikidata: Q76997
+summary: >-
+  A poor Talmud student from Dessau who became one of the leading philosophers of the Berlin
+  Enlightenment, a friend of Lessing and the model for his Nathan the Wise. He translated the Torah
+  into German and argued for freedom of conscience and the separation of church and state.
+key_ideas:
+  - title: Freedom of conscience
+    text: The state may compel actions but not beliefs; Judaism is revealed law, not revealed doctrine, so it asks nothing of reason.
+works:
+  - { title: Phaedon, date: { year: 1767 } }
+  - { title: Jerusalem, date: { year: 1783 } }
+  - { title: Morgenstunden, date: { year: 1785 } }
+image:
+  file: moses-mendelssohn.jpg
+  source: https://commons.wikimedia.org/wiki/File:Moses_Mendelson_P7160073.JPG
+  license: public-domain
+  credit: After Anton Graff
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: Worked within the philosophy of Leibniz and Wolff, which he defended in his first writings.
+    sources:
+      - Moses Mendelssohn, Philosophische Gespräche (1755)

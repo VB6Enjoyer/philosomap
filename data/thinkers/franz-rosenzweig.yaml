@@ -1,0 +1,38 @@
+id: franz-rosenzweig
+name: Franz Rosenzweig
+kind: philosopher
+tier: 3
+born: { year: 1886 }
+died: { year: 1929 }
+origin: { place: Kassel, modern_country: Germany, coordinates: { lat: 51.32, lon: 9.5 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q76710
+summary: >-
+  A German philosopher who, on the verge of converting to Christianity, recommitted himself to
+  Judaism and wrote The Star of Redemption partly on postcards from the front. He founded the Free
+  Jewish House of Learning in Frankfurt and, paralysed by illness, translated the Bible with Buber.
+key_ideas:
+  - title: Creation, revelation, redemption
+    text: God, world and humanity cannot be reduced to one another, as idealism tried; they are joined in time by creation, revelation and redemption.
+works:
+  - { title: Hegel und der Staat, date: { year: 1920 } }
+  - { title: The Star of Redemption, date: { year: 1921 } }
+image:
+  file: franz-rosenzweig.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franz_Rosenzweig.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: hermann-cohen
+    confidence: documented
+    note: Attended Cohen's lectures in Berlin from 1913 and found in him a model of Jewish philosophy.
+    sources:
+      - 'Nahum Glatzer, Franz Rosenzweig: His Life and Thought (1953)'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: Having written his dissertation on Hegel's theory of the state, he turned against the idealist claim to grasp the whole in thought.
+    sources:
+      - Franz Rosenzweig, The Star of Redemption (1921), introduction

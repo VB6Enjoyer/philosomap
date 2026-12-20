@@ -181,6 +181,17 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Foucault and al-Shafi'i (all scholarly). Leads for more: Abu Bakr, Umar, al-Tabari, al-Muhasibi,
   Ibn Rushd's grandfather, Ibn Qayyim al-Jawziyya, al-Shatibi, Said Nursi, Ali Abdel Raziq, Muhammad
   Asad, Malek Bennabi, Nasr Abu Zayd and Tariq Ramadan.
+- **Jewish wave**: Abraham, Moses and Isaiah rest on scripture; their dates are the floruits the
+  narratives imply, and their historicity is unknown. Abraham, Shammai, Judah ha-Nasi, Anan, Saadia,
+  Ibn Ezra, Gersonides, Crescas, Isaac Luria, Joseph Karo, the Baal Shem Tov and Soloveitchik have
+  no portrait (Commons offers tombs or images of other people). Shammai, Akiva and Judah ha-Nasi
+  have no birthplace coordinates; those of Abraham, Isaiah and Anan were entered by hand, and
+  Saadia's birthplace is given as Faiyum, the district of his village Dilaz. Check: Judah ha-Nasi's
+  debt to Akiva and Shammai's debates with Hillel (traditional); Halevi's debt to al-Ghazali, the
+  Baal Shem Tov's and Rav Kook's to Luria, Heschel's to the Baal Shem Tov and Kaplan's to Dewey (all
+  scholarly). Leads for more: Ezekiel, Jeremiah, Ezra, Yohanan ben Zakkai, Bahya ibn Paquda, Isaac
+  Abravanel, Sabbatai Zevi, Nachman of Breslov, Abraham Geiger, Emil Fackenheim and Yeshayahu
+  Leibowitz.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

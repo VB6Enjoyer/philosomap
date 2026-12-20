@@ -1,0 +1,38 @@
+id: martin-buber
+name: Martin Buber
+kind: philosopher
+tier: 2
+born: { year: 1878 }
+died: { year: 1965 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, ethics, philosophy-of-language]
+wikidata: Q84423
+summary: >-
+  An Austrian-born philosopher who retold the tales of the Hasidim, translated the Bible with
+  Rosenzweig, and taught at the Hebrew University after leaving Germany in 1938. His I and Thou
+  distinguishes the relation of encounter from that of use.
+key_ideas:
+  - title: I and Thou
+    text: We relate to the world either as It, an object to be used and known, or as Thou, met in its wholeness; in every Thou we glimpse the eternal Thou.
+works:
+  - { title: The Legend of the Baal-Shem, date: { year: 1908 } }
+  - { title: I and Thou, date: { year: 1923 } }
+image:
+  file: martin-buber.jpg
+  source: https://commons.wikimedia.org/wiki/File:Martin_Buber_portrait.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: baal-shem-tov
+    confidence: documented
+    note: Gathered and retold the legends of the Baal Shem Tov and found in Hasidism a life of hallowing the everyday.
+    sources:
+      - Martin Buber, The Legend of the Baal-Shem (1908)
+  - type: collaborated
+    target: franz-rosenzweig
+    confidence: documented
+    note: Translated the Hebrew Bible into German with Rosenzweig from 1925, finishing it alone decades later.
+    sources:
+      - 'Martin Buber and Franz Rosenzweig, Die Schrift und ihre Verdeutschung (1936)'
