@@ -1,0 +1,50 @@
+id: hazlitt
+name: Henry Hazlitt
+kind: economist
+tier: 3
+born: { year: 1894 }
+died: { year: 1993 }
+origin:
+  { place: Philadelphia, modern_country: United States, coordinates: { lat: 39.95, lon: -75.16 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, ethics]
+wikidata: Q685787
+summary: >-
+  An American journalist who wrote on economics for The Wall Street Journal, The New York Times and
+  Newsweek, and helped found the Foundation for Economic Education. His Economics in One Lesson, a
+  short popular book in the line of Bastiat, became one of the most widely read introductions to
+  free-market economics, and he wrote a long critique of Keynes's General Theory.
+key_ideas:
+  - title: The one lesson
+    text: Good economics traces the effects of a policy not only on one group in the short run but on all groups in the long run, including the costs that are not seen.
+  - title: Cooperatism
+    text: Morality rests on social cooperation; the rules that best promote it over the long run are the ones to follow, which makes ethics and economics one study.
+works:
+  - { title: Economics in One Lesson, date: { year: 1946 } }
+  - { title: 'The Failure of the "New Economics"', date: { year: 1959 } }
+  - { title: The Foundations of Morality, date: { year: 1964 } }
+image:
+  file: hazlitt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hazlitt-photo.jpg
+  license: cc-by-3.0
+  credit: Mises Institute, Henry Hazlitt estate
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: Names Mises as the economist to whom he owes most, and spread his ideas in the American press for decades.
+    sources:
+      - Henry Hazlitt, Economics in One Lesson (1946), preface
+  - type: influenced_by
+    target: bastiat
+    confidence: documented
+    note: Built his book on Bastiat's distinction between what is seen and what is not seen, restating it for the twentieth century.
+    sources:
+      - Henry Hazlitt, Economics in One Lesson (1946), preface
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: Went through the General Theory chapter by chapter, arguing that what was true in it was not new and what was new was not true.
+    sources:
+      - 'Henry Hazlitt, The Failure of the "New Economics" (1959)'

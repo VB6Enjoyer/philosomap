@@ -42,6 +42,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
   the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
   cites it (Mises? Bel?), and his years in the Communist Party.
+- **Jakub Bożydar Wiśniewski**, Polish economist of the Austrian school, associated with the Mises
+  Institute; no Wikidata item. Leads: his own acknowledgements of Hoppe, Rothbard or Block, with
+  dates, birthplace and works.
 
 ## On the map, needing checks
 
@@ -58,7 +61,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   and the Austrian Method_) and to Kuehnelt-Leddihn and Jouvenel (_Democracy: The God That Failed_);
   Argyris's to Lewin and Dewey (_Action Science_, ch. 1); Kuehnelt-Leddihn's to Tocqueville
   (_Liberty or Equality_); Nisbet's to Tocqueville and Burke; Gentile's place on the anti-democracy
-  concept (_La dottrina del fascismo_). The works are right; the exact passages are not checked.
+  concept (_La dottrina del fascismo_); Rothbard's debt to Schoeck ("Freedom, Inequality,
+  Primitivism, and the Division of Labor", 1971), Schoeck's only tie; Kirzner's to Hayek
+  (_Competition and Entrepreneurship_, ch. 1). The works are right; the exact passages are not checked.
 - **Argumentation ethics** has no critics recorded yet. Lead: the symposium on Hoppe's argument in
   _Liberty_ (November 1988), where Rothbard's "Beyond Is and Ought" also appeared.
 - **Paul Lorenzen** and **Kurt Lewin** have one tie each; **Bertrand de Jouvenel** and **Erik von
@@ -69,6 +74,22 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   itself. Check the preface says so, or replace the source.
 - **Butler Shaffer**, other influences named in the same summary but not recorded: Rothbard, Nock,
   Hayek and Mises. Each needs a passage in Shaffer's own writing.
+- **Walter Block, Richard D. Wolff and Gene Epstein**: the sites that would confirm these were out
+  of reach when they were added. Check:
+  - Block's path from socialism to Rand, Mises and Rothbard, cited to his chapter in _I Chose
+    Liberty_ (2010) from memory.
+  - The volume, issue and year of the Block–Milton Friedman letters in the _Journal of Libertarian
+    Studies_ (given as vol. 20, no. 3, 2006):
+    https://mises.org/journal-libertarian-studies/fanatical-not-reasonable-short-correspondence-between-walter-block-and-milton-friedman
+  - Block's falling-out with Hoppe and others around the Mises Institute over Israel: mentioned in
+    his summary, but no source is recorded.
+  - Block's online debates with David Friedman: not recorded for want of a citable record.
+  - The years and pages of the Soho Forum debates, Epstein against Wolff and against David Friedman:
+    https://www.thesohoforum.org/richard-wolff-vs-gene-epstein-bio and
+    https://www.thesohoforum.org/david-friedman-vs-gene-epstein-bios-1
+  - Who hosted the Wolff–David Friedman debate and when (given as 2020); the source is a discussion
+    thread, not the debate itself.
+  - Epstein's birthplace.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.
