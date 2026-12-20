@@ -139,6 +139,9 @@ dates or key ideas, and every thinker with no relation to or from anyone (`relat
 Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
 because many ancient thinkers wrote nothing.
 
+Thinkers held back or added thinly for want of sources, and claims still to check against the text
+they cite, are listed by hand in `docs/NEEDS-SOURCES.md`.
+
 ## Importing from Wikidata
 
 `npm run import -- Q1541` starts a new thinker from their Wikidata item (the Q-number in the item's
