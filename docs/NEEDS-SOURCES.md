@@ -248,6 +248,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   debt to Dignaga, Haribhadra's stand against Dharmakirti, Hemachandra's debt to Haribhadra and
   Rajchandra's to Kundakunda (scholarly). Leads for more: Bhadrabahu, Jinasena, Akalanka,
   Vidyananda, Banarasidas, Acharya Bhikshu, Acharya Tulsi and Virchand Gandhi.
+- **Shinto wave**: Watarai Ieyuki's death year is approximate; his, Kitabatake's, Yoshida's and
+  Deguchi Onisaburo's coordinates were entered by hand. Watarai and Kitabatake have no portrait.
+  Nakayama Miki and Deguchi Nao have no relations yet. Check: Kitabatake's debt to Watarai
+  (scholarly) and Yoshida's claim on Prince Shotoku (contested, likely his own invention). Leads for
+  more: Hayashi Razan, Yoshikawa Koretari, Kurozumi Munetada, Ninomiya Sontoku, Yanagita Kunio and
+  Ueshiba Morihei.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
