@@ -142,6 +142,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Hountondji's thesis on Husserl (cited to _The Struggle for Meaning_). Leads for more: Cheikh Anta
   Diop, Sophie Oluwole, Mogobe Ramose and ubuntu, John Mbiti, Oyèrónkẹ́ Oyěwùmí, Souleymane Bachir
   Diagne, Valentin-Yves Mudimbe, Marcus Garvey (Nkrumah's acknowledged inspiration).
+- **West Asia and North Africa wave**: Fakhr al-Din al-Razi, Mulla Sadra, Ibn Taymiyya and
+  al-Jabri have no portrait (Commons' image for Fakhr al-Din is calligraphy; Ibn Taymiyya has none);
+  Mir Damad's is a modern bust. Al-Afghani's birthplace follows Keddie (Asadabad, Iran), not
+  Wikidata, which puts it in Afghanistan. Check: Omar Khayyam's debt to Avicenna and Qutb's to Ibn
+  Taymiyya (both scholarly); Mulla Sadra's debt to Ibn Arabi (cited to the SEP); Shariati's link to
+  Fanon, whose letters and translations are disputed in detail. Several relations cite a primary
+  work without an edition or page. Leads for more: Miskawayh, Sabzavari, Allameh Tabatabai, Mohammed Arkoun, Hassan Hanafi, Fatima Mernissi, Ziya
+  Gökalp (his link, Durkheim, is not on the map) and Muhammad Iqbal (who could link to Bergson).
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

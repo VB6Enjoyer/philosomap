@@ -1,0 +1,37 @@
+id: abu-bakr-al-razi
+name: Abu Bakr al-Razi
+native_name: أبو بكر محمد بن زكريا الرازي
+alt_names: [Rhazes, Al-Razi]
+kind: scientist
+tier: 2
+born: { year: 865, circa: true }
+died: { year: 925 }
+origin: { place: Ray, modern_country: Iran, coordinates: { lat: 35.6, lon: 51.43 } }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-religion, ethics]
+wikidata: Q169234
+summary: >-
+  A Persian physician who ran hospitals in Ray and Baghdad and wrote a vast medical encyclopedia that
+  was used in Europe for centuries. As a philosopher he held that five principles are eternal,
+  trusted reason above prophecy, and argued against the authority of the ancients, Galen included.
+key_ideas:
+  - title: The five eternals
+    text: The Creator, soul, matter, time and space are all eternal; the world arose when soul, longing for matter, was helped by God to give it form.
+  - title: Against authority
+    text: Knowledge advances; a physician who relies on Galen against his own observations of patients betrays the method Galen himself taught.
+works:
+  - { title: Kitab al-Hawi (Continens) }
+  - { title: Al-Shukuk ala Jalinus (Doubts about Galen) }
+  - { title: Al-Tibb al-ruhani (The Spiritual Physick) }
+image:
+  file: abu-bakr-al-razi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Rhazes_(al-Razi)_(AD_865_-_925)_Wellcome_L0005053_(cropped).jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: Set his own clinical observations against Galen's doctrines on fever, the elements and vision, holding that medicine progresses beyond its founders.
+    sources:
+      - Abu Bakr al-Razi, Al-Shukuk ala Jalinus (Doubts about Galen)
