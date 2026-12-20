@@ -226,6 +226,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   (contested); Tukaram's debt to Dnyaneshwar and Narayana Guru's to Shankara (scholarly). Leads for
   more: Andal, Nathamuni, Vedanta Desika, Nimbarka, Namdev, Akka Mahadevi, Lalleshwari, Madhusudana
   Sarasvati, Keshab Chandra Sen, Sarada Devi, Paramahansa Yogananda and Jiddu Krishnamurti.
+- **Sikh wave**: Guru Har Rai and Guru Har Krishan, the seventh and eighth Gurus, are not yet
+  added, so the line runs from Hargobind to Tegh Bahadur directly. Bhai Mardana's coordinates copy
+  Nanak's (the same village); Amar Das is placed at Amritsar, near his village Basarke. Check:
+  Nanak's debt to Kabir (scholarly, and rejected by Sikh tradition) and Mardana's role (traditional).
+  Leads for more: Bhai Mani Singh, Banda Singh Bahadur, Kahn Singh Nabha, Bhai Vir Singh and the
+  Singh Sabha movement.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

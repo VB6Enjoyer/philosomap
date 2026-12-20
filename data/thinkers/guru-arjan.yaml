@@ -1,0 +1,43 @@
+id: guru-arjan
+name: Guru Arjan
+native_name: ਗੁਰੂ ਅਰਜਨ
+kind: religious-leader
+tier: 3
+born: { year: 1563 }
+died: { year: 1606 }
+origin: { place: Goindval, modern_country: India, coordinates: { lat: 31.37, lon: 75.15 } }
+eras: [later-indian]
+schools: [sikhism]
+fields: [philosophy-of-religion, literature]
+wikidata: Q369920
+summary: >-
+  The fifth Sikh Guru, who built the Harmandir Sahib at Amritsar and compiled the Adi Granth in 1604,
+  joining the hymns of the Gurus with those of Hindu and Muslim saints. He died in Mughal custody at
+  Lahore under Jahangir, the first Sikh martyr.
+works:
+  - { title: Adi Granth (compiler), date: { year: 1604 } }
+  - { title: Sukhmani Sahib }
+image:
+  file: guru-arjan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg
+  license: public-domain
+  credit: Family workshop of Purkhu of Kangra
+relations:
+  - type: studied_under
+    target: guru-ram-das
+    confidence: documented
+    note: Youngest son of Ram Das, named by him as the fifth Guru.
+    sources:
+      - Bhai Gurdas, Vaar 1
+  - type: influenced_by
+    target: kabir
+    confidence: documented
+    note: Included more than five hundred of Kabir's verses in the Adi Granth.
+    sources:
+      - Adi Granth (1604)
+  - type: influenced_by
+    target: ravidas
+    confidence: documented
+    note: Included forty of Ravidas's hymns in the Adi Granth.
+    sources:
+      - Adi Granth (1604)
