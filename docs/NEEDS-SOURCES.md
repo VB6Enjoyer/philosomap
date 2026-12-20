@@ -192,6 +192,16 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   scholarly). Leads for more: Ezekiel, Jeremiah, Ezra, Yohanan ben Zakkai, Bahya ibn Paquda, Isaac
   Abravanel, Sabbatai Zevi, Nachman of Breslov, Abraham Geiger, Emil Fackenheim and Yeshayahu
   Leibowitz.
+- **Smaller traditions wave**: Zoroaster's floruit (c. 1000 BC) is one estimate among many, ranging from
+  1500 to 500 BC, and the Gathas are attributed to him by tradition. Al-Muqtana has no Wikidata ID, no
+  birth year and no birthplace. Valentinus's birthplace, Phrebonis, is placed only in the Nile Delta,
+  and al-Kirmani's coordinates (Kerman) were entered by hand from his nisba. Mani, Valentinus,
+  Marcion, al-Hakim, Hamza, al-Muqtana, al-Kirmani, the Báb and Bahá'u'lláh have no portrait (Commons
+  offers a modern drawing, a modern relief, a coin and a shrine; the Báb and Bahá'u'lláh are left out
+  on purpose). Check: Hamza's debt to Plotinus, al-Kirmani's to al-Farabi and his stand against
+  Hamza's movement, Kamal Jumblatt's to Gandhi and the Báb's to al-Ahsa'i (all scholarly); al-Muqtana's
+  place under Hamza (traditional). Leads for more: Mazdak, Kartir, Elchasai, Basilides, Bardaisan,
+  the Mandaean scriptures, Nasir-i Khusraw, Shoghi Effendi and the Yazidi Sheikh Adi.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
