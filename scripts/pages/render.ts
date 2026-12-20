@@ -16,6 +16,7 @@ import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imag
 import { groupRelations } from '../../src/details/relations.ts';
 import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
+import { kindLabel } from '../../src/format/kind.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
@@ -82,7 +83,7 @@ export function renderThinkerPage(site: Site, id: string): string {
         thinker.schools.length > 1 ? 'Schools' : 'School',
         thinker.schools.map((school) => entityLink(graph, school)).join(', '),
       ),
-    thinker.kind !== 'philosopher' && fact('Known as', escapeMarkup(thinker.kind)),
+    thinker.kind !== 'philosopher' && fact('Known as', escapeMarkup(kindLabel(thinker.kind))),
     thinker.fields.length > 0 &&
       fact(
         'Fields',

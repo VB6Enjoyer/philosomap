@@ -1,0 +1,54 @@
+id: irenaeus
+name: Irenaeus of Lyon
+native_name: Εἰρηναῖος
+alt_names: [Saint Irenaeus]
+kind: theologian
+tier: 3
+born: { year: 130, circa: true }
+died: { year: 202, circa: true }
+origin: { place: Smyrna, modern_country: Turkey, coordinates: { lat: 38.42, lon: 27.14 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q182123
+summary: >-
+  A Greek from Asia Minor who became bishop of Lyon in Gaul. His Against Heresies, written against
+  the Gnostics, set out the rule of faith, the four Gospels and the succession of bishops as the
+  marks of the true church, and gave the first full Christian theology of history.
+key_ideas:
+  - title: Recapitulation
+    text: Christ sums up and restores in himself the whole of human history, undoing step by step what Adam did.
+  - title: The glory of God
+    text: The glory of God is a human being fully alive; humanity was made immature, to grow over time into the likeness of God.
+works:
+  - { title: Against Heresies, date: { year: 180, circa: true } }
+  - { title: Demonstration of the Apostolic Preaching }
+image:
+  file: irenaeus.jpg
+  source: https://commons.wikimedia.org/wiki/File:San_Ireneo,_vitral_(cropped).jpg
+  license: public-domain
+  credit: Lucien Bégule
+relations:
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: Built his theology of recapitulation on Paul's letters, which he quotes constantly against the Gnostics' reading of them.
+    sources:
+      - Irenaeus, Against Heresies, books 3–5
+  - type: influenced_by
+    target: john-the-apostle
+    confidence: traditional
+    note: Recalled hearing as a boy Polycarp of Smyrna, who spoke of his dealings with John; through him he claimed a living link to the apostles.
+    sources:
+      - Irenaeus, Against Heresies 3.3.4; Letter to Florinus, in Eusebius, Church History 5.20
+  - type: critiqued
+    target: valentinus
+    confidence: documented
+    note: Opened Against Heresies with a detailed account and refutation of the Valentinian system.
+    sources:
+      - Irenaeus, Against Heresies, book 1
+  - type: critiqued
+    target: simon-magus
+    confidence: documented
+    note: Named Simon the source from whom all heresies derive and set out his teaching as the first to refute.
+    sources:
+      - Irenaeus, Against Heresies 1.23

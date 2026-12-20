@@ -1,0 +1,39 @@
+id: jonathan-edwards
+name: Jonathan Edwards
+kind: theologian
+tier: 3
+born: { year: 1703 }
+died: { year: 1758 }
+origin:
+  { place: East Windsor, modern_country: United States, coordinates: { lat: 41.92, lon: -72.56 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, metaphysics, ethics]
+wikidata: Q313073
+summary: >-
+  A Puritan pastor in Northampton, Massachusetts, a leader of the Great Awakening and America's
+  first major philosopher, who died soon after becoming president of the College of New Jersey. He
+  defended Calvinism with arguments drawn from Locke and Newton.
+key_ideas:
+  - title: Freedom of the will
+    text: We are free to do as we will, but the will is determined by the strongest motive; this is compatible with moral responsibility.
+works:
+  - { title: A Treatise Concerning Religious Affections, date: { year: 1746 } }
+  - { title: Freedom of the Will, date: { year: 1754 } }
+image:
+  file: jonathan-edwards.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_(Princeton_Portrait).jpg
+  license: public-domain
+  credit: Henry Augustus Loop, after Joseph Badger
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: Read Locke's Essay as a student with more pleasure, his first biographer says, than a miser gathering gold.
+    sources:
+      - Samuel Hopkins, The Life and Character of the Late Reverend Mr. Jonathan Edwards (1765)
+  - type: influenced_by
+    target: john-calvin
+    confidence: documented
+    note: Defended the Calvinist doctrines of grace and predestination, though he said he did not depend on Calvin.
+    sources:
+      - Jonathan Edwards, Freedom of the Will (1754), preface

@@ -1,0 +1,50 @@
+id: jesus
+name: Jesus of Nazareth
+native_name: ישוע
+alt_names: [Jesus Christ, Yeshua, Isa]
+kind: religious-leader
+tier: 1
+born: { year: -4, circa: true }
+died: { year: 30, circa: true }
+origin: { place: Nazareth, modern_country: Israel, coordinates: { lat: 32.7, lon: 35.3 } }
+eras: [roman-imperial]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q302
+summary: >-
+  A Jewish preacher from Galilee who taught in parables about the coming kingdom of God, gathered
+  disciples, and was crucified in Jerusalem under the Roman prefect Pontius Pilate around the year
+  30. His followers proclaimed that he had risen from the dead and was the Messiah, the Christ.
+  Christians worship him as the Son of God; Muslims honour him as Isa, a prophet. He wrote nothing,
+  and what is known of him comes mainly from the Gospels, written a generation or more after his
+  death.
+key_ideas:
+  - title: The kingdom of God
+    text: God's rule is at hand and already breaking in; it belongs to the poor, the outcast and those who receive it like children.
+  - title: Love of God and neighbour
+    text: The whole law hangs on two commandments, to love God with all one's heart and one's neighbour as oneself.
+  - title: Love of enemies
+    text: Do not repay evil with evil; love your enemies and pray for those who persecute you.
+image:
+  file: jesus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay_(cropped1).jpg
+  license: public-domain
+  credit: Unknown artist
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: traditional
+    note: Taught that he came not to abolish the law of Moses but to fulfil it, and summed it up in the love of God and neighbour.
+    sources:
+      - Gospel of Matthew 5:17–20; 22:34–40
+  - type: influenced_by
+    target: isaiah
+    confidence: traditional
+    note: Opened his preaching in Nazareth, in Luke's account, by reading Isaiah's promise of good news to the poor.
+    sources:
+      - Gospel of Luke 4:16–21
+  - type: influenced_by
+    target: john-the-baptist
+    confidence: traditional
+    note: Was baptized by John in the Jordan and began his own preaching after John's arrest.
+    sources:
+      - Gospel of Mark 1:9–15

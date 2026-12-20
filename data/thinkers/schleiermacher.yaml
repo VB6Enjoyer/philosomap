@@ -1,0 +1,40 @@
+id: schleiermacher
+name: Friedrich Schleiermacher
+kind: theologian
+tier: 2
+born: { year: 1768 }
+died: { year: 1834 }
+origin: { place: Breslau, modern_country: Poland, coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, philosophy-of-language, ethics]
+wikidata: Q76576
+summary: >-
+  A Berlin preacher and professor, the father of modern Protestant theology and of hermeneutics as a
+  general art of understanding. He grounded religion not in doctrine or morality but in feeling, and
+  translated Plato into German.
+key_ideas:
+  - title: Absolute dependence
+    text: The essence of religion is neither knowing nor doing but the feeling of absolute dependence on the infinite.
+  - title: Hermeneutics
+    text: Understanding a text means reconstructing both its language and the mind of its author; misunderstanding, not understanding, is the normal case.
+works:
+  - { title: 'On Religion: Speeches to Its Cultured Despisers', date: { year: 1799 } }
+  - { title: The Christian Faith, date: { year: 1821 } }
+image:
+  file: schleiermacher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Daniel_Ernst_Schleiermacher.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: Asked his readers to offer a lock of hair to the manes of the holy and rejected Spinoza, whose sense of the infinite he took as a model of religion.
+    sources:
+      - 'Friedrich Schleiermacher, On Religion: Speeches to Its Cultured Despisers (1799), second speech'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Translated almost all of Plato into German, reading the dialogues as a whole in which form and thought belong together.
+    sources:
+      - Friedrich Schleiermacher, Platons Werke (1804–1828)

@@ -1,0 +1,37 @@
+id: jerome
+name: Jerome
+alt_names: [Saint Jerome, Eusebius Sophronius Hieronymus]
+kind: theologian
+tier: 3
+born: { year: 347, circa: true }
+died: { year: 420 }
+origin: { place: Stridon }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, literature]
+wikidata: Q44248
+summary: >-
+  A scholar from Dalmatia who learned Hebrew and spent his last 34 years in a monastery in
+  Bethlehem, where he translated the Bible into the Latin that became the Vulgate. A brilliant and
+  quarrelsome letter writer, he attacked Origen, whom he had once translated, and Pelagius.
+works:
+  - { title: Vulgate, date: { year: 405 } }
+  - { title: De viris illustribus, date: { year: 392 } }
+  - { title: Dialogue against the Pelagians, date: { year: 415 } }
+image:
+  file: jerome.jpg
+  source: https://commons.wikimedia.org/wiki/File:Domenico_ghirlandaio,_san_girolamo_01.jpg
+  license: public-domain
+  credit: Domenico Ghirlandaio
+relations:
+  - type: critiqued
+    target: pelagius
+    confidence: documented
+    note: Wrote a dialogue against the Pelagians, arguing that no one can live without sin by their own effort.
+    sources:
+      - Jerome, Dialogue against the Pelagians (415)
+  - type: critiqued
+    target: origen
+    confidence: documented
+    note: After translating and praising Origen, he turned against him in the Origenist controversy and condemned his teachings on the soul and the resurrection.
+    sources:
+      - Jerome, Letter 84 (to Pammachius and Oceanus); Apology against Rufinus

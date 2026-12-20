@@ -1,0 +1,29 @@
+id: jan-hus
+name: Jan Hus
+alt_names: [John Hus]
+kind: theologian
+tier: 3
+born: { year: 1370, circa: true }
+died: { year: 1415 }
+origin: { place: Husinec, modern_country: Czech Republic, coordinates: { lat: 49.06, lon: 13.99 } }
+eras: [medieval]
+fields: [philosophy-of-religion, politics]
+wikidata: Q43977
+summary: >-
+  A Prague preacher and rector of its university who denounced the sale of indulgences and the
+  corruption of the clergy. Summoned to the Council of Constance under a safe-conduct, he was burned
+  as a heretic, and his death sparked the Hussite wars in Bohemia.
+works:
+  - { title: De ecclesia, date: { year: 1413 } }
+image:
+  file: jan-hus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jan_hus_1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: john-wycliffe
+    confidence: documented
+    note: Defended Wycliffe's books when Prague burned them, and drew much of his treatise on the church from Wycliffe's.
+    sources:
+      - Jan Hus, De ecclesia (1413)

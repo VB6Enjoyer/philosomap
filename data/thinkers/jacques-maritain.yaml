@@ -1,0 +1,46 @@
+id: jacques-maritain
+name: Jacques Maritain
+kind: philosopher
+tier: 3
+born: { year: 1882 }
+died: { year: 1973 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.88, lon: 2.34 } }
+eras: [contemporary]
+schools: [scholastic]
+fields: [metaphysics, politics, aesthetics]
+wikidata: Q45723
+summary: >-
+  A French philosopher who converted to Catholicism in 1906 and became the leading Thomist of the
+  twentieth century. His personalism and defence of natural rights fed into Christian democracy and
+  the drafting of the Universal Declaration of Human Rights.
+key_ideas:
+  - title: Integral humanism
+    text: A Christian humanism should embrace the whole person, body and spirit, and a pluralist democracy that respects the person as an end.
+works:
+  - { title: The Degrees of Knowledge, date: { year: 1932 } }
+  - { title: Integral Humanism, date: { year: 1936 } }
+  - { title: Man and the State, date: { year: 1951 } }
+image:
+  file: jacques-maritain.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maritain_Jacques.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: Attended Bergson's lectures at the Collège de France with Raïssa Maritain, which rescued them from despair; he later turned against him.
+    sources:
+      - 'Raïssa Maritain, We Have Been Friends Together (1941)'
+  - type: critiqued
+    target: bergson
+    confidence: documented
+    note: Criticized Bergson's anti-intellectualism from a Thomist standpoint.
+    sources:
+      - Jacques Maritain, La philosophie bergsonienne (1913)
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Devoted his philosophy to renewing Aquinas's, applying it to science, art and modern politics.
+    sources:
+      - Jacques Maritain, The Degrees of Knowledge (1932)

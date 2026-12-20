@@ -32,6 +32,7 @@ export const ERA_COLORS = [
   '#8c9c0f', // olive
   '#bd580f', // burnt orange
   '#d28100', // saffron
+  '#706070', // dusty mauve
 ] as const;
 
 export function eraColor(eraIndex: number): string {

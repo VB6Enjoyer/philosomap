@@ -47,15 +47,23 @@ export interface Draft {
 
 /**
  * Occupations that decide `kind`, most telling first: a philosopher who was
- * also a poet is filed as a philosopher. Item IDs checked against Wikidata.
+ * also a poet is filed as a philosopher. Popes and prophets come before
+ * philosophers, since that office is what they are known for; rabbis, imams
+ * and other religious leaders come after theologians, so a rabbi who wrote
+ * philosophy, like Maimonides, stays a philosopher. Item IDs checked against
+ * Wikidata.
  */
 const KIND_BY_OCCUPATION: readonly [ThinkerKind, readonly string[]][] = [
+  // pope, prophet
+  ['religious-leader', ['Q19546', 'Q42857']],
   ['philosopher', ['Q4964182']],
   ['mathematician', ['Q170790']],
   ['economist', ['Q188094']],
   // psychologist, psychoanalyst, psychiatrist
   ['psychologist', ['Q212980', 'Q3410028', 'Q211346']],
   ['theologian', ['Q1234713']],
+  // religious leader, rabbi, imam
+  ['religious-leader', ['Q15995642', 'Q133485', 'Q125482']],
   ['sociologist', ['Q2306091']],
   // scientist, physicist, astronomer, chemist, biologist, physician, engineer
   ['scientist', ['Q901', 'Q169470', 'Q11063', 'Q593644', 'Q864503', 'Q39631', 'Q81096']],

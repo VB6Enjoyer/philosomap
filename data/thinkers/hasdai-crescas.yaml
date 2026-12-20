@@ -1,0 +1,30 @@
+id: hasdai-crescas
+name: Hasdai Crescas
+native_name: חַסְדַּאי קְרֶשְׂקַשׂ
+kind: philosopher
+tier: 3
+born: { year: 1340, circa: true }
+died: { year: 1411 }
+origin: { place: Barcelona, modern_country: Spain, coordinates: { lat: 41.38, lon: 2.18 } }
+eras: [medieval]
+fields: [metaphysics, natural-philosophy, philosophy-of-religion]
+wikidata: Q528415
+summary: >-
+  A rabbi of Barcelona and Saragossa who lost his son in the massacres of 1391. His Light of the Lord
+  attacked Aristotle's physics, arguing for an actual infinite and a void, and turned against the
+  intellectualism of Maimonides: the soul's fulfilment lies in love of God, not knowledge.
+works:
+  - { title: Or Adonai (Light of the Lord), date: { year: 1410 } }
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Refuted Aristotle's arguments against an actual infinite and against the void, opening the way to an infinite space.
+    sources:
+      - Hasdai Crescas, Or Adonai (1410), book 1
+  - type: critiqued
+    target: maimonides
+    confidence: documented
+    note: Rejected Maimonides's use of Aristotelian physics to prove God's existence and his view that immortality is earned by intellect.
+    sources:
+      - Hasdai Crescas, Or Adonai (1410)

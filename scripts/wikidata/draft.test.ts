@@ -110,6 +110,28 @@ describe('buildDraft', () => {
     expect(buildDraft({ ...input, entity: weber }).thinker.kind).toBe('sociologist');
   });
 
+  it('files a pope who was also a philosopher as a religious leader', () => {
+    const pope = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item(PHILOSOPHER)), statement(item('Q19546'))] },
+    });
+
+    expect(buildDraft({ ...input, entity: pope }).thinker.kind).toBe('religious-leader');
+  });
+
+  it('files a rabbi who was also a philosopher as a philosopher', () => {
+    const maimonides = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item('Q133485')), statement(item(PHILOSOPHER))] },
+    });
+
+    expect(buildDraft({ ...input, entity: maimonides }).thinker.kind).toBe('philosopher');
+  });
+
+  it('files a rabbi with no other telling occupation as a religious leader', () => {
+    const hillel = makeEntity({ claims: { [PROPERTY.occupation]: [statement(item('Q133485'))] } });
+
+    expect(buildDraft({ ...input, entity: hillel }).thinker.kind).toBe('religious-leader');
+  });
+
   it('uses the floruit only when birth and death are unknown', () => {
     const euclid = makeEntity({ claims: { [PROPERTY.floruit]: [statement(time('-0300'))] } });
 

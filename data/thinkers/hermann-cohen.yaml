@@ -1,0 +1,29 @@
+id: hermann-cohen
+name: Hermann Cohen
+kind: philosopher
+tier: 3
+born: { year: 1842 }
+died: { year: 1918 }
+origin: { place: Coswig, modern_country: Germany, coordinates: { lat: 51.88, lon: 12.46 } }
+eras: [nineteenth-century]
+fields: [epistemology, ethics, philosophy-of-religion]
+wikidata: Q76709
+summary: >-
+  The founder of the Marburg school of neo-Kantianism, who in his last years in Berlin wrote a
+  philosophy of Judaism as the religion of reason, centred on the unique God and the love of the
+  neighbour.
+works:
+  - { title: 'Kants Theorie der Erfahrung', date: { year: 1871 } }
+  - { title: Religion of Reason out of the Sources of Judaism, date: { year: 1919 } }
+image:
+  file: hermann-cohen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e9_615-0.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Reinterpreted Kant's philosophy as a logic of scientific knowledge, the programme of the Marburg school.
+    sources:
+      - Hermann Cohen, Kants Theorie der Erfahrung (1871)

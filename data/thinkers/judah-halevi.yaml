@@ -1,0 +1,39 @@
+id: judah-halevi
+name: Judah Halevi
+native_name: יְהוּדָה הַלֵּוִי
+kind: philosopher
+tier: 3
+born: { year: 1075, circa: true }
+died: { year: 1141 }
+origin: { place: Tudela, modern_country: Spain, coordinates: { lat: 42.07, lon: -1.61 } }
+eras: [medieval]
+fields: [philosophy-of-religion, literature]
+wikidata: Q299200
+summary: >-
+  A physician and the greatest Hebrew poet of Muslim Spain, who in old age set out for the Land of
+  Israel and died soon after reaching Egypt. His Kuzari, a dialogue in which a king of the Khazars
+  questions a philosopher, a Christian, a Muslim and a rabbi, defends revealed religion against
+  philosophy.
+key_ideas:
+  - title: The God of Abraham
+    text: The God of Abraham, known through history and experience, is not the God of Aristotle, reached by argument.
+works:
+  - { title: The Kuzari, date: { year: 1140 } }
+image:
+  file: judah-halevi.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D7%A8%D7%99%D7%94%D7%9C_%D7%A8%D7%90%D7%9C%D7%99_(cropped).jpg
+  license: public-domain
+  credit: Raananms at Hebrew Wikipedia
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: Had the rabbi argue that the philosophers' God, derived by demonstration, cannot be loved or obeyed and that Aristotle's physics rests on guesswork.
+    sources:
+      - Judah Halevi, The Kuzari, books 1 and 5
+  - type: influenced_by
+    target: al-ghazali
+    confidence: scholarly
+    note: His critique of the philosophers parallels al-Ghazali's Incoherence of the Philosophers.
+    sources:
+      - 'Harry A. Wolfson, "Hallevi and Maimonides on Design, Chance and Necessity", Proceedings of the American Academy for Jewish Research 11 (1941)'

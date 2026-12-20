@@ -1,0 +1,33 @@
+id: john-wycliffe
+name: John Wycliffe
+alt_names: [John Wyclif, Doctor Evangelicus]
+kind: theologian
+tier: 3
+born: { year: 1328, circa: true }
+died: { year: 1384 }
+origin: { place: Hipswell, modern_country: United Kingdom, coordinates: { lat: 54.38, lon: -1.72 } }
+eras: [medieval]
+fields: [philosophy-of-religion, politics, metaphysics]
+wikidata: Q173893
+summary: >-
+  An Oxford philosopher and theologian who argued that scripture is the only authority in the
+  church, that the church should give up its wealth, and that the bread of the Eucharist remains
+  bread. His followers made the first complete English Bible, and his books inspired Hus in Bohemia.
+key_ideas:
+  - title: Dominion by grace
+    text: Lordship over people and property belongs rightly only to those in a state of grace; a sinful clergy forfeits its possessions.
+works:
+  - { title: De civili dominio, date: { year: 1376 } }
+  - { title: De veritate sacrae scripturae, date: { year: 1378 } }
+image:
+  file: john-wycliffe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wycliffe_by_Kirby.jpg
+  license: public-domain
+  credit: Thomas Kirkby
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Called himself a follower of Augustine and built his doctrine of the church as the body of the predestined on Augustine's.
+    sources:
+      - John Wycliffe, De ecclesia (1378)

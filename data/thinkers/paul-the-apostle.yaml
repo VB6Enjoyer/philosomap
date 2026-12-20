@@ -2,7 +2,7 @@ id: paul-the-apostle
 name: Paul the Apostle
 native_name: Παῦλος
 alt_names: [Saul of Tarsus, Saint Paul]
-kind: theologian
+kind: religious-leader
 tier: 2
 born: { year: 5, circa: true }
 died: { year: 65, circa: true }
@@ -35,3 +35,16 @@ image:
   source: https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_Barbieri_-_Saint_Paul.jpg
   license: public-domain
   credit: Guercino; Sotheby's London, 08 Juli 2009, lot 28
+relations:
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: Never met Jesus in life, but said he received his gospel from a revelation of the risen Christ, and passes on Jesus's sayings on divorce and the Last Supper.
+    sources:
+      - Paul, Letter to the Galatians 1:11–12; First Letter to the Corinthians 7:10–11 and 11:23–26
+  - type: influenced_by
+    target: abraham
+    confidence: documented
+    note: Made Abraham, who was counted righteous by faith before he was circumcised, the model of justification by faith.
+    sources:
+      - Paul, Letter to the Romans 4; Letter to the Galatians 3

@@ -1,0 +1,39 @@
+id: ambrose
+name: Ambrose of Milan
+alt_names: [Saint Ambrose, Aurelius Ambrosius]
+kind: theologian
+tier: 3
+born: { year: 339, circa: true }
+died: { year: 397 }
+origin: { place: Trier, modern_country: Germany, coordinates: { lat: 49.75, lon: 6.64 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, ethics, politics]
+wikidata: Q43689
+summary: >-
+  A Roman governor acclaimed bishop of Milan in 374 while still unbaptized. He stood up to emperors,
+  making Theodosius do public penance for a massacre, brought Greek theology to the Latin West, and
+  baptized Augustine, whom his preaching had won over.
+key_ideas:
+  - title: The emperor within the church
+    text: The emperor is within the church, not above it; in matters of faith bishops judge emperors.
+works:
+  - { title: De officiis ministrorum, date: { year: 391, circa: true } }
+  - { title: Hexameron }
+image:
+  file: ambrose.jpg
+  source: https://commons.wikimedia.org/wiki/File:AmbroseOfMilan.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: philo-of-alexandria
+    confidence: documented
+    note: Drew so heavily on Philo's commentaries on Genesis that several of his treatises are close paraphrases of them.
+    sources:
+      - Ambrose, De paradiso and De Cain et Abel
+  - type: influenced_by
+    target: plotinus
+    confidence: scholarly
+    note: Borrowed passages from Plotinus's Enneads in his sermons on the soul, which Augustine heard in Milan.
+    sources:
+      - 'Pierre Courcelle, Recherches sur les Confessions de saint Augustin (1950)'

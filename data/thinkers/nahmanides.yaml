@@ -1,0 +1,38 @@
+id: nahmanides
+name: Nahmanides
+native_name: רַמְבַּ"ן
+alt_names: [Moses ben Nahman, Ramban]
+kind: religious-leader
+tier: 3
+born: { year: 1194 }
+died: { year: 1270 }
+origin: { place: Girona, modern_country: Spain, coordinates: { lat: 41.98, lon: 2.82 } }
+eras: [medieval]
+schools: [kabbalah]
+fields: [law, philosophy-of-religion]
+wikidata: Q355455
+summary: >-
+  A rabbi and physician of Girona who defended Judaism against the convert Pablo Christiani at the
+  Disputation of Barcelona in 1263, then left for the Land of Israel. His Torah commentary joins
+  plain sense, rabbinic tradition and kabbalah.
+works:
+  - { title: Commentary on the Torah }
+  - { title: Vikuach (account of the Barcelona Disputation), date: { year: 1263 } }
+image:
+  file: nahmanides.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nahmanides_painting.jpg
+  license: cc-by-sa-3.0
+  credit: Chesdovi
+relations:
+  - type: critiqued
+    target: rashi
+    confidence: documented
+    note: Quotes Rashi throughout his commentary and often disputes his reading of the plain sense.
+    sources:
+      - Nahmanides, Commentary on the Torah
+  - type: critiqued
+    target: maimonides
+    confidence: documented
+    note: Rejected Maimonides's account of the sacrifices as a concession to idolatrous custom, calling it empty words.
+    sources:
+      - Nahmanides, Commentary on Leviticus 1:9

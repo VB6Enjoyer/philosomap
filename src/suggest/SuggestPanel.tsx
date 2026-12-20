@@ -2,6 +2,7 @@ import { useId, useState, type FormEvent, type ReactNode } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { CONFIDENCE_LEVELS, RELATION_TYPES, THINKER_KINDS } from '../data/vocabulary.ts';
 import { SearchBox } from '../explore/SearchBox.tsx';
+import { kindLabel } from '../format/kind.ts';
 import { CONFIDENCE_STYLES } from '../map/theme.ts';
 import type { EntityKind } from '../route.ts';
 import {
@@ -272,7 +273,7 @@ function ThinkerFields({
             >
               {THINKER_KINDS.map((option) => (
                 <option key={option} value={option}>
-                  {option[0]!.toUpperCase() + option.slice(1)}
+                  {kindLabel(option)}
                 </option>
               ))}
             </select>

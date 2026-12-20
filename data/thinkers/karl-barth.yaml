@@ -1,0 +1,39 @@
+id: karl-barth
+name: Karl Barth
+kind: theologian
+tier: 2
+born: { year: 1886 }
+died: { year: 1968 }
+origin: { place: Basel, modern_country: Switzerland, coordinates: { lat: 47.56, lon: 7.59 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, politics]
+wikidata: Q107473
+summary: >-
+  A Swiss Reformed theologian whose commentary on Romans broke with liberal Protestantism after the
+  First World War. He insisted that God is known only by his own revelation in Christ, drafted the
+  Barmen Declaration against the Nazi-controlled church, and wrote the vast Church Dogmatics.
+key_ideas:
+  - title: The Word of God
+    text: God is wholly other and can be known only where he reveals himself; theology begins from revelation, not from human religion or experience.
+works:
+  - { title: The Epistle to the Romans, date: { year: 1919 } }
+  - { title: Barmen Declaration, date: { year: 1934 } }
+  - { title: Church Dogmatics, date: { year: 1932 } }
+image:
+  file: karl-barth.png
+  source: https://commons.wikimedia.org/wiki/File:Karl_Barth_Bundesarchiv_Bild.png
+  license: cc-by-sa-3.0-de
+  credit: Hans Lachmann
+relations:
+  - type: critiqued
+    target: schleiermacher
+    confidence: documented
+    note: Saw in Schleiermacher's theology of religious feeling the root of the liberal theology he rejected, which made theology talk about humanity in a loud voice.
+    sources:
+      - Karl Barth, Protestant Theology in the Nineteenth Century (1947)
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: Named Kierkegaard's "infinite qualitative distinction" between time and eternity as the theme of his revised Romans.
+    sources:
+      - Karl Barth, The Epistle to the Romans, preface to the second edition (1922)

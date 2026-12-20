@@ -1,0 +1,30 @@
+id: al-kirmani
+name: Hamid al-Din al-Kirmani
+native_name: حميد الدين الكرماني
+kind: philosopher
+tier: 4
+born: { year: 996, circa: true }
+died: { year: 1021, circa: true }
+origin: { place: Kerman, modern_country: Iran, coordinates: { lat: 30.28, lon: 57.08 } }
+eras: [medieval]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q5644672
+summary: >-
+  The leading Isma'ili philosopher of the Fatimid age, summoned to Cairo to restore doctrine. His
+  Repose of the Intellect builds Isma'ili cosmology on a hierarchy of ten intellects.
+works:
+  - { title: Rahat al-aql (Repose of the Intellect), date: { year: 1020 } }
+  - { title: "Al-Risala al-wa'iza", date: { year: 1015 } }
+relations:
+  - type: influenced_by
+    target: al-farabi
+    confidence: scholarly
+    note: Took over al-Farabi's scheme of ten intellects emanating from the First.
+    sources:
+      - 'Paul E. Walker, Hamid al-Din al-Kirmani: Ismaili Thought in the Age of al-Hakim (1999)'
+  - type: critiqued
+    target: hamza-ibn-ali
+    confidence: scholarly
+    note: Wrote against the preachers who proclaimed al-Hakim divine, the movement Hamza led.
+    sources:
+      - 'Paul E. Walker, Hamid al-Din al-Kirmani: Ismaili Thought in the Age of al-Hakim (1999)'

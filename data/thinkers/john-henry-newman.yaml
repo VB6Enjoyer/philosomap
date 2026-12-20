@@ -1,0 +1,36 @@
+id: john-henry-newman
+name: John Henry Newman
+alt_names: [Cardinal Newman, Saint John Henry Newman]
+kind: theologian
+tier: 3
+born: { year: 1801 }
+died: { year: 1890 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, epistemology]
+wikidata: Q44490
+summary: >-
+  An Oxford Anglican, leader of the Oxford Movement, who became a Catholic in 1845 and later a
+  cardinal. He wrote on how doctrine develops over time, on the idea of a university, and on how
+  people come to certainty in matters that cannot be strictly proved.
+key_ideas:
+  - title: The development of doctrine
+    text: Christian doctrine grows over time as an idea unfolds its implications, and true developments can be told from corruptions.
+  - title: The illative sense
+    text: Real certitude comes from the convergence of many probabilities judged by a trained mind, not from formal proof alone.
+works:
+  - { title: An Essay on the Development of Christian Doctrine, date: { year: 1845 } }
+  - { title: The Idea of a University, date: { year: 1852 } }
+  - { title: An Essay in Aid of a Grammar of Assent, date: { year: 1870 } }
+image:
+  file: john-henry-newman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cardinal_Newman_Portrait_(cropped).jpg
+  license: public-domain
+  credit: Herbert Rose Barraud
+relations:
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Rejected Locke's rule that assent should be proportioned to evidence, arguing that assent is unconditional even when the reasons for it are only probable.
+    sources:
+      - John Henry Newman, An Essay in Aid of a Grammar of Assent (1870), ch. 6

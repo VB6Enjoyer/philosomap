@@ -1,0 +1,41 @@
+id: meister-eckhart
+name: Meister Eckhart
+alt_names: [Eckhart von Hochheim]
+kind: theologian
+tier: 2
+born: { year: 1260, circa: true }
+died: { year: 1328, circa: true }
+origin: { place: Tambach, modern_country: Germany, coordinates: { lat: 50.79, lon: 10.62 } }
+eras: [medieval]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q76548
+summary: >-
+  A Dominican master at Paris and preacher in German, whose sermons on the birth of God in the soul
+  and on letting go of self founded the Rhineland mystical tradition. Some of his propositions were
+  condemned by the pope shortly after his death.
+key_ideas:
+  - title: The ground of the soul
+    text: In the soul's innermost ground God's ground and the soul's ground are one; there the Word is born in us.
+  - title: Detachment
+    text: One must let go of all images, wants and even of God as a thing, to let God be God in the soul.
+works:
+  - { title: German Sermons }
+  - { title: Commentary on Exodus }
+image:
+  file: meister-eckhart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Meister_Eckhart_base_copie.jpg
+  license: cc-by-sa-4.0
+  credit: Andrea di Bonaiuto
+relations:
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: Quotes "Rabbi Moses" constantly in his Latin works, especially on the divine names and negative theology.
+    sources:
+      - Meister Eckhart, Commentary on Exodus
+  - type: influenced_by
+    target: pseudo-dionysius
+    confidence: scholarly
+    note: Took from Dionysius the way of negation, by which God is known as beyond every name.
+    sources:
+      - 'Bernard McGinn, The Mystical Thought of Meister Eckhart (2001)'

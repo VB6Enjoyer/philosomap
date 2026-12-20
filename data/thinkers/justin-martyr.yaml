@@ -1,0 +1,42 @@
+id: justin-martyr
+name: Justin Martyr
+native_name: Ἰουστῖνος
+alt_names: [Saint Justin, Justin the Philosopher]
+kind: theologian
+tier: 3
+born: { year: 100, circa: true }
+died: { year: 165, circa: true }
+origin:
+  { place: Flavia Neapolis, modern_country: Palestine, coordinates: { lat: 32.22, lon: 35.26 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q185117
+summary: >-
+  A Greek-speaking philosopher from Samaria who, after trying the Stoics, Peripatetics,
+  Pythagoreans and Platonists, became a Christian and taught in Rome in the philosopher's cloak
+  until he was beheaded there. His Apologies defended Christians to the emperors and presented
+  their faith as the true philosophy.
+key_ideas:
+  - title: The seeds of the Word
+    text: The divine Logos sowed seeds of truth in every people; whatever the philosophers said rightly belongs to Christians, and Socrates was a Christian before Christ.
+works:
+  - { title: First Apology, date: { year: 155, circa: true } }
+  - { title: Dialogue with Trypho, date: { year: 160, circa: true } }
+image:
+  file: justin-martyr.jpg
+  source: https://commons.wikimedia.org/wiki/File:Justin_Martyr.jpg
+  license: public-domain
+  credit: André Thévet
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Tells how he was a Platonist, delighting in the contemplation of the Forms, before an old man by the sea led him to the prophets; Platonic ideas of God run through his work.
+    sources:
+      - Justin Martyr, Dialogue with Trypho 2–8
+  - type: critiqued
+    target: simon-magus
+    confidence: documented
+    note: Wrote of Simon, from the village of Gitta in his own Samaria, as a deceiver honoured as a god in Rome.
+    sources:
+      - Justin Martyr, First Apology 26

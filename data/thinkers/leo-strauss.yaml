@@ -1,0 +1,40 @@
+id: leo-strauss
+name: Leo Strauss
+kind: philosopher
+tier: 2
+born: { year: 1899 }
+died: { year: 1973 }
+origin: { place: Kirchhain, modern_country: Germany, coordinates: { lat: 50.82, lon: 8.92 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion, history]
+wikidata: Q77144
+summary: >-
+  A German-Jewish political philosopher who taught at the University of Chicago from 1949. He
+  revived the study of classical political philosophy, argued that some philosophers wrote between
+  the lines to escape persecution, and framed Western thought as a tension between Athens and
+  Jerusalem.
+key_ideas:
+  - title: Writing between the lines
+    text: Under persecution, philosophers wrote exoterically, hiding their true teaching from all but careful readers.
+works:
+  - { title: "Spinoza's Critique of Religion", date: { year: 1930 } }
+  - { title: Persecution and the Art of Writing, date: { year: 1952 } }
+  - { title: Natural Right and History, date: { year: 1953 } }
+image:
+  file: leo-strauss.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leo_Strauss_USA_1939.jpg
+  license: cc-by-sa-4.0
+  credit: Monozigote
+relations:
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: Argued that Spinoza's critique of revelation could not refute it, only reject it.
+    sources:
+      - "Leo Strauss, Spinoza's Critique of Religion (1930)"
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: Read Maimonides as a philosopher who hid his teaching, the key to his theory of esoteric writing.
+    sources:
+      - Leo Strauss, Persecution and the Art of Writing (1952)

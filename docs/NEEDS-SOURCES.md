@@ -150,6 +150,68 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Fanon, whose letters and translations are disputed in detail. Several relations cite a primary
   work without an edition or page. Leads for more: Miskawayh, Sabzavari, Allameh Tabatabai, Mohammed Arkoun, Hassan Hanafi, Fatima Mernissi, Ziya
   Gökalp (his link, Durkheim, is not on the map) and Muhammad Iqbal (who could link to Bergson).
+- **Christian wave (Jesus, apostles, Fathers, popes)**: Jesus, Peter and John rest on scripture,
+  so their dates are circa and the links to Jesus are traditional; the attribution of the Gospel of
+  John and Revelation to John is traditional. Jerome has no birthplace coordinates (Stridon is lost),
+  and the coordinates of Jesus (Nazareth), Justin, Tertullian, Basil and Ambrose were entered by
+  hand. Gregory VII and Pius IX have no relations of their own; Pope Francis has only Milei's
+  critique. Check: Leo XIII's critique of Marx (Rerum novarum does not name him); Basil's share in
+  the Philokalia of Origen (traditional); Athanasius's debt to Irenaeus and Gregory the Great's to
+  Augustine (scholarly); Innocent III's debt to Gregory VII (scholarly). Leads for more: Gregory of
+  Nazianzus, John Chrysostom, Cyril of Alexandria, Maximus the Confessor, John of Damascus, Gregory
+  Palamas, Leo the Great, Paul VI and John XXIII (Second Vatican Council).
+- **Christian wave (medieval to modern)**: Berdyaev's birthplace follows the usual account (Kyiv),
+  not Wikidata (Obukhiv), and its coordinates were entered by hand. Marsilius's portrait is a
+  generic manuscript scholar, and Tillich's and Mir Damad's are busts. Check: Eckhart's debt to
+  Dionysius, Palamas's to Dionysius, Solovyov's to Schelling and Marsilius's critique of Boniface
+  VIII (all scholarly); Ignatius's critique of Erasmus (traditional, from Ribadeneira). Leads for
+  more: Thomas à Kempis, Teresa of Ávila, John of the Cross, Melanchthon, Richard Hooker, John
+  Wesley, Kuyper, Rahner, von Balthasar, Lonergan, Bultmann, Moltmann and Alvin Plantinga.
+- **Islamic wave**: Muhammad has no image by design. Ali, Ja'far al-Sadiq, Abu Hanifa,
+  al-Bukhari, Hasan al-Basri, Wasil, al-Ash'ari, al-Maturidi, Ahmad ibn Hanbal, Junayd, al-Juwayni,
+  Sirhindi, Shah Wali Allah, Ibn Abd al-Wahhab and Maududi have no portrait (Commons offers
+  calligraphy, a mausoleum or modern drawings of unclear origin). Rumi's birthplace follows Franklin
+  Lewis and Wikidata (Vakhsh), not the traditional Balkh; Junayd's (Baghdad, not Nahavand) and
+  al-Hallaj's (Tur, not Wasit) follow the usual biographies, with coordinates entered by hand, as
+  are those of al-Maturidi and Arkoun. Check: Abu Hanifa's study with Ja'far al-Sadiq (contested,
+  and recorded as influence since Abu Hanifa was older); Malik's and al-Bukhari's teachers (traditional);
+  Wasil's break with Hasan and al-Hallaj's with Junayd (traditional stories); al-Ash'ari's critique
+  of Wasil, al-Maturidi's debt to Abu Hanifa, Ibn Abd al-Wahhab's to Ibn Taymiyya, Syed Ahmad
+  Khan's to Shah Wali Allah, Iqbal's to Nietzsche, Qutb's to Maududi, and Arkoun's links to
+  Foucault and al-Shafi'i (all scholarly). Leads for more: Abu Bakr, Umar, al-Tabari, al-Muhasibi,
+  Ibn Rushd's grandfather, Ibn Qayyim al-Jawziyya, al-Shatibi, Said Nursi, Ali Abdel Raziq, Muhammad
+  Asad, Malek Bennabi, Nasr Abu Zayd and Tariq Ramadan.
+- **Jewish wave**: Abraham, Moses and Isaiah rest on scripture; their dates are the floruits the
+  narratives imply, and their historicity is unknown. Abraham, Shammai, Judah ha-Nasi, Anan, Saadia,
+  Ibn Ezra, Gersonides, Crescas, Isaac Luria, Joseph Karo, the Baal Shem Tov and Soloveitchik have
+  no portrait (Commons offers tombs or images of other people). Shammai, Akiva and Judah ha-Nasi
+  have no birthplace coordinates; those of Abraham, Isaiah and Anan were entered by hand, and
+  Saadia's birthplace is given as Faiyum, the district of his village Dilaz. Check: Judah ha-Nasi's
+  debt to Akiva and Shammai's debates with Hillel (traditional); Halevi's debt to al-Ghazali, the
+  Baal Shem Tov's and Rav Kook's to Luria, Heschel's to the Baal Shem Tov and Kaplan's to Dewey (all
+  scholarly). Leads for more: Ezekiel, Jeremiah, Ezra, Yohanan ben Zakkai, Bahya ibn Paquda, Isaac
+  Abravanel, Sabbatai Zevi, Nachman of Breslov, Abraham Geiger, Emil Fackenheim and Yeshayahu
+  Leibowitz.
+- **Smaller traditions wave**: Zoroaster's floruit (c. 1000 BC) is one estimate among many, ranging from
+  1500 to 500 BC, and the Gathas are attributed to him by tradition. Al-Muqtana has no Wikidata ID, no
+  birth year and no birthplace. Valentinus's birthplace, Phrebonis, is placed only in the Nile Delta,
+  and al-Kirmani's coordinates (Kerman) were entered by hand from his nisba. Mani, Valentinus,
+  Marcion, al-Hakim, Hamza, al-Muqtana, al-Kirmani, the Báb and Bahá'u'lláh have no portrait (Commons
+  offers a modern drawing, a modern relief, a coin and a shrine; the Báb and Bahá'u'lláh are left out
+  on purpose). Check: Hamza's debt to Plotinus, al-Kirmani's to al-Farabi and his stand against
+  Hamza's movement, Kamal Jumblatt's to Gandhi and the Báb's to al-Ahsa'i (all scholarly); al-Muqtana's
+  place under Hamza (traditional). Leads for more: Mazdak, Kartir, Elchasai, Basilides, Bardaisan,
+  the Mandaean scriptures, Nasir-i Khusraw, Shoghi Effendi and the Yazidi Sheikh Adi.
+- **Yazidi, Mandaean and Samaritan wave**: Sheikh Hasan, Hammad al-Dabbas and Amram Darah have no
+  Wikidata ID. The Samaritan figures and Dositheus rest on the Samaritan chronicles and the
+  Pseudo-Clementines, both legendary in part; their floruits are estimates. Sheikh Adi's birthplace
+  (Bayt Far) is placed at Baalbek, Simon Magus's (Gitta) only in Samaria, and Lamia Abbas Amara is
+  placed in Baghdad, though Wikidata gives Maysan. Sheikh Adi, Sheikh Hasan, Hammad, Dositheus, Baba
+  Rabba, Amram Darah and Marqah have no portrait. Abdul Jabbar Abdullah and Lamia Abbas Amara have
+  no relations yet. Check: Sheikh Adi's companionship with Abd al-Qadir and Sheikh Hasan's place as
+  his heir (traditional); Drower's debt to Lidzbarski (scholarly); Marqah's descent from Amram Darah
+  (traditional). Leads for more: Yahya Bihram, Rudolf Macuch, Abu al-Hasan al-Suri, Abu al-Fath,
+  Benyamim Tsedaka, Philip Kreyenbroek and the Yazidi Pir and Sheikh lineages.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

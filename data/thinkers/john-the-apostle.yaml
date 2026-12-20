@@ -1,0 +1,37 @@
+id: john-the-apostle
+name: John the Apostle
+native_name: Ἰωάννης
+alt_names: [Saint John, John the Evangelist, John son of Zebedee]
+kind: religious-leader
+tier: 3
+born: { year: 6, circa: true }
+died: { year: 100, circa: true }
+origin: { place: Bethsaida, coordinates: { lat: 32.91, lon: 35.63 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q44015
+summary: >-
+  A Galilean fisherman, son of Zebedee, who was one of the Twelve and by tradition lived on to old
+  age in Ephesus. Christian tradition credits him with the Fourth Gospel, three letters and the book
+  of Revelation, though most modern scholars think they came from a circle of his followers or from
+  other authors.
+key_ideas:
+  - title: The Word made flesh
+    text: In the beginning was the Logos, the Word, which was with God and was God, and became flesh in Jesus.
+  - title: God is love
+    text: Whoever does not love does not know God, for God is love.
+works:
+  - { title: Gospel of John (attributed), date: { year: 95, circa: true } }
+  - { title: Book of Revelation (attributed), date: { year: 95, circa: true } }
+image:
+  file: john-the-apostle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rubens_apostel_johannes_grt.jpg
+  license: public-domain
+  credit: Peter Paul Rubens
+relations:
+  - type: studied_under
+    target: jesus
+    confidence: traditional
+    note: Called with his brother James from their father's boat, he belonged with Peter and James to the inner circle of the disciples.
+    sources:
+      - Gospel of Mark 1:19–20; 9:2

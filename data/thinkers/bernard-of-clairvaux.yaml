@@ -1,0 +1,34 @@
+id: bernard-of-clairvaux
+name: Bernard of Clairvaux
+alt_names: [Saint Bernard]
+kind: theologian
+tier: 3
+born: { year: 1090 }
+died: { year: 1153 }
+origin:
+  { place: Fontaine-lès-Dijon, modern_country: France, coordinates: { lat: 47.34, lon: 5.02 } }
+eras: [medieval]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q188411
+summary: >-
+  Abbot of Clairvaux and the most influential churchman of his century, who spread the Cistercian
+  order across Europe, preached the Second Crusade and wrote on the love of God. He distrusted the
+  new dialectic of the schools and had Abelard condemned.
+key_ideas:
+  - title: The degrees of love
+    text: Love rises from loving oneself for one's own sake to loving God for God's sake, and at last to loving oneself only for God's sake.
+works:
+  - { title: On Loving God, date: { year: 1128, circa: true } }
+  - { title: Sermons on the Song of Songs }
+image:
+  file: bernard-of-clairvaux.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernhard_von_Clairvaux_(Initiale-B).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: abelard
+    confidence: documented
+    note: Charged Abelard with heresy on the Trinity and grace and secured his condemnation at the Council of Sens in 1141.
+    sources:
+      - Bernard of Clairvaux, Letter 190, Against the Errors of Abelard

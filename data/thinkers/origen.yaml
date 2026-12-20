@@ -1,0 +1,51 @@
+id: origen
+name: Origen
+native_name: Ὠριγένης
+alt_names: [Origen of Alexandria, Origenes Adamantius]
+kind: theologian
+tier: 2
+born: { year: 185, circa: true }
+died: { year: 253, circa: true }
+origin: { place: Alexandria, modern_country: Egypt, coordinates: { lat: 31.2, lon: 29.89 } }
+eras: [roman-imperial]
+schools: [alexandrian-school]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q170472
+summary: >-
+  The most learned Christian of his age, who headed the school of Alexandria, then taught in
+  Caesarea, and died after torture in the Decian persecution. He compiled the Hexapla, a six-column
+  Old Testament, wrote the first systematic Christian theology and answered the pagan critic
+  Celsus. Some of his speculations were condemned three centuries after his death.
+key_ideas:
+  - title: The senses of scripture
+    text: Scripture has a body, a soul and a spirit, a literal, a moral and a spiritual sense, and its obscurities are meant to lead the reader beyond the letter.
+  - title: Universal restoration
+    text: Rational beings fell from God by their own choice, and through teaching and correction all may in the end be restored to him.
+works:
+  - { title: Hexapla, date: { year: 245, circa: true } }
+  - { title: De principiis (On First Principles), date: { year: 225, circa: true } }
+  - { title: Contra Celsum, date: { year: 248 } }
+image:
+  file: origen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Origen_(3x4).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: clement-of-alexandria
+    confidence: contested
+    note: Eusebius makes him Clement's pupil and successor at Alexandria; many historians doubt the link, since Origen never names Clement.
+    sources:
+      - Eusebius, Church History 6.6
+  - type: studied_under
+    target: ammonius-saccas
+    confidence: contested
+    note: Porphyry, quoted by Eusebius, says Origen heard Ammonius; whether this is the Christian Origen or a pagan namesake is still debated.
+    sources:
+      - Porphyry, Against the Christians, in Eusebius, Church History 6.19
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Built his account of God, the fall of souls and their return on a Platonic frame, which Celsus and later critics recognized.
+    sources:
+      - Origen, De principiis

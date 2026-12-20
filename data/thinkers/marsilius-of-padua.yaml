@@ -1,0 +1,38 @@
+id: marsilius-of-padua
+name: Marsilius of Padua
+native_name: Marsilio da Padova
+kind: philosopher
+tier: 3
+born: { year: 1275, circa: true }
+died: { year: 1342, circa: true }
+origin: { place: Padua, modern_country: Italy, coordinates: { lat: 45.41, lon: 11.87 } }
+eras: [medieval]
+fields: [politics, law]
+wikidata: Q315357
+summary: >-
+  A physician and rector of the University of Paris whose Defender of the Peace argued that
+  political authority comes from the community of citizens and that the church has no coercive
+  power. Condemned by the pope, he took refuge with Emperor Louis IV.
+key_ideas:
+  - title: The human legislator
+    text: The source of law is the people, or its weightier part; clergy have no power to coerce and the pope no fullness of power.
+works:
+  - { title: Defensor pacis, date: { year: 1324 } }
+image:
+  file: marsilius-of-padua.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marsilio_da_Padova_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: Built his account of the city, its parts and its laws on Aristotle's Politics.
+    sources:
+      - Marsilius of Padua, Defensor pacis (1324), discourse 1
+  - type: critiqued
+    target: boniface-viii
+    confidence: scholarly
+    note: Attacked the papal claim to fullness of power that Boniface had pressed in Unam sanctam.
+    sources:
+      - 'Alan Gewirth, Marsilius of Padua and Medieval Political Philosophy (1951)'
