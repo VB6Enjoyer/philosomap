@@ -160,6 +160,13 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Augustine (scholarly); Innocent III's debt to Gregory VII (scholarly). Leads for more: Gregory of
   Nazianzus, John Chrysostom, Cyril of Alexandria, Maximus the Confessor, John of Damascus, Gregory
   Palamas, Leo the Great, Paul VI and John XXIII (Second Vatican Council).
+- **Christian wave (medieval to modern)**: Berdyaev's birthplace follows the usual account (Kyiv),
+  not Wikidata (Obukhiv), and its coordinates were entered by hand. Marsilius's portrait is a
+  generic manuscript scholar, and Tillich's and Mir Damad's are busts. Check: Eckhart's debt to
+  Dionysius, Palamas's to Dionysius, Solovyov's to Schelling and Marsilius's critique of Boniface
+  VIII (all scholarly); Ignatius's critique of Erasmus (traditional, from Ribadeneira). Leads for
+  more: Thomas à Kempis, Teresa of Ávila, John of the Cross, Melanchthon, Richard Hooker, John
+  Wesley, Kuyper, Rahner, von Balthasar, Lonergan, Bultmann, Moltmann and Alvin Plantinga.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

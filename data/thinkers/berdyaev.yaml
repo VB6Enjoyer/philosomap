@@ -1,0 +1,40 @@
+id: berdyaev
+name: Nikolai Berdyaev
+native_name: Николай Бердяев
+kind: philosopher
+tier: 3
+born: { year: 1874 }
+died: { year: 1948 }
+origin: { place: Kyiv, modern_country: Ukraine, coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q184656
+summary: >-
+  A Russian Marxist turned Christian philosopher, expelled by the Bolsheviks on the "philosophers'
+  ship" in 1922, who settled in Paris. He wrote on freedom as prior to being, on creativity, and on
+  the religious roots of Russian communism.
+key_ideas:
+  - title: The primacy of freedom
+    text: Freedom is not created by God but precedes being; human beings are called to creative acts that continue creation.
+works:
+  - { title: The Meaning of the Creative Act, date: { year: 1916 } }
+  - { title: Dostoevsky, date: { year: 1923 } }
+  - { title: The Origin of Russian Communism, date: { year: 1937 } }
+image:
+  file: berdyaev.jpg
+  source: https://commons.wikimedia.org/wiki/File:NBerdyaev.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: Wrote that Dostoevsky shaped his soul more than any other writer, and devoted a book to his worldview.
+    sources:
+      - Nikolai Berdyaev, Dostoevsky (1923)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Having begun as a Marxist, he came to see communism as a secular religion that denied the person.
+    sources:
+      - Nikolai Berdyaev, The Origin of Russian Communism (1937)

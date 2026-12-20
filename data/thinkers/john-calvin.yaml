@@ -1,0 +1,41 @@
+id: john-calvin
+name: John Calvin
+native_name: Jean Calvin
+kind: theologian
+tier: 2
+born: { year: 1509 }
+died: { year: 1564 }
+origin: { place: Noyon, modern_country: France, coordinates: { lat: 49.58, lon: 3 } }
+eras: [renaissance]
+schools: [reformation]
+fields: [philosophy-of-religion, politics, law]
+wikidata: Q37577
+summary: >-
+  A French humanist lawyer who became the reformer of Geneva, where he organized a church and city
+  that became a model for Reformed Protestants from Scotland to the Netherlands and New England. His
+  Institutes is the most systematic theology of the Reformation.
+key_ideas:
+  - title: Predestination
+    text: God has chosen from eternity whom he will save, not for any merit foreseen in them; assurance rests on his promise, not on works.
+  - title: Knowledge of God and of ourselves
+    text: Nearly all wisdom consists of two parts, knowledge of God and of ourselves, and each leads to the other.
+works:
+  - { title: Institutes of the Christian Religion, date: { year: 1536 } }
+image:
+  file: john-calvin.png
+  source: https://commons.wikimedia.org/wiki/File:John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png
+  license: public-domain
+  credit: Anonymous (France)
+relations:
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: Adopted Luther's teaching of justification by faith alone and called him a distinguished apostle of Christ.
+    sources:
+      - John Calvin, Institutes of the Christian Religion, book 3
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: Quotes Augustine more than any other author, above all on grace and predestination.
+    sources:
+      - John Calvin, Institutes of the Christian Religion, book 3, chs. 21–24

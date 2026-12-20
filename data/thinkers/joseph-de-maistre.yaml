@@ -1,0 +1,40 @@
+id: joseph-de-maistre
+name: Joseph de Maistre
+kind: philosopher
+tier: 3
+born: { year: 1753 }
+died: { year: 1821 }
+origin: { place: Chambéry, modern_country: France, coordinates: { lat: 45.57, lon: 5.92 } }
+eras: [nineteenth-century]
+fields: [politics, philosophy-of-religion]
+wikidata: Q309854
+summary: >-
+  A Savoyard magistrate and diplomat, exiled by the French Revolution, who became the leading
+  counter-revolutionary thinker. He argued that constitutions cannot be made on paper, that order
+  rests on authority, sacrifice and the pope, and that the Revolution was a divine punishment.
+key_ideas:
+  - title: Against written constitutions
+    text: No constitution results from deliberation; the rights of peoples are never written, or only as records of what already existed.
+works:
+  - { title: Considerations on France, date: { year: 1796 } }
+  - { title: Du pape, date: { year: 1819 } }
+  - { title: St Petersburg Dialogues, date: { year: 1821 } }
+  - { title: Examen de la philosophie de Bacon, date: { year: 1836 } }
+image:
+  file: joseph-de-maistre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jmaistre.jpg
+  license: public-domain
+  credit: Carl Christian Vogel von Vogelstein
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: Attacked Rousseau's idea that society arises from a contract and that a people can give itself laws by will.
+    sources:
+      - Joseph de Maistre, Study on Sovereignty (written 1794–1795)
+  - type: critiqued
+    target: francis-bacon
+    confidence: documented
+    note: Wrote a whole book against Bacon, whom he blamed for the materialism of the Enlightenment.
+    sources:
+      - Joseph de Maistre, Examen de la philosophie de Bacon (1836)
