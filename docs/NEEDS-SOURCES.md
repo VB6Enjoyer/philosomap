@@ -42,9 +42,10 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
   the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
   cites it (Mises? Bel?), and his years in the Communist Party.
-- **Douglas Stone**: which one is meant? Wikidata has an American lawyer born 1958 (Q119268895),
-  perhaps the Harvard Negotiation Project author of _Difficult Conversations_, and the Yale physicist
-  A. Douglas Stone (Q69542644), author of _Einstein and the Quantum_.
+- **Douglas Stone** (born 1958; Wikidata Q119268895, very likely him: a lawyer with many library
+  records), of the Harvard Negotiation Project; _Difficult Conversations_ (1999, with Bruce Patton
+  and Sheila Heen), _Thanks for the Feedback_ (2014, with Heen). Leads: Roger Fisher, William Ury and
+  Chris Argyris, whose work his builds on; none is on the map yet.
 
 ## On the map, needing checks
 
