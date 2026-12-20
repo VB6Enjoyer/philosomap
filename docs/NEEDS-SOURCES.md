@@ -45,6 +45,11 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Jakub Bożydar Wiśniewski**, Polish economist of the Austrian school, associated with the Mises
   Institute; no Wikidata item. Leads: his own acknowledgements of Hoppe, Rothbard or Block, with
   dates, birthplace and works.
+- **Bob Ross** (1942–1995, Daytona Beach; Wikidata Q455511), painter and host of _The Joy of
+  Painting_. Held back: no philosopher or critic has yet been found treating his on-air monologues
+  as ethics, aesthetics or epistemology, and the map has no kind for painters. Lead: Kristin
+  Congdon, Doug Blandy and Danny Coeyman, _Happy Clouds, Happy Trees: The Bob Ross Phenomenon_
+  (2014), which reads him through theories of aesthetics and art education.
 
 ## On the map, needing checks
 
@@ -110,7 +115,19 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **LiquidZulu** has no Wikidata item, portrait, dates or birthplace, and his essays carry no
   dates. Leads: his debates (Stephan Kinsella's post on his proposed debate with Dave Smith, June
   2026), his interview with Sheldon Richman at the Libertarian Institute (December 2025) and
-  Kinsella's review of his course (November 2024); Kinsella himself is not on the map yet.
+  Kinsella's review of his course (November 2024).
+- **Intellectual property** (`data/concepts/intellectual-property.yaml`): the works are right, but
+  most passages are cited from memory or from Stephan Kinsella's survey "Classical Liberals,
+  Libertarians, Anarchists and Others on Intellectual Property" (C4SIF, 2015). Check the chapters for
+  Spencer (_Social Statics_, ch. 11), Smith (_Wealth of Nations_, bk. 5, ch. 1, pt. 3), Mill
+  (_Principles_, bk. 5, ch. 10, §4), Friedman (_Capitalism and Freedom_, ch. 8), Rothbard (_Man,
+  Economy, and State_, ch. 10) and Hayek (_The Fatal Conceit_, ch. 2); the year of Proudhon's _Les
+  Majorats littéraires_ (1862 on the first edition, 1863 in his own later citation); and a text of
+  Hoppe's own on IP to replace the 1988 panel remarks. Not recorded yet, for want of a passage:
+  Mises, Bentham, Say, Molinari, Condorcet (not on the map), Walter Block, Gary North, Sowell,
+  David Friedman and Milei. Kinsella's survey lists many more.
+- **Andrew Galambos** and **David K. Levine** have no portrait. Galambos's Free Enterprise
+  Institute students (Harry Browne, Jay Snelson, Alvin Lowi) are not on the map.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
