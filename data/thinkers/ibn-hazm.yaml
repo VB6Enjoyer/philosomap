@@ -1,0 +1,30 @@
+id: ibn-hazm
+name: Ibn Hazm
+native_name: ابن حزم
+kind: theologian
+tier: 3
+born: { year: 994 }
+died: { year: 1064 }
+origin: { place: Córdoba, modern_country: Spain, coordinates: { lat: 37.89, lon: -4.78 } }
+eras: [medieval]
+fields: [law, philosophy-of-religion, ethics, literature]
+wikidata: Q317787
+summary: >-
+  A vizier of Córdoba turned scholar, the main thinker of the literalist Zahiri school of law, who
+  wrote a history of religions and sects and The Ring of the Dove, a treatise on love. He rejected
+  analogy in law and attacked the theologians of every school.
+works:
+  - { title: Tawq al-hamama (The Ring of the Dove), date: { year: 1022 } }
+  - { title: Kitab al-fisal fi al-milal }
+image:
+  file: ibn-hazm.jpg
+  source: https://commons.wikimedia.org/wiki/File:Statue_of_Ab%C3%A9n_H%C3%A1zam_(Ibn_Hazm)_in_C%C3%B3rdoba,_2021.jpg
+  license: cc-by-sa-4.0
+  credit: Xosema
+relations:
+  - type: critiqued
+    target: al-ashari
+    confidence: documented
+    note: Attacked the Ash'aris at length in his history of sects, above all on the divine attributes and faith.
+    sources:
+      - Ibn Hazm, Kitab al-fisal fi al-milal wa-l-ahwa wa-l-nihal

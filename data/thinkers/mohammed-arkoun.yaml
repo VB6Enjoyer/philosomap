@@ -1,0 +1,38 @@
+id: mohammed-arkoun
+name: Mohammed Arkoun
+kind: philosopher
+tier: 4
+born: { year: 1928 }
+died: { year: 2010 }
+origin: { place: Taourirt Mimoun, modern_country: Algeria, coordinates: { lat: 36.57, lon: 4.19 } }
+eras: [contemporary]
+fields: [history, philosophy-of-religion]
+wikidata: Q2738498
+summary: >-
+  An Algerian-born historian of Islamic thought at the Sorbonne who called for a critique of Islamic
+  reason, applying the human sciences to the Qur'an and the tradition to recover what orthodoxy had
+  made "unthinkable".
+key_ideas:
+  - title: The unthinkable
+    text: Every orthodoxy fixes what can be thought; critique must reopen the questions that the closing of the canon set aside.
+works:
+  - { title: Pour une critique de la raison islamique, date: { year: 1984 } }
+  - { title: Rethinking Islam, date: { year: 1994 } }
+image:
+  file: mohammed-arkoun.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mohammad_Arkoun_in_Paris,_2008.jpg
+  license: cc-by-sa-3.0
+  credit: a member of his family
+relations:
+  - type: influenced_by
+    target: foucault
+    confidence: scholarly
+    note: Applied Foucault's archaeology of knowledge to the formation of Islamic orthodoxy.
+    sources:
+      - 'Ursula Günther, Mohammed Arkoun (2004)'
+  - type: critiqued
+    target: al-shafii
+    confidence: scholarly
+    note: Saw al-Shafi'i's legal theory as a decisive step in closing the canon and limiting free reasoning.
+    sources:
+      - Mohammed Arkoun, Rethinking Islam (1994)

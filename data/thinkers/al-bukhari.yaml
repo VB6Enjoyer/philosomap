@@ -1,0 +1,24 @@
+id: al-bukhari
+name: Muhammad al-Bukhari
+native_name: محمد بن إسماعيل البخاري
+kind: theologian
+tier: 3
+born: { year: 810 }
+died: { year: 870 }
+origin: { place: Bukhara, modern_country: Uzbekistan, coordinates: { lat: 39.77, lon: 64.43 } }
+eras: [medieval]
+fields: [law, history]
+wikidata: Q241026
+summary: >-
+  A collector of hadith who travelled across the Muslim world and sifted hundreds of thousands of
+  reports by the reliability of their chains of transmitters. His Sahih is held by Sunnis as the
+  most authentic book after the Qur'an.
+works:
+  - { title: Sahih al-Bukhari, date: { year: 846, circa: true } }
+relations:
+  - type: studied_under
+    target: ahmad-ibn-hanbal
+    confidence: traditional
+    note: Heard hadith from Ahmad ibn Hanbal on his visits to Baghdad.
+    sources:
+      - 'Jonathan Brown, The Canonization of al-Bukhari and Muslim (2007)'

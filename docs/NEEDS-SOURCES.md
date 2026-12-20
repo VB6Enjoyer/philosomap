@@ -167,6 +167,20 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   VIII (all scholarly); Ignatius's critique of Erasmus (traditional, from Ribadeneira). Leads for
   more: Thomas à Kempis, Teresa of Ávila, John of the Cross, Melanchthon, Richard Hooker, John
   Wesley, Kuyper, Rahner, von Balthasar, Lonergan, Bultmann, Moltmann and Alvin Plantinga.
+- **Islamic wave**: Muhammad has no image by design. Ali, Ja'far al-Sadiq, Abu Hanifa,
+  al-Bukhari, Hasan al-Basri, Wasil, al-Ash'ari, al-Maturidi, Ahmad ibn Hanbal, Junayd, al-Juwayni,
+  Sirhindi, Shah Wali Allah, Ibn Abd al-Wahhab and Maududi have no portrait (Commons offers
+  calligraphy, a mausoleum or modern drawings of unclear origin). Rumi's birthplace follows Franklin
+  Lewis and Wikidata (Vakhsh), not the traditional Balkh; Junayd's (Baghdad, not Nahavand) and
+  al-Hallaj's (Tur, not Wasit) follow the usual biographies, with coordinates entered by hand, as
+  are those of al-Maturidi and Arkoun. Check: Abu Hanifa's study with Ja'far al-Sadiq (contested,
+  and recorded as influence since Abu Hanifa was older); Malik's and al-Bukhari's teachers (traditional);
+  Wasil's break with Hasan and al-Hallaj's with Junayd (traditional stories); al-Ash'ari's critique
+  of Wasil, al-Maturidi's debt to Abu Hanifa, Ibn Abd al-Wahhab's to Ibn Taymiyya, Syed Ahmad
+  Khan's to Shah Wali Allah, Iqbal's to Nietzsche, Qutb's to Maududi, and Arkoun's links to
+  Foucault and al-Shafi'i (all scholarly). Leads for more: Abu Bakr, Umar, al-Tabari, al-Muhasibi,
+  Ibn Rushd's grandfather, Ibn Qayyim al-Jawziyya, al-Shatibi, Said Nursi, Ali Abdel Raziq, Muhammad
+  Asad, Malek Bennabi, Nasr Abu Zayd and Tariq Ramadan.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
