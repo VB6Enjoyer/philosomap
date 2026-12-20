@@ -1,0 +1,39 @@
+id: mackie
+name: J. L. Mackie
+alt_names: [John Leslie Mackie]
+kind: philosopher
+tier: 3
+born: { year: 1917 }
+died: { year: 1981 }
+origin: { place: Sydney, modern_country: Australia, coordinates: { lat: -33.87, lon: 151.21 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, metaphysics, philosophy-of-religion]
+wikidata: Q713642
+summary: >-
+  An Australian philosopher who taught at Otago and Sydney before moving to Oxford. He is best known
+  for his error theory of ethics, which holds that moral judgements claim an objective authority that
+  nothing in the world has, and for a sustained case against theism.
+key_ideas:
+  - title: Error theory
+    text: Moral judgements purport to state objective facts with built-in authority, but there are no such facts, so all of them are false; morality is something we invent.
+  - title: The argument from queerness
+    text: Objective values would be entities of a very strange sort, unlike anything else in the universe, known by a faculty unlike any other.
+works:
+  - { title: 'Ethics: Inventing Right and Wrong', date: { year: 1977 } }
+  - { title: "Hume's Moral Theory", date: { year: 1980 } }
+  - { title: The Miracle of Theism, date: { year: 1982 } }
+relations:
+  - type: studied_under
+    target: john-anderson
+    confidence: documented
+    note: Studied at Sydney under Anderson, whose realism and hostility to moral and religious dogma he shared.
+    sources:
+      - 'Andrew Irvine, "John Anderson", Stanford Encyclopedia of Philosophy'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: Took from Hume the view that moral qualities are projected onto the world by our feelings rather than found in it.
+    sources:
+      - J. L. Mackie, Hume's Moral Theory (1980)
+      - 'J. L. Mackie, Ethics: Inventing Right and Wrong (1977), ch. 1'

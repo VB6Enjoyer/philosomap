@@ -1,0 +1,37 @@
+id: chalmers
+name: David Chalmers
+kind: philosopher
+tier: 3
+born: { year: 1966 }
+origin: { place: Sydney, modern_country: Australia, coordinates: { lat: -33.87, lon: 151.21 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, metaphysics]
+wikidata: Q366123
+summary: >-
+  An Australian philosopher and cognitive scientist at New York University who named the hard
+  problem of consciousness: why physical processes in the brain are accompanied by experience at
+  all. He argues that consciousness cannot be explained by physics alone, and with Andy Clark
+  proposed that the mind can extend beyond the skull into tools.
+key_ideas:
+  - title: The hard problem
+    text: Explaining what the brain does, its functions and behaviour, leaves open why any of it is felt; that question is the hard problem of consciousness.
+  - title: Zombies
+    text: A being physically just like us but with no experience is conceivable, and so possible, which shows that consciousness is something over and above the physical.
+  - title: The extended mind
+    text: When a notebook or a phone plays the role memory plays, it is part of the mind.
+works:
+  - { title: The Conscious Mind, date: { year: 1996 } }
+  - { title: 'Reality+: Virtual Worlds and the Problems of Philosophy', date: { year: 2022 } }
+image:
+  file: chalmers.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_chalmers.jpg
+  license: cc-by-sa-4.0
+  credit: DannyGolcman
+relations:
+  - type: collaborated
+    target: frank-jackson
+    confidence: documented
+    note: Wrote with Jackson a defence of conceptual analysis as the basis of reductive explanation.
+    sources:
+      - 'David Chalmers and Frank Jackson, "Conceptual Analysis and Reductive Explanation", Philosophical Review 110 (2001)'
