@@ -135,6 +135,13 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Anderson (same source), and Sylvan's critique of Passmore. Held back for want of a link to anyone
   on the map: Arthur Prior, whose tense logic builds on Diodorus Cronus (not on the map), and
   Epeli Hau'ofa ("Our Sea of Islands", 1993).
+- **Africa wave**: Zera Yacob, Walda Heywat, Amo, Kagame, Hountondji, Wiredu and Oruka have no
+  portrait; Walda Heywat has no birthplace. Check: the Nkrumah–Nyerere debate, cited to a _Journal of
+  Modern African Studies_ article whose author and year are not recorded; Wiredu's debt to Dewey
+  (cited to the IEP); Oruka's critique of Tempels (cited to the introduction of _Sage Philosophy_);
+  Hountondji's thesis on Husserl (cited to _The Struggle for Meaning_). Leads for more: Cheikh Anta
+  Diop, Sophie Oluwole, Mogobe Ramose and ubuntu, John Mbiti, Oyèrónkẹ́ Oyěwùmí, Souleymane Bachir
+  Diagne, Valentin-Yves Mudimbe, Marcus Garvey (Nkrumah's acknowledged inspiration).
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

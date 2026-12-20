@@ -1,0 +1,45 @@
+id: hountondji
+name: Paulin Hountondji
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+died: { year: 2024 }
+origin: { place: Abidjan, modern_country: Ivory Coast, coordinates: { lat: 5.34, lon: -4.03 } }
+eras: [contemporary]
+fields: [epistemology, philosophy-of-science, politics]
+wikidata: Q712288
+summary: >-
+  A Beninese philosopher, trained at the École normale supérieure and in Husserl's phenomenology,
+  who taught at the National University of Benin. His critique of ethnophilosophy argued that
+  African philosophy is not a collective worldview to be reconstructed by outsiders but the written,
+  critical work of African philosophers.
+key_ideas:
+  - title: Against ethnophilosophy
+    text: Attributing a unanimous, unwritten philosophy to a whole people confuses a worldview with philosophy, which is a body of individual, argued and contestable texts.
+  - title: Extraversion
+    text: Knowledge produced in Africa is oriented towards the questions and markets of the North; African science must become self-reliant.
+works:
+  - { title: 'African Philosophy: Myth and Reality', date: { year: 1983 } }
+  - {
+      title: 'The Struggle for Meaning: Reflections on Philosophy, Culture, and Democracy in Africa',
+      date: { year: 2002 },
+    }
+relations:
+  - type: critiqued
+    target: tempels
+    confidence: documented
+    note: Named Bantu Philosophy the founding work of ethnophilosophy, a European's account of what Africans supposedly think, written for Europeans.
+    sources:
+      - 'Paulin Hountondji, African Philosophy: Myth and Reality (1983)'
+  - type: critiqued
+    target: alexis-kagame
+    confidence: documented
+    note: Argued that Kagame, though African, repeated Tempels's error of reading a collective philosophy into a people's language.
+    sources:
+      - 'Paulin Hountondji, African Philosophy: Myth and Reality (1983)'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: Wrote his doctoral thesis on Husserl and kept Husserl's ideal of philosophy as rigorous science.
+    sources:
+      - 'Paulin Hountondji, The Struggle for Meaning (2002)'
