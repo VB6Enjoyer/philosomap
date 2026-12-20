@@ -1,0 +1,52 @@
+id: de-jasay
+name: Anthony de Jasay
+native_name: Jászay Antal
+kind: philosopher
+tier: 3
+born: { year: 1925 }
+died: { year: 2019 }
+origin: { place: Aba, modern_country: Hungary, coordinates: { lat: 47.03, lon: 18.52 } }
+eras: [contemporary]
+fields: [politics, economics, ethics]
+wikidata: Q574202
+summary: >-
+  A Hungarian-born economist who fled after the communist takeover, studied and taught at Oxford, and
+  worked as a banker in Paris before writing political philosophy from Normandy. He argued that the
+  state is a self-interested actor and that social order can rest on voluntary conventions.
+key_ideas:
+  - title: The state as an actor
+    text: The state is not a neutral referee but an agent with its own ends, which buys consent by redistributing and so grows without limit.
+  - title: The free-rider argument fails
+    text: The claim that public goods require coercion assumes what it should prove; people often cooperate voluntarily, and the state creates the dilemmas it claims to solve.
+  - title: The presumption of liberty
+    text: What is not shown to harm others is permitted; the burden of proof lies on whoever would forbid it.
+works:
+  - { title: The State, date: { year: 1985 } }
+  - { title: 'Social Contract, Free Ride', date: { year: 1989 } }
+  - { title: 'Choice, Contract, Consent', date: { year: 1991 } }
+  - { title: Against Politics, date: { year: 1997 } }
+  - { title: Justice and Its Surroundings, date: { year: 2002 } }
+image:
+  file: de-jasay.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anthony-De-Jasay.jpg
+  license: cc-by-sa-3.0
+  credit: FDV
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: Rejects the Hobbesian argument that without a sovereign people cannot escape the prisoner's dilemma of mutual distrust.
+    sources:
+      - Anthony de Jasay, Social Contract, Free Ride (1989)
+  - type: critiqued
+    target: james-buchanan
+    confidence: documented
+    note: Argues that Buchanan's constitutional contract cannot bind the state it creates, so it justifies coercion it cannot limit.
+    sources:
+      - Anthony de Jasay, Social Contract, Free Ride (1989)
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: Criticizes Rawls's justice as fairness for turning a theory of justice into a licence for redistribution.
+    sources:
+      - Anthony de Jasay, Justice and Its Surroundings (2002)

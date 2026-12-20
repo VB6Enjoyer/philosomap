@@ -1,0 +1,61 @@
+id: alberdi
+name: Juan Bautista Alberdi
+kind: philosopher
+tier: 2
+born: { year: 1810 }
+died: { year: 1884 }
+origin:
+  {
+    place: San Miguel de Tucumán,
+    modern_country: Argentina,
+    coordinates: { lat: -26.82, lon: -65.22 },
+  }
+eras: [nineteenth-century]
+schools: [generation-of-37]
+fields: [politics, law, economics]
+wikidata: Q722738
+summary: >-
+  A Tucumán-born lawyer of the Generation of '37 who spent most of his life in exile, in Montevideo,
+  Chile and Europe. His Bases, written after Rosas's fall, served as the blueprint for Argentina's
+  Constitution of 1853, and his later works defended free trade, immigration and limited government,
+  and condemned war as a crime.
+key_ideas:
+  - title: To govern is to populate
+    text: A desert country becomes civilized by attracting immigrants, capital and railways, and its constitution should be written to invite them.
+  - title: Civil liberty before political liberty
+    text: The constitution's first task is to guarantee property, work, trade and movement to natives and foreigners alike; the state that leaves them alone does the most for wealth.
+  - title: The crime of war
+    text: Wars between nations are crimes committed by governments, to be judged by the same moral law that condemns murder between individuals.
+works:
+  - { title: Fragmento preliminar al estudio del derecho, date: { year: 1837 } }
+  - {
+      title: Bases y puntos de partida para la organización política de la República Argentina,
+      date: { year: 1852 },
+    }
+  - { title: Sistema económico y rentístico de la Confederación Argentina, date: { year: 1854 } }
+  - { title: El crimen de la guerra, date: { year: 1870 } }
+image:
+  file: alberdi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juan_Bautista_Alberdi-restored_(cropped).jpg
+  license: public-domain
+  credit: William George Helsby (1828-1891) [ 1 ]; Museo Histórico Nacional
+relations:
+  - type: collaborated
+    target: echeverria
+    confidence: documented
+    note: Took part with Echeverría in the Salón Literario of 1837 and the secret Asociación de Mayo founded the next year.
+    sources:
+      - Nicolas Shumway, The Invention of Argentina (1991)
+  - type: debated
+    target: sarmiento
+    confidence: documented
+    note: Their quarrel over how to organize the country after Rosas produced Alberdi's Quillota letters and Sarmiento's reply, The Hundred and One.
+    sources:
+      - Juan Bautista Alberdi, Cartas quillotanas (1853)
+      - Domingo Faustino Sarmiento, Las ciento y una (1853)
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: Grounds his reading of the constitution's economic clauses in Adam Smith's case for free industry and trade.
+    sources:
+      - Juan Bautista Alberdi, Sistema económico y rentístico de la Confederación Argentina (1854)

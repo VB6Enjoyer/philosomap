@@ -14,6 +14,7 @@ export const THINKER_KINDS = [
   'economist',
   'writer',
   'psychologist',
+  'sociologist',
   'theologian',
   'statesman',
 ] as const;

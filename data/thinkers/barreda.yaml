@@ -1,0 +1,35 @@
+id: barreda
+name: Gabino Barreda
+kind: philosopher
+tier: 4
+born: { year: 1818 }
+died: { year: 1881 }
+origin: { place: Puebla, modern_country: Mexico, coordinates: { lat: 19.05, lon: -98.22 } }
+eras: [nineteenth-century]
+schools: [positivist]
+fields: [politics, philosophy-of-science]
+wikidata: Q944538
+summary: >-
+  A Puebla physician who heard Comte lecture while studying medicine in Paris and brought
+  positivism to Mexico. After the liberal victory over Maximilian he gave a civic oration reading
+  Mexican history as Comte's law of three stages, and under Juárez founded the National Preparatory
+  School, whose scientific curriculum trained the country's governing class for decades.
+key_ideas:
+  - title: Mexican history as three stages
+    text: The struggle of Church, liberals and empire was the passage from theological and metaphysical rule to a positive, scientific order.
+  - title: Liberty, order and progress
+    text: A common scientific education would give citizens shared beliefs and end the civil wars.
+works:
+  - { title: Oración cívica, date: { year: 1867 } }
+image:
+  file: barreda.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabino_Barreda.jpg
+  license: public-domain
+  credit: BetoCG; Archivo general de la nación.
+relations:
+  - type: studied_under
+    target: comte
+    confidence: documented
+    note: Attended Comte's course in Paris around 1849 and returned to Mexico as his disciple.
+    sources:
+      - Leopoldo Zea, El positivismo en México (1943)

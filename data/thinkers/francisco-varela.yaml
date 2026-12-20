@@ -1,0 +1,53 @@
+id: francisco-varela
+name: Francisco Varela
+kind: scientist
+tier: 3
+born: { year: 1946 }
+died: { year: 2001 }
+origin: { place: Talcahuano, modern_country: Chile, coordinates: { lat: -36.71, lon: -73.11 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, epistemology, philosophy-of-science]
+wikidata: Q923582
+summary: >-
+  A Chilean biologist, Maturana's student and co-author, who left Chile after the 1973 coup and
+  worked mainly in Paris as a neuroscientist. He argued that cognition is embodied action, joined
+  first-person phenomenology and Buddhist meditation to brain science, and helped start the Mind and
+  Life dialogues between scientists and the Dalai Lama.
+key_ideas:
+  - title: Enaction
+    text: Cognition is not the inner mirroring of a ready-made world but a world brought forth by the history of a living body's actions.
+  - title: Neurophenomenology
+    text: Careful first-person reports of experience and third-person brain science should be joined, each constraining the other.
+  - title: Groundlessness
+    text: Neither mind nor world provides a fixed foundation; recognizing this, as Buddhist thought does, need not lead to nihilism.
+works:
+  - { title: Principles of Biological Autonomy, date: { year: 1979 } }
+  - { title: The Embodied Mind, date: { year: 1991 } }
+  - {
+      title: 'Neurophenomenology: A Methodological Remedy for the Hard Problem',
+      date: { year: 1996 },
+    }
+image:
+  file: francisco-varela.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francisco_Varela_(cropped).jpg
+  license: cc-by-2.0
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: maturana
+    confidence: documented
+    note: Studied biology under Maturana in Santiago before doctoral work at Harvard, and returned to work with him.
+    sources:
+      - Humberto Maturana and Francisco Varela, Autopoiesis and Cognition (1980), introduction
+  - type: influenced_by
+    target: nagarjuna
+    confidence: documented
+    note: Draws on Nāgārjuna's Middle Way for the idea that neither mind nor world has independent existence.
+    sources:
+      - Francisco Varela, Evan Thompson and Eleanor Rosch, The Embodied Mind (1991)
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: Takes Husserl's method of describing experience as the basis of neurophenomenology, while criticizing its neglect of the body.
+    sources:
+      - Francisco Varela, Neurophenomenology, a methodological remedy for the hard problem (1996)

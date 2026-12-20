@@ -1,0 +1,44 @@
+id: vasconcelos
+name: José Vasconcelos
+kind: philosopher
+tier: 3
+born: { year: 1882 }
+died: { year: 1959 }
+origin: { place: Oaxaca, modern_country: Mexico, coordinates: { lat: 17.06, lon: -96.73 } }
+eras: [contemporary]
+schools: [ateneo-de-la-juventud]
+fields: [metaphysics, aesthetics, politics]
+wikidata: Q1091141
+summary: >-
+  A lawyer of the Ateneo de la Juventud who, as rector of the National University and then Mexico's
+  first Secretary of Public Education, ran a vast literacy campaign, printed the classics for the
+  public and commissioned the muralists. He lost the presidential election of 1929, which he called
+  fraudulent, and in later life turned to a conservative Catholicism.
+key_ideas:
+  - title: The cosmic race
+    text: The mixing of all races in Latin America will produce a fifth, universal race, the bearer of a new civilization of love and beauty.
+  - title: Aesthetic monism
+    text: Reality is energy rising through rhythm and emotion toward spirit, and beauty, not logic, reveals its unity.
+works:
+  - { title: 'Pitágoras: una teoría del ritmo', date: { year: 1916 } }
+  - { title: La raza cósmica, date: { year: 1925 } }
+  - { title: Estética, date: { year: 1935 } }
+  - { title: Ulises criollo, date: { year: 1935 } }
+image:
+  file: vasconcelos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jose_vasconcelos.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: Wrote a book on Pythagoras, taking the idea of rhythm and number in the cosmos as the seed of his aesthetic philosophy.
+    sources:
+      - José Vasconcelos, Pitágoras, una teoría del ritmo (1916)
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: Shared the Ateneo's enthusiasm for Bergson, whose idea of a creative vital energy runs through his metaphysics.
+    sources:
+      - Patrick Romanell, Making of the Mexican Mind (1952)

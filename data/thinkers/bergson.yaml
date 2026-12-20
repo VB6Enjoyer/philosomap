@@ -1,0 +1,47 @@
+id: bergson
+name: Henri Bergson
+kind: philosopher
+tier: 2
+born: { year: 1859 }
+died: { year: 1941 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [metaphysics, philosophy-of-mind, philosophy-of-religion, ethics]
+wikidata: Q42156
+summary: >-
+  A Paris philosopher whose lectures at the Collège de France drew crowds and whose works, awarded
+  the Nobel Prize in Literature in 1927, made him the most famous philosopher of his day. Against
+  positivism and mechanism he defended lived time, freedom and intuition, and in Latin America his
+  books gave a generation its way out of positivism.
+key_ideas:
+  - title: Duration
+    text: Lived time is a flowing whole in which each moment carries the past, which the intellect falsifies by cutting it into points laid out like space.
+  - title: Intuition and intellect
+    text: The intellect is a tool for acting on matter; intuition places us inside life and change, where metaphysics belongs.
+  - title: The vital impulse
+    text: Evolution is the creative push of life through matter, not the mere sorting of chance variations.
+  - title: Closed and open morality
+    text: Closed societies bind their members by pressure and habit; the open morality of saints and mystics reaches out to all humanity.
+works:
+  - { title: Essai sur les données immédiates de la conscience, date: { year: 1889 } }
+  - { title: Matière et mémoire, date: { year: 1896 } }
+  - { title: L'évolution créatrice, date: { year: 1907 } }
+  - { title: Les deux sources de la morale et de la religion, date: { year: 1932 } }
+image:
+  file: bergson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg
+  license: public-domain
+  credit: Henri Manuel
+relations:
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: Began as a follower of Spencer but criticized his evolutionism for reconstructing evolution out of pieces of the already evolved.
+    sources:
+      - Henri Bergson, Creative Evolution (1907), ch. 4
+  - type: critiqued
+    target: zeno-of-elea
+    confidence: documented
+    note: Answers Zeno's paradoxes of motion by arguing that they treat indivisible movement as if it were the space it covers.
+    sources:
+      - Henri Bergson, Creative Evolution (1907), ch. 4

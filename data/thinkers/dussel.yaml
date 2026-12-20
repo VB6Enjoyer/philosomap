@@ -1,0 +1,68 @@
+id: dussel
+name: Enrique Dussel
+kind: philosopher
+tier: 2
+born: { year: 1934 }
+died: { year: 2023 }
+origin:
+  { place: 'La Paz, Mendoza', modern_country: Argentina, coordinates: { lat: -33.47, lon: -67.55 } }
+eras: [contemporary]
+schools: [philosophy-of-liberation]
+fields: [ethics, politics, history, philosophy-of-religion]
+wikidata: Q473518
+summary: >-
+  An Argentine philosopher and historian of the Church who, after studies in Spain, France and two
+  years as a carpenter in Nazareth, became a founder of the philosophy of liberation. His house was
+  bombed in 1973 and he went into exile in Mexico, where he wrote an ethics and a politics of
+  liberation and commentaries on Marx's manuscripts.
+key_ideas:
+  - title: The exteriority of the Other
+    text: Ethics begins not from the totality of a system but from the poor, the colonized and the excluded who stand outside it and call for justice.
+  - title: Modernity began in 1492
+    text: Modern Europe defined itself by conquering America, and the myth of modernity hides the violence done to its victims.
+  - title: Transmodernity
+    text: A future beyond modernity will be built from the cultures that modernity excluded, in dialogue rather than under one centre.
+works:
+  - { title: Para una ética de la liberación latinoamericana, date: { year: 1973 } }
+  - { title: Filosofía de la liberación, date: { year: 1977 } }
+  - { title: '1492: el encubrimiento del otro', date: { year: 1992 } }
+  - {
+      title: Ética de la liberación en la edad de la globalización y de la exclusión,
+      date: { year: 1998 },
+    }
+image:
+  file: dussel.jpg
+  source: https://commons.wikimedia.org/wiki/File:EnriqueDussel.jpg
+  license: public-domain
+  credit: Ralg23
+relations:
+  - type: influenced_by
+    target: levinas
+    confidence: documented
+    note: Took Levinas's idea of the face of the Other, beyond the totality, as the starting point of his ethics, while extending it from the individual to oppressed peoples.
+    sources:
+      - Enrique Dussel, Filosofía de la liberación (1977)
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Wrote a commentary on the Grundrisse and later volumes on Marx's drafts of Capital, reading Marx as a critic of capital from the standpoint of living labour.
+    sources:
+      - Enrique Dussel, La producción teórica de Marx, un comentario a los Grundrisse (1985)
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: Takes Hegel's philosophy of history, in which Europe is the end of history and America has no history of its own, as the clearest statement of Eurocentrism.
+    sources:
+      - Enrique Dussel, 1492, el encubrimiento del otro (1992)
+  - type: influenced_by
+    target: las-casas
+    confidence: documented
+    note: Treats Las Casas as the first critic of modernity, who judged the conquest from the standpoint of its victims.
+    sources:
+      - Enrique Dussel, 1492, el encubrimiento del otro (1992)
+  - type: influenced_by
+    target: kusch
+    confidence: scholarly
+    note: Drew on Kusch's thought of the American people in the early Argentine phase of the philosophy of liberation.
+    sources:
+      - Eduardo Mendieta, introduction to Enrique Dussel, Beyond Philosophy (2003)

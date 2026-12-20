@@ -1,0 +1,44 @@
+id: gaos
+name: José Gaos
+kind: philosopher
+tier: 3
+born: { year: 1900 }
+died: { year: 1969 }
+origin: { place: Gijón, modern_country: Spain, coordinates: { lat: 43.53, lon: -5.68 } }
+eras: [contemporary]
+fields: [metaphysics, history]
+wikidata: Q3774796
+summary: >-
+  A disciple of Ortega and rector of the University of Madrid during the Civil War, who went into
+  exile in Mexico in 1938 and called himself not a refugee but transplanted. Teaching at the
+  National University and El Colegio de México, he translated Heidegger and Husserl into Spanish and
+  trained a generation to study the history of ideas in Spanish America as philosophy in its own
+  right.
+key_ideas:
+  - title: Philosophy as personal confession
+    text: Every philosophy expresses the life of the one who makes it, so the history of philosophy is a history of persons.
+  - title: Hispanic thought counts as philosophy
+    text: The essays and political writings of Spain and Spanish America belong in the history of philosophy even when they are not systems.
+works:
+  - { title: Pensamiento de lengua española, date: { year: 1945 } }
+  - { title: Confesiones profesionales, date: { year: 1958 } }
+  - { title: Introducción a El ser y el tiempo de Martin Heidegger, date: { year: 1951 } }
+relations:
+  - type: studied_under
+    target: ortega-y-gasset
+    confidence: documented
+    note: Studied under Ortega in Madrid and remained his disciple, though he later turned away from Ortega's system.
+    sources:
+      - José Gaos, Confesiones profesionales (1958)
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Made the first Spanish translation of Being and Time and taught it in Mexico for years.
+    sources:
+      - José Gaos, Confesiones profesionales (1958)
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: Translated Husserl's Logical Investigations with Manuel García Morente and introduced phenomenology to Spanish readers.
+    sources:
+      - José Gaos, Confesiones profesionales (1958)

@@ -1,0 +1,52 @@
+id: pannekoek
+name: Anton Pannekoek
+native_name: Antonie Pannekoek
+kind: scientist
+tier: 3
+born: { year: 1873 }
+died: { year: 1960 }
+origin: { place: Vaassen, modern_country: Netherlands, coordinates: { lat: 52.29, lon: 5.97 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-science, natural-philosophy]
+wikidata: Q347930
+summary: >-
+  A Dutch astronomer, founder of the astronomical institute in Amsterdam, who was also a leading
+  theorist of the Marxist left. He broke with the Bolsheviks over party dictatorship and became the
+  main voice of council communism, which held that workers must govern production themselves.
+key_ideas:
+  - title: Workers' councils
+    text: Workers should run production directly through councils of delegates they can recall, not through parties or unions that act in their name.
+  - title: Against party rule
+    text: A revolution led by a party produces a new ruling class of officials; emancipation must be the work of the workers themselves.
+  - title: Marx and Darwin
+    text: Darwinism explains the evolution of species and Marxism the evolution of society; neither licenses applying the struggle for existence to human society.
+works:
+  - { title: Marxism and Darwinism, date: { year: 1909 } }
+  - { title: Lenin as Philosopher, date: { year: 1938 } }
+  - { title: Workers' Councils, date: { year: 1946 } }
+  - { title: A History of Astronomy, date: { year: 1951 } }
+image:
+  file: pannekoek.jpg
+  source: https://commons.wikimedia.org/wiki/File:AntonPannekoek1908.jpg
+  license: cc0
+  credit: Unknown photographer; Geheugen van Nederland
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Defended historical materialism throughout his life, reading it as the self-emancipation of the working class.
+    sources:
+      - Anton Pannekoek, Workers' Councils (1946)
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: Argued that Lenin's materialism was that of the bourgeois Enlightenment and suited a party ruling over workers, not workers ruling themselves.
+    sources:
+      - Anton Pannekoek, Lenin as Philosopher (1938)
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: Presented Darwin's theory and Marx's as the two great scientific theories of evolution, each valid in its own domain.
+    sources:
+      - Anton Pannekoek, Marxism and Darwinism (1909)

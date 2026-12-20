@@ -1,0 +1,33 @@
+id: freiman
+name: Christopher Freiman
+kind: philosopher
+tier: 4
+floruit: { year: 2017, circa: true }
+eras: [contemporary]
+fields: [politics, ethics, economics]
+wikidata: Q124643543
+summary: >-
+  An American philosopher who teaches business ethics and political philosophy at Ohio University.
+  He argues that theories of justice must judge states and markets by the same standard, and that
+  ordinary citizens have no duty to follow politics closely.
+key_ideas:
+  - title: Unequivocal justice
+    text: Ideal theories may not assume perfect officials and imperfect markets; held to one standard, the case for market institutions grows stronger.
+  - title: Ignoring politics
+    text: A single vote almost never decides anything, so time spent on politics is better spent helping others directly.
+works:
+  - { title: Unequivocal Justice, date: { year: 2017 } }
+  - { title: Why It's OK to Ignore Politics, date: { year: 2020 } }
+relations:
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: Argues that Rawlsian ideal theory assumes compliant states but self-interested markets, a double standard that biases it toward government.
+    sources:
+      - Christopher Freiman, Unequivocal Justice (2017)
+  - type: influenced_by
+    target: caplan
+    confidence: documented
+    note: Builds on Caplan's account of voters' rational irrationality to argue that political engagement does little good.
+    sources:
+      - Christopher Freiman, Why It's OK to Ignore Politics (2020)

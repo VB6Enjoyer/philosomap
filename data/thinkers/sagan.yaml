@@ -1,0 +1,45 @@
+id: sagan
+name: Carl Sagan
+alt_names: [Carl Edward Sagan]
+kind: scientist
+tier: 3
+born: { year: 1934 }
+died: { year: 1996 }
+origin: { place: Brooklyn, modern_country: United States, coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology, natural-philosophy]
+wikidata: Q410
+summary: >-
+  An American astronomer at Cornell who worked on the planets and on NASA's robotic missions and
+  became the best-known popularizer of science of his time through the television series Cosmos. He
+  defended scientific scepticism against pseudoscience and warned of nuclear winter.
+key_ideas:
+  - title: Science as a candle in the dark
+    text: Science is a way of thinking, with built-in error correction, that protects a society from credulity and manipulation.
+  - title: Extraordinary claims
+    text: Extraordinary claims require extraordinary evidence; the burden of proof lies on whoever makes them.
+  - title: The pale blue dot
+    text: Seen from afar the Earth is a tiny point, which should humble human pretensions and teach us to care for the only home we have.
+works:
+  - { title: The Dragons of Eden, date: { year: 1977 } }
+  - { title: Cosmos, date: { year: 1980 } }
+  - { title: Pale Blue Dot, date: { year: 1994 } }
+  - { title: The Demon-Haunted World, date: { year: 1995 } }
+image:
+  file: sagan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG
+  license: public-domain
+  credit: NASA/JPL
+relations:
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: Blames Plato's contempt for experiment and manual work for ending the experimental science of the Ionians.
+    sources:
+      - Carl Sagan, Cosmos (1980), ch. 7
+  - type: critiqued
+    target: pythagoras
+    confidence: documented
+    note: Credits the Pythagoreans with mathematical discoveries but faults their mysticism and secrecy for turning science away from observation.
+    sources:
+      - Carl Sagan, Cosmos (1980), ch. 7

@@ -1,0 +1,51 @@
+id: bolivar
+name: Simón Bolívar
+alt_names: [El Libertador]
+kind: statesman
+tier: 2
+born: { year: 1783 }
+died: { year: 1830 }
+origin: { place: Caracas, modern_country: Venezuela, coordinates: { lat: 10.51, lon: -66.91 } }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q8605
+summary: >-
+  The Venezuelan general who led the wars of independence across northern South America and was
+  president of Gran Colombia, Peru and Bolivia, the last named after him. In letters and addresses
+  he asked what constitutions could suit peoples without experience of self-government, and he
+  worked for a league of the new American republics.
+key_ideas:
+  - title: Laws fitted to the people
+    text: A constitution must suit the history, climate and customs of its country, so Spanish Americans should not copy the federal laws of the United States.
+  - title: A strong executive and a stable senate
+    text: Republics born from colonial rule need a vigorous executive and a hereditary senate to survive faction and anarchy.
+  - title: American union
+    text: The new nations should form a confederation, which he tried to begin at the Congress of Panama in 1826.
+works:
+  - { title: Manifiesto de Cartagena, date: { year: 1812 } }
+  - { title: Carta de Jamaica, date: { year: 1815 } }
+  - { title: Discurso de Angostura, date: { year: 1819 } }
+image:
+  file: bolivar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_by_Acevedo_Bernal,_1922.jpg
+  license: public-domain
+  credit: Ricardo Acevedo Bernal
+relations:
+  - type: studied_under
+    target: simon-rodriguez
+    confidence: documented
+    note: Taught by Rodríguez as a boy in Caracas and again his companion in Europe; Bolívar later wrote to him that he had formed his heart for liberty.
+    sources:
+      - Simón Bolívar, letter to Simón Rodríguez (19 January 1824)
+  - type: studied_under
+    target: andres-bello
+    confidence: documented
+    note: Took lessons in geography and literature from Bello in Caracas before 1800; they later served together on the 1810 mission to London.
+    sources:
+      - Iván Jaksić, Andrés Bello, Scholarship and Nation-Building in Nineteenth-Century Latin America (2001)
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: Cites The Spirit of the Laws for the principle that laws must suit the people for whom they are made.
+    sources:
+      - Simón Bolívar, Discurso de Angostura (1819)

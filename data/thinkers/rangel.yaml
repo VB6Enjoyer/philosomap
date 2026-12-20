@@ -1,0 +1,43 @@
+id: rangel
+name: Carlos Rangel
+kind: writer
+tier: 3
+born: { year: 1929 }
+died: { year: 1988 }
+origin: { place: Caracas, modern_country: Venezuela, coordinates: { lat: 10.51, lon: -66.91 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q5042537
+summary: >-
+  A Venezuelan journalist, diplomat and television host whose essays attacked the myths through
+  which Latin America explained its failures. His Del buen salvaje al buen revolucionario, published
+  in Paris with a preface by Jean-François Revel, made him the region's best-known liberal critic of
+  anti-Americanism, Marxism and dependency theory.
+key_ideas:
+  - title: From good savage to good revolutionary
+    text: The European fantasy of the innocent savage lives on in the myth of the virtuous revolutionary, and both stop Latin Americans from seeing themselves as they are.
+  - title: Against blaming the north
+    text: Latin America's poverty comes from its own institutions and political culture, not from exploitation by the United States.
+  - title: Third-worldism
+    text: The doctrine that rich countries grew rich by impoverishing poor ones is false, and it keeps poor countries from adopting what made others prosperous.
+works:
+  - { title: Del buen salvaje al buen revolucionario, date: { year: 1976 } }
+  - { title: El tercermundismo, date: { year: 1982 } }
+image:
+  file: rangel.png
+  source: https://commons.wikimedia.org/wiki/File:Carlos_Rangel_at_home_with_Pugi.png
+  license: cc-by-4.0
+  credit: 1CJR1
+relations:
+  - type: critiqued
+    target: rodo
+    confidence: documented
+    note: Treats Rodó's Ariel, with its spiritual Latin America against a materialist north, as a founding text of the region's resentment of the United States.
+    sources:
+      - Carlos Rangel, Del buen salvaje al buen revolucionario (1976)
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: Traces the myth of the good revolutionary back to the noble savage of European thought, of which Rousseau was the great spokesman.
+    sources:
+      - Carlos Rangel, Del buen salvaje al buen revolucionario (1976)

@@ -1,0 +1,52 @@
+id: zea
+name: Leopoldo Zea
+kind: philosopher
+tier: 3
+born: { year: 1912 }
+died: { year: 2004 }
+origin: { place: Mexico City, modern_country: Mexico, coordinates: { lat: 19.35, lon: -99.14 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q1879022
+summary: >-
+  A Mexico City philosopher, Gaos's student, whose history of Mexican positivism made the history of
+  ideas in Latin America a field of philosophy. He spent his career arguing that Latin American
+  thought, born of a history of colonial dependence, is philosophy without qualification when it
+  takes its own situation as its problem.
+key_ideas:
+  - title: Ideas answer circumstances
+    text: Mexican positivism was not a copy of Comte but a tool of a new middle class for ordering the country after the civil wars.
+  - title: Philosophy without qualification
+    text: There is no need to ask whether a Latin American philosophy exists; any thought that faces its own human situation is simply philosophy.
+  - title: History as liberation from dependence
+    text: Latin American history is the effort to assimilate, rather than merely suffer or reject, the colonial past.
+works:
+  - { title: El positivismo en México, date: { year: 1943 } }
+  - { title: Dos etapas del pensamiento en Hispanoamérica, date: { year: 1949 } }
+  - { title: La filosofía americana como filosofía sin más, date: { year: 1969 } }
+  - { title: Filosofía de la historia americana, date: { year: 1978 } }
+image:
+  file: zea.jpg
+  source: https://commons.wikimedia.org/wiki/File:LZea.jpg
+  license: cc-by-sa-3.0
+  credit: KsenyaSh
+relations:
+  - type: studied_under
+    target: gaos
+    confidence: documented
+    note: Studied with Gaos, who directed his thesis on Mexican positivism and the seminar on Spanish American ideas where he trained.
+    sources:
+      - Leopoldo Zea, El positivismo en México (1943), preface
+  - type: debated
+    target: salazar-bondy
+    confidence: documented
+    note: Answered Salazar Bondy's claim that Latin America had no authentic philosophy of its own, beginning a long debate on the question.
+    sources:
+      - Augusto Salazar Bondy, ¿Existe una filosofía de nuestra América? (1968)
+      - Leopoldo Zea, La filosofía americana como filosofía sin más (1969)
+  - type: influenced_by
+    target: ortega-y-gasset
+    confidence: scholarly
+    note: Builds on Ortega's view, passed on by Gaos, that thought is always the answer of a life to its circumstance.
+    sources:
+      - Tzvi Medin, Leopoldo Zea, ideología, historia y filosofía de América Latina (1983)

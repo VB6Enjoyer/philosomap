@@ -1,0 +1,33 @@
+id: swenson
+name: Rod Swenson
+kind: scientist
+tier: 4
+floruit: { year: 1989, circa: true }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-mind]
+summary: >-
+  An American researcher at the University of Connecticut's centre for ecological psychology who
+  proposed that physical systems select the paths that produce entropy fastest. On that basis he
+  argued that the emergence of order, life, perception and evolution follows from thermodynamics
+  instead of defying it.
+key_ideas:
+  - title: Maximum entropy production
+    text: Among the paths open to it, a system will take the one that degrades energy gradients fastest.
+  - title: Order from the second law
+    text: Ordered structures such as convection cells and living beings arise because they dissipate energy faster than disorder does, so order is expected rather than improbable.
+  - title: Perception and action
+    text: Perceiving and acting are part of how living systems find and use energy gradients, which grounds ecological psychology in physics.
+works:
+  - { title: Emergent attractors and the law of maximum entropy production, date: { year: 1989 } }
+  - { title: Thermodynamic reasons for perception-action cycles, date: { year: 1991 } }
+  - {
+      title: 'Autocatakinetics, evolution, and the law of maximum entropy production',
+      date: { year: 1997 },
+    }
+relations:
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: Argues that Darwinian selection, which treats life as an improbable accident, cannot explain why order arises at all, and puts evolution under a thermodynamic law.
+    sources:
+      - Rod Swenson, Emergent attractors and the law of maximum entropy production, Systems Research 6 (1989)

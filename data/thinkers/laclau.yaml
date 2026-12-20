@@ -1,0 +1,59 @@
+id: laclau
+name: Ernesto Laclau
+kind: philosopher
+tier: 3
+born: { year: 1935 }
+died: { year: 2014 }
+origin: { place: Buenos Aires, modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-language]
+wikidata: Q454802
+summary: >-
+  An Argentine political theorist who was active in the national left before leaving for England in
+  1969, where he taught at the University of Essex. With Chantal Mouffe he founded post-Marxist
+  discourse theory, and his late work on populism made him a reference for the Latin American and
+  European left.
+key_ideas:
+  - title: Hegemony
+    text: Social unity is never given by economic interests; it is built politically when one particular demand comes to stand for many others.
+  - title: Society as discourse
+    text: Social identities are not fixed in advance but formed in systems of meaning that are never closed.
+  - title: The empty signifier
+    text: A name such as "the people" unites unconnected demands precisely because its content is left open.
+  - title: Populist reason
+    text: Populism is not a deviation but the logic of politics itself, dividing society into the people and its adversary.
+works:
+  - { title: Politics and Ideology in Marxist Theory, date: { year: 1977 } }
+  - { title: Hegemony and Socialist Strategy, date: { year: 1985 } }
+  - { title: Emancipation(s), date: { year: 1996 } }
+  - { title: On Populist Reason, date: { year: 2005 } }
+image:
+  file: laclau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Presentaci%C3%B3n_del_Documental_CATASTROIKA_y_Presentaci%C3%B3n_de_la_Revista_Debates_y_Combates_(7215329954).jpg
+  license: cc-by-sa-2.0
+  credit: Cancillería Ecuador; Flickr
+relations:
+  - type: collaborated
+    target: mouffe
+    confidence: documented
+    note: Wrote with Mouffe, his partner, the book that founded post-Marxist discourse theory.
+    sources:
+      - Ernesto Laclau and Chantal Mouffe, Hegemony and Socialist Strategy (1985)
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: Takes Gramsci's concept of hegemony as the starting point and frees it from its remaining ties to class.
+    sources:
+      - Ernesto Laclau and Chantal Mouffe, Hegemony and Socialist Strategy (1985), ch. 2
+  - type: critiqued
+    target: rosa-luxemburg
+    confidence: documented
+    note: Opens the genealogy of hegemony with Luxemburg's mass strike, arguing that her account of spontaneous unity still rests on a fixed class identity.
+    sources:
+      - Ernesto Laclau and Chantal Mouffe, Hegemony and Socialist Strategy (1985), ch. 1
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: Builds his theory of the people on Freud's account of the libidinal ties that hold a group together.
+    sources:
+      - Ernesto Laclau, On Populist Reason (2005), ch. 3

@@ -1,0 +1,46 @@
+id: ingenieros
+name: José Ingenieros
+kind: philosopher
+tier: 3
+born: { year: 1877 }
+died: { year: 1925 }
+origin: { place: Palermo, modern_country: Italy, coordinates: { lat: 38.12, lon: 13.36 } }
+eras: [contemporary]
+schools: [positivist]
+fields: [psychology, ethics, philosophy-of-science]
+wikidata: Q733019
+summary: >-
+  A psychiatrist and criminologist, born in Sicily and raised in Buenos Aires, who was the leading
+  voice of Argentine positivism and an early socialist. His book The Mediocre Man, praising
+  idealists against conformists, was read by generations of Latin American students, and his journal
+  Revista de Filosofía became a forum for the continent.
+key_ideas:
+  - title: The mediocre man
+    text: Every society divides into the routine-bound mediocre, who follow, and the idealists, who imagine better possibilities and move it forward.
+  - title: A morality without dogmas
+    text: Ethics can rest on the experience of social life and on ideals that evolve with it, without revealed religion or fixed metaphysics.
+  - title: Mind as a biological function
+    text: Psychology is a natural science that studies mental functions as products of the evolution of living beings.
+works:
+  - { title: Principios de psicología, date: { year: 1911 } }
+  - { title: El hombre mediocre, date: { year: 1913 } }
+  - { title: Hacia una moral sin dogmas, date: { year: 1917 } }
+  - { title: La evolución de las ideas argentinas, date: { year: 1918 } }
+image:
+  file: ingenieros.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ingenieros.jpg
+  license: cc-by-sa-4.0
+  credit: McLovin2511
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: scholarly
+    note: His evolutionary account of mind, society and morals follows Spencer's evolutionism.
+    sources:
+      - Oscar Terán, José Ingenieros, pensar la nación (1986)
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: Built his lectures on a morality without dogmas around Emerson's ethics of self-reliance.
+    sources:
+      - José Ingenieros, Hacia una moral sin dogmas, lecciones sobre Emerson y el eticismo (1917)
