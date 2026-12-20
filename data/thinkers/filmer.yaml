@@ -1,0 +1,42 @@
+id: filmer
+name: Robert Filmer
+kind: philosopher
+tier: 3
+born: { year: 1588 }
+died: { year: 1653 }
+origin:
+  { place: East Sutton, modern_country: United Kingdom, coordinates: { lat: 51.22, lon: 0.62 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q707787
+summary: >-
+  An English royalist gentleman from Kent whose defence of absolute monarchy derived the king's
+  power from the authority God gave Adam over his family. His Patriarcha, published long after his
+  death, provoked Locke's and Sidney's replies.
+key_ideas:
+  - title: Patriarchal power
+    text: Political authority is fatherly authority, passed down from Adam to kings, so no one is born free.
+  - title: Against consent
+    text: Government cannot rest on the consent of the people, since a whole people never consented to anything and a majority has no natural right to bind the rest.
+works:
+  - { title: The Anarchy of a Limited or Mixed Monarchy, date: { year: 1648 } }
+  - { title: Observations concerning the Originall of Government, date: { year: 1652 } }
+  - { title: Patriarcha, date: { year: 1680 } }
+image:
+  file: filmer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Filmer_Portrait.jpg
+  license: cc-by-sa-4.0
+  credit: Tomitoch
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: Agreed with Hobbes about sovereignty but rejected his derivation of it from a covenant among naturally free men.
+    sources:
+      - Robert Filmer, Observations concerning the Originall of Government (1652)
+  - type: critiqued
+    target: grotius
+    confidence: documented
+    note: Attacked Grotius's account of property arising from an original community of goods by consent.
+    sources:
+      - Robert Filmer, Observations concerning the Originall of Government (1652)

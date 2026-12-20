@@ -1,0 +1,51 @@
+id: feyerabend
+name: Paul Feyerabend
+kind: philosopher
+tier: 2
+born: { year: 1924 }
+died: { year: 1994 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology]
+wikidata: Q78497
+summary: >-
+  An Austrian philosopher of science, wounded as a German soldier in the war, who studied with Popper
+  in London and taught for decades at Berkeley. His Against Method argued that science advances by
+  breaking every methodological rule, and he called for separating science from the state.
+key_ideas:
+  - title: Anything goes
+    text: No rule of method has been followed by every great scientist; the only principle that never hinders progress is that anything goes.
+  - title: Epistemological anarchism
+    text: Science thrives on a proliferation of rival theories, including ones that clash with accepted facts.
+  - title: Science in a free society
+    text: Citizens, not experts, should decide what is taught and funded, and science should be separated from the state as the church was.
+works:
+  - { title: Against Method, date: { year: 1975 } }
+  - { title: Science in a Free Society, date: { year: 1978 } }
+  - { title: Farewell to Reason, date: { year: 1987 } }
+  - { title: Killing Time, date: { year: 1995 } }
+relations:
+  - type: studied_under
+    target: popper
+    confidence: documented
+    note: Studied with Popper at the London School of Economics in 1952 and 1953 and defended his views for some years after.
+    sources:
+      - Paul Feyerabend, Killing Time (1995)
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: Turned against Popper's critical rationalism, arguing that falsificationism would have stopped science in its tracks.
+    sources:
+      - Paul Feyerabend, Against Method (1975)
+  - type: critiqued
+    target: kuhn
+    confidence: documented
+    note: Argued that Kuhn's normal science, with its single ruling paradigm, would be stifling, and that rival theories should always compete.
+    sources:
+      - Paul Feyerabend, Consolations for the Specialist, in Criticism and the Growth of Knowledge (1970)
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: Takes from Mill's On Liberty the case for letting many opinions compete, and applies it to scientific theories.
+    sources:
+      - Paul Feyerabend, Against Method (1975)

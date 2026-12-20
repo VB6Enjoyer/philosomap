@@ -4,8 +4,10 @@ kind: philosopher
 tier: 4
 born: { year: 1935 }
 died: { year: 2019 }
+origin: { place: Lincoln, modern_country: United States, coordinates: { lat: 40.81, lon: -96.68 } }
 eras: [contemporary]
 fields: [law, politics]
+wikidata: Q97609946
 summary: >-
   An American law professor at Southwestern Law School in Los Angeles and a regular writer for
   libertarian outlets, who argued from history and systems thinking that institutions and the state
@@ -17,7 +19,47 @@ key_ideas:
     text: Many regulations were sought by established firms to protect themselves from competitors, not imposed on them.
   - title: Property as a boundary
     text: Private property marks the limits of each person's authority and so lets people live together without coercion.
+  - title: Against intellectual property
+    text: Patents and copyrights are monopolies created by the state, not property that free people would recognize, and they hinder the cross-fertilization creativity needs.
 works:
   - { title: Calculated Chaos, date: { year: 1985 } }
   - { title: In Restraint of Trade, date: { year: 1997 } }
   - { title: Boundaries of Order, date: { year: 2009 } }
+  - { title: A Libertarian Critique of Intellectual Property, date: { year: 2013 } }
+image:
+  file: shaffer.png
+  source: https://commons.wikimedia.org/wiki/File:ButlerShaffer.png
+  license: cc-by-sa-4.0
+  credit: ChicoDesigns
+relations:
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: Rejects Bentham's claim that property is entirely the creature of law, holding that property arises among people before any state.
+    sources:
+      - Butler Shaffer, A Libertarian Critique of Intellectual Property (2013)
+  - type: influenced_by
+    target: oppenheimer
+    confidence: documented
+    note: Defines the state by Oppenheimer's contrast between the economic means of acquiring wealth and the political means.
+    sources:
+      - Butler Shaffer, A Libertarian Critique of Intellectual Property (2013)
+  - type: influenced_by
+    target: feyerabend
+    confidence: documented
+    note: Draws on Feyerabend's epistemological anarchism to argue that creativity needs freedom from imposed uniformity, including patents.
+    sources:
+      - Butler Shaffer, A Libertarian Critique of Intellectual Property (2013)
+  - type: influenced_by
+    target: kolko
+    confidence: documented
+    note: Follows Kolko's account of businesses seeking regulation to escape competition, which he extended to the interwar years.
+    sources:
+      - Butler Shaffer, In Restraint of Trade (1997)
+      - Butler Shaffer, A Libertarian Critique of Intellectual Property (2013)
+  - type: influenced_by
+    target: lefevre
+    confidence: documented
+    note: Credits LeFevre's writings on property and social order as a starting point for his own theory, and later helped run the school LeFevre founded.
+    sources:
+      - Butler Shaffer, Boundaries of Order (2009), preface

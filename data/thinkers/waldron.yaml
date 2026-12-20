@@ -1,0 +1,41 @@
+id: waldron
+name: Jeremy Waldron
+kind: philosopher
+tier: 3
+born: { year: 1953 }
+origin:
+  { place: Invercargill, modern_country: New Zealand, coordinates: { lat: -46.41, lon: 168.35 } }
+eras: [contemporary]
+fields: [law, politics, ethics]
+wikidata: Q3177364
+summary: >-
+  A New Zealand legal and political philosopher who has taught at Oxford, Columbia and New York
+  University. He has written on property, the rule of law, the dignity of legislatures in the face
+  of disagreement, and the religious foundations of Locke's equality.
+key_ideas:
+  - title: Special and general rights to property
+    text: Arguments that property arises from particular acts like labour fail; the stronger argument is that everyone needs some property to develop as a person.
+  - title: The dignity of legislation
+    text: In societies that disagree about rights, elected legislatures, not courts, have the better claim to settle those disagreements.
+works:
+  - { title: The Right to Private Property, date: { year: 1988 } }
+  - { title: Law and Disagreement, date: { year: 1999 } }
+  - { title: 'God, Locke, and Equality', date: { year: 2002 } }
+image:
+  file: waldron.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jeremy_Waldron_Baldy_Center.jpg
+  license: cc-by-2.0
+  credit: James G. Milles
+relations:
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Argues that Locke's labour argument fails to show how anyone acquires a special right to particular things.
+    sources:
+      - Jeremy Waldron, The Right to Private Property (1988), ch. 6
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: Criticizes Nozick's historical entitlement theory and its Lockean proviso as a justification of existing holdings.
+    sources:
+      - Jeremy Waldron, The Right to Private Property (1988), ch. 7

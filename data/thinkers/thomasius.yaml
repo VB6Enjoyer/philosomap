@@ -1,0 +1,36 @@
+id: thomasius
+name: Christian Thomasius
+kind: philosopher
+tier: 3
+born: { year: 1655 }
+died: { year: 1728 }
+origin: { place: Leipzig, modern_country: Germany, coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [early-modern]
+schools: [modern-natural-law]
+fields: [law, ethics, philosophy-of-religion]
+wikidata: Q57501
+summary: >-
+  A German jurist and philosopher, a founder of the University of Halle and of the German
+  Enlightenment, who was the first to lecture in German rather than Latin. He separated natural law
+  from theology and campaigned against witch trials and torture.
+key_ideas:
+  - title: Law and morality apart
+    text: Law governs outward acts and keeps the peace by coercion; inner virtue and decorum lie outside the state's reach.
+  - title: Against witch trials
+    text: The crime of witchcraft cannot be proved, and confessions extracted by torture are worthless.
+works:
+  - { title: Institutiones jurisprudentiae divinae, date: { year: 1688 } }
+  - { title: De crimine magiae, date: { year: 1701 } }
+  - { title: Fundamenta juris naturae et gentium, date: { year: 1705 } }
+image:
+  file: thomasius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christian_Thomasius.jpg
+  license: public-domain
+  credit: Johann Christian Heinrich Sporleder
+relations:
+  - type: influenced_by
+    target: pufendorf
+    confidence: documented
+    note: Defended Pufendorf against his Lutheran critics and built his early natural law on Pufendorf's secular foundations.
+    sources:
+      - Christian Thomasius, Institutiones jurisprudentiae divinae (1688)
