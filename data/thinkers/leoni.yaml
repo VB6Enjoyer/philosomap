@@ -1,0 +1,37 @@
+id: leoni
+name: Bruno Leoni
+kind: philosopher
+tier: 3
+born: { year: 1913 }
+died: { year: 1967 }
+origin: { place: Ancona, modern_country: Italy, coordinates: { lat: 43.62, lon: 13.52 } }
+eras: [contemporary]
+fields: [law, politics, economics]
+wikidata: Q940847
+summary: >-
+  An Italian legal philosopher and lawyer at the University of Pavia, a member of the Resistance
+  during the war and later president of the Mont Pelerin Society. He argued that law, like a
+  language or a market, is best discovered by judges and jurists over time rather than made by
+  legislators.
+key_ideas:
+  - title: Legislation as central planning
+    text: Legislators, like central planners, cannot know enough to make good rules for everyone, so legislation brings uncertainty instead of the rule of law.
+  - title: Law as discovery
+    text: Roman law and the common law grew from countless judgements about actual disputes, a spontaneous process that kept law certain in the long run.
+  - title: Law as claim
+    text: Legal rules are grounded in the claims individuals make and expect others to respect.
+works:
+  - { title: Freedom and the Law, date: { year: 1961 } }
+  - { title: Lezioni di filosofia del diritto, date: { year: 1959 } }
+image:
+  file: leoni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bruno_Leoni_(1913-1967).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: Applies Mises's argument that central planners cannot calculate to legislators, who cannot know the rules people need.
+    sources:
+      - Bruno Leoni, Freedom and the Law (1961)

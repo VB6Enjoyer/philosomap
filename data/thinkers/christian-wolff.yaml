@@ -1,0 +1,51 @@
+id: christian-wolff
+name: Christian Wolff
+native_name: Christian Wolff
+alt_names: [Christian von Wolff, Wolfius]
+kind: philosopher
+tier: 2
+born: { year: 1679 }
+died: { year: 1754 }
+origin: { place: Breslau, modern_country: Poland, coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [early-modern]
+schools: [rationalist]
+fields: [metaphysics, logic, ethics, law, mathematics]
+wikidata: Q76510
+summary: >-
+  A German philosopher and mathematician at Halle who turned Leibniz's ideas into a complete
+  system, written first in German and then in Latin, that dominated German universities until Kant.
+  A lecture praising Confucian ethics got him expelled from Prussia in 1723; Frederick the Great
+  brought him back in 1740.
+key_ideas:
+  - title: Philosophy as a deductive system
+    text: All knowledge should be ordered like geometry, from definitions and the principles of contradiction and sufficient reason.
+  - title: Natural law of perfection
+    text: The basic duty of nature is to perfect oneself and others, from which rights and the whole of law can be derived.
+  - title: Morality without revelation
+    text: The Chinese show that a sound practical philosophy can be built on reason alone, without Christian revelation.
+works:
+  - {
+      title: 'Vernünftige Gedanken von Gott, der Welt und der Seele des Menschen',
+      date: { year: 1720 },
+    }
+  - { title: Oratio de Sinarum philosophia practica, date: { year: 1721 } }
+  - { title: Philosophia rationalis sive logica, date: { year: 1728 } }
+  - { title: Jus naturae methodo scientifica pertractatum, date: { year: 1740 } }
+image:
+  file: christian-wolff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christian_Wolff.jpg
+  license: public-domain
+  credit: Johann Georg Wille
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: Corresponded with Leibniz for years and built his system on Leibniz's principles, though he disliked the label Leibnizian-Wolffian.
+    sources:
+      - Christian Wolff, Vernünftige Gedanken von Gott, der Welt und der Seele des Menschen (1720)
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: Praised Confucius's ethics as proof that reason alone can found morality, in the lecture that led to his expulsion.
+    sources:
+      - Christian Wolff, Oratio de Sinarum philosophia practica (1721)
