@@ -212,6 +212,26 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   his heir (traditional); Drower's debt to Lidzbarski (scholarly); Marqah's descent from Amram Darah
   (traditional). Leads for more: Yahya Bihram, Rudolf Macuch, Abu al-Hasan al-Suri, Abu al-Fath,
   Benyamim Tsedaka, Philip Kreyenbroek and the Yazidi Pir and Sheikh lineages.
+- **Zoroastrian wave**: Kartir, Adurbad, Adurfarnbag and Mardanfarrokh have floruits, not dates;
+  Mardanfarrokh has no Wikidata ID. Adurbad, Adurfarnbag, Mardanfarrokh and Mazdak have no portrait
+  (Mazdak's only image shows his execution). Check: Mazdak's debt to Mani and Adurfarnbag's to
+  Adurbad (both scholarly). Leads for more: Tansar, Zadspram, Manushchihr, Maneckji Limji Hataria,
+  K. R. Cama, Martin Haug and Farhang Mehr.
+- **Hindu wave**: Badarayana, Patanjali, Nammalvar, Allama Prabhu, Ramananda and Ravidas have
+  floruits; Badarayana's (c. 100 BC) and Patanjali's (c. AD 350) are midpoints of wide scholarly
+  ranges. Ravidas has no Wikidata ID; his and Vinoba Bhave's coordinates were entered by hand.
+  Badarayana, Patanjali, Allama Prabhu, Ramananda, Ravidas, Mirabai, Vallabha, Chaitanya and Vinoba
+  Bhave have no portrait. Check: the guru links of Kabir, Ravidas and Tulsidas to Ramananda and of
+  Mirabai to Ravidas (traditional, and doubted on dates); Chaitanya's place in Madhva's line
+  (contested); Tukaram's debt to Dnyaneshwar and Narayana Guru's to Shankara (scholarly). Leads for
+  more: Andal, Nathamuni, Vedanta Desika, Nimbarka, Namdev, Akka Mahadevi, Lalleshwari, Madhusudana
+  Sarasvati, Keshab Chandra Sen, Sarada Devi, Paramahansa Yogananda and Jiddu Krishnamurti.
+- **Sikh wave**: Guru Har Rai and Guru Har Krishan, the seventh and eighth Gurus, are not yet
+  added, so the line runs from Hargobind to Tegh Bahadur directly. Bhai Mardana's coordinates copy
+  Nanak's (the same village); Amar Das is placed at Amritsar, near his village Basarke. Check:
+  Nanak's debt to Kabir (scholarly, and rejected by Sikh tradition) and Mardana's role (traditional).
+  Leads for more: Bhai Mani Singh, Banda Singh Bahadur, Kahn Singh Nabha, Bhai Vir Singh and the
+  Singh Sabha movement.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
