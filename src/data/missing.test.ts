@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { findMissingMetadata } from './missing.ts';
-import { makeThinker } from './testing/factories.ts';
+import { makeRelation, makeThinker } from './testing/factories.ts';
 
 const COMPLETE = {
   wikidata: 'Q868',
@@ -15,6 +15,7 @@ const COMPLETE = {
   born: { year: -384 },
   key_ideas: [{ title: 'Hylomorphism', text: 'Matter and form.' }],
   works: [{ title: 'Metaphysics' }],
+  relations: [makeRelation('studied_under', 'plato')],
 };
 
 describe('findMissingMetadata', () => {
@@ -60,6 +61,18 @@ describe('findMissingMetadata', () => {
     const thinker = makeThinker('leucippus', { ...COMPLETE, born: undefined });
 
     expect(findMissingMetadata([thinker])[0]?.missing).toEqual(['dates']);
+  });
+
+  it('reports relations as missing for a thinker tied to no one either way', () => {
+    const thinker = makeThinker('richter', { ...COMPLETE, relations: [] });
+
+    expect(findMissingMetadata([thinker])[0]?.missing).toEqual(['relations']);
+  });
+
+  it("counts another thinker's relation to them as having relations", () => {
+    const plato = makeThinker('plato', { ...COMPLETE, relations: [] });
+
+    expect(findMissingMetadata([plato, makeThinker('aristotle', COMPLETE)])).toEqual([]);
   });
 
   it('sorts thinkers by ID', () => {
