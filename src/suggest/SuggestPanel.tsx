@@ -11,6 +11,7 @@ import {
   RELATION_VERBS,
   buildRelationSuggestion,
   buildThinkerSuggestion,
+  kindLabel,
   type RelationDraft,
   type ThinkerDraft,
 } from './form.ts';
@@ -272,7 +273,7 @@ function ThinkerFields({
             >
               {THINKER_KINDS.map((option) => (
                 <option key={option} value={option}>
-                  {option[0]!.toUpperCase() + option.slice(1)}
+                  {kindLabel(option)}
                 </option>
               ))}
             </select>

@@ -91,6 +91,11 @@ export function parseYear(text: string): HistoricalDate | null {
   return date;
 }
 
+/** A kind as the form lists it: `religious-leader` reads "Religious leader". */
+export function kindLabel(kind: ThinkerKind): string {
+  return kind[0]!.toUpperCase() + kind.slice(1).replaceAll('-', ' ');
+}
+
 /** One source per non-empty line. */
 export function parseSources(text: string): string[] {
   return text
