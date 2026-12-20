@@ -212,6 +212,11 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   his heir (traditional); Drower's debt to Lidzbarski (scholarly); Marqah's descent from Amram Darah
   (traditional). Leads for more: Yahya Bihram, Rudolf Macuch, Abu al-Hasan al-Suri, Abu al-Fath,
   Benyamim Tsedaka, Philip Kreyenbroek and the Yazidi Pir and Sheikh lineages.
+- **Zoroastrian wave**: Kartir, Adurbad, Adurfarnbag and Mardanfarrokh have floruits, not dates;
+  Mardanfarrokh has no Wikidata ID. Adurbad, Adurfarnbag, Mardanfarrokh and Mazdak have no portrait
+  (Mazdak's only image shows his execution). Check: Mazdak's debt to Mani and Adurfarnbag's to
+  Adurbad (both scholarly). Leads for more: Tansar, Zadspram, Manushchihr, Maneckji Limji Hataria,
+  K. R. Cama, Martin Haug and Farhang Mehr.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
