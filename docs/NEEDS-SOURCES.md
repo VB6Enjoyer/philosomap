@@ -25,9 +25,33 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - Bouckaert names as the most direct precursors of the Code civil's definition of property the
   Spanish Jesuit Vázquez and the French jurists François Hotman and Hugues Doneau (Donellus); none
   is on the map yet.
+- **Edmund A. Opitz** (born 1914; Wikidata Q94619265), Congregationalist minister and longtime
+  staff member of the Foundation for Economic Education; _Religion and Capitalism: Allies, Not
+  Enemies_ (1970). Leads: his writing on Albert Jay Nock and the Nockian Society; Leonard Read, not
+  on the map.
+- **Emma Rodero Antón** (Wikidata Q107345814), communication scholar at Pompeu Fabra University who
+  studies the voice and spoken persuasion. No lead to a thinker on the map yet.
+- **Fernando Díaz Villanueva** (born 1973, Madrid; Wikidata Q23035028), journalist and historian,
+  host of _La ContraHistoria_. Leads: the liberal authors he names as his own influences.
+- **Ferran Gallego** (born 1953, Barcelona; Wikidata Q8961451), historian of fascism at the
+  Autonomous University of Barcelona. Leads: his readings of Arendt or Lukács, both on the map;
+  fascist thinkers he studies, none on the map.
+- **Germà Bel** (born 1963, Las Casas de Alcanar; Wikidata Q8963921), economist; "Against the
+  Mainstream: Nazi Privatization in 1930s Germany", _Economic History Review_ (2010). Leads: the
+  authors that paper builds on or answers, perhaps Reimann.
+- **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
+  the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
+  cites it (Mises? Bel?), and his years in the Communist Party.
+- **Douglas Stone**: which one is meant? Wikidata has an American lawyer born 1958 (Q119268895),
+  perhaps the Harvard Negotiation Project author of _Difficult Conversations_, and the Yale physicist
+  A. Douglas Stone (Q69542644), author of _Einstein and the Quantum_.
 
 ## On the map, needing checks
 
+- **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
+  passage each.
+- **Gary North**: no birthplace, since Wikidata gives both Horn Lake, Mississippi, and Los Angeles.
+  Not recorded for want of a passage: his debt to Rushdoony (not on the map) and to Rothbard.
 - **Butler Shaffer → Robert LeFevre** (`influenced_by`, in `data/thinkers/shaffer.yaml`): cites the
   preface of _Boundaries of Order_ (2009), on the strength of a summary rather than the preface
   itself. Check the preface says so, or replace the source.
