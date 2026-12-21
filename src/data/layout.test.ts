@@ -135,7 +135,7 @@ describe('computeLayout', () => {
     expect(fittedWidth).toBeLessThan(FIT_AREA.width * 2);
   });
 
-  it('keeps canonical thinkers apart even where the map is fitted to a screen a third as wide', () => {
+  it('keeps canonical thinkers apart out to the zoom a phone opens at', () => {
     // Drawn radii grow with the square root of the zoom, distances with the zoom itself.
     expect(closestAtLayoutScale(crowdOf(1, 40).layout)).toBeGreaterThanOrEqual(
       2 * nodeSize(1) * Math.sqrt(tierShownAtZoom(1)),

@@ -27,7 +27,7 @@ export const FIT_AREA = { width: 1000, height: 640 };
  * FIT_AREA, such as phones, where the fitted map is that much further out; the
  * others appear as the reader zooms in.
  */
-const TIER_SHOWN_AT_ZOOM = [0, 3, 0.9, 0.5, 0.25] as const;
+const TIER_SHOWN_AT_ZOOM = [0, 4, 0.9, 0.5, 0.25] as const;
 
 /** The relative zoom (see TIER_SHOWN_AT_ZOOM) at or below which `tier` is drawn. */
 export function tierShownAtZoom(tier: number): number {
