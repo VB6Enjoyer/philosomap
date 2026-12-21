@@ -1,0 +1,37 @@
+id: belgrano
+name: Manuel Belgrano
+alt_names: [Manuel José Joaquín del Corazón de Jesús Belgrano]
+kind: economist
+tier: 3
+born: { year: 1770 }
+died: { year: 1820 }
+origin: { place: Buenos Aires, modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q315507
+summary: >-
+  A lawyer and economist from Buenos Aires, educated in Spain, who as secretary of the city's
+  merchant guild from 1794 promoted agriculture, freer trade and schooling in reports shaped by the
+  physiocrats and the Spanish Enlightenment. A member of the first junta of 1810, he became a
+  general of the independence wars and created the Argentine flag.
+key_ideas:
+  - title: Agriculture and free trade
+    text: Wealth springs from the land, so the colony should foster farming and technical education and be free to export its produce.
+works:
+  - {
+      title: Máximas generales del gobierno económico de un reino agricultor (translation of Quesnay),
+      date: { year: 1794 },
+    }
+  - { title: Memorias del Consulado, date: { year: 1796 } }
+image:
+  file: belgrano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_belgrano_by_carbonier_retouched.jpg
+  license: public-domain
+  credit: Attributed to Casimir Carbonnier
+relations:
+  - type: influenced_by
+    target: quesnay
+    confidence: documented
+    note: Translated Quesnay's general maxims of economic government into Spanish while studying in Spain, and carried their agrarian programme into his reports to the Buenos Aires consulate.
+    sources:
+      - 'François Quesnay, Máximas generales del gobierno económico de un reino agricultor, trans. Manuel Belgrano (Madrid, 1794)'

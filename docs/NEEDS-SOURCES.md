@@ -51,6 +51,32 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Congdon, Doug Blandy and Danny Coeyman, _Happy Clouds, Happy Trees: The Bob Ross Phenomenon_
   (2014), which reads him through theories of aesthetics and art education.
 
+- **Jorge Valín**, Spanish libertarian economist of the Austrian school, member of the Juan de
+  Mariana Institute and columnist for Libertad Digital; said to have died in 2019. Not on Wikidata,
+  and neither his dates nor any book could be confirmed. Leads: an obituary from the Juan de Mariana
+  Institute; his books and whom he credits.
+- **Ricardo López Murphy** (born 1951; Wikidata Q957748), Argentine economist, chief economist of
+  FIEL in the 1990s, briefly minister in 2001 and president of RELIAL; _Mejores políticas públicas_
+  (2014). No documented tie to a thinker on the map. Leads: his Chicago training and teachers; his
+  dealings with Milei, Espert and Cavallo.
+- **Juan Bautista "Tata" Yofre** (Wikidata Q6299020), Argentine journalist and political historian,
+  head of the state intelligence secretariat in 1989–1990; _Nadie fue_ (2008), _El escarmiento_
+  (2010), _Fue Cuba_ (2014), _Puerta de Hierro_ (2015). His books on Perón and on Cuban influence on
+  Argentine guerrillas are histories, not engagements with a thinker's ideas. Leads: a passage in
+  which he argues with Perón's or Che Guevara's writings.
+- **Luis Pazos** (born 1947, Veracruz; Wikidata Q6700980), Mexican economist and politician, member
+  of the Mont Pelerin Society, honorary doctor of Universidad Francisco Marroquín (1990). No
+  documented tie to a thinker on the map. Leads: his books on Marxism and economic theory and the
+  authors they rely on.
+- **Luis Larraín Arroyo** (born 1956, Santiago; Wikidata Q5983749), Chilean economist, minister of
+  planning in 1989–1990 and executive director of Libertad y Desarrollo; _El regreso del modelo_
+  (2012). No documented tie to a thinker on the map. Leads: his teachers at the Catholic
+  University; the Chicago Boys he worked with.
+- **Mark A. Lemley** (born 1966; Wikidata Q6768551), Stanford law professor; "Property,
+  Intellectual Property, and Free Riding" (Texas Law Review, 2005) argues that free riding is
+  usually desirable. No documented tie to a thinker on the map yet. Leads: citations of his work by
+  Kinsella, Boldrin and Levine, or Bessen and Meurer.
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -296,10 +322,18 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   "Right-Wing Populism" and Lippert-Rasmussen's reply to Anderson (ch. 7). Carson's essay on Milei
   is summarised from its description, as c4ss.org could not be opened here. Check (scholarly):
   Ehrlich's debt to Malthus. Leads: Ravier's debt to Carl Rogers's non-directive therapy; Norberg's
-  to Julian Simon; Robert P. Murphy's critique of Carson in the same 2006 symposium. Jorge Valín,
-  Ricardo López Murphy and Juan Bautista Yofre were held back: Valín is not on Wikidata and his
-  dates could not be confirmed, and no documented tie to a thinker on the map was found for any of
-  the three.
+  to Julian Simon; Robert P. Murphy's critique of Carson in the same 2006 symposium.
+- **Milei's circle and the independence wave**: Milei's debt to David Friedman is recorded as
+  scholarly; their meeting at Olivos (June 2026) is documented, a stated debt is not. Check against
+  the texts: Benegas Lynch (h)'s debt to his father (scholarly) and his recruiting of Hayek to
+  ESEADE's board (from a Cato commentary); Ayau's debt to Hayek (from a Cato obituary); the San
+  Martín–Belgrano correspondence and Castelli's work with Moreno, cited from standard collections
+  and histories rather than a specific letter or page. Łukasz Dominiak and Marjorie
+  Grice-Hutchinson have no portrait, Dominiak no dates and María Eugenia Romero Sotelo no Wikidata
+  entry. Leads: Block's articles defending Milei (his "Sorry, Britain" column on the Falklands);
+  Huerta de Soto's debt to Grice-Hutchinson; Mariano Moreno's free-trade _Representación_ and Adam
+  Smith; Funes's translation of Daunou; San Martín's meeting with Bolívar at Guayaquil and the
+  visits Alberdi and Sarmiento paid him in exile.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
