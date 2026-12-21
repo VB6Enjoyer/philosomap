@@ -276,6 +276,10 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Bands**: the Beatles' dates are those of the band (1960–1970), and Laibach's start is its
   founding year. Check: the Beatles' debt to John Cage (scholarly, through McCartney's interest in
   the avant-garde) and the Maharishi's to Shankara (scholarly).
+- **Žižek and Peterson**: Peterson's reading of Derrida is disputed by Derrida scholars; the
+  relation records his critique, not its accuracy. Check: Solzhenitsyn's debt to Dostoevsky
+  (scholarly). Leads: NSK and the Ljubljana school (Mladen Dolar, Alenka Zupančič) for Žižek;
+  Kojève for Lacan.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

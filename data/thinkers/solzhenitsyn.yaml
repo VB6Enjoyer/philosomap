@@ -1,0 +1,44 @@
+id: solzhenitsyn
+name: Aleksandr Solzhenitsyn
+native_name: Александр Исаевич Солженицын
+kind: writer
+tier: 3
+born: { year: 1918 }
+died: { year: 2008 }
+origin: { place: Kislovodsk, modern_country: Russia, coordinates: { lat: 43.91, lon: 42.72 } }
+eras: [contemporary]
+fields: [literature, history, politics, ethics]
+wikidata: Q34474
+summary: >-
+  A Russian novelist and historian who served eight years in Soviet labour camps for criticising
+  Stalin in a letter, then wrote about them. He won the Nobel Prize in Literature in 1970, was
+  expelled from the Soviet Union in 1974 after The Gulag Archipelago appeared in the West, and
+  returned to Russia in 1994.
+key_ideas:
+  - title: The line through every heart
+    text: The line between good and evil runs not between classes or parties but through every human heart.
+  - title: Live not by lies
+    text: Ordinary people can undermine a lying regime simply by refusing to repeat its lies.
+works:
+  - { title: One Day in the Life of Ivan Denisovich, date: { year: 1962 } }
+  - { title: The Gulag Archipelago, date: { year: 1973 } }
+  - { title: Live Not by Lies, date: { year: 1974 } }
+  - { title: A World Split Apart, date: { year: 1978 } }
+image:
+  file: solzhenitsyn.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aleksandr_Solzhenitsyn_1974crop.jpg
+  license: cc0
+  credit: Bert Verhoeff for Anefo
+relations:
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: Traced the camp system back to Lenin's own decrees and terror rather than to a Stalinist betrayal of him.
+    sources:
+      - Aleksandr Solzhenitsyn, The Gulag Archipelago (1973), part 1, chapter 2
+  - type: influenced_by
+    target: dostoevsky
+    confidence: scholarly
+    note: Is widely read as continuing Dostoevsky's Christian critique of revolutionary nihilism, a debt he acknowledged in his Nobel lecture.
+    sources:
+      - Aleksandr Solzhenitsyn, Nobel Lecture (1970)
