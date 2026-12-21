@@ -132,6 +132,20 @@ describe('buildDraft', () => {
     expect(buildDraft({ ...input, entity: hillel }).thinker.kind).toBe('religious-leader');
   });
 
+  it('files a painter as an artist', () => {
+    const durer = makeEntity({ claims: { [PROPERTY.occupation]: [statement(item('Q1028181'))] } });
+
+    expect(buildDraft({ ...input, entity: durer }).thinker.kind).toBe('artist');
+  });
+
+  it('files a composer as a musician', () => {
+    const schoenberg = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item('Q36834'))] },
+    });
+
+    expect(buildDraft({ ...input, entity: schoenberg }).thinker.kind).toBe('musician');
+  });
+
   it('uses the floruit only when birth and death are unknown', () => {
     const euclid = makeEntity({ claims: { [PROPERTY.floruit]: [statement(time('-0300'))] } });
 

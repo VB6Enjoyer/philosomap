@@ -18,6 +18,10 @@ export const THINKER_KINDS = [
   'theologian',
   'religious-leader',
   'statesman',
+  'artist',
+  'musician',
+  /** A group known by one name, such as a band, whose work is entered as one. */
+  'band',
 ] as const;
 
 export const FIELDS = [
@@ -39,6 +43,8 @@ export const FIELDS = [
   'psychology',
   'literature',
   'history',
+  'music',
+  'visual-arts',
 ] as const;
 
 /** Relations drawn with an arrow, from the acting thinker to the target. */

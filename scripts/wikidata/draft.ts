@@ -71,6 +71,10 @@ const KIND_BY_OCCUPATION: readonly [ThinkerKind, readonly string[]][] = [
   ['writer', ['Q36180', 'Q49757', 'Q6625963', 'Q11774202', 'Q214917', 'Q4263842']],
   // statesperson, politician
   ['statesman', ['Q372436', 'Q82955']],
+  // painter, sculptor, architect, film director
+  ['artist', ['Q1028181', 'Q1281618', 'Q42973', 'Q2526255']],
+  // composer, musician, singer
+  ['musician', ['Q36834', 'Q639669', 'Q177220']],
 ];
 
 /** "Field of work" items we have a field for. Item IDs checked against Wikidata. */
