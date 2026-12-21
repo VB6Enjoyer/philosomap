@@ -1,0 +1,65 @@
+id: jordan-peterson
+name: Jordan Peterson
+kind: psychologist
+tier: 3
+born: { year: 1962 }
+origin: { place: Edmonton, modern_country: Canada, coordinates: { lat: 53.53, lon: -113.5 } }
+eras: [contemporary]
+fields: [psychology, ethics, philosophy-of-religion, politics]
+wikidata: Q6276882
+summary: >-
+  A Canadian clinical psychologist who taught at Harvard and the University of Toronto and studied
+  personality and the psychology of belief. Opposition in 2016 to a Canadian bill on gender identity,
+  his lectures online and a best-selling self-help book made him a prominent public critic of
+  postmodernism and identity politics.
+key_ideas:
+  - title: Myth as a map of meaning
+    text: Myths and religious stories encode how to act in the face of chaos, and the hero is one who confronts the unknown voluntarily.
+  - title: Responsibility before rights
+    text: A meaningful life comes from taking on as much responsibility as one can bear, starting with putting one's own life in order.
+works:
+  - { title: 'Maps of Meaning: The Architecture of Belief', date: { year: 1999 } }
+  - { title: '12 Rules for Life: An Antidote to Chaos', date: { year: 2018 } }
+  - { title: 'Beyond Order: 12 More Rules for Life', date: { year: 2021 } }
+image:
+  file: jordan-peterson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jordan_Peterson_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: Draws on Jung's archetypes and the hero's encounter with the shadow throughout his account of myth.
+    sources:
+      - 'Jordan B. Peterson, Maps of Meaning: The Architecture of Belief (1999)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Takes Nietzsche's death of God as the starting problem of modern nihilism that his work tries to answer.
+    sources:
+      - 'Jordan B. Peterson, Maps of Meaning: The Architecture of Belief (1999)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: Uses Dostoevsky's novels, especially Crime and Punishment and The Brothers Karamazov, as cases of the consequences of nihilism.
+    sources:
+      - 'Jordan B. Peterson, 12 Rules for Life (2018), rules 7 and 8'
+  - type: influenced_by
+    target: solzhenitsyn
+    confidence: documented
+    note: Wrote the foreword to the fiftieth-anniversary abridgement of The Gulag Archipelago, a book he credits with shaping his view of totalitarianism.
+    sources:
+      - 'Jordan B. Peterson, foreword to Aleksandr Solzhenitsyn, The Gulag Archipelago, abridged edition (2018)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Argued in his debate with Žižek and elsewhere that Marx's division of society into oppressor and oppressed classes leads to tyranny.
+    sources:
+      - 'Jordan B. Peterson and Slavoj Žižek, "Happiness: Capitalism vs. Marxism", Toronto (19 April 2019)'
+  - type: critiqued
+    target: derrida
+    confidence: documented
+    note: Blames Derrida's deconstruction for what he calls postmodern neo-Marxism in the humanities, a reading many Derrida scholars reject.
+    sources:
+      - 'Jordan B. Peterson, 12 Rules for Life (2018), rule 11'

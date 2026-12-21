@@ -1,0 +1,48 @@
+id: lacan
+name: Jacques Lacan
+kind: psychologist
+tier: 2
+born: { year: 1901 }
+died: { year: 1981 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.86, lon: 2.36 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-language, philosophy-of-mind]
+wikidata: Q169906
+summary: >-
+  A French psychiatrist and psychoanalyst who called for a return to Freud read through structural
+  linguistics, and whose weekly seminar in Paris from 1953 drew philosophers as well as analysts. His
+  short variable-length sessions got him expelled from the International Psychoanalytical
+  Association, and he founded his own school.
+key_ideas:
+  - title: The mirror stage
+    text: The infant forms its ego by identifying with its image in the mirror, so the self begins as an image outside it.
+  - title: The unconscious is structured like a language
+    text: Unconscious desire works by the laws of signifiers, metaphor and metonymy, not by hidden instincts.
+works:
+  - { title: 'The Mirror Stage as Formative of the I Function', date: { year: 1949 } }
+  - { title: Écrits, date: { year: 1966 } }
+  - { title: The Four Fundamental Concepts of Psychoanalysis, date: { year: 1973 } }
+image:
+  file: lacan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jacques_Lacan_during_an_interview_1969.jpg
+  license: public-domain
+  credit: Foto Moisio; La Stampa (1969-11-07)
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: Presented his whole teaching as a return to the meaning of Freud against the ego psychology of Freud's successors.
+    sources:
+      - 'Jacques Lacan, "The Freudian Thing" (1955), in Écrits (1966)'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Translated Heidegger's essay "Logos" into French and visited him at Freiburg; Heidegger's speech and truth run through his seminars of the 1950s.
+    sources:
+      - 'Élisabeth Roudinesco, Jacques Lacan (1993), part 6'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Attended Kojève's lectures on Hegel in the 1930s and built his account of desire as the desire of the other on Hegel's master–slave dialectic.
+    sources:
+      - 'Élisabeth Roudinesco, Jacques Lacan (1993), part 3'

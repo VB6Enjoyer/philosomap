@@ -1,0 +1,54 @@
+id: john-cage
+name: John Cage
+kind: musician
+tier: 3
+born: { year: 1912 }
+died: { year: 1992 }
+origin:
+  { place: Los Angeles, modern_country: United States, coordinates: { lat: 34.05, lon: -118.26 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q180727
+summary: >-
+  An American composer who studied with Schoenberg, invented the prepared piano and, from 1951,
+  composed by chance operations drawn from the I Ching. His 4′33″, in which a performer plays
+  nothing, made the sounds of the room the music, and is a standard case in the philosophy of art.
+key_ideas:
+  - title: Silence
+    text: There is no such thing as silence; a piece without played notes is made of the sounds that happen while it lasts.
+  - title: Chance operations
+    text: Choosing by chance lets sounds be themselves, free of the composer's likes and dislikes.
+works:
+  - { title: Sonatas and Interludes, date: { year: 1948 } }
+  - { title: '4′33″', date: { year: 1952 } }
+  - { title: Silence, date: { year: 1961 } }
+image:
+  file: john-cage.jpg
+  source: https://commons.wikimedia.org/wiki/File:Opdracht_GPD_componist_John_Cage_,_kop,_Bestanddeelnr_934-2728.jpg
+  license: cc0
+  credit: Rob Bogaerts for Anefo
+relations:
+  - type: studied_under
+    target: schoenberg
+    confidence: documented
+    note: Studied counterpoint and analysis with Schoenberg in Los Angeles in 1935–1937, promising to devote his life to music.
+    sources:
+      - John Cage, Silence (1961)
+  - type: influenced_by
+    target: dt-suzuki
+    confidence: documented
+    note: Attended Suzuki's classes on Zen at Columbia University around 1950 and credited them with his turn to chance and silence.
+    sources:
+      - John Cage, Silence (1961)
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: Made texts and pieces out of Thoreau's Journal, and said that reading Thoreau answered every question he had about music.
+    sources:
+      - John Cage, Empty Words (1979)
+  - type: collaborated
+    target: duchamp
+    confidence: documented
+    note: Studied chess with Duchamp and played him in the 1968 performance Reunion, where moves on a wired board triggered sounds.
+    sources:
+      - John Cage and Marcel Duchamp, Reunion (Toronto, 5 March 1968)

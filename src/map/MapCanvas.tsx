@@ -13,7 +13,6 @@ import {
   sdfSquare,
 } from 'sigma/rendering';
 import { animateNodes } from 'sigma/utils';
-import { layoutPixelsPerUnit } from '../data/nodeSize.ts';
 import type { Position } from '../data/schema.ts';
 import type { ConceptOverlay } from '../explore/concepts.ts';
 import type { Visible } from '../explore/filters.ts';
@@ -61,6 +60,8 @@ interface MapCanvasProps {
   path: PathStep[] | null;
   /** Where every node should be; changing it animates the nodes there. */
   positions: Record<string, Position>;
+  /** Screen pixels per unit of the network layout at which its nodes were spaced (graph.json's `layoutScale`). */
+  layoutScale: number;
   /** Radius for each node in place of its tier's, or null for tier sizes; changes are animated. */
   sizes: Readonly<Record<string, number>> | null;
   /** Nodes the camera should fit whenever this list changes; empty leaves the camera alone. */
@@ -199,6 +200,7 @@ export function MapCanvas({
   concepts,
   path,
   positions,
+  layoutScale,
   sizes,
   frameIds,
   timeline,
@@ -228,18 +230,10 @@ export function MapCanvas({
   // Rows and the geography layout open at a scale with room for every label,
   // so their nodes keep their size when zooming and each may have a label.
   const keepsNodeSize = drawsRows || geography;
-  // The network layout spaces nodes for the map fitted to a laptop screen; how far
-  // in the reader is, and so which tiers and what node sizes, is measured from that
-  // scale, so a phone, which fits the map further out, starts with fewer, smaller nodes.
-  const layoutScale = useMemo(
-    () =>
-      layoutPixelsPerUnit(
-        Object.entries(positions)
-          .filter(([id]) => graph.hasNode(id) && graph.getNodeAttribute(id, 'tier') > 0)
-          .map(([, position]) => position),
-      ),
-    [graph, positions],
-  );
+  // The network layout spaces nodes for about the map fitted to a laptop screen
+  // (layoutScale); how far in the reader is, and so which tiers and what node sizes,
+  // is measured from that scale, so a phone, which fits the map further out, starts
+  // with fewer, smaller nodes.
   /** The camera ratio at which the network is drawn at the scale its layout is made for. */
   const layoutRatioRef = useRef(1);
   updateDetailRef.current = () => {

@@ -1,0 +1,42 @@
+id: novalis
+name: Novalis
+native_name: Georg Philipp Friedrich von Hardenberg
+kind: writer
+tier: 3
+born: { year: 1772 }
+died: { year: 1801 }
+origin: { place: Oberwiederstedt, modern_country: Germany, coordinates: { lat: 51.67, lon: 11.53 } }
+eras: [nineteenth-century]
+fields: [literature, metaphysics, aesthetics]
+wikidata: Q60684
+summary: >-
+  A German poet of the early Romantic circle in Jena, a mining inspector by trade, who died of
+  tuberculosis at twenty-eight. His notebooks on Fichte and his fragments turned philosophy toward
+  feeling, poetry and an endless longing for the absolute that thought can never close.
+key_ideas:
+  - title: Romanticising the world
+    text: To give the common a lofty meaning and the finite an infinite appearance is to romanticise it; this is the task of the poet.
+  - title: Magical idealism
+    text: The mind can learn to shape nature and the body as freely as it shapes its thoughts.
+works:
+  - { title: Fichte Studies, date: { year: 1796 } }
+  - { title: Pollen, date: { year: 1798 } }
+  - { title: Hymns to the Night, date: { year: 1800 } }
+image:
+  file: novalis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Novalis-1.jpg
+  license: public-domain
+  credit: Franz Gareis
+relations:
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: Met Fichte in 1795 and filled hundreds of pages working through his Wissenschaftslehre, arguing that the self cannot grasp its own ground.
+    sources:
+      - Novalis, Fichte-Studien (1795–1796)
+  - type: collaborated
+    target: friedrich-schlegel
+    confidence: documented
+    note: Published his fragments in the Athenaeum, the journal Schlegel edited for the Jena Romantics.
+    sources:
+      - 'Novalis, "Blüthenstaub", Athenaeum 1 (1798)'

@@ -1,0 +1,42 @@
+id: lovecraft
+name: H. P. Lovecraft
+native_name: Howard Phillips Lovecraft
+kind: writer
+tier: 4
+born: { year: 1890 }
+died: { year: 1937 }
+origin:
+  { place: Providence, modern_country: United States, coordinates: { lat: 41.82, lon: -71.41 } }
+eras: [contemporary]
+fields: [literature, metaphysics]
+wikidata: Q169566
+summary: >-
+  An American writer of weird fiction who published mostly in pulp magazines, died poor in
+  Providence, and left tens of thousands of letters. A convinced materialist, he called his outlook
+  cosmicism, the view that humanity is an accident in an indifferent universe. His fiction is also
+  marked by the racism of his letters.
+key_ideas:
+  - title: Cosmicism
+    text: The universe has no purpose and no regard for humans; the deepest horror is the glimpse of how small and accidental we are.
+works:
+  - { title: The Call of Cthulhu, date: { year: 1928 } }
+  - { title: At the Mountains of Madness, date: { year: 1936 } }
+  - { title: Supernatural Horror in Literature, date: { year: 1927 } }
+image:
+  file: lovecraft.jpg
+  source: https://commons.wikimedia.org/wiki/File:H._P._Lovecraft,_June_1934.jpg
+  license: public-domain
+  credit: Lucius B. Truesdell
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: Read Nietzsche in his twenties and took from him, by his own account in letters, a disbelief in any moral order behind the universe.
+    sources:
+      - 'S. T. Joshi, H. P. Lovecraft: The Decline of the West (1990)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: Drew on Schopenhauer, whom he cites in letters, for his pessimism about a blind and purposeless world.
+    sources:
+      - 'S. T. Joshi, I Am Providence: The Life and Times of H. P. Lovecraft (2010)'

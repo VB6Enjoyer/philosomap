@@ -1,0 +1,45 @@
+id: coleridge
+name: Samuel Taylor Coleridge
+kind: writer
+tier: 3
+born: { year: 1772 }
+died: { year: 1834 }
+origin:
+  { place: Ottery St Mary, modern_country: United Kingdom, coordinates: { lat: 50.75, lon: -3.28 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, philosophy-of-religion]
+wikidata: Q82409
+summary: >-
+  An English poet who wrote Lyrical Ballads with Wordsworth, studied in Göttingen, and spent much of
+  his later life, much of it fighting an opium habit, as a lecturer and talker in philosophy. He
+  brought Kant and Schelling into English thought, sometimes in passages translated without
+  acknowledgement, and gave the Victorians and the American Transcendentalists their idea of
+  the imagination.
+key_ideas:
+  - title: Imagination and fancy
+    text: The imagination dissolves and recreates what it perceives into a living whole; fancy only rearranges fixed images already given.
+  - title: Reason and understanding
+    text: The understanding orders the evidence of the senses; reason grasps spiritual truths that the senses cannot reach.
+works:
+  - { title: Lyrical Ballads, date: { year: 1798 } }
+  - { title: Biographia Literaria, date: { year: 1817 } }
+  - { title: Aids to Reflection, date: { year: 1825 } }
+image:
+  file: coleridge.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samuel_Taylor_Coleridge_at_age_42.jpg
+  license: public-domain
+  credit: Samuel Cousins / After Washington Allston; Library of Congress
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Wrote that Kant's works took possession of him "as with a giant's hand" and borrowed his distinction between reason and understanding.
+    sources:
+      - S. T. Coleridge, Biographia Literaria (1817), chapter 9
+  - type: influenced_by
+    target: schelling
+    confidence: documented
+    note: Built the philosophical chapters of the Biographia on Schelling, in places translating him without saying so.
+    sources:
+      - S. T. Coleridge, Biographia Literaria (1817), chapters 9 and 12
+      - 'Norman Fruman, Coleridge, the Damaged Archangel (1971)'

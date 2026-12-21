@@ -1,0 +1,41 @@
+id: kafka
+name: Franz Kafka
+kind: writer
+tier: 2
+born: { year: 1883 }
+died: { year: 1924 }
+origin: { place: Prague, modern_country: Czech Republic, coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q905
+summary: >-
+  A German-speaking Jewish writer from Prague who worked as a lawyer for a workers' accident
+  insurance institute and asked his friend Max Brod to burn his manuscripts; Brod published them
+  instead. His stories of people caught in courts, castles and bodies that make no sense to them
+  became, for existentialists and critical theorists alike, a picture of modern life.
+key_ideas:
+  - title: The law without a face
+    text: Power works through institutions whose rules no one can see whole, and whose verdict the accused may never learn.
+works:
+  - { title: The Metamorphosis, date: { year: 1915 } }
+  - { title: In the Penal Colony, date: { year: 1919 } }
+  - { title: The Trial, date: { year: 1925 } }
+  - { title: The Castle, date: { year: 1926 } }
+image:
+  file: kafka.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: Wrote in his diary in 1913 that Kierkegaard's case, a broken engagement and a life given to writing, was very like his own, and read him for years after.
+    sources:
+      - 'Franz Kafka, Diaries, entry of 21 August 1913'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: Named Dostoevsky, with Grillparzer, Kleist and Flaubert, as one of his four true blood relatives.
+    sources:
+      - 'Franz Kafka, letter to Felice Bauer (2 September 1913)'

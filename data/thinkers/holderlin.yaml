@@ -1,0 +1,47 @@
+id: holderlin
+name: Friedrich Hölderlin
+kind: writer
+tier: 3
+born: { year: 1770 }
+died: { year: 1843 }
+origin:
+  { place: Lauffen am Neckar, modern_country: Germany, coordinates: { lat: 49.08, lon: 9.16 } }
+eras: [nineteenth-century]
+fields: [literature, metaphysics, aesthetics]
+wikidata: Q75889
+summary: >-
+  A German poet who shared a room at the Tübingen seminary with Hegel and Schelling, wrote odes and
+  hymns on the departure of the Greek gods, and spent the last thirty-six years of his life mentally
+  ill in a tower in Tübingen. His short philosophical fragments helped turn German idealism away
+  from Fichte's self toward a being that comes before every division of subject and object.
+key_ideas:
+  - title: Being before judgement
+    text: Judgement splits subject from object; being is the unity before that split, which self-consciousness cannot reach.
+works:
+  - { title: Judgement and Being, date: { year: 1795 } }
+  - { title: Hyperion, date: { year: 1797 } }
+  - { title: Bread and Wine, date: { year: 1800 } }
+image:
+  file: holderlin.jpg
+  source: https://commons.wikimedia.org/wiki/File:FK_Hiemer_-_Friedrich_H%C3%B6lderlin_(Pastell_1792).jpg
+  license: public-domain
+  credit: Franz Carl Hiemer; Zeno.org
+relations:
+  - type: collaborated
+    target: hegel
+    confidence: documented
+    note: Shared a room with Hegel and Schelling at the Tübingen Stift from 1790, and later found Hegel a tutor's post in Frankfurt, where they talked philosophy daily.
+    sources:
+      - 'Dieter Henrich, The Course of Remembrance and Other Essays on Hölderlin (1997)'
+  - type: critiqued
+    target: fichte
+    confidence: documented
+    note: After hearing Fichte lecture in Jena, argued that the absolute self could not be the first principle, since all consciousness already divides.
+    sources:
+      - 'Friedrich Hölderlin, "Urtheil und Seyn" (1795)'
+  - type: collaborated
+    target: schelling
+    confidence: documented
+    note: Shared a room with Schelling and Hegel at the Tübingen seminary; the "Oldest System-Programme of German Idealism" of 1796–1797 is credited to one or several of the three.
+    sources:
+      - 'Dieter Henrich, Der Gang des Andenkens (1986)'

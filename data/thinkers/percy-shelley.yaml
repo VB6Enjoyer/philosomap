@@ -1,0 +1,55 @@
+id: percy-shelley
+name: Percy Bysshe Shelley
+kind: writer
+tier: 3
+born: { year: 1792 }
+died: { year: 1822 }
+origin: { place: Horsham, modern_country: United Kingdom, coordinates: { lat: 51.06, lon: -0.32 } }
+eras: [nineteenth-century]
+fields: [literature, politics, aesthetics]
+wikidata: Q93343
+summary: >-
+  An English Romantic poet expelled from Oxford for a pamphlet on atheism, who married Mary
+  Wollstonecraft Godwin and drowned off Italy at twenty-nine. A radical in politics and a Platonist
+  in poetry, he held that poets are the unacknowledged legislators of the world.
+key_ideas:
+  - title: Poets as legislators
+    text: Poetry awakens the imagination, which is the organ of moral sympathy, and so shapes laws and manners before anyone writes them down.
+  - title: Non-violent resistance
+    text: The oppressed should stand firm and calm before force rather than meet it with violence.
+works:
+  - { title: The Necessity of Atheism, date: { year: 1811 } }
+  - { title: Queen Mab, date: { year: 1813 } }
+  - { title: The Mask of Anarchy, date: { year: 1819 } }
+  - { title: A Defence of Poetry, date: { year: 1821 } }
+image:
+  file: percy-shelley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Percy_Bysshe_Shelley_by_Alfred_Clint.jpg
+  license: public-domain
+  credit: After Amelia Curran
+relations:
+  - type: influenced_by
+    target: godwin
+    confidence: documented
+    note: Wrote to Godwin in 1812 as a disciple of Political Justice, put its ideas into the notes to Queen Mab, and became his son-in-law.
+    sources:
+      - P. B. Shelley, letter to William Godwin (3 January 1812)
+      - P. B. Shelley, Queen Mab (1813)
+  - type: collaborated
+    target: mary-shelley
+    confidence: documented
+    note: Corrected and added to the manuscript of Frankenstein and wrote its preface for the first edition.
+    sources:
+      - 'Charles E. Robinson (ed.), The Original Frankenstein (2008)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: Translated the Symposium in 1818 and drew his idea of love as a longing for ideal beauty from it.
+    sources:
+      - 'P. B. Shelley, The Banquet of Plato (translation, 1818)'
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: Argued in The Necessity of Atheism, in Hume's manner, that belief must follow evidence and that no evidence for a creator can be had from the senses.
+    sources:
+      - P. B. Shelley and T. J. Hogg, The Necessity of Atheism (1811)

@@ -1,0 +1,59 @@
+id: beckett
+name: Samuel Beckett
+kind: writer
+tier: 3
+born: { year: 1906 }
+died: { year: 1989 }
+origin: { place: Foxrock, modern_country: Ireland, coordinates: { lat: 53.27, lon: -6.17 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q37327
+summary: >-
+  An Irish writer who settled in Paris, served in the French Resistance and wrote much of his work
+  in French, including Waiting for Godot. His plays and novels strip action and language down to
+  people waiting, talking and failing to end, and he received the Nobel Prize in 1969.
+key_ideas:
+  - title: Failing better
+    text: Art cannot succeed in saying what it must; what remains is to try again, fail again, fail better.
+works:
+  - { title: Murphy, date: { year: 1938 } }
+  - { title: Waiting for Godot, date: { year: 1953 } }
+  - { title: Endgame, date: { year: 1957 } }
+  - { title: Worstward Ho, date: { year: 1983 } }
+image:
+  file: beckett.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samuel_Beckett,_Pic,_1_(cropped).jpg
+  license: public-domain
+  credit: Roger Pic; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: geulincx
+    confidence: documented
+    note: Read Geulincx's Ethics in Dublin in 1936 and took from it the maxim "where you are worth nothing, there you should want nothing", which recurs in Murphy.
+    sources:
+      - Samuel Beckett, letter to Sighle Kennedy (14 June 1967)
+      - Samuel Beckett, Murphy (1938)
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: Wrote his first published poem, Whoroscope, as a monologue of Descartes waiting for his eggs.
+    sources:
+      - Samuel Beckett, Whoroscope (1930)
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Leaned on Schopenhauer's account of habit, suffering and art in his essay on Proust.
+    sources:
+      - Samuel Beckett, Proust (1931)
+  - type: influenced_by
+    target: proust
+    confidence: documented
+    note: Wrote a short book on In Search of Lost Time, on time, habit and involuntary memory.
+    sources:
+      - Samuel Beckett, Proust (1931)
+  - type: collaborated
+    target: joyce
+    confidence: documented
+    note: Helped Joyce in Paris with research and dictation for Finnegans Wake and wrote the lead essay in the book defending it.
+    sources:
+      - 'Samuel Beckett, "Dante... Bruno. Vico.. Joyce", in Our Exagmination Round His Factification (1929)'

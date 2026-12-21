@@ -1,0 +1,47 @@
+id: schiller
+name: Friedrich Schiller
+kind: writer
+tier: 2
+born: { year: 1759 }
+died: { year: 1805 }
+origin:
+  { place: Marbach am Neckar, modern_country: Germany, coordinates: { lat: 48.94, lon: 9.26 } }
+eras: [early-modern, nineteenth-century]
+fields: [aesthetics, ethics, literature, history]
+wikidata: Q22670
+summary: >-
+  A German playwright, poet and historian, author of The Robbers and the Ode to Joy, who studied
+  Kant for three years and wrote essays that made aesthetics a matter of politics. He held that
+  people learn freedom by way of beauty, and his friendship with Goethe in Weimar shaped German
+  classicism.
+key_ideas:
+  - title: Aesthetic education
+    text: Political freedom needs people whose sense and reason are in harmony, and beauty is what brings them into harmony.
+  - title: The play drive
+    text: Between the drive to sensation and the drive to form stands the drive to play; a person is fully human only when at play.
+  - title: Grace and dignity
+    text: Moral action is most beautiful when duty and inclination agree, not when duty must override feeling.
+works:
+  - { title: The Robbers, date: { year: 1781 } }
+  - { title: On Grace and Dignity, date: { year: 1793 } }
+  - { title: Letters on the Aesthetic Education of Man, date: { year: 1795 } }
+  - { title: On Naive and Sentimental Poetry, date: { year: 1795 } }
+image:
+  file: schiller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg
+  license: public-domain
+  credit: Ludovike Simanowiz
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Studied the Critique of Judgement from 1791 and built his aesthetics on it, while objecting in On Grace and Dignity that Kant set duty too harshly against inclination.
+    sources:
+      - Friedrich Schiller, Kallias letters to Körner (1793)
+      - Friedrich Schiller, Über Anmut und Würde (1793)
+  - type: collaborated
+    target: goethe
+    confidence: documented
+    note: Corresponded with Goethe almost daily from 1794 until his death, edited Die Horen with him and wrote the satirical Xenien together.
+    sources:
+      - Correspondence between Schiller and Goethe (1794–1805)

@@ -1,0 +1,43 @@
+id: schoenberg
+name: Arnold Schoenberg
+native_name: Arnold Schönberg
+kind: musician
+tier: 3
+born: { year: 1874 }
+died: { year: 1951 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.41 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q154770
+summary: >-
+  An Austrian composer, largely self-taught, who gave up the key system of Western music around
+  1908 and in the early 1920s devised the twelve-tone method of composing with all the notes of the
+  scale treated as equals. A Jewish convert to Lutheranism who returned to Judaism in 1933, he fled
+  the Nazis to Los Angeles, where he taught at UCLA.
+key_ideas:
+  - title: Emancipation of the dissonance
+    text: Dissonances need not resolve into consonance; they are only more remote consonances the ear can learn to understand.
+  - title: Twelve-tone method
+    text: A piece is built from one ordering of the twelve notes of the octave, so that no note is the home key.
+works:
+  - { title: Pierrot lunaire, date: { year: 1912 } }
+  - { title: Theory of Harmony, date: { year: 1911 } }
+  - { title: Moses und Aron, date: { year: 1932 } }
+image:
+  file: schoenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arnold_sch%C3%B6nberg_man_ray.jpg
+  license: cc-by-sa-2.0
+  credit: Man Ray; Arnold Schönberg Center
+relations:
+  - type: collaborated
+    target: kandinsky
+    confidence: documented
+    note: Corresponded with Kandinsky from 1911 on the parallel between atonal music and abstract painting, and showed his own paintings and an essay in Der Blaue Reiter.
+    sources:
+      - 'Jelena Hahl-Koch (ed.), Arnold Schoenberg, Wassily Kandinsky: Letters, Pictures and Documents (1984)'
+  - type: critiqued
+    target: thomas-mann
+    confidence: documented
+    note: Protested in print that Doctor Faustus gave his twelve-tone method to a fictional composer without naming him, until Mann added a note crediting him.
+    sources:
+      - 'Arnold Schoenberg, letter to the editor, Saturday Review of Literature (1 January 1949)'

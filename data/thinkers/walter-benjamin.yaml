@@ -1,0 +1,62 @@
+id: walter-benjamin
+name: Walter Benjamin
+kind: philosopher
+tier: 2
+born: { year: 1892 }
+died: { year: 1940 }
+origin: { place: Berlin, modern_country: Germany, coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [frankfurt-school]
+fields: [aesthetics, history, literature, politics]
+wikidata: Q61078
+summary: >-
+  A German Jewish critic and philosopher who joined Jewish messianism with Marxism in essays on
+  translation, Baudelaire, Kafka, film and the Paris arcades. Unable to find an academic post, he
+  lived by writing and an Institute for Social Research stipend, and took his life at the Spanish
+  border fleeing the Nazis.
+key_ideas:
+  - title: The aura
+    text: Mechanical reproduction strips a work of its unique presence in time and place, and with it the authority of tradition.
+  - title: Brushing history against the grain
+    text: History told by the victors must be read against itself, rescuing the hopes of the defeated past.
+works:
+  - { title: The Origin of German Tragic Drama, date: { year: 1928 } }
+  - { title: The Work of Art in the Age of Mechanical Reproduction, date: { year: 1935 } }
+  - { title: On the Concept of History, date: { year: 1940 } }
+  - { title: The Arcades Project, date: { year: 1982 } }
+image:
+  file: walter-benjamin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Benjamin_vers_1928.jpg
+  license: public-domain
+  credit: Photo d'identité sans auteur, 1928
+relations:
+  - type: collaborated
+    target: gershom-scholem
+    confidence: documented
+    note: Close friend of Scholem from 1915; their decades of letters on Kafka, language and messianism shaped the work of both.
+    sources:
+      - 'Gershom Scholem, Walter Benjamin: The Story of a Friendship (1975)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: Wrote a long essay on Kafka for the tenth anniversary of his death and argued over Kafka with Scholem and Brecht.
+    sources:
+      - 'Walter Benjamin, "Franz Kafka: On the Tenth Anniversary of His Death" (1934)'
+  - type: influenced_by
+    target: proust
+    confidence: documented
+    note: Translated volumes of In Search of Lost Time with Franz Hessel and drew on Proust's involuntary memory for his own memoirs.
+    sources:
+      - 'Walter Benjamin, "On the Image of Proust" (1929)'
+  - type: influenced_by
+    target: lukacs
+    confidence: documented
+    note: Read History and Class Consciousness on Capri in 1924 and wrote to Scholem that it had turned him toward Marxism.
+    sources:
+      - 'Walter Benjamin, letter to Gershom Scholem, 16 September 1924'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Took from Marx the commodity form he traced through the Paris arcades.
+    sources:
+      - Walter Benjamin, The Arcades Project (written 1927–1940)

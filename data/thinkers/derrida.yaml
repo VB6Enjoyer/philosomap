@@ -1,0 +1,61 @@
+id: derrida
+name: Jacques Derrida
+kind: philosopher
+tier: 2
+born: { year: 1930 }
+died: { year: 2004 }
+origin: { place: El Biar, modern_country: Algeria, coordinates: { lat: 36.77, lon: 3.03 } }
+eras: [contemporary]
+fields: [philosophy-of-language, metaphysics, literature, ethics]
+wikidata: Q130631
+summary: >-
+  An Algerian-born French philosopher who taught at the École normale supérieure and then
+  internationally. Through close readings of Plato, Rousseau, Husserl and others he argued that
+  Western philosophy rests on unstable oppositions it privileges one side of, a method he called
+  deconstruction, which spread from philosophy to literary studies and law.
+key_ideas:
+  - title: Différance
+    text: Meaning is never fully present in a sign but deferred along a chain of differences from other signs.
+  - title: Against the metaphysics of presence
+    text: Philosophy has favoured speech over writing and presence over absence; reading closely shows each term depends on what it excludes.
+works:
+  - { title: Speech and Phenomena, date: { year: 1967 } }
+  - { title: Of Grammatology, date: { year: 1967 } }
+  - { title: Writing and Difference, date: { year: 1967 } }
+  - { title: Specters of Marx, date: { year: 1993 } }
+image:
+  file: derrida.png
+  source: https://commons.wikimedia.org/wiki/File:Derrida_EHESS_(cropped).png
+  license: cc-by-4.0
+  credit: Auto-épreuve
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: Began with a translation of Husserl's Origin of Geometry and a book showing that Husserl's ideal of meaning present to consciousness depends on signs.
+    sources:
+      - Jacques Derrida, Speech and Phenomena (1967)
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Took the word deconstruction from his rendering of Heidegger's Destruktion of the history of ontology.
+    sources:
+      - 'Jacques Derrida, "Letter to a Japanese Friend" (1983)'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: Read Rousseau's Essay on the Origin of Languages as the case of a philosophy that condemns writing as a dangerous supplement yet cannot do without it.
+    sources:
+      - Jacques Derrida, Of Grammatology (1967), part 2
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: Criticised, in a lecture attended by Foucault, his former teacher's History of Madness for claiming to speak for madness in the language of reason; Foucault replied in 1972.
+    sources:
+      - 'Jacques Derrida, "Cogito and the History of Madness" (1963), in Writing and Difference (1967)'
+  - type: critiqued
+    target: levinas
+    confidence: documented
+    note: Argued in a long essay that Levinas's ethics of the other still needs the Greek philosophical language it tries to escape.
+    sources:
+      - 'Jacques Derrida, "Violence and Metaphysics" (1964), in Writing and Difference (1967)'
