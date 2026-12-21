@@ -1,0 +1,35 @@
+id: ehrlich
+name: Paul R. Ehrlich
+alt_names: [Paul Ehrlich, Paul Ralph Ehrlich]
+kind: scientist
+tier: 4
+born: { year: 1932 }
+died: { year: 2026 }
+origin:
+  { place: Philadelphia, modern_country: United States, coordinates: { lat: 39.95, lon: -75.16 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q377983
+summary: >-
+  An American biologist at Stanford, a specialist in butterflies, whose best seller The Population
+  Bomb warned that population growth would soon bring mass famine and urged that it be curbed. The
+  famines he forecast for the 1970s did not come, but he kept arguing that humanity was overshooting
+  the planet's capacity, and he lost a celebrated bet on resource prices to Julian Simon.
+key_ideas:
+  - title: Population bomb
+    text: Population growing faster than food and resources leads to famine and ecological collapse unless births are deliberately limited.
+works:
+  - { title: The Population Bomb, date: { year: 1968 } }
+  - { title: The Population Explosion, date: { year: 1990 } }
+image:
+  file: ehrlich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_-_1974.jpg
+  license: public-domain
+  credit: Ilka Hartmann
+relations:
+  - type: influenced_by
+    target: malthus
+    confidence: scholarly
+    note: Is regarded as the leading neo-Malthusian of his time, renewing the claim that population growth outpaces the means of subsistence.
+    sources:
+      - Paul R. Ehrlich, The Population Bomb (1968)

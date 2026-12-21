@@ -287,6 +287,19 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   to Kirzner, Piketty's to Ricardo and Rawls, and Gray's to Schopenhauer. Leads: Alberto Benegas
   Lynch (h), his son and Javier Milei's teacher; Milei's debts to Huerta de Soto and Rothbard;
   Hospers's own students and his break with Rand.
+- **Socialists, libertarians and egalitarians wave**: Kerry Baldwin and Leonardo Ravier are not on
+  Wikidata, so they have no dates, birthplace or portrait; Julio H. Cole, Kasper Lippert-Rasmussen
+  and G. A. Cohen have no portrait, and Cole and Lippert-Rasmussen no birthplace. Ravier's thesis is
+  cited from Huerta de Soto's list of supervised theses without its title or year. Cited from
+  memory of the passage, to check against the text: Dewey's "Means and Ends", Lukács's review of
+  Bukharin, Mao's notes on Stalin's _Economic Problems_, Rockwell's debt to Mises, Rothbard's
+  "Right-Wing Populism" and Lippert-Rasmussen's reply to Anderson (ch. 7). Carson's essay on Milei
+  is summarised from its description, as c4ss.org could not be opened here. Check (scholarly):
+  Ehrlich's debt to Malthus. Leads: Ravier's debt to Carl Rogers's non-directive therapy; Norberg's
+  to Julian Simon; Robert P. Murphy's critique of Carson in the same 2006 symposium. Jorge Valín,
+  Ricardo López Murphy and Juan Bautista Yofre were held back: Valín is not on Wikidata and his
+  dates could not be confirmed, and no documented tie to a thinker on the map was found for any of
+  the three.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
