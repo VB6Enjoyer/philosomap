@@ -3,27 +3,24 @@
  * are drawn, and minor thinkers appear as the camera moves in. Without this the
  * whole map is a mass of overlapping circles and names.
  */
+import { tierShownAtZoom } from '../data/nodeSize.ts';
 
-/**
- * Camera ratio (1 shows the whole network; smaller is closer) at or below which
- * each tier is drawn. Tiers 1 and 2 are always drawn.
- */
-const TIER_ZOOM_RATIOS: readonly { tier: number; ratio: number }[] = [
-  { tier: 3, ratio: 0.6 },
-  { tier: 4, ratio: 0.3 },
-];
-const ALWAYS_SHOWN_TIER = 2;
 const LOWEST_TIER = 4;
 
 /** With this many thinkers or fewer on the map, as after filtering or focusing, all are drawn. */
 export const SPARSE_MAP_SIZE = 120;
 
-/** The highest tier drawn at `cameraRatio` when `shownCount` thinkers are on the map. */
-export function maxTierShown(cameraRatio: number, shownCount: number): number {
+/**
+ * The highest tier drawn at `relativeZoom` when `shownCount` thinkers are on the
+ * map. `relativeZoom` is the zoom compared to the scale the layout is made for
+ * (1 there, smaller when closer), so a small screen, which fits the map further
+ * out, draws fewer tiers until the reader zooms in. Canonical thinkers are always drawn.
+ */
+export function maxTierShown(relativeZoom: number, shownCount: number): number {
   if (shownCount <= SPARSE_MAP_SIZE) return LOWEST_TIER;
-  let maxTier = ALWAYS_SHOWN_TIER;
-  for (const { tier, ratio } of TIER_ZOOM_RATIOS) {
-    if (cameraRatio <= ratio) maxTier = tier;
+  let maxTier = 1;
+  for (let tier = 2; tier <= LOWEST_TIER; tier++) {
+    if (relativeZoom <= tierShownAtZoom(tier)) maxTier = tier;
   }
   return maxTier;
 }

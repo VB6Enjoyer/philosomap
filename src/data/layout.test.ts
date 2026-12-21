@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { computeLayout, FIT_AREA, placeConcepts } from './layout.ts';
-import { CONCEPT_NODE_SIZE, nodeSize } from './nodeSize.ts';
+import { computeLayout, placeConcepts } from './layout.ts';
+import { CONCEPT_NODE_SIZE, FIT_AREA, nodeSize, tierShownAtZoom } from './nodeSize.ts';
 
 const thinkers = [
   { id: 'socrates', tier: 1, born: { year: -470 } },
@@ -100,30 +100,46 @@ describe('computeLayout', () => {
     expect(Object.keys(computeLayout(thinkers, []))).toHaveLength(4);
   });
 
-  it('keeps nodes from overlapping when the whole map is fitted to the screen', () => {
-    // One teacher with many students: ForceAtlas2 alone packs the students closer than they are wide.
-    const ids = Array.from({ length: 150 }, (_, index) => `thinker-${index}`);
-    const crowd = ids.map((id, index) => ({ id, tier: 1, born: { year: -400 + index } }));
+  /** One teacher with many students: ForceAtlas2 alone packs the students closer than they are wide. */
+  const crowdOf = (tier: number, size = 150) => {
+    const ids = Array.from({ length: size }, (_, index) => `thinker-${index}`);
+    const crowd = ids.map((id, index) => ({ id, tier, born: { year: -400 + index } }));
     const links = ids.slice(1).map((source) => ({ source, target: 'thinker-0' }));
-    const positions = computeLayout(crowd, links);
-
-    const xs = Object.values(positions).map(({ x }) => x);
-    const ys = Object.values(positions).map(({ y }) => y);
+    return computeLayout(crowd, links);
+  };
+  /** The smallest distance between two nodes, in pixels, with the whole map fitted to the screen. */
+  const closestOnFittedScreen = (positions: Record<string, { x: number; y: number }>) => {
+    const points = Object.values(positions);
+    const xs = points.map(({ x }) => x);
+    const ys = points.map(({ y }) => y);
     const unitsPerPixel = Math.max(
       (Math.max(...xs) - Math.min(...xs)) / FIT_AREA.width,
       (Math.max(...ys) - Math.min(...ys)) / FIT_AREA.height,
     );
     let closest = Infinity;
-    for (const [index, first] of ids.entries()) {
-      for (const second of ids.slice(index + 1)) {
-        const gap = Math.hypot(
-          positions[first]!.x - positions[second]!.x,
-          positions[first]!.y - positions[second]!.y,
-        );
-        closest = Math.min(closest, gap / unitsPerPixel);
+    for (const [index, first] of points.entries()) {
+      for (const second of points.slice(index + 1)) {
+        closest = Math.min(closest, Math.hypot(first.x - second.x, first.y - second.y));
       }
     }
-    expect(closest).toBeGreaterThanOrEqual(2 * nodeSize(1));
+    return closest / unitsPerPixel;
+  };
+
+  it('keeps nodes from overlapping when the whole map is fitted to the screen', () => {
+    expect(closestOnFittedScreen(crowdOf(2))).toBeGreaterThanOrEqual(2 * nodeSize(2));
+  });
+
+  it('keeps canonical thinkers apart even where the map is fitted to a screen a third as wide', () => {
+    // Drawn radii grow with the square root of the zoom, distances with the zoom itself.
+    expect(closestOnFittedScreen(crowdOf(1, 40))).toBeGreaterThanOrEqual(
+      2 * nodeSize(1) * Math.sqrt(tierShownAtZoom(1)),
+    );
+  });
+
+  it('keeps minor thinkers apart at the zoom where they appear', () => {
+    expect(closestOnFittedScreen(crowdOf(4))).toBeGreaterThanOrEqual(
+      2 * nodeSize(4) * Math.sqrt(tierShownAtZoom(4)),
+    );
   });
 });
 
