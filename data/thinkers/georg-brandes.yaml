@@ -1,0 +1,47 @@
+id: georg-brandes
+name: Georg Brandes
+kind: writer
+tier: 3
+born: { year: 1842 }
+died: { year: 1927 }
+origin: { place: Copenhagen, modern_country: Denmark, coordinates: { lat: 55.68, lon: 12.57 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, aesthetics, politics]
+wikidata: Q316045
+summary: >-
+  A Danish critic whose Copenhagen lectures of 1871 on the main currents of European literature
+  called for a literature that debates the problems of its time, and opened the "Modern Breakthrough"
+  in Scandinavian writing. He wrote the first book-length study of Kierkegaard and gave the first
+  university lectures anywhere on Nietzsche.
+key_ideas:
+  - title: Literature that debates problems
+    text: Writing is alive only when it takes up the questions of its own day, such as religion, marriage and the place of women.
+works:
+  - { title: Main Currents in Nineteenth-Century Literature, date: { year: 1872 } }
+  - { title: Søren Kierkegaard, date: { year: 1877 } }
+  - { title: Aristocratic Radicalism, date: { year: 1889 } }
+image:
+  file: georg-brandes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georg_Brandes_by_L_Szacinski.jpg
+  license: cc-by-sa-4.0
+  credit: Ludwik Szaciński
+relations:
+  - type: critiqued
+    target: kierkegaard
+    confidence: documented
+    note: Wrote a critical study that admired Kierkegaard's mind and style but read his Christianity as a flight from life, born of melancholy and the guilt of his upbringing.
+    sources:
+      - 'Georg Brandes, Søren Kierkegaard: En kritisk Fremstilling i Grundrids (1877)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: Translated Mill's The Subjection of Women into Danish in 1869, a year after its English publication, and took up its case for the emancipation of women.
+    sources:
+      - J. S. Mill, Kvindernes Underkuelse, translated by Georg Brandes (1869)
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Corresponded with Nietzsche from 1887 and lectured on him in Copenhagen in 1888, describing his thought as an "aristocratic radicalism", a phrase Nietzsche welcomed.
+    sources:
+      - Georg Brandes, Aristocratic Radicalism (1889)
+      - 'Friedrich Nietzsche, letter to Georg Brandes (2 December 1887)'

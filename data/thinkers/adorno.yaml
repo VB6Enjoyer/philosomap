@@ -1,0 +1,87 @@
+id: adorno
+name: Theodor W. Adorno
+native_name: Theodor Ludwig Wiesengrund Adorno
+kind: philosopher
+tier: 2
+born: { year: 1903 }
+died: { year: 1969 }
+origin:
+  { place: Frankfurt am Main, modern_country: Germany, coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+schools: [frankfurt-school, marxist]
+fields: [aesthetics, politics, epistemology]
+wikidata: Q152388
+summary: >-
+  A German philosopher, sociologist and trained composer, a pupil of Alban Berg, who spent the Nazi
+  years in exile in England and the United States and returned to lead the Institute for Social
+  Research in Frankfurt. With Max Horkheimer he argued that Enlightenment reason had turned into a
+  tool of domination, and he wrote on music, mass culture and art as the last refuge of a freedom
+  society denies.
+key_ideas:
+  - title: Dialectic of Enlightenment
+    text: Reason that sets out to free people from myth by mastering nature ends by mastering people too, and becomes a new myth.
+  - title: The culture industry
+    text: Mass-produced entertainment is made like any other commodity and trains its audience to accept the world as it is.
+  - title: Negative dialectics
+    text: Thought should attend to what its concepts leave out, rather than reconcile everything in a final system; the whole is the false.
+works:
+  - { title: 'Kierkegaard: Construction of the Aesthetic', date: { year: 1933 } }
+  - { title: Dialectic of Enlightenment, date: { year: 1944 } }
+  - { title: Minima Moralia, date: { year: 1951 } }
+  - { title: Negative Dialectics, date: { year: 1966 } }
+  - { title: Aesthetic Theory, date: { year: 1970 } }
+image:
+  file: adorno.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodor_W._Adorno.jpg
+  license: cc-by-sa-3.0
+  credit: Jeremy J. Shapiro
+relations:
+  - type: critiqued
+    target: kierkegaard
+    confidence: documented
+    note: Wrote his habilitation thesis on Kierkegaard, reading his inwardness as the bourgeois private interior and his leap as a retreat from history into an empty self.
+    sources:
+      - 'Theodor W. Adorno, Kierkegaard: Konstruktion des Ästhetischen (1933)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Took dialectic from Hegel while reversing his conclusion, holding against him that the whole is the false.
+    sources:
+      - Theodor W. Adorno, Drei Studien zu Hegel (1963)
+      - Theodor W. Adorno, Negative Dialektik (1966)
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Built his critique of culture on Marx's analysis of the commodity and its fetish character.
+    sources:
+      - 'Max Horkheimer and Theodor W. Adorno, Dialektik der Aufklärung (1944)'
+  - type: influenced_by
+    target: lukacs
+    confidence: scholarly
+    note: Drew on the account of reification in Lukács's History and Class Consciousness, though he later attacked Lukács's own aesthetics.
+    sources:
+      - 'Susan Buck-Morss, The Origin of Negative Dialectics (1977)'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: Attacked the vocabulary of authenticity in Heidegger and his imitators as a jargon that dresses up social powerlessness as depth.
+    sources:
+      - Theodor W. Adorno, Jargon der Eigentlichkeit (1964)
+  - type: critiqued
+    target: husserl
+    confidence: documented
+    note: Argued that Husserl's search for a pure foundation of knowledge in consciousness hides the social history of its own concepts.
+    sources:
+      - Theodor W. Adorno, Zur Metakritik der Erkenntnistheorie (1956)
+  - type: critiqued
+    target: wagner
+    confidence: documented
+    note: Analysed Wagner's operas as phantasmagoria, the commodity dressed as myth, with a social character he tied to German antisemitism.
+    sources:
+      - Theodor W. Adorno, Versuch über Wagner (1952)
+  - type: debated
+    target: popper
+    confidence: documented
+    note: Faced Popper at the 1961 Tübingen meeting of the German Sociological Association, which opened the positivist dispute over method in the social sciences.
+    sources:
+      - Theodor W. Adorno et al., Der Positivismusstreit in der deutschen Soziologie (1969)

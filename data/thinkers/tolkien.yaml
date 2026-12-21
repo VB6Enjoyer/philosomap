@@ -1,0 +1,55 @@
+id: tolkien
+name: J. R. R. Tolkien
+native_name: John Ronald Reuel Tolkien
+kind: writer
+tier: 3
+born: { year: 1892 }
+died: { year: 1973 }
+origin:
+  { place: Bloemfontein, modern_country: South Africa, coordinates: { lat: -29.1, lon: 26.22 } }
+eras: [contemporary]
+fields: [literature, aesthetics, philosophy-of-language]
+wikidata: Q892
+summary: >-
+  An English philologist, professor of Anglo-Saxon at Oxford, who began inventing languages as a
+  boy and then a mythology for them to be spoken in, published as The Hobbit and The Lord of the
+  Rings. A Catholic and a member of the Inklings, he defended fantasy as a serious art and the
+  Beowulf poet as a thinker, not only a source for historians.
+key_ideas:
+  - title: Sub-creation
+    text: The maker of a story builds a secondary world with its own inner consistency, using in a lesser way the creative power given to humans by their own creator.
+  - title: Eucatastrophe
+    text: The sudden joyous turn at the end of a fairy-story gives a glimpse of a joy beyond the walls of the world.
+  - title: Recovery and escape
+    text: Fantasy lets readers see ordinary things afresh, and its escape is that of the prisoner, not the deserter.
+works:
+  - { title: 'Beowulf: The Monsters and the Critics', date: { year: 1936 } }
+  - { title: The Hobbit, date: { year: 1937 } }
+  - { title: On Fairy-Stories, date: { year: 1947 } }
+  - { title: The Lord of the Rings, date: { year: 1954 } }
+  - { title: The Silmarillion, date: { year: 1977 } }
+image:
+  file: tolkien.jpg
+  source: https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg
+  license: public-domain
+  credit: Unknown photo studio, Leeds, about 1925
+relations:
+  - type: collaborated
+    target: cs-lewis
+    confidence: documented
+    note: Read their work aloud to each other for years in the Inklings, the Oxford circle where much of The Lord of the Rings was first heard.
+    sources:
+      - 'Humphrey Carpenter, The Inklings (1978)'
+  - type: influenced_by
+    target: owen-barfield
+    confidence: documented
+    note: Took from Barfield's Poetic Diction the idea that words once held a unity of meaning since split apart; Lewis reported that it changed Tolkien's whole outlook.
+    sources:
+      - C. S. Lewis, letter to Owen Barfield (1928)
+      - "Verlyn Flieger, Splintered Light: Logos and Language in Tolkien's World (1983)"
+  - type: influenced_by
+    target: chesterton
+    confidence: scholarly
+    note: Borrowed Chesterton's "Mooreeffoc", a word seen backwards on a café door, as his image for the recovery of fresh sight that fantasy gives.
+    sources:
+      - J. R. R. Tolkien, On Fairy-Stories (1947)
