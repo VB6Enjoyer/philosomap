@@ -1,0 +1,33 @@
+id: funes
+name: Gregorio Funes
+alt_names: [Deán Funes, Dean Funes]
+kind: theologian
+tier: 4
+born: { year: 1749 }
+died: { year: 1829 }
+origin: { place: Córdoba, modern_country: Argentina, coordinates: { lat: -31.42, lon: -64.18 } }
+eras: [nineteenth-century]
+fields: [history, politics, law]
+wikidata: Q5438893
+summary: >-
+  A priest from Córdoba, dean of its cathedral and rector of its university, who joined the cause
+  of independence in 1810 and led the provincial deputies who enlarged the Buenos Aires junta. He
+  wrote the first history of the River Plate provinces, reformed the university's studies and in
+  the 1820s acted for Bolívar's Colombia in Buenos Aires.
+works:
+  - {
+      title: 'Ensayo de la historia civil del Paraguay, Buenos-Ayres y Tucumán',
+      date: { year: 1816 },
+    }
+image:
+  file: funes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gregorio_Funes.jpg
+  license: public-domain
+  credit: Narcisse Edmond Joseph Desmadryl
+relations:
+  - type: collaborated
+    target: bolivar
+    confidence: documented
+    note: Served as Colombia's agent in Buenos Aires and kept up a regular correspondence with Bolívar from 1824.
+    sources:
+      - 'Rafael Fernández Heres, Boletín de la Academia Nacional de la Historia (Caracas) 89, no. 353 (2006)'
