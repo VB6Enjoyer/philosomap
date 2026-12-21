@@ -235,6 +235,12 @@ export interface Graph {
   conceptLinks: ConceptLink[];
   /** Network position of every thinker and concept, computed at build time. */
   positions: Record<string, Position>;
+  /**
+   * Screen pixels per position unit at which the network is made to be seen; the
+   * map measures its zoom from this to know which tiers to draw (see
+   * src/data/layout.ts, NetworkLayout).
+   */
+  layoutScale: number;
   /** Guided tours, kept here rather than in `Details` so a link to one opens at once. */
   tours: Tour[];
 }

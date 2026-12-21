@@ -21,16 +21,11 @@ export const CONCEPT_NODE_SIZE = 16;
  */
 export const FIT_AREA = { width: 1000, height: 640 };
 /**
- * Pushing nodes apart widens the map, which shrinks their room on screen a little;
- * asking for slightly more room than they need makes up for it.
- */
-export const OVERLAP_SAFETY = 1.05;
-
-/**
- * Zoom, relative to the whole map fitted into FIT_AREA (1; smaller is closer), at
- * or below which each tier is drawn. Index = tier. Canonical thinkers stay in view
- * on screens much smaller than FIT_AREA, such as phones, where the fitted map is
- * that much further out; the others appear as the reader zooms in.
+ * Zoom, relative to the scale the network layout is made for (1, about the map
+ * fitted into FIT_AREA; smaller is closer), at or below which each tier is drawn.
+ * Index = tier. Canonical thinkers stay in view on screens much smaller than
+ * FIT_AREA, such as phones, where the fitted map is that much further out; the
+ * others appear as the reader zooms in.
  */
 const TIER_SHOWN_AT_ZOOM = [0, 3, 0.9, 0.5, 0.25] as const;
 
@@ -47,14 +42,6 @@ export function tierShownAtZoom(tier: number): number {
  */
 export function spacingFactor(firstTier: number, secondTier: number): number {
   return Math.sqrt(Math.min(tierShownAtZoom(firstTier), tierShownAtZoom(secondTier)));
-}
-
-/**
- * Pixels per layout unit with the map fitted into FIT_AREA: the scale the layout
- * is made for. The map compares its own scale to this to know how far in it is.
- */
-export function layoutPixelsPerUnit(positions: readonly { x: number; y: number }[]): number {
-  return 1 / (fittedUnitsPerPixel(positions) * OVERLAP_SAFETY);
 }
 
 /** Layout units per screen pixel when all the positions are fitted into FIT_AREA. */

@@ -1,5 +1,5 @@
 import { relationKey } from './integrity.ts';
-import { computeLayout, placeConcepts } from './layout.ts';
+import { computeLayout, placeConcepts, type NetworkLayout } from './layout.ts';
 import {
   isDraft,
   isSymmetricRelation,
@@ -45,6 +45,7 @@ export function compileGraph(dataset: Dataset): Graph {
     ),
   );
   const sortedEdges = sortById(edges);
+  const network = layOutNetwork(thinkers, sortedEdges, publishedConceptLinks(dataset));
   return {
     eras: dataset.eras,
     thinkers,
@@ -58,7 +59,8 @@ export function compileGraph(dataset: Dataset): Graph {
     conceptLinks: sortById(
       publishedConceptLinks(dataset).map(({ note: _note, sources: _sources, ...link }) => link),
     ),
-    positions: positionsOf(thinkers, sortedEdges, publishedConceptLinks(dataset)),
+    positions: network.positions,
+    layoutScale: network.pixelsPerUnit,
     tours: sortById(dataset.tours),
   };
 }
@@ -88,12 +90,12 @@ export function compileDetails(dataset: Dataset): Details {
 }
 
 /** Thinkers laid out by their relations, then each concept among its thinkers. */
-function positionsOf(
+function layOutNetwork(
   thinkers: Graph['thinkers'],
   edges: GraphEdge[],
   links: readonly ConceptLink[],
-): Graph['positions'] {
-  const positions = computeLayout(thinkers, edges);
+): NetworkLayout {
+  const { positions, pixelsPerUnit } = computeLayout(thinkers, edges);
   const concepts = new Map<string, string[]>();
   for (const { concept, thinker } of links) {
     concepts.set(concept, [...(concepts.get(concept) ?? []), thinker]);
@@ -102,8 +104,9 @@ function positionsOf(
     [...concepts].map(([id, linked]) => ({ id, thinkers: linked })),
     thinkers,
     positions,
+    pixelsPerUnit,
   );
-  return { ...positions, ...placed };
+  return { positions: { ...positions, ...placed }, pixelsPerUnit };
 }
 
 /** Every concept's links to published thinkers, each with the ID the map gives it. */

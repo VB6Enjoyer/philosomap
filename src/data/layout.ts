@@ -7,17 +7,13 @@
  * at a time and then placed side by side. Laid out together, the largest group
  * pushes the smaller ones outward against ForceAtlas2's gravity, crushing them.
  * Finally, nodes that would overlap when drawn are pushed apart, each pair as far
- * as it needs at the zoom where the map first draws both.
+ * as it needs at the zoom where the map first draws both. Zoom is measured from
+ * one scale, set before the push and returned with the positions, which the map
+ * draws by.
  */
 import Graph from 'graphology';
 import forceAtlas2 from 'graphology-layout-forceatlas2';
-import {
-  CONCEPT_NODE_SIZE,
-  fittedUnitsPerPixel,
-  nodeSize,
-  OVERLAP_SAFETY,
-  spacingFactor,
-} from './nodeSize.ts';
+import { CONCEPT_NODE_SIZE, fittedUnitsPerPixel, nodeSize, spacingFactor } from './nodeSize.ts';
 import type { GraphEdge, Position, Thinker } from './schema.ts';
 
 /** Enough for ForceAtlas2 to settle a graph of a few hundred nodes. */
@@ -36,8 +32,16 @@ const MIN_GROUP_GAP = 20;
 
 /** Empty space kept between neighbouring nodes, in pixels, so each stays easy to pick. */
 const NODE_MARGIN_PX = 4;
-/** Enough passes for a few hundred nodes; each pass resolves most remaining overlaps. */
-const MAX_OVERLAP_PASSES = 500;
+/**
+ * Far more passes than the map has needed (under a thousand for 800 thinkers);
+ * a dataset test fails if they ever run out with nodes still overlapping.
+ */
+const MAX_OVERLAP_PASSES = 5000;
+/**
+ * Separated pairs are left a hair further apart than needed, so rounding the
+ * positions cannot leave them a hair short.
+ */
+const SEPARATION_SLACK = 1.001;
 
 type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
 
@@ -48,15 +52,27 @@ interface Box {
   height: number;
 }
 
+export interface NetworkLayout {
+  positions: Record<string, Position>;
+  /**
+   * Screen pixels per layout unit at which the layout is made to be seen: at this
+   * scale, and at the zooms measured from it where each tier is drawn, no two
+   * thinkers drawn overlap. It is the scale at which the map, before its nodes
+   * were pushed apart, fitted into FIT_AREA, so a crowded map fits a little
+   * further out and shows its minor tiers a little later.
+   */
+  pixelsPerUnit: number;
+}
+
 /**
- * Returns a position for every thinker. Deterministic: the same thinkers and edges
- * always produce the same positions. Relations involving schools are ignored,
- * because schools are not drawn as nodes.
+ * Returns a position for every thinker and the scale they were spaced for.
+ * Deterministic: the same thinkers and edges always produce the same layout.
+ * Relations involving schools are ignored, because schools are not drawn as nodes.
  */
 export function computeLayout(
   thinkers: LayoutThinker[],
   edges: Pick<GraphEdge, 'source' | 'target'>[],
-): Record<string, Position> {
+): NetworkLayout {
   const graph = new Graph({ type: 'undirected' });
   for (const thinker of thinkers) {
     graph.addNode(thinker.id, initialPosition(thinker));
@@ -67,12 +83,14 @@ export function computeLayout(
 
   const groups = connectedGroups(graph).map((ids) => layOutGroup(graph, ids));
   const tiers = new Map(thinkers.map((thinker) => [thinker.id, thinker.tier]));
-  const spread = removeOverlaps(packGroups(groups), tiers);
+  const packed = packGroups(groups);
+  const unitsPerPixel = fittedUnitsPerPixel(Object.values(packed));
+  const spread = removeOverlaps(packed, tiers, unitsPerPixel);
   const positions: Record<string, Position> = {};
   for (const [id, { x, y }] of Object.entries(spread)) {
     positions[id] = { x: round(x), y: round(y) };
   }
-  return positions;
+  return { positions, pixelsPerUnit: 1 / unitsPerPixel };
 }
 
 /**
@@ -80,10 +98,15 @@ export function computeLayout(
  * at the zoom where the map first draws both of them (see spacingFactor). Each
  * overlapping pair moves apart along the line between them, half the missing
  * distance each, until no pair overlaps. Deterministic: pairs are visited in ID order.
+ *
+ * Room is measured at a fixed `unitsPerPixel`, not against the map's size as it
+ * grows: measured that way, a map dense to its edges needs more room the further
+ * it spreads, and the passes never settled once the dataset passed 800 thinkers.
  */
 function removeOverlaps(
   positions: Record<string, Position>,
   tiers: ReadonlyMap<string, number>,
+  unitsPerPixel: number,
 ): Record<string, Position> {
   const nodes = Object.keys(positions)
     .sort()
@@ -93,7 +116,6 @@ function removeOverlaps(
     });
 
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
-    const unitsPerPixel = fittedUnitsPerPixel(nodes) * OVERLAP_SAFETY;
     let moved = false;
     for (const [index, first] of nodes.entries()) {
       for (const second of nodes.slice(index + 1)) {
@@ -107,7 +129,7 @@ function removeOverlaps(
         if (distance >= needed) continue;
         // Nodes on the very same spot are separated along x.
         const [unitX, unitY] = distance > 0 ? [dx / distance, dy / distance] : [1, 0];
-        const push = (needed - distance) / 2;
+        const push = (needed * SEPARATION_SLACK - distance) / 2;
         first.x -= unitX * push;
         first.y -= unitY * push;
         second.x += unitX * push;
@@ -122,18 +144,19 @@ function removeOverlaps(
 
 /**
  * Pairs of thinkers whose circles overlap at the zoom where the map first draws
- * both, with the whole map fitted into FIT_AREA: the promise removeOverlaps keeps,
- * margin aside. Each pair is listed by ID, in ID order.
+ * both, measured from `pixelsPerUnit` (see NetworkLayout): the promise
+ * removeOverlaps keeps, margin aside. Each pair is listed by ID, in ID order.
  */
 export function overlappingPairs(
   positions: Readonly<Record<string, Position>>,
   thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
+  pixelsPerUnit: number,
 ): [string, string][] {
   const nodes = thinkers
     .filter(({ id }) => positions[id])
     .map(({ id, tier }) => ({ ...(positions[id] as Position), id, tier }))
     .sort((first, second) => first.id.localeCompare(second.id));
-  const unitsPerPixel = fittedUnitsPerPixel(nodes);
+  const unitsPerPixel = 1 / pixelsPerUnit;
   const pairs: [string, string][] = [];
   for (const [index, first] of nodes.entries()) {
     for (const second of nodes.slice(index + 1)) {
@@ -158,14 +181,16 @@ const MAX_CONCEPT_SPOTS = 5000;
  * Places each concept at the middle of the thinkers linked to it or, when that
  * spot would overlap a thinker or a concept placed before it, at the nearest
  * clear spot on a spiral round it. Thinkers do not move, so turning concepts on
- * leaves the map of people as it was. Deterministic: concepts go in ID order.
+ * leaves the map of people as it was. Room is measured at `pixelsPerUnit`, the
+ * scale the thinkers were spaced for. Deterministic: concepts go in ID order.
  */
 export function placeConcepts(
   concepts: readonly { id: string; thinkers: readonly string[] }[],
   thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
   positions: Readonly<Record<string, Position>>,
+  pixelsPerUnit: number,
 ): Record<string, Position> {
-  const unitsPerPixel = fittedUnitsPerPixel(Object.values(positions)) * OVERLAP_SAFETY;
+  const unitsPerPixel = 1 / pixelsPerUnit;
   const placed = thinkers.flatMap(({ id, tier }) => {
     const position = positions[id];
     return position ? [{ ...position, radius: nodeSize(tier) }] : [];

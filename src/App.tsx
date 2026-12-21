@@ -288,6 +288,7 @@ function MapView({ index }: { index: GraphIndex }) {
               ? geography.positions
               : (lineagePositions ?? index.graph.positions)
         }
+        layoutScale={index.graph.layoutScale}
         sizes={sizes}
         frameIds={frameIds}
         timeline={shownLayout === 'timeline' ? shownTimeline : null}

@@ -28,7 +28,7 @@ describe('the repository dataset', () => {
     const { dataset } = await loadDataset(REPO_DATA_DIR);
     const graph = compileGraph(dataset);
 
-    expect(overlappingPairs(graph.positions, graph.thinkers)).toEqual([]);
+    expect(overlappingPairs(graph.positions, graph.thinkers, graph.layoutScale)).toEqual([]);
   }, 60_000);
 
   it('gives every era a colour of its own', async () => {
