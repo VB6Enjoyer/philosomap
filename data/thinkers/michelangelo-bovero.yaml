@@ -1,0 +1,26 @@
+id: michelangelo-bovero
+name: Michelangelo Bovero
+kind: philosopher
+tier: 4
+born: { year: 1949 }
+origin: { place: Turin, modern_country: Italy, coordinates: { lat: 45.08, lon: 7.68 } }
+eras: [contemporary]
+fields: [politics, law]
+wikidata: Q93430822
+summary: >-
+  An Italian political philosopher, Bobbio's pupil and successor in the chair of political
+  philosophy at Turin, who has developed his teacher's procedural theory of democracy and warned of
+  its decay into the rule of the worst.
+works:
+  - {
+      title: Società e stato nella filosofia politica moderna (with Norberto Bobbio),
+      date: { year: 1979 },
+    }
+  - { title: Contro il governo dei peggiori, date: { year: 2000 } }
+relations:
+  - type: collaborated
+    target: norberto-bobbio
+    confidence: documented
+    note: Wrote with Bobbio a study of the natural-law model of society and state in modern political philosophy.
+    sources:
+      - 'Norberto Bobbio and Michelangelo Bovero, Società e stato nella filosofia politica moderna (Milan: Il Saggiatore, 1979)'
