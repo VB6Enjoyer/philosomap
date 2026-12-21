@@ -1,0 +1,34 @@
+id: thomas-szasz
+name: Thomas Szasz
+kind: psychologist
+tier: 3
+born: { year: 1920 }
+died: { year: 2012 }
+origin: { place: Budapest, modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [psychology, ethics, law]
+wikidata: Q66162
+summary: >-
+  A Hungarian-American psychiatrist who argued that mental illness is a metaphor, not a disease, and
+  that psychiatry often serves to control deviant behaviour. He opposed involuntary commitment and
+  the insanity defence in the name of personal responsibility and liberty.
+key_ideas:
+  - title: The myth of mental illness
+    text: 'Diseases are bodily lesions; what psychiatry calls mental illnesses are problems in living, and treating them as diseases excuses coercion and denies people responsibility for their conduct.'
+works:
+  - { title: The Myth of Mental Illness, date: { year: 1961 } }
+  - { title: The Manufacture of Madness, date: { year: 1970 } }
+  - { title: The Myth of Psychotherapy, date: { year: 1978 } }
+image:
+  file: thomas-szasz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr_Thomas_S_Szasz.jpg
+  license: cc-by-sa-3.0
+  credit: Jennyphotos
+relations:
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Treated psychoanalysis as rhetoric and moral persuasion rather than medicine, and endorsed Karl Kraus''s satire of Freud and the "soul-doctors".'
+    sources:
+      - 'Thomas Szasz, The Myth of Psychotherapy (Garden City: Anchor, 1978)'
+      - 'Thomas Szasz, Karl Kraus and the Soul-Doctors (Baton Rouge: Louisiana State University Press, 1976)'

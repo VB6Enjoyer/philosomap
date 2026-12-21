@@ -1,0 +1,43 @@
+id: jane-jacobs
+name: Jane Jacobs
+kind: writer
+tier: 2
+born: { year: 1916 }
+died: { year: 2006 }
+origin: { place: Scranton, modern_country: United States, coordinates: { lat: 41.41, lon: -75.66 } }
+eras: [contemporary]
+fields: [economics, politics, aesthetics]
+wikidata: Q234335
+summary: >-
+  An American-Canadian writer and activist who attacked the urban renewal and planning orthodoxy of
+  the 1950s. Watching how streets actually work, she argued that safe, lively cities grow from
+  dense, mixed, small-scale neighbourhoods, and later that cities, not nations, are the engines of
+  economic life.
+key_ideas:
+  - title: Eyes on the street
+    text: 'Streets are safe when they are busy at all hours with residents, shopkeepers and passers-by, whose ordinary watching keeps order better than police or planners can.'
+  - title: Organised complexity
+    text: 'A city is a problem of organised complexity, whose order emerges from the many plans of its inhabitants and cannot be designed from above.'
+works:
+  - { title: The Death and Life of Great American Cities, date: { year: 1961 } }
+  - { title: The Economy of Cities, date: { year: 1969 } }
+  - { title: Cities and the Wealth of Nations, date: { year: 1984 } }
+  - { title: Systems of Survival, date: { year: 1992 } }
+image:
+  file: jane-jacobs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jane_Jacobs_(cropped).jpg
+  license: public-domain
+  credit: Phil Stanziola
+relations:
+  - type: critiqued
+    target: lewis-mumford
+    confidence: documented
+    note: Attacked Mumford and the "Decentrists" who followed Ebenezer Howard for hating the big city and planning its dispersal into garden towns.
+    sources:
+      - 'Jane Jacobs, The Death and Life of Great American Cities (New York: Random House, 1961), Introduction'
+  - type: critiqued
+    target: patrick-geddes
+    confidence: scholarly
+    note: Counted Geddes among the regional planners whose ideal of decentralised garden cities she rejected as blind to how great cities work.
+    sources:
+      - 'Jane Jacobs, The Death and Life of Great American Cities (New York: Random House, 1961), Introduction'

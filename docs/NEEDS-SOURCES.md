@@ -104,11 +104,16 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   No documented tie to a thinker on the map. Leads: his teachers at UBA; interviews with or writing
   on figures already mapped.
 
-- **Albert Esplugas Boter**: a Spanish libertarian writer; no Wikidata entry, and no work or tie to
-  anyone on the map was found. Leads: his articles for the Instituto Juan de Mariana.
-- **Randal O'Toole**: an American critic of urban and land-use planning at the Cato Institute (_The
-  Best-Laid Plans_, 2007); no Wikidata entry, and no documented tie to anyone on the map. Leads: his
-  debts to Hayek on planning, and Jane Jacobs if she is added.
+- **Tomás Bulat** (1964–2015, Buenos Aires; Wikidata Q18924446), economist and journalist: his
+  books on everyday economics (_Economía descubierta_, 2013) cite no one on the map.
+- **Víctor Magariño Lafalla**, **Wojciech Gamrot** and **Robert Wenzel** (d. 2021; Wikidata
+  Q68940801, editor of EconomicPolicyJournal.com): no works or documented ties found. Leads for
+  Wenzel: his _Target Liberty_ writings on Rothbard.
+- **William A. Fischel** (b. 1945; Wikidata Q112561786), economist of zoning (_The Homevoter
+  Hypothesis_, 2001): builds on Tiebout, who is not on the map.
+- **Xavier Sala i Martín** (b. 1962, Cabrera de Mar; Wikidata Q732476), economist (_Economía liberal
+  para no economistas y no liberales_, 2001): no documented tie to anyone on the map. Leads: his
+  _Economic Growth_ with Robert Barro.
 
 ## On the map, needing checks
 
@@ -406,6 +411,17 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   and Boettke, Menell, Gabb, Schoenman and Rojas have no portraits; Karl Hess's only Commons photo
   is a group shot, so it was left out. Leads: Boettke's doctoral studies with Don Lavoie; Hess's
   ties to Goldwater; Aron's _Le Marxisme de Marx_.
+- **Jacobs, Murphy and the latest wave**: Jacobs's critique of Geddes is scholarly: she names the
+  regional planners as a group. Albert Esplugas Boter has no Wikidata entry or birth year; his
+  article is cited in Juan I. Núñez's 2025 translation. Peter Hill is tied only to Terry Anderson.
+  Codovilla's criticism of Mariátegui is cited from Flores Galindo without pages. Zhang Weiying's
+  debt to Hayek is cited from press reports of his 2016 debate with Justin Yifu Lin. Tom Woods's
+  only tie is the podcast with Murphy; Robert Service's and Kotkin's to Stalin and Trotsky are their
+  biographies. Warren Mosler, Steve Keen, Thomas Friedman and Tom Bell have no relations of their
+  own, only incoming ones or concept links. William Bailie has no Wikidata entry or birthplace.
+  Many have no portrait; Kotkin's only Commons photo is a crowd shot. Leads: Dahl's debt to
+  Tocqueville; Dutschke's to Lukács and Bloch; Keen's to Minsky; Röpke's place in founding the Mont
+  Pelerin Society with Hayek; Szasz's debt to Mises.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

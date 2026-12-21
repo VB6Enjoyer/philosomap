@@ -1,0 +1,29 @@
+id: zhores-medvedev
+name: Zhores Medvedev
+kind: scientist
+tier: 4
+born: { year: 1925 }
+died: { year: 2018 }
+origin: { place: Tbilisi, modern_country: Georgia, coordinates: { lat: 41.72, lon: 44.79 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q2096791
+summary: >-
+  A Soviet biologist and dissident who exposed Lysenko's pseudo-science, was confined to a psychiatric
+  hospital for it in 1970, and after being stripped of his citizenship wrote Soviet history in
+  London, often with his twin brother Roy.
+works:
+  - { title: The Rise and Fall of T. D. Lysenko, date: { year: 1969 } }
+  - { title: The Unknown Stalin (with Roy Medvedev), date: { year: 2003 } }
+image:
+  file: zhores-medvedev.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%96%D0%BE%D1%80%D0%B5%D1%81_%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2.jpg
+  license: cc-by-4.0
+  credit: Главархив Москвы
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Wrote with his brother a history of Stalin from the archives, including his support for Lysenko and his plans for the atomic bomb.'
+    sources:
+      - 'Zhores A. Medvedev and Roy A. Medvedev, The Unknown Stalin (London: I. B. Tauris, 2003)'

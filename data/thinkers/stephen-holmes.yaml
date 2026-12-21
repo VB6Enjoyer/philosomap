@@ -1,0 +1,39 @@
+id: stephen-holmes
+name: Stephen Holmes
+kind: philosopher
+tier: 4
+born: { year: 1948 }
+eras: [contemporary]
+fields: [politics, law]
+wikidata: Q16121247
+summary: >-
+  An American political theorist and law professor at New York University who has defended liberalism
+  against its critics and argued that rights depend on taxes and state capacity.
+works:
+  - { title: Benjamin Constant and the Making of Modern Liberalism, date: { year: 1984 } }
+  - { title: The Anatomy of Antiliberalism, date: { year: 1993 } }
+  - { title: The Cost of Rights (with Cass Sunstein), date: { year: 1999 } }
+image:
+  file: stephen-holmes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stephen_Holmes.jpg
+  license: cc-by-sa-4.0
+  credit: FixingStuff82
+relations:
+  - type: influenced_by
+    target: benjamin-constant
+    confidence: documented
+    note: 'Read Constant as the thinker who best answered the romantic appeal to the ancient republic, and took from him a liberalism of limited but strong government.'
+    sources:
+      - 'Stephen Holmes, Benjamin Constant and the Making of Modern Liberalism (New Haven: Yale University Press, 1984)'
+  - type: critiqued
+    target: joseph-de-maistre
+    confidence: documented
+    note: Traced the modern antiliberal tradition back to Maistre and attacked its contempt for individual rights and its nostalgia for community and authority.
+    sources:
+      - 'Stephen Holmes, The Anatomy of Antiliberalism (Cambridge, Mass.: Harvard University Press, 1993)'
+  - type: critiqued
+    target: leo-strauss
+    confidence: documented
+    note: 'Included Strauss among the antiliberals, criticising his claim that liberalism had led to relativism and nihilism.'
+    sources:
+      - 'Stephen Holmes, The Anatomy of Antiliberalism (Cambridge, Mass.: Harvard University Press, 1993)'
