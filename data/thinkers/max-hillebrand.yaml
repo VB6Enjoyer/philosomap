@@ -1,0 +1,51 @@
+id: max-hillebrand
+name: Max Hillebrand
+kind: economist
+tier: 4
+floruit: { year: 2025 }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, ethics, politics]
+summary: >-
+  A libertarian writer and Bitcoin developer, long the head of the company behind the Wasabi
+  privacy wallet, who treats privacy as a question of economic logic rather than taste. His essay
+  The Praxeology of Privacy joins the Austrian theory of action to the cypherpunk tradition of
+  David Chaum, Timothy May and Satoshi Nakamoto.
+key_ideas:
+  - title: Three axioms of privacy
+    text: Acting on purpose needs room to deliberate unobserved, arguing presupposes control over one's own mind, and systems can be built to resist outside control; together these make privacy a condition of action, not a preference.
+  - title: Information is not scarce
+    text: Since copies of information cost nothing and take nothing from anyone, privacy is defended by keeping secrets with encryption, not by claiming property in ideas.
+works:
+  - { title: 'The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation' }
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: Takes Mises's action axiom as the first of his three axioms and argues that purposeful action requires a private space to deliberate.
+    sources:
+      - 'Max Hillebrand, The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation, version 0.1.0, preface and chapter 1'
+  - type: influenced_by
+    target: hoppe
+    confidence: documented
+    note: Builds his second axiom on Hoppe's argumentation ethics, holding that anyone who argues already presupposes exclusive control over their own mind.
+    sources:
+      - 'Max Hillebrand, The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation, version 0.1.0, preface and chapter 1'
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: Names Rothbard with Mises and Hoppe as the economists whose work his synthesis builds on, and grounds privacy in self-ownership and non-aggression.
+    sources:
+      - 'Max Hillebrand, The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation, version 0.1.0, preface and chapter 1'
+  - type: influenced_by
+    target: kinsella
+    confidence: documented
+    note: Adopts Kinsella's view that ideas are not scarce resources and so cannot be owned, and applies it to the economics of information.
+    sources:
+      - 'Max Hillebrand, The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation, version 0.1.0, chapter 2'
+  - type: influenced_by
+    target: carl-menger
+    confidence: documented
+    note: Applies Menger's subjective theory of value and methodological individualism to how people value and share information.
+    sources:
+      - 'Max Hillebrand, The Praxeology of Privacy: Economic Logic in Cypherpunk Implementation, version 0.1.0, chapters 1 and 2'
