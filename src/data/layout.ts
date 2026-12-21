@@ -6,11 +6,18 @@
  * Traditions with no links to each other (Greece, China, India) are laid out one
  * at a time and then placed side by side. Laid out together, the largest group
  * pushes the smaller ones outward against ForceAtlas2's gravity, crushing them.
- * Finally, nodes that would overlap when drawn are pushed apart.
+ * Finally, nodes that would overlap when drawn are pushed apart, each pair as far
+ * as it needs at the zoom where the map first draws both.
  */
 import Graph from 'graphology';
 import forceAtlas2 from 'graphology-layout-forceatlas2';
-import { CONCEPT_NODE_SIZE, nodeSize } from './nodeSize.ts';
+import {
+  CONCEPT_NODE_SIZE,
+  fittedUnitsPerPixel,
+  nodeSize,
+  OVERLAP_SAFETY,
+  spacingFactor,
+} from './nodeSize.ts';
 import type { GraphEdge, Position, Thinker } from './schema.ts';
 
 /** Enough for ForceAtlas2 to settle a graph of a few hundred nodes. */
@@ -27,18 +34,7 @@ const GROUP_GAP_RATIO = 0.15;
 /** Keeps a gap between groups even when the largest is a single thinker. */
 const MIN_GROUP_GAP = 20;
 
-/**
- * Screen area, in pixels, that the whole map is fitted into when it opens (a
- * laptop window minus the panels). Node sizes are in pixels, so this sets how
- * much room they need in layout units.
- */
-export const FIT_AREA = { width: 1000, height: 640 };
-/**
- * Pushing nodes apart widens the map, which shrinks their room on screen a little;
- * asking for slightly more room than they need makes up for it.
- */
-const OVERLAP_SAFETY = 1.05;
-/** Empty space kept between neighbouring nodes, in pixels. */
+/** Empty space kept between neighbouring nodes, in pixels, so each stays easy to pick. */
 const NODE_MARGIN_PX = 4;
 /** Enough passes for a few hundred nodes; each pass resolves most remaining overlaps. */
 const MAX_OVERLAP_PASSES = 500;
@@ -80,10 +76,10 @@ export function computeLayout(
 }
 
 /**
- * Pushes apart nodes that would overlap with the whole map fitted into FIT_AREA,
- * given each node's drawn radius. Each overlapping pair moves apart along the
- * line between them, half the missing distance each, until no pair overlaps.
- * Deterministic: pairs are visited in ID order.
+ * Pushes apart nodes that would overlap on screen, given each node's drawn radius,
+ * at the zoom where the map first draws both of them (see spacingFactor). Each
+ * overlapping pair moves apart along the line between them, half the missing
+ * distance each, until no pair overlaps. Deterministic: pairs are visited in ID order.
  */
 function removeOverlaps(
   positions: Record<string, Position>,
@@ -91,14 +87,20 @@ function removeOverlaps(
 ): Record<string, Position> {
   const nodes = Object.keys(positions)
     .sort()
-    .map((id) => ({ ...(positions[id] as Position), id, radius: nodeSize(tiers.get(id) ?? 0) }));
+    .map((id) => {
+      const tier = tiers.get(id) ?? 0;
+      return { ...(positions[id] as Position), id, tier, radius: nodeSize(tier) };
+    });
 
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
     const unitsPerPixel = fittedUnitsPerPixel(nodes) * OVERLAP_SAFETY;
     let moved = false;
     for (const [index, first] of nodes.entries()) {
       for (const second of nodes.slice(index + 1)) {
-        const needed = (first.radius + second.radius + NODE_MARGIN_PX) * unitsPerPixel;
+        const needed =
+          (first.radius + second.radius + NODE_MARGIN_PX) *
+          spacingFactor(first.tier, second.tier) *
+          unitsPerPixel;
         const dx = second.x - first.x;
         const dy = second.y - first.y;
         const distance = Math.hypot(dx, dy);
@@ -116,6 +118,35 @@ function removeOverlaps(
     if (!moved) break;
   }
   return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+}
+
+/**
+ * Pairs of thinkers whose circles overlap at the zoom where the map first draws
+ * both, with the whole map fitted into FIT_AREA: the promise removeOverlaps keeps,
+ * margin aside. Each pair is listed by ID, in ID order.
+ */
+export function overlappingPairs(
+  positions: Readonly<Record<string, Position>>,
+  thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
+): [string, string][] {
+  const nodes = thinkers
+    .filter(({ id }) => positions[id])
+    .map(({ id, tier }) => ({ ...(positions[id] as Position), id, tier }))
+    .sort((first, second) => first.id.localeCompare(second.id));
+  const unitsPerPixel = fittedUnitsPerPixel(nodes);
+  const pairs: [string, string][] = [];
+  for (const [index, first] of nodes.entries()) {
+    for (const second of nodes.slice(index + 1)) {
+      const needed =
+        (nodeSize(first.tier) + nodeSize(second.tier)) *
+        spacingFactor(first.tier, second.tier) *
+        unitsPerPixel;
+      if (Math.hypot(second.x - first.x, second.y - first.y) < needed) {
+        pairs.push([first.id, second.id]);
+      }
+    }
+  }
+  return pairs;
 }
 
 /** Spreads candidate spots evenly round a centre, as seeds sit in a sunflower. */
@@ -167,14 +198,6 @@ export function placeConcepts(
     placed.push({ ...spot, radius: CONCEPT_NODE_SIZE });
   }
   return conceptPositions;
-}
-
-/** Layout units per screen pixel when all the positions are fitted into FIT_AREA. */
-function fittedUnitsPerPixel(positions: readonly Position[]): number {
-  const box = boundingBox(
-    Object.fromEntries(positions.map((position, index) => [index, position])),
-  );
-  return Math.max(box.width / FIT_AREA.width, box.height / FIT_AREA.height) || 1;
 }
 
 /** Groups of thinkers linked by relations, largest first; ties go to the smallest ID. */

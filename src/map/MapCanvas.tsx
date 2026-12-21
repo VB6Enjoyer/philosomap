@@ -13,6 +13,7 @@ import {
   sdfSquare,
 } from 'sigma/rendering';
 import { animateNodes } from 'sigma/utils';
+import { layoutPixelsPerUnit } from '../data/nodeSize.ts';
 import type { Position } from '../data/schema.ts';
 import type { ConceptOverlay } from '../explore/concepts.ts';
 import type { Visible } from '../explore/filters.ts';
@@ -150,10 +151,15 @@ type MapSigma = Sigma<
 >;
 
 const HIGHLIGHTED_EDGE_SIZE_FACTOR = 1.8;
-/** Zoom when focusing on one thinker; groups get whatever zoom fits them. */
+/**
+ * Zoom when focusing on one thinker; groups get whatever zoom fits them, within
+ * bounds. In the network these are relative to the scale its layout is made for.
+ */
 const SINGLE_NODE_RATIO = 0.6;
 const MIN_GROUP_RATIO = 0.3;
 const MAX_GROUP_RATIO = 1.2;
+/** Change in the layout's scale on screen, as a share, below which node sizes are not redrawn. */
+const LAYOUT_RATIO_TOLERANCE = 0.01;
 /**
  * Space kept between fitted nodes and the edge of the visible area, in pixels.
  * More on the right, where labels are drawn.
@@ -222,9 +228,33 @@ export function MapCanvas({
   // Rows and the geography layout open at a scale with room for every label,
   // so their nodes keep their size when zooming and each may have a label.
   const keepsNodeSize = drawsRows || geography;
+  // The network layout spaces nodes for the map fitted to a laptop screen; how far
+  // in the reader is, and so which tiers and what node sizes, is measured from that
+  // scale, so a phone, which fits the map further out, starts with fewer, smaller nodes.
+  const layoutScale = useMemo(
+    () =>
+      layoutPixelsPerUnit(
+        Object.entries(positions)
+          .filter(([id]) => graph.hasNode(id) && graph.getNodeAttribute(id, 'tier') > 0)
+          .map(([, position]) => position),
+      ),
+    [graph, positions],
+  );
+  /** The camera ratio at which the network is drawn at the scale its layout is made for. */
+  const layoutRatioRef = useRef(1);
   updateDetailRef.current = () => {
     if (!sigma) return;
+    if (!keepsNodeSize) {
+      const layoutRatio = ratioAtScale(sigma, layoutScale);
+      if (Math.abs(layoutRatio / layoutRatioRef.current - 1) > LAYOUT_RATIO_TOLERANCE) {
+        layoutRatioRef.current = layoutRatio;
+        // Node sizes depend on it, so draw again with the new value.
+        sigma.scheduleRefresh();
+      }
+    }
+    const cameraRatio = sigma.getCamera().ratio;
     const hiddenCount = updateDetail(sigma, graph, drawn, {
+      relativeZoom: keepsNodeSize ? cameraRatio : cameraRatio / layoutRatioRef.current,
       thinkerCount: visible.thinkers.size,
       drawsRows,
       keepsNodeSize,
@@ -245,10 +275,12 @@ export function MapCanvas({
     const scale = timeline ? OPENING_PIXELS_PER_UNIT : geography ? GEOGRAPHY_PIXELS_PER_UNIT : null;
     if (scale !== null && ids.length === 1) openAtScale(instance, ids, obstacles, scale);
     else {
-      const minRatio = geography
-        ? ratioAtScale(instance, GEOGRAPHY_PIXELS_PER_UNIT)
-        : MIN_GROUP_RATIO;
-      fitCamera(instance, ids, obstacles, minRatio);
+      const unit = keepsNodeSize ? 1 : layoutRatioRef.current;
+      fitCamera(instance, ids, obstacles, {
+        single: SINGLE_NODE_RATIO * unit,
+        min: geography ? ratioAtScale(instance, GEOGRAPHY_PIXELS_PER_UNIT) : MIN_GROUP_RATIO * unit,
+        max: MAX_GROUP_RATIO * unit,
+      });
     }
   };
   const frameRef = useRef(frame);
@@ -339,7 +371,10 @@ export function MapCanvas({
 
   useEffect(() => {
     if (!sigma) return;
-    sigma.setSetting('zoomToSizeRatioFunction', keepsNodeSize ? () => 1 : Math.sqrt);
+    sigma.setSetting(
+      'zoomToSizeRatioFunction',
+      keepsNodeSize ? () => 1 : (ratio) => Math.sqrt(ratio / layoutRatioRef.current),
+    );
   }, [sigma, keepsNodeSize]);
 
   useEffect(() => {
@@ -419,6 +454,8 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
 }
 
 interface DetailOptions {
+  /** The zoom compared to the scale the layout is made for: 1 there, smaller when closer. */
+  relativeZoom: number;
   /** How many thinkers are drawn: how crowded the map is, concepts aside. */
   thinkerCount: number;
   drawsRows: boolean;
@@ -442,11 +479,9 @@ function updateDetail(
   sigma: MapSigma,
   graph: MapGraph,
   drawn: Drawn,
-  { thinkerCount, drawsRows, keepsNodeSize, litCentre, panels }: DetailOptions,
+  { relativeZoom, thinkerCount, drawsRows, keepsNodeSize, litCentre, panels }: DetailOptions,
 ): number {
-  const maxTier = drawsRows
-    ? Number.POSITIVE_INFINITY
-    : maxTierShown(sigma.getCamera().ratio, thinkerCount);
+  const maxTier = drawsRows ? Number.POSITIVE_INFINITY : maxTierShown(relativeZoom, thinkerCount);
   const zoomHidden = hiddenByZoom(
     graph.mapNodes((id, attributes) => ({ id, tier: attributes.tier })),
     maxTier,
@@ -652,14 +687,14 @@ function obstacleRects(refs: readonly RefObject<HTMLElement | null>[]): (DOMRect
 
 /**
  * Moves the camera so the given nodes fill the part of the map the obstacles
- * leave visible, zooming in no closer than `minRatio`. A single node is zoomed
- * in on instead.
+ * leave visible, between the camera ratios `ratios.min` and `ratios.max`. A
+ * single node is zoomed in on, to at least `ratios.single`, instead.
  */
 function fitCamera(
   sigma: MapSigma,
   nodeIds: readonly string[],
   obstacles: readonly (DOMRect | null)[],
-  minRatio: number,
+  ratios: { single: number; min: number; max: number },
 ): void {
   const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
   if (points.length === 0) return;
@@ -673,7 +708,7 @@ function fitCamera(
   const high = { x: Math.max(...xs), y: Math.max(...ys) };
   const middle = { x: (low.x + high.x) / 2, y: (low.y + high.y) / 2 };
 
-  let ratio = Math.min(camera.ratio, SINGLE_NODE_RATIO);
+  let ratio = Math.min(camera.ratio, ratios.single);
   if (points.length > 1) {
     // Measure the group on screen at ratio 1; its size on screen scales with 1 / ratio.
     const cameraState = { ...camera.getState(), ...middle, ratio: 1 };
@@ -683,7 +718,7 @@ function fitCamera(
       Math.abs(highOnScreen.x - lowOnScreen.x) / Math.max(area.width, 1),
       Math.abs(highOnScreen.y - lowOnScreen.y) / Math.max(area.height, 1),
     );
-    ratio = Math.min(Math.max(needed, minRatio), MAX_GROUP_RATIO);
+    ratio = Math.min(Math.max(needed, ratios.min), ratios.max);
   }
 
   moveCamera(sigma, middle, ratio, area);

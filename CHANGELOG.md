@@ -101,9 +101,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `npm run report:missing -- relations` lists thinkers with no relation to or from anyone, such as Eugen Richter (`src/data/missing.ts`).
 - `docs/NEEDS-SOURCES.md`, a list of thinkers held back or added thinly for want of sources, such as Jean Domat and Robert Joseph Pothier, with leads to follow up from books and essays.
 - A `sociologist` kind (`src/data/vocabulary.ts`), which Max Weber, Hostos, Freyre, Fals Borda, Cardoso, Quijano and Zavaleta take, and which the kind filter offers; `npm run import` now files Wikidata's sociologists under it rather than as scientists (`scripts/wikidata/draft.ts`).
+- A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
+
+### Changed
+
+- On phones, the map tools and page links fold into a Menu button beside the search (`src/Controls.tsx`, `src/styles.css`), so the toolbar no longer covers the map. The menu opens as a sheet over the top of the map with larger buttons, and closes when you pick something, tap Close or press Escape. Wide screens keep the toolbar as before.
 
 ### Fixed
 
+- Thinkers on the network no longer overlap when zoomed in or on small screens (`src/data/layout.ts`, `src/data/nodeSize.ts`, `src/map/levelOfDetail.ts`, `src/map/MapCanvas.tsx`). The map had grown past what the layout could fit, so its circles were drawn on top of each other. Now each tier is spaced for the zoom where it first appears, and that zoom is measured against the screen, so a phone opens on the canonical thinkers and adds the rest as you zoom in. Circles are a little smaller, and a dataset test fails if a new thinker would bring overlaps back.
 - On phones, the thinker you open is now shown on the map instead of under the title (`src/styles.css`). While their sheet is open, the controls shrink to the title, the search box and one row of tools that scrolls sideways, and the sheet takes 55% of the screen instead of 65%, leaving a strip of map for the camera to centre them in. Closing the sheet brings back the counts, the page links and the wrapped toolbar.
 - Selecting or hovering a well-connected thinker no longer piles their neighbours' names on top of each other, which on phones covered the title and toolbar (`src/map/nodeLabels.ts`, `src/map/MapCanvas.tsx`). Lit-up thinkers now compete for room like the rest of the map: the selected or hovered thinker always keeps their name, and a neighbour whose name would overlap another is drawn without one until you zoom in or hover. No name is drawn under the drawer, the controls, the legend or the time bar.
 - `npm run fetch:image` (`scripts/commons/thinkerFile.ts`) now writes only the `image` entry of a thinker's file, instead of printing the whole file again and rewrapping its hand-folded summary and notes.

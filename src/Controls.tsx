@@ -1,4 +1,4 @@
-import { useState, type Ref } from 'react';
+import { useEffect, useState, type Ref } from 'react';
 import type { GraphIndex } from './data/graphIndex.ts';
 import type { Tour } from './data/schema.ts';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
@@ -87,9 +87,23 @@ interface ControlsProps {
   onTourStart: (tour: Tour) => void;
   onTourStep: (step: number) => void;
   onTourLeave: () => void;
+  /** Opens a random thinker among those the filters leave on the map. */
+  onRandom: () => void;
 }
 
-/** Title, search, the toolbar and whichever tool panel is open, stacked top left. */
+const MENU_ID = 'map-menu';
+
+/** Whether a click on `target` inside the menu was a choice that should close it. */
+export function closesMenu(target: EventTarget | null): boolean {
+  if (!(target instanceof Element)) return false;
+  const button = target.closest('button, a');
+  return button !== null && !button.matches(':disabled');
+}
+
+/**
+ * Title, search, the toolbar and whichever tool panel is open, stacked top left.
+ * On phones the toolbar and page links fold into a menu opened beside the search.
+ */
 export function Controls(props: ControlsProps) {
   const { index, panel, onPanelChange, filters } = props;
   const filterCount = countActiveFilters(filters);
@@ -99,6 +113,31 @@ export function Controls(props: ControlsProps) {
   // so a half-written suggestion survives a look at the filters or a path.
   const [suggestStarted, setSuggestStarted] = useState(panel === 'suggest');
   if (panel === 'suggest' && !suggestStarted) setSuggestStarted(true);
+  // On phones the tools live in a menu that covers the top of the map while open.
+  // Desktop CSS ignores it and shows the tools as always.
+  const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => {
+    if (!menuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    document.addEventListener('keydown', closeOnEscape);
+    return () => document.removeEventListener('keydown', closeOnEscape);
+  }, [menuOpen]);
+  const siteLinks = (
+    <>
+      <a href="/thinkers/">All thinkers</a>
+      <a href="/about/">About</a>
+      <button
+        type="button"
+        className="link-button"
+        aria-expanded={panel === 'suggest'}
+        onClick={() => togglePanel('suggest')}
+      >
+        Suggest an addition
+      </button>
+    </>
+  );
 
   return (
     <div ref={props.ref} className="controls">
@@ -126,142 +165,171 @@ export function Controls(props: ControlsProps) {
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
         <nav className="site-links" aria-label="Pages">
-          <a href="/thinkers/">All thinkers</a>
-          <a href="/about/">About</a>
-          <button
-            type="button"
-            className="link-button"
-            aria-expanded={panel === 'suggest'}
-            onClick={() => togglePanel('suggest')}
-          >
-            Suggest an addition
-          </button>
+          {siteLinks}
         </nav>
       </header>
-      <SearchBox
-        index={index}
-        label="Search thinkers, schools and concepts"
-        placeholder="Search thinkers, schools and concepts…"
-        onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
-      />
-      <div className="toolbar" role="toolbar" aria-label="Map tools">
-        <div className="segmented" role="group" aria-label="Layout">
-          {LAYOUTS.map(({ mode, label }) => (
-            <button
-              key={mode}
-              type="button"
-              disabled={mode === 'lineage' && !props.canShowLineage}
-              title={
-                mode === 'lineage' && !props.canShowLineage
-                  ? 'Select a thinker to see their lineage'
-                  : undefined
-              }
-              aria-pressed={props.layout === mode}
-              onClick={() => props.onLayoutChange(mode)}
-            >
-              {label}
-            </button>
-          ))}
+      <div className="search-row">
+        <SearchBox
+          index={index}
+          label="Search thinkers, schools and concepts"
+          placeholder="Search thinkers, schools and concepts…"
+          onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
+        />
+        <button
+          type="button"
+          className="tool-button"
+          title="Open a thinker picked at random"
+          onClick={props.onRandom}
+        >
+          Random
+        </button>
+        <button
+          type="button"
+          className="tool-button menu-button"
+          aria-expanded={menuOpen}
+          aria-controls={MENU_ID}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          Menu
+        </button>
+      </div>
+      <div
+        id={MENU_ID}
+        className="map-menu"
+        data-open={menuOpen || undefined}
+        onClick={(event) => {
+          // A choice made in the menu closes it, so the map shows the result.
+          if (closesMenu(event.target)) setMenuOpen(false);
+        }}
+      >
+        <div className="map-menu-head">
+          <span>Map tools</span>
+          <button type="button" className="link-button" aria-label="Close menu">
+            Close
+          </button>
         </div>
-        <div className="segmented" role="group" aria-label="Circle size">
-          <span className="segmented-label">Size</span>
-          {SIZINGS.map(({ sizing, label, description }) => (
-            <button
-              key={sizing}
-              type="button"
-              title={description}
-              aria-pressed={props.sizing === sizing}
-              onClick={() => props.onSizingChange(sizing)}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
-        <button
-          type="button"
-          className="tool-button"
-          aria-expanded={panel === 'filters'}
-          onClick={() => togglePanel('filters')}
-        >
-          Filters{filterCount > 0 && ` (${filterCount})`}
-        </button>
-        <button
-          type="button"
-          className="tool-button"
-          aria-expanded={panel === 'path'}
-          onClick={() => togglePanel('path')}
-        >
-          Path
-        </button>
-        <button
-          type="button"
-          className="tool-button"
-          aria-expanded={props.timeShown}
-          onClick={props.onTimeToggle}
-        >
-          Years
-        </button>
-        <button
-          type="button"
-          className="tool-button"
-          title="Ideas such as natural law, drawn as squares among the thinkers linked to them"
-          aria-pressed={props.conceptsShown}
-          onClick={props.onConceptsToggle}
-        >
-          Concepts
-        </button>
-        <button
-          type="button"
-          className="tool-button"
-          title="Leave relations off the map, except those of the thinker selected"
-          aria-pressed={props.connectionsHidden}
-          onClick={props.onConnectionsToggle}
-        >
-          Hide connections
-        </button>
-        <button
-          type="button"
-          className="tool-button"
-          aria-expanded={panel === 'tours'}
-          onClick={() => togglePanel('tours')}
-        >
-          Tours
-        </button>
-        {props.layout === 'lineage' ? (
-          <div className="segmented" role="group" aria-label="Generations shown each way">
-            <span className="segmented-label">Generations</span>
-            {LINEAGE_GENERATIONS.map((count) => (
+        <div className="toolbar" role="toolbar" aria-label="Map tools">
+          <div className="segmented" role="group" aria-label="Layout">
+            {LAYOUTS.map(({ mode, label }) => (
               <button
-                key={count}
+                key={mode}
                 type="button"
-                aria-pressed={props.generations === count}
-                onClick={() => props.onGenerationsChange(count)}
+                disabled={mode === 'lineage' && !props.canShowLineage}
+                title={
+                  mode === 'lineage' && !props.canShowLineage
+                    ? 'Select a thinker to see their lineage'
+                    : undefined
+                }
+                aria-pressed={props.layout === mode}
+                onClick={() => props.onLayoutChange(mode)}
               >
-                {count}
+                {label}
               </button>
             ))}
           </div>
-        ) : (
-          <div
-            className="segmented"
-            role="group"
-            aria-label="Focus: steps from the selected thinker"
-            title={props.canFocus ? undefined : 'Select a thinker to focus on'}
+          <div className="segmented" role="group" aria-label="Circle size">
+            <span className="segmented-label">Size</span>
+            {SIZINGS.map(({ sizing, label, description }) => (
+              <button
+                key={sizing}
+                type="button"
+                title={description}
+                aria-pressed={props.sizing === sizing}
+                onClick={() => props.onSizingChange(sizing)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            className="tool-button"
+            aria-expanded={panel === 'filters'}
+            onClick={() => togglePanel('filters')}
           >
-            <span className="segmented-label">Focus</span>
-            {FOCUS_DEPTHS.map((depth) => (
-              <button
-                key={depth}
-                type="button"
-                disabled={!props.canFocus}
-                aria-pressed={props.canFocus && props.focusDepth === depth}
-                onClick={() => props.onFocusDepthChange(depth)}
-              >
-                {depth === 0 ? 'Off' : depth}
-              </button>
-            ))}
-          </div>
-        )}
+            Filters{filterCount > 0 && ` (${filterCount})`}
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            aria-expanded={panel === 'path'}
+            onClick={() => togglePanel('path')}
+          >
+            Path
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            aria-expanded={props.timeShown}
+            onClick={props.onTimeToggle}
+          >
+            Years
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="Ideas such as natural law, drawn as squares among the thinkers linked to them"
+            aria-pressed={props.conceptsShown}
+            onClick={props.onConceptsToggle}
+          >
+            Concepts
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="Leave relations off the map, except those of the thinker selected"
+            aria-pressed={props.connectionsHidden}
+            onClick={props.onConnectionsToggle}
+          >
+            Hide connections
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            aria-expanded={panel === 'tours'}
+            onClick={() => togglePanel('tours')}
+          >
+            Tours
+          </button>
+          {props.layout === 'lineage' ? (
+            <div className="segmented" role="group" aria-label="Generations shown each way">
+              <span className="segmented-label">Generations</span>
+              {LINEAGE_GENERATIONS.map((count) => (
+                <button
+                  key={count}
+                  type="button"
+                  aria-pressed={props.generations === count}
+                  onClick={() => props.onGenerationsChange(count)}
+                >
+                  {count}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <div
+              className="segmented"
+              role="group"
+              aria-label="Focus: steps from the selected thinker"
+              title={props.canFocus ? undefined : 'Select a thinker to focus on'}
+            >
+              <span className="segmented-label">Focus</span>
+              {FOCUS_DEPTHS.map((depth) => (
+                <button
+                  key={depth}
+                  type="button"
+                  disabled={!props.canFocus}
+                  aria-pressed={props.canFocus && props.focusDepth === depth}
+                  onClick={() => props.onFocusDepthChange(depth)}
+                >
+                  {depth === 0 ? 'Off' : depth}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+        <nav className="menu-links" aria-label="Pages">
+          {siteLinks}
+        </nav>
       </div>
       {panel === 'filters' && (
         <FilterPanel

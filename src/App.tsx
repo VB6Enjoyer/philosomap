@@ -3,6 +3,7 @@ import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
 import type { Graph } from './data/schema.ts';
 import { Controls } from './Controls.tsx';
+import { randomThinker } from './explore/random.ts';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
 import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
@@ -342,6 +343,10 @@ function MapView({ index }: { index: GraphIndex }) {
         onTourStart={(next) => goTo(startTour(view, next))}
         onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
         onTourLeave={() => updateView({ tour: null })}
+        onRandom={() => {
+          const id = randomThinker(mappable.thinkers, selectedThinker);
+          if (id) select({ kind: 'thinker', id });
+        }}
       />
       <Legend
         ref={legendRef}

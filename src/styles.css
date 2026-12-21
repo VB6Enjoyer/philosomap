@@ -79,6 +79,26 @@ a:focus-visible {
   position: relative;
 }
 
+.search-row {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.search-row .search {
+  flex: 1;
+}
+
+/* On wide screens the menu is only a wrapper: its tools sit in the controls as always. */
+.map-menu {
+  display: contents;
+}
+
+.menu-button,
+.map-menu-head,
+.menu-links {
+  display: none;
+}
+
 .search input {
   width: 100%;
   padding: 0.5rem 0.75rem;
@@ -944,23 +964,65 @@ a:focus-visible {
     display: none;
   }
 
-  /* With a sheet open, the controls shrink to the title, the search and one row
-     of tools that scrolls sideways, leaving a strip of map between them and the
-     sheet for the camera to centre the selection in. Otherwise there is none,
-     and the selected thinker ends up under the title. */
-  .app:has(.drawer) .app-header p,
-  .app:has(.drawer) .site-links {
+  /* Buttons are hard to hit and cover the map on a touch screen, so the tools
+     and page links fold into a menu beside the search, which opens as a sheet
+     over the top of the map. */
+  .menu-button {
+    display: block;
+    flex: none;
+  }
+
+  .site-links {
     display: none;
   }
 
-  .app:has(.drawer) .toolbar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
+  .map-menu:not([data-open]) {
+    display: none;
   }
 
-  .app:has(.drawer) .toolbar > * {
-    flex: none;
+  .map-menu[data-open] {
+    position: fixed;
+    z-index: 6;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 1rem 1.25rem 1.25rem;
+    border-bottom: 1px solid var(--panel-border);
+    background: var(--panel);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .map-menu-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--serif);
+    font-size: 1.2rem;
+  }
+
+  .map-menu .tool-button,
+  .map-menu .segmented button {
+    min-height: 2.5rem;
+  }
+
+  .menu-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  /* With a sheet open, the controls shrink to the title and the search row,
+     leaving a strip of map between them and the sheet for the camera to centre
+     the selection in. Otherwise there is none, and the selected thinker ends up
+     under the title. */
+  .app:has(.drawer) .app-header p {
+    display: none;
   }
 
   /* Over the bottom sheet rather than under it: there is no room between the
