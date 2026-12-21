@@ -1,0 +1,73 @@
+id: deleuze
+name: Gilles Deleuze
+kind: philosopher
+tier: 2
+born: { year: 1925 }
+died: { year: 1995 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.88, lon: 2.31 } }
+eras: [contemporary]
+fields: [metaphysics, aesthetics, politics]
+wikidata: Q184226
+summary: >-
+  A French philosopher who wrote monographs on Hume, Nietzsche, Bergson, Spinoza and Kant, then a
+  metaphysics of difference, then with the psychoanalyst Félix Guattari two volumes against the
+  Oedipal family and the state. He also wrote on cinema, painting and literature, and taught for
+  years at the experimental university at Vincennes.
+key_ideas:
+  - title: Difference before identity
+    text: Things are not first identical and then different; difference and repetition come first, and identity is an effect of them.
+  - title: The rhizome
+    text: Thought should grow like a root network with no centre or hierarchy, any point linking to any other.
+works:
+  - { title: Nietzsche and Philosophy, date: { year: 1962 } }
+  - { title: Difference and Repetition, date: { year: 1968 } }
+  - { title: Anti-Oedipus, date: { year: 1972 } }
+  - { title: A Thousand Plateaus, date: { year: 1980 } }
+image:
+  file: deleuze.webp
+  source: https://commons.wikimedia.org/wiki/File:AVT_Gilles-Deleuze_6342.webp
+  license: cc-by-sa-4.0
+  credit: Tintinades
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: His first book read Hume's empiricism as a theory of how a subject is built up from impressions.
+    sources:
+      - Gilles Deleuze, Empiricism and Subjectivity (1953)
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Read Nietzsche as a philosopher of affirmation and active forces against Hegel's dialectic.
+    sources:
+      - Gilles Deleuze, Nietzsche and Philosophy (1962)
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: Revived Bergson's duration and virtual, then out of fashion in France, as the basis of his own metaphysics.
+    sources:
+      - Gilles Deleuze, Bergsonism (1966)
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: Called Spinoza the prince of philosophers and wrote two books on his univocity of being and theory of affects.
+    sources:
+      - Gilles Deleuze, Expressionism in Philosophy (1968)
+  - type: influenced_by
+    target: proust
+    confidence: documented
+    note: Read In Search of Lost Time as an apprenticeship in reading signs rather than a work of memory.
+    sources:
+      - Gilles Deleuze, Proust and Signs (1964)
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: Wrote with Guattari a book on Kafka as the model of a minor literature, written in a major language by a minority.
+    sources:
+      - 'Gilles Deleuze and Félix Guattari, Kafka: Toward a Minor Literature (1975)'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: Worked with Foucault in the Prison Information Group and published a joint conversation on intellectuals and power.
+    sources:
+      - 'Michel Foucault and Gilles Deleuze, "Intellectuals and Power" (1972)'

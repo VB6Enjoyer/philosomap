@@ -265,6 +265,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   unconfirmed); Tolkien's debt to Chesterton's "Mooreeffoc" (scholarly); Adorno's debt to Lukács
   (scholarly). Leads: Mynster's 1851 remark pairing Kierkegaard with Goldschmidt; Horkheimer,
   Marcuse, Benjamin and Fromm for the Frankfurt School; Gustave Thibon and Iris Murdoch for Weil.
+- **Artists wave**: Vitruvius has only a floruit, and his bust is a modern imagining. Geulincx has
+  no portrait (Commons offers only a GIF) and Horkheimer none, since Commons's photo of him is a
+  group shot. Lewis Carroll and Duchamp have no outgoing relations of their own. Check: Proust's
+  debt to Bergson (contested; Proust denied it), Leonardo's to Alberti, Michelangelo's to Ficino,
+  Lovecraft's to Nietzsche and Schopenhauer, Bradley's to Hegel, Russell's use of Carroll, Adorno's
+  debt to Beckett and Heidegger's to Rilke (all scholarly). Leads: Marcuse, Fromm and Bloch for the
+  Frankfurt School; Guattari for Deleuze; Wordsworth and Byron for the Romantics; Picasso, Mahler,
+  Lennon and Dylan, held back for want of a documented tie to a thinker.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

@@ -1,0 +1,49 @@
+id: leonardo
+name: Leonardo da Vinci
+kind: artist
+tier: 2
+born: { year: 1452 }
+died: { year: 1519 }
+origin: { place: Vinci, modern_country: Italy, coordinates: { lat: 43.8, lon: 10.94 } }
+eras: [renaissance]
+fields: [visual-arts, natural-philosophy, aesthetics]
+wikidata: Q762
+summary: >-
+  An Italian painter, engineer and anatomist, trained in Verrocchio's workshop in Florence, who
+  painted the Last Supper and the Mona Lisa and filled thousands of notebook pages with studies of
+  water, flight, anatomy and machines. Self-taught and without Latin, he trusted experience over
+  the authority of books.
+key_ideas:
+  - title: Experience as teacher
+    text: Wisdom is the daughter of experience; knowledge that does not pass through the senses and is not tested is vain and full of error.
+  - title: Painting as science
+    text: Painting studies the forms, light and shadow of nature by the rules of perspective, and so is a science, not a craft.
+works:
+  - { title: The Last Supper, date: { year: 1498 } }
+  - { title: Vitruvian Man, date: { year: 1490, circa: true } }
+  - { title: Mona Lisa, date: { year: 1503, circa: true } }
+  - { title: Treatise on Painting, date: { year: 1651 } }
+image:
+  file: leonardo.png
+  source: https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png
+  license: public-domain
+  credit: Attributed to Francesco Melzi
+relations:
+  - type: influenced_by
+    target: vitruvius
+    confidence: documented
+    note: Drew the Vitruvian Man to test Vitruvius's claim that a well-made human body fits inside both a circle and a square, copying his text above it.
+    sources:
+      - "Leonardo da Vinci, Vitruvian Man (about 1490), Gallerie dell'Accademia, Venice"
+  - type: collaborated
+    target: luca-pacioli
+    confidence: documented
+    note: Shared a house with Pacioli in Milan, learned geometry from him, and drew the sixty polyhedra for his Divine Proportion.
+    sources:
+      - Luca Pacioli, De divina proportione (1509)
+  - type: influenced_by
+    target: alberti
+    confidence: scholarly
+    note: Followed Alberti's On Painting in treating perspective and the study of nature as the ground of painting.
+    sources:
+      - 'Martin Kemp, Leonardo da Vinci: The Marvellous Works of Nature and Man (1981)'

@@ -1,0 +1,40 @@
+id: durer
+name: Albrecht Dürer
+kind: artist
+tier: 3
+born: { year: 1471 }
+died: { year: 1528 }
+origin: { place: Nuremberg, modern_country: Germany, coordinates: { lat: 49.45, lon: 11.08 } }
+eras: [renaissance]
+fields: [visual-arts, mathematics, aesthetics]
+wikidata: Q5580
+summary: >-
+  A German painter and printmaker from Nuremberg who travelled twice to Italy and brought the
+  Renaissance theory of perspective and proportion north of the Alps. His engravings, such as
+  Melencolia I, were sold across Europe, and he wrote the first books in German on geometry for
+  artists.
+key_ideas:
+  - title: Measured beauty
+    text: Beauty in the human figure can be studied through measure and proportion, though no single canon captures it.
+works:
+  - { title: Melencolia I, date: { year: 1514 } }
+  - { title: Underweysung der Messung, date: { year: 1525 } }
+  - { title: Four Books on Human Proportion, date: { year: 1528 } }
+image:
+  file: durer.jpg
+  source: https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg
+  license: public-domain
+  credit: Albrecht Dürer
+relations:
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: Wrote in his journal of 1521 a lament on the false rumour that Luther had been killed, calling on Erasmus to take up his cause.
+    sources:
+      - 'Albrecht Dürer, Diary of the Journey to the Netherlands (17 May 1521)'
+  - type: influenced_by
+    target: vitruvius
+    confidence: documented
+    note: Started his study of human proportion from Vitruvius's figure of a man inscribed in a circle and a square.
+    sources:
+      - Albrecht Dürer, Vier Bücher von menschlicher Proportion (1528)

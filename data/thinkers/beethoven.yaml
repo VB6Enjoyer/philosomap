@@ -1,0 +1,41 @@
+id: beethoven
+name: Ludwig van Beethoven
+kind: musician
+tier: 3
+born: { year: 1770 }
+died: { year: 1827 }
+origin: { place: Bonn, modern_country: Germany, coordinates: { lat: 50.74, lon: 7.1 } }
+eras: [nineteenth-century]
+fields: [music, aesthetics]
+wikidata: Q255
+summary: >-
+  A German composer who settled in Vienna, studied briefly with Haydn, and kept composing after he
+  lost his hearing, writing his late quartets and Ninth Symphony when completely deaf. An admirer of
+  the French Revolution and of Kant, he became for the nineteenth century the type of the artist as
+  a free and suffering genius.
+key_ideas:
+  - title: Music as a free art
+    text: A composer works for no patron's taste but for an idea of humanity, and the work answers to its own inner necessity.
+works:
+  - { title: Eroica Symphony, date: { year: 1804 } }
+  - { title: Fidelio, date: { year: 1805 } }
+  - { title: Ninth Symphony, date: { year: 1824 } }
+  - { title: Late String Quartets, date: { year: 1826 } }
+image:
+  file: beethoven.jpg
+  source: https://commons.wikimedia.org/wiki/File:Beethoven.jpg
+  license: public-domain
+  credit: Joseph Karl Stieler
+relations:
+  - type: influenced_by
+    target: schiller
+    confidence: documented
+    note: Planned for some thirty years to set Schiller's Ode to Joy, and made it the choral finale of the Ninth Symphony.
+    sources:
+      - Ludwig van Beethoven, Symphony No. 9 in D minor, op. 125 (1824)
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: Copied Kant's words on "the moral law within us and the starry heavens above us" into a conversation book in 1820, adding "Kant!!!".
+    sources:
+      - Beethoven, Conversation Books (February 1820)

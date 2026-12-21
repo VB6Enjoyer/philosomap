@@ -1,0 +1,57 @@
+id: william-blake
+name: William Blake
+kind: artist
+tier: 3
+born: { year: 1757 }
+died: { year: 1827 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern, nineteenth-century]
+fields: [literature, visual-arts, philosophy-of-religion, aesthetics]
+wikidata: Q41513
+summary: >-
+  An English poet, painter and engraver who printed his own illuminated books by a method of his own
+  invention and was almost unknown in his lifetime. Against the science and philosophy of the
+  Enlightenment he set the imagination as the faculty by which humans perceive the infinite, and he
+  built a private mythology to say so.
+key_ideas:
+  - title: Single vision
+    text: Reason that sees only measurable matter is a narrowing of perception; the imagination sees the world as it truly is, infinite.
+  - title: Contraries
+    text: Without contraries there is no progression; reason and energy, heaven and hell, need each other.
+works:
+  - { title: Songs of Innocence and of Experience, date: { year: 1794 } }
+  - { title: The Marriage of Heaven and Hell, date: { year: 1790 } }
+  - { title: Jerusalem, date: { year: 1804 } }
+image:
+  file: william-blake.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Blake_by_Thomas_Phillips.jpg
+  license: public-domain
+  credit: Thomas Phillips
+relations:
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: Painted Newton bent over his compasses, blind to the world around him, and prayed in a letter to be kept from "single vision and Newton's sleep".
+    sources:
+      - William Blake, Newton (colour print, 1795)
+      - William Blake, letter to Thomas Butts (22 November 1802)
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: Named Locke with Bacon and Newton as the three who had shut the mind inside the senses, and attacked his empiricism in the margins of the books he read.
+    sources:
+      - William Blake, Jerusalem (1804–1820)
+      - William Blake, annotations to Reynolds's Discourses (about 1808)
+  - type: critiqued
+    target: francis-bacon
+    confidence: documented
+    note: Filled his copy of Bacon's Essays with hostile notes, calling its worldly wisdom good advice for Satan's kingdom.
+    sources:
+      - William Blake, annotations to Bacon's Essays (about 1798)
+  - type: influenced_by
+    target: swedenborg
+    confidence: documented
+    note: Read and annotated Swedenborg's books and attended the founding conference of his New Church in 1789, before mocking him in The Marriage of Heaven and Hell.
+    sources:
+      - William Blake, annotations to Swedenborg's Divine Love and Divine Wisdom (1789)
+      - William Blake, The Marriage of Heaven and Hell (1790)

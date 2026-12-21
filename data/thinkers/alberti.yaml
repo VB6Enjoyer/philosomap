@@ -1,0 +1,35 @@
+id: alberti
+name: Leon Battista Alberti
+kind: artist
+tier: 3
+born: { year: 1404 }
+died: { year: 1472 }
+origin: { place: Genoa, modern_country: Italy, coordinates: { lat: 44.41, lon: 8.93 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics, mathematics, ethics]
+wikidata: Q182046
+summary: >-
+  An Italian humanist, architect and writer, the illegitimate son of an exiled Florentine family,
+  who wrote the first treatise setting out linear perspective for painters and a ten-book treatise
+  on architecture. He also wrote dialogues on the family and on the mind's peace.
+key_ideas:
+  - title: The window
+    text: A painting is an open window through which the subject is seen, built by geometry on the lines of sight.
+  - title: Concinnity
+    text: Beauty is a harmony of all the parts, such that nothing can be added, taken away or altered without making it worse.
+works:
+  - { title: On Painting, date: { year: 1435 } }
+  - { title: On the Family, date: { year: 1441 } }
+  - { title: On the Art of Building, date: { year: 1452 } }
+image:
+  file: alberti.jpg
+  source: https://commons.wikimedia.org/wiki/File:CdM,_presunto_autoritratto_di_leon_battista_alberti,black_ground.jpg
+  license: cc-by-2.5
+  credit: Leon Battista Alberti; Own work (my camera); Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: vitruvius
+    confidence: documented
+    note: Modelled his ten books on architecture on Vitruvius's, while correcting and often disputing them.
+    sources:
+      - Leon Battista Alberti, De re aedificatoria (1452)

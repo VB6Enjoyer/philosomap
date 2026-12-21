@@ -1,0 +1,54 @@
+id: thomas-mann
+name: Thomas Mann
+kind: writer
+tier: 2
+born: { year: 1875 }
+died: { year: 1955 }
+origin: { place: Lübeck, modern_country: Germany, coordinates: { lat: 53.87, lon: 10.69 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q37030
+summary: >-
+  A German novelist from a Lübeck merchant family, author of Buddenbrooks and The Magic Mountain,
+  who won the Nobel Prize in 1929. He went from conservative nationalist in the First World War to
+  defender of the Weimar Republic, and spoke against Hitler from exile in Switzerland and California.
+key_ideas:
+  - title: The novel of ideas
+    text: A novel can stage the great intellectual quarrels of an age as conversations between living characters.
+works:
+  - { title: Buddenbrooks, date: { year: 1901 } }
+  - { title: Death in Venice, date: { year: 1912 } }
+  - { title: The Magic Mountain, date: { year: 1924 } }
+  - { title: Doctor Faustus, date: { year: 1947 } }
+image:
+  file: thomas-mann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Mann_1929.jpg
+  license: public-domain
+  credit: Nobel Foundation
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Read The World as Will and Representation while writing Buddenbrooks, where a character discovers it before he dies, and wrote an essay on Schopenhauer in 1938.
+    sources:
+      - Thomas Mann, Buddenbrooks (1901)
+      - 'Thomas Mann, "Schopenhauer" (1938)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Counted Nietzsche, with Schopenhauer and Wagner, among the three stars of his youth, and modelled Doctor Faustus's composer partly on Nietzsche's life.
+    sources:
+      - Thomas Mann, Betrachtungen eines Unpolitischen (1918)
+      - 'Thomas Mann, "Nietzsche''s Philosophy in the Light of Recent History" (1947)'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: Wrote the 1933 lecture on Wagner's sufferings and greatness that turned the Munich Wagner circle against him and preceded his exile.
+    sources:
+      - 'Thomas Mann, "Leiden und Größe Richard Wagners" (1933)'
+  - type: collaborated
+    target: adorno
+    confidence: documented
+    note: Worked with Adorno in Los Angeles on the musical passages of Doctor Faustus, which take Adorno's analysis of the twelve-tone method almost word for word.
+    sources:
+      - 'Thomas Mann, The Story of a Novel: The Genesis of Doctor Faustus (1949)'

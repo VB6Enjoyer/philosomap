@@ -1,0 +1,43 @@
+id: horkheimer
+name: Max Horkheimer
+kind: philosopher
+tier: 3
+born: { year: 1895 }
+died: { year: 1973 }
+origin: { place: Stuttgart, modern_country: Germany, coordinates: { lat: 48.83, lon: 9.17 } }
+eras: [contemporary]
+schools: [frankfurt-school]
+fields: [politics, epistemology]
+wikidata: Q76826
+summary: >-
+  A German philosopher and sociologist who directed the Institute for Social Research in Frankfurt
+  from 1930, kept it alive in exile in New York, and brought it back after the war. He gave its
+  programme the name critical theory.
+key_ideas:
+  - title: Critical theory
+    text: Social theory should not just describe society but expose what in it stands in the way of human freedom.
+  - title: Instrumental reason
+    text: Modern reason has shrunk to calculating means to given ends and can no longer judge the ends themselves.
+works:
+  - { title: Traditional and Critical Theory, date: { year: 1937 } }
+  - { title: Dialectic of Enlightenment, date: { year: 1944 } }
+  - { title: Eclipse of Reason, date: { year: 1947 } }
+relations:
+  - type: collaborated
+    target: adorno
+    confidence: documented
+    note: Wrote Dialectic of Enlightenment with Adorno in California during the war.
+    sources:
+      - Max Horkheimer and Theodor W. Adorno, Dialectic of Enlightenment (1944)
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: Read Schopenhauer as a youth and returned to his pessimism in later life, calling him a lifelong teacher.
+    sources:
+      - 'Max Horkheimer, "Schopenhauer Today" (1961)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Grounded the Institute's critical theory in Marx's critique of political economy.
+    sources:
+      - 'Max Horkheimer, "Traditional and Critical Theory" (1937)'

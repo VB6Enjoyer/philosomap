@@ -1,0 +1,32 @@
+id: luca-pacioli
+name: Luca Pacioli
+kind: mathematician
+tier: 3
+born: { year: 1447, circa: true }
+died: { year: 1517 }
+origin: { place: Sansepolcro, modern_country: Italy, coordinates: { lat: 43.58, lon: 12.14 } }
+eras: [renaissance]
+fields: [mathematics, economics]
+wikidata: Q87620
+summary: >-
+  An Italian Franciscan friar and mathematician who taught across Italy and published the first
+  printed account of double-entry bookkeeping. In Milan he shared a house with Leonardo, who drew the
+  figures for his book on the golden ratio.
+key_ideas:
+  - title: Double entry
+    text: Every transaction is recorded twice, as a debit and a credit, so the books always balance and errors show.
+works:
+  - { title: Summa de arithmetica, date: { year: 1494 } }
+  - { title: De divina proportione, date: { year: 1509 } }
+image:
+  file: luca-pacioli.png
+  source: https://commons.wikimedia.org/wiki/File:Jacopo_de_Barbari_(attributed)_-_Portrait_of_Fra_Luca_Pacioli.png
+  license: public-domain
+  credit: Jacopo de' Barbari
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: Lectured on Euclid and published a Latin edition of the Elements in Venice in 1509.
+    sources:
+      - 'Luca Pacioli (ed.), Euclidis megarensis opera (1509)'

@@ -1,0 +1,42 @@
+id: friedrich-schlegel
+name: Friedrich Schlegel
+kind: philosopher
+tier: 3
+born: { year: 1772 }
+died: { year: 1829 }
+origin: { place: Hanover, modern_country: Germany, coordinates: { lat: 52.37, lon: 9.74 } }
+eras: [nineteenth-century]
+fields: [aesthetics, literature, philosophy-of-language]
+wikidata: Q157271
+summary: >-
+  A German critic and philosopher who, with his brother August Wilhelm, edited the Athenaeum, the
+  journal of the Jena Romantics, and gave Romanticism its theory. He later turned to Sanskrit and
+  the comparative study of languages and, after converting to Catholicism, worked for Metternich in
+  Vienna.
+key_ideas:
+  - title: Romantic irony
+    text: A work should both create and undercut itself, showing the gap between the finite work and the infinite it aims at.
+  - title: Progressive universal poetry
+    text: Romantic poetry is always becoming and never complete, uniting poetry, philosophy and criticism.
+works:
+  - { title: Athenaeum Fragments, date: { year: 1798 } }
+  - { title: Lucinde, date: { year: 1799 } }
+  - { title: On the Language and Wisdom of the Indians, date: { year: 1808 } }
+image:
+  file: friedrich-schlegel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franz_Gareis_Portrait_Friedrich_Schlegel.jpg
+  license: public-domain
+  credit: Franz Gareis
+relations:
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: Named Fichte's Wissenschaftslehre, with the French Revolution and Goethe's Wilhelm Meister, as one of the three great tendencies of the age.
+    sources:
+      - 'Friedrich Schlegel, Athenaeum Fragment 216 (1798)'
+  - type: collaborated
+    target: schleiermacher
+    confidence: documented
+    note: Shared rooms with Schleiermacher in Berlin from 1797 and planned with him a complete German translation of Plato, which Schleiermacher carried out alone.
+    sources:
+      - 'Kristin Gjesdal, "Schleiermacher and Schlegel", in The Oxford Handbook of Schleiermacher'

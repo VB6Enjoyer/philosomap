@@ -1,0 +1,63 @@
+id: ts-eliot
+name: T. S. Eliot
+native_name: Thomas Stearns Eliot
+kind: writer
+tier: 2
+born: { year: 1888 }
+died: { year: 1965 }
+origin: { place: St. Louis, modern_country: United States, coordinates: { lat: 38.63, lon: -90.2 } }
+eras: [contemporary]
+fields: [literature, aesthetics, philosophy-of-religion]
+wikidata: Q37767
+summary: >-
+  An American-born poet who studied philosophy at Harvard, Paris and Oxford, settled in London,
+  worked in a bank and then a publishing house, and wrote The Waste Land. He became an Anglican
+  and a British subject in 1927 and, as critic, argued that tradition is something a poet must
+  earn by great labour.
+key_ideas:
+  - title: Tradition and the individual talent
+    text: A new work alters the whole order of the works before it; a poet's originality shows in how the dead poets live in their work.
+  - title: Objective correlative
+    text: Emotion is conveyed in art not by stating it but by a set of objects, a situation or chain of events, that calls it up.
+works:
+  - { title: The Love Song of J. Alfred Prufrock, date: { year: 1915 } }
+  - { title: The Waste Land, date: { year: 1922 } }
+  - { title: Four Quartets, date: { year: 1943 } }
+  - { title: Knowledge and Experience in the Philosophy of F. H. Bradley, date: { year: 1964 } }
+image:
+  file: ts-eliot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_(1934).jpg
+  license: public-domain
+  credit: 'Thomas Stearns Eliot with his sister and his cousin by Lady Ottoline: Lady Ottoline Morrell (1873–1938), derivative work by Octave.H'
+relations:
+  - type: influenced_by
+    target: bradley
+    confidence: documented
+    note: Wrote his Harvard doctoral thesis on Bradley's theory of knowledge, finished in 1916 but never defended.
+    sources:
+      - T. S. Eliot, Knowledge and Experience in the Philosophy of F. H. Bradley (1964)
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: Attended Bergson's lectures at the Collège de France in 1910–1911 and later spoke of a temporary conversion to his philosophy.
+    sources:
+      - 'T. S. Eliot, "A Sermon" (1948)'
+      - 'Lyndall Gordon, T. S. Eliot: An Imperfect Life (1998)'
+  - type: studied_under
+    target: russell
+    confidence: documented
+    note: Took Russell's course in symbolic logic at Harvard in 1914, and the two met again in London soon after.
+    sources:
+      - 'Bertrand Russell, Autobiography, vol. 2 (1968)'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: Wrote the preface to the English translation of The Need for Roots, calling Weil a woman of genius akin to the saints.
+    sources:
+      - 'T. S. Eliot, preface to Simone Weil, The Need for Roots (1952)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: Called Dante the most universal of poets and set The Waste Land and Four Quartets in his images and metre.
+    sources:
+      - T. S. Eliot, Dante (1929)

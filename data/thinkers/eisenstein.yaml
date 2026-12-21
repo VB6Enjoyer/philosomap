@@ -1,0 +1,41 @@
+id: eisenstein
+name: Sergei Eisenstein
+kind: artist
+tier: 3
+born: { year: 1898 }
+died: { year: 1948 }
+origin: { place: Riga, modern_country: Latvia, coordinates: { lat: 56.95, lon: 24.11 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics, politics]
+wikidata: Q8003
+summary: >-
+  A Soviet film director and theorist who made Battleship Potemkin and Alexander Nevsky, and wrote
+  at length on montage. He held that meaning arises from the collision of shots, as a new idea
+  arises from the clash of thesis and antithesis, and he ran into repeated trouble with Stalin's
+  censors.
+key_ideas:
+  - title: Montage of attractions
+    text: Film works by cutting together shots that collide, so the viewer makes a new idea out of their conflict.
+works:
+  - { title: Strike, date: { year: 1925 } }
+  - { title: Battleship Potemkin, date: { year: 1925 } }
+  - { title: Ivan the Terrible, date: { year: 1944 } }
+  - { title: The Film Sense, date: { year: 1942 } }
+image:
+  file: eisenstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sergei_Eisenstein_03.jpg
+  license: public-domain
+  credit: Unknown author; Britannica
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Planned in 1927–1928 a film of Marx's Capital, to teach dialectical thinking by montage, and kept notes for it though it was never made.
+    sources:
+      - 'Sergei Eisenstein, "Notes for a Film of Capital" (1927–1928), October 2 (1976)'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: Met Joyce in Paris in 1929, admired the inner monologue of Ulysses as a model for film, and hoped to adapt it.
+    sources:
+      - 'Sergei Eisenstein, "Literature and Cinema" (1928), in Writings 1922–1934'

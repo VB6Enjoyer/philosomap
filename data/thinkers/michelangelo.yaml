@@ -1,0 +1,44 @@
+id: michelangelo
+name: Michelangelo
+native_name: Michelangelo di Lodovico Buonarroti Simoni
+kind: artist
+tier: 3
+born: { year: 1475 }
+died: { year: 1564 }
+origin: { place: Caprese, modern_country: Italy, coordinates: { lat: 43.64, lon: 11.99 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics, literature]
+wikidata: Q5592
+summary: >-
+  An Italian sculptor, painter, architect and poet who carved the David, painted the Sistine Chapel
+  ceiling and designed the dome of St Peter's. As a youth he lived in the household of Lorenzo de'
+  Medici among the Florentine Platonists, and his sonnets describe love and beauty as ladders from
+  the body to God.
+key_ideas:
+  - title: The figure in the stone
+    text: The sculptor does not add form to marble but takes away what hides the figure the block already holds.
+  - title: Beauty as ascent
+    text: Earthly beauty is a likeness of divine beauty, and love of it, rightly guided, lifts the soul toward God.
+works:
+  - { title: Pietà, date: { year: 1499 } }
+  - { title: David, date: { year: 1504 } }
+  - { title: Sistine Chapel ceiling, date: { year: 1512 } }
+  - { title: Rime, date: { year: 1623 } }
+image:
+  file: michelangelo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg
+  license: public-domain
+  credit: Attributed to Daniele da Volterra
+relations:
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: scholarly
+    note: Grew up in Lorenzo de' Medici's household in 1490–1492 among Ficino's circle; his poems and figures are often read through Ficino's Platonic theory of love.
+    sources:
+      - 'Erwin Panofsky, Studies in Iconology (1939), chapter "The Neoplatonic Movement and Michelangelo"'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: Knew much of Dante by heart and wrote two sonnets in his praise, mourning Florence's ingratitude to its exiled poet.
+    sources:
+      - 'Michelangelo, Rime, sonnets 248 and 250'

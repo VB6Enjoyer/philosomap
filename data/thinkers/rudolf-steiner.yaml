@@ -1,0 +1,39 @@
+id: rudolf-steiner
+name: Rudolf Steiner
+kind: philosopher
+tier: 3
+born: { year: 1861 }
+died: { year: 1925 }
+origin: { place: Kraljevec, modern_country: Croatia, coordinates: { lat: 45.83, lon: 15.97 } }
+eras: [nineteenth-century, contemporary]
+fields: [epistemology, philosophy-of-religion]
+wikidata: Q78484
+summary: >-
+  An Austrian philosopher who edited Goethe's scientific writings, wrote on freedom and on
+  Nietzsche, and then founded anthroposophy, a spiritual movement claiming a science of the
+  supersensible. Its offshoots include Waldorf schools, biodynamic farming and eurythmy.
+key_ideas:
+  - title: Ethical individualism
+    text: An act is free when it comes from the person's own grasp of an idea, not from rules or drives.
+works:
+  - { title: The Philosophy of Freedom, date: { year: 1894 } }
+  - { title: 'Friedrich Nietzsche: Fighter for Freedom', date: { year: 1895 } }
+  - { title: Theosophy, date: { year: 1904 } }
+image:
+  file: rudolf-steiner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steiner_um_1905.jpg
+  license: public-domain
+  credit: Otto Rietmann
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: Edited Goethe's scientific writings in 1883–1897 and took from them his method of knowing living forms.
+    sources:
+      - Rudolf Steiner, introductions to Goethes naturwissenschaftliche Schriften (1883–1897)
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: Worked in the Nietzsche Archive in Weimar and wrote a book praising Nietzsche as a fighter for freedom.
+    sources:
+      - 'Rudolf Steiner, Friedrich Nietzsche: Ein Kämpfer gegen seine Zeit (1895)'

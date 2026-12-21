@@ -1,0 +1,36 @@
+id: ruskin
+name: John Ruskin
+kind: writer
+tier: 3
+born: { year: 1819 }
+died: { year: 1900 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [aesthetics, economics, ethics, visual-arts]
+wikidata: Q179126
+summary: >-
+  An English art critic who defended Turner and the Pre-Raphaelites, wrote on Gothic architecture,
+  and then turned on the political economy of his day. He argued that the worth of things lies in
+  the life they support, founded a guild of craftsmen, and became Oxford's first Slade Professor of
+  Fine Art.
+key_ideas:
+  - title: There is no wealth but life
+    text: Wealth is what sustains full and happy human lives, not what fetches a price; an economics that forgets this is false.
+  - title: The nature of Gothic
+    text: Gothic craft was good because workers were free to think and err; modern division of labour divides the worker.
+works:
+  - { title: Modern Painters, date: { year: 1843 } }
+  - { title: The Stones of Venice, date: { year: 1851 } }
+  - { title: Unto This Last, date: { year: 1860 } }
+image:
+  file: ruskin.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Ruskin_1863.jpg
+  license: public-domain
+  credit: W. & D. Downey
+relations:
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: Attacked the political economy of Mill and Ricardo for treating people as machines driven only by greed.
+    sources:
+      - John Ruskin, Unto This Last (1860)

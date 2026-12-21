@@ -1,0 +1,43 @@
+id: danto
+name: Arthur Danto
+kind: philosopher
+tier: 3
+born: { year: 1924 }
+died: { year: 2013 }
+origin:
+  { place: Ann Arbor, modern_country: United States, coordinates: { lat: 42.28, lon: -83.75 } }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-mind]
+wikidata: Q365129
+summary: >-
+  An American philosopher and art critic who taught at Columbia and wrote on art for The Nation.
+  Faced with Warhol's Brillo Boxes, which look just like the cartons in a supermarket, he asked
+  what makes one object art and its twin not, and answered that it is a world of theory and
+  history that the eye cannot see.
+key_ideas:
+  - title: The artworld
+    text: Something is art only against a background of theory and art history that lets it be about something.
+  - title: The end of art
+    text: Once art asked what art is, it handed the question to philosophy, and no style any longer counts as the direction of history.
+works:
+  - { title: The Artworld, date: { year: 1964 } }
+  - { title: The Transfiguration of the Commonplace, date: { year: 1981 } }
+  - { title: After the End of Art, date: { year: 1997 } }
+image:
+  file: danto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Danto,_2012.jpg
+  license: cc-by-sa-3.0
+  credit: AmeOnTheLoose at Italian Wikipedia
+relations:
+  - type: influenced_by
+    target: duchamp
+    confidence: documented
+    note: Took Duchamp's readymades, alongside Warhol, as the cases that show art cannot be defined by how it looks.
+    sources:
+      - Arthur Danto, The Transfiguration of the Commonplace (1981)
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: Modelled his thesis of the end of art on Hegel's claim that art passes over into philosophy.
+    sources:
+      - Arthur Danto, After the End of Art (1997)

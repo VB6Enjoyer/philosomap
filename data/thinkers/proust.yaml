@@ -1,0 +1,42 @@
+id: proust
+name: Marcel Proust
+kind: writer
+tier: 2
+born: { year: 1871 }
+died: { year: 1922 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.85, lon: 2.27 } }
+eras: [contemporary]
+fields: [literature, aesthetics, philosophy-of-mind]
+wikidata: Q7199
+summary: >-
+  A French novelist who spent his last years in a cork-lined room writing In Search of Lost Time, a
+  novel of some three thousand pages on memory, desire, snobbery and art. It treats the past as
+  recoverable not by deliberate recall but by chance sensations, such as the taste of a madeleine
+  dipped in tea.
+key_ideas:
+  - title: Involuntary memory
+    text: Deliberate recall gives only a dry summary of the past; a chance sensation can bring back a moment whole, with all its feeling.
+  - title: Art as regained time
+    text: Only a work of art can fix the essence of lived experience, which otherwise is lost as it passes.
+works:
+  - { title: "Swann's Way", date: { year: 1913 } }
+  - { title: Time Regained, date: { year: 1927 } }
+image:
+  file: proust.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcel_Proust_1895.jpg
+  license: public-domain
+  credit: Otto Wegener
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: Spent years translating Ruskin's The Bible of Amiens and Sesame and Lilies into French, and wrote long prefaces on reading and on Ruskin's idolatry of beauty.
+    sources:
+      - "John Ruskin, La Bible d'Amiens, translated by Marcel Proust (1904)"
+  - type: influenced_by
+    target: bergson
+    confidence: contested
+    note: Was a groomsman at Bergson's wedding to his cousin in 1892, and his novel is often read as Bergsonian on time and memory, though Proust denied that it was.
+    sources:
+      - 'Marcel Proust, interview with Élie-Joseph Bois, Le Temps (13 November 1913)'
+      - 'Joyce N. Megay, Bergson et Proust (1976)'

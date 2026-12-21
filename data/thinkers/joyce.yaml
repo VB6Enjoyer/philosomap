@@ -1,0 +1,50 @@
+id: joyce
+name: James Joyce
+kind: writer
+tier: 2
+born: { year: 1882 }
+died: { year: 1941 }
+origin: { place: Dublin, modern_country: Ireland, coordinates: { lat: 53.31, lon: -6.27 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q6882
+summary: >-
+  An Irish novelist who left Dublin at twenty-two, lived in Trieste, Zurich and Paris, and wrote
+  about almost nothing but Dublin. Ulysses follows one day in the city through a different style
+  for each chapter, and Finnegans Wake is written in a language of puns across dozens of tongues.
+key_ideas:
+  - title: Epiphany
+    text: A sudden spiritual showing of a thing's essence, in a gesture or a phrase, which the artist records.
+  - title: Wholeness, harmony and radiance
+    text: Beauty, as Aquinas named it, is a thing grasped as one, in the relation of its parts, and in its own shining quality.
+works:
+  - { title: Dubliners, date: { year: 1914 } }
+  - { title: A Portrait of the Artist as a Young Man, date: { year: 1916 } }
+  - { title: Ulysses, date: { year: 1922 } }
+  - { title: Finnegans Wake, date: { year: 1939 } }
+image:
+  file: joyce.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915_cropped.jpg
+  license: public-domain
+  credit: '*: Alex Ehrenzweig, derivative work by RedAppleJack, derivative work by Missionary'
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: Has Stephen Dedalus build his theory of art on Aquinas's three conditions of beauty, wholeness, harmony and radiance.
+    sources:
+      - James Joyce, A Portrait of the Artist as a Young Man (1916), chapter 5
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: Built Finnegans Wake on Vico's cycle of divine, heroic and human ages followed by a return, and said he used Vico's theory as a trellis.
+    sources:
+      - 'James Joyce, letter to Harriet Shaw Weaver (21 May 1926)'
+      - James Joyce, Finnegans Wake (1939)
+  - type: influenced_by
+    target: giordano-bruno
+    confidence: documented
+    note: Championed "the Nolan" from his student essays on, and used Bruno's coincidence of opposites for the warring twins of Finnegans Wake.
+    sources:
+      - 'James Joyce, "The Day of the Rabblement" (1901)'
+      - 'James Joyce, "The Bruno Philosophy", Daily Express (Dublin, 1903)'

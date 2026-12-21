@@ -1,0 +1,39 @@
+id: graham-harman
+name: Graham Harman
+kind: philosopher
+tier: 4
+born: { year: 1968 }
+origin:
+  { place: Iowa City, modern_country: United States, coordinates: { lat: 41.66, lon: -91.52 } }
+eras: [contemporary]
+fields: [metaphysics, aesthetics]
+wikidata: Q3113251
+summary: >-
+  An American philosopher, long at the American University in Cairo, who founded object-oriented
+  ontology. Starting from Heidegger's analysis of tools, he argues that every object, human or not,
+  withdraws from all its relations and is never exhausted by how it is seen or used.
+key_ideas:
+  - title: Withdrawal
+    text: Objects are deeper than any of their relations; no perception, theory or use reaches the whole of a thing.
+works:
+  - { title: 'Tool-Being: Heidegger and the Metaphysics of Objects', date: { year: 2002 } }
+  - { title: 'Weird Realism: Lovecraft and Philosophy', date: { year: 2012 } }
+  - { title: 'Object-Oriented Ontology: A New Theory of Everything', date: { year: 2018 } }
+image:
+  file: graham-harman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Graham_Harman_at_MACBA.jpg
+  license: cc0
+  credit: DoctorWolffel
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: Built his ontology from a reading of Heidegger's tool analysis, generalised from tools to all objects.
+    sources:
+      - 'Graham Harman, Tool-Being: Heidegger and the Metaphysics of Objects (2002)'
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: Wrote a book reading Lovecraft's prose, with its gap between monsters and any description of them, as a model of his own realism.
+    sources:
+      - 'Graham Harman, Weird Realism: Lovecraft and Philosophy (2012)'

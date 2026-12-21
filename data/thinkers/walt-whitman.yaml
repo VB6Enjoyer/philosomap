@@ -1,0 +1,35 @@
+id: walt-whitman
+name: Walt Whitman
+kind: writer
+tier: 3
+born: { year: 1819 }
+died: { year: 1892 }
+origin:
+  { place: West Hills, modern_country: United States, coordinates: { lat: 40.82, lon: -73.43 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q81438
+summary: >-
+  An American poet, a printer and journalist from Long Island, who published Leaves of Grass at his
+  own expense in 1855 and revised it for the rest of his life. He nursed wounded soldiers in the
+  Civil War, and his long free-verse lines celebrate the body, democracy and a self that contains
+  multitudes.
+key_ideas:
+  - title: Democratic poetry
+    text: The poet of a democracy speaks for everyone, the slave and the president, the body and the soul, as equals.
+works:
+  - { title: Leaves of Grass, date: { year: 1855 } }
+  - { title: Democratic Vistas, date: { year: 1871 } }
+image:
+  file: walt-whitman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg
+  license: public-domain
+  credit: George Collins Cox / Adam Cuerden
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: Answered Emerson's call for an American poet, sent him Leaves of Grass, and printed his reply, "I greet you at the beginning of a great career", in the second edition.
+    sources:
+      - 'R. W. Emerson, letter to Walt Whitman (21 July 1855)'
+      - Walt Whitman, Leaves of Grass (1856)
