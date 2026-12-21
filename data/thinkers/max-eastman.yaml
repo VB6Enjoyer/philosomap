@@ -1,0 +1,52 @@
+id: max-eastman
+name: Max Eastman
+alt_names: [Max Forrester Eastman]
+kind: writer
+tier: 3
+born: { year: 1883 }
+died: { year: 1969 }
+origin:
+  { place: Canandaigua, modern_country: United States, coordinates: { lat: 42.89, lon: -77.28 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, literature, philosophy-of-science]
+wikidata: Q788572
+summary: >-
+  An American writer and editor of the radical magazine The Masses who went to Soviet Russia, became
+  Trotsky's friend and translator, and was among the first to expose Stalin's rise in the West. He
+  came to judge Marxism a religion dressed as science and ended as a defender of free markets and a
+  roving editor at Reader's Digest.
+key_ideas:
+  - title: Marxism is not a science
+    text: Marx's dialectic is a Hegelian faith that history must move toward socialism, not a scientific method, and a socialism that wants to be practical must drop it.
+  - title: The failure of socialism
+    text: Wherever socialists took power, the abolition of private property and markets brought not freedom but a new tyranny; the experiment had failed.
+works:
+  - { title: Since Lenin Died, date: { year: 1925 } }
+  - { title: 'Marxism: Is It Science?', date: { year: 1940 } }
+  - { title: Reflections on the Failure of Socialism, date: { year: 1955 } }
+image:
+  file: max-eastman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Eastman.jpg
+  license: public-domain
+  credit: Unknown (Bain News Service, publisher)
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: Studied and taught philosophy at Columbia University under Dewey from 1907 to 1911, completing the work for a doctorate he never collected.
+    sources:
+      - 'Max Eastman, Love and Revolution: My Journey through an Epoch (New York: Random House, 1964)'
+      - 'Christoph Irmscher, Max Eastman: A Life (New Haven: Yale University Press, 2017)'
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: Translated Trotsky's History of the Russian Revolution into English, after years of championing him against Stalin.
+    sources:
+      - 'Leon Trotsky, The History of the Russian Revolution, translated by Max Eastman (New York: Simon and Schuster, 1932)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Argued that Marx's dialectical materialism was a disguised Hegelian metaphysics that wished socialism into history instead of studying how to bring it about.
+    sources:
+      - 'Max Eastman, Marxism: Is It Science? (New York: W. W. Norton, 1940)'

@@ -77,6 +77,21 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   usually desirable. No documented tie to a thinker on the map yet. Leads: citations of his work by
   Kinsella, Boldrin and Levine, or Bessen and Meurer.
 
+- **Moris Polanco** (Moris Alberto Polanco Barrera; Guatemala City; Wikidata Q141409012, an
+  unlabeled item), philosophy professor at Universidad Francisco Marroquín, doctorate from Navarra
+  (1997); _Pensamiento crítico_. No documented tie to a thinker on the map. Leads: his thesis
+  director at Navarra; his writing on Ayau or Mises at UFM.
+- **Contributors to _Le Livre noir du capitalisme_** (ed. Gilles Perrault, 1998) whose chapter we
+  could not confirm, or who have nothing on the map but the book: Maurice Rajsfus (Q3301313),
+  Maurice Moissonnier (Q23071906), Roger Bordier (Q3438728), Yves Frémion (Q3573652), Francis
+  Arzalier (Q46622601), André Devriendt (Q18214540), Philippe Paraire (Q131309603; "the undead of
+  globalisation"), François Derivery (Q122421805; Vietnam), Maurice Cury (Q15970522; opening
+  chapter with Perrault), and, with no Wikidata entry, Jean-Pierre Fléchard (the First World War),
+  Caroline Andréani, Yves Grenet (the arms trade), Jean Laïlle and Paco Peña. Sources disagree on
+  some attributions (one gives "Tirez, ce ne sont que des ouvriers" to Devriendt, another to
+  Bordier). Leads: the book's table of contents (the UQAM Classiques des sciences sociales edition
+  or the publisher's catalogue); each would join the map with a "collaborated" tie to Perrault.
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -334,6 +349,18 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Huerta de Soto's debt to Grice-Hutchinson; Mariano Moreno's free-trade _Representación_ and Adam
   Smith; Funes's translation of Daunou; San Martín's meeting with Bolívar at Guayaquil and the
   visits Alberdi and Sarmiento paid him in exile.
+- **Black Book of Capitalism and new critics of socialism**: each contributor to _Le Livre noir du
+  capitalisme_ is tied to Perrault, the editor, not to the other authors. Chapter topics come from
+  secondary listings of the table of contents, not from the book itself: check them against a copy,
+  in particular Iñaki Egaña's chapter (its title invokes Gernika), Pierre Durand's two chapters and
+  François Delpla's. Jacques Jurquet, André Prenant and Pierre Durand have no portrait, and Matt
+  Zwolinski, Max Hillebrand and Michael Heller no birthplace. Michael Shellenberger's critique of
+  Ehrlich is scholarly, from a review of _Apocalypse Never_; cite the chapter. Mauricio Rojas's _Lenin
+  y el totalitarismo_ has two reported editions (Sepha, Málaga, and Debate, 2017); confirm the first.
+  Max Eastman's studies under Dewey are cited from his memoir and Irmscher's biography, without a
+  page. Max Hillebrand has no Wikidata entry, and his essay is undated (version 0.1.0). Leads:
+  Jurquet's ties to Mao; Ziegler's to Sartre beyond the Swissinfo interview; Zwolinski and Tomasi's
+  _The Individualists_ on Spencer and Bastiat; Heller's debt to Coase.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
