@@ -84,13 +84,17 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Contributors to _Le Livre noir du capitalisme_** (ed. Gilles Perrault, 1998) whose chapter we
   could not confirm, or who have nothing on the map but the book: Maurice Rajsfus (Q3301313),
   Maurice Moissonnier (Q23071906), Roger Bordier (Q3438728), Yves Frémion (Q3573652), Francis
-  Arzalier (Q46622601), André Devriendt (Q18214540), Philippe Paraire (Q131309603; "the undead of
-  globalisation"), François Derivery (Q122421805; Vietnam), Maurice Cury (Q15970522; opening
-  chapter with Perrault), and, with no Wikidata entry, Jean-Pierre Fléchard (the First World War),
-  Caroline Andréani, Yves Grenet (the arms trade), Jean Laïlle and Paco Peña. Sources disagree on
-  some attributions (one gives "Tirez, ce ne sont que des ouvriers" to Devriendt, another to
-  Bordier). Leads: the book's table of contents (the UQAM Classiques des sciences sociales edition
-  or the publisher's catalogue); each would join the map with a "collaborated" tie to Perrault.
+  Arzalier (Q46622601), André Devriendt (Q18214540), François Derivery (Q122421805; Vietnam), and,
+  with no Wikidata entry, Jean-Pierre Fléchard (chapter confirmed: the First World War), Caroline
+  Andréani, Yves Grenet (the arms trade), Jean Laïlle and Paco Peña. Not on your list but also
+  contributors, with chapters confirmed: Claude Willard (the Paris Commune of 1871), Robert Pac (the
+  genocide of the American Indians) and Monique and Roland Weyl. Sources disagree on some
+  attributions (one gives "Tirez, ce ne sont que des ouvriers" to Devriendt, another to Bordier).
+  The Marxists Internet Archive has a Macedonian translation of 11 chapters with their authors
+  (https://www.marxists.org/makedonski/tematska/mitovi-antikomunizam/1998/crna-kniga-kapitalizam/),
+  not the full contents. Leads: the book's table of contents (the UQAM Classiques des sciences
+  sociales edition or the publisher's catalogue); each would join the map with a "collaborated" tie
+  to Perrault.
 
 ## On the map, needing checks
 
@@ -350,10 +354,11 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Smith; Funes's translation of Daunou; San Martín's meeting with Bolívar at Guayaquil and the
   visits Alberdi and Sarmiento paid him in exile.
 - **Black Book of Capitalism and new critics of socialism**: each contributor to _Le Livre noir du
-  capitalisme_ is tied to Perrault, the editor, not to the other authors. Chapter topics come from
-  secondary listings of the table of contents, not from the book itself: check them against a copy,
-  in particular Iñaki Egaña's chapter (its title invokes Gernika), Pierre Durand's two chapters and
-  François Delpla's. Jacques Jurquet, André Prenant and Pierre Durand have no portrait, and Matt
+  capitalisme_ is tied to Perrault, the editor, not to the other authors. The chapters of Cury,
+  Suret-Canale, Paraire, Durand, Buttin and Ziegler are confirmed by the Macedonian translation on
+  the Marxists Internet Archive; those of Chesnais, Jurquet, Prenant, Delpla and Egaña come only
+  from secondary listings of the contents: check them against a copy, in particular Egaña's (its
+  title invokes Gernika). Maurice Cury and Philippe Paraire have no birthplace or portrait. Jacques Jurquet, André Prenant and Pierre Durand have no portrait, and Matt
   Zwolinski, Max Hillebrand and Michael Heller no birthplace. Michael Shellenberger's critique of
   Ehrlich is scholarly, from a review of _Apocalypse Never_; cite the chapter. Mauricio Rojas's _Lenin
   y el totalitarismo_ has two reported editions (Sepha, Málaga, and Debate, 2017); confirm the first.
