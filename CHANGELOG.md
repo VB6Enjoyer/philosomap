@@ -102,6 +102,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `docs/NEEDS-SOURCES.md`, a list of thinkers held back or added thinly for want of sources, such as Jean Domat and Robert Joseph Pothier, with leads to follow up from books and essays.
 - A `sociologist` kind (`src/data/vocabulary.ts`), which Max Weber, Hostos, Freyre, Fals Borda, Cardoso, Quijano and Zavaleta take, and which the kind filter offers; `npm run import` now files Wikidata's sociologists under it rather than as scientists (`scripts/wikidata/draft.ts`).
 
+### Changed
+
+- On phones, the map tools and page links fold into a Menu button beside the search (`src/Controls.tsx`, `src/styles.css`), so the toolbar no longer covers the map. The menu opens as a sheet over the top of the map with larger buttons, and closes when you pick something, tap Close or press Escape. Wide screens keep the toolbar as before.
+
 ### Fixed
 
 - Thinkers on the network no longer overlap when zoomed in or on small screens (`src/data/layout.ts`, `src/data/nodeSize.ts`, `src/map/levelOfDetail.ts`, `src/map/MapCanvas.tsx`). The map had grown past what the layout could fit, so its circles were drawn on top of each other. Now each tier is spaced for the zoom where it first appears, and that zoom is measured against the screen, so a phone opens on the canonical thinkers and adds the rest as you zoom in. Circles are a little smaller, and a dataset test fails if a new thinker would bring overlaps back.
