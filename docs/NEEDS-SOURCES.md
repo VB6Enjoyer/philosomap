@@ -260,6 +260,11 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   only (scholarly, after Brenda Rupar, Iberoamericana 2026). Check: Che's tribute to Martí in his
   speech of 28 January 1960 (known from a secondary account) and his reading of Mariátegui
   (scholarly); Woolf's debt to Montaigne (scholarly).
+- **Weil, Tolkien and Kierkegaard's critics**: P. L. Møller has no portrait. Check: Weil's essay on
+  Lenin's _Materialism and Empiriocriticism_ (in _Oppression and Liberty_; first date and venue
+  unconfirmed); Tolkien's debt to Chesterton's "Mooreeffoc" (scholarly); Adorno's debt to Lukács
+  (scholarly). Leads: Mynster's 1851 remark pairing Kierkegaard with Goldschmidt; Horkheimer,
+  Marcuse, Benjamin and Fromm for the Frankfurt School; Gustave Thibon and Iris Murdoch for Weil.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
