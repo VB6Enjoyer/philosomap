@@ -88,12 +88,20 @@ a:focus-visible {
   flex: 1;
 }
 
-/* On wide screens the menu is only a wrapper: its tools sit in the controls as always. */
+/* Above phone width the menu is only a wrapper: when open, its tools sit in the
+   controls; the Menu button hides them. */
 .map-menu {
   display: contents;
 }
 
-.menu-button,
+.map-menu:not([data-open]) {
+  display: none;
+}
+
+.menu-button {
+  flex: none;
+}
+
 .map-menu-head,
 .menu-links {
   display: none;
@@ -175,7 +183,9 @@ a:focus-visible {
   cursor: pointer;
 }
 
-.tool-button[aria-expanded='true'],
+/* The Menu button only shows and hides the tools: lit while open, it would read as
+   one of them, and on wide screens the menu starts open. */
+.tool-button:not(.menu-button)[aria-expanded='true'],
 .tool-button[aria-pressed='true'],
 .segmented button[aria-pressed='true'],
 .chip[aria-pressed='true'] {
@@ -967,16 +977,7 @@ a:focus-visible {
   /* Buttons are hard to hit and cover the map on a touch screen, so the tools
      and page links fold into a menu beside the search, which opens as a sheet
      over the top of the map. */
-  .menu-button {
-    display: block;
-    flex: none;
-  }
-
   .site-links {
-    display: none;
-  }
-
-  .map-menu:not([data-open]) {
     display: none;
   }
 

@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { PHONE_MAX_WIDTH_PX } from './menu.ts';
 
 const STYLES = readFileSync(resolve(import.meta.dirname, 'styles.css'), 'utf8');
 
@@ -25,9 +26,31 @@ describe('styles.css', () => {
     expect(declarationsOf(STYLES, '.map-menu')).toMatch(/display:\s*contents/);
   });
 
-  it('folds the map tools into a menu on phones until it is opened', () => {
-    expect(declarationsOf(PHONE_STYLES, '.map-menu:not([data-open])')).toMatch(/display:\s*none/);
-    expect(declarationsOf(PHONE_STYLES, '.menu-button')).toMatch(/display:\s*block/);
+  it('hides the map tools on every screen while the menu is closed', () => {
+    expect(declarationsOf(STYLES, '.map-menu:not([data-open])')).toMatch(/display:\s*none/);
+  });
+
+  it('leaves the Menu button unlit while the tools are open', () => {
+    const litRule = selectorLists(STYLES).find((selectors) =>
+      selectors.includes(".tool-button[aria-pressed='true']"),
+    );
+    expect(litRule).not.toContain(".tool-button[aria-expanded='true']");
+    expect(litRule).toContain(".tool-button:not(.menu-button)[aria-expanded='true']");
+  });
+
+  it('shows the Menu button on every screen', () => {
+    const rules = [...STYLES.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)];
+    const hidingIt = rules.filter(
+      ([, selectors, declarations]) =>
+        selectors!.split(',').some((selector) => selector.trim() === '.menu-button') &&
+        /display:\s*none/.test(declarations!),
+    );
+
+    expect(hidingIt).toEqual([]);
+  });
+
+  it('opens the menu as a sheet up to the width menu.ts treats as a phone', () => {
+    expect(STYLES).toContain(`@media (max-width: ${PHONE_MAX_WIDTH_PX}px)`);
   });
 
   it('opens the phone menu as a sheet over the map', () => {
@@ -36,7 +59,7 @@ describe('styles.css', () => {
 
   it('lights a pressed tool button, such as Concepts, like an open one', () => {
     const activeRule = selectorLists(STYLES).find((selectors) =>
-      selectors.includes(".tool-button[aria-expanded='true']"),
+      selectors.includes(".tool-button:not(.menu-button)[aria-expanded='true']"),
     );
     expect(activeRule).toContain(".tool-button[aria-pressed='true']");
   });

@@ -1,0 +1,70 @@
+id: rallo
+name: Juan Ramón Rallo
+alt_names: [Juan Ramon Rallo]
+kind: economist
+tier: 4
+born: { year: 1984 }
+origin: { place: Benicarló, modern_country: Spain, coordinates: { lat: 40.42, lon: 0.42 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, politics]
+wikidata: Q5952260
+summary: >-
+  A Spanish economist and columnist, trained in the Austrian school in Madrid, who directed the
+  Juan de Mariana Institute and reaches a wide audience through his writing and videos. He has
+  attacked Keynesian and Marxist economics in book-length critiques, and has also parted with Mises
+  on money, defending free banking with fractional reserves.
+key_ideas:
+  - title: Free banking
+    text: Banks free to issue money and hold fractional reserves, under competition and without a central bank, would keep credit in check better than either central banking or a 100 per cent reserve rule.
+works:
+  - { title: Contra Keynes y Krugman, date: { year: 2011 } }
+  - { title: Una crítica a la teoría monetaria de Mises, date: { year: 2019 } }
+  - {
+      title: 'Liberalismo: los 10 principios básicos del orden político liberal',
+      date: { year: 2019 },
+    }
+  - { title: 'Anti-Marx: crítica a la economía política marxista', date: { year: 2022 } }
+image:
+  file: rallo.png
+  source: https://commons.wikimedia.org/wiki/File:Econom%C3%ADa_pol%C3%ADtica,_liberalismo_y_capitalismo_Juan_Ram%C3%B3n_Rallo.png
+  license: cc-by-3.0
+  credit: NEWMEDIA UFM
+relations:
+  - type: influenced_by
+    target: huerta-de-soto
+    confidence: scholarly
+    note: Was trained in the Austrian economics programme Huerta de Soto leads at Rey Juan Carlos University, before departing from him on fractional-reserve banking.
+    sources:
+      - 'Juan Ramón Rallo, Una crítica a la teoría monetaria de Mises (2019)'
+  - type: critiqued
+    target: mises
+    confidence: documented
+    note: Wrote a book-length critique of Mises's theory of money and credit, rejecting the case for a 100 per cent reserve.
+    sources:
+      - 'Juan Ramón Rallo, Una crítica a la teoría monetaria de Mises (2019)'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: Argued against Keynes's theory of aggregate demand and its revival by Paul Krugman after the 2008 crisis.
+    sources:
+      - Juan Ramón Rallo, Contra Keynes y Krugman (2011)
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Wrote a long critique of Marx's economics, from the labour theory of value to the falling rate of profit.
+    sources:
+      - 'Juan Ramón Rallo, Anti-Marx: crítica a la economía política marxista (2022)'
+  - type: debated
+    target: kliman
+    confidence: documented
+    note: Argued with Kliman over the temporal single-system interpretation of Marx's value theory, which Anti-Marx had rejected; Kliman answered in its defence and Rallo replied.
+    sources:
+      - 'Andrew Kliman, "Rallo''s Anti-Marx Critique of Marx and the TSSI: A Response", Marxist-Humanist Initiative (https://marxisthumanistinitiative.org/economics/rallos-anti-marx-critique-of-marx-and-the-tssi-a-response.html)'
+      - 'Juan Ramón Rallo, "Réplica a Andrew Kliman: la TSSI no…" (https://juanrallo.substack.com/p/replica-a-andrew-kliman-la-tssi-no)'
+  - type: collaborated
+    target: norberg
+    confidence: documented
+    note: Wrote the prologue to the Spanish edition of Norberg's Progress.
+    sources:
+      - 'Johan Norberg, Progreso: diez razones para mirar al futuro con optimismo (2017), prologue by Juan Ramón Rallo'
