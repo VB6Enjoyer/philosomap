@@ -1,0 +1,55 @@
+id: the-beatles
+name: The Beatles
+alt_names: [John Lennon, Paul McCartney, George Harrison, Ringo Starr]
+kind: band
+tier: 3
+born: { year: 1960 }
+died: { year: 1970 }
+origin:
+  { place: Liverpool, modern_country: United Kingdom, coordinates: { lat: 53.41, lon: -2.99 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q1299
+summary: >-
+  An English rock band of John Lennon, Paul McCartney, George Harrison and Ringo Starr, the most
+  commercially successful in history. Their move from pop songs to studio experiment, Indian music
+  and drug-tinged lyrics made them a symbol of the 1960s counterculture, and they are the subject of
+  a large literature in musicology and cultural history. Dates are those of the band.
+key_ideas:
+  - title: The studio as instrument
+    text: From Revolver on, the recording itself, with tape loops, varispeed and layering, became the work rather than a record of a performance.
+works:
+  - { title: Revolver, date: { year: 1966 } }
+  - { title: "Sgt. Pepper's Lonely Hearts Club Band", date: { year: 1967 } }
+  - { title: The Beatles, date: { year: 1968 } }
+  - { title: Abbey Road, date: { year: 1969 } }
+image:
+  file: the-beatles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Beatles_Trenter_1963.jpg
+  license: public-domain
+  credit: Bo Trenter; BEATLES early Swedish 1963 EP
+relations:
+  - type: influenced_by
+    target: lewis-carroll
+    confidence: documented
+    note: Lennon said "Lucy in the Sky with Diamonds" and "I Am the Walrus" drew on the Alice books, the walrus from "The Walrus and the Carpenter".
+    sources:
+      - 'David Sheff, interview with John Lennon and Yoko Ono, Playboy (January 1981)'
+  - type: influenced_by
+    target: maharishi-mahesh-yogi
+    confidence: documented
+    note: Studied Transcendental Meditation with the Maharishi at his Rishikesh ashram in 1968, where they wrote most of the White Album.
+    sources:
+      - 'Philip Goldberg, American Veda (2010)'
+  - type: influenced_by
+    target: timothy-leary
+    confidence: documented
+    note: Lennon took lines of "Tomorrow Never Knows" from The Psychedelic Experience, Leary's adaptation of the Tibetan Book of the Dead.
+    sources:
+      - 'Ian MacDonald, Revolution in the Head (1994), entry for "Tomorrow Never Knows"'
+  - type: influenced_by
+    target: john-cage
+    confidence: scholarly
+    note: McCartney's interest in the avant-garde, including Cage and Stockhausen, is credited with the tape loops and chance collage of "Revolution 9" and "A Day in the Life".
+    sources:
+      - 'Ian MacDonald, Revolution in the Head (1994)'

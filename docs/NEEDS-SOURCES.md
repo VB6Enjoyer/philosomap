@@ -273,6 +273,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   debt to Beckett and Heidegger's to Rilke (all scholarly). Leads: Marcuse, Fromm and Bloch for the
   Frankfurt School; Guattari for Deleuze; Wordsworth and Byron for the Romantics; Picasso, Mahler,
   Lennon and Dylan, held back for want of a documented tie to a thinker.
+- **Bands**: the Beatles' dates are those of the band (1960–1970), and Laibach's start is its
+  founding year. Check: the Beatles' debt to John Cage (scholarly, through McCartney's interest in
+  the avant-garde) and the Maharishi's to Shankara (scholarly).
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
