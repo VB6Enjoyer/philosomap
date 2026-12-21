@@ -1,0 +1,47 @@
+id: ga-cohen
+name: G. A. Cohen
+alt_names: [Gerald Cohen, Gerald Allan Cohen, Jerry Cohen]
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+died: { year: 2009 }
+origin: { place: Montreal, modern_country: Canada, coordinates: { lat: 45.5, lon: -73.59 } }
+eras: [contemporary]
+schools: [marxist, analytic]
+fields: [politics, ethics]
+wikidata: Q553987
+summary: >-
+  A Canadian philosopher at Oxford, raised in a communist family in Montreal, who restated Marx's
+  theory of history with the tools of analytic philosophy and so founded analytical Marxism. He
+  later turned to the moral case for socialism, answering Nozick's argument from self-ownership and
+  criticising Rawls for tolerating inequalities that serve as incentives.
+key_ideas:
+  - title: Functional explanation of history
+    text: The forces of production tend to grow, and the economic structure a society has is explained by its being the one that suits the growth of its productive forces.
+  - title: Equality and the personal
+    text: Justice is not only for institutions; an egalitarian society also needs an ethos in which the talented do not demand extra pay for working well.
+works:
+  - { title: "Karl Marx's Theory of History: A Defence", date: { year: 1978 } }
+  - { title: 'Self-Ownership, Freedom, and Equality', date: { year: 1995 } }
+  - { title: "If You're an Egalitarian, How Come You're So Rich?", date: { year: 2000 } }
+  - { title: Rescuing Justice and Equality, date: { year: 2008 } }
+  - { title: Why Not Socialism?, date: { year: 2009 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: Defended Marx's historical materialism as a coherent theory, read with the methods of analytic philosophy.
+    sources:
+      - "G. A. Cohen, Karl Marx's Theory of History: A Defence (1978)"
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: Spent a decade answering Nozick's case for the minimal state, above all his use of self-ownership and the Wilt Chamberlain example.
+    sources:
+      - 'G. A. Cohen, Self-Ownership, Freedom, and Equality (1995)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: Argued that Rawls's difference principle, by allowing inequalities that pay the talented to be productive, falls short of the equality Rawls's own premises require.
+    sources:
+      - G. A. Cohen, Rescuing Justice and Equality (2008)
