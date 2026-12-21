@@ -7,6 +7,7 @@ import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import { TourPanel } from './explore/TourPanel.tsx';
+import { menuIsSheet, menuStartsOpen } from './menu.ts';
 import type { Selection } from './route.ts';
 import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import {
@@ -102,7 +103,9 @@ export function closesMenu(target: EventTarget | null): boolean {
 
 /**
  * Title, search, the toolbar and whichever tool panel is open, stacked top left.
- * On phones the toolbar and page links fold into a menu opened beside the search.
+ * The Menu button beside the search shows and hides the toolbar, which starts
+ * hidden on screens narrower than a laptop; on phones it opens as a sheet that
+ * also holds the page links.
  */
 export function Controls(props: ControlsProps) {
   const { index, panel, onPanelChange, filters } = props;
@@ -113,13 +116,13 @@ export function Controls(props: ControlsProps) {
   // so a half-written suggestion survives a look at the filters or a path.
   const [suggestStarted, setSuggestStarted] = useState(panel === 'suggest');
   if (panel === 'suggest' && !suggestStarted) setSuggestStarted(true);
-  // On phones the tools live in a menu that covers the top of the map while open.
-  // Desktop CSS ignores it and shows the tools as always.
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(() => menuStartsOpen(window.innerWidth));
+  // On phones the menu is a sheet covering the top of the map, so a choice or
+  // Escape closes it; wider screens keep the tools shown until they are hidden.
   useEffect(() => {
     if (!menuOpen) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setMenuOpen(false);
+      if (event.key === 'Escape' && menuIsSheet(window.innerWidth)) setMenuOpen(false);
     };
     document.addEventListener('keydown', closeOnEscape);
     return () => document.removeEventListener('keydown', closeOnEscape);
@@ -188,9 +191,10 @@ export function Controls(props: ControlsProps) {
           className="tool-button menu-button"
           aria-expanded={menuOpen}
           aria-controls={MENU_ID}
+          title={menuOpen ? 'Hide the map tools' : 'Show the map tools'}
           onClick={() => setMenuOpen(!menuOpen)}
         >
-          Menu
+          {menuOpen ? 'Hide menu' : 'Menu'}
         </button>
       </div>
       <div
@@ -198,8 +202,8 @@ export function Controls(props: ControlsProps) {
         className="map-menu"
         data-open={menuOpen || undefined}
         onClick={(event) => {
-          // A choice made in the menu closes it, so the map shows the result.
-          if (closesMenu(event.target)) setMenuOpen(false);
+          // A choice made in the phone sheet closes it, so the map shows the result.
+          if (menuIsSheet(window.innerWidth) && closesMenu(event.target)) setMenuOpen(false);
         }}
       >
         <div className="map-menu-head">

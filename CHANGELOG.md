@@ -109,7 +109,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- On phones, the map tools and page links fold into a Menu button beside the search (`src/Controls.tsx`, `src/styles.css`), so the toolbar no longer covers the map. The menu opens as a sheet over the top of the map with larger buttons, and closes when you pick something, tap Close or press Escape. Wide screens keep the toolbar as before.
+- A Menu button beside the search shows and hides the map tools on every screen (`src/Controls.tsx`, `src/menu.ts`, `src/styles.css`), so the toolbar need not cover the map. Below 1024 pixels wide the tools start hidden. On phones the menu, with the page links, opens as a sheet over the top of the map with larger buttons, and closes when you pick something, tap Close or press Escape; on wider screens it stays open until you hide it.
 
 ### Fixed
 
