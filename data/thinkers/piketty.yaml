@@ -1,0 +1,48 @@
+id: piketty
+name: Thomas Piketty
+kind: economist
+tier: 3
+born: { year: 1971 }
+origin: { place: Clichy, modern_country: France, coordinates: { lat: 48.9, lon: 2.31 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q984448
+summary: >-
+  A French economist at the Paris School of Economics who, with colleagues, assembled two centuries
+  of tax records into long series of income and wealth shares. His Capital in the Twenty-First
+  Century argued that without strong taxation wealth tends to concentrate, and became an unlikely
+  best seller; later books trace how each society has justified its inequalities.
+key_ideas:
+  - title: r > g
+    text: When the return on capital exceeds the growth of the economy, inherited wealth grows faster than earned income and inequality rises.
+  - title: A global tax on capital
+    text: A progressive annual tax on wealth, coordinated across countries, is the remedy he proposes for the drift toward concentrated fortunes.
+works:
+  - { title: Top Incomes in France in the Twentieth Century, date: { year: 2001 } }
+  - { title: Capital in the Twenty-First Century, date: { year: 2013 } }
+  - { title: Capital and Ideology, date: { year: 2019 } }
+  - { title: A Brief History of Equality, date: { year: 2021 } }
+image:
+  file: piketty.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Piketty2.jpg
+  license: cc-by-sa-4.0
+  credit: librairie mollat
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: Credited Marx with seeing that capital could accumulate without limit, but faulted him for ignoring lasting productivity growth and for drawing on almost no statistics.
+    sources:
+      - 'Thomas Piketty, Capital in the Twenty-First Century (2013), introduction'
+  - type: influenced_by
+    target: ricardo
+    confidence: scholarly
+    note: Opened his book with Ricardo's principle of scarcity, that the price of a scarce asset can rise without limit, as a forerunner of the long-run dynamics he set out to measure.
+    sources:
+      - 'Thomas Piketty, Capital in the Twenty-First Century (2013), introduction'
+  - type: influenced_by
+    target: rawls
+    confidence: scholarly
+    note: Appeals to Rawls's difference principle, alongside the 1789 Declaration's "common utility", as the standard by which inequalities must be justified.
+    sources:
+      - Thomas Piketty, Capital in the Twenty-First Century (2013)

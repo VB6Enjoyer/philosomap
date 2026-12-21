@@ -280,6 +280,13 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   relation records his critique, not its accuracy. Check: Solzhenitsyn's debt to Dostoevsky
   (scholarly). Leads: NSK and the Ljubljana school (Mladen Dolar, Alenka Zupančič) for Žižek;
   Kojève for Lacan.
+- **Piketty and the libertarian wave**: Emmanuel Martin, co-author of _Anti-Piketty_, is not on
+  Wikidata, so he has no dates, birthplace or portrait. Johan Norberg has no outgoing relations
+  yet (Rallo's prologue is his only tie). Delsol, Lecaussin and Alberto Benegas Lynch have no
+  portrait. Check (scholarly): Tucker's debt to Mises, Rallo's to Huerta de Soto, Huerta de Soto's
+  to Kirzner, Piketty's to Ricardo and Rawls, and Gray's to Schopenhauer. Leads: Alberto Benegas
+  Lynch (h), his son and Javier Milei's teacher; Milei's debts to Huerta de Soto and Rothbard;
+  Hospers's own students and his break with Rand.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

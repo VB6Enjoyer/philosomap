@@ -1,0 +1,36 @@
+id: hospers
+name: John Hospers
+kind: philosopher
+tier: 4
+born: { year: 1918 }
+died: { year: 2011 }
+origin: { place: Pella, modern_country: United States, coordinates: { lat: 41.41, lon: -92.92 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [aesthetics, ethics, politics]
+wikidata: Q1700500
+summary: >-
+  An American analytic philosopher at the University of Southern California, author of widely used
+  textbooks on philosophical analysis and ethics and of work on meaning in the arts. A friend of Ayn
+  Rand in the early 1960s, he wrote one of the first systematic books on libertarianism and in 1972
+  was the Libertarian Party's first presidential candidate, winning one electoral vote.
+key_ideas:
+  - title: Libertarianism
+    text: Each person owns their own life, so no one, the state included, may initiate force against another; government is legitimate only to protect people from such force.
+works:
+  - { title: Meaning and Truth in the Arts, date: { year: 1946 } }
+  - { title: An Introduction to Philosophical Analysis, date: { year: 1953 } }
+  - { title: Human Conduct, date: { year: 1961 } }
+  - { title: 'Libertarianism: A Political Philosophy for Tomorrow', date: { year: 1971 } }
+image:
+  file: hospers.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Hospers_1998.jpg
+  license: cc-by-sa-2.0
+  credit: Henrik Bejke
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: Met Rand in 1960 and argued philosophy with her for years until they fell out; her case for individual rights shaped his Libertarianism.
+    sources:
+      - 'John Hospers, "Conversations with Ayn Rand", Liberty, July and September 1990'
