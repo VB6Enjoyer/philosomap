@@ -1,0 +1,30 @@
+id: nicola-matteucci
+name: Nicola Matteucci
+kind: philosopher
+tier: 3
+born: { year: 1926 }
+died: { year: 2006 }
+origin: { place: Bologna, modern_country: Italy, coordinates: { lat: 44.49, lon: 11.34 } }
+eras: [contemporary]
+fields: [politics, history, law]
+wikidata: Q535857
+summary: >-
+  An Italian liberal political philosopher at the University of Bologna, among the founders of the
+  review and publishing house Il Mulino, who studied constitutionalism and the liberal tradition from
+  Montesquieu to Tocqueville and co-edited with Bobbio the standard Italian dictionary of politics.
+works:
+  - { title: Dizionario di politica (with Norberto Bobbio), date: { year: 1976 } }
+  - { title: 'Alexis de Tocqueville: tre esercizi di lettura', date: { year: 1990 } }
+relations:
+  - type: collaborated
+    target: norberto-bobbio
+    confidence: documented
+    note: 'Edited with Bobbio the Dizionario di politica, later joined by Gianfranco Pasquino.'
+    sources:
+      - 'Norberto Bobbio and Nicola Matteucci (eds.), Dizionario di politica (Turin: UTET, 1976)'
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Read Tocqueville as a guide to the dangers of democratic equality for liberty, and devoted a book of essays to him.'
+    sources:
+      - 'Nicola Matteucci, Alexis de Tocqueville: tre esercizi di lettura (Bologna: Il Mulino, 1990)'

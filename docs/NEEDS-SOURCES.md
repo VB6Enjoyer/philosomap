@@ -92,6 +92,18 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   as Alexander Yakovlev (Russian edition) and Romulus Rusan (Romanian edition). Leads: the sequel's
   contents and the Wikidata entries for Kramer and Rusan.
 
+- **Nima Sanandaji** (born 1981, Tehran; Wikidata Q6091235), Swedish author of _Scandinavian
+  Unexceptionalism_ (2015) and _Debunking Utopia_ (2016), on the Nordic model. No documented tie to
+  a thinker on the map. Leads: his work with Timbro and Johan Norberg; any reply to Piketty.
+- **Lucas M. Engelhardt** (Wikidata Q104262564), Austrian-school economist at Kent State
+  University at Stark, PhD Ohio State (2010), fellow of the Mises Institute. No documented tie to a
+  thinker on the map; his advisor is not named in the sources found. Leads: his dissertation; his
+  Quarterly Journal of Austrian Economics papers and whom they build on.
+- **Pedro Brieger** (born 1955, Buenos Aires; Wikidata Q7159489), Argentine sociologist and
+  journalist on the Middle East, professor at the University of Buenos Aires; _¿Qué es Al Qaeda?_.
+  No documented tie to a thinker on the map. Leads: his teachers at UBA; interviews with or writing
+  on figures already mapped.
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -368,6 +380,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   undated (version 0.1.0). Leads: Jurquet's ties to Mao; Ziegler's to Sartre beyond the Swissinfo
   interview; Zwolinski and Tomasi's _The Individualists_ on Spencer and Bastiat; Heller's debt to
   Coase; Malia's influence on the anonymous "Z" article of 1990.
+- **Bobbio's circle and other additions**: Michelangelo Bovero is tied to Bobbio through their
+  co-authored book; the sources found call him Bobbio's pupil and successor but were not cited, so
+  "studied under" is not used. Lewis Mumford's link to Emerson is scholarly, read from _The Golden
+  Day_; Mumford's real teachers, Patrick Geddes and Thorstein Veblen, are not on the map. Nicholas
+  Wapshott has no relations of his own, only David Gordon's critique. Paul Cwik has no Wikidata
+  entry and no birth year. Nicolás Márquez's critique of Guevara cites a review from Libertad
+  Digital; cite the book's chapters. Leads: Bobbio's debt to Kelsen and his debate with Togliatti;
+  Radosh's studies with William Appleman Williams.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
