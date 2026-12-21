@@ -87,6 +87,8 @@ interface ControlsProps {
   onTourStart: (tour: Tour) => void;
   onTourStep: (step: number) => void;
   onTourLeave: () => void;
+  /** Opens a random thinker among those the filters leave on the map. */
+  onRandom: () => void;
 }
 
 const MENU_ID = 'map-menu';
@@ -173,6 +175,14 @@ export function Controls(props: ControlsProps) {
           placeholder="Search thinkers, schools and concepts…"
           onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
         />
+        <button
+          type="button"
+          className="tool-button"
+          title="Open a thinker picked at random"
+          onClick={props.onRandom}
+        >
+          Random
+        </button>
         <button
           type="button"
           className="tool-button menu-button"

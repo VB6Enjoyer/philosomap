@@ -101,6 +101,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `npm run report:missing -- relations` lists thinkers with no relation to or from anyone, such as Eugen Richter (`src/data/missing.ts`).
 - `docs/NEEDS-SOURCES.md`, a list of thinkers held back or added thinly for want of sources, such as Jean Domat and Robert Joseph Pothier, with leads to follow up from books and essays.
 - A `sociologist` kind (`src/data/vocabulary.ts`), which Max Weber, Hostos, Freyre, Fals Borda, Cardoso, Quijano and Zavaleta take, and which the kind filter offers; `npm run import` now files Wikidata's sociologists under it rather than as scientists (`scripts/wikidata/draft.ts`).
+- A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed
 
