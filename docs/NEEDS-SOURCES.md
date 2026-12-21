@@ -104,6 +104,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   No documented tie to a thinker on the map. Leads: his teachers at UBA; interviews with or writing
   on figures already mapped.
 
+- **Albert Esplugas Boter**: a Spanish libertarian writer; no Wikidata entry, and no work or tie to
+  anyone on the map was found. Leads: his articles for the Instituto Juan de Mariana.
+- **Randal O'Toole**: an American critic of urban and land-use planning at the Cato Institute (_The
+  Best-Laid Plans_, 2007); no Wikidata entry, and no documented tie to anyone on the map. Leads: his
+  debts to Hayek on planning, and Jane Jacobs if she is added.
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -383,11 +389,23 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Bobbio's circle and other additions**: Michelangelo Bovero is tied to Bobbio through their
   co-authored book; the sources found call him Bobbio's pupil and successor but were not cited, so
   "studied under" is not used. Lewis Mumford's link to Emerson is scholarly, read from _The Golden
-  Day_; Mumford's real teachers, Patrick Geddes and Thorstein Veblen, are not on the map. Nicholas
+  Day_; his teachers Patrick Geddes and Thorstein Veblen are now linked to him. Nicholas
   Wapshott has no relations of his own, only David Gordon's critique. Paul Cwik has no Wikidata
   entry and no birth year. Nicolás Márquez's critique of Guevara cites a review from Libertad
   Digital; cite the book's chapters. Leads: Bobbio's debt to Kelsen and his debate with Togliatti;
   Radosh's studies with William Appleman Williams.
+- **Geddes, Veblen and the latest additions**: Veblen's studies with Peirce rest on the Stanford
+  Encyclopedia's list of Peirce's students; cite a Veblen biography. Mumford's tie to Veblen cites
+  Miller's biography without a page. Laje's debate with Gloria Álvarez (early 2021, moderated by
+  Milei) is cited from Soledad Vallejos in _Nueva Sociedad_; the stream itself should be cited.
+  Laje has no tie to Milei: Nueva Sociedad calls them close allies, and Laje and Márquez presented
+  Milei at the 2022 book fair, but no joint work was found. Ralph Schoenman's role beside Sartre on
+  the Russell Tribunal was not confirmed, so only his tie to Russell is drawn. Sean Gabb's tie to
+  Rothbard cites his essay in the Property and Freedom Society's Rothbard 100 collection, without a
+  date. Ricardo Manuel Rojas's book on Rand has no confirmed year. Peter Menell has no birthplace,
+  and Boettke, Menell, Gabb, Schoenman and Rojas have no portraits; Karl Hess's only Commons photo
+  is a group shot, so it was left out. Leads: Boettke's doctoral studies with Don Lavoie; Hess's
+  ties to Goldwater; Aron's _Le Marxisme de Marx_.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

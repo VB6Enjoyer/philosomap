@@ -1,0 +1,50 @@
+id: raymond-aron
+name: Raymond Aron
+kind: philosopher
+tier: 2
+born: { year: 1905 }
+died: { year: 1983 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.85, lon: 2.33 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q160640
+summary: >-
+  A French philosopher, sociologist and journalist, Sartre's classmate at the École normale, who
+  became the leading liberal voice in postwar France. He attacked the intellectuals' faith in
+  Marxism as a secular religion and wrote on industrial society, war and the limits of historical
+  knowledge.
+key_ideas:
+  - title: The opium of the intellectuals
+    text: 'Marxism had become a secular religion for Western intellectuals, whose myths of the left, the revolution and the proletariat excused in the East what they condemned at home.'
+  - title: Industrial society
+    text: 'Capitalist and Soviet economies are two forms of one industrial society, so the real choice between them is political: liberty and pluralism or their absence.'
+works:
+  - { title: "Introduction à la philosophie de l'histoire", date: { year: 1938 } }
+  - { title: "L'Opium des intellectuels", date: { year: 1955 } }
+  - { title: Paix et guerre entre les nations, date: { year: 1962 } }
+  - { title: Les Étapes de la pensée sociologique, date: { year: 1967 } }
+image:
+  file: raymond-aron.png
+  source: https://commons.wikimedia.org/wiki/File:RaymondAron-StudioHarcourt-1956.png
+  license: public-domain
+  credit: Studio Harcourt.
+relations:
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Accused his old friend Sartre and the progressive intellectuals of making Marxism a secular faith and excusing Stalinism, a quarrel that ran for decades.'
+    sources:
+      - "Raymond Aron, L'Opium des intellectuels (Paris: Calmann-Lévy, 1955)"
+      - 'Raymond Aron, Histoire et dialectique de la violence (Paris: Gallimard, 1973)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: "Introduced Weber's sociology to France after studying in Germany in the early 1930s, and took from him the idea of a value-free but interpretive social science."
+    sources:
+      - 'Raymond Aron, La Sociologie allemande contemporaine (Paris: Alcan, 1935)'
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Placed Tocqueville beside Montesquieu at the head of a liberal line in sociology, set against Comte and Marx, and claimed it as his own.'
+    sources:
+      - 'Raymond Aron, Les Étapes de la pensée sociologique (Paris: Gallimard, 1967)'
