@@ -1,0 +1,53 @@
+id: gene-sharp
+name: Gene Sharp
+kind: philosopher
+tier: 3
+born: { year: 1928 }
+died: { year: 2018 }
+origin:
+  {
+    place: North Baltimore,
+    modern_country: United States,
+    coordinates: { lat: 41.18, lon: -83.67 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q263681
+summary: >-
+  An American political scientist who treated nonviolent struggle as a technique with rules of its
+  own, usable by people who are not pacifists. His handbook From Dictatorship to Democracy passed
+  through opposition movements in dozens of countries.
+key_ideas:
+  - title: Power rests on obedience
+    text: 'Rulers hold no power of their own: they depend on the cooperation of the ruled, and lose it when enough people withdraw it.'
+  - title: Methods of nonviolent action
+    text: 'Protest, noncooperation and intervention can be catalogued and planned like the weapons of a campaign; he listed 198.'
+works:
+  - { title: Gandhi Wields the Weapon of Moral Power, date: { year: 1960 } }
+  - { title: The Politics of Nonviolent Action, date: { year: 1973 } }
+  - { title: From Dictatorship to Democracy, date: { year: 1993 } }
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: "Began with a book on three of Gandhi's campaigns, and called his the most significant personal contribution in the history of the nonviolent technique."
+    sources:
+      - 'Gene Sharp, The Politics of Nonviolent Action (Boston: Porter Sargent, 1973), part 1'
+  - type: influenced_by
+    target: la-boetie
+    confidence: documented
+    note: 'Took from La Boétie the thought that a tyrant falls when his subjects stop serving him, and cites him often.'
+    sources:
+      - 'Gene Sharp, The Politics of Nonviolent Action (Boston: Porter Sargent, 1973), part 1'
+  - type: influenced_by
+    target: thoreau
+    confidence: scholarly
+    note: "Drew on Thoreau's refusal to serve an unjust state for his main book, though to a minor degree beside Gandhi and A. J. Muste."
+    sources:
+      - 'Amitabh Pal, interview with Gene Sharp, The Progressive (2007)'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Wrote to Einstein about going to prison rather than accept conscription; Einstein wrote the foreword to his first book, on Gandhi.'
+    sources:
+      - 'Gene Sharp, Gandhi Wields the Weapon of Moral Power (Ahmedabad: Navajivan, 1960), foreword by Albert Einstein'

@@ -1,0 +1,47 @@
+id: daniel-raisbeck
+name: Daniel Raisbeck
+kind: writer
+tier: 4
+born: { year: 1982 }
+origin: { place: Bogotá, modern_country: Colombia, coordinates: { lat: 4.61, lon: -74.08 } }
+eras: [contemporary]
+fields: [politics, economics, history]
+wikidata: Q23050118
+summary: >-
+  A Colombian historian, columnist and former libertarian candidate for mayor of Bogotá, who has made
+  the case for dollarization in Argentina from the Cato Institute.
+works:
+  - {
+      title: 'Argentina Should Dollarize, Pronto (with Gabriela Calderón de Burgos)',
+      date: { year: 2023 },
+    }
+image:
+  file: daniel-raisbeck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Raisbeck.jpeg
+  license: cc-by-sa-4.0
+  credit: Libertarioco
+relations:
+  - type: collaborated
+    target: gabriela-calderon-de-burgos
+    confidence: documented
+    note: "Wrote together Cato's case that Argentina should replace the peso with the dollar."
+    sources:
+      - 'Gabriela Calderón de Burgos and Daniel Raisbeck, Argentina Should Dollarize, Pronto, Cato Institute Briefing Paper 161 (27 July 2023)'
+  - type: influenced_by
+    target: mises
+    confidence: scholarly
+    note: 'Counts himself close to the Austrian school, Mises above all.'
+    sources:
+      - 'Wikipedia (Spanish), Daniel Raisbeck'
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: 'Counts himself close to the Austrian school, naming Hayek beside Mises.'
+    sources:
+      - 'Wikipedia (Spanish), Daniel Raisbeck'
+  - type: critiqued
+    target: milei
+    confidence: documented
+    note: 'Asked with Calderón de Burgos, days after Milei took office, whether he could afford to put off the dollarization he had promised.'
+    sources:
+      - "Can Argentina's Milei Afford to Delay Dollarization?, Cato at Liberty (14 December 2023)"

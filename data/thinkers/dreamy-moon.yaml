@@ -1,0 +1,37 @@
+id: dreamy-moon
+name: Dreamy Moon
+native_name: 梦月
+kind: writer
+tier: 4
+floruit: { year: 2026 }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, history]
+summary: >-
+  The pen name of a student of economics and history who writes long essays on capital, money and
+  business cycles for a newsletter, mostly in defence of Hayek and with close attention to the
+  debates of the 1930s.
+works:
+  - { title: On the many Neutralities of Money, date: { year: 2026 } }
+  - { title: "A review of Mr. Sraffa's critique", date: { year: 2026 } }
+  - { title: The Case of Market Socialism, date: { year: 2026 } }
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Works through Hayek's theory of capital and the cycle essay by essay, and speaks of arguing in a Hayekian spirit."
+    sources:
+      - '梦月, Three Elucidations of the Hayekian Triangles (14 September 2026)'
+      - '梦月, The Case of Market Socialism (4 December 2026)'
+  - type: critiqued
+    target: piero-sraffa
+    confidence: documented
+    note: "Answers his attack on Hayek nine decades later: Sraffa's neo-Ricardian method kept him from grasping the Austrian one, though his point against a single natural rate is granted."
+    sources:
+      - "梦月, A review of Mr. Sraffa's critique (7 November 2026)"
+  - type: collaborated
+    target: hamster
+    confidence: documented
+    note: "Revised the parts on Hayek's theory of capital in a draft by Hamster, and published the comments."
+    sources:
+      - '梦月, Suggestions made to Mr. Hamsters (28 September 2026)'

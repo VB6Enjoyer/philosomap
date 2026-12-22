@@ -127,6 +127,10 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Frank G. Slaughter** (1908–2001; Wikidata Q934642), physician and author of medical and biblical
   novels: no documented influence on or from anyone on the map.
 
+- **Greg Guevara (Jreg)** (b. 1997, Ottawa; Wikidata Q106434519), Canadian satirist behind _Centricide_
+  and "anti-centrism": he has parodied the Peterson–Žižek debate, but no source read states whom he
+  draws on or answers. Leads: his interviews with Joshua Citarella (_Doomscroll_).
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -449,7 +453,22 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Arthur Iberall and F. Eugene Yates** have no portraits, and their papers were checked by title and
   abstract only. Leads: Turvey's debt to Iberall (both were at a 1982 symposium Yates co-organised, but no
   source read states the influence); Iberall's work with Warren McCulloch and Harry Soodak.
-- **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
+- **Bagus, Sraffa, Oppy, Sharp and the latest wave**: mises.org, Medium and IslamiCity refuse automated
+  reading, so the Mises Institute essays (Bagus, Hülsmann, Hansen, Filip, Toptschij, Andreen, Vance,
+  McCollum) were checked through search extracts, reprints or feeds. **Boris Kriger**'s two ties rest
+  on the title of an essay that could not be opened, and it was not confirmed that the Medium author
+  and the author of recent papers on complex systems are the same person. **Khalid Zaheer**'s essay
+  was read only in extracts from a copy on ghamidi.tv, and his dates are a guess. Flynn's targets come
+  from the review in _Publishers Weekly_, Raisbeck's and Ghamidi's ties from Wikipedia. Sraffa, Sharp
+  and Oppy are cited from well-known books that were not opened, apart from the contents of _Arguing
+  about Gods_. Dreamy Moon and Hamster are pen names: do not add a real name. Bagus, Hansen, Sharp,
+  Drum, Filip, Ramin, Vance, Flynn, Andreen, McCollum, Toptschij, Williams, Calderón, Zaheer and
+  Kriger have no portraits. Leads: an exchange between Bagus and Hansen himself (only Bagus's with
+  Hülsmann was found); Oppy's debates with Edward Feser and William Lane Craig; Ramin's comparison of
+  Anselm and Avicenna; Sharp's work with A. J. Muste; Zaheer's other teachers, Amin Ahsan Islahi and
+  Israr Ahmed; Bayly on García Márquez.
+- **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
+  Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
