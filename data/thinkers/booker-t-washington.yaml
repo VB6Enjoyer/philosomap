@@ -1,0 +1,35 @@
+id: booker-t-washington
+name: 'Booker T. Washington'
+kind: writer
+tier: 3
+born: { year: 1856 }
+died: { year: 1915 }
+origin:
+  {
+    place: "Hale's Ford, Virginia",
+    modern_country: United States,
+    coordinates: { lat: 37.13, lon: -79.7 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [politics, ethics, economics]
+wikidata: Q319871
+summary: >-
+  An American educator born into slavery, who built the Tuskegee Institute in Alabama. He urged
+  Black Southerners to win ground through trades, business and saving, and in public put off the
+  demand for equal rights, while secretly paying for lawsuits against segregation.
+works:
+  - { title: 'Atlanta Exposition Address', date: { year: 1895 } }
+  - { title: 'Up from Slavery', date: { year: 1901 } }
+image:
+  file: booker-t-washington.jpg
+  source: https://commons.wikimedia.org/wiki/File:Booker_T._Washington_by_Francis_Benjamin_Johnston,_c._1895.jpg
+  license: public-domain
+  credit: Frances Benjamin Johnston
+relations:
+  - type: collaborated
+    target: andrew-carnegie
+    confidence: documented
+    note: "Won Carnegie's lasting support for Tuskegee, which began with a gift for its library."
+    sources:
+      - 'Booker T. Washington, Up from Slavery (1901), ch. 12'
+      - 'Wikipedia, Booker T. Washington'

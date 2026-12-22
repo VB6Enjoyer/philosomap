@@ -1,0 +1,35 @@
+id: gustave-le-bon
+name: 'Gustave Le Bon'
+kind: psychologist
+tier: 3
+born: { year: 1841 }
+died: { year: 1931 }
+origin: { place: Nogent-le-Rotrou, modern_country: France, coordinates: { lat: 48.32, lon: 0.82 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, politics]
+wikidata: Q294572
+summary: >-
+  A French doctor and writer who argued that a person in a crowd loses reason and restraint and
+  follows images, repetition and prestige. The book was read by politicians of every kind,
+  Mussolini and Hitler among them. He also ranked races and held women to be inferior.
+works:
+  - { title: 'The Psychology of Peoples', date: { year: 1894 } }
+  - { title: 'The Crowd: A Study of the Popular Mind', date: { year: 1895 } }
+image:
+  file: gustave-le-bon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gustave_Le_Bon_about_1900.jpg
+  license: cc-by-sa-3.0
+  credit: Arnopeters
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "Built his ladder of races and sexes on Spencer's evolution, along with that of Darwin and Haeckel."
+    sources:
+      - 'Wikipedia, Gustave Le Bon'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Applied Darwin's theory to peoples, in ways Darwin himself had not."
+    sources:
+      - 'Wikipedia, Gustave Le Bon'

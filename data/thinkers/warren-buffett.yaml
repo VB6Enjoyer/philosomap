@@ -1,0 +1,39 @@
+id: warren-buffett
+name: 'Warren Buffett'
+kind: entrepreneur
+tier: 3
+born: { year: 1930 }
+died: { year: 2026 }
+origin:
+  {
+    place: 'Omaha, Nebraska',
+    modern_country: United States,
+    coordinates: { lat: 41.26, lon: -95.94 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q47213
+summary: >-
+  An American investor who built Berkshire Hathaway by buying good businesses and keeping them.
+  His yearly letters to shareholders became a plain-spoken school of investing. He argued that the
+  rich were taxed too little, and pledged nearly all his fortune to charity.
+works:
+  - { title: 'Letters to shareholders', date: { year: 1965 } }
+image:
+  file: warren-buffett.jpg
+  source: https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg
+  license: public-domain
+  credit: USA International Trade Administration
+relations:
+  - type: studied_under
+    target: benjamin-graham
+    confidence: documented
+    note: 'Went to Columbia to be taught by Graham, worked for him from 1954, and ranked him second only to his own father as an influence.'
+    sources:
+      - 'Wikipedia, Benjamin Graham'
+  - type: collaborated
+    target: charlie-munger
+    confidence: documented
+    note: 'Ran Berkshire with Munger beside him from 1978, and called him the architect of the company.'
+    sources:
+      - 'Wikipedia, Charlie Munger'

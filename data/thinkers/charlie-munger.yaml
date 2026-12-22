@@ -1,0 +1,35 @@
+id: charlie-munger
+name: 'Charlie Munger'
+alt_names: ['Charles T. Munger']
+kind: entrepreneur
+tier: 3
+born: { year: 1924 }
+died: { year: 2023 }
+origin:
+  {
+    place: 'Omaha, Nebraska',
+    modern_country: United States,
+    coordinates: { lat: 41.26, lon: -95.94 },
+  }
+eras: [contemporary]
+fields: [economics, psychology, ethics]
+wikidata: Q918630
+summary: >-
+  An American lawyer and investor, Warren Buffett's partner for over four decades. He urged people
+  to collect the big ideas of many fields into a latticework of mental models, and drew up a list
+  of the ways human judgement goes wrong.
+works:
+  - { title: "Poor Charlie's Almanack", date: { year: 2005 } }
+image:
+  file: charlie-munger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg
+  license: cc-by-2.0
+  credit: Nick; Charlie Munger
+relations:
+  - type: influenced_by
+    target: benjamin-franklin
+    confidence: documented
+    note: "Took Franklin as his model, quoted him at shareholders' meetings, and named his own book after Poor Richard's."
+    sources:
+      - "Charles T. Munger, Poor Charlie's Almanack (2005)"
+      - 'Wikipedia, Charlie Munger'

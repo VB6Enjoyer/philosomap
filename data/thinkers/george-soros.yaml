@@ -1,0 +1,39 @@
+id: george-soros
+name: 'George Soros'
+kind: entrepreneur
+tier: 3
+born: { year: 1930 }
+origin: { place: Budapest, modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [economics, politics, philosophy-of-science]
+wikidata: Q12908
+summary: >-
+  A Hungarian-born American investor who survived the Nazi occupation of Budapest and made a
+  billion dollars betting against the pound in 1992. His Open Society Foundations have spent
+  billions on democracy and rights. He is the target of many conspiracy theories, often
+  antisemitic ones.
+key_ideas:
+  - title: 'Reflexivity'
+    text: 'What investors believe about a market changes the market, so that prices never simply mirror the facts.'
+works:
+  - { title: 'The Alchemy of Finance', date: { year: 1987 } }
+  - { title: 'Open Society: Reforming Global Capitalism', date: { year: 2000 } }
+image:
+  file: george-soros.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Soros_-_May_31,_2017.jpg
+  license: cc-by-4.0
+  credit: Aris Oikonomou - European Commission
+relations:
+  - type: studied_under
+    target: popper
+    confidence: documented
+    note: "Studied with Popper at the London School of Economics, and named his foundations after the older man's open society."
+    sources:
+      - 'Wikipedia, George Soros'
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: "Built his theory of markets on Popper's view that our knowledge is always fallible."
+    sources:
+      - 'George Soros, The Alchemy of Finance (1987)'
+      - 'Wikipedia, George Soros'

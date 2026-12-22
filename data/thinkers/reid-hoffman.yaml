@@ -1,0 +1,40 @@
+id: reid-hoffman
+name: 'Reid Hoffman'
+kind: entrepreneur
+tier: 4
+born: { year: 1967 }
+origin:
+  {
+    place: 'Palo Alto, California',
+    modern_country: United States,
+    coordinates: { lat: 37.44, lon: -122.16 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-language, ethics]
+wikidata: Q211098
+summary: >-
+  The American co-founder of LinkedIn, who took a master's degree in philosophy at Oxford and left
+  the academy to reach more people through software. He writes on work, on friendship and on
+  artificial intelligence.
+works:
+  - { title: 'The Start-up of You', date: { year: 2012 } }
+  - { title: 'Blitzscaling', date: { year: 2018 } }
+  - { title: 'Superagency', date: { year: 2025 } }
+image:
+  file: reid-hoffman.jpg
+  source: https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg
+  license: cc-by-2.0
+  credit: U.S. Secretary of Defense
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: "Says the later Wittgenstein's language games shaped how he thinks about identity and talk within a network."
+    sources:
+      - 'Reid Hoffman, Conversations with Tyler (2019)'
+  - type: collaborated
+    target: peter-thiel
+    confidence: documented
+    note: 'Worked with Thiel at PayPal, and later arranged his first meeting with Zuckerberg.'
+    sources:
+      - 'Wikipedia, Reid Hoffman'

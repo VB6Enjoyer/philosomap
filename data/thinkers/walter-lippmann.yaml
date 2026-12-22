@@ -1,0 +1,40 @@
+id: walter-lippmann
+name: 'Walter Lippmann'
+kind: writer
+tier: 2
+born: { year: 1889 }
+died: { year: 1974 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+fields: [politics, rhetoric]
+wikidata: Q316568
+summary: >-
+  An American journalist who asked whether a public that knows the world only through the pictures
+  in its head can rule itself. He wanted experts to inform government, and later defended a free
+  market under strong law.
+key_ideas:
+  - title: 'Stereotypes'
+    text: 'We do not see and then define; we define first and then see.'
+works:
+  - { title: 'Public Opinion', date: { year: 1922 } }
+  - { title: 'The Phantom Public', date: { year: 1925 } }
+  - { title: 'The Good Society', date: { year: 1937 } }
+image:
+  file: walter-lippmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Lippmann_1914.jpg
+  license: public-domain
+  credit: Pirie MacDonald
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: documented
+    note: 'Met James as a student at Harvard, where he concentrated on philosophy.'
+    sources:
+      - 'Wikipedia, Walter Lippmann'
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: 'Was the guest of honour at a Paris meeting on renewing liberalism in 1938, which Hayek attended and later followed with the Mont Pelerin Society.'
+    sources:
+      - 'Wikipedia, Colloque Walter Lippmann'

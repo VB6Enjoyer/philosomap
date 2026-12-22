@@ -1,0 +1,49 @@
+id: silvio-gesell
+name: 'Silvio Gesell'
+kind: economist
+tier: 3
+born: { year: 1862 }
+died: { year: 1930 }
+origin: { place: Sankt Vith, modern_country: Belgium, coordinates: { lat: 50.28, lon: 6.13 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, politics]
+wikidata: Q22755
+summary: >-
+  A German merchant in Buenos Aires whom the Argentine slump of 1890 set to studying money. Since
+  goods rot and coins do not, he wrote, those who hold money can make others wait; so money should
+  lose value too. He was finance minister of the Munich soviet republic for a few days in 1919.
+key_ideas:
+  - title: 'Rusting money'
+    text: 'A currency that loses a little value each week will be spent and lent instead of hoarded.'
+works:
+  - {
+      title: 'The Reformation of the Monetary System as a Bridge to the Social State',
+      date: { year: 1891 },
+    }
+  - { title: 'The Natural Economic Order', date: { year: 1916 } }
+image:
+  file: silvio-gesell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Silvio_Gesell_(1895).jpg
+  license: public-domain
+  credit: User Ixitixel on de.wikipedia
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'Held that Proudhon had been close to the solution, and set out to finish his attack on interest.'
+    sources:
+      - 'Silvio Gesell, The Natural Economic Order (1916), introduction'
+      - 'Wikipedia, Silvio Gesell'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "Took over George's demand that the rent of land go to the community."
+    sources:
+      - 'John Maynard Keynes, The General Theory (1936), ch. 23'
+      - 'Wikipedia, Silvio Gesell'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "Rejected Marx's account of capital: interest comes from money's advantage over goods, not from owning the factory."
+    sources:
+      - 'Silvio Gesell, The Natural Economic Order (1916), introduction'

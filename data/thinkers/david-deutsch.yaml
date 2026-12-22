@@ -1,0 +1,36 @@
+id: david-deutsch
+name: 'David Deutsch'
+kind: scientist
+tier: 3
+born: { year: 1953 }
+origin: { place: Haifa, modern_country: Israel, coordinates: { lat: 32.82, lon: 35 } }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology, natural-philosophy]
+wikidata: Q543682
+summary: >-
+  A physicist at Oxford, born in Israel, who founded the theory of quantum computing. He argues
+  that good explanations, which are hard to vary, are the source of all progress, and that
+  problems are soluble given the right knowledge.
+works:
+  - { title: 'The Fabric of Reality', date: { year: 1997 } }
+  - { title: 'The Beginning of Infinity', date: { year: 2011 } }
+image:
+  file: david-deutsch.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Deutsch.jpg
+  license: cc-by-3.0
+  credit: Simon Benjamin
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: "Makes Popper's theory of knowledge one of the four strands of his picture of the world."
+    sources:
+      - 'David Deutsch, The Fabric of Reality (1997)'
+      - 'Wikipedia, David Deutsch'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: "Recast Turing's idea of a universal machine in quantum terms, which began the theory of quantum computers."
+    sources:
+      - 'David Deutsch, "Quantum Theory, the Church–Turing Principle and the Universal Quantum Computer", Proceedings of the Royal Society A 400 (1985)'
+      - 'Wikipedia, David Deutsch'

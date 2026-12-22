@@ -1,0 +1,46 @@
+id: marc-andreessen
+name: 'Marc Andreessen'
+kind: entrepreneur
+tier: 3
+born: { year: 1971 }
+origin:
+  {
+    place: 'Cedar Falls, Iowa',
+    modern_country: United States,
+    coordinates: { lat: 42.52, lon: -92.45 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q62882
+summary: >-
+  An American programmer who co-wrote the first popular web browser and became one of the
+  best-known investors in technology. His manifesto of 2023 holds that growth solves most
+  problems, that slowing artificial intelligence costs lives, and that caution is the enemy.
+works:
+  - { title: 'Why Software Is Eating the World', date: { year: 2011 } }
+  - { title: "It's Time to Build", date: { year: 2020 } }
+  - { title: 'The Techno-Optimist Manifesto', date: { year: 2023 } }
+image:
+  file: marc-andreessen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg
+  license: cc-by-2.0
+  credit: JD Lasica
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Rests his case for markets on Hayek's point that knowledge lies at the edges, out of any planner's reach."
+    sources:
+      - 'Marc Andreessen, "The Techno-Optimist Manifesto" (2023)'
+  - type: influenced_by
+    target: nick-land
+    confidence: documented
+    note: 'Borrows from Land the idea of a techno-capital machine that climbs without end.'
+    sources:
+      - 'Marc Andreessen, "The Techno-Optimist Manifesto" (2023)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: "Names Nietzsche's Last Man, who wants only comfort, as the enemy."
+    sources:
+      - 'Marc Andreessen, "The Techno-Optimist Manifesto" (2023)'

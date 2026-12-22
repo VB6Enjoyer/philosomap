@@ -1,0 +1,47 @@
+id: thomas-carlyle
+name: 'Thomas Carlyle'
+kind: writer
+tier: 2
+born: { year: 1795 }
+died: { year: 1881 }
+origin:
+  { place: Ecclefechan, modern_country: United Kingdom, coordinates: { lat: 55.06, lon: -3.26 } }
+eras: [nineteenth-century]
+fields: [history, politics, literature]
+wikidata: Q151403
+summary: >-
+  A Scottish historian and essayist who saw history as the deeds of great men, scorned the cash
+  tie between master and worker, and named economics the dismal science. He grew harsher with age:
+  he despised democracy, and in 1849 defended putting freed Black people back to forced work.
+key_ideas:
+  - title: 'Great men'
+    text: 'The history of what people have done in the world is at bottom the history of its great men.'
+works:
+  - { title: 'Sartor Resartus', date: { year: 1836 } }
+  - { title: 'The French Revolution', date: { year: 1837 } }
+  - { title: 'On Heroes, Hero-Worship, and the Heroic in History', date: { year: 1841 } }
+  - { title: 'Past and Present', date: { year: 1843 } }
+image:
+  file: thomas-carlyle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Carlyle._Photograph_by_Elliott_%26_Fry._Wellcome_V0027634_(Cropped).jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Learned German to read him, translated Wilhelm Meister, and exchanged letters with him.'
+    sources:
+      - 'Wikipedia, Thomas Carlyle'
+  - type: collaborated
+    target: emerson
+    confidence: documented
+    note: 'Kept up a friendship by letter for almost forty years; Emerson had his books printed in America.'
+    sources:
+      - 'The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834–1872 (1883)'
+  - type: debated
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Was once a close friend; Mill answered his essay on the freed slaves within a month, calling its doctrine a damnable one.'
+    sources:
+      - 'John Stuart Mill, "The Negro Question", Fraser''s Magazine 41 (1850)'

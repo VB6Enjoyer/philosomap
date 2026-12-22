@@ -1,0 +1,34 @@
+id: edwin-land
+name: 'Edwin Land'
+kind: entrepreneur
+tier: 3
+born: { year: 1909 }
+died: { year: 1991 }
+origin:
+  {
+    place: 'Bridgeport, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.18, lon: -73.2 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, psychology]
+wikidata: Q380134
+summary: >-
+  An American inventor who founded Polaroid and gave the world the instant photograph. His
+  experiments showed that the colours we see do not depend simply on the light that reaches the
+  eye, but are worked out by eye and brain across the whole scene.
+works:
+  - { title: 'Experiments in Color Vision', date: { year: 1959 } }
+  - { title: 'The Retinex Theory of Color Vision', date: { year: 1977 } }
+image:
+  file: edwin-land.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edwin_H._Land,_founder,_Polaroid_(cropped).jpg
+  license: public-domain
+  credit: Gotfryd, Bernard, photographer
+relations:
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: "Repeated a step of Newton's prism experiments and concluded that colour cannot be read off the light alone, as Newton's account was taken to mean."
+    sources:
+      - 'Edwin H. Land, "Experiments in Color Vision", Scientific American 200 (May 1959)'

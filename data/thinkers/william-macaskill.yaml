@@ -1,0 +1,29 @@
+id: william-macaskill
+name: 'William MacAskill'
+kind: philosopher
+tier: 3
+born: { year: 1987 }
+origin: { place: Glasgow, modern_country: United Kingdom, coordinates: { lat: 55.86, lon: -4.25 } }
+eras: [contemporary]
+schools: [utilitarian]
+fields: [ethics]
+wikidata: Q20684655
+summary: >-
+  A Scottish philosopher at Oxford and a founder of effective altruism, which asks how a given sum
+  of money or effort can do the most good. He later argued that the interests of people in the far
+  future should weigh heavily now.
+works:
+  - { title: 'Doing Good Better', date: { year: 2015 } }
+  - { title: 'What We Owe the Future', date: { year: 2022 } }
+image:
+  file: william-macaskill.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_MacAskill_Portrait_2015_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Sam Deere
+relations:
+  - type: influenced_by
+    target: peter-singer
+    confidence: documented
+    note: "Traces his concern with giving to reading Singer's essay on famine at eighteen."
+    sources:
+      - 'Wikipedia, William MacAskill'
