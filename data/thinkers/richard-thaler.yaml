@@ -1,0 +1,48 @@
+id: richard-thaler
+name: 'Richard Thaler'
+kind: economist
+tier: 2
+born: { year: 1945 }
+origin:
+  {
+    place: 'East Orange',
+    modern_country: 'United States',
+    coordinates: { lat: 40.77, lon: -74.21 },
+  }
+eras: [contemporary]
+fields: [economics, psychology]
+wikidata: Q371212
+nobel:
+  won:
+    - { prize: economics, year: 2017 }
+summary: >-
+  An American economist who kept a list of the odd things people do that his science said they
+  could not, and made a field of it. In Nudge he argued for arranging choices so that the easy one
+  is the good one.
+works:
+  - { title: 'Nudge', date: { year: 2008 } }
+  - { title: 'Misbehaving', date: { year: 2015 } }
+image:
+  file: richard-thaler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg
+  license: cc-by-2.0
+  credit: Chatham House
+relations:
+  - type: collaborated
+    target: daniel-kahneman
+    confidence: documented
+    note: 'Spent a year with him at Stanford in 1977–78, from which behavioral economics grew.'
+    sources:
+      - 'Wikipedia, Richard Thaler'
+  - type: influenced_by
+    target: amos-tversky
+    confidence: documented
+    note: "Tversky and Kahneman's theory of losses and gains gave his list of oddities its explanation."
+    sources:
+      - 'Wikipedia, Richard Thaler'
+  - type: critiqued
+    target: gary-becker
+    confidence: documented
+    note: 'Argued that the all-calculating agents of Becker''s models are "Econs", not the Humans who do the choosing.'
+    sources:
+      - 'Richard Thaler, Misbehaving (2015)'

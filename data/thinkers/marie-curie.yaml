@@ -1,0 +1,48 @@
+id: marie-curie
+name: 'Marie Curie'
+native_name: Maria Skłodowska-Curie
+kind: scientist
+tier: 1
+born: { year: 1867 }
+died: { year: 1934 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q7186
+nobel:
+  won:
+    - { prize: physics, year: 1903 }
+    - { prize: chemistry, year: 1911 }
+summary: >-
+  A Polish physicist and chemist in Paris who discovered polonium and radium with her husband
+  Pierre, and gave radioactivity its name. She was the first woman to win a Nobel Prize and the
+  first person to win two. In the First World War she drove X-ray vans to the front; the radiation
+  killed her.
+works:
+  - { title: 'Research on Radioactive Substances', date: { year: 1903 } }
+  - { title: 'Pierre Curie', date: { year: 1923 } }
+image:
+  file: marie-curie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marie_Curie_(1900)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Friends from the Solvay Conference of 1911; he told her to ignore the press when it hounded her.'
+    sources:
+      - 'Wikipedia, Marie Curie'
+      - 'Albert Einstein, letter to Marie Curie (23 November 1911)'
+  - type: collaborated
+    target: bergson
+    confidence: documented
+    note: "Sat with him on the League of Nations' committee for intellectual cooperation."
+    sources:
+      - 'Wikipedia, Marie Curie'
+  - type: influenced_by
+    target: comte
+    confidence: scholarly
+    note: 'Grew up among the Warsaw positivists, who put their hope for Poland in science and useful work.'
+    sources:
+      - 'Susan Quinn, Marie Curie: A Life (1995)'

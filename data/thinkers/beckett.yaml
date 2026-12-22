@@ -8,6 +8,9 @@ origin: { place: Foxrock, modern_country: Ireland, coordinates: { lat: 53.27, lo
 eras: [contemporary]
 fields: [literature]
 wikidata: Q37327
+nobel:
+  won:
+    - { prize: literature, year: 1969 }
 summary: >-
   An Irish writer who settled in Paris, served in the French Resistance and wrote much of his work
   in French, including Waiting for Godot. His plays and novels strip action and language down to
@@ -57,3 +60,9 @@ relations:
     note: Helped Joyce in Paris with research and dictation for Finnegans Wake and wrote the lead essay in the book defending it.
     sources:
       - 'Samuel Beckett, "Dante... Bruno. Vico.. Joyce", in Our Exagmination Round His Factification (1929)'
+  - type: influenced_by
+    target: pirandello
+    confidence: scholarly
+    note: "His stage, empty and aware of itself, follows from Pirandello's breaking of the theatre's illusions."
+    sources:
+      - 'Wikipedia, Luigi Pirandello'

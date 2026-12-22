@@ -1,0 +1,40 @@
+id: knut-hamsun
+name: 'Knut Hamsun'
+kind: writer
+tier: 3
+born: { year: 1859 }
+died: { year: 1952 }
+origin:
+  { place: 'Lom Municipality', modern_country: 'Norway', coordinates: { lat: 61.84, lon: 8.57 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature]
+wikidata: Q40826
+nobel:
+  won:
+    - { prize: literature, year: 1920 }
+summary: >-
+  A Norwegian novelist whose Hunger, the inner chatter of a starving writer, opened the way for
+  the modern novel. He gave his Nobel medal to Goebbels and wrote an admiring obituary of Hitler,
+  and was tried after the war for backing the occupiers.
+works:
+  - { title: 'Hunger', date: { year: 1890 } }
+  - { title: 'Pan', date: { year: 1894 } }
+  - { title: 'Growth of the Soil', date: { year: 1917 } }
+image:
+  file: knut-hamsun.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrett_av_Knut_Hamsun_(1859-1952)_(cropped).jpg
+  license: public-domain
+  credit: Nasjonalbiblioteket from Norway
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: scholarly
+    note: "His nervous, self-tormenting heroes descend from Dostoevsky's, as Thomas Mann remarked."
+    sources:
+      - 'Wikipedia, Knut Hamsun'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Thomas Mann called him a descendant of Dostoevsky and Nietzsche; he shared the scorn for the crowd.'
+    sources:
+      - 'Wikipedia, Knut Hamsun'

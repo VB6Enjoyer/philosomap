@@ -1,0 +1,45 @@
+id: wilhelm-ostwald
+name: 'Wilhelm Ostwald'
+kind: scientist
+tier: 3
+born: { year: 1853 }
+died: { year: 1932 }
+origin: { place: 'Riga', modern_country: 'Latvia', coordinates: { lat: 56.95, lon: 24.11 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q12658
+nobel:
+  won:
+    - { prize: chemistry, year: 1909 }
+summary: >-
+  A Baltic German chemist who helped found physical chemistry and believed that energy, not
+  matter, is what there is. He was one of the last to accept atoms. As head of the Monist League
+  he preached Sunday sermons on science, and with them eugenics.
+works:
+  - { title: 'Natural Philosophy', date: { year: 1902 } }
+  - { title: 'Energetic Foundations of the Science of Culture', date: { year: 1909 } }
+  - { title: 'Great Men', date: { year: 1909 } }
+image:
+  file: wilhelm-ostwald.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ostwald.jpg
+  license: public-domain
+  credit: Nobel Foundation
+relations:
+  - type: collaborated
+    target: ernst-mach
+    confidence: documented
+    note: 'The two were the last great holdouts against atoms; Ostwald gave way in 1908.'
+    sources:
+      - 'Wikipedia, Wilhelm Ostwald'
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: 'Took over from him in 1911 as head of the Monist League that Haeckel had founded.'
+    sources:
+      - 'Wikipedia, Wilhelm Ostwald'
+  - type: influenced_by
+    target: zamenhof
+    confidence: documented
+    note: 'Learned and championed Esperanto, gave part of his Nobel money to the cause of a world language, then went over to its rival Ido.'
+    sources:
+      - 'Wikipedia, Wilhelm Ostwald'

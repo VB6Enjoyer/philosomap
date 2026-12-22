@@ -1,0 +1,50 @@
+id: francis-crick
+name: 'Francis Crick'
+kind: scientist
+tier: 2
+born: { year: 1916 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'Weston Favell',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.25, lon: -0.85 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q123280
+nobel:
+  won:
+    - { prize: medicine, year: 1962 }
+  nominated: [chemistry]
+summary: >-
+  An English physicist turned biologist who found the double helix with James Watson in 1953 and
+  led the work of reading its code. He spent his last decades on consciousness: you are, he said,
+  no more than a pack of neurons. In private letters he favoured eugenics.
+works:
+  - { title: 'What Mad Pursuit', date: { year: 1988 } }
+  - { title: 'The Astonishing Hypothesis', date: { year: 1994 } }
+image:
+  file: francis-crick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francis_Crick_1995.jpg
+  license: cc-by-4.0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: schrodinger
+    confidence: documented
+    note: 'What Is Life? helped lead him from physics to biology.'
+    sources:
+      - 'Wikipedia, Erwin Schrödinger'
+  - type: collaborated
+    target: james-watson
+    confidence: documented
+    note: 'Found the structure of DNA together in Cambridge, with the help of X-ray data taken by Rosalind Franklin and shown to them without her knowledge.'
+    sources:
+      - 'Wikipedia, Francis Crick'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: "His Astonishing Hypothesis denies any soul: a person's joys and memories are the behaviour of nerve cells."
+    sources:
+      - 'Francis Crick, The Astonishing Hypothesis (1994)'

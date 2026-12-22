@@ -1,0 +1,40 @@
+id: faulkner
+name: 'William Faulkner'
+kind: writer
+tier: 2
+born: { year: 1897 }
+died: { year: 1962 }
+origin:
+  { place: 'New Albany', modern_country: 'United States', coordinates: { lat: 34.49, lon: -89.01 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q38392
+nobel:
+  won:
+    - { prize: literature, year: 1949 }
+summary: >-
+  An American novelist who set most of his books in one invented county of Mississippi, and told
+  of a South haunted by slavery and defeat. He let several minds tell a story, in broken time and
+  very long sentences.
+works:
+  - { title: 'The Sound and the Fury', date: { year: 1929 } }
+  - { title: 'As I Lay Dying', date: { year: 1930 } }
+  - { title: 'Absalom, Absalom!', date: { year: 1936 } }
+image:
+  file: faulkner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner_(greyscale_and_cropped).jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'His mentor Phil Stone gave him Joyce to read, whose stream of thought he took up.'
+    sources:
+      - 'Wikipedia, William Faulkner'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Said he agreed pretty much with Bergson that time flows, and that there is only the present moment.'
+    sources:
+      - 'Loïc Bouvard, Conversation with William Faulkner (1952), in Lion in the Garden, ed. James B. Meriwether and Michael Millgate (1968)'

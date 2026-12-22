@@ -48,6 +48,16 @@ export const FIELDS = [
   'visual-arts',
 ] as const;
 
+/** The Nobel Prizes, counting the prize in economic sciences founded in 1968. */
+export const NOBEL_PRIZES = [
+  'physics',
+  'chemistry',
+  'medicine',
+  'literature',
+  'peace',
+  'economics',
+] as const;
+
 /** Relations drawn with an arrow, from the acting thinker to the target. */
 export const DIRECTED_RELATION_TYPES = ['studied_under', 'influenced_by', 'critiqued'] as const;
 /** Relations with no direction; recorded once, on either side. */

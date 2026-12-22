@@ -1,0 +1,44 @@
+id: louis-de-broglie
+name: 'Louis de Broglie'
+kind: scientist
+tier: 2
+born: { year: 1892 }
+died: { year: 1987 }
+origin: { place: 'Dieppe', modern_country: 'France', coordinates: { lat: 49.92, lon: 1.07 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q83331
+nobel:
+  won:
+    - { prize: physics, year: 1929 }
+summary: >-
+  A French prince and physicist who proposed in his thesis that matter, like light, is also a
+  wave. He never quite gave up the hope that behind the chances of quantum theory lies a definite
+  reality.
+works:
+  - { title: 'Research on the Theory of Quanta', date: { year: 1924 } }
+  - { title: 'Matter and Light', date: { year: 1937 } }
+image:
+  file: louis-de-broglie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prince_Louis-Victor_de_Broglie.jpg
+  license: public-domain
+  credit: Agence Rol
+relations:
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Turned round his idea that light waves act as particles; Einstein then made the thesis known.'
+    sources:
+      - 'Wikipedia, Louis de Broglie'
+  - type: influenced_by
+    target: max-planck
+    confidence: documented
+    note: "Joined Planck's quantum of energy to the energy of mass."
+    sources:
+      - 'Wikipedia, Louis de Broglie'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: "Wrote that Bergson's remarks on motion had in some ways foreseen the new physics."
+    sources:
+      - "Louis de Broglie, The Concepts of Contemporary Physics and Bergson's Ideas on Time and Motion (1941)"

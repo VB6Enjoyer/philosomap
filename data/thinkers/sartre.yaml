@@ -10,6 +10,9 @@ eras: [contemporary]
 schools: [existentialist, phenomenologist]
 fields: [metaphysics, ethics, politics, literature]
 wikidata: Q9364
+nobel:
+  won:
+    - { prize: literature, year: 1964 }
 summary: >-
   A Parisian philosopher, novelist and playwright who studied Husserl in Berlin in 1933–1934, was a
   prisoner of war in 1940, and after the Liberation became the most famous intellectual in France.
@@ -78,3 +81,15 @@ relations:
     note: Rejected the unconscious as an explanation of self-deception, arguing that the censor must know what it hides and so is in bad faith.
     sources:
       - Sartre, Being and Nothingness (1943), part 1, ch. 2
+  - type: critiqued
+    target: faulkner
+    confidence: documented
+    note: "Praised his art but not his metaphysics: Faulkner's people, he wrote in 1939, have a past and no future."
+    sources:
+      - 'Jean-Paul Sartre, On The Sound and the Fury: Time in the Work of Faulkner (1939)'
+  - type: influenced_by
+    target: pirandello
+    confidence: scholarly
+    note: "The question of being what others see, central to Pirandello's theatre, returns in Being and Nothingness and No Exit."
+    sources:
+      - 'Wikipedia, Luigi Pirandello'

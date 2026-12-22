@@ -1,0 +1,57 @@
+id: paul-samuelson
+name: 'Paul Samuelson'
+kind: economist
+tier: 1
+born: { year: 1915 }
+died: { year: 2009 }
+origin: { place: 'Gary', modern_country: 'United States', coordinates: { lat: 41.58, lon: -87.35 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q102454
+nobel:
+  won:
+    - { prize: economics, year: 1970 }
+summary: >-
+  The American who gave postwar economics its mathematical language and, with the best-selling
+  textbook of its age, its common sense: markets for most things, and the state to steady the
+  whole. That book kept predicting that the Soviet economy might overtake America's.
+works:
+  - { title: 'Foundations of Economic Analysis', date: { year: 1947 } }
+  - { title: 'Economics', date: { year: 1948 } }
+relations:
+  - type: studied_under
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Studied under him at Harvard.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'
+  - type: studied_under
+    target: leontief
+    confidence: documented
+    note: 'Studied under him at Harvard.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'
+  - type: influenced_by
+    target: frank-knight
+    confidence: documented
+    note: 'Was under his spell as an undergraduate at Chicago, before the Depression changed his mind.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Joined his account of slumps to the older theory of markets, in what he called the neoclassical synthesis.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Asked for one idea in social science both true and not obvious, he named comparative advantage.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'
+  - type: debated
+    target: milton-friedman
+    confidence: documented
+    note: 'Friends and rivals for sixty years, and for many of them in alternating columns in Newsweek.'
+    sources:
+      - 'Wikipedia, Paul Samuelson'

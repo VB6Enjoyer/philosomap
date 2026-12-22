@@ -1,0 +1,64 @@
+id: garcia-marquez
+name: 'Gabriel García Márquez'
+kind: writer
+tier: 2
+born: { year: 1927 }
+died: { year: 2014 }
+origin: { place: 'Aracataca', modern_country: 'Colombia', coordinates: { lat: 10.59, lon: -74.19 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q5878
+nobel:
+  won:
+    - { prize: literature, year: 1982 }
+summary: >-
+  A Colombian novelist and journalist who told the most unlikely events in the calm voice of his
+  grandmother. One Hundred Years of Solitude made magical realism, and Latin American writing,
+  known everywhere. His long friendship with Fidel Castro cost him other friends.
+works:
+  - { title: 'One Hundred Years of Solitude', date: { year: 1967 } }
+  - { title: 'Chronicle of a Death Foretold', date: { year: 1981 } }
+  - { title: 'Love in the Time of Cholera', date: { year: 1985 } }
+image:
+  file: garcia-marquez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabriel_Garcia_Marquez.jpg
+  license: cc-by-sa-2.0
+  credit: Jose Lara
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Said that the first line of The Metamorphosis showed him that a writer was allowed to do such things.'
+    sources:
+      - 'Wikipedia, Gabriel García Márquez'
+  - type: influenced_by
+    target: faulkner
+    confidence: documented
+    note: "His Macondo owes much to Faulkner's invented county, a debt he owned to in his Nobel speech."
+    sources:
+      - 'Gabriel García Márquez, The Solitude of Latin America (Nobel Lecture, 1982)'
+      - 'Wikipedia, Gabriel García Márquez'
+  - type: influenced_by
+    target: virginia-woolf
+    confidence: documented
+    note: 'Read her in his years with the Barranquilla group, and signed a newspaper column with a name out of Mrs Dalloway.'
+    sources:
+      - 'Wikipedia, Gabriel García Márquez'
+  - type: influenced_by
+    target: hemingway
+    confidence: documented
+    note: 'Named him, with Faulkner, as one of his two great North American masters.'
+    sources:
+      - 'Gabriel García Márquez, Gabriel García Márquez Meets Ernest Hemingway, The New York Times (26 July 1981)'
+  - type: collaborated
+    target: plinio-apuleyo-mendoza
+    confidence: documented
+    note: 'Friends and fellow reporters from their youth; their talks became The Fragrance of Guava (1982).'
+    sources:
+      - 'Wikipedia, Gabriel García Márquez'
+  - type: debated
+    target: vargas-llosa
+    confidence: documented
+    note: 'Close friends until 1976, when Vargas Llosa, who had written a whole book on him, struck him in the face. They also parted over Cuba.'
+    sources:
+      - 'Wikipedia, Gabriel García Márquez'

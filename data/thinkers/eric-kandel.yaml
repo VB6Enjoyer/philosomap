@@ -1,0 +1,48 @@
+id: eric-kandel
+name: 'Eric Kandel'
+kind: scientist
+tier: 2
+born: { year: 1929 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q155529
+nobel:
+  won:
+    - { prize: medicine, year: 2000 }
+summary: >-
+  An Austrian-American, driven from Vienna by the Nazis as a boy, who wanted to be a psychoanalyst
+  and ended by finding how memories are laid down in the nerve cells of a sea slug.
+works:
+  - { title: 'In Search of Memory', date: { year: 2006 } }
+  - { title: 'The Age of Insight', date: { year: 2012 } }
+image:
+  file: eric-kandel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eric_Kandel_by_aquaris3.jpg
+  license: cc-by-sa-2.0
+  credit: aquarius3; Flickr.com - image description page
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Took up psychiatry because of him, and has tried to bring psychoanalysis back to biology.'
+    sources:
+      - 'Wikipedia, Eric Kandel'
+  - type: influenced_by
+    target: ramon-y-cajal
+    confidence: documented
+    note: 'Tested in living cells his guess that learning strengthens the contacts between neurons.'
+    sources:
+      - 'Eric Kandel, In Search of Memory (2006)'
+  - type: influenced_by
+    target: ivan-pavlov
+    confidence: documented
+    note: 'Copied his ways of training animals in cells of a sea slug.'
+    sources:
+      - 'Eric Kandel, In Search of Memory (2006)'
+  - type: critiqued
+    target: karl-lueger
+    confidence: documented
+    note: 'Asked Vienna to take the name of its antisemitic mayor off the street of its university, which it did in 2012.'
+    sources:
+      - 'Wikipedia, Eric Kandel'

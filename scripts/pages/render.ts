@@ -17,6 +17,7 @@ import { groupRelations } from '../../src/details/relations.ts';
 import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
+import { formatNobel } from '../../src/format/nobel.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
@@ -84,6 +85,7 @@ export function renderThinkerPage(site: Site, id: string): string {
         thinker.schools.map((school) => entityLink(graph, school)).join(', '),
       ),
     thinker.kind !== 'philosopher' && fact('Known as', escapeMarkup(kindLabel(thinker.kind))),
+    thinker.nobel && fact('Nobel Prize', escapeMarkup(formatNobel(thinker.nobel))),
     thinker.fields.length > 0 &&
       fact(
         'Fields',

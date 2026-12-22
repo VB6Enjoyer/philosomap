@@ -1,0 +1,38 @@
+id: feynman
+name: 'Richard Feynman'
+kind: scientist
+tier: 1
+born: { year: 1918 }
+died: { year: 1988 }
+origin:
+  {
+    place: 'Far Rockaway',
+    modern_country: 'United States',
+    coordinates: { lat: 40.6, lon: -73.76 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q39246
+nobel:
+  won:
+    - { prize: physics, year: 1965 }
+summary: >-
+  An American physicist who remade the theory of light and matter and drew it in little diagrams
+  anyone could learn. He was a great teacher and played the bongos. He found why the shuttle
+  Challenger blew up. Science, he said, is the belief in the ignorance of experts.
+works:
+  - { title: 'The Feynman Lectures on Physics', date: { year: 1964 } }
+  - { title: 'The Character of Physical Law', date: { year: 1965 } }
+  - { title: 'QED', date: { year: 1985 } }
+image:
+  file: feynman.jpg
+  source: https://commons.wikimedia.org/wiki/File:RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg
+  license: cc-by-sa-3.0
+  credit: Copyright Tamiko Thiel 1984
+relations:
+  - type: debated
+    target: bohr
+    confidence: documented
+    note: 'Bohr sought him out at Los Alamos because he alone was not too much in awe to say when an idea was bad.'
+    sources:
+      - 'Wikipedia, Richard Feynman'

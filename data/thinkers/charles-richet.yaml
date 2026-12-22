@@ -1,0 +1,35 @@
+id: charles-richet
+name: 'Charles Richet'
+kind: scientist
+tier: 4
+born: { year: 1850 }
+died: { year: 1935 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, psychology]
+wikidata: Q214851
+nobel:
+  won:
+    - { prize: medicine, year: 1913 }
+  nominated: [peace]
+summary: >-
+  A French physiologist who discovered anaphylaxis, the body's violent turning against what it has
+  met before. He flew early aeroplanes, campaigned for peace, and was fooled by mediums, for whose
+  stuff he coined the word ectoplasm. He also led the French eugenics society and wrote that Black
+  people were inferior.
+works:
+  - { title: 'Anaphylaxis', date: { year: 1911 } }
+  - { title: 'Human Selection', date: { year: 1919 } }
+  - { title: 'Thirty Years of Psychical Research', date: { year: 1922 } }
+image:
+  file: charles-richet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Robert_Richet_nobel.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: francis-galton
+    confidence: scholarly
+    note: 'Headed the French Eugenics Society, and took from the movement its racial ranking of mankind.'
+    sources:
+      - 'William H. Schneider, Quality and Quantity: The Quest for Biological Regeneration in Twentieth-Century France (1990)'

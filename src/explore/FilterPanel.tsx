@@ -4,6 +4,7 @@ import { RELATION_STYLES } from '../map/theme.ts';
 import {
   CERTAINTY_THRESHOLDS,
   NO_FILTERS,
+  NOBEL_STANDINGS,
   type CertaintyThreshold,
   type Filters,
 } from './filters.ts';
@@ -15,7 +16,7 @@ interface FilterPanelProps {
   shownCount: number;
 }
 
-type SetCategory = 'eras' | 'schools' | 'fields' | 'kinds' | 'relationTypes';
+type SetCategory = 'eras' | 'schools' | 'fields' | 'kinds' | 'nobel' | 'relationTypes';
 
 interface Option {
   value: string;
@@ -48,6 +49,11 @@ export function FilterPanel({ index, filters, onChange, shownCount }: FilterPane
       category: 'kinds',
       title: 'Kind',
       options: used(graph.thinkers.map((thinker) => thinker.kind)).map(asLabelled),
+    },
+    {
+      category: 'nobel',
+      title: 'Nobel Prize',
+      options: Object.entries(NOBEL_STANDINGS).map(([value, label]) => ({ value, label })),
     },
     {
       category: 'relationTypes',

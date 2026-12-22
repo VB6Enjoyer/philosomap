@@ -12,9 +12,18 @@ export interface Filters {
   schools: ReadonlySet<string>;
   fields: ReadonlySet<string>;
   kinds: ReadonlySet<string>;
+  nobel: ReadonlySet<NobelStanding>;
   relationTypes: ReadonlySet<RelationType>;
   minimumCertainty: CertaintyThreshold;
 }
+
+/** Where a thinker stands with the Nobel Prizes; winners do not count as nominees. */
+export const NOBEL_STANDINGS = {
+  winner: 'Winner',
+  nominee: 'Nominated, never won',
+} as const;
+
+export type NobelStanding = keyof typeof NOBEL_STANDINGS;
 
 /**
  * Traditional and scholarly relations share a level: neither is more certain
@@ -33,6 +42,7 @@ export const NO_FILTERS: Filters = {
   schools: new Set(),
   fields: new Set(),
   kinds: new Set(),
+  nobel: new Set(),
   relationTypes: new Set(),
   minimumCertainty: 'any',
 };
@@ -49,6 +59,7 @@ export function countActiveFilters(filters: Filters): number {
     filters.schools,
     filters.fields,
     filters.kinds,
+    filters.nobel,
     filters.relationTypes,
   ];
   return sets.filter((set) => set.size > 0).length + (filters.minimumCertainty === 'any' ? 0 : 1);
@@ -75,8 +86,14 @@ function thinkerPasses(thinker: ThinkerRecord, filters: Filters): boolean {
     passes(filters.eras, thinker.eras) &&
     passes(filters.schools, thinker.schools) &&
     passes(filters.fields, thinker.fields) &&
-    passes(filters.kinds, [thinker.kind])
+    passes(filters.kinds, [thinker.kind]) &&
+    passes(filters.nobel, nobelStandings(thinker))
   );
+}
+
+function nobelStandings({ nobel }: ThinkerRecord): NobelStanding[] {
+  if (!nobel) return [];
+  return [nobel.won.length > 0 ? 'winner' : 'nominee'];
 }
 
 function passes(kept: ReadonlySet<string>, values: readonly string[]): boolean {

@@ -1,0 +1,43 @@
+id: aung-san-suu-kyi
+name: 'Aung San Suu Kyi'
+kind: statesman
+tier: 3
+born: { year: 1945 }
+origin:
+  {
+    place: 'Yangon',
+    modern_country: 'British rule in Myanmar',
+    coordinates: { lat: 16.81, lon: 96.16 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q36740
+nobel:
+  won:
+    - { prize: peace, year: 1991 }
+summary: >-
+  The daughter of Burma's founder, who was kept under house arrest for fifteen years for leading
+  its democratic opposition. In power from 2016 she defended the army that drove out and killed
+  the Rohingya, and spoke for it at the court in The Hague. The army overthrew and jailed her in
+  2021.
+works:
+  - { title: 'Freedom from Fear', date: { year: 1991 } }
+image:
+  file: aung-san-suu-kyi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg
+  license: cc-by-4.0
+  credit: Cabinet Public Relations Office of the Cabinet Secretariat
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Took nonviolence as the method of her movement, with him as her example.'
+    sources:
+      - 'Aung San Suu Kyi, Freedom from Fear (1991)'
+      - 'Wikipedia, Aung San Suu Kyi'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Draws the duties of a ruler and the word for fear from Buddhist teaching.'
+    sources:
+      - 'Aung San Suu Kyi, Freedom from Fear (1991)'

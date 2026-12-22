@@ -1,0 +1,64 @@
+id: hermann-hesse
+name: 'Hermann Hesse'
+kind: writer
+tier: 2
+born: { year: 1877 }
+died: { year: 1962 }
+origin: { place: 'Calw', modern_country: 'Germany', coordinates: { lat: 48.71, lon: 8.74 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q25973
+nobel:
+  won:
+    - { prize: literature, year: 1946 }
+summary: >-
+  A German-born Swiss novelist of the search for oneself: Siddhartha, Steppenwolf, The Glass Bead
+  Game. A missionary's son, he drew on India, China and his own analysis. The young of the 1960s
+  made him a bestseller all over again.
+works:
+  - { title: 'Demian', date: { year: 1919 } }
+  - { title: 'Siddhartha', date: { year: 1922 } }
+  - { title: 'Steppenwolf', date: { year: 1927 } }
+  - { title: 'The Glass Bead Game', date: { year: 1943 } }
+image:
+  file: hermann-hesse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hermann_Hesse_2.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read him from 1895; the split between passion and order runs through his novels.'
+    sources:
+      - 'Wikipedia, Hermann Hesse'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Rediscovering him in 1904 revived his interest in India.'
+    sources:
+      - 'Wikipedia, Hermann Hesse'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: "Was treated by Jung's pupil Lang and then by Jung himself; Demian and Steppenwolf are full of it."
+    sources:
+      - 'Wikipedia, Hermann Hesse'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Told the story of a seeker who meets the Buddha and yet takes his own way, in Siddhartha (1922).'
+    sources:
+      - 'Hermann Hesse, Siddhartha (1922)'
+  - type: collaborated
+    target: thomas-mann
+    confidence: documented
+    note: "Friends for decades; Mann passed through Hesse's house on his way into exile in 1933."
+    sources:
+      - 'Wikipedia, Hermann Hesse'
+  - type: collaborated
+    target: romain-rolland
+    confidence: documented
+    note: 'Allies against the First World War. Hesse dedicated the first part of Siddhartha to him.'
+    sources:
+      - 'Wikipedia, Romain Rolland'

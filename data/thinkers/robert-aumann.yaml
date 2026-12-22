@@ -1,0 +1,32 @@
+id: robert-aumann
+name: 'Robert Aumann'
+kind: mathematician
+tier: 3
+born: { year: 1930 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+fields: [mathematics, economics, logic]
+wikidata: Q157235
+nobel:
+  won:
+    - { prize: economics, year: 2005 }
+summary: >-
+  An Israeli-American mathematician who studied games that are played again and again, where the
+  shadow of the future makes cooperation pay. He proved that two honest reasoners who know each
+  other's opinions cannot agree to disagree.
+works:
+  - { title: 'Agreeing to Disagree', date: { year: 1976 } }
+  - { title: 'War and Peace (Nobel Lecture)', date: { year: 2005 } }
+relations:
+  - type: influenced_by
+    target: john-nash
+    confidence: documented
+    note: "Met him at MIT, and built his own theory on Nash's idea of equilibrium."
+    sources:
+      - 'Sergiu Hart, An Interview with Robert Aumann, Macroeconomic Dynamics 9 (2005)'
+  - type: collaborated
+    target: thomas-schelling
+    confidence: documented
+    note: 'Shared the prize in 2005 for showing how conflict and cooperation can be understood through games.'
+    sources:
+      - 'Wikipedia, Robert Aumann'

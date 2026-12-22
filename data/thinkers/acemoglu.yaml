@@ -1,0 +1,51 @@
+id: acemoglu
+name: 'Daron Acemoglu'
+alt_names: ['Daron Acemoğlu']
+kind: economist
+tier: 2
+born: { year: 1967 }
+origin: { place: 'Istanbul', modern_country: 'Turkey', coordinates: { lat: 41.01, lon: 28.96 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q718581
+nobel:
+  won:
+    - { prize: economics, year: 2024 }
+summary: >-
+  A Turkish-born American economist who holds that nations are rich or poor because of their
+  institutions: those that spread power and those that let a few extract from the many. He has
+  lately warned that artificial intelligence may serve the few too.
+works:
+  - { title: 'Why Nations Fail', date: { year: 2012 } }
+  - { title: 'The Narrow Corridor', date: { year: 2019 } }
+  - { title: 'Power and Progress', date: { year: 2023 } }
+image:
+  file: acemoglu.png
+  source: https://commons.wikimedia.org/wiki/File:Acemoglu_2016.png
+  license: cc-by-3.0
+  credit: MeJudice
+relations:
+  - type: influenced_by
+    target: douglass-north
+    confidence: documented
+    note: 'Counts him among his main influences: institutions as the rules of the game.'
+    sources:
+      - 'Wikipedia, Daron Acemoglu'
+  - type: collaborated
+    target: james-a-robinson
+    confidence: documented
+    note: 'Writing partners for three decades, and winners together in 2024.'
+    sources:
+      - 'Wikipedia, Daron Acemoglu'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "Wrote with Robinson that Marx's general laws fail because they leave out institutions and politics."
+    sources:
+      - 'Daron Acemoglu and James A. Robinson, The Rise and Decline of General Laws of Capitalism, Journal of Economic Perspectives 29 (2015)'
+  - type: critiqued
+    target: piketty
+    confidence: documented
+    note: "The same paper says his law of rising inequality repeats Marx's mistake."
+    sources:
+      - 'Daron Acemoglu and James A. Robinson, The Rise and Decline of General Laws of Capitalism, Journal of Economic Perspectives 29 (2015)'

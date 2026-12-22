@@ -1,0 +1,46 @@
+id: neruda
+name: 'Pablo Neruda'
+kind: writer
+tier: 2
+born: { year: 1904 }
+died: { year: 1973 }
+origin: { place: 'Parral', modern_country: 'Chile', coordinates: { lat: -36.15, lon: -71.83 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q34189
+nobel:
+  won:
+    - { prize: literature, year: 1971 }
+summary: >-
+  A Chilean poet, senator and diplomat whose love poems, elemental odes and Canto General made him
+  one of the most read poets in Spanish. He was a lifelong Communist who wrote in praise of Stalin
+  and was slow to regret it.
+works:
+  - { title: 'Twenty Love Poems and a Song of Despair', date: { year: 1924 } }
+  - { title: 'Residence on Earth', date: { year: 1933 } }
+  - { title: 'Canto General', date: { year: 1950 } }
+image:
+  file: neruda.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pablo_Neruda_1963.jpg
+  license: public-domain
+  credit: Unknown (Mondadori Publishers)
+relations:
+  - type: influenced_by
+    target: gabriela-mistral
+    confidence: documented
+    note: "She ran the girls' school in Temuco, encouraged the boy to write and lent him Russian novels."
+    sources:
+      - 'Wikipedia, Pablo Neruda'
+      - 'Wikipedia, Gabriela Mistral'
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: "Kept Whitman's portrait on his desk and said he owed him most of all."
+    sources:
+      - 'Pablo Neruda, We Live in a Whitmanesque Age, The New York Times (14 April 1972)'
+  - type: debated
+    target: paz
+    confidence: documented
+    note: 'Old friends who quarrelled over Stalin, and nearly came to blows in Mexico; they made peace decades later.'
+    sources:
+      - 'Wikipedia, Pablo Neruda'

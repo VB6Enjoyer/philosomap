@@ -1,0 +1,39 @@
+id: thomas-hunt-morgan
+name: 'Thomas Hunt Morgan'
+kind: scientist
+tier: 2
+born: { year: 1866 }
+died: { year: 1945 }
+origin:
+  { place: 'Lexington', modern_country: 'United States', coordinates: { lat: 38.05, lon: -84.46 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q177681
+nobel:
+  won:
+    - { prize: medicine, year: 1933 }
+summary: >-
+  An American biologist who set out to disprove Mendel, and proved him right with bottles of fruit
+  flies: genes sit in rows on the chromosomes. He soon distrusted the eugenics movement built on
+  his science.
+works:
+  - { title: 'The Mechanism of Mendelian Heredity', date: { year: 1915 } }
+  - { title: 'The Theory of the Gene', date: { year: 1926 } }
+image:
+  file: thomas-hunt-morgan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Hunt_Morgan.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Accepted evolution but long doubted that natural selection of small differences could make new species.'
+    sources:
+      - 'Wikipedia, Thomas Hunt Morgan'
+  - type: critiqued
+    target: francis-galton
+    confidence: documented
+    note: 'Turned against the eugenics that Galton founded: too little was known, and surroundings counted for too much.'
+    sources:
+      - 'Wikipedia, Thomas Hunt Morgan'

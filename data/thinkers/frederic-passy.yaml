@@ -1,0 +1,39 @@
+id: frederic-passy
+name: 'Frédéric Passy'
+kind: economist
+tier: 3
+born: { year: 1822 }
+died: { year: 1912 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+schools: [french-liberal-school]
+fields: [economics, politics]
+wikidata: Q180409
+nobel:
+  won:
+    - { prize: peace, year: 1901 }
+summary: >-
+  A French liberal economist and pacifist who shared the first Nobel Peace Prize with the founder
+  of the Red Cross. He believed that free trade would make war senseless, and founded a league for
+  arbitration between nations.
+works:
+  - { title: 'Lessons in Political Economy', date: { year: 1861 } }
+  - { title: 'For Peace', date: { year: 1909 } }
+image:
+  file: frederic-passy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frederic_Passy.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: bastiat
+    confidence: documented
+    note: 'Bastiat impressed him most of all: free trade as the road to peace.'
+    sources:
+      - 'Wikipedia, Frédéric Passy'
+  - type: collaborated
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Mill joined his League of Peace in 1867 and gave money to it.'
+    sources:
+      - 'Wikipedia, Frédéric Passy'

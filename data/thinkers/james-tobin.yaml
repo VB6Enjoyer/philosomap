@@ -1,0 +1,44 @@
+id: james-tobin
+name: 'James Tobin'
+kind: economist
+tier: 3
+born: { year: 1918 }
+died: { year: 2002 }
+origin:
+  { place: 'Champaign', modern_country: 'United States', coordinates: { lat: 40.12, lon: -88.24 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q211776
+nobel:
+  won:
+    - { prize: economics, year: 1981 }
+summary: >-
+  An American Keynesian who explained why people hold a mixture of safe and risky assets, advised
+  Kennedy, and proposed a small tax on currency trades, later taken up by protesters he did not
+  much agree with.
+works:
+  - { title: 'Liquidity Preference as Behavior Towards Risk', date: { year: 1958 } }
+image:
+  file: james-tobin.png
+  source: https://commons.wikimedia.org/wiki/File:James_Tobin.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Wrote his Harvard thesis on consumption under him.'
+    sources:
+      - 'Wikipedia, James Tobin'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Read the General Theory at nineteen and spent his life building on it.'
+    sources:
+      - 'Wikipedia, James Tobin'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'The chief Keynesian opponent of monetarism: that money and income move together does not show which moves the other.'
+    sources:
+      - 'James Tobin, Money and Income: Post Hoc Ergo Propter Hoc?, Quarterly Journal of Economics 84 (1970)'

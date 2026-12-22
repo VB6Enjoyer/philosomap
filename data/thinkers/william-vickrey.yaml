@@ -1,0 +1,37 @@
+id: william-vickrey
+name: 'William Vickrey'
+kind: economist
+tier: 3
+born: { year: 1914 }
+died: { year: 1996 }
+origin: { place: 'Victoria', modern_country: 'Canada', coordinates: { lat: 48.42, lon: -123.37 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q295673
+nobel:
+  won:
+    - { prize: economics, year: 1996 }
+summary: >-
+  A Canadian-American economist who devised an auction in which it pays to bid honestly, and tried
+  for forty years to get cities to charge for crowded roads. He died three days after the prize
+  was announced.
+works:
+  - { title: 'Counterspeculation, Auctions, and Competitive Sealed Tenders', date: { year: 1961 } }
+image:
+  file: william-vickrey.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Vickrey_(Scarsdale_Inquirer,_1951)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Held that cities should be paid for out of the rent of land.'
+    sources:
+      - 'Wikipedia, William Vickrey'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Argued to the end that governments should run deficits until everyone has work.'
+    sources:
+      - 'Wikipedia, William Vickrey'

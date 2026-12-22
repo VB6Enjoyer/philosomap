@@ -1,0 +1,51 @@
+id: max-planck
+name: 'Max Planck'
+kind: scientist
+tier: 1
+born: { year: 1858 }
+died: { year: 1947 }
+origin: { place: 'Kiel', modern_country: 'Germany', coordinates: { lat: 54.32, lon: 10.14 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q9021
+nobel:
+  won:
+    - { prize: physics, year: 1918 }
+summary: >-
+  A German physicist who in 1900, against his own inclinations, supposed that energy comes in
+  packets, and so began quantum physics. He stayed at his post under Hitler to save what he could
+  of German science. One of his sons was hanged for the plot of 1944.
+works:
+  - { title: 'On the Law of Distribution of Energy in the Normal Spectrum', date: { year: 1901 } }
+  - { title: 'Where Is Science Going?', date: { year: 1932 } }
+  - { title: 'Scientific Autobiography', date: { year: 1948 } }
+image:
+  file: max-planck.png
+  source: https://commons.wikimedia.org/wiki/File:Max_Planck.png
+  license: cc-by-sa-3.0
+  credit: Courtesy of the Clendening History of Medicine Library, University of Kansas Medical Center.
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Took his absolute constants and the reality behind phenomena in a broadly Kantian spirit.'
+    sources:
+      - 'Max Planck, Where Is Science Going? (1932)'
+  - type: critiqued
+    target: ernst-mach
+    confidence: documented
+    note: 'Once his follower, he attacked him in 1908 for making science a mere tidying of sensations, with no real world behind.'
+    sources:
+      - 'Wikipedia, Max Planck'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Was the first to see the importance of relativity, and brought him to Berlin.'
+    sources:
+      - 'Wikipedia, Max Planck'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Went to see him in 1933 to plead for Jewish scientists; Hitler flew into a rage.'
+    sources:
+      - 'Wikipedia, Max Planck'

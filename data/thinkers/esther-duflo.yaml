@@ -1,0 +1,31 @@
+id: esther-duflo
+name: 'Esther Duflo'
+kind: economist
+tier: 3
+born: { year: 1972 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q434509
+nobel:
+  won:
+    - { prize: economics, year: 2019 }
+summary: >-
+  A French-American economist who tests remedies for poverty as medicines are tested, by lot, in
+  villages and schools. With her husband Abhijit Banerjee she was the youngest to win the
+  economics prize.
+works:
+  - { title: 'Poor Economics', date: { year: 2011 } }
+  - { title: 'Good Economics for Hard Times', date: { year: 2019 } }
+image:
+  file: esther-duflo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Esther_Duflo_en_Abhijit_Banerjee_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: M.s.klop
+relations:
+  - type: influenced_by
+    target: piketty
+    confidence: documented
+    note: 'Then teaching at MIT, he encouraged her to go there for her doctorate.'
+    sources:
+      - 'Wikipedia, Esther Duflo'

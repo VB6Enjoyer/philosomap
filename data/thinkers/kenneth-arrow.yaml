@@ -1,0 +1,40 @@
+id: kenneth-arrow
+name: 'Kenneth Arrow'
+kind: economist
+tier: 1
+born: { year: 1921 }
+died: { year: 2017 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, politics, ethics]
+wikidata: Q192592
+nobel:
+  won:
+    - { prize: economics, year: 1972 }
+summary: >-
+  An American economist who proved that no way of adding up the preferences of voters can meet a
+  few modest demands of fairness all at once. With Gérard Debreu he also gave the exact conditions
+  under which markets balance and waste nothing.
+key_ideas:
+  - title: 'Impossibility theorem'
+    text: 'With three or more options, no rule for ranking them from individual rankings is fair in all the ways one would want, unless one person decides.'
+works:
+  - { title: 'Social Choice and Individual Values', date: { year: 1951 } }
+  - { title: 'The Limits of Organization', date: { year: 1974 } }
+image:
+  file: kenneth-arrow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kenneth_Arrow,_Stanford_University.jpg
+  license: cc-by-3.0
+  credit: Linda A. Cicero / Stanford News Service; Stanford News Service
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Gave a proof, with its strict conditions, of the old claim that markets can turn self-interest to common use.'
+    sources:
+      - 'Wikipedia, Kenneth Arrow'

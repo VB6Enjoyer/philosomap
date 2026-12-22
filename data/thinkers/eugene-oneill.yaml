@@ -1,0 +1,38 @@
+id: eugene-oneill
+name: "Eugene O'Neill"
+kind: writer
+tier: 3
+born: { year: 1888 }
+died: { year: 1953 }
+origin:
+  {
+    place: "Hell's Kitchen",
+    modern_country: 'United States',
+    coordinates: { lat: 40.76, lon: -73.99 },
+  }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q93157
+nobel:
+  won:
+    - { prize: literature, year: 1936 }
+summary: >-
+  The playwright who gave America a serious theatre, bringing sailors, drunks and his own ruined
+  family onto the stage. Long Day's Journey into Night was locked away until after his death.
+works:
+  - { title: 'The Emperor Jones', date: { year: 1920 } }
+  - { title: 'Mourning Becomes Electra', date: { year: 1931 } }
+  - { title: 'The Iceman Cometh', date: { year: 1939 } }
+  - { title: "Long Day's Journey into Night", date: { year: 1941 } }
+image:
+  file: eugene-oneill.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugene_O%27Neill_1936.jpg
+  license: public-domain
+  credit: Nobel Foundation
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Said that Thus Spoke Zarathustra had influenced him more than any book he had read.'
+    sources:
+      - "Eugene O'Neill, letter to Benjamin De Casseres (22 June 1927)"

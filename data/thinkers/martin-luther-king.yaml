@@ -1,0 +1,97 @@
+id: martin-luther-king
+name: 'Martin Luther King Jr.'
+alt_names: ['Martin Luther King']
+kind: religious-leader
+tier: 1
+born: { year: 1929 }
+died: { year: 1968 }
+origin:
+  { place: 'Atlanta', modern_country: 'United States', coordinates: { lat: 33.75, lon: -84.39 } }
+eras: [contemporary]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q8027
+nobel:
+  won:
+    - { prize: peace, year: 1964 }
+summary: >-
+  A Baptist minister from Atlanta who led the American civil rights movement from the Montgomery
+  bus boycott until he was murdered in Memphis. He made nonviolence a method: to break an unjust
+  law openly, take the penalty, and so bring a hidden wrong into the light. In his last years he
+  turned to poverty and the war in Vietnam.
+key_ideas:
+  - title: 'Nonviolent direct action'
+    text: 'Refuse to obey an unjust law, openly and ready to go to jail, so as to create a tension that forces a community to face what it has ignored.'
+  - title: 'The beloved community'
+    text: 'The aim is not to defeat the opponent but to win him over, and to live together afterwards.'
+works:
+  - { title: 'Stride Toward Freedom', date: { year: 1958 } }
+  - { title: 'Letter from Birmingham Jail', date: { year: 1963 } }
+  - { title: 'Strength to Love', date: { year: 1963 } }
+  - { title: 'Where Do We Go from Here: Chaos or Community?', date: { year: 1967 } }
+image:
+  file: martin-luther-king.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_(high_quality).jpg
+  license: public-domain
+  credit: Associated Press; Sepia June 1968
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Said that Christ gave the spirit and Gandhi the method; went to India in 1959 to learn more.'
+    sources:
+      - 'Martin Luther King Jr., Stride Toward Freedom (1958), ch. 6'
+      - 'Wikipedia, Martin Luther King Jr.'
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: 'Read Civil Disobedience several times as a student: his first contact with the theory of nonviolent resistance.'
+    sources:
+      - 'Martin Luther King Jr., Stride Toward Freedom (1958), ch. 6'
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: documented
+    note: 'Niebuhr kept him from an easy faith in human goodness, though he thought Niebuhr misread pacifism.'
+    sources:
+      - 'Martin Luther King Jr., Stride Toward Freedom (1958), ch. 6'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Took from him the thought that growth comes through struggle, and that truth lies in a synthesis.'
+    sources:
+      - 'Martin Luther King Jr., Stride Toward Freedom (1958), ch. 6'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Cites him in the Letter from Birmingham Jail: an unjust law is one not rooted in eternal and natural law.'
+    sources:
+      - 'Martin Luther King Jr., Letter from Birmingham Jail (1963)'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Cites him in the Letter from Birmingham Jail: an unjust law is no law at all.'
+    sources:
+      - 'Martin Luther King Jr., Letter from Birmingham Jail (1963)'
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Says in the Letter that segregation puts an I–It relation in the place of an I–Thou.'
+    sources:
+      - 'Martin Luther King Jr., Letter from Birmingham Jail (1963)'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Quoted Progress and Poverty in his case for a guaranteed income.'
+    sources:
+      - 'Wikipedia, Martin Luther King Jr.'
+  - type: critiqued
+    target: paul-tillich
+    confidence: documented
+    note: "His doctoral thesis found Tillich's God too impersonal. An inquiry in 1991 found that parts of it had been copied."
+    sources:
+      - 'Wikipedia, Martin Luther King Jr.'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Read him in 1949. Valued his protest against poverty, and rejected his materialism and his contempt for the individual.'
+    sources:
+      - 'Martin Luther King Jr., Stride Toward Freedom (1958), ch. 6'

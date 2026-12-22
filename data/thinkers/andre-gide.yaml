@@ -1,0 +1,53 @@
+id: andre-gide
+name: 'André Gide'
+kind: writer
+tier: 3
+born: { year: 1869 }
+died: { year: 1951 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q47484
+nobel:
+  won:
+    - { prize: literature, year: 1947 }
+summary: >-
+  A French novelist who made sincerity his only rule, wrote openly of loving men, and changed his
+  mind in public. He exposed forced labour in the Congo, and after hoping much from the Soviet
+  Union, came back and told the truth about it.
+works:
+  - { title: 'The Immoralist', date: { year: 1902 } }
+  - { title: 'Corydon', date: { year: 1924 } }
+  - { title: 'The Counterfeiters', date: { year: 1925 } }
+  - { title: 'Return from the U.S.S.R.', date: { year: 1936 } }
+image:
+  file: andre-gide.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gide_1920_cropped.jpg
+  license: public-domain
+  credit: Ottoline Morrell (1873-1938)
+relations:
+  - type: influenced_by
+    target: oscar-wilde
+    confidence: documented
+    note: 'Met him in Paris in 1891 and in Algiers in 1895, meetings that led him to accept what he was.'
+    sources:
+      - 'Wikipedia, André Gide'
+      - 'André Gide, If It Die (1926)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'The Immoralist tells of a man who tries to live beyond the common morality; Gide knew his Nietzsche well.'
+    sources:
+      - 'André Gide, Letters to Angèle, XII (1899)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Lectured on him and published a book on him in 1923.'
+    sources:
+      - 'Wikipedia, André Gide'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: "Reported after his journey of 1936 that nowhere, not even in Hitler's Germany, was the mind less free."
+    sources:
+      - 'André Gide, Return from the U.S.S.R. (1936)'

@@ -1,0 +1,38 @@
+id: elias-canetti
+name: 'Elias Canetti'
+kind: writer
+tier: 3
+born: { year: 1905 }
+died: { year: 1994 }
+origin: { place: 'Ruse', modern_country: 'Bulgaria', coordinates: { lat: 43.84, lon: 25.95 } }
+eras: [contemporary]
+fields: [literature, politics, psychology]
+wikidata: Q80064
+nobel:
+  won:
+    - { prize: literature, year: 1981 }
+summary: >-
+  A writer in German, born in Bulgaria to Sephardic Jews, who spent decades on one question: what
+  happens to people in a crowd, and to a ruler who wants to outlive everyone.
+works:
+  - { title: 'Auto-da-Fé', date: { year: 1935 } }
+  - { title: 'Crowds and Power', date: { year: 1960 } }
+  - { title: "Kafka's Other Trial", date: { year: 1969 } }
+image:
+  file: elias-canetti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elias_Canetti_2.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: "Wrote Kafka's Other Trial (1969), on the letters to Felice."
+    sources:
+      - 'Wikipedia, Elias Canetti'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: "Set out in the 1920s to answer Freud's account of the crowd, which he thought knew it only from outside."
+    sources:
+      - 'Elias Canetti, The Torch in My Ear (1980)'

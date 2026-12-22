@@ -1,0 +1,39 @@
+id: bernardo-houssay
+name: 'Bernardo Houssay'
+kind: scientist
+tier: 2
+born: { year: 1887 }
+died: { year: 1971 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q237160
+nobel:
+  won:
+    - { prize: medicine, year: 1947 }
+summary: >-
+  An Argentine doctor who found the part the pituitary gland plays in diabetes: the first Latin
+  American to win a prize in science. Dismissed from his chair for signing a call for democracy,
+  he went on working in a private institute, and later founded his country's research council.
+works:
+  - { title: 'Human Physiology', date: { year: 1945 } }
+image:
+  file: bernardo-houssay.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernado_Houssay.JPG
+  license: public-domain
+  credit: unknow (uploader Claudio Elias); Houssay's page
+relations:
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Lost his post under the military government of 1943 and again under Perón, whose government kept quiet about his prize.'
+    sources:
+      - 'Wikipedia, Bernardo Houssay'
+      - 'Wikipedia (Spanish), Bernardo Houssay'
+  - type: collaborated
+    target: luis-leloir
+    confidence: documented
+    note: 'Directed his thesis, the start of a partnership of forty years.'
+    sources:
+      - 'Wikipedia, Luis Federico Leloir'

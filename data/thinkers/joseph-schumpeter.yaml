@@ -1,0 +1,55 @@
+id: joseph-schumpeter
+name: 'Joseph Schumpeter'
+kind: economist
+tier: 1
+born: { year: 1883 }
+died: { year: 1950 }
+origin:
+  { place: 'Třešť', modern_country: 'Czech Republic', coordinates: { lat: 49.29, lon: 15.48 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q78477
+summary: >-
+  An Austrian economist who saw capitalism as a gale: entrepreneurs bring in new things, and old
+  firms and trades are swept away. He thought it would perish of its success, as comfort bred
+  clerks and critics who no longer cared to defend it. He also described democracy as a contest
+  between leaders for votes.
+key_ideas:
+  - title: 'Creative destruction'
+    text: 'New goods, methods and markets keep destroying the old ones. This, more than competition over price, is what capitalism is.'
+  - title: 'The entrepreneur'
+    text: 'The one who carries out new combinations, and whose profit lasts only until others imitate.'
+works:
+  - { title: 'The Theory of Economic Development', date: { year: 1911 } }
+  - { title: 'Capitalism, Socialism and Democracy', date: { year: 1942 } }
+  - { title: 'History of Economic Analysis', date: { year: 1954 } }
+image:
+  file: joseph-schumpeter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Schumpeter_ekonomialaria.jpg
+  license: public-domain
+  credit: Unknown
+relations:
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Attended his seminar in Vienna, with Mises and several Marxists.'
+    sources:
+      - 'Wikipedia, Joseph Schumpeter'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Admired the vision of a system that changes itself from within, and rejected the theory of value and the politics.'
+    sources:
+      - 'Joseph Schumpeter, Capitalism, Socialism and Democracy (1942), Part I'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: "Worked with him on a great handbook of economics; his view of democracy as competition for leadership is close to Weber's."
+    sources:
+      - 'Wikipedia, Joseph Schumpeter'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Reviewed the General Theory coldly, as advice for one country and one moment dressed up as general theory.'
+    sources:
+      - 'Joseph Schumpeter, review of The General Theory, Journal of the American Statistical Association 31 (1936)'

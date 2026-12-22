@@ -1,0 +1,30 @@
+id: robert-mundell
+name: 'Robert Mundell'
+kind: economist
+tier: 4
+born: { year: 1932 }
+died: { year: 2021 }
+origin: { place: 'Kingston', modern_country: 'Canada', coordinates: { lat: 44.23, lon: -76.48 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q219721
+nobel:
+  won:
+    - { prize: economics, year: 1999 }
+summary: >-
+  A Canadian economist who asked when places should share a currency, and is called the father of
+  the euro. He also gave Reagan's advisers their mix of low taxes and tight money.
+works:
+  - { title: 'A Theory of Optimum Currency Areas', date: { year: 1961 } }
+image:
+  file: robert-mundell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rmundell.jpg
+  license: cc-by-sa-3.0
+  credit: Triwbe
+relations:
+  - type: debated
+    target: milton-friedman
+    confidence: documented
+    note: 'Debated him in 2000 on fixed against floating exchange rates.'
+    sources:
+      - 'Wikipedia, Robert Mundell'

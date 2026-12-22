@@ -1,0 +1,62 @@
+id: joseph-stiglitz
+name: 'Joseph Stiglitz'
+kind: economist
+tier: 2
+born: { year: 1943 }
+origin: { place: 'Gary', modern_country: 'United States', coordinates: { lat: 41.58, lon: -87.35 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q18430
+nobel:
+  won:
+    - { prize: economics, year: 2001 }
+summary: >-
+  An American economist who showed how markets go wrong when one side knows more than the other.
+  After serving at the World Bank he became the best-known critic from within of the way
+  globalization was run, and of the inequality that he thinks bad rules, not talent, have made.
+works:
+  - { title: 'Globalization and Its Discontents', date: { year: 2002 } }
+  - { title: 'The Price of Inequality', date: { year: 2012 } }
+  - { title: 'The Road to Freedom', date: { year: 2024 } }
+image:
+  file: joseph-stiglitz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz,_2019_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Jérémy Barande; Conférence à l'Ecole polytechnique
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "Proved with Richard Arnott what he named the Henry George theorem: land rent can pay for a city's public goods."
+    sources:
+      - 'Wikipedia, Joseph Stiglitz'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: "Helped give Keynes's unemployment a new footing in markets with imperfect information."
+    sources:
+      - 'Wikipedia, Joseph Stiglitz'
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Says the invisible hand is invisible, at least in part, because it is not there.'
+    sources:
+      - 'Wikipedia, Joseph Stiglitz'
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'The Road to Freedom (2024) answers The Road to Serfdom: unbridled markets, he holds, take away the freedom of most.'
+    sources:
+      - 'Wikipedia, Joseph Stiglitz'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'The Road to Freedom (2024) also takes on his claim that economic freedom secures the political kind.'
+    sources:
+      - 'Wikipedia, Joseph Stiglitz'
+  - type: collaborated
+    target: george-akerlof
+    confidence: documented
+    note: 'Shared the 2001 prize for work on markets with uneven information.'
+    sources:
+      - 'Wikipedia, George Akerlof'

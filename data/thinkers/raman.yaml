@@ -1,0 +1,32 @@
+id: raman
+name: 'C. V. Raman'
+kind: scientist
+tier: 3
+born: { year: 1888 }
+died: { year: 1970 }
+origin:
+  { place: 'Tiruchirappalli', modern_country: 'India', coordinates: { lat: 10.83, lon: 78.69 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q60429
+nobel:
+  won:
+    - { prize: physics, year: 1930 }
+summary: >-
+  An Indian physicist who asked on a sea voyage why the water was blue, and found that light
+  changes colour slightly when molecules scatter it. He won Asia's first prize in science with
+  instruments that cost a few hundred rupees.
+works:
+  - { title: 'A New Radiation', date: { year: 1928 } }
+image:
+  file: raman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_CV_Raman.JPG
+  license: public-domain
+  credit: Nobel Foundation
+relations:
+  - type: debated
+    target: gandhi
+    confidence: documented
+    note: 'Talked with him and a German visitor about religion, as an agnostic: if there is a God, we must look for him in the universe.'
+    sources:
+      - 'Wikipedia, C. V. Raman'

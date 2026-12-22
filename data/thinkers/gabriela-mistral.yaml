@@ -1,0 +1,45 @@
+id: gabriela-mistral
+name: 'Gabriela Mistral'
+kind: writer
+tier: 3
+born: { year: 1889 }
+died: { year: 1957 }
+origin: { place: 'Vicuña', modern_country: 'Chile', coordinates: { lat: -30.02, lon: -70.7 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q80871
+nobel:
+  won:
+    - { prize: literature, year: 1945 }
+summary: >-
+  A Chilean village teacher who became a poet, a consul and, in 1945, the first Latin American to
+  win the literature prize. She wrote of children, grief and the land, and defended Indians, women
+  and the poor.
+works:
+  - { title: 'Desolation', date: { year: 1922 } }
+  - { title: 'Tala', date: { year: 1938 } }
+  - { title: 'Lagar', date: { year: 1954 } }
+image:
+  file: gabriela-mistral.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabriela_Mistral_1945.jpg
+  license: public-domain
+  credit: Anna Riwkin-Brick
+relations:
+  - type: collaborated
+    target: vasconcelos
+    confidence: documented
+    note: 'He invited her to Mexico in 1922 to help build rural schools and libraries.'
+    sources:
+      - 'Wikipedia, Gabriela Mistral'
+  - type: influenced_by
+    target: marti
+    confidence: documented
+    note: 'Called him her master in language, and lectured on his verse and prose.'
+    sources:
+      - 'Gabriela Mistral, La lengua de Martí (1934)'
+  - type: influenced_by
+    target: tagore
+    confidence: documented
+    note: 'Wrote prose commentaries on his poems for her first book.'
+    sources:
+      - 'Gabriela Mistral, Desolación (1922)'

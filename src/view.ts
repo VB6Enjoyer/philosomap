@@ -10,8 +10,10 @@ import { FIELDS, ID_PATTERN, RELATION_TYPES, THINKER_KINDS } from './data/vocabu
 import {
   CERTAINTY_THRESHOLDS,
   NO_FILTERS,
+  NOBEL_STANDINGS,
   type CertaintyThreshold,
   type Filters,
+  type NobelStanding,
 } from './explore/filters.ts';
 
 export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage', 'geography'] as const;
@@ -79,6 +81,7 @@ const LIST_PARAMS = [
   ['schools', 'school'],
   ['fields', 'field'],
   ['kinds', 'kind'],
+  ['nobel', 'nobel'],
   ['relationTypes', 'relation'],
 ] as const satisfies readonly (readonly [keyof Filters, string])[];
 
@@ -138,6 +141,7 @@ export function parseView(query: string): MapViewState | null {
       schools: new Set(list('school').filter(isId)),
       fields: new Set(list('field').flatMap((field) => oneOf(FIELDS, field) ?? [])),
       kinds: new Set(list('kind').flatMap((kind) => oneOf(THINKER_KINDS, kind) ?? [])),
+      nobel: new Set(list('nobel').filter(isNobelStanding)),
       relationTypes: new Set(list('relation').flatMap((type) => oneOf(RELATION_TYPES, type) ?? [])),
       minimumCertainty: certaintyThreshold(params.get('certainty')) ?? NO_FILTERS.minimumCertainty,
     },
@@ -203,6 +207,10 @@ function isId(value: string): boolean {
 
 function oneOf<T>(allowed: readonly T[], value: unknown): T | undefined {
   return allowed.find((item) => item === value);
+}
+
+function isNobelStanding(value: string): value is NobelStanding {
+  return Object.hasOwn(NOBEL_STANDINGS, value);
 }
 
 function certaintyThreshold(value: string | null): CertaintyThreshold | undefined {

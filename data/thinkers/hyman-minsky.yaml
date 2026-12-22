@@ -1,0 +1,45 @@
+id: hyman-minsky
+name: 'Hyman Minsky'
+kind: economist
+tier: 2
+born: { year: 1919 }
+died: { year: 1996 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q704076
+summary: >-
+  An American economist for whom stability breeds instability: in good times people borrow more
+  and more against hope, until many can pay only by borrowing again, and it all comes down. He was
+  little heeded until 2008, when his name was given to the moment of collapse.
+key_ideas:
+  - title: 'Financial instability hypothesis'
+    text: 'Calm leads lenders and borrowers from safe finance to speculation, and from speculation to Ponzi schemes, without any shock from outside.'
+works:
+  - { title: 'John Maynard Keynes', date: { year: 1975 } }
+  - { title: 'Stabilizing an Unstable Economy', date: { year: 1986 } }
+image:
+  file: hyman-minsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:HymanMinsky-1.jpg
+  license: cc-by-sa-4.0
+  credit: Pontificador
+relations:
+  - type: studied_under
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Began his doctorate under him at Harvard.'
+    sources:
+      - 'Wikipedia, Hyman Minsky'
+  - type: studied_under
+    target: leontief
+    confidence: documented
+    note: 'Finished his doctorate under him after Schumpeter died.'
+    sources:
+      - 'Wikipedia, Hyman Minsky'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Read him as above all a theorist of finance and uncertainty, a side he thought the textbooks had lost.'
+    sources:
+      - 'Hyman Minsky, John Maynard Keynes (1975)'

@@ -143,8 +143,29 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 
 - **Corneliu Zelea Codreanu**, **Charles Maurras**, **Georg von Schönerer**, **Adolf Stoecker**, **Julius Langbehn**, **Ludwig Klages**, **Rudolf Hess**, **Otmar von Verschuer**, **Colin Jordan**, **Revilo Oliver** and **Ezra Pound**: names from the history of Nazism and its neighbours, not yet looked up. Maurras and Klages wrote the most and have the best chance of firm ties.
 
+- **Nobel laureates looked up and left out for want of a tie**: **Svetlana Alexievich** (her Nobel
+  lecture quotes Adorno and Dostoevsky and thanks Ales Adamovich, her teacher, who is not on the map),
+  **César Milstein** (worked with Frederick Sanger, not on the map), **Adolfo Pérez Esquivel** (lead: the
+  liberation theologians he worked with), **Leonid Kantorovich** (lead: the debate on economic
+  calculation, where others set his method against Mises) and **Muhammad Yunus** (lead: his teacher
+  Nicholas Georgescu-Roegen, not on the map).
+- **Laureates not looked up yet**: Orhan Pamuk, Mo Yan, Wisława Szymborska, Han Kang, Rigoberta Menchú,
+  Carlos Saavedra Lamas, Jimmy Carter, Kofi Annan, Emily Balch, Henry Dunant, Abhijit Banerjee, Theodore
+  Schultz, James Meade, James Mirrlees, Enrico Fermi, Paul Dirac, Alexander Fleming, Robert Koch, Barbara
+  McClintock, Fritz Haber, Svante Arrhenius, Dorothy Hodgkin, Jennifer Doudna and Frederick Sanger.
+
 ## On the map, needing checks
 
+- **The Nobel wave**: ties to people named in a laureate's Wikipedia article were checked against it.
+  Those that cite a book, letter or lecture instead were mostly written from memory of the passage and
+  need checking against the text, first of all: Dylan's to Whitman and Blake, García Márquez's to
+  Hemingway, Grass's to Camus and Heidegger, Kertész's to Camus and Adorno, Soyinka's to Senghor and
+  Nietzsche, Aumann's to Nash, Vernon Smith's to Hayek, Kandel's to Cajal and Pavlov, and Weinberg's to
+  Kuhn and Mach. Churchill's debt to Hayek is disputed, and marked so.
+- **Portraits still to find** on Commons under a licence we accept: John von Neumann, Paul Samuelson,
+  George Stigler, John Harsanyi, Robert Aumann and Liu Xiaobo.
+- **Alexander Schilcher and Catalaxia** are described only from their newsletters. Birth dates and
+  portraits are missing on purpose, until they supply them.
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
   passage each.
 - **Douglas Stone, Roger Fisher, William Ury and Chris Argyris** are tied only to each other so far.

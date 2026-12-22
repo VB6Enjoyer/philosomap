@@ -1,0 +1,53 @@
+id: woodrow-wilson
+name: 'Woodrow Wilson'
+kind: statesman
+tier: 2
+born: { year: 1856 }
+died: { year: 1924 }
+origin:
+  { place: 'Staunton', modern_country: 'United States', coordinates: { lat: 38.16, lon: -79.08 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, history, law]
+wikidata: Q34296
+nobel:
+  won:
+    - { prize: peace, year: 1919 }
+summary: >-
+  A political scientist who became president of the United States, led it into the First World
+  War, and brought it a plan for peace: open treaties, self-determination and a League of Nations,
+  which his own Senate refused. At home he let the federal offices be segregated, and jailed
+  critics of the war.
+works:
+  - { title: 'Congressional Government', date: { year: 1885 } }
+  - { title: 'The Study of Administration', date: { year: 1887 } }
+  - { title: 'Fourteen Points', date: { year: 1918 } }
+image:
+  file: woodrow-wilson.jpg
+  source: https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg
+  license: public-domain
+  credit: Harris & Ewing, photographer
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'His founding essay on public administration drew on the Philosophy of Right.'
+    sources:
+      - 'Wikipedia, Woodrow Wilson'
+  - type: influenced_by
+    target: burke
+    confidence: documented
+    note: 'Called himself his disciple in politics, and lectured on him as the interpreter of English liberty.'
+    sources:
+      - 'Woodrow Wilson, Edmund Burke: The Man and His Times (1893)'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: "The League of Nations is often traced to Kant's federation of free states in Perpetual Peace."
+    sources:
+      - 'Michael W. Doyle, Kant, Liberal Legacies, and Foreign Affairs, Philosophy & Public Affairs 12 (1983)'
+  - type: debated
+    target: lenin
+    confidence: documented
+    note: 'The Fourteen Points answered the Bolshevik peace appeal: two rival ideas of how to remake the world in 1918.'
+    sources:
+      - 'Arno J. Mayer, Wilson vs. Lenin: Political Origins of the New Diplomacy (1959)'

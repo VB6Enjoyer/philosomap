@@ -1,0 +1,33 @@
+id: maurice-allais
+name: 'Maurice Allais'
+kind: economist
+tier: 3
+born: { year: 1911 }
+died: { year: 2010 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.83, lon: 2.33 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q105962
+nobel:
+  won:
+    - { prize: economics, year: 1988 }
+summary: >-
+  A French engineer and economist who proved early, and in French, much that others were honoured
+  for in English. His paradox of 1953 caught the leading theorists of rational choice breaking
+  their own rule. Late in life he was a lonely critic of free trade between unequal countries.
+works:
+  - { title: 'In Search of an Economic Discipline', date: { year: 1943 } }
+  - { title: 'Economy and Interest', date: { year: 1947 } }
+image:
+  file: maurice-allais.jpg
+  source: https://commons.wikimedia.org/wiki/File:ALLAIS_PN_Maurice-24x30-2001b.jpg
+  license: cc-by-3.0
+  credit: Studio Harcourt, derivative work by Materialscientist
+relations:
+  - type: debated
+    target: hayek
+    confidence: documented
+    note: 'Went to the first Mont Pelerin meeting in 1947 and alone refused to sign its statement, because they disagreed over how far rights of property should go.'
+    sources:
+      - 'Wikipedia, Maurice Allais'
+      - 'R. M. Hartwell, A History of the Mont Pelerin Society (1995)'

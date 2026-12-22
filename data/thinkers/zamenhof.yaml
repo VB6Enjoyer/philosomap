@@ -1,0 +1,47 @@
+id: zamenhof
+name: 'L. L. Zamenhof'
+alt_names: ['Ludwik Lejzer Zamenhof', 'Doktoro Esperanto']
+native_name: לײזער לוי זאַמענהאָף
+kind: writer
+tier: 2
+born: { year: 1859 }
+died: { year: 1917 }
+origin: { place: 'Białystok', modern_country: 'Poland', coordinates: { lat: 53.13, lon: 23.17 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-language, ethics, philosophy-of-religion]
+wikidata: Q11758
+nobel:
+  nominated: [peace]
+summary: >-
+  A Jewish eye doctor from Białystok, where Poles, Russians, Germans and Jews lived side by side
+  in mistrust. He gave the world Esperanto, an easy second language that belonged to no nation,
+  and signed it Doktoro Esperanto, "one who hopes". He wanted a shared ethics to go with it,
+  beyond peoples and creeds. The Nazis later murdered all three of his children.
+key_ideas:
+  - title: 'Esperanto'
+    text: "A language with sixteen rules and no exceptions, meant to be everyone's second and no one's first."
+  - title: 'Homaranismo'
+    text: '"Humanity-ism": treat others as you would be treated, keep your own faith and customs, and put no people above another.'
+works:
+  - { title: 'Unua Libro', date: { year: 1887 } }
+  - { title: 'Fundamento de Esperanto', date: { year: 1905 } }
+  - { title: 'Hillelism', date: { year: 1901 } }
+  - { title: 'Homaranismo', date: { year: 1906 } }
+image:
+  file: zamenhof.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zamenhof_portreto.jpg
+  license: public-domain
+  credit: Unknown author; Bildarchiv Austria
+relations:
+  - type: influenced_by
+    target: hillel
+    confidence: documented
+    note: 'Named his religion of humanity after him, taking the golden rule as its heart.'
+    sources:
+      - 'Wikipedia, Homaranismo'
+  - type: collaborated
+    target: tolstoy
+    confidence: documented
+    note: 'His magazine La Esperantisto was banned in Russia for printing an essay by Tolstoy, who had praised the language. Tolstoy got the ban lifted in 1895, too late to save it.'
+    sources:
+      - 'Wikipedia, La Esperantisto'

@@ -9,6 +9,9 @@ origin: { place: Ulm, modern_country: Germany, coordinates: { lat: 48.4, lon: 9.
 eras: [contemporary]
 fields: [natural-philosophy, philosophy-of-science]
 wikidata: Q937
+nobel:
+  won:
+    - { prize: physics, year: 1921 }
 summary: >-
   An Ulm-born physicist who, as a clerk at the Swiss patent office in 1905, published special
   relativity and the light-quantum hypothesis, completed general relativity in 1915, and left Nazi
@@ -57,3 +60,15 @@ relations:
     note: "Tested Reich's orgone accumulator in his basement in 1941, and found an ordinary cause for the warmth that Reich took for a new energy."
     sources:
       - 'Wikipedia, Wilhelm Reich'
+  - type: influenced_by
+    target: hendrik-lorentz
+    confidence: documented
+    note: "Said that Lorentz meant more to him than anyone else he had met on his life's journey."
+    sources:
+      - 'Albert Einstein, H. A. Lorentz, Creator and Personality (1953)'
+  - type: influenced_by
+    target: max-planck
+    confidence: documented
+    note: 'Took his quantum of energy more seriously than Planck himself, and supposed in 1905 that light is made of them.'
+    sources:
+      - 'Albert Einstein, On a Heuristic Point of View (1905)'

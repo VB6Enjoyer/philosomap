@@ -1,0 +1,39 @@
+id: john-von-neumann
+name: 'John von Neumann'
+alt_names: ['János Neumann']
+kind: mathematician
+tier: 1
+born: { year: 1903 }
+died: { year: 1957 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [mathematics, logic, economics]
+wikidata: Q17455
+summary: >-
+  A Hungarian-American mathematician of legendary speed, who gave quantum mechanics its rigorous
+  form, founded the theory of games, laid down how computers are still built, and thought through
+  how a machine could copy itself. He worked on the atomic bomb and argued for a hard line against
+  Moscow.
+works:
+  - { title: 'Mathematical Foundations of Quantum Mechanics', date: { year: 1932 } }
+  - { title: 'Theory of Games and Economic Behavior', date: { year: 1944 } }
+  - { title: 'The Computer and the Brain', date: { year: 1958 } }
+relations:
+  - type: studied_under
+    target: hilbert
+    confidence: documented
+    note: 'Worked with him in Göttingen in 1926–27, and took up his plan of putting mathematics on axioms.'
+    sources:
+      - 'Wikipedia, John von Neumann'
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: "Heard him announce the first incompleteness theorem in 1930, saw at once what followed, and gave up on Hilbert's programme."
+    sources:
+      - 'Wikipedia, John von Neumann'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: 'Knew his paper on computable numbers and pressed it on the engineers with whom he worked.'
+    sources:
+      - 'Andrew Hodges, Alan Turing: The Enigma (1983)'

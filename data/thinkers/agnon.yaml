@@ -1,0 +1,40 @@
+id: agnon
+name: 'S. Y. Agnon'
+alt_names: ['Shmuel Yosef Agnon']
+native_name: שמואל יוסף עגנון
+kind: writer
+tier: 4
+born: { year: 1887 }
+died: { year: 1970 }
+origin: { place: 'Buchach', modern_country: 'Ukraine', coordinates: { lat: 49.06, lon: 25.39 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q133042
+nobel:
+  won:
+    - { prize: literature, year: 1966 }
+summary: >-
+  The first great novelist of modern Hebrew, born in Galicia, who wove the language of the rabbis
+  into stories of a lost piety and of settlers in Palestine.
+works:
+  - { title: 'The Bridal Canopy', date: { year: 1931 } }
+  - { title: 'A Guest for the Night', date: { year: 1939 } }
+  - { title: 'Only Yesterday', date: { year: 1945 } }
+image:
+  file: agnon.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%95%D7%A8%D7%98%D7%A8%D7%98_%D7%A9%22%D7%99_%D7%A2%D7%92%D7%A0%D7%95%D7%9F_(cropped).jpg
+  license: public-domain
+  credit: Israeli GPO photographer
+relations:
+  - type: collaborated
+    target: martin-buber
+    confidence: documented
+    note: 'Buber published him in German; together they gathered Hasidic tales, until fire destroyed the manuscript in 1924.'
+    sources:
+      - 'Wikipedia, Shmuel Yosef Agnon'
+  - type: collaborated
+    target: gershom-scholem
+    confidence: documented
+    note: 'Friends from Berlin to Jerusalem; Scholem translated his stories into German.'
+    sources:
+      - 'Wikipedia, Shmuel Yosef Agnon'

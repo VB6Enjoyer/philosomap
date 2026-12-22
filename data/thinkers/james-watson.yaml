@@ -1,0 +1,35 @@
+id: james-watson
+name: 'James Watson'
+kind: scientist
+tier: 2
+born: { year: 1928 }
+died: { year: 2025 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q83333
+nobel:
+  won:
+    - { prize: medicine, year: 1962 }
+  nominated: [chemistry]
+summary: >-
+  An American biologist who found the double helix with Francis Crick at twenty-four, and wrote a
+  brilliant, unfair account of it. He built up a great laboratory, which cut its last ties with
+  him for repeating that Black people are less intelligent for genetic reasons, a claim the
+  evidence does not support.
+works:
+  - { title: 'The Double Helix', date: { year: 1968 } }
+  - { title: 'Molecular Biology of the Gene', date: { year: 1965 } }
+image:
+  file: james-watson.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_D._Watson_LCCN2007680359.jpg
+  license: public-domain
+  credit: Newspaper Enterprise Association
+relations:
+  - type: influenced_by
+    target: schrodinger
+    confidence: documented
+    note: 'Read What Is Life? as a student and gave up birds for genes.'
+    sources:
+      - 'Wikipedia, James Watson'

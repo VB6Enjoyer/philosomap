@@ -9,6 +9,9 @@ origin: { place: Brooklyn, modern_country: United States, coordinates: { lat: 40
 eras: [contemporary]
 fields: [economics, politics]
 wikidata: Q47426
+nobel:
+  won:
+    - { prize: economics, year: 1976 }
 summary: >-
   A Brooklyn-born son of immigrants who taught at the University of Chicago for three decades and won
   the Nobel Prize in economics in 1976. He argued that inflation is always a monetary phenomenon and
@@ -61,3 +64,9 @@ relations:
     sources:
       - 'Wikipedia, Milton Friedman'
       - 'Wikipedia, Frank Knight'
+  - type: influenced_by
+    target: simon-kuznets
+    confidence: documented
+    note: 'Worked under him on the incomes of doctors and lawyers, which became his thesis and their joint book.'
+    sources:
+      - 'Milton Friedman and Simon Kuznets, Income from Independent Professional Practice (1945)'

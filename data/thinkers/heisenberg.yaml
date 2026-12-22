@@ -1,0 +1,82 @@
+id: heisenberg
+name: 'Werner Heisenberg'
+kind: scientist
+tier: 1
+born: { year: 1901 }
+died: { year: 1976 }
+origin: { place: 'Würzburg', modern_country: 'Germany', coordinates: { lat: 49.79, lon: 9.93 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q40904
+nobel:
+  won:
+    - { prize: physics, year: 1932 }
+summary: >-
+  A German physicist who founded quantum mechanics at twenty-three, and showed that a particle's
+  place and speed cannot both be sharply known. He led Germany's wartime work on nuclear fission,
+  and what he meant to do with it is still argued about.
+key_ideas:
+  - title: 'Uncertainty principle'
+    text: "The more exactly a particle's position is fixed, the less exactly its momentum can be, and this is no fault of the instruments."
+works:
+  - {
+      title: 'On the Perceptual Content of Quantum Theoretical Kinematics and Mechanics',
+      date: { year: 1927 },
+    }
+  - { title: 'Physics and Philosophy', date: { year: 1958 } }
+  - { title: 'Physics and Beyond', date: { year: 1969 } }
+image:
+  file: heisenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild183-R57262,_Werner_Heisenberg.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: "Read the Timaeus on a hill as a youth; he came to see particles as Plato's forms, not bits of stuff."
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+      - 'Werner Heisenberg, Physics and Philosophy (1958)'
+  - type: collaborated
+    target: bohr
+    confidence: documented
+    note: 'Worked out the Copenhagen reading of the theory with him; their meeting in 1941 broke the friendship.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Argued with the Kantian Grete Hermann, and held that cause and effect do not apply everywhere, as Kant had thought.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Likened the probabilities of quantum theory to Aristotle's potentiality, halfway between idea and event."
+    sources:
+      - 'Werner Heisenberg, Physics and Philosophy (1958), ch. 2'
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'Talked with him about Indian philosophy in 1929, after which some strange ideas seemed to make more sense.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Disliked the Tractatus, but liked the later work on language very much.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+  - type: debated
+    target: johannes-stark
+    confidence: documented
+    note: 'Stark had him denounced as a "white Jew" for teaching Einstein''s physics.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'
+  - type: collaborated
+    target: max-born
+    confidence: documented
+    note: 'Worked out matrix mechanics with him and Pascual Jordan in 1925.'
+    sources:
+      - 'Wikipedia, Werner Heisenberg'

@@ -1,0 +1,63 @@
+id: winston-churchill
+name: 'Winston Churchill'
+kind: statesman
+tier: 2
+born: { year: 1874 }
+died: { year: 1965 }
+origin:
+  {
+    place: 'Blenheim Palace',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.84, lon: -1.36 },
+  }
+eras: [contemporary]
+fields: [politics, history, literature]
+wikidata: Q8016
+nobel:
+  won:
+    - { prize: literature, year: 1953 }
+  nominated: [peace]
+summary: >-
+  Britain's prime minister in the war against Hitler, and a historian who won the literature prize
+  for his books and speeches. He warned early against Nazism and later against Soviet power. He
+  also defended empire to the end, opposed self-rule for India, and spoke of its people with
+  contempt.
+works:
+  - { title: 'The Second World War', date: { year: 1948 } }
+  - { title: 'A History of the English-Speaking Peoples', date: { year: 1956 } }
+image:
+  file: winston-churchill.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read him as a young officer in India, among the books he had sent out to educate himself.'
+    sources:
+      - 'Wikipedia, Winston Churchill'
+  - type: influenced_by
+    target: hayek
+    confidence: contested
+    note: 'His 1945 broadcast, warning that socialism would need "some form of Gestapo", is often traced to The Road to Serfdom; how far he had read it is disputed.'
+    sources:
+      - 'Richard Toye, Winston Churchill''s "Crazy Broadcast": Party, Nation, and the 1945 Gestapo Speech, Journal of British Studies 49 (2010)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Warned Parliament through the 1930s of what Hitler was arming for, and refused to treat with him in 1940.'
+    sources:
+      - 'Wikipedia, Winston Churchill'
+  - type: critiqued
+    target: gandhi
+    confidence: documented
+    note: 'Mocked him in 1931 as a seditious lawyer posing as a fakir, and fought the reforms that would give India self-rule.'
+    sources:
+      - 'Wikipedia, Winston Churchill'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Pressed for armed intervention against the Bolsheviks in Russia, whose rule he thought a tyranny worse than any before it.'
+    sources:
+      - 'Wikipedia, Winston Churchill'

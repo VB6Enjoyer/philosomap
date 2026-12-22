@@ -1,0 +1,32 @@
+id: alexis-carrel
+name: 'Alexis Carrel'
+kind: scientist
+tier: 3
+born: { year: 1873 }
+died: { year: 1944 }
+origin:
+  { place: 'Sainte-Foy-lès-Lyon', modern_country: 'France', coordinates: { lat: 45.73, lon: 4.8 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q185777
+nobel:
+  won:
+    - { prize: medicine, year: 1912 }
+summary: >-
+  A French surgeon who learned to sew blood vessels together and kept tissue alive outside the
+  body. His best-seller Man, the Unknown called for rule by an elite, eugenics and the gassing of
+  criminals and the insane; he praised Germany's measures. He ran a eugenic institute under Vichy.
+works:
+  - { title: 'Man, the Unknown', date: { year: 1935 } }
+image:
+  file: alexis-carrel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexis_Carrel_1912.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: francis-galton
+    confidence: scholarly
+    note: "Man, the Unknown carries Galton's programme of breeding a better stock to its cruellest end."
+    sources:
+      - "Andrés Horacio Reggiani, God's Eugenicist: Alexis Carrel and the Sociobiology of Decline (2007)"

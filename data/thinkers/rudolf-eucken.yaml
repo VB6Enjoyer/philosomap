@@ -1,0 +1,33 @@
+id: rudolf-eucken
+name: 'Rudolf Eucken'
+kind: philosopher
+tier: 3
+born: { year: 1846 }
+died: { year: 1926 }
+origin: { place: 'Aurich', modern_country: 'Germany', coordinates: { lat: 53.47, lon: 7.48 } }
+eras: [nineteenth-century, contemporary]
+fields: [metaphysics, ethics, philosophy-of-religion]
+wikidata: Q47695
+nobel:
+  won:
+    - { prize: literature, year: 1908 }
+summary: >-
+  A German philosopher who set a "life of the spirit", won by effort, against materialism and mere
+  intellect. Hugely read around 1910, he is almost forgotten now, and is remembered chiefly as one
+  of the least expected winners of the literature prize. He signed the appeal that defended
+  Germany's conduct in 1914.
+works:
+  - { title: 'The Problem of Human Life', date: { year: 1890 } }
+  - { title: 'The Meaning and Value of Life', date: { year: 1908 } }
+image:
+  file: rudolf-eucken.png
+  source: https://commons.wikimedia.org/wiki/File:Eucken-im-Alter.png
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote a study setting him against Aquinas as two worlds in conflict (1901).'
+    sources:
+      - 'Wikipedia, Rudolf Christoph Eucken'

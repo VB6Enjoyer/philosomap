@@ -1,0 +1,31 @@
+id: abdus-salam
+name: 'Abdus Salam'
+kind: scientist
+tier: 3
+born: { year: 1926 }
+died: { year: 1996 }
+origin: { place: 'Jhang', modern_country: 'Pakistan', coordinates: { lat: 31.27, lon: 72.32 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q28189
+nobel:
+  won:
+    - { prize: physics, year: 1979 }
+summary: >-
+  A Pakistani physicist who helped join two of nature's forces, and founded in Trieste a centre
+  for scientists from poor countries. A devout Ahmadi, he left when Pakistan declared his
+  community not to be Muslims; the word "Muslim" was scraped off his gravestone.
+works:
+  - { title: 'Ideals and Realities', date: { year: 1984 } }
+image:
+  file: abdus-salam.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abdus_Salam_1987_(cropped).jpg
+  license: cc-by-sa-3.0-nl
+  credit: Molendijk, Bart / Anefo
+relations:
+  - type: influenced_by
+    target: al-biruni
+    confidence: documented
+    note: 'Held him and Ibn al-Haytham up as proof that Islam and science belong together.'
+    sources:
+      - 'Abdus Salam, Ideals and Realities (1984)'

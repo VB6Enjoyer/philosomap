@@ -81,6 +81,34 @@ describe('applyFilters', () => {
   });
 });
 
+describe('applyFilters on the Nobel Prize', () => {
+  const nobelGraph = compileGraph(
+    makeDataset({
+      thinkers: [
+        makeThinker('russell', {
+          nobel: { won: [{ prize: 'literature', year: 1950 }], nominated: ['peace'] },
+        }),
+        makeThinker('zamenhof', { nobel: { won: [], nominated: ['peace'] } }),
+        makeThinker('plato'),
+      ],
+    }),
+  );
+  const shown = (standings: ('winner' | 'nominee')[]) =>
+    [...applyFilters(nobelGraph, { ...NO_FILTERS, nobel: new Set(standings) }).thinkers].sort();
+
+  it('keeps those who won a prize', () => {
+    expect(shown(['winner'])).toEqual(['russell']);
+  });
+
+  it('counts only those who never won as nominees', () => {
+    expect(shown(['nominee'])).toEqual(['zamenhof']);
+  });
+
+  it('keeps winners and nominees when both are chosen', () => {
+    expect(shown(['winner', 'nominee'])).toEqual(['russell', 'zamenhof']);
+  });
+});
+
 describe('countActiveFilters', () => {
   it('counts each category that narrows the map', () => {
     expect(countActiveFilters(NO_FILTERS)).toBe(0);

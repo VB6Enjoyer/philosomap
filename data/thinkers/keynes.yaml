@@ -9,6 +9,8 @@ origin: { place: Cambridge, modern_country: United Kingdom, coordinates: { lat: 
 eras: [contemporary]
 fields: [economics, politics, epistemology]
 wikidata: Q9317
+nobel:
+  nominated: [peace]
 summary: >-
   The son of a Cambridge don, he served at the Treasury, denounced the reparations imposed on
   Germany at Versailles, made a fortune speculating, and led Britain's delegation at Bretton Woods.
@@ -58,3 +60,16 @@ relations:
     note: 'Called Gesell a strange, unduly neglected prophet from whom the future would learn more than from Marx, but faulted him for missing liquidity preference.'
     sources:
       - 'John Maynard Keynes, The General Theory (1936), ch. 23'
+  - type: critiqued
+    target: winston-churchill
+    confidence: documented
+    note: 'Wrote The Economic Consequences of Mr. Churchill (1925) against his return to gold at the old rate.'
+    sources:
+      - 'J. M. Keynes, The Economic Consequences of Mr. Churchill (1925)'
+      - 'Wikipedia, Winston Churchill'
+  - type: critiqued
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Drew him at Versailles as a slow, stubborn preacher outwitted by quicker men.'
+    sources:
+      - 'J. M. Keynes, The Economic Consequences of the Peace (1919), ch. 3'

@@ -1,0 +1,52 @@
+id: kissinger
+name: 'Henry Kissinger'
+kind: statesman
+tier: 2
+born: { year: 1923 }
+died: { year: 2023 }
+origin: { place: 'Fürth', modern_country: 'Germany', coordinates: { lat: 49.48, lon: 10.99 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q66107
+nobel:
+  won:
+    - { prize: peace, year: 1973 }
+summary: >-
+  A refugee from Nazi Germany, a Harvard scholar and then secretary of state, for whom order
+  between great powers comes before justice. He opened relations with China and eased those with
+  Moscow. He also bears a heavy part in the secret bombing of Cambodia, worked to bring down
+  Allende in Chile, and gave Argentina's junta a green light.
+works:
+  - { title: 'A World Restored', date: { year: 1957 } }
+  - { title: 'Diplomacy', date: { year: 1994 } }
+  - { title: 'World Order', date: { year: 2014 } }
+image:
+  file: kissinger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg
+  license: public-domain
+  credit: U.S. Department of State from United States
+relations:
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Wrote his long undergraduate thesis on Spengler, Toynbee and Kant.'
+    sources:
+      - 'Wikipedia, Henry Kissinger'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote his long undergraduate thesis on Spengler, Toynbee and Kant.'
+    sources:
+      - 'Wikipedia, Henry Kissinger'
+  - type: collaborated
+    target: mao-zedong
+    confidence: documented
+    note: "Went to Beijing in secret in 1971 to prepare Nixon's visit, and had several long talks with Mao."
+    sources:
+      - 'Wikipedia, Henry Kissinger'
+  - type: collaborated
+    target: thomas-schelling
+    confidence: documented
+    note: 'Harvard colleagues in the theory of limited war, until Schelling led a group to his office in 1970 to break with him over Cambodia.'
+    sources:
+      - "Tom Wells, The War Within: America's Battle over Vietnam (1994)"

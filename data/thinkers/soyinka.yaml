@@ -1,0 +1,39 @@
+id: soyinka
+name: 'Wole Soyinka'
+kind: writer
+tier: 3
+born: { year: 1934 }
+origin: { place: 'Abeokuta', modern_country: 'Nigeria', coordinates: { lat: 7.15, lon: 3.35 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q41488
+nobel:
+  won:
+    - { prize: literature, year: 1986 }
+summary: >-
+  A Nigerian playwright, poet and memoirist, the first African to win the literature prize. He was
+  held in solitary confinement for trying to stop the Biafran war, and has fought his country's
+  dictators ever since.
+works:
+  - { title: 'A Dance of the Forests', date: { year: 1960 } }
+  - { title: 'The Man Died', date: { year: 1972 } }
+  - { title: "Death and the King's Horseman", date: { year: 1975 } }
+  - { title: 'Myth, Literature and the African World', date: { year: 1976 } }
+image:
+  file: soyinka.jpg
+  source: https://commons.wikimedia.org/wiki/File:WoleSoyinka2015_(cropped).jpg
+  license: cc-by-2.0
+  credit: Geraldo Magela/Agência Senado
+relations:
+  - type: critiqued
+    target: senghor
+    confidence: documented
+    note: 'A tiger, he said, does not go about proclaiming its tigerness: it pounces. Négritude, he argued, let Europe set the terms.'
+    sources:
+      - 'Wole Soyinka, Myth, Literature and the African World (1976)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'His essay The Fourth Stage builds a Yoruba theory of tragedy round the god Ogun, in answer to The Birth of Tragedy.'
+    sources:
+      - 'Wole Soyinka, The Fourth Stage, in Myth, Literature and the African World (1976)'

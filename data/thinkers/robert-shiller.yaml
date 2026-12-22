@@ -1,0 +1,38 @@
+id: robert-shiller
+name: 'Robert J. Shiller'
+kind: economist
+tier: 3
+born: { year: 1946 }
+origin:
+  { place: 'Detroit', modern_country: 'United States', coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+fields: [economics, psychology]
+wikidata: Q338151
+nobel:
+  won:
+    - { prize: economics, year: 2013 }
+summary: >-
+  An American economist who showed that share prices swing far more than the profits behind them
+  can justify, and warned of both the dot-com and the housing bubbles. He now studies how stories
+  spread and move markets.
+works:
+  - { title: 'Irrational Exuberance', date: { year: 2000 } }
+  - { title: 'Narrative Economics', date: { year: 2019 } }
+image:
+  file: robert-shiller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Shiller_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: World Economic Forum from Cologny, Switzerland, derivative work by César
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Uses his picture of the stock market as a beauty contest, where each guesses what the others will guess.'
+    sources:
+      - 'Wikipedia, Robert J. Shiller'
+  - type: debated
+    target: eugene-fama
+    confidence: documented
+    note: 'Shared the prize in 2013 with the man whose efficient markets he denies.'
+    sources:
+      - 'Wikipedia, Robert J. Shiller'
