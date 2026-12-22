@@ -1,0 +1,49 @@
+id: joseph-priestley
+name: 'Joseph Priestley'
+kind: scientist
+tier: 2
+born: { year: 1733 }
+died: { year: 1804 }
+origin:
+  { place: 'Birstall', modern_country: 'United Kingdom', coordinates: { lat: 53.73, lon: -1.66 } }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-mind, politics, philosophy-of-religion]
+wikidata: Q159636
+summary: >-
+  The minister who isolated oxygen, though he never gave up the older theory it undid. He was a
+  materialist, a Unitarian and a friend of revolutions; a mob burned down his house and laboratory
+  in Birmingham in 1791, and he ended his life in Pennsylvania.
+works:
+  - { title: 'Essay on the First Principles of Government', date: { year: 1768 } }
+  - { title: 'Disquisitions Relating to Matter and Spirit', date: { year: 1777 } }
+  - { title: 'An History of the Corruptions of Christianity', date: { year: 1782 } }
+image:
+  file: joseph-priestley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Priestley.jpg
+  license: public-domain
+  credit: Ellen Sharples
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Franklin encouraged his electrical experiments and helped him write their history.'
+    sources:
+      - 'Wikipedia, Joseph Priestley'
+  - type: debated
+    target: richard-price
+    confidence: documented
+    note: 'Friends who argued materialism and free will in public letters without falling out.'
+    sources:
+      - 'Priestley and Price, A Free Discussion of the Doctrines of Materialism and Philosophical Necessity (1778)'
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: 'Answered the Reflections with a set of open letters.'
+    sources:
+      - 'Priestley, Letters to the Right Honourable Edmund Burke (1791)'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Replied to the Dialogues Concerning Natural Religion.'
+    sources:
+      - 'Priestley, Letters to a Philosophical Unbeliever (1780)'

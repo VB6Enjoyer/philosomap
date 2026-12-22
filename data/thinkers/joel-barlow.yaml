@@ -1,0 +1,41 @@
+id: joel-barlow
+name: 'Joel Barlow'
+kind: writer
+tier: 4
+born: { year: 1754 }
+died: { year: 1812 }
+origin:
+  {
+    place: 'Redding, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.3, lon: -73.39 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [literature, politics]
+wikidata: Q723604
+summary: >-
+  A Connecticut poet and businessman who sided with the French Revolution and was made a citizen
+  of France. As consul in Algiers he bought the freedom of over a hundred American captives. He
+  died in Poland in the winter of 1812, caught in Napoleon's retreat while trying to sign a
+  treaty.
+works:
+  - { title: 'Advice to the Privileged Orders', date: { year: 1792 } }
+  - { title: 'The Columbiad', date: { year: 1807 } }
+image:
+  file: joel-barlow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Fulton_-_Portrait_of_Joel_Barlow_-_64.30_-_Indianapolis_Museum_of_Art.jpg
+  license: public-domain
+  credit: Robert Fulton
+relations:
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: 'The Advice is one of the replies to his Reflections.'
+    sources:
+      - 'Barlow, Advice to the Privileged Orders (1792)'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Friends; Jefferson pressed him for years to write a republican history of the country.'
+    sources:
+      - 'Jefferson, letter to Joel Barlow, 3 May 1802'

@@ -1,0 +1,42 @@
+id: zbigniew-brzezinski
+name: 'Zbigniew Brzezinski'
+kind: statesman
+tier: 3
+born: { year: 1928 }
+died: { year: 2017 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q168041
+summary: >-
+  A Polish-born scholar of the Soviet bloc who became Carter's national security adviser. He
+  pressed human rights and nationality as the bloc's weak points, opened full relations with
+  China, and began the arming of the Afghan rebels. In old age he opposed the war in Iraq.
+works:
+  - { title: 'The Permanent Purge', date: { year: 1956 } }
+  - { title: 'The Grand Failure', date: { year: 1989 } }
+  - { title: 'The Grand Chessboard', date: { year: 1997 } }
+image:
+  file: zbigniew-brzezinski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zbigniew_Brzezinski,_1977.jpg
+  license: public-domain
+  credit: Kightlinger, Jack E.
+relations:
+  - type: collaborated
+    target: jimmy-carter
+    confidence: documented
+    note: 'His teacher in foreign affairs, and then his national security adviser.'
+    sources:
+      - 'Wikipedia, Jimmy Carter'
+  - type: critiqued
+    target: kissinger
+    confidence: documented
+    note: 'Rivals since Harvard; he thought détente gave away too much.'
+    sources:
+      - 'Wikipedia, Zbigniew Brzezinski'
+  - type: collaborated
+    target: john-paul-ii
+    confidence: documented
+    note: 'Exchanged letters about Poland and spoke to him in Polish by telephone during the crisis of 1980.'
+    sources:
+      - 'Wikipedia, Zbigniew Brzezinski'

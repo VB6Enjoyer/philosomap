@@ -150,12 +150,28 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   calculation, where others set his method against Mises) and **Muhammad Yunus** (lead: his teacher
   Nicholas Georgescu-Roegen, not on the map).
 - **Laureates not looked up yet**: Orhan Pamuk, Mo Yan, Wisława Szymborska, Han Kang, Rigoberta Menchú,
-  Carlos Saavedra Lamas, Jimmy Carter, Kofi Annan, Emily Balch, Henry Dunant, Abhijit Banerjee, Theodore
+  Carlos Saavedra Lamas, Kofi Annan, Emily Balch, Henry Dunant, Abhijit Banerjee, Theodore
   Schultz, James Meade, James Mirrlees, Enrico Fermi, Paul Dirac, Alexander Fleming, Robert Koch, Barbara
   McClintock, Fritz Haber, Svante Arrhenius, Dorothy Hodgkin, Jennifer Doudna and Frederick Sanger.
 
+- **Americans left out of the first American wave**: J. Hector St. John de Crèvecœur and Ethan Allen
+  (no documented tie yet to anyone on the map beyond acquaintance), Thomas Hooker (only that Cotton
+  Mather wrote his life), and Joseph McCarthy, Huey Long, George McGovern and Robert M. La Follette,
+  who are known for office and events more than for ideas. Add them if a source ties them to a
+  thinker's work.
+
 ## On the map, needing checks
 
+- **The American wave**: dates, birthplaces and the ties that cite Wikipedia were checked against the
+  English articles. Those that cite a letter, speech, court opinion or older book instead were mostly
+  written from memory of the passage and need checking against the text. Thin or disputed ones first:
+  Penn's debt to Locke, Lincoln's to Theodore Parker, Joseph Smith's to Swedenborg, Bastiat's to
+  Carey, Franklin D. Roosevelt's to Kierkegaard, and Trump's to Pat Buchanan.
+- **More portraits to find**: John Trenchard, Thomas Gordon, John Wise, Roger Williams, David Walker,
+  Herbert Croly, Harry V. Jaffa and Ralph Raico.
+- **Juan I. Núñez**: his newsletters are signed "Juani"; the full name comes from the same essays on
+  libertarianism.uk and from Stephan Kinsella's site. Birth year, town and portrait are left out
+  until he supplies them.
 - **The Nobel wave**: ties to people named in a laureate's Wikipedia article were checked against it.
   Those that cite a book, letter or lecture instead were mostly written from memory of the passage and
   need checking against the text, first of all: Dylan's to Whitman and Blake, García Márquez's to

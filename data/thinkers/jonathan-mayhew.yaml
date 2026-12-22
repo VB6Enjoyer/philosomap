@@ -1,0 +1,45 @@
+id: jonathan-mayhew
+name: 'Jonathan Mayhew'
+kind: religious-leader
+tier: 4
+born: { year: 1720 }
+died: { year: 1766 }
+origin:
+  {
+    place: "Martha's Vineyard",
+    modern_country: 'United States',
+    coordinates: { lat: 41.4, lon: -70.62 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q6273860
+summary: >-
+  The Boston minister who on the anniversary of Charles I's execution preached that resisting a
+  tyrant is no sin but a duty. John Adams said that everybody read the sermon, and counted it
+  among the first sparks of the Revolution.
+works:
+  - { title: 'A Discourse Concerning Unlimited Submission', date: { year: 1750 } }
+image:
+  file: jonathan-mayhew.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Mayhew.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Said he had learned civil liberty as a youth from Locke, Milton and Sidney, among others.'
+    sources:
+      - 'Mayhew, The Snare Broken (1766)'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: 'Named among his teachers in the doctrines of civil liberty.'
+    sources:
+      - 'Mayhew, The Snare Broken (1766)'
+  - type: influenced_by
+    target: milton
+    confidence: documented
+    note: 'Named among his teachers in the doctrines of civil liberty.'
+    sources:
+      - 'Mayhew, The Snare Broken (1766)'

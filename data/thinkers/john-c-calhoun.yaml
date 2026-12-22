@@ -1,0 +1,56 @@
+id: john-c-calhoun
+name: 'John C. Calhoun'
+kind: statesman
+tier: 2
+born: { year: 1782 }
+died: { year: 1850 }
+origin:
+  {
+    place: 'Abbeville, South Carolina',
+    modern_country: 'United States',
+    coordinates: { lat: 34.18, lon: -82.38 },
+  }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q207191
+summary: >-
+  A vice president and senator who argued that numbers alone make a tyranny, so each great
+  interest must be able to veto the rest. The interest he had in mind was slaveholding, which he
+  called a positive good. Historians have used his theory of minority rights; its purpose was to
+  keep millions of people without any.
+key_ideas:
+  - title: 'Concurrent majority'
+    text: 'A law should need the consent of each major interest it touches, not only of the greater number.'
+works:
+  - { title: 'South Carolina Exposition and Protest', date: { year: 1828 } }
+  - { title: 'A Disquisition on Government', date: { year: 1851 } }
+image:
+  file: john-c-calhoun.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_C._Calhoun.jpeg
+  license: public-domain
+  credit: Rembrandt Peale
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: 'Shared his view that people are political by nature and that some may rightly be ruled by others.'
+    sources:
+      - 'Calhoun, A Disquisition on Government (1851)'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Called the claim that all men are created equal the most dangerous of political errors.'
+    sources:
+      - 'Calhoun, Speech on the Oregon Bill (1848)'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Denied that there was ever a state of nature in which people were free and equal.'
+    sources:
+      - 'Calhoun, A Disquisition on Government (1851)'
+  - type: debated
+    target: daniel-webster
+    confidence: documented
+    note: 'Debated for twenty years in the Senate whether the Union is a contract among states or a government of the people.'
+    sources:
+      - 'Wikipedia, John C. Calhoun'

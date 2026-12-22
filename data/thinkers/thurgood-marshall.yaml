@@ -1,0 +1,37 @@
+id: thurgood-marshall
+name: 'Thurgood Marshall'
+kind: statesman
+tier: 3
+born: { year: 1908 }
+died: { year: 1993 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q312348
+summary: >-
+  The lawyer who argued twenty-nine cases for equal rights before the Supreme Court, ending legal
+  segregation in schools, and then became its first Black justice. At the Constitution's
+  bicentennial he declined to praise the framers, whose government was, he said, defective from
+  the start.
+works:
+  - { title: 'Brown v. Board of Education (argument)', date: { year: 1954 } }
+  - { title: 'Reflections on the Bicentennial', date: { year: 1987 } }
+image:
+  file: thurgood-marshall.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thurgood-marshall-2.jpg
+  license: public-domain
+  credit: Robert S. Oakes
+relations:
+  - type: influenced_by
+    target: gunnar-myrdal
+    confidence: scholarly
+    note: 'His team put An American Dilemma before the Court, which cited it in striking down segregation.'
+    sources:
+      - 'Brown v. Board of Education (1954), footnote 11'
+  - type: influenced_by
+    target: frederick-douglass
+    confidence: scholarly
+    note: "Argued, as Douglass had, that the Constitution's promise of equality can be turned against those who broke it."
+    sources:
+      - 'Thurgood Marshall, "Reflections on the Bicentennial of the United States Constitution" (1987)'

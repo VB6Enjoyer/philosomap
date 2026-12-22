@@ -1,0 +1,37 @@
+id: john-brown
+name: 'John Brown'
+kind: writer
+tier: 3
+born: { year: 1800 }
+died: { year: 1859 }
+origin:
+  {
+    place: 'Torrington, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.8, lon: -73.12 },
+  }
+eras: [nineteenth-century]
+fields: [politics, ethics]
+wikidata: Q189366
+summary: >-
+  A failed businessman who believed God had called him to end slavery by force. In Kansas his men
+  hacked five settlers to death; in 1859 he seized the arsenal at Harpers Ferry, hoping to start a
+  rising, and was hanged. Some saw a murderer, others a martyr. He wrote a constitution for the
+  free state he planned.
+works:
+  - {
+      title: 'Provisional Constitution and Ordinances for the People of the United States',
+      date: { year: 1858 },
+    }
+image:
+  file: john-brown.jpg
+  source: https://commons.wikimedia.org/wiki/File:1846-47_John_Brown_by_Augustus_Washington_(without_frame).jpg
+  license: public-domain
+  credit: Augustus Washington
+relations:
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Stayed at his house and asked him to join the raid; Douglass refused, calling it a steel trap.'
+    sources:
+      - 'Wikipedia, John Brown (abolitionist)'

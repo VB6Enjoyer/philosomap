@@ -1,0 +1,39 @@
+id: william-leggett
+name: 'William Leggett'
+kind: writer
+tier: 4
+born: { year: 1801 }
+died: { year: 1839 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q8014458
+summary: >-
+  A New York newspaper editor who applied equal rights to everything: no bank charters, no
+  privileges, free trade, and in the end freedom for the slaves. That last step cost him his
+  party. He died at thirty-eight.
+works:
+  - { title: 'A Collection of the Political Writings of William Leggett', date: { year: 1840 } }
+image:
+  file: william-leggett.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Leggett.jpg
+  license: public-domain
+  credit: Erastus Salisbury Field
+relations:
+  - type: influenced_by
+    target: andrew-jackson
+    confidence: documented
+    note: 'Backed his war on the bank, then attacked his party for letting mail against slavery be suppressed.'
+    sources:
+      - 'Wikipedia, William Leggett (writer)'
+  - type: influenced_by
+    target: jefferson
+    confidence: scholarly
+    note: 'Took equal rights and strictly limited powers as the whole of his politics.'
+    sources:
+      - 'Leggett, Democratick Editorials, ed. Lawrence H. White (1984)'

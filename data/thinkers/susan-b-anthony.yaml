@@ -1,0 +1,39 @@
+id: susan-b-anthony
+name: 'Susan B. Anthony'
+kind: writer
+tier: 3
+born: { year: 1820 }
+died: { year: 1906 }
+origin:
+  {
+    place: 'Adams, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.62, lon: -73.12 },
+  }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q192245
+summary: >-
+  The organiser of the long campaign for votes for women. She was arrested in 1872 for voting, and
+  told the judge she would never pay a dollar of his unjust penalty. She never did. The amendment
+  that carried her cause came fourteen years after her death.
+works:
+  - { title: 'History of Woman Suffrage', date: { year: 1881 } }
+image:
+  file: susan-b-anthony.jpg
+  source: https://commons.wikimedia.org/wiki/File:SB_Anthony_from_WoC.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Friends for life through a public quarrel over the Fifteenth Amendment.'
+    sources:
+      - 'Wikipedia, Susan B. Anthony'
+  - type: collaborated
+    target: lucretia-mott
+    confidence: documented
+    note: 'Worked with her and Stanton in the first years of the movement.'
+    sources:
+      - 'Wikipedia, Susan B. Anthony'

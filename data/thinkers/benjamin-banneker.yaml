@@ -1,0 +1,32 @@
+id: benjamin-banneker
+name: 'Benjamin Banneker'
+kind: scientist
+tier: 4
+born: { year: 1731 }
+died: { year: 1806 }
+origin:
+  {
+    place: 'Baltimore County, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 39.4, lon: -76.6 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [natural-philosophy, mathematics]
+wikidata: Q557600
+summary: >-
+  A free Black farmer in Maryland who taught himself astronomy from borrowed books, helped survey
+  the site of Washington, D.C., and calculated a popular almanac for six years.
+works:
+  - { title: "Banneker's Almanack", date: { year: 1792 } }
+image:
+  file: benjamin-banneker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Banneker_mural_cropped.tif
+  license: public-domain
+  credit: Carol M. Highsmith
+relations:
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Sent him his almanac and a letter quoting the Declaration back at him: how pitiable that its author should still hold people by fraud and violence.'
+    sources:
+      - 'Banneker, letter to Thomas Jefferson, 19 August 1791'

@@ -1,0 +1,33 @@
+id: patrick-henry
+name: 'Patrick Henry'
+kind: statesman
+tier: 3
+born: { year: 1736 }
+died: { year: 1799 }
+origin:
+  {
+    place: 'Studley, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.68, lon: -77.29 },
+  }
+eras: [early-modern]
+fields: [politics, rhetoric]
+wikidata: Q311885
+summary: >-
+  The orator remembered for "give me liberty, or give me death", a line written down only decades
+  later by a biographer. He fought the Constitution as a threat to the liberty it promised to
+  secure. He admitted that he could not justify owning slaves, and kept them for his convenience.
+works:
+  - { title: 'Speeches at the Virginia Ratifying Convention', date: { year: 1788 } }
+image:
+  file: patrick-henry.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patrick_henry.JPG
+  license: public-domain
+  credit: George Bagby Matthews (1857 - 1943), after Thomas Sully (1783-1872)
+relations:
+  - type: debated
+    target: james-madison
+    confidence: documented
+    note: 'Argued for weeks in 1788 over whether Virginia should accept the Constitution.'
+    sources:
+      - 'Wikipedia, Patrick Henry'

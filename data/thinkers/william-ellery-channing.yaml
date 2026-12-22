@@ -1,0 +1,46 @@
+id: william-ellery-channing
+name: 'William Ellery Channing'
+kind: religious-leader
+tier: 3
+born: { year: 1780 }
+died: { year: 1842 }
+origin:
+  {
+    place: 'Newport, Rhode Island',
+    modern_country: 'United States',
+    coordinates: { lat: 41.49, lon: -71.31 },
+  }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q1352783
+summary: >-
+  The leading Unitarian preacher, who taught that people carry the likeness of God within them and
+  must reject any doctrine that makes God a tyrant. His book against slavery came late but was
+  read everywhere.
+works:
+  - { title: 'Unitarian Christianity', date: { year: 1819 } }
+  - { title: 'Slavery', date: { year: 1835 } }
+image:
+  file: william-ellery-channing.jpg
+  source: https://commons.wikimedia.org/wiki/File:WilliamElleryChanning.jpg
+  license: public-domain
+  credit: Contemporary portrait
+relations:
+  - type: influenced_by
+    target: hutcheson
+    confidence: documented
+    note: 'Found in him, as a student sitting under a clump of willows, the idea that people can love without self-interest.'
+    sources:
+      - 'William Henry Channing, Memoir of William Ellery Channing (1848)'
+  - type: influenced_by
+    target: richard-price
+    confidence: documented
+    note: "Said that Price saved him from Locke's philosophy."
+    sources:
+      - 'Elizabeth Palmer Peabody, Reminiscences of Rev. Wm. Ellery Channing (1880)'
+  - type: critiqued
+    target: john-calvin
+    confidence: documented
+    note: "Rejected his doctrine of election as an insult to God's character."
+    sources:
+      - 'Channing, The Moral Argument Against Calvinism (1820)'

@@ -1,0 +1,35 @@
+id: gouverneur-morris
+name: 'Gouverneur Morris'
+kind: statesman
+tier: 4
+born: { year: 1752 }
+died: { year: 1816 }
+origin:
+  { place: 'Morrisania', modern_country: 'United States', coordinates: { lat: 40.83, lon: -73.9 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, law]
+wikidata: Q714960
+summary: >-
+  The man who wrote the final text of the Constitution, with the words "We the People". At the
+  convention he called slavery a nefarious institution. As minister in Paris he watched the Terror
+  close up, and his diary records it with a cold eye.
+works:
+  - { title: 'A Diary of the French Revolution', date: { year: 1939 } }
+image:
+  file: gouverneur-morris.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Gouverneur_Morris_(1752-1816),_1817.jpg
+  license: public-domain
+  credit: Creator:Exta Ames
+relations:
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Thought him vain and dangerous, and did little to get him out of a Paris prison.'
+    sources:
+      - 'Wikipedia, Gouverneur Morris'
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'His friend and envoy, who gave the oration at his funeral in New York.'
+    sources:
+      - 'Wikipedia, Gouverneur Morris'

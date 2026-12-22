@@ -1,0 +1,62 @@
+id: russell-kirk
+name: 'Russell Kirk'
+kind: writer
+tier: 2
+born: { year: 1918 }
+died: { year: 1994 }
+origin:
+  {
+    place: 'Plymouth, Michigan',
+    modern_country: 'United States',
+    coordinates: { lat: 42.37, lon: -83.47 },
+  }
+eras: [contemporary]
+fields: [politics, literature, history]
+wikidata: Q158997
+summary: >-
+  The man of letters who gave American conservatives a pedigree from Burke to Eliot, in a book
+  that surprised everyone by selling. He preferred custom, variety and old houses to theories,
+  disliked cars and computers, and called libertarians chirping sectaries. He also wrote ghost
+  stories.
+key_ideas:
+  - title: 'The permanent things'
+    text: 'A society lives by an enduring moral order, handed down in custom, which reason alone cannot replace.'
+works:
+  - { title: 'The Conservative Mind', date: { year: 1953 } }
+  - { title: 'The Roots of American Order', date: { year: 1974 } }
+image:
+  file: russell-kirk.jpg
+  source: https://commons.wikimedia.org/wiki/File:Russell_Kirk.jpg
+  license: cc-by-2.5
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: documented
+    note: 'Made him the source of all true conservatism in English.'
+    sources:
+      - 'Wikipedia, Russell Kirk'
+  - type: influenced_by
+    target: ts-eliot
+    confidence: documented
+    note: 'Friends and correspondents; ended later editions of The Conservative Mind with him, and wrote a book on him.'
+    sources:
+      - 'Wikipedia, Russell Kirk'
+  - type: influenced_by
+    target: nock
+    confidence: documented
+    note: 'Read Our Enemy, the State as a young soldier, and wrote to him.'
+    sources:
+      - 'Wikipedia, Russell Kirk'
+  - type: influenced_by
+    target: orestes-brownson
+    confidence: documented
+    note: 'Revived him and edited his essays.'
+    sources:
+      - 'Wikipedia, Russell Kirk'
+  - type: influenced_by
+    target: john-adams
+    confidence: scholarly
+    note: 'Presented him as the founder of American conservatism.'
+    sources:
+      - 'Kirk, The Conservative Mind (1953)'

@@ -1,0 +1,48 @@
+id: samuel-huntington
+name: 'Samuel P. Huntington'
+kind: philosopher
+tier: 2
+born: { year: 1927 }
+died: { year: 2008 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q19074
+summary: >-
+  The political scientist who kept being argued with: soldiers need autonomy, order matters more
+  than the kind of government, democracy comes in waves, and after the Cold War the great
+  conflicts would be between civilisations. His last book, on Hispanic immigrants as a threat to
+  national identity, was widely condemned as nativist.
+works:
+  - { title: 'Political Order in Changing Societies', date: { year: 1968 } }
+  - { title: 'The Third Wave', date: { year: 1991 } }
+  - { title: 'The Clash of Civilizations and the Remaking of World Order', date: { year: 1996 } }
+image:
+  file: samuel-huntington.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samuel_P._Huntington_(2004_World_Economic_Forum).jpg
+  license: cc-by-sa-2.0
+  credit: Copyright World Economic Forum (swiss-image.ch /Photo by Photo by Peter Lauth
+relations:
+  - type: collaborated
+    target: zbigniew-brzezinski
+    confidence: documented
+    note: 'Wrote Political Power: USA/USSR with him, and worked under him in the White House.'
+    sources:
+      - 'Wikipedia, Samuel P. Huntington'
+  - type: critiqued
+    target: francis-fukuyama
+    confidence: documented
+    note: "Answered his former student's end of history: people will fight over who they are."
+    sources:
+      - 'Huntington, The Clash of Civilizations and the Remaking of World Order (1996)'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: scholarly
+    note: 'Took over his picture of a world of several civilisations, none of them universal.'
+    sources:
+      - 'Huntington, The Clash of Civilizations and the Remaking of World Order (1996), ch. 2'

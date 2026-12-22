@@ -1,0 +1,42 @@
+id: john-winthrop
+name: 'John Winthrop'
+kind: statesman
+tier: 3
+born: { year: 1588 }
+died: { year: 1649 }
+origin:
+  { place: 'Edwardstone', modern_country: 'United Kingdom', coordinates: { lat: 52.04, lon: 0.83 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [politics, philosophy-of-religion]
+wikidata: Q720766
+summary: >-
+  The Puritan governor who told the settlers of Massachusetts that they would be as a city upon a
+  hill. He held that liberty is the freedom to do only what is good, thought democracy the meanest
+  form of government, banished dissenters, and owned enslaved Native Americans.
+works:
+  - { title: 'A Model of Christian Charity', date: { year: 1630 } }
+image:
+  file: john-winthrop.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Winthrop_17th_cent._American_Antiquarian_Society_portrait.jpg
+  license: public-domain
+  credit: Unknown author; when donated to the AAS, it was thought to be by a follower of Anthony van Dyck; Appletons' Cyclopædia of American Biography (1889, v.6, facing p. 572) attributes it to van Dyck.
+relations:
+  - type: influenced_by
+    target: john-calvin
+    confidence: scholarly
+    note: 'Built Massachusetts on a Calvinist covenant between God and a whole people.'
+    sources:
+      - 'Edmund S. Morgan, The Puritan Dilemma: The Story of John Winthrop (1958)'
+  - type: critiqued
+    target: anne-hutchinson
+    confidence: documented
+    note: 'Presided over the trial that banished her, and wrote a hostile account of it.'
+    sources:
+      - 'Wikipedia, Anne Hutchinson'
+  - type: critiqued
+    target: roger-williams
+    confidence: documented
+    note: 'Joined in his banishment, but warned him to escape before he could be shipped to England, and stayed his friend.'
+    sources:
+      - 'Wikipedia, Roger Williams'

@@ -1,0 +1,48 @@
+id: malcolm-x
+name: 'Malcolm X'
+kind: religious-leader
+tier: 2
+born: { year: 1925 }
+died: { year: 1965 }
+origin:
+  { place: 'Omaha', modern_country: 'United States', coordinates: { lat: 41.26, lon: -95.94 } }
+eras: [contemporary]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q43303
+summary: >-
+  He educated himself in prison, copying out the dictionary, and became the fiercest voice of the
+  Nation of Islam: by any means necessary. After Mecca he gave up its teaching that whites are
+  devils. He was shot dead at thirty-nine, a year after leaving it.
+works:
+  - { title: 'The Ballot or the Bullet', date: { year: 1964 } }
+  - { title: 'The Autobiography of Malcolm X (with Alex Haley)', date: { year: 1965 } }
+image:
+  file: malcolm-x.jpg
+  source: https://commons.wikimedia.org/wiki/File:Malcolm_X_in_1964.jpg
+  license: public-domain
+  credit: Marion S. Trikosko
+relations:
+  - type: influenced_by
+    target: marcus-garvey
+    confidence: documented
+    note: "His parents were organisers in Garvey's movement."
+    sources:
+      - 'Wikipedia, Malcolm X'
+  - type: influenced_by
+    target: du-bois
+    confidence: documented
+    note: 'Read The Souls of Black Folk in prison, and said it gave him a glimpse into the history of his people.'
+    sources:
+      - 'The Autobiography of Malcolm X (1965), ch. 11'
+  - type: critiqued
+    target: martin-luther-king
+    confidence: documented
+    note: "Called his march on Washington a farce, and non-violence the philosophy of the fool; weeks before his death he told King's wife, by her account, that he had come to help."
+    sources:
+      - 'The Autobiography of Malcolm X (1965), ch. 15'
+  - type: influenced_by
+    target: muhammad
+    confidence: documented
+    note: 'Made the pilgrimage to Mecca in 1964 and became a Sunni Muslim.'
+    sources:
+      - 'Wikipedia, Malcolm X'

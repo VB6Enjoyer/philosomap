@@ -1,0 +1,58 @@
+id: william-f-buckley
+name: 'William F. Buckley Jr.'
+kind: writer
+tier: 2
+born: { year: 1925 }
+died: { year: 2008 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q378098
+summary: >-
+  The founder of National Review and host of Firing Line for thirty-three years, who made
+  conservatism witty and pushed the John Birch Society out of it. In 1957 his magazine defended
+  white rule in the South; he later said he had been wrong.
+works:
+  - { title: 'God and Man at Yale', date: { year: 1951 } }
+  - { title: 'Up from Liberalism', date: { year: 1959 } }
+image:
+  file: william-f-buckley.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_F._Buckley,_Jr._1985.jpg
+  license: public-domain
+  credit: SPC 5 Bert Goulait, US Military
+relations:
+  - type: influenced_by
+    target: nock
+    confidence: documented
+    note: "A guest at his father's table, whose Memoirs he read as a boy."
+    sources:
+      - 'Wikipedia, William F. Buckley Jr.'
+  - type: influenced_by
+    target: burnham
+    confidence: documented
+    note: 'His closest colleague at National Review, whom he called the dominant intellectual influence on it.'
+    sources:
+      - 'Wikipedia, William F. Buckley Jr.'
+  - type: critiqued
+    target: ayn-rand
+    confidence: documented
+    note: 'Published the review that read her out of conservatism, and followed her with mockery beyond her death.'
+    sources:
+      - 'Wikipedia, William F. Buckley Jr.'
+  - type: debated
+    target: chomsky
+    confidence: documented
+    note: 'Argued with him about Vietnam on Firing Line in 1969.'
+    sources:
+      - 'Firing Line, "Vietnam and the Intellectuals" (3 April 1969)'
+  - type: collaborated
+    target: russell-kirk
+    confidence: documented
+    note: 'Gave him a column in National Review for twenty-five years.'
+    sources:
+      - 'Wikipedia, Russell Kirk'

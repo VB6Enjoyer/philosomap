@@ -1,0 +1,42 @@
+id: cotton-mather
+name: 'Cotton Mather'
+kind: religious-leader
+tier: 3
+born: { year: 1663 }
+died: { year: 1728 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, natural-philosophy, history]
+wikidata: Q380719
+summary: >-
+  The most learned and prolific Puritan minister, author of over 400 works. He lent his authority
+  to the beliefs behind the Salem witch trials, which hanged nineteen innocent people. In 1721 he
+  fought for smallpox inoculation, which he had learned of from Onesimus, a man he held in
+  slavery.
+works:
+  - {
+      title: 'Memorable Providences, Relating to Witchcrafts and Possessions',
+      date: { year: 1689 },
+    }
+  - { title: 'Magnalia Christi Americana', date: { year: 1702 } }
+  - { title: 'The Christian Philosopher', date: { year: 1721 } }
+image:
+  file: cotton-mather.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cotton_Mather.jpg
+  license: public-domain
+  credit: Peter Pelham, artist
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: "Used the new physics as evidence of God's design."
+    sources:
+      - 'Mather, The Christian Philosopher (1721)'
+  - type: influenced_by
+    target: john-cotton
+    confidence: documented
+    note: 'His grandfather, whose life he wrote and whose name he carried.'
+    sources:
+      - 'Wikipedia, John Cotton (minister)'

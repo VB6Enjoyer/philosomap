@@ -1,0 +1,52 @@
+id: pat-buchanan
+name: 'Pat Buchanan'
+kind: writer
+tier: 4
+born: { year: 1938 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q149127
+summary: >-
+  A speechwriter for Nixon and communications director for Reagan who ran for president in the
+  1990s against free trade, immigration and foreign wars, anticipating the later Republican turn.
+  His writing on Jews, on race and on Hitler's aims has been condemned as bigoted, by
+  conservatives among others.
+works:
+  - { title: 'The Death of the West', date: { year: 2001 } }
+  - { title: 'Churchill, Hitler, and the Unnecessary War', date: { year: 2008 } }
+image:
+  file: pat-buchanan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patrickjbuchanan.JPG
+  license: cc-by-sa-3.0
+  credit: Bbsrock
+relations:
+  - type: collaborated
+    target: richard-nixon
+    confidence: documented
+    note: 'Wrote his speeches from 1966 to the end.'
+    sources:
+      - 'Wikipedia, Pat Buchanan'
+  - type: collaborated
+    target: ronald-reagan
+    confidence: documented
+    note: 'Ran his White House communications.'
+    sources:
+      - 'Wikipedia, Pat Buchanan'
+  - type: collaborated
+    target: russell-kirk
+    confidence: documented
+    note: 'Kirk led his 1992 campaign in Michigan.'
+    sources:
+      - 'Russell Kirk, The Sword of Imagination (1995)'
+  - type: collaborated
+    target: rothbard
+    confidence: documented
+    note: 'Rothbard backed him in 1992 and defended him against the charge of antisemitism.'
+    sources:
+      - 'Wikipedia, Pat Buchanan'

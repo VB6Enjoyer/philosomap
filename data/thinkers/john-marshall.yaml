@@ -1,0 +1,54 @@
+id: john-marshall
+name: 'John Marshall'
+kind: statesman
+tier: 3
+born: { year: 1755 }
+died: { year: 1835 }
+origin:
+  {
+    place: 'Germantown, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.61, lon: -77.74 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [law, politics]
+wikidata: Q310829
+summary: >-
+  The Chief Justice who in thirty-four years made the Supreme Court the judge of what the
+  Constitution means. He held that the national government has implied powers, and that Native
+  nations are domestic dependent nations with rights the states must respect. He bought and held
+  hundreds of enslaved people.
+works:
+  - { title: 'Marbury v. Madison (opinion)', date: { year: 1803 } }
+  - { title: 'McCulloch v. Maryland (opinion)', date: { year: 1819 } }
+  - { title: 'Worcester v. Georgia (opinion)', date: { year: 1832 } }
+image:
+  file: john-marshall.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg
+  license: public-domain
+  credit: Henry Inman; Virginia Memory
+relations:
+  - type: studied_under
+    target: george-wythe
+    confidence: documented
+    note: 'Attended his law lectures at William and Mary.'
+    sources:
+      - 'Wikipedia, John Marshall'
+  - type: influenced_by
+    target: william-blackstone
+    confidence: documented
+    note: 'Read the Commentaries as a boy, and learned law from them.'
+    sources:
+      - 'Wikipedia, John Marshall'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: scholarly
+    note: "His opinions on judicial review and the national bank follow Hamilton's arguments."
+    sources:
+      - 'Hamilton, The Federalist no. 78 (1788)'
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Served under him in the war and wrote his life in five volumes.'
+    sources:
+      - 'Wikipedia, John Marshall'

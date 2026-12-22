@@ -1,0 +1,46 @@
+id: nathaniel-hawthorne
+name: 'Nathaniel Hawthorne'
+kind: writer
+tier: 2
+born: { year: 1804 }
+died: { year: 1864 }
+origin:
+  {
+    place: 'Salem, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.52, lon: -70.9 },
+  }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q69339
+summary: >-
+  The novelist of hidden guilt, descended from a judge at the Salem witch trials. The Scarlet
+  Letter puts a Puritan town in the dock along with its sinner. He tried a transcendentalist
+  commune, shovelled manure, and turned the disappointment into a novel.
+works:
+  - { title: 'The Scarlet Letter', date: { year: 1850 } }
+  - { title: 'The Blithedale Romance', date: { year: 1852 } }
+image:
+  file: nathaniel-hawthorne.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nathaniel_Hawthorne_-_NARA_-_530280cr.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady
+relations:
+  - type: critiqued
+    target: emerson
+    confidence: scholarly
+    note: 'His neighbour in Concord; admired him as a poet, he wrote, but sought nothing from him as a philosopher.'
+    sources:
+      - 'Hawthorne, Mosses from an Old Manse (1846), preface'
+  - type: influenced_by
+    target: anne-hutchinson
+    confidence: scholarly
+    note: 'Hester Prynne is linked to her in the first chapter of The Scarlet Letter.'
+    sources:
+      - 'Wikipedia, Nathaniel Hawthorne'
+  - type: collaborated
+    target: margaret-fuller
+    confidence: documented
+    note: 'Friends in Concord; readers have long seen her in Zenobia of The Blithedale Romance.'
+    sources:
+      - 'Wikipedia, Margaret Fuller'

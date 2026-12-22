@@ -1,0 +1,49 @@
+id: john-quincy-adams
+name: 'John Quincy Adams'
+kind: statesman
+tier: 2
+born: { year: 1767 }
+died: { year: 1848 }
+origin:
+  { place: 'Braintree', modern_country: 'United States', coordinates: { lat: 42.21, lon: -71.0 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, rhetoric, law]
+wikidata: Q11816
+summary: >-
+  Diplomat, sixth president, and then for seventeen years the most stubborn enemy of slavery in
+  Congress, where he broke the rule that forbade even discussing it. He told Americans not to go
+  abroad in search of monsters to destroy, and won freedom for the captives of the Amistad.
+works:
+  - { title: 'Letters of Publicola', date: { year: 1791 } }
+  - { title: 'Lectures on Rhetoric and Oratory', date: { year: 1810 } }
+  - { title: 'Argument in the Amistad case', date: { year: 1841 } }
+image:
+  file: john-quincy-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Q._Adams-edit.jpg
+  license: public-domain
+  credit: jklamo Cleaned and enhanced by Julielangford
+relations:
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Answered Rights of Man as "Publicola": a majority can be a tyrant too.'
+    sources:
+      - 'J. Q. Adams, Letters of Publicola (1791)'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Taught rhetoric at Harvard largely from him, and called his works the best friend of a public man.'
+    sources:
+      - 'J. Q. Adams, Lectures on Rhetoric and Oratory (1810)'
+  - type: influenced_by
+    target: grotius
+    confidence: documented
+    note: 'Set to read him as a boy by his father, and served all his life in the law of nations.'
+    sources:
+      - 'Wikipedia, John Quincy Adams'
+  - type: debated
+    target: john-c-calhoun
+    confidence: documented
+    note: 'Colleagues under Monroe who came to see in each other the two sides of the coming war over slavery.'
+    sources:
+      - 'Wikipedia, John Quincy Adams'

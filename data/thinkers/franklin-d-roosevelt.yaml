@@ -1,0 +1,62 @@
+id: franklin-d-roosevelt
+name: 'Franklin Delano Roosevelt'
+kind: statesman
+tier: 1
+born: { year: 1882 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Hyde Park, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 41.77, lon: -73.94 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q8007
+nobel:
+  nominated: [peace]
+summary: >-
+  The president who met the Depression with the New Deal and led the war against fascism from a
+  wheelchair the public was seldom shown. He named freedom from want and from fear beside freedom
+  of speech and worship. He also interned some 120,000 people of Japanese descent, most of them
+  citizens.
+works:
+  - { title: 'First Inaugural Address', date: { year: 1933 } }
+  - { title: 'Four Freedoms Speech', date: { year: 1941 } }
+  - { title: 'Second Bill of Rights', date: { year: 1944 } }
+image:
+  file: franklin-d-roosevelt.jpg
+  source: https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg
+  license: cc-by-2.0
+  credit: Leon Perskie; CT 09-109(1)
+relations:
+  - type: influenced_by
+    target: theodore-roosevelt
+    confidence: documented
+    note: 'His distant cousin, whose career he followed almost step by step.'
+    sources:
+      - 'Wikipedia, Franklin D. Roosevelt'
+  - type: influenced_by
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Served him in the war and took up again his plan for a league of nations.'
+    sources:
+      - 'Wikipedia, Franklin D. Roosevelt'
+  - type: influenced_by
+    target: keynes
+    confidence: scholarly
+    note: 'Met him in 1934 without much meeting of minds; large deficits came mostly with the war.'
+    sources:
+      - 'Wikipedia, Franklin D. Roosevelt'
+  - type: collaborated
+    target: winston-churchill
+    confidence: documented
+    note: 'Wrote the Atlantic Charter with him and shared the direction of the war.'
+    sources:
+      - 'Wikipedia, Franklin D. Roosevelt'
+  - type: influenced_by
+    target: kierkegaard
+    confidence: scholarly
+    note: 'Told his labour secretary that Kierkegaard had made him understand how the Nazis could be human and yet so evil.'
+    sources:
+      - 'Frances Perkins, The Roosevelt I Knew (1946)'

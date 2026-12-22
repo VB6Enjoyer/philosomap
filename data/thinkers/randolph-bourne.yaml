@@ -1,0 +1,47 @@
+id: randolph-bourne
+name: 'Randolph Bourne'
+kind: writer
+tier: 3
+born: { year: 1886 }
+died: { year: 1918 }
+origin:
+  {
+    place: 'Bloomfield, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.81, lon: -74.19 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q3032325
+summary: >-
+  The young critic who, as the philosophers around him lined up behind the First World War, wrote
+  that war is the health of the state. He wanted an America of many peoples, not a melting pot. He
+  died at thirty-two in the influenza epidemic, his great essay unfinished.
+works:
+  - { title: 'Trans-National America', date: { year: 1916 } }
+  - { title: 'Twilight of Idols', date: { year: 1917 } }
+  - { title: 'The State', date: { year: 1919 } }
+image:
+  file: randolph-bourne.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bourne.jpg
+  license: public-domain
+  credit: uncredited Uploaded by Mike hayes at en.wikipedia
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: 'His admiring student at Columbia.'
+    sources:
+      - 'Wikipedia, Randolph Bourne'
+  - type: critiqued
+    target: dewey
+    confidence: documented
+    note: 'Broke with him over his support for the war: his philosophy had technique and no values to steer by.'
+    sources:
+      - 'Bourne, "Twilight of Idols" (1917)'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Set his spirit against the pragmatists who backed the war.'
+    sources:
+      - 'Wikipedia, Randolph Bourne'

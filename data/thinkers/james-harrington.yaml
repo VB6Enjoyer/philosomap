@@ -1,0 +1,38 @@
+id: james-harrington
+name: 'James Harrington'
+kind: philosopher
+tier: 3
+born: { year: 1611 }
+died: { year: 1677 }
+origin:
+  { place: 'Upton', modern_country: 'United Kingdom', coordinates: { lat: 52.24, lon: -0.95 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q969183
+summary: >-
+  An English republican whose imaginary commonwealth of Oceana rests on one rule: power follows
+  property, so a free state must keep land widely spread. He also wanted two chambers, one to
+  propose and one to decide, with offices changing hands in turn.
+key_ideas:
+  - title: 'Power follows property'
+    text: 'Whoever holds most of the land will hold the government, so republics need laws against great estates.'
+works:
+  - { title: 'The Commonwealth of Oceana', date: { year: 1656 } }
+image:
+  file: james-harrington.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Harrington_(jha).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: machiavelli
+    confidence: scholarly
+    note: 'Called by J. G. A. Pocock the premier English civic humanist and Machiavellian, for thinking about England as a republic of armed, propertied citizens.'
+    sources:
+      - 'Wikipedia, James Harrington (author)'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Accepted against Leviathan that covenants need a sword, but answered that the army holding it must be fed, so power rests on who owns the land.'
+    sources:
+      - 'Harrington, The Commonwealth of Oceana (1656)'

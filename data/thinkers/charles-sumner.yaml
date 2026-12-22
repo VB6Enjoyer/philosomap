@@ -1,0 +1,39 @@
+id: charles-sumner
+name: 'Charles Sumner'
+kind: statesman
+tier: 4
+born: { year: 1811 }
+died: { year: 1874 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [nineteenth-century]
+fields: [politics, law, ethics]
+wikidata: Q1066198
+summary: >-
+  The senator who first argued that separate schools are unequal schools, and was beaten nearly to
+  death at his desk by a colleague for a speech against slavery. His last great cause was a law
+  for equal access to trains, inns and theatres.
+works:
+  - {
+      title: 'Argument against the Constitutionality of Separate Colored Schools',
+      date: { year: 1849 },
+    }
+  - { title: 'The Crime Against Kansas', date: { year: 1856 } }
+image:
+  file: charles-sumner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Sumner_1855_BPL-crop.jpg
+  license: cc-by-2.0
+  credit: unknown, scanned by BPL; Charles Sumner Uploaded by Trycatch
+relations:
+  - type: studied_under
+    target: joseph-story
+    confidence: documented
+    note: 'His favourite pupil at Harvard, who edited his decisions.'
+    sources:
+      - 'Wikipedia, Charles Sumner'
+  - type: influenced_by
+    target: william-ellery-channing
+    confidence: documented
+    note: 'Took from him the conviction that anyone can rise if their surroundings let them.'
+    sources:
+      - 'Wikipedia, Charles Sumner'

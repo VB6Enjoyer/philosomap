@@ -1,0 +1,44 @@
+id: mercy-otis-warren
+name: 'Mercy Otis Warren'
+kind: writer
+tier: 3
+born: { year: 1728 }
+died: { year: 1814 }
+origin:
+  { place: 'Barnstable', modern_country: 'United States', coordinates: { lat: 41.7, lon: -70.3 } }
+eras: [early-modern, nineteenth-century]
+fields: [history, politics, literature]
+wikidata: Q2338545
+summary: >-
+  A playwright who mocked the royal governors before the Revolution, an opponent of the unamended
+  Constitution, and the author of one of the first histories of the war.
+works:
+  - { title: 'Observations on the New Constitution', date: { year: 1788 } }
+  - {
+      title: 'History of the Rise, Progress, and Termination of the American Revolution',
+      date: { year: 1805 },
+    }
+image:
+  file: mercy-otis-warren.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mrs_James_Warren_(Mercy_Otis),_by_John_Singleton_Copley.jpg
+  license: public-domain
+  credit: John Singleton Copley; Derived from Museum of Fine Arts, Boston
+relations:
+  - type: debated
+    target: john-adams
+    confidence: documented
+    note: 'He was so stung by her History, which said he leaned to monarchy, that they fought by letter for a summer in 1807.'
+    sources:
+      - 'Correspondence between John Adams and Mercy Warren (1878)'
+  - type: collaborated
+    target: james-otis
+    confidence: documented
+    note: 'Brother and sister, who shared their politics and their books.'
+    sources:
+      - 'Wikipedia, Mercy Otis Warren'
+  - type: influenced_by
+    target: montesquieu
+    confidence: scholarly
+    note: 'Used his argument that free republics must be small against the new Constitution.'
+    sources:
+      - 'Warren, Observations on the New Constitution (1788)'

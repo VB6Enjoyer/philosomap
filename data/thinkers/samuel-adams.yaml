@@ -1,0 +1,41 @@
+id: samuel-adams
+name: 'Samuel Adams'
+kind: statesman
+tier: 3
+born: { year: 1722 }
+died: { year: 1803 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q212963
+summary: >-
+  The Boston organiser of town meetings, boycotts and committees of correspondence that made
+  separate colonies act together. He wrote under more than twenty pen names, saying that liberty
+  depends on virtue.
+works:
+  - { title: 'The Rights of the Colonists', date: { year: 1772 } }
+image:
+  file: samuel-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:SamuelAdamsLarge.jpeg
+  license: public-domain
+  credit: John Singleton Copley
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'His newspaper essays and The Rights of the Colonists draw heavily on the Second Treatise.'
+    sources:
+      - 'Wikipedia, Samuel Adams'
+  - type: collaborated
+    target: john-adams
+    confidence: documented
+    note: 'Second cousins who worked together for independence, one as organiser and one as lawyer.'
+    sources:
+      - 'Wikipedia, Samuel Adams'
+  - type: collaborated
+    target: james-otis
+    confidence: documented
+    note: 'Allies in the Massachusetts assembly; together wrote the circular against the Townshend taxes.'
+    sources:
+      - 'Wikipedia, Samuel Adams'

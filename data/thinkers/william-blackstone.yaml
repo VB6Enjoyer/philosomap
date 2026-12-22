@@ -1,0 +1,36 @@
+id: william-blackstone
+name: 'William Blackstone'
+kind: philosopher
+tier: 3
+born: { year: 1723 }
+died: { year: 1780 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.09 } }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q332449
+summary: >-
+  The Oxford lecturer whose Commentaries put English law into four readable books. In America,
+  where law schools hardly existed, they were often the only law book a lawyer owned; Lincoln
+  learned from them. He praised both natural rights and an unlimited Parliament, and never quite
+  squared the two.
+works:
+  - { title: 'Commentaries on the Laws of England', date: { year: 1765 } }
+image:
+  file: william-blackstone.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg
+  license: public-domain
+  credit: Thomas Hamilton Crawford / After Joshua Reynolds
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Took from him the praise of the separation of powers as what keeps England free.'
+    sources:
+      - 'Blackstone, Commentaries on the Laws of England I (1765)'
+  - type: influenced_by
+    target: pufendorf
+    confidence: scholarly
+    note: 'His opening chapter on the nature of laws in general leans on Pufendorf and Burlamaqui.'
+    sources:
+      - 'Paul Lucas, Ex Parte Sir William Blackstone, Plagiarist (American Journal of Legal History 7, 1963)'

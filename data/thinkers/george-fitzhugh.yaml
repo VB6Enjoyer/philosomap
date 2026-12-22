@@ -1,0 +1,66 @@
+id: george-fitzhugh
+name: 'George Fitzhugh'
+kind: writer
+tier: 4
+born: { year: 1806 }
+died: { year: 1881 }
+origin:
+  {
+    place: 'Prince William County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.7, lon: -77.48 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q5539301
+summary: >-
+  The Virginia lawyer who carried the defence of slavery to its end: free labour is crueller,
+  liberty is a mistake, and slavery would be good for white workers too. His attack on capitalism
+  used the reports of English factory inspectors. The conclusion was monstrous, and history has
+  answered it.
+works:
+  - { title: 'Sociology for the South', date: { year: 1854 } }
+  - { title: 'Cannibals All! or, Slaves Without Masters', date: { year: 1857 } }
+image:
+  file: george-fitzhugh.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Fitzhugh,_circa_1855.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Read him constantly and borrowed his scorn for a society tied together only by cash.'
+    sources:
+      - 'Wikipedia, George Fitzhugh'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Claimed his doctrine that some people are natural slaves.'
+    sources:
+      - 'Fitzhugh, Cannibals All! (1857)'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Denied that society began in a contract, or that anyone is born free.'
+    sources:
+      - 'Wikipedia, George Fitzhugh'
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Called his system the war of the wits, in which the strong devour the weak.'
+    sources:
+      - 'Wikipedia, George Fitzhugh'
+      - 'Fitzhugh, Sociology for the South (1854)'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: "Called the Declaration's principles exuberantly false."
+    sources:
+      - 'Fitzhugh, Sociology for the South (1854)'
+  - type: debated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: "Read each other's papers closely; The Liberator gave Cannibals All! more space than any other book."
+    sources:
+      - 'Wikipedia, George Fitzhugh'

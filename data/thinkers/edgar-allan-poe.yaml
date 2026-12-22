@@ -1,0 +1,43 @@
+id: edgar-allan-poe
+name: 'Edgar Allan Poe'
+kind: writer
+tier: 2
+born: { year: 1809 }
+died: { year: 1849 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics]
+wikidata: Q16867
+summary: >-
+  The inventor of the detective story and a master of horror, who also argued that a poem should
+  be short, should aim at one effect, and should have no lesson. He made almost nothing from his
+  writing and died at forty in circumstances no one has explained.
+works:
+  - { title: 'The Murders in the Rue Morgue', date: { year: 1841 } }
+  - { title: 'The Philosophy of Composition', date: { year: 1846 } }
+  - { title: 'Eureka', date: { year: 1848 } }
+image:
+  file: edgar-allan-poe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg
+  license: public-domain
+  credit: Unknown author; Restored by Yann Forget and Adam Cuerden
+relations:
+  - type: critiqued
+    target: emerson
+    confidence: documented
+    note: "Mocked the transcendentalists as Frog-Pondians, full of mysticism for mysticism's sake."
+    sources:
+      - 'Wikipedia, Edgar Allan Poe'
+  - type: influenced_by
+    target: charles-brockden-brown
+    confidence: scholarly
+    note: 'Read him with interest, and shared his locked rooms and unsteady narrators.'
+    sources:
+      - 'Wikipedia, Charles Brockden Brown'
+  - type: influenced_by
+    target: coleridge
+    confidence: scholarly
+    note: 'His theory that poetry aims at pleasure, not truth, comes largely from him.'
+    sources:
+      - 'Poe, "The Poetic Principle" (1850)'

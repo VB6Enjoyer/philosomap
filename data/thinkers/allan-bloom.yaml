@@ -1,0 +1,64 @@
+id: allan-bloom
+name: 'Allan Bloom'
+kind: philosopher
+tier: 3
+born: { year: 1930 }
+died: { year: 1992 }
+origin:
+  {
+    place: 'Indianapolis, Indiana',
+    modern_country: 'United States',
+    coordinates: { lat: 39.77, lon: -86.16 },
+  }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q948966
+summary: >-
+  The teacher whose complaint that relativism had emptied American students' souls became an
+  unlikely best-seller. He translated Plato and Rousseau with great care, and is the model for the
+  hero of Saul Bellow's Ravelstein.
+works:
+  - { title: 'The Republic of Plato (translation)', date: { year: 1968 } }
+  - { title: 'The Closing of the American Mind', date: { year: 1987 } }
+image:
+  file: allan-bloom.jpg
+  source: https://commons.wikimedia.org/wiki/File:19._Internationales_Management-Gespr%C3%A4ch-Allan_Bloom-HSGN_028-00796.jpg
+  license: cc-by-sa-4.0
+  credit: Regina Kühne
+relations:
+  - type: studied_under
+    target: leo-strauss
+    confidence: documented
+    note: 'The decisive encounter of his life, at Chicago at fifteen onward.'
+    sources:
+      - 'Wikipedia, Allan Bloom'
+  - type: studied_under
+    target: kojeve
+    confidence: documented
+    note: 'Went to Paris to study with him and later published his Hegel lectures in English.'
+    sources:
+      - 'Wikipedia, Allan Bloom'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Translated the Republic literally and read it as a warning against political idealism.'
+    sources:
+      - 'Wikipedia, Allan Bloom'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: "Translated Emile and the Letter to d'Alembert, and read modern life through them."
+    sources:
+      - 'Wikipedia, Allan Bloom'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Said that A Theory of Justice does not know the tradition it claims to revive.'
+    sources:
+      - 'Bloom, "Justice: John Rawls vs. the Tradition of Political Philosophy" (American Political Science Review, 1975)'
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'Blamed the American version of him, nihilism with a happy ending, while taking the original seriously.'
+    sources:
+      - 'Bloom, The Closing of the American Mind (1987)'

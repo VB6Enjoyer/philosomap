@@ -1,0 +1,43 @@
+id: herbert-croly
+name: 'Herbert Croly'
+kind: philosopher
+tier: 3
+born: { year: 1869 }
+died: { year: 1930 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q433767
+summary: >-
+  The founding editor of The New Republic, who argued that Jefferson's democratic ends now needed
+  Hamilton's means: a strong national government to tame large business. The book sold few copies,
+  to the right readers.
+works:
+  - { title: 'The Promise of American Life', date: { year: 1909 } }
+relations:
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Wanted his energetic national government, turned to the good of all.'
+    sources:
+      - 'Wikipedia, Herbert Croly'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Kept his ends and rejected his means: equal rights and small government only let the strong win.'
+    sources:
+      - 'Wikipedia, Herbert Croly'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: "His parents' religion: he was baptised in the Religion of Humanity."
+    sources:
+      - 'Wikipedia, Herbert Croly'
+      - 'David W. Levy, Herbert Croly of The New Republic (1985)'
+  - type: collaborated
+    target: walter-lippmann
+    confidence: documented
+    note: 'Founded The New Republic with him in 1914.'
+    sources:
+      - 'Wikipedia, Herbert Croly'

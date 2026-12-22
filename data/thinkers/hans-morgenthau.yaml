@@ -1,0 +1,62 @@
+id: hans-morgenthau
+name: 'Hans Morgenthau'
+kind: philosopher
+tier: 2
+born: { year: 1904 }
+died: { year: 1980 }
+origin: { place: 'Coburg', modern_country: 'Germany', coordinates: { lat: 50.26, lon: 10.96 } }
+eras: [contemporary]
+fields: [politics, law, ethics]
+wikidata: Q77161
+summary: >-
+  A Jewish refugee from Germany who founded realism in the study of world politics: states seek
+  interest defined as power, and it is a moral duty to be prudent. He was dismissed as a
+  government adviser for opposing the Vietnam War, on realist grounds.
+key_ideas:
+  - title: 'Interest defined as power'
+    text: 'The signpost of world politics, which guards statesmen against crusades as much as against sentimentality.'
+works:
+  - { title: 'Scientific Man vs. Power Politics', date: { year: 1946 } }
+  - { title: 'Politics Among Nations', date: { year: 1948 } }
+image:
+  file: hans-morgenthau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Morgenthau_in_1965.jpg
+  license: public-domain
+  credit: Associated Press
+relations:
+  - type: critiqued
+    target: carl-schmitt
+    confidence: documented
+    note: 'Answered his concept of the political as a young man, believed Schmitt had used his ideas without saying so, and called him the most evil man alive.'
+    sources:
+      - 'Morgenthau, "An Intellectual Autobiography" (Society 15, 1978)'
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: documented
+    note: 'Called him the greatest living political philosopher of America, and shared his view that all politics is stained by the lust for power.'
+    sources:
+      - 'Morgenthau, "The Influence of Reinhold Niebuhr in American Political Life and Thought" (1962)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Took from him the ethics of responsibility and the definition of politics as struggle for power.'
+    sources:
+      - 'Wikipedia, Hans Morgenthau'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Read him passionately as a student; his diaries show it, though his books kept quiet about it.'
+    sources:
+      - 'Christoph Frei, Hans J. Morgenthau: An Intellectual Biography (2001)'
+  - type: collaborated
+    target: arendt
+    confidence: documented
+    note: 'Close friends in Chicago and New York, who thought about power together.'
+    sources:
+      - 'Elisabeth Young-Bruehl, Hannah Arendt: For Love of the World (1982)'
+  - type: debated
+    target: kissinger
+    confidence: documented
+    note: 'Friends who fell out over Vietnam and kept arguing.'
+    sources:
+      - 'Wikipedia, Hans Morgenthau'

@@ -1,0 +1,46 @@
+id: milton
+name: 'John Milton'
+kind: writer
+tier: 2
+born: { year: 1608 }
+died: { year: 1674 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.76, lon: -2.24 } }
+eras: [early-modern]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q79759
+summary: >-
+  The poet of Paradise Lost, who was also the English republic's fiercest pamphleteer. He argued
+  against licensing books before they are printed, for divorce, and for a people's right to put a
+  tyrant to death. He went blind and wrote his epic by dictation.
+key_ideas:
+  - title: 'Against licensing'
+    text: 'Truth and falsehood should be let grapple: whoever kills a good book kills reason itself.'
+works:
+  - { title: 'Areopagitica', date: { year: 1644 } }
+  - { title: 'The Tenure of Kings and Magistrates', date: { year: 1649 } }
+  - { title: 'Paradise Lost', date: { year: 1667 } }
+image:
+  file: milton.jpg
+  source: https://commons.wikimedia.org/wiki/File:John-milton.jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'Visited the old astronomer under house arrest in Italy, and named him in Areopagitica as a warning of what censorship does.'
+    sources:
+      - 'Milton, Areopagitica (1644)'
+  - type: collaborated
+    target: roger-williams
+    confidence: documented
+    note: 'Traded language lessons: Williams taught him Dutch, and refreshed his own Hebrew and Greek.'
+    sources:
+      - 'Wikipedia, Roger Williams'
+  - type: critiqued
+    target: filmer
+    confidence: scholarly
+    note: 'His case for liberty as active citizenship is read as opposed to the submission that Filmer and other absolutists asked for.'
+    sources:
+      - 'Wikipedia, John Milton'

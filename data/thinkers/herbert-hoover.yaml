@@ -1,0 +1,48 @@
+id: herbert-hoover
+name: 'Herbert Hoover'
+kind: statesman
+tier: 3
+born: { year: 1874 }
+died: { year: 1964 }
+origin:
+  {
+    place: 'West Branch, Iowa',
+    modern_country: 'United States',
+    coordinates: { lat: 41.67, lon: -91.35 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q35236
+nobel:
+  nominated: [peace]
+summary: >-
+  The mining engineer who fed Belgium in one war and much of Europe after two. As president he met
+  the Depression with more action than legend allows and less than was needed, and signed the
+  Smoot–Hawley tariff. He spent thirty years arguing against the New Deal.
+works:
+  - { title: 'American Individualism', date: { year: 1922 } }
+  - { title: 'The Challenge to Liberty', date: { year: 1934 } }
+image:
+  file: herbert-hoover.jpg
+  source: https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg
+  license: public-domain
+  credit: Underwood & Underwood
+relations:
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Called the New Deal a step towards regimentation, and lost to its author in a landslide.'
+    sources:
+      - 'Wikipedia, Herbert Hoover'
+  - type: collaborated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Ran his food programme, advised him in Paris, and later wrote a sympathetic book about his ordeal.'
+    sources:
+      - 'Wikipedia, Herbert Hoover'
+  - type: collaborated
+    target: calvin-coolidge
+    confidence: documented
+    note: 'His commerce secretary; Coolidge privately complained of six years of unsolicited advice, all of it bad.'
+    sources:
+      - 'Wikipedia, Herbert Hoover'

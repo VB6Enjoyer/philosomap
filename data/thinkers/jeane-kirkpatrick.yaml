@@ -1,0 +1,46 @@
+id: jeane-kirkpatrick
+name: 'Jeane Kirkpatrick'
+kind: statesman
+tier: 3
+born: { year: 1926 }
+died: { year: 2006 }
+origin:
+  {
+    place: 'Duncan, Oklahoma',
+    modern_country: 'United States',
+    coordinates: { lat: 34.52, lon: -97.95 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q240534
+summary: >-
+  A political scientist whose essay telling America to prefer friendly autocrats to revolutionary
+  ones won her a call from Reagan and a seat at the United Nations. It said communist regimes
+  never democratise from within; ten years later they did. In the Falklands War she leaned to
+  Argentina.
+works:
+  - { title: 'Dictatorships and Double Standards', date: { year: 1979 } }
+image:
+  file: jeane-kirkpatrick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Od_jeane-kirkpatrick-official-portrait_1-255x301.jpg
+  license: public-domain
+  credit: USA
+relations:
+  - type: critiqued
+    target: jimmy-carter
+    confidence: documented
+    note: 'Her essay blames him for helping to lose Iran and Nicaragua.'
+    sources:
+      - 'Wikipedia, Jeane Kirkpatrick'
+  - type: influenced_by
+    target: arendt
+    confidence: scholarly
+    note: 'Used the distinction between total and ordinary tyranny that Arendt had made famous.'
+    sources:
+      - 'Kirkpatrick, "Dictatorships and Double Standards" (Commentary, November 1979)'
+  - type: collaborated
+    target: ronald-reagan
+    confidence: documented
+    note: 'His ambassador to the United Nations, whose essay shaped his policy.'
+    sources:
+      - 'Wikipedia, Jeane Kirkpatrick'

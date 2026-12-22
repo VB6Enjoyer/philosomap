@@ -1,0 +1,42 @@
+id: james-otis
+name: 'James Otis'
+kind: writer
+tier: 4
+born: { year: 1725 }
+died: { year: 1783 }
+origin:
+  { place: 'Barnstable', modern_country: 'United States', coordinates: { lat: 41.7, lon: -70.3 } }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q557531
+summary: >-
+  The Boston lawyer whose speech against general search warrants made the young John Adams think
+  that the child Independence was born then and there. His pamphlet of 1764 says that colonists,
+  Black and white, are free born by the law of nature. He lost his reason, and was killed by
+  lightning.
+works:
+  - { title: 'The Rights of the British Colonies Asserted and Proved', date: { year: 1764 } }
+image:
+  file: james-otis.jpg
+  source: https://commons.wikimedia.org/wiki/File:JamesOtisJr_by_Blackburn.jpg
+  license: public-domain
+  credit: Joseph Blackburn
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Quoted the Second Treatise at length on the limits of any legislature.'
+    sources:
+      - 'Otis, The Rights of the British Colonies Asserted and Proved (1764)'
+  - type: influenced_by
+    target: edward-coke
+    confidence: documented
+    note: "Used Coke's ruling in Dr. Bonham's Case to argue that an act of Parliament against natural equity is void."
+    sources:
+      - 'Otis, The Rights of the British Colonies Asserted and Proved (1764)'
+  - type: critiqued
+    target: filmer
+    confidence: documented
+    note: 'Mocked the claim that kings rule by descent from Adam.'
+    sources:
+      - 'Otis, The Rights of the British Colonies Asserted and Proved (1764)'

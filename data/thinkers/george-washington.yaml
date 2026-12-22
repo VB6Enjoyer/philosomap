@@ -1,0 +1,46 @@
+id: george-washington
+name: 'George Washington'
+kind: statesman
+tier: 1
+born: { year: 1732 }
+died: { year: 1799 }
+origin:
+  {
+    place: 'Westmoreland County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.19, lon: -76.93 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q23
+summary: >-
+  The general who won American independence and then went home, and the first president, who left
+  after two terms. His Farewell Address warned against parties and lasting foreign alliances. He
+  held hundreds of people in slavery and pursued those who escaped; his will freed those he owned
+  after his wife's death.
+works:
+  - { title: 'Farewell Address', date: { year: 1796 } }
+image:
+  file: george-washington.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg
+  license: public-domain
+  credit: Gilbert Stuart
+relations:
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: 'His wartime aide, his Treasury secretary, and the drafter of his Farewell Address.'
+    sources:
+      - 'Wikipedia, George Washington'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Is said to have had The American Crisis read to his troops; Paine later attacked him in a bitter open letter.'
+    sources:
+      - 'Paine, Letter to George Washington (1796)'
+  - type: influenced_by
+    target: seneca
+    confidence: scholarly
+    note: "Read Seneca's Morals as a youth, and biographers see its Stoic self-command in him."
+    sources:
+      - 'Paul K. Longmore, The Invention of George Washington (1988)'

@@ -1,0 +1,36 @@
+id: marcus-garvey
+name: 'Marcus Garvey'
+kind: statesman
+tier: 2
+born: { year: 1887 }
+died: { year: 1940 }
+origin:
+  { place: "Saint Ann's Bay", modern_country: 'Jamaica', coordinates: { lat: 18.43, lon: -77.2 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q272504
+summary: >-
+  The Jamaican printer who from Harlem built the largest mass movement of Black people in history,
+  with its own ships, newspaper and pride. He preached that Africa must be for the Africans, and
+  met the Ku Klux Klan because both wanted the races apart. Convicted of mail fraud in a doubtful
+  trial, he was deported.
+works:
+  - { title: 'Philosophy and Opinions of Marcus Garvey', date: { year: 1923 } }
+image:
+  file: marcus-garvey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcus_Garvey_1924-08-05.jpg
+  license: public-domain
+  credit: from George Grantham Bain Collection
+relations:
+  - type: influenced_by
+    target: booker-t-washington
+    confidence: documented
+    note: "Read Up from Slavery in London and asked himself where the Black man's government was; wrote to him about building a Tuskegee in Jamaica."
+    sources:
+      - 'Wikipedia, Marcus Garvey'
+  - type: critiqued
+    target: du-bois
+    confidence: documented
+    note: 'Answered his attacks with an essay calling him a hater of dark people.'
+    sources:
+      - 'Philosophy and Opinions of Marcus Garvey II (1925)'

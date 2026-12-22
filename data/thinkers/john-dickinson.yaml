@@ -1,0 +1,46 @@
+id: john-dickinson
+name: 'John Dickinson'
+kind: statesman
+tier: 3
+born: { year: 1732 }
+died: { year: 1808 }
+origin:
+  {
+    place: 'Talbot County, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 38.75, lon: -76.18 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics, law]
+wikidata: Q878687
+summary: >-
+  The "penman of the Revolution", whose Letters from a Farmer taught colonists to see a small tax
+  as a large principle. He would not sign the Declaration of Independence, thinking it too soon,
+  then went off to serve in the militia. He freed the people he held in slavery in his lifetime.
+works:
+  - { title: 'Letters from a Farmer in Pennsylvania', date: { year: 1768 } }
+  - { title: 'Articles of Confederation (draft)', date: { year: 1776 } }
+image:
+  file: john-dickinson.jpg
+  source: https://commons.wikimedia.org/wiki/File:JohnDickinson.jpg
+  license: public-domain
+  credit: Charles Willson Peale
+relations:
+  - type: influenced_by
+    target: edward-coke
+    confidence: documented
+    note: 'Studied him for three years at the Middle Temple in London.'
+    sources:
+      - 'Wikipedia, John Dickinson'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Quoted him in the Letters from a Farmer: slavery is ever preceded by sleep.'
+    sources:
+      - 'Dickinson, Letters from a Farmer in Pennsylvania (1768)'
+  - type: debated
+    target: john-adams
+    confidence: documented
+    note: 'Opposed each other on the floor of Congress over independence.'
+    sources:
+      - 'Wikipedia, John Dickinson'

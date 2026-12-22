@@ -1,0 +1,52 @@
+id: theodore-parker
+name: 'Theodore Parker'
+kind: religious-leader
+tier: 3
+born: { year: 1810 }
+died: { year: 1860 }
+origin:
+  {
+    place: 'Lexington, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.45, lon: -71.23 },
+  }
+eras: [nineteenth-century]
+schools: [transcendentalist]
+fields: [philosophy-of-religion, politics, ethics]
+wikidata: Q709002
+summary: >-
+  A Unitarian minister too radical for the Unitarians. He held that Christianity is true whether
+  or not the Bible's miracles are, filled a Boston theatre every Sunday, hid fugitive slaves, and
+  kept a pistol on his desk while writing sermons.
+works:
+  - { title: 'A Discourse on the Transient and Permanent in Christianity', date: { year: 1841 } }
+image:
+  file: theodore-parker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodore_Parker_BPL_c1855-crop.jpg
+  license: public-domain
+  credit: BPL; Theodore Parker
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Heard the Divinity School Address and resolved to preach in its spirit.'
+    sources:
+      - 'Wikipedia, Theodore Parker'
+  - type: influenced_by
+    target: schleiermacher
+    confidence: scholarly
+    note: 'Built on the German theology he had read and translated.'
+    sources:
+      - 'Wikipedia, Theodore Parker'
+  - type: collaborated
+    target: john-brown
+    confidence: documented
+    note: 'One of the "Secret Six" who paid for his raid.'
+    sources:
+      - 'Wikipedia, Theodore Parker'
+  - type: influenced_by
+    target: coleridge
+    confidence: documented
+    note: 'Was drawn to him as a divinity student.'
+    sources:
+      - 'Wikipedia, Theodore Parker'

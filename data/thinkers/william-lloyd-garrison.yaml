@@ -1,0 +1,49 @@
+id: william-lloyd-garrison
+name: 'William Lloyd Garrison'
+kind: writer
+tier: 3
+born: { year: 1805 }
+died: { year: 1879 }
+origin:
+  {
+    place: 'Newburyport, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.81, lon: -70.88 },
+  }
+eras: [nineteenth-century]
+fields: [politics, ethics]
+wikidata: Q360155
+summary: >-
+  The printer who for thirty-five years put out The Liberator, demanding immediate freedom for all
+  slaves: "I will be heard." He preached non-resistance to violence, burned a copy of the
+  Constitution in public as a covenant with death, and backed votes for women.
+works:
+  - { title: 'Thoughts on African Colonization', date: { year: 1832 } }
+  - {
+      title: 'Declaration of Sentiments of the New England Non-Resistance Society',
+      date: { year: 1838 },
+    }
+image:
+  file: william-lloyd-garrison.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Lloyd_Garrison,_abolitionist,_journalist,_and_editor_of_The_Liberator_LCCN2017660623_(cropped).jpg
+  license: public-domain
+  credit: Liljenquist Family Collection of Civil War Photographs
+relations:
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Brought him onto the lecture platform; they parted when Douglass decided that the Constitution could be used against slavery.'
+    sources:
+      - 'Wikipedia, William Lloyd Garrison'
+  - type: critiqued
+    target: spooner
+    confidence: documented
+    note: 'Rejected his argument that the Constitution, rightly read, forbids slavery.'
+    sources:
+      - 'Garrison, reviews in The Liberator (1845–1846)'
+  - type: influenced_by
+    target: david-walker
+    confidence: documented
+    note: 'Printed his Appeal in The Liberator, admiring its force while rejecting its call to arms.'
+    sources:
+      - 'Wikipedia, David Walker (abolitionist)'

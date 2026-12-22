@@ -1,0 +1,46 @@
+id: henry-a-wallace
+name: 'Henry A. Wallace'
+kind: statesman
+tier: 4
+born: { year: 1888 }
+died: { year: 1965 }
+origin:
+  {
+    place: 'Orient, Iowa',
+    modern_country: 'United States',
+    coordinates: { lat: 41.2, lon: -94.42 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q251666
+summary: >-
+  A plant breeder who made a fortune from hybrid corn, then ran farm policy and was Roosevelt's
+  vice president. He answered talk of an American century with the century of the common man. He
+  ran for peace with the Soviet Union in 1948, and later admitted he had been deceived in Siberia
+  about the camps.
+works:
+  - { title: 'The Century of the Common Man', date: { year: 1942 } }
+image:
+  file: henry-a-wallace.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry-A.-Wallace-Townsend.jpeg
+  license: public-domain
+  credit: Photo copyrighted by D.N. Townsend; no renewal in the U.S. Copyright Office
+relations:
+  - type: collaborated
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'His secretary of agriculture and then vice president, dropped for Truman in 1944.'
+    sources:
+      - 'Wikipedia, Henry A. Wallace'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Read The Varieties of Religious Experience as a young man on a long search for a faith.'
+    sources:
+      - 'Wikipedia, Henry A. Wallace'
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: scholarly
+    note: 'Read and met him, and shared his view that business holds back what engineers can do.'
+    sources:
+      - 'John C. Culver and John Hyde, American Dreamer: A Life of Henry A. Wallace (2000)'

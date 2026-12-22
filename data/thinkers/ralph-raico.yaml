@@ -1,0 +1,54 @@
+id: ralph-raico
+name: 'Ralph Raico'
+kind: writer
+tier: 4
+born: { year: 1936 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [history, politics]
+wikidata: Q3929809
+summary: >-
+  A historian of European liberalism who at school talked his way into Mises's seminar and
+  Rothbard's living room. He rescued the French and German liberals from neglect, and measured
+  statesmen such as Churchill by the wars and powers they left behind.
+works:
+  - { title: 'Classical Liberalism and the Austrian School', date: { year: 2012 } }
+  - { title: 'Great Wars and Great Leaders', date: { year: 2010 } }
+relations:
+  - type: studied_under
+    target: mises
+    confidence: documented
+    note: 'Joined his New York seminar as a teenager, and translated Liberalism into English.'
+    sources:
+      - 'Wikipedia, Ralph Raico'
+  - type: studied_under
+    target: hayek
+    confidence: documented
+    note: 'Wrote his doctorate under him at Chicago.'
+    sources:
+      - 'Wikipedia, Ralph Raico'
+  - type: collaborated
+    target: rothbard
+    confidence: documented
+    note: 'A founding member of the Circle Bastiat, which met at his flat.'
+    sources:
+      - 'Wikipedia, Ralph Raico'
+  - type: influenced_by
+    target: benjamin-constant
+    confidence: documented
+    note: "Devoted his dissertation to religion in his, Tocqueville's and Acton's liberalism."
+    sources:
+      - 'Wikipedia, Ralph Raico'
+  - type: critiqued
+    target: winston-churchill
+    confidence: documented
+    note: 'Judged him a man of the state who left Britain poorer and less free.'
+    sources:
+      - 'Raico, "Rethinking Churchill" (1997)'

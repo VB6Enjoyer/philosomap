@@ -1,0 +1,41 @@
+id: francis-lieber
+name: 'Francis Lieber'
+kind: philosopher
+tier: 3
+born: { year: 1800 }
+died: { year: 1872 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q77906
+summary: >-
+  A Prussian refugee who wrote the first American books of systematic political science, and the
+  code of conduct Lincoln gave the Union army, from which the modern laws of war descend. He
+  taught in South Carolina while disliking slavery, and owned slaves there.
+works:
+  - { title: 'On Civil Liberty and Self-Government', date: { year: 1853 } }
+  - { title: 'Lieber Code (General Orders No. 100)', date: { year: 1863 } }
+image:
+  file: francis-lieber.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francis_Lieber_-_Brady-Handy.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady
+relations:
+  - type: collaborated
+    target: tocqueville
+    confidence: documented
+    note: 'Told him about American customs during his visit, and translated his report on prisons.'
+    sources:
+      - 'Wikipedia, Francis Lieber'
+  - type: collaborated
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Wrote for him the first modern code of the laws of war.'
+    sources:
+      - 'Wikipedia, Francis Lieber'
+  - type: influenced_by
+    target: grotius
+    confidence: scholarly
+    note: 'Worked in his tradition of limits on war.'
+    sources:
+      - 'Wikipedia, Francis Lieber'

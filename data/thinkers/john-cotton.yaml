@@ -1,0 +1,39 @@
+id: john-cotton
+name: 'John Cotton'
+kind: religious-leader
+tier: 4
+born: { year: 1585 }
+died: { year: 1652 }
+origin:
+  { place: 'Derby', modern_country: 'United Kingdom', coordinates: { lat: 52.92, lon: -1.48 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, politics]
+wikidata: Q706100
+summary: >-
+  The leading preacher of early Boston. His stress on free grace inspired Anne Hutchinson, whom he
+  first defended and then let fall. He argued that the magistrate may punish those who persist in
+  error against their own conscience.
+works:
+  - {
+      title: 'The Bloudy Tenent, Washed and Made White in the Bloud of the Lambe',
+      date: { year: 1647 },
+    }
+image:
+  file: john-cotton.jpg
+  source: https://commons.wikimedia.org/wiki/File:John.Cotton.cropped.jpg
+  license: public-domain
+  credit: Painted by John Smibert (1688-1751) c. 1735; engraved by Smith
+relations:
+  - type: influenced_by
+    target: john-calvin
+    confidence: documented
+    note: 'Loved, he said, to sweeten his mouth with a piece of Calvin before going to sleep.'
+    sources:
+      - 'Cotton Mather, Magnalia Christi Americana III (1702)'
+  - type: debated
+    target: roger-williams
+    confidence: documented
+    note: 'Exchanged books for a decade on whether the state may punish wrong belief.'
+    sources:
+      - 'Wikipedia, John Cotton (minister)'

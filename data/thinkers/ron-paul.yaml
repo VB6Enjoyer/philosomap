@@ -1,0 +1,49 @@
+id: ron-paul
+name: 'Ron Paul'
+kind: statesman
+tier: 3
+born: { year: 1935 }
+origin:
+  { place: 'Pittsburgh', modern_country: 'United States', coordinates: { lat: 40.44, lon: -80.0 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [politics, economics]
+wikidata: Q15257
+summary: >-
+  The Texas doctor and congressman who voted no on almost everything, and brought Austrian
+  economics to a generation of students by running for president. Newsletters that went out under
+  his name around 1990 carried racist and anti-gay passages; he has said that he did not write
+  them, and disowned them.
+works:
+  - { title: 'The Revolution: A Manifesto', date: { year: 2008 } }
+  - { title: 'End the Fed', date: { year: 2009 } }
+image:
+  file: ron-paul.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ron_Paul,_official_Congressional_photo_portrait,_2007.jpg
+  license: public-domain
+  credit: United States Congress
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Closed his surgery for a day in 1971 to hear him lecture in Houston.'
+    sources:
+      - 'Ron Paul, Mises and Austrian Economics: A Personal View (1984)'
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: 'Learned from him in person, and relied on him while making the case for gold.'
+    sources:
+      - 'Ron Paul, End the Fed (2009)'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'The Road to Serfdom started him reading economics.'
+    sources:
+      - 'Ron Paul, Mises and Austrian Economics: A Personal View (1984)'
+  - type: collaborated
+    target: lew-rockwell
+    confidence: documented
+    note: 'His chief of staff in Congress from 1978 to 1982.'
+    sources:
+      - 'Wikipedia, Ron Paul'

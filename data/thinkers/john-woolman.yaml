@@ -1,0 +1,30 @@
+id: john-woolman
+name: 'John Woolman'
+kind: religious-leader
+tier: 3
+born: { year: 1720 }
+died: { year: 1772 }
+origin:
+  { place: 'New Jersey', modern_country: 'United States', coordinates: { lat: 40.0, lon: -74.5 } }
+eras: [early-modern]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q509027
+summary: >-
+  A Quaker tailor who walked the colonies asking slaveholders, one by one, to free the people they
+  held. He wore undyed clothes and paid enslaved people for their service when he was a guest. His
+  Journal has never gone out of print.
+works:
+  - { title: 'Some Considerations on the Keeping of Negroes', date: { year: 1754 } }
+  - { title: 'Journal', date: { year: 1774 } }
+image:
+  file: john-woolman.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Woolman.jpg
+  license: public-domain
+  credit: Probably Robert Smith III
+relations:
+  - type: collaborated
+    target: anthony-benezet
+    confidence: documented
+    note: 'Worked together to turn the Quakers against slaveholding.'
+    sources:
+      - 'Wikipedia, Anthony Benezet'

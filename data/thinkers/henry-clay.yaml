@@ -1,0 +1,52 @@
+id: henry-clay
+name: 'Henry Clay'
+kind: statesman
+tier: 4
+born: { year: 1777 }
+died: { year: 1852 }
+origin:
+  {
+    place: 'Hanover County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.76, lon: -77.49 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q319630
+summary: >-
+  The "Great Compromiser", who three times patched up the quarrel over slavery and lost three
+  elections for president. His American System of tariffs, a bank and roads was the main
+  alternative to free trade. He called slavery an evil, held some sixty people, and provided only
+  for gradual freedom in his will.
+works:
+  - { title: 'Speech on the American System', date: { year: 1832 } }
+image:
+  file: henry-clay.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Clay.JPG
+  license: public-domain
+  credit: Matthew Harris Jouett; Flickr
+relations:
+  - type: studied_under
+    target: george-wythe
+    confidence: documented
+    note: 'His secretary for four years, copying Greek he could not read, and learning law.'
+    sources:
+      - 'Wikipedia, Henry Clay'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: scholarly
+    note: 'The American System takes up his plan for a bank and protected industry.'
+    sources:
+      - 'Wikipedia, Henry Clay'
+  - type: debated
+    target: john-c-calhoun
+    confidence: documented
+    note: 'Allies for war in 1812, opponents on tariffs, and with Webster the three giants of the Senate.'
+    sources:
+      - 'Wikipedia, Henry Clay'
+  - type: debated
+    target: andrew-jackson
+    confidence: documented
+    note: 'Fought over the bank for a decade.'
+    sources:
+      - 'Wikipedia, Henry Clay'

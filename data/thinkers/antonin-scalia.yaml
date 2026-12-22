@@ -1,0 +1,43 @@
+id: antonin-scalia
+name: 'Antonin Scalia'
+kind: philosopher
+tier: 3
+born: { year: 1936 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'Trenton, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.22, lon: -74.77 },
+  }
+eras: [contemporary]
+fields: [law, philosophy-of-language]
+wikidata: Q11156
+summary: >-
+  The Supreme Court justice who made judges argue about what words meant when they were enacted.
+  Witty and scornful, he defended the text against intentions and evolving standards; critics said
+  that his history often arrived where his politics already stood.
+key_ideas:
+  - title: 'Originalism'
+    text: 'The Constitution means what its words meant to the public that adopted it.'
+works:
+  - { title: 'A Matter of Interpretation', date: { year: 1997 } }
+  - { title: 'Reading Law (with Bryan Garner)', date: { year: 2012 } }
+image:
+  file: antonin-scalia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg
+  license: public-domain
+  credit: Steve Petteway, photographer, Supreme Court of the United States (See)
+relations:
+  - type: debated
+    target: dworkin
+    confidence: documented
+    note: 'Disputed in one book whether keeping faith with the text means keeping its abstract principles or what people then expected of them.'
+    sources:
+      - 'Scalia, A Matter of Interpretation, with commentary by Dworkin and others (1997)'
+  - type: influenced_by
+    target: james-madison
+    confidence: documented
+    note: "Rested his most famous dissent on his and Montesquieu's separation of powers: this wolf comes as a wolf."
+    sources:
+      - 'Morrison v. Olson (1988), dissent'

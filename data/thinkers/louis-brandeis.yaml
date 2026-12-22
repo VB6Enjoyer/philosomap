@@ -1,0 +1,43 @@
+id: louis-brandeis
+name: 'Louis Brandeis'
+kind: philosopher
+tier: 3
+born: { year: 1856 }
+died: { year: 1941 }
+origin:
+  { place: 'Louisville', modern_country: 'United States', coordinates: { lat: 38.26, lon: -85.75 } }
+eras: [nineteenth-century, contemporary]
+fields: [law, politics, economics]
+wikidata: Q520840
+summary: >-
+  The "people's lawyer", who invented the brief built on facts about working lives, fought bigness
+  in business and government alike, and defined privacy as the right to be let alone. He was the
+  first Jewish justice of the Supreme Court and a leader of American Zionism.
+works:
+  - { title: 'The Right to Privacy (with Samuel Warren)', date: { year: 1890 } }
+  - { title: "Other People's Money and How the Bankers Use It", date: { year: 1914 } }
+  - { title: 'Whitney v. California (concurrence)', date: { year: 1927 } }
+image:
+  file: louis-brandeis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Brandeisl_(1).jpg
+  license: public-domain
+  credit: Harris & Ewing
+relations:
+  - type: collaborated
+    target: oliver-wendell-holmes-jr
+    confidence: documented
+    note: 'Dissented together so often that newspapers printed "Holmes and Brandeis dissenting" as one phrase.'
+    sources:
+      - 'Wikipedia, Louis Brandeis'
+  - type: collaborated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Shaped his programme against monopoly and was put on the Court by him.'
+    sources:
+      - 'Wikipedia, Louis Brandeis'
+  - type: influenced_by
+    target: jefferson
+    confidence: scholarly
+    note: 'Shared his faith in small units and quoted him on free speech.'
+    sources:
+      - 'Whitney v. California (1927)'

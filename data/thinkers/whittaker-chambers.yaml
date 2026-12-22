@@ -1,0 +1,46 @@
+id: whittaker-chambers
+name: 'Whittaker Chambers'
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1961 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q1204764
+summary: >-
+  A communist spy who broke with the Party, denounced Alger Hiss, and wrote a memoir that casts
+  the century as a choice between God and man. Soviet records opened later have persuaded most
+  historians that he told the truth about Hiss. He thought he had left the winning side for the
+  losing one.
+works:
+  - { title: 'Witness', date: { year: 1952 } }
+image:
+  file: whittaker-chambers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Whittaker_Chambers.jpg
+  license: public-domain
+  credit: Fred Palumbo
+relations:
+  - type: critiqued
+    target: ayn-rand
+    confidence: documented
+    note: 'Reviewed Atlas Shrugged as a book with a dictatorial tone in which a voice can be heard commanding: to a gas chamber, go!'
+    sources:
+      - 'Wikipedia, Whittaker Chambers'
+  - type: collaborated
+    target: william-f-buckley
+    confidence: documented
+    note: 'Joined his National Review, and wrote him letters that became a book.'
+    sources:
+      - 'Wikipedia, Whittaker Chambers'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: scholarly
+    note: 'Frames the choice between faith and communism much as Dostoevsky does.'
+    sources:
+      - 'Chambers, Witness (1952)'

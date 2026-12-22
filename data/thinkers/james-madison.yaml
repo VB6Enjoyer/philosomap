@@ -1,0 +1,70 @@
+id: james-madison
+name: 'James Madison'
+kind: statesman
+tier: 1
+born: { year: 1751 }
+died: { year: 1836 }
+origin:
+  {
+    place: 'Port Conway, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.18, lon: -77.19 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics, law, philosophy-of-religion]
+wikidata: Q11813
+summary: >-
+  The chief architect of the Constitution and the Bill of Rights, and the fourth president. He
+  argued against the wisdom of ages that a large republic is safer than a small one, because its
+  many factions check each other. He called slavery the most oppressive dominion ever exercised by
+  man over man, and freed none of the people he held.
+key_ideas:
+  - title: 'Extend the sphere'
+    text: 'In a large republic so many interests compete that no single faction can easily oppress the rest.'
+  - title: 'If men were angels'
+    text: 'No government would be needed. So it must be able to control the governed, and be obliged to control itself.'
+works:
+  - { title: 'Memorial and Remonstrance against Religious Assessments', date: { year: 1785 } }
+  - { title: 'The Federalist', date: { year: 1788 } }
+image:
+  file: james-madison.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Madison.jpg
+  license: public-domain
+  credit: John Vanderlyn
+relations:
+  - type: studied_under
+    target: john-witherspoon
+    confidence: documented
+    note: 'Stayed on at Princeton to read Hebrew and political philosophy with him.'
+    sources:
+      - 'Wikipedia, James Madison'
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: "His argument that a large republic tames faction follows Hume's Idea of a Perfect Commonwealth."
+    sources:
+      - 'Douglass Adair, "That Politics May Be Reduced to a Science" (Huntington Library Quarterly 20, 1957)'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Called him the oracle on the separation of powers, and argued that he never meant the powers to be wholly apart.'
+    sources:
+      - 'Madison, The Federalist no. 47 (1788)'
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Wrote The Federalist with him and Jay, then led the opposition to his bank.'
+    sources:
+      - 'Wikipedia, James Madison'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: "His closest political ally for fifty years; carried Jefferson's statute for religious freedom through Virginia's assembly."
+    sources:
+      - 'Wikipedia, James Madison'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Judged his plan for perpetual peace a dream, since it would keep bad rulers safe from their own people as well.'
+    sources:
+      - 'Madison, "Universal Peace" (National Gazette, 31 January 1792)'

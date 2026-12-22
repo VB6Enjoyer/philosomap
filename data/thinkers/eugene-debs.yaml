@@ -1,0 +1,42 @@
+id: eugene-debs
+name: 'Eugene V. Debs'
+kind: statesman
+tier: 3
+born: { year: 1855 }
+died: { year: 1926 }
+origin:
+  {
+    place: 'Terre Haute, Indiana',
+    modern_country: 'United States',
+    coordinates: { lat: 39.47, lon: -87.39 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [politics]
+wikidata: Q334993
+nobel:
+  nominated: [peace]
+summary: >-
+  A railway union leader who read socialism in jail and ran for president five times, the last
+  from a prison cell, where nearly a million people voted for him. He was serving ten years for a
+  speech against the First World War.
+works:
+  - { title: 'The Canton Speech', date: { year: 1918 } }
+  - { title: 'Statement to the Court', date: { year: 1918 } }
+image:
+  file: eugene-debs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugene_V_Debs_1912.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Was given Capital in jail in 1895 by Victor Berger; he said it set the wires humming in his system.'
+    sources:
+      - 'Debs, "How I Became a Socialist" (The Comrade, April 1902)'
+  - type: collaborated
+    target: william-jennings-bryan
+    confidence: documented
+    note: 'Campaigned for him in 1896, and turned to socialism after he lost.'
+    sources:
+      - 'Wikipedia, Eugene V. Debs'

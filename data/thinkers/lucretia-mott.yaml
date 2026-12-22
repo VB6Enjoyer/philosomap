@@ -1,0 +1,41 @@
+id: lucretia-mott
+name: 'Lucretia Mott'
+kind: religious-leader
+tier: 3
+born: { year: 1793 }
+died: { year: 1880 }
+origin:
+  { place: 'Nantucket', modern_country: 'United States', coordinates: { lat: 41.28, lon: -70.09 } }
+eras: [nineteenth-century]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q267107
+summary: >-
+  A Quaker preacher who refused cotton and sugar made by slaves and sheltered fugitives. Shut out
+  of the floor of a world antislavery meeting because she was a woman, she helped to call the
+  first women's rights convention eight years later.
+works:
+  - { title: 'Discourse on Woman', date: { year: 1849 } }
+image:
+  file: lucretia-mott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucretia_Mott,_signed_photo,_by_F._Gutekunst_-_Original_(cropped).tif
+  license: public-domain
+  credit: Frederick Gutekunst
+relations:
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: documented
+    note: 'Kept the Vindication on the table in the middle of her house for forty years and lent it to everyone.'
+    sources:
+      - "Carol Faulkner, Lucretia Mott's Heresy (2011)"
+  - type: collaborated
+    target: elizabeth-cady-stanton
+    confidence: documented
+    note: 'Met in London in 1840 and planned the Seneca Falls convention together.'
+    sources:
+      - 'Wikipedia, Lucretia Mott'
+  - type: influenced_by
+    target: william-ellery-channing
+    confidence: scholarly
+    note: 'Drew on his liberal religion within the Quaker tradition.'
+    sources:
+      - 'Wikipedia, Lucretia Mott'

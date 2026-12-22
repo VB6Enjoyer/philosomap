@@ -1,0 +1,44 @@
+id: john-witherspoon
+name: 'John Witherspoon'
+kind: religious-leader
+tier: 3
+born: { year: 1723 }
+died: { year: 1794 }
+origin:
+  { place: 'Gifford', modern_country: 'United Kingdom', coordinates: { lat: 55.9, lon: -2.75 } }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q1246390
+summary: >-
+  A Scottish minister who came to run the college at Princeton and taught a president, a vice
+  president and dozens of congressmen and judges. The only active clergyman to sign the
+  Declaration of Independence. He held people in slavery while teaching that it was wrong in
+  principle.
+works:
+  - { title: 'Ecclesiastical Characteristics', date: { year: 1753 } }
+  - { title: 'Lectures on Moral Philosophy', date: { year: 1800 } }
+image:
+  file: john-witherspoon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peale,_Charles_Willson,_John_Witherspoon_(1723-1794),_President_(1768-94).jpg
+  license: public-domain
+  credit: after Charles Willson Peale, American, 1741–1827 Unidentified American artist; Princeton University Art Museum
+relations:
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: 'Brought Scottish common sense philosophy to Princeton.'
+    sources:
+      - 'Wikipedia, John Witherspoon'
+  - type: critiqued
+    target: hutcheson
+    confidence: documented
+    note: 'Satirised him in the Scottish church, then built much of his own moral philosophy course on him.'
+    sources:
+      - 'Wikipedia, John Witherspoon'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Warned his students against him in the Lectures as an infidel who had tried to unsettle all certainty.'
+    sources:
+      - 'Witherspoon, Lectures on Moral Philosophy (1800)'

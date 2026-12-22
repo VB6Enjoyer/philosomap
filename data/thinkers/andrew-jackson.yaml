@@ -1,0 +1,36 @@
+id: andrew-jackson
+name: 'Andrew Jackson'
+kind: statesman
+tier: 3
+born: { year: 1767 }
+died: { year: 1845 }
+origin:
+  { place: 'Waxhaws', modern_country: 'United States', coordinates: { lat: 34.93, lon: -80.75 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q11817
+summary: >-
+  The general who as president spoke for the common white man against banks and privilege, and
+  widened democracy for that man only. He forced the southeastern Native nations from their land,
+  a removal in which thousands died. He owned many slaves and had mail against slavery suppressed.
+works:
+  - { title: 'Bank Veto Message', date: { year: 1832 } }
+  - { title: 'Proclamation to the People of South Carolina', date: { year: 1832 } }
+image:
+  file: andrew-jackson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrew_jackson_head.jpg
+  license: public-domain
+  credit: Ralph Eleaser Whiteside Earl
+relations:
+  - type: debated
+    target: john-c-calhoun
+    confidence: documented
+    note: 'President and vice president who broke over whether a state may cancel a federal law; Jackson threatened force.'
+    sources:
+      - 'Wikipedia, Andrew Jackson'
+  - type: critiqued
+    target: john-marshall
+    confidence: documented
+    note: 'Resisted his rulings on the bank and did nothing to enforce his ruling for the Cherokee.'
+    sources:
+      - 'Wikipedia, Andrew Jackson'

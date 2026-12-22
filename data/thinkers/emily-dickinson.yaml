@@ -1,0 +1,33 @@
+id: emily-dickinson
+name: 'Emily Dickinson'
+kind: writer
+tier: 2
+born: { year: 1830 }
+died: { year: 1886 }
+origin:
+  {
+    place: 'Amherst, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.37, lon: -72.52 },
+  }
+eras: [nineteenth-century]
+fields: [literature, metaphysics]
+wikidata: Q4441
+summary: >-
+  The poet who seldom left her father's house and wrote nearly 1,800 poems about death, doubt,
+  bees and the mind. About ten were printed in her lifetime, tidied up by editors. She declined to
+  join the church in the revival that swept her town.
+works:
+  - { title: 'Poems', date: { year: 1890 } }
+image:
+  file: emily-dickinson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emily_Dickinson_daguerreotype_(Restored,_cropped,_blown_up,_sepia).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: "Was given his poems at nineteen by a law student in her father's office, and kept them by her."
+    sources:
+      - 'Wikipedia, Emily Dickinson'

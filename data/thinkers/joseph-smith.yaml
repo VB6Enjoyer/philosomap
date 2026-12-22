@@ -1,0 +1,41 @@
+id: joseph-smith
+name: 'Joseph Smith'
+kind: religious-leader
+tier: 2
+born: { year: 1805 }
+died: { year: 1844 }
+origin:
+  {
+    place: 'Sharon, Vermont',
+    modern_country: 'United States',
+    coordinates: { lat: 43.77, lon: -72.44 },
+  }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion]
+wikidata: Q47102
+summary: >-
+  The founder of the Latter Day Saints. A farmer's son in New York, he published the Book of
+  Mormon as a translation of golden plates shown to him by an angel; historians outside the church
+  treat it as a work of his own time. He built cities, took some thirty wives or more, and was
+  killed by a mob in jail.
+works:
+  - { title: 'The Book of Mormon', date: { year: 1830 } }
+  - { title: 'Doctrine and Covenants', date: { year: 1835 } }
+image:
+  file: joseph-smith.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._(1843_photograph).jpg
+  license: public-domain
+  credit: Lucian Rose Foster
+relations:
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Said that he had seen the Father and the Son, and claimed to restore the church that Jesus founded.'
+    sources:
+      - 'Wikipedia, Joseph Smith'
+  - type: influenced_by
+    target: swedenborg
+    confidence: contested
+    note: 'Both describe three heavens and marriage that outlasts death; whether Smith took it from him is disputed.'
+    sources:
+      - 'D. Michael Quinn, Early Mormonism and the Magic World View (1998)'

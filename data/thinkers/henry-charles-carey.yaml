@@ -1,0 +1,53 @@
+id: henry-charles-carey
+name: 'Henry Charles Carey'
+kind: economist
+tier: 3
+born: { year: 1793 }
+died: { year: 1879 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [nineteenth-century]
+fields: [economics]
+wikidata: Q957065
+summary: >-
+  A Philadelphia publisher who became the best-known American economist of his time by turning
+  against free trade. He denied that land yields less and less or that classes must be at war, and
+  saw protection as the path to harmony. He advised Lincoln.
+works:
+  - { title: 'Principles of Political Economy', date: { year: 1837 } }
+  - { title: 'The Harmony of Interests', date: { year: 1851 } }
+  - { title: 'Principles of Social Science', date: { year: 1858 } }
+image:
+  file: henry-charles-carey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henrycharlescarey.jpg
+  license: public-domain
+  credit: Frederick Gutekunst
+relations:
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Turned his theory of rent around: settlers start on poor, light soils and move to rich ones.'
+    sources:
+      - 'Wikipedia, Henry Charles Carey'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Denied that population must outrun food.'
+    sources:
+      - 'Wikipedia, Henry Charles Carey'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: scholarly
+    note: 'Gave his programme of protected industry a theory.'
+    sources:
+      - 'Wikipedia, Henry Charles Carey'
+  - type: collaborated
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Advised him and his Treasury secretary on tariffs and money.'
+    sources:
+      - 'Wikipedia, Henry Charles Carey'

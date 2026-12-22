@@ -1,0 +1,41 @@
+id: catharine-macaulay
+name: 'Catharine Macaulay'
+kind: writer
+tier: 3
+born: { year: 1731 }
+died: { year: 1791 }
+origin: { place: 'Wye', modern_country: 'United Kingdom', coordinates: { lat: 51.18, lon: 0.94 } }
+eras: [early-modern]
+fields: [history, politics, ethics]
+wikidata: Q538767
+summary: >-
+  The first Englishwoman known as a historian. Her eight volumes on the Stuarts told the story
+  from the republican side, as an answer to Hume. She argued that girls and boys should have the
+  same education, and was welcomed by Washington at Mount Vernon.
+works:
+  - { title: 'The History of England from the Accession of James I', date: { year: 1763 } }
+  - { title: 'Letters on Education', date: { year: 1790 } }
+image:
+  file: catharine-macaulay.jpg
+  source: https://commons.wikimedia.org/wiki/File:Catharine_Macaulay_(n%C3%A9e_Sawbridge)_by_Robert_Edge_Pine.jpg
+  license: public-domain
+  credit: Robert Edge Pine
+relations:
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Her History was welcomed as the Whig answer to his Tory one.'
+    sources:
+      - 'Wikipedia, Catharine Macaulay'
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: 'Attacked his Thoughts on the Cause of the Present Discontents, and later his Reflections.'
+    sources:
+      - 'Wikipedia, Catharine Macaulay'
+  - type: collaborated
+    target: mercy-otis-warren
+    confidence: documented
+    note: 'Corresponded for years about republican government in both countries.'
+    sources:
+      - 'Wikipedia, Mercy Otis Warren'

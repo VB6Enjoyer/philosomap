@@ -1,0 +1,55 @@
+id: margaret-fuller
+name: 'Margaret Fuller'
+kind: writer
+tier: 2
+born: { year: 1810 }
+died: { year: 1850 }
+origin:
+  {
+    place: 'Cambridge, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.36, lon: -71.11 },
+  }
+eras: [nineteenth-century]
+schools: [transcendentalist]
+fields: [literature, politics, ethics]
+wikidata: Q257953
+summary: >-
+  Editor of The Dial and the first American woman to be a foreign correspondent. Woman in the
+  Nineteenth Century grew out of the conversations she led in Boston: let them be sea-captains, if
+  you will. She joined the Roman revolution of 1849 and drowned on her way home with her husband
+  and child.
+works:
+  - { title: 'Woman in the Nineteenth Century', date: { year: 1845 } }
+  - { title: 'Papers on Literature and Art', date: { year: 1846 } }
+image:
+  file: margaret-fuller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Margaret_Fuller_by_Chappel.jpg
+  license: public-domain
+  credit: Chappel
+relations:
+  - type: collaborated
+    target: emerson
+    confidence: documented
+    note: 'Friends who founded and edited The Dial together and argued about how close friends can be.'
+    sources:
+      - 'Wikipedia, Margaret Fuller'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Translated his conversations with Eckermann and planned to write his life.'
+    sources:
+      - 'Wikipedia, Margaret Fuller'
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: scholarly
+    note: 'Discusses her life in Woman in the Nineteenth Century, and is usually read as taking up her cause; how well she knew her books is unclear.'
+    sources:
+      - 'Fuller, Woman in the Nineteenth Century (1845)'
+      - 'George Eliot, "Margaret Fuller and Mary Wollstonecraft" (The Leader, 1855)'
+  - type: collaborated
+    target: bronson-alcott
+    confidence: documented
+    note: 'Taught at his Temple School and took down his conversations with the children.'
+    sources:
+      - 'Wikipedia, Margaret Fuller'

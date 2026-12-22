@@ -1,0 +1,65 @@
+id: kojeve
+name: 'Alexandre Kojève'
+kind: philosopher
+tier: 2
+born: { year: 1902 }
+died: { year: 1968 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [metaphysics, politics]
+wikidata: Q354504
+summary: >-
+  A Russian exile whose Paris lectures on Hegel in the 1930s formed a generation of French
+  thinkers. He taught that history is the struggle for recognition, and that it had in principle
+  ended with a universal state of equal citizens. He spent his later career helping to build the
+  European Common Market.
+works:
+  - { title: 'Introduction to the Reading of Hegel', date: { year: 1947 } }
+image:
+  file: kojeve.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexandre_Koj%C3%A8ve.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Rebuilt the Phenomenology around the struggle of master and slave.'
+    sources:
+      - 'Wikipedia, Alexandre Kojève'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Read Hegel through his account of death and time.'
+    sources:
+      - 'Wikipedia, Alexandre Kojève'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Put labour at the centre of his Hegel.'
+    sources:
+      - 'Kojève, Introduction to the Reading of Hegel (1947)'
+  - type: studied_under
+    target: karl-jaspers
+    confidence: documented
+    note: 'Wrote his thesis under him at Heidelberg.'
+    sources:
+      - 'Wikipedia, Alexandre Kojève'
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'The subject of that thesis.'
+    sources:
+      - 'Wikipedia, Alexandre Kojève'
+  - type: debated
+    target: leo-strauss
+    confidence: documented
+    note: 'Argued with him about tyranny and wisdom, in print and in thirty years of letters.'
+    sources:
+      - 'Strauss, On Tyranny, with the Strauss–Kojève correspondence (rev. ed. 1991)'
+  - type: debated
+    target: carl-schmitt
+    confidence: documented
+    note: 'Corresponded with him in the 1950s about whether politics as enmity was over.'
+    sources:
+      - 'Wikipedia, Alexandre Kojève'

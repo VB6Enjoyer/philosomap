@@ -1,0 +1,40 @@
+id: calvin-coolidge
+name: 'Calvin Coolidge'
+kind: statesman
+tier: 4
+born: { year: 1872 }
+died: { year: 1933 }
+origin:
+  {
+    place: 'Plymouth Notch, Vermont',
+    modern_country: 'United States',
+    coordinates: { lat: 43.53, lon: -72.74 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q36023
+summary: >-
+  The president of few words who cut taxes, debt and spending, and believed government should
+  mostly leave people alone. He translated Dante on his honeymoon. He signed the act making Native
+  Americans citizens, and another that shut out Asians and most southern and eastern Europeans.
+works:
+  - { title: 'Have Faith in Massachusetts', date: { year: 1919 } }
+  - { title: 'The Inspiration of the Declaration', date: { year: 1926 } }
+image:
+  file: calvin-coolidge.jpg
+  source: https://commons.wikimedia.org/wiki/File:President_Calvin_Coolidge,_1924_portrait_photograph_(3x4_cropped).jpeg
+  license: public-domain
+  credit: Harris & Ewing
+relations:
+  - type: influenced_by
+    target: john-wise
+    confidence: documented
+    note: 'Traced the ideas of the Declaration of Independence to him rather than to French theory.'
+    sources:
+      - 'Coolidge, The Inspiration of the Declaration (5 July 1926)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Translated the Inferno for pleasure soon after he was married.'
+    sources:
+      - 'Coolidge, The Autobiography of Calvin Coolidge (1929)'

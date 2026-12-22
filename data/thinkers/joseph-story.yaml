@@ -1,0 +1,41 @@
+id: joseph-story
+name: 'Joseph Story'
+kind: statesman
+tier: 4
+born: { year: 1779 }
+died: { year: 1845 }
+origin:
+  { place: 'Marblehead', modern_country: 'United States', coordinates: { lat: 42.5, lon: -70.86 } }
+eras: [nineteenth-century]
+fields: [law]
+wikidata: Q1368374
+summary: >-
+  The youngest justice ever appointed to the Supreme Court, a founder of Harvard Law School, and
+  author of the commentaries from which Americans learned their Constitution. He freed the Amistad
+  captives, but also upheld the federal fugitive slave law.
+works:
+  - { title: 'Commentaries on the Constitution of the United States', date: { year: 1833 } }
+image:
+  file: joseph-story.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daguerreotype_of_Joseph_Story,_1844_(edit).jpg
+  license: public-domain
+  credit: Studio of Mathew Brady
+relations:
+  - type: collaborated
+    target: john-marshall
+    confidence: documented
+    note: 'His closest colleague for a quarter of a century, and the scholar behind many of his rulings.'
+    sources:
+      - 'Wikipedia, Joseph Story'
+  - type: influenced_by
+    target: william-blackstone
+    confidence: scholarly
+    note: 'Did for American law what Blackstone had done for English.'
+    sources:
+      - 'R. Kent Newmyer, Supreme Court Justice Joseph Story: Statesman of the Old Republic (1985)'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Used the Commentaries to refute his claim that the states may judge the Constitution, and his denial that Christianity is part of the common law.'
+    sources:
+      - 'Story, Commentaries on the Constitution of the United States (1833)'

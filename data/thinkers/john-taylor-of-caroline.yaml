@@ -1,0 +1,55 @@
+id: john-taylor-of-caroline
+name: 'John Taylor of Caroline'
+kind: philosopher
+tier: 4
+born: { year: 1753 }
+died: { year: 1824 }
+origin:
+  {
+    place: 'Caroline County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.03, lon: -77.35 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics, economics]
+wikidata: Q6205057
+summary: >-
+  A Virginia planter who worked out the fullest theory of limited, local government in the early
+  republic, against banks, tariffs and paper money, which he saw as a new aristocracy living off
+  others' labour. He was silent about whose labour kept him: he defended slavery.
+works:
+  - {
+      title: 'An Inquiry into the Principles and Policy of the Government of the United States',
+      date: { year: 1814 },
+    }
+  - { title: 'Construction Construed, and Constitutions Vindicated', date: { year: 1820 } }
+image:
+  file: john-taylor-of-caroline.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Taylor_of_Caroline.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: john-adams
+    confidence: documented
+    note: 'The Inquiry is a long reply to his Defence: balancing orders is no safeguard when government itself makes an aristocracy.'
+    sources:
+      - 'Wikipedia, John Taylor of Caroline'
+  - type: critiqued
+    target: alexander-hamilton
+    confidence: documented
+    note: 'His first pamphlets attack the bank and the funding of the debt.'
+    sources:
+      - 'Wikipedia, John Taylor of Caroline'
+  - type: critiqued
+    target: john-marshall
+    confidence: documented
+    note: 'Construction Construed answers his ruling in McCulloch v. Maryland.'
+    sources:
+      - 'Taylor, Construction Construed, and Constitutions Vindicated (1820)'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Political allies; Taylor brought the Virginia Resolutions of 1798 into the assembly.'
+    sources:
+      - 'Wikipedia, John Taylor of Caroline'

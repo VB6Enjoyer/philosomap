@@ -1,0 +1,28 @@
+id: david-walker
+name: 'David Walker'
+kind: writer
+tier: 3
+born: { year: 1785 }
+died: { year: 1830 }
+origin:
+  {
+    place: 'Wilmington, North Carolina',
+    modern_country: 'United States',
+    coordinates: { lat: 34.22, lon: -77.91 },
+  }
+eras: [nineteenth-century]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q1177046
+summary: >-
+  A free Black clothes dealer in Boston whose Appeal, sewn into sailors' coats, told the enslaved
+  that God was on their side and that they might fight. Southern states put a price on his head.
+  He was found dead within a year of its publication, probably of tuberculosis.
+works:
+  - { title: 'Appeal to the Coloured Citizens of the World', date: { year: 1829 } }
+relations:
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Called on Black readers to answer his claims about their minds, since silence would confirm them.'
+    sources:
+      - 'Wikipedia, David Walker (abolitionist)'

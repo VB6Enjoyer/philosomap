@@ -1,0 +1,42 @@
+id: vattel
+name: 'Emer de Vattel'
+alt_names: ['Emerich de Vattel']
+kind: philosopher
+tier: 3
+born: { year: 1714 }
+died: { year: 1767 }
+origin: { place: 'Couvet', modern_country: 'Switzerland', coordinates: { lat: 46.92, lon: 6.63 } }
+eras: [early-modern]
+schools: [modern-natural-law]
+fields: [law, politics]
+wikidata: Q122386
+summary: >-
+  A Swiss jurist whose Law of Nations treated states as free and equal moral persons, bound by
+  natural law among themselves. It was the handbook of American diplomacy: Franklin wrote that
+  Congress had the copy he sent constantly in its hands.
+works:
+  - { title: 'The Law of Nations', date: { year: 1758 } }
+image:
+  file: vattel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emer_de_Vattel_1714-1767.jpg
+  license: public-domain
+  credit: Öl auf Leinwand eines unbekannten Künstlers, um 1760, Bibliothèque publique et universitaire de Neuchâtel
+relations:
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: "Set out to make Wolff's Latin system readable for statesmen, and said so in his preface."
+    sources:
+      - 'Vattel, The Law of Nations (1758), preface'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'His first book was a defence of Leibniz.'
+    sources:
+      - 'Wikipedia, Emer de Vattel'
+  - type: influenced_by
+    target: grotius
+    confidence: scholarly
+    note: 'Worked in the tradition of natural law between nations that Grotius began.'
+    sources:
+      - 'Wikipedia, Emer de Vattel'

@@ -1,0 +1,29 @@
+id: george-fox
+name: 'George Fox'
+kind: religious-leader
+tier: 3
+born: { year: 1624 }
+died: { year: 1691 }
+origin:
+  { place: 'Leicester', modern_country: 'United Kingdom', coordinates: { lat: 52.64, lon: -1.13 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q310439
+summary: >-
+  The founder of the Quakers. He taught that every person can hear Christ inwardly, without
+  priests or churches, and refused to swear oaths, bear arms or take off his hat to his betters.
+  He was imprisoned again and again.
+works:
+  - { title: 'Journal', date: { year: 1694 } }
+image:
+  file: george-fox.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Fox.jpg
+  license: public-domain
+  credit: User Magnus Manske on en.wikipedia
+relations:
+  - type: collaborated
+    target: william-penn
+    confidence: documented
+    note: 'Travelled and preached with Penn, who wrote the preface to his Journal.'
+    sources:
+      - 'Wikipedia, George Fox'

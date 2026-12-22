@@ -1,0 +1,51 @@
+id: james-monroe
+name: 'James Monroe'
+kind: statesman
+tier: 4
+born: { year: 1758 }
+died: { year: 1831 }
+origin:
+  {
+    place: 'Westmoreland County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.24, lon: -76.99 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q11815
+summary: >-
+  The fifth president, whose Doctrine told Europe to found no more colonies in the Americas. He
+  put down Gabriel's planned slave revolt as governor of Virginia, held slaves all his life, and
+  backed sending freed people to Liberia, whose capital bears his name.
+works:
+  - { title: 'The Monroe Doctrine (message to Congress)', date: { year: 1823 } }
+image:
+  file: james-monroe.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Monroe_by_Gilbert_Stuart_c1817.jpg
+  license: public-domain
+  credit: Gilbert Stuart
+relations:
+  - type: studied_under
+    target: jefferson
+    confidence: documented
+    note: 'Read law with him as a young veteran and used his library.'
+    sources:
+      - 'Wikipedia, James Monroe'
+  - type: influenced_by
+    target: epictetus
+    confidence: documented
+    note: "Read him in Jefferson's library and was greatly struck by him."
+    sources:
+      - 'Wikipedia, James Monroe'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Got him out of prison in Paris and took him into his own house to recover.'
+    sources:
+      - 'Wikipedia, James Monroe'
+  - type: collaborated
+    target: john-quincy-adams
+    confidence: documented
+    note: 'His secretary of state, who wrote much of the Doctrine.'
+    sources:
+      - 'Wikipedia, James Monroe'
