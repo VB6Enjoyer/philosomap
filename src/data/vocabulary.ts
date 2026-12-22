@@ -18,6 +18,7 @@ export const THINKER_KINDS = [
   'theologian',
   'religious-leader',
   'statesman',
+  'entrepreneur',
   'artist',
   'musician',
   /** A group known by one name, such as a band, whose work is entered as one. */

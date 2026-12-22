@@ -132,6 +132,22 @@ describe('buildDraft', () => {
     expect(buildDraft({ ...input, entity: hillel }).thinker.kind).toBe('religious-leader');
   });
 
+  it('files a business person who also wrote books as an entrepreneur', () => {
+    const carnegie = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item('Q36180')), statement(item('Q43845'))] },
+    });
+
+    expect(buildDraft({ ...input, entity: carnegie }).thinker.kind).toBe('entrepreneur');
+  });
+
+  it('files an economist who also ran a business as an economist', () => {
+    const cantillon = makeEntity({
+      claims: { [PROPERTY.occupation]: [statement(item('Q131524')), statement(item('Q188094'))] },
+    });
+
+    expect(buildDraft({ ...input, entity: cantillon }).thinker.kind).toBe('economist');
+  });
+
   it('files a painter as an artist', () => {
     const durer = makeEntity({ claims: { [PROPERTY.occupation]: [statement(item('Q1028181'))] } });
 

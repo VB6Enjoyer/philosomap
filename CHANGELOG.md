@@ -133,6 +133,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Public figures: Elon Musk, Rosendo Grobocopatel and Tipito Enojado (`data/thinkers/`).
 - Cult leaders, terrorists and extremists, with what they did stated plainly and their ties to serious thinkers sourced: Ted Kaczynski, Charles Manson, Jim Jones, Shoko Asahara, Lyndon LaRouche, Aleister Crowley, Julius Evola, Savitri Devi, Sergei Nechayev and Renaud Camus; also the more mixed cases of Alexander Bogdanov and Wilhelm Reich (`data/thinkers/`).
 - Thinkers they drew on or argued with: Jacques Ellul, John Zerzan, Ernst Mach, Nikolay Chernyshevsky, René Guénon, Oswald Spengler, Ernest Renan, François Rabelais and Roland Barthes (`data/thinkers/`).
+- An "Entrepreneur" kind for people known first for building businesses. Elon Musk, filed until now as a statesman, moves to it, and `npm run import` recognises it (`src/data/vocabulary.ts`, `scripts/wikidata/draft.ts`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed
