@@ -1,0 +1,50 @@
+id: daniel-kahneman
+name: Daniel Kahneman
+kind: psychologist
+tier: 2
+born: { year: 1934 }
+died: { year: 2024 }
+origin: { place: Tel Aviv, modern_country: Israel, coordinates: { lat: 32.08, lon: 34.78 } }
+eras: [contemporary]
+fields: [psychology, economics]
+wikidata: Q233950
+summary: >-
+  An Israeli American psychologist who, with Amos Tversky, showed that human judgement goes wrong
+  in regular and predictable ways. Their work challenged the economists' picture of the rational chooser and founded
+  behavioural economics, for which he won the 2002 Nobel Prize in economics.
+key_ideas:
+  - title: Heuristics and biases
+    text: We judge odds and amounts by mental shortcuts that usually serve us but lead to systematic errors.
+  - title: Prospect theory
+    text: 'People weigh gains and losses from where they stand, and losses hurt more than equal gains please.'
+  - title: Two systems
+    text: 'One kind of thinking is fast and automatic, the other slow and effortful, and the slow one often just accepts what the fast one says.'
+works:
+  - { title: Judgment under Uncertainty (with Amos Tversky), date: { year: 1974 } }
+  - { title: Prospect Theory (with Amos Tversky), date: { year: 1979 } }
+  - { title: 'Thinking, Fast and Slow', date: { year: 2011 } }
+image:
+  file: daniel-kahneman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: nrkbeta
+relations:
+  - type: collaborated
+    target: amos-tversky
+    confidence: documented
+    note: Worked with Tversky for over a decade on the errors of intuitive judgement and on how people choose under risk.
+    sources:
+      - 'Daniel Kahneman, "Biographical", NobelPrize.org (2002)'
+      - 'Daniel Kahneman and Amos Tversky, "Prospect Theory: An Analysis of Decision under Risk", Econometrica 47, no. 2 (1979): 263–291'
+  - type: influenced_by
+    target: lewin
+    confidence: documented
+    note: "Was deeply influenced as a student by Lewin's maps of the forces acting on a person, and still taught his analysis of how to change behaviour fifty years later."
+    sources:
+      - 'Daniel Kahneman, "Biographical", NobelPrize.org (2002)'
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: "Returned to Bentham's sense of utility as pleasure and pain actually felt, and set out how to measure it."
+    sources:
+      - 'Daniel Kahneman, Peter P. Wakker and Rakesh Sarin, "Back to Bentham? Explorations of Experienced Utility", Quarterly Journal of Economics 112, no. 2 (1997): 375–405'
