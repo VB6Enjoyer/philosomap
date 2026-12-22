@@ -42,6 +42,12 @@ const MAX_OVERLAP_PASSES = 5000;
  * positions cannot leave them a hair short.
  */
 const SEPARATION_SLACK = 1.001;
+/**
+ * How far a node may move before its listed neighbours are looked up again, as a
+ * share of the most room any pair needs. Only speed depends on it: a smaller share
+ * means shorter lists, made more often.
+ */
+const LISTED_REACH_SHARE = 0.25;
 
 type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
 
@@ -116,15 +122,28 @@ function removeOverlaps(
     unitsPerPixel,
   );
 
-  // Every pass compares every pair, about a million of them, so this loop allocates
-  // nothing and looks up what it can: it is nearly all of the time a build takes.
+  // Hardly any of the pairs are close enough to touch, so each pass visits only those
+  // listed as near. Once a node strays too far for the lists to be trusted, the rest of
+  // the pass compares every pair and the next one starts from new lists, so every push
+  // is the one that comparing all pairs would make. This loop runs for over a thousand
+  // passes and is most of the time a build takes, so it allocates nothing.
+  const reach = LISTED_REACH_SHARE * Math.max(0, ...roomByTiers.flat());
+  const everyIndex = nodes.map((_node, index) => index);
+  let neighbours = listNeighbours(nodes, roomByTiers, reach);
+  let listsHold = true;
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
+    if (!listsHold) {
+      neighbours = listNeighbours(nodes, roomByTiers, reach);
+      listsHold = true;
+    }
     let moved = false;
     for (let index = 0; index < nodes.length; index++) {
       const first = nodes[index]!;
       const roomByTier = roomByTiers[first.tier]!;
-      for (let otherIndex = index + 1; otherIndex < nodes.length; otherIndex++) {
-        const second = nodes[otherIndex]!;
+      let near = listsHold ? neighbours.lists[index]! : everyIndex;
+      for (let nearIndex = listsHold ? 0 : index + 1; nearIndex < near.length; nearIndex++) {
+        const secondIndex = near[nearIndex]!;
+        const second = nodes[secondIndex]!;
         const needed = roomByTier[second.tier]!;
         const dx = second.x - first.x;
         if (dx >= needed || -dx >= needed) continue;
@@ -141,11 +160,56 @@ function removeOverlaps(
         second.x += unitX * push;
         second.y += unitY * push;
         moved = true;
+        if (
+          listsHold &&
+          (hasStrayed(first, neighbours.listedAt[index]!, reach) ||
+            hasStrayed(second, neighbours.listedAt[secondIndex]!, reach))
+        ) {
+          listsHold = false;
+          near = everyIndex;
+          nearIndex = secondIndex;
+        }
       }
     }
     if (!moved) break;
   }
   return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+}
+
+interface Neighbours {
+  /** For each node, the later nodes that could come to overlap it, in order. */
+  lists: number[][];
+  /** Where each node was when the lists were made. */
+  listedAt: Position[];
+}
+
+/**
+ * Lists the pairs that could overlap before either node moves further than `reach`
+ * from where it is now: those no further apart than the room they need plus the
+ * distance both could cover towards each other.
+ */
+function listNeighbours(
+  nodes: readonly (Position & { tier: number })[],
+  roomByTiers: readonly (readonly number[])[],
+  reach: number,
+): Neighbours {
+  const lists = nodes.map((first, index) => {
+    const roomByTier = roomByTiers[first.tier]!;
+    const near: number[] = [];
+    for (let otherIndex = index + 1; otherIndex < nodes.length; otherIndex++) {
+      const second = nodes[otherIndex]!;
+      const limit = roomByTier[second.tier]! + 2 * reach;
+      if (Math.abs(second.x - first.x) < limit && Math.abs(second.y - first.y) < limit) {
+        near.push(otherIndex);
+      }
+    }
+    return near;
+  });
+  return { lists, listedAt: nodes.map(({ x, y }) => ({ x, y })) };
+}
+
+function hasStrayed(node: Position, from: Position, reach: number): boolean {
+  return Math.abs(node.x - from.x) > reach || Math.abs(node.y - from.y) > reach;
 }
 
 /** The distance two nodes must keep, in layout units, looked up as `[one tier][the other]`. */
