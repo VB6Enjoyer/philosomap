@@ -2,6 +2,7 @@ import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapThinker } from '../data/schema.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { kindLabel } from '../format/kind.ts';
+import { formatNobel } from '../format/nobel.ts';
 import { portraitUrl } from '../map/portrait.ts';
 import { eraColor } from '../map/theme.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
@@ -70,6 +71,12 @@ export function ThinkerDetails({
           <>
             <dt>Known as</dt>
             <dd>{kindLabel(thinker.kind)}</dd>
+          </>
+        )}
+        {thinker.nobel && (
+          <>
+            <dt>Nobel Prize</dt>
+            <dd>{formatNobel(thinker.nobel)}</dd>
           </>
         )}
       </dl>

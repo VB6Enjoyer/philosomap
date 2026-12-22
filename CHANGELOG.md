@@ -142,6 +142,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Those who answered them: Franz Boas, Anténor Firmin, Ruth Benedict, Ashley Montagu, Claude Lévi-Strauss, Stephen Jay Gould, Richard Lewontin, Luigi Luca Cavalli-Sforza, Karl Jaspers, Ernst Cassirer, Theodor Mommsen, Victor Klemperer, Magnus Hirschfeld, Raphael Lemkin and Deborah Lipstadt, with new ties for Tocqueville, Arendt, Orwell, Mises, Levinas, Gandhi and others already on the map (`data/thinkers/`).
 - Concepts for scientific racism, eugenics and the myth of a Jewish conspiracy, each saying why it is false and naming who refuted it, and schools for National Socialism and the Conservative Revolution (`data/concepts/`, `data/schools/`).
 - An "Entrepreneur" kind for people known first for building businesses. Elon Musk, filed until now as a statesman, moves to it, and `npm run import` recognises it (`src/data/vocabulary.ts`, `scripts/wikidata/draft.ts`).
+- A Nobel Prize filter shows only winners, or only those nominated who never won (`src/explore/filters.ts`, `src/explore/FilterPanel.tsx`), and links to the map keep it. The drawer and each thinker's page name the prizes and years. 72 thinkers already on the map are marked, with nominations taken from the Nobel archive, which opens after 50 years (`nobel` in `data/thinkers/`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed

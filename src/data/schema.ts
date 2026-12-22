@@ -8,6 +8,7 @@ import {
   CONFIDENCE_LEVELS,
   FIELDS,
   ID_PATTERN,
+  NOBEL_PRIZES,
   RELATION_TYPES,
   SYMMETRIC_RELATION_TYPES,
   THINKER_KINDS,
@@ -35,6 +36,7 @@ export {
   DIRECTED_RELATION_TYPES,
   FIELDS,
   ID_PATTERN,
+  NOBEL_PRIZES,
   RELATION_TYPES,
   SYMMETRIC_RELATION_TYPES,
   THINKER_KINDS,
@@ -69,6 +71,23 @@ export const imageSchema = z.strictObject({
   ),
   credit: nonEmptyText,
 });
+
+/**
+ * Nobel Prizes won, and those a thinker was nominated for but never won. The
+ * nominations come from the Nobel archive, which stays sealed for 50 years.
+ */
+export const nobelRecordSchema = z
+  .strictObject({
+    won: z
+      .array(z.strictObject({ prize: z.enum(NOBEL_PRIZES), year: z.number().int().min(1901) }))
+      .default([]),
+    nominated: z.array(z.enum(NOBEL_PRIZES)).default([]),
+  })
+  .refine(({ won, nominated }) => won.length + nominated.length > 0, 'must name a prize')
+  .refine(
+    ({ won, nominated }) => !won.some(({ prize }) => nominated.includes(prize)),
+    'a prize that was won must not be listed under `nominated` too',
+  );
 
 export const thinkerSchema = z.strictObject({
   id: idSchema,
@@ -107,6 +126,7 @@ export const thinkerSchema = z.strictObject({
   works: z
     .array(z.strictObject({ title: nonEmptyText, date: historicalDateSchema.optional() }))
     .default([]),
+  nobel: nobelRecordSchema.optional(),
   image: imageSchema.optional(),
   relations: z.array(relationSchema).default([]),
 });
@@ -165,6 +185,8 @@ export type Coordinates = z.infer<typeof coordinatesSchema>;
 export type RelationType = (typeof RELATION_TYPES)[number];
 export type Confidence = (typeof CONFIDENCE_LEVELS)[number];
 export type ThinkerKind = (typeof THINKER_KINDS)[number];
+export type NobelPrize = (typeof NOBEL_PRIZES)[number];
+export type NobelRecord = z.infer<typeof nobelRecordSchema>;
 export type Field = (typeof FIELDS)[number];
 export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;

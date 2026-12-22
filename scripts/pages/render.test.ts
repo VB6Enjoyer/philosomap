@@ -152,6 +152,20 @@ describe('renderThinkerPage', () => {
     expect(renderThinkerPage(popeSite, 'gregory')).toContain('Religious leader');
   });
 
+  it('names the Nobel Prize a thinker won', () => {
+    const laureateSite = siteOf(
+      makeDataset({
+        thinkers: [
+          makeThinker('russell', {
+            nobel: { won: [{ prize: 'literature', year: 1950 }], nominated: [] },
+          }),
+        ],
+      }),
+    );
+
+    expect(renderThinkerPage(laureateSite, 'russell')).toContain('Literature (1950)');
+  });
+
   it('fails clearly for an unknown thinker', () => {
     expect(() => renderThinkerPage(site, 'nobody')).toThrow('nobody');
   });

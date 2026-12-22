@@ -19,6 +19,7 @@ const NARROWED: MapViewState = viewWith({
     schools: new Set(['stoicism']),
     fields: new Set(['ethics']),
     kinds: new Set(['philosopher']),
+    nobel: new Set(['winner']),
     relationTypes: new Set(['critiqued']),
     minimumCertainty: 'documented',
   },
@@ -155,7 +156,9 @@ describe('parseView', () => {
   });
 
   it('drops filter values outside the vocabulary', () => {
-    const view = parseView('field=ethics,alchemy&kind=wizard&relation=critiqued,hated&era=<b>');
+    const view = parseView(
+      'field=ethics,alchemy&kind=wizard&nobel=loser&relation=critiqued,hated&era=<b>',
+    );
 
     expect(view?.filters).toEqual({
       ...NO_FILTERS,

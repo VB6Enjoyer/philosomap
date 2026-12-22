@@ -89,6 +89,23 @@ Years are integers; **negative means BCE** and there is no year zero, so 384 BCE
 `circa: true` when the year is approximate. For thinkers whose birth and death are unknown, use
 `floruit` (the peak of their activity) instead.
 
+## Nobel Prizes
+
+`nobel` records the prizes a thinker won and those they were nominated for but never won. It feeds
+the Nobel Prize filter:
+
+```yaml
+nobel:
+  won:
+    - { prize: literature, year: 1950 }
+  nominated: [peace]
+```
+
+The prizes are `physics`, `chemistry`, `medicine`, `literature`, `peace` and `economics`. Take
+nominations only from the [Nobel archive](https://www.nobelprize.org/nomination/archive/), which
+opens after 50 years; press reports of later ones are rumours. Do not list a prize under `nominated`
+when the thinker won it.
+
 ## Relations
 
 Record each relation in the file of the **acting** thinker: the student, the one influenced, the

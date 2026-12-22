@@ -33,6 +33,20 @@ describe('thinkerSchema', () => {
     expect(parseThinker({ born: { year: -490, circa: true } }).success).toBe(true);
   });
 
+  it('accepts prizes won beside nominations for others', () => {
+    const nobel = { won: [{ prize: 'literature', year: 1950 }], nominated: ['peace'] };
+    expect(parseThinker({ nobel }).success).toBe(true);
+  });
+
+  it('rejects a Nobel record that names no prize', () => {
+    expect(parseThinker({ nobel: {} }).success).toBe(false);
+  });
+
+  it('rejects a nomination for a prize that was won', () => {
+    const nobel = { won: [{ prize: 'literature', year: 1950 }], nominated: ['literature'] };
+    expect(parseThinker({ nobel }).success).toBe(false);
+  });
+
   it('rejects year zero', () => {
     expect(parseThinker({ born: { year: 0 } }).success).toBe(false);
   });
