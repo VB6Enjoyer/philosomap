@@ -1,0 +1,42 @@
+id: julio-cortazar
+name: 'Julio Cortázar'
+kind: writer
+tier: 3
+born: { year: 1914 }
+died: { year: 1984 }
+origin: { place: 'Ixelles', modern_country: 'Belgium', coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [contemporary]
+fields: [literature, aesthetics, politics]
+wikidata: Q174210
+summary: >-
+  The Argentine giant in Paris who let the uncanny slip into ordinary flats and traffic jams.
+  Hopscotch can be read in two orders and mocks readers who want to be led by the hand. He gave
+  his late years to the revolutions in Cuba and Nicaragua.
+works:
+  - { title: 'Bestiary', date: { year: 1951 } }
+  - { title: 'Hopscotch', date: { year: 1963 } }
+  - { title: 'Around the Day in Eighty Worlds', date: { year: 1967 } }
+image:
+  file: julio-cortazar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cort%C3%A1zar.jpg
+  license: public-domain
+  credit: Sara Facio
+relations:
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Translated all his prose into Spanish, and learned the tight short story from him.'
+    sources:
+      - 'Wikipedia, Julio Cortázar'
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Borges printed his first important story, House Taken Over, in 1946.'
+    sources:
+      - 'Wikipedia, Julio Cortázar'
+  - type: influenced_by
+    target: dt-suzuki
+    confidence: scholarly
+    note: 'The Zen jokes and the search for a centre in Hopscotch draw on his books.'
+    sources:
+      - 'Cortázar, Hopscotch (1963)'

@@ -1,0 +1,45 @@
+id: paul-cezanne
+name: 'Paul Cézanne'
+kind: artist
+tier: 3
+born: { year: 1839 }
+died: { year: 1906 }
+origin:
+  { place: 'Aix-en-Provence', modern_country: 'France', coordinates: { lat: 43.53, lon: 5.45 } }
+eras: [nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q35548
+summary: >-
+  The painter from Aix who wanted to make of Impressionism something solid, and built apples and a
+  mountain out of small planes of colour. Cubism starts from him.
+key_ideas:
+  - title: 'Realisation'
+    text: 'To paint a thing is not to copy it but to find, in colour, an order as firm as the one we feel in it.'
+works:
+  - { title: 'The Card Players', date: { year: 1895 } }
+  - { title: 'Mont Sainte-Victoire', date: { year: 1904 } }
+  - { title: 'The Bathers', date: { year: 1906 } }
+image:
+  file: paul-cezanne.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul-Cezanne.jpg
+  license: public-domain
+  credit: Unknown; Cézanne was born in 1839 and died in 1906
+relations:
+  - type: influenced_by
+    target: nicolas-poussin
+    confidence: documented
+    note: 'Wanted, he said, to do Poussin over again after nature.'
+    sources:
+      - 'Wikipedia, Paul Cézanne'
+  - type: influenced_by
+    target: gustave-courbet
+    confidence: documented
+    note: 'Began with his thick paint and palette knife.'
+    sources:
+      - 'Wikipedia, Paul Cézanne'
+  - type: collaborated
+    target: emile-zola
+    confidence: documented
+    note: "Schoolfriends in Aix. The failed painter of Zola's The Masterpiece was long said to have ended the friendship."
+    sources:
+      - 'Wikipedia, Paul Cézanne'

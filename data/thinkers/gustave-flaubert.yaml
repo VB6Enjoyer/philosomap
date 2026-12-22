@@ -1,0 +1,36 @@
+id: gustave-flaubert
+name: 'Gustave Flaubert'
+kind: writer
+tier: 2
+born: { year: 1821 }
+died: { year: 1880 }
+origin: { place: 'Rouen', modern_country: 'France', coordinates: { lat: 49.44, lon: 1.1 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics]
+wikidata: Q43444
+summary: >-
+  The novelist who spent days on a sentence and thought that the author should be in the book as
+  God is in the world, present everywhere and visible nowhere. Madame Bovary was put on trial for
+  not condemning its heroine.
+works:
+  - { title: 'Madame Bovary', date: { year: 1857 } }
+  - { title: 'Sentimental Education', date: { year: 1869 } }
+  - { title: 'Bouvard and Pécuchet', date: { year: 1881 } }
+image:
+  file: gustave-flaubert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gustave_Flaubert.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Said that he found all his origins in the book he knew by heart before he could read, Don Quixote.'
+    sources:
+      - 'Flaubert, letter to Louise Colet (19 June 1852)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Read and reread him, and told friends to do the same.'
+    sources:
+      - 'Flaubert, letters to Mlle Leroyer de Chantepie (1857)'

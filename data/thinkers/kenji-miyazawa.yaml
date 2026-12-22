@@ -1,0 +1,30 @@
+id: kenji-miyazawa
+name: 'Kenji Miyazawa'
+native_name: 宮沢 賢治
+kind: writer
+tier: 3
+born: { year: 1896 }
+died: { year: 1933 }
+origin: { place: 'Hanamaki', modern_country: 'Japan', coordinates: { lat: 39.39, lon: 141.09 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-religion, ethics]
+wikidata: Q55993
+summary: >-
+  The farm teacher from Iwate who wrote of a night train through the stars and of animals who
+  would rather not eat one another. A vegetarian and an amateur geologist, he worked for poor
+  farmers, and was hardly known when he died at thirty-seven.
+works:
+  - { title: 'Night on the Galactic Railroad', date: { year: 1934 } }
+  - { title: 'Spring and Asura', date: { year: 1924 } }
+image:
+  file: kenji-miyazawa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji.jpg
+  license: public-domain
+  credit: Unknown author; Kamakura Museum of Literature archives
+relations:
+  - type: influenced_by
+    target: nichiren
+    confidence: documented
+    note: 'Reading the Lotus Sutra made him join a Nichiren movement, to the distress of his Pure Land father.'
+    sources:
+      - 'Wikipedia, Kenji Miyazawa'

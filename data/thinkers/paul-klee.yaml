@@ -1,0 +1,31 @@
+id: paul-klee
+name: 'Paul Klee'
+kind: artist
+tier: 3
+born: { year: 1879 }
+died: { year: 1940 }
+origin:
+  { place: 'Münchenbuchsee', modern_country: 'Switzerland', coordinates: { lat: 47.02, lon: 7.45 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q44007
+summary: >-
+  The Swiss-German painter who took a line for a walk. Art, he said, does not repeat what we can
+  see but makes us see. His notes from the Bauhaus are the fullest course in form left by a modern
+  artist.
+works:
+  - { title: 'Creative Confession', date: { year: 1920 } }
+  - { title: 'Twittering Machine', date: { year: 1922 } }
+  - { title: 'Angelus Novus', date: { year: 1920 } }
+image:
+  file: paul-klee.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Klee_1911.jpg
+  license: public-domain
+  credit: Alexander Eliasberg
+relations:
+  - type: collaborated
+    target: kandinsky
+    confidence: documented
+    note: 'A friend from the Blue Rider in Munich, and a neighbour and fellow teacher at the Bauhaus.'
+    sources:
+      - 'Wikipedia, Paul Klee'

@@ -1,0 +1,29 @@
+id: gillo-pontecorvo
+name: 'Gillo Pontecorvo'
+kind: artist
+tier: 4
+born: { year: 1919 }
+died: { year: 2006 }
+origin: { place: 'Pisa', modern_country: 'Italy', coordinates: { lat: 43.72, lon: 10.4 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q53031
+summary: >-
+  The Italian communist and partisan whose Battle of Algiers looks so much like news that it opens
+  by saying it is not. It shows bombs and torture on both sides, and has been studied by rebels
+  and by armies.
+works:
+  - { title: 'The Battle of Algiers', date: { year: 1966 } }
+  - { title: 'Burn!', date: { year: 1969 } }
+image:
+  file: gillo-pontecorvo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gillo_Pontecorvo.jpg
+  license: cc-by-sa-4.0
+  credit: Gorup de Besanez
+relations:
+  - type: influenced_by
+    target: roberto-rossellini
+    confidence: documented
+    note: 'Gave up tennis and journalism for film after seeing Paisan.'
+    sources:
+      - 'Wikipedia, Gillo Pontecorvo'

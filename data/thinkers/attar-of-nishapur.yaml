@@ -1,0 +1,31 @@
+id: attar-of-nishapur
+name: 'Attar of Nishapur'
+native_name: عطار
+kind: writer
+tier: 3
+born: { year: 1145, circa: true }
+died: { year: 1221, circa: true }
+origin: { place: 'Nishapur', modern_country: 'Iran', coordinates: { lat: 36.21, lon: 58.8 } }
+eras: [medieval]
+schools: [sufism]
+fields: [literature, philosophy-of-religion]
+wikidata: Q194091
+summary: >-
+  The pharmacist and Sufi poet of The Conference of the Birds, in which thirty birds cross seven
+  valleys to find their king, the Simorgh, and discover that the word means thirty birds: it is
+  themselves.
+works:
+  - { title: 'The Conference of the Birds', date: { year: 1177 } }
+  - { title: 'Memorial of the Saints' }
+image:
+  file: attar-of-nishapur.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miniature_of_Attar_by_Hossein_Behzad.jpg
+  license: public-domain
+  credit: Hossein Behzad
+relations:
+  - type: influenced_by
+    target: al-hallaj
+    confidence: documented
+    note: 'Gave him the last and longest place among the great Sufis whose lives he told.'
+    sources:
+      - 'Attar, Memorial of the Saints'

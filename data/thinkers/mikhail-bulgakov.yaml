@@ -1,0 +1,41 @@
+id: mikhail-bulgakov
+name: 'Mikhail Bulgakov'
+kind: writer
+tier: 3
+born: { year: 1891 }
+died: { year: 1940 }
+origin: { place: 'Kyiv', modern_country: 'Ukraine', coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q835
+summary: >-
+  The Kyiv doctor whose devil comes to atheist Moscow to see whether people have changed. He wrote
+  The Master and Margarita for the drawer, knowing that it could not be printed; it came out
+  twenty-six years after he died, with its line that manuscripts don't burn.
+works:
+  - { title: 'Heart of a Dog', date: { year: 1925 } }
+  - { title: 'The Master and Margarita', date: { year: 1967 } }
+image:
+  file: mikhail-bulgakov.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB-%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2.jpg
+  license: public-domain
+  credit: Moisej Nappelbaum; Mikhail Bulgakov Museum
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Set lines from Faust at the head of his novel, about the power that always wills evil and always works good.'
+    sources:
+      - 'Bulgakov, The Master and Margarita (1967)'
+  - type: influenced_by
+    target: nikolai-gogol
+    confidence: documented
+    note: 'His teacher in laughter; he turned Dead Souls into a play.'
+    sources:
+      - 'Wikipedia, Mikhail Bulgakov'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Has the devil recall telling him over breakfast that his proof of God was clever but that people would laugh at it.'
+    sources:
+      - 'Bulgakov, The Master and Margarita (1967), ch. 1'

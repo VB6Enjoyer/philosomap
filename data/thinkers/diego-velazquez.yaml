@@ -1,0 +1,35 @@
+id: diego-velazquez
+name: 'Diego Velázquez'
+kind: artist
+tier: 3
+born: { year: 1599 }
+died: { year: 1660 }
+origin: { place: 'Seville', modern_country: 'Spain', coordinates: { lat: 37.39, lon: -6.0 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q297
+summary: >-
+  The court painter of Philip IV of Spain, who gave dwarfs and jesters the same dignity as kings.
+  Las Meninas, in which the painter looks out from his own picture, has been called a philosophy
+  of painting.
+works:
+  - { title: 'Las Meninas', date: { year: 1656 } }
+  - { title: 'Portrait of Innocent X', date: { year: 1650 } }
+image:
+  file: diego-velazquez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg
+  license: public-domain
+  credit: Diego Velázquez
+relations:
+  - type: influenced_by
+    target: titian
+    confidence: documented
+    note: 'Studied his paintings in the royal collection and copied them.'
+    sources:
+      - 'Wikipedia, Diego Velázquez'
+  - type: influenced_by
+    target: caravaggio
+    confidence: scholarly
+    note: "His early kitchen scenes share the Italian's plain figures in strong light."
+    sources:
+      - 'Wikipedia, Diego Velázquez'

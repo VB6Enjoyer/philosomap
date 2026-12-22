@@ -1,0 +1,49 @@
+id: samuel-johnson
+name: 'Samuel Johnson'
+kind: writer
+tier: 3
+born: { year: 1709 }
+died: { year: 1784 }
+origin:
+  { place: 'Lichfield', modern_country: 'United Kingdom', coordinates: { lat: 52.68, lon: -1.83 } }
+eras: [early-modern]
+fields: [literature, ethics]
+wikidata: Q183266
+summary: >-
+  The poor bookseller's son who wrote the great English dictionary almost alone, a book of stern
+  pity called Rasselas, and the best talk ever written down, by James Boswell. A Tory who hated
+  slavery, he asked why the loudest yelps for liberty came from the drivers of slaves.
+works:
+  - { title: 'A Dictionary of the English Language', date: { year: 1755 } }
+  - { title: 'Rasselas', date: { year: 1759 } }
+  - { title: 'Lives of the Poets', date: { year: 1781 } }
+image:
+  file: samuel-johnson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samuel_Johnson_by_Joshua_Reynolds.jpg
+  license: public-domain
+  credit: Joshua Reynolds
+relations:
+  - type: critiqued
+    target: berkeley
+    confidence: documented
+    note: 'Kicked a stone and said "I refute it thus". It is not a refutation, philosophers reply, but it is the best known answer to him.'
+    sources:
+      - 'James Boswell, The Life of Samuel Johnson (1791)'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Refused his company, and thought that he questioned miracles out of vanity.'
+    sources:
+      - 'James Boswell, The Life of Samuel Johnson (1791)'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Called him a rascal who ought to be hunted out of society.'
+    sources:
+      - 'James Boswell, The Life of Samuel Johnson (1791)'
+  - type: collaborated
+    target: burke
+    confidence: documented
+    note: 'Founding members of the Club; he said that Burke called forth all his powers.'
+    sources:
+      - 'James Boswell, The Life of Samuel Johnson (1791)'

@@ -1,0 +1,36 @@
+id: ai-weiwei
+name: 'Ai Weiwei'
+native_name: 艾未未
+kind: artist
+tier: 3
+born: { year: 1957 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.41 } }
+eras: [contemporary]
+fields: [visual-arts, politics]
+wikidata: Q160115
+summary: >-
+  The Chinese artist who dropped a Han urn, covered a hall with porcelain seeds and listed the
+  names of schoolchildren killed in badly built schools. The state held him for 81 days in 2011
+  and he has lived abroad since 2015.
+works:
+  - { title: 'Dropping a Han Dynasty Urn', date: { year: 1995 } }
+  - { title: 'Sunflower Seeds', date: { year: 2010 } }
+  - { title: 'Remembering', date: { year: 2009 } }
+image:
+  file: ai-weiwei.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aj_Wej-wej_I_(2017).jpg
+  license: cc-by-sa-4.0
+  credit: Jindřich Nosek (NoJin)
+relations:
+  - type: influenced_by
+    target: duchamp
+    confidence: documented
+    note: 'Found him in New York in the 1980s and took from him the idea that a gesture can be a work.'
+    sources:
+      - 'Wikipedia, Ai Weiwei'
+  - type: influenced_by
+    target: andy-warhol
+    confidence: documented
+    note: 'Came to know his work in New York in the 1980s, with that of Duchamp and Johns.'
+    sources:
+      - 'Wikipedia, Ai Weiwei'

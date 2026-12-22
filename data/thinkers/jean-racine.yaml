@@ -1,0 +1,42 @@
+id: jean-racine
+name: 'Jean Racine'
+kind: writer
+tier: 3
+born: { year: 1639 }
+died: { year: 1699 }
+origin:
+  { place: 'La Ferté-Milon', modern_country: 'France', coordinates: { lat: 49.18, lon: 3.12 } }
+eras: [early-modern]
+fields: [literature, ethics]
+wikidata: Q742
+summary: >-
+  The orphan raised by the Jansenists of Port-Royal who became the tragedian of passion at the
+  court of Louis XIV. His Phaedra knows exactly what she is doing and cannot stop, which is how
+  his teachers described the soul without grace.
+works:
+  - { title: 'Andromaque', date: { year: 1667 } }
+  - { title: 'Phèdre', date: { year: 1677 } }
+image:
+  file: jean-racine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Jean_Racine_d%27apr%C3%A8s_Jean-Baptiste_Santerre.jpg
+  license: public-domain
+  credit: After Jean-Baptiste Santerre
+relations:
+  - type: influenced_by
+    target: euripides
+    confidence: documented
+    note: 'Took the plots of Phèdre, Andromaque and Iphigénie from him.'
+    sources:
+      - 'Wikipedia, Jean Racine'
+  - type: influenced_by
+    target: augustine
+    confidence: scholarly
+    note: "His teachers' severe reading of him, in which will is helpless without grace, is often seen in Phèdre."
+    sources:
+      - 'Lucien Goldmann, The Hidden God (1955)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Annotated the Poetics and claimed to write by it.'
+    sources:
+      - 'Wikipedia, Jean Racine'

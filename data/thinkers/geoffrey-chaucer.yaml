@@ -1,0 +1,36 @@
+id: geoffrey-chaucer
+name: 'Geoffrey Chaucer'
+kind: writer
+tier: 2
+born: { year: 1343, circa: true }
+died: { year: 1400, circa: true }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [medieval]
+fields: [literature, ethics]
+wikidata: Q5683
+summary: >-
+  The customs officer and diplomat who made English a language for great poetry. The pilgrims of
+  The Canterbury Tales, from a knight to a much-married wife, argue about marriage, money and fate
+  by telling stories.
+works:
+  - { title: 'Troilus and Criseyde', date: { year: 1385 } }
+  - { title: 'The Canterbury Tales', date: { year: 1400 } }
+image:
+  file: geoffrey-chaucer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Geoffrey_Chaucer_(4671380)_(cropped)_02.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: 'Translated The Consolation of Philosophy, and made his characters debate fate and free will in its terms.'
+    sources:
+      - 'Wikipedia, Geoffrey Chaucer'
+  - type: influenced_by
+    target: giovanni-boccaccio
+    confidence: documented
+    note: "Remade two of his long poems as Troilus and Criseyde and the Knight's Tale."
+    sources:
+      - 'Chaucer, Troilus and Criseyde (c. 1385)'

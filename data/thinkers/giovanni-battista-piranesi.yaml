@@ -1,0 +1,28 @@
+id: giovanni-battista-piranesi
+name: 'Giovanni Battista Piranesi'
+kind: artist
+tier: 4
+born: { year: 1720 }
+died: { year: 1778 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q316307
+summary: >-
+  The Venetian etcher who drew the ruins of Rome larger than life, and imaginary prisons of stairs
+  that lead nowhere.
+works:
+  - { title: 'Imaginary Prisons', date: { year: 1750 } }
+  - { title: 'Views of Rome', date: { year: 1748 } }
+image:
+  file: giovanni-battista-piranesi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pietro_Labruzzi_portrait_of_Giovanni_Battista_Piranesi.jpg
+  license: public-domain
+  credit: Pietro Labruzzi; Museo di Roma (Palazzo Braschi)
+relations:
+  - type: critiqued
+    target: johann-joachim-winckelmann
+    confidence: documented
+    note: 'Defended the greatness of Roman and Etruscan building against the taste for all things Greek.'
+    sources:
+      - 'Wikipedia, Giovanni Battista Piranesi'

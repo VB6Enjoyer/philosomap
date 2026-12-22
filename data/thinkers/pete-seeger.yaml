@@ -1,0 +1,47 @@
+id: pete-seeger
+name: 'Pete Seeger'
+kind: musician
+tier: 3
+born: { year: 1919 }
+died: { year: 2014 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [music, politics, ethics]
+wikidata: Q244441
+summary: >-
+  The banjo player who made audiences sing. He told a committee of Congress in 1955 that his
+  beliefs were none of its business and was nearly jailed for it. He was slow to break with
+  Stalin, for which he later apologised; he cleaned up a river, too, by building a boat.
+works:
+  - { title: 'If I Had a Hammer', date: { year: 1949 } }
+  - { title: 'Where Have All the Flowers Gone?', date: { year: 1955 } }
+  - { title: 'Turn! Turn! Turn!', date: { year: 1959 } }
+image:
+  file: pete-seeger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pete_Seeger_sings_(cropped).JPG
+  license: public-domain
+  credit: Donna Lou Morgan, U.S. Navy
+relations:
+  - type: collaborated
+    target: woody-guthrie
+    confidence: documented
+    note: 'Rode freight trains and sang for unions together; he kept his songs alive.'
+    sources:
+      - 'Wikipedia, Pete Seeger'
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: 'Sang for his movement, and helped to carry We Shall Overcome to it in 1957.'
+    sources:
+      - 'Wikipedia, Pete Seeger'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Was a member of the Communist Party in the 1940s, and still called himself a communist, with a small c, in old age.'
+    sources:
+      - 'Wikipedia, Pete Seeger'

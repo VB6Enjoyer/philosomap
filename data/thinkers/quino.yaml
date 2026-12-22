@@ -1,0 +1,29 @@
+id: quino
+name: 'Quino'
+kind: artist
+tier: 3
+born: { year: 1932 }
+died: { year: 2020 }
+origin: { place: 'Mendoza', modern_country: 'Argentina', coordinates: { lat: -32.89, lon: -68.83 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q317139
+summary: >-
+  The Argentine cartoonist of Mafalda, a small girl who hates soup and asks her parents about war,
+  the United Nations and what they did with their lives. He stopped after nine years so as not to
+  repeat himself.
+works:
+  - { title: 'Mafalda', date: { year: 1964 } }
+  - { title: 'Mundo Quino', date: { year: 1963 } }
+image:
+  file: quino.jpg
+  source: https://commons.wikimedia.org/wiki/File:Quino_(13331254273)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: ActuaLitté
+relations:
+  - type: influenced_by
+    target: charles-m-schulz
+    confidence: documented
+    note: 'Studied Peanuts when he was asked for a strip in its manner; Mafalda soon went her own way.'
+    sources:
+      - 'Wikipedia, Mafalda'

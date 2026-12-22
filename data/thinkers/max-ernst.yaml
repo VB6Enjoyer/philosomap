@@ -1,0 +1,40 @@
+id: max-ernst
+name: 'Max Ernst'
+kind: artist
+tier: 4
+born: { year: 1891 }
+died: { year: 1976 }
+origin: { place: 'Brühl', modern_country: 'Germany', coordinates: { lat: 50.83, lon: 6.9 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q154842
+summary: >-
+  The German Dada artist who read philosophy and psychiatry before the war and then cut up old
+  engravings into nightmares. He took rubbings of floorboards to let the unconscious draw.
+works:
+  - { title: 'The Elephant Celebes', date: { year: 1921 } }
+  - { title: 'Une semaine de bonté', date: { year: 1934 } }
+image:
+  file: max-ernst.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Ernst_1968.jpg
+  license: cc0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Studied psychology at Bonn, and used his method of free association to make pictures.'
+    sources:
+      - 'Wikipedia, Max Ernst'
+  - type: influenced_by
+    target: giorgio-de-chirico
+    confidence: documented
+    note: 'Made his first dreamlike paintings after seeing his work.'
+    sources:
+      - 'Wikipedia, Max Ernst'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Breton showed his collages in Paris in 1921, and he joined the surrealists.'
+    sources:
+      - 'Wikipedia, Max Ernst'

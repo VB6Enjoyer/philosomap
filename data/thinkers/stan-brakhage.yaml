@@ -1,0 +1,46 @@
+id: stan-brakhage
+name: 'Stan Brakhage'
+kind: artist
+tier: 4
+born: { year: 1933 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Kansas City',
+    modern_country: 'United States',
+    coordinates: { lat: 39.05, lon: -94.58 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q698676
+summary: >-
+  The American who scratched, painted and glued moth wings onto film. He asked his viewers to
+  imagine an eye that did not yet know the word 'green'.
+works:
+  - { title: 'Mothlight', date: { year: 1963 } }
+  - { title: 'Dog Star Man', date: { year: 1964 } }
+  - { title: 'Metaphors on Vision', date: { year: 1963 } }
+image:
+  file: stan-brakhage.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stan_Brakhage_(circa_1976).jpg
+  license: public-domain
+  credit: Photograph by Friedl Kubelka. Though the photo was not attributed in the Filmex '76 program, it was later used on the cover of Kubelka's 2006 book Portraits of American Independent Filmmakers 1974–19…
+relations:
+  - type: influenced_by
+    target: maya-deren
+    confidence: documented
+    note: 'Lived in her apartment in New York for a time, and learned from her how a poet might film.'
+    sources:
+      - 'Wikipedia, Stan Brakhage'
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: 'Sought him out as a teacher in New York.'
+    sources:
+      - 'Wikipedia, Stan Brakhage'
+  - type: influenced_by
+    target: ezra-pound
+    confidence: scholarly
+    note: 'Built his films out of images set side by side, as the Cantos are built.'
+    sources:
+      - 'R. Bruce Elder, The Films of Stan Brakhage in the American Tradition of Ezra Pound, Gertrude Stein and Charles Olson (1998)'

@@ -1,0 +1,54 @@
+id: luis-alberto-spinetta
+name: 'Luis Alberto Spinetta'
+kind: musician
+tier: 3
+born: { year: 1950 }
+died: { year: 2012 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [music, literature, metaphysics]
+wikidata: Q957627
+summary: >-
+  El Flaco, the poet of Argentine rock. He put a record in a sleeve so oddly shaped that shops
+  hated it, in honour of a French poet locked in a madhouse, and set out on it to find a way past
+  his pain. Tomorrow, he sang, is better.
+works:
+  - { title: 'Artaud', date: { year: 1973 } }
+  - { title: 'Bajo Belgrano', date: { year: 1983 } }
+image:
+  file: luis-alberto-spinetta.jpg
+  source: https://commons.wikimedia.org/wiki/File:Spinetta,_1969.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: antonin-artaud
+    confidence: documented
+    note: 'Made Artaud as an antidote to him: the only true cure for such pain, he said, is love.'
+    sources:
+      - 'Spinetta, Artaud (1973)'
+  - type: influenced_by
+    target: arthur-rimbaud
+    confidence: documented
+    note: 'Another of the poets behind the album.'
+    sources:
+      - 'Wikipedia, Luis Alberto Spinetta'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Among the thinkers whose books fed his songs.'
+    sources:
+      - 'Wikipedia, Luis Alberto Spinetta'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Read him, and spoke of him in connection with later songs.'
+    sources:
+      - 'Wikipedia, Luis Alberto Spinetta'
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: 'Read with Foucault in the 1970s and 1980s.'
+    sources:
+      - 'Wikipedia, Luis Alberto Spinetta'

@@ -1,0 +1,40 @@
+id: man-ray
+name: 'Man Ray'
+alt_names: ['Emmanuel Radnitzky']
+kind: artist
+tier: 4
+born: { year: 1890 }
+died: { year: 1976 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q46139
+summary: >-
+  The American who lived in Paris, photographed everyone and made objects to be laughed at or
+  destroyed: an iron with nails, a metronome with an eye.
+works:
+  - { title: "Le Violon d'Ingres", date: { year: 1924 } }
+  - { title: 'Gift', date: { year: 1921 } }
+image:
+  file: man-ray.jpg
+  source: https://commons.wikimedia.org/wiki/File:Man_Ray_Paris_1934.jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: collaborated
+    target: duchamp
+    confidence: documented
+    note: 'His lifelong friend and partner in New York Dada, chess and machines.'
+    sources:
+      - 'Wikipedia, Man Ray'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'Painted an imaginary portrait of him built of bricks, with the Bastille behind.'
+    sources:
+      - 'Man Ray, Portrait imaginaire de D. A. F. de Sade (1938)'

@@ -1,0 +1,36 @@
+id: aristophanes
+name: 'Aristophanes'
+kind: writer
+tier: 2
+born: { year: -446, circa: true }
+died: { year: -386, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [literature, politics]
+wikidata: Q43353
+summary: >-
+  The comic poet of Athens at war, who mocked generals, juries, poets and philosophers to their
+  faces. He imagined a women's strike for peace, a parliament of women holding goods in common,
+  and a thinking-shop where Socrates teaches how to cheat creditors.
+works:
+  - { title: 'The Clouds', date: { year: -423 } }
+  - { title: 'Lysistrata', date: { year: -411 } }
+  - { title: 'The Frogs', date: { year: -405 } }
+image:
+  file: aristophanes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bust_of_Aristophanes.jpg
+  license: cc-by-sa-4.0
+  credit: Alexander Mayatsky
+relations:
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: 'Put him on stage in a basket, as a sophist who studies the sky and makes the weaker argument win.'
+    sources:
+      - 'Aristophanes, The Clouds (423 BC)'
+  - type: critiqued
+    target: euripides
+    confidence: documented
+    note: 'Mocked him in play after play, and in The Frogs has him lose to Aeschylus in the underworld.'
+    sources:
+      - 'Aristophanes, The Frogs (405 BC)'

@@ -1,0 +1,42 @@
+id: rainer-werner-fassbinder
+name: 'Rainer Werner Fassbinder'
+kind: artist
+tier: 3
+born: { year: 1945 }
+died: { year: 1982 }
+origin:
+  { place: 'Bad Wörishofen', modern_country: 'Germany', coordinates: { lat: 48.01, lon: 10.6 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q44426
+summary: >-
+  The German who made some forty films in fifteen years, and died at thirty-seven. He took
+  Hollywood melodrama and used it to show how lovers exploit each other as classes do.
+works:
+  - { title: 'Ali: Fear Eats the Soul', date: { year: 1974 } }
+  - { title: 'The Marriage of Maria Braun', date: { year: 1979 } }
+  - { title: 'Berlin Alexanderplatz', date: { year: 1980 } }
+image:
+  file: rainer-werner-fassbinder.jpg
+  source: https://commons.wikimedia.org/wiki/File:PER51895_061.jpg
+  license: cc-by-sa-4.0
+  credit: Gorup de Besanez
+relations:
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Came from a theatre that worked in his manner, and wanted audiences both to feel and to think.'
+    sources:
+      - 'Wikipedia, Rainer Werner Fassbinder'
+  - type: influenced_by
+    target: antonin-artaud
+    confidence: documented
+    note: 'His Anti-Theater drew on both men, and he set Despair under his name.'
+    sources:
+      - 'Wikipedia, Rainer Werner Fassbinder'
+  - type: influenced_by
+    target: jean-luc-godard
+    confidence: documented
+    note: "His first films borrow Godard's gangsters."
+    sources:
+      - 'Wikipedia, Rainer Werner Fassbinder'

@@ -1,0 +1,30 @@
+id: honore-de-balzac
+name: 'Honoré de Balzac'
+kind: writer
+tier: 2
+born: { year: 1799 }
+died: { year: 1850 }
+origin: { place: 'Tours', modern_country: 'France', coordinates: { lat: 47.39, lon: 0.69 } }
+eras: [nineteenth-century]
+fields: [literature, politics, economics]
+wikidata: Q9711
+summary: >-
+  The coffee-driven Frenchman who set out to be the secretary of society, and put more than two
+  thousand characters into some ninety novels and tales about money, ambition and ruin. A
+  royalist, he drew the rising bourgeoisie so well that its enemies learned from him.
+works:
+  - { title: "The Wild Ass's Skin", date: { year: 1831 } }
+  - { title: 'Father Goriot', date: { year: 1835 } }
+  - { title: 'Lost Illusions', date: { year: 1843 } }
+image:
+  file: honore-de-balzac.jpg
+  source: https://commons.wikimedia.org/wiki/File:Honor%C3%A9_de_Balzac_(1842)_detail.jpg
+  license: public-domain
+  credit: Louis-Auguste Bisson
+relations:
+  - type: influenced_by
+    target: swedenborg
+    confidence: documented
+    note: 'His mystical novels Louis Lambert and Séraphîta are built on him.'
+    sources:
+      - 'Wikipedia, Louis Lambert (novel)'

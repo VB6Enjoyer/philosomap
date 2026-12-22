@@ -1,0 +1,29 @@
+id: takashi-murakami
+name: 'Takashi Murakami'
+native_name: 村上 隆
+kind: artist
+tier: 4
+born: { year: 1962 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q352437
+summary: >-
+  The Japanese painter, trained in the old court style, who mixes anime, luxury bags and Buddhist
+  saints. 'Superflat' names both the flat picture of Japanese art and a society without depth or
+  rank.
+works:
+  - { title: 'Super Flat manifesto', date: { year: 2000 } }
+  - { title: 'My Lonesome Cowboy', date: { year: 1998 } }
+image:
+  file: takashi-murakami.jpg
+  source: https://commons.wikimedia.org/wiki/File:Takashi_Murakami_at_Versailles_Sept._2010_(1).jpg
+  license: public-domain
+  credit: Sodacan
+relations:
+  - type: collaborated
+    target: hiroki-azuma
+    confidence: documented
+    note: 'Azuma wrote theory for his Superflat shows and catalogue.'
+    sources:
+      - 'Wikipedia, Superflat'

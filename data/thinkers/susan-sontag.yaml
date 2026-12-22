@@ -1,0 +1,82 @@
+id: susan-sontag
+name: 'Susan Sontag'
+kind: philosopher
+tier: 2
+born: { year: 1933 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [aesthetics, ethics, literature]
+wikidata: Q152824
+summary: >-
+  The New York essayist who took camp, cancer, photographs and pornography as seriously as others
+  took Plato. In place of a hermeneutics, she wrote, we need an erotics of art. She went to
+  besieged Sarajevo to stage Beckett, by candlelight.
+key_ideas:
+  - title: 'Camp'
+    text: 'A love of the exaggerated and artificial, which finds the good in what fails while trying to be serious.'
+works:
+  - { title: 'Against Interpretation', date: { year: 1966 } }
+  - { title: 'On Photography', date: { year: 1977 } }
+  - { title: 'Illness as Metaphor', date: { year: 1978 } }
+  - { title: 'Regarding the Pain of Others', date: { year: 2003 } }
+image:
+  file: susan-sontag.jpg
+  source: https://commons.wikimedia.org/wiki/File:Susan_Sontag_1979_%C2%A9Lynn_Gilbert_(headshot).jpg
+  license: cc-by-sa-4.0
+  credit: Lynn Gilbert
+relations:
+  - type: studied_under
+    target: paul-tillich
+    confidence: documented
+    note: 'Attended his classes at Harvard as a graduate student.'
+    sources:
+      - 'Wikipedia, Susan Sontag'
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: documented
+    note: 'Wrote one of the essays that made him famous in America.'
+    sources:
+      - 'Sontag, "Under the Sign of Saturn" (1978)'
+  - type: influenced_by
+    target: roland-barthes
+    confidence: documented
+    note: 'Edited an American reader of his work and mourned him in print.'
+    sources:
+      - 'Sontag (ed.), A Barthes Reader (1982)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Charged him, with Marx, with teaching us to dig behind every text and so to poison what is there.'
+    sources:
+      - 'Sontag, "Against Interpretation" (1964)'
+  - type: influenced_by
+    target: antonin-artaud
+    confidence: documented
+    note: 'Edited the first large selection of him in English.'
+    sources:
+      - 'Sontag (ed.), Antonin Artaud: Selected Writings (1976)'
+  - type: influenced_by
+    target: emil-cioran
+    confidence: documented
+    note: 'Wrote the essay that introduced him to English readers.'
+    sources:
+      - 'Sontag, "Thinking Against Oneself" (1967)'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: 'Wrote that we honour her not for her ideas but for her seriousness.'
+    sources:
+      - 'Sontag, "Simone Weil" (1963)'
+  - type: critiqued
+    target: leni-riefenstahl
+    confidence: documented
+    note: 'Answered the attempt to clear her name: the love of perfect bodies, obedience and death runs from the rally films to her late photographs.'
+    sources:
+      - 'Susan Sontag, "Fascinating Fascism" (1975)'
+      - 'Wikipedia, Leni Riefenstahl'

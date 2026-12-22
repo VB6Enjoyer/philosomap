@@ -1,0 +1,67 @@
+id: umberto-eco
+name: 'Umberto Eco'
+kind: philosopher
+tier: 2
+born: { year: 1932 }
+died: { year: 2016 }
+origin: { place: 'Alessandria', modern_country: 'Italy', coordinates: { lat: 44.91, lon: 8.62 } }
+eras: [contemporary]
+fields: [philosophy-of-language, aesthetics, literature]
+wikidata: Q12807
+summary: >-
+  The Italian professor of signs who hid a treatise on medieval philosophy inside a bestselling
+  murder mystery. A sign, he wrote, is everything that can be used to tell a lie. His checklist of
+  fourteen features of eternal fascism is quoted all over the world.
+works:
+  - { title: 'The Open Work', date: { year: 1962 } }
+  - { title: 'A Theory of Semiotics', date: { year: 1975 } }
+  - { title: 'The Name of the Rose', date: { year: 1980 } }
+  - { title: 'Ur-Fascism', date: { year: 1995 } }
+image:
+  file: umberto-eco.jpg
+  source: https://commons.wikimedia.org/wiki/File:Italiaanse_schrijver_Umberto_Eco_,_kop,_Bestanddeelnr_932-9758.jpg
+  license: cc0
+  credit: Rob Bogaerts for Anefo
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Wrote his thesis on beauty in him, and lost his faith while doing so: he had miraculously cured me of it, he joked.'
+    sources:
+      - 'Wikipedia, Umberto Eco'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Took from him unlimited semiosis: every sign is explained by another sign.'
+    sources:
+      - 'Eco, A Theory of Semiotics (1975)'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Put him in The Name of the Rose as Jorge, the blind monk in the library.'
+    sources:
+      - 'Eco, Postscript to The Name of the Rose (1983)'
+  - type: influenced_by
+    target: ockham
+    confidence: documented
+    note: 'His detective friar is a friend of Ockham and thinks with his razor.'
+    sources:
+      - 'Eco, The Name of the Rose (1980)'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Used him as the prime example of the open work, which each reader has to finish.'
+    sources:
+      - 'Eco, The Open Work (1962)'
+  - type: influenced_by
+    target: quino
+    confidence: documented
+    note: 'Introduced Mafalda to Italy in 1969 as an angry heroine who rejects the world as it is.'
+    sources:
+      - 'Wikipedia, Mafalda'
+  - type: influenced_by
+    target: george-herriman
+    confidence: documented
+    note: 'Wrote of Krazy Kat, and of Peanuts, as a poetry made by endless small variation.'
+    sources:
+      - 'Umberto Eco, "On ''Krazy Kat'' and ''Peanuts''", The New York Review of Books (13 June 1985)'

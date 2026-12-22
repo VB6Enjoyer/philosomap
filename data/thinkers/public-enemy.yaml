@@ -1,0 +1,47 @@
+id: public-enemy
+name: 'Public Enemy'
+kind: band
+tier: 3
+born: { year: 1986 }
+origin:
+  {
+    place: 'Long Island, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 40.7, lon: -73.6 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q209182
+summary: >-
+  The group from Long Island that made rap into a news service for black America, with sirens. It
+  Takes a Nation of Millions packs speeches, funk and fury so tightly that lawyers later made such
+  records impossible. In 1989 one member, Professor Griff, made antisemitic remarks and was
+  dismissed, then taken back.
+works:
+  - { title: 'It Takes a Nation of Millions to Hold Us Back', date: { year: 1988 } }
+  - { title: 'Fight the Power', date: { year: 1989 } }
+  - { title: 'Fear of a Black Planet', date: { year: 1990 } }
+image:
+  file: public-enemy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Public_Enemy-01-mika.jpg
+  license: cc-by-sa-3.0
+  credit: MikaV
+relations:
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'Open Bring the Noise with his voice: too black, too strong.'
+    sources:
+      - 'Public Enemy, "Bring the Noise" (1987)'
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: documented
+    note: 'Attacked Arizona in 1991 for refusing him a holiday, with a video whose violence he would not have liked.'
+    sources:
+      - 'Public Enemy, "By the Time I Get to Arizona" (1991)'
+  - type: influenced_by
+    target: gil-scott-heron
+    confidence: scholarly
+    note: 'Chuck D has said that rap comes out of him and the Last Poets.'
+    sources:
+      - 'Wikipedia, Public Enemy'

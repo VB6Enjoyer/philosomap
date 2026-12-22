@@ -1,0 +1,36 @@
+id: raymond-queneau
+name: 'Raymond Queneau'
+kind: writer
+tier: 3
+born: { year: 1903 }
+died: { year: 1976 }
+origin: { place: 'Le Havre', modern_country: 'France', coordinates: { lat: 49.49, lon: 0.11 } }
+eras: [contemporary]
+fields: [literature, mathematics]
+wikidata: Q218690
+summary: >-
+  The playful novelist who told one silly story in ninety-nine styles, and wrote ten sonnets that
+  make a hundred thousand billion poems. With a friend he founded the Oulipo, whose members set
+  themselves rules as strict as theorems in order to be free.
+works:
+  - { title: 'Exercises in Style', date: { year: 1947 } }
+  - { title: 'Zazie in the Metro', date: { year: 1959 } }
+  - { title: 'A Hundred Thousand Billion Poems', date: { year: 1961 } }
+image:
+  file: raymond-queneau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raymond_Queneau_S.jpg
+  license: cc-by-sa-4.0
+  credit: Jean-Max Albert; Jean-Max Albert, Archives
+relations:
+  - type: studied_under
+    target: kojeve
+    confidence: documented
+    note: 'Attended his lectures on Hegel in the 1930s, and published his notes of them as a book.'
+    sources:
+      - 'Kojève, Introduction to the Reading of Hegel, ed. Queneau (1947)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'His comic heroes, idle after the end of history, come out of those lectures.'
+    sources:
+      - 'Wikipedia, Raymond Queneau'

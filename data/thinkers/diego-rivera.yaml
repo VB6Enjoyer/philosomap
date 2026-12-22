@@ -1,0 +1,47 @@
+id: diego-rivera
+name: 'Diego Rivera'
+kind: artist
+tier: 3
+born: { year: 1886 }
+died: { year: 1957 }
+origin: { place: 'Guanajuato', modern_country: 'Mexico', coordinates: { lat: 21.02, lon: -101.26 } }
+eras: [contemporary]
+fields: [visual-arts, politics]
+wikidata: Q171128
+summary: >-
+  The Mexican muralist who painted the history of his country across the walls of its palaces.
+  Rockefeller had his mural in New York smashed, because Lenin was in it.
+works:
+  - { title: 'The History of Mexico', date: { year: 1935 } }
+  - { title: 'Detroit Industry Murals', date: { year: 1933 } }
+  - { title: 'Man at the Crossroads', date: { year: 1933 } }
+image:
+  file: diego-rivera.jpg
+  source: https://commons.wikimedia.org/wiki/File:Diego_Rivera_-_Google_Art_Project_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Painted him pointing the way at the end of The History of Mexico.'
+    sources:
+      - 'Wikipedia, Diego Rivera'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Would not take his portrait out of the mural at Rockefeller Center.'
+    sources:
+      - 'Wikipedia, Diego Rivera'
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: 'Persuaded President Cárdenas to give him asylum, and lent him a house until they quarrelled.'
+    sources:
+      - 'Wikipedia, Diego Rivera'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Signed the manifesto For an Independent Revolutionary Art with him in 1938, although Trotsky had written much of it.'
+    sources:
+      - 'Wikipedia, Diego Rivera'

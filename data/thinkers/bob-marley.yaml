@@ -1,0 +1,30 @@
+id: bob-marley
+name: 'Bob Marley'
+kind: musician
+tier: 3
+born: { year: 1945 }
+died: { year: 1981 }
+origin: { place: 'Nine Mile', modern_country: 'Jamaica', coordinates: { lat: 18.3, lon: -77.28 } }
+eras: [contemporary]
+fields: [music, politics, philosophy-of-religion]
+wikidata: Q409
+summary: >-
+  The singer from a Jamaican hill village and a Kingston slum who carried Rastafari round the
+  world. He was shot at in his home before a peace concert and played anyway. In 1978 he brought
+  two warring party leaders on stage to shake hands.
+works:
+  - { title: 'Catch a Fire', date: { year: 1973 } }
+  - { title: 'Exodus', date: { year: 1977 } }
+  - { title: 'Redemption Song', date: { year: 1980 } }
+image:
+  file: bob-marley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bob_Marley_(1976).jpg
+  license: public-domain
+  credit: Dennis Morris; Distributed by Island Records; Worthpoint h /R6lDA Archived
+relations:
+  - type: influenced_by
+    target: marcus-garvey
+    confidence: documented
+    note: 'Put his words into Redemption Song: none but ourselves can free our minds.'
+    sources:
+      - 'Wikipedia, Bob Marley'

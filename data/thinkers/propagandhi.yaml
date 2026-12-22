@@ -1,0 +1,48 @@
+id: propagandhi
+name: 'Propagandhi'
+kind: band
+tier: 3
+born: { year: 1986 }
+origin:
+  {
+    place: 'Portage la Prairie, Manitoba',
+    modern_country: 'Canada',
+    coordinates: { lat: 49.97, lon: -98.29 },
+  }
+eras: [contemporary]
+fields: [music, ethics, politics]
+wikidata: Q1435083
+summary: >-
+  The punk band from Manitoba that prints reading lists in its record sleeves and argues with its
+  own audience. Their themes are animal rights, empire and masculinity, and, since hope got harder
+  to come by, how to live honestly at the end of things. In 1996 one song nailed Descartes to the
+  wall.
+works:
+  - { title: 'Less Talk, More Rock', date: { year: 1996 } }
+  - { title: "Today's Empires, Tomorrow's Ashes", date: { year: 2001 } }
+  - { title: 'Supporting Caste', date: { year: 2009 } }
+  - { title: 'Victory Lap', date: { year: 2017 } }
+image:
+  file: propagandhi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Propagandhi_(1518624221).jpg
+  license: cc-by-sa-2.0
+  credit: Felipe Miguel from Curitiba, Brazil; Propagandhi
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Named a song about eating animals Nailing Descartes to the Wall, after the thinker who held that they are machines.'
+    sources:
+      - 'Propagandhi, "Nailing Descartes to the Wall/(Liquid) Meat Is Still Murder" (1996)'
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Put him on the reading list in the sleeve of Less Talk, More Rock.'
+    sources:
+      - 'Will Potter, "Propagandhi''s Chris Hannah and Derek Hogue Interview Will Potter" (2012)'
+  - type: influenced_by
+    target: emma-goldman
+    confidence: documented
+    note: 'Also on that reading list.'
+    sources:
+      - 'Will Potter, "Propagandhi''s Chris Hannah and Derek Hogue Interview Will Potter" (2012)'

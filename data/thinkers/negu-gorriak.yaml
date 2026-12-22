@@ -1,0 +1,40 @@
+id: negu-gorriak
+name: 'Negu Gorriak'
+kind: band
+tier: 4
+born: { year: 1990 }
+origin: { place: 'Irun', modern_country: 'Spain', coordinates: { lat: 43.34, lon: -1.79 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q762674
+summary: >-
+  The Basque band led by the Muguruza brothers that crossed punk with rap to argue for
+  independence and against racism at the same time. A Guardia Civil officer sued them for a song
+  on drug smuggling; after seven years the Supreme Court threw out the case.
+works:
+  - { title: 'Negu Gorriak', date: { year: 1990 } }
+  - { title: 'Gure Jarrera', date: { year: 1991 } }
+image:
+  file: negu-gorriak.jpg
+  source: https://commons.wikimedia.org/wiki/File:Negu_Gorriak_1.jpg
+  license: cc-by-2.0
+  credit: aterpeirun; Image from flickr
+relations:
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Red winters, their name, comes from a poem of his.'
+    sources:
+      - 'Wikipedia, Negu Gorriak (Spanish)'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'Wrote a song for him, and used his words.'
+    sources:
+      - 'Wikipedia, Negu Gorriak'
+  - type: influenced_by
+    target: public-enemy
+    confidence: documented
+    note: 'Took from them the idea of rap as the news of a people without a television station.'
+    sources:
+      - 'Wikipedia, Negu Gorriak'

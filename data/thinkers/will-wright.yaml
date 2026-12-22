@@ -1,0 +1,41 @@
+id: will-wright
+name: 'Will Wright'
+kind: artist
+tier: 4
+born: { year: 1960 }
+origin:
+  { place: 'Atlanta', modern_country: 'United States', coordinates: { lat: 33.75, lon: -84.39 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q309493
+summary: >-
+  The American designer who makes toys rather than games: a city, an ant hill, a household. There
+  is no way to win, only things to try.
+works:
+  - { title: 'SimCity', date: { year: 1989 } }
+  - { title: 'The Sims', date: { year: 2000 } }
+  - { title: 'Spore', date: { year: 2008 } }
+image:
+  file: will-wright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Will_Wright_-_Game_Developers_Conference_2010_(2).jpg
+  license: cc-by-2.0
+  credit: Official GDC; Game Developers Choice Awards @ GDC 2010
+relations:
+  - type: influenced_by
+    target: christopher-alexander
+    confidence: documented
+    note: 'The Sims began from A Pattern Language, as a way of testing houses by the happiness of those who live in them.'
+    sources:
+      - 'Wikipedia, The Sims (video game)'
+  - type: influenced_by
+    target: scott-mccloud
+    confidence: documented
+    note: 'Took from Understanding Comics the plain faces that players fill with their own feelings.'
+    sources:
+      - 'Wikipedia, The Sims (video game)'
+  - type: influenced_by
+    target: stanislaw-lem
+    confidence: documented
+    note: 'SimCity owes something to a story of his about a tyrant given a toy kingdom.'
+    sources:
+      - 'Wikipedia, SimCity (1989 video game)'

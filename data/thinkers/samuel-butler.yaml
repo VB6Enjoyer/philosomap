@@ -1,0 +1,37 @@
+id: samuel-butler
+name: 'Samuel Butler'
+kind: writer
+tier: 3
+born: { year: 1835 }
+died: { year: 1902 }
+origin:
+  { place: 'Langar', modern_country: 'United Kingdom', coordinates: { lat: 52.91, lon: -0.93 } }
+eras: [nineteenth-century]
+fields: [literature, philosophy-of-science, ethics]
+wikidata: Q312829
+summary: >-
+  The clergyman's son who raised sheep in New Zealand and came home to quarrel with everyone. In
+  his upside-down country Erewhon the sick are jailed, criminals are nursed, and machines are
+  banned for fear that they will evolve past us.
+works:
+  - { title: 'Darwin among the Machines', date: { year: 1863 } }
+  - { title: 'Erewhon', date: { year: 1872 } }
+  - { title: 'The Way of All Flesh', date: { year: 1903 } }
+image:
+  file: samuel-butler.jpg
+  source: https://commons.wikimedia.org/wiki/File:SamuelErewhonButler.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'The Origin of Species set him thinking that machines, too, might evolve.'
+    sources:
+      - 'Butler, "Darwin among the Machines" (1863)'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Came to think that he had banished mind from the universe, and accused him of slighting earlier evolutionists.'
+    sources:
+      - 'Butler, Evolution, Old and New (1879)'

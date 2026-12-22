@@ -1,0 +1,31 @@
+id: clement-greenberg
+name: 'Clement Greenberg'
+kind: writer
+tier: 3
+born: { year: 1909 }
+died: { year: 1994 }
+origin:
+  { place: 'The Bronx', modern_country: 'United States', coordinates: { lat: 40.84, lon: -73.89 } }
+eras: [contemporary]
+fields: [aesthetics, visual-arts]
+wikidata: Q434813
+summary: >-
+  The American critic who championed Jackson Pollock and gave modern painting its story: each art
+  purges what is not its own, and painting ends in flat colour. His early essay set the
+  avant-garde against kitsch, which commerce and dictators both feed to the masses.
+works:
+  - { title: 'Avant-Garde and Kitsch', date: { year: 1939 } }
+  - { title: 'Art and Culture', date: { year: 1961 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "'Avant-Garde and Kitsch' reads both as products of capitalism, and ends by looking to socialism."
+    sources:
+      - 'Wikipedia, Clement Greenberg'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Called him the first real Modernist, for using reason to mark out reason's own limits, as painting should its own."
+    sources:
+      - 'Clement Greenberg, "Modernist Painting" (1960)'

@@ -1,0 +1,34 @@
+id: sergei-parajanov
+name: 'Sergei Parajanov'
+kind: artist
+tier: 4
+born: { year: 1924 }
+died: { year: 1990 }
+origin: { place: 'Tbilisi', modern_country: 'Georgia', coordinates: { lat: 41.72, lon: 44.79 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q311311
+summary: >-
+  The Georgian-born Armenian who told a poet's life in still, blazing tableaux without dialogue.
+  The Soviet state jailed him for four years; artists around the world asked for his release.
+works:
+  - { title: 'Shadows of Forgotten Ancestors', date: { year: 1965 } }
+  - { title: 'The Color of Pomegranates', date: { year: 1969 } }
+image:
+  file: sergei-parajanov.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D5%8D%D5%A5%D6%80%D5%A3%D5%A5%D5%B5_%D5%93%D5%A1%D6%80%D5%A1%D5%BB%D5%A1%D5%B6%D5%B8%D5%BE.jpg
+  license: cc-by-sa-4.0
+  credit: Vahan Kochar
+relations:
+  - type: influenced_by
+    target: andrei-tarkovsky
+    confidence: documented
+    note: "Threw away all his earlier work after seeing Ivan's Childhood."
+    sources:
+      - 'Wikipedia, Sergei Parajanov'
+  - type: influenced_by
+    target: pier-paolo-pasolini
+    confidence: documented
+    note: 'Named him a teacher, equal to Tarkovsky.'
+    sources:
+      - 'Wikipedia, Sergei Parajanov'

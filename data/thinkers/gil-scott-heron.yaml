@@ -1,0 +1,36 @@
+id: gil-scott-heron
+name: 'Gil Scott-Heron'
+kind: musician
+tier: 3
+born: { year: 1949 }
+died: { year: 2011 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [music, politics, literature]
+wikidata: Q378858
+summary: >-
+  The poet from Chicago and the Bronx who called himself a bluesologist, a scientist concerned
+  with the origin of the blues. The Revolution Will Not Be Televised says that it begins in your
+  head. He warned against drugs in song, and they ruined him.
+works:
+  - { title: 'The Revolution Will Not Be Televised', date: { year: 1971 } }
+  - { title: 'Winter in America', date: { year: 1974 } }
+image:
+  file: gil-scott-heron.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gil_Scott-Heron_-_10-03-2009_San_Francisco,_California.jpg
+  license: cc-by-sa-3.0
+  credit: Adam Turner
+relations:
+  - type: influenced_by
+    target: langston-hughes
+    confidence: documented
+    note: 'Chose his university because Hughes had gone there.'
+    sources:
+      - 'Wikipedia, Gil Scott-Heron'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: scholarly
+    note: 'Named in his thanks on his first album among those who had shaped him.'
+    sources:
+      - 'Wikipedia, Gil Scott-Heron'

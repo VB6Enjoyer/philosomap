@@ -1,0 +1,51 @@
+id: maxim-gorky
+name: 'Maxim Gorky'
+kind: writer
+tier: 3
+born: { year: 1868 }
+died: { year: 1936 }
+origin:
+  { place: 'Nizhny Novgorod', modern_country: 'Russia', coordinates: { lat: 56.33, lon: 44.01 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q12706
+nobel:
+  nominated: [literature]
+summary: >-
+  The orphan and tramp whose pen name means bitter. The voice of the Russian poor, he helped to
+  pay for the Bolsheviks and in 1917 attacked them for trampling on freedom. He came home to be
+  Stalin's official writer, and lent his name to a book that praised a canal dug by prisoners.
+works:
+  - { title: 'The Lower Depths', date: { year: 1902 } }
+  - { title: 'Mother', date: { year: 1906 } }
+  - { title: 'Untimely Thoughts', date: { year: 1918 } }
+image:
+  file: maxim-gorky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maxim_Gorky_LOC_Restored_edit1.jpg
+  license: public-domain
+  credit: Herman Mishkin
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'His early heroes are proud and free tramps in whom critics at once saw him.'
+    sources:
+      - 'Wikipedia, Maxim Gorky'
+  - type: collaborated
+    target: alexander-bogdanov
+    confidence: documented
+    note: 'Ran a school for workers together on Capri in 1909, and thought with him of humanity building its own god.'
+    sources:
+      - 'Wikipedia, Maxim Gorky'
+  - type: debated
+    target: lenin
+    confidence: documented
+    note: 'Friends who fought: Lenin scolded him over god-building, and he told Lenin in print that he was a cold trickster.'
+    sources:
+      - 'Gorky, Untimely Thoughts (1918)'
+  - type: collaborated
+    target: anton-chekhov
+    confidence: documented
+    note: 'Friends from 1898; Chekhov gave up his seat in the Academy when Gorky was thrown out of it.'
+    sources:
+      - 'Wikipedia, Maxim Gorky'

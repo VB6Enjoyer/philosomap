@@ -1,0 +1,40 @@
+id: jack-kirby
+name: 'Jack Kirby'
+kind: artist
+tier: 4
+born: { year: 1917 }
+died: { year: 1994 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q311607
+summary: >-
+  The New York tailor's son who drew Captain America punching Hitler before his country was at
+  war, and went on to invent half the gods and monsters of American comics.
+works:
+  - { title: 'Captain America', date: { year: 1941 } }
+  - { title: 'Fantastic Four', date: { year: 1961 } }
+  - { title: 'New Gods', date: { year: 1971 } }
+image:
+  file: jack-kirby.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jack-Kirby_art-of-jack-kirby_wyman-skaar.jpg
+  license: cc-by-sa-3.0
+  credit: Susan Skaar
+relations:
+  - type: collaborated
+    target: stan-lee
+    confidence: documented
+    note: 'Created the Fantastic Four, the X-Men and Black Panther with him, and fought over who had done what.'
+    sources:
+      - 'Wikipedia, Jack Kirby'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Put him on the first cover of Captain America, taking a punch, and got threats for it.'
+    sources:
+      - 'Wikipedia, Captain America Comics'

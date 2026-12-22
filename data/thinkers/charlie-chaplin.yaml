@@ -1,0 +1,37 @@
+id: charlie-chaplin
+name: 'Charlie Chaplin'
+kind: artist
+tier: 3
+born: { year: 1889 }
+died: { year: 1977 }
+origin:
+  { place: 'Walworth', modern_country: 'United Kingdom', coordinates: { lat: 51.49, lon: -0.09 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q882
+summary: >-
+  The London workhouse boy who became the Tramp, the best known figure on earth in his day. He put
+  hunger, the assembly line and fascism into comedy, and was kept out of the United States in 1952
+  for his politics.
+works:
+  - { title: 'City Lights', date: { year: 1931 } }
+  - { title: 'Modern Times', date: { year: 1936 } }
+  - { title: 'The Great Dictator', date: { year: 1940 } }
+image:
+  file: charlie-chaplin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg
+  license: public-domain
+  credit: Strauss-Peyton Studio
+relations:
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Mocked him as Adenoid Hynkel, who dances with a globe until it bursts.'
+    sources:
+      - 'Wikipedia, The Great Dictator'
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: 'Mocked him as Benzino Napaloni, dictator of Bacteria.'
+    sources:
+      - 'Wikipedia, The Great Dictator'

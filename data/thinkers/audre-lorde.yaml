@@ -1,0 +1,36 @@
+id: audre-lorde
+name: 'Audre Lorde'
+kind: writer
+tier: 3
+born: { year: 1934 }
+died: { year: 1992 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.81, lon: -73.95 },
+  }
+eras: [contemporary]
+fields: [ethics, politics, literature]
+wikidata: Q463319
+summary: >-
+  She called herself black, lesbian, mother, warrior, poet, and would not leave any of them at the
+  door. The master's tools will never dismantle the master's house, she told a feminist conference
+  that had barely invited black women. Your silence, she wrote when cancer came, will not protect
+  you.
+works:
+  - { title: 'The Cancer Journals', date: { year: 1980 } }
+  - { title: 'Zami', date: { year: 1982 } }
+  - { title: 'Sister Outsider', date: { year: 1984 } }
+image:
+  file: audre-lorde.jpg
+  source: https://commons.wikimedia.org/wiki/File:Audre_Lorde.jpg
+  license: cc-by-2.0
+  credit: K. Kendall
+relations:
+  - type: influenced_by
+    target: beauvoir
+    confidence: documented
+    note: 'Closed her most famous speech with her words: it is in the knowledge of the genuine conditions of our lives that we must draw our strength.'
+    sources:
+      - 'Lorde, "The Master''s Tools Will Never Dismantle the Master''s House" (1979)'

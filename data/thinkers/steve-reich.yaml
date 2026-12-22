@@ -1,0 +1,34 @@
+id: steve-reich
+name: 'Steve Reich'
+kind: musician
+tier: 3
+born: { year: 1936 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [music, philosophy-of-language, philosophy-of-religion]
+wikidata: Q262791
+summary: >-
+  The New Yorker who noticed two tapes of a preacher sliding out of step and built a new music
+  from it. I am interested, he wrote, in processes that you can hear. Different Trains sets the
+  trains of his childhood next to those that carried Jewish children of his age to their deaths.
+works:
+  - { title: "It's Gonna Rain", date: { year: 1965 } }
+  - { title: 'Music for 18 Musicians', date: { year: 1976 } }
+  - { title: 'Different Trains', date: { year: 1988 } }
+image:
+  file: steve-reich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steve_Reich,_composer,_cropped.jpg
+  license: public-domain
+  credit: Gotfryd, Bernard, photographer; Steve Reich, composer
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Wrote his philosophy thesis at Cornell on him, and set his sentence, how small a thought it takes to fill a whole life.'
+    sources:
+      - 'Reich, Proverb (1995)'

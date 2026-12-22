@@ -1,0 +1,36 @@
+id: euripides
+name: 'Euripides'
+kind: writer
+tier: 2
+born: { year: -480, circa: true }
+died: { year: -406, circa: true }
+origin: { place: 'Salamis', modern_country: 'Greece', coordinates: { lat: 37.96, lon: 23.5 } }
+eras: [classical-greek]
+fields: [literature, ethics]
+wikidata: Q48305
+summary: >-
+  The most sceptical of the three great tragedians, who gave slaves, foreigners and wronged women
+  the best arguments and left the gods looking doubtful. Athens laughed at him for bringing
+  philosophy on stage, and after his death could not get enough of him.
+works:
+  - { title: 'Medea', date: { year: -431 } }
+  - { title: 'The Trojan Women', date: { year: -415 } }
+  - { title: 'The Bacchae', date: { year: -405 } }
+image:
+  file: euripides.jpg
+  source: https://commons.wikimedia.org/wiki/File:Euripides_Pio-Clementino_Inv302.jpg
+  license: public-domain
+  credit: Marie-Lan Nguyen
+relations:
+  - type: studied_under
+    target: anaxagoras
+    confidence: traditional
+    note: 'Ancient lives make him a pupil; echoes of the philosopher have been found in his plays.'
+    sources:
+      - 'Wikipedia, Euripides'
+  - type: influenced_by
+    target: socrates
+    confidence: traditional
+    note: 'Comic poets joked that Socrates helped to write his plays.'
+    sources:
+      - 'Wikipedia, Euripides'

@@ -1,0 +1,32 @@
+id: robert-bresson
+name: 'Robert Bresson'
+kind: artist
+tier: 3
+born: { year: 1901 }
+died: { year: 1999 }
+origin:
+  { place: 'Bromont-Lamothe', modern_country: 'France', coordinates: { lat: 45.84, lon: 2.82 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55391
+summary: >-
+  The French director who used untrained 'models' instead of actors, and left out all he could. A
+  donkey, a prisoner or a thief moves towards grace without knowing it.
+works:
+  - { title: 'A Man Escaped', date: { year: 1956 } }
+  - { title: 'Pickpocket', date: { year: 1959 } }
+  - { title: 'Au hasard Balthazar', date: { year: 1966 } }
+  - { title: 'Notes on the Cinematograph', date: { year: 1975 } }
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Built Pickpocket on Crime and Punishment, and filmed two of his stories.'
+    sources:
+      - 'Wikipedia, Robert Bresson'
+  - type: influenced_by
+    target: pascal
+    confidence: scholarly
+    note: 'Said that he would rather be a Jansenist than a Jesuit. Critics find in his bare films the sense of grace that they know from Pascal.'
+    sources:
+      - 'Paul Schrader, Transcendental Style in Film: Ozu, Bresson, Dreyer (1972)'

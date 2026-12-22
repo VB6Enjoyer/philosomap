@@ -1,0 +1,32 @@
+id: hokusai
+name: 'Katsushika Hokusai'
+alt_names: ['Katsushika Hokusai']
+native_name: 葛飾 北斎
+kind: artist
+tier: 3
+born: { year: 1760 }
+died: { year: 1849 }
+origin:
+  { place: 'Edo (now Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.7, lon: 139.8 } }
+eras: [later-east-asian]
+fields: [visual-arts, aesthetics]
+wikidata: Q5586
+summary: >-
+  The Edo printmaker who called himself the old man mad about painting, and said that at a hundred
+  and ten every dot and line of his would be alive. He reached eighty-eight.
+works:
+  - { title: 'The Great Wave off Kanagawa', date: { year: 1831 } }
+  - { title: 'Thirty-six Views of Mount Fuji', date: { year: 1832 } }
+  - { title: 'Hokusai Manga', date: { year: 1814 } }
+image:
+  file: hokusai.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg
+  license: cc0
+  credit: missing name
+relations:
+  - type: influenced_by
+    target: nichiren
+    confidence: documented
+    note: 'Belonged to Nichiren Buddhism all his life, and took his name from its North Star deity.'
+    sources:
+      - 'Wikipedia, Hokusai'

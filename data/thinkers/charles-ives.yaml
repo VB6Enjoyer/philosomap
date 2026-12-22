@@ -1,0 +1,47 @@
+id: charles-ives
+name: 'Charles Ives'
+kind: musician
+tier: 3
+born: { year: 1874 }
+died: { year: 1954 }
+origin:
+  {
+    place: 'Danbury, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.4, lon: -73.47 },
+  }
+eras: [contemporary]
+fields: [music, metaphysics]
+wikidata: Q309648
+summary: >-
+  The insurance man of Connecticut who wrote music on weekends that was decades ahead of
+  everyone's, with two marching bands colliding and quarter tones. He hardly heard it played.
+  Stand up, he told a man who was hissing, and use your ears like a man.
+works:
+  - { title: 'The Unanswered Question', date: { year: 1908 } }
+  - { title: 'Concord Sonata', date: { year: 1920 } }
+  - { title: 'Essays Before a Sonata', date: { year: 1920 } }
+image:
+  file: charles-ives.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Edward_Ives_-_National_Portrait_Gallery,_Smithsonian_Institution_(NPG.82.185).jpg
+  license: public-domain
+  credit: Clara Sipprell; National Portrait Gallery, NPG.82.185
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Gave him a movement and a long essay: an invader of the unknown.'
+    sources:
+      - 'Ives, Essays Before a Sonata (1920)'
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: 'Called him a great musician because he did not have to go to Boston to hear the symphony.'
+    sources:
+      - 'Ives, Essays Before a Sonata (1920)'
+  - type: influenced_by
+    target: nathaniel-hawthorne
+    confidence: documented
+    note: 'Gave his fantastic side the wild second movement of the Concord Sonata.'
+    sources:
+      - 'Ives, Essays Before a Sonata (1920)'

@@ -1,0 +1,48 @@
+id: stefan-zweig
+name: 'Stefan Zweig'
+kind: writer
+tier: 3
+born: { year: 1881 }
+died: { year: 1942 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [literature, history, ethics]
+wikidata: Q78491
+summary: >-
+  The Viennese biographer and storyteller who was once among the most translated authors in the
+  world. He believed in a Europe without passports, saw it die twice, and took his own life in
+  Brazil in 1942, just after writing its epitaph.
+works:
+  - { title: 'Erasmus of Rotterdam', date: { year: 1934 } }
+  - { title: 'The Royal Game', date: { year: 1942 } }
+  - { title: 'The World of Yesterday', date: { year: 1942 } }
+image:
+  file: stefan-zweig.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zweig_Setzer_1927.jpg
+  license: public-domain
+  credit: Franz Xaver Setzer
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Wrote a study of him, sent him his books for decades, and spoke at his funeral in London.'
+    sources:
+      - 'Zweig, Mental Healers (1931)'
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'Wrote his life in 1934 as a veiled portrait of himself: the peacemaker nobody listens to.'
+    sources:
+      - 'Zweig, Erasmus of Rotterdam (1934)'
+  - type: influenced_by
+    target: romain-rolland
+    confidence: documented
+    note: 'His example, above all in the First World War, made him a pacifist.'
+    sources:
+      - 'Zweig, Romain Rolland (1921)'
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: 'Found him in exile, as a teacher of how to stay free inside in a mad time.'
+    sources:
+      - 'Zweig, Montaigne (1942)'

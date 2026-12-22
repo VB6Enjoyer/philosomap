@@ -1,0 +1,57 @@
+id: gustav-mahler
+name: 'Gustav Mahler'
+kind: musician
+tier: 3
+born: { year: 1860 }
+died: { year: 1911 }
+origin:
+  { place: 'Kaliště', modern_country: 'Czech Republic', coordinates: { lat: 49.59, lon: 15.3 } }
+eras: [nineteenth-century]
+fields: [music, metaphysics]
+wikidata: Q7304
+summary: >-
+  The Bohemian Jewish conductor who held that a symphony must be like the world: it must embrace
+  everything. Cowbells, funeral marches and a choir singing Nietzsche all found a place. He was
+  three times homeless, he said: as a Bohemian in Austria, an Austrian among Germans, and a Jew
+  everywhere.
+works:
+  - { title: 'Symphony No. 2, Resurrection', date: { year: 1894 } }
+  - { title: 'Symphony No. 3', date: { year: 1896 } }
+  - { title: 'Das Lied von der Erde', date: { year: 1909 } }
+image:
+  file: gustav-mahler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
+  license: public-domain
+  credit: Moritz Nähr
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Called his pages on music the deepest ever written on the subject.'
+    sources:
+      - 'Alma Mahler, Gustav Mahler: Memories and Letters (1940)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: "Set Zarathustra's midnight song in his Third Symphony, which he first meant to call The Gay Science."
+    sources:
+      - 'Wikipedia, Gustav Mahler'
+      - 'Wikipedia, Symphony No. 3 (Mahler)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: "Asked how one can be happy while a single creature on earth still suffers, and told Schoenberg's pupils to read him before counterpoint."
+    sources:
+      - 'Bruno Walter, Gustav Mahler (1936)'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Set the last scene of Faust as the second half of his Eighth Symphony.'
+    sources:
+      - 'Wikipedia, Symphony No. 8 (Mahler)'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Walked through Leiden with him for four hours in August 1910, to talk about his failing marriage.'
+    sources:
+      - 'Wikipedia, Gustav Mahler'

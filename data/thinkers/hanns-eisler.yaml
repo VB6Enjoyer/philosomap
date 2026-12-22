@@ -1,0 +1,49 @@
+id: hanns-eisler
+name: 'Hanns Eisler'
+kind: musician
+tier: 3
+born: { year: 1898 }
+died: { year: 1962 }
+origin: { place: 'Leipzig', modern_country: 'Germany', coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [music, politics, aesthetics]
+wikidata: Q78704
+summary: >-
+  Schoenberg's most gifted and most disobedient pupil. He left the concert hall to write marches
+  for the workers, songs with Brecht, scores for Hollywood and, once America had thrown him out as
+  a communist, the anthem of East Germany. That state then forced him to drop his opera on Faust.
+works:
+  - { title: 'Solidarity Song', date: { year: 1931 } }
+  - { title: 'Hollywood Songbook', date: { year: 1943 } }
+  - { title: 'Composing for the Films', date: { year: 1947 } }
+image:
+  file: hanns-eisler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eisler1940.jpg
+  license: public-domain
+  credit: C. M. Stieglitz
+relations:
+  - type: studied_under
+    target: schoenberg
+    confidence: documented
+    note: 'Pupil from 1919 to 1923, until they fell out over politics.'
+    sources:
+      - 'Wikipedia, Hanns Eisler'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Joined the communist movement in 1926, and asked what music could do in the class struggle.'
+    sources:
+      - 'Wikipedia, Hanns Eisler'
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Friends and partners from 1930 until his death: plays, films and hundreds of songs.'
+    sources:
+      - 'Wikipedia, Hanns Eisler'
+  - type: collaborated
+    target: adorno
+    confidence: documented
+    note: 'Wrote a book on film music together; Adorno took his name off it as Eisler came under investigation.'
+    sources:
+      - 'Adorno and Eisler, Composing for the Films (1947)'

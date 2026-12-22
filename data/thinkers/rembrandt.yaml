@@ -1,0 +1,42 @@
+id: rembrandt
+name: 'Rembrandt'
+kind: artist
+tier: 3
+born: { year: 1606 }
+died: { year: 1669 }
+origin: { place: 'Leiden', modern_country: 'Netherlands', coordinates: { lat: 52.16, lon: 4.49 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q5598
+summary: >-
+  The Dutch painter who looked at an ageing face, often his own, longer and more kindly than
+  anyone had. His Bible is peopled with his neighbours in Amsterdam.
+works:
+  - { title: 'The Anatomy Lesson of Dr. Nicolaes Tulp', date: { year: 1632 } }
+  - { title: 'The Night Watch', date: { year: 1642 } }
+  - { title: 'Aristotle with a Bust of Homer', date: { year: 1653 } }
+  - { title: 'The Return of the Prodigal Son', date: { year: 1669 } }
+image:
+  file: rembrandt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Rembrandt
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Painted him in a merchant's gold chain, with his hand on the head of Homer."
+    sources:
+      - 'Wikipedia, Aristotle with a Bust of Homer'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Owned a bust of him, and painted him blind and dictating his verse.'
+    sources:
+      - 'Wikipedia, Aristotle with a Bust of Homer'
+  - type: influenced_by
+    target: caravaggio
+    confidence: documented
+    note: 'Learned his strong light from the Dutch painters who had followed him.'
+    sources:
+      - 'Wikipedia, Rembrandt'

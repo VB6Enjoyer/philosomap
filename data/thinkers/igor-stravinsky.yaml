@@ -1,0 +1,53 @@
+id: igor-stravinsky
+name: 'Igor Stravinsky'
+kind: musician
+tier: 3
+born: { year: 1882 }
+died: { year: 1971 }
+origin:
+  {
+    place: 'Oranienbaum (now Lomonosov)',
+    modern_country: 'Russia',
+    coordinates: { lat: 59.92, lon: 29.77 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q7314
+summary: >-
+  The Russian whose Rite of Spring set off a riot of whistles in Paris, and who then put on the
+  masks of one old style after another. Music, he said to provoke people, is by its nature
+  powerless to express anything at all.
+works:
+  - { title: 'The Rite of Spring', date: { year: 1913 } }
+  - { title: 'Poetics of Music', date: { year: 1942 } }
+  - { title: "The Rake's Progress", date: { year: 1951 } }
+image:
+  file: igor-stravinsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Igor_Stravinsky_LOC_32392u.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection
+relations:
+  - type: influenced_by
+    target: jacques-maritain
+    confidence: scholarly
+    note: 'His picture of the artist as a maker finds an echo in the Harvard lectures on the poetics of music.'
+    sources:
+      - 'Ivan Moody, Stravinsky and Maritain: Philosophies of Work, Muzikologija (2023)'
+  - type: collaborated
+    target: aldous-huxley
+    confidence: documented
+    note: 'Neighbours in Hollywood; Huxley put him in touch with Auden.'
+    sources:
+      - 'Wikipedia, Igor Stravinsky'
+  - type: collaborated
+    target: w-h-auden
+    confidence: documented
+    note: "Wrote The Rake's Progress together."
+    sources:
+      - 'Wikipedia, Igor Stravinsky'
+  - type: critiqued
+    target: wagner
+    confidence: documented
+    note: 'Set the closed forms of older opera against his endless melody.'
+    sources:
+      - 'Stravinsky, Poetics of Music (1942)'

@@ -1,0 +1,34 @@
+id: jean-epstein
+name: 'Jean Epstein'
+kind: artist
+tier: 4
+born: { year: 1897 }
+died: { year: 1953 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q456968
+summary: >-
+  The Polish-born French director and theorist for whom film sees a soul in things that our eyes
+  miss, and shows that time can run slow, fast or backwards.
+works:
+  - { title: 'The Fall of the House of Usher', date: { year: 1928 } }
+  - { title: 'The Intelligence of a Machine', date: { year: 1946 } }
+image:
+  file: jean-epstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_epstein_1920.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Filmed The Fall of the House of Usher, with Buñuel as his assistant.'
+    sources:
+      - 'Wikipedia, Jean Epstein'
+  - type: collaborated
+    target: luis-bunuel
+    confidence: documented
+    note: 'Gave him his start as an assistant.'
+    sources:
+      - 'Wikipedia, Jean Epstein'

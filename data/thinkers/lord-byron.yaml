@@ -1,0 +1,43 @@
+id: lord-byron
+name: 'Lord Byron'
+kind: writer
+tier: 3
+born: { year: 1788 }
+died: { year: 1824 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q5679
+summary: >-
+  The poet who was the most famous man in Europe after Napoleon. He gave his name to a type, the
+  proud outcast with a secret guilt, defended machine-breaking weavers in the House of Lords, and
+  died of fever while helping the Greeks fight for independence.
+works:
+  - { title: "Childe Harold's Pilgrimage", date: { year: 1812 } }
+  - { title: 'Manfred', date: { year: 1817 } }
+  - { title: 'Don Juan', date: { year: 1819 } }
+image:
+  file: lord-byron.jpg
+  source: https://commons.wikimedia.org/wiki/File:Byron_1813_by_Phillips.jpg
+  license: public-domain
+  credit: Thomas Phillips; BBC Your Paintings
+relations:
+  - type: collaborated
+    target: percy-shelley
+    confidence: documented
+    note: 'Summered together on Lake Geneva in 1816, where Frankenstein was begun.'
+    sources:
+      - 'Wikipedia, Lord Byron'
+  - type: collaborated
+    target: mary-shelley
+    confidence: documented
+    note: 'Set the ghost-story contest from which her Frankenstein came.'
+    sources:
+      - 'Mary Shelley, Frankenstein, introduction to the 1831 edition'
+  - type: influenced_by
+    target: alexander-pope
+    confidence: documented
+    note: 'Defended him as the great moral poet when the other Romantics despised him.'
+    sources:
+      - 'Byron, letter to John Murray on Bowles (1821)'

@@ -1,0 +1,30 @@
+id: titian
+name: 'Titian'
+kind: artist
+tier: 3
+born: { year: 1490, circa: true }
+died: { year: 1576, circa: true }
+origin:
+  { place: 'Pieve di Cadore', modern_country: 'Italy', coordinates: { lat: 46.43, lon: 12.38 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics]
+wikidata: Q47551
+summary: >-
+  The Venetian master of colour, whose loose late brushwork made paint itself speak. Kings
+  competed for his myths, which he called poems.
+works:
+  - { title: 'Assumption of the Virgin', date: { year: 1518 } }
+  - { title: 'Venus of Urbino', date: { year: 1534 } }
+  - { title: 'Diana and Actaeon', date: { year: 1559 } }
+image:
+  file: titian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vecellio_di_Gregorio_Tiziano_-_autoritratto.jpg
+  license: public-domain
+  credit: Titian; Museo Nacional del Prado online
+relations:
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: "Painted a series of 'poesie' from the Metamorphoses for Philip II of Spain."
+    sources:
+      - 'Wikipedia, Titian'

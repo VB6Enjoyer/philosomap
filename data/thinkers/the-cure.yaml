@@ -1,0 +1,42 @@
+id: the-cure
+name: 'The Cure'
+kind: band
+tier: 4
+born: { year: 1976 }
+origin:
+  { place: 'Crawley', modern_country: 'United Kingdom', coordinates: { lat: 51.11, lon: -0.19 } }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q484427
+summary: >-
+  The band from Crawley that made gloom sell. Their first single squeezed a French novel about a
+  senseless killing on a beach into two and a half minutes; racists misread its title, and the
+  group has explained it ever since.
+works:
+  - { title: 'Killing an Arab', date: { year: 1978 } }
+  - { title: 'Faith', date: { year: 1981 } }
+  - { title: 'Pornography', date: { year: 1982 } }
+image:
+  file: the-cure.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Cure_Live_in_Singapore_2-_1st_August_2007.jpg
+  license: cc-by-2.0
+  credit: momento mori from Kuala Lumpur, Malaysia
+relations:
+  - type: influenced_by
+    target: camus
+    confidence: documented
+    note: 'Killing an Arab retells the central scene of The Stranger.'
+    sources:
+      - 'The Cure, "Killing an Arab" (1978)'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Set a prose poem of his in How Beautiful You Are.'
+    sources:
+      - 'The Cure, "How Beautiful You Are..." (1987)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Wrote At Night after a short piece of his.'
+    sources:
+      - 'The Cure, "At Night" (1980)'

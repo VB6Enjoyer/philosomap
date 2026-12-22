@@ -1,0 +1,36 @@
+id: federico-fellini
+name: 'Federico Fellini'
+kind: artist
+tier: 3
+born: { year: 1920 }
+died: { year: 1993 }
+origin: { place: 'Rimini', modern_country: 'Italy', coordinates: { lat: 44.06, lon: 12.57 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q7371
+summary: >-
+  The Italian director of circuses, dreams and memory, who invented the paparazzo and made a film
+  about a man who cannot make a film.
+works:
+  - { title: 'La Strada', date: { year: 1954 } }
+  - { title: 'La Dolce Vita', date: { year: 1960 } }
+  - { title: '8½', date: { year: 1963 } }
+  - { title: 'Amarcord', date: { year: 1973 } }
+image:
+  file: federico-fellini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Federico_Fellini_NYWTS_2.jpg
+  license: public-domain
+  credit: Walter Albertin, World Telegram staff photographer
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Found him through his analyst, and kept a book of his dreams for thirty years.'
+    sources:
+      - 'Wikipedia, Federico Fellini'
+  - type: studied_under
+    target: roberto-rossellini
+    confidence: documented
+    note: 'Wrote and assisted on Rome, Open City and Paisan, where he learned what film could be.'
+    sources:
+      - 'Wikipedia, Federico Fellini'

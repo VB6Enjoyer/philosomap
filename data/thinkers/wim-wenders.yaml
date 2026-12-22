@@ -1,0 +1,40 @@
+id: wim-wenders
+name: 'Wim Wenders'
+kind: artist
+tier: 3
+born: { year: 1945 }
+origin: { place: 'Düsseldorf', modern_country: 'Germany', coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55411
+summary: >-
+  The German director of roads and wanderers. In Wings of Desire an angel who has heard every
+  thought in Berlin gives up eternity to feel cold, taste coffee and love.
+works:
+  - { title: 'Paris, Texas', date: { year: 1984 } }
+  - { title: 'Wings of Desire', date: { year: 1987 } }
+  - { title: 'Perfect Days', date: { year: 2023 } }
+image:
+  file: wim-wenders.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wim_Wenders_at_the_2026_Berlin_International_Film_Festival-60630.jpg
+  license: cc-by-sa-4.0
+  credit: Harald Krichel
+relations:
+  - type: influenced_by
+    target: rilke
+    confidence: documented
+    note: 'The angels of Wings of Desire came out of reading him.'
+    sources:
+      - 'Wikipedia, Wings of Desire'
+  - type: influenced_by
+    target: yasujiro-ozu
+    confidence: documented
+    note: 'Went to Tokyo to look for his world, and talked with his cameraman and his favourite actor.'
+    sources:
+      - 'Wikipedia, Tokyo-Ga'
+  - type: collaborated
+    target: pope-francis
+    confidence: documented
+    note: 'Made a film with him on his own words in 2018.'
+    sources:
+      - 'Wikipedia, Pope Francis: A Man of His Word'

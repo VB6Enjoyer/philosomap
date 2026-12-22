@@ -1,0 +1,34 @@
+id: tool
+name: 'Tool'
+kind: band
+tier: 4
+born: { year: 1990 }
+origin:
+  {
+    place: 'Los Angeles',
+    modern_country: 'United States',
+    coordinates: { lat: 34.05, lon: -118.24 },
+  }
+eras: [contemporary]
+fields: [music, psychology, metaphysics]
+wikidata: Q184827
+summary: >-
+  The Los Angeles quartet that writes in Fibonacci numbers and odd times about evolution, grief
+  and opening the third eye, and laughs at fans who take it too seriously. Lateralus asks
+  listeners to spiral out and keep going.
+works:
+  - { title: 'Ænima', date: { year: 1996 } }
+  - { title: 'Lateralus', date: { year: 2001 } }
+  - { title: 'Fear Inoculum', date: { year: 2019 } }
+image:
+  file: tool.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tool_live_barcelona_2006.jpg
+  license: cc-by-2.0
+  credit: Jon Iraundegui
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Forty Six & 2 is about the shadow, his name for what we hide from ourselves.'
+    sources:
+      - 'Tool, "Forty Six & 2" (1996)'

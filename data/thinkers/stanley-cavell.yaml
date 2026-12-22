@@ -1,0 +1,57 @@
+id: stanley-cavell
+name: 'Stanley Cavell'
+kind: philosopher
+tier: 3
+born: { year: 1926 }
+died: { year: 2018 }
+origin:
+  { place: 'Atlanta', modern_country: 'United States', coordinates: { lat: 33.75, lon: -84.39 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [aesthetics, ethics, philosophy-of-language]
+wikidata: Q725020
+summary: >-
+  The American philosopher who heard in ordinary language, Shakespeare and Hollywood comedy the
+  same trouble: how to live with others whose minds we can acknowledge but never prove. He made
+  film, and Emerson, respectable subjects for American philosophy.
+works:
+  - { title: 'Must We Mean What We Say?', date: { year: 1969 } }
+  - { title: 'The World Viewed', date: { year: 1971 } }
+  - { title: 'The Claim of Reason', date: { year: 1979 } }
+  - { title: 'Pursuits of Happiness', date: { year: 1981 } }
+image:
+  file: stanley-cavell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stanley_Cavell,_Paris_2015.jpg
+  license: cc-by-sa-4.0
+  credit: a.zielinska
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'The Claim of Reason is a long reading of his Investigations as a book about scepticism.'
+    sources:
+      - 'Wikipedia, Stanley Cavell'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Read him as a philosopher of moral perfectionism, against colleagues who saw only an essayist.'
+    sources:
+      - 'Wikipedia, Stanley Cavell'
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: 'Wrote a book on Walden, The Senses of Walden.'
+    sources:
+      - 'Wikipedia, Stanley Cavell'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Set him beside Emerson and used him to think about film.'
+    sources:
+      - 'Wikipedia, Stanley Cavell'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Read the tragedies as studies of men who refuse to acknowledge what they know.'
+    sources:
+      - 'Stanley Cavell, Disowning Knowledge (1987)'

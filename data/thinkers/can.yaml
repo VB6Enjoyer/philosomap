@@ -1,0 +1,34 @@
+id: can
+name: 'Can'
+kind: band
+tier: 4
+born: { year: 1968 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q170132
+summary: >-
+  Two pupils of Stockhausen, a jazz drummer who played like a clock with a heart, and a guitarist,
+  in a castle near Cologne. They improvised for hours, cut the tape, and showed that repetition
+  can be as free as anything.
+works:
+  - { title: 'Tago Mago', date: { year: 1971 } }
+  - { title: 'Ege Bamyasi', date: { year: 1972 } }
+image:
+  file: can.jpg
+  source: https://commons.wikimedia.org/wiki/File:Can_1972_(Heinrich_Klaffs_Collection_102).jpg
+  license: cc-by-sa-2.0
+  credit: Heinrich Klaffs
+relations:
+  - type: studied_under
+    target: karlheinz-stockhausen
+    confidence: documented
+    note: 'Holger Czukay and Irmin Schmidt had both studied with him.'
+    sources:
+      - 'Wikipedia, Can (band)'
+  - type: influenced_by
+    target: the-velvet-underground
+    confidence: documented
+    note: 'Hearing them changed the minds of the classically trained founders about rock.'
+    sources:
+      - 'Wikipedia, Can (band)'

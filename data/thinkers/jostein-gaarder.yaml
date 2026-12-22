@@ -1,0 +1,34 @@
+id: jostein-gaarder
+name: 'Jostein Gaarder'
+kind: writer
+tier: 4
+born: { year: 1952 }
+origin: { place: 'Oslo', modern_country: 'Norway', coordinates: { lat: 59.91, lon: 10.74 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q185548
+summary: >-
+  The Norwegian schoolteacher who slipped the history of philosophy into a mystery about a girl
+  who gets letters asking who she is. Sophie's World has sold some forty million copies, and is
+  where a good many readers of this map began.
+works:
+  - { title: "Sophie's World", date: { year: 1991 } }
+  - { title: 'The Solitaire Mystery', date: { year: 1990 } }
+image:
+  file: jostein-gaarder.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jostein_Gaarder_Leipziger_Buchmesse_2017_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Heike Huslage-Koch
+relations:
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Lets him speak first among the great, as the one who knew that he did not know.'
+    sources:
+      - "Gaarder, Sophie's World (1991)"
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: 'His idea that to be is to be perceived turns out to be the key to the plot.'
+    sources:
+      - "Gaarder, Sophie's World (1991)"

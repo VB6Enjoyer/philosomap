@@ -1,0 +1,35 @@
+id: antoni-gaudi
+name: 'Antoni Gaudí'
+kind: artist
+tier: 4
+born: { year: 1852 }
+died: { year: 1926 }
+origin: { place: 'Reus', modern_country: 'Spain', coordinates: { lat: 41.15, lon: 1.11 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q25328
+summary: >-
+  The Catalan architect who drew his columns from trees and his arches from hanging chains. The
+  Sagrada Família took his last forty years, and the Vatican has declared him venerable.
+works:
+  - { title: 'Sagrada Família', date: { year: 1882 } }
+  - { title: 'Casa Batlló', date: { year: 1906 } }
+  - { title: 'Park Güell', date: { year: 1914 } }
+image:
+  file: antoni-gaudi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gaud%C3%AD_(1878).jpg
+  license: public-domain
+  credit: Pau Audouard Deglaire
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Read his view that ornament is the origin of architecture.'
+    sources:
+      - 'Wikipedia, Antoni Gaudí'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Shared the Arts and Crafts faith in handwork that reached Barcelona.'
+    sources:
+      - 'Wikipedia, Antoni Gaudí'

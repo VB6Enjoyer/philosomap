@@ -1,0 +1,29 @@
+id: mikel-laboa
+name: 'Mikel Laboa'
+kind: musician
+tier: 3
+born: { year: 1934 }
+died: { year: 2008 }
+origin: { place: 'San Sebastián', modern_country: 'Spain', coordinates: { lat: 43.32, lon: -1.98 } }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q379992
+summary: >-
+  The children's psychiatrist who was the great voice of Basque song. Under Franco, who had banned
+  the language from schools, he sang old ballads and new poets, and then took the voice to where
+  words break into cries and birdsong.
+works:
+  - { title: 'Bat-Hiru', date: { year: 1974 } }
+  - { title: 'Txoria txori', date: { year: 1968 } }
+image:
+  file: mikel-laboa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mikel_Laboa_abeslaria.jpg
+  license: cc-by-sa-3.0
+  credit: Gotzon Egia
+relations:
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Sang his poems in Basque, among them Against Seduction.'
+    sources:
+      - 'Wikipedia, Mikel Laboa'

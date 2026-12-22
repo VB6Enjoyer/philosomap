@@ -1,0 +1,42 @@
+id: vasily-grossman
+name: 'Vasily Grossman'
+kind: writer
+tier: 3
+born: { year: 1905 }
+died: { year: 1964 }
+origin: { place: 'Berdychiv', modern_country: 'Ukraine', coordinates: { lat: 49.89, lon: 28.6 } }
+eras: [contemporary]
+fields: [literature, ethics, politics]
+wikidata: Q313767
+summary: >-
+  The Soviet war reporter who was among the first to describe Treblinka, and whose mother was shot
+  by the Germans in Berdychiv. His novel Life and Fate set Hitler's camps beside Stalin's. The KGB
+  seized it, down to the typewriter ribbons; a microfilm got out.
+works:
+  - { title: 'The Hell of Treblinka', date: { year: 1944 } }
+  - { title: 'Life and Fate', date: { year: 1980 } }
+  - { title: 'Everything Flows', date: { year: 1970 } }
+image:
+  file: vasily-grossman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Grossman_V.S.jpg
+  license: public-domain
+  credit: Unknown author; Огонёк. — 1941. — № 9
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Planned his Stalingrad novels on the scale of War and Peace, the only book he could read during the battle.'
+    sources:
+      - 'Wikipedia, Vasily Grossman'
+  - type: influenced_by
+    target: anton-chekhov
+    confidence: documented
+    note: 'Has a character say that Chekhov brought to Russia the banner of a true, humane democracy that had never come to be.'
+    sources:
+      - 'Grossman, Life and Fate (1980)'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Traced the dictatorship back to his contempt for freedom.'
+    sources:
+      - 'Grossman, Everything Flows (1970)'

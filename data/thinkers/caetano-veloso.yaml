@@ -1,0 +1,42 @@
+id: caetano-veloso
+name: 'Caetano Veloso'
+kind: musician
+tier: 3
+born: { year: 1942 }
+origin:
+  { place: 'Santo Amaro', modern_country: 'Brazil', coordinates: { lat: -12.55, lon: -38.71 } }
+eras: [contemporary]
+fields: [music, aesthetics, politics]
+wikidata: Q309983
+summary: >-
+  The Bahian who, with Gilberto Gil, plugged Brazilian music into electric guitars and called it
+  Tropicália. The left booed him for the guitars and the generals jailed and exiled him for the
+  rest. It is forbidden to forbid, he shouted back at a hall that was throwing eggs.
+works:
+  - { title: 'Tropicália: ou Panis et Circencis', date: { year: 1968 } }
+  - { title: 'Transa', date: { year: 1972 } }
+  - { title: 'Tropical Truth', date: { year: 1997 } }
+image:
+  file: caetano-veloso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Caetano_Veloso_(cropped).jpg
+  license: cc-by-2.0
+  credit: Secretaría de Cultura Ciudad de México from México
+relations:
+  - type: influenced_by
+    target: oswald-de-andrade
+    confidence: documented
+    note: 'Found in his cultural cannibalism the theory for what the band were already doing: we were eating the Beatles and Jimi Hendrix.'
+    sources:
+      - 'Veloso, Tropical Truth (1997)'
+  - type: influenced_by
+    target: the-beatles
+    confidence: documented
+    note: 'Took from Sgt. Pepper the idea that an album could be a manifesto.'
+    sources:
+      - 'Wikipedia, Caetano Veloso'
+  - type: influenced_by
+    target: helio-oiticica
+    confidence: documented
+    note: 'Named the song, and so the movement, after his installation.'
+    sources:
+      - 'Wikipedia, Hélio Oiticica'

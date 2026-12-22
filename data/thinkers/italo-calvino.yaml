@@ -1,0 +1,60 @@
+id: italo-calvino
+name: 'Italo Calvino'
+kind: writer
+tier: 2
+born: { year: 1923 }
+died: { year: 1985 }
+origin:
+  {
+    place: 'Santiago de las Vegas',
+    modern_country: 'Cuba',
+    coordinates: { lat: 22.98, lon: -82.38 },
+  }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q154756
+summary: >-
+  The Italian partisan who went from realism to fables, then to books built like games. A baron
+  lives in the trees, Marco Polo describes cities that are all Venice, and a novel is made only of
+  beginnings. His last lectures praise lightness, quickness and exactness.
+works:
+  - { title: 'The Baron in the Trees', date: { year: 1957 } }
+  - { title: 'Invisible Cities', date: { year: 1972 } }
+  - { title: "If on a winter's night a traveler", date: { year: 1979 } }
+  - { title: 'Six Memos for the Next Millennium', date: { year: 1988 } }
+image:
+  file: italo-calvino.jpg
+  source: https://commons.wikimedia.org/wiki/File:Italo-Calvino.jpg
+  license: public-domain
+  credit: Varie11 at Italian Wikipedia
+relations:
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: 'Set him first among the masters of lightness: a poet who dissolves the world into dust in a sunbeam.'
+    sources:
+      - 'Calvino, Six Memos for the Next Millennium (1988)'
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: 'The other book in which, he said, everything can turn into everything else.'
+    sources:
+      - 'Calvino, Six Memos for the Next Millennium (1988)'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Loved him for the infinite packed into a few clear pages.'
+    sources:
+      - 'Calvino, Six Memos for the Next Millennium (1988)'
+  - type: influenced_by
+    target: roland-barthes
+    confidence: documented
+    note: 'Followed his seminar on Balzac in Paris, and wrote on him when he died.'
+    sources:
+      - 'Wikipedia, Italo Calvino'
+  - type: collaborated
+    target: raymond-queneau
+    confidence: documented
+    note: 'Translated The Blue Flowers, and joined his workshop of potential literature, the Oulipo.'
+    sources:
+      - 'Wikipedia, Italo Calvino'

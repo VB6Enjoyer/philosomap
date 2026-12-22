@@ -1,0 +1,48 @@
+id: martin-scorsese
+name: 'Martin Scorsese'
+kind: artist
+tier: 3
+born: { year: 1942 }
+origin:
+  { place: 'Queens', modern_country: 'United States', coordinates: { lat: 40.71, lon: -73.83 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q41148
+summary: >-
+  The New York Catholic, once meant for the priesthood, whose gangsters, boxers and missionaries
+  look for grace in the wrong places. He has spent decades saving old films from rot.
+works:
+  - { title: 'Taxi Driver', date: { year: 1976 } }
+  - { title: 'Raging Bull', date: { year: 1980 } }
+  - { title: 'The Last Temptation of Christ', date: { year: 1988 } }
+  - { title: 'Silence', date: { year: 2016 } }
+image:
+  file: martin-scorsese.jpg
+  source: https://commons.wikimedia.org/wiki/File:Martin_Scorsese_MFF_2023.jpg
+  license: cc-by-2.0
+  credit: Montclair Film
+relations:
+  - type: influenced_by
+    target: nikos-kazantzakis
+    confidence: documented
+    note: 'Filmed The Last Temptation of Christ after years of trying; a cinema in Paris was burned over it.'
+    sources:
+      - 'Wikipedia, The Last Temptation of Christ (film)'
+  - type: collaborated
+    target: paul-schrader
+    confidence: documented
+    note: 'Directed his scripts for Taxi Driver, Raging Bull and The Last Temptation of Christ.'
+    sources:
+      - 'Wikipedia, Martin Scorsese'
+  - type: influenced_by
+    target: roberto-rossellini
+    confidence: documented
+    note: 'Grew up on his films on a small television with his Sicilian family, and made a documentary about them.'
+    sources:
+      - 'Wikipedia, Martin Scorsese'
+  - type: collaborated
+    target: pope-francis
+    confidence: documented
+    note: 'Has met him several times, and wrote a script on Jesus in answer to his appeal to artists.'
+    sources:
+      - 'Wikipedia, Martin Scorsese'

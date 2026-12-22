@@ -1,0 +1,53 @@
+id: charlie-kaufman
+name: 'Charlie Kaufman'
+kind: artist
+tier: 4
+born: { year: 1958 }
+origin:
+  { place: 'New York', modern_country: 'United States', coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q312751
+summary: >-
+  The American screenwriter whose people try to escape their own heads: by a door into John
+  Malkovich, by having a love erased, or by building the whole of New York inside a warehouse.
+works:
+  - { title: 'Being John Malkovich', date: { year: 1999 } }
+  - { title: 'Eternal Sunshine of the Spotless Mind', date: { year: 2004 } }
+  - { title: 'Synecdoche, New York', date: { year: 2008 } }
+image:
+  file: charlie-kaufman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charlie_Kaufman_Fantastic_Fest_2015-0257_(27441349145)_(cropped).jpg
+  license: cc-by-2.0
+  credit: anna Hanks from Austin, Texas, USA
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Names him among the writers whom he loves most.'
+    sources:
+      - 'Wikipedia, Charlie Kaufman'
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: 'Names him among his masters, for his comedy of people who go on.'
+    sources:
+      - 'Wikipedia, Charlie Kaufman'
+  - type: influenced_by
+    target: eugene-ionesco
+    confidence: documented
+    note: 'Read and admired him and the theatre of the absurd from his youth.'
+    sources:
+      - 'Wikipedia, Charlie Kaufman'
+  - type: influenced_by
+    target: alexander-pope
+    confidence: documented
+    note: 'Took the title of Eternal Sunshine of the Spotless Mind from Eloisa to Abelard.'
+    sources:
+      - 'Wikipedia, Eternal Sunshine of the Spotless Mind'
+  - type: influenced_by
+    target: stanislaw-lem
+    confidence: documented
+    note: 'Counts him among his favourite authors.'
+    sources:
+      - 'Wikipedia, Charlie Kaufman'

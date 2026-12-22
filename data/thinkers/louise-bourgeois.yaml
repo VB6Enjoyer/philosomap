@@ -1,0 +1,34 @@
+id: louise-bourgeois
+name: 'Louise Bourgeois'
+kind: artist
+tier: 4
+born: { year: 1911 }
+died: { year: 2010 }
+origin:
+  {
+    place: '6th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.85, lon: 2.33 },
+  }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q159409
+summary: >-
+  The French-American sculptor of cells, bodies and giant spiders, who made her childhood, her
+  father's affair with the governess and her mother's loom into her lifelong material.
+works:
+  - { title: 'The Destruction of the Father', date: { year: 1974 } }
+  - { title: 'Maman', date: { year: 1999 } }
+image:
+  file: louise-bourgeois.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Louise_Bourgeois,_New_York_1996.jpg
+  license: cc-by-sa-4.0
+  credit: Oliver Mark
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Spent decades in analysis and wrote on his collection of toys, though she said he had done nothing for artists.'
+    sources:
+      - 'Wikipedia, Louise Bourgeois'
+      - 'Louise Bourgeois, "Freud''s Toys" (1990)'

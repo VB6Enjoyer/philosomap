@@ -1,0 +1,41 @@
+id: nikolai-gogol
+name: 'Nikolai Gogol'
+kind: writer
+tier: 2
+born: { year: 1809 }
+died: { year: 1852 }
+origin:
+  {
+    place: 'Velyki Sorochyntsi',
+    modern_country: 'Ukraine',
+    coordinates: { lat: 50.03, lon: 33.95 },
+  }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q43718
+summary: >-
+  The Ukrainian-born writer in whose Russia a nose leaves its owner and gets a promotion, and a
+  swindler buys up dead serfs. Radicals took him for their satirist. He meant to save Russia's
+  soul, burned the second part of Dead Souls, and starved himself to death.
+works:
+  - { title: 'The Government Inspector', date: { year: 1836 } }
+  - { title: 'Dead Souls', date: { year: 1842 } }
+  - { title: 'The Overcoat', date: { year: 1842 } }
+image:
+  file: nikolai-gogol.jpg
+  source: https://commons.wikimedia.org/wiki/File:N.Gogol_by_F.Moller_(1840,_Tretyakov_gallery).jpg
+  license: public-domain
+  credit: Otto Friedrich Theodor von Möller; Tretyakov Gallery
+relations:
+  - type: influenced_by
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Said that he had given him the ideas for The Government Inspector and Dead Souls.'
+    sources:
+      - 'Wikipedia, Nikolai Gogol'
+  - type: influenced_by
+    target: e-t-a-hoffmann
+    confidence: scholarly
+    note: 'Scholars have found his fantastic tales inside the Ukrainian horror stories.'
+    sources:
+      - "Svitlana Krys, Allusions to Hoffmann in Gogol's Ukrainian Horror Stories from the Dikan'ka Collection, Canadian Slavonic Papers (2009)"

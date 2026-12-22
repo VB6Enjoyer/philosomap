@@ -1,0 +1,43 @@
+id: john-berger
+name: 'John Berger'
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 2017 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.55, lon: -0.06 } }
+eras: [contemporary]
+fields: [aesthetics, literature, politics]
+wikidata: Q382604
+summary: >-
+  The English critic and novelist whose television series Ways of Seeing taught viewers to ask who
+  paid for a painting, and who was meant to look at it. He gave half his Booker Prize to the Black
+  Panthers and lived among peasants in the Alps.
+works:
+  - { title: 'Ways of Seeing', date: { year: 1972 } }
+  - { title: 'G.', date: { year: 1972 } }
+  - { title: 'Pig Earth', date: { year: 1979 } }
+image:
+  file: john-berger.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Berger-2009_(6).jpg
+  license: cc-by-sa-3.0
+  credit: Ji-Elle
+relations:
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: documented
+    note: 'The first part of Ways of Seeing restates his essay on art in the age of reproduction.'
+    sources:
+      - 'Wikipedia, John Berger'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read oil painting as the art of people who own things.'
+    sources:
+      - 'Wikipedia, John Berger'
+  - type: critiqued
+    target: pablo-picasso
+    confidence: documented
+    note: 'Argued that fame had cut him off from anything worth painting.'
+    sources:
+      - 'John Berger, The Success and Failure of Picasso (1965)'

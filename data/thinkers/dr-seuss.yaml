@@ -1,0 +1,42 @@
+id: dr-seuss
+name: 'Dr. Seuss'
+alt_names: ['Theodor Seuss Geisel']
+kind: artist
+tier: 4
+born: { year: 1904 }
+died: { year: 1991 }
+origin:
+  {
+    place: 'Springfield',
+    modern_country: 'United States',
+    coordinates: { lat: 42.11, lon: -72.55 },
+  }
+eras: [contemporary]
+fields: [literature, politics, ethics]
+wikidata: Q298685
+summary: >-
+  The American who wrote for children in rhyme, and against bullies, waste and the bomb. In the
+  war he drew fierce cartoons against Hitler and also racist ones of the Japanese; Horton Hears a
+  Who! has been read as his apology.
+works:
+  - { title: 'The Cat in the Hat', date: { year: 1957 } }
+  - { title: 'How the Grinch Stole Christmas!', date: { year: 1957 } }
+  - { title: 'The Lorax', date: { year: 1971 } }
+image:
+  file: dr-seuss.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ted_Geisel_NYWTS_2_crop.jpg
+  license: public-domain
+  credit: Al Ravenna, New York World-Telegram and the Sun staff photographer
+relations:
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Attacked him, and Americans who wanted to stay out of the war, in some four hundred cartoons.'
+    sources:
+      - 'Wikipedia, Dr. Seuss'
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: "Drew him as Hitler's hanger-on in the same series."
+    sources:
+      - 'Wikipedia, Dr. Seuss'

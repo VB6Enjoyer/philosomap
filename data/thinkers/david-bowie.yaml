@@ -1,0 +1,63 @@
+id: david-bowie
+name: 'David Bowie'
+kind: musician
+tier: 3
+born: { year: 1947 }
+died: { year: 2016 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [music, aesthetics, philosophy-of-mind]
+wikidata: Q5383
+summary: >-
+  The boy from Brixton who made identity into an art form, one mask after another: spaceman, duke,
+  clown. He handed misfits of every kind the idea that they might invent themselves. In 1976, deep
+  in cocaine, he flirted with fascism in interviews, and later called it madness. He released his
+  last album two days before he died.
+works:
+  - { title: 'Hunky Dory', date: { year: 1971 } }
+  - { title: 'Ziggy Stardust', date: { year: 1972 } }
+  - { title: 'Low', date: { year: 1977 } }
+  - { title: 'Blackstar', date: { year: 2016 } }
+image:
+  file: david-bowie.jpg
+  source: https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg
+  license: cc-by-sa-3.0
+  credit: Adam Bielawski
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Sang of the homo superior and of supermen in 1970 and 1971, and later said that he had only half understood him.'
+    sources:
+      - 'Bowie, "The Supermen" (1970)'
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Wanted to make a musical of Nineteen Eighty-Four; refused by his widow, he turned it into Diamond Dogs.'
+    sources:
+      - 'Wikipedia, David Bowie'
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Met him in 1973, and cut up his own lyrics with scissors after his example.'
+    sources:
+      - 'Craig Copetas, "Beat Godfather Meets Glitter Mainman", Rolling Stone (28 February 1974)'
+  - type: influenced_by
+    target: aleister-crowley
+    confidence: documented
+    note: 'Placed himself close to his Golden Dawn in a song about losing his footing.'
+    sources:
+      - 'Bowie, "Quicksand" (1971)'
+  - type: collaborated
+    target: brian-eno
+    confidence: documented
+    note: 'Made Low, "Heroes" and Lodger together in the late 1970s.'
+    sources:
+      - 'Wikipedia, David Bowie'
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Played his Baal for the BBC in 1982 and recorded its songs.'
+    sources:
+      - 'Wikipedia, David Bowie'

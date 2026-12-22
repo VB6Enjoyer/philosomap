@@ -1,0 +1,43 @@
+id: anna-akhmatova
+name: 'Anna Akhmatova'
+kind: writer
+tier: 3
+born: { year: 1889 }
+died: { year: 1966 }
+origin: { place: 'Odesa', modern_country: 'Ukraine', coordinates: { lat: 46.48, lon: 30.73 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q80440
+nobel:
+  nominated: [literature]
+summary: >-
+  The Petersburg poet whose first husband was shot, whose son was sent to the camps, and who
+  stayed. Asked by a woman in a prison queue whether she could describe this, she said, I can.
+  Requiem was kept for decades in the memories of friends, because paper was too dangerous.
+works:
+  - { title: 'Requiem', date: { year: 1963 } }
+  - { title: 'Poem without a Hero', date: { year: 1962 } }
+image:
+  file: anna-akhmatova.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kuzma_Petrov-Vodkin._Portrait_of_Anna_Akhmatova._1922.jpg
+  license: public-domain
+  credit: Kuzma Petrov-Vodkin
+relations:
+  - type: collaborated
+    target: isaiah-berlin
+    confidence: documented
+    note: "Talked through one night in Leningrad in November 1945; she believed that it had brought down Stalin's anger on her, and put him in her poems."
+    sources:
+      - 'Isaiah Berlin, Personal Impressions (1980)'
+  - type: influenced_by
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Studied him for decades and wrote essays on him.'
+    sources:
+      - 'Wikipedia, Anna Akhmatova'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Read him in Italian by heart, and has his Muse say that it was she who dictated the Inferno.'
+    sources:
+      - 'Akhmatova, "The Muse" (1924)'

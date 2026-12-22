@@ -1,0 +1,45 @@
+id: joan-baez
+name: 'Joan Baez'
+kind: musician
+tier: 3
+born: { year: 1941 }
+origin:
+  {
+    place: 'Staten Island, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 40.57, lon: -74.15 },
+  }
+eras: [contemporary]
+fields: [music, ethics, politics]
+wikidata: Q131725
+summary: >-
+  The clear voice of the civil rights and peace movements, who refused to pay the part of her
+  taxes that went to the war in Vietnam, and was jailed for blocking a draft office. She founded a
+  school for the study of non-violence with the money that the songs had made.
+works:
+  - { title: 'Joan Baez', date: { year: 1960 } }
+  - { title: 'Diamonds & Rust', date: { year: 1975 } }
+image:
+  file: joan-baez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joan_Baez_at_The_Egg_(Albany,_NY),_March_2016_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Jtgphoto
+relations:
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: 'Sang at the March on Washington, and walked with him in Mississippi.'
+    sources:
+      - 'Wikipedia, Joan Baez'
+  - type: collaborated
+    target: bob-dylan
+    confidence: documented
+    note: 'Brought him on her stage when he was unknown; lovers, then a song.'
+    sources:
+      - 'Wikipedia, Joan Baez'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Took from him, by way of her teacher Ira Sandperl, a non-violence she has kept to for a lifetime.'
+    sources:
+      - 'Baez, And a Voice to Sing With (1987)'

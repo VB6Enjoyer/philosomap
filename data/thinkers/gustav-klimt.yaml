@@ -1,0 +1,36 @@
+id: gustav-klimt
+name: 'Gustav Klimt'
+kind: artist
+tier: 3
+born: { year: 1862 }
+died: { year: 1918 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.2, lon: 16.29 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q34661
+summary: >-
+  The painter of gold and desire who led the Vienna Secession out of the academy. The university
+  turned down his Philosophy, Medicine and Jurisprudence, for showing mankind adrift where it had
+  asked for the triumph of light over darkness.
+works:
+  - { title: 'Beethoven Frieze', date: { year: 1902 } }
+  - { title: 'The Kiss', date: { year: 1908 } }
+  - { title: 'Portrait of Adele Bloch-Bauer I', date: { year: 1907 } }
+image:
+  file: gustav-klimt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Klimt.jpg
+  license: public-domain
+  credit: Josef Anton Trčka
+relations:
+  - type: influenced_by
+    target: beethoven
+    confidence: documented
+    note: 'Painted the Ninth Symphony along three walls for the Secession in 1902.'
+    sources:
+      - 'Wikipedia, Beethoven Frieze'
+  - type: influenced_by
+    target: wagner
+    confidence: scholarly
+    note: 'The frieze follows his account of the symphony.'
+    sources:
+      - 'Wikipedia, Beethoven Frieze'

@@ -1,0 +1,54 @@
+id: jack-london
+name: 'Jack London'
+kind: writer
+tier: 3
+born: { year: 1876 }
+died: { year: 1916 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: 'United States',
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q45765
+summary: >-
+  The oyster pirate, tramp and gold prospector who read his way from the Oakland docks to world
+  fame. He preached socialism and wrote of supermen; he also held the racial prejudices of his
+  day, and wrote them into stories of a coming war on China.
+works:
+  - { title: 'The Call of the Wild', date: { year: 1903 } }
+  - { title: 'The Sea-Wolf', date: { year: 1904 } }
+  - { title: 'The Iron Heel', date: { year: 1908 } }
+  - { title: 'Martin Eden', date: { year: 1909 } }
+image:
+  file: jack-london.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jack_London_young.jpg
+  license: public-domain
+  credit: published by L C Page and Company Boston 1903
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'Like his Martin Eden, he found in him a key that made the whole world one.'
+    sources:
+      - 'Jack London, Martin Eden (1909)'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Joined the Socialist Labor Party in 1896 after tramping across the country as a youth.'
+    sources:
+      - 'Wikipedia, Jack London'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Said that The Sea-Wolf and Martin Eden were attacks on his superman, and that few readers noticed.'
+    sources:
+      - 'Jack London, letter to Mary Austin (5 November 1915)'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'His dogs, wolves and gold miners live in the struggle for existence.'
+    sources:
+      - 'Wikipedia, Jack London'

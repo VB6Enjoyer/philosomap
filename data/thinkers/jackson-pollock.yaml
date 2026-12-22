@@ -1,0 +1,48 @@
+id: jackson-pollock
+name: 'Jackson Pollock'
+kind: artist
+tier: 3
+born: { year: 1912 }
+died: { year: 1956 }
+origin:
+  { place: 'Cody', modern_country: 'United States', coordinates: { lat: 44.52, lon: -109.06 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q37571
+summary: >-
+  The American who laid his canvas on the floor and poured, dripped and danced around it. Some saw
+  chaos; the critic Greenberg saw the next step in painting.
+works:
+  - { title: 'Mural', date: { year: 1943 } }
+  - { title: 'Number 1A, 1948', date: { year: 1948 } }
+  - { title: 'Autumn Rhythm', date: { year: 1950 } }
+image:
+  file: jackson-pollock.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jackson_Pollock_by_Hans_Namuth.jpg
+  license: public-domain
+  credit: Hans Namuth
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Drew for his Jungian analyst, and drew on archetypes in his early work.'
+    sources:
+      - 'Wikipedia, Jackson Pollock'
+  - type: studied_under
+    target: david-alfaro-siqueiros
+    confidence: documented
+    note: 'Joined his New York workshop in 1936, where paint was poured and splashed.'
+    sources:
+      - 'Wikipedia, Jackson Pollock'
+  - type: influenced_by
+    target: pablo-picasso
+    confidence: scholarly
+    note: 'Struggled with him for years before he found the drip.'
+    sources:
+      - 'Wikipedia, Jackson Pollock'
+  - type: collaborated
+    target: clement-greenberg
+    confidence: documented
+    note: 'Greenberg was his first and strongest champion in print.'
+    sources:
+      - 'Wikipedia, Jackson Pollock'

@@ -1,0 +1,30 @@
+id: erik-satie
+name: 'Erik Satie'
+kind: musician
+tier: 3
+born: { year: 1866 }
+died: { year: 1925 }
+origin: { place: 'Honfleur', modern_country: 'France', coordinates: { lat: 49.42, lon: 0.23 } }
+eras: [nineteenth-century, contemporary]
+fields: [music, aesthetics]
+wikidata: Q187192
+summary: >-
+  The eccentric of Arcueil, owner of a dozen identical velvet suits, who wrote pieces in the shape
+  of a pear and music to be ignored like furniture. Behind the jokes was a plan: to take the
+  self-importance out of art.
+works:
+  - { title: 'Gymnopédies', date: { year: 1888 } }
+  - { title: 'Vexations', date: { year: 1893 } }
+  - { title: 'Socrate', date: { year: 1918 } }
+image:
+  file: erik-satie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Satie-erik-4ff9d0bde1749.jpg
+  license: cc-by-sa-3.0
+  credit: Sonia y natalia
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Set his account of Socrates and his death to music, as white and pure as antiquity, he said.'
+    sources:
+      - 'Satie, Socrate (1918)'

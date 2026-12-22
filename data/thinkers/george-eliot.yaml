@@ -1,0 +1,49 @@
+id: george-eliot
+name: 'George Eliot'
+kind: writer
+tier: 2
+born: { year: 1819 }
+died: { year: 1880 }
+origin:
+  { place: 'Nuneaton', modern_country: 'United Kingdom', coordinates: { lat: 52.52, lon: -1.47 } }
+eras: [nineteenth-century]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q131333
+summary: >-
+  The pen name of Mary Ann Evans, who translated the German critics of Christianity before she
+  wrote novels. Having lost God, she kept duty. Middlemarch argues, by showing it, that ordinary
+  people do the world's good by understanding one another a little better.
+works:
+  - { title: 'Adam Bede', date: { year: 1859 } }
+  - { title: 'Middlemarch', date: { year: 1871 } }
+  - { title: 'Daniel Deronda', date: { year: 1876 } }
+image:
+  file: george-eliot.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Eliot,_por_Fran%C3%A7ois_D%27Albert_Durade.jpg
+  license: public-domain
+  credit: replica by François D’Albert Durade (1804–1886)
+relations:
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: 'Translated The Essence of Christianity in 1854, and agreed with its ideas everywhere, she wrote.'
+    sources:
+      - 'George Eliot, letter to Sara Hennell (29 April 1854)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Finished the first English translation of his Ethics in 1856; it was not printed until 1981.'
+    sources:
+      - 'Wikipedia, George Eliot'
+  - type: influenced_by
+    target: comte
+    confidence: scholarly
+    note: 'Sympathised with his religion of humanity, and wrote its best-known hymn.'
+    sources:
+      - 'George Eliot, "O May I Join the Choir Invisible" (1867)'
+  - type: collaborated
+    target: herbert-spencer
+    confidence: documented
+    note: 'Close friends in London; she loved him, and he wanted only the friendship.'
+    sources:
+      - 'Wikipedia, George Eliot'

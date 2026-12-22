@@ -1,0 +1,42 @@
+id: joseph-conrad
+name: 'Joseph Conrad'
+kind: writer
+tier: 3
+born: { year: 1857 }
+died: { year: 1924 }
+origin: { place: 'Berdychiv', modern_country: 'Ukraine', coordinates: { lat: 49.81, lon: 28.57 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, ethics, politics]
+wikidata: Q82925
+summary: >-
+  The Polish orphan who learned English as a sailor in his twenties and became one of its great
+  novelists. In Heart of Darkness an ivory trader with fine ideals ends by writing: exterminate
+  all the brutes. Conrad had seen the Congo of King Leopold for himself.
+works:
+  - { title: 'Heart of Darkness', date: { year: 1899 } }
+  - { title: 'Nostromo', date: { year: 1904 } }
+  - { title: 'The Secret Agent', date: { year: 1907 } }
+image:
+  file: joseph-conrad.png
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Conrad-remastered_to_black_and_white.png
+  license: public-domain
+  credit: George Charles Beresford
+relations:
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: 'Met in 1913 and felt an instant, deep bond; Russell gave his first son his name.'
+    sources:
+      - 'Russell, Portraits from Memory (1956)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'His friend Galsworthy said that he had read him with satisfaction; his dark sea and sceptical narrators fit.'
+    sources:
+      - 'John Galsworthy, Castles in Spain and Other Screeds (1927)'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Has a narrator call him a man who had no imagination, and mocks the revolutionaries who follow him.'
+    sources:
+      - 'Conrad, Under Western Eyes (1911)'

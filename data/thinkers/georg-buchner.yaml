@@ -1,0 +1,42 @@
+id: georg-buchner
+name: 'Georg Büchner'
+kind: writer
+tier: 3
+born: { year: 1813 }
+died: { year: 1837 }
+origin: { place: 'Goddelau', modern_country: 'Germany', coordinates: { lat: 49.84, lon: 8.5 } }
+eras: [nineteenth-century]
+fields: [literature, politics, philosophy-of-mind]
+wikidata: Q154014
+summary: >-
+  The doctor who died at twenty-three having written a peasants' manifesto, a play about the death
+  of the French Revolution, and Woyzeck, about a poor soldier driven to murder. He was lecturing
+  on philosophy and the nerves of fish at the time.
+works:
+  - { title: 'The Hessian Courier', date: { year: 1834 } }
+  - { title: "Danton's Death", date: { year: 1835 } }
+  - { title: 'Woyzeck', date: { year: 1837 } }
+image:
+  file: georg-buchner.png
+  source: https://commons.wikimedia.org/wiki/File:Georg_B%C3%BCchner.png
+  license: public-domain
+  credit: Philipp August Joseph Hoffmann (1807 bis 1883)
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: "Wrote a long set of lecture notes on him, and has a prisoner in Danton's Death argue against his God."
+    sources:
+      - "Büchner, Danton's Death (1835), act III"
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Prepared critical lectures on him for Zurich in 1836.'
+    sources:
+      - 'Büchner, Sämtliche Werke, philosophical writings'
+  - type: influenced_by
+    target: robespierre
+    confidence: scholarly
+    note: 'Put him on stage as virtue armed with terror, against a Danton tired of killing.'
+    sources:
+      - "Büchner, Danton's Death (1835)"

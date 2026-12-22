@@ -1,0 +1,48 @@
+id: george-santayana
+name: 'George Santayana'
+kind: philosopher
+tier: 3
+born: { year: 1863 }
+died: { year: 1952 }
+origin: { place: 'Madrid', modern_country: 'Spain', coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [nineteenth-century, contemporary]
+fields: [aesthetics, metaphysics, literature]
+wikidata: Q237833
+nobel:
+  nominated: [literature]
+summary: >-
+  The Spanish-born philosopher of Harvard who gave up his chair, moved to Rome and wrote as a
+  detached spectator: a materialist who loved Catholic forms. He defined beauty as pleasure taken
+  for a quality of the thing itself.
+key_ideas:
+  - title: 'Beauty as pleasure objectified'
+    text: 'Beauty is a feeling of ours that we meet in the world as if it belonged to the thing.'
+works:
+  - { title: 'The Sense of Beauty', date: { year: 1896 } }
+  - { title: 'The Life of Reason', date: { year: 1905 } }
+  - { title: 'Scepticism and Animal Faith', date: { year: 1923 } }
+  - { title: 'The Last Puritan', date: { year: 1935 } }
+image:
+  file: george-santayana.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Santayana.jpg
+  license: public-domain
+  credit: 'Artist: Samuel Johnson Woolf (1880-1948). Time magazine.'
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: documented
+    note: 'Studied under him at Harvard, and later taught beside him.'
+    sources:
+      - 'Wikipedia, George Santayana'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Called him his master and model.'
+    sources:
+      - 'Wikipedia, George Santayana'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Kept the realm of essences and denied it any power over matter.'
+    sources:
+      - 'George Santayana, Platonism and the Spiritual Life (1927)'

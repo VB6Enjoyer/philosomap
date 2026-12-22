@@ -1,0 +1,48 @@
+id: vincent-van-gogh
+name: 'Vincent van Gogh'
+kind: artist
+tier: 3
+born: { year: 1853 }
+died: { year: 1890 }
+origin: { place: 'Zundert', modern_country: 'Netherlands', coordinates: { lat: 51.47, lon: 4.66 } }
+eras: [nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q5582
+summary: >-
+  The Dutch preacher's son who took up painting at twenty-seven and died at thirty-seven, with
+  some two thousand works behind him and almost none sold. His letters to his brother are a
+  classic on the need to make things.
+works:
+  - { title: 'The Potato Eaters', date: { year: 1885 } }
+  - { title: 'Sunflowers', date: { year: 1888 } }
+  - { title: 'The Starry Night', date: { year: 1889 } }
+image:
+  file: vincent-van-gogh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg
+  license: cc-by-sa-4.0
+  credit: Vincent van Gogh
+relations:
+  - type: influenced_by
+    target: hiroshige
+    confidence: documented
+    note: 'Copied two of his prints in oil, and went south to find a Japan of his own.'
+    sources:
+      - 'Wikipedia, Hiroshige'
+  - type: influenced_by
+    target: eugene-delacroix
+    confidence: documented
+    note: 'Learned from him that colour can say something by itself.'
+    sources:
+      - 'Wikipedia, Vincent van Gogh'
+  - type: collaborated
+    target: paul-gauguin
+    confidence: documented
+    note: 'Shared the Yellow House at Arles with him for nine weeks, which ended with a razor and a cut ear.'
+    sources:
+      - 'Wikipedia, Vincent van Gogh'
+  - type: influenced_by
+    target: charles-dickens
+    confidence: documented
+    note: 'Read him over and over, and admired his care for the poor.'
+    sources:
+      - 'Vincent van Gogh, letters to Anthon van Rappard and to Theo (1882–1883), vangoghletters.org'

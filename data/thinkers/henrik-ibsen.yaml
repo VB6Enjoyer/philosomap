@@ -1,0 +1,40 @@
+id: henrik-ibsen
+name: 'Henrik Ibsen'
+kind: writer
+tier: 2
+born: { year: 1828 }
+died: { year: 1906 }
+origin: { place: 'Skien', modern_country: 'Norway' }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q36661
+nobel:
+  nominated: [literature]
+summary: >-
+  The Norwegian who put modern life on trial in its own living rooms. A wife walks out to find who
+  she is, a doctor learns that the majority is always wrong, and the lies that hold families
+  together come down.
+works:
+  - { title: 'Brand', date: { year: 1866 } }
+  - { title: "A Doll's House", date: { year: 1879 } }
+  - { title: 'An Enemy of the People', date: { year: 1882 } }
+  - { title: 'Hedda Gabler', date: { year: 1890 } }
+image:
+  file: henrik-ibsen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henrik_Ibsen_by_Gustav_Borgen_NFB-19778.jpg
+  license: public-domain
+  credit: Gustav Borgen
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: contested
+    note: 'Brand has been read as his all-or-nothing on stage; Ibsen said that he had read little of him and understood less.'
+    sources:
+      - 'Ibsen, letter to Peter Hansen (28 October 1870)'
+      - 'Wikipedia, Henrik Ibsen'
+  - type: influenced_by
+    target: georg-brandes
+    confidence: documented
+    note: 'His demand that literature should debate problems pushed him towards modern subjects; they wrote to each other for decades.'
+    sources:
+      - 'Wikipedia, Henrik Ibsen'

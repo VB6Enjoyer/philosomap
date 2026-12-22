@@ -1,0 +1,30 @@
+id: ken-loach
+name: 'Ken Loach'
+kind: artist
+tier: 4
+born: { year: 1936 }
+origin:
+  { place: 'Nuneaton', modern_country: 'United Kingdom', coordinates: { lat: 52.52, lon: -1.47 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q55238
+summary: >-
+  The English socialist who films benefit offices, building sites and lost revolutions with
+  little-known actors in their own speech. He was expelled from the Labour Party in 2021. His
+  stand against Israel has brought charges of antisemitism, which he rejects.
+works:
+  - { title: 'Kes', date: { year: 1969 } }
+  - { title: 'Land and Freedom', date: { year: 1995 } }
+  - { title: 'I, Daniel Blake', date: { year: 2016 } }
+image:
+  file: ken-loach.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ken_Loach_Cannes_2014.jpg
+  license: cc-by-sa-3.0
+  credit: Georges Biard
+relations:
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Land and Freedom follows a volunteer in the militia of the POUM, as Homage to Catalonia does.'
+    sources:
+      - 'Wikipedia, Homage to Catalonia'

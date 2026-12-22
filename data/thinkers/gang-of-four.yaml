@@ -1,0 +1,47 @@
+id: gang-of-four
+name: 'Gang of Four'
+kind: band
+tier: 4
+born: { year: 1977 }
+died: { year: 2020 }
+origin: { place: 'Leeds', modern_country: 'United Kingdom', coordinates: { lat: 53.8, lon: -1.55 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q1130624
+summary: >-
+  Art students from Leeds who wrote funk as if it were a seminar. Their love songs ask who
+  profits; the cover of Entertainment! shows a cowboy shaking an Indian's hand, glad because now
+  he can exploit him. The guitar cuts holes in the music rather than filling them.
+works:
+  - { title: 'Entertainment!', date: { year: 1979 } }
+  - { title: 'Solid Gold', date: { year: 1981 } }
+image:
+  file: gang-of-four.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gang_of_Four_in_Chicago.jpg
+  license: cc-by-sa-3.0
+  credit: Robman94
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Alienation at work, in shops and in bed is the theme of their first record.'
+    sources:
+      - 'Wikipedia, Entertainment!'
+  - type: influenced_by
+    target: guy-debord
+    confidence: documented
+    note: 'Took the look and the tactics of the Situationists for their sleeves and words.'
+    sources:
+      - 'Wikipedia, Entertainment!'
+  - type: influenced_by
+    target: foucault
+    confidence: scholarly
+    note: 'Among the philosophers behind the lyrics of their first album.'
+    sources:
+      - 'Wikipedia, Entertainment!'
+  - type: influenced_by
+    target: lacan
+    confidence: scholarly
+    note: 'Read with other French theory; their songs ask who is speaking when we say what we want.'
+    sources:
+      - 'Wikipedia, Entertainment!'

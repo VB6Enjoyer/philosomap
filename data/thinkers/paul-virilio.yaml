@@ -1,0 +1,31 @@
+id: paul-virilio
+name: 'Paul Virilio'
+kind: philosopher
+tier: 3
+born: { year: 1932 }
+died: { year: 2018 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.87, lon: 2.31 } }
+eras: [contemporary]
+fields: [politics, aesthetics, philosophy-of-science]
+wikidata: Q507014
+summary: >-
+  The French theorist of speed, marked as a child by the bombing of Nantes. Whoever is fastest
+  rules, he held, and to invent the ship is to invent the shipwreck. He was a practising Catholic
+  and an architect who studied bunkers.
+works:
+  - { title: 'Bunker Archaeology', date: { year: 1975 } }
+  - { title: 'Speed and Politics', date: { year: 1977 } }
+  - { title: 'War and Cinema', date: { year: 1984 } }
+relations:
+  - type: studied_under
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'Attended his lectures on phenomenology at the Sorbonne.'
+    sources:
+      - 'Wikipedia, Paul Virilio'
+  - type: debated
+    target: jean-baudrillard
+    confidence: scholarly
+    note: 'Friends who disagreed: Baudrillard drew on his account of speed and later judged it out of date.'
+    sources:
+      - 'Wikipedia, Paul Virilio'

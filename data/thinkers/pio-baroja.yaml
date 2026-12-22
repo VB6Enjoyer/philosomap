@@ -1,0 +1,35 @@
+id: pio-baroja
+name: 'Pío Baroja'
+kind: writer
+tier: 3
+born: { year: 1872 }
+died: { year: 1956 }
+origin: { place: 'San Sebastián', modern_country: 'Spain', coordinates: { lat: 43.32, lon: -1.98 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q220980
+summary: >-
+  The Basque doctor and baker who wrote some hundred books in a coat and beret, trusting no
+  church, state or party. In The Tree of Knowledge a young doctor reads too much Schopenhauer and
+  finds that knowing and living do not go together.
+works:
+  - { title: 'The Tree of Knowledge', date: { year: 1911 } }
+  - { title: 'Zalacaín the Adventurer', date: { year: 1909 } }
+image:
+  file: pio-baroja.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_P%C3%ADo_Baroja_(cropped).jpg
+  license: public-domain
+  credit: not stated; The Borzoi 1920
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'The Tree of Knowledge argues out his pessimism in long talks between uncle and nephew.'
+    sources:
+      - 'Baroja, The Tree of Knowledge (1911)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read and wrote on him around 1900, and gave Caesar or Nothing a would-be superman.'
+    sources:
+      - 'Wikipedia, Pío Baroja'

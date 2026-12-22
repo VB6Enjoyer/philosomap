@@ -1,0 +1,49 @@
+id: georges-brassens
+name: 'Georges Brassens'
+kind: musician
+tier: 3
+born: { year: 1921 }
+died: { year: 1981 }
+origin: { place: 'Sète', modern_country: 'France', coordinates: { lat: 43.4, lon: 3.7 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [music, ethics, politics, literature]
+wikidata: Q449
+summary: >-
+  The bear with the pipe, who hated uniforms, crowds and Sundays, and sang so politely that France
+  took a moment to notice what he had said. Dying for ideas is all very well, runs one song, but
+  let it be a slow death.
+works:
+  - { title: 'La Mauvaise Réputation', date: { year: 1952 } }
+  - { title: 'Le Gorille', date: { year: 1952 } }
+  - { title: 'Mourir pour des idées', date: { year: 1972 } }
+image:
+  file: georges-brassens.png
+  source: https://commons.wikimedia.org/wiki/File:Brassens-StudioHarcourt-1957.png
+  license: public-domain
+  credit: Studio Harcourt.
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'Read him, with Bakunin and Kropotkin, when he joined the anarchists in 1946.'
+    sources:
+      - 'Wikipedia, Georges Brassens (French)'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Wrote for the anarchist paper Le Libertaire under made-up names.'
+    sources:
+      - 'Wikipedia, Georges Brassens (French)'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'The third of the anarchists who formed him.'
+    sources:
+      - 'Wikipedia, Georges Brassens (French)'
+  - type: influenced_by
+    target: victor-hugo
+    confidence: documented
+    note: 'Set his poems, along with those of Villon and others.'
+    sources:
+      - 'Wikipedia, Georges Brassens'

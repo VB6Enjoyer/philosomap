@@ -1,0 +1,30 @@
+id: sophocles
+name: 'Sophocles'
+kind: writer
+tier: 2
+born: { year: -497, circa: true }
+died: { year: -406, circa: true }
+origin: { place: 'Colonus', modern_country: 'Greece', coordinates: { lat: 38.0, lon: 23.72 } }
+eras: [classical-greek]
+fields: [literature, ethics]
+wikidata: Q7235
+summary: >-
+  The Athenian tragedian of Oedipus, who hunts for a criminal and finds himself, and of Antigone,
+  who buries her brother against the king's law. Philosophers have used both ever since, to think
+  about fate, conscience and the state.
+works:
+  - { title: 'Antigone', date: { year: -441 } }
+  - { title: 'Oedipus Rex', date: { year: -429 } }
+  - { title: 'Oedipus at Colonus', date: { year: -401 } }
+image:
+  file: sophocles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ny_Carlsberg_Glyptothek_-_Sophokles.jpg
+  license: cc-by-sa-3.0
+  credit: Wolfgang Sauber
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: traditional
+    note: 'Ancient critics called him the most Homeric of the tragic poets.'
+    sources:
+      - 'Life of Sophocles, 20'

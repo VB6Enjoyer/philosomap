@@ -1,0 +1,41 @@
+id: mark-rothko
+name: 'Mark Rothko'
+kind: artist
+tier: 3
+born: { year: 1903 }
+died: { year: 1970 }
+origin: { place: 'Daugavpils', modern_country: 'Latvia', coordinates: { lat: 55.87, lon: 26.52 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q160149
+summary: >-
+  The Latvian-born American who painted hovering clouds of colour and wanted people to weep before
+  them. His last great work is a dark chapel in Houston, open to every faith.
+works:
+  - { title: 'No. 61 (Rust and Blue)', date: { year: 1953 } }
+  - { title: 'Seagram murals', date: { year: 1958 } }
+  - { title: 'Rothko Chapel', date: { year: 1971 } }
+image:
+  file: mark-rothko.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mark_Rothko.jpg
+  license: cc-by-sa-2.0
+  credit: Pocheco
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read The Birth of Tragedy, and wanted painting to carry the power that Greek tragedy had.'
+    sources:
+      - 'Wikipedia, Mark Rothko'
+  - type: influenced_by
+    target: henri-matisse
+    confidence: documented
+    note: 'Spent hours in front of The Red Studio, and traced his own art to it.'
+    sources:
+      - 'Wikipedia, Mark Rothko'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'Turned to myth and dream in the 1940s with him and Jung in mind.'
+    sources:
+      - 'Wikipedia, Mark Rothko'

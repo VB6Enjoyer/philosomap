@@ -1,0 +1,42 @@
+id: gotthold-ephraim-lessing
+name: 'Gotthold Ephraim Lessing'
+kind: writer
+tier: 3
+born: { year: 1729 }
+died: { year: 1781 }
+origin: { place: 'Kamenz', modern_country: 'Germany', coordinates: { lat: 51.27, lon: 14.1 } }
+eras: [early-modern]
+fields: [aesthetics, literature, philosophy-of-religion]
+wikidata: Q34628
+summary: >-
+  The German playwright and critic who drew the line between the arts: poetry tells of actions in
+  time, painting shows bodies in space, and each fails when it copies the other. His Nathan the
+  Wise made a Jewish merchant the voice of tolerance among the three faiths.
+works:
+  - { title: 'Laocoön', date: { year: 1766 } }
+  - { title: 'Hamburg Dramaturgy', date: { year: 1769 } }
+  - { title: 'Nathan the Wise', date: { year: 1779 } }
+image:
+  file: gotthold-ephraim-lessing.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gotthold_Ephraim_Lessing_Kunstsammlung_Uni_Leipzig.jpg
+  license: public-domain
+  credit: Anton Graff
+relations:
+  - type: collaborated
+    target: moses-mendelssohn
+    confidence: documented
+    note: 'Close friends from 1754 who worked out their views on tragedy together in letters; Nathan the Wise is modelled on him.'
+    sources:
+      - 'Wikipedia, Moses Mendelssohn'
+  - type: critiqued
+    target: johann-joachim-winckelmann
+    confidence: documented
+    note: 'Laocoön begins by disputing his reading of the statue: its restraint comes from the limits of sculpture, not from Greek nobility of soul.'
+    sources:
+      - 'Gotthold Ephraim Lessing, Laocoön (1766)'
+  - type: influenced_by
+    target: spinoza
+    confidence: contested
+    note: 'Jacobi reported that he confessed to Spinozism shortly before he died, which set off the pantheism quarrel; Mendelssohn denied it.'
+    sources:
+      - 'Wikipedia, Pantheism controversy'

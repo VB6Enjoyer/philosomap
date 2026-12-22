@@ -1,0 +1,60 @@
+id: osamu-tezuka
+name: 'Osamu Tezuka'
+native_name: 手塚 治虫
+kind: artist
+tier: 2
+born: { year: 1928 }
+died: { year: 1989 }
+origin: { place: 'Toyonaka', modern_country: 'Japan', coordinates: { lat: 34.78, lon: 135.47 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q193300
+summary: >-
+  The Japanese doctor who made the manga a form for any story: robots, Buddhism, surgery, Hitler.
+  He drew some hundred and fifty thousand pages, and all of them ask what a life is worth.
+  Everyone who came after calls him the god of manga.
+key_ideas:
+  - title: 'Story manga'
+    text: 'A comic can be as long as a novel and be cut like a film, and its heroes can die.'
+works:
+  - { title: 'Astro Boy', date: { year: 1952 } }
+  - { title: 'Phoenix', date: { year: 1954 } }
+  - { title: 'Buddha', date: { year: 1972 } }
+  - { title: 'Black Jack', date: { year: 1973 } }
+  - { title: 'Message to Adolf', date: { year: 1983 } }
+image:
+  file: osamu-tezuka.jpg
+  source: https://commons.wikimedia.org/wiki/File:Osamu_Tezuka_1951_Scan10008-2.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: walt-disney
+    confidence: documented
+    note: 'Saw Bambi some eighty times, and took his large eyes and round forms from him.'
+    sources:
+      - 'Wikipedia, Osamu Tezuka'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Drew Crime and Punishment for children in 1953.'
+    sources:
+      - 'Wikipedia, Crime and Punishment (manga)'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Told his life in fourteen volumes, with much of his own invention.'
+    sources:
+      - 'Wikipedia, Buddha (manga)'
+  - type: influenced_by
+    target: igor-stravinsky
+    confidence: documented
+    note: "Conceived Phoenix, his life's work, after hearing The Firebird."
+    sources:
+      - 'Wikipedia, Phoenix (manga)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Message to Adolf turns on proof that he had Jewish blood, and on two boys who share his name.'
+    sources:
+      - 'Wikipedia, Message to Adolf'

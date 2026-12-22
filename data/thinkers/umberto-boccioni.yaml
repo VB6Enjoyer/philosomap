@@ -1,0 +1,35 @@
+id: umberto-boccioni
+name: 'Umberto Boccioni'
+kind: artist
+tier: 4
+born: { year: 1882 }
+died: { year: 1916 }
+origin:
+  { place: 'Reggio Calabria', modern_country: 'Italy', coordinates: { lat: 38.11, lon: 15.65 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q152797
+summary: >-
+  The Italian Futurist who sculpted a striding man as the wake he leaves in space. He cheered for
+  war and died in it, under a horse.
+works:
+  - { title: 'The City Rises', date: { year: 1910 } }
+  - { title: 'Unique Forms of Continuity in Space', date: { year: 1913 } }
+image:
+  file: umberto-boccioni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emilio_Sommariva_(1883_-_1956)_Ritratto_del_pittore_Umberto_Boccioni_(1914).jpg
+  license: public-domain
+  credit: it:Emilio Sommariva
+relations:
+  - type: collaborated
+    target: filippo-tommaso-marinetti
+    confidence: documented
+    note: 'Joined his movement in 1910 and wrote its manifesto of painting.'
+    sources:
+      - 'Wikipedia, Umberto Boccioni'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: "His sculpture of movement as one flow owes much to Bergson's intuition and duration."
+    sources:
+      - 'Wikipedia, Futurism'

@@ -1,0 +1,57 @@
+id: edouard-glissant
+name: 'Édouard Glissant'
+kind: writer
+tier: 2
+born: { year: 1928 }
+died: { year: 2011 }
+origin:
+  { place: 'Sainte-Marie', modern_country: 'France', coordinates: { lat: 14.78, lon: -60.99 } }
+eras: [contemporary]
+fields: [philosophy-of-language, politics, literature]
+wikidata: Q274319
+summary: >-
+  The Martinican poet and philosopher who took the archipelago as a way of thinking. Identities,
+  he argued, are not single roots but relations, and every person and people has a right to
+  opacity: not to be fully understood in order to be accepted.
+key_ideas:
+  - title: 'The right to opacity'
+    text: 'To accept other people does not require reducing them to something we can see through.'
+works:
+  - { title: 'Caribbean Discourse', date: { year: 1981 } }
+  - { title: 'Poetics of Relation', date: { year: 1990 } }
+image:
+  file: edouard-glissant.jpg
+  source: https://commons.wikimedia.org/wiki/File:EdouardGlissant.jpg
+  license: cc-by-3.0
+  credit: YEHKRI.COM A.C.C.
+relations:
+  - type: influenced_by
+    target: cesaire
+    confidence: documented
+    note: "Set his Caribbeanness beside, and against, the African roots of Césaire's Negritude."
+    sources:
+      - 'Glissant, Caribbean Discourse (1981)'
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: 'Took the rhizome from him and Guattari, as the image of an identity that reaches for others.'
+    sources:
+      - 'Glissant, Poetics of Relation (1990)'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'Rejected his single History, which leaves whole peoples outside it.'
+    sources:
+      - 'Glissant, Caribbean Discourse (1981)'
+  - type: influenced_by
+    target: faulkner
+    confidence: documented
+    note: 'Wrote a book on him, as a white writer of the plantation who could not hide what he could not say.'
+    sources:
+      - 'Glissant, Faulkner, Mississippi (1996)'
+  - type: collaborated
+    target: fanon
+    confidence: documented
+    note: 'Fellow Martinicans who worked side by side in Paris for decolonisation.'
+    sources:
+      - 'Wikipedia, Édouard Glissant (French)'

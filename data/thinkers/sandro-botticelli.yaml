@@ -1,0 +1,34 @@
+id: sandro-botticelli
+name: 'Sandro Botticelli'
+kind: artist
+tier: 3
+born: { year: 1445, circa: true }
+died: { year: 1510, circa: true }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics]
+wikidata: Q5669
+summary: >-
+  The Florentine painter of Primavera and The Birth of Venus, who gave pagan myth the grace of an
+  altarpiece. He also drew the whole of Dante's Comedy.
+works:
+  - { title: 'Primavera', date: { year: 1480 } }
+  - { title: 'The Birth of Venus', date: { year: 1485 } }
+image:
+  file: sandro-botticelli.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg
+  license: public-domain
+  credit: Sandro Botticelli
+relations:
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: contested
+    note: "Many scholars read his mythologies through Ficino's teaching on earthly and heavenly love; others see wedding pictures."
+    sources:
+      - 'Wikipedia, Primavera (Botticelli)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Drew illustrations for every canto of the Divine Comedy.'
+    sources:
+      - 'Wikipedia, Sandro Botticelli'

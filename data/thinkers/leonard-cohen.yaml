@@ -1,0 +1,43 @@
+id: leonard-cohen
+name: 'Leonard Cohen'
+kind: musician
+tier: 3
+born: { year: 1934 }
+died: { year: 2016 }
+origin: { place: 'Montreal', modern_country: 'Canada', coordinates: { lat: 45.5, lon: -73.59 } }
+eras: [contemporary]
+fields: [music, literature, philosophy-of-religion]
+wikidata: Q1276
+summary: >-
+  The Montreal poet who turned to songs at thirty-three because poetry did not pay. He wrote about
+  sex and prayer in the same voice, spent five years in a Zen monastery, and stayed a Jew. There
+  is a crack in everything, he sang; that's how the light gets in.
+works:
+  - { title: 'Beautiful Losers', date: { year: 1966 } }
+  - { title: 'Songs of Leonard Cohen', date: { year: 1967 } }
+  - { title: 'Various Positions', date: { year: 1984 } }
+  - { title: 'You Want It Darker', date: { year: 2016 } }
+image:
+  file: leonard-cohen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leonard_Cohen,_1988_01.jpg
+  license: cc-by-sa-3.0
+  credit: Gorupdebesanez
+relations:
+  - type: influenced_by
+    target: federico-garcia-lorca
+    confidence: documented
+    note: 'Said that he taught him to seek a voice, named his daughter after him, and turned a poem of his into Take This Waltz.'
+    sources:
+      - 'Cohen, Prince of Asturias Award speech (2011)'
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Among the poets he read first.'
+    sources:
+      - 'Wikipedia, Leonard Cohen'
+  - type: influenced_by
+    target: abraham
+    confidence: scholarly
+    note: 'Retold the binding of Isaac as a warning to the generals who build altars to sacrifice the young.'
+    sources:
+      - 'Cohen, "Story of Isaac" (1969)'

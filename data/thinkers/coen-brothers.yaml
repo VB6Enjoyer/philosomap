@@ -1,0 +1,43 @@
+id: coen-brothers
+name: 'Joel and Ethan Coen'
+alt_names: ['The Coen Brothers', 'Joel Coen', 'Ethan Coen']
+kind: artist
+tier: 3
+born: { year: 1954 }
+origin:
+  {
+    place: 'Minneapolis',
+    modern_country: 'United States',
+    coordinates: { lat: 44.98, lon: -93.27 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q56095
+summary: >-
+  Joel and Ethan Coen, the American brothers whose crooks and schlemiels make plans while chance,
+  or God, makes others. Ethan studied philosophy at Princeton, and A Serious Man retells Job in a
+  suburb of Minneapolis.
+works:
+  - { title: 'Barton Fink', date: { year: 1991 } }
+  - { title: 'Fargo', date: { year: 1996 } }
+  - { title: 'The Big Lebowski', date: { year: 1998 } }
+  - { title: 'No Country for Old Men', date: { year: 2007 } }
+  - { title: 'A Serious Man', date: { year: 2009 } }
+image:
+  file: coen-brothers.jpg
+  source: https://commons.wikimedia.org/wiki/File:COEN_Brothers_(cannesPH).jpg
+  license: cc-by-sa-2.5
+  credit: Created by Rita Molnár 2001
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Ethan Coen wrote his senior thesis on the later Wittgenstein.'
+    sources:
+      - 'Wikipedia, Coen brothers'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'O Brother, Where Art Thou? is an Odyssey through Mississippi; they claimed not to have read it.'
+    sources:
+      - 'Wikipedia, O Brother, Where Art Thou?'

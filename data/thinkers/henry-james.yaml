@@ -1,0 +1,55 @@
+id: henry-james
+name: 'Henry James'
+kind: writer
+tier: 3
+born: { year: 1843 }
+died: { year: 1916 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.73, lon: -73.99 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [literature, philosophy-of-mind, aesthetics]
+wikidata: Q170509
+nobel:
+  nominated: [literature]
+summary: >-
+  The American in Europe who turned the novel inward, telling stories through what one limited
+  mind can see. His brother William wrote psychology like a novelist, people said, and he wrote
+  novels like a psychologist.
+works:
+  - { title: 'The Portrait of a Lady', date: { year: 1881 } }
+  - { title: 'The Art of Fiction', date: { year: 1884 } }
+  - { title: 'The Turn of the Screw', date: { year: 1898 } }
+image:
+  file: henry-james.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_James_by_John_Singer_Sargent_cleaned.jpg
+  license: public-domain
+  credit: John Singer Sargent (died 1925)
+relations:
+  - type: collaborated
+    target: william-james
+    confidence: documented
+    note: "Brothers who read each other's books all their lives; he found that he had unconsciously been a pragmatist."
+    sources:
+      - 'Henry James, letter to William James (17 October 1907)'
+  - type: influenced_by
+    target: nathaniel-hawthorne
+    confidence: documented
+    note: 'Wrote a book on him, and learned from him that an American could be an artist.'
+    sources:
+      - 'Henry James, Hawthorne (1879)'
+  - type: influenced_by
+    target: ivan-turgenev
+    confidence: documented
+    note: 'Friends in Paris; took from him the habit of starting with a character and not a plot.'
+    sources:
+      - 'Henry James, The Portrait of a Lady, preface (1908)'
+  - type: influenced_by
+    target: george-eliot
+    confidence: documented
+    note: 'Learned from her, and reviewed her, as the novelist of the moral mind.'
+    sources:
+      - 'Henry James, "The Life of George Eliot" (1885)'

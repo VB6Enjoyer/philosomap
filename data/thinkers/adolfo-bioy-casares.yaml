@@ -1,0 +1,35 @@
+id: adolfo-bioy-casares
+name: 'Adolfo Bioy Casares'
+kind: writer
+tier: 3
+born: { year: 1914 }
+died: { year: 1999 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature, metaphysics]
+wikidata: Q298035
+summary: >-
+  The rich, elegant Argentine who wrote The Invention of Morel, about a fugitive in love with a
+  woman who turns out to be a recording that repeats for ever. Borges called its plot perfect.
+works:
+  - { title: 'The Invention of Morel', date: { year: 1940 } }
+  - { title: 'The Dream of Heroes', date: { year: 1954 } }
+image:
+  file: adolfo-bioy-casares.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adolfo_bioy_retrato.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Dined, joked and wrote detective parodies together for forty years under the name of Bustos Domecq.'
+    sources:
+      - 'Borges and Bioy Casares, Six Problems for Don Isidro Parodi (1942)'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Named his mad scientist and his island with The Island of Doctor Moreau in mind.'
+    sources:
+      - 'Wikipedia, Adolfo Bioy Casares'

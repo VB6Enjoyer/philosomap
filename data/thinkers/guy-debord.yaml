@@ -1,0 +1,47 @@
+id: guy-debord
+name: 'Guy Debord'
+kind: philosopher
+tier: 2
+born: { year: 1931 }
+died: { year: 1994 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, aesthetics]
+wikidata: Q298075
+summary: >-
+  The founder of the Situationist International, who drank, plotted and made films with nothing to
+  look at. In modern life, he argued, everything that was once directly lived has turned into a
+  picture of itself: the spectacle. His slogans were on the walls of Paris in May 1968.
+key_ideas:
+  - title: 'The spectacle'
+    text: 'Not a set of images but a relation between people, carried by images. We watch life rather than live it.'
+  - title: 'Détournement'
+    text: 'Turning the products of a culture against it, as when a comic strip is given new words.'
+works:
+  - { title: 'The Society of the Spectacle', date: { year: 1967 } }
+  - { title: 'Comments on the Society of the Spectacle', date: { year: 1988 } }
+image:
+  file: guy-debord.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guy_Debord,_painted_portrait.jpg
+  license: cc-by-2.0
+  credit: thierry ehrmann
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Rewrote the first line of Capital for his own first line, with spectacles in place of commodities.'
+    sources:
+      - 'Debord, The Society of the Spectacle (1967), §1'
+  - type: influenced_by
+    target: lukacs
+    confidence: documented
+    note: 'Took over his idea of reification, that relations between people come to look like things.'
+    sources:
+      - 'Wikipedia, Guy Debord'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'His talk of separation, the true and the false is Hegel turned to street use.'
+    sources:
+      - 'Debord, The Society of the Spectacle (1967), §9'

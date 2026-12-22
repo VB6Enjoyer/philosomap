@@ -1,0 +1,51 @@
+id: the-doors
+name: 'The Doors'
+kind: band
+tier: 4
+born: { year: 1965 }
+origin:
+  {
+    place: 'Los Angeles',
+    modern_country: 'United States',
+    coordinates: { lat: 34.05, lon: -118.24 },
+  }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q45354
+summary: >-
+  The Los Angeles band led by a singer who wanted to be a poet, and by an organ that sounded like
+  a fairground after closing time. Jim Morrison took rock towards ritual, half shaman and half
+  drunk, and was dead at twenty-seven.
+works:
+  - { title: 'The Doors', date: { year: 1967 } }
+  - { title: 'L.A. Woman', date: { year: 1971 } }
+image:
+  file: the-doors.jpg
+  source: https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG
+  license: public-domain
+  credit: Joel Brodsky; Distributed by Elektra Records
+relations:
+  - type: influenced_by
+    target: aldous-huxley
+    confidence: documented
+    note: 'Took their name from his book on mescaline, The Doors of Perception.'
+    sources:
+      - 'Wikipedia, The Doors'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Huxley had the phrase from him; and End of the Night borrows a couplet of his.'
+    sources:
+      - 'The Doors, "End of the Night" (1967)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Morrison read him closely, above all on Dionysus.'
+    sources:
+      - 'Wikipedia, Jim Morrison'
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: "Put his and Weill's Alabama Song on their first record."
+    sources:
+      - 'The Doors, "Alabama Song" (1967)'

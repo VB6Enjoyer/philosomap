@@ -1,0 +1,28 @@
+id: toby-fox
+name: 'Toby Fox'
+kind: artist
+tier: 4
+born: { year: 1991 }
+origin:
+  { place: 'Manchester', modern_country: 'United States', coordinates: { lat: 42.99, lon: -71.46 } }
+eras: [contemporary]
+fields: [aesthetics, ethics, music]
+wikidata: Q23919389
+summary: >-
+  The American composer and designer of Undertale, a role-playing game in which nobody has to die,
+  and which remembers it if you kill them anyway.
+works:
+  - { title: 'Undertale', date: { year: 2015 } }
+  - { title: 'Deltarune', date: { year: 2018 } }
+image:
+  file: toby-fox.jpg
+  source: https://commons.wikimedia.org/wiki/File:Toby_Fox_2017_(cropped_3).jpg
+  license: cc-by-sa-4.0
+  credit: FangamerSupport
+relations:
+  - type: influenced_by
+    target: shigesato-itoi
+    confidence: documented
+    note: 'Grew up making changes to EarthBound, and took its suburbs, jokes and tenderness into his own game.'
+    sources:
+      - 'Wikipedia, Toby Fox'

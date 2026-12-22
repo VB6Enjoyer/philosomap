@@ -1,0 +1,24 @@
+id: ad-reinhardt
+name: 'Ad Reinhardt'
+kind: artist
+tier: 4
+born: { year: 1913 }
+died: { year: 1967 }
+origin:
+  { place: 'Buffalo', modern_country: 'United States', coordinates: { lat: 42.89, lon: -78.88 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q345569
+summary: >-
+  The American who painted black squares that are not quite black, and drew cartoons that mock the
+  art world. Art is art, he repeated, and everything else is everything else.
+works:
+  - { title: 'Abstract Painting No. 5', date: { year: 1962 } }
+  - { title: 'Art as Art', date: { year: 1962 } }
+relations:
+  - type: collaborated
+    target: thomas-merton
+    confidence: documented
+    note: "Friends from Columbia, who wrote to each other to the end; he painted a small black cross for Merton's hermitage."
+    sources:
+      - 'Wikipedia, Ad Reinhardt'

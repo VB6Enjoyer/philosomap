@@ -1,0 +1,35 @@
+id: antonio-machado
+name: 'Antonio Machado'
+kind: writer
+tier: 3
+born: { year: 1875 }
+died: { year: 1939 }
+origin: { place: 'Seville', modern_country: 'Spain', coordinates: { lat: 37.39, lon: -6.0 } }
+eras: [contemporary]
+fields: [literature, ethics, metaphysics]
+wikidata: Q243771
+summary: >-
+  The schoolteacher poet of Castile, who told the walker that there is no road, the road is made
+  by walking. Through an invented philosopher, Juan de Mairena, he taught scepticism with a kind
+  face. He died fleeing Franco, just over the French border.
+works:
+  - { title: 'Fields of Castile', date: { year: 1912 } }
+  - { title: 'Juan de Mairena', date: { year: 1936 } }
+image:
+  file: antonio-machado.png
+  source: https://commons.wikimedia.org/wiki/File:Antonio_Machado_hacia_1917.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: 'Attended his lectures at the Collège de France in 1911, and thought with him about lived time.'
+    sources:
+      - 'Wikipedia, Antonio Machado (Spanish)'
+  - type: influenced_by
+    target: unamuno
+    confidence: documented
+    note: 'Looked up to him as a teacher; they wrote to each other for years.'
+    sources:
+      - 'Wikipedia, Antonio Machado (Spanish)'

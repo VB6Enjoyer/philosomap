@@ -1,0 +1,33 @@
+id: william-golding
+name: 'William Golding'
+kind: writer
+tier: 3
+born: { year: 1911 }
+died: { year: 1993 }
+origin:
+  { place: 'Newquay', modern_country: 'United Kingdom', coordinates: { lat: 50.41, lon: -5.08 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q44183
+nobel:
+  won:
+    - { prize: literature, year: 1983 }
+summary: >-
+  The schoolmaster who came back from the war sure that man produces evil as a bee produces honey.
+  In Lord of the Flies nice English boys on an island need only a few weeks to start hunting one
+  another.
+works:
+  - { title: 'Lord of the Flies', date: { year: 1954 } }
+  - { title: 'The Inheritors', date: { year: 1955 } }
+image:
+  file: william-golding.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Golding_1983.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: h-g-wells
+    confidence: documented
+    note: 'Set a passage from his Outline of History at the head of The Inheritors, and turned its brutal Neanderthals into the innocent ones.'
+    sources:
+      - 'Golding, The Inheritors (1955)'

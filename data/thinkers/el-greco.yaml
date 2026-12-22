@@ -1,0 +1,30 @@
+id: el-greco
+name: 'El Greco'
+alt_names: ['Domḗnikos Theotokópoulos']
+kind: artist
+tier: 4
+born: { year: 1541 }
+died: { year: 1614 }
+origin: { place: 'Heraklion', modern_country: 'Greece', coordinates: { lat: 35.34, lon: 25.13 } }
+eras: [renaissance, early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q301
+summary: >-
+  The Cretan icon painter who learned colour in Venice and settled in Toledo, where he stretched
+  his saints like flames. Forgotten for centuries, he was hailed by the Expressionists as one of
+  their own.
+works:
+  - { title: 'The Burial of the Count of Orgaz', date: { year: 1586 } }
+  - { title: 'View of Toledo', date: { year: 1600 } }
+image:
+  file: el-greco.jpg
+  source: https://commons.wikimedia.org/wiki/File:El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg
+  license: public-domain
+  credit: El Greco
+relations:
+  - type: influenced_by
+    target: titian
+    confidence: documented
+    note: 'Learned his use of colour in Venice, perhaps in his workshop.'
+    sources:
+      - 'Wikipedia, El Greco'

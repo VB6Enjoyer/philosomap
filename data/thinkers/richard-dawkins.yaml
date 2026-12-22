@@ -1,0 +1,45 @@
+id: richard-dawkins
+name: 'Richard Dawkins'
+kind: scientist
+tier: 3
+born: { year: 1941 }
+origin: { place: 'Nairobi', modern_country: 'Kenya', coordinates: { lat: -1.29, lon: 36.82 } }
+eras: [contemporary]
+fields: [philosophy-of-science, philosophy-of-religion]
+wikidata: Q44461
+summary: >-
+  The British biologist who retold evolution from the gene's point of view, with bodies as its
+  vehicles, and coined 'meme' for a tune or idea that spreads by copying. The God Delusion made
+  him the best known atheist of his day; philosophers of religion have found its arguments thin.
+key_ideas:
+  - title: 'The meme'
+    text: 'Whatever is copied with small changes will evolve, and that includes tunes, fashions and beliefs.'
+works:
+  - { title: 'The Selfish Gene', date: { year: 1976 } }
+  - { title: 'The Extended Phenotype', date: { year: 1982 } }
+  - { title: 'The Blind Watchmaker', date: { year: 1986 } }
+  - { title: 'The God Delusion', date: { year: 2006 } }
+image:
+  file: richard-dawkins.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg
+  license: cc-by-2.0
+  credit: Steve Jurvetson
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Presents his own work as Darwinism seen from the side of the gene.'
+    sources:
+      - 'Wikipedia, Richard Dawkins'
+  - type: studied_under
+    target: niko-tinbergen
+    confidence: documented
+    note: 'Took his doctorate under him at Oxford.'
+    sources:
+      - 'Wikipedia, Richard Dawkins'
+  - type: debated
+    target: stephen-jay-gould
+    confidence: documented
+    note: 'Argued for years over whether selection works on genes alone and whether evolution goes by jumps.'
+    sources:
+      - 'Wikipedia, Richard Dawkins'

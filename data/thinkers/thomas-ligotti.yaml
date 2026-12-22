@@ -1,0 +1,42 @@
+id: thomas-ligotti
+name: 'Thomas Ligotti'
+kind: writer
+tier: 3
+born: { year: 1953 }
+origin:
+  { place: 'Detroit', modern_country: 'United States', coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+fields: [metaphysics, ethics, literature]
+wikidata: Q1062799
+summary: >-
+  The horror writer from Detroit who worked for years in reference publishing and suffered from
+  panic and the loss of all pleasure. The Conspiracy against the Human Race argues in earnest that
+  being conscious was a mistake, and that we are puppets who know it.
+works:
+  - { title: 'Songs of a Dead Dreamer', date: { year: 1985 } }
+  - { title: 'The Conspiracy against the Human Race', date: { year: 2010 } }
+relations:
+  - type: influenced_by
+    target: peter-wessel-zapffe
+    confidence: documented
+    note: 'Built his book on pessimism around his essay The Last Messiah.'
+    sources:
+      - 'Ligotti, The Conspiracy against the Human Race (2010)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'The great forefather of the view he defends.'
+    sources:
+      - 'Ligotti, The Conspiracy against the Human Race (2010)'
+  - type: influenced_by
+    target: emil-cioran
+    confidence: documented
+    note: 'Counted among the writers who helped him to put his despair into words.'
+    sources:
+      - 'Wikipedia, Thomas Ligotti'
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'Found him after a breakdown at seventeen, and began to write because of him.'
+    sources:
+      - 'Wikipedia, Thomas Ligotti'

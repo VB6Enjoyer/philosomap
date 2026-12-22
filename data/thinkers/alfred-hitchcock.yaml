@@ -1,0 +1,50 @@
+id: alfred-hitchcock
+name: 'Alfred Hitchcock'
+kind: artist
+tier: 3
+born: { year: 1899 }
+died: { year: 1980 }
+origin:
+  { place: 'Leytonstone', modern_country: 'United Kingdom', coordinates: { lat: 51.57, lon: 0.01 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q7374
+summary: >-
+  The English master of suspense, who told audiences about the bomb under the table and made them
+  share in what they would rather condemn. Critics once found him shallow; no director has been
+  read more closely since.
+works:
+  - { title: 'Rope', date: { year: 1948 } }
+  - { title: 'Rear Window', date: { year: 1954 } }
+  - { title: 'Vertigo', date: { year: 1958 } }
+  - { title: 'Psycho', date: { year: 1960 } }
+image:
+  file: alfred-hitchcock.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg
+  license: public-domain
+  credit: Ante Brkan; Dr. Macro
+relations:
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Said that reading his tales as a boy had led him to suspense.'
+    sources:
+      - 'Alfred Hitchcock, "Why I Am Afraid of the Dark" (1960)'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Made Spellbound about psychoanalysis, with a dream that has to be read.'
+    sources:
+      - 'Wikipedia, Spellbound (1945 film)'
+  - type: collaborated
+    target: salvador-dali
+    confidence: documented
+    note: 'Hired him to design the dream in Spellbound.'
+    sources:
+      - 'Wikipedia, Spellbound (1945 film)'
+  - type: critiqued
+    target: nietzsche
+    confidence: scholarly
+    note: 'Rope sets two students to kill a friend in the name of the superman, and shows their teacher horrified at what he has taught.'
+    sources:
+      - 'Wikipedia, Rope (film)'

@@ -1,0 +1,54 @@
+id: salvador-dali
+name: 'Salvador Dalí'
+kind: artist
+tier: 3
+born: { year: 1904 }
+died: { year: 1989 }
+origin: { place: 'Figueres', modern_country: 'Spain', coordinates: { lat: 42.27, lon: 2.95 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5577
+summary: >-
+  The Catalan showman who painted soft watches with the precision of an old master. He called his
+  method paranoia made critical. The surrealists put him on trial for his fascination with Hitler,
+  and he later praised Franco.
+works:
+  - { title: 'The Persistence of Memory', date: { year: 1931 } }
+  - { title: 'Soft Construction with Boiled Beans', date: { year: 1936 } }
+  - { title: 'The Hallucinogenic Toreador', date: { year: 1970 } }
+image:
+  file: salvador-dali.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg
+  license: public-domain
+  credit: Van Vechten, Carl, 1880-1964.
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Read him as a student, and visited him in London in 1938 with a drawing pad.'
+    sources:
+      - 'Wikipedia, Salvador Dalí'
+  - type: collaborated
+    target: federico-garcia-lorca
+    confidence: documented
+    note: 'Close friends from their student years in Madrid, who drew and wrote for each other.'
+    sources:
+      - 'Wikipedia, Salvador Dalí'
+  - type: collaborated
+    target: luis-bunuel
+    confidence: documented
+    note: 'Wrote Un Chien Andalou with him out of two dreams.'
+    sources:
+      - 'Wikipedia, Salvador Dalí'
+  - type: debated
+    target: andre-breton
+    confidence: documented
+    note: "Joined him in 1929 and was expelled in the 1930s; Breton made his name into 'Avida Dollars'."
+    sources:
+      - 'Wikipedia, Salvador Dalí'
+  - type: collaborated
+    target: lacan
+    confidence: documented
+    note: 'Lacan called on him in the early 1930s to talk about paranoia, on which both were working.'
+    sources:
+      - 'Wikipedia, Salvador Dalí'

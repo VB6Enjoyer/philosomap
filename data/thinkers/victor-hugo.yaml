@@ -1,0 +1,42 @@
+id: victor-hugo
+name: 'Victor Hugo'
+kind: writer
+tier: 2
+born: { year: 1802 }
+died: { year: 1885 }
+origin: { place: 'Besançon', modern_country: 'France', coordinates: { lat: 47.24, lon: 6.02 } }
+eras: [nineteenth-century]
+fields: [literature, politics, ethics]
+wikidata: Q535
+summary: >-
+  The giant of French letters who moved from the royalists to the republic, spent nineteen years
+  in exile rather than live under Napoleon III, and fought the death penalty all his life. Les
+  Misérables asks what law is worth when a man is ruined over a loaf of bread.
+works:
+  - { title: 'The Last Day of a Condemned Man', date: { year: 1829 } }
+  - { title: 'The Hunchback of Notre-Dame', date: { year: 1831 } }
+  - { title: 'Les Misérables', date: { year: 1862 } }
+image:
+  file: victor-hugo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg
+  license: public-domain
+  credit: Étienne Carjat; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: 'Spoke at his centenary in 1878, praising a man who had made war on every injustice.'
+    sources:
+      - 'Hugo, speech on the centenary of Voltaire (1878)'
+  - type: influenced_by
+    target: beccaria
+    confidence: scholarly
+    note: 'Carried on his fight against the death penalty.'
+    sources:
+      - 'Victor Hugo, preface of 1832 to The Last Day of a Condemned Man'
+  - type: influenced_by
+    target: john-brown
+    confidence: documented
+    note: 'Wrote an open letter pleading for his life, and warned that hanging him would open a crack in the Union.'
+    sources:
+      - 'Wikipedia, Victor Hugo'

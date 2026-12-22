@@ -1,0 +1,29 @@
+id: giotto
+name: 'Giotto'
+kind: artist
+tier: 3
+born: { year: 1267, circa: true }
+died: { year: 1337, circa: true }
+origin: { place: 'Vicchio', modern_country: 'Italy', coordinates: { lat: 43.93, lon: 11.47 } }
+eras: [medieval]
+fields: [visual-arts, aesthetics]
+wikidata: Q7814
+summary: >-
+  The Florentine painter who gave bodies weight and faces grief after centuries of gold flatness.
+  Vasari starts the rebirth of art with him; the Arena Chapel in Padua is his great surviving
+  work.
+works:
+  - { title: 'Arena Chapel frescoes', date: { year: 1305 } }
+image:
+  file: giotto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Uffizi_Giotto.jpg
+  license: cc-by-sa-3.0
+  credit: Original uploader was Frieda at it.wikipedia
+relations:
+  - type: collaborated
+    target: dante
+    confidence: traditional
+    note: "Said to have been friends; Dante names him in Purgatory as the painter whose fame has eclipsed Cimabue's."
+    sources:
+      - 'Wikipedia, Giotto'
+      - 'Dante Alighieri, Purgatorio, canto XI'

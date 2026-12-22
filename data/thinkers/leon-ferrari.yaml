@@ -1,0 +1,36 @@
+id: leon-ferrari
+name: 'León Ferrari'
+kind: artist
+tier: 4
+born: { year: 1920 }
+died: { year: 2013 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q324030
+summary: >-
+  The Argentine who nailed Christ to an American bomber and filled canvases with writing no one
+  can read. The dictatorship took his son. His show of 2004 was attacked, closed by a judge and
+  opened again.
+works:
+  - { title: 'Western and Christian Civilization', date: { year: 1965 } }
+  - { title: 'Nunca más (illustrations)', date: { year: 1995 } }
+image:
+  file: leon-ferrari.jpg
+  source: https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Ferrari.jpg
+  license: cc-by-sa-2.0
+  credit: Ministerio de Cultura, Argentina
+relations:
+  - type: debated
+    target: pope-francis
+    confidence: documented
+    note: 'As Archbishop Bergoglio he called the 2004 show blasphemy; Ferrari thanked him for the publicity.'
+    sources:
+      - 'Wikipedia, León Ferrari'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: "Stamped his love poems in Braille over photographs of nudes, so that the blind poet's words have to be touched."
+    sources:
+      - 'Wikipedia, León Ferrari'

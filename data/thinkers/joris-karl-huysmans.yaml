@@ -1,0 +1,35 @@
+id: joris-karl-huysmans
+name: 'Joris-Karl Huysmans'
+kind: writer
+tier: 3
+born: { year: 1848 }
+died: { year: 1907 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, philosophy-of-religion]
+wikidata: Q210798
+summary: >-
+  The civil servant whose hero Des Esseintes shuts himself away among perfumes, jewels and dead
+  languages, because nature has had her day. Against Nature became the bible of decadence. Its
+  author, by way of Satanism, ended a Catholic.
+works:
+  - { title: 'Against Nature', date: { year: 1884 } }
+  - { title: 'Là-bas', date: { year: 1891 } }
+image:
+  file: joris-karl-huysmans.jpg
+  source: https://commons.wikimedia.org/wiki/File:Huysmans_-_photo_Andr%C3%A9_Taponier.jpg
+  license: public-domain
+  credit: Frédéric Boissonnas / André Taponier
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Took his pessimism as the truth about life, until faith replaced it.'
+    sources:
+      - 'Wikipedia, Joris-Karl Huysmans'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'His hero keeps poems by him on the altar of his study.'
+    sources:
+      - 'Huysmans, Against Nature (1884)'

@@ -1,0 +1,48 @@
+id: erwin-panofsky
+name: 'Erwin Panofsky'
+kind: writer
+tier: 3
+born: { year: 1892 }
+died: { year: 1968 }
+origin: { place: 'Hanover', modern_country: 'Germany', coordinates: { lat: 52.37, lon: 9.73 } }
+eras: [contemporary]
+fields: [aesthetics, history]
+wikidata: Q57656
+summary: >-
+  The German art historian, driven out by the Nazis, who taught the reading of pictures: first
+  what is shown, then the story it tells, then the outlook of an age that it betrays without
+  meaning to. He wrote on perspective as a way of seeing with a history.
+works:
+  - { title: 'Perspective as Symbolic Form', date: { year: 1927 } }
+  - { title: 'Studies in Iconology', date: { year: 1939 } }
+  - { title: 'Gothic Architecture and Scholasticism', date: { year: 1951 } }
+image:
+  file: erwin-panofsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erwin_Panofsky_at_Oberlin_College_(1950)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ernst-cassirer
+    confidence: documented
+    note: "His colleague at Hamburg, whose 'symbolic form' he applied to perspective."
+    sources:
+      - 'Erwin Panofsky, Perspective as Symbolic Form (1927)'
+  - type: influenced_by
+    target: aby-warburg
+    confidence: documented
+    note: 'Worked around his library at Hamburg and turned his method into a school.'
+    sources:
+      - 'Wikipedia, Aby Warburg'
+  - type: influenced_by
+    target: alois-riegl
+    confidence: documented
+    note: 'Reworked his idea of an artistic will in an early essay.'
+    sources:
+      - 'Wikipedia, Alois Riegl'
+  - type: influenced_by
+    target: heinrich-wolfflin
+    confidence: documented
+    note: 'Recalled being inspired by him, though he argued that form cannot be separated from meaning.'
+    sources:
+      - 'Wikipedia, Heinrich Wölfflin'

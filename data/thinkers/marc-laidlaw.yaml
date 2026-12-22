@@ -1,0 +1,33 @@
+id: marc-laidlaw
+name: 'Marc Laidlaw'
+kind: writer
+tier: 4
+born: { year: 1960 }
+origin:
+  {
+    place: 'Laguna Beach',
+    modern_country: 'United States',
+    coordinates: { lat: 33.53, lon: -117.77 },
+  }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q2521946
+summary: >-
+  The American novelist who wrote Half-Life, in which nobody ever stops to explain. The story is
+  told by what the player walks past.
+works:
+  - { title: "Dad's Nuke", date: { year: 1985 } }
+  - { title: 'Half-Life', date: { year: 1998 } }
+  - { title: 'Half-Life 2', date: { year: 2004 } }
+image:
+  file: marc-laidlaw.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marc_Laidlaw_2011.jpg
+  license: cc-by-2.0
+  credit: 'Official GDC Uploaded by: Masem'
+relations:
+  - type: collaborated
+    target: gabe-newell
+    confidence: documented
+    note: 'Joined Valve to write Half-Life, and shaped the series until he left in 2016.'
+    sources:
+      - 'Wikipedia, Marc Laidlaw'

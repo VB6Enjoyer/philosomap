@@ -1,0 +1,41 @@
+id: richard-linklater
+name: 'Richard Linklater'
+kind: artist
+tier: 4
+born: { year: 1960 }
+origin:
+  { place: 'Houston', modern_country: 'United States', coordinates: { lat: 29.76, lon: -95.38 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q40035
+summary: >-
+  The Texan director of talk and of time: two people walk through a night, and we meet them again
+  nine and eighteen years later; a boy grows up over twelve years of filming.
+works:
+  - { title: 'Before Sunrise', date: { year: 1995 } }
+  - { title: 'Waking Life', date: { year: 2001 } }
+  - { title: 'Boyhood', date: { year: 2014 } }
+image:
+  file: richard-linklater.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Linklater_at_the_2026_Sundance_Film_Festival_for_Nouvelle_Vague_(2)_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Sarah K Joyce
+relations:
+  - type: influenced_by
+    target: andre-bazin
+    confidence: documented
+    note: 'In Waking Life a filmmaker explains his theology of the image.'
+    sources:
+      - 'Wikipedia, Waking Life'
+  - type: influenced_by
+    target: robert-bresson
+    confidence: documented
+    note: 'Names him among the directors who formed him.'
+    sources:
+      - 'Wikipedia, Richard Linklater'
+  - type: influenced_by
+    target: yasujiro-ozu
+    confidence: documented
+    note: 'Names him too, for his plain attention to time.'
+    sources:
+      - 'Wikipedia, Richard Linklater'

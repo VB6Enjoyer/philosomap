@@ -1,0 +1,66 @@
+id: maurice-merleau-ponty
+name: 'Maurice Merleau-Ponty'
+kind: philosopher
+tier: 2
+born: { year: 1908 }
+died: { year: 1961 }
+origin: { place: 'Rochefort', modern_country: 'France', coordinates: { lat: 45.94, lon: -0.97 } }
+eras: [contemporary]
+schools: [phenomenologist, existentialist]
+fields: [metaphysics, philosophy-of-mind, aesthetics, politics]
+wikidata: Q212639
+summary: >-
+  The French phenomenologist who put the living body at the centre of philosophy: we do not look
+  at the world from behind our eyes but take part in it, moving and touching. He read painting,
+  above all Cézanne's, as philosophy by other means, and broke with Sartre over Soviet communism.
+key_ideas:
+  - title: 'The body as subject'
+    text: "The body is not a thing I have but my way of having a world. A blind man's stick is no longer an object to him but a part of how he feels."
+works:
+  - { title: 'Phenomenology of Perception', date: { year: 1945 } }
+  - { title: 'Sense and Non-Sense', date: { year: 1948 } }
+  - { title: 'Adventures of the Dialectic', date: { year: 1955 } }
+  - { title: 'Eye and Mind', date: { year: 1961 } }
+image:
+  file: maurice-merleau-ponty.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maurice_Merleau-Ponty.jpg
+  license: cc-by-3.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Built on his late work on the lived body and the lifeworld, which he read in the Husserl archives at Louvain.'
+    sources:
+      - 'Wikipedia, Maurice Merleau-Ponty'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Took up his account of a being already at home in its world before it reflects on it.'
+    sources:
+      - 'Wikipedia, Maurice Merleau-Ponty'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Founded Les Temps modernes with him and Beauvoir in 1945 and edited its politics until he left.'
+    sources:
+      - 'Wikipedia, Maurice Merleau-Ponty'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: "Accused him in 1955 of an 'ultra-bolshevism' that asked the Party to do what thought could not."
+    sources:
+      - 'Maurice Merleau-Ponty, Adventures of the Dialectic (1955)'
+  - type: collaborated
+    target: beauvoir
+    confidence: documented
+    note: 'Edited Les Temps modernes with her; they had been friends since their student days.'
+    sources:
+      - 'Wikipedia, Maurice Merleau-Ponty'
+  - type: influenced_by
+    target: paul-cezanne
+    confidence: documented
+    note: 'Found in his struggle to paint what he saw a model of perception before science tidies it.'
+    sources:
+      - 'Maurice Merleau-Ponty, "Cézanne''s Doubt" (1945)'
+      - 'Wikipedia, Paul Cézanne'

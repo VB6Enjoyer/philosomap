@@ -1,0 +1,31 @@
+id: chris-marker
+name: 'Chris Marker'
+kind: artist
+tier: 4
+born: { year: 1921 }
+died: { year: 2012 }
+origin:
+  { place: 'Neuilly-sur-Seine', modern_country: 'France', coordinates: { lat: 48.89, lon: 2.27 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q170256
+summary: >-
+  The French essayist in film who told of time travel in still photographs, hid behind drawings of
+  his cat and followed the hopes and defeats of the left around the world.
+works:
+  - { title: 'La Jetée', date: { year: 1962 } }
+  - { title: 'A Grin Without a Cat', date: { year: 1977 } }
+  - { title: 'Sans Soleil', date: { year: 1983 } }
+relations:
+  - type: influenced_by
+    target: andre-bazin
+    confidence: documented
+    note: 'Worked with him after the war at Travail et Culture, and wrote for his Cahiers.'
+    sources:
+      - 'Wikipedia, Chris Marker'
+  - type: influenced_by
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Returns to Vertigo in La Jetée and Sans Soleil as a film about being mad with memory.'
+    sources:
+      - 'Wikipedia, Sans Soleil'

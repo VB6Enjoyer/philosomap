@@ -1,0 +1,41 @@
+id: frank-lloyd-wright
+name: 'Frank Lloyd Wright'
+kind: artist
+tier: 3
+born: { year: 1867 }
+died: { year: 1959 }
+origin:
+  {
+    place: 'Richland Center',
+    modern_country: 'United States',
+    coordinates: { lat: 43.34, lon: -90.38 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5604
+summary: >-
+  The American architect of long low houses open to the prairie, and of one that stands on a
+  waterfall. He preached an 'organic' building that grows from its site, its use and its
+  materials.
+works:
+  - { title: 'Fallingwater', date: { year: 1937 } }
+  - { title: 'Guggenheim Museum', date: { year: 1959 } }
+  - { title: 'An Autobiography', date: { year: 1932 } }
+image:
+  file: frank-lloyd-wright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_LC-USZ62-36384.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Quoted his line that the reality of a room is the space within, not the walls.'
+    sources:
+      - 'Frank Lloyd Wright, An Autobiography (1932)'
+  - type: influenced_by
+    target: emerson
+    confidence: scholarly
+    note: 'His organic building carries on the Transcendentalist faith of his family.'
+    sources:
+      - 'Frank Lloyd Wright, The Living City (1958)'

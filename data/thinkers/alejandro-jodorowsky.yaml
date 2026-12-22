@@ -1,0 +1,60 @@
+id: alejandro-jodorowsky
+name: 'Alejandro Jodorowsky'
+kind: artist
+tier: 3
+born: { year: 1929 }
+origin: { place: 'Tocopilla', modern_country: 'Chile', coordinates: { lat: -22.09, lon: -70.2 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q263730
+summary: >-
+  The Chilean-French maker of midnight films, comics and tarot, for whom art that does not heal is
+  not art. In interviews he claimed that a rape scene in El Topo was real, which he later said was
+  a lie told for effect.
+works:
+  - { title: 'El Topo', date: { year: 1970 } }
+  - { title: 'The Holy Mountain', date: { year: 1973 } }
+  - { title: 'The Incal', date: { year: 1980 } }
+  - { title: 'The Dance of Reality', date: { year: 2013 } }
+image:
+  file: alejandro-jodorowsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Utopiales_2011_Alejandro_Jodorowsky_16_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Lionel Allorge
+relations:
+  - type: influenced_by
+    target: antonin-artaud
+    confidence: documented
+    note: 'Names him among the artists who shaped him; the shocks of his Panic Movement recall the theatre of cruelty.'
+    sources:
+      - 'Wikipedia, Alejandro Jodorowsky'
+  - type: influenced_by
+    target: luis-bunuel
+    confidence: documented
+    note: 'Names him among the artists who shaped him.'
+    sources:
+      - 'Wikipedia, Alejandro Jodorowsky'
+  - type: influenced_by
+    target: george-gurdjieff
+    confidence: documented
+    note: "Based The Holy Mountain partly on a book by Gurdjieff's pupil Daumal, and wrote on his teaching."
+    sources:
+      - 'Wikipedia, Alejandro Jodorowsky'
+  - type: influenced_by
+    target: frank-herbert
+    confidence: documented
+    note: 'Spent two years on a Dune that was never shot, and that fed much later science fiction.'
+    sources:
+      - 'Wikipedia, Alejandro Jodorowsky'
+  - type: collaborated
+    target: jean-giraud
+    confidence: documented
+    note: 'Drew The Incal from his scripts, and designed his Dune.'
+    sources:
+      - 'Wikipedia, Alejandro Jodorowsky'
+  - type: collaborated
+    target: salvador-dali
+    confidence: documented
+    note: 'Agreed to pay him by the minute to play the Emperor in Dune.'
+    sources:
+      - "Wikipedia, Jodorowsky's Dune"

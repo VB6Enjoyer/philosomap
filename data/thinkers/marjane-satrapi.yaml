@@ -1,0 +1,36 @@
+id: marjane-satrapi
+name: 'Marjane Satrapi'
+kind: artist
+tier: 4
+born: { year: 1969 }
+died: { year: 2026 }
+origin: { place: 'Rasht', modern_country: 'Iran', coordinates: { lat: 37.28, lon: 49.59 } }
+eras: [contemporary]
+fields: [literature, politics, history]
+wikidata: Q126633
+summary: >-
+  The Iranian-French author who told her childhood under the Shah, the Islamic Revolution and the
+  war with Iraq in plain black and white. She used her fame against the Iranian state, and refused
+  the Legion of Honour over how France treats Iranians.
+works:
+  - { title: 'Persepolis', date: { year: 2000 } }
+  - { title: 'Embroideries', date: { year: 2003 } }
+  - { title: 'Woman, Life, Freedom', date: { year: 2023 } }
+image:
+  file: marjane-satrapi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marjane_Satrapi_Cannes_2008(Cropped).jpg
+  license: cc-by-3.0
+  credit: Georges Bird
+relations:
+  - type: influenced_by
+    target: art-spiegelman
+    confidence: documented
+    note: 'Reading Maus showed her that such a story could be told in drawings.'
+    sources:
+      - 'Wikipedia, Persepolis (comics)'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'As a child in Persepolis she imagines him with God, whom he resembles but for the curls.'
+    sources:
+      - 'Marjane Satrapi, Persepolis (2000)'

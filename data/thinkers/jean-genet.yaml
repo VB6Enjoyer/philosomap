@@ -1,0 +1,37 @@
+id: jean-genet
+name: 'Jean Genet'
+kind: writer
+tier: 3
+born: { year: 1910 }
+died: { year: 1986 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.33 } }
+eras: [contemporary]
+fields: [literature, politics, ethics]
+wikidata: Q184622
+summary: >-
+  The foundling, thief and prostitute who began writing in prison and made betrayal and shame
+  shine like jewels. Sartre and Cocteau saved him from a life sentence. Later he put his name
+  behind the Black Panthers and the Palestinians.
+works:
+  - { title: 'Our Lady of the Flowers', date: { year: 1943 } }
+  - { title: "The Thief's Journal", date: { year: 1949 } }
+  - { title: 'The Balcony', date: { year: 1956 } }
+  - { title: 'Prisoner of Love', date: { year: 1986 } }
+image:
+  file: jean-genet.jpg
+  source: https://commons.wikimedia.org/wiki/File:JeanGenet-HansKoechler1983-cropped.jpg
+  license: cc-by-sa-3.0
+  credit: International Progress Organization
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: scholarly
+    note: 'Read him in prison, and admired how each of his pages undoes the last.'
+    sources:
+      - 'Genet, "The Brothers Karamazov" (1981)'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: 'Marched and signed together in the early 1970s for prisoners and immigrants.'
+    sources:
+      - 'Wikipedia, Jean Genet'

@@ -1,0 +1,53 @@
+id: nina-simone
+name: 'Nina Simone'
+kind: musician
+tier: 3
+born: { year: 1933 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Tryon, North Carolina',
+    modern_country: 'United States',
+    coordinates: { lat: 35.21, lon: -82.24 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q174957
+summary: >-
+  The pianist refused by a conservatory, she believed for being black, who became the voice of the
+  movement. An artist's duty, she said, is to reflect the times. After the Birmingham church
+  bombing she wrote Mississippi Goddam in an hour.
+works:
+  - { title: 'Mississippi Goddam', date: { year: 1964 } }
+  - { title: 'Four Women', date: { year: 1966 } }
+  - { title: 'To Be Young, Gifted and Black', date: { year: 1969 } }
+image:
+  file: nina-simone.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nina_Simone_1965_-_restoration1.jpg
+  license: cc0
+  credit: Ron Kroon for Anefo Restored by Bammesk
+relations:
+  - type: collaborated
+    target: langston-hughes
+    confidence: documented
+    note: 'He wrote the words of Backlash Blues for her.'
+    sources:
+      - 'Wikipedia, Nina Simone'
+  - type: collaborated
+    target: james-baldwin
+    confidence: documented
+    note: 'Friends, and allies in the movement.'
+    sources:
+      - 'Wikipedia, Nina Simone'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'Leaned towards his self-defence more than to non-violence; his family lived next door in Mount Vernon.'
+    sources:
+      - 'Wikipedia, Nina Simone'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Her friend Lorraine Hansberry talked with her, she said, not of men and clothes but of Marx, Lenin and revolution.'
+    sources:
+      - 'Nina Simone, I Put a Spell on You (1991)'

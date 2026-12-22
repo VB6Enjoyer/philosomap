@@ -1,0 +1,47 @@
+id: virgil
+name: 'Virgil'
+kind: writer
+tier: 2
+born: { year: -70 }
+died: { year: -19 }
+origin:
+  {
+    place: 'Andes, near Mantua',
+    modern_country: 'Ancient Rome',
+    coordinates: { lat: 45.13, lon: 10.82 },
+  }
+eras: [hellenistic, roman-imperial]
+fields: [literature, politics, ethics]
+wikidata: Q1398
+summary: >-
+  The Roman poet of the Aeneid, who gave the empire its myth and counted its cost: tears for
+  things, and a hero who gives up everything he wants for a duty he did not choose. Dante took him
+  for his guide through Hell.
+works:
+  - { title: 'Eclogues' }
+  - { title: 'Georgics' }
+  - { title: 'Aeneid' }
+image:
+  file: virgil.jpg
+  source: https://commons.wikimedia.org/wiki/File:Parco_della_Grotta_di_Posillipo5_(crop).jpg
+  license: public-domain
+  credit: Armando Mancini
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Built the Aeneid out of an Odyssey and an Iliad, answering him scene by scene.'
+    sources:
+      - 'Wikipedia, Virgil'
+  - type: influenced_by
+    target: lucretius
+    confidence: scholarly
+    note: 'Called happy the man who could know the causes of things, in lines usually taken to mean him, and echoed him throughout the Georgics.'
+    sources:
+      - 'Virgil, Georgics II, 490–492'
+  - type: influenced_by
+    target: epicurus
+    confidence: traditional
+    note: 'Is said to have studied in the Epicurean school of Siro in Naples.'
+    sources:
+      - 'Wikipedia, Siro the Epicurean'

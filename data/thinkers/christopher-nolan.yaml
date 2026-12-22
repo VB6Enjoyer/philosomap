@@ -1,0 +1,52 @@
+id: christopher-nolan
+name: 'Christopher Nolan'
+kind: artist
+tier: 4
+born: { year: 1970 }
+origin:
+  {
+    place: 'City of Westminster',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.5, lon: -0.14 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q25191
+summary: >-
+  The British-American director who bends time in large, loud and exact films: backwards, in
+  layers of dream, and in Oppenheimer up to the light that could not be put back.
+works:
+  - { title: 'Memento', date: { year: 2000 } }
+  - { title: 'Inception', date: { year: 2010 } }
+  - { title: 'Interstellar', date: { year: 2014 } }
+  - { title: 'Oppenheimer', date: { year: 2023 } }
+image:
+  file: christopher-nolan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christopher_Nolan_August_2026.jpg
+  license: cc-by-sa-4.0
+  credit: Republic of Korea
+relations:
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Names his stories as a source for his dreams within dreams.'
+    sources:
+      - 'Wikipedia, Christopher Nolan'
+  - type: influenced_by
+    target: stanley-kubrick
+    confidence: documented
+    note: 'Saw 2001 as a boy of seven and has called it his measure of what film can do.'
+    sources:
+      - 'Wikipedia, Christopher Nolan'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Filmed The Odyssey.'
+    sources:
+      - 'Wikipedia, Christopher Nolan'
+  - type: influenced_by
+    target: oppenheimer
+    confidence: documented
+    note: 'Told his life, from the bomb to the hearing that ruined him.'
+    sources:
+      - 'Wikipedia, Christopher Nolan'

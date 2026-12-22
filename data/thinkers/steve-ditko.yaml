@@ -1,0 +1,31 @@
+id: steve-ditko
+name: 'Steve Ditko'
+kind: artist
+tier: 4
+born: { year: 1927 }
+died: { year: 2018 }
+origin:
+  { place: 'Johnstown', modern_country: 'United States', coordinates: { lat: 40.32, lon: -78.92 } }
+eras: [contemporary]
+fields: [visual-arts, ethics]
+wikidata: Q355652
+summary: >-
+  The American who drew the first Spider-Man and the dream worlds of Doctor Strange, then left to
+  preach in ink. His Mr. A sees only good and evil, black and white, and will not save a guilty
+  man.
+works:
+  - { title: 'Spider-Man', date: { year: 1962 } }
+  - { title: 'Doctor Strange', date: { year: 1963 } }
+  - { title: 'Mr. A', date: { year: 1967 } }
+image:
+  file: steve-ditko.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steve_Ditko_1959_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: "Took up her Objectivism in the 1960s; Mr. A is named from its first law, 'A is A'."
+    sources:
+      - 'Wikipedia, Steve Ditko'

@@ -1,0 +1,32 @@
+id: upton-sinclair
+name: 'Upton Sinclair'
+kind: writer
+tier: 3
+born: { year: 1878 }
+died: { year: 1968 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q216134
+nobel:
+  nominated: [literature]
+summary: >-
+  The socialist who worked in disguise in the Chicago stockyards and published The Jungle. He
+  aimed at the public's heart, he said, and by accident hit it in the stomach: the law gave
+  America cleaner meat, not better wages. He nearly became governor of California in 1934.
+works:
+  - { title: 'The Jungle', date: { year: 1906 } }
+  - { title: 'Oil!', date: { year: 1927 } }
+image:
+  file: upton-sinclair.jpg
+  source: https://commons.wikimedia.org/wiki/File:Upton_Sinclair_Portrait_1934.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: jack-london
+    confidence: documented
+    note: "Founded a socialist society for students together in 1905; London called The Jungle the Uncle Tom's Cabin of wage slavery."
+    sources:
+      - 'Wikipedia, Upton Sinclair'

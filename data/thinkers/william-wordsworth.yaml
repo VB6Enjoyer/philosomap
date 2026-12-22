@@ -1,0 +1,46 @@
+id: william-wordsworth
+name: 'William Wordsworth'
+kind: writer
+tier: 2
+born: { year: 1770 }
+died: { year: 1850 }
+origin:
+  {
+    place: 'Cockermouth',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.66, lon: -3.36 },
+  }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, ethics]
+wikidata: Q45546
+summary: >-
+  The English poet who took poetry out of the drawing room and into the fields, in what he called
+  the real language of men. He thought that nature had been his moral teacher, and that a poem is
+  emotion recollected in tranquillity.
+works:
+  - { title: 'Lyrical Ballads', date: { year: 1798 } }
+  - { title: 'The Prelude', date: { year: 1850 } }
+image:
+  file: william-wordsworth.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg
+  license: public-domain
+  credit: Benjamin Haydon
+relations:
+  - type: collaborated
+    target: coleridge
+    confidence: documented
+    note: 'Wrote the Lyrical Ballads together, and planned a philosophical poem that was never finished.'
+    sources:
+      - 'Wikipedia, William Wordsworth'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: 'His childhood shaped by nature, and his respect for plain country people, are often traced to him.'
+    sources:
+      - 'Wikipedia, William Wordsworth'
+  - type: influenced_by
+    target: milton
+    confidence: documented
+    note: 'Called on him to come back to England in its hour of need, and wrote The Prelude in his blank verse.'
+    sources:
+      - 'Wordsworth, "London, 1802"'

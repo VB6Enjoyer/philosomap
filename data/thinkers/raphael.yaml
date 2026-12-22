@@ -1,0 +1,47 @@
+id: raphael
+name: 'Raphael'
+kind: artist
+tier: 3
+born: { year: 1483 }
+died: { year: 1520 }
+origin: { place: 'Urbino', modern_country: 'Italy', coordinates: { lat: 43.73, lon: 12.64 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics]
+wikidata: Q5597
+summary: >-
+  The painter from Urbino whose balance and ease were the model of good painting for three
+  centuries. His School of Athens gathers the ancient philosophers under one roof, with Plato
+  pointing up and Aristotle holding his hand level with the earth.
+works:
+  - { title: 'The School of Athens', date: { year: 1511 } }
+  - { title: 'Sistine Madonna', date: { year: 1512 } }
+image:
+  file: raphael.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg
+  license: public-domain
+  credit: Raphael
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Painted him at the centre of The School of Athens with the Timaeus under his arm.'
+    sources:
+      - 'Wikipedia, The School of Athens'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Painted him beside Plato with the Ethics in his hand.'
+    sources:
+      - 'Wikipedia, The School of Athens'
+  - type: influenced_by
+    target: leonardo
+    confidence: documented
+    note: 'Studied his grouping and his soft modelling in Florence.'
+    sources:
+      - 'Wikipedia, Raphael'
+  - type: influenced_by
+    target: michelangelo
+    confidence: documented
+    note: 'Took power and movement from the Sistine ceiling; Michelangelo held it against him for the rest of his life.'
+    sources:
+      - 'Wikipedia, Raphael'

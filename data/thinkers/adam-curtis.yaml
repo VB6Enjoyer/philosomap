@@ -1,0 +1,48 @@
+id: adam-curtis
+name: 'Adam Curtis'
+kind: artist
+tier: 4
+born: { year: 1955 }
+origin:
+  { place: 'Dartford', modern_country: 'United Kingdom', coordinates: { lat: 51.44, lon: 0.22 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q349069
+summary: >-
+  The BBC journalist whose collages of old footage tell how ideas about the self, freedom and
+  systems passed from thinkers to those in power, and rarely did what was hoped. Critics find the
+  stories too neat.
+works:
+  - { title: 'The Century of the Self', date: { year: 2002 } }
+  - { title: 'The Power of Nightmares', date: { year: 2004 } }
+  - { title: 'HyperNormalisation', date: { year: 2016 } }
+image:
+  file: adam-curtis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adam_curtis.jpg
+  license: cc-by-sa-2.0
+  credit: Steve Rhodes from San Francisco, US
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Names him as his model, for the belief that ideas move history as well as interests.'
+    sources:
+      - 'Wikipedia, Adam Curtis'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'The Century of the Self follows his picture of irrational man into advertising and politics.'
+    sources:
+      - 'Wikipedia, The Century of the Self'
+  - type: critiqued
+    target: edward-bernays
+    confidence: documented
+    note: "Shows how Freud's nephew taught business to sell to desire rather than need."
+    sources:
+      - 'Wikipedia, The Century of the Self'
+  - type: critiqued
+    target: ayn-rand
+    confidence: documented
+    note: "Traces her circle's faith in markets that steady themselves, by way of Alan Greenspan, to the crashes that followed."
+    sources:
+      - 'Wikipedia, All Watched Over by Machines of Loving Grace (TV series)'

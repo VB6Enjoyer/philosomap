@@ -1,0 +1,75 @@
+id: brian-eno
+name: 'Brian Eno'
+kind: musician
+tier: 3
+born: { year: 1948 }
+origin:
+  {
+    place: 'Melton, Suffolk',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.09, lon: 1.32 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics, philosophy-of-science]
+wikidata: Q569003
+summary: >-
+  The self-declared non-musician who made music into a system you set going and then listen to,
+  like a garden. He named and shaped ambient music, which must be as ignorable as it is
+  interesting, produced half of the good records of his time, and wrote the sound of Windows
+  starting.
+key_ideas:
+  - title: 'Generative music'
+    text: 'Music made by a system of rules that keeps producing new results, so that the composer plants it and does not direct it.'
+works:
+  - { title: 'Another Green World', date: { year: 1975 } }
+  - { title: 'Oblique Strategies', date: { year: 1975 } }
+  - { title: 'Ambient 1: Music for Airports', date: { year: 1978 } }
+  - { title: 'A Year with Swollen Appendices', date: { year: 1996 } }
+image:
+  file: brian-eno.png
+  source: https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png
+  license: cc-by-3.0
+  credit: How We Get To Next
+relations:
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: 'His book Silence, on chance and on listening, set him on his way at art school.'
+    sources:
+      - 'Wikipedia, Brian Eno'
+  - type: collaborated
+    target: cornelius-cardew
+    confidence: documented
+    note: 'Sang in his Scratch Orchestra, and wrote on how The Great Learning organises itself without a conductor.'
+    sources:
+      - 'Eno, "Generating and Organizing Variety in the Arts" (1976)'
+  - type: influenced_by
+    target: erik-satie
+    confidence: scholarly
+    note: 'His furniture music, meant to be part of the noises of the room, is the ancestor of ambient music.'
+    sources:
+      - 'Wikipedia, Brian Eno'
+  - type: influenced_by
+    target: steve-reich
+    confidence: documented
+    note: "Heard It's Gonna Rain, and learned how little material a piece can need."
+    sources:
+      - 'Wikipedia, Brian Eno'
+  - type: influenced_by
+    target: duchamp
+    confidence: documented
+    note: 'Took his readymades seriously enough to try to put Fountain back to its first use, at a museum in New York.'
+    sources:
+      - 'Wikipedia, Brian Eno'
+  - type: collaborated
+    target: talking-heads
+    confidence: documented
+    note: 'Produced three of their records, and pulled them towards African rhythm.'
+    sources:
+      - 'Wikipedia, Talking Heads'
+  - type: influenced_by
+    target: the-velvet-underground
+    confidence: documented
+    note: 'Gave the best-known summary of their influence: everyone who bought the record started a band.'
+    sources:
+      - 'Wikipedia, The Velvet Underground'

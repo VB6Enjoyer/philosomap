@@ -1,0 +1,40 @@
+id: robert-crumb
+name: 'Robert Crumb'
+kind: artist
+tier: 4
+born: { year: 1943 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q435278
+summary: >-
+  The American underground cartoonist who drew his own lusts and hates without mercy. His women
+  and his black caricatures have been called misogynist and racist, sometimes by admirers. He drew
+  all of Genesis, word for word.
+works:
+  - { title: 'Zap Comix', date: { year: 1968 } }
+  - { title: 'Introducing Kafka', date: { year: 1993 } }
+  - { title: 'The Book of Genesis', date: { year: 2009 } }
+image:
+  file: robert-crumb.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Crumb,_2014_(cropped).JPG
+  license: cc-by-sa-4.0
+  credit: Niccolò Caranti
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Drew his life and stories in a book with David Zane Mairowitz.'
+    sources:
+      - 'Wikipedia, Robert Crumb'
+  - type: influenced_by
+    target: philip-k-dick
+    confidence: documented
+    note: 'Drew the visions that he had in 1974 as a short comic.'
+    sources:
+      - 'Robert Crumb, "The Religious Experience of Philip K. Dick", Weirdo 17 (1986)'

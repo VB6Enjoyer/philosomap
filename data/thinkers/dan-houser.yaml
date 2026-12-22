@@ -1,0 +1,29 @@
+id: dan-houser
+name: 'Dan Houser'
+kind: writer
+tier: 4
+born: { year: 1973 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q935340
+summary: >-
+  The London-born writer of Grand Theft Auto and Red Dead Redemption, who made the shooting game
+  into a long, bitter satire on America, and then into an elegy for a dying outlaw.
+works:
+  - { title: 'Grand Theft Auto: San Andreas', date: { year: 2004 } }
+  - { title: 'Grand Theft Auto IV', date: { year: 2008 } }
+  - { title: 'Red Dead Redemption 2', date: { year: 2018 } }
+image:
+  file: dan-houser.png
+  source: https://commons.wikimedia.org/wiki/File:Dan_Houser_at_Rockstar_Games.png
+  license: cc-by-sa-4.0
+  credit: Anthony Parello
+relations:
+  - type: influenced_by
+    target: charles-dickens
+    confidence: documented
+    note: 'Read piles of Victorian novels before he wrote Red Dead Redemption 2, and says that no game yet equals him.'
+    sources:
+      - 'PC Gamer, interview with Dan Houser (December 2025)'

@@ -1,0 +1,52 @@
+id: h-g-wells
+name: 'H. G. Wells'
+kind: writer
+tier: 3
+born: { year: 1866 }
+died: { year: 1946 }
+origin:
+  { place: 'Bromley', modern_country: 'United Kingdom', coordinates: { lat: 51.4, lon: 0.02 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, politics, philosophy-of-science]
+wikidata: Q42511
+nobel:
+  nominated: [literature]
+summary: >-
+  The shopkeeper's son who invented the time machine and the alien invasion as ways to think about
+  class, empire and evolution. He spent the rest of his life drafting a world state. For some
+  years he also backed eugenics, which he later dropped in favour of a charter of human rights.
+works:
+  - { title: 'The Time Machine', date: { year: 1895 } }
+  - { title: 'The War of the Worlds', date: { year: 1898 } }
+  - { title: 'A Modern Utopia', date: { year: 1905 } }
+  - { title: 'The Rights of Man', date: { year: 1940 } }
+image:
+  file: h-g-wells.jpg
+  source: https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg
+  license: public-domain
+  credit: George Charles Beresford
+relations:
+  - type: studied_under
+    target: thomas-huxley
+    confidence: documented
+    note: 'Studied biology under him in London in 1884, and called it the most educational year of his life.'
+    sources:
+      - 'Wikipedia, H. G. Wells'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Read the Republic as a boy, and gave his modern utopia guardians of its own.'
+    sources:
+      - 'Wells, Experiment in Autobiography (1934)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Called him a stuffy, ego-centred and malicious theorist, though he wanted socialism.'
+    sources:
+      - 'Wells, Experiment in Autobiography (1934)'
+  - type: debated
+    target: george-bernard-shaw
+    confidence: documented
+    note: 'Friends and rivals who fought for control of the Fabian Society, and argued in public for forty years.'
+    sources:
+      - 'Wikipedia, H. G. Wells'

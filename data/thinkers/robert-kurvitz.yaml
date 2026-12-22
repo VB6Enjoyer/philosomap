@@ -1,0 +1,40 @@
+id: robert-kurvitz
+name: 'Robert Kurvitz'
+kind: writer
+tier: 4
+born: { year: 1984 }
+origin: { place: 'Tallinn', modern_country: 'Estonia', coordinates: { lat: 59.44, lon: 24.75 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q16404726
+summary: >-
+  The Estonian novelist and singer who, with a circle of friends, turned an unsold novel into
+  Disco Elysium: a detective wakes without a memory, and his own nerves, tie and politics argue in
+  his head.
+works:
+  - { title: 'Sacred and Terrible Air', date: { year: 2013 } }
+  - { title: 'Disco Elysium', date: { year: 2019 } }
+image:
+  file: robert-kurvitz.png
+  source: https://commons.wikimedia.org/wiki/File:Robert_Kurvitz.png
+  license: cc-by-sa-3.0
+  credit: VonKrahl
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'The makers thanked Marx and Engels on stage at the Game Awards for their political education.'
+    sources:
+      - 'Wikipedia, Disco Elysium'
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Thanked in the same speech.'
+    sources:
+      - 'Wikipedia, Disco Elysium'
+  - type: influenced_by
+    target: emile-zola
+    confidence: scholarly
+    note: 'Germinal and the naturalists stand behind the strike and the poor quarter of the game.'
+    sources:
+      - 'Wikipedia, Disco Elysium'

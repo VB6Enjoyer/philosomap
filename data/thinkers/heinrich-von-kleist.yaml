@@ -1,0 +1,43 @@
+id: heinrich-von-kleist
+name: 'Heinrich von Kleist'
+kind: writer
+tier: 3
+born: { year: 1777 }
+died: { year: 1811 }
+origin:
+  { place: 'Frankfurt (Oder)', modern_country: 'Germany', coordinates: { lat: 52.34, lon: 14.55 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, epistemology]
+wikidata: Q28494
+summary: >-
+  The Prussian officer who left the army for truth and then lost faith in finding it. His heroes
+  act on certainties that turn out false. His little essay on puppets asks whether thinking about
+  oneself is what makes grace impossible.
+works:
+  - { title: 'Michael Kohlhaas', date: { year: 1810 } }
+  - { title: 'On the Marionette Theatre', date: { year: 1810 } }
+  - { title: 'The Prince of Homburg', date: { year: 1811 } }
+image:
+  file: heinrich-von-kleist.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anton_Graff_Heinrich_von_Kleist_(1).jpg
+  license: public-domain
+  credit: Anton Graff
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Read him in 1801 and despaired: if we see the world through green glasses, he wrote, we can never know what is true.'
+    sources:
+      - 'Kleist, letter to Wilhelmine von Zenge (22 March 1801)'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: 'His hopes for a simple life on the land, and his distrust of society, came from reading him.'
+    sources:
+      - 'Wikipedia, Heinrich von Kleist'
+  - type: influenced_by
+    target: caspar-david-friedrich
+    confidence: documented
+    note: "Wrote of The Monk by the Sea that it was as if one's eyelids had been cut away."
+    sources:
+      - 'Wikipedia, The Monk by the Sea'

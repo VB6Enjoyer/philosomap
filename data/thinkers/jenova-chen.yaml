@@ -1,0 +1,35 @@
+id: jenova-chen
+name: 'Jenova Chen'
+native_name: 陈星汉
+kind: artist
+tier: 4
+born: { year: 1981 }
+origin: { place: 'Shanghai', modern_country: 'China', coordinates: { lat: 31.23, lon: 121.47 } }
+eras: [contemporary]
+fields: [aesthetics, psychology]
+wikidata: Q710724
+summary: >-
+  The Chinese-American designer who asked why games know so few feelings. In Journey you meet a
+  stranger in the desert, cannot speak and can only keep each other warm.
+works:
+  - { title: 'Flow', date: { year: 2006 } }
+  - { title: 'Flower', date: { year: 2009 } }
+  - { title: 'Journey', date: { year: 2012 } }
+image:
+  file: jenova-chen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jenova_Chen_-_2007.jpg
+  license: cc-by-sa-2.0
+  credit: Vincent Diamante
+relations:
+  - type: influenced_by
+    target: mihaly-csikszentmihalyi
+    confidence: documented
+    note: 'Built his thesis, and a game named after it, on his theory of flow.'
+    sources:
+      - 'Wikipedia, Flow (video game)'
+  - type: influenced_by
+    target: joseph-campbell
+    confidence: documented
+    note: 'Shaped Journey on his path of the hero.'
+    sources:
+      - 'Wikipedia, Journey (2012 video game)'

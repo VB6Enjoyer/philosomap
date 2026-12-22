@@ -1,0 +1,31 @@
+id: michelangelo-antonioni
+name: 'Michelangelo Antonioni'
+kind: artist
+tier: 3
+born: { year: 1912 }
+died: { year: 2007 }
+origin: { place: 'Ferrara', modern_country: 'Italy', coordinates: { lat: 44.84, lon: 11.62 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55433
+summary: >-
+  The Italian director of empty streets and unspoken things, where a woman may vanish and the film
+  forgets to look for her. He showed people at a loss in a world that has changed faster than
+  their feelings.
+works:
+  - { title: "L'Avventura", date: { year: 1960 } }
+  - { title: 'Red Desert', date: { year: 1964 } }
+  - { title: 'Blow-Up', date: { year: 1966 } }
+  - { title: 'The Passenger', date: { year: 1975 } }
+image:
+  file: michelangelo-antonioni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michelangelo_Antonioni_portrait_(cropped).jpg
+  license: public-domain
+  credit: Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: julio-cortazar
+    confidence: documented
+    note: 'Took the idea of Blow-Up from one of his stories.'
+    sources:
+      - 'Wikipedia, Blowup'

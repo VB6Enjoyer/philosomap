@@ -1,0 +1,42 @@
+id: horace
+name: 'Horace'
+kind: writer
+tier: 2
+born: { year: -65 }
+died: { year: -8 }
+origin: { place: 'Venosa', modern_country: 'Italy', coordinates: { lat: 40.97, lon: 15.82 } }
+eras: [hellenistic, roman-imperial]
+fields: [literature, ethics, aesthetics]
+wikidata: Q6197
+summary: >-
+  The freedman's son who fought on the losing side, was forgiven, and became the poet of
+  moderation: seize the day, keep the golden mean, know when you have enough. His letter on the
+  art of poetry was a rulebook for writers for eighteen centuries.
+works:
+  - { title: 'Satires' }
+  - { title: 'Odes' }
+  - { title: 'Ars Poetica' }
+image:
+  file: horace.jpg
+  source: https://commons.wikimedia.org/wiki/File:Quintus_Horatius_Flaccus.jpg
+  license: public-domain
+  credit: Anton von Werner
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: "Called himself a pig from Epicurus' herd."
+    sources:
+      - 'Horace, Epistles I.4'
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: 'His satires allude to him often.'
+    sources:
+      - 'Wikipedia, Horace'
+  - type: collaborated
+    target: virgil
+    confidence: documented
+    note: 'Friends in the circle of Maecenas; he called him half of his own soul.'
+    sources:
+      - 'Horace, Odes I.3'

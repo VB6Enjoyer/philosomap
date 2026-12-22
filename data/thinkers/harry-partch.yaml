@@ -1,0 +1,46 @@
+id: harry-partch
+name: 'Harry Partch'
+kind: musician
+tier: 3
+born: { year: 1901 }
+died: { year: 1974 }
+origin:
+  {
+    place: 'Oakland, California',
+    modern_country: 'United States',
+    coordinates: { lat: 37.0, lon: -120.0 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q201494
+summary: >-
+  The hobo composer who burned his early scores, cut the octave into forty-three steps, and built
+  instruments of gourds, glass bowls and shell cases to play them. He wanted music to be bodily
+  again, spoken, danced and acted.
+works:
+  - { title: 'Genesis of a Music', date: { year: 1949 } }
+  - { title: 'Delusion of the Fury', date: { year: 1966 } }
+image:
+  file: harry-partch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harry_Partch_portrait_1952.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: yeats
+    confidence: documented
+    note: 'Won his blessing in Dublin in 1934 for a setting of his Oedipus.'
+    sources:
+      - 'Wikipedia, Harry Partch'
+  - type: influenced_by
+    target: sophocles
+    confidence: documented
+    note: 'Turned Oedipus into a music drama.'
+    sources:
+      - 'Wikipedia, Harry Partch'
+  - type: influenced_by
+    target: euripides
+    confidence: documented
+    note: 'Set his Bacchae in America as Revelation in the Courthouse Park.'
+    sources:
+      - 'Wikipedia, Harry Partch'

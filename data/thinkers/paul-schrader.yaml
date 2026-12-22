@@ -1,0 +1,57 @@
+id: paul-schrader
+name: 'Paul Schrader'
+kind: artist
+tier: 4
+born: { year: 1946 }
+origin:
+  {
+    place: 'Grand Rapids',
+    modern_country: 'United States',
+    coordinates: { lat: 42.96, lon: -85.67 },
+  }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-religion]
+wikidata: Q363989
+summary: >-
+  The American, raised in a strict Calvinist home without films, who wrote a book on holiness in
+  film style and then the script of Taxi Driver. His lonely men keep diaries in bare rooms.
+works:
+  - { title: 'Transcendental Style in Film', date: { year: 1972 } }
+  - { title: 'Mishima: A Life in Four Chapters', date: { year: 1985 } }
+  - { title: 'First Reformed', date: { year: 2017 } }
+image:
+  file: paul-schrader.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Schrader_at_the_2024_Toronto_International_Film_Festival_(cropped)_2.jpg
+  license: cc-by-sa-4.0
+  credit: Jay Dixit
+relations:
+  - type: influenced_by
+    target: robert-bresson
+    confidence: documented
+    note: 'Wrote on him in Transcendental Style in Film, and has ended several films as Pickpocket ends.'
+    sources:
+      - 'Wikipedia, Paul Schrader'
+  - type: influenced_by
+    target: yasujiro-ozu
+    confidence: documented
+    note: 'One of the three masters of his book.'
+    sources:
+      - 'Wikipedia, Paul Schrader'
+  - type: influenced_by
+    target: carl-theodor-dreyer
+    confidence: documented
+    note: 'The third.'
+    sources:
+      - 'Wikipedia, Paul Schrader'
+  - type: influenced_by
+    target: yukio-mishima
+    confidence: documented
+    note: 'Made a film of his life, his novels and his last day.'
+    sources:
+      - 'Wikipedia, Paul Schrader'
+  - type: influenced_by
+    target: john-calvin
+    confidence: scholarly
+    note: 'Grew up in the Christian Reformed Church, and says that its theology has never left his films.'
+    sources:
+      - 'Wikipedia, Paul Schrader'

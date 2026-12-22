@@ -1,0 +1,36 @@
+id: helio-oiticica
+name: 'Hélio Oiticica'
+kind: artist
+tier: 4
+born: { year: 1937 }
+died: { year: 1980 }
+origin:
+  { place: 'Rio de Janeiro', modern_country: 'Brazil', coordinates: { lat: -22.91, lon: -43.21 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q604340
+summary: >-
+  The Brazilian who made paintings to be worn and danced in. Sent away from the museum with his
+  samba dancers in 1965, he named a maze of sand and plants Tropicália, and a movement in music
+  took the name.
+works:
+  - { title: 'Parangolés', date: { year: 1964 } }
+  - { title: 'Tropicália', date: { year: 1967 } }
+image:
+  file: helio-oiticica.jpg
+  source: https://commons.wikimedia.org/wiki/File:H%C3%A9lio_Oiticica_(1966).tif
+  license: public-domain
+  credit: Unknown; Arquivo Nacional
+relations:
+  - type: influenced_by
+    target: piet-mondrian
+    confidence: documented
+    note: 'Began from his grids and set the colour loose in space.'
+    sources:
+      - 'Wikipedia, Hélio Oiticica'
+  - type: influenced_by
+    target: kazimir-malevich
+    confidence: documented
+    note: 'Named him among the starting points of his early work.'
+    sources:
+      - 'Wikipedia, Hélio Oiticica'

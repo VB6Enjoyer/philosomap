@@ -1,0 +1,42 @@
+id: salman-rushdie
+name: 'Salman Rushdie'
+kind: writer
+tier: 3
+born: { year: 1947 }
+origin:
+  { place: 'Bombay (now Mumbai)', modern_country: 'India', coordinates: { lat: 19.08, lon: 72.88 } }
+eras: [contemporary]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q44306
+summary: >-
+  The Bombay-born novelist whose children of midnight are born with their country. In 1989 the
+  ruler of Iran ordered Muslims to kill him for a dream about the Prophet in The Satanic Verses.
+  He lived in hiding for years, and lost an eye to an attacker in 2022.
+works:
+  - { title: "Midnight's Children", date: { year: 1981 } }
+  - { title: 'The Satanic Verses', date: { year: 1988 } }
+  - { title: 'Joseph Anton', date: { year: 2012 } }
+image:
+  file: salman-rushdie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salman_Rushdie,_2024.jpg
+  license: cc-by-sa-3.0
+  credit: Elena Ternovaja
+relations:
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: 'Cites him as the model of the writer against the Church, and of how to live near a border.'
+    sources:
+      - 'Rushdie, Joseph Anton (2012)'
+  - type: influenced_by
+    target: gunter-grass
+    confidence: documented
+    note: 'The Tin Drum taught him, he said, to go for broke.'
+    sources:
+      - 'Rushdie, Imaginary Homelands (1991)'
+  - type: influenced_by
+    target: mikhail-bulgakov
+    confidence: documented
+    note: 'The devil in Moscow is behind the devil in London of The Satanic Verses.'
+    sources:
+      - 'Wikipedia, Salman Rushdie'

@@ -1,0 +1,24 @@
+id: robert-smithson
+name: 'Robert Smithson'
+kind: artist
+tier: 4
+born: { year: 1938 }
+died: { year: 1973 }
+origin:
+  { place: 'Passaic', modern_country: 'United States', coordinates: { lat: 40.86, lon: -74.13 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q328341
+summary: >-
+  The American who laid a spiral of rock in the Great Salt Lake and wrote essays on entropy,
+  suburbs and ruins in reverse. He died in a plane while surveying a new work.
+works:
+  - { title: 'Spiral Jetty', date: { year: 1970 } }
+  - { title: 'A Tour of the Monuments of Passaic', date: { year: 1967 } }
+relations:
+  - type: influenced_by
+    target: j-g-ballard
+    confidence: documented
+    note: 'Read his ruined futures, and borrowed their mood for his essays.'
+    sources:
+      - 'Wikipedia, Robert Smithson'

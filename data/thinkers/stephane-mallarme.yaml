@@ -1,0 +1,41 @@
+id: stephane-mallarme
+name: 'Stéphane Mallarmé'
+kind: writer
+tier: 3
+born: { year: 1842 }
+died: { year: 1898 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, philosophy-of-language]
+wikidata: Q767
+summary: >-
+  The schoolteacher whose Tuesday evenings gathered the artists of Paris. He wanted words to stop
+  naming things and start making them vanish into pure idea, and scattered his last great poem
+  over the page like dice. Philosophers have been reading him ever since.
+works:
+  - { title: 'The Afternoon of a Faun', date: { year: 1876 } }
+  - { title: 'A Throw of the Dice', date: { year: 1897 } }
+image:
+  file: stephane-mallarme.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mallarm%C3%A9_Nadar.jpg
+  license: public-domain
+  credit: Paul Nadar; Sotheby's
+relations:
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Learned English, he said, to read him better, and translated his poems.'
+    sources:
+      - 'Wikipedia, Stéphane Mallarmé'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Began in his manner, and wrote a poem on his tomb.'
+    sources:
+      - 'Wikipedia, Stéphane Mallarmé'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Reading him, he found that nothingness could be a starting point on the way to beauty.'
+    sources:
+      - 'Wikipedia, Stéphane Mallarmé (French)'

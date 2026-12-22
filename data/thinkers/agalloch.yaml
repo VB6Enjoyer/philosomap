@@ -1,0 +1,41 @@
+id: agalloch
+name: 'Agalloch'
+kind: band
+tier: 4
+born: { year: 1995 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'Portland, Oregon',
+    modern_country: 'United States',
+    coordinates: { lat: 45.52, lon: -122.68 },
+  }
+eras: [contemporary]
+fields: [music, metaphysics, aesthetics]
+wikidata: Q390300
+summary: >-
+  The Portland band that took black metal out of the church fire and into the forest. Their long,
+  slow songs mourn gods that are gone and find what is left in snow, wood and stone. The singer
+  lost many admirers in 2016 through antisemitic remarks online.
+works:
+  - { title: 'The Mantle', date: { year: 2002 } }
+  - { title: 'Ashes Against the Grain', date: { year: 2006 } }
+  - { title: 'Marrow of the Spirit', date: { year: 2010 } }
+image:
+  file: agalloch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Agalloch_in_2005.jpg
+  license: cc-by-3.0
+  credit: Mark Coatsworth
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: scholarly
+    note: 'Their worship of nature in place of God has been traced to his American line.'
+    sources:
+      - 'Wikipedia, Agalloch'
+  - type: influenced_by
+    target: thoreau
+    confidence: contested
+    note: 'Listeners often hear Walden in their woods; the band has not named him, as far as we know.'
+    sources:
+      - 'Wikipedia, Agalloch'

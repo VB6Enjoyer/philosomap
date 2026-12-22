@@ -1,0 +1,44 @@
+id: richard-strauss
+name: 'Richard Strauss'
+kind: musician
+tier: 3
+born: { year: 1864 }
+died: { year: 1949 }
+origin: { place: 'Munich', modern_country: 'Germany', coordinates: { lat: 48.14, lon: 11.57 } }
+eras: [nineteenth-century, contemporary]
+fields: [music, aesthetics]
+wikidata: Q13894
+summary: >-
+  The Bavarian master of the orchestra whose sunrise after Nietzsche everybody knows from the film
+  2001. In 1933 he let the Nazis make him head of their music chamber, partly to protect his
+  Jewish daughter-in-law and grandchildren, partly for himself. He was pushed out in 1935 for
+  writing a frank letter to Stefan Zweig.
+works:
+  - { title: 'Also sprach Zarathustra', date: { year: 1896 } }
+  - { title: 'Salome', date: { year: 1905 } }
+  - { title: 'Four Last Songs', date: { year: 1948 } }
+image:
+  file: richard-strauss.jpg
+  source: https://commons.wikimedia.org/wiki/File:Postcard-1910_Strauss_Richard.jpg
+  license: public-domain
+  credit: unidentified photograph
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Wrote his tone poem freely after Zarathustra, and planned to call his Alpine Symphony The Antichrist.'
+    sources:
+      - 'Wikipedia, Also sprach Zarathustra'
+      - 'Wikipedia, An Alpine Symphony'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Read him early through Wagnerian friends, then used Nietzsche to break free of him.'
+    sources:
+      - 'Wikipedia, Richard Strauss'
+  - type: collaborated
+    target: stefan-zweig
+    confidence: documented
+    note: 'Wrote The Silent Woman together, and insisted that the Jewish author be named on the programme.'
+    sources:
+      - 'Wikipedia, Richard Strauss'

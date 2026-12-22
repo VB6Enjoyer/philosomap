@@ -1,0 +1,35 @@
+id: kathe-kollwitz
+name: 'Käthe Kollwitz'
+kind: artist
+tier: 4
+born: { year: 1867 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Königsberg (now Kaliningrad)',
+    modern_country: 'Russia',
+    coordinates: { lat: 54.71, lon: 20.51 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q142472
+summary: >-
+  The German printmaker of hunger, uprisings and mourning mothers. Her younger son fell in 1914,
+  and the Nazis later drove her from the Academy.
+works:
+  - { title: 'The Weavers', date: { year: 1897 } }
+  - { title: "The Peasants' War", date: { year: 1908 } }
+  - { title: 'Woman with Dead Child', date: { year: 1903 } }
+  - { title: 'The Grieving Parents', date: { year: 1932 } }
+image:
+  file: kathe-kollwitz.jpg
+  source: https://commons.wikimedia.org/wiki/File:K%C3%A4the_Kollwitz_by_Hugo_Erfurth,_1927.jpg
+  license: public-domain
+  credit: Hugo Erfurth
+relations:
+  - type: influenced_by
+    target: emile-zola
+    confidence: documented
+    note: 'Made an early series of drawings from Germinal.'
+    sources:
+      - 'Wikipedia, Käthe Kollwitz'

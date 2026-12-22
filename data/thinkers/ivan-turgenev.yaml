@@ -1,0 +1,47 @@
+id: ivan-turgenev
+name: 'Ivan Turgenev'
+kind: writer
+tier: 3
+born: { year: 1818 }
+died: { year: 1883 }
+origin: { place: 'Oryol', modern_country: 'Russia', coordinates: { lat: 52.97, lon: 36.07 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q42831
+summary: >-
+  The gentle liberal between two camps, whose sketches of peasants helped to end serfdom. In
+  Fathers and Sons he made the word nihilist famous, with a young doctor who bows to no authority
+  and believes only in science.
+works:
+  - { title: "A Sportsman's Sketches", date: { year: 1852 } }
+  - { title: 'Fathers and Sons', date: { year: 1862 } }
+image:
+  file: ivan-turgenev.jpg
+  source: https://commons.wikimedia.org/wiki/File:Turgenev_by_Repin.jpg
+  license: public-domain
+  credit: Ilya Repin
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Studied his philosophy in Berlin from 1838.'
+    sources:
+      - 'Wikipedia, Ivan Turgenev'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'His later stories of love and fate darken under his influence.'
+    sources:
+      - 'Wikipedia, Iwan Sergejewitsch Turgenew (German)'
+  - type: collaborated
+    target: bakunin
+    confidence: documented
+    note: 'Shared rooms with him as a student in Berlin, and drew on him for the hero of Rudin.'
+    sources:
+      - 'Wikipedia, Rudin'
+  - type: collaborated
+    target: gustave-flaubert
+    confidence: documented
+    note: "Close friends in Paris, who read each other's work."
+    sources:
+      - 'Wikipedia, Ivan Turgenev'

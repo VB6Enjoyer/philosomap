@@ -1,0 +1,35 @@
+id: piero-della-francesca
+name: 'Piero della Francesca'
+kind: artist
+tier: 4
+born: { year: 1415, circa: true }
+died: { year: 1492, circa: true }
+origin: { place: 'Sansepolcro', modern_country: 'Italy', coordinates: { lat: 43.58, lon: 12.14 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics, mathematics]
+wikidata: Q5822
+summary: >-
+  The painter of still, clear, geometrical worlds, who was also a serious mathematician and wrote
+  on perspective and on the regular solids.
+works:
+  - { title: 'The Baptism of Christ', date: { year: 1450 } }
+  - { title: 'The History of the True Cross', date: { year: 1466 } }
+  - { title: 'De prospectiva pingendi', date: { year: 1474 } }
+image:
+  file: piero-della-francesca.jpg
+  source: https://commons.wikimedia.org/wiki/File:Resurrection_detail.JPG
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: alberti
+    confidence: documented
+    note: "Built his treatise on perspective on Alberti's, with the proofs worked out."
+    sources:
+      - 'Wikipedia, Piero della Francesca'
+  - type: influenced_by
+    target: euclid
+    confidence: scholarly
+    note: 'His treatise on perspective refers to the Elements and the Optics.'
+    sources:
+      - 'Wikipedia, De prospectiva pingendi'

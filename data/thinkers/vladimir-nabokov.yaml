@@ -1,0 +1,51 @@
+id: vladimir-nabokov
+name: 'Vladimir Nabokov'
+kind: writer
+tier: 2
+born: { year: 1899 }
+died: { year: 1977 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q36591
+nobel:
+  nominated: [literature]
+summary: >-
+  The exile who lost a language and became a master in another. In Lolita a cultured abuser charms
+  the reader with his prose, and the book asks whether we noticed the child. He gave the novel one
+  aim, aesthetic bliss, and also ran a serious study of butterflies.
+works:
+  - { title: 'Invitation to a Beheading', date: { year: 1936 } }
+  - { title: 'Lolita', date: { year: 1955 } }
+  - { title: 'Pale Fire', date: { year: 1962 } }
+image:
+  file: vladimir-nabokov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vladimir_Nabokov_1969.jpg
+  license: public-domain
+  credit: Giuseppe Pino (Mondadori Publishers)
+relations:
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Mocked him in preface after preface as the Viennese quack.'
+    sources:
+      - 'Nabokov, Speak, Memory (1967)'
+  - type: critiqued
+    target: dostoevsky
+    confidence: documented
+    note: 'Told his students that he was not a great writer but a rather mediocre one, with flashes of excellent humour.'
+    sources:
+      - 'Nabokov, Lectures on Russian Literature (1981)'
+  - type: influenced_by
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Spent years on a literal translation of Eugene Onegin with three volumes of notes.'
+    sources:
+      - 'Nabokov, Eugene Onegin (1964)'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: 'Named him among the writers he loved most between twenty and forty; his ideas on time and memory are near to him.'
+    sources:
+      - 'Nabokov, Strong Opinions (1973)'

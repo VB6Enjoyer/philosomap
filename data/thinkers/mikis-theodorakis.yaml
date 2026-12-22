@@ -1,0 +1,42 @@
+id: mikis-theodorakis
+name: 'Mikis Theodorakis'
+kind: musician
+tier: 3
+born: { year: 1925 }
+died: { year: 2021 }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q151976
+summary: >-
+  The composer of Zorba's dance, tortured in the Greek civil war and jailed again by the colonels,
+  who banned the whistling of his songs. He put great poets into the mouths of taxi drivers. Late
+  remarks about Jews at the root of evil brought him deserved protest.
+works:
+  - { title: 'Mauthausen', date: { year: 1965 } }
+  - { title: 'Zorba the Greek', date: { year: 1964 } }
+  - { title: 'Canto General', date: { year: 1974 } }
+image:
+  file: mikis-theodorakis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mikis_Theodorakis_Fabrik_070004.jpg
+  license: cc-by-sa-2.0
+  credit: Heinrich Klaffs
+relations:
+  - type: studied_under
+    target: olivier-messiaen
+    confidence: documented
+    note: 'Studied analysis with him in Paris in the 1950s.'
+    sources:
+      - 'Wikipedia, Mikis Theodorakis'
+  - type: influenced_by
+    target: neruda
+    confidence: documented
+    note: "Set his Canto General as an oratorio; they met in Paris in the last years of the poet's life."
+    sources:
+      - 'Wikipedia, Mikis Theodorakis'
+  - type: influenced_by
+    target: nikos-kazantzakis
+    confidence: documented
+    note: 'His music for the film of Zorba carried the book around the world.'
+    sources:
+      - 'Wikipedia, Mikis Theodorakis'

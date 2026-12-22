@@ -1,0 +1,43 @@
+id: william-s-burroughs
+name: 'William S. Burroughs'
+kind: writer
+tier: 3
+born: { year: 1914 }
+died: { year: 1997 }
+origin:
+  { place: 'St. Louis', modern_country: 'United States', coordinates: { lat: 38.63, lon: -90.2 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, politics]
+wikidata: Q188176
+summary: >-
+  The adding-machine heir and heroin addict who shot his wife Joan Vollmer dead in a drunken game
+  in Mexico in 1951. Language, he came to think, is a virus from outer space, and power works like
+  a drug dealer. He cut up pages with scissors to break its hold.
+works:
+  - { title: 'Naked Lunch', date: { year: 1959 } }
+  - { title: 'The Soft Machine', date: { year: 1961 } }
+  - { title: 'The Limits of Control', date: { year: 1975 } }
+image:
+  file: william-s-burroughs.png
+  source: https://commons.wikimedia.org/wiki/File:William_Burroughs_en_1973.png
+  license: public-domain
+  credit: Revista Panorama Número 297 de Enero, 1973.
+relations:
+  - type: influenced_by
+    target: wilhelm-reich
+    confidence: documented
+    note: 'Built and used his orgone boxes for decades.'
+    sources:
+      - 'Wikipedia, Orgone'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Gave The Decline of the West to the young Kerouac and Ginsberg.'
+    sources:
+      - 'Wikipedia, The Decline of the West'
+  - type: collaborated
+    target: allen-ginsberg
+    confidence: documented
+    note: 'Lovers and friends; Naked Lunch grew out of letters to him, and he helped to put it together.'
+    sources:
+      - 'Wikipedia, William S. Burroughs'

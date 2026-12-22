@@ -1,0 +1,29 @@
+id: paul-gauguin
+name: 'Paul Gauguin'
+kind: artist
+tier: 4
+born: { year: 1848 }
+died: { year: 1903 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q37693
+summary: >-
+  The stockbroker who left his family to paint, first in Brittany and then in Tahiti, in flat
+  unreal colour. He sold Europe a dream of the primitive while he lived with girls of thirteen and
+  fourteen, which now stands beside the work.
+works:
+  - { title: 'Vision After the Sermon', date: { year: 1888 } }
+  - { title: 'Where Do We Come From? What Are We? Where Are We Going?', date: { year: 1897 } }
+image:
+  file: paul-gauguin.png
+  source: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_1891.png
+  license: public-domain
+  credit: Louis-Maurice Boutet de Monvel; Museum page
+relations:
+  - type: debated
+    target: august-strindberg
+    confidence: documented
+    note: 'Asked him to preface a sale. Strindberg replied that he could not grasp his art, and Gauguin printed the refusal as the preface.'
+    sources:
+      - 'Wikipedia, August Strindberg'

@@ -1,0 +1,55 @@
+id: henry-corbin
+name: 'Henry Corbin'
+kind: philosopher
+tier: 3
+born: { year: 1903 }
+died: { year: 1978 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.31 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q467015
+summary: >-
+  The French scholar who first translated Heidegger, and then, sent to Istanbul with a manuscript
+  of Suhrawardi, gave his life to Persian thought. He described an 'imaginal world', real but
+  neither sense nor idea, where visions take place.
+works:
+  - { title: 'Avicenna and the Visionary Recital', date: { year: 1954 } }
+  - { title: 'Creative Imagination in the Sufism of Ibn Arabi', date: { year: 1958 } }
+  - { title: 'History of Islamic Philosophy', date: { year: 1964 } }
+relations:
+  - type: influenced_by
+    target: suhrawardi
+    confidence: documented
+    note: 'Edited and translated him, and called him his master.'
+    sources:
+      - 'Wikipedia, Henry Corbin'
+  - type: influenced_by
+    target: ibn-arabi
+    confidence: documented
+    note: 'Wrote a study of him that made his teaching on the imagination known in the West.'
+    sources:
+      - 'Wikipedia, Henry Corbin'
+  - type: influenced_by
+    target: mulla-sadra
+    confidence: documented
+    note: 'Presented him as proof that philosophy in Islam did not end with Averroes.'
+    sources:
+      - 'Wikipedia, Henry Corbin'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'His first French translator, who said that he found in him the key to interpretation.'
+    sources:
+      - 'Wikipedia, Henry Corbin'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Joined him at the Eranos meetings and shared his concern with active imagination.'
+    sources:
+      - 'Wikipedia, Henry Corbin'
+  - type: influenced_by
+    target: swedenborg
+    confidence: documented
+    note: 'Compared his spiritual senses with those of Shia thinkers.'
+    sources:
+      - 'Wikipedia, Henry Corbin'

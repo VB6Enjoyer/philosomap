@@ -1,0 +1,31 @@
+id: roberto-arlt
+name: 'Roberto Arlt'
+kind: writer
+tier: 3
+born: { year: 1900 }
+died: { year: 1942 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q188838
+summary: >-
+  The son of poor immigrants in Buenos Aires who wrote badly, his critics said, and with the force
+  of a punch to the jaw, he answered. His madmen plan a revolution paid for with brothels, in the
+  year before Argentina's first coup.
+works:
+  - { title: 'Mad Toy', date: { year: 1926 } }
+  - { title: 'The Seven Madmen', date: { year: 1929 } }
+  - { title: 'The Flamethrowers', date: { year: 1931 } }
+image:
+  file: roberto-arlt.jpg
+  source: https://commons.wikimedia.org/wiki/File:RobertoArlt.jpg
+  license: public-domain
+  credit: unknow. uploader Claudio Elias
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'His humiliated dreamers and conspirators come straight from him.'
+    sources:
+      - 'Wikipedia, Roberto Arlt (Spanish)'

@@ -1,0 +1,44 @@
+id: emile-zola
+name: 'Émile Zola'
+kind: writer
+tier: 2
+born: { year: 1840 }
+died: { year: 1902 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.87, lon: 2.34 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q504
+nobel:
+  nominated: [literature]
+summary: >-
+  The novelist who followed one family through five generations of mines, markets, drink and stock
+  exchanges, as if running an experiment in heredity. In 1898 he risked prison with "J'accuse",
+  which accused the French army of convicting an innocent Jewish officer, Dreyfus.
+works:
+  - { title: 'Germinal', date: { year: 1885 } }
+  - { title: 'The Experimental Novel', date: { year: 1880 } }
+  - { title: "J'accuse", date: { year: 1898 } }
+image:
+  file: emile-zola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emile_Zola_1902.jpg
+  license: public-domain
+  credit: Émile Zola
+relations:
+  - type: influenced_by
+    target: honore-de-balzac
+    confidence: documented
+    note: 'Planned the Rougon-Macquart as a scientific answer to the Human Comedy.'
+    sources:
+      - 'Wikipedia, Émile Zola'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Heredity and the struggle for life drive his novels.'
+    sources:
+      - 'Wikipedia, Les Rougon-Macquart'
+  - type: critiqued
+    target: edouard-drumont
+    confidence: scholarly
+    note: 'Opposed the antisemitic campaign that he led during the Dreyfus affair.'
+    sources:
+      - 'Wikipedia, Émile Zola'

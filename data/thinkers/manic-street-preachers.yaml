@@ -1,0 +1,46 @@
+id: manic-street-preachers
+name: 'Manic Street Preachers'
+kind: band
+tier: 4
+born: { year: 1986 }
+origin:
+  {
+    place: 'Blackwood, Caerphilly',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.67, lon: -3.2 },
+  }
+eras: [contemporary]
+fields: [music, politics, literature]
+wikidata: Q217025
+summary: >-
+  Four friends from a dying Welsh mining town who believed that libraries gave us power, and said
+  so in a hit. The Holy Bible, written mostly by Richey Edwards on prisons, hunger and the camps,
+  came out months before he vanished near the Severn Bridge.
+works:
+  - { title: 'The Holy Bible', date: { year: 1994 } }
+  - { title: 'A Design for Life', date: { year: 1996 } }
+  - { title: 'If You Tolerate This Your Children Will Be Next', date: { year: 1998 } }
+image:
+  file: manic-street-preachers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manic_Street_Preachers_-_Cardiff_June_2010.jpg
+  license: cc-by-sa-2.0
+  credit: Andrew King
+relations:
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Homage to Catalonia stands behind their song on the Spanish Civil War.'
+    sources:
+      - 'Manic Street Preachers, "If You Tolerate This Your Children Will Be Next" (1998)'
+  - type: influenced_by
+    target: j-g-ballard
+    confidence: documented
+    note: 'Used his recorded voice in Mausoleum, on wanting to rub the human face in its own vomit.'
+    sources:
+      - 'Manic Street Preachers, "Mausoleum" (1994)'
+  - type: influenced_by
+    target: foucault
+    confidence: scholarly
+    note: "Edwards named Discipline and Punish as a source for The Holy Bible's thoughts on the prison."
+    sources:
+      - 'Wikipedia, The Holy Bible (album)'

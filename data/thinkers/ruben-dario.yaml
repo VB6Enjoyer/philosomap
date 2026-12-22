@@ -1,0 +1,48 @@
+id: ruben-dario
+name: 'Rubén Darío'
+kind: writer
+tier: 3
+born: { year: 1867 }
+died: { year: 1916 }
+origin:
+  {
+    place: 'Metapa (now Ciudad Darío)',
+    modern_country: 'Nicaragua',
+    coordinates: { lat: 12.73, lon: -86.12 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [literature, politics]
+wikidata: Q173767
+summary: >-
+  The Nicaraguan prodigy who remade Spanish verse with swans, sonnets and French music, the first
+  Latin American to change how Spain itself wrote. When the United States took Panama, he told
+  Theodore Roosevelt that Spanish America prays, loves and lives, and that he had everything but
+  God.
+works:
+  - { title: 'Azul...', date: { year: 1888 } }
+  - { title: 'Prosas profanas', date: { year: 1896 } }
+  - { title: 'Songs of Life and Hope', date: { year: 1905 } }
+image:
+  file: ruben-dario.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Rub%C3%A9n_Dar%C3%ADo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marti
+    confidence: documented
+    note: 'Met him in New York in 1893, was called son by him, and named him master.'
+    sources:
+      - 'Wikipedia, Rubén Darío'
+  - type: influenced_by
+    target: victor-hugo
+    confidence: documented
+    note: 'Read almost all of him, and counted him with Verlaine among his masters.'
+    sources:
+      - 'Wikipedia, Rubén Darío'
+  - type: critiqued
+    target: theodore-roosevelt
+    confidence: documented
+    note: 'Addressed him in an ode as the future invader of the America with Indian blood that still prays in Spanish.'
+    sources:
+      - 'Darío, "To Roosevelt" (1904)'

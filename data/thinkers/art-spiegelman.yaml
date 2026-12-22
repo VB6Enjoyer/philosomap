@@ -1,0 +1,40 @@
+id: art-spiegelman
+name: 'Art Spiegelman'
+kind: artist
+tier: 3
+born: { year: 1948 }
+origin: { place: 'Stockholm', modern_country: 'Sweden', coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [contemporary]
+fields: [literature, history, aesthetics]
+wikidata: Q325945
+summary: >-
+  The American cartoonist who told how his father survived Auschwitz, with Jews as mice and
+  Germans as cats, and drew himself unable to bear either the story or its success. It was the
+  first comic to win a Pulitzer Prize.
+works:
+  - { title: 'Maus', date: { year: 1991 } }
+  - { title: 'In the Shadow of No Towers', date: { year: 2004 } }
+image:
+  file: art-spiegelman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Art_Spiegelman_at_the_DOC_NYC_premiere_of_The_Mad_World_of_Harvey_Kurtzman,_2026_-_photographed_by_Jay_Dixit_-_06885.jpg
+  license: cc-by-sa-4.0
+  credit: Jay Dixit
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Names him among those who formed him, along with Mad magazine.'
+    sources:
+      - 'Wikipedia, Art Spiegelman'
+  - type: collaborated
+    target: robert-crumb
+    confidence: documented
+    note: 'Published him in the magazine Arcade.'
+    sources:
+      - 'Wikipedia, Art Spiegelman'
+  - type: influenced_by
+    target: keiji-nakazawa
+    confidence: documented
+    note: 'Read Barefoot Gen while he worked on Maus, and wrote an introduction to it.'
+    sources:
+      - 'Wikipedia, Barefoot Gen'

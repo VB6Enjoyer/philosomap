@@ -1,0 +1,36 @@
+id: henri-matisse
+name: 'Henri Matisse'
+kind: artist
+tier: 3
+born: { year: 1869 }
+died: { year: 1954 }
+origin:
+  { place: 'Le Cateau-Cambrésis', modern_country: 'France', coordinates: { lat: 50.11, lon: 3.54 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5589
+summary: >-
+  The French painter of pure colour, who dreamed of an art of balance as soothing as a good
+  armchair. Too ill to stand, he drew at the end with scissors.
+works:
+  - { title: 'Woman with a Hat', date: { year: 1905 } }
+  - { title: 'The Dance', date: { year: 1910 } }
+  - { title: 'Jazz', date: { year: 1947 } }
+image:
+  file: henri-matisse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Matisse_1933_May_20.jpg
+  license: public-domain
+  credit: Carl Van Vechten; LOC
+relations:
+  - type: influenced_by
+    target: paul-cezanne
+    confidence: documented
+    note: 'Bought one of his Bathers when he could not afford it, and drew faith from it for decades.'
+    sources:
+      - 'Wikipedia, Henri Matisse'
+  - type: debated
+    target: pablo-picasso
+    confidence: documented
+    note: 'Friends and rivals for half a century, each of whom painted with an eye on the other.'
+    sources:
+      - 'Wikipedia, Henri Matisse'

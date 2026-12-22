@@ -1,0 +1,40 @@
+id: rosalind-e-krauss
+name: 'Rosalind Krauss'
+kind: writer
+tier: 4
+born: { year: 1941 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [aesthetics, visual-arts]
+wikidata: Q431963
+summary: >-
+  The American critic who co-founded the journal October and brought French theory to modern art.
+  She argued that originality is a modernist myth, and mapped sculpture as an expanded field
+  between landscape and architecture.
+works:
+  - { title: 'The Originality of the Avant-Garde', date: { year: 1985 } }
+  - { title: 'The Optical Unconscious', date: { year: 1993 } }
+relations:
+  - type: influenced_by
+    target: clement-greenberg
+    confidence: documented
+    note: 'Began as his follower, then broke with his story of modernism.'
+    sources:
+      - 'Wikipedia, Rosalind E. Krauss'
+  - type: influenced_by
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'Turned to him for a view of art that the body meets, not the eye alone.'
+    sources:
+      - 'Wikipedia, Rosalind E. Krauss'
+  - type: influenced_by
+    target: georges-bataille
+    confidence: documented
+    note: "Used his 'formless' to describe what modernist purity leaves out."
+    sources:
+      - 'Wikipedia, Rosalind E. Krauss'

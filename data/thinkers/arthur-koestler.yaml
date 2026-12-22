@@ -1,0 +1,59 @@
+id: arthur-koestler
+name: 'Arthur Koestler'
+kind: writer
+tier: 3
+born: { year: 1905 }
+died: { year: 1983 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [politics, literature, philosophy-of-science]
+wikidata: Q78494
+summary: >-
+  The Budapest-born journalist who went through Zionism, communism, a Spanish death cell and a
+  French camp, and then told the West why old Bolsheviks confessed to crimes they had not
+  committed. Darkness at Noon still explains it best. A later biographer reported rapes and
+  violence towards women, which others who knew him confirmed.
+key_ideas:
+  - title: 'Holon'
+    text: 'Something that is a whole in itself and a part of something larger, as a cell is in a body or a person in a society.'
+works:
+  - { title: 'Darkness at Noon', date: { year: 1940 } }
+  - { title: 'The Sleepwalkers', date: { year: 1959 } }
+  - { title: 'The Act of Creation', date: { year: 1964 } }
+  - { title: 'The Ghost in the Machine', date: { year: 1967 } }
+image:
+  file: arthur-koestler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Koestler_(1969).jpg
+  license: cc-by-sa-3.0
+  credit: Eric Koch for Anefo; Nationaal Archief
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Left the Communist Party in 1938 over the show trials, and set his novel inside them.'
+    sources:
+      - 'Wikipedia, Arthur Koestler'
+  - type: collaborated
+    target: orwell
+    confidence: documented
+    note: 'Friends who planned a league for human rights together; each reviewed the other.'
+    sources:
+      - 'Wikipedia, Arthur Koestler'
+  - type: critiqued
+    target: skinner
+    confidence: documented
+    note: 'Attacked his psychology as a ratomorphic view of man.'
+    sources:
+      - 'Koestler, The Ghost in the Machine (1967)'
+  - type: influenced_by
+    target: kepler
+    confidence: documented
+    note: 'Made him the hero of his history of astronomy: a sleepwalker who stumbled on the truth.'
+    sources:
+      - 'Koestler, The Sleepwalkers (1959)'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'Built his theory of creativity partly out of his book on jokes.'
+    sources:
+      - 'Koestler, The Act of Creation (1964)'

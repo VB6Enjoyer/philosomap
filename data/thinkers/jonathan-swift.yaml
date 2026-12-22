@@ -1,0 +1,30 @@
+id: jonathan-swift
+name: 'Jonathan Swift'
+kind: writer
+tier: 2
+born: { year: 1667 }
+died: { year: 1745 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [early-modern]
+fields: [literature, politics, ethics]
+wikidata: Q41166
+summary: >-
+  The Dublin dean whose Gulliver goes looking for humanity among tiny people, giants, mad
+  scientists and horses, and prefers the horses. His Modest Proposal, that the Irish poor sell
+  their babies as food, is still the hardest satire ever aimed at economists.
+works:
+  - { title: 'A Tale of a Tub', date: { year: 1704 } }
+  - { title: "Gulliver's Travels", date: { year: 1726 } }
+  - { title: 'A Modest Proposal', date: { year: 1729 } }
+image:
+  file: jonathan-swift.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas_detail.jpg
+  license: public-domain
+  credit: Charles Jervas
+relations:
+  - type: collaborated
+    target: alexander-pope
+    confidence: documented
+    note: 'Close friends, and fellow members of the Scriblerus Club, which made war on false learning.'
+    sources:
+      - 'Wikipedia, Jonathan Swift'

@@ -1,0 +1,60 @@
+id: david-cronenberg
+name: 'David Cronenberg'
+kind: artist
+tier: 4
+born: { year: 1943 }
+origin: { place: 'Toronto', modern_country: 'Canada', coordinates: { lat: 43.67, lon: -79.39 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55422
+summary: >-
+  The Canadian director of the body that changes on its own: a man becomes a fly, a television
+  breathes, scars become desire. For him the flesh is all we are, and disease has its own point of
+  view.
+works:
+  - { title: 'Videodrome', date: { year: 1983 } }
+  - { title: 'The Fly', date: { year: 1986 } }
+  - { title: 'Crash', date: { year: 1996 } }
+  - { title: 'Crimes of the Future', date: { year: 2022 } }
+image:
+  file: david-cronenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Cronenberg.jpg
+  license: cc-by-sa-4.0
+  credit: Colleen Sturtevant
+relations:
+  - type: influenced_by
+    target: marshall-mcluhan
+    confidence: documented
+    note: 'Modelled the professor who lives only on videotape in Videodrome on him.'
+    sources:
+      - 'Wikipedia, Videodrome'
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Filmed Naked Lunch as the story of how its author came to write it.'
+    sources:
+      - 'Wikipedia, David Cronenberg'
+  - type: influenced_by
+    target: vladimir-nabokov
+    confidence: documented
+    note: 'Wanted to be a novelist, and stopped because he could not get out from under him and Burroughs.'
+    sources:
+      - 'Wikipedia, David Cronenberg'
+  - type: influenced_by
+    target: j-g-ballard
+    confidence: documented
+    note: "Filmed Crash, to walkouts and to its author's praise."
+    sources:
+      - 'Wikipedia, David Cronenberg'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'A Dangerous Method shows his break with Jung.'
+    sources:
+      - 'Wikipedia, A Dangerous Method'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'A Dangerous Method follows him and his patient Sabina Spielrein.'
+    sources:
+      - 'Wikipedia, A Dangerous Method'

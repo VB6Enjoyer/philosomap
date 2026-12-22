@@ -1,0 +1,42 @@
+id: alan-moore
+name: 'Alan Moore'
+kind: writer
+tier: 3
+born: { year: 1953 }
+origin:
+  { place: 'Northampton', modern_country: 'United Kingdom', coordinates: { lat: 52.23, lon: -0.9 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q205739
+summary: >-
+  The Northampton magician and anarchist who taught comics to doubt their heroes. V for Vendetta
+  sets an anarchist against a fascist Britain and asks if he is mad; Watchmen asks who would put
+  on a mask to save the world, and at what price.
+works:
+  - { title: 'V for Vendetta', date: { year: 1982 } }
+  - { title: 'Watchmen', date: { year: 1986 } }
+  - { title: 'From Hell', date: { year: 1989 } }
+image:
+  file: alan-moore.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alan_Moore_(2).jpg
+  license: cc-by-2.0
+  credit: Fimb; Alan Moore
+relations:
+  - type: influenced_by
+    target: aleister-crowley
+    confidence: documented
+    note: 'Studies magic partly through his books, and gave him walk-on parts.'
+    sources:
+      - 'Wikipedia, Alan Moore'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Ends a chapter of Watchmen with his line on gazing into the abyss.'
+    sources:
+      - 'Moore and Gibbons, Watchmen (1986), ch. VI'
+  - type: critiqued
+    target: steve-ditko
+    confidence: documented
+    note: 'Built Rorschach in Watchmen on his Question and Mr. A, to show where such certainty would lead.'
+    sources:
+      - 'Wikipedia, Steve Ditko'

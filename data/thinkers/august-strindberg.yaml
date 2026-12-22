@@ -1,0 +1,42 @@
+id: august-strindberg
+name: 'August Strindberg'
+kind: writer
+tier: 3
+born: { year: 1849 }
+died: { year: 1912 }
+origin: { place: 'Stockholm', modern_country: 'Sweden', coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [nineteenth-century]
+fields: [literature, philosophy-of-mind]
+wikidata: Q7724
+summary: >-
+  The Swedish playwright, painter and would-be alchemist who fought with his wives, the state and
+  his own mind. Miss Julie turns class and sex into a fight to the death; A Dream Play lets a
+  dreamer's logic run the stage.
+works:
+  - { title: 'The Red Room', date: { year: 1879 } }
+  - { title: 'Miss Julie', date: { year: 1888 } }
+  - { title: 'A Dream Play', date: { year: 1902 } }
+image:
+  file: august-strindberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:August_Strindberg_(Bj%C3%B6rkman_1912).jpg
+  license: public-domain
+  credit: possibly by Herman Anderson (1856−?)
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Exchanged letters in 1888, on the eve of his collapse; the strong and the weak souls of his plays owe much to him.'
+    sources:
+      - 'Wikipedia, August Strindberg'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Attacked civilisation in his name as a young radical.'
+    sources:
+      - 'Wikipedia, August Strindberg'
+  - type: influenced_by
+    target: swedenborg
+    confidence: documented
+    note: 'Read his own crisis of 1896 through his visions of hell, and dedicated A Blue Book to him.'
+    sources:
+      - 'Wikipedia, August Strindberg'

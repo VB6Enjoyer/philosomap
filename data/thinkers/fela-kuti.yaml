@@ -1,0 +1,44 @@
+id: fela-kuti
+name: 'Fela Kuti'
+kind: musician
+tier: 3
+born: { year: 1938 }
+died: { year: 1997 }
+origin: { place: 'Abeokuta', modern_country: 'Nigeria', coordinates: { lat: 7.15, lon: 3.35 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q313868
+summary: >-
+  The inventor of Afrobeat, who declared his house in Lagos an independent republic and sang
+  half-hour insults at generals, bankers and bishops. In 1977 a thousand soldiers burned it down
+  and threw his mother, a pioneer of women's rights, from a window. He married twenty-seven women
+  in one day, and kept a harem he called his queens.
+works:
+  - { title: 'Zombie', date: { year: 1976 } }
+  - { title: 'Coffin for Head of State', date: { year: 1981 } }
+  - { title: 'Beasts of No Nation', date: { year: 1989 } }
+image:
+  file: fela-kuti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg
+  license: public-domain
+  credit: Distributed by Celluloid Records; Billboard Jul 19, 1986 p. N-3
+relations:
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'Sandra Izsadore gave him his Autobiography in Los Angeles in 1969; he came home a different musician.'
+    sources:
+      - 'Wikipedia, Fela Kuti'
+      - 'The 1969 Concert That Changed Fela Kuti’s Life (JamBase)'
+  - type: influenced_by
+    target: nkrumah
+    confidence: documented
+    note: 'Called himself his spiritual son, and gave his party a programme of his socialism.'
+    sources:
+      - 'Wikipedia, Fela Kuti'
+  - type: collaborated
+    target: soyinka
+    confidence: documented
+    note: 'Cousins, who fought the same generals with different tools.'
+    sources:
+      - 'Wikipedia, Fela Kuti'

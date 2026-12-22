@@ -1,0 +1,48 @@
+id: wallace-stevens
+name: 'Wallace Stevens'
+kind: writer
+tier: 3
+born: { year: 1879 }
+died: { year: 1955 }
+origin:
+  {
+    place: 'Reading, Pennsylvania',
+    modern_country: 'United States',
+    coordinates: { lat: 40.34, lon: -75.93 },
+  }
+eras: [contemporary]
+fields: [literature, aesthetics, metaphysics]
+wikidata: Q166835
+summary: >-
+  The insurance lawyer in Hartford who composed poems on his walk to work about how imagination
+  makes the world we live in. The final belief, he wrote, is to believe in a fiction that you know
+  to be a fiction, there being nothing else.
+works:
+  - { title: 'Harmonium', date: { year: 1923 } }
+  - { title: 'Notes Toward a Supreme Fiction', date: { year: 1942 } }
+  - { title: 'The Necessary Angel', date: { year: 1951 } }
+image:
+  file: wallace-stevens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wallace_Stevens,_1948.jpg
+  license: public-domain
+  credit: Photograph by Sylvia Salmi.
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'His world without gods, remade by poets, has often been read beside him.'
+    sources:
+      - 'Wikipedia, Wallace Stevens'
+  - type: influenced_by
+    target: william-james
+    confidence: scholarly
+    note: 'His will to believe stands behind the idea of a supreme fiction.'
+    sources:
+      - 'Wikipedia, Wallace Stevens'
+  - type: influenced_by
+    target: george-santayana
+    confidence: documented
+    note: "Knew him at Harvard and wrote 'To an Old Philosopher in Rome' for his last days."
+    sources:
+      - 'Wikipedia, George Santayana'
+      - 'Wallace Stevens, "To an Old Philosopher in Rome" (1952)'

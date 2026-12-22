@@ -1,0 +1,36 @@
+id: ovid
+name: 'Ovid'
+kind: writer
+tier: 2
+born: { year: -43 }
+died: { year: 17 }
+origin: { place: 'Sulmona', modern_country: 'Italy', coordinates: { lat: 42.05, lon: 13.93 } }
+eras: [roman-imperial]
+fields: [literature, ethics]
+wikidata: Q7198
+summary: >-
+  The Roman poet of love and change, whose Metamorphoses turns the whole history of the world into
+  bodies becoming other bodies. Augustus banished him to the Black Sea for a poem and a mistake
+  that he never named.
+works:
+  - { title: 'Ars Amatoria' }
+  - { title: 'Metamorphoses', date: { year: 8 } }
+  - { title: 'Tristia' }
+image:
+  file: ovid.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ovid_by_an_anonymous_sculptor.jpg
+  license: cc-by-sa-4.0
+  credit: Lucasaw
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Ends the Metamorphoses with a long speech in which he teaches that all things change, nothing dies, and animals should not be eaten.'
+    sources:
+      - 'Ovid, Metamorphoses XV'
+  - type: influenced_by
+    target: virgil
+    confidence: documented
+    note: 'Retold the Aeneid in his own sly way inside the Metamorphoses.'
+    sources:
+      - 'Ovid, Metamorphoses XIII–XIV'

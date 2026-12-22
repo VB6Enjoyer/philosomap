@@ -1,0 +1,44 @@
+id: hermann-broch
+name: 'Hermann Broch'
+kind: writer
+tier: 3
+born: { year: 1886 }
+died: { year: 1951 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [literature, ethics, aesthetics]
+wikidata: Q84150
+nobel:
+  nominated: [literature]
+summary: >-
+  The textile manufacturer who sold the family mill at forty to study philosophy, then turned to
+  novels. The Sleepwalkers traces how values fell apart into separate trades. Kitsch, he said, is
+  the evil in the system of art. Arrested by the Nazis, he was freed with the help of James Joyce
+  and others.
+works:
+  - { title: 'The Sleepwalkers', date: { year: 1932 } }
+  - { title: 'The Death of Virgil', date: { year: 1945 } }
+image:
+  file: hermann-broch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hermann_Broch_portrait_photograph,_1909.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: virgil
+    confidence: documented
+    note: 'Imagined his last hours, in which he wants to burn the Aeneid because beauty has not helped the suffering.'
+    sources:
+      - 'Broch, The Death of Virgil (1945)'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Gave a lecture on him and learned from his inner monologue.'
+    sources:
+      - 'Broch, "James Joyce and the Present Age" (1936)'
+  - type: collaborated
+    target: arendt
+    confidence: documented
+    note: 'Friends in New York; she edited his essays and called him a poet in spite of himself.'
+    sources:
+      - 'Arendt, Men in Dark Times (1968)'

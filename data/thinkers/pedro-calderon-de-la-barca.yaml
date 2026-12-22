@@ -1,0 +1,35 @@
+id: pedro-calderon-de-la-barca
+name: 'Pedro Calderón de la Barca'
+kind: writer
+tier: 3
+born: { year: 1600 }
+died: { year: 1681 }
+origin: { place: 'Madrid', modern_country: 'Spain', coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [early-modern]
+fields: [literature, philosophy-of-religion, ethics]
+wikidata: Q170800
+summary: >-
+  The priest and playwright of the Spanish Golden Age whose prince Segismundo, locked in a tower
+  and then crowned for a day, concludes that all of life is a dream, and that one must act well
+  even in dreams.
+works:
+  - { title: 'Life Is a Dream', date: { year: 1635 } }
+  - { title: 'The Great Theatre of the World', date: { year: 1655 } }
+image:
+  file: pedro-calderon-de-la-barca.jpg
+  source: https://commons.wikimedia.org/wiki/File:Primera_parte_de_comedias_verdaderas_portrait_detail.jpg
+  license: public-domain
+  credit: Unknown engraver. Cropped by Andrew Dalby
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Read and admired him, and set reason against passion in his plays.'
+    sources:
+      - 'Wikipedia, Pedro Calderón de la Barca'
+  - type: influenced_by
+    target: suarez
+    confidence: documented
+    note: 'Another scholastic theologian whom he read and admired.'
+    sources:
+      - 'Wikipedia, Pedro Calderón de la Barca'

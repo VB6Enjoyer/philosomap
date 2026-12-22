@@ -1,0 +1,44 @@
+id: siegfried-kracauer
+name: 'Siegfried Kracauer'
+kind: writer
+tier: 3
+born: { year: 1889 }
+died: { year: 1966 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+schools: [frankfurt-school]
+fields: [aesthetics, politics, history]
+wikidata: Q76435
+summary: >-
+  The Frankfurt journalist who read hotel lobbies, dancing girls and detective novels as the
+  hieroglyphs of modern life. In exile he argued that Weimar cinema had foretold Hitler, and that
+  film's task is to redeem physical reality.
+works:
+  - { title: 'The Mass Ornament', date: { year: 1927 } }
+  - { title: 'From Caligari to Hitler', date: { year: 1947 } }
+  - { title: 'Theory of Film', date: { year: 1960 } }
+image:
+  file: siegfried-kracauer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Siegfriedkracauer.jpg
+  license: public-domain
+  credit: unclear
+relations:
+  - type: collaborated
+    target: adorno
+    confidence: documented
+    note: 'Taught him philosophy as a boy by reading Kant with him on Saturday afternoons.'
+    sources:
+      - 'Wikipedia, Siegfried Kracauer'
+  - type: collaborated
+    target: walter-benjamin
+    confidence: documented
+    note: 'Published him in the Frankfurter Zeitung, and shared his eye for the refuse of the city.'
+    sources:
+      - 'Wikipedia, Siegfried Kracauer'
+  - type: critiqued
+    target: fritz-lang
+    confidence: documented
+    note: 'Argued that the handshake between head and hands in Metropolis was what Goebbels would later ask of the heart.'
+    sources:
+      - 'Siegfried Kracauer, From Caligari to Hitler (1947)'
+      - 'Wikipedia, Metropolis (1927 film)'

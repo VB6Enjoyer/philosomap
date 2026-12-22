@@ -1,0 +1,42 @@
+id: luis-bunuel
+name: 'Luis Buñuel'
+kind: artist
+tier: 3
+born: { year: 1900 }
+died: { year: 1983 }
+origin: { place: 'Calanda', modern_country: 'Spain', coordinates: { lat: 40.94, lon: -0.23 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q51545
+summary: >-
+  The Spanish surrealist who sliced an eye in his first film and never stopped mocking the Church,
+  good manners and himself. Thank God, he said, I am still an atheist.
+works:
+  - { title: 'Un Chien Andalou', date: { year: 1929 } }
+  - { title: 'Los Olvidados', date: { year: 1950 } }
+  - { title: 'Viridiana', date: { year: 1961 } }
+  - { title: 'The Discreet Charm of the Bourgeoisie', date: { year: 1972 } }
+image:
+  file: luis-bunuel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luis_Bu%C3%B1uel.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Was taken into his group after Un Chien Andalou.'
+    sources:
+      - 'Wikipedia, Luis Buñuel'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: "Ends L'Age d'Or with a scene out of The 120 Days of Sodom."
+    sources:
+      - 'Wikipedia, Luis Buñuel'
+  - type: collaborated
+    target: federico-garcia-lorca
+    confidence: documented
+    note: "Friends in the student residence in Madrid, until the Andalusian felt that the 'dog' was himself."
+    sources:
+      - 'Wikipedia, Luis Buñuel'

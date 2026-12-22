@@ -1,0 +1,66 @@
+id: jean-luc-godard
+name: 'Jean-Luc Godard'
+kind: artist
+tier: 2
+born: { year: 1930 }
+died: { year: 2022 }
+origin:
+  {
+    place: '7th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.86, lon: 2.31 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q53001
+summary: >-
+  The Swiss-French director who broke the rules of cutting in Breathless and then those of telling
+  a story at all. A film needs a beginning, a middle and an end, he said, but not in that order.
+  His long hostility to Israel brought repeated charges of antisemitism.
+works:
+  - { title: 'Breathless', date: { year: 1960 } }
+  - { title: 'Contempt', date: { year: 1963 } }
+  - { title: 'La Chinoise', date: { year: 1967 } }
+  - { title: 'Histoire(s) du cinéma', date: { year: 1998 } }
+image:
+  file: jean-luc-godard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg
+  license: cc-by-2.0
+  credit: Gary Stevens
+relations:
+  - type: collaborated
+    target: andre-bazin
+    confidence: documented
+    note: 'Began as a critic at his Cahiers du cinéma, and argued against his distrust of montage.'
+    sources:
+      - 'Wikipedia, Jean-Luc Godard'
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Took from him the habit of reminding the audience that this is a film.'
+    sources:
+      - 'Wikipedia, Jean-Luc Godard'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned to him in the later 1960s, and made films as a militant.'
+    sources:
+      - 'Wikipedia, Jean-Luc Godard'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'La Chinoise follows students who live by the Little Red Book.'
+    sources:
+      - 'Wikipedia, La Chinoise'
+  - type: influenced_by
+    target: dziga-vertov
+    confidence: documented
+    note: 'Named his militant film group after him.'
+    sources:
+      - 'Wikipedia, Jean-Luc Godard'
+  - type: collaborated
+    target: francois-truffaut
+    confidence: documented
+    note: 'Friends from the film clubs, who broke for good in 1973 in two furious letters.'
+    sources:
+      - 'Wikipedia, Jean-Luc Godard'

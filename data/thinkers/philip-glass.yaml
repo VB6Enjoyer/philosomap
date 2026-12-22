@@ -1,0 +1,41 @@
+id: philip-glass
+name: 'Philip Glass'
+kind: musician
+tier: 3
+born: { year: 1937 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+fields: [music, politics, philosophy-of-religion]
+wikidata: Q189729
+summary: >-
+  The New York composer who drove a taxi until he was forty-one. His operas on Einstein, Gandhi
+  and Akhnaten replace plot with pulse: portraits of people who changed the world by an idea.
+works:
+  - { title: 'Einstein on the Beach', date: { year: 1976 } }
+  - { title: 'Satyagraha', date: { year: 1980 } }
+  - { title: 'Akhnaten', date: { year: 1983 } }
+image:
+  file: philip-glass.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philip_Glass_018_crop.jpg
+  license: cc-by-sa-2.0
+  credit: Pasquale Salerno
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Set his years in South Africa to words from the Bhagavad Gita.'
+    sources:
+      - 'Glass, Satyagraha (1980)'
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: 'Wrote music for his plays in Paris, and learned there that the audience finishes the work.'
+    sources:
+      - 'Wikipedia, Philip Glass'
+  - type: influenced_by
+    target: dalai-lama-14
+    confidence: scholarly
+    note: 'A Buddhist since the 1960s and a founder of Tibet House in New York.'
+    sources:
+      - 'Wikipedia, Philip Glass'

@@ -1,0 +1,36 @@
+id: tao-yuanming
+name: 'Tao Yuanming'
+native_name: 陶淵明
+kind: writer
+tier: 3
+born: { year: 365, circa: true }
+died: { year: 427, circa: true }
+origin: { place: 'Chaisang', modern_country: 'China', coordinates: { lat: 29.7, lon: 115.9 } }
+eras: [later-east-asian]
+fields: [literature, ethics]
+wikidata: Q314210
+summary: >-
+  The Chinese official who would not bow for five pecks of rice, went home to farm, and wrote
+  plainly about wine, chrysanthemums and death. His fable of the Peach Blossom Spring, a village
+  that forgot the state, is China's most loved utopia.
+works:
+  - { title: 'The Peach Blossom Spring', date: { year: 421 } }
+  - { title: 'Returning Home', date: { year: 405 } }
+image:
+  file: tao-yuanming.jpg
+  source: https://commons.wikimedia.org/wiki/File:Taoqian1.jpg
+  license: public-domain
+  credit: Chen Hongshou (1599-1652)
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Taoism was one of the three main sources of his thought.'
+    sources:
+      - 'Wikipedia, Tao Yuanming'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Enjoyed the Six Classics in his youth, and calls on the Master often.'
+    sources:
+      - 'Wikipedia, Tao Yuanming'

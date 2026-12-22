@@ -1,0 +1,30 @@
+id: donna-haraway
+name: 'Donna Haraway'
+kind: philosopher
+tier: 3
+born: { year: 1944 }
+origin:
+  { place: 'Denver', modern_country: 'United States', coordinates: { lat: 39.74, lon: -104.98 } }
+eras: [contemporary]
+fields: [philosophy-of-science, politics]
+wikidata: Q253407
+summary: >-
+  The American historian of science whose Cyborg Manifesto asked feminists to stop dreaming of
+  nature or a lost whole, and to live well with machines and animals. All knowledge, she argues,
+  is seen from somewhere.
+works:
+  - { title: 'A Cyborg Manifesto', date: { year: 1985 } }
+  - { title: 'Primate Visions', date: { year: 1989 } }
+  - { title: 'Staying with the Trouble', date: { year: 2016 } }
+image:
+  file: donna-haraway.jpg
+  source: https://commons.wikimedia.org/wiki/File:Donna_Haraway_2006_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Rusten Hogness
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Began as a socialist feminist, and wrote the manifesto as an ironic myth for the left.'
+    sources:
+      - 'Donna Haraway, "A Cyborg Manifesto" (1985)'

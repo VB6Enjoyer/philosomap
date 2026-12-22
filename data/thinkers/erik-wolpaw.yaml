@@ -1,0 +1,34 @@
+id: erik-wolpaw
+name: 'Erik Wolpaw'
+kind: writer
+tier: 4
+born: { year: 1967 }
+origin: { place: 'United States', modern_country: 'United States' }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q5388918
+summary: >-
+  The American writer of Portal, whose villain is a polite computer that wants to test you to
+  death and has promised cake.
+works:
+  - { title: 'Psychonauts', date: { year: 2005 } }
+  - { title: 'Portal', date: { year: 2007 } }
+  - { title: 'Portal 2', date: { year: 2011 } }
+image:
+  file: erik-wolpaw.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erik_Wolpaw_at_GDC_2012.jpg
+  license: cc-by-2.0
+  credit: Official GDC; TT3_1381 Uploaded by Masem
+relations:
+  - type: collaborated
+    target: gabe-newell
+    confidence: documented
+    note: 'Was hired by him from a comedy website, and wrote Portal at Valve.'
+    sources:
+      - 'Wikipedia, Erik Wolpaw'
+  - type: collaborated
+    target: tim-schafer
+    confidence: documented
+    note: 'Wrote Psychonauts with him.'
+    sources:
+      - 'Wikipedia, Erik Wolpaw'

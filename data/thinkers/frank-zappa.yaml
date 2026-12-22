@@ -1,0 +1,51 @@
+id: frank-zappa
+name: 'Frank Zappa'
+kind: musician
+tier: 3
+born: { year: 1940 }
+died: { year: 1993 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q127330
+summary: >-
+  The self-taught composer who wrote doo-wop, jokes and orchestral scores with the same care,
+  hated drugs, hippies and preachers, and told the Senate in 1985 that labelling records was
+  ill-conceived nonsense. A practical conservative, he called himself; he wanted small government
+  and the First Amendment, whole. Some of his jokes about women and gays have aged badly.
+works:
+  - { title: 'Freak Out!', date: { year: 1966 } }
+  - { title: 'Lumpy Gravy', date: { year: 1968 } }
+  - { title: "Joe's Garage", date: { year: 1979 } }
+  - { title: 'The Real Frank Zappa Book', date: { year: 1989 } }
+image:
+  file: frank-zappa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frank_Zappa_in_Toronto,_Sept._24_1977.jpg
+  license: cc-by-2.0
+  credit: Jean-Luc
+relations:
+  - type: collaborated
+    target: vaclav-havel
+    confidence: documented
+    note: 'Invited to Prague by the new president in 1990, he was asked to speak for Czech trade, until Washington objected.'
+    sources:
+      - 'Wikipedia, Frank Zappa'
+  - type: influenced_by
+    target: igor-stravinsky
+    confidence: documented
+    note: 'Quoted The Rite of Spring in his rock songs.'
+    sources:
+      - 'Wikipedia, Frank Zappa'
+  - type: influenced_by
+    target: anton-webern
+    confidence: documented
+    note: 'Found him, and Varèse, as a teenager with a drum kit and a record player.'
+    sources:
+      - 'Wikipedia, Frank Zappa'
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: 'Called his cut-up record Lumpy Gravy a monument to him.'
+    sources:
+      - 'Wikipedia, Frank Zappa'

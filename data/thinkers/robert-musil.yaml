@@ -1,0 +1,41 @@
+id: robert-musil
+name: 'Robert Musil'
+kind: writer
+tier: 2
+born: { year: 1880 }
+died: { year: 1942 }
+origin: { place: 'Klagenfurt', modern_country: 'Austria', coordinates: { lat: 46.61, lon: 14.31 } }
+eras: [contemporary]
+fields: [literature, ethics, philosophy-of-science]
+wikidata: Q78487
+summary: >-
+  The engineer and psychologist who worked for twenty years on a novel that he could not finish.
+  In The Man Without Qualities the clever of Vienna look for a great idea in 1913, while its hero
+  asks why we are precise about machines and vague about souls.
+works:
+  - { title: 'The Confusions of Young Törless', date: { year: 1906 } }
+  - { title: 'The Man Without Qualities', date: { year: 1930 } }
+image:
+  file: robert-musil.jpg
+  source: https://commons.wikimedia.org/wiki/File:Musil.jpg
+  license: public-domain
+  credit: не указан в источнике
+relations:
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Wrote his doctoral thesis on him in Berlin in 1908.'
+    sources:
+      - "Musil, On Mach's Theories (1908)"
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read him at eighteen; the essays and the novel keep arguing with him.'
+    sources:
+      - 'Wikipedia, Robert Musil'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Read him all his life, and quotes him without saying so.'
+    sources:
+      - 'Wikipedia, Robert Musil'

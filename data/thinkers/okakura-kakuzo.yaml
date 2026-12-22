@@ -1,0 +1,43 @@
+id: okakura-kakuzo
+name: 'Okakura Kakuzō'
+alt_names: ['Okakura Tenshin']
+native_name: 岡倉 覚三
+kind: writer
+tier: 3
+born: { year: 1863 }
+died: { year: 1913 }
+origin: { place: 'Yokohama', modern_country: 'Japan', coordinates: { lat: 35.44, lon: 139.64 } }
+eras: [nineteenth-century]
+fields: [aesthetics, history]
+wikidata: Q942995
+summary: >-
+  The Japanese scholar who fought for native art when his country was copying the West, and
+  explained Asia to the West in English. His Book of Tea makes a philosophy of a bare room, a
+  cracked bowl and the worship of the imperfect.
+works:
+  - { title: 'The Ideals of the East', date: { year: 1903 } }
+  - { title: 'The Book of Tea', date: { year: 1906 } }
+image:
+  file: okakura-kakuzo.png
+  source: https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png
+  license: public-domain
+  credit: Unknown; Tenshin Memorial Museum of Art, Ibaraki
+relations:
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'Stayed with his family in Calcutta and became a lasting friend.'
+    sources:
+      - 'Wikipedia, Okakura Kakuzō'
+  - type: collaborated
+    target: vivekananda
+    confidence: documented
+    note: 'Went to India in 1902 to meet him, hoping to bring him to Japan.'
+    sources:
+      - 'Wikipedia, Okakura Kakuzō'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'The Book of Tea calls teaism Taoism in disguise.'
+    sources:
+      - 'Okakura Kakuzō, The Book of Tea (1906)'

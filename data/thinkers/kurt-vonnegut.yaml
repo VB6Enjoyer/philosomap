@@ -1,0 +1,46 @@
+id: kurt-vonnegut
+name: 'Kurt Vonnegut'
+kind: writer
+tier: 3
+born: { year: 1922 }
+died: { year: 2007 }
+origin:
+  {
+    place: 'Indianapolis',
+    modern_country: 'United States',
+    coordinates: { lat: 39.77, lon: -86.16 },
+  }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q49074
+summary: >-
+  The prisoner of war who came up from a meat locker to find Dresden burned to the ground. So it
+  goes, he wrote after every death. A humanist who thought that God's plan was a joke, he left one
+  rule for new babies: you've got to be kind.
+works:
+  - { title: "Cat's Cradle", date: { year: 1963 } }
+  - { title: 'Slaughterhouse-Five', date: { year: 1969 } }
+image:
+  file: kurt-vonnegut.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kurt_Vonnegut_by_Bernard_Gotfryd_(1965).jpg
+  license: public-domain
+  credit: Bernard Gotfryd / Adam Cuerden
+relations:
+  - type: influenced_by
+    target: eugene-debs
+    confidence: documented
+    note: 'Quoted all his life his promise that while there is a lower class, he is in it.'
+    sources:
+      - 'Wikipedia, Kurt Vonnegut'
+  - type: influenced_by
+    target: mark-twain
+    confidence: documented
+    note: 'Called him an American saint, and named his son after him.'
+    sources:
+      - 'Wikipedia, Kurt Vonnegut'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Said, though an unbeliever, that without the message of mercy in the Sermon on the Mount he would not want to be a human being.'
+    sources:
+      - 'Vonnegut, A Man Without a Country (2005)'

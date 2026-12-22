@@ -1,0 +1,29 @@
+id: ludwig-mies-van-der-rohe
+name: 'Ludwig Mies van der Rohe'
+kind: artist
+tier: 4
+born: { year: 1886 }
+died: { year: 1969 }
+origin: { place: 'Aachen', modern_country: 'Germany', coordinates: { lat: 50.78, lon: 6.08 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q41508
+summary: >-
+  The German-American architect of glass and steel towers, for whom less was more. Truth in
+  building, he believed, lay in a clear structure.
+works:
+  - { title: 'Barcelona Pavilion', date: { year: 1929 } }
+  - { title: 'Farnsworth House', date: { year: 1951 } }
+  - { title: 'Seagram Building', date: { year: 1958 } }
+image:
+  file: ludwig-mies-van-der-rohe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture,_June_1960_issue.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: walter-gropius
+    confidence: documented
+    note: "Worked beside him in Behrens's office, and was the last director of his Bauhaus."
+    sources:
+      - 'Wikipedia, Ludwig Mies van der Rohe'

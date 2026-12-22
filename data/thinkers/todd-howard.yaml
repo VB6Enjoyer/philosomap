@@ -1,0 +1,33 @@
+id: todd-howard
+name: 'Todd Howard'
+kind: artist
+tier: 4
+born: { year: 1970 }
+origin:
+  {
+    place: 'Lower Macungie Township',
+    modern_country: 'United States',
+    coordinates: { lat: 40.55, lon: -75.57 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q2606967
+summary: >-
+  The American director of The Elder Scrolls and Fallout, who holds that a game should let you see
+  a mountain and walk to it, and otherwise stay out of your way.
+works:
+  - { title: 'The Elder Scrolls III: Morrowind', date: { year: 2002 } }
+  - { title: 'The Elder Scrolls V: Skyrim', date: { year: 2011 } }
+  - { title: 'Fallout 4', date: { year: 2015 } }
+image:
+  file: todd-howard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Todd_Howard,_SXSW_2024.jpg
+  license: cc-by-sa-4.0
+  credit: Vbrunophotog
+relations:
+  - type: influenced_by
+    target: richard-garriott
+    confidence: documented
+    note: 'Counts Ultima III and Ultima VII among the games that shaped his own.'
+    sources:
+      - 'Wikipedia, Todd Howard'

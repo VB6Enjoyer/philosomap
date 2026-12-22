@@ -1,0 +1,42 @@
+id: anselm-kiefer
+name: 'Anselm Kiefer'
+kind: artist
+tier: 3
+born: { year: 1945 }
+origin:
+  { place: 'Donaueschingen', modern_country: 'Germany', coordinates: { lat: 47.95, lon: 8.5 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q170344
+summary: >-
+  The German painter who gave his generation back its burnt fields, straw, lead and myths. He
+  began by photographing himself in a Nazi salute across Europe, to ask what he would have done.
+works:
+  - { title: 'Occupations', date: { year: 1969 } }
+  - { title: 'Margarethe', date: { year: 1981 } }
+  - { title: 'Osiris and Isis', date: { year: 1987 } }
+relations:
+  - type: influenced_by
+    target: paul-celan
+    confidence: documented
+    note: 'Paints the golden and the ashen hair of his Death Fugue.'
+    sources:
+      - 'Wikipedia, Anselm Kiefer'
+  - type: influenced_by
+    target: ingeborg-bachmann
+    confidence: documented
+    note: 'Dedicates pictures to her and writes her lines across them.'
+    sources:
+      - 'Wikipedia, Anselm Kiefer'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Paints the halls and heroes of the Ring as the attic of the German mind.'
+    sources:
+      - 'Wikipedia, Anselm Kiefer'
+  - type: studied_under
+    target: joseph-beuys
+    confidence: documented
+    note: 'Learned from him informally in Düsseldorf in the early 1970s.'
+    sources:
+      - 'Wikipedia, Anselm Kiefer'

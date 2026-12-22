@@ -1,0 +1,35 @@
+id: richard-garriott
+name: 'Richard Garriott'
+kind: artist
+tier: 4
+born: { year: 1961 }
+origin:
+  { place: 'Cambridge', modern_country: 'United Kingdom', coordinates: { lat: 52.21, lon: 0.12 } }
+eras: [contemporary]
+fields: [aesthetics, ethics]
+wikidata: Q319269
+summary: >-
+  The British-American designer who made players live by eight virtues in Ultima IV, after letters
+  from parents had made him ask what his games taught. He has also been to space.
+works:
+  - { title: 'Ultima IV: Quest of the Avatar', date: { year: 1985 } }
+  - { title: 'Ultima VII: The Black Gate', date: { year: 1992 } }
+  - { title: 'Ultima Online', date: { year: 1997 } }
+image:
+  file: richard-garriott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_garriott_july_2008.jpg
+  license: public-domain
+  credit: NASA
+relations:
+  - type: influenced_by
+    target: tolkien
+    confidence: documented
+    note: 'The Lord of the Rings, Dungeons & Dragons and a school computer set him on his way.'
+    sources:
+      - 'Wikipedia, Richard Garriott'
+  - type: influenced_by
+    target: gary-gygax
+    confidence: documented
+    note: 'Wrote his first games to put Dungeons & Dragons on a computer.'
+    sources:
+      - 'Wikipedia, Richard Garriott'

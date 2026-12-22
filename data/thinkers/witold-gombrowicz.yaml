@@ -1,0 +1,42 @@
+id: witold-gombrowicz
+name: 'Witold Gombrowicz'
+kind: writer
+tier: 3
+born: { year: 1904 }
+died: { year: 1969 }
+origin: { place: 'Małoszyce', modern_country: 'Poland', coordinates: { lat: 50.85, lon: 21.45 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q275175
+summary: >-
+  The Polish novelist who sailed to Buenos Aires for a visit in 1939 and stayed for twenty-four
+  years. We are always, he thought, being given a face by other people: schoolmasters, nations,
+  lovers. The best we can do is to notice it, and giggle.
+works:
+  - { title: 'Ferdydurke', date: { year: 1937 } }
+  - { title: 'Trans-Atlantyk', date: { year: 1953 } }
+  - { title: 'Diary', date: { year: 1969 } }
+image:
+  file: witold-gombrowicz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Witold_Gombrowicz_by_Bohdan_Paczowski_-_detail.jpg
+  license: public-domain
+  credit: Creator:Bohdan Paczowski
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Placed him with Kant and Nietzsche in the short course on philosophy that he gave to his wife and a friend in his last weeks.'
+    sources:
+      - 'Gombrowicz, A Guide to Philosophy in Six Hours and Fifteen Minutes (1971)'
+  - type: debated
+    target: sartre
+    confidence: scholarly
+    note: "Said that Ferdydurke, on how others' eyes deform us, came out years before Being and Nothingness, and argued with him all through his Diary."
+    sources:
+      - 'Gombrowicz, Diary (1953–1969)'
+  - type: critiqued
+    target: borges
+    confidence: documented
+    note: 'Found his circle in Buenos Aires too European and too refined, and let people know it.'
+    sources:
+      - 'Gombrowicz, Diary (1953–1969)'

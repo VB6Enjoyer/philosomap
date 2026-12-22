@@ -1,0 +1,49 @@
+id: ernesto-sabato
+name: 'Ernesto Sabato'
+kind: writer
+tier: 3
+born: { year: 1911 }
+died: { year: 2011 }
+origin:
+  {
+    place: 'Rojas, Buenos Aires Province',
+    modern_country: 'Argentina',
+    coordinates: { lat: -34.2, lon: -60.73 },
+  }
+eras: [contemporary]
+schools: [existentialist]
+fields: [literature, ethics, metaphysics]
+wikidata: Q186630
+summary: >-
+  The Argentine physicist who left the Curie laboratory for literature, convinced that science had
+  nothing to say about anguish. The Tunnel is told by a murderer who cannot reach anyone. In 1984
+  he chaired the commission that wrote down what the dictatorship had done to the disappeared.
+works:
+  - { title: 'One and the Universe', date: { year: 1945 } }
+  - { title: 'The Tunnel', date: { year: 1948 } }
+  - { title: 'On Heroes and Tombs', date: { year: 1961 } }
+  - { title: 'Never Again (CONADEP report)', date: { year: 1984 } }
+image:
+  file: ernesto-sabato.jpg
+  source: https://commons.wikimedia.org/wiki/File:ErnestoSabato001.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'One of the novelists who formed him; The Tunnel is another confession of a rational madman.'
+    sources:
+      - 'Wikipedia, Ernesto Sabato (Spanish)'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Wrote on him at length, and is counted with him and Camus as an existentialist.'
+    sources:
+      - 'Sabato, Tres aproximaciones a la literatura de nuestro tiempo (1968)'
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Friends, then divided by Perón for almost twenty years; their talks were published as a book in 1976.'
+    sources:
+      - 'Orlando Barone, Diálogos Borges-Sabato (1976)'

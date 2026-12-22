@@ -1,0 +1,36 @@
+id: giovanni-boccaccio
+name: 'Giovanni Boccaccio'
+kind: writer
+tier: 3
+born: { year: 1313 }
+died: { year: 1375 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [medieval, renaissance]
+schools: [renaissance-humanist]
+fields: [literature, ethics]
+wikidata: Q1402
+summary: >-
+  The Tuscan storyteller whose Decameron sends ten young people out of plague-struck Florence to
+  tell a hundred tales about wit, desire and hypocritical friars. In one of them, three identical
+  rings show that nobody can tell which religion is the true one.
+works:
+  - { title: 'The Decameron', date: { year: 1353 } }
+  - { title: 'Genealogy of the Pagan Gods', date: { year: 1360 } }
+image:
+  file: giovanni-boccaccio.jpg
+  source: https://commons.wikimedia.org/wiki/File:Boccaccio_by_Morghen.jpg
+  license: public-domain
+  credit: Raffaello Sanzio Morghen / After Vincenzo Gozzini
+relations:
+  - type: collaborated
+    target: petrarch
+    confidence: documented
+    note: 'Friends from 1350; together they set out to bring back Greek and Latin letters.'
+    sources:
+      - 'Wikipedia, Giovanni Boccaccio'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Wrote his life and gave the first public lectures on the Comedy.'
+    sources:
+      - 'Wikipedia, Giovanni Boccaccio'

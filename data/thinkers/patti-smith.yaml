@@ -1,0 +1,47 @@
+id: patti-smith
+name: 'Patti Smith'
+kind: musician
+tier: 3
+born: { year: 1946 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [music, literature, aesthetics]
+wikidata: Q557
+summary: >-
+  The factory girl from New Jersey who stole a book of Rimbaud, went to New York and mixed poetry
+  with three chords. Jesus died for somebody's sins but not mine, her first album starts, and punk
+  took notes.
+works:
+  - { title: 'Horses', date: { year: 1975 } }
+  - { title: 'Just Kids', date: { year: 2010 } }
+image:
+  file: patti-smith.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg
+  license: cc-by-sa-4.0
+  credit: Harald Krichel
+relations:
+  - type: influenced_by
+    target: arthur-rimbaud
+    confidence: documented
+    note: 'Fell in love with his picture at sixteen, and made pilgrimages to Charleville and Africa.'
+    sources:
+      - 'Wikipedia, Patti Smith'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Named by her as a guide; she sings and edits him.'
+    sources:
+      - 'Wikipedia, Patti Smith'
+  - type: collaborated
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Friends in New York, and an elder to her whole scene.'
+    sources:
+      - 'Patti Smith, Just Kids (2010)'
+  - type: influenced_by
+    target: jean-genet
+    confidence: documented
+    note: 'Brought stones from his prison colony to lay on his grave.'
+    sources:
+      - 'Patti Smith, M Train (2015)'

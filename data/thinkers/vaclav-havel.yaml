@@ -1,0 +1,61 @@
+id: vaclav-havel
+name: 'Václav Havel'
+kind: statesman
+tier: 2
+born: { year: 1936 }
+died: { year: 2011 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+fields: [politics, ethics, literature]
+wikidata: Q36233
+summary: >-
+  The Czech playwright whose essay about a greengrocer, who puts a slogan he does not believe in
+  his window, explained how dictatorship lives on everyone's small lies. He was jailed for years
+  for saying so. In December 1989 he went from dissident to president in a few weeks.
+works:
+  - { title: 'The Garden Party', date: { year: 1963 } }
+  - { title: 'The Power of the Powerless', date: { year: 1978 } }
+  - { title: 'Letters to Olga', date: { year: 1983 } }
+image:
+  file: vaclav-havel.jpg
+  source: https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_cut_out.jpg
+  license: cc-by-sa-3.0
+  credit: Ondřej Sláma
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'His talk of a global technology that has slipped out of human hands, and of Being, follows him.'
+    sources:
+      - 'Havel, The Power of the Powerless (1978)'
+  - type: influenced_by
+    target: levinas
+    confidence: documented
+    note: 'Read an essay by him in prison, and wrote home about responsibility for others as the root of who we are.'
+    sources:
+      - 'Havel, Letters to Olga (1983)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Felt that he understood him from the inside, and that without him his own plays would be different.'
+    sources:
+      - 'Havel, Hebrew University speech (1990)'
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: 'Staged and learned from the theatre of the absurd; Beckett wrote Catastrophe for him while he was in prison.'
+    sources:
+      - 'Beckett, Catastrophe (1982)'
+  - type: influenced_by
+    target: the-velvet-underground
+    confidence: documented
+    note: 'Brought their first record home from New York in 1968, and later told Lou Reed: did you know that I am president because of you?'
+    sources:
+      - 'Wikipedia, The Velvet Underground'
+  - type: influenced_by
+    target: the-plastic-people-of-the-universe
+    confidence: documented
+    note: 'Their trial in 1976 moved him and others to found Charter 77.'
+    sources:
+      - 'Havel, "The Trial" (1976)'

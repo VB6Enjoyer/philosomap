@@ -1,0 +1,60 @@
+id: robert-anton-wilson
+name: 'Robert Anton Wilson'
+kind: writer
+tier: 3
+born: { year: 1932 }
+died: { year: 2007 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.64, lon: -73.96 },
+  }
+eras: [contemporary]
+schools: [individualist-anarchist]
+fields: [epistemology, literature, politics]
+wikidata: Q314215
+summary: >-
+  The Playboy editor who answered letters from conspiracy theorists, and then co-wrote a novel in
+  which all of them are right. His cure for dogma was maybe logic: never believe anything fully,
+  and least of all what you would like to believe.
+works:
+  - { title: 'The Illuminatus! Trilogy', date: { year: 1975 } }
+  - { title: 'Cosmic Trigger', date: { year: 1977 } }
+  - { title: 'Prometheus Rising', date: { year: 1983 } }
+image:
+  file: robert-anton-wilson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Anton_Wilson_(crop).jpg
+  license: cc-by-2.0
+  credit: frankenstoen
+relations:
+  - type: collaborated
+    target: timothy-leary
+    confidence: documented
+    note: 'Friends and co-authors, who shared the model of eight circuits of the mind.'
+    sources:
+      - 'Wikipedia, Robert Anton Wilson'
+  - type: influenced_by
+    target: aleister-crowley
+    confidence: documented
+    note: 'Tested his magic on himself, notebook in hand.'
+    sources:
+      - 'Wilson, Cosmic Trigger (1977)'
+  - type: influenced_by
+    target: wilhelm-reich
+    confidence: documented
+    note: 'Wrote a play about his persecution.'
+    sources:
+      - 'Wilson, Wilhelm Reich in Hell (1987)'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Read and wrote on him all his life.'
+    sources:
+      - 'Wilson, Coincidance (1988)'
+  - type: influenced_by
+    target: benjamin-tucker
+    confidence: documented
+    note: 'Drew his free-market anarchism from him, as well as from Proudhon and Spooner.'
+    sources:
+      - 'Wikipedia, Robert Anton Wilson'

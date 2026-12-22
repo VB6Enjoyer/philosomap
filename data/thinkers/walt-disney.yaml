@@ -1,0 +1,44 @@
+id: walt-disney
+name: 'Walt Disney'
+kind: artist
+tier: 2
+born: { year: 1901 }
+died: { year: 1966 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [aesthetics, visual-arts]
+wikidata: Q8704
+summary: >-
+  The American who made the animated film a popular art and an industry, from a mouse with a voice
+  to Snow White and a park where the world is always clean. He named strikers as communists to
+  Congress in 1947. Few people have done more to shape how children everywhere imagine a story.
+works:
+  - { title: 'Steamboat Willie', date: { year: 1928 } }
+  - { title: 'Snow White and the Seven Dwarfs', date: { year: 1937 } }
+  - { title: 'Fantasia', date: { year: 1940 } }
+  - { title: 'Disneyland', date: { year: 1955 } }
+image:
+  file: walt-disney.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG
+  license: public-domain
+  credit: Boy Scouts of America
+relations:
+  - type: influenced_by
+    target: winsor-mccay
+    confidence: documented
+    note: 'Said that he owed him a debt, and rebuilt his act with Gertie for television.'
+    sources:
+      - 'Wikipedia, Winsor McCay'
+  - type: collaborated
+    target: salvador-dali
+    confidence: documented
+    note: 'Worked with him in 1945 and 1946 on Destino, which was finished only in 2003.'
+    sources:
+      - 'Wikipedia, Destino'
+  - type: collaborated
+    target: igor-stravinsky
+    confidence: documented
+    note: 'Used The Rite of Spring for the birth and death of the dinosaurs in Fantasia. Stravinsky called the playing execrable.'
+    sources:
+      - 'Wikipedia, Fantasia (1940 film)'

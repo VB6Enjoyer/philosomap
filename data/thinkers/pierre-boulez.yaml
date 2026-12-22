@@ -1,0 +1,48 @@
+id: pierre-boulez
+name: 'Pierre Boulez'
+kind: musician
+tier: 3
+born: { year: 1925 }
+died: { year: 2016 }
+origin: { place: 'Montbrison', modern_country: 'France', coordinates: { lat: 45.61, lon: 4.07 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q156193
+summary: >-
+  The French composer and conductor who wanted to burn down the opera houses, then conducted in
+  them. Schoenberg is dead, he announced, because he had not gone far enough. He gave Paris an
+  institute where music met computers.
+works:
+  - { title: 'Le Marteau sans maître', date: { year: 1955 } }
+  - { title: 'Pli selon pli', date: { year: 1962 } }
+  - { title: 'Boulez on Music Today', date: { year: 1963 } }
+image:
+  file: pierre-boulez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre_Boulez_(1968).jpg
+  license: cc-by-sa-3.0-nl
+  credit: Joost Evers / Anefo
+relations:
+  - type: studied_under
+    target: olivier-messiaen
+    confidence: documented
+    note: 'His pupil in Paris from 1944, by turns devoted and rude.'
+    sources:
+      - 'Wikipedia, Pierre Boulez'
+  - type: influenced_by
+    target: stephane-mallarme
+    confidence: documented
+    note: 'Built his Portrait of Mallarmé and his open Third Sonata on him.'
+    sources:
+      - 'Wikipedia, Pierre Boulez'
+  - type: critiqued
+    target: schoenberg
+    confidence: documented
+    note: 'Wrote on his death that he had found a new language and used it to say old things.'
+    sources:
+      - 'Boulez, "Schoenberg Is Dead" (1952)'
+  - type: influenced_by
+    target: antonin-artaud
+    confidence: documented
+    note: 'Heard him read in 1947; it taught him that music should be a collective hysteria, violently of its time.'
+    sources:
+      - 'Boulez, "Proposals" (1948)'

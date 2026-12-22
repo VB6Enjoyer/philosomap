@@ -1,0 +1,29 @@
+id: bela-tarr
+name: 'Béla Tarr'
+kind: artist
+tier: 4
+born: { year: 1955 }
+died: { year: 2026 }
+origin: { place: 'Pécs', modern_country: 'Hungary', coordinates: { lat: 46.07, lon: 18.23 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q312944
+summary: >-
+  The Hungarian director of rain, mud and very long takes, in which people walk and the world runs
+  down. After The Turin Horse he said that he had nothing left to add.
+works:
+  - { title: 'Sátántangó', date: { year: 1994 } }
+  - { title: 'Werckmeister Harmonies', date: { year: 2000 } }
+  - { title: 'The Turin Horse', date: { year: 2011 } }
+image:
+  file: bela-tarr.jpg
+  source: https://commons.wikimedia.org/wiki/File:B%C3%A9la_Tarr.jpg
+  license: cc-by-sa-3.0
+  credit: Soppakanuuna
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'The Turin Horse starts from the story of his breakdown, and asks what became of the horse.'
+    sources:
+      - 'Wikipedia, The Turin Horse'

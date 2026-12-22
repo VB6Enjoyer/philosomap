@@ -1,0 +1,35 @@
+id: yoko-ono
+name: 'Yoko Ono'
+native_name: 小野 洋子
+kind: artist
+tier: 4
+born: { year: 1933 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.68, lon: 139.77 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q117012
+summary: >-
+  The Japanese-American artist whose works are instructions to be done in the mind, and who sat on
+  a stage while strangers cut away her clothes. She put the same plain imperative into songs and
+  peace campaigns with John Lennon.
+works:
+  - { title: 'Cut Piece', date: { year: 1964 } }
+  - { title: 'Grapefruit', date: { year: 1964 } }
+image:
+  file: yoko-ono.jpg
+  source: https://commons.wikimedia.org/wiki/File:MX_MM_YOKO_ONO_VISITANTE_DISTINGUIDA_CDMX.jpg
+  license: cc-by-sa-2.0
+  credit: Secretaría de Cultura de la Ciudad de México
+relations:
+  - type: collaborated
+    target: john-cage
+    confidence: documented
+    note: 'He came to the concerts in her loft in New York, and she toured Japan with him in 1962.'
+    sources:
+      - 'Wikipedia, Yoko Ono'
+  - type: collaborated
+    target: the-beatles
+    confidence: documented
+    note: "Recorded with Lennon from 1968, and gave him, he said, half the idea of 'Imagine'."
+    sources:
+      - 'Wikipedia, Yoko Ono'

@@ -1,0 +1,37 @@
+id: scott-mccloud
+name: 'Scott McCloud'
+kind: artist
+tier: 4
+born: { year: 1960 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+fields: [aesthetics, visual-arts]
+wikidata: Q454833
+summary: >-
+  The American who explained comics in a comic. What happens between two panels, he shows, is done
+  by the reader.
+key_ideas:
+  - title: 'Closure'
+    text: 'We see two pictures with a gap between them, and our mind makes them one event.'
+works:
+  - { title: 'Understanding Comics', date: { year: 1993 } }
+  - { title: 'Zot!', date: { year: 1984 } }
+image:
+  file: scott-mccloud.jpg
+  source: https://commons.wikimedia.org/wiki/File:Scott_McCloud.Making_Comics_Tour.RISD.gk.JPG
+  license: cc-by-sa-3.0
+  credit: Grendelkhan; Own work, also available from my Flickr
+relations:
+  - type: influenced_by
+    target: will-eisner
+    confidence: documented
+    note: 'Set out from his definition of comics as sequential art and widened it.'
+    sources:
+      - 'Wikipedia, Scott McCloud'
+  - type: influenced_by
+    target: marshall-mcluhan
+    confidence: documented
+    note: 'Follows him on what a simple drawn face asks of the viewer.'
+    sources:
+      - 'Scott McCloud, Understanding Comics (1993)'

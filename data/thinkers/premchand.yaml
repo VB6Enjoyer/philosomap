@@ -1,0 +1,42 @@
+id: premchand
+name: 'Premchand'
+native_name: प्रेमचंद
+kind: writer
+tier: 3
+born: { year: 1880 }
+died: { year: 1936 }
+origin: { place: 'Varanasi', modern_country: 'India', coordinates: { lat: 25.32, lon: 83.01 } }
+eras: [contemporary]
+fields: [literature, ethics, politics]
+wikidata: Q174152
+summary: >-
+  The schoolteacher from a village near Benares who wrote in Urdu and Hindi about debt, caste and
+  widows, and left a government job when Gandhi asked. In Godaan a peasant wants one thing in
+  life, a cow, and dies of the wanting.
+works:
+  - { title: 'Godaan', date: { year: 1936 } }
+  - { title: 'The Shroud', date: { year: 1936 } }
+image:
+  file: premchand.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prem_chand.jpg
+  license: cc-by-sa-3.0
+  credit: Ankur8563
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Heard him speak in Gorakhpur in 1921 and resigned his post.'
+    sources:
+      - 'Wikipedia, Premchand'
+  - type: influenced_by
+    target: vivekananda
+    confidence: documented
+    note: 'An early influence, for his mix of faith and social reform.'
+    sources:
+      - 'Wikipedia, Premchand'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Translated his stories for Hindi readers.'
+    sources:
+      - 'Wikipedia, Premchand'

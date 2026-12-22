@@ -1,0 +1,30 @@
+id: carl-theodor-dreyer
+name: 'Carl Theodor Dreyer'
+kind: artist
+tier: 3
+born: { year: 1889 }
+died: { year: 1968 }
+origin: { place: 'Copenhagen', modern_country: 'Denmark', coordinates: { lat: 55.68, lon: 12.57 } }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-religion]
+wikidata: Q51127
+summary: >-
+  The Danish director who filmed Joan of Arc's trial almost wholly in faces. His people hold to
+  love or faith against a world that finds them mad, and in Ordet the dead rise.
+works:
+  - { title: 'The Passion of Joan of Arc', date: { year: 1928 } }
+  - { title: 'Day of Wrath', date: { year: 1943 } }
+  - { title: 'Ordet', date: { year: 1955 } }
+  - { title: 'Gertrud', date: { year: 1964 } }
+image:
+  file: carl-theodor-dreyer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carl_Theodor_Dreyer_(1965)_by_Erling_Mandelmann.jpg
+  license: cc-by-sa-3.0
+  credit: Erling Mandelmann
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'In Ordet a student of theology who has read too much of him believes that he is Christ.'
+    sources:
+      - 'Wikipedia, Ordet'

@@ -1,0 +1,36 @@
+id: chinua-achebe
+name: 'Chinua Achebe'
+kind: writer
+tier: 2
+born: { year: 1930 }
+died: { year: 2013 }
+origin: { place: 'Ogidi', modern_country: 'Nigeria', coordinates: { lat: 6.15, lon: 6.87 } }
+eras: [contemporary]
+fields: [literature, politics, ethics]
+wikidata: Q155845
+summary: >-
+  The Nigerian who wrote Things Fall Apart so that his readers would learn that their past was not
+  one long night of savagery from which the first Europeans had delivered them. It has sold more
+  than twenty million copies. He stood with Biafra in the civil war.
+works:
+  - { title: 'Things Fall Apart', date: { year: 1958 } }
+  - { title: 'An Image of Africa', date: { year: 1975 } }
+  - { title: 'The Trouble with Nigeria', date: { year: 1983 } }
+image:
+  file: chinua-achebe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chinua_Achebe,_1966_(cropped).jpg
+  license: public-domain
+  credit: Carlo Bavagnoli
+relations:
+  - type: critiqued
+    target: joseph-conrad
+    confidence: documented
+    note: 'Called him a thoroughgoing racist, who used Africa as a stage set for the breakdown of one petty European mind.'
+    sources:
+      - 'Achebe, "An Image of Africa" (1975)'
+  - type: influenced_by
+    target: yeats
+    confidence: documented
+    note: 'Took the title of Things Fall Apart from him.'
+    sources:
+      - 'Wikipedia, Chinua Achebe'

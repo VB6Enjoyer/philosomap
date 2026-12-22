@@ -1,0 +1,42 @@
+id: anthony-burgess
+name: 'Anthony Burgess'
+kind: writer
+tier: 3
+born: { year: 1917 }
+died: { year: 1993 }
+origin:
+  { place: 'Manchester', modern_country: 'United Kingdom', coordinates: { lat: 53.51, lon: -2.21 } }
+eras: [contemporary]
+fields: [literature, ethics, music]
+wikidata: Q217619
+summary: >-
+  The Manchester composer and lapsed Catholic who wrote more than thirty novels, one of them, in
+  invented slang, about a young thug who loves Beethoven and is conditioned to be good. A man who
+  cannot choose, says the prison chaplain, ceases to be a man.
+works:
+  - { title: 'A Clockwork Orange', date: { year: 1962 } }
+  - { title: 'Earthly Powers', date: { year: 1980 } }
+image:
+  file: anthony-burgess.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anthony_Burgess_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Open Media Ltd.; Open Media Ltd
+relations:
+  - type: critiqued
+    target: skinner
+    confidence: scholarly
+    note: 'A Clockwork Orange is read as a case against his conditioning; Burgess attacked his ideas in print.'
+    sources:
+      - 'Burgess, "The Clockwork Condition" (1973)'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Wrote two books to help readers into him.'
+    sources:
+      - 'Burgess, Here Comes Everybody (1965)'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Saw politics as swinging between his view of us as fallen and that of his enemy Pelagius, who thought us free to be good.'
+    sources:
+      - 'Burgess, The Wanting Seed (1962)'

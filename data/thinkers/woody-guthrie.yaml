@@ -1,0 +1,41 @@
+id: woody-guthrie
+name: 'Woody Guthrie'
+kind: musician
+tier: 3
+born: { year: 1912 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'Okemah, Oklahoma',
+    modern_country: 'United States',
+    coordinates: { lat: 35.43, lon: -96.31 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q4061
+summary: >-
+  The Dust Bowl drifter who wrote on his guitar that it killed fascists, and filled the country
+  with songs. This Land Is Your Land was his answer to God Bless America, with verses, often left
+  out, about private property and queues for bread.
+works:
+  - { title: 'Dust Bowl Ballads', date: { year: 1940 } }
+  - { title: 'This Land Is Your Land', date: { year: 1945 } }
+  - { title: 'Bound for Glory', date: { year: 1943 } }
+image:
+  file: woody-guthrie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Woody_Guthrie.jpg
+  license: public-domain
+  credit: Al Aumuller, photographer. NYWT&S staff photograph.
+relations:
+  - type: influenced_by
+    target: steinbeck
+    confidence: documented
+    note: 'Squeezed The Grapes of Wrath into the seventeen verses of Tom Joad; Steinbeck joked that it had taken him two years to do what Guthrie did in a song.'
+    sources:
+      - 'Wikipedia, Woody Guthrie'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Sang of him as a carpenter who told the rich to give their goods to the poor, and was killed for it.'
+    sources:
+      - 'Guthrie, "Jesus Christ" (1940)'

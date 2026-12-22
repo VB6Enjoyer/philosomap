@@ -1,0 +1,36 @@
+id: hilma-af-klint
+name: 'Hilma af Klint'
+kind: artist
+tier: 4
+born: { year: 1862 }
+died: { year: 1944 }
+origin:
+  { place: 'Solna Municipality', modern_country: 'Sweden', coordinates: { lat: 59.37, lon: 18.02 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q436267
+summary: >-
+  The Swedish painter who made large abstract pictures from 1906, before Kandinsky or Mondrian, at
+  the bidding, she believed, of spirits. She asked that they stay hidden for twenty years after
+  her death.
+works:
+  - { title: 'The Ten Largest', date: { year: 1907 } }
+  - { title: 'Altarpieces', date: { year: 1915 } }
+image:
+  file: hilma-af-klint.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hilma-af-Klint-uncropped.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: helena-blavatsky
+    confidence: documented
+    note: "Joined the Theosophical Society and painted within its picture of the soul's ascent."
+    sources:
+      - 'Wikipedia, Hilma af Klint'
+  - type: influenced_by
+    target: rudolf-steiner
+    confidence: documented
+    note: 'Showed him her work in 1908; his doubts are said to have stopped her for four years. She later joined his society.'
+    sources:
+      - 'Wikipedia, Hilma af Klint'

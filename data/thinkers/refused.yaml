@@ -1,0 +1,29 @@
+id: refused
+name: 'Refused'
+kind: band
+tier: 4
+born: { year: 1991 }
+died: { year: 2024 }
+origin: { place: 'Umeå', modern_country: 'Sweden', coordinates: { lat: 63.83, lon: 20.26 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q1358175
+summary: >-
+  The Swedish hardcore band who decided that revolutionary words need revolutionary music, and put
+  jazz, techno and cello into punk. The Shape of Punk to Come sold badly, the band broke up in a
+  basement while police shut the show, and then everyone copied it.
+works:
+  - { title: 'Songs to Fan the Flames of Discontent', date: { year: 1996 } }
+  - { title: 'The Shape of Punk to Come', date: { year: 1998 } }
+image:
+  file: refused.jpg
+  source: https://commons.wikimedia.org/wiki/File:All_four_members_of_Refused_performing_live.jpg
+  license: cc-by-4.0
+  credit: Andywallxyz
+relations:
+  - type: influenced_by
+    target: guy-debord
+    confidence: scholarly
+    note: 'The record is full of what the singer has called Situationist jargon.'
+    sources:
+      - 'Kerrang!, "Refused: the story of The Shape of Punk to Come" (2018)'

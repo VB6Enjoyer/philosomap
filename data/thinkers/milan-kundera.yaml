@@ -1,0 +1,61 @@
+id: milan-kundera
+name: 'Milan Kundera'
+kind: writer
+tier: 2
+born: { year: 1929 }
+died: { year: 2023 }
+origin: { place: 'Brno', modern_country: 'Czech Republic', coordinates: { lat: 49.23, lon: 16.6 } }
+eras: [contemporary]
+fields: [literature, aesthetics, ethics]
+wikidata: Q93166
+summary: >-
+  The Czech exile who made the novel a place for thinking without conclusions. The Unbearable
+  Lightness of Being starts from Nietzsche's eternal return and asks whether a life that happens
+  only once has any weight at all. Kitsch, for him, is art that denies everything ugly in life.
+works:
+  - { title: 'The Joke', date: { year: 1967 } }
+  - { title: 'The Book of Laughter and Forgetting', date: { year: 1979 } }
+  - { title: 'The Unbearable Lightness of Being', date: { year: 1984 } }
+  - { title: 'The Art of the Novel', date: { year: 1986 } }
+image:
+  file: milan-kundera.jpg
+  source: https://commons.wikimedia.org/wiki/File:Milan_Kundera_redux.jpg
+  license: cc-by-sa-3.0
+  credit: Elisa Cabot
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Opens his best-known novel with the eternal return, and ends it with him weeping over a beaten horse.'
+    sources:
+      - 'Kundera, The Unbearable Lightness of Being (1984)'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Began his theory of the novel from his lectures on the crisis of Europe, adding that Cervantes had founded the modern age as much as Descartes.'
+    sources:
+      - 'Kundera, The Art of the Novel (1986)'
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Said that he was attached to nothing but his depreciated legacy.'
+    sources:
+      - 'Kundera, The Art of the Novel (1986)'
+  - type: influenced_by
+    target: hermann-broch
+    confidence: documented
+    note: "Took from him the idea that a novel's only morality is to discover what only a novel can."
+    sources:
+      - 'Kundera, The Art of the Novel (1986)'
+  - type: influenced_by
+    target: robert-musil
+    confidence: documented
+    note: 'Admired him for bringing thought itself into the novel.'
+    sources:
+      - 'Kundera, The Art of the Novel (1986)'
+  - type: debated
+    target: vaclav-havel
+    confidence: documented
+    note: 'Argued in print in 1968 and 1969 over whether the small Czech nation had shown the world something great.'
+    sources:
+      - 'Wikipedia, Milan Kundera'

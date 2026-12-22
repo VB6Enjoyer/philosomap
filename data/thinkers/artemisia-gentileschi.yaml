@@ -1,0 +1,35 @@
+id: artemisia-gentileschi
+name: 'Artemisia Gentileschi'
+kind: artist
+tier: 3
+born: { year: 1593 }
+died: { year: 1654 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q212657
+summary: >-
+  The Roman painter who took Caravaggio's drama and gave it to women who act: Judith, Susanna,
+  Cleopatra. The painter Agostino Tassi raped her at seventeen, and she kept to her testimony
+  under torture at his trial; she went on to a career at courts across Europe.
+works:
+  - { title: 'Susanna and the Elders', date: { year: 1610 } }
+  - { title: 'Judith Slaying Holofernes', date: { year: 1620 } }
+image:
+  file: artemisia-gentileschi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_Selfportrait_Martyr.jpg
+  license: public-domain
+  credit: Artemisia Gentileschi
+relations:
+  - type: influenced_by
+    target: caravaggio
+    confidence: documented
+    note: 'Her father knew him, and she became one of the strongest painters in his manner.'
+    sources:
+      - 'Wikipedia, Artemisia Gentileschi'
+  - type: collaborated
+    target: galileo
+    confidence: documented
+    note: 'Knew him from her years in Florence, and wrote to him.'
+    sources:
+      - 'Wikipedia, Artemisia Gentileschi'

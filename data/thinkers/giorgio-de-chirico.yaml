@@ -1,0 +1,41 @@
+id: giorgio-de-chirico
+name: 'Giorgio de Chirico'
+kind: artist
+tier: 3
+born: { year: 1888 }
+died: { year: 1978 }
+origin: { place: 'Volos', modern_country: 'Greece', coordinates: { lat: 39.36, lon: 22.94 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q156622
+summary: >-
+  The Italian painter, born in Greece, of empty squares, long shadows and trains on the horizon.
+  He called it metaphysical painting, and the surrealists never forgave him for giving it up.
+works:
+  - { title: 'The Enigma of an Autumn Afternoon', date: { year: 1910 } }
+  - { title: 'The Song of Love', date: { year: 1914 } }
+  - { title: 'Melancholy and Mystery of a Street', date: { year: 1914 } }
+image:
+  file: giorgio-de-chirico.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giorgio_de_Chirico_(portrait).jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Wanted to paint the autumn mood he had found in his books, and read him in Turin.'
+    sources:
+      - 'Wikipedia, Giorgio de Chirico'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Read in him that truth shows itself when things are torn out of their everyday links.'
+    sources:
+      - 'Wikipedia, Giorgio de Chirico'
+  - type: influenced_by
+    target: otto-weininger
+    confidence: documented
+    note: 'Read him in Munich, along with the other two.'
+    sources:
+      - 'Wikipedia, Giorgio de Chirico'

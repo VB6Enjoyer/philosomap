@@ -1,0 +1,30 @@
+id: d-w-griffith
+name: 'D. W. Griffith'
+kind: artist
+tier: 4
+born: { year: 1875 }
+died: { year: 1948 }
+origin:
+  { place: 'Crestwood', modern_country: 'United States', coordinates: { lat: 38.32, lon: -85.48 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q51123
+summary: >-
+  The American director who gave film much of its grammar: the close-up, cross-cutting, the
+  last-minute rescue. He used it in The Birth of a Nation to glorify the Ku Klux Klan and slander
+  black Americans, and the film helped to revive the Klan.
+works:
+  - { title: 'The Birth of a Nation', date: { year: 1915 } }
+  - { title: 'Intolerance', date: { year: 1916 } }
+image:
+  file: d-w-griffith.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Wark_Griffith_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: charles-dickens
+    confidence: documented
+    note: 'Defended his cutting between stories by saying that Dickens wrote that way.'
+    sources:
+      - 'Sergei Eisenstein, "Dickens, Griffith, and the Film Today" (1944)'

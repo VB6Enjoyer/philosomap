@@ -1,0 +1,29 @@
+id: errol-morris
+name: 'Errol Morris'
+kind: artist
+tier: 4
+born: { year: 1948 }
+origin:
+  { place: 'Hewlett', modern_country: 'United States', coordinates: { lat: 40.64, lon: -73.69 } }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-science]
+wikidata: Q977546
+summary: >-
+  The American documentary maker whose Thin Blue Line got an innocent man out of prison. He lets
+  his subjects look straight at us, and insists that there is a truth and that it can be found.
+works:
+  - { title: 'The Thin Blue Line', date: { year: 1988 } }
+  - { title: 'The Fog of War', date: { year: 2003 } }
+  - { title: 'The Ashtray', date: { year: 2018 } }
+image:
+  file: errol-morris.jpg
+  source: https://commons.wikimedia.org/wiki/File:Errol_Morris_by_Bridget_Laudien.jpg
+  license: cc-by-sa-3.0
+  credit: Bridget Laudien; E-mail to photosubmission@wikimedia.org
+relations:
+  - type: critiqued
+    target: kuhn
+    confidence: documented
+    note: 'Studied under him at Princeton. Kuhn, he says, threw an ashtray at him and had him thrown out; he later wrote a book against his view of truth.'
+    sources:
+      - 'Wikipedia, Errol Morris'

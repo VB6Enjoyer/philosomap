@@ -1,0 +1,34 @@
+id: antonio-berni
+name: 'Antonio Berni'
+kind: artist
+tier: 4
+born: { year: 1905 }
+died: { year: 1981 }
+origin: { place: 'Rosario', modern_country: 'Argentina', coordinates: { lat: -32.96, lon: -60.64 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q2566694
+summary: >-
+  The Argentine painter from Rosario who told the story of a slum boy, Juanito Laguna, in the
+  scrap metal and rags of the slum itself.
+works:
+  - { title: 'Manifestación', date: { year: 1934 } }
+  - { title: 'Juanito Laguna series', date: { year: 1962 } }
+image:
+  file: antonio-berni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antonio_Berni_by_Anatole_Saderman,_1971.jpg
+  license: public-domain
+  credit: Anatole Saderman (1904-1993)
+relations:
+  - type: collaborated
+    target: david-alfaro-siqueiros
+    confidence: documented
+    note: 'Painted a mural with him near Buenos Aires in 1933, then argued that Argentina had no walls to give.'
+    sources:
+      - 'Wikipedia, Antonio Berni'
+  - type: influenced_by
+    target: giorgio-de-chirico
+    confidence: documented
+    note: 'Turned to surrealism in Paris under his influence.'
+    sources:
+      - 'Wikipedia, Antonio Berni'

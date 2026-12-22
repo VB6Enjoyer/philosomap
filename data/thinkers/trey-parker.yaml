@@ -1,0 +1,34 @@
+id: trey-parker
+name: 'Trey Parker'
+kind: artist
+tier: 4
+born: { year: 1969 }
+origin:
+  { place: 'Conifer', modern_country: 'United States', coordinates: { lat: 39.52, lon: -105.31 } }
+eras: [contemporary]
+fields: [aesthetics, politics, philosophy-of-religion]
+wikidata: Q44414
+summary: >-
+  The American who has made South Park with Matt Stone since 1997: cut-paper children who swear,
+  and adults whom every craze makes stupid. A new episode takes six days, and no belief is spared.
+works:
+  - { title: 'South Park', date: { year: 1997 } }
+  - { title: 'The Book of Mormon', date: { year: 2011 } }
+image:
+  file: trey-parker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Trey_Parker_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: collaborated
+    target: matt-stone
+    confidence: documented
+    note: 'Met him in film class in Colorado; they have written almost everything together.'
+    sources:
+      - 'Wikipedia, Trey Parker'
+  - type: critiqued
+    target: joseph-smith
+    confidence: documented
+    note: 'Laughs at his golden plates in South Park and The Book of Mormon, and grants that his followers are kind.'
+    sources:
+      - 'Wikipedia, All About Mormons'

@@ -1,0 +1,29 @@
+id: aby-warburg
+name: 'Aby Warburg'
+kind: writer
+tier: 3
+born: { year: 1866 }
+died: { year: 1929 }
+origin: { place: 'Hamburg', modern_country: 'Germany', coordinates: { lat: 53.55, lon: 9.99 } }
+eras: [contemporary]
+fields: [aesthetics, history]
+wikidata: Q60185
+summary: >-
+  The Hamburg banker's son who, it is said, gave up his birthright for all the books he wanted. He
+  traced how gestures of passion from pagan antiquity return in Renaissance art, and arranged his
+  great library, and his last atlas of images, by hidden kinship rather than date.
+works:
+  - { title: 'Images from the Region of the Pueblo Indians', date: { year: 1923 } }
+  - { title: 'Mnemosyne Atlas', date: { year: 1929 } }
+image:
+  file: aby-warburg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aby_Warburg.jpg
+  license: public-domain
+  credit: Aby Warburg Institut, London; Fotoarchiv Marburg
+relations:
+  - type: collaborated
+    target: ernst-cassirer
+    confidence: documented
+    note: 'Cassirer worked in his library and visited him in the clinic at Kreuzlingen, which helped him to recover.'
+    sources:
+      - 'Wikipedia, Aby Warburg'

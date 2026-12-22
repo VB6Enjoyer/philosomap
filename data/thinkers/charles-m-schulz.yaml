@@ -1,0 +1,33 @@
+id: charles-m-schulz
+name: 'Charles M. Schulz'
+kind: artist
+tier: 3
+born: { year: 1922 }
+died: { year: 2000 }
+origin:
+  {
+    place: 'Minneapolis',
+    modern_country: 'United States',
+    coordinates: { lat: 44.98, lon: -93.27 },
+  }
+eras: [contemporary]
+fields: [aesthetics, literature, philosophy-of-religion]
+wikidata: Q298920
+summary: >-
+  The American who drew Peanuts alone for fifty years: small children with the disappointments of
+  adults, a dog who writes novels, and a ball that will always be pulled away.
+works:
+  - { title: 'Peanuts', date: { year: 1950 } }
+  - { title: 'A Charlie Brown Christmas', date: { year: 1965 } }
+image:
+  file: charles-m-schulz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Schulz_crop_1993.jpg
+  license: cc-by-2.0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: george-herriman
+    confidence: documented
+    note: 'Named Krazy Kat as the strip that he most wanted to equal.'
+    sources:
+      - 'Wikipedia, Krazy Kat'

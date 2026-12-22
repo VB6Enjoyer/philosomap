@@ -1,0 +1,29 @@
+id: gian-lorenzo-bernini
+name: 'Gian Lorenzo Bernini'
+kind: artist
+tier: 4
+born: { year: 1598 }
+died: { year: 1680 }
+origin: { place: 'Naples', modern_country: 'Italy', coordinates: { lat: 40.84, lon: 14.25 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q160538
+summary: >-
+  The sculptor and architect who gave papal Rome its theatre: marble that seems to breathe, melt
+  and swoon.
+works:
+  - { title: 'Apollo and Daphne', date: { year: 1625 } }
+  - { title: 'Ecstasy of Saint Teresa', date: { year: 1652 } }
+  - { title: "St. Peter's Square", date: { year: 1667 } }
+image:
+  file: gian-lorenzo-bernini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg
+  license: public-domain
+  credit: Gian Lorenzo Bernini
+relations:
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: 'Carved the moment in the Metamorphoses at which Daphne turns into a tree.'
+    sources:
+      - 'Wikipedia, Apollo and Daphne (Bernini)'
