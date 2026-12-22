@@ -232,6 +232,7 @@ function ThinkerFields({
   draft: ThinkerDraft;
   onChange: (draft: ThinkerDraft) => void;
 }) {
+  const isBand = draft.kind === 'band';
   const set = <Key extends keyof ThinkerDraft>(key: Key, value: ThinkerDraft[Key]) =>
     onChange({ ...draft, [key]: value });
   const setRelation = (position: number, relation: RelationDraft) =>
@@ -296,7 +297,7 @@ function ThinkerFields({
         </Field>
       </div>
       <div className="suggest-row">
-        <Field label="Born" hint="e.g. 384 BCE, c. 1724">
+        <Field label={isBand ? 'Formed' : 'Born'} hint="e.g. 384 BCE, c. 1724">
           {(control) => (
             <input
               {...control}
@@ -306,7 +307,7 @@ function ThinkerFields({
             />
           )}
         </Field>
-        <Field label="Died">
+        <Field label={isBand ? 'Disbanded' : 'Died'}>
           {(control) => (
             <input
               {...control}
