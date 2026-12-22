@@ -1,0 +1,56 @@
+id: stanley-kubrick
+name: 'Stanley Kubrick'
+kind: artist
+tier: 2
+born: { year: 1928 }
+died: { year: 1999 }
+origin:
+  { place: 'New York', modern_country: 'United States', coordinates: { lat: 40.85, lon: -73.87 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q2001
+summary: >-
+  The American director in England who remade war, horror, history and space with a cold eye and
+  endless takes. An ape throws a bone and it becomes a spacecraft; a machine pleads for its life.
+works:
+  - { title: 'Dr. Strangelove', date: { year: 1964 } }
+  - { title: '2001: A Space Odyssey', date: { year: 1968 } }
+  - { title: 'A Clockwork Orange', date: { year: 1971 } }
+  - { title: 'Barry Lyndon', date: { year: 1975 } }
+  - { title: 'The Shining', date: { year: 1980 } }
+image:
+  file: stanley-kubrick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_(1949_portrait_by_Phillip_Harrington_-_cropped).jpg
+  license: public-domain
+  credit: Phillip A. Harrington, an American photographer and staffer for Look magazine between 1949–1971
+relations:
+  - type: collaborated
+    target: vladimir-nabokov
+    confidence: documented
+    note: 'Filmed Lolita from a script by him, most of which he rewrote.'
+    sources:
+      - 'Wikipedia, Stanley Kubrick'
+  - type: influenced_by
+    target: anthony-burgess
+    confidence: documented
+    note: 'Filmed A Clockwork Orange without its last chapter, which left Burgess to answer for the violence.'
+    sources:
+      - 'Wikipedia, Stanley Kubrick'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: '2001 opens with the music that Strauss named after Zarathustra, and goes from ape to man to something beyond.'
+    sources:
+      - 'Wikipedia, Interpretations of 2001: A Space Odyssey'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Read him on the uncanny while he prepared The Shining.'
+    sources:
+      - 'Wikipedia, The Shining (film)'
+  - type: influenced_by
+    target: krzysztof-kieslowski
+    confidence: documented
+    note: 'Wrote a foreword to the published scripts of Dekalog, one of very few such tributes from him.'
+    sources:
+      - 'Wikipedia, Krzysztof Kieślowski'

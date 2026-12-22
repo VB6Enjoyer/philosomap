@@ -1,0 +1,36 @@
+id: jean-renoir
+name: 'Jean Renoir'
+kind: artist
+tier: 3
+born: { year: 1894 }
+died: { year: 1979 }
+origin: { place: 'Montmartre', modern_country: 'France', coordinates: { lat: 48.89, lon: 2.34 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q50713
+summary: >-
+  The painter's son whose films forgive almost everybody. The terrible thing, says a character
+  whom he plays himself, is that everyone has their reasons.
+works:
+  - { title: 'La Grande Illusion', date: { year: 1937 } }
+  - { title: 'La Bête humaine', date: { year: 1938 } }
+  - { title: 'The Rules of the Game', date: { year: 1939 } }
+  - { title: 'The River', date: { year: 1951 } }
+image:
+  file: jean-renoir.png
+  source: https://commons.wikimedia.org/wiki/File:JeanRenoir-StudioHarcourt-1955.png
+  license: public-domain
+  credit: Studio Harcourt
+relations:
+  - type: influenced_by
+    target: emile-zola
+    confidence: documented
+    note: 'Filmed Nana and La Bête humaine.'
+    sources:
+      - 'Wikipedia, Jean Renoir'
+  - type: influenced_by
+    target: maxim-gorky
+    confidence: documented
+    note: 'Filmed The Lower Depths in 1936.'
+    sources:
+      - 'Wikipedia, The Lower Depths (1936 film)'

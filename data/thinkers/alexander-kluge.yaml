@@ -1,0 +1,41 @@
+id: alexander-kluge
+name: 'Alexander Kluge'
+kind: artist
+tier: 4
+born: { year: 1932 }
+died: { year: 2026 }
+origin: { place: 'Halberstadt', modern_country: 'Germany', coordinates: { lat: 51.9, lon: 11.05 } }
+eras: [contemporary]
+schools: [frankfurt-school]
+fields: [aesthetics, politics, literature]
+wikidata: Q60637
+summary: >-
+  The German lawyer, writer and director who had been a friend and legal adviser of the Frankfurt
+  School. His films and stories work by gaps, in which the audience is meant to think.
+works:
+  - { title: 'Yesterday Girl', date: { year: 1966 } }
+  - { title: 'Public Sphere and Experience', date: { year: 1972 } }
+image:
+  file: alexander-kluge.jpg
+  source: https://commons.wikimedia.org/wiki/File:MJKr01634_Alexander_Kluge_(NRW-Empfang,_Berlinale_2020).jpg
+  license: cc-by-sa-4.0
+  credit: Martin Kraft
+relations:
+  - type: studied_under
+    target: adorno
+    confidence: documented
+    note: 'Became his friend in Frankfurt; Adorno got him a place with Fritz Lang, hoping it would cure him of writing.'
+    sources:
+      - 'Wikipedia, Alexander Kluge'
+  - type: collaborated
+    target: fritz-lang
+    confidence: documented
+    note: 'Watched him at work in Berlin as an assistant.'
+    sources:
+      - 'Wikipedia, Alexander Kluge'
+  - type: critiqued
+    target: habermas
+    confidence: documented
+    note: 'Answered his public sphere with Oskar Negt: workers have one of their own, made from their experience.'
+    sources:
+      - 'Oskar Negt and Alexander Kluge, Public Sphere and Experience (1972)'

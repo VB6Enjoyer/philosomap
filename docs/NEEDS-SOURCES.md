@@ -172,9 +172,48 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Ties taken out because the source did not hold them**: Manic Street Preachers to Roland Barthes,
   Roberto Arlt to Nietzsche, William Golding to Rousseau, Hermann Broch to Plato, and Karel Čapek to
   H. G. Wells. Each is plausible, and could come back with a source.
+- **Left out of the wave of artists, filmmakers, comics and games** (no documented tie to anyone on
+  the map was found, or none was looked up closely yet). Artists: Vermeer, Banksy, Gerhard Richter,
+  Barnett Newman, Alfredo Jaar, Sesshū Tōyō, Yves Klein and Sol LeWitt. Filmmakers: Alain Resnais,
+  Kenji Mizoguchi, Lucrecia Martel, Eliseo Subiela, Gaspar Noé, Whit Stillman, Shinya Tsukamoto and
+  Apichatpong Weerasethakul.
+- **Comics and animation left out for the same reason**: Shingo Natsume (Sonny Boy), Shinichirō
+  Watanabe, Shūkō Murase, Masaaki Yuasa, Gō Nagai, Keiko Takemiya, Naoki Urasawa, Yoshihiro Togashi,
+  Tsutomu Nihei, Sui Ishida, Tatsuki Fujimoto, Hitoshi Iwaaki, Makoto Yukimura, Ikki Kajiwara,
+  Suehiro Maruo, Carlos Trillo, Roberto Fontanarrosa, Daniel Clowes, René Laloux, Don Hertzfeldt and
+  Mike Judge.
+- **Games and the philosophy of games left out for the same reason**: Kinoko Nasu, Ryukishi07,
+  Katsura Hashino, Kazutaka Kodaka, Yu Suzuki, Hironobu Sakaguchi, Yasumi Matsuno, Sid Meier, Peter
+  Molyneux, David Cage, John Romero, Josh Sawyer, Warren Spector, Chris Crawford, Raph Koster, Davey
+  Wreden, Jane McGonigal, Ian Bogost, Espen Aarseth, Jesper Juul, C. Thi Nguyen, Bernard Suits and
+  Yuriko Saito. Suits and Nguyen are the best leads: both write philosophy of games.
+- **Ties taken out because the source did not hold them**: Warhol's studio to Takashi Murakami,
+  Masamune Shirow to Arthur Koestler, Chris Marker to Sartre, Charlie Chaplin to Dickens, Charles M.
+  Schulz to Tolstoy, George Herriman to Cervantes, Gillo Pontecorvo to Fanon, Joe Sacco to Robert
+  Crumb, Ken Loach to Trotsky, Le Corbusier to Ruskin, Steve Ditko to Aristotle, Will Eisner to
+  George Herriman, Keiji Nakazawa to Osamu Tezuka, and Jean Cocteau to André Breton. Several are
+  likely, and could come back with a source.
 
 ## On the map, needing checks
 
+- **The wave of artists, filmmakers, comics and games**: every tie that cites Wikipedia was read
+  against the article, and those that it did not bear out were given another source, reworded or
+  taken out. The 74 or so ties of newcomers that cite a book, film, game, essay or interview instead
+  were written from memory of it and need checking against the text.
+- **Weak ties in that wave**: Chris Avellone rests on Dungeons & Dragons alone; the talk of
+  Nietzsche around Kreia in Knights of the Old Republic II still needs an interview. Botticelli to
+  Ficino and Heidegger to Okakura are marked contested. Philosophers whose names Ergo Proxy, NieR:
+  Automata and Xenogears give to their characters are there for the name and the theme, not for a
+  study of their work.
+- **Portraits to find for that wave**: Ad Reinhardt, Akira Toriyama, Alexander Gottlieb Baumgarten,
+  Alfred Adler, Anselm Kiefer, Chiaki J. Konaka, Chris Marker, Clement Greenberg, E. Elias Merhige,
+  Eiichiro Oda, Gen Urobuchi, Gonzalo Frasca, Guo Xi, Hans Haacke, Henry Corbin, Hiroki Azuma,
+  Hiromu Arakawa, Jun Maeda, Kazuya Tsurumaki, Keiji Nakazawa, Kentaro Miura, Kunihiko Ikuhara,
+  Masamune Shirow, Nelson Goodman, Paul Virilio, Peter Watkins, Robert Bresson, Robert Smithson,
+  Roger Caillois, Rosalind Krauss, Ryūtarō Nakamura, Satoshi Kon, Tetsuya Takahashi, Tomás Gutiérrez
+  Alea, Wilhelm Worringer, Yōji Enokido and Zeami Motokiyo. The one of Adler on Commons bears a
+  photo agency's watermark. Those of Mark Rothko, Rumiko Takahashi and Kyoko Okazaki are drawings,
+  and Germaine Dulac's shows her with Stacia Napierkowska.
 - **The writers and music wave**: dates, birthplaces and the ties that cite Wikipedia were checked
   against the articles, and those that the article did not bear out were given another source,
   reworded or taken out. Ties that cite a poem, novel, letter, song or interview instead were mostly

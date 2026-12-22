@@ -1,0 +1,40 @@
+id: jonathan-blow
+name: 'Jonathan Blow'
+kind: artist
+tier: 4
+born: { year: 1971 }
+origin:
+  { place: 'California', modern_country: 'United States', coordinates: { lat: 37.0, lon: -120.0 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q1154944
+summary: >-
+  The American designer whose Braid lets you take back every mistake except the one that matters.
+  He attacks games that hook their players as unethical by design.
+works:
+  - { title: 'Braid', date: { year: 2008 } }
+  - { title: 'The Witness', date: { year: 2016 } }
+image:
+  file: jonathan-blow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Blow_Gamelab_2018_crop_1.jpg
+  license: public-domain
+  credit: Gamelab Congreso Videojuegos; Jon Blow
+relations:
+  - type: influenced_by
+    target: italo-calvino
+    confidence: documented
+    note: 'Invisible Cities was a model for the worlds of Braid, each with a law of time of its own.'
+    sources:
+      - 'Wikipedia, Braid (video game)'
+  - type: influenced_by
+    target: andrei-tarkovsky
+    confidence: documented
+    note: 'The Witness holds the whole candle walk from Nostalghia.'
+    sources:
+      - 'Wikipedia, The Witness (2016 video game)'
+  - type: influenced_by
+    target: david-lynch
+    confidence: documented
+    note: 'Named Mulholland Drive as another model for Braid.'
+    sources:
+      - 'Wikipedia, Braid (video game)'

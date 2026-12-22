@@ -1,0 +1,37 @@
+id: gregory-bateson
+name: 'Gregory Bateson'
+kind: scientist
+tier: 3
+born: { year: 1904 }
+died: { year: 1980 }
+origin:
+  { place: 'Grantchester', modern_country: 'United Kingdom', coordinates: { lat: 52.18, lon: 0.1 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, philosophy-of-science, psychology]
+wikidata: Q314252
+summary: >-
+  The English anthropologist who carried cybernetics into the study of families, dolphins and
+  forests. Mind, he held, is a pattern of messages that runs through a creature and its world. His
+  double bind describes orders that cannot be obeyed.
+works:
+  - { title: 'Naven', date: { year: 1936 } }
+  - { title: 'Steps to an Ecology of Mind', date: { year: 1972 } }
+  - { title: 'Mind and Nature', date: { year: 1979 } }
+image:
+  file: gregory-bateson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mary_Catherine_Bateson_%26_Sergio_Manghi_at_a_conference,_2004_(cropped_-_Gregory_Bateson).jpg
+  license: cc-by-sa-2.0
+  credit: Festival della Scienza
+relations:
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Built the double bind, and his account of learning to learn, on the theory of logical types.'
+    sources:
+      - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'
+  - type: influenced_by
+    target: william-blake
+    confidence: scholarly
+    note: "Quoted him all his life against 'single vision'."
+    sources:
+      - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'

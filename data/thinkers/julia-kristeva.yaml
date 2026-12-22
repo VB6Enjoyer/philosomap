@@ -1,0 +1,47 @@
+id: julia-kristeva
+name: 'Julia Kristeva'
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+origin: { place: 'Sliven', modern_country: 'Bulgaria', coordinates: { lat: 42.68, lon: 26.33 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, psychology]
+wikidata: Q159876
+summary: >-
+  The Bulgarian-French critic and psychoanalyst who coined 'intertextuality': every text is a
+  mosaic of others. She wrote on the abject, what we thrust away to become ourselves, and on
+  melancholy and love.
+works:
+  - { title: 'Revolution in Poetic Language', date: { year: 1974 } }
+  - { title: 'Powers of Horror', date: { year: 1980 } }
+  - { title: 'Black Sun', date: { year: 1987 } }
+image:
+  file: julia-kristeva.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julia_Kristeva_%C3%A0_Paris_en_2008.jpg
+  license: public-domain
+  credit: photo2008
+relations:
+  - type: studied_under
+    target: roland-barthes
+    confidence: documented
+    note: 'Joined his seminar when she arrived in Paris.'
+    sources:
+      - 'Wikipedia, Julia Kristeva'
+  - type: influenced_by
+    target: lacan
+    confidence: scholarly
+    note: "Set against his symbolic order a 'semiotic' of rhythm and body that comes before it."
+    sources:
+      - 'Wikipedia, Julia Kristeva'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Trained as an analyst, and draws on him in all her later books.'
+    sources:
+      - 'Wikipedia, Julia Kristeva'
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: 'Wrote a life of her, the first of three on female genius.'
+    sources:
+      - 'Julia Kristeva, Hannah Arendt (1999)'

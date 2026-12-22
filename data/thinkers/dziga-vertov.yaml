@@ -1,0 +1,35 @@
+id: dziga-vertov
+name: 'Dziga Vertov'
+alt_names: ['Denis Kaufman']
+kind: artist
+tier: 4
+born: { year: 1896 }
+died: { year: 1954 }
+origin: { place: 'Białystok', modern_country: 'Poland', coordinates: { lat: 53.13, lon: 23.17 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55193
+summary: >-
+  The Soviet newsreel maker who wanted no actors, scripts or sets. The camera is an eye better
+  than ours, he declared, and a film should show life caught unawares, and itself being made.
+works:
+  - { title: 'Kino-Eye', date: { year: 1924 } }
+  - { title: 'Man with a Movie Camera', date: { year: 1929 } }
+image:
+  file: dziga-vertov.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Kaufman_(Dziga_Vertov)_1913.jpg
+  license: public-domain
+  credit: Mikhail Kaufman
+relations:
+  - type: debated
+    target: eisenstein
+    confidence: documented
+    note: 'Rejected his acted films as drama in disguise; Eisenstein answered that what was wanted was not a Kino-Eye but a Kino-Fist.'
+    sources:
+      - 'Sergei Eisenstein, "The Problem of the Materialist Approach to Form" (1925)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Made Three Songs About Lenin, and newsreels for his government.'
+    sources:
+      - 'Wikipedia, Dziga Vertov'

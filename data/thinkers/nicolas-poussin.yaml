@@ -1,0 +1,34 @@
+id: nicolas-poussin
+name: 'Nicolas Poussin'
+kind: artist
+tier: 4
+born: { year: 1594 }
+died: { year: 1665 }
+origin: { place: 'Les Andelys', modern_country: 'France', coordinates: { lat: 49.25, lon: 1.41 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q41554
+summary: >-
+  The French painter who lived in Rome and wanted pictures to be read slowly, like philosophy. His
+  shepherds find a tomb in Arcadia and spell out that death is there too.
+works:
+  - { title: 'Et in Arcadia ego', date: { year: 1638 } }
+  - { title: 'Landscape with the Ashes of Phocion', date: { year: 1648 } }
+image:
+  file: nicolas-poussin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_078.jpg
+  license: public-domain
+  credit: Nicolas Poussin
+relations:
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: 'Took many of his subjects from the Metamorphoses.'
+    sources:
+      - 'Wikipedia, Nicolas Poussin'
+  - type: critiqued
+    target: caravaggio
+    confidence: documented
+    note: 'Is reported to have said that he had come into the world to destroy painting.'
+    sources:
+      - 'André Félibien, Entretiens sur les vies et sur les ouvrages des plus excellens peintres (1666–1688)'

@@ -1,0 +1,35 @@
+id: lygia-clark
+name: 'Lygia Clark'
+kind: artist
+tier: 4
+born: { year: 1920 }
+died: { year: 1988 }
+origin:
+  { place: 'Belo Horizonte', modern_country: 'Brazil', coordinates: { lat: -19.93, lon: -43.94 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q1791520
+summary: >-
+  The Brazilian whose hinged metal 'creatures' had no right way up until someone handled them. She
+  ended by using such objects as therapy, and stopped calling it art.
+works:
+  - { title: 'Bichos', date: { year: 1960 } }
+  - { title: 'Relational Objects', date: { year: 1976 } }
+image:
+  file: lygia-clark.jpg
+  source: https://commons.wikimedia.org/wiki/File:L%C3%ADgia_Clark,_1967.tif
+  license: public-domain
+  credit: Unknown; Arquivo Nacional
+relations:
+  - type: influenced_by
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'The Neo-Concrete group she helped to found took from him the view that a work is met with the whole body.'
+    sources:
+      - 'Wikipedia, Lygia Clark'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Drew on psychoanalysis for her late work with patients.'
+    sources:
+      - 'Wikipedia, Lygia Clark'

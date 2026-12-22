@@ -1,0 +1,37 @@
+id: william-hogarth
+name: 'William Hogarth'
+kind: artist
+tier: 3
+born: { year: 1697 }
+died: { year: 1764 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.52, lon: -0.1 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics, ethics]
+wikidata: Q171344
+summary: >-
+  The English painter and engraver who told moral tales in series of pictures, from a harlot's
+  ruin to a rake's, and so stands among the forefathers of the comic strip. In The Analysis of
+  Beauty he traced grace to a waving line that keeps the eye in chase.
+works:
+  - { title: "A Harlot's Progress", date: { year: 1732 } }
+  - { title: "A Rake's Progress", date: { year: 1735 } }
+  - { title: 'The Analysis of Beauty', date: { year: 1753 } }
+image:
+  file: william-hogarth.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Painter_and_His_Pug_by_William_Hogarth.jpg
+  license: public-domain
+  credit: The Tate Britain
+relations:
+  - type: critiqued
+    target: shaftesbury
+    confidence: documented
+    note: 'Rejected his classical ideal in favour of living bodies seen in the street.'
+    sources:
+      - 'Wikipedia, William Hogarth'
+  - type: influenced_by
+    target: jonathan-swift
+    confidence: scholarly
+    note: 'Set a volume of his beside Shakespeare and Milton in his own portrait, and shared his savage satire.'
+    sources:
+      - 'Wikipedia, William Hogarth'

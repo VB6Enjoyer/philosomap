@@ -1,0 +1,38 @@
+id: johann-joachim-winckelmann
+name: 'Johann Joachim Winckelmann'
+kind: writer
+tier: 3
+born: { year: 1717 }
+died: { year: 1768 }
+origin: { place: 'Stendal', modern_country: 'Germany', coordinates: { lat: 52.6, lon: 11.85 } }
+eras: [early-modern]
+fields: [aesthetics, history]
+wikidata: Q57280
+summary: >-
+  The German scholar who turned the study of ancient art into a history of styles, with a birth, a
+  flowering and a decline. His praise of Greek 'noble simplicity and quiet grandeur' set the taste
+  of European neoclassicism for two generations.
+works:
+  - {
+      title: 'Reflections on the Imitation of Greek Works in Painting and Sculpture',
+      date: { year: 1755 },
+    }
+  - { title: 'History of the Art of Antiquity', date: { year: 1764 } }
+image:
+  file: johann-joachim-winckelmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:WinckelmannJJ.jpg
+  license: public-domain
+  credit: Ferdinand Hartmann / After Angelica Kauffmann; Gleimhaus, Halberstadt
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Taught himself Greek and read him with devotion long before he saw an ancient statue.'
+    sources:
+      - 'Wikipedia, Johann Joachim Winckelmann'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Read him early, and saw in Greek statues a beauty known to the mind as much as to the eye.'
+    sources:
+      - 'Wikipedia, Johann Joachim Winckelmann'

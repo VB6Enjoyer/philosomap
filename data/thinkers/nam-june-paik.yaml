@@ -1,0 +1,40 @@
+id: nam-june-paik
+name: 'Nam June Paik'
+kind: artist
+tier: 4
+born: { year: 1932 }
+died: { year: 2006 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.56, lon: 126.99 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q158056
+summary: >-
+  The Korean-American who made television into sculpture, and coined 'electronic superhighway' in
+  1974.
+works:
+  - { title: 'TV Buddha', date: { year: 1974 } }
+  - { title: 'Good Morning, Mr. Orwell', date: { year: 1984 } }
+image:
+  file: nam-june-paik.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paik_Nam_June_(cropped).jpg
+  license: public-domain
+  credit: 김언호; 객석, 윤이상평화재단 및 통영국제음악재단 보유
+relations:
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: 'Meeting him in Germany in 1958 turned him from composer into provoker; he once cut off his tie.'
+    sources:
+      - 'Wikipedia, Nam June Paik'
+  - type: critiqued
+    target: orwell
+    confidence: documented
+    note: 'Broadcast a satellite show on the first day of 1984, to say that television need not be Big Brother.'
+    sources:
+      - 'Wikipedia, Good Morning, Mr. Orwell'
+  - type: collaborated
+    target: joseph-beuys
+    confidence: documented
+    note: 'Performed with him from the Fluxus years on.'
+    sources:
+      - 'Wikipedia, Nam June Paik'

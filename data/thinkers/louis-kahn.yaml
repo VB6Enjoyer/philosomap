@@ -1,0 +1,29 @@
+id: louis-kahn
+name: 'Louis Kahn'
+kind: artist
+tier: 4
+born: { year: 1901 }
+died: { year: 1974 }
+origin: { place: 'Kuressaare', modern_country: 'Estonia', coordinates: { lat: 58.25, lon: 22.49 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q210134
+summary: >-
+  The Estonian-born American who asked a brick what it wanted to be, and was told: an arch. His
+  parliament in Dhaka, his library and his museum are silent, heavy and full of light.
+works:
+  - { title: 'Salk Institute', date: { year: 1965 } }
+  - { title: 'Kimbell Art Museum', date: { year: 1972 } }
+  - { title: 'National Assembly Building, Dhaka', date: { year: 1982 } }
+image:
+  file: louis-kahn.jpg
+  source: https://commons.wikimedia.org/wiki/File:LouisKahn.jpg
+  license: cc-by-sa-4.0
+  credit: Francalb89
+relations:
+  - type: influenced_by
+    target: le-corbusier
+    confidence: documented
+    note: 'Learned from his late concrete and saw his India at first hand.'
+    sources:
+      - 'Louis I. Kahn, "How''m I Doing, Corbusier?", interview with Patricia McLaughlin, The Pennsylvania Gazette (December 1972)'

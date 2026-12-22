@@ -1,0 +1,41 @@
+id: gary-gygax
+name: 'Gary Gygax'
+kind: artist
+tier: 4
+born: { year: 1938 }
+died: { year: 2008 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q1379
+summary: >-
+  The American insurance man who, with Dave Arneson, wrote Dungeons & Dragons, and gave the world
+  a new kind of story: made aloud, by a table of friends, with rules and dice.
+works:
+  - { title: 'Dungeons & Dragons', date: { year: 1974 } }
+  - { title: 'Advanced Dungeons & Dragons Dungeon Masters Guide', date: { year: 1979 } }
+image:
+  file: gary-gygax.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gary_Gygax_Gen_Con_2007.JPG
+  license: cc-by-3.0
+  credit: Alan De Smet; Transfered from en.wikipedia
+relations:
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'Listed him among the main sources of the game in its famous reading list.'
+    sources:
+      - 'Wikipedia, Gary Gygax'
+  - type: influenced_by
+    target: tolkien
+    confidence: contested
+    note: 'Used his hobbits until lawyers objected, and always said that he owed more to pulp adventure.'
+    sources:
+      - 'Wikipedia, Gary Gygax'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Found his Little Wars when he took up the hobby.'
+    sources:
+      - 'Wikipedia, Gary Gygax'

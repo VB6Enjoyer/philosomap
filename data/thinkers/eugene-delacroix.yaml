@@ -1,0 +1,40 @@
+id: eugene-delacroix
+name: 'Eugène Delacroix'
+kind: artist
+tier: 3
+born: { year: 1798 }
+died: { year: 1863 }
+origin: { place: 'Saint-Maurice', modern_country: 'France', coordinates: { lat: 48.82, lon: 2.43 } }
+eras: [early-modern, nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q33477
+summary: >-
+  The French Romantic who put colour and passion before line. His journal, kept for forty years,
+  is a book of aesthetics in itself.
+works:
+  - { title: 'The Death of Sardanapalus', date: { year: 1827 } }
+  - { title: 'Liberty Leading the People', date: { year: 1830 } }
+image:
+  file: eugene-delacroix.jpg
+  source: https://commons.wikimedia.org/wiki/File:Autoportrait_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_25.jpg
+  license: public-domain
+  credit: Eugène Delacroix
+relations:
+  - type: influenced_by
+    target: lord-byron
+    confidence: documented
+    note: 'Took Sardanapalus and many other subjects from him, and painted Greece dying for him.'
+    sources:
+      - 'Wikipedia, Eugène Delacroix'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Made his name with Dante and Virgil crossing the Styx.'
+    sources:
+      - 'Wikipedia, Eugène Delacroix'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Drew and painted Hamlet all his life after seeing the English actors in Paris.'
+    sources:
+      - 'Wikipedia, Eugène Delacroix'

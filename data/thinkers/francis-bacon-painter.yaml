@@ -1,0 +1,46 @@
+id: francis-bacon-painter
+name: 'Francis Bacon (painter)'
+kind: artist
+tier: 3
+born: { year: 1909 }
+died: { year: 1992 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.34, lon: -6.25 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q154340
+summary: >-
+  The Dublin-born painter of screaming popes and bodies caught like meat in a cage. He wanted
+  paint to hit the nerves before it told a story.
+works:
+  - { title: 'Three Studies for Figures at the Base of a Crucifixion', date: { year: 1944 } }
+  - { title: "Study after Velázquez's Portrait of Pope Innocent X", date: { year: 1953 } }
+image:
+  file: francis-bacon-painter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bacon_by_Gray_257.jpg
+  license: cc-by-sa-3.0
+  credit: Reginald Gray
+relations:
+  - type: influenced_by
+    target: diego-velazquez
+    confidence: documented
+    note: 'Painted his Innocent X some fifty times and avoided the original.'
+    sources:
+      - 'Wikipedia, Francis Bacon (artist)'
+  - type: influenced_by
+    target: pablo-picasso
+    confidence: documented
+    note: 'Began to paint after seeing his drawings in Paris.'
+    sources:
+      - 'Wikipedia, Francis Bacon (artist)'
+  - type: influenced_by
+    target: aeschylus
+    confidence: documented
+    note: 'The figures at the base of his Crucifixion are the Furies of the Oresteia.'
+    sources:
+      - 'Wikipedia, Three Studies for Figures at the Base of a Crucifixion'
+  - type: influenced_by
+    target: ts-eliot
+    confidence: documented
+    note: 'Named paintings after Sweeney Agonistes and lines of his.'
+    sources:
+      - 'Wikipedia, Francis Bacon (artist)'

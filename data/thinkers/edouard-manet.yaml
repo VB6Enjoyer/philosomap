@@ -1,0 +1,52 @@
+id: edouard-manet
+name: 'Édouard Manet'
+kind: artist
+tier: 3
+born: { year: 1832 }
+died: { year: 1883 }
+origin:
+  {
+    place: 'former 10th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.85, lon: 2.33 },
+  }
+eras: [nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q40599
+summary: >-
+  The Parisian who painted a naked woman who looks back, and a barmaid lost in thought before a
+  mirror that does not add up. He made modern life a subject and flatness a virtue.
+works:
+  - { title: "Le Déjeuner sur l'herbe", date: { year: 1863 } }
+  - { title: 'Olympia', date: { year: 1863 } }
+  - { title: 'A Bar at the Folies-Bergère', date: { year: 1882 } }
+image:
+  file: edouard-manet.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet,_en_buste,_de_face_-_Nadar.jpg
+  license: public-domain
+  credit: Nadar / Adam Cuerden
+relations:
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'A friend whose call for a painter of modern life he seems to answer.'
+    sources:
+      - 'Wikipedia, Édouard Manet'
+  - type: influenced_by
+    target: diego-velazquez
+    confidence: documented
+    note: 'Called him the painter of painters after seeing the Prado.'
+    sources:
+      - 'Wikipedia, Édouard Manet'
+  - type: collaborated
+    target: emile-zola
+    confidence: documented
+    note: 'Zola defended him in the press, and he painted his portrait in thanks.'
+    sources:
+      - 'Wikipedia, Édouard Manet'
+  - type: collaborated
+    target: stephane-mallarme
+    confidence: documented
+    note: 'Friends who met almost daily; he painted him and illustrated his translation of Poe.'
+    sources:
+      - 'Wikipedia, Édouard Manet'

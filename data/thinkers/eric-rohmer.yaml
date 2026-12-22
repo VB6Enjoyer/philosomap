@@ -1,0 +1,47 @@
+id: eric-rohmer
+name: 'Éric Rohmer'
+kind: artist
+tier: 3
+born: { year: 1920 }
+died: { year: 2010 }
+origin: { place: 'Tulle', modern_country: 'France', coordinates: { lat: 45.27, lon: 1.77 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q50764
+summary: >-
+  The French director, once a teacher and an editor of Cahiers, whose people talk well about love
+  and deceive themselves while they do it. His 'moral tales' are about what goes on in the head.
+works:
+  - { title: "My Night at Maud's", date: { year: 1969 } }
+  - { title: "Claire's Knee", date: { year: 1970 } }
+  - { title: 'The Green Ray', date: { year: 1986 } }
+image:
+  file: eric-rohmer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eric_Rohmer_cinematheque_2004-04.jpg
+  license: cc-by-sa-3.0
+  credit: Smdl
+relations:
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: "In My Night at Maud's a Catholic engineer applies his wager to love."
+    sources:
+      - "Wikipedia, My Night at Maud's"
+  - type: influenced_by
+    target: andre-bazin
+    confidence: documented
+    note: 'Worked beside him, and kept closest to his faith in showing the world as it is.'
+    sources:
+      - 'Wikipedia, Éric Rohmer'
+  - type: influenced_by
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Wrote the first book on him, with Chabrol, in 1957.'
+    sources:
+      - 'Wikipedia, Éric Rohmer'
+  - type: influenced_by
+    target: heinrich-von-kleist
+    confidence: documented
+    note: 'Filmed The Marquise of O almost word for word.'
+    sources:
+      - 'Wikipedia, Éric Rohmer'

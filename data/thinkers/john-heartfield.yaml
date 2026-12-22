@@ -1,0 +1,41 @@
+id: john-heartfield
+name: 'John Heartfield'
+alt_names: ['Helmut Herzfeld']
+kind: artist
+tier: 4
+born: { year: 1891 }
+died: { year: 1968 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.48, lon: 13.29 } }
+eras: [contemporary]
+fields: [visual-arts, politics]
+wikidata: Q168671
+summary: >-
+  The German who took an English name in protest at the war, and cut photographs into weapons:
+  Hitler swallowing gold and spouting junk. He fled the SS through a window.
+works:
+  - { title: 'Adolf, the Superman: Swallows Gold and Spouts Junk', date: { year: 1932 } }
+  - { title: 'Hurrah, the Butter Is All Gone!', date: { year: 1935 } }
+image:
+  file: john-heartfield.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-69249-0004,_Berlin,_IV._VBK-Kongress,_Nagel,_Hartfield_(cropped).jpg
+  license: cc-by-sa-3.0-de
+  credit: Rudolf Hesse
+relations:
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Designed sets for him, before and after exile.'
+    sources:
+      - 'Wikipedia, John Heartfield'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: "Mocked him on the covers of a workers' weekly up to the war."
+    sources:
+      - 'Wikipedia, John Heartfield'
+  - type: critiqued
+    target: goebbels
+    confidence: documented
+    note: "Showed him putting Marx's beard on Hitler to please the workers."
+    sources:
+      - 'John Heartfield, "Mimikry", in Arbeiter-Illustrierte-Zeitung (1934)'

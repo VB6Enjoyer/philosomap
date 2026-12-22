@@ -1,0 +1,50 @@
+id: akira-kurosawa
+name: 'Akira Kurosawa'
+native_name: 黒澤 明
+kind: artist
+tier: 2
+born: { year: 1910 }
+died: { year: 1998 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q8006
+summary: >-
+  The Japanese director of storms, swords and moral choice. In Rashomon four people tell four
+  versions of one crime, and his name for it has passed into law and psychology.
+works:
+  - { title: 'Rashomon', date: { year: 1950 } }
+  - { title: 'Ikiru', date: { year: 1952 } }
+  - { title: 'Seven Samurai', date: { year: 1954 } }
+  - { title: 'Throne of Blood', date: { year: 1957 } }
+  - { title: 'Ran', date: { year: 1985 } }
+image:
+  file: akira-kurosawa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Akirakurosawa-onthesetof7samurai-1953-page88.jpg
+  license: public-domain
+  credit: 映画の友 (Eiga no tomo)
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'His favourite writer, whose The Idiot he filmed in 1951.'
+    sources:
+      - 'Wikipedia, Akira Kurosawa'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Moved Macbeth and King Lear to feudal Japan, in Throne of Blood and Ran.'
+    sources:
+      - 'Wikipedia, Akira Kurosawa'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Ikiru grew from The Death of Ivan Ilyich.'
+    sources:
+      - 'Wikipedia, Ikiru'
+  - type: influenced_by
+    target: maxim-gorky
+    confidence: documented
+    note: 'Set The Lower Depths in a slum of old Edo.'
+    sources:
+      - 'Wikipedia, Akira Kurosawa'

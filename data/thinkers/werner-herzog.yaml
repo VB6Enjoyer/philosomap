@@ -1,0 +1,39 @@
+id: werner-herzog
+name: 'Werner Herzog'
+kind: artist
+tier: 3
+born: { year: 1942 }
+origin: { place: 'Munich', modern_country: 'Germany', coordinates: { lat: 48.14, lon: 11.57 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q44131
+summary: >-
+  The German director who hauled a steamship over a mountain, because the film needed it. His
+  dreamers go to the edge of the world, and nature does not care. Facts, he says, are for
+  accountants: art wants an 'ecstatic truth'.
+key_ideas:
+  - title: 'Ecstatic truth'
+    text: 'Beyond the truth of facts there is a deeper one, which can be reached only by invention and style.'
+works:
+  - { title: 'Aguirre, the Wrath of God', date: { year: 1972 } }
+  - { title: 'Fitzcarraldo', date: { year: 1982 } }
+  - { title: 'Grizzly Man', date: { year: 2005 } }
+  - { title: 'Cave of Forgotten Dreams', date: { year: 2010 } }
+image:
+  file: werner-herzog.jpg
+  source: https://commons.wikimedia.org/wiki/File:Werner_Herzog_Venice_Film_Festival_2009.jpg
+  license: cc-by-sa-3.0
+  credit: Nicolas Genin
+relations:
+  - type: influenced_by
+    target: georg-buchner
+    confidence: documented
+    note: 'Filmed Woyzeck with the crew of Nosferatu, five days after that film was done.'
+    sources:
+      - 'Wikipedia, Woyzeck (1979 film)'
+  - type: influenced_by
+    target: virgil
+    confidence: documented
+    note: 'Tells film students to read the Georgics.'
+    sources:
+      - 'Werner Herzog, Rogue Film School, reading list'

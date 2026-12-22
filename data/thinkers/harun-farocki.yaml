@@ -1,0 +1,40 @@
+id: harun-farocki
+name: 'Harun Farocki'
+kind: artist
+tier: 4
+born: { year: 1944 }
+died: { year: 2014 }
+origin:
+  {
+    place: 'Neutitschein (now Nový Jičín)',
+    modern_country: 'Czech Republic',
+    coordinates: { lat: 49.59, lon: 18.01 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q67547
+summary: >-
+  The German filmmaker who looked at images made by machines for machines: aerial photographs,
+  prison cameras, missile heads. One film turns on pictures of Auschwitz taken by Allied pilots in
+  1944, in which nobody saw the camp.
+works:
+  - { title: 'Inextinguishable Fire', date: { year: 1969 } }
+  - { title: 'Images of the World and the Inscription of War', date: { year: 1989 } }
+image:
+  file: harun-farocki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Faroki02.jpg
+  license: cc-by-sa-3.0
+  credit: Андрей Романенко
+relations:
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Named him as a model for films that teach.'
+    sources:
+      - 'Wikipedia, Harun Farocki'
+  - type: influenced_by
+    target: jean-luc-godard
+    confidence: documented
+    note: 'Wrote a book of conversations on him, and learned from him to argue with images.'
+    sources:
+      - 'Wikipedia, Harun Farocki'

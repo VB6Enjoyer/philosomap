@@ -1,0 +1,35 @@
+id: peter-greenaway
+name: 'Peter Greenaway'
+kind: artist
+tier: 4
+born: { year: 1942 }
+origin:
+  { place: 'Newport', modern_country: 'United Kingdom', coordinates: { lat: 51.59, lon: -3.0 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55282
+summary: >-
+  The Welsh-born painter who makes films as catalogues, by numbers, alphabets and maps, since
+  telling stories, he thinks, is a job for books.
+works:
+  - { title: "The Draughtsman's Contract", date: { year: 1982 } }
+  - { title: 'The Cook, the Thief, His Wife & Her Lover', date: { year: 1989 } }
+  - { title: "Prospero's Books", date: { year: 1991 } }
+image:
+  file: peter-greenaway.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Greenaway_in_2007.jpg
+  license: cc-by-sa-2.0
+  credit: Sławek
+relations:
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: "Filled the twenty-four books of Prospero's library, and gave nearly every line to one voice."
+    sources:
+      - "Wikipedia, Prospero's Books"
+  - type: influenced_by
+    target: rembrandt
+    confidence: documented
+    note: 'Reads The Night Watch as an accusation of murder, in a drama and a documentary.'
+    sources:
+      - 'Wikipedia, Nightwatching'

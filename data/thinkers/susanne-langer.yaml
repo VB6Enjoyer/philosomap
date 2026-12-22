@@ -1,0 +1,32 @@
+id: susanne-langer
+name: 'Susanne Langer'
+alt_names: ['Susanne K. Langer']
+kind: philosopher
+tier: 3
+born: { year: 1895 }
+died: { year: 1985 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-mind, philosophy-of-language]
+wikidata: Q466026
+summary: >-
+  The American philosopher who held that making symbols is what sets the human mind apart, and
+  that a work of art is a symbol too: music does not vent feelings but shows the shape of feeling,
+  which words cannot state.
+works:
+  - { title: 'Philosophy in a New Key', date: { year: 1942 } }
+  - { title: 'Feeling and Form', date: { year: 1953 } }
+  - { title: 'Mind: An Essay on Human Feeling', date: { year: 1967 } }
+image:
+  file: susanne-langer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Susanne_Langer_1925.jpg
+  license: cc-by-sa-4.0
+  credit: Monozigote
+relations:
+  - type: influenced_by
+    target: ernst-cassirer
+    confidence: documented
+    note: 'Built on his view of man as the animal that lives by symbols.'
+    sources:
+      - 'Wikipedia, Susanne Langer'

@@ -1,0 +1,29 @@
+id: wang-xizhi
+name: 'Wang Xizhi'
+native_name: 王羲之
+kind: artist
+tier: 4
+born: { year: 303, circa: true }
+died: { year: 361, circa: true }
+origin: { place: 'Linyi', modern_country: 'China', coordinates: { lat: 35.1, lon: 118.35 } }
+eras: [late-antiquity]
+fields: [visual-arts, aesthetics]
+wikidata: Q378564
+summary: >-
+  The Chinese official remembered as the sage of calligraphy. His preface to a day of wine and
+  poems at the Orchid Pavilion, and to how soon such days are gone, was copied by everyone after
+  him; the original is said to lie in an emperor's tomb.
+works:
+  - { title: 'Preface to the Poems Collected from the Orchid Pavilion', date: { year: 353 } }
+image:
+  file: wang-xizhi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Wang_Xizhi_(cropped).jpg
+  license: public-domain
+  credit: Unknown Chinese artist
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'The preface answers him: to say that life and death are the same is empty talk.'
+    sources:
+      - 'Wang Xizhi, Preface to the Poems Collected from the Orchid Pavilion (353)'

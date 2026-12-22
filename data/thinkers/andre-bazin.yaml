@@ -1,0 +1,34 @@
+id: andre-bazin
+name: 'André Bazin'
+kind: writer
+tier: 3
+born: { year: 1918 }
+died: { year: 1958 }
+origin: { place: 'Angers', modern_country: 'France', coordinates: { lat: 47.47, lon: -0.55 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q362544
+summary: >-
+  The French critic who founded Cahiers du cinéma and fathered the New Wave. Photography, he
+  argued, satisfies an old wish to save things from time, and film is truest when it leaves
+  reality whole, in long takes and deep focus.
+works:
+  - { title: 'What Is Cinema?', date: { year: 1958 } }
+image:
+  file: andre-bazin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Bazin_photo_from_medical_certificate_(c._1942).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: eisenstein
+    confidence: documented
+    note: 'Faulted his montage for deciding in advance what the viewer must think.'
+    sources:
+      - 'André Bazin, "The Evolution of the Language of Cinema", in What Is Cinema? (1958)'
+  - type: influenced_by
+    target: sartre
+    confidence: scholarly
+    note: 'Answers his study of the imagination in an essay on what a photograph is.'
+    sources:
+      - 'André Bazin, "The Ontology of the Photographic Image" (1945)'

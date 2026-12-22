@@ -1,0 +1,41 @@
+id: joseph-kosuth
+name: 'Joseph Kosuth'
+kind: artist
+tier: 4
+born: { year: 1945 }
+origin:
+  { place: 'Toledo', modern_country: 'United States', coordinates: { lat: 41.65, lon: -83.54 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q313113
+summary: >-
+  The American conceptual artist who showed a chair, its photograph and its definition side by
+  side. After Duchamp, he argued, to be an artist is to question what art is, and philosophy has
+  handed over its job.
+works:
+  - { title: 'One and Three Chairs', date: { year: 1965 } }
+  - { title: 'Art after Philosophy', date: { year: 1969 } }
+image:
+  file: joseph-kosuth.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Kosuth_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: SonnensturmNr7
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Treats works of art as propositions, and has made installations out of his texts.'
+    sources:
+      - 'Wikipedia, Joseph Kosuth'
+  - type: influenced_by
+    target: duchamp
+    confidence: documented
+    note: "Dates art's concern with its own meaning from his ready-mades."
+    sources:
+      - 'Wikipedia, Joseph Kosuth'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Has made a series of installations from his writings.'
+    sources:
+      - 'Wikipedia, Joseph Kosuth'

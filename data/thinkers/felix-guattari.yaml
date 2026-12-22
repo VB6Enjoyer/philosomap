@@ -1,0 +1,53 @@
+id: felix-guattari
+name: 'Félix Guattari'
+kind: philosopher
+tier: 3
+born: { year: 1930 }
+died: { year: 1992 }
+origin:
+  {
+    place: 'Villeneuve-les-Sablons',
+    modern_country: 'France',
+    coordinates: { lat: 49.24, lon: 2.08 },
+  }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q352465
+summary: >-
+  The French psychoanalyst and militant who ran the clinic of La Borde, where patients and staff
+  shared the work. With Deleuze he attacked the family drama of psychoanalysis; alone he wrote of
+  an ecology of mind, society and nature together.
+works:
+  - { title: 'Anti-Oedipus', date: { year: 1972 } }
+  - { title: 'A Thousand Plateaus', date: { year: 1980 } }
+  - { title: 'The Three Ecologies', date: { year: 1989 } }
+image:
+  file: felix-guattari.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%AC%E3%82%BF%E3%83%AA.jpg
+  license: cc-by-sa-4.0
+  credit: Na5069wv
+relations:
+  - type: collaborated
+    target: deleuze
+    confidence: documented
+    note: 'Wrote Anti-Oedipus, A Thousand Plateaus and What Is Philosophy? with him.'
+    sources:
+      - 'Wikipedia, Félix Guattari'
+  - type: studied_under
+    target: lacan
+    confidence: documented
+    note: 'Trained with him and was analysed by him from the 1950s.'
+    sources:
+      - 'Wikipedia, Félix Guattari'
+  - type: critiqued
+    target: lacan
+    confidence: documented
+    note: "Anti-Oedipus treats desire as production, not as Lacan's lack."
+    sources:
+      - 'Gilles Deleuze and Félix Guattari, Anti-Oedipus (1972)'
+  - type: influenced_by
+    target: gregory-bateson
+    confidence: documented
+    note: "Opens The Three Ecologies with a line from his ecology of mind, and borrowed 'plateau' from him."
+    sources:
+      - 'Félix Guattari, The Three Ecologies (1989)'

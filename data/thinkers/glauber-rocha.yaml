@@ -1,0 +1,40 @@
+id: glauber-rocha
+name: 'Glauber Rocha'
+kind: artist
+tier: 4
+born: { year: 1939 }
+died: { year: 1981 }
+origin:
+  {
+    place: 'Vitória da Conquista',
+    modern_country: 'Brazil',
+    coordinates: { lat: -14.87, lon: -40.84 },
+  }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q55426
+summary: >-
+  The Brazilian who wanted a camera in the hand and an idea in the head. His 'aesthetics of
+  hunger' held that violence is the hungry man's most honest speech.
+works:
+  - { title: 'Black God, White Devil', date: { year: 1964 } }
+  - { title: 'Entranced Earth', date: { year: 1967 } }
+  - { title: 'An Esthetic of Hunger', date: { year: 1965 } }
+image:
+  file: glauber-rocha.jpg
+  source: https://commons.wikimedia.org/wiki/File:Glauber_Rocha,_sem_data.jpg
+  license: public-domain
+  credit: Unknown; Arquivo Nacional
+relations:
+  - type: influenced_by
+    target: fanon
+    confidence: scholarly
+    note: 'His manifesto, in which the coloniser sees the colonised only through violence, echoes him.'
+    sources:
+      - 'Glauber Rocha, "An Esthetic of Hunger" (1965)'
+  - type: influenced_by
+    target: jean-luc-godard
+    confidence: documented
+    note: 'Refused to shoot part of Wind from the East, and appears in it at a crossroads, pointing the way to political cinema.'
+    sources:
+      - 'Wikipedia, Glauber Rocha'

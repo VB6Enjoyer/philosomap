@@ -1,0 +1,49 @@
+id: hector-german-oesterheld
+name: 'Héctor Germán Oesterheld'
+kind: writer
+tier: 3
+born: { year: 1919 }
+died: { year: 1978 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature, aesthetics, politics]
+wikidata: Q561196
+summary: >-
+  The Argentine writer who made the adventure comic a serious form. In El Eternauta a deadly snow
+  falls on Buenos Aires, and the hero is not one man but the group. He later joined the
+  Montoneros; the dictatorship seized him in 1977 and killed him, and his four daughters were
+  murdered too.
+key_ideas:
+  - title: 'The hero in the plural'
+    text: 'The only valid hero is the hero in a group, never the hero alone.'
+works:
+  - { title: 'Sargento Kirk', date: { year: 1953 } }
+  - { title: 'Ernie Pike', date: { year: 1957 } }
+  - { title: 'El Eternauta', date: { year: 1957 } }
+  - { title: 'Mort Cinder', date: { year: 1962 } }
+  - { title: 'Vida del Che', date: { year: 1968 } }
+image:
+  file: hector-german-oesterheld.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oesterheld_joven.jpg
+  license: public-domain
+  credit: Unknown author; Revista Hora Cero semanal
+relations:
+  - type: collaborated
+    target: alberto-breccia
+    confidence: documented
+    note: 'Made Mort Cinder, Vida del Che and the darker Eternauta of 1969 with him.'
+    sources:
+      - 'Wikipedia, Héctor Germán Oesterheld'
+  - type: collaborated
+    target: hugo-pratt
+    confidence: documented
+    note: 'Wrote Sargento Kirk and Ernie Pike for him to draw.'
+    sources:
+      - 'Wikipedia, Héctor Germán Oesterheld'
+  - type: influenced_by
+    target: che-guevara
+    confidence: documented
+    note: 'Wrote his life as a comic a few months after his death; the government later seized the plates.'
+    sources:
+      - 'Wikipedia, Alberto Breccia'

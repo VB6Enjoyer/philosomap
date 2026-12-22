@@ -1,0 +1,34 @@
+id: mihaly-csikszentmihalyi
+name: 'Mihaly Csikszentmihalyi'
+kind: psychologist
+tier: 3
+born: { year: 1934 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'Fiume (now Rijeka)',
+    modern_country: 'Croatia',
+    coordinates: { lat: 45.33, lon: 14.44 },
+  }
+eras: [contemporary]
+fields: [psychology, aesthetics]
+wikidata: Q316147
+summary: >-
+  The Hungarian-American psychologist who asked chess players, climbers and surgeons about their
+  best moments, and found the same thing: 'flow', an absorption so complete that time and self
+  drop away, when a hard task just matches one's skill.
+works:
+  - { title: 'Beyond Boredom and Anxiety', date: { year: 1975 } }
+  - { title: 'Flow: The Psychology of Optimal Experience', date: { year: 1990 } }
+image:
+  file: mihaly-csikszentmihalyi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mihaly_Csikszentmihalyi.jpg
+  license: public-domain
+  credit: Ehirsh
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Hearing him lecture in Switzerland as a boy, after the war, led him to psychology.'
+    sources:
+      - 'Wikipedia, Mihaly Csikszentmihalyi'

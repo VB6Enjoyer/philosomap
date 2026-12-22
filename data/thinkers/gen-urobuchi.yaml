@@ -1,0 +1,30 @@
+id: gen-urobuchi
+name: 'Gen Urobuchi'
+native_name: 虚淵 玄
+kind: writer
+tier: 4
+born: { year: 1972 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.68, lon: 139.77 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q50038
+summary: >-
+  The Japanese writer who took the magical girl, gave her a contract and read out the small print.
+  His heroes want justice and find that every wish sends in its bill.
+works:
+  - { title: 'Fate/Zero', date: { year: 2006 } }
+  - { title: 'Puella Magi Madoka Magica', date: { year: 2011 } }
+  - { title: 'Psycho-Pass', date: { year: 2012 } }
+relations:
+  - type: influenced_by
+    target: philip-k-dick
+    confidence: documented
+    note: 'Named him as the model for Psycho-Pass, where a system arrests people for what they might do.'
+    sources:
+      - 'Wikipedia, Psycho-Pass'
+  - type: influenced_by
+    target: goethe
+    confidence: scholarly
+    note: 'Madoka Magica follows the bargain in Faust, and its designers wrote lines of the play on the walls.'
+    sources:
+      - 'Wikipedia, Puella Magi Madoka Magica'

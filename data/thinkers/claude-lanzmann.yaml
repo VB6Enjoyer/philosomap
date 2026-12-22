@@ -1,0 +1,34 @@
+id: claude-lanzmann
+name: 'Claude Lanzmann'
+kind: artist
+tier: 3
+born: { year: 1925 }
+died: { year: 2018 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [aesthetics, history]
+wikidata: Q551512
+summary: >-
+  The French Resistance fighter and journalist who spent eleven years on Shoah: nine hours of
+  witnesses, killers and empty fields, without one image from the archives.
+works:
+  - { title: 'Shoah', date: { year: 1985 } }
+  - { title: 'The Patagonian Hare', date: { year: 2009 } }
+image:
+  file: claude-lanzmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Claude_lanzmann.jpg
+  license: cc-by-sa-2.0
+  credit: Iñigo Royo
+relations:
+  - type: collaborated
+    target: beauvoir
+    confidence: documented
+    note: 'Lived with her for seven years, and followed her as editor of Les Temps modernes. She called Shoah a masterpiece.'
+    sources:
+      - 'Wikipedia, Claude Lanzmann'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Worked with him at Les Temps modernes from 1952.'
+    sources:
+      - 'Wikipedia, Claude Lanzmann'

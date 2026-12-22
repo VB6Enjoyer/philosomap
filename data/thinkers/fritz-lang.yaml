@@ -1,0 +1,36 @@
+id: fritz-lang
+name: 'Fritz Lang'
+kind: artist
+tier: 3
+born: { year: 1890 }
+died: { year: 1976 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q19504
+summary: >-
+  The Vienna-born director of Metropolis and M, whose people are caught in machines, crowds and
+  guilt. He said that Goebbels offered him the head of German film and that he left the same
+  night; the details do not hold up, but he did leave.
+works:
+  - { title: 'Metropolis', date: { year: 1927 } }
+  - { title: 'M', date: { year: 1931 } }
+  - { title: 'The Testament of Dr. Mabuse', date: { year: 1933 } }
+image:
+  file: fritz-lang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fritz_Lang_(1969).jpg
+  license: cc-by-sa-3.0
+  credit: Joost Evers / Anefo; Nationaal Archief
+relations:
+  - type: debated
+    target: goebbels
+    confidence: documented
+    note: 'Goebbels banned his last Mabuse film as a danger to public order, and, Lang said, offered him a post.'
+    sources:
+      - 'Wikipedia, Fritz Lang'
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Wrote Hangmen Also Die! with him in Hollywood; they fell out over it.'
+    sources:
+      - 'Wikipedia, Hangmen Also Die!'

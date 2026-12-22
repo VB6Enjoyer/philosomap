@@ -1,0 +1,30 @@
+id: rudolf-arnheim
+name: 'Rudolf Arnheim'
+kind: psychologist
+tier: 4
+born: { year: 1904 }
+died: { year: 2007 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+fields: [aesthetics, psychology]
+wikidata: Q213642
+summary: >-
+  The German-born psychologist who defended silent film as an art because of all it cannot do, and
+  then showed that seeing is already a kind of thinking: the eye grasps wholes, balance and
+  tension before any word.
+works:
+  - { title: 'Film as Art', date: { year: 1932 } }
+  - { title: 'Art and Visual Perception', date: { year: 1954 } }
+  - { title: 'Visual Thinking', date: { year: 1969 } }
+image:
+  file: rudolf-arnheim.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rudolf_Arnheim.jpg
+  license: public-domain
+  credit: Unknown author; CINEMA n. 47 - 1950
+relations:
+  - type: studied_under
+    target: lewin
+    confidence: documented
+    note: 'Studied at the Berlin institute of Gestalt psychology, where he was among his teachers.'
+    sources:
+      - 'Wikipedia, Rudolf Arnheim'

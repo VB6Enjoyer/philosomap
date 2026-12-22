@@ -1,0 +1,42 @@
+id: jacques-ranciere
+name: 'Jacques Rancière'
+kind: philosopher
+tier: 3
+born: { year: 1940 }
+origin: { place: 'Algiers', modern_country: 'Algeria', coordinates: { lat: 36.78, lon: 3.06 } }
+eras: [contemporary]
+fields: [politics, aesthetics]
+wikidata: Q467470
+summary: >-
+  The French philosopher who takes equality as a starting point and not a goal. Politics happens
+  when those who do not count speak as if they did, and art matters because it changes who can be
+  seen and heard.
+works:
+  - { title: 'Proletarian Nights', date: { year: 1981 } }
+  - { title: 'The Ignorant Schoolmaster', date: { year: 1987 } }
+  - { title: 'Disagreement', date: { year: 1995 } }
+  - { title: 'The Politics of Aesthetics', date: { year: 2000 } }
+image:
+  file: jacques-ranciere.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ranciere.jpg
+  license: cc-by-sa-3.0
+  credit: Petitfestival; Annette Bozorgan
+relations:
+  - type: influenced_by
+    target: foucault
+    confidence: scholarly
+    note: "His 'distribution of the sensible' extends Foucault's work on what an age lets us see and say."
+    sources:
+      - 'Wikipedia, Jacques Rancière'
+  - type: influenced_by
+    target: schiller
+    confidence: scholarly
+    note: 'Goes back to his letters on aesthetic education for the promise that play can free us.'
+    sources:
+      - 'Jacques Rancière, Aesthetics and Its Discontents (2004)'
+  - type: critiqued
+    target: pierre-bourdieu
+    confidence: documented
+    note: 'Charged him with needing the people to be blind so that the sociologist can explain them.'
+    sources:
+      - 'Jacques Rancière, The Philosopher and His Poor (1983)'

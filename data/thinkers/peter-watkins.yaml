@@ -1,0 +1,27 @@
+id: peter-watkins
+name: 'Peter Watkins'
+kind: artist
+tier: 4
+born: { year: 1935 }
+died: { year: 2025 }
+origin:
+  { place: 'Norbiton', modern_country: 'United Kingdom', coordinates: { lat: 51.41, lon: -0.28 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q1339491
+summary: >-
+  The English director who filmed a nuclear attack on Kent as if it were news; the BBC kept The
+  War Game off the air for twenty years. He went on to attack the 'monoform', the one hurried
+  manner of all television.
+works:
+  - { title: 'The War Game', date: { year: 1965 } }
+  - { title: 'Punishment Park', date: { year: 1971 } }
+  - { title: 'Edvard Munch', date: { year: 1974 } }
+  - { title: 'La Commune (Paris, 1871)', date: { year: 2000 } }
+relations:
+  - type: influenced_by
+    target: edvard-munch
+    confidence: documented
+    note: 'Made a long film of his early life, in which he saw his own.'
+    sources:
+      - 'Wikipedia, Peter Watkins'

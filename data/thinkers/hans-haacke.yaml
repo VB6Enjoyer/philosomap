@@ -1,0 +1,23 @@
+id: hans-haacke
+name: 'Hans Haacke'
+kind: artist
+tier: 4
+born: { year: 1936 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q657647
+summary: >-
+  The German-American who shows museums their own accounts. The Guggenheim cancelled his show in
+  1971 because he had mapped the holdings of a Manhattan slumlord.
+works:
+  - { title: 'Shapolsky et al. Manhattan Real Estate Holdings', date: { year: 1971 } }
+  - { title: 'Germania', date: { year: 1993 } }
+  - { title: 'Free Exchange', date: { year: 1994 } }
+relations:
+  - type: collaborated
+    target: pierre-bourdieu
+    confidence: documented
+    note: 'Published a book of conversations with him on who pays for culture, and what they get.'
+    sources:
+      - 'Wikipedia, Hans Haacke'

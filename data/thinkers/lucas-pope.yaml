@@ -1,0 +1,27 @@
+id: lucas-pope
+name: 'Lucas Pope'
+kind: artist
+tier: 4
+born: { year: 1977 }
+origin: { place: 'United States', modern_country: 'United States' }
+eras: [contemporary]
+fields: [aesthetics, politics, ethics]
+wikidata: Q15732499
+summary: >-
+  The American designer who sat the player at a border post in Papers, Please, with a stamp, a
+  rulebook and a hungry family.
+works:
+  - { title: 'Papers, Please', date: { year: 2013 } }
+  - { title: 'Return of the Obra Dinn', date: { year: 2018 } }
+image:
+  file: lucas-pope.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucas_pope_gdca_2019_cropped.jpg
+  license: cc-by-2.0
+  credit: Official GDC
+relations:
+  - type: influenced_by
+    target: orwell
+    confidence: scholarly
+    note: "Arstotzka, with its endless papers and informers, has been read as his kind of state, seen from the clerk's desk."
+    sources:
+      - 'Wikipedia, Papers, Please'

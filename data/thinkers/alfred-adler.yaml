@@ -1,0 +1,46 @@
+id: alfred-adler
+name: 'Alfred Adler'
+kind: psychologist
+tier: 3
+born: { year: 1870 }
+died: { year: 1937 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.19, lon: 16.33 } }
+eras: [contemporary]
+fields: [psychology, ethics]
+wikidata: Q152393
+summary: >-
+  The Viennese doctor who broke with Freud in 1911 to found individual psychology. We strive to
+  overcome a sense of inferiority, he taught, and health lies in turning that striving to the
+  common good.
+key_ideas:
+  - title: 'The inferiority complex'
+    text: 'Everyone starts small and helpless. What matters is whether we make up for it by helping others or by lording it over them.'
+works:
+  - { title: 'The Neurotic Constitution', date: { year: 1912 } }
+  - { title: 'Understanding Human Nature', date: { year: 1927 } }
+  - { title: 'What Life Should Mean to You', date: { year: 1931 } }
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'One of the first members of his Wednesday circle, and first president of the Vienna Psychoanalytic Society.'
+    sources:
+      - 'Wikipedia, Alfred Adler'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Left the circle in 1911: power and purpose, not sexuality, drive us.'
+    sources:
+      - 'Wikipedia, Alfred Adler'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Recast the will to power as a striving to make up for a felt weakness.'
+    sources:
+      - 'Wikipedia, Alfred Adler'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Praised him as a psychologist and drew on his novels.'
+    sources:
+      - 'Alfred Adler, "Dostoevsky", in The Practice and Theory of Individual Psychology (1924)'

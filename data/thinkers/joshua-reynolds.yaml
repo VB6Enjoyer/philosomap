@@ -1,0 +1,35 @@
+id: joshua-reynolds
+name: 'Joshua Reynolds'
+kind: artist
+tier: 3
+born: { year: 1723 }
+died: { year: 1792 }
+origin:
+  { place: 'Plympton', modern_country: 'United Kingdom', coordinates: { lat: 50.39, lon: -4.05 } }
+eras: [early-modern]
+fields: [visual-arts, aesthetics]
+wikidata: Q194402
+summary: >-
+  The English portrait painter and first president of the Royal Academy, whose Discourses taught
+  that genius grows by study of the masters, and that the grand style paints the general rather
+  than the particular.
+works:
+  - { title: 'Discourses on Art', date: { year: 1769 } }
+image:
+  file: joshua-reynolds.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Self-Portrait_-_Google_Art_Project_(2315517)FXD.jpg
+  license: public-domain
+  credit: Joshua Reynolds
+relations:
+  - type: collaborated
+    target: samuel-johnson
+    confidence: documented
+    note: 'Founded the Club around him, which became the most famous dining table in London.'
+    sources:
+      - 'Wikipedia, Joshua Reynolds'
+  - type: collaborated
+    target: burke
+    confidence: documented
+    note: 'A founding member of the Club and a lifelong friend.'
+    sources:
+      - 'Wikipedia, Joshua Reynolds'

@@ -1,0 +1,35 @@
+id: david-alfaro-siqueiros
+name: 'David Alfaro Siqueiros'
+kind: artist
+tier: 4
+born: { year: 1896 }
+died: { year: 1974 }
+origin:
+  { place: 'Chihuahua City', modern_country: 'Mexico', coordinates: { lat: 28.64, lon: -106.08 } }
+eras: [contemporary]
+fields: [visual-arts, politics]
+wikidata: Q315647
+summary: >-
+  The Mexican muralist and Stalinist who painted with spray guns and car lacquer. In May 1940 he
+  led an armed attack on Trotsky's house, which Trotsky survived.
+works:
+  - { title: 'Portrait of the Bourgeoisie', date: { year: 1940 } }
+  - { title: 'The March of Humanity', date: { year: 1971 } }
+image:
+  file: david-alfaro-siqueiros.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Alfaro_Siqueiros_(El_Coronelazo).jpg
+  license: cc-by-sa-3.0
+  credit: Galería Fundación Héctor García
+relations:
+  - type: critiqued
+    target: trotsky
+    confidence: documented
+    note: 'Led the raid of May 1940 that fired hundreds of bullets into his bedroom; a young guard was taken away and killed.'
+    sources:
+      - 'Wikipedia, David Alfaro Siqueiros'
+  - type: debated
+    target: diego-rivera
+    confidence: documented
+    note: 'Attacked him in print as a painter for rich tourists, and argued with him in public.'
+    sources:
+      - 'David Alfaro Siqueiros, "Rivera''s Counter-Revolutionary Road", New Masses (29 May 1934)'

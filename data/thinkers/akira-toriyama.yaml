@@ -1,0 +1,32 @@
+id: akira-toriyama
+name: 'Akira Toriyama'
+native_name: 鳥山 明
+kind: artist
+tier: 3
+born: { year: 1955 }
+died: { year: 2024 }
+origin: { place: 'Nagoya', modern_country: 'Japan', coordinates: { lat: 35.2, lon: 136.85 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q208582
+summary: >-
+  The Japanese cartoonist whose Dragon Ball began as a joke on an old Chinese novel, and taught
+  the world the manga fight: train, lose, train harder. He drew with a clean roundness that no
+  pupil has matched.
+works:
+  - { title: 'Dr. Slump', date: { year: 1980 } }
+  - { title: 'Dragon Ball', date: { year: 1984 } }
+  - { title: 'Dragon Quest (character designs)', date: { year: 1986 } }
+relations:
+  - type: influenced_by
+    target: osamu-tezuka
+    confidence: documented
+    note: 'Began by copying Astro Boy.'
+    sources:
+      - 'Wikipedia, Akira Toriyama'
+  - type: influenced_by
+    target: walt-disney
+    confidence: documented
+    note: 'Was so struck by One Hundred and One Dalmatians that he drew his way through it.'
+    sources:
+      - 'Wikipedia, Akira Toriyama'

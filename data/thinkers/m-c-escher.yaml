@@ -1,0 +1,30 @@
+id: m-c-escher
+name: 'M. C. Escher'
+kind: artist
+tier: 3
+born: { year: 1898 }
+died: { year: 1972 }
+origin:
+  { place: 'Leeuwarden', modern_country: 'Netherlands', coordinates: { lat: 53.2, lon: 5.78 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q1470
+summary: >-
+  The Dutch printmaker of endless stairs and birds that turn into fish. He called himself no
+  mathematician, yet mathematicians were the first to love him.
+works:
+  - { title: 'Relativity', date: { year: 1953 } }
+  - { title: 'Drawing Hands', date: { year: 1948 } }
+  - { title: 'Ascending and Descending', date: { year: 1960 } }
+image:
+  file: m-c-escher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maurits_Cornelis_Escher.jpg
+  license: cc0
+  credit: Hans Peters for Anefo
+relations:
+  - type: influenced_by
+    target: roger-penrose
+    confidence: documented
+    note: 'Made Ascending and Descending and Waterfall from the impossible stairs and triangle in a paper that Penrose and his father sent him.'
+    sources:
+      - 'Wikipedia, M. C. Escher'

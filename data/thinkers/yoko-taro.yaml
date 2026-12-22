@@ -1,0 +1,48 @@
+id: yoko-taro
+name: 'Yoko Taro'
+native_name: ヨコオ タロウ
+kind: artist
+tier: 4
+born: { year: 1970 }
+origin: { place: 'Nagoya', modern_country: 'Japan', coordinates: { lat: 35.18, lon: 136.91 } }
+eras: [contemporary]
+fields: [aesthetics, ethics]
+wikidata: Q11542446
+summary: >-
+  The Japanese director who hides his face behind a grinning moon. His games ask why we enjoy
+  killing in them. In Nier: Automata androids and machines fight on for creators who are gone, and
+  the last ending asks you to delete your save to help a stranger.
+works:
+  - { title: 'Drakengard', date: { year: 2003 } }
+  - { title: 'Nier', date: { year: 2010 } }
+  - { title: 'Nier: Automata', date: { year: 2017 } }
+image:
+  file: yoko-taro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yoko_Taro_cropped.jpg
+  license: cc-by-2.0
+  credit: Axem Titanium
+relations:
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: 'Named a pacifist machine after him, who learns what fear does to those whom reason has raised.'
+    sources:
+      - 'Wikipedia, Nier: Automata'
+  - type: influenced_by
+    target: beauvoir
+    confidence: documented
+    note: 'Named after her a machine that adorns itself with corpses to be loved by another.'
+    sources:
+      - 'Wikipedia, Nier: Automata'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Named a pompous machine philosopher after him, whose followers copy him; it spurns the machine called Simone.'
+    sources:
+      - 'Wikipedia, Nier: Automata'
+  - type: influenced_by
+    target: hideaki-anno
+    confidence: documented
+    note: 'Chosen to write a new Evangelion series, announced in 2026.'
+    sources:
+      - 'Wikipedia, Yoko Taro'

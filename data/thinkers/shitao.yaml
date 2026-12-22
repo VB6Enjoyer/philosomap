@@ -1,0 +1,29 @@
+id: shitao
+name: 'Shitao'
+native_name: 石濤
+kind: artist
+tier: 3
+born: { year: 1642, circa: true }
+died: { year: 1707, circa: true }
+origin: { place: 'Guilin', modern_country: 'China', coordinates: { lat: 25.27, lon: 110.28 } }
+eras: [later-east-asian]
+fields: [visual-arts, aesthetics]
+wikidata: Q469439
+summary: >-
+  The Ming prince who became a monk and then a painter under the Qing. The method of no method, he
+  wrote, begins with a single brushstroke, from which all things follow.
+works:
+  - { title: 'Enlightening Remarks on Painting', date: { year: 1710 } }
+  - { title: 'Ten Thousand Ugly Inkblots', date: { year: 1685 } }
+image:
+  file: shitao.jpg
+  source: https://commons.wikimedia.org/wiki/File:Shitao-autoportrait.jpg
+  license: public-domain
+  credit: Shitao (石濤)
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: scholarly
+    note: 'Turned from Buddhism to Daoism in 1693; his single brushstroke that divides the primal whole recalls the One that comes from the Dao.'
+    sources:
+      - 'Wikipedia, Shitao'

@@ -1,0 +1,36 @@
+id: ousmane-sembene
+name: 'Ousmane Sembène'
+kind: artist
+tier: 4
+born: { year: 1923 }
+died: { year: 2007 }
+origin: { place: 'Ziguinchor', modern_country: 'Senegal', coordinates: { lat: 12.59, lon: -16.27 } }
+eras: [contemporary]
+fields: [aesthetics, literature, politics]
+wikidata: Q314966
+summary: >-
+  The Senegalese docker and novelist who turned to film because his readers could not read him. He
+  mocked colonisers, imams and the new black elite with the same eye.
+works:
+  - { title: "God's Bits of Wood", date: { year: 1960 } }
+  - { title: 'Black Girl', date: { year: 1966 } }
+  - { title: 'Xala', date: { year: 1975 } }
+  - { title: 'Moolaadé', date: { year: 2004 } }
+image:
+  file: ousmane-sembene.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ousmane_Semb%C3%A8ne_(1987)_by_Guenter_Prust.jpg
+  license: cc-by-3.0
+  credit: Günter Prust
+relations:
+  - type: critiqued
+    target: senghor
+    confidence: documented
+    note: 'Rejected négritude as the dream of an elite, and clashed with his government over the spelling of a title.'
+    sources:
+      - 'Ousmane Sembène, Xala (1973)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Joined the Communist Party as a docker in Marseille.'
+    sources:
+      - 'Wikipedia, Ousmane Sembène'

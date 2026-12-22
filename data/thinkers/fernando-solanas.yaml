@@ -1,0 +1,48 @@
+id: fernando-solanas
+name: 'Fernando Solanas'
+kind: artist
+tier: 4
+born: { year: 1936 }
+died: { year: 2020 }
+origin: { place: 'Olivos', modern_country: 'Argentina', coordinates: { lat: -34.5, lon: -58.48 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q508497
+summary: >-
+  The Argentine director and senator whose Hour of the Furnaces was shown in secret, and stopped
+  so that the audience could argue. He was shot in the legs in 1991, days after he had accused
+  President Menem of corruption.
+works:
+  - { title: 'The Hour of the Furnaces', date: { year: 1968 } }
+  - { title: 'Tangos, the Exile of Gardel', date: { year: 1985 } }
+  - { title: 'Social Genocide', date: { year: 2004 } }
+image:
+  file: fernando-solanas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fernando_Solanas,_1985.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: octavio-getino
+    confidence: documented
+    note: 'Made The Hour of the Furnaces and wrote Towards a Third Cinema with him.'
+    sources:
+      - 'Wikipedia, Fernando Solanas'
+  - type: collaborated
+    target: peron
+    confidence: documented
+    note: 'Filmed long interviews with him in exile in Madrid.'
+    sources:
+      - 'Wikipedia, Fernando Solanas'
+  - type: influenced_by
+    target: che-guevara
+    confidence: documented
+    note: 'Holds the image of his dead face for minutes at the end of the first part.'
+    sources:
+      - 'Wikipedia, The Hour of the Furnaces'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'Quotes him throughout the film: every spectator is a coward or a traitor.'
+    sources:
+      - 'Fernando Solanas and Octavio Getino, "Towards a Third Cinema" (1969)'

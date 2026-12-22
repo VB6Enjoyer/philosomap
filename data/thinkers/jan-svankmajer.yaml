@@ -1,0 +1,47 @@
+id: jan-svankmajer
+name: 'Jan Švankmajer'
+kind: artist
+tier: 4
+born: { year: 1934 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q316165
+summary: >-
+  The Czech surrealist who makes meat, clay, dolls and furniture move, and trusts touch more than
+  sight.
+works:
+  - { title: 'Alice', date: { year: 1988 } }
+  - { title: 'Dimensions of Dialogue', date: { year: 1983 } }
+  - { title: 'Faust', date: { year: 1994 } }
+image:
+  file: jan-svankmajer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jan_Svankmajer_Crystal_Globe.jpg
+  license: cc-by-sa-3.0
+  credit: che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.)
+relations:
+  - type: influenced_by
+    target: lewis-carroll
+    confidence: documented
+    note: 'His Alice is a bad dream among stuffed animals, not a fairy tale.'
+    sources:
+      - 'Wikipedia, Alice (1988 film)'
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: "Filmed Usher, The Pit and the Pendulum, and a feature out of his tales and Sade's."
+    sources:
+      - 'Wikipedia, Jan Švankmajer'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'Lunacy sets his ideas of absolute freedom in a madhouse.'
+    sources:
+      - 'Wikipedia, Jan Švankmajer'
+  - type: influenced_by
+    target: andre-breton
+    confidence: documented
+    note: 'Joined the surrealist group in Prague in 1970, and still counts himself in it.'
+    sources:
+      - 'Wikipedia, Jan Švankmajer'

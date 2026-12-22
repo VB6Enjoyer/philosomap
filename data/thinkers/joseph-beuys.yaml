@@ -1,0 +1,45 @@
+id: joseph-beuys
+name: 'Joseph Beuys'
+kind: artist
+tier: 3
+born: { year: 1921 }
+died: { year: 1986 }
+origin: { place: 'Krefeld', modern_country: 'Germany', coordinates: { lat: 51.33, lon: 6.57 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q153965
+summary: >-
+  The German who explained pictures to a dead hare and lived with a coyote for three days.
+  Everyone is an artist, he taught, and society itself is the sculpture. His tale of Tatars who
+  saved him with felt and fat, after his plane crashed in the war, was largely invented.
+key_ideas:
+  - title: 'Social sculpture'
+    text: 'A society can be shaped like clay or wax, and everyone who works on it with care is an artist.'
+works:
+  - { title: 'How to Explain Pictures to a Dead Hare', date: { year: 1965 } }
+  - { title: 'I Like America and America Likes Me', date: { year: 1974 } }
+  - { title: '7000 Oaks', date: { year: 1982 } }
+image:
+  file: joseph-beuys.jpg
+  source: https://commons.wikimedia.org/wiki/File:Beuys-Feldman-Gallery.jpg
+  license: cc-by-sa-3.0
+  credit: Ronald Feldman Fine Arts
+relations:
+  - type: influenced_by
+    target: rudolf-steiner
+    confidence: documented
+    note: 'Built his idea of social sculpture on his lectures.'
+    sources:
+      - 'Wikipedia, Joseph Beuys'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Drew six notebooks to extend Ulysses.'
+    sources:
+      - 'Wikipedia, Joseph Beuys'
+  - type: influenced_by
+    target: schiller
+    confidence: scholarly
+    note: 'His belief that art can remake society goes back to the letters on aesthetic education.'
+    sources:
+      - 'Wikipedia, Joseph Beuys'

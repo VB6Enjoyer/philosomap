@@ -1,0 +1,50 @@
+id: hideo-kojima
+name: 'Hideo Kojima'
+native_name: 小島 秀夫
+kind: artist
+tier: 3
+born: { year: 1963 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.64, lon: 139.6 } }
+eras: [contemporary]
+fields: [aesthetics, literature, politics]
+wikidata: Q315577
+summary: >-
+  The Japanese designer who wanted to make films and made games that talk about them. Metal Gear
+  Solid 2 warned in 2001 of a flood of trivial data in which truth drowns; Death Stranding asks
+  players to build bridges for people whom they will never meet.
+works:
+  - { title: 'Metal Gear Solid', date: { year: 1998 } }
+  - { title: 'Metal Gear Solid 2: Sons of Liberty', date: { year: 2001 } }
+  - { title: 'Death Stranding', date: { year: 2019 } }
+  - { title: 'The Creative Gene', date: { year: 2019 } }
+image:
+  file: hideo-kojima.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hideo_Kojima_2025_SXSW_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Kolby Ari
+relations:
+  - type: influenced_by
+    target: kobo-abe
+    confidence: documented
+    note: "Opens Death Stranding with his thought that the stick and the rope are mankind's first tools: one to keep evil off, one to draw good near."
+    sources:
+      - 'Hideo Kojima, Death Stranding (2019)'
+      - 'TechRadar, article on Kōbō Abe and Death Stranding'
+  - type: influenced_by
+    target: richard-dawkins
+    confidence: documented
+    note: "Took up his 'meme' in Metal Gear Solid 2 and in the title of his book of essays."
+    sources:
+      - 'Wikipedia, The Creative Gene'
+  - type: influenced_by
+    target: shigeru-miyamoto
+    confidence: documented
+    note: 'Entered the trade because of Super Mario Bros.'
+    sources:
+      - 'Wikipedia, Hideo Kojima'
+  - type: influenced_by
+    target: stanley-kubrick
+    confidence: documented
+    note: 'Named an engineer Hal and his hero Dave after 2001, and has them joke about a trip to Jupiter.'
+    sources:
+      - 'Hideo Kojima, Metal Gear Solid (1998)'

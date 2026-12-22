@@ -1,0 +1,37 @@
+id: herge
+name: 'Hergé'
+alt_names: ['Georges Remi']
+kind: artist
+tier: 4
+born: { year: 1907 }
+died: { year: 1983 }
+origin: { place: 'Etterbeek', modern_country: 'Belgium', coordinates: { lat: 50.84, lon: 4.39 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q52985
+summary: >-
+  The Belgian who sent Tintin around the world in lines as clear as a map. Early books carry the
+  colonial and anti-Bolshevik clichés of his Catholic paper, and he drew for a German-run one
+  under the occupation; he later rewrote much and regretted some.
+works:
+  - { title: 'Tintin in the Congo', date: { year: 1931 } }
+  - { title: 'The Blue Lotus', date: { year: 1936 } }
+  - { title: 'Tintin in Tibet', date: { year: 1960 } }
+image:
+  file: herge.png
+  source: https://commons.wikimedia.org/wiki/File:Herge-Italie-1965-Linus.png
+  license: public-domain
+  credit: Anonyme, revue italienne Linus, publiée en 1965.
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: "Dreamed of white emptiness, saw a pupil of Jung's, and drew Tintin in Tibet against his advice to stop work."
+    sources:
+      - 'Wikipedia, Tintin in Tibet'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Took up Daoism later in life, after Zhang Chongren had shown him some of it, and loved the Tao Te Ching.'
+    sources:
+      - 'Wikipedia, Hergé'

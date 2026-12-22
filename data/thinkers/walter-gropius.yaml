@@ -1,0 +1,40 @@
+id: walter-gropius
+name: 'Walter Gropius'
+kind: artist
+tier: 4
+born: { year: 1883 }
+died: { year: 1969 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q61071
+summary: >-
+  The founder of the Bauhaus, who wanted artists and craftsmen under one roof to build the future.
+  The Nazis closed the school; its white walls and flat roofs went round the world.
+works:
+  - { title: 'Bauhaus Manifesto', date: { year: 1919 } }
+  - { title: 'Bauhaus Dessau', date: { year: 1926 } }
+image:
+  file: walter-gropius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Gropius_Foto_1920.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'The Bauhaus took over his belief that art should serve everyone and that craft and art are one.'
+    sources:
+      - 'Wikipedia, Bauhaus'
+  - type: collaborated
+    target: kandinsky
+    confidence: documented
+    note: 'Hired him to teach form and colour at the Bauhaus.'
+    sources:
+      - 'Wikipedia, Walter Gropius'
+  - type: collaborated
+    target: paul-klee
+    confidence: documented
+    note: 'Hired him to teach at the Bauhaus in 1920.'
+    sources:
+      - 'Wikipedia, Paul Klee'

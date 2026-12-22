@@ -1,0 +1,30 @@
+id: bela-balazs
+name: 'Béla Balázs'
+alt_names: ['Herbert Bauer']
+kind: writer
+tier: 4
+born: { year: 1884 }
+died: { year: 1949 }
+origin: { place: 'Szeged', modern_country: 'Hungary', coordinates: { lat: 46.25, lon: 20.17 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q469963
+summary: >-
+  The Hungarian poet who wrote the libretto of Bluebeard's Castle and one of the first theories of
+  film. The close-up, he said, had made people visible again after centuries of print.
+works:
+  - { title: "Bluebeard's Castle", date: { year: 1911 } }
+  - { title: 'Visible Man', date: { year: 1924 } }
+  - { title: 'Theory of the Film', date: { year: 1948 } }
+image:
+  file: bela-balazs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bal%C3%A1zs_B%C3%A9la.jpg
+  license: public-domain
+  credit: Emil Keglovich
+relations:
+  - type: collaborated
+    target: lukacs
+    confidence: documented
+    note: 'Held the Sunday Circle of Budapest with him during the First World War.'
+    sources:
+      - 'Wikipedia, Béla Balázs'

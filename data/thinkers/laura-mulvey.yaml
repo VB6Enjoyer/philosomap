@@ -1,0 +1,40 @@
+id: laura-mulvey
+name: 'Laura Mulvey'
+kind: writer
+tier: 4
+born: { year: 1941 }
+origin:
+  { place: 'Oxford', modern_country: 'United Kingdom', coordinates: { lat: 51.75, lon: -1.26 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q440887
+summary: >-
+  The British critic and filmmaker who named the 'male gaze': classic Hollywood seats every viewer
+  in a man's place and turns women into something to be looked at.
+works:
+  - { title: 'Visual Pleasure and Narrative Cinema', date: { year: 1975 } }
+  - { title: 'Death 24x a Second', date: { year: 2006 } }
+image:
+  file: laura-mulvey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Laura_Mulvey_Fot_Mariusz_Kubik_July_24_2010_06.JPG
+  license: cc-by-3.0
+  credit: Mariusz Kubik
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Used his ideas of the drive to look and of the fetish as a political weapon.'
+    sources:
+      - 'Wikipedia, Laura Mulvey'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Took his mirror stage to describe the spectator before the screen.'
+    sources:
+      - 'Wikipedia, Laura Mulvey'
+  - type: critiqued
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Reads Vertigo and Rear Window as films about the cruelty of looking.'
+    sources:
+      - 'Laura Mulvey, "Visual Pleasure and Narrative Cinema" (1975)'

@@ -1,0 +1,36 @@
+id: rem-koolhaas
+name: 'Rem Koolhaas'
+kind: artist
+tier: 4
+born: { year: 1944 }
+origin:
+  { place: 'Rotterdam', modern_country: 'Netherlands', coordinates: { lat: 51.92, lon: 4.48 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q232364
+summary: >-
+  The Dutch architect, once a journalist and scriptwriter, who found in Manhattan a theory nobody
+  had written down: density, fantasy and the elevator. He later wrote on junkspace, the residue
+  that building leaves behind.
+works:
+  - { title: 'Delirious New York', date: { year: 1978 } }
+  - { title: 'S,M,L,XL', date: { year: 1995 } }
+  - { title: 'CCTV Headquarters', date: { year: 2012 } }
+image:
+  file: rem-koolhaas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rem_Koolhaas_2013.jpg
+  license: cc-by-2.0
+  credit: Strelka Institute for Media, Architecture and Design from Moscow, Russia
+relations:
+  - type: influenced_by
+    target: salvador-dali
+    confidence: documented
+    note: 'Reads Manhattan by his paranoid-critical method, in which a mad idea is made real by being built.'
+    sources:
+      - 'Rem Koolhaas, Delirious New York (1978)'
+  - type: debated
+    target: le-corbusier
+    confidence: documented
+    note: 'Tells of his visit to New York as the comedy of a planner who wanted to abolish what made it work.'
+    sources:
+      - 'Rem Koolhaas, Delirious New York (1978)'

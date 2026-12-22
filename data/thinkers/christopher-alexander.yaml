@@ -1,0 +1,31 @@
+id: christopher-alexander
+name: 'Christopher Alexander'
+kind: writer
+tier: 3
+born: { year: 1936 }
+died: { year: 2022 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [aesthetics, ethics]
+wikidata: Q455076
+summary: >-
+  The Vienna-born architect who held that people can design their own houses and towns, given a
+  language of patterns that have always worked, from light on two sides of a room to a café on the
+  street. Programmers and game designers took his method up more eagerly than architects.
+works:
+  - { title: 'Notes on the Synthesis of Form', date: { year: 1964 } }
+  - { title: 'A Pattern Language', date: { year: 1977 } }
+  - { title: 'The Timeless Way of Building', date: { year: 1979 } }
+  - { title: 'The Nature of Order', date: { year: 2002 } }
+image:
+  file: christopher-alexander.jpg
+  source: https://commons.wikimedia.org/wiki/File:ChristopherAlexander2012_cropped.jpg
+  license: cc-by-sa-4.0
+  credit: Michaelmehaffy
+relations:
+  - type: critiqued
+    target: le-corbusier
+    confidence: scholarly
+    note: 'Holds that towers and grand plans break the patterns that let people feel at home.'
+    sources:
+      - 'Christopher Alexander, A Pattern Language (1977)'

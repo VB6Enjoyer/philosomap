@@ -1,0 +1,32 @@
+id: hannah-hoch
+name: 'Hannah Höch'
+kind: artist
+tier: 4
+born: { year: 1889 }
+died: { year: 1978 }
+origin: { place: 'Gotha', modern_country: 'Germany', coordinates: { lat: 50.95, lon: 10.7 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q463411
+summary: >-
+  The Berlin Dadaist who cut up illustrated papers with a kitchen knife to make a new kind of
+  picture, and mocked the 'new woman' and the men who wrote about her, her fellow Dadaists
+  included.
+works:
+  - {
+      title: 'Cut with the Kitchen Knife Dada Through the Last Weimar Beer-Belly Cultural Epoch of Germany',
+      date: { year: 1919 },
+    }
+  - { title: 'From an Ethnographic Museum', date: { year: 1930 } }
+image:
+  file: hannah-hoch.png
+  source: https://commons.wikimedia.org/wiki/File:Hannah_H%C3%B6ch_(1974).tif
+  license: cc-by-sa-4.0
+  credit: Dietmar Bührer (de:Dietmar Bührer)
+relations:
+  - type: collaborated
+    target: george-grosz
+    confidence: documented
+    note: 'Showed with him at the Dada Fair of 1920, over the objections of Grosz and Heartfield.'
+    sources:
+      - 'Wikipedia, Hannah Höch'

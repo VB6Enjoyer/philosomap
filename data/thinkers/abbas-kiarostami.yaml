@@ -1,0 +1,41 @@
+id: abbas-kiarostami
+name: 'Abbas Kiarostami'
+kind: artist
+tier: 3
+born: { year: 1940 }
+died: { year: 2016 }
+origin: { place: 'Tehran', modern_country: 'Iran', coordinates: { lat: 35.69, lon: 51.39 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55210
+summary: >-
+  The Iranian director whose car windows, children and zigzag paths leave half of the film to the
+  viewer. In Close-Up a man on trial for posing as a director plays himself.
+works:
+  - { title: "Where Is the Friend's House?", date: { year: 1987 } }
+  - { title: 'Close-Up', date: { year: 1990 } }
+  - { title: 'Taste of Cherry', date: { year: 1997 } }
+image:
+  file: abbas-kiarostami.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abbas_Kiarostami-Murcia_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Pedro J Pacheco
+relations:
+  - type: influenced_by
+    target: omar-khayyam
+    confidence: documented
+    note: 'The Wind Will Carry Us quotes his praise of the wine at hand over promises of paradise.'
+    sources:
+      - 'Wikipedia, Abbas Kiarostami'
+  - type: influenced_by
+    target: rumi
+    confidence: documented
+    note: 'Made poems of his into short verses in a book of his own.'
+    sources:
+      - 'Wikipedia, Abbas Kiarostami'
+  - type: influenced_by
+    target: hafez
+    confidence: documented
+    note: 'Published a selection of his single lines, set out like haiku.'
+    sources:
+      - 'Wikipedia, Abbas Kiarostami'

@@ -1,0 +1,37 @@
+id: giorgio-vasari
+name: 'Giorgio Vasari'
+kind: artist
+tier: 3
+born: { year: 1511 }
+died: { year: 1574 }
+origin: { place: 'Arezzo', modern_country: 'Italy', coordinates: { lat: 43.46, lon: 11.88 } }
+eras: [renaissance]
+fields: [history, visual-arts, aesthetics]
+wikidata: Q128027
+summary: >-
+  The Tuscan painter and architect whose Lives of the Artists invented art history in the West: a
+  tale of rebirth that begins with Giotto and ends with his friend Michelangelo. It is lively,
+  partial to Florence, and often wrong.
+works:
+  - {
+      title: 'Lives of the Most Excellent Painters, Sculptors, and Architects',
+      date: { year: 1550 },
+    }
+image:
+  file: giorgio-vasari.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zucchi,_Jacopo_-_Vasari,_Giorgio_-_Uffizi_ICCD.jpg
+  license: public-domain
+  credit: Attributed to Jacopo Zucchi
+relations:
+  - type: influenced_by
+    target: michelangelo
+    confidence: documented
+    note: 'Revered him as the summit of all the arts, and designed his tomb.'
+    sources:
+      - 'Wikipedia, Giorgio Vasari'
+  - type: influenced_by
+    target: giotto
+    confidence: documented
+    note: 'Begins the story of the rebirth of painting with him.'
+    sources:
+      - 'Wikipedia, Giotto'

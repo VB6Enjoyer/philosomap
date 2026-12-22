@@ -1,0 +1,53 @@
+id: grant-morrison
+name: 'Grant Morrison'
+kind: writer
+tier: 4
+born: { year: 1960 }
+origin:
+  { place: 'Glasgow', modern_country: 'United Kingdom', coordinates: { lat: 55.86, lon: -4.25 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q943047
+summary: >-
+  The Scottish writer who treats superheroes as living ideas and comics as magic. The Invisibles
+  was meant as a spell; its author once walked into Animal Man to apologise to him.
+works:
+  - { title: 'Animal Man', date: { year: 1988 } }
+  - { title: 'The Invisibles', date: { year: 1994 } }
+  - { title: 'All-Star Superman', date: { year: 2005 } }
+image:
+  file: grant-morrison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Grant_morrison2.jpg
+  license: cc-by-2.0
+  credit: PDH
+relations:
+  - type: influenced_by
+    target: aleister-crowley
+    confidence: documented
+    note: 'Practises the chaos magic that comes down from him, and used it in The Invisibles.'
+    sources:
+      - 'Wikipedia, Grant Morrison'
+  - type: influenced_by
+    target: robert-anton-wilson
+    confidence: documented
+    note: 'Took much of the conspiracy and the play with belief in The Invisibles from him.'
+    sources:
+      - 'Wikipedia, Grant Morrison'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: "The Doom Patrol fights an imaginary city that eats the real one, as in his 'Tlön'."
+    sources:
+      - 'Wikipedia, Grant Morrison'
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Used his cut-ups in Doom Patrol.'
+    sources:
+      - 'Wikipedia, Grant Morrison'
+  - type: debated
+    target: alan-moore
+    confidence: documented
+    note: 'The two have kept up a feud since the 1980s over who took what from whom.'
+    sources:
+      - 'Wikipedia, Grant Morrison'

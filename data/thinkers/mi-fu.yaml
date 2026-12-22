@@ -1,0 +1,28 @@
+id: mi-fu
+name: 'Mi Fu'
+native_name: 米芾
+kind: artist
+tier: 4
+born: { year: 1051 }
+died: { year: 1107 }
+origin: { place: 'Jiangsu', modern_country: 'China', coordinates: { lat: 33.0, lon: 120.0 } }
+eras: [medieval]
+fields: [visual-arts, aesthetics]
+wikidata: Q320129
+summary: >-
+  The Song painter and calligrapher who painted misty hills in dots of ink, and was so fond of odd
+  rocks that he bowed to one and called it elder brother.
+works:
+  - { title: 'History of Painting', date: { year: 1103 } }
+image:
+  file: mi-fu.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E7%B1%B3%E8%8A%BE.jpg
+  license: public-domain
+  credit: Chao Bu's Painting
+relations:
+  - type: collaborated
+    target: su-shi
+    confidence: documented
+    note: 'One of his circle, and named beside him among the four masters of Song calligraphy.'
+    sources:
+      - 'Wikipedia, Mi Fu'

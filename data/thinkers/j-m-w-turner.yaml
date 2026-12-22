@@ -1,0 +1,29 @@
+id: j-m-w-turner
+name: 'J. M. W. Turner'
+kind: artist
+tier: 3
+born: { year: 1775 }
+died: { year: 1851 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.12 } }
+eras: [early-modern, nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q159758
+summary: >-
+  The London barber's son who dissolved ships, storms and trains into light. He is the great
+  painter of the sublime, in which nature is more than we can bear.
+works:
+  - { title: 'Slave Ship', date: { year: 1840 } }
+  - { title: 'Rain, Steam and Speed', date: { year: 1844 } }
+image:
+  file: j-m-w-turner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_auto-retrato.jpg
+  license: public-domain
+  credit: J. M. W. Turner
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: scholarly
+    note: 'His storms and avalanches show the sublime that Burke had tied to terror.'
+    sources:
+      - 'Wikipedia, J. M. W. Turner'

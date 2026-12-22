@@ -1,0 +1,40 @@
+id: stan-lee
+name: 'Stan Lee'
+kind: writer
+tier: 4
+born: { year: 1922 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'Upper West Side',
+    modern_country: 'United States',
+    coordinates: { lat: 40.79, lon: -73.98 },
+  }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q181900
+summary: >-
+  The American editor who gave superheroes rent to pay and quarrels to settle. With great power,
+  his Spider-Man learns, there must also come great responsibility.
+works:
+  - { title: 'Fantastic Four', date: { year: 1961 } }
+  - { title: 'Spider-Man', date: { year: 1962 } }
+  - { title: 'X-Men', date: { year: 1963 } }
+image:
+  file: stan-lee.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stan_Lee_December_2016.jpg
+  license: public-domain
+  credit: US Embassy Tokyo
+relations:
+  - type: collaborated
+    target: steve-ditko
+    confidence: documented
+    note: 'Created Spider-Man and Doctor Strange with him, until they stopped speaking.'
+    sources:
+      - 'Wikipedia, Stan Lee'
+  - type: influenced_by
+    target: mary-shelley
+    confidence: documented
+    note: "Named Frankenstein's monster, with Jekyll and Hyde, as the model for the Hulk."
+    sources:
+      - 'Wikipedia, Hulk'

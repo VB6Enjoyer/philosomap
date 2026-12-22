@@ -1,0 +1,29 @@
+id: pieter-bruegel-the-elder
+name: 'Pieter Bruegel the Elder'
+kind: artist
+tier: 3
+born: { year: 1525, circa: true }
+died: { year: 1569, circa: true }
+origin: { place: 'Breda', modern_country: 'Netherlands', coordinates: { lat: 51.59, lon: 4.78 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics]
+wikidata: Q43270
+summary: >-
+  The Flemish painter of peasants, proverbs, games and seasons, who set great events in a corner
+  of the picture while everyone else gets on with the day.
+works:
+  - { title: 'Landscape with the Fall of Icarus', date: { year: 1558 } }
+  - { title: 'The Triumph of Death', date: { year: 1562 } }
+  - { title: 'The Hunters in the Snow', date: { year: 1565 } }
+image:
+  file: pieter-bruegel-the-elder.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer,_ca._1566_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Pieter Bruegel the Elder
+relations:
+  - type: influenced_by
+    target: hieronymus-bosch
+    confidence: documented
+    note: "Made his name with prints in Bosch's manner, one of them sold under his name."
+    sources:
+      - 'Wikipedia, Pieter Bruegel the Elder'

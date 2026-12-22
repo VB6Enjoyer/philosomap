@@ -1,0 +1,42 @@
+id: nelson-goodman
+name: 'Nelson Goodman'
+kind: philosopher
+tier: 3
+born: { year: 1906 }
+died: { year: 1998 }
+origin:
+  { place: 'Somerville', modern_country: 'United States', coordinates: { lat: 42.39, lon: -71.1 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, aesthetics, logic, metaphysics]
+wikidata: Q318048
+summary: >-
+  The American philosopher, collector and gallery owner who invented the colour 'grue' to show
+  that past cases never settle by themselves what comes next. In Languages of Art he treated
+  pictures, scores and dances as systems of symbols that make worlds rather than copy one.
+key_ideas:
+  - title: 'The new riddle of induction'
+    text: 'Every emerald seen so far has been green. It has also been "grue": green if seen by today, otherwise blue. Why expect one and not the other?'
+works:
+  - { title: 'Fact, Fiction, and Forecast', date: { year: 1955 } }
+  - { title: 'Languages of Art', date: { year: 1968 } }
+  - { title: 'Ways of Worldmaking', date: { year: 1978 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Accepted his doubt about induction and gave it a new form.'
+    sources:
+      - 'Wikipedia, Nelson Goodman'
+  - type: collaborated
+    target: quine
+    confidence: documented
+    note: 'Wrote a joint paper with him in 1947 towards a mathematics without abstract objects.'
+    sources:
+      - 'Wikipedia, Nelson Goodman'
+  - type: influenced_by
+    target: ernst-gombrich
+    confidence: scholarly
+    note: 'Shared his view that there is no innocent eye, and pushed it further than Gombrich would go.'
+    sources:
+      - 'Wikipedia, Ernst Gombrich'

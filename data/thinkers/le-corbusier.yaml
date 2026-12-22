@@ -1,0 +1,40 @@
+id: le-corbusier
+name: 'Le Corbusier'
+alt_names: ['Charles-Édouard Jeanneret']
+kind: artist
+tier: 3
+born: { year: 1887 }
+died: { year: 1965 }
+origin:
+  {
+    place: 'La Chaux-de-Fonds',
+    modern_country: 'Switzerland',
+    coordinates: { lat: 47.1, lon: 6.83 },
+  }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q4724
+summary: >-
+  The Swiss-French architect who called a house a machine for living in. He wanted to clear the
+  middle of Paris for towers, and planned a city in India. He sought work from Vichy, and his
+  letters contain antisemitic remarks.
+key_ideas:
+  - title: 'The house as a machine'
+    text: 'A house should be designed, like a ship or an aeroplane, from the problem that it has to solve.'
+works:
+  - { title: 'Towards a New Architecture', date: { year: 1923 } }
+  - { title: 'Villa Savoye', date: { year: 1931 } }
+  - { title: 'Notre-Dame du Haut', date: { year: 1955 } }
+  - { title: 'Chandigarh Capitol', date: { year: 1962 } }
+image:
+  file: le-corbusier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Le_Corbusier_(1964).jpg
+  license: cc0
+  credit: Joop van Bilsen for Anefo
+relations:
+  - type: influenced_by
+    target: adolf-loos
+    confidence: documented
+    note: 'Quoted Ornament and Crime in his own attack on decoration: the more cultivated a people, the less decor it has.'
+    sources:
+      - 'Wikipedia, Le Corbusier'

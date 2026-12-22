@@ -1,0 +1,27 @@
+id: filippo-brunelleschi
+name: 'Filippo Brunelleschi'
+kind: artist
+tier: 4
+born: { year: 1377 }
+died: { year: 1446 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+fields: [visual-arts, aesthetics]
+wikidata: Q174330
+summary: >-
+  The Florentine goldsmith who raised the dome of the cathedral without a wooden frame, and showed
+  by an experiment with a mirror that space can be drawn by the rules of geometry.
+works:
+  - { title: 'Dome of Florence Cathedral', date: { year: 1436 } }
+image:
+  file: filippo-brunelleschi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg
+  license: public-domain
+  credit: see filename or category
+relations:
+  - type: influenced_by
+    target: vitruvius
+    confidence: scholarly
+    note: 'Turned from the medieval builders to the measured architecture of ancient Rome, which Vitruvius had described; his hoists for the dome may owe something to him too.'
+    sources:
+      - 'Wikipedia, Filippo Brunelleschi'

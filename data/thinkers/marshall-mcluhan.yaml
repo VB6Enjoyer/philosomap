@@ -1,0 +1,51 @@
+id: marshall-mcluhan
+name: 'Marshall McLuhan'
+kind: philosopher
+tier: 3
+born: { year: 1911 }
+died: { year: 1980 }
+origin: { place: 'Edmonton', modern_country: 'Canada', coordinates: { lat: 53.53, lon: -113.5 } }
+eras: [contemporary]
+fields: [aesthetics, literature, politics]
+wikidata: Q193871
+summary: >-
+  The Canadian scholar who said that the medium is the message: print, radio and television change
+  us by their form, whatever they carry. A Catholic convert who read the electronic age through
+  Joyce and Aquinas, he foresaw a 'global village' that would be no paradise.
+key_ideas:
+  - title: 'The medium is the message'
+    text: 'A light bulb has no content, yet it remakes the night. What matters about a medium is the change of scale and pace it brings.'
+works:
+  - { title: 'The Mechanical Bride', date: { year: 1951 } }
+  - { title: 'The Gutenberg Galaxy', date: { year: 1962 } }
+  - { title: 'Understanding Media', date: { year: 1964 } }
+image:
+  file: marshall-mcluhan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marshall_McLuhan.jpg
+  license: public-domain
+  credit: Josephine Smith
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'His Thomism lies under his view of the senses as a common measure that each new medium upsets.'
+    sources:
+      - 'Wikipedia, Marshall McLuhan'
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Quoted Finnegans Wake throughout his work as a history of media in puns.'
+    sources:
+      - 'Wikipedia, Marshall McLuhan'
+  - type: influenced_by
+    target: chesterton
+    confidence: documented
+    note: 'Reading him in his twenties led him towards the Catholic Church.'
+    sources:
+      - 'Wikipedia, Marshall McLuhan'
+  - type: influenced_by
+    target: teilhard-de-chardin
+    confidence: scholarly
+    note: 'His global village echoes the noosphere, though he distrusted its optimism.'
+    sources:
+      - 'Wikipedia, Marshall McLuhan'

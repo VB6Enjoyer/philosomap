@@ -1,0 +1,46 @@
+id: alexander-sokurov
+name: 'Alexander Sokurov'
+kind: artist
+tier: 4
+born: { year: 1951 }
+origin: { place: 'Podorvikha', modern_country: 'Russia', coordinates: { lat: 51.96, lon: 104.68 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55172
+summary: >-
+  The Russian director who crossed the Hermitage and three centuries in one unbroken shot, and
+  made a cycle on power: Hitler at table, Lenin dying, Hirohito giving up his godhead, and Faust.
+works:
+  - { title: 'Mother and Son', date: { year: 1997 } }
+  - { title: 'Russian Ark', date: { year: 2002 } }
+  - { title: 'Faust', date: { year: 2011 } }
+image:
+  file: alexander-sokurov.png
+  source: https://commons.wikimedia.org/wiki/File:Aleksandr_Sokurov2025.png
+  license: cc-by-sa-4.0
+  credit: LucaFazPhoto
+relations:
+  - type: influenced_by
+    target: andrei-tarkovsky
+    confidence: documented
+    note: 'Tarkovsky backed his first film when it was banned, and remained a friend.'
+    sources:
+      - 'Wikipedia, Alexander Sokurov'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Ended his cycle on power with a free version of Faust.'
+    sources:
+      - 'Wikipedia, Alexander Sokurov'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Moloch shows him as a sick, silly guest in his own mountain house.'
+    sources:
+      - 'Wikipedia, Alexander Sokurov'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Taurus shows him paralysed, with the state already gone from his hands.'
+    sources:
+      - 'Wikipedia, Alexander Sokurov'

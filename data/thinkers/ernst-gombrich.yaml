@@ -1,0 +1,48 @@
+id: ernst-gombrich
+name: 'Ernst Gombrich'
+alt_names: ['E. H. Gombrich']
+kind: writer
+tier: 3
+born: { year: 1909 }
+died: { year: 2001 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [aesthetics, history, psychology]
+wikidata: Q78504
+summary: >-
+  The Austrian-born historian whose Story of Art has introduced millions to painting. He argued
+  that artists never simply copy nature: they start from a formula and correct it by trial, and he
+  fought the habit of explaining art by the spirit of an age.
+works:
+  - { title: 'The Story of Art', date: { year: 1950 } }
+  - { title: 'Art and Illusion', date: { year: 1960 } }
+image:
+  file: ernst-gombrich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prins_Bernhard_reikt_Erasmusprijs_uit_in_Van_Goghmuseum_aan_Sir_Ernst_Gombrich_en_jhr._W._Sandberg,_Bestanddeelnr_928-1609_(cropped).jpg
+  license: cc0
+  credit: Bert Verhoeff for Anefo
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'A close friend, whose trial and error he applied to the history of painting, and whose Open Society he helped into print.'
+    sources:
+      - 'Wikipedia, Ernst Gombrich'
+  - type: influenced_by
+    target: aby-warburg
+    confidence: documented
+    note: "Spent his career at the Warburg Institute in London, directed it and wrote Warburg's biography."
+    sources:
+      - 'Wikipedia, Ernst Gombrich'
+  - type: critiqued
+    target: hegel
+    confidence: scholarly
+    note: 'Blamed him for the belief that every work of an age expresses its spirit, and called it the ghost to be exorcised from art history.'
+    sources:
+      - 'E. H. Gombrich, In Search of Cultural History (1969)'
+  - type: influenced_by
+    target: heinrich-wolfflin
+    confidence: documented
+    note: 'Heard him lecture in Berlin and remembered being inspired by him.'
+    sources:
+      - 'Wikipedia, Heinrich Wölfflin'

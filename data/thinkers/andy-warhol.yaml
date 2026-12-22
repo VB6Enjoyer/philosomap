@@ -1,0 +1,37 @@
+id: andy-warhol
+name: 'Andy Warhol'
+kind: artist
+tier: 3
+born: { year: 1928 }
+died: { year: 1987 }
+origin:
+  { place: 'Pittsburgh', modern_country: 'United States', coordinates: { lat: 40.44, lon: -80.0 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5603
+summary: >-
+  The Pittsburgh printer's hand who silkscreened soup, stars and electric chairs until they looked
+  the same. If you want to know about him, he said, just look at the surface.
+works:
+  - { title: "Campbell's Soup Cans", date: { year: 1962 } }
+  - { title: 'Brillo Boxes', date: { year: 1964 } }
+  - { title: 'Empire', date: { year: 1965 } }
+  - { title: 'The Philosophy of Andy Warhol', date: { year: 1975 } }
+image:
+  file: andy-warhol.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andy_Warhol_at_the_Jewish_Museum_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg
+  license: public-domain
+  credit: Bernard Gotfryd
+relations:
+  - type: collaborated
+    target: the-velvet-underground
+    confidence: documented
+    note: 'Managed them, produced their first album and drew its banana.'
+    sources:
+      - 'Wikipedia, The Velvet Underground'
+  - type: influenced_by
+    target: duchamp
+    confidence: scholarly
+    note: "Duchamp's readymades laid the ground for an art of things already made."
+    sources:
+      - 'Wikipedia, Marcel Duchamp'

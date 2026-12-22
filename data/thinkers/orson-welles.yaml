@@ -1,0 +1,50 @@
+id: orson-welles
+name: 'Orson Welles'
+kind: artist
+tier: 3
+born: { year: 1915 }
+died: { year: 1985 }
+origin:
+  { place: 'Kenosha', modern_country: 'United States', coordinates: { lat: 42.58, lon: -87.85 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q24829
+summary: >-
+  The American who scared the radio audience with Martians, and at twenty-five made Citizen Kane.
+  Hollywood never trusted him again. He spent his life on the subject of power, and of the lonely
+  men who hold it.
+works:
+  - { title: 'Citizen Kane', date: { year: 1941 } }
+  - { title: 'The Trial', date: { year: 1962 } }
+  - { title: 'Chimes at Midnight', date: { year: 1965 } }
+  - { title: 'F for Fake', date: { year: 1973 } }
+image:
+  file: orson-welles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Orson_Welles_1937_cr3-4.jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Staged and filmed him all his life, from a Macbeth set in Haiti to a Falstaff of his own.'
+    sources:
+      - 'Wikipedia, Orson Welles'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Filmed The Trial, and let Josef K. die defiant.'
+    sources:
+      - 'Wikipedia, Orson Welles'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'His 1938 broadcast of The War of the Worlds passed for news with some listeners.'
+    sources:
+      - 'Wikipedia, The War of the Worlds (1938 radio drama)'
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Worked for decades on a Don Quixote that he never finished.'
+    sources:
+      - 'Wikipedia, Orson Welles'

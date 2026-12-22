@@ -1,0 +1,35 @@
+id: tadao-ando
+name: 'Tadao Ando'
+native_name: 安藤 忠雄
+kind: artist
+tier: 4
+born: { year: 1941 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.66, lon: 135.51 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q208220
+summary: >-
+  The Japanese boxer and truck driver who taught himself architecture from books. A cross of light
+  cut into a concrete wall is his most famous church.
+works:
+  - { title: 'Row House in Sumiyoshi', date: { year: 1976 } }
+  - { title: 'Church of the Light', date: { year: 1989 } }
+  - { title: 'Chichu Art Museum', date: { year: 2004 } }
+image:
+  file: tadao-ando.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tadao_Ando_2004.jpg
+  license: cc-by-sa-2.0
+  credit: Christopher Schriner from Köln, Deutschland
+relations:
+  - type: influenced_by
+    target: le-corbusier
+    confidence: documented
+    note: 'Traced the drawings in a second-hand book of his until the pages went black, and later named his dog after him.'
+    sources:
+      - 'Wikipedia, Tadao Ando'
+  - type: influenced_by
+    target: frank-lloyd-wright
+    confidence: documented
+    note: 'Visited his Imperial Hotel as a boy, and his buildings in America.'
+    sources:
+      - 'Wikipedia, Tadao Ando'

@@ -1,0 +1,28 @@
+id: el-lissitzky
+name: 'El Lissitzky'
+kind: artist
+tier: 4
+born: { year: 1890 }
+died: { year: 1941 }
+origin: { place: 'Pochinok', modern_country: 'Russia', coordinates: { lat: 54.4, lon: 32.45 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q152233
+summary: >-
+  The Russian designer who drove a red wedge into a white circle for the Revolution, and carried
+  Suprematism into books, rooms and exhibitions. He ended by designing propaganda for Stalin.
+works:
+  - { title: 'Beat the Whites with the Red Wedge', date: { year: 1919 } }
+  - { title: 'About Two Squares', date: { year: 1922 } }
+image:
+  file: el-lissitzky.jpg
+  source: https://commons.wikimedia.org/wiki/File:El_lissitzky_self_portrait_1924.jpg
+  license: public-domain
+  credit: El Lissitzky
+relations:
+  - type: influenced_by
+    target: kazimir-malevich
+    confidence: documented
+    note: 'Joined his group at Vitebsk and took Suprematism into space.'
+    sources:
+      - 'Wikipedia, El Lissitzky'

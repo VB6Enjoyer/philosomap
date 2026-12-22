@@ -1,0 +1,49 @@
+id: hidetaka-miyazaki
+name: 'Hidetaka Miyazaki'
+native_name: 宮崎 英高
+kind: artist
+tier: 3
+born: { year: 1974 }
+origin: { place: 'Shizuoka', modern_country: 'Japan', coordinates: { lat: 34.98, lon: 138.38 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q11454590
+summary: >-
+  The Japanese director of Dark Souls, who as a poor boy read fantasy books that he half
+  understood, and filled in the rest. His games are hard, and tell their story in ruins and
+  scraps, so that each player must do the same.
+works:
+  - { title: "Demon's Souls", date: { year: 2009 } }
+  - { title: 'Dark Souls', date: { year: 2011 } }
+  - { title: 'Bloodborne', date: { year: 2015 } }
+  - { title: 'Elden Ring', date: { year: 2022 } }
+image:
+  file: hidetaka-miyazaki.png
+  source: https://commons.wikimedia.org/wiki/File:Hidetaka_Miyazaki,_The_Game_Awards_2022_(cropped).png
+  license: cc-by-sa-4.0
+  credit: Zion Grassl
+relations:
+  - type: influenced_by
+    target: fumito-ueda
+    confidence: documented
+    note: 'Playing Ico led him to leave his job and make games.'
+    sources:
+      - 'Wikipedia, Hidetaka Miyazaki'
+  - type: influenced_by
+    target: kentaro-miura
+    confidence: documented
+    note: 'Names Berserk among his chief sources.'
+    sources:
+      - 'Wikipedia, Dark Souls'
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'Bloodborne passes from beasts to his kind of gods, who do not notice us.'
+    sources:
+      - 'Wikipedia, Bloodborne'
+  - type: influenced_by
+    target: hirohiko-araki
+    confidence: documented
+    note: "Counts JoJo's Bizarre Adventure among the comics that shaped him."
+    sources:
+      - 'Wikipedia, Dark Souls'

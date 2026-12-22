@@ -1,0 +1,29 @@
+id: francisco-goya
+name: 'Francisco Goya'
+kind: artist
+tier: 3
+born: { year: 1746 }
+died: { year: 1828 }
+origin: { place: 'Fuendetodos', modern_country: 'Spain', coordinates: { lat: 41.34, lon: -0.96 } }
+eras: [early-modern, nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q5432
+summary: >-
+  The Spanish court painter who went deaf and looked into the dark: the sleep of reason that
+  breeds monsters, the massacres of war, and the black paintings on his own walls.
+works:
+  - { title: 'Los Caprichos', date: { year: 1799 } }
+  - { title: 'The Third of May 1808', date: { year: 1814 } }
+  - { title: 'The Disasters of War', date: { year: 1820 } }
+image:
+  file: francisco-goya.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg
+  license: public-domain
+  credit: Vicente López Portaña; Museo Nacional del Prado, Galería online
+relations:
+  - type: influenced_by
+    target: diego-velazquez
+    confidence: documented
+    note: 'Named him, with Rembrandt and nature, as his masters, and etched his paintings.'
+    sources:
+      - 'Wikipedia, Francisco Goya'

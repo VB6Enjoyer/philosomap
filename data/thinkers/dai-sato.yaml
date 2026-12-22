@@ -1,0 +1,53 @@
+id: dai-sato
+name: 'Dai Satō'
+native_name: 佐藤 大
+kind: writer
+tier: 4
+born: { year: 1969 }
+origin: { place: 'Saitama', modern_country: 'Japan' }
+eras: [contemporary]
+fields: [literature, philosophy-of-mind]
+wikidata: Q744280
+summary: >-
+  The Japanese screenwriter of Ergo Proxy, in which robots catch a disease called cogito, become
+  aware and learn to pray. The statues that advise the ruler of its city are named Derrida, Lacan,
+  Husserl and Berkeley.
+works:
+  - { title: 'Eureka Seven', date: { year: 2005 } }
+  - { title: 'Ergo Proxy', date: { year: 2006 } }
+image:
+  file: dai-sato.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dai_Sato_Japan_Expo_2009_001.jpg
+  license: cc-by-2.0
+  credit: pixeltoo; Dai Sato Uploaded by pixeltoo
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: "Named the virus that wakes the robots after 'I think, therefore I am'."
+    sources:
+      - 'Wikipedia, Ergo Proxy'
+  - type: influenced_by
+    target: derrida
+    confidence: documented
+    note: "Gave his name to one of the four statues of the regent's council."
+    sources:
+      - 'Wikipedia, Ergo Proxy'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Gave his name to another.'
+    sources:
+      - 'Wikipedia, Ergo Proxy'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Gave his name to another.'
+    sources:
+      - 'Wikipedia, Ergo Proxy'
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: 'The last of the four.'
+    sources:
+      - 'Wikipedia, List of Ergo Proxy characters'

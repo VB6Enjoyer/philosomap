@@ -1,0 +1,43 @@
+id: hiroki-azuma
+name: 'Hiroki Azuma'
+native_name: 東 浩紀
+kind: philosopher
+tier: 3
+born: { year: 1971 }
+origin: { place: 'Mitaka', modern_country: 'Japan', coordinates: { lat: 35.68, lon: 139.56 } }
+eras: [contemporary]
+fields: [aesthetics, politics, philosophy-of-language]
+wikidata: Q921584
+summary: >-
+  The Japanese critic who began with a study of Derrida and turned to the fans of anime and games.
+  The otaku, he argues, no longer consume stories but a database of traits, and so show where
+  everyone is heading.
+works:
+  - { title: 'Ontological, Postal', date: { year: 1998 } }
+  - { title: "Otaku: Japan's Database Animals", date: { year: 2001 } }
+  - { title: 'General Will 2.0', date: { year: 2011 } }
+relations:
+  - type: influenced_by
+    target: derrida
+    confidence: documented
+    note: 'Made his name with a book on him and his image of the misdelivered letter.'
+    sources:
+      - 'Wikipedia, Hiroki Azuma'
+  - type: influenced_by
+    target: kojeve
+    confidence: documented
+    note: 'Takes from him the idea that man after history lives as an animal, or as a Japanese snob.'
+    sources:
+      - "Hiroki Azuma, Otaku: Japan's Database Animals (2001)"
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Reads the general will as something that networks could now measure.'
+    sources:
+      - 'Hiroki Azuma, General Will 2.0 (2011)'
+  - type: influenced_by
+    target: hideaki-anno
+    confidence: documented
+    note: 'Took Evangelion as the turning point after which fans cared for the characters and no longer for the story behind them.'
+    sources:
+      - "Hiroki Azuma, Otaku: Japan's Database Animals (2001)"

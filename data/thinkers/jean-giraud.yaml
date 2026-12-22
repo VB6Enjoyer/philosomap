@@ -1,0 +1,33 @@
+id: jean-giraud
+name: 'Jean Giraud (Moebius)'
+alt_names: ['Moebius']
+kind: artist
+tier: 3
+born: { year: 1938 }
+died: { year: 2012 }
+origin:
+  { place: 'Nogent-sur-Marne', modern_country: 'France', coordinates: { lat: 48.84, lon: 2.48 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q309240
+summary: >-
+  The French artist who drew the dusty West as Gir and deserts of the mind as Moebius. His
+  wordless Arzach and his city of a thousand levels passed into Alien, Blade Runner and Japanese
+  comics.
+works:
+  - { title: 'Blueberry', date: { year: 1963 } }
+  - { title: 'Arzach', date: { year: 1975 } }
+  - { title: 'The Airtight Garage', date: { year: 1976 } }
+  - { title: 'The Incal', date: { year: 1980 } }
+image:
+  file: jean-giraud.jpg
+  source: https://commons.wikimedia.org/wiki/File:Moebius_Lodz_2008.jpg
+  license: cc-by-sa-4.0
+  credit: Jarek Obważanek, WRAK.PL
+relations:
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: "Illustrated the Paradiso, after Gustave Doré's plates."
+    sources:
+      - 'Wikipedia, Jean Giraud'

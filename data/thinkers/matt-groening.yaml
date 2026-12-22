@@ -1,0 +1,42 @@
+id: matt-groening
+name: 'Matt Groening'
+kind: artist
+tier: 3
+born: { year: 1954 }
+origin:
+  { place: 'Portland', modern_country: 'United States', coordinates: { lat: 45.52, lon: -122.68 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q43994
+summary: >-
+  The American cartoonist who named the Simpsons after his own family and gave American life a
+  yellow mirror. The show has mocked church, state and television from within for longer than any
+  other.
+works:
+  - { title: 'Life in Hell', date: { year: 1977 } }
+  - { title: 'The Simpsons', date: { year: 1989 } }
+  - { title: 'Futurama', date: { year: 1999 } }
+image:
+  file: matt-groening.jpg
+  source: https://commons.wikimedia.org/wiki/File:MattGroening-byPhilipRomano.jpg
+  license: cc-by-4.0
+  credit: PhilipRomanoPhoto
+relations:
+  - type: influenced_by
+    target: charles-m-schulz
+    confidence: documented
+    note: 'Has said that Peanuts, seen as a child, set him on his way.'
+    sources:
+      - 'Wikipedia, Matt Groening'
+  - type: influenced_by
+    target: frank-zappa
+    confidence: documented
+    note: "Friends in Zappa's last years; he put him on a level with the greatest composers."
+    sources:
+      - 'Wikipedia, Matt Groening'
+  - type: influenced_by
+    target: walt-disney
+    confidence: documented
+    note: 'Decided to become a cartoonist after seeing One Hundred and One Dalmatians.'
+    sources:
+      - 'Wikipedia, Matt Groening'

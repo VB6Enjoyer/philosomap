@@ -1,0 +1,30 @@
+id: sam-lake
+name: 'Sam Lake'
+alt_names: ['Sami Järvi']
+kind: writer
+tier: 4
+born: { year: 1970 }
+origin: { place: 'Helsinki', modern_country: 'Finland', coordinates: { lat: 60.17, lon: 24.94 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q1065520
+summary: >-
+  The Finnish writer who lent his own scowl to Max Payne. In Alan Wake a novelist is trapped
+  inside a horror story that comes true as he writes it.
+works:
+  - { title: 'Max Payne', date: { year: 2001 } }
+  - { title: 'Alan Wake', date: { year: 2010 } }
+  - { title: 'Control', date: { year: 2019 } }
+  - { title: 'Alan Wake 2', date: { year: 2023 } }
+image:
+  file: sam-lake.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sam_Lake-MichaelF%C3%B6rtsch.jpg
+  license: cc-by-4.0
+  credit: Michael Förtsch
+relations:
+  - type: influenced_by
+    target: david-lynch
+    confidence: documented
+    note: 'Has spoken of Twin Peaks as a constant source; its mark is on the town of Bright Falls.'
+    sources:
+      - 'Wikipedia, Alan Wake 2'

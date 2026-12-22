@@ -1,0 +1,42 @@
+id: krzysztof-kieslowski
+name: 'Krzysztof Kieślowski'
+kind: artist
+tier: 3
+born: { year: 1941 }
+died: { year: 1996 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q55165
+summary: >-
+  The Polish director who gave up documentary because it could not enter where people are most
+  themselves. His ten films on the Commandments, set in one housing block, never preach.
+works:
+  - { title: 'Blind Chance', date: { year: 1987 } }
+  - { title: 'Dekalog', date: { year: 1989 } }
+  - { title: 'The Double Life of Veronique', date: { year: 1991 } }
+  - { title: 'Three Colours', date: { year: 1994 } }
+image:
+  file: krzysztof-kieslowski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Krzysztof_Kie%C5%9Blowski_Portrait_1994.jpg
+  license: cc-by-sa-3.0
+  credit: Alberto Terrile; Alberto Terrile's personal archive
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Named him among the writers who mattered most to him.'
+    sources:
+      - 'Wikipedia, Krzysztof Kieślowski (Polish)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Named him with Dostoevsky, Mann and Camus.'
+    sources:
+      - 'Wikipedia, Krzysztof Kieślowski (Polish)'
+  - type: influenced_by
+    target: camus
+    confidence: documented
+    note: 'Another of the four writers he named.'
+    sources:
+      - 'Wikipedia, Krzysztof Kieślowski (Polish)'

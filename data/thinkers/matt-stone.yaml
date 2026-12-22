@@ -1,0 +1,29 @@
+id: matt-stone
+name: 'Matt Stone'
+kind: artist
+tier: 4
+born: { year: 1971 }
+origin:
+  { place: 'Houston', modern_country: 'United States', coordinates: { lat: 29.76, lon: -95.38 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q44410
+summary: >-
+  The American who, with Trey Parker, made South Park and The Book of Mormon. He studied
+  mathematics as well as film, and has said that he hates conservatives, but hates liberals more.
+works:
+  - { title: 'South Park', date: { year: 1997 } }
+  - { title: 'Team America: World Police', date: { year: 2004 } }
+  - { title: 'The Book of Mormon', date: { year: 2011 } }
+image:
+  file: matt-stone.jpg
+  source: https://commons.wikimedia.org/wiki/File:Matt_Stone_at_the_2024_Telluride_Film_Festival_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Kevin Payravi
+relations:
+  - type: critiqued
+    target: kim-jong-il
+    confidence: documented
+    note: 'Made him a lonely singing puppet villain in Team America.'
+    sources:
+      - 'Wikipedia, Team America: World Police'

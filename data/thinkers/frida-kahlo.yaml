@@ -1,0 +1,41 @@
+id: frida-kahlo
+name: 'Frida Kahlo'
+kind: artist
+tier: 3
+born: { year: 1907 }
+died: { year: 1954 }
+origin: { place: 'Coyoacán', modern_country: 'Mexico' }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5588
+summary: >-
+  The Mexican painter who made her own injured body and mixed ancestry into icons. She said that
+  she never painted dreams, only her own reality.
+works:
+  - { title: 'The Two Fridas', date: { year: 1939 } }
+  - { title: 'The Broken Column', date: { year: 1944 } }
+  - { title: 'Self-Portrait with Thorn Necklace and Hummingbird', date: { year: 1940 } }
+image:
+  file: frida-kahlo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo_(cropped).jpg
+  license: public-domain
+  credit: Guillermo Kahlo; Sotheby's
+relations:
+  - type: collaborated
+    target: diego-rivera
+    confidence: documented
+    note: 'Married him twice, and shared his politics.'
+    sources:
+      - 'Wikipedia, Frida Kahlo'
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: 'Housed him in Coyoacán with Rivera, had a short affair with him, and gave him a self-portrait.'
+    sources:
+      - 'Wikipedia, Frida Kahlo'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Breton called her art a ribbon around a bomb and showed it in Paris; she could not stand the surrealists.'
+    sources:
+      - 'Wikipedia, Frida Kahlo'

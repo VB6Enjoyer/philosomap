@@ -1,0 +1,35 @@
+id: tove-jansson
+name: 'Tove Jansson'
+kind: artist
+tier: 4
+born: { year: 1914 }
+died: { year: 2001 }
+origin: { place: 'Helsinki', modern_country: 'Finland', coordinates: { lat: 60.17, lon: 24.94 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q102071
+summary: >-
+  The Finnish-Swedish painter and writer of the Moomins, a family that keeps its door open while
+  floods and comets come. Her late books for adults are as plain, and colder.
+works:
+  - { title: 'Comet in Moominland', date: { year: 1946 } }
+  - { title: 'Moominland Midwinter', date: { year: 1957 } }
+  - { title: 'The Summer Book', date: { year: 1972 } }
+image:
+  file: tove-jansson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tove_Jansson_with_flower_crown_001.jpg
+  license: cc-by-3.0
+  credit: Per Olov Jansson; Tove Jansson with flower crown
+relations:
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Lost an argument about him with her brother, drew the ugliest creature she could on the wall and wrote his name on it: the first Moomin.'
+    sources:
+      - 'Wikipedia, Tove Jansson'
+  - type: influenced_by
+    target: tolkien
+    confidence: documented
+    note: 'Illustrated the Swedish edition of The Hobbit.'
+    sources:
+      - 'Wikipedia, Tove Jansson'

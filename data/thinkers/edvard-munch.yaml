@@ -1,0 +1,41 @@
+id: edvard-munch
+name: 'Edvard Munch'
+kind: artist
+tier: 3
+born: { year: 1863 }
+died: { year: 1944 }
+origin: { place: 'Ådalsbruk', modern_country: 'Norway', coordinates: { lat: 60.79, lon: 11.31 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q41406
+summary: >-
+  The Norwegian painter of dread, jealousy and sickrooms, for whom The Scream was not a person
+  screaming but a scream passing through nature.
+works:
+  - { title: 'The Scream', date: { year: 1893 } }
+  - { title: 'Madonna', date: { year: 1894 } }
+  - { title: 'The Sick Child', date: { year: 1886 } }
+image:
+  file: edvard-munch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edvard_Munch_1933-2.jpg
+  license: public-domain
+  credit: Anders Beer Wilse
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Painted him from photographs in 1906 on a high road under a burning sky.'
+    sources:
+      - 'Wikipedia, Edvard Munch'
+  - type: influenced_by
+    target: henrik-ibsen
+    confidence: documented
+    note: 'Designed sets for Ghosts and saw his own family in the plays.'
+    sources:
+      - 'Wikipedia, Edvard Munch'
+  - type: collaborated
+    target: august-strindberg
+    confidence: documented
+    note: 'Drank with him at the Black Piglet in Berlin, and made his portrait.'
+    sources:
+      - 'Wikipedia, Edvard Munch'

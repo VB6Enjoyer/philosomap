@@ -1,0 +1,49 @@
+id: ken-levine
+name: 'Ken Levine'
+kind: artist
+tier: 3
+born: { year: 1966 }
+origin:
+  { place: 'New York', modern_country: 'United States', coordinates: { lat: 40.77, lon: -73.82 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q1155636
+summary: >-
+  The American designer of BioShock, in which a city built under the sea on pure self-interest
+  eats itself. Its best trick is on the player, who has obeyed every order that came with 'Would
+  you kindly'.
+works:
+  - { title: 'System Shock 2', date: { year: 1999 } }
+  - { title: 'BioShock', date: { year: 2007 } }
+  - { title: 'BioShock Infinite', date: { year: 2013 } }
+image:
+  file: ken-levine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ken_Levine_2014_GDC_cropped.jpg
+  license: cc-by-2.0
+  credit: Game Developers Conference
+relations:
+  - type: critiqued
+    target: ayn-rand
+    confidence: documented
+    note: 'Read her as a serious thinker and asked what her ideals become when real people, with their weakness, carry them out.'
+    sources:
+      - 'Wikipedia, BioShock'
+      - 'Peter Suderman, "Ayn Rand: The Video Game", Reason (25 January 2026)'
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Set Nineteen Eighty-Four beside her novels as a source for the fallen city.'
+    sources:
+      - 'Wikipedia, BioShock'
+  - type: influenced_by
+    target: aldous-huxley
+    confidence: documented
+    note: 'Names Brave New World among the dystopias behind it.'
+    sources:
+      - 'Wikipedia, BioShock'
+  - type: influenced_by
+    target: walt-disney
+    confidence: scholarly
+    note: 'Andrew Ryan takes something from him, a man who built a perfect world to his own plan.'
+    sources:
+      - 'Wikipedia, BioShock'

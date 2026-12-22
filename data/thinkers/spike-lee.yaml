@@ -1,0 +1,43 @@
+id: spike-lee
+name: 'Spike Lee'
+kind: artist
+tier: 3
+born: { year: 1957 }
+origin:
+  { place: 'Atlanta', modern_country: 'United States', coordinates: { lat: 33.75, lon: -84.39 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q51566
+summary: >-
+  The American director who put race, colour and Brooklyn on the screen on his own terms. Do the
+  Right Thing ends with a quotation against violence and another in its defence, and leaves us
+  between them.
+works:
+  - { title: 'Do the Right Thing', date: { year: 1989 } }
+  - { title: 'Malcolm X', date: { year: 1992 } }
+  - { title: '4 Little Girls', date: { year: 1997 } }
+  - { title: 'BlacKkKlansman', date: { year: 2018 } }
+image:
+  file: spike-lee.jpg
+  source: https://commons.wikimedia.org/wiki/File:Spike_Lee_2025.jpg
+  license: cc-by-4.0
+  credit: Montclair Film; Neil Grabosky - Spike Lee - NEG_0876
+relations:
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'Filmed his life, and raised money from black celebrities to finish it at its full length.'
+    sources:
+      - 'Wikipedia, Spike Lee'
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: documented
+    note: "Sets his words on violence beside Malcolm X's at the end of Do the Right Thing."
+    sources:
+      - 'Wikipedia, Do the Right Thing'
+  - type: critiqued
+    target: d-w-griffith
+    confidence: documented
+    note: 'Sets The Birth of a Nation among the Klansmen who cheer it in BlacKkKlansman, his answer to such films.'
+    sources:
+      - 'Wikipedia, BlacKkKlansman'

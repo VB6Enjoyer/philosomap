@@ -1,0 +1,44 @@
+id: henri-cartier-bresson
+name: 'Henri Cartier-Bresson'
+kind: artist
+tier: 3
+born: { year: 1908 }
+died: { year: 2004 }
+origin:
+  { place: 'Chanteloup-en-Brie', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.74 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q156567
+summary: >-
+  The French photographer who waited for the instant in which everything falls into place. He had
+  learned composition from a painter, and went back to drawing in old age.
+key_ideas:
+  - title: 'The decisive moment'
+    text: 'In a fraction of a second the meaning of an event and the form that expresses it come together, and then they are gone.'
+works:
+  - { title: 'Images à la Sauvette (The Decisive Moment)', date: { year: 1952 } }
+  - { title: 'Behind the Gare Saint-Lazare', date: { year: 1932 } }
+image:
+  file: henri-cartier-bresson.png
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Cartier-Bresson_-_Paris_-_1954_-_Kimura_Ihei.png
+  license: public-domain
+  credit: Ihei Kimura
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Read him as a young man, with Nietzsche, Dostoevsky, Freud and Marx.'
+    sources:
+      - 'Wikipedia, Henri Cartier-Bresson'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: "Sat at the back of the surrealists' café, and took from them the trust in chance."
+    sources:
+      - 'Wikipedia, Henri Cartier-Bresson'
+  - type: collaborated
+    target: jean-renoir
+    confidence: documented
+    note: 'Assisted him on two films, A Day in the Country and The Rules of the Game.'
+    sources:
+      - 'Wikipedia, Henri Cartier-Bresson'

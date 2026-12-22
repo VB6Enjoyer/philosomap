@@ -1,0 +1,48 @@
+id: auguste-rodin
+name: 'Auguste Rodin'
+kind: artist
+tier: 3
+born: { year: 1840 }
+died: { year: 1917 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q30755
+summary: >-
+  The French sculptor who left the marks of his fingers in the bronze and made the fragment a
+  finished work. The Thinker began as Dante above the Gates of Hell.
+works:
+  - { title: 'The Thinker', date: { year: 1904 } }
+  - { title: 'The Kiss', date: { year: 1882 } }
+  - { title: 'The Burghers of Calais', date: { year: 1889 } }
+  - { title: 'The Gates of Hell', date: { year: 1917 } }
+image:
+  file: auguste-rodin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Auguste_Rodin_fotografato_da_Nadar_nel_1891.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Worked for decades on a door drawn from the Inferno.'
+    sources:
+      - 'Wikipedia, Auguste Rodin'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Drew in the margins of a copy of The Flowers of Evil, and set its lovers on his Gates.'
+    sources:
+      - 'Wikipedia, Auguste Rodin'
+  - type: influenced_by
+    target: michelangelo
+    confidence: documented
+    note: 'Said that he had freed him from academic sculpture.'
+    sources:
+      - 'Wikipedia, Auguste Rodin'
+  - type: collaborated
+    target: rilke
+    confidence: documented
+    note: 'Employed him as his secretary; Rilke wrote a book on him and learned from him to work every day.'
+    sources:
+      - 'Wikipedia, Auguste Rodin'

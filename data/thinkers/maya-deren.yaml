@@ -1,0 +1,35 @@
+id: maya-deren
+name: 'Maya Deren'
+kind: artist
+tier: 3
+born: { year: 1917 }
+died: { year: 1961 }
+origin: { place: 'Kyiv', modern_country: 'Ukraine', coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q450382
+summary: >-
+  The American filmmaker, born in Kyiv, who shot a dream in her own house and began a cinema
+  outside the studios. She went to Haiti to film dance and was drawn into Vodou.
+works:
+  - { title: 'Meshes of the Afternoon', date: { year: 1943 } }
+  - { title: 'An Anagram of Ideas on Art, Form and Film', date: { year: 1946 } }
+  - { title: 'Divine Horsemen', date: { year: 1953 } }
+image:
+  file: maya-deren.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maya_Deren.jpg
+  license: public-domain
+  credit: Maya Deren (1917–1961)
+relations:
+  - type: collaborated
+    target: gregory-bateson
+    confidence: documented
+    note: 'Used his film of Bali for a study of ritual, and exchanged letters with him on it.'
+    sources:
+      - 'Wikipedia, Maya Deren'
+  - type: collaborated
+    target: joseph-campbell
+    confidence: documented
+    note: 'He edited and introduced her book on Haitian Vodou.'
+    sources:
+      - 'Wikipedia, Maya Deren'

@@ -1,0 +1,42 @@
+id: jacques-louis-david
+name: 'Jacques-Louis David'
+kind: artist
+tier: 3
+born: { year: 1748 }
+died: { year: 1825 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern, nineteenth-century]
+fields: [visual-arts, politics]
+wikidata: Q83155
+summary: >-
+  The painter of the French Revolution, who showed Socrates reaching for the cup and Marat dead in
+  his bath. He sat in the Convention, voted for the king's death and signed arrests, and then
+  painted Napoleon's crown.
+works:
+  - { title: 'Oath of the Horatii', date: { year: 1784 } }
+  - { title: 'The Death of Socrates', date: { year: 1787 } }
+  - { title: 'The Death of Marat', date: { year: 1793 } }
+image:
+  file: jacques-louis-david.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Self_Portrait.jpg
+  license: public-domain
+  credit: Jacques-Louis David
+relations:
+  - type: influenced_by
+    target: johann-joachim-winckelmann
+    confidence: documented
+    note: 'Took up his ideas on ancient art in Rome.'
+    sources:
+      - 'Wikipedia, Jacques-Louis David'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Worked from the Phaedo and seated him, as an old man, at the foot of the bed.'
+    sources:
+      - 'Wikipedia, The Death of Socrates'
+  - type: collaborated
+    target: robespierre
+    confidence: documented
+    note: 'His friend and ally, who designed the festivals of the Republic and was jailed after his fall.'
+    sources:
+      - 'Wikipedia, Jacques-Louis David'

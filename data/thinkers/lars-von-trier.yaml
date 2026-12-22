@@ -1,0 +1,49 @@
+id: lars-von-trier
+name: 'Lars von Trier'
+kind: artist
+tier: 3
+born: { year: 1956 }
+origin:
+  { place: 'Kongens Lyngby', modern_country: 'Denmark', coordinates: { lat: 55.77, lon: 12.5 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q133730
+summary: >-
+  The Danish provocateur who binds himself with rules, and his heroines with torments. Dogme 95
+  swore off sets, lights and credit. A joke about understanding Hitler got him banned from Cannes
+  in 2011; he apologised, then took it back.
+works:
+  - { title: 'Breaking the Waves', date: { year: 1996 } }
+  - { title: 'Dogville', date: { year: 2003 } }
+  - { title: 'Antichrist', date: { year: 2009 } }
+  - { title: 'Melancholia', date: { year: 2011 } }
+image:
+  file: lars-von-trier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lars_von_Trier_2014_(cropped).jpg
+  license: cc-by-3.0
+  credit: Siebbi; Lars von Trier
+relations:
+  - type: influenced_by
+    target: carl-theodor-dreyer
+    confidence: documented
+    note: 'Filmed his unused script of Medea, and calls him his master.'
+    sources:
+      - 'Wikipedia, Lars von Trier'
+  - type: influenced_by
+    target: andrei-tarkovsky
+    confidence: documented
+    note: 'Dedicated Antichrist to him.'
+    sources:
+      - 'Wikipedia, Lars von Trier'
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Built Dogville from chalk lines on a bare stage, and took its plot from a song in The Threepenny Opera.'
+    sources:
+      - 'Wikipedia, Dogville'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: "Told his own student years under the name of Erik Nietzsche, and gave another film the title of Nietzsche's Antichrist."
+    sources:
+      - 'Wikipedia, Lars von Trier'

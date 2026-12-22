@@ -1,0 +1,40 @@
+id: barbara-kruger
+name: 'Barbara Kruger'
+kind: artist
+tier: 4
+born: { year: 1945 }
+origin:
+  { place: 'Newark', modern_country: 'United States', coordinates: { lat: 40.74, lon: -74.17 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q262284
+summary: >-
+  The American who set white-on-red slogans over magazine pictures: I shop therefore I am; your
+  body is a battleground.
+works:
+  - { title: 'Untitled (I shop therefore I am)', date: { year: 1987 } }
+  - { title: 'Untitled (Your body is a battleground)', date: { year: 1989 } }
+image:
+  file: barbara-kruger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barbara_Kruger_(Tallahassee_Democrat,_1976)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: documented
+    note: 'Read him and Barthes on how images work before she turned from design to art.'
+    sources:
+      - 'Wikipedia, Barbara Kruger'
+  - type: influenced_by
+    target: roland-barthes
+    confidence: documented
+    note: 'Wrote and taught with his reading of everyday images in mind.'
+    sources:
+      - 'Wikipedia, Barbara Kruger'
+  - type: critiqued
+    target: descartes
+    confidence: scholarly
+    note: 'Rewrites his proof for an age in which buying is what tells us that we exist.'
+    sources:
+      - 'Barbara Kruger, Untitled (I shop therefore I am) (1987)'

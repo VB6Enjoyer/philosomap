@@ -1,0 +1,59 @@
+id: benedetto-croce
+name: 'Benedetto Croce'
+kind: philosopher
+tier: 3
+born: { year: 1866 }
+died: { year: 1952 }
+origin: { place: 'Pescasseroli', modern_country: 'Italy', coordinates: { lat: 41.8, lon: 13.79 } }
+eras: [nineteenth-century, contemporary]
+fields: [aesthetics, history, politics]
+wikidata: Q192348
+nobel:
+  nominated: [literature]
+summary: >-
+  The Italian idealist for whom art is intuition that has found its expression, before any concept
+  or use, and all history is the history of liberty. From his house in Naples he remained the best
+  known critic of Fascism who still lived in Italy.
+key_ideas:
+  - title: 'Art as intuition'
+    text: 'To have an intuition is already to express it. What is in the mind but cannot be sung, drawn or said is not yet there.'
+works:
+  - { title: 'Aesthetic', date: { year: 1902 } }
+  - { title: 'What Is Living and What Is Dead in the Philosophy of Hegel', date: { year: 1907 } }
+  - { title: 'History as the Story of Liberty', date: { year: 1938 } }
+image:
+  file: benedetto-croce.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benedetto_Croce_01.jpg
+  license: public-domain
+  credit: Mario Nunes Vais
+relations:
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: "Vico's view of poetry and history drew him to philosophy, and he wrote a book on him."
+    sources:
+      - 'Wikipedia, Benedetto Croce'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Kept his idea of spirit unfolding in history, and dropped what he thought dead in the system.'
+    sources:
+      - 'Benedetto Croce, What Is Living and What Is Dead in the Philosophy of Hegel (1907)'
+  - type: collaborated
+    target: gentile
+    confidence: documented
+    note: 'Edited the review La Critica with him for years, until Fascism parted them.'
+    sources:
+      - 'Wikipedia, Benedetto Croce'
+  - type: critiqued
+    target: gentile
+    confidence: documented
+    note: 'Answered his Manifesto of the Fascist Intellectuals with a manifesto of his own in 1925.'
+    sources:
+      - 'Wikipedia, Manifesto of the Anti-Fascist Intellectuals'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Studied him through Labriola in the 1890s and kept the economics as a rule of thumb for historians, not a philosophy of history.'
+    sources:
+      - 'Benedetto Croce, Historical Materialism and the Economics of Karl Marx (1900)'

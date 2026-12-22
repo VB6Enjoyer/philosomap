@@ -1,0 +1,51 @@
+id: jean-cocteau
+name: 'Jean Cocteau'
+kind: artist
+tier: 3
+born: { year: 1889 }
+died: { year: 1963 }
+origin:
+  { place: 'Maisons-Laffitte', modern_country: 'France', coordinates: { lat: 48.95, lon: 2.15 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q83158
+nobel:
+  nominated: [literature]
+summary: >-
+  The French poet who wrote, drew, designed and filmed, and called all of it poetry. In his films
+  mirrors turn to water and Orpheus listens to the car radio for messages from the dead.
+works:
+  - { title: 'Les Enfants terribles', date: { year: 1929 } }
+  - { title: 'The Blood of a Poet', date: { year: 1932 } }
+  - { title: 'Beauty and the Beast', date: { year: 1946 } }
+  - { title: 'Orpheus', date: { year: 1950 } }
+image:
+  file: jean-cocteau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_Cocteau_b_Meurisse_1923.jpg
+  license: public-domain
+  credit: Agence de presse Meurisse
+relations:
+  - type: collaborated
+    target: pablo-picasso
+    confidence: documented
+    note: 'Made the ballet Parade with him and Satie in 1917.'
+    sources:
+      - 'Wikipedia, Jean Cocteau'
+  - type: collaborated
+    target: erik-satie
+    confidence: documented
+    note: 'Wrote the scenario of Parade for his music.'
+    sources:
+      - 'Wikipedia, Jean Cocteau'
+  - type: collaborated
+    target: igor-stravinsky
+    confidence: documented
+    note: 'Wrote the text of his Oedipus Rex.'
+    sources:
+      - 'Wikipedia, Jean Cocteau'
+  - type: debated
+    target: jacques-maritain
+    confidence: documented
+    note: 'Was brought back to the Church by him for a time, and exchanged open letters on faith and art.'
+    sources:
+      - 'Wikipedia, Jean Cocteau'

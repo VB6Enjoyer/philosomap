@@ -1,0 +1,55 @@
+id: woody-allen
+name: 'Woody Allen'
+kind: artist
+tier: 3
+born: { year: 1935 }
+origin:
+  { place: 'New York', modern_country: 'United States', coordinates: { lat: 40.85, lon: -73.87 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q25089
+summary: >-
+  The New York comedian who asks whether life has a meaning and where one can get a decent steak.
+  Crimes and Misdemeanors lets a murderer sleep well. His adopted daughter Dylan Farrow accuses
+  him of abusing her as a child, which he denies; he was not charged.
+works:
+  - { title: 'Annie Hall', date: { year: 1977 } }
+  - { title: 'Manhattan', date: { year: 1979 } }
+  - { title: 'Zelig', date: { year: 1983 } }
+  - { title: 'Crimes and Misdemeanors', date: { year: 1989 } }
+image:
+  file: woody-allen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2011.jpg
+  license: cc-by-sa-3.0
+  credit: Georges Biard
+relations:
+  - type: influenced_by
+    target: ingmar-bergman
+    confidence: documented
+    note: 'Reveres him above all directors, and remade his moods in Interiors.'
+    sources:
+      - 'Wikipedia, Woody Allen'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Returns to Crime and Punishment in Match Point and elsewhere, and takes away the punishment.'
+    sources:
+      - 'Wikipedia, Woody Allen'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: "Love and Death plays with his novels and Dostoevsky's."
+    sources:
+      - 'Wikipedia, Woody Allen'
+  - type: influenced_by
+    target: federico-fellini
+    confidence: documented
+    note: 'Stardust Memories is his 8½.'
+    sources:
+      - 'Wikipedia, Stardust Memories'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'Fills Annie Hall with dreams, jokes and hours on the couch that come from him.'
+    sources:
+      - 'Wikipedia, Annie Hall'

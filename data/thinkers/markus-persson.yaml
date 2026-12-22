@@ -1,0 +1,27 @@
+id: markus-persson
+name: 'Markus Persson'
+kind: artist
+tier: 4
+born: { year: 1979 }
+origin: { place: 'Stockholm', modern_country: 'Sweden', coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q266224
+summary: >-
+  The Swedish programmer who made Minecraft, a world of blocks with no aim, the best-selling game
+  of all time. Since he sold it he has become known for posts against feminism, trans people and
+  others, and the game's new owners keep him at a distance.
+works:
+  - { title: 'Minecraft', date: { year: 2011 } }
+image:
+  file: markus-persson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Notch_receives_the_Pioneer_Award_at_GDC_2016_(cropped).jpg
+  license: cc-by-2.0
+  credit: Official GDC
+relations:
+  - type: influenced_by
+    target: tarn-adams
+    confidence: documented
+    note: 'Named Dwarf Fortress as one of the games that Minecraft came from.'
+    sources:
+      - 'Wikipedia, Minecraft'

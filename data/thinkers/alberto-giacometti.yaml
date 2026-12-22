@@ -1,0 +1,40 @@
+id: alberto-giacometti
+name: 'Alberto Giacometti'
+kind: artist
+tier: 3
+born: { year: 1901 }
+died: { year: 1966 }
+origin: { place: 'Borgonovo', modern_country: 'Switzerland', coordinates: { lat: 46.35, lon: 9.6 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q157194
+summary: >-
+  The Swiss sculptor of figures worn as thin as a nail, who took apart each night what he had made
+  that day because he could never get a head to look as he saw it.
+works:
+  - { title: 'The Palace at 4 a.m.', date: { year: 1932 } }
+  - { title: 'Walking Man I', date: { year: 1961 } }
+image:
+  file: alberto-giacometti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emmy_Andriesse_-_Alberto_Giacometti_(Ende_1940er_PK-F-A.06801)_cut.jpg
+  license: public-domain
+  credit: Emmy Andriesse
+relations:
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: "Friends from 1941. Sartre's essay 'The Search for the Absolute' made him the sculptor of existentialism."
+    sources:
+      - 'Wikipedia, Alberto Giacometti'
+  - type: collaborated
+    target: beckett
+    confidence: documented
+    note: 'Walked with him at night in Paris, and made the bare tree for Waiting for Godot in 1961.'
+    sources:
+      - 'Wikipedia, Alberto Giacometti'
+  - type: collaborated
+    target: jean-genet
+    confidence: documented
+    note: 'Genet sat to him and wrote a book about his studio.'
+    sources:
+      - "Jean Genet, L'Atelier d'Alberto Giacometti (1957)"

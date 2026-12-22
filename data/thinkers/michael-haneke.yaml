@@ -1,0 +1,41 @@
+id: michael-haneke
+name: 'Michael Haneke'
+kind: artist
+tier: 3
+born: { year: 1942 }
+origin: { place: 'Munich', modern_country: 'Germany', coordinates: { lat: 48.14, lon: 11.57 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q84199
+summary: >-
+  The Austrian director who studied philosophy, and makes violence hard to enjoy. A killer in
+  Funny Games takes the remote control and rewinds the one moment of relief.
+works:
+  - { title: 'Funny Games', date: { year: 1997 } }
+  - { title: 'Caché', date: { year: 2005 } }
+  - { title: 'The White Ribbon', date: { year: 2009 } }
+  - { title: 'Amour', date: { year: 2012 } }
+image:
+  file: michael-haneke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michael_Haneke_2009.jpg
+  license: cc-by-sa-3.0
+  credit: Georges Biard
+relations:
+  - type: influenced_by
+    target: robert-bresson
+    confidence: documented
+    note: 'Holds Au hasard Balthazar among the greatest films, and learned from its refusal to explain.'
+    sources:
+      - 'Wikipedia, Michael Haneke'
+  - type: collaborated
+    target: elfriede-jelinek
+    confidence: documented
+    note: 'Filmed her novel The Piano Teacher in 2001.'
+    sources:
+      - 'Wikipedia, The Piano Teacher (film)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Filmed The Castle for television, and stopped where the manuscript stops.'
+    sources:
+      - 'Wikipedia, Michael Haneke'

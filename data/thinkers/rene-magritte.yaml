@@ -1,0 +1,41 @@
+id: rene-magritte
+name: 'René Magritte'
+kind: artist
+tier: 3
+born: { year: 1898 }
+died: { year: 1967 }
+origin: { place: 'Lessines', modern_country: 'Belgium', coordinates: { lat: 50.71, lon: 3.83 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q7836
+summary: >-
+  The Belgian surrealist who painted a pipe and wrote under it that this is not one. He disliked
+  symbols and psychoanalysis; his pictures, he said, are thoughts made visible.
+works:
+  - { title: 'The Treachery of Images', date: { year: 1929 } }
+  - { title: 'The Human Condition', date: { year: 1933 } }
+  - { title: 'The Son of Man', date: { year: 1964 } }
+image:
+  file: rene-magritte.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Magritte_in_1961.jpg
+  license: cc0
+  credit: Unknown author Restored by Giovanni Cardinali
+relations:
+  - type: influenced_by
+    target: giorgio-de-chirico
+    confidence: documented
+    note: 'Wept when he first saw The Song of Love.'
+    sources:
+      - 'Wikipedia, René Magritte'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Moved to Paris in 1927 and joined his group.'
+    sources:
+      - 'Wikipedia, René Magritte'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: 'Wrote to him in 1966 on resemblance and representation, and sent him drawings of the pipe.'
+    sources:
+      - 'Michel Foucault, This Is Not a Pipe (1973)'

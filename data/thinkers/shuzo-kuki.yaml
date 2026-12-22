@@ -1,0 +1,44 @@
+id: shuzo-kuki
+name: 'Shūzō Kuki'
+native_name: 九鬼 周造
+kind: philosopher
+tier: 3
+born: { year: 1888 }
+died: { year: 1941 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.68, lon: 139.69 } }
+eras: [contemporary]
+schools: [kyoto-school]
+fields: [aesthetics, metaphysics]
+wikidata: Q617645
+summary: >-
+  The Japanese philosopher who studied in Europe for eight years and came home to analyse iki, the
+  chic of old Edo: coquetry, pluck and resignation held in balance. He also wrote on contingency,
+  and on rhyme.
+works:
+  - { title: "The Structure of 'Iki'", date: { year: 1930 } }
+  - { title: 'The Problem of Contingency', date: { year: 1935 } }
+image:
+  file: shuzo-kuki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Affidavit-kuki-shuzo-portrait-scan.jpg
+  license: cc-by-sa-4.0
+  credit: Kyle Chayka
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Attended his lectures in Marburg, and wrote the first book on him in Japan; Heidegger later recalled their talks in a dialogue on language.'
+    sources:
+      - 'Wikipedia, Shūzō Kuki'
+      - 'Martin Heidegger, "A Dialogue on Language" (1959)'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Knew him in Paris, and admired his philosophy of time.'
+    sources:
+      - 'Wikipedia, Shūzō Kuki'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Hired him as a French tutor in 1928, and may have been the first to tell him about Heidegger.'
+    sources:
+      - 'Wikipedia, Shūzō Kuki'

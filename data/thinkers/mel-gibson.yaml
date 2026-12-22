@@ -1,0 +1,38 @@
+id: mel-gibson
+name: 'Mel Gibson'
+kind: artist
+tier: 4
+born: { year: 1956 }
+origin:
+  { place: 'Peekskill', modern_country: 'United States', coordinates: { lat: 41.29, lon: -73.92 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q42229
+summary: >-
+  The actor and director whose heroes suffer in the flesh for what they love. The Passion of the
+  Christ, in Aramaic and Latin, was praised by many Christians and accused by Jewish groups of
+  reviving the charge that the Jews killed Jesus. In 2006 he made antisemitic remarks when
+  arrested, and apologised.
+works:
+  - { title: 'Braveheart', date: { year: 1995 } }
+  - { title: 'The Passion of the Christ', date: { year: 2004 } }
+  - { title: 'Apocalypto', date: { year: 2006 } }
+  - { title: 'Hacksaw Ridge', date: { year: 2016 } }
+image:
+  file: mel-gibson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg
+  license: cc-by-sa-3.0
+  credit: Georges Biard
+relations:
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Set his last twelve hours on the screen in the languages of the time.'
+    sources:
+      - 'Wikipedia, The Passion of the Christ'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Played Hamlet for Zeffirelli in 1990, and was given an award for bringing him to a wide public.'
+    sources:
+      - 'Wikipedia, Mel Gibson'

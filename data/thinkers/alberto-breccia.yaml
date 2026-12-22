@@ -1,0 +1,50 @@
+id: alberto-breccia
+name: 'Alberto Breccia'
+kind: artist
+tier: 3
+born: { year: 1919 }
+died: { year: 1993 }
+origin:
+  { place: 'Montevideo', modern_country: 'Uruguay', coordinates: { lat: -34.91, lon: -56.19 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q1388244
+summary: >-
+  The Uruguayan-born Argentine who drew with razor blades, glue and monotype, and took the comic
+  as near to the edge of painting as it has gone. His Eternauta of 1969 was too strange for the
+  magazine that ran it, and was cut short.
+works:
+  - { title: 'Mort Cinder', date: { year: 1962 } }
+  - { title: 'El Eternauta', date: { year: 1969 } }
+  - { title: 'Los mitos de Cthulhu', date: { year: 1975 } }
+  - { title: 'Perramus', date: { year: 1983 } }
+image:
+  file: alberto-breccia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alberto_breccia_joven.jpg
+  license: public-domain
+  credit: Unknown author; Here
+relations:
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'Drew the Cthulhu stories in collage and blots, to suggest what no one can describe.'
+    sources:
+      - 'Wikipedia, Alberto Breccia'
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Drew The Tell-Tale Heart in a grid of repeated silent faces.'
+    sources:
+      - 'Wikipedia, Alberto Breccia'
+  - type: influenced_by
+    target: che-guevara
+    confidence: documented
+    note: 'Drew his life with his son Enrique in 1968.'
+    sources:
+      - 'Wikipedia, Alberto Breccia'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Made him a character in Perramus, which he drew to a script by Juan Sasturain.'
+    sources:
+      - 'Wikipedia, Perramus (Spanish)'

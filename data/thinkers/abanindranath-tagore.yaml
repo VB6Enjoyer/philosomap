@@ -1,0 +1,35 @@
+id: abanindranath-tagore
+name: 'Abanindranath Tagore'
+kind: artist
+tier: 4
+born: { year: 1871 }
+died: { year: 1951 }
+origin: { place: 'Kolkata', modern_country: 'India', coordinates: { lat: 22.57, lon: 88.37 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q691796
+summary: >-
+  The Bengali painter who turned from oils to Mughal miniature and Japanese wash, and founded an
+  Indian school against the academic taste of the Raj. His Mother India became an icon of the
+  freedom movement.
+works:
+  - { title: 'Bharat Mata', date: { year: 1905 } }
+  - { title: 'The Passing of Shah Jahan', date: { year: 1902 } }
+image:
+  file: abanindranath-tagore.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abanindranath_Tagore.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'His uncle, who set him to write for children and shared his work for an Indian art.'
+    sources:
+      - 'Wikipedia, Abanindranath Tagore'
+  - type: influenced_by
+    target: okakura-kakuzo
+    confidence: documented
+    note: 'Met him in Calcutta, and learned wash painting from the artists that he sent.'
+    sources:
+      - 'Wikipedia, Okakura Kakuzō'

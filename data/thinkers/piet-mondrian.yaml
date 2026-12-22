@@ -1,0 +1,35 @@
+id: piet-mondrian
+name: 'Piet Mondrian'
+kind: artist
+tier: 3
+born: { year: 1872 }
+died: { year: 1944 }
+origin:
+  { place: 'Amersfoort', modern_country: 'Netherlands', coordinates: { lat: 52.16, lon: 5.39 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q151803
+summary: >-
+  The Dutch painter who pared trees and the sea down to black lines, white space and three
+  colours, and believed that he was painting the hidden order of the world.
+works:
+  - { title: 'Composition with Red, Blue and Yellow', date: { year: 1930 } }
+  - { title: 'Broadway Boogie Woogie', date: { year: 1943 } }
+image:
+  file: piet-mondrian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: helena-blavatsky
+    confidence: documented
+    note: 'Joined the Theosophical Society in 1909 and found there the idea of a truth deeper than what the eye sees.'
+    sources:
+      - 'Wikipedia, Piet Mondrian'
+  - type: influenced_by
+    target: rudolf-steiner
+    confidence: documented
+    note: 'Drew on his writings while he worked out his theory of painting.'
+    sources:
+      - 'Wikipedia, Piet Mondrian'

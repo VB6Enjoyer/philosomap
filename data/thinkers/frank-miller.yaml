@@ -1,0 +1,38 @@
+id: frank-miller
+name: 'Frank Miller'
+kind: artist
+tier: 4
+born: { year: 1957 }
+died: { year: 2026 }
+origin:
+  { place: 'Olney', modern_country: 'United States', coordinates: { lat: 39.15, lon: -77.07 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q207676
+summary: >-
+  The American writer and artist who made Batman old, bitter and political, and drew Sin City in
+  pure black and white. His Holy Terror of 2011 was widely called anti-Muslim propaganda, and he
+  later said that he did not want to write such a book again.
+works:
+  - { title: 'Daredevil', date: { year: 1981 } }
+  - { title: 'The Dark Knight Returns', date: { year: 1986 } }
+  - { title: 'Sin City', date: { year: 1991 } }
+  - { title: '300', date: { year: 1998 } }
+image:
+  file: frank-miller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg
+  license: cc-by-sa-4.0
+  credit: Niccolò Caranti
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Dedicated Martha Washington Goes to War, which borrows the plot of Atlas Shrugged, to her influence.'
+    sources:
+      - 'Wikipedia, Frank Miller'
+  - type: influenced_by
+    target: will-eisner
+    confidence: documented
+    note: 'Learned his city, rain and lettering, and later filmed The Spirit.'
+    sources:
+      - 'Wikipedia, Frank Miller'

@@ -1,0 +1,42 @@
+id: adolf-loos
+name: 'Adolf Loos'
+kind: artist
+tier: 4
+born: { year: 1870 }
+died: { year: 1933 }
+origin: { place: 'Brno', modern_country: 'Czech Republic', coordinates: { lat: 49.2, lon: 16.61 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q44323
+summary: >-
+  The architect from Brno who called ornament a crime, a waste of labour and life. His plain house
+  opposite the Emperor's palace was nicknamed the house without eyebrows. In 1928 he was convicted
+  of abusing children who had sat for him.
+works:
+  - { title: 'Ornament and Crime', date: { year: 1910 } }
+  - { title: 'Looshaus', date: { year: 1911 } }
+  - { title: 'Villa Müller', date: { year: 1930 } }
+image:
+  file: adolf-loos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adolf_Loos_(1870%E2%80%931933)_(vor_1920;_Franz_L%C3%B6wy).jpg
+  license: public-domain
+  credit: Franz Löwy
+relations:
+  - type: collaborated
+    target: karl-kraus
+    confidence: documented
+    note: 'Fought beside him against sham: one kept the urn apart from the chamber pot in buildings, the other in language.'
+    sources:
+      - 'Wikipedia, Adolf Loos'
+  - type: collaborated
+    target: wittgenstein
+    confidence: documented
+    note: "Met him in 1914 through a gift to artists; Wittgenstein's own house in Vienna owes much to his plainness."
+    sources:
+      - 'Wikipedia, Adolf Loos'
+  - type: collaborated
+    target: schoenberg
+    confidence: documented
+    note: 'A close friend who took his side when the public laughed.'
+    sources:
+      - 'Wikipedia, Adolf Loos'

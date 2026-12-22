@@ -1,0 +1,34 @@
+id: george-grosz
+name: 'George Grosz'
+kind: artist
+tier: 4
+born: { year: 1893 }
+died: { year: 1959 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q107194
+summary: >-
+  The Berlin artist who drew the pillars of society with their skulls open. Tried for blasphemy
+  and for insulting the army, he left for New York weeks before Hitler took power.
+works:
+  - { title: 'The Pillars of Society', date: { year: 1926 } }
+  - { title: 'Ecce Homo', date: { year: 1923 } }
+image:
+  file: george-grosz.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Grosz_1930_(cropped).jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: collaborated
+    target: john-heartfield
+    confidence: documented
+    note: 'Invented photomontage with him, both men said, early one morning in 1916.'
+    sources:
+      - 'Wikipedia, John Heartfield'
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Drew for his books and shared his circle in Berlin.'
+    sources:
+      - 'Bertolt Brecht, Die drei Soldaten, illustrated by George Grosz (1932)'

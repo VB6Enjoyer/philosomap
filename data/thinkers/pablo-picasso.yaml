@@ -1,0 +1,42 @@
+id: pablo-picasso
+name: 'Pablo Picasso'
+kind: artist
+tier: 2
+born: { year: 1881 }
+died: { year: 1973 }
+origin: { place: 'Málaga', modern_country: 'Spain', coordinates: { lat: 36.72, lon: -4.42 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q5593
+summary: >-
+  The Spanish painter who broke the picture into facets and put it back together another way each
+  decade. Guernica answered the bombing of a Basque town. He joined the Communist Party in 1944
+  and was often cruel to the women he painted.
+works:
+  - { title: "Les Demoiselles d'Avignon", date: { year: 1907 } }
+  - { title: 'Guernica', date: { year: 1937 } }
+  - { title: 'Weeping Woman', date: { year: 1937 } }
+image:
+  file: pablo-picasso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg
+  license: public-domain
+  credit: Argentina. Revista Vea y Lea
+relations:
+  - type: influenced_by
+    target: paul-cezanne
+    confidence: documented
+    note: 'Called him the father of us all.'
+    sources:
+      - 'Wikipedia, Paul Cézanne'
+  - type: collaborated
+    target: gertrude-stein
+    confidence: documented
+    note: 'She collected him early, and sat to him, it is said, ninety times for her portrait.'
+    sources:
+      - 'Wikipedia, Pablo Picasso'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Breton claimed him for surrealism, and he drew his portrait and wrote surrealist poems.'
+    sources:
+      - 'Wikipedia, Pablo Picasso'

@@ -1,0 +1,36 @@
+id: nicolas-boileau-despreaux
+name: 'Nicolas Boileau-Despréaux'
+alt_names: ['Boileau']
+kind: writer
+tier: 4
+born: { year: 1636 }
+died: { year: 1711 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [aesthetics, literature]
+wikidata: Q188857
+summary: >-
+  The French poet and lawgiver of classical taste, who asked in verse for reason, clarity and
+  truth to nature. His translation of Longinus brought the sublime into modern criticism, and he
+  led the side of the Ancients against the Moderns.
+works:
+  - { title: 'Satires', date: { year: 1666 } }
+  - { title: 'The Art of Poetry', date: { year: 1674 } }
+image:
+  file: nicolas-boileau-despreaux.png
+  source: https://commons.wikimedia.org/wiki/File:Nicolas_Boileau.PNG
+  license: public-domain
+  credit: Jean-Baptiste Santerre
+relations:
+  - type: influenced_by
+    target: horace
+    confidence: documented
+    note: 'Modelled his satires and his Art of Poetry on his.'
+    sources:
+      - 'Wikipedia, Nicolas Boileau-Despréaux'
+  - type: collaborated
+    target: jean-racine
+    confidence: documented
+    note: 'A close friend, whom he defended in print; the two were named historians to Louis XIV together.'
+    sources:
+      - 'Wikipedia, Jean Racine'

@@ -1,0 +1,58 @@
+id: neil-gaiman
+name: 'Neil Gaiman'
+kind: writer
+tier: 4
+born: { year: 1960 }
+origin:
+  {
+    place: 'Portchester',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.84, lon: -1.12 },
+  }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q210059
+summary: >-
+  The English writer of The Sandman, in which Dream is a pale lord who must change or die. Several
+  women have accused him since 2024 of sexual assault, which he denies; publishers and producers
+  have dropped him.
+works:
+  - { title: 'The Sandman', date: { year: 1989 } }
+  - { title: 'American Gods', date: { year: 2001 } }
+  - { title: 'Coraline', date: { year: 2002 } }
+image:
+  file: neil-gaiman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kyle-cassidy-neil-gaiman-April-2013.jpg
+  license: cc-by-sa-3.0
+  credit: Kyle Cassidy; By email
+relations:
+  - type: influenced_by
+    target: tolkien
+    confidence: documented
+    note: 'Read The Lord of the Rings again and again as a boy from his school library.'
+    sources:
+      - 'Wikipedia, Neil Gaiman'
+  - type: influenced_by
+    target: chesterton
+    confidence: documented
+    note: 'Read him as a child, and gave his face to a character in The Sandman.'
+    sources:
+      - 'Wikipedia, Neil Gaiman'
+  - type: influenced_by
+    target: alan-moore
+    confidence: documented
+    note: 'Came back to comics because of Swamp Thing; Moore showed him how a script is written.'
+    sources:
+      - 'Wikipedia, Neil Gaiman'
+  - type: influenced_by
+    target: cs-lewis
+    confidence: documented
+    note: "Wrote to him about the Narnia books all his life, and argued with him in 'The Problem of Susan'."
+    sources:
+      - 'Wikipedia, Neil Gaiman'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Has Dream give him his gift in return for two plays.'
+    sources:
+      - 'Wikipedia, The Sandman (comic book)'

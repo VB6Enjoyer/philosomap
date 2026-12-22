@@ -1,0 +1,43 @@
+id: derek-jarman
+name: 'Derek Jarman'
+kind: artist
+tier: 4
+born: { year: 1942 }
+died: { year: 1994 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q282787
+summary: >-
+  The English painter, gardener and gay activist who filmed on almost nothing. Going blind from
+  AIDS, he made Blue, a single blue screen with voices.
+works:
+  - { title: 'Sebastiane', date: { year: 1976 } }
+  - { title: 'Caravaggio', date: { year: 1986 } }
+  - { title: 'Wittgenstein', date: { year: 1993 } }
+  - { title: 'Blue', date: { year: 1993 } }
+image:
+  file: derek-jarman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Derek_Jarman_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Gorup de Besanez
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Told his life in short bright scenes against a black curtain, with a green Martian for company.'
+    sources:
+      - 'Wikipedia, Wittgenstein (film)'
+  - type: influenced_by
+    target: caravaggio
+    confidence: documented
+    note: 'Rebuilt his paintings and his crime in a warehouse in London.'
+    sources:
+      - 'Wikipedia, Caravaggio (1986 film)'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Filmed The Tempest, and the sonnets in The Angelic Conversation.'
+    sources:
+      - 'Wikipedia, Derek Jarman'

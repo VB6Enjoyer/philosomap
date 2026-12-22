@@ -1,0 +1,35 @@
+id: gustave-courbet
+name: 'Gustave Courbet'
+kind: artist
+tier: 3
+born: { year: 1819 }
+died: { year: 1877 }
+origin: { place: 'Ornans', modern_country: 'France', coordinates: { lat: 47.11, lon: 6.14 } }
+eras: [nineteenth-century]
+fields: [visual-arts, aesthetics]
+wikidata: Q34618
+summary: >-
+  The French realist who painted stonebreakers and a village burial on the scale of kings, since
+  he had 'never seen an angel'. He paid for his part in the Commune with prison and exile.
+works:
+  - { title: 'A Burial at Ornans', date: { year: 1850 } }
+  - { title: "The Painter's Studio", date: { year: 1855 } }
+  - { title: "L'Origine du monde", date: { year: 1866 } }
+image:
+  file: gustave-courbet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gustave_Courbet,_photograph_Atelier_Nadar,_c._1860s.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: collaborated
+    target: proudhon
+    confidence: documented
+    note: 'A friend from the same region, who painted him with his daughters after his death.'
+    sources:
+      - 'Wikipedia, Gustave Courbet'
+  - type: collaborated
+    target: charles-baudelaire
+    confidence: documented
+    note: "Gave him a corner of The Painter's Studio, with his nose in a book."
+    sources:
+      - 'Wikipedia, Gustave Courbet'

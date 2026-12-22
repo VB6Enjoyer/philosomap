@@ -1,0 +1,36 @@
+id: linda-nochlin
+name: 'Linda Nochlin'
+kind: writer
+tier: 4
+born: { year: 1931 }
+died: { year: 2017 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [aesthetics, history, politics]
+wikidata: Q434478
+summary: >-
+  The American historian of realism whose essay of 1971 asked why there have been no great women
+  artists, and answered that greatness was never a gift from heaven: women were kept out of the
+  schools and the life classes that make it.
+works:
+  - { title: 'Why Have There Been No Great Women Artists?', date: { year: 1971 } }
+  - { title: 'Realism', date: { year: 1971 } }
+image:
+  file: linda-nochlin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Linda_Nochlin_2012_(2min07s).jpg
+  license: cc-by-3.0
+  credit: Brooklyn Museum/Elizabeth A. Sackler Foundation
+relations:
+  - type: influenced_by
+    target: gustave-courbet
+    confidence: documented
+    note: 'Did her best known work as a historian on him.'
+    sources:
+      - 'Wikipedia, Linda Nochlin'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Quotes his remark that whatever is usual appears natural, and turns it on the art world.'
+    sources:
+      - 'Linda Nochlin, "Why Have There Been No Great Women Artists?" (1971)'

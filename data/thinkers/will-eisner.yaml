@@ -1,0 +1,31 @@
+id: will-eisner
+name: 'Will Eisner'
+kind: artist
+tier: 3
+born: { year: 1917 }
+died: { year: 2005 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [aesthetics, literature]
+wikidata: Q309850
+summary: >-
+  The American who drew The Spirit with the lighting of a film, and at sixty published A Contract
+  with God, in which a poor Jew takes God to task. He taught comics as 'sequential art'.
+works:
+  - { title: 'The Spirit', date: { year: 1940 } }
+  - { title: 'A Contract with God', date: { year: 1978 } }
+  - { title: 'Comics and Sequential Art', date: { year: 1985 } }
+  - { title: 'The Plot', date: { year: 2005 } }
+image:
+  file: will-eisner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Will_Eisner_(San_Diego_Comic_Con,_2004).jpg
+  license: cc-by-sa-3.0
+  credit: Pattymooney
+relations:
+  - type: critiqued
+    target: henry-ford
+    confidence: documented
+    note: "The Plot tells how the forged Protocols of Zion were spread, by Ford's newspaper among others."
+    sources:
+      - 'Will Eisner, The Plot: The Secret Story of The Protocols of the Elders of Zion (2005)'

@@ -1,0 +1,46 @@
+id: roger-caillois
+name: 'Roger Caillois'
+kind: writer
+tier: 3
+born: { year: 1913 }
+died: { year: 1978 }
+origin: { place: 'Reims', modern_country: 'France', coordinates: { lat: 49.27, lon: 4.03 } }
+eras: [contemporary]
+fields: [aesthetics, literature, history]
+wikidata: Q430765
+summary: >-
+  The French writer who sorted games into contest, chance, mimicry and vertigo, and wrote on the
+  sacred, dreams, stones and insects that disguise themselves. After the war he brought Latin
+  American writers, Borges first, to French readers.
+key_ideas:
+  - title: 'Four kinds of play'
+    text: 'Contest, chance, mimicry and vertigo, each running from free frolic to strict rules.'
+works:
+  - { title: 'Man and the Sacred', date: { year: 1939 } }
+  - { title: 'Man, Play and Games', date: { year: 1958 } }
+  - { title: 'The Writing of Stones', date: { year: 1970 } }
+relations:
+  - type: influenced_by
+    target: johan-huizinga
+    confidence: documented
+    note: 'Began from Homo Ludens, and faulted it for treating all play as contest.'
+    sources:
+      - 'Wikipedia, Roger Caillois'
+  - type: collaborated
+    target: georges-bataille
+    confidence: documented
+    note: 'Founded the College of Sociology with him in 1937 to study the sacred in modern life.'
+    sources:
+      - 'Wikipedia, Roger Caillois'
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Belonged to his surrealist group until they quarrelled over whether to cut open a jumping bean.'
+    sources:
+      - 'Wikipedia, Roger Caillois'
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Published him in France in his South American series.'
+    sources:
+      - 'Wikipedia, Roger Caillois'

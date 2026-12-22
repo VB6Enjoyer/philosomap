@@ -1,0 +1,42 @@
+id: rius
+name: 'Rius'
+alt_names: ['Eduardo del Río']
+kind: artist
+tier: 4
+born: { year: 1934 }
+died: { year: 2017 }
+origin:
+  {
+    place: 'Zamora de Hidalgo',
+    modern_country: 'Mexico',
+    coordinates: { lat: 19.98, lon: -102.28 },
+  }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion]
+wikidata: Q1362191
+summary: >-
+  The Mexican cartoonist who explained Marx, Cuba and beans in scrawled comic books that began the
+  '…for Beginners' series. He fell out with the magazine that ran him, went to print alone and was
+  once driven off by soldiers who threatened to kill him.
+works:
+  - { title: 'Los Supermachos', date: { year: 1965 } }
+  - { title: 'Cuba for Beginners', date: { year: 1966 } }
+  - { title: 'Marx for Beginners', date: { year: 1972 } }
+image:
+  file: rius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eduardo_del_R%C3%ADo_(Rius).jpg
+  license: cc-by-sa-2.0
+  credit: Milton Martínez / Secretaría de Cultura CDMX
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned his life and thought into a comic that was read around the world.'
+    sources:
+      - 'Wikipedia, Rius'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: "Shared in a beginner's guide to him as well."
+    sources:
+      - 'Wikipedia, Rius'

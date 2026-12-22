@@ -1,0 +1,53 @@
+id: terrence-malick
+name: 'Terrence Malick'
+kind: artist
+tier: 3
+born: { year: 1943 }
+origin:
+  {
+    place: 'Ottawa, Illinois',
+    modern_country: 'United States',
+    coordinates: { lat: 41.35, lon: -88.84 },
+  }
+eras: [contemporary]
+fields: [aesthetics, metaphysics]
+wikidata: Q215478
+summary: >-
+  The American director who studied philosophy at Harvard and Oxford before he made films. Voices
+  whisper questions to God, or to a lost love, over grass, rivers and light.
+works:
+  - { title: 'Badlands', date: { year: 1973 } }
+  - { title: 'Days of Heaven', date: { year: 1978 } }
+  - { title: 'The Thin Red Line', date: { year: 1998 } }
+  - { title: 'The Tree of Life', date: { year: 2011 } }
+  - { title: 'A Hidden Life', date: { year: 2019 } }
+image:
+  file: terrence-malick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Terrence_Malick.jpg
+  license: cc-by-sa-2.0
+  credit: Michael Brown
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Translated his The Essence of Reasons, and began a thesis on the idea of world in him, Kierkegaard and Wittgenstein.'
+    sources:
+      - 'Wikipedia, Terrence Malick'
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Part of the Oxford thesis that he left unfinished. Critics hear him again in the later films.'
+    sources:
+      - 'Wikipedia, Terrence Malick'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'The third subject of the thesis that he gave up after a disagreement with his tutor, Gilbert Ryle.'
+    sources:
+      - 'Wikipedia, Terrence Malick'
+  - type: studied_under
+    target: stanley-cavell
+    confidence: documented
+    note: 'Studied philosophy with him at Harvard; Cavell later wrote on Days of Heaven.'
+    sources:
+      - 'Wikipedia, Terrence Malick'

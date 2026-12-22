@@ -1,0 +1,31 @@
+id: hiroshige
+name: 'Utagawa Hiroshige'
+alt_names: ['Utagawa Hiroshige']
+native_name: 歌川 広重
+kind: artist
+tier: 4
+born: { year: 1797 }
+died: { year: 1858 }
+origin:
+  { place: 'Edo (now Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.68, lon: 139.76 } }
+eras: [later-east-asian]
+fields: [visual-arts, aesthetics]
+wikidata: Q200798
+summary: >-
+  The Edo printmaker of rain, snow and roads, whose cropped and tilted views taught European
+  painters to look again.
+works:
+  - { title: 'The Fifty-three Stations of the Tōkaidō', date: { year: 1834 } }
+  - { title: 'One Hundred Famous Views of Edo', date: { year: 1858 } }
+image:
+  file: hiroshige.jpg
+  source: https://commons.wikimedia.org/wiki/File:Memorial_Portrait_of_Hiroshige,_by_Kunisada.jpg
+  license: cc0
+  credit: Utagawa Kunisada
+relations:
+  - type: influenced_by
+    target: hokusai
+    confidence: documented
+    note: 'Took up landscape after the success of his views of Fuji.'
+    sources:
+      - 'Wikipedia, Hiroshige'

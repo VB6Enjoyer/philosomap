@@ -1,0 +1,41 @@
+id: claude-monet
+name: 'Claude Monet'
+kind: artist
+tier: 3
+born: { year: 1840 }
+died: { year: 1926 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q296
+summary: >-
+  The French painter whose Impression, Sunrise gave a movement its name. He painted the same
+  haystack, cathedral and pond again and again, because the light was never the same.
+works:
+  - { title: 'Impression, Sunrise', date: { year: 1872 } }
+  - { title: 'Haystacks', date: { year: 1891 } }
+  - { title: 'Water Lilies', date: { year: 1926 } }
+image:
+  file: claude-monet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: j-m-w-turner
+    confidence: documented
+    note: 'Studied his work in London in 1870, though he later played it down.'
+    sources:
+      - 'Wikipedia, Claude Monet'
+  - type: influenced_by
+    target: hokusai
+    confidence: documented
+    note: 'Collected Japanese prints, his among them, and hung them through his house.'
+    sources:
+      - 'Wikipedia, Hokusai'
+  - type: influenced_by
+    target: edouard-manet
+    confidence: documented
+    note: 'Answered his Déjeuner with one of his own, and became his friend.'
+    sources:
+      - 'Wikipedia, Claude Monet'

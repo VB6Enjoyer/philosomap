@@ -1,0 +1,36 @@
+id: johan-huizinga
+name: 'Johan Huizinga'
+kind: writer
+tier: 3
+born: { year: 1872 }
+died: { year: 1945 }
+origin:
+  { place: 'Groningen', modern_country: 'Netherlands', coordinates: { lat: 53.22, lon: 6.57 } }
+eras: [contemporary]
+fields: [history, aesthetics, politics]
+wikidata: Q276280
+nobel:
+  nominated: [literature]
+summary: >-
+  The Dutch historian who painted the late Middle Ages in their own colours, and then argued in
+  Homo Ludens that play is older than culture and at the root of law, war, poetry and philosophy.
+  He spoke against the Nazis and died in banishment under the occupation.
+key_ideas:
+  - title: 'The magic circle'
+    text: 'Play makes a space apart, with its own time and its own rules, where nothing outside counts for a while.'
+works:
+  - { title: 'The Autumn of the Middle Ages', date: { year: 1919 } }
+  - { title: 'In the Shadow of Tomorrow', date: { year: 1935 } }
+  - { title: 'Homo Ludens', date: { year: 1938 } }
+image:
+  file: johan-huizinga.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johan-huizinga1.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: critiqued
+    target: carl-schmitt
+    confidence: documented
+    note: 'Rejected his definition of politics by friend and enemy as barbarous: serious war is not a purer state than play.'
+    sources:
+      - 'Johan Huizinga, Homo Ludens (1938)'

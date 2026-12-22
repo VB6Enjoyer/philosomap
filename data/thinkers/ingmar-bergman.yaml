@@ -1,0 +1,37 @@
+id: ingmar-bergman
+name: 'Ingmar Bergman'
+kind: artist
+tier: 2
+born: { year: 1918 }
+died: { year: 2007 }
+origin: { place: 'Uppsala', modern_country: 'Sweden', coordinates: { lat: 59.85, lon: 17.64 } }
+eras: [contemporary]
+fields: [aesthetics, philosophy-of-religion]
+wikidata: Q7546
+summary: >-
+  The Swedish pastor's son who put the silence of God on the screen, and then the silence between
+  two people. A knight plays chess with Death; two women's faces merge into one.
+works:
+  - { title: 'The Seventh Seal', date: { year: 1957 } }
+  - { title: 'Wild Strawberries', date: { year: 1957 } }
+  - { title: 'Winter Light', date: { year: 1963 } }
+  - { title: 'Persona', date: { year: 1966 } }
+  - { title: 'Fanny and Alexander', date: { year: 1982 } }
+image:
+  file: ingmar-bergman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ingmar_Bergman_(1966).jpg
+  license: cc-by-sa-3.0
+  credit: Joost Evers / Anefo; Nationaal Archief
+relations:
+  - type: influenced_by
+    target: august-strindberg
+    confidence: documented
+    note: 'Called him the companion of his life, and staged his plays over and over.'
+    sources:
+      - 'Wikipedia, Ingmar Bergman'
+  - type: influenced_by
+    target: henrik-ibsen
+    confidence: documented
+    note: 'Directed his plays for the stage throughout his career.'
+    sources:
+      - 'Wikipedia, Ingmar Bergman'

@@ -1,0 +1,35 @@
+id: leni-riefenstahl
+name: 'Leni Riefenstahl'
+kind: artist
+tier: 4
+born: { year: 1902 }
+died: { year: 2003 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+fields: [aesthetics, politics]
+wikidata: Q55415
+summary: >-
+  The German director whose Triumph of the Will turned the Nazi rally of 1934 into a vision of
+  power. She took Roma and Sinti from camps as extras for another film; many were later murdered.
+  She said to the end that she had only been an artist.
+works:
+  - { title: 'Triumph of the Will', date: { year: 1935 } }
+  - { title: 'Olympia', date: { year: 1938 } }
+image:
+  file: leni-riefenstahl.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leni_Riefenstahl,_1935.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Made her rally films at his request and with his money, and praised him in public.'
+    sources:
+      - 'Wikipedia, Leni Riefenstahl'
+  - type: collaborated
+    target: goebbels
+    confidence: documented
+    note: 'Depended on his ministry, though the two often quarrelled.'
+    sources:
+      - 'Wikipedia, Leni Riefenstahl'

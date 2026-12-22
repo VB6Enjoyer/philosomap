@@ -1,0 +1,58 @@
+id: douglas-hofstadter
+name: 'Douglas Hofstadter'
+kind: scientist
+tier: 3
+born: { year: 1945 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-mind, logic, aesthetics]
+wikidata: Q319308
+summary: >-
+  The American scientist whose Gödel, Escher, Bach weaves mathematics, pictures, fugues and
+  dialogues into one claim: a self is a strange loop, a pattern that comes to refer to itself. He
+  holds that analogy is the core of thought.
+works:
+  - { title: 'Gödel, Escher, Bach', date: { year: 1979 } }
+  - { title: "The Mind's I", date: { year: 1981 } }
+  - { title: 'I Am a Strange Loop', date: { year: 2007 } }
+image:
+  file: douglas-hofstadter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hofstadter2002.jpg
+  license: cc-by-2.5
+  credit: Maurizio Codogno, it:Utente:.mau.
+relations:
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: 'Takes his proof, in which arithmetic comes to speak about itself, as the model of a self.'
+    sources:
+      - 'Douglas Hofstadter, Gödel, Escher, Bach (1979)'
+  - type: influenced_by
+    target: m-c-escher
+    confidence: documented
+    note: 'Uses his impossible staircases and drawing hands as pictures of the strange loop.'
+    sources:
+      - 'Wikipedia, M. C. Escher'
+  - type: influenced_by
+    target: johann-sebastian-bach
+    confidence: documented
+    note: "Builds the book's dialogues on the forms of his canons and fugues."
+    sources:
+      - 'Douglas Hofstadter, Gödel, Escher, Bach (1979)'
+  - type: influenced_by
+    target: lewis-carroll
+    confidence: documented
+    note: "Borrowed his Achilles and Tortoise as the book's two speakers."
+    sources:
+      - 'Douglas Hofstadter, Gödel, Escher, Bach (1979)'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: 'Writes at length on his test and on thinking machines, and prefaced his biography.'
+    sources:
+      - 'Wikipedia, Douglas Hofstadter'

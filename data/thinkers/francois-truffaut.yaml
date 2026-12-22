@@ -1,0 +1,47 @@
+id: francois-truffaut
+name: 'François Truffaut'
+kind: artist
+tier: 3
+born: { year: 1932 }
+died: { year: 1984 }
+origin:
+  {
+    place: '17th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.31 },
+  }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q53002
+summary: >-
+  The French critic who attacked his country's 'cinema of quality', and then filmed his own
+  unhappy childhood. The author of a film, he insisted, is the one who directs it.
+works:
+  - { title: 'The 400 Blows', date: { year: 1959 } }
+  - { title: 'Jules and Jim', date: { year: 1962 } }
+  - { title: 'Fahrenheit 451', date: { year: 1966 } }
+  - { title: 'Hitchcock/Truffaut', date: { year: 1966 } }
+image:
+  file: francois-truffaut.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Truffaut_(1965).jpg
+  license: cc-by-sa-3.0-nl
+  credit: Jack de Nijs for Anefo; Nationaal Archief
+relations:
+  - type: influenced_by
+    target: andre-bazin
+    confidence: documented
+    note: 'Bazin took him in, got him out of military prison and gave him work as a critic. He died the day after the shooting of The 400 Blows began.'
+    sources:
+      - 'Wikipedia, François Truffaut'
+  - type: influenced_by
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Interviewed him for a week and made a book of it that changed how critics saw him.'
+    sources:
+      - 'Wikipedia, François Truffaut'
+  - type: influenced_by
+    target: honore-de-balzac
+    confidence: documented
+    note: 'His boy hero keeps a shrine to him, which catches fire.'
+    sources:
+      - 'Wikipedia, The 400 Blows'

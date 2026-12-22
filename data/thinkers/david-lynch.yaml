@@ -1,0 +1,51 @@
+id: david-lynch
+name: 'David Lynch'
+kind: artist
+tier: 3
+born: { year: 1946 }
+died: { year: 2025 }
+origin:
+  { place: 'Missoula', modern_country: 'United States', coordinates: { lat: 46.86, lon: -114.01 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q2071
+summary: >-
+  The American painter whose films find an ear in the grass behind the white fence. He would never
+  say what they meant. He meditated twice a day for fifty years and spoke of ideas as fish that
+  must be waited for.
+works:
+  - { title: 'Eraserhead', date: { year: 1977 } }
+  - { title: 'Blue Velvet', date: { year: 1986 } }
+  - { title: 'Twin Peaks', date: { year: 1990 } }
+  - { title: 'Mulholland Drive', date: { year: 2001 } }
+  - { title: 'Catching the Big Fish', date: { year: 2006 } }
+image:
+  file: david-lynch.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Lynch_at_the_1990_Emmy_Awards.jpg
+  license: cc-by-2.0
+  credit: Alan Light; Flickr
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Called him the one artist who could be his brother, and wrote a script from The Metamorphosis.'
+    sources:
+      - 'Wikipedia, David Lynch'
+  - type: influenced_by
+    target: maharishi-mahesh-yogi
+    confidence: documented
+    note: 'Practised his Transcendental Meditation from 1973, and set up a foundation to teach it.'
+    sources:
+      - 'Wikipedia, David Lynch'
+  - type: influenced_by
+    target: francis-bacon-painter
+    confidence: documented
+    note: 'Named him his number one hero among painters.'
+    sources:
+      - 'Wikipedia, David Lynch'
+  - type: influenced_by
+    target: frank-herbert
+    confidence: documented
+    note: 'Filmed Dune in 1984, lost control of the cut and disowned it.'
+    sources:
+      - 'Wikipedia, Dune (1984 film)'
