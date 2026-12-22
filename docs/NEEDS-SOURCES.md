@@ -162,6 +162,8 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Hemingway, Grass's to Camus and Heidegger, Kertész's to Camus and Adorno, Soyinka's to Senghor and
   Nietzsche, Aumann's to Nash, Vernon Smith's to Hayek, Kandel's to Cajal and Pavlov, and Weinberg's to
   Kuhn and Mach. Churchill's debt to Hayek is disputed, and marked so.
+- **Portraits still to find** on Commons under a licence we accept: John von Neumann, Paul Samuelson,
+  George Stigler, John Harsanyi, Robert Aumann and Liu Xiaobo.
 - **Alexander Schilcher and Catalaxia** are described only from their newsletters. Birth dates and
   portraits are missing on purpose, until they supply them.
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
