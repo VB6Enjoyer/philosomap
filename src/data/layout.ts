@@ -110,25 +110,31 @@ function removeOverlaps(
 ): Record<string, Position> {
   const nodes = Object.keys(positions)
     .sort()
-    .map((id) => {
-      const tier = tiers.get(id) ?? 0;
-      return { ...(positions[id] as Position), id, tier, radius: nodeSize(tier) };
-    });
+    .map((id) => ({ ...(positions[id] as Position), id, tier: tiers.get(id) ?? 0 }));
+  const roomByTiers = roomNeededByTiers(
+    nodes.map(({ tier }) => tier),
+    unitsPerPixel,
+  );
 
+  // Every pass compares every pair, about a million of them, so this loop allocates
+  // nothing and looks up what it can: it is nearly all of the time a build takes.
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
     let moved = false;
-    for (const [index, first] of nodes.entries()) {
-      for (const second of nodes.slice(index + 1)) {
-        const needed =
-          (first.radius + second.radius + NODE_MARGIN_PX) *
-          spacingFactor(first.tier, second.tier) *
-          unitsPerPixel;
+    for (let index = 0; index < nodes.length; index++) {
+      const first = nodes[index]!;
+      const roomByTier = roomByTiers[first.tier]!;
+      for (let otherIndex = index + 1; otherIndex < nodes.length; otherIndex++) {
+        const second = nodes[otherIndex]!;
+        const needed = roomByTier[second.tier]!;
         const dx = second.x - first.x;
+        if (dx >= needed || -dx >= needed) continue;
         const dy = second.y - first.y;
+        if (dy >= needed || -dy >= needed) continue;
         const distance = Math.hypot(dx, dy);
         if (distance >= needed) continue;
         // Nodes on the very same spot are separated along x.
-        const [unitX, unitY] = distance > 0 ? [dx / distance, dy / distance] : [1, 0];
+        const unitX = distance > 0 ? dx / distance : 1;
+        const unitY = distance > 0 ? dy / distance : 0;
         const push = (needed * SEPARATION_SLACK - distance) / 2;
         first.x -= unitX * push;
         first.y -= unitY * push;
@@ -140,6 +146,20 @@ function removeOverlaps(
     if (!moved) break;
   }
   return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+}
+
+/** The distance two nodes must keep, in layout units, looked up as `[one tier][the other]`. */
+function roomNeededByTiers(tiers: readonly number[], unitsPerPixel: number): number[][] {
+  const tierCount = Math.max(0, ...tiers) + 1;
+  return Array.from({ length: tierCount }, (_row, first) =>
+    Array.from(
+      { length: tierCount },
+      (_cell, second) =>
+        (nodeSize(first) + nodeSize(second) + NODE_MARGIN_PX) *
+        spacingFactor(first, second) *
+        unitsPerPixel,
+    ),
+  );
 }
 
 /**
