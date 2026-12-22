@@ -1,0 +1,81 @@
+id: abraham-lincoln
+name: 'Abraham Lincoln'
+kind: statesman
+tier: 1
+born: { year: 1809 }
+died: { year: 1865 }
+origin:
+  {
+    place: 'Hodgenville, Kentucky',
+    modern_country: 'United States',
+    coordinates: { lat: 37.53, lon: -85.73 },
+  }
+eras: [nineteenth-century]
+fields: [politics, rhetoric, ethics]
+wikidata: Q91
+summary: >-
+  The president who held the Union together through civil war and proclaimed the slaves free.
+  Self-taught, he read the Declaration of Independence as a promise not yet kept. He moved slowly
+  on racial equality, suspended habeas corpus, and was murdered days after speaking for votes for
+  some Black men.
+key_ideas:
+  - title: 'A nation dedicated to a proposition'
+    text: 'The country is founded on an idea, that all are created equal, and stands or falls by it.'
+works:
+  - { title: 'Speech at Peoria', date: { year: 1854 } }
+  - { title: 'Gettysburg Address', date: { year: 1863 } }
+  - { title: 'Second Inaugural Address', date: { year: 1865 } }
+image:
+  file: abraham-lincoln.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg
+  license: public-domain
+  credit: Alexander Gardner
+relations:
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'All honour to Jefferson, he wrote, for putting in the Declaration a truth that would be a stumbling block to tyranny.'
+    sources:
+      - 'Lincoln, letter to Henry L. Pierce and others, 6 April 1859'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Studied the first six books of the Elements as a grown man, to learn what it is to prove something.'
+    sources:
+      - 'Lincoln, autobiography for John L. Scripps (1860)'
+  - type: influenced_by
+    target: william-blackstone
+    confidence: documented
+    note: 'Taught himself law out of the Commentaries.'
+    sources:
+      - "William H. Herndon and Jesse W. Weik, Herndon's Lincoln (1889)"
+  - type: influenced_by
+    target: henry-clay
+    confidence: documented
+    note: 'Called him my beau ideal of a statesman.'
+    sources:
+      - 'Lincoln–Douglas debate at Ottawa, 21 August 1858'
+  - type: influenced_by
+    target: paine
+    confidence: scholarly
+    note: "Read The Age of Reason as a young man in New Salem, by his law partner's account."
+    sources:
+      - "William H. Herndon and Jesse W. Weik, Herndon's Lincoln (1889)"
+  - type: influenced_by
+    target: theodore-parker
+    confidence: scholarly
+    note: "Government of, by and for the people echoes phrases in his sermons, which Lincoln's partner gave him to read."
+    sources:
+      - 'Wikipedia, Theodore Parker'
+  - type: critiqued
+    target: george-fitzhugh
+    confidence: documented
+    note: 'Read his defences of slavery, was angered, and used them as proof of where the argument leads.'
+    sources:
+      - 'Wikipedia, George Fitzhugh'
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Three meetings turned a harsh critic into an adviser and, Lincoln said, a friend.'
+    sources:
+      - 'Douglass, Life and Times of Frederick Douglass (1881)'

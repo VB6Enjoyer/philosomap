@@ -1,0 +1,59 @@
+id: harry-jaffa
+name: 'Harry V. Jaffa'
+kind: philosopher
+tier: 3
+born: { year: 1918 }
+died: { year: 2015 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q5672985
+summary: >-
+  The Straussian who read the Lincoln–Douglas debates as if they were Plato, and spent sixty years
+  arguing that the Declaration's equality is the heart of American conservatism. He quarrelled
+  with nearly every other conservative about it.
+works:
+  - { title: 'Crisis of the House Divided', date: { year: 1959 } }
+  - { title: 'A New Birth of Freedom', date: { year: 2000 } }
+relations:
+  - type: studied_under
+    target: leo-strauss
+    confidence: documented
+    note: 'One of his first American doctoral students.'
+    sources:
+      - 'Wikipedia, Harry V. Jaffa'
+  - type: influenced_by
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Read him as a philosopher of natural right who completed the founding.'
+    sources:
+      - 'Wikipedia, Harry V. Jaffa'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "His first book compares his ethics with Aquinas's account of them."
+    sources:
+      - 'Jaffa, Thomism and Aristotelianism (1952)'
+  - type: critiqued
+    target: john-c-calhoun
+    confidence: documented
+    note: 'Traced the Confederacy, and much modern relativism, to his rejection of equality.'
+    sources:
+      - 'Wikipedia, Harry V. Jaffa'
+  - type: debated
+    target: russell-kirk
+    confidence: documented
+    note: 'Disputed for decades whether the American order rests on a truth or on a tradition.'
+    sources:
+      - 'Wikipedia, Harry V. Jaffa'
+  - type: debated
+    target: thomas-dilorenzo
+    confidence: documented
+    note: 'Debated Lincoln with him in 2002.'
+    sources:
+      - 'Wikipedia, Harry V. Jaffa'

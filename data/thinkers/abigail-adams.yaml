@@ -1,0 +1,51 @@
+id: abigail-adams
+name: 'Abigail Adams'
+kind: writer
+tier: 3
+born: { year: 1744 }
+died: { year: 1818 }
+origin:
+  {
+    place: 'Weymouth, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.22, lon: -70.94 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics, ethics]
+wikidata: Q206191
+summary: >-
+  Farmer, manager and political adviser whose letters to her husband are among the best records of
+  the Revolution. She asked him to remember the ladies when he made new laws, since all men would
+  be tyrants if they could, and condemned slavery as robbery.
+works:
+  - { title: 'Letters', date: { year: 1840 } }
+image:
+  file: abigail-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abigail_Adams.jpg
+  license: public-domain
+  credit: Benjamin Blyth
+relations:
+  - type: collaborated
+    target: john-adams
+    confidence: documented
+    note: 'His partner and closest adviser through fifty-four years and more than a thousand letters.'
+    sources:
+      - 'Wikipedia, Abigail Adams'
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: scholarly
+    note: 'Read the Vindication of the Rights of Woman; her husband teased her as a perfect disciple.'
+    sources:
+      - 'John Adams, letter to Abigail Adams, 22 January 1794'
+  - type: influenced_by
+    target: catharine-macaulay
+    confidence: documented
+    note: 'Admired her and wrote for an account of how a woman had come to write history.'
+    sources:
+      - 'Abigail Adams, letter to Isaac Smith Jr., 20 April 1771'
+  - type: collaborated
+    target: mercy-otis-warren
+    confidence: documented
+    note: 'Friends and correspondents through the Revolution.'
+    sources:
+      - 'Wikipedia, Mercy Otis Warren'

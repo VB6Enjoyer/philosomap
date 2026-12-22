@@ -1,0 +1,35 @@
+id: cadwallader-colden
+name: 'Cadwallader Colden'
+kind: scientist
+tier: 4
+born: { year: 1688 }
+died: { year: 1776 }
+origin: { place: 'Enniscorthy', modern_country: 'Ireland', coordinates: { lat: 52.5, lon: -6.57 } }
+eras: [early-modern]
+fields: [natural-philosophy, history, politics]
+wikidata: Q2932793
+summary: >-
+  A physician and governor of New York who wrote the first English history of the Iroquois, sorted
+  the plants of his county by Linnaeus's method, and spent years trying to find the cause of
+  gravity. A loyal servant of the Crown, he was burned in effigy during the Stamp Act riots.
+works:
+  - { title: 'The History of the Five Indian Nations', date: { year: 1727 } }
+  - { title: 'The Principles of Action in Matter', date: { year: 1751 } }
+image:
+  file: cadwallader-colden.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cadwallader_Colden_MET_ap22.45.6.jpg
+  license: cc0
+  credit: John Wollaston the Younger
+relations:
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: 'Thought he could explain the cause of gravity that Newton had left open, and correct him on the way.'
+    sources:
+      - 'Wikipedia, Cadwallader Colden'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Encouraged him by letter to found the American Philosophical Society.'
+    sources:
+      - 'Wikipedia, Cadwallader Colden'

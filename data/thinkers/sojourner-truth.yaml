@@ -1,0 +1,39 @@
+id: sojourner-truth
+name: 'Sojourner Truth'
+kind: religious-leader
+tier: 3
+born: { year: 1797 }
+died: { year: 1883 }
+origin:
+  {
+    place: 'Hurley, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 41.92, lon: -74.06 },
+  }
+eras: [nineteenth-century]
+fields: [ethics, politics]
+wikidata: Q105180
+summary: >-
+  Born a slave in New York, with Dutch as her first language, she walked away to freedom, won her
+  son back in court, and became a preacher for abolition and women's rights. She could not read;
+  the famous line "Ain't I a woman?" was added by an editor years later.
+works:
+  - { title: 'Narrative of Sojourner Truth', date: { year: 1850 } }
+image:
+  file: sojourner-truth.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sojourner_Truth_01.jpg
+  license: public-domain
+  credit: Sojourner Truth
+relations:
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Fellow speakers; when he despaired of anything but blood, she asked him, "Frederick, is God dead?"'
+    sources:
+      - 'Wikipedia, Sojourner Truth'
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'Met him at a commune in Northampton; he helped to print her Narrative.'
+    sources:
+      - 'Wikipedia, Sojourner Truth'

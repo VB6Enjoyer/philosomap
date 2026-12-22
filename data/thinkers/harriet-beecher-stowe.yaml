@@ -1,0 +1,40 @@
+id: harriet-beecher-stowe
+name: 'Harriet Beecher Stowe'
+kind: writer
+tier: 2
+born: { year: 1811 }
+died: { year: 1896 }
+origin:
+  {
+    place: 'Litchfield, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.75, lon: -73.19 },
+  }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q102513
+summary: >-
+  The minister's daughter whose Uncle Tom's Cabin made millions feel what slavery does to
+  families, and sold more copies than any other novel of the century. Its Black characters fed
+  lasting stereotypes, as Black readers pointed out from the start.
+works:
+  - { title: "Uncle Tom's Cabin", date: { year: 1852 } }
+  - { title: "A Key to Uncle Tom's Cabin", date: { year: 1853 } }
+image:
+  file: harriet-beecher-stowe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Beecher-Stowe.jpg
+  license: public-domain
+  credit: not specified
+relations:
+  - type: collaborated
+    target: sojourner-truth
+    confidence: documented
+    note: 'Met her in 1853 and later wrote a romantic portrait of her for a magazine.'
+    sources:
+      - 'Stowe, "Sojourner Truth, the Libyan Sibyl" (The Atlantic, April 1863)'
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Wrote to him for facts while working on the novel; he praised it, and argued with her against sending Black people to Liberia.'
+    sources:
+      - 'Stowe, letter to Frederick Douglass, 9 July 1851'

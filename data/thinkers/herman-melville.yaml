@@ -1,0 +1,49 @@
+id: herman-melville
+name: 'Herman Melville'
+kind: writer
+tier: 2
+born: { year: 1819 }
+died: { year: 1891 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [nineteenth-century]
+fields: [literature, metaphysics]
+wikidata: Q4985
+summary: >-
+  The sailor who wrote Moby-Dick, a whaling story that turns into an argument about God, fate and
+  what can be known. It sold badly, he spent his last decades as a customs inspector, and he was
+  rediscovered thirty years after his death.
+works:
+  - { title: 'Moby-Dick', date: { year: 1851 } }
+  - { title: 'Bartleby, the Scrivener', date: { year: 1853 } }
+  - { title: 'Billy Budd', date: { year: 1924 } }
+image:
+  file: herman-melville.jpg
+  source: https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg
+  license: public-domain
+  credit: Joseph Oriel Eaton
+relations:
+  - type: influenced_by
+    target: nathaniel-hawthorne
+    confidence: documented
+    note: 'Rewrote Moby-Dick after meeting him, and dedicated it to him.'
+    sources:
+      - 'Wikipedia, Herman Melville'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Read him closely for the first time in 1849, and found the short, quick probings at the very axis of reality.'
+    sources:
+      - 'Melville, "Hawthorne and His Mosses" (1850)'
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Borrowed Sartor Resartus and On Heroes while writing Moby-Dick.'
+    sources:
+      - 'Wikipedia, Herman Melville'
+  - type: debated
+    target: emerson
+    confidence: scholarly
+    note: 'Heard him lecture and called him more than a brilliant fellow, then mocked him in The Confidence-Man.'
+    sources:
+      - 'Melville, letter to Evert Duyckinck, 3 March 1849'

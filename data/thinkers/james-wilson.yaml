@@ -1,0 +1,46 @@
+id: james-wilson
+name: 'James Wilson'
+kind: statesman
+tier: 3
+born: { year: 1742 }
+died: { year: 1798 }
+origin:
+  { place: 'Ceres', modern_country: 'United Kingdom', coordinates: { lat: 56.29, lon: -2.97 } }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [law, politics, epistemology]
+wikidata: Q365181
+summary: >-
+  A Scottish-born lawyer who signed both founding documents and at the convention spoke for
+  electing everyone by popular vote. His law lectures rest all government on consent. He
+  speculated wildly in land, was jailed for debt while on the Supreme Court, and died in hiding.
+works:
+  - {
+      title: 'Considerations on the Nature and Extent of the Legislative Authority of the British Parliament',
+      date: { year: 1774 },
+    }
+  - { title: 'Lectures on Law', date: { year: 1791 } }
+image:
+  file: james-wilson.jpg
+  source: https://commons.wikimedia.org/wiki/File:JusticeJamesWilson.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: 'Built his lectures on law upon common sense philosophy, quoting Reid at length.'
+    sources:
+      - 'Wilson, Lectures on Law (1791)'
+  - type: influenced_by
+    target: hutcheson
+    confidence: documented
+    note: 'Studied him, Hume and Smith as a student in Scotland.'
+    sources:
+      - 'Wikipedia, James Wilson (Founding Father)'
+  - type: critiqued
+    target: william-blackstone
+    confidence: documented
+    note: 'Rejected his view that law is the command of a superior: its only source is the consent of those it binds.'
+    sources:
+      - 'Wilson, Lectures on Law (1791)'

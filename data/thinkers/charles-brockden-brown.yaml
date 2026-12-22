@@ -1,0 +1,41 @@
+id: charles-brockden-brown
+name: 'Charles Brockden Brown'
+kind: writer
+tier: 4
+born: { year: 1771 }
+died: { year: 1810 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [nineteenth-century]
+fields: [literature]
+wikidata: Q468280
+summary: >-
+  The first American to try to live by writing novels: tales of ventriloquists, sleepwalkers and
+  plague that argue about reason and responsibility. He also wrote a dialogue for the political
+  equality of women.
+works:
+  - { title: 'Alcuin: A Dialogue', date: { year: 1798 } }
+  - { title: 'Wieland', date: { year: 1798 } }
+  - { title: 'Edgar Huntly', date: { year: 1799 } }
+image:
+  file: charles-brockden-brown.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Brockden_Brown_Portrait_by_James_Sharples.jpg
+  license: public-domain
+  credit: James Sharples
+relations:
+  - type: influenced_by
+    target: godwin
+    confidence: documented
+    note: 'Took from his Caleb Williams the novel as a test of ideas.'
+    sources:
+      - 'Wikipedia, Charles Brockden Brown'
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: documented
+    note: 'Alcuin argues for the rights of women after her.'
+    sources:
+      - 'Wikipedia, Charles Brockden Brown'

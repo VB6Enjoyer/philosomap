@@ -1,0 +1,28 @@
+id: phillis-wheatley
+name: 'Phillis Wheatley'
+kind: writer
+tier: 3
+born: { year: 1753 }
+died: { year: 1784 }
+origin: { place: 'Senegambia', modern_country: 'Senegal', coordinates: { lat: 13.82, lon: -15.05 } }
+eras: [early-modern]
+fields: [literature]
+wikidata: Q257911
+summary: >-
+  Taken from West Africa as a child of about seven and sold in Boston, she published a book of
+  poems at about twenty, the first by an African American. Eighteen Boston worthies had to sign a
+  statement that she had really written them. Freed soon after, she died poor at thirty-one.
+works:
+  - { title: 'Poems on Various Subjects, Religious and Moral', date: { year: 1773 } }
+image:
+  file: phillis-wheatley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Houghton_AC85.A%E2%84%93245.Zy773w_-_Wheatley,_frontispiece_-_cropped.jpg
+  license: public-domain
+  credit: Phillis Wheatley (author); Houghton Library
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Sent him a poem in 1775; he praised her "great poetical talents" and invited her to visit.'
+    sources:
+      - 'Washington, letter to Phillis Wheatley, 28 February 1776'

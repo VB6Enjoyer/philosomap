@@ -1,0 +1,34 @@
+id: edward-coke
+name: 'Edward Coke'
+kind: statesman
+tier: 3
+born: { year: 1552 }
+died: { year: 1634 }
+origin:
+  {
+    place: 'Mileham, Norfolk',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.74, lon: 0.83 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q332435
+summary: >-
+  The judge who told King James that the king himself was under the law, and helped write the
+  Petition of Right. His Institutes taught English common law to generations of colonial lawyers.
+  As a prosecutor he could be savage, as at Raleigh's trial.
+works:
+  - { title: 'Institutes of the Lawes of England', date: { year: 1628 } }
+  - { title: 'Petition of Right', date: { year: 1628 } }
+image:
+  file: edward-coke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edward_coke.jpg
+  license: public-domain
+  credit: attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson; ArtUK
+relations:
+  - type: debated
+    target: francis-bacon
+    confidence: documented
+    note: 'Rivals in love, office and law for decades; Coke defended the common law courts against the royal prerogative that Bacon served.'
+    sources:
+      - 'Wikipedia, Edward Coke'

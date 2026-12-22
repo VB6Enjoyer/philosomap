@@ -1,0 +1,53 @@
+id: mark-twain
+name: 'Mark Twain'
+kind: writer
+tier: 2
+born: { year: 1835 }
+died: { year: 1910 }
+origin:
+  {
+    place: 'Florida, Missouri',
+    modern_country: 'United States',
+    coordinates: { lat: 39.49, lon: -91.79 },
+  }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q7245
+summary: >-
+  Samuel Clemens, printer, river pilot and humorist, who put American speech into literature with
+  a boy and a runaway slave on a raft. Later he turned his wit on missionaries, empires and King
+  Leopold's Congo, and ended by doubting free will.
+works:
+  - { title: 'Adventures of Huckleberry Finn', date: { year: 1884 } }
+  - { title: "King Leopold's Soliloquy", date: { year: 1905 } }
+  - { title: 'What Is Man?', date: { year: 1906 } }
+image:
+  file: mark-twain.jpg
+  source: https://commons.wikimedia.org/wiki/File:MarkTwain.LOC.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: paine
+    confidence: documented
+    note: 'Read The Age of Reason as a young pilot, with fear and hesitation but marvelling at its fearlessness.'
+    sources:
+      - 'Albert Bigelow Paine, Mark Twain: A Biography (1912)'
+  - type: critiqued
+    target: james-fenimore-cooper
+    confidence: documented
+    note: 'Counted 114 offences against literary art in two thirds of a page of The Deerslayer.'
+    sources:
+      - 'Twain, "Fenimore Cooper''s Literary Offenses" (1895)'
+  - type: collaborated
+    target: harriet-beecher-stowe
+    confidence: documented
+    note: 'Next-door neighbours in Hartford, Connecticut.'
+    sources:
+      - 'Wikipedia, Mark Twain'
+  - type: collaborated
+    target: booker-t-washington
+    confidence: documented
+    note: 'Spoke for him at Carnegie Hall in 1906 to raise money for Tuskegee.'
+    sources:
+      - 'Twain, speech at Carnegie Hall, 22 January 1906'

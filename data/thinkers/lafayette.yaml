@@ -1,0 +1,36 @@
+id: lafayette
+name: 'Marquis de Lafayette'
+alt_names: ['Gilbert du Motier']
+kind: statesman
+tier: 3
+born: { year: 1757 }
+died: { year: 1834 }
+origin:
+  { place: 'Chavaniac-Lafayette', modern_country: 'France', coordinates: { lat: 45.16, lon: 3.58 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q186652
+summary: >-
+  The French aristocrat who at nineteen sailed to fight for America, and came home to draft the
+  Declaration of the Rights of Man. He tried to hold the French Revolution to a middle course and
+  spent five years in prison for it. He also pressed Washington to free his slaves.
+works:
+  - { title: 'Declaration of the Rights of Man and of the Citizen (draft)', date: { year: 1789 } }
+image:
+  file: lafayette.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.jpg
+  license: public-domain
+  credit: Joseph-Désiré Court; Réunion des musées nationaux
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Served under him and loved him as a father; sent him the key of the Bastille.'
+    sources:
+      - 'Wikipedia, Marquis de Lafayette'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Drafted the Declaration of the Rights of Man with his advice.'
+    sources:
+      - 'Wikipedia, Marquis de Lafayette'

@@ -1,0 +1,29 @@
+id: thomas-gordon
+name: 'Thomas Gordon'
+kind: writer
+tier: 4
+born: { year: 1691 }
+died: { year: 1750 }
+origin:
+  {
+    place: 'Kirkcudbright',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.84, lon: -4.05 },
+  }
+eras: [early-modern]
+fields: [politics, history]
+wikidata: Q7790107
+summary: >-
+  A Scottish writer, the younger half of Cato's Letters, whose essays on free speech as the
+  bulwark of liberty were reprinted across the American colonies. His Tacitus, with its discourses
+  on tyranny, stood on the shelves of several Founders.
+works:
+  - { title: "Cato's Letters", date: { year: 1723 } }
+  - { title: 'The Works of Tacitus', date: { year: 1728 } }
+relations:
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: "Joined Trenchard in reprinting Sidney's arguments at length for newspaper readers."
+    sources:
+      - "Trenchard and Gordon, Cato's Letters nos. 26–27 (1721)"

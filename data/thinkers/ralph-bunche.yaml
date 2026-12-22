@@ -1,0 +1,38 @@
+id: ralph-bunche
+name: 'Ralph Bunche'
+kind: statesman
+tier: 4
+born: { year: 1904 }
+died: { year: 1971 }
+origin:
+  { place: 'Detroit', modern_country: 'United States', coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q213500
+nobel:
+  won:
+    - { prize: peace, year: 1950 }
+summary: >-
+  The political scientist who talked four Arab states and Israel into armistices in 1949, and
+  became the first Black winner of the Nobel Peace Prize. He helped to write the parts of the UN
+  Charter that led colonies towards independence, and marched with King in Selma.
+works:
+  - { title: 'A World View of Race', date: { year: 1936 } }
+image:
+  file: ralph-bunche.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ralph_Bunche_-_1963_March_on_Washington.jpg
+  license: cc-by-sa-2.0
+  credit: U.S. Information Agency.
+relations:
+  - type: collaborated
+    target: gunnar-myrdal
+    confidence: documented
+    note: 'His chief researcher on An American Dilemma; they travelled the South together and were once chased by a mob.'
+    sources:
+      - 'Wikipedia, Ralph Bunche'
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: 'Marched beside him from Selma to Montgomery in 1965.'
+    sources:
+      - 'Brian Urquhart, Ralph Bunche: An American Life (1993)'

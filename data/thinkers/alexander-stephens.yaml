@@ -1,0 +1,40 @@
+id: alexander-stephens
+name: 'Alexander H. Stephens'
+kind: statesman
+tier: 4
+born: { year: 1812 }
+died: { year: 1883 }
+origin:
+  {
+    place: 'Crawfordville, Georgia',
+    modern_country: 'United States',
+    coordinates: { lat: 33.55, lon: -82.9 },
+  }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q549495
+summary: >-
+  The vice president of the Confederacy, who said plainly that its cornerstone was the supposed
+  inequality of the races. After the war he wrote two volumes saying that it had been about
+  something else.
+works:
+  - { title: 'Cornerstone Speech', date: { year: 1861 } }
+  - { title: 'A Constitutional View of the Late War Between the States', date: { year: 1868 } }
+image:
+  file: alexander-stephens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_Stephens.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Said that the new government was founded on exactly the opposite of his idea that slavery was wrong and the races equal.'
+    sources:
+      - 'Wikipedia, Cornerstone Speech'
+  - type: debated
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Former fellow Whigs who argued secession by letter, and met again to talk peace in 1865.'
+    sources:
+      - 'Wikipedia, Alexander H. Stephens'

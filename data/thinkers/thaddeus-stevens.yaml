@@ -1,0 +1,39 @@
+id: thaddeus-stevens
+name: 'Thaddeus Stevens'
+kind: statesman
+tier: 4
+born: { year: 1792 }
+died: { year: 1868 }
+origin:
+  {
+    place: 'Danville, Vermont',
+    modern_country: 'United States',
+    coordinates: { lat: 44.41, lon: -72.14 },
+  }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q1353767
+summary: >-
+  The congressman who wanted to break up the great plantations and give the freed people land. He
+  drove through the Fourteenth Amendment, and chose to be buried in the only cemetery in Lancaster
+  that took everyone, to show in death the equality of man before his Creator.
+works:
+  - { title: 'Speech on Reconstruction (Lancaster)', date: { year: 1865 } }
+image:
+  file: thaddeus-stevens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thaddeus_Stevens_-_Brady-Handy_(3).jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady / Levin Corbin Handy
+relations:
+  - type: critiqued
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Pushed him, faster than he wished to go, towards freeing and arming the slaves.'
+    sources:
+      - 'Wikipedia, Thaddeus Stevens'
+  - type: collaborated
+    target: charles-sumner
+    confidence: documented
+    note: 'Led the Radical Republicans in the two houses of Congress.'
+    sources:
+      - 'Wikipedia, Thaddeus Stevens'

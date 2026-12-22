@@ -1,0 +1,48 @@
+id: irving-kristol
+name: 'Irving Kristol'
+kind: writer
+tier: 3
+born: { year: 1920 }
+died: { year: 2009 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q553196
+summary: >-
+  The "godfather of neoconservatism", who went from Trotskyism to the Republican Party and called
+  his kind liberals mugged by reality. He gave capitalism two cheers, not three, since it cannot
+  say what a good life is. He co-edited Encounter, later shown to be funded by the CIA.
+works:
+  - { title: 'On the Democratic Idea in America', date: { year: 1972 } }
+  - { title: 'Two Cheers for Capitalism', date: { year: 1978 } }
+image:
+  file: irving-kristol.png
+  source: https://commons.wikimedia.org/wiki/File:Kristol,_Irving_undated_Trim_Edit.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: leo-strauss
+    confidence: documented
+    note: 'Named him and Lionel Trilling as the two thinkers who marked him most.'
+    sources:
+      - 'Kristol, "An Autobiographical Memoir" (1995)'
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: 'Spent his college years among his followers in Alcove One of the City College cafeteria.'
+    sources:
+      - 'Kristol, "Memoirs of a Trotskyist" (The New York Times Magazine, 23 January 1977)'
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'Objected that defending capitalism without claiming it to be just leaves nothing to answer its enemies with.'
+    sources:
+      - 'Kristol, "Capitalism, Socialism, and Nihilism" (The Public Interest, 1973)'
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: scholarly
+    note: 'Learned from him, he said, to take original sin seriously in politics.'
+    sources:
+      - 'Kristol, "An Autobiographical Memoir" (1995)'

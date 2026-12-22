@@ -1,0 +1,42 @@
+id: dwight-eisenhower
+name: 'Dwight D. Eisenhower'
+kind: statesman
+tier: 3
+born: { year: 1890 }
+died: { year: 1969 }
+origin:
+  {
+    place: 'Denison, Texas',
+    modern_country: 'United States',
+    coordinates: { lat: 33.75, lon: -96.53 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q9916
+nobel:
+  nominated: [peace]
+summary: >-
+  The general who commanded the landing in Normandy and as president avoided new wars, sent troops
+  to protect Black pupils in Little Rock, and left office warning of the military-industrial
+  complex. His CIA overthrew the governments of Iran and Guatemala.
+works:
+  - { title: 'Atoms for Peace', date: { year: 1953 } }
+  - { title: 'Farewell Address', date: { year: 1961 } }
+image:
+  file: dwight-eisenhower.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg
+  license: public-domain
+  credit: White House; Eisenhower Presidential Library
+relations:
+  - type: collaborated
+    target: winston-churchill
+    confidence: documented
+    note: 'Allies in war, and friendly opponents over strategy.'
+    sources:
+      - 'Wikipedia, Dwight D. Eisenhower'
+  - type: influenced_by
+    target: george-washington
+    confidence: scholarly
+    note: "Meant his Farewell Address to stand in the line of Washington's."
+    sources:
+      - 'James Ledbetter, Unwarranted Influence (2011)'

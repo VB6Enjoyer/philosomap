@@ -1,0 +1,37 @@
+id: richard-price
+name: 'Richard Price'
+kind: philosopher
+tier: 3
+born: { year: 1723 }
+died: { year: 1791 }
+origin:
+  { place: 'Llangeinor', modern_country: 'United Kingdom', coordinates: { lat: 51.58, lon: -3.57 } }
+eras: [early-modern]
+fields: [ethics, politics, mathematics]
+wikidata: Q561101
+summary: >-
+  A Welsh minister who defended reason as the source of moral knowledge, founded the maths of life
+  insurance, and backed both the American and French revolutions. His sermon on the love of our
+  country provoked Burke's Reflections. He also rescued and published Bayes's theorem.
+works:
+  - { title: 'A Review of the Principal Questions in Morals', date: { year: 1758 } }
+  - { title: 'Observations on the Nature of Civil Liberty', date: { year: 1776 } }
+  - { title: 'A Discourse on the Love of Our Country', date: { year: 1789 } }
+image:
+  file: richard-price.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr_Richard_Price,_DD,_FRS_-_Benjamin_West.jpg
+  license: public-domain
+  credit: Benjamin West
+relations:
+  - type: critiqued
+    target: hutcheson
+    confidence: documented
+    note: 'Argued against his moral sense: right and wrong are known by the understanding, not felt.'
+    sources:
+      - 'Price, A Review of the Principal Questions in Morals (1758), ch. 1'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Close friends and fellow members of the "Club of Honest Whigs".'
+    sources:
+      - 'Wikipedia, Richard Price'

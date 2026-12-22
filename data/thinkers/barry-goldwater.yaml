@@ -1,0 +1,48 @@
+id: barry-goldwater
+name: 'Barry Goldwater'
+kind: statesman
+tier: 3
+born: { year: 1909 }
+died: { year: 1998 }
+origin:
+  { place: 'Phoenix', modern_country: 'United States', coordinates: { lat: 33.45, lon: -112.07 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q319129
+summary: >-
+  The Arizona senator who lost in a landslide in 1964 and founded a movement. Extremism in the
+  defence of liberty is no vice, he said. He voted against the Civil Rights Act as an overreach of
+  federal power, though he had backed earlier ones; later he defended abortion and gay soldiers
+  against his own side.
+works:
+  - { title: 'The Conscience of a Conservative', date: { year: 1960 } }
+image:
+  file: barry-goldwater.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barry_Goldwater_photo1962.jpg
+  license: public-domain
+  credit: Trikosko, Marion S., photographer
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: 'Is usually counted among the politicians formed by The Road to Serfdom.'
+    sources:
+      - 'George H. Nash, The Conservative Intellectual Movement in America since 1945 (1976)'
+  - type: collaborated
+    target: karl-hess
+    confidence: documented
+    note: 'His chief speechwriter in 1964, who went on to anarchism.'
+    sources:
+      - 'Wikipedia, Karl Hess'
+  - type: collaborated
+    target: harry-jaffa
+    confidence: documented
+    note: 'Wrote his line on extremism and moderation.'
+    sources:
+      - 'Wikipedia, Barry Goldwater'
+  - type: collaborated
+    target: russell-kirk
+    confidence: documented
+    note: 'Consulted him and gave a speech he had written.'
+    sources:
+      - 'Russell Kirk, The Sword of Imagination (1995)'

@@ -1,0 +1,25 @@
+id: john-wise
+name: 'John Wise'
+kind: religious-leader
+tier: 4
+born: { year: 1652 }
+died: { year: 1725 }
+origin:
+  { place: 'Roxbury', modern_country: 'United States', coordinates: { lat: 42.33, lon: -71.1 } }
+eras: [early-modern]
+schools: [modern-natural-law]
+fields: [politics, philosophy-of-religion]
+wikidata: Q1702200
+summary: >-
+  A Massachusetts minister jailed for leading his town in refusing a tax it had not voted. Later
+  he defended self-governing churches by arguing that democracy is the form of government most
+  agreeable to nature. His books were reprinted on the eve of the Revolution.
+works:
+  - { title: 'A Vindication of the Government of New-England Churches', date: { year: 1717 } }
+relations:
+  - type: influenced_by
+    target: pufendorf
+    confidence: documented
+    note: 'Named him as his chief guide on natural law and drew from him, more boldly, a case for democracy.'
+    sources:
+      - 'Wise, A Vindication of the Government of New-England Churches (1717)'

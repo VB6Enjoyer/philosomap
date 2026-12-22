@@ -1,0 +1,29 @@
+id: anne-bradstreet
+name: 'Anne Bradstreet'
+kind: writer
+tier: 3
+born: { year: 1612 }
+died: { year: 1672 }
+origin:
+  { place: 'Northampton', modern_country: 'United Kingdom', coordinates: { lat: 52.23, lon: -0.9 } }
+eras: [early-modern]
+fields: [literature]
+wikidata: Q242332
+summary: >-
+  The first poet published from the English colonies in America, and a Puritan mother of eight.
+  Her brother-in-law printed her poems in London without asking her. The later ones, on love, loss
+  and a burned house, are the best.
+works:
+  - { title: 'The Tenth Muse Lately Sprung Up in America', date: { year: 1650 } }
+image:
+  file: anne-bradstreet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frontispiece_for_An_Account_of_Anne_Bradstreet_The_Puritan_Poetess,_and_Kindred_Topics,_edited_by_Colonel_Luther_Caldwell_(Boston,_1898)_(cropped).jpg
+  license: public-domain
+  credit: Edmund H. Garrett
+relations:
+  - type: collaborated
+    target: john-winthrop
+    confidence: documented
+    note: 'Sailed with him on the Arbella; her father and husband both governed the colony after him.'
+    sources:
+      - 'Wikipedia, Anne Bradstreet'

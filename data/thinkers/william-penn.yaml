@@ -1,0 +1,37 @@
+id: william-penn
+name: 'William Penn'
+kind: statesman
+tier: 2
+born: { year: 1644 }
+died: { year: 1718 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q209152
+summary: >-
+  The Quaker who founded Pennsylvania as a holy experiment in toleration, with a constitution that
+  could be amended and a peace with the Lenape that he kept all his life. He argued for a
+  parliament of Europe to end its wars. He also owned slaves.
+works:
+  - { title: 'The Great Case of Liberty of Conscience', date: { year: 1670 } }
+  - { title: 'Frame of Government of Pennsylvania', date: { year: 1682 } }
+  - { title: 'An Essay towards the Present and Future Peace of Europe', date: { year: 1693 } }
+image:
+  file: william-penn.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Penn_at_22_1666.jpg
+  license: public-domain
+  credit: Peter Lely; American Memories site
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: 'Is said to have borrowed freely from him, though Penn wrote on toleration first.'
+    sources:
+      - 'Wikipedia, William Penn'
+  - type: collaborated
+    target: algernon-sidney
+    confidence: documented
+    note: "Campaigned for his election to Parliament, and consulted him on Pennsylvania's constitution until they quarrelled over it."
+    sources:
+      - 'Mary Maples Dunn, William Penn: Politics and Conscience (1967)'

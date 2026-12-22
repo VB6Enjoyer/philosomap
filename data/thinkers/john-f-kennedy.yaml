@@ -1,0 +1,50 @@
+id: john-f-kennedy
+name: 'John F. Kennedy'
+kind: statesman
+tier: 2
+born: { year: 1917 }
+died: { year: 1963 }
+origin:
+  {
+    place: 'Brookline, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.35, lon: -71.12 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q9696
+nobel:
+  nominated: [peace]
+summary: >-
+  The youngest elected president, who asked what people could do for their country, brought the
+  world back from the edge over Cuban missiles, and sent a civil rights bill to Congress. He also
+  approved the Bay of Pigs invasion and deepened the war in Vietnam. He was shot in Dallas in
+  1963.
+works:
+  - { title: 'Profiles in Courage', date: { year: 1956 } }
+  - { title: 'Inaugural Address', date: { year: 1961 } }
+  - { title: 'American University Speech', date: { year: 1963 } }
+image:
+  file: john-f-kennedy.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg
+  license: public-domain
+  credit: Cecil W. Stoughton
+relations:
+  - type: influenced_by
+    target: john-quincy-adams
+    confidence: documented
+    note: 'Gave him the first portrait in Profiles in Courage, a book largely drafted by Ted Sorensen.'
+    sources:
+      - 'Kennedy, Profiles in Courage (1956)'
+  - type: debated
+    target: richard-nixon
+    confidence: documented
+    note: 'Met in 1960 in the first televised debates between candidates for president.'
+    sources:
+      - 'Wikipedia, John F. Kennedy'
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: "His call to King's wife when King was jailed helped win the election; King's marches helped push him to a civil rights bill."
+    sources:
+      - 'Taylor Branch, Parting the Waters (1988)'

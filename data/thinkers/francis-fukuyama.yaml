@@ -1,0 +1,63 @@
+id: francis-fukuyama
+name: 'Francis Fukuyama'
+kind: philosopher
+tier: 2
+born: { year: 1952 }
+origin:
+  {
+    place: 'Hyde Park, Chicago',
+    modern_country: 'United States',
+    coordinates: { lat: 41.8, lon: -87.59 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q186123
+summary: >-
+  He asked in 1989 whether liberal democracy was the end point of human government, and has been
+  explaining ever since that he did not mean events would stop. He later wrote a two-volume
+  history of how states, law and accountability arise, and broke with the neoconservatives over
+  Iraq.
+key_ideas:
+  - title: 'The end of history'
+    text: 'No rival idea of government now claims to be better for everyone than liberal democracy, whatever else happens.'
+works:
+  - { title: 'The End of History and the Last Man', date: { year: 1992 } }
+  - { title: 'Trust', date: { year: 1995 } }
+  - { title: 'The Origins of Political Order', date: { year: 2011 } }
+  - { title: 'Identity', date: { year: 2018 } }
+image:
+  file: francis-fukuyama.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francis_Fukuyama_no_Fronteiras_do_Pensamento_S%C3%A3o_Paulo_(28022453222)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: studied_under
+    target: allan-bloom
+    confidence: documented
+    note: 'Studied political philosophy with him at Cornell.'
+    sources:
+      - 'Wikipedia, Francis Fukuyama'
+  - type: studied_under
+    target: samuel-huntington
+    confidence: documented
+    note: 'His doctoral adviser at Harvard.'
+    sources:
+      - 'Wikipedia, Francis Fukuyama'
+  - type: influenced_by
+    target: kojeve
+    confidence: documented
+    note: 'Took from his Hegel the thesis that history ends when recognition is mutual.'
+    sources:
+      - 'Fukuyama, The End of History and the Last Man (1992)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Reads history as a struggle for recognition as well as for goods.'
+    sources:
+      - 'Fukuyama, The End of History and the Last Man (1992)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'His "last man" is the doubt in the title: would people with everything but a struggle be content?'
+    sources:
+      - 'Fukuyama, The End of History and the Last Man (1992)'

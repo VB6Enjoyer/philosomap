@@ -1,0 +1,46 @@
+id: samuel-johnson-american
+name: 'Samuel Johnson (of Connecticut)'
+kind: philosopher
+tier: 3
+born: { year: 1696 }
+died: { year: 1772 }
+origin:
+  {
+    place: 'Guilford, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.28, lon: -72.68 },
+  }
+eras: [early-modern]
+schools: [empiricist]
+fields: [metaphysics, ethics, epistemology]
+wikidata: Q2791832
+summary: >-
+  The first president of what is now Columbia University, and Berkeley's one great disciple in
+  America. He gave up his Congregational pulpit for the Church of England, and wrote the first
+  philosophy textbook printed in the colonies. Franklin was its printer.
+works:
+  - { title: 'Elementa Philosophica', date: { year: 1752 } }
+image:
+  file: samuel-johnson-american.jpg
+  source: https://commons.wikimedia.org/wiki/File:American_Dr._Samuel_Johnson_President_of_King%27s_College_by_Smibert_c._1730.jpg
+  license: public-domain
+  credit: 'Smibert (Life time: John Smybert (or Smibert) (1688–1751))'
+relations:
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: 'Visited him in Rhode Island, corresponded with him, and dedicated his textbook to him.'
+    sources:
+      - 'Wikipedia, Samuel Johnson (American educator)'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Franklin printed his philosophy and tried to hire him to run the college in Philadelphia.'
+    sources:
+      - 'Wikipedia, Samuel Johnson (American educator)'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Reading Locke and Newton on his own turned him from the old Puritan learning.'
+    sources:
+      - 'Wikipedia, Samuel Johnson (American educator)'

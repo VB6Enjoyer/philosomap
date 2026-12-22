@@ -1,0 +1,30 @@
+id: roger-williams
+name: 'Roger Williams'
+kind: religious-leader
+tier: 3
+born: { year: 1603 }
+died: { year: 1683 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, politics, philosophy-of-language]
+wikidata: Q391591
+summary: >-
+  The minister who founded Rhode Island on full liberty of conscience, for Jews, Muslims and
+  unbelievers too. He said that forced worship stinks in God's nostrils, wanted a wall between the
+  church's garden and the world's wilderness, and wrote the first study of a Native American
+  language in English.
+key_ideas:
+  - title: 'A wall of separation'
+    text: 'The state has no business with souls: coercion makes hypocrites, and civil peace needs no common faith.'
+works:
+  - { title: 'A Key into the Language of America', date: { year: 1643 } }
+  - { title: 'The Bloudy Tenent of Persecution', date: { year: 1644 } }
+relations:
+  - type: studied_under
+    target: edward-coke
+    confidence: documented
+    note: 'Worked for him as a boy taking shorthand; Coke got him his schooling.'
+    sources:
+      - 'Wikipedia, Roger Williams'

@@ -1,0 +1,41 @@
+id: robert-a-taft
+name: 'Robert A. Taft'
+kind: statesman
+tier: 4
+born: { year: 1889 }
+died: { year: 1953 }
+origin:
+  { place: 'Cincinnati', modern_country: 'United States', coordinates: { lat: 39.1, lon: -84.51 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q519730
+summary: >-
+  "Mr. Republican", the senator who led the opposition to the New Deal, to peacetime conscription
+  and to entangling alliances. He objected to interning Japanese Americans and to the Nuremberg
+  trials, which he thought were law made after the fact.
+works:
+  - { title: 'A Foreign Policy for Americans', date: { year: 1951 } }
+image:
+  file: robert-a-taft.png
+  source: https://commons.wikimedia.org/wiki/File:RobertATaft83rdCongress.png
+  license: public-domain
+  credit: United States Senate
+relations:
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Led the Senate conservatives against the New Deal and his road to war.'
+    sources:
+      - 'Wikipedia, Robert A. Taft'
+  - type: collaborated
+    target: herbert-hoover
+    confidence: documented
+    note: 'Worked for him feeding Europe after the First World War and learned there to distrust planning.'
+    sources:
+      - 'Wikipedia, Robert A. Taft'
+  - type: debated
+    target: dwight-eisenhower
+    confidence: documented
+    note: 'Lost the nomination to him in 1952 in a fight over foreign policy.'
+    sources:
+      - 'Wikipedia, Robert A. Taft'

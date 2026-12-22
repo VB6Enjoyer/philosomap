@@ -1,0 +1,33 @@
+id: horace-mann
+name: 'Horace Mann'
+kind: statesman
+tier: 3
+born: { year: 1796 }
+died: { year: 1859 }
+origin:
+  {
+    place: 'Franklin, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.08, lon: -71.4 },
+  }
+eras: [nineteenth-century]
+fields: [ethics, politics]
+wikidata: Q1151173
+summary: >-
+  The politician who built the first American system of free common schools, with trained teachers
+  and no creed. He called education the great equalizer of the conditions of men. He also believed
+  in phrenology, and put public money into it.
+works:
+  - { title: 'Annual Reports of the Massachusetts Board of Education', date: { year: 1848 } }
+image:
+  file: horace-mann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Horace_Mann_-_Daguerreotype_by_Southworth_%26_Hawes,_c1850.jpg
+  license: public-domain
+  credit: Southworth & Hawes; The Metropolitan Museum of Art
+relations:
+  - type: collaborated
+    target: charles-sumner
+    confidence: documented
+    note: 'Boston friends and reformers; Sumner backed his schools, and Mann opposed slavery in Congress beside him.'
+    sources:
+      - 'Wikipedia, Charles Sumner'

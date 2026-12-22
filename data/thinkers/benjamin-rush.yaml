@@ -1,0 +1,59 @@
+id: benjamin-rush
+name: 'Benjamin Rush'
+kind: scientist
+tier: 3
+born: { year: 1746 }
+died: { year: 1813 }
+origin:
+  {
+    place: 'Byberry, Pennsylvania',
+    modern_country: 'United States',
+    coordinates: { lat: 40.1, lon: -74.97 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [natural-philosophy, psychology, politics]
+wikidata: Q656478
+summary: >-
+  A Philadelphia physician and signer who campaigned against slavery, the death penalty and strong
+  drink, and wrote the first American textbook on mental illness. He also bled patients heavily,
+  to their harm, and once theorised that Black skin was a disease. He bought a man and only later
+  freed him.
+works:
+  - {
+      title: 'An Address to the Inhabitants of the British Settlements in America, upon Slave-Keeping',
+      date: { year: 1773 },
+    }
+  - {
+      title: 'Medical Inquiries and Observations, upon the Diseases of the Mind',
+      date: { year: 1812 },
+    }
+image:
+  file: benjamin-rush.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Rush_Painting_by_Peale_1783.jpg
+  license: public-domain
+  credit: Charles Willson Peale; Copied from here.
+relations:
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Urged him to write for independence and, he said, gave Common Sense its title.'
+    sources:
+      - 'Rush, Autobiography'
+  - type: influenced_by
+    target: anthony-benezet
+    confidence: documented
+    note: 'Wrote his pamphlet against slave-keeping at his request.'
+    sources:
+      - 'Rush, letter to Granville Sharp, 1 May 1773'
+  - type: influenced_by
+    target: beccaria
+    confidence: scholarly
+    note: 'Argued against the death penalty in his line, adding arguments from scripture.'
+    sources:
+      - 'Rush, Considerations on the Injustice and Impolicy of Punishing Murder by Death (1792)'
+  - type: collaborated
+    target: john-adams
+    confidence: documented
+    note: 'Brought him and Jefferson back to writing to each other after years of silence.'
+    sources:
+      - 'Wikipedia, Benjamin Rush'

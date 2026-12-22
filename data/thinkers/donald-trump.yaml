@@ -1,0 +1,47 @@
+id: donald-trump
+name: 'Donald Trump'
+kind: statesman
+tier: 3
+born: { year: 1946 }
+origin:
+  {
+    place: 'Queens, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 40.7, lon: -73.82 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q22686
+nobel:
+  nominated: [peace]
+summary: >-
+  A property developer and television host twice elected president, with tariffs, immigration
+  control and distrust of alliances at the centre of his politics. He refused to accept his defeat
+  in 2020, was impeached twice and acquitted, and in 2024 was convicted of falsifying business
+  records. Supporters see a tribune, critics a danger to constitutional government.
+works:
+  - { title: 'The Art of the Deal (with Tony Schwartz)', date: { year: 1987 } }
+image:
+  file: donald-trump.jpg
+  source: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg
+  license: public-domain
+  credit: Daniel Torok; White House Facebook
+relations:
+  - type: collaborated
+    target: elon-musk
+    confidence: documented
+    note: 'Set him to cut the federal government in 2025, before they fell out in public.'
+    sources:
+      - 'Wikipedia, Donald Trump'
+  - type: collaborated
+    target: milei
+    confidence: documented
+    note: 'Allies who praise each other in public.'
+    sources:
+      - 'Wikipedia, Javier Milei'
+  - type: influenced_by
+    target: pat-buchanan
+    confidence: scholarly
+    note: 'Won with much of the platform Buchanan had lost with: tariffs, borders and America First.'
+    sources:
+      - 'Tim Alberta, "The Ideas Made It, But I Didn''t" (Politico Magazine, 2017)'

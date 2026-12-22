@@ -1,0 +1,58 @@
+id: bronson-alcott
+name: 'Amos Bronson Alcott'
+kind: philosopher
+tier: 3
+born: { year: 1799 }
+died: { year: 1888 }
+origin:
+  {
+    place: 'Wolcott, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.6, lon: -72.99 },
+  }
+eras: [nineteenth-century]
+schools: [transcendentalist]
+fields: [ethics, metaphysics]
+wikidata: Q474235
+summary: >-
+  A pedlar turned teacher who thought children already hold the truth and need only be asked. His
+  school closed after he let them talk about the Gospels and took a Black girl as a pupil; his
+  vegan commune, Fruitlands, lasted seven months. His daughter Louisa kept the family by writing.
+works:
+  - { title: 'Conversations with Children on the Gospels', date: { year: 1836 } }
+image:
+  file: bronson-alcott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bronson_Alcott_from_NYPL_gallery.jpg
+  license: public-domain
+  credit: Photographer unidentified; NYPL Digital Gallery
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Kept his bust in the schoolroom and taught by question as Socrates does.'
+    sources:
+      - 'Wikipedia, Amos Bronson Alcott'
+  - type: influenced_by
+    target: coleridge
+    confidence: documented
+    note: 'Found in him the idealism that he set against Locke.'
+    sources:
+      - 'Wikipedia, Amos Bronson Alcott'
+  - type: collaborated
+    target: emerson
+    confidence: documented
+    note: 'Friends for forty years; Emerson paid his debts and called him the most extraordinary man of his time.'
+    sources:
+      - 'Wikipedia, Amos Bronson Alcott'
+  - type: collaborated
+    target: thoreau
+    confidence: documented
+    note: 'Helped him build the cabin at Walden, and had been arrested for refusing the poll tax three years before he was.'
+    sources:
+      - 'Thoreau, Walden (1854)'
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'Helped found his first antislavery society in Boston.'
+    sources:
+      - 'Wikipedia, Amos Bronson Alcott'

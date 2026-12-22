@@ -1,0 +1,34 @@
+id: james-fenimore-cooper
+name: 'James Fenimore Cooper'
+kind: writer
+tier: 4
+born: { year: 1789 }
+died: { year: 1851 }
+origin:
+  {
+    place: 'Burlington, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.08, lon: -74.85 },
+  }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q167856
+summary: >-
+  The first American to live from novels, whose Leatherstocking tales gave the frontier its legend
+  and its regret. A gentleman's democrat, he warned in The American Democrat that public opinion
+  can be a tyrant as well.
+works:
+  - { title: 'The Last of the Mohicans', date: { year: 1826 } }
+  - { title: 'The American Democrat', date: { year: 1838 } }
+image:
+  file: james-fenimore-cooper.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Fenimore_Cooper_by_Jarvis.jpg
+  license: public-domain
+  credit: John Wesley Jarvis
+relations:
+  - type: collaborated
+    target: john-jay
+    confidence: documented
+    note: 'Took the plot of his first success, The Spy, from a story Jay told him.'
+    sources:
+      - 'Wikipedia, James Fenimore Cooper'

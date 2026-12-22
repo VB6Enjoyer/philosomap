@@ -1,0 +1,43 @@
+id: jimmy-carter
+name: 'Jimmy Carter'
+kind: statesman
+tier: 3
+born: { year: 1924 }
+died: { year: 2024 }
+origin:
+  {
+    place: 'Plains, Georgia',
+    modern_country: 'United States',
+    coordinates: { lat: 32.04, lon: -84.39 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q23685
+nobel:
+  won:
+    - { prize: peace, year: 2002 }
+summary: >-
+  The peanut farmer and Baptist who put human rights into American foreign policy and brokered
+  peace between Egypt and Israel. He lost office amid inflation and the hostages in Iran, and
+  spent the next four decades watching elections and all but wiping out the Guinea worm.
+works:
+  - { title: 'Why Not the Best?', date: { year: 1975 } }
+  - { title: 'Palestine: Peace Not Apartheid', date: { year: 2006 } }
+image:
+  file: jimmy-carter.jpg
+  source: https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg
+  license: public-domain
+  credit: Department of Defense. Department of the Navy. Naval Photographic Center
+relations:
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: documented
+    note: 'Took as the motto of his first book his line that the sad duty of politics is to establish justice in a sinful world.'
+    sources:
+      - 'Carter, Why Not the Best? (1975)'
+  - type: influenced_by
+    target: bob-dylan
+    confidence: documented
+    note: 'Quoted him beside Niebuhr in that book and in his acceptance speech, and said he had learned from him about justice on a farm.'
+    sources:
+      - 'Carter, Law Day address, University of Georgia, 4 May 1974'

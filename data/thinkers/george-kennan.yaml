@@ -1,0 +1,56 @@
+id: george-kennan
+name: 'George F. Kennan'
+kind: statesman
+tier: 2
+born: { year: 1904 }
+died: { year: 2005 }
+origin:
+  { place: 'Milwaukee', modern_country: 'United States', coordinates: { lat: 43.05, lon: -87.95 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q156058
+summary: >-
+  The diplomat who told Washington from Moscow in 1946 that Soviet power would not stop, but could
+  be contained. He spent the next fifty years saying that he had meant politics and not armies,
+  and opposed Vietnam, the arms race and the expansion of NATO. His private diaries hold contempt
+  for democracy and for many peoples.
+works:
+  - { title: 'The Sources of Soviet Conduct', date: { year: 1947 } }
+  - { title: 'American Diplomacy, 1900–1950', date: { year: 1951 } }
+  - { title: 'Memoirs', date: { year: 1967 } }
+image:
+  file: george-kennan.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_F._Kennan_1947.jpg
+  license: public-domain
+  credit: Harris & Ewing
+relations:
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: scholarly
+    note: 'Shared his tragic sense of power, though the line that he called him "the father of us all" is poorly attested.'
+    sources:
+      - 'John Lewis Gaddis, George F. Kennan: An American Life (2011)'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Read The Decline of the West in German as a young man.'
+    sources:
+      - 'John Lewis Gaddis, George F. Kennan: An American Life (2011)'
+  - type: influenced_by
+    target: john-quincy-adams
+    confidence: documented
+    note: 'Quoted to the Senate his warning about going abroad in search of monsters to destroy.'
+    sources:
+      - 'Wikipedia, George F. Kennan'
+  - type: collaborated
+    target: isaiah-berlin
+    confidence: documented
+    note: 'Friends from Moscow in 1945, who wrote to each other about freedom and Russia.'
+    sources:
+      - 'Isaiah Berlin, letter to George Kennan, 13 February 1951'
+  - type: collaborated
+    target: j-william-fulbright
+    confidence: documented
+    note: 'Testified against the Vietnam War at his televised hearings in 1966.'
+    sources:
+      - 'Wikipedia, George F. Kennan'

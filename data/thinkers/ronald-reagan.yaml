@@ -1,0 +1,77 @@
+id: ronald-reagan
+name: 'Ronald Reagan'
+kind: statesman
+tier: 2
+born: { year: 1911 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'Tampico, Illinois',
+    modern_country: 'United States',
+    coordinates: { lat: 41.63, lon: -89.79 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q9960
+summary: >-
+  The actor turned president who cut income taxes, called the Soviet Union an evil empire, and
+  then signed away a whole class of nuclear missiles with its leader. Debt nearly tripled, his
+  staff illegally sold arms to Iran to fund the Contras, and he was slow to speak while AIDS
+  killed thousands.
+works:
+  - { title: 'A Time for Choosing', date: { year: 1964 } }
+  - { title: 'Remarks at the Brandenburg Gate', date: { year: 1987 } }
+image:
+  file: ronald-reagan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1981_presidential_portrait.jpg
+  license: public-domain
+  credit: Michael Evans
+relations:
+  - type: influenced_by
+    target: milton-friedman
+    confidence: documented
+    note: 'Took his advice on inflation and taxes, and had him on his economic board.'
+    sources:
+      - 'Wikipedia, Ronald Reagan'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Said he had read him, Mises and Bastiat, when asked which thinkers had influenced him.'
+    sources:
+      - 'Rowland Evans and Robert Novak, The Reagan Revolution (1981)'
+  - type: influenced_by
+    target: bastiat
+    confidence: documented
+    note: 'Named him among the economists he had read.'
+    sources:
+      - 'Rowland Evans and Robert Novak, The Reagan Revolution (1981)'
+  - type: influenced_by
+    target: whittaker-chambers
+    confidence: documented
+    note: 'A great admirer of Witness, he gave its author the Presidential Medal of Freedom after his death.'
+    sources:
+      - 'Wikipedia, Whittaker Chambers'
+  - type: influenced_by
+    target: paine
+    confidence: documented
+    note: 'Liked to quote him to conservatives: we have it in our power to begin the world over again.'
+    sources:
+      - 'Reagan, acceptance speech, Republican National Convention, 17 July 1980'
+  - type: influenced_by
+    target: john-winthrop
+    confidence: documented
+    note: 'Borrowed his city upon a hill, and made it shine.'
+    sources:
+      - 'Reagan, Farewell Address, 11 January 1989'
+  - type: collaborated
+    target: gorbachev
+    confidence: documented
+    note: 'Agreed with him in 1987 to destroy all medium-range nuclear missiles.'
+    sources:
+      - 'Wikipedia, Ronald Reagan'
+  - type: collaborated
+    target: barry-goldwater
+    confidence: documented
+    note: 'His televised speech for him in 1964 began his own career.'
+    sources:
+      - 'Wikipedia, Ronald Reagan'

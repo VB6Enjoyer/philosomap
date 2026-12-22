@@ -1,0 +1,45 @@
+id: john-jay
+name: 'John Jay'
+kind: statesman
+tier: 3
+born: { year: 1745 }
+died: { year: 1829 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [law, politics]
+wikidata: Q310847
+summary: >-
+  The first Chief Justice, a peacemaker with Britain in 1783 and again in 1794, and one of the
+  three authors of The Federalist. As governor he signed the law that gradually ended slavery in
+  New York, though he had held slaves himself.
+works:
+  - { title: 'The Federalist', date: { year: 1788 } }
+image:
+  file: john-jay.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Jay_(Gilbert_Stuart_portrait).jpg
+  license: public-domain
+  credit: Gilbert Stuart; The National Gallery of Art
+relations:
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Wrote five of the Federalist essays; illness kept him from more.'
+    sources:
+      - 'Wikipedia, John Jay'
+  - type: collaborated
+    target: james-madison
+    confidence: documented
+    note: 'Co-author of The Federalist.'
+    sources:
+      - 'Wikipedia, John Jay'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Negotiated the Treaty of Paris with him and Adams.'
+    sources:
+      - 'Wikipedia, John Jay'

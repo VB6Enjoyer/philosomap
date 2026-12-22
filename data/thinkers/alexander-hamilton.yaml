@@ -1,0 +1,59 @@
+id: alexander-hamilton
+name: 'Alexander Hamilton'
+kind: statesman
+tier: 1
+born: { year: 1757 }
+died: { year: 1804 }
+origin:
+  {
+    place: 'Charlestown',
+    modern_country: 'Saint Kitts and Nevis',
+    coordinates: { lat: 17.14, lon: -62.63 },
+  }
+eras: [early-modern]
+fields: [politics, economics, law]
+wikidata: Q178903
+summary: >-
+  An orphan from the Caribbean who became Washington's right hand, wrote most of The Federalist,
+  and built the American treasury, bank and credit. He wanted energetic government and protected
+  industry. The vice president, Aaron Burr, killed him in a duel.
+works:
+  - { title: 'The Federalist', date: { year: 1788 } }
+  - { title: 'Report on Public Credit', date: { year: 1790 } }
+  - { title: 'Report on Manufactures', date: { year: 1791 } }
+image:
+  file: alexander-hamilton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg
+  license: public-domain
+  credit: John Trumbull
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Closed The Federalist with his words, calling him a writer equally solid and ingenious.'
+    sources:
+      - 'Hamilton, The Federalist no. 85 (1788)'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Turned him against those who used him to argue that republics must be small.'
+    sources:
+      - 'Hamilton, The Federalist no. 9 (1787)'
+  - type: critiqued
+    target: adam-smith
+    confidence: scholarly
+    note: 'The Report on Manufactures borrows his analysis of the division of labour and rejects his conclusion that industry should be left alone.'
+    sources:
+      - 'Hamilton, Report on Manufactures (1791)'
+  - type: influenced_by
+    target: william-blackstone
+    confidence: documented
+    note: 'Answered a loyalist by quoting him on natural law: no human laws are valid if contrary to it.'
+    sources:
+      - 'Hamilton, The Farmer Refuted (1775)'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Accused his opponent of the absurd and impious doctrine that morality is only a human invention.'
+    sources:
+      - 'Hamilton, The Farmer Refuted (1775)'

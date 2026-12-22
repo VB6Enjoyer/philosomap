@@ -1,0 +1,44 @@
+id: eleanor-roosevelt
+name: 'Eleanor Roosevelt'
+kind: statesman
+tier: 2
+born: { year: 1884 }
+died: { year: 1962 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q83396
+nobel:
+  nominated: [peace]
+summary: >-
+  The First Lady who turned the post into a job, writing a daily column and pressing her husband
+  on lynching and jobs for women. After his death she chaired the committee that wrote the
+  Universal Declaration of Human Rights, which she called a Magna Carta for all mankind.
+works:
+  - { title: 'Universal Declaration of Human Rights (with others)', date: { year: 1948 } }
+  - { title: 'Tomorrow Is Now', date: { year: 1963 } }
+image:
+  file: eleanor-roosevelt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg
+  license: cc-by-2.0
+  credit: FDR Presidential Library & Museum
+relations:
+  - type: collaborated
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Husband and wife, and political partners; she was his conscience and he did not always listen.'
+    sources:
+      - 'Wikipedia, Eleanor Roosevelt'
+  - type: collaborated
+    target: ralph-bunche
+    confidence: documented
+    note: 'Worked together in the early United Nations.'
+    sources:
+      - 'Wikipedia, Eleanor Roosevelt'
+  - type: collaborated
+    target: john-f-kennedy
+    confidence: documented
+    note: 'Doubted him, then chaired his commission on the status of women.'
+    sources:
+      - 'Wikipedia, Eleanor Roosevelt'

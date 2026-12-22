@@ -1,0 +1,35 @@
+id: algernon-sidney
+name: 'Algernon Sidney'
+kind: philosopher
+tier: 3
+born: { year: 1623 }
+died: { year: 1683 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.1 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q1034181
+summary: >-
+  An English republican beheaded for treason, with the manuscript of his own book used as the
+  second witness against him. The Discourses answer the claim that kings rule as fathers: people
+  make governments, and may unmake them. The American colonists treated him as a martyr.
+works:
+  - { title: 'Discourses Concerning Government', date: { year: 1698 } }
+image:
+  file: algernon-sidney.jpg
+  source: https://commons.wikimedia.org/wiki/File:AlgernonSydneyColour.jpg
+  license: public-domain
+  credit: English school
+relations:
+  - type: critiqued
+    target: filmer
+    confidence: documented
+    note: 'The Discourses are a point-by-point reply to Patriarcha.'
+    sources:
+      - 'Wikipedia, Algernon Sidney'
+  - type: influenced_by
+    target: machiavelli
+    confidence: scholarly
+    note: 'His praise of civic conflict and of republics that expand draws on the Discourses on Livy.'
+    sources:
+      - 'Luis Falcão, Algernon Sidney between Modern Natural Rights and Machiavellian Republicanism (2020)'

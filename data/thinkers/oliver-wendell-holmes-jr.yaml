@@ -1,0 +1,68 @@
+id: oliver-wendell-holmes-jr
+name: 'Oliver Wendell Holmes Jr.'
+kind: philosopher
+tier: 2
+born: { year: 1841 }
+died: { year: 1935 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [nineteenth-century, contemporary]
+schools: [pragmatist]
+fields: [law, politics]
+wikidata: Q360574
+summary: >-
+  The thrice-wounded Civil War soldier who told lawyers that the life of the law has not been
+  logic but experience, and that law is a prediction of what courts will do. His dissents built
+  the modern protection of free speech. He also upheld the forced sterilisation of a young woman,
+  writing that three generations of imbeciles are enough.
+key_ideas:
+  - title: 'Clear and present danger'
+    text: 'Speech may be punished only when it threatens an immediate evil the law may prevent.'
+  - title: 'The marketplace of ideas'
+    text: 'The best test of truth is the power of a thought to get itself accepted in the competition of the market.'
+works:
+  - { title: 'The Common Law', date: { year: 1881 } }
+  - { title: 'The Path of the Law', date: { year: 1897 } }
+  - { title: 'Abrams v. United States (dissent)', date: { year: 1919 } }
+image:
+  file: oliver-wendell-holmes-jr.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oliver_Wendell_Holmes_Jr_circa_1930.jpg
+  license: public-domain
+  credit: Harris & Ewing
+relations:
+  - type: collaborated
+    target: peirce
+    confidence: documented
+    note: 'Met in the Metaphysical Club in Cambridge, where pragmatism was first talked over.'
+    sources:
+      - 'Wikipedia, Oliver Wendell Holmes Jr.'
+  - type: collaborated
+    target: william-james
+    confidence: documented
+    note: 'Friends from youth, who argued philosophy late into the night, then drifted apart.'
+    sources:
+      - 'Wikipedia, Oliver Wendell Holmes Jr.'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'A family friend, and by his own account the firebrand of his youth that still burned bright in old age.'
+    sources:
+      - 'Wikipedia, Oliver Wendell Holmes Jr.'
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: 'Told the Supreme Court that the Constitution does not enact his Social Statics.'
+    sources:
+      - 'Wikipedia, Oliver Wendell Holmes Jr.'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Treated legal rules as survivors of a struggle, not deductions from principle.'
+    sources:
+      - 'Holmes, The Common Law (1881)'
+  - type: critiqued
+    target: eugene-debs
+    confidence: documented
+    note: 'Wrote the unanimous opinion that kept him in prison for his speech.'
+    sources:
+      - 'Debs v. United States (1919)'

@@ -1,0 +1,98 @@
+id: john-adams
+name: 'John Adams'
+kind: statesman
+tier: 1
+born: { year: 1735 }
+died: { year: 1826 }
+origin:
+  { place: 'Braintree', modern_country: 'United States', coordinates: { lat: 42.21, lon: -71.0 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, law]
+wikidata: Q11806
+summary: >-
+  The lawyer who pushed Congress to independence, defended British soldiers after the Boston
+  Massacre, and wrote the constitution of Massachusetts. He distrusted every unchecked power, the
+  people's included, and wanted a government of laws and not of men. He never owned a slave. As
+  president he signed the Sedition Act, which jailed critics.
+key_ideas:
+  - title: 'Balance everything'
+    text: 'Ambition must be set against ambition: one elected assembly alone will soon become a tyrant.'
+works:
+  - { title: 'Thoughts on Government', date: { year: 1776 } }
+  - {
+      title: 'A Defence of the Constitutions of Government of the United States',
+      date: { year: 1787 },
+    }
+  - { title: 'Discourses on Davila', date: { year: 1790 } }
+image:
+  file: john-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Adams_A18236.jpg
+  license: public-domain
+  credit: Gilbert Stuart
+relations:
+  - type: influenced_by
+    target: james-harrington
+    confidence: documented
+    note: 'Named him, Sidney, Milton and Locke among the writers who prove that good government must be republican, and used his rule that power follows property.'
+    sources:
+      - 'Adams, Thoughts on Government (1776)'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: 'Counted him among the writers every friend of republics should read.'
+    sources:
+      - 'Adams, Thoughts on Government (1776)'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Quoted him in the Defence as the greatest statesman and philosopher united, for his praise of mixed government.'
+    sources:
+      - 'Adams, A Defence of the Constitutions I (1787), preface'
+  - type: critiqued
+    target: turgot
+    confidence: documented
+    note: 'Wrote the Defence against his complaint that the American states had copied English balances instead of putting all power in one centre.'
+    sources:
+      - 'Wikipedia, John Adams'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Built the Discourses on Davila on his account of the desire to be noticed and admired.'
+    sources:
+      - 'Adams, Discourses on Davila (1790)'
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: "Wrote Thoughts on Government because he feared the effect of Paine's plan for a single assembly with nothing to check it."
+    sources:
+      - 'Adams, Autobiography, part 1 (1802–1807)'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Read all the dialogues and reported his disappointment: he had learned two things, one of them that sneezing cures the hiccups.'
+    sources:
+      - 'Adams, letter to Thomas Jefferson, 16 July 1814'
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Filled the margins of his copy of the Discourse on Inequality with angry replies.'
+    sources:
+      - 'Zoltán Haraszti, John Adams and the Prophets of Progress (1952)'
+  - type: debated
+    target: jefferson
+    confidence: documented
+    note: 'Friends, then rivals, then friends again: their late letters argue about religion, aristocracy and the revolution they had made. They died on the same Fourth of July.'
+    sources:
+      - 'Wikipedia, John Adams'
+  - type: influenced_by
+    target: james-otis
+    confidence: documented
+    note: 'Heard him argue against the writs of assistance in 1761 and called it the first scene of opposition to Britain.'
+    sources:
+      - 'Wikipedia, James Otis Jr.'
+  - type: influenced_by
+    target: jonathan-mayhew
+    confidence: documented
+    note: "Remembered that everybody read his sermon on resisting tyrants, and counted him among the Revolution's makers."
+    sources:
+      - 'Wikipedia, Jonathan Mayhew'

@@ -1,0 +1,45 @@
+id: william-jennings-bryan
+name: 'William Jennings Bryan'
+kind: statesman
+tier: 3
+born: { year: 1860 }
+died: { year: 1925 }
+origin:
+  {
+    place: 'Salem, Illinois',
+    modern_country: 'United States',
+    coordinates: { lat: 38.63, lon: -88.95 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [politics, rhetoric, philosophy-of-religion]
+wikidata: Q205282
+summary: >-
+  The "Great Commoner", three times the Democratic candidate, who cried that mankind should not be
+  crucified upon a cross of gold. He resigned as secretary of state rather than drift into war,
+  and ended by prosecuting a teacher for teaching evolution.
+works:
+  - { title: 'Cross of Gold Speech', date: { year: 1896 } }
+image:
+  file: william-jennings-bryan.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Jennings_Bryan.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Fought the teaching of his theory, partly because he thought survival of the fittest justified war and cruelty.'
+    sources:
+      - 'Wikipedia, William Jennings Bryan'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Visited him at his estate in 1903 and lectured on his doctrine of love.'
+    sources:
+      - 'Wikipedia, William Jennings Bryan'
+  - type: collaborated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'His secretary of state until he resigned over the notes to Germany.'
+    sources:
+      - 'Wikipedia, William Jennings Bryan'

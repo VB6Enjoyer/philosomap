@@ -1,0 +1,31 @@
+id: george-wythe
+name: 'George Wythe'
+kind: statesman
+tier: 4
+born: { year: 1726 }
+died: { year: 1806 }
+origin:
+  {
+    place: 'Elizabeth City County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.07, lon: -76.37 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [law]
+wikidata: Q1397321
+summary: >-
+  The first American professor of law, who taught Jefferson, Marshall and Henry Clay. As a judge
+  he tried to rule that every Virginian is born free, but was overruled. He freed people he had
+  held, and was poisoned, almost certainly by a grandnephew after his money.
+image:
+  file: george-wythe.jpg
+  source: https://commons.wikimedia.org/wiki/File:WytheGeorge.jpg
+  license: public-domain
+  credit: James B. Longacre
+relations:
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: "Revised Virginia's laws together after independence."
+    sources:
+      - 'Wikipedia, George Wythe'

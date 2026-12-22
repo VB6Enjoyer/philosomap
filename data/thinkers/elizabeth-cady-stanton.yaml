@@ -1,0 +1,53 @@
+id: elizabeth-cady-stanton
+name: 'Elizabeth Cady Stanton'
+kind: writer
+tier: 2
+born: { year: 1815 }
+died: { year: 1902 }
+origin:
+  {
+    place: 'Johnstown, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 43.01, lon: -74.37 },
+  }
+eras: [nineteenth-century]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q465335
+summary: >-
+  The chief thinker of the American women's movement, who rewrote the Declaration of Independence
+  to say that all men and women are created equal. Her Woman's Bible went after scripture itself.
+  When Black men got the vote first, she answered with racist words that split the movement.
+works:
+  - { title: 'Declaration of Sentiments', date: { year: 1848 } }
+  - { title: 'Solitude of Self', date: { year: 1892 } }
+  - { title: "The Woman's Bible", date: { year: 1895 } }
+image:
+  file: elizabeth-cady-stanton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elizabeth_Stanton.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: susan-b-anthony
+    confidence: documented
+    note: 'Partners for fifty years: Stanton forged the thunderbolts, she said, and Anthony fired them.'
+    sources:
+      - 'Wikipedia, Elizabeth Cady Stanton'
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'Modelled the Declaration of Sentiments on his, putting man in the place of King George.'
+    sources:
+      - 'Declaration of Sentiments, Seneca Falls (1848)'
+  - type: debated
+    target: frederick-douglass
+    confidence: documented
+    note: 'He backed her call for the vote in 1848; in 1869 they clashed over whether Black men should get it before women.'
+    sources:
+      - 'Wikipedia, Elizabeth Cady Stanton'
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: scholarly
+    note: 'Dedicated the History of Woman Suffrage to her memory, first among others.'
+    sources:
+      - 'Stanton, Anthony and Gage, History of Woman Suffrage I (1881)'

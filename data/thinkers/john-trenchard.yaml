@@ -1,0 +1,32 @@
+id: john-trenchard
+name: 'John Trenchard'
+kind: writer
+tier: 4
+born: { year: 1662 }
+died: { year: 1723 }
+origin: { place: 'England', modern_country: 'United Kingdom' }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q3182619
+summary: >-
+  An English country gentleman and journalist who with Thomas Gordon wrote Cato's Letters, 144
+  newspaper essays against corruption, standing armies and unchecked power. Reprinted and quoted
+  all over the colonies, they did much to teach Americans to distrust government.
+key_ideas:
+  - title: 'Power always spreads'
+    text: 'Those who hold power will use it for themselves unless it is watched, so free speech is the bulwark of liberty.'
+works:
+  - { title: "Cato's Letters", date: { year: 1723 } }
+relations:
+  - type: collaborated
+    target: thomas-gordon
+    confidence: documented
+    note: "Wrote Cato's Letters and The Independent Whig together."
+    sources:
+      - 'Wikipedia, John Trenchard (writer)'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: "Two of Cato's Letters are given over to long extracts from Sidney's Discourses."
+    sources:
+      - "Trenchard and Gordon, Cato's Letters nos. 26–27 (1721)"

@@ -1,0 +1,41 @@
+id: bernie-sanders
+name: 'Bernie Sanders'
+kind: statesman
+tier: 3
+born: { year: 1941 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q359442
+summary: >-
+  The independent senator from Vermont who calls himself a democratic socialist, and twice ran
+  strong campaigns for the Democratic nomination on public health care and against billionaires.
+  By the word he has mostly meant something like Denmark.
+works:
+  - { title: 'Our Revolution', date: { year: 2016 } }
+  - { title: "It's OK to Be Angry About Capitalism", date: { year: 2023 } }
+image:
+  file: bernie-sanders.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernie_Sanders_2023.jpg
+  license: cc-by-2.0
+  credit: Palácio do Planalto from Brasilia, Brasil
+relations:
+  - type: influenced_by
+    target: eugene-debs
+    confidence: documented
+    note: 'Made a documentary about him in 1979 and keeps his portrait in his office.'
+    sources:
+      - 'Wikipedia, Bernie Sanders'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'One of the authors he read in the stacks at Chicago instead of his coursework.'
+    sources:
+      - 'Wikipedia, Bernie Sanders'
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: documented
+    note: 'Went to the March on Washington as a student organiser, and cites his later speeches on poverty.'
+    sources:
+      - 'Sanders, Our Revolution (2016)'

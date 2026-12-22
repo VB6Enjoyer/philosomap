@@ -1,0 +1,51 @@
+id: frank-meyer
+name: 'Frank Meyer'
+kind: philosopher
+tier: 3
+born: { year: 1909 }
+died: { year: 1972 }
+origin:
+  {
+    place: 'Newark, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.74, lon: -74.17 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q3751878
+summary: >-
+  A former communist organiser who, working at night and by telephone from a farmhouse, argued
+  that freedom and virtue need each other: virtue that is forced is no virtue. The mixture was
+  nicknamed fusionism, and for decades it held the American right together.
+works:
+  - { title: 'In Defense of Freedom', date: { year: 1962 } }
+image:
+  file: frank-meyer.jpg
+  source: https://commons.wikimedia.org/wiki/File:YoungFSM2.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Read The Road to Serfdom in the army, and it began his break with communism.'
+    sources:
+      - 'Wikipedia, Frank Meyer (political philosopher)'
+  - type: debated
+    target: russell-kirk
+    confidence: documented
+    note: 'Called him a collectivist rebaptised; Kirk called him an ideologue for liberty.'
+    sources:
+      - 'Wikipedia, Frank Meyer (political philosopher)'
+  - type: collaborated
+    target: william-f-buckley
+    confidence: documented
+    note: 'Edited the book pages of National Review.'
+    sources:
+      - 'George H. Nash, The Conservative Intellectual Movement in America since 1945 (1976)'
+  - type: critiqued
+    target: burnham
+    confidence: documented
+    note: 'Fellow editors and constant opponents, one arguing from principle and the other from power.'
+    sources:
+      - 'George H. Nash, The Conservative Intellectual Movement in America since 1945 (1976)'

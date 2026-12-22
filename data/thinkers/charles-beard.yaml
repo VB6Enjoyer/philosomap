@@ -1,0 +1,49 @@
+id: charles-beard
+name: 'Charles A. Beard'
+kind: writer
+tier: 3
+born: { year: 1874 }
+died: { year: 1948 }
+origin:
+  {
+    place: 'Knightstown, Indiana',
+    modern_country: 'United States',
+    coordinates: { lat: 39.8, lon: -85.53 },
+  }
+eras: [contemporary]
+fields: [history, politics, economics]
+wikidata: Q719860
+summary: >-
+  The historian who asked what the framers of the Constitution owned. His answer, that they held
+  public debt it would pay, shocked readers and ruled classrooms for a generation; later research
+  broke most of it. He ended his career accusing Roosevelt of steering the country into war.
+works:
+  - {
+      title: 'An Economic Interpretation of the Constitution of the United States',
+      date: { year: 1913 },
+    }
+  - { title: 'President Roosevelt and the Coming of the War, 1941', date: { year: 1948 } }
+image:
+  file: charles-beard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Austin_Beard.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection (Library of Congress).
+relations:
+  - type: influenced_by
+    target: james-madison
+    confidence: documented
+    note: 'Opened his book with The Federalist no. 10 as the best statement of the economic theory of politics.'
+    sources:
+      - 'Beard, An Economic Interpretation of the Constitution (1913), ch. 1'
+  - type: influenced_by
+    target: frederick-jackson-turner
+    confidence: documented
+    note: 'Credited him with almost the only work on economic forces in American history.'
+    sources:
+      - 'Beard, An Economic Interpretation of the Constitution (1913), ch. 1'
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Argued that he misled the public on the way to war.'
+    sources:
+      - 'Beard, President Roosevelt and the Coming of the War, 1941 (1948)'

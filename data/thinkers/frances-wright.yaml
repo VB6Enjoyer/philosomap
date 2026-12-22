@@ -1,0 +1,49 @@
+id: frances-wright
+name: 'Frances Wright'
+kind: writer
+tier: 3
+born: { year: 1795 }
+died: { year: 1852 }
+origin:
+  { place: 'Dundee', modern_country: 'United Kingdom', coordinates: { lat: 56.46, lon: -2.97 } }
+eras: [nineteenth-century]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q441537
+summary: >-
+  A Scottish heiress who was among the first women to lecture in public to mixed crowds in
+  America, attacking slavery, churches and marriage laws. Her farm at Nashoba, meant to let
+  enslaved people work their way to freedom, failed; she took the thirty people still there to
+  Haiti and freed them.
+works:
+  - { title: 'A Few Days in Athens', date: { year: 1822 } }
+  - { title: 'Course of Popular Lectures', date: { year: 1829 } }
+image:
+  file: frances-wright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franceswright.jpg
+  license: public-domain
+  credit: John Chester Buttre, after J. Gorbitz
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'A Few Days in Athens is a defence of him in the form of a novel.'
+    sources:
+      - 'Wikipedia, Frances Wright'
+  - type: collaborated
+    target: bentham
+    confidence: documented
+    note: 'He made her part of his circle in London after her book on America.'
+    sources:
+      - 'Wikipedia, Frances Wright'
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'Modelled Nashoba on his New Harmony, and edited its newspaper with his son.'
+    sources:
+      - 'Wikipedia, Frances Wright'
+  - type: collaborated
+    target: lafayette
+    confidence: documented
+    note: 'Followed him to America on his tour of 1824.'
+    sources:
+      - 'Wikipedia, Frances Wright'

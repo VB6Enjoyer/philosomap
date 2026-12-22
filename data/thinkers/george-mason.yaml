@@ -1,0 +1,40 @@
+id: george-mason
+name: 'George Mason'
+kind: statesman
+tier: 3
+born: { year: 1725 }
+died: { year: 1792 }
+origin:
+  {
+    place: 'Fairfax County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.83, lon: -77.28 },
+  }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q532329
+summary: >-
+  The Virginian whose Declaration of Rights of 1776 says that all men are by nature equally free;
+  it was copied by Jefferson, by other states and by the French. He refused to sign the
+  Constitution because it had no bill of rights. He called slavery a slow poison and every master
+  a petty tyrant, and freed no one.
+works:
+  - { title: 'Virginia Declaration of Rights', date: { year: 1776 } }
+image:
+  file: george-mason.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Mason.jpg
+  license: public-domain
+  credit: After John Hesselius
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Drafted the Declaration of Rights from the English Bill of Rights and his writings.'
+    sources:
+      - 'Wikipedia, Virginia Declaration of Rights'
+  - type: collaborated
+    target: patrick-henry
+    confidence: documented
+    note: 'Led the fight against ratifying the Constitution in Virginia with him.'
+    sources:
+      - 'Wikipedia, George Mason'
