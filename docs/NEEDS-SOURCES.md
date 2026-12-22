@@ -114,6 +114,18 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Xavier Sala i Martín** (b. 1962, Cabrera de Mar; Wikidata Q732476), economist (_Economía liberal
   para no economistas y no liberales_, 2001): no documented tie to anyone on the map. Leads: his
   _Economic Growth_ with Robert Barro.
+- **Federico Tessore** (no Wikidata entry), founder of the Argentine financial publisher Inversor
+  Global: no documented tie to anyone on the map. A lead: his plan for a smaller state, "Argentina
+  Potencia".
+- **Fernando Trias de Bes** (b. 1967, Barcelona; Wikidata Q8961397), economist and writer (_El libro
+  prohibido de la economía_, 2015): his co-authors, such as Philip Kotler, are not on the map.
+- **Raimon Samsó** (b. 1959, Barcelona; Wikidata Q139101989), author on personal finance: no
+  documented tie to anyone on the map.
+- **Ibn al-Khattab** (Samir Saleh al-Suwailim, 1969–2002; Wikidata Q335460), Saudi commander in
+  Chechnya: he spread foreign fighting by example and video, but no body of ideas was found. His
+  contacts with Abdullah Azzam, who is not on the map, are the lead.
+- **Frank G. Slaughter** (1908–2001; Wikidata Q934642), physician and author of medical and biblical
+  novels: no documented influence on or from anyone on the map.
 
 ## On the map, needing checks
 
@@ -403,8 +415,8 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Encyclopedia's list of Peirce's students; cite a Veblen biography. Mumford's tie to Veblen cites
   Miller's biography without a page. Laje's debate with Gloria Álvarez (early 2021, moderated by
   Milei) is cited from Soledad Vallejos in _Nueva Sociedad_; the stream itself should be cited.
-  Laje has no tie to Milei: Nueva Sociedad calls them close allies, and Laje and Márquez presented
-  Milei at the 2022 book fair, but no joint work was found. Ralph Schoenman's role beside Sartre on
+  His tie to Milei rests on the Fundación Faro; sources differ on whether he presides over it or is
+  its executive director. Ralph Schoenman's role beside Sartre on
   the Russell Tribunal was not confirmed, so only his tie to Russell is drawn. Sean Gabb's tie to
   Rothbard cites his essay in the Property and Freedom Society's Rothbard 100 collection, without a
   date. Ricardo Manuel Rojas's book on Rand has no confirmed year. Peter Menell has no birthplace,
@@ -422,6 +434,21 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Many have no portrait; Kotkin's only Commons photo is a crowd shot. Leads: Dahl's debt to
   Tocqueville; Dutschke's to Lukács and Bloch; Keen's to Minsky; Röpke's place in founding the Mont
   Pelerin Society with Hayek; Szasz's debt to Mises.
+- **Kahneman, Wilde, Gotthelf and the latest wave**: Browning's debt to Milgram, Cialdini's to
+  Milgram, Ariely's to Kahneman and Tversky, Wilde's to Ruskin and Legge's on Mencius are cited from
+  their books or a biography without pages, and were not read directly for this map. Milgram's line
+  on Arendt was checked in secondary sources. Gibson's tie to William James is scholarly: he may
+  never have read James himself. Wilde admired Kropotkin in _De Profundis_, but the influence on his
+  socialism is the reading of later writers. Wu Cheng'en's authorship of _Journey to the West_ is an
+  attribution. Rodolfo Walsh's "Guevara" is cited from a reprint. Manes's tie to Milei rests on press
+  reports. Lennox and Chemero have no birthplace, and Kondepudi only a country. Gotthelf, Lennox,
+  Audi, Gibson, Turvey, Chemero, Kondepudi, Tversky, Holcombe and Wu have no portraits. Leads:
+  Kahneman urging Ariely to take his second doctorate; Wilde's debt to Walter Pater; Browning's
+  dispute with Daniel Goldhagen; Walsh's work with Jorge Masetti; Hobsbawm's quarrel with François
+  Furet; Legge's work with Wang Tao.
+- **Arthur Iberall and F. Eugene Yates** have no portraits, and their papers were checked by title and
+  abstract only. Leads: Turvey's debt to Iberall (both were at a 1982 symposium Yates co-organised, but no
+  source read states the influence); Iberall's work with Warren McCulloch and Harry Soodak.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see

@@ -1,0 +1,42 @@
+id: james-lennox
+name: James G. Lennox
+alt_names: [James Lennox]
+kind: philosopher
+tier: 4
+born: { year: 1948 }
+eras: [contemporary]
+fields: [philosophy-of-science, natural-philosophy]
+wikidata: Q6134372
+summary: >-
+  An American historian and philosopher of science at the University of Pittsburgh who studies biology
+  from Aristotle to Darwin. He argues that Aristotle's zoological works put the scientific method of his logic into practice, and that Darwin explained
+  living things by purposes after all.
+key_ideas:
+  - title: Darwin as a teleologist
+    text: 'Natural selection explains a trait by what it is good for, so Darwin reformed explanation by purpose rather than abolishing it.'
+works:
+  - {
+      title: "Philosophical Issues in Aristotle's Biology (with Allan Gotthelf)",
+      date: { year: 1987 },
+    }
+  - { title: "Aristotle's Philosophy of Biology", date: { year: 2001 } }
+relations:
+  - type: collaborated
+    target: allan-gotthelf
+    confidence: documented
+    note: "Edited with Gotthelf the volume that set the agenda for work on Aristotle's biology, and later the Ayn Rand Society's series of studies."
+    sources:
+      - "Allan Gotthelf and James G. Lennox (eds.), Philosophical Issues in Aristotle's Biology (Cambridge: Cambridge University Press, 1987)"
+      - 'James G. Lennox, "In Memoriam Allan Gotthelf", Aestimatio 10 (2013)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Reads Aristotle's zoology as the practice of the theory of science set out in his Posterior Analytics."
+    sources:
+      - "James G. Lennox, Aristotle's Philosophy of Biology: Studies in the Origins of Life Science (Cambridge: Cambridge University Press, 2001)"
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Argues, against the usual view, that Darwin's explanations by natural selection are teleological."
+    sources:
+      - 'James G. Lennox, "Darwin Was a Teleologist", Biology and Philosophy 8 (1993): 409–421'

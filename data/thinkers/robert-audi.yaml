@@ -1,0 +1,30 @@
+id: robert-audi
+name: Robert Audi
+kind: philosopher
+tier: 4
+born: { year: 1941 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, ethics, philosophy-of-religion]
+wikidata: Q340070
+summary: >-
+  An American philosopher known for his work on justified belief, action and moral intuition. He revived
+  W. D. Ross's view that we can know several basic duties directly, and joined it to Kant's ethics. He also edited
+  The Cambridge Dictionary of Philosophy.
+key_ideas:
+  - title: Moderate foundationalism
+    text: 'Justified beliefs rest in the end on others justified by experience or reason, but those foundations can be mistaken and revised.'
+  - title: Kantian intuitionism
+    text: 'Everyday duties such as keeping promises are self-evident, yet they can also be ordered and supported by the categorical imperative.'
+works:
+  - { title: The Architecture of Reason, date: { year: 2001 } }
+  - { title: The Good in the Right, date: { year: 2004 } }
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Uses Kant's categorical imperative to unify and support the plural duties of Ross's intuitionism."
+    sources:
+      - 'Robert Audi, The Good in the Right: A Theory of Intuition and Intrinsic Value (Princeton: Princeton University Press, 2004), ch. 3'

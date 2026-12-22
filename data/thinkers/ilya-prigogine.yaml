@@ -1,0 +1,34 @@
+id: ilya-prigogine
+name: Ilya Prigogine
+kind: scientist
+tier: 3
+born: { year: 1917 }
+died: { year: 2003 }
+origin: { place: Moscow, modern_country: Russia, coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q183509
+summary: >-
+  A Russian-born Belgian chemist who won the 1977 Nobel Prize for showing how order can arise in systems far from
+  equilibrium. He drew a philosophy from it: time's arrow is real, the future is open, and science
+  had been wrong to treat change as an illusion.
+key_ideas:
+  - title: Dissipative structures
+    text: 'A system fed by a constant flow of energy can settle into stable patterns, as heated fluid does, instead of running down.'
+  - title: The arrow of time
+    text: 'Irreversible processes are basic to nature, not a sign of our ignorance.'
+works:
+  - { title: Order out of Chaos (with Isabelle Stengers), date: { year: 1984 } }
+  - { title: The End of Certainty, date: { year: 1997 } }
+image:
+  file: ilya-prigogine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ilya_Prigogine_1977c.jpg
+  license: public-domain
+  credit: Unknown (Keystone - US)
+relations:
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: "Recalled the spell that Bergson's Creative Evolution cast on him in youth, and its message that duration means invention."
+    sources:
+      - 'Ilya Prigogine, "Biographical", NobelPrize.org (1977)'

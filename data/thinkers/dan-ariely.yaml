@@ -1,0 +1,32 @@
+id: dan-ariely
+name: Dan Ariely
+kind: psychologist
+tier: 4
+born: { year: 1967 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+fields: [psychology, economics]
+wikidata: Q731905
+summary: >-
+  An Israeli American behavioural economist whose bestsellers brought experiments on irrational choice to a
+  wide public. A 2012 paper on honesty that he co-wrote was retracted in 2021 because its data
+  had been fabricated. He denies having done it.
+key_ideas:
+  - title: Coherent arbitrariness
+    text: 'A first price we meet by chance can anchor what we are willing to pay, and later choices then follow from it consistently.'
+works:
+  - { title: Predictably Irrational, date: { year: 2008 } }
+  - { title: The Honest Truth about Dishonesty, date: { year: 2012 } }
+image:
+  file: dan-ariely.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dan_Ariely_January_2019.jpg
+  license: cc-by-sa-4.0
+  credit: Yael Zur, for Tel Aviv University Alumni Organization
+relations:
+  - type: influenced_by
+    target: daniel-kahneman
+    confidence: documented
+    note: Built his studies of arbitrary prices on the anchoring effect that Kahneman and Tversky described.
+    sources:
+      - 'Dan Ariely, George Loewenstein and Drazen Prelec, "Coherent Arbitrariness: Stable Demand Curves without Stable Preferences", Quarterly Journal of Economics 118, no. 1 (2003): 73–106'

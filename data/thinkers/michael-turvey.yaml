@@ -1,0 +1,37 @@
+id: michael-turvey
+name: Michael T. Turvey
+alt_names: [Michael Turvey]
+kind: psychologist
+tier: 4
+born: { year: 1942 }
+died: { year: 2023 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.05 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q6834997
+summary: >-
+  A British American psychologist who led ecological psychology after James Gibson and founded its main research
+  centre at the University of Connecticut. He sought to explain perception and skilled movement by physical laws of
+  self-organization rather than by programs in the brain.
+key_ideas:
+  - title: Coordinative structures
+    text: 'Muscles and joints act as temporary units that organise themselves, so the brain need not command each part.'
+works:
+  - {
+      title: 'Information, Natural Law, and the Self-Assembly of Rhythmic Movement (with Peter Kugler)',
+      date: { year: 1987 },
+    }
+  - { title: 'Lectures on Perception: An Ecological Perspective', date: { year: 2018 } }
+relations:
+  - type: influenced_by
+    target: james-gibson
+    confidence: documented
+    note: "Defended and extended Gibson's theory of direct perception, answering its cognitivist critics with a full statement of ecological laws."
+    sources:
+      - 'M. T. Turvey, R. E. Shaw, E. S. Reed and W. M. Mace, "Ecological Laws of Perceiving and Acting: In Reply to Fodor and Pylyshyn (1981)", Cognition 9 (1981): 237–304'
+  - type: influenced_by
+    target: ilya-prigogine
+    confidence: documented
+    note: "Modelled the units of coordinated movement on Prigogine's dissipative structures, patterns kept up by a flow of energy."
+    sources:
+      - 'Peter N. Kugler, J. A. Scott Kelso and M. T. Turvey, "On the Concept of Coordinative Structures as Dissipative Structures: I. Theoretical Lines of Convergence", in Tutorials in Motor Behavior (Amsterdam: North-Holland, 1980)'

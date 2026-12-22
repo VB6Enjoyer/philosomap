@@ -1,0 +1,53 @@
+id: oscar-wilde
+name: Oscar Wilde
+kind: writer
+tier: 2
+born: { year: 1854 }
+died: { year: 1900 }
+origin: { place: Dublin, modern_country: Ireland, coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, politics]
+wikidata: Q30875
+summary: >-
+  An Irish playwright, novelist and wit who made himself the voice of the aesthetic movement in London. His
+  essays argue that art owes nothing to morality or to nature, and that socialism is worth having because it would free people to be individuals. He was
+  imprisoned for homosexual acts in 1895 and died poor in Paris.
+key_ideas:
+  - title: Art for its own sake
+    text: 'A book is well or badly written, not moral or immoral.'
+  - title: Life imitates art
+    text: We see in nature and in ourselves what artists have taught us to see.
+  - title: Individualism through socialism
+    text: 'Ending private property would free everyone from both want and the worry of owning, so that each could become fully themselves, with no government over them.'
+works:
+  - { title: The Picture of Dorian Gray, date: { year: 1890 } }
+  - { title: Intentions, date: { year: 1891 } }
+  - { title: The Soul of Man under Socialism, date: { year: 1891 } }
+  - { title: The Importance of Being Earnest, date: { year: 1895 } }
+  - { title: De Profundis, date: { year: 1905 } }
+image:
+  file: oscar-wilde.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg
+  license: public-domain
+  credit: Napoleon Sarony / Adam Cuerden
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: "Attended Ruskin's lectures at Oxford and joined the students who built a road under him, but later parted from his view that art must serve morality."
+    sources:
+      - 'Richard Ellmann, Oscar Wilde (London: Hamish Hamilton, 1987)'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Reviewed the first full English Zhuangzi with delight in 1890, and quoted the sage on leaving mankind alone, unnamed, in his essay on socialism the next year.'
+    sources:
+      - 'Oscar Wilde, "A Chinese Sage", The Speaker (8 February 1890)'
+      - 'Oscar Wilde, "The Soul of Man under Socialism", Fortnightly Review (February 1891)'
+  - type: influenced_by
+    target: kropotkin
+    confidence: scholarly
+    note: "Counted Kropotkin's among the most perfect lives he had come across. Readers often link the anarchism of his essay on socialism to him."
+    sources:
+      - 'Oscar Wilde, De Profundis (London: Methuen, 1905)'
+      - 'George Woodcock, Anarchism: A History of Libertarian Ideas and Movements (Cleveland: World Publishing, 1962)'

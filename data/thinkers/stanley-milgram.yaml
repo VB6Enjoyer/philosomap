@@ -1,0 +1,35 @@
+id: stanley-milgram
+name: Stanley Milgram
+kind: psychologist
+tier: 3
+born: { year: 1933 }
+died: { year: 1984 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.85, lon: -73.87 } }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q208236
+summary: >-
+  An American social psychologist whose experiments at Yale asked volunteers to give what they believed
+  were painful electric shocks to a stranger. In the best-known version about two thirds went to the end when told
+  to. The results, and the ethics of getting them, have been argued over since.
+key_ideas:
+  - title: Obedience to authority
+    text: Ordinary people will hurt others when someone they take to be a legitimate authority tells them to.
+  - title: The agentic state
+    text: "A person who obeys comes to see themselves as the instrument of another's will, and stops feeling responsible for the act."
+works:
+  - { title: Behavioral Study of Obedience, date: { year: 1963 } }
+  - { title: Obedience to Authority, date: { year: 1974 } }
+image:
+  file: stanley-milgram.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stanley_Milgram_1954.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: "Concluded that Arendt's idea of the banality of evil came closer to the truth than one might dare imagine, and took it up to explain his results."
+    sources:
+      - 'Stanley Milgram, Obedience to Authority: An Experimental View (New York: Harper & Row, 1974), ch. 1'

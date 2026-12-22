@@ -1,0 +1,36 @@
+id: james-legge
+name: James Legge
+kind: theologian
+tier: 3
+born: { year: 1815 }
+died: { year: 1897 }
+origin: { place: Huntly, modern_country: United Kingdom, coordinates: { lat: 57.45, lon: -2.78 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, literature]
+wikidata: Q1287990
+summary: >-
+  A Scottish missionary in Hong Kong who translated the Confucian classics into English with
+  the help of Chinese scholars such as Wang Tao, and became Oxford's first professor of Chinese. His versions of
+  Confucius, Mencius, Laozi and Zhuangzi were for generations the way English readers met Chinese thought.
+works:
+  - { title: The Chinese Classics, date: { year: 1861 } }
+  - { title: The Religions of China, date: { year: 1880 } }
+  - { title: The Texts of Taoism, date: { year: 1891 } }
+image:
+  file: james-legge.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Legge_China.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Translated the Analects and came to admire Confucius: the more he studied him, he wrote in the revised edition, the more highly he regarded him.'
+    sources:
+      - 'James Legge, The Chinese Classics, vol. 1, 2nd ed. (Oxford: Clarendon Press, 1893), Prolegomena, ch. 5'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: "Translated Mencius and defended his teaching that human nature is good, likening it to Bishop Butler's."
+    sources:
+      - 'James Legge, The Chinese Classics, vol. 2: The Works of Mencius (Hong Kong, 1861), Prolegomena'
