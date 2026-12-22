@@ -496,6 +496,6 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
-- **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
+- **David T. Beito** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.
