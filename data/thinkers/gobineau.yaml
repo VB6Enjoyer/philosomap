@@ -1,0 +1,33 @@
+id: gobineau
+name: 'Arthur de Gobineau'
+kind: writer
+tier: 3
+born: { year: 1816 }
+died: { year: 1882 }
+origin: { place: Ville-d'Avray, modern_country: France, coordinates: { lat: 48.83, lon: 2.19 } }
+eras: [nineteenth-century]
+fields: [politics, history, literature]
+wikidata: Q264918
+summary: >-
+  A French diplomat and novelist whose essay on the inequality of races claimed that all
+  civilization comes from a white 'Aryan' race and dies through mixing. He had no evidence, only a
+  nobleman's grief at the revolutions of his century. History shows the reverse of his law:
+  cultures grow by meeting. He was no antisemite, but those who were made him their founder.
+key_ideas:
+  - title: 'Mixture as decline'
+    text: 'Civilizations fall because the blood of their founders is thinned. No civilization was ever founded by an unmixed people, and genetics finds none.'
+works:
+  - { title: 'An Essay on the Inequality of the Human Races', date: { year: 1853 } }
+  - { title: 'Les Pléiades', date: { year: 1874 } }
+image:
+  file: gobineau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_de_Gobineau.jpg
+  license: public-domain
+  credit: Paul Mahaut (Mathilde Sallier de La Tour, née Ruinart de Brimont)
+relations:
+  - type: collaborated
+    target: tocqueville
+    confidence: documented
+    note: 'Worked for Tocqueville as head of his office at the foreign ministry in 1849, and wrote to him for years.'
+    sources:
+      - 'Wikipedia, Arthur de Gobineau'

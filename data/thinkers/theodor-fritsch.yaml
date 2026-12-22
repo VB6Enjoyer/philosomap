@@ -1,0 +1,35 @@
+id: theodor-fritsch
+name: 'Theodor Fritsch'
+kind: writer
+tier: 4
+born: { year: 1852 }
+died: { year: 1933 }
+origin: { place: Wiesenena, modern_country: Germany, coordinates: { lat: 51.47, lon: 12.2 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics]
+wikidata: Q73205
+summary: >-
+  A German publisher who spent fifty years printing hatred of Jews. His Antisemites' Catechism,
+  later the Handbook of the Jewish Question, went through forty-nine editions. It was built from
+  quotations torn out of their setting. He issued the forged Protocols in German, and the Nazis
+  honoured him as an old master.
+works:
+  - { title: 'Antisemiten-Katechismus', date: { year: 1887 } }
+image:
+  file: theodor-fritsch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodor_Fritsch_1.jpg
+  license: public-domain
+  credit: Theodor Fritsch
+relations:
+  - type: influenced_by
+    target: wilhelm-marr
+    confidence: documented
+    note: 'Began as a pupil of Marr, who came to accuse him of making a business of antisemitism.'
+    sources:
+      - 'German Wikipedia, Wilhelm Marr'
+  - type: influenced_by
+    target: henry-ford
+    confidence: documented
+    note: "Published The International Jew, from Ford's newspaper, in German."
+    sources:
+      - 'Wikipedia, Theodor Fritsch'

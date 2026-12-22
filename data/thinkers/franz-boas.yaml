@@ -1,0 +1,56 @@
+id: franz-boas
+name: 'Franz Boas'
+kind: scientist
+tier: 2
+born: { year: 1858 }
+died: { year: 1942 }
+origin: { place: Minden, modern_country: Germany, coordinates: { lat: 52.29, lon: 8.92 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, philosophy-of-science, politics]
+wikidata: Q76857
+summary: >-
+  A German-born Jewish scholar who remade American anthropology and broke the science of race from
+  within. He measured nearly eighteen thousand immigrants and their children in New York and found
+  that head shape, the racists' firmest trait, changed within a generation. What sets peoples
+  apart, he argued, is history and culture. The Nazis burned his books.
+key_ideas:
+  - title: 'Culture, not race'
+    text: 'Differences in how peoples live come from learning and history. No link has ever been shown between a race and a level of culture.'
+  - title: 'Cultural relativism'
+    text: 'A custom has to be understood within the life it belongs to before it can be judged.'
+works:
+  - { title: 'Changes in Bodily Form of Descendants of Immigrants', date: { year: 1912 } }
+  - { title: 'The Mind of Primitive Man', date: { year: 1911 } }
+  - { title: 'Anthropology and Modern Life', date: { year: 1928 } }
+  - { title: 'Race, Language and Culture', date: { year: 1940 } }
+image:
+  file: franz-boas.jpg
+  source: https://commons.wikimedia.org/wiki/File:FranzBoas.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: madison-grant
+    confidence: documented
+    note: "Reviewed Grant's book in 1917 under the title 'Inventing a Great Race'."
+    sources:
+      - 'Franz Boas, "Inventing a Great Race", The New Republic (13 January 1917)'
+      - 'Wikipedia, Madison Grant'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Protested to President Hindenburg in 1933, and wrote that there is no Aryan race on which a policy could rest.'
+    sources:
+      - 'Wikipedia, Franz Boas'
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: "Spoke at Atlanta University in 1906 at Du Bois's invitation, on the kingdoms of old Africa. Du Bois recalled that it left him speechless."
+    sources:
+      - 'W. E. B. Du Bois, Black Folk, Then and Now (New York: Henry Holt, 1939), preface'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Read Kant by lamplight on Baffin Island, and took from the Kantians the question of how the mind shapes what it sees.'
+    sources:
+      - 'Wikipedia, Franz Boas'

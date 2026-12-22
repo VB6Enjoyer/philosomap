@@ -1,0 +1,42 @@
+id: madison-grant
+name: 'Madison Grant'
+kind: writer
+tier: 4
+born: { year: 1865 }
+died: { year: 1937 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, history]
+wikidata: Q1337762
+summary: >-
+  A New York lawyer who helped to save the bison and the redwoods, and wanted to save the 'Nordic
+  race' by the same means. The Passing of the Great Race helped to close America to southern and
+  eastern Europeans and Asians in 1924, and delighted the Nazis. He was no scientist, and the
+  three races into which he sorted Europe do not exist.
+works:
+  - { title: 'The Passing of the Great Race', date: { year: 1916 } }
+image:
+  file: madison-grant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Madison_Grant.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: gobineau
+    confidence: scholarly
+    note: "Retold Gobineau's story of the fall of a master race, with the Nordic in the place of the Aryan."
+    sources:
+      - 'Jonathan Spiro, Defending the Master Race (Burlington: University of Vermont Press, 2009)'
+  - type: influenced_by
+    target: vacher-de-lapouge
+    confidence: scholarly
+    note: 'Took from Lapouge the long-headed blond as the maker of civilization; Lapouge in turn wrote the preface to the French edition.'
+    sources:
+      - 'Wikipedia, Georges Vacher de Lapouge'
+  - type: critiqued
+    target: franz-boas
+    confidence: documented
+    note: 'Tried for years to have Boas dismissed from Columbia, and fought him for control of American anthropology. Boas won.'
+    sources:
+      - 'Wikipedia, Madison Grant'

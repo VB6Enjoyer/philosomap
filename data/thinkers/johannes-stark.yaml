@@ -1,0 +1,36 @@
+id: johannes-stark
+name: 'Johannes Stark'
+kind: scientist
+tier: 4
+born: { year: 1874 }
+died: { year: 1957 }
+origin: { place: Freihung, modern_country: Germany, coordinates: { lat: 49.62, lon: 11.92 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q57092
+summary: >-
+  A Nobel laureate who found that electric fields split the lines of light. He joined the Nazis
+  and tried to rule German science, attacking Heisenberg in the paper of the SS as a 'White Jew'
+  for teaching Einstein. The effect that bears his name is explained by the quantum theory he
+  fought.
+works:
+  - { title: 'Nationalsozialismus und Wissenschaft', date: { year: 1934 } }
+image:
+  file: johannes-stark.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johannes_Stark.jpg
+  license: public-domain
+  credit: A. B. Lagrelius & Westphal, Stockholm
+relations:
+  - type: collaborated
+    target: philipp-lenard
+    confidence: documented
+    note: "Led the campaign for 'German physics' with Lenard."
+    sources:
+      - 'Wikipedia, Johannes Stark'
+  - type: critiqued
+    target: einstein
+    confidence: documented
+    note: "Commissioned Einstein's survey of relativity in 1907, then turned against both the theory and the man as 'Jewish physics'."
+    sources:
+      - 'Wikipedia, Johannes Stark'

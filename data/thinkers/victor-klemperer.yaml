@@ -1,0 +1,37 @@
+id: victor-klemperer
+name: 'Victor Klemperer'
+kind: writer
+tier: 4
+born: { year: 1881 }
+died: { year: 1960 }
+origin:
+  { place: Gorzów Wielkopolski, modern_country: Poland, coordinates: { lat: 52.73, lon: 15.25 } }
+eras: [contemporary]
+fields: [philosophy-of-language, literature, history]
+wikidata: Q57442
+summary: >-
+  A German scholar of French literature, born a rabbi's son, who lived through the Third Reich in
+  Dresden, saved by his marriage and at the end by the bombing of the city. In secret he wrote
+  down how the regime spoke. Words, he found, can be like tiny doses of arsenic: swallowed
+  unnoticed, and after a while the poison works.
+works:
+  - { title: 'The Language of the Third Reich', date: { year: 1947 } }
+  - { title: 'I Will Bear Witness', date: { year: 1995 } }
+image:
+  file: victor-klemperer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-16552-0002,_Victor_Klemperer.jpg
+  license: cc-by-sa-3.0-de
+  credit: Eva Kemlein
+relations:
+  - type: critiqued
+    target: goebbels
+    confidence: documented
+    note: 'Studied the speeches and articles of Goebbels for the tricks by which slogans came to think for people.'
+    sources:
+      - 'Victor Klemperer, LTI – Notizbuch eines Philologen (Berlin: Aufbau, 1947)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: "Showed how Hitler's words, fanatical above all, turned vices into praise."
+    sources:
+      - 'Victor Klemperer, LTI – Notizbuch eines Philologen (Berlin: Aufbau, 1947)'

@@ -1,0 +1,61 @@
+id: goebbels
+name: 'Joseph Goebbels'
+kind: statesman
+tier: 3
+born: { year: 1897 }
+died: { year: 1945 }
+origin: { place: Rheydt, modern_country: Germany, coordinates: { lat: 51.17, lon: 6.45 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics, literature]
+wikidata: Q41749
+summary: >-
+  The Nazi minister of propaganda, a failed novelist with a doctorate in literature. He controlled
+  press, film, radio and art, staged the book burnings of 1933, incited the pogrom of November
+  1938 and pressed for the deportation of Berlin's Jews. He and his wife had their six children
+  killed before their own suicides.
+works:
+  - { title: 'Michael', date: { year: 1929 } }
+  - { title: 'The Goebbels Diaries' }
+image:
+  file: goebbels.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels.jpg
+  license: cc-by-sa-3.0-de
+  credit: Heinrich Hoffmann
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Went over to Hitler in 1926, ran his campaigns, and built the myth of the infallible Führer.'
+    sources:
+      - 'Wikipedia, Joseph Goebbels'
+  - type: collaborated
+    target: gregor-strasser
+    confidence: documented
+    note: "Began as Strasser's assistant in the more socialist northern wing, then deserted him for Hitler."
+    sources:
+      - 'Wikipedia, Joseph Goebbels'
+  - type: influenced_by
+    target: houston-stewart-chamberlain
+    confidence: documented
+    note: "Was shaped as a young man by Chamberlain's Foundations."
+    sources:
+      - 'Wikipedia, Joseph Goebbels'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Read The Decline of the West in his jobless year of 1923. Spengler later refused his requests to speak for the regime.'
+    sources:
+      - 'Wikipedia, Joseph Goebbels'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Dostoevsky was among the writers who formed him.'
+    sources:
+      - 'Wikipedia, Joseph Goebbels'
+  - type: influenced_by
+    target: edward-bernays
+    confidence: scholarly
+    note: "Bernays wrote with dismay that a journalist had seen his Crystallizing Public Opinion on Goebbels's shelf, in use against the Jews."
+    sources:
+      - 'Edward Bernays, Biography of an Idea (New York: Simon and Schuster, 1965)'

@@ -1,0 +1,33 @@
+id: richard-lewontin
+name: 'Richard Lewontin'
+kind: scientist
+tier: 3
+born: { year: 1929 }
+died: { year: 2021 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q659265
+summary: >-
+  An American geneticist who measured human diversity and found in 1972 that about 85 per cent of
+  it lies within any one population, and only some six per cent between the groups called races.
+  A. W. F. Edwards later noted that many genes taken together can still tell ancestry. That is
+  true, and gives no ground for ranking anyone.
+works:
+  - { title: 'The Apportionment of Human Diversity', date: { year: 1972 } }
+  - { title: 'Not in Our Genes', date: { year: 1984 } }
+  - { title: 'The Dialectical Biologist', date: { year: 1985 } }
+image:
+  file: richard-lewontin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr._Richard_Lewontin_at_Harvard_University.jpg
+  license: cc0
+  credit: Internet Archive Book Images
+relations:
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Dedicated The Dialectical Biologist to Engels, who got it wrong a lot of the time but got it right where it counted.'
+    sources:
+      - 'Richard Levins and Richard Lewontin, The Dialectical Biologist (1985)'

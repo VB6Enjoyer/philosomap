@@ -1,0 +1,42 @@
+id: george-lincoln-rockwell
+name: 'George Lincoln Rockwell'
+kind: writer
+tier: 4
+born: { year: 1918 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'Bloomington, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 40.48, lon: -88.99 },
+  }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q440145
+summary: >-
+  An American naval officer, discharged over his views, who founded the American Nazi Party in
+  1959. He denied the Holocaust and courted the press with stunts. A former follower shot him dead
+  in 1967.
+works:
+  - { title: 'This Time the World', date: { year: 1961 } }
+  - { title: 'White Power', date: { year: 1967 } }
+image:
+  file: george-lincoln-rockwell.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Lincoln_Rockwell_in_1963_(cropped).jpg
+  license: public-domain
+  credit: Warren K. Leffler
+relations:
+  - type: influenced_by
+    target: hitler
+    confidence: documented
+    note: 'Read Mein Kampf in 1951 and wrote that it was like finding a part of himself.'
+    sources:
+      - 'George Lincoln Rockwell, This Time the World (1961)'
+      - 'Wikipedia, George Lincoln Rockwell'
+  - type: collaborated
+    target: savitri-devi
+    confidence: documented
+    note: 'Met her at a camp in England in 1962, where neo-Nazis from several countries formed a union; its magazine printed her work.'
+    sources:
+      - 'Wikipedia, Savitri Devi'

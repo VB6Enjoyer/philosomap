@@ -1,0 +1,34 @@
+id: lothrop-stoddard
+name: 'Lothrop Stoddard'
+kind: writer
+tier: 4
+born: { year: 1883 }
+died: { year: 1950 }
+origin:
+  {
+    place: 'Brookline, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.33, lon: -71.12 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q1871107
+summary: >-
+  An American journalist and Klansman who warned of a 'rising tide of color' against white rule,
+  and whose word 'under-man' came back in German as Untermensch. Scott Fitzgerald mocked his book
+  in The Great Gatsby. He was laughed at to his face when he debated Du Bois in 1929.
+works:
+  - { title: 'The Rising Tide of Color Against White World-Supremacy', date: { year: 1920 } }
+  - { title: 'The Revolt Against Civilization', date: { year: 1922 } }
+image:
+  file: lothrop-stoddard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Lothrop_Stoddard.jpg
+  license: public-domain
+  credit: not stated; The Lyceum magazine
+relations:
+  - type: influenced_by
+    target: madison-grant
+    confidence: documented
+    note: "Built on Grant's three races of Europe; Grant wrote the introduction to his best-known book."
+    sources:
+      - 'Wikipedia, Lothrop Stoddard'

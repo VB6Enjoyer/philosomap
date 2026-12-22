@@ -1,0 +1,29 @@
+id: cavalli-sforza
+name: 'Luigi Luca Cavalli-Sforza'
+kind: scientist
+tier: 4
+born: { year: 1922 }
+died: { year: 2018 }
+origin: { place: Genoa, modern_country: Italy, coordinates: { lat: 44.41, lon: 8.93 } }
+eras: [contemporary]
+fields: [natural-philosophy, history]
+wikidata: Q315454
+summary: >-
+  An Italian geneticist who traced the migrations of mankind out of Africa through blood groups,
+  genes and languages. His atlas of human genes shows gradual change across the map and no borders
+  where a race could begin; the visible differences are a thin adaptation to climate.
+works:
+  - { title: 'The History and Geography of Human Genes', date: { year: 1994 } }
+  - { title: 'Genes, Peoples, and Languages', date: { year: 2000 } }
+image:
+  file: cavalli-sforza.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Luca_Cavalli-Sforza_-_Capo_di_Ponte_(Foto_Luca_Giarelli).jpg
+  license: cc-by-sa-3.0
+  credit: Luca Giarelli
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Carried out Darwin's suggestion that a family tree of mankind would also be the best tree of its languages."
+    sources:
+      - 'Luigi Luca Cavalli-Sforza, Genes, Peoples, and Languages (2000)'

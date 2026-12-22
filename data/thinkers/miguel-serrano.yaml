@@ -1,0 +1,49 @@
+id: miguel-serrano
+name: 'Miguel Serrano'
+kind: writer
+tier: 4
+born: { year: 1917 }
+died: { year: 2009 }
+origin: { place: Santiago, modern_country: Chile, coordinates: { lat: -33.44, lon: -70.65 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [literature, philosophy-of-religion, politics]
+wikidata: Q676455
+summary: >-
+  A Chilean poet and diplomat, ambassador to India, who wrote warmly of his friends Jung and Hesse
+  and also preached that Hitler was an avatar of a god, still alive in Antarctica. He held rallies
+  on Hitler's birthday in Chile. Hitler shot himself in Berlin in 1945.
+works:
+  - { title: 'The Serpent of Paradise', date: { year: 1963 } }
+  - { title: 'C. G. Jung and Hermann Hesse', date: { year: 1965 } }
+  - { title: 'Adolf Hitler, el último avatãra', date: { year: 1984 } }
+image:
+  file: miguel-serrano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wikipediavaitomarnocu.jpg
+  license: public-domain
+  credit: Pedrorsrs
+relations:
+  - type: influenced_by
+    target: hitler
+    confidence: documented
+    note: 'Made Hitler the centre of a religion, in three books.'
+    sources:
+      - 'Wikipedia, Miguel Serrano'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Befriended Jung in old age and wrote a book on their talks. The Nazi mythology he built on archetypes was his own.'
+    sources:
+      - 'Miguel Serrano, C. G. Jung and Hermann Hesse: A Record of Two Friendships (London: Routledge and Kegan Paul, 1966)'
+  - type: influenced_by
+    target: savitri-devi
+    confidence: scholarly
+    note: "Is ranked after her as the chief exponent of 'esoteric Hitlerism', the worship of Hitler as an avatar."
+    sources:
+      - 'Wikipedia, Miguel Serrano'
+  - type: influenced_by
+    target: julius-evola
+    confidence: scholarly
+    note: 'Visited Evola, whose myth of a polar golden age stands behind his own.'
+    sources:
+      - 'Wikipedia, Miguel Serrano'

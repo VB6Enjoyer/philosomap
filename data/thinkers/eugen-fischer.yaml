@@ -1,0 +1,31 @@
+id: eugen-fischer
+name: 'Eugen Fischer'
+kind: scientist
+tier: 4
+born: { year: 1874 }
+died: { year: 1967 }
+origin: { place: Karlsruhe, modern_country: Germany, coordinates: { lat: 49.02, lon: 8.4 } }
+eras: [nineteenth-century, contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, politics]
+wikidata: Q61570
+summary: >-
+  A German anthropologist who headed the Kaiser Wilhelm Institute for heredity in Berlin. He
+  studied families of mixed descent in German South West Africa, collected the remains of Herero
+  and Nama people, and called for a ban on mixed marriages. His work served the Nuremberg Laws and
+  forced sterilization. Its picture of harmful 'race mixing' has no basis in genetics.
+works:
+  - { title: 'Die Rehobother Bastards', date: { year: 1913 } }
+  - { title: 'Human Heredity', date: { year: 1921 } }
+image:
+  file: eugen-fischer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugen_fischer_1874_1967.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: fritz-lenz
+    confidence: documented
+    note: 'Wrote with Lenz and Erwin Baur the standard German textbook of heredity and racial hygiene.'
+    sources:
+      - 'Wikipedia, Eugen Fischer'

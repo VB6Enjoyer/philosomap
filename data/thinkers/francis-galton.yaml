@@ -1,0 +1,37 @@
+id: francis-galton
+name: 'Francis Galton'
+kind: scientist
+tier: 3
+born: { year: 1822 }
+died: { year: 1911 }
+origin:
+  { place: Birmingham, modern_country: United Kingdom, coordinates: { lat: 52.46, lon: -1.87 } }
+eras: [nineteenth-century]
+fields: [mathematics, psychology, natural-philosophy]
+wikidata: Q191026
+summary: >-
+  An English polymath who gave statistics correlation and regression, mapped the weather and
+  studied fingerprints. He also coined the word eugenics and hoped to improve mankind by breeding,
+  ranking races and classes as he went. He took the success of eminent families for proof of
+  blood, and passed over wealth and schooling.
+key_ideas:
+  - title: 'Regression to the mean'
+    text: 'The children of very tall parents tend to be tall, but less so. The finding outlived the use he meant it for.'
+  - title: 'Eugenics'
+    text: "Mankind should direct its own evolution by encouraging the 'fit' to breed. The programme led to forced sterilization in many countries, and at its worst to murder."
+works:
+  - { title: 'Hereditary Genius', date: { year: 1869 } }
+  - { title: 'Inquiries into Human Faculty and Its Development', date: { year: 1883 } }
+  - { title: 'Natural Inheritance', date: { year: 1889 } }
+image:
+  file: francis-galton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Francis_Galton,_1890s.jpg
+  license: public-domain
+  credit: Eveleen Myers (née Tennant)
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'The Origin of Species, by his half-cousin, turned him to the study of heredity.'
+    sources:
+      - 'Francis Galton, Memories of My Life (London: Methuen, 1908)'

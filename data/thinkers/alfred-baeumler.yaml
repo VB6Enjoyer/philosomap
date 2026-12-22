@@ -1,0 +1,42 @@
+id: alfred-baeumler
+name: 'Alfred Baeumler'
+kind: philosopher
+tier: 4
+born: { year: 1887 }
+died: { year: 1968 }
+origin:
+  {
+    place: Nové Město pod Smrkem,
+    modern_country: Czech Republic,
+    coordinates: { lat: 50.92, lon: 15.23 },
+  }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics, aesthetics]
+wikidata: Q65697
+summary: >-
+  A German philosopher who made Nietzsche into a prophet of the Nordic state, and held a Berlin
+  chair in political education from 1933. After his first lecture his students marched off to burn
+  books. His Nietzsche rested on picking among the notebooks and explaining away what the books
+  say against antisemites and the Reich.
+works:
+  - { title: 'Nietzsche, der Philosoph und Politiker', date: { year: 1931 } }
+image:
+  file: alfred-baeumler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Otto_Wirsching_-_Portr%C3%A4t_Dr._Albin_Alfred_B%C3%A4umler._1914.jpg
+  license: public-domain
+  credit: Otto Wirsching
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Built his Nietzsche on the notebooks and the will to power, leaving out the scorn for nationalism and antisemitism. Scholars treat it as a falsification.'
+    sources:
+      - 'Alfred Baeumler, Nietzsche, der Philosoph und Politiker (Leipzig: Reclam, 1931)'
+      - 'Wikipedia, Alfred Baeumler'
+  - type: collaborated
+    target: alfred-rosenberg
+    confidence: documented
+    note: "Headed the science section in Rosenberg's office for ideological schooling, and wrote in praise of his Myth."
+    sources:
+      - 'German Wikipedia, Alfred Baeumler'

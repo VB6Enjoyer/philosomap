@@ -1,0 +1,31 @@
+id: eugen-duhring
+name: 'Eugen Dühring'
+kind: philosopher
+tier: 4
+born: { year: 1833 }
+died: { year: 1921 }
+origin: { place: Berlin, modern_country: Germany, coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [nineteenth-century]
+schools: [positivist]
+fields: [metaphysics, economics, politics]
+wikidata: Q76583
+summary: >-
+  A blind German philosopher and socialist who taught a materialism of his own and won over many
+  Social Democrats, until Engels wrote a whole book against him. After losing his post he turned
+  to hatred of the Jews, whom he was among the first to condemn as a race that no baptism could
+  change.
+works:
+  - { title: 'Cursus der Philosophie', date: { year: 1875 } }
+  - { title: 'Die Judenfrage als Racen-, Sitten- und Culturfrage', date: { year: 1881 } }
+image:
+  file: eugen-duhring.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugen_D%C3%BChring,_Philosoph_(Gest._1921)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "Rejected Marx's Capital as Hegelian fog, and set force before economics as the root of exploitation."
+    sources:
+      - 'Eugen Dühring, Kritische Geschichte der Nationalökonomie und des Socialismus (Berlin, 1871)'

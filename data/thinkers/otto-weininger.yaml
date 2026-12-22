@@ -1,0 +1,29 @@
+id: otto-weininger
+name: 'Otto Weininger'
+kind: philosopher
+tier: 4
+born: { year: 1880 }
+died: { year: 1903 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [psychology, ethics, logic]
+wikidata: Q78513
+summary: >-
+  An Austrian philosopher who published Sex and Character and shot himself at twenty-three in the
+  house where Beethoven died. He held that everyone is part man and part woman, then loaded the
+  woman, and the Jew, with all he despised, though he was of Jewish birth himself. Nazi propaganda
+  used scraps of him, though he had argued against the idea of race it stood for.
+works:
+  - { title: 'Sex and Character', date: { year: 1903 } }
+image:
+  file: otto-weininger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Otto_Weininger_1903_-_Heliograv%C3%BCre_Paulussen.jpg
+  license: public-domain
+  credit: Photogravure Richard Paulussen (1852-1906), Wien
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Made Kant's ethics the measure of a human being: logic and morality are one duty, that of truth to oneself."
+    sources:
+      - 'Wikipedia, Otto Weininger'

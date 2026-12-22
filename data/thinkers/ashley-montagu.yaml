@@ -1,0 +1,42 @@
+id: ashley-montagu
+name: 'Ashley Montagu'
+kind: scientist
+tier: 4
+born: { year: 1905 }
+died: { year: 1999 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.52, lon: -0.03 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q725974
+summary: >-
+  A London-born anthropologist, the child of Jewish immigrants from the East End, who called race
+  man's most dangerous myth and was rapporteur of the UNESCO statement of 1950, in which scholars
+  declared race less a fact of biology than a social myth. The disputes over it helped to cost him
+  his post.
+works:
+  - { title: "Man's Most Dangerous Myth: The Fallacy of Race", date: { year: 1942 } }
+  - { title: 'The Natural Superiority of Women', date: { year: 1953 } }
+image:
+  file: ashley-montagu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ashley-Montagu-1958.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: ruth-benedict
+    confidence: documented
+    note: 'Wrote his thesis at Columbia under Benedict.'
+    sources:
+      - 'Wikipedia, Ashley Montagu'
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'Studied with Boas at Columbia, and carried his case against race to the public.'
+    sources:
+      - 'Wikipedia, Ashley Montagu'
+  - type: influenced_by
+    target: kropotkin
+    confidence: scholarly
+    note: 'Wrote the foreword to a new edition of Mutual Aid, holding with Kropotkin that cooperation is as natural as struggle.'
+    sources:
+      - 'Wikipedia, Ashley Montagu'

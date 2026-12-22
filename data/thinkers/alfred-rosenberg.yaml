@@ -1,0 +1,63 @@
+id: alfred-rosenberg
+name: 'Alfred Rosenberg'
+kind: writer
+tier: 3
+born: { year: 1893 }
+died: { year: 1946 }
+origin: { place: Tallinn, modern_country: Estonia, coordinates: { lat: 59.44, lon: 24.75 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics, history]
+wikidata: Q75849
+summary: >-
+  The Nazi Party's chief ideologue, a Baltic German who fled the Russian Revolution. The Myth of
+  the Twentieth Century turns history into a war between Nordic and Jewish blood. He plundered
+  libraries and art across Europe and governed the occupied east, where Jews were murdered in
+  great numbers. He was hanged at Nuremberg.
+key_ideas:
+  - title: 'The myth of blood'
+    text: 'Each race has its own soul, and truth is what serves it. The book offers no evidence for this, and biology and history offer none either.'
+works:
+  - { title: 'The Myth of the Twentieth Century', date: { year: 1930 } }
+image:
+  file: alfred-rosenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nazi_party_member_Alfred_Rosenberg_in_cell_Nuremberg_Trials.jpeg
+  license: public-domain
+  credit: United States Army Signal Corps photographer
+relations:
+  - type: influenced_by
+    target: houston-stewart-chamberlain
+    confidence: documented
+    note: "Meant his Myth as a sequel to Chamberlain's Foundations."
+    sources:
+      - 'Wikipedia, Alfred Rosenberg'
+  - type: influenced_by
+    target: gobineau
+    confidence: scholarly
+    note: 'Built his ladder of races on Gobineau, among others.'
+    sources:
+      - 'Wikipedia, Alfred Rosenberg'
+  - type: influenced_by
+    target: madison-grant
+    confidence: scholarly
+    note: "Drew on Grant's cult of the Nordic race."
+    sources:
+      - 'Wikipedia, Alfred Rosenberg'
+  - type: influenced_by
+    target: lothrop-stoddard
+    confidence: scholarly
+    note: "Took up Stoddard's term 'under-man', which became the Nazi Untermensch."
+    sources:
+      - 'Wikipedia, Lothrop Stoddard'
+  - type: influenced_by
+    target: paul-de-lagarde
+    confidence: scholarly
+    note: "His 'positive Christianity', stripped of all that was Jewish, comes from Lagarde."
+    sources:
+      - 'Wikipedia, Paul de Lagarde'
+  - type: collaborated
+    target: dietrich-eckart
+    confidence: documented
+    note: "Wrote for Eckart's antisemitic papers in Munich and took over as editor of the party daily."
+    sources:
+      - 'Wikipedia, Alfred Rosenberg'

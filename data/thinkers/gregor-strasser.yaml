@@ -1,0 +1,33 @@
+id: gregor-strasser
+name: 'Gregor Strasser'
+kind: statesman
+tier: 4
+born: { year: 1892 }
+died: { year: 1934 }
+origin: { place: Geisenfeld, modern_country: Germany, coordinates: { lat: 48.68, lon: 11.61 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q76638
+summary: >-
+  A Bavarian pharmacist who built the Nazi Party in northern Germany and led its anticapitalist
+  wing, as antisemitic as the rest. He broke with Hitler in 1932 and was murdered on his orders in
+  the purge of June 1934.
+image:
+  file: gregor-strasser.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-1721,_Gregor_Strasser.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Organized the party that carried Hitler to power, and was killed by it.'
+    sources:
+      - 'Wikipedia, Gregor Strasser'
+  - type: collaborated
+    target: otto-strasser
+    confidence: documented
+    note: 'Ran a publishing house in Berlin with Otto, his brother, until Otto left the party in 1930 and he stayed.'
+    sources:
+      - 'Wikipedia, Gregor Strasser'

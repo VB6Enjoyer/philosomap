@@ -1,0 +1,42 @@
+id: himmler
+name: 'Heinrich Himmler'
+kind: statesman
+tier: 3
+born: { year: 1900 }
+died: { year: 1945 }
+origin: { place: Munich, modern_country: Germany, coordinates: { lat: 48.14, lon: 11.58 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q43067
+summary: >-
+  The head of the SS and the chief organizer of the Holocaust. He ran the police and the camps,
+  and told his officers at Posen in 1943 that the extermination of the Jews was a glorious page of
+  their history never to be written. He dreamed of a Germanic religion and a breeding stock of
+  warriors. He killed himself when captured.
+works:
+  - { title: 'Posen speeches', date: { year: 1943 } }
+image:
+  file: himmler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S72707,_Heinrich_Himmler.jpg
+  license: cc-by-sa-3.0-de
+  credit: Friedrich Franz Bauer
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Served Hitler as head of the SS from 1929, and carried out the murder of the Jews on his authority.'
+    sources:
+      - 'Wikipedia, Heinrich Himmler'
+  - type: influenced_by
+    target: walther-darre
+    confidence: documented
+    note: "Met Darré among the back-to-the-land Artaman League and made him first head of the SS office that checked its men's ancestry."
+    sources:
+      - 'Wikipedia, Heinrich Himmler'
+  - type: influenced_by
+    target: hans-gunther
+    confidence: documented
+    note: "Was much impressed by Günther's early book on the knight, death and the devil, with its Nordic hero."
+    sources:
+      - 'Wikipedia, Hans F. K. Günther'

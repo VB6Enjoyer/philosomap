@@ -1,0 +1,38 @@
+id: ernst-haeckel
+name: 'Ernst Haeckel'
+kind: scientist
+tier: 3
+born: { year: 1834 }
+died: { year: 1919 }
+origin: { place: Potsdam, modern_country: Germany, coordinates: { lat: 52.4, lon: 13.06 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, philosophy-of-science, metaphysics]
+wikidata: Q48246
+summary: >-
+  A German zoologist and superb draughtsman who brought Darwin to Germany and gave us the word
+  ecology. He also ranked the human races as if they were steps of a ladder, and approved of
+  killing sick newborns. How far he led to Nazism is disputed. His law that embryos replay the
+  history of their species is false, and so was his ladder.
+works:
+  - { title: 'General Morphology of Organisms', date: { year: 1866 } }
+  - { title: 'The Natural History of Creation', date: { year: 1868 } }
+  - { title: 'The Riddle of the Universe', date: { year: 1899 } }
+  - { title: 'Art Forms in Nature', date: { year: 1904 } }
+image:
+  file: ernst-haeckel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Haeckel_1860.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Became Darwin's champion in Germany, and visited him at Down House in 1866."
+    sources:
+      - 'Wikipedia, Ernst Haeckel'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Named Goethe with Darwin and Lamarck as a founder of the idea of evolution, and set his words over his chapters.'
+    sources:
+      - 'Ernst Haeckel, General Morphology of Organisms (1866)'

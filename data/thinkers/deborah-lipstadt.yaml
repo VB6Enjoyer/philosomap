@@ -1,0 +1,31 @@
+id: deborah-lipstadt
+name: 'Deborah Lipstadt'
+kind: writer
+tier: 4
+born: { year: 1947 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q254798
+summary: >-
+  An American historian who studied those who deny the Holocaust and showed that they have no
+  other side of an argument to offer, only a method for distorting evidence. Sued by one of them
+  in London, where she had to prove her case, she won it in 2000. She later served as the United
+  States envoy against antisemitism.
+works:
+  - { title: 'Denying the Holocaust', date: { year: 1993 } }
+  - { title: 'History on Trial', date: { year: 2005 } }
+image:
+  file: deborah-lipstadt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Deborah_Lipstadt,_U.S._Special_Envoy.jpg
+  license: public-domain
+  credit: United States Department of State
+relations:
+  - type: critiqued
+    target: david-irving
+    confidence: documented
+    note: 'Called Irving a dangerous spokesman for denial. He sued; the court found that what she had written was substantially true.'
+    sources:
+      - 'Wikipedia, Irving v Penguin Books Ltd'
+      - 'Deborah Lipstadt, History on Trial (New York: Ecco, 2005)'
