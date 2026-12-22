@@ -1,0 +1,38 @@
+id: kim-jong-il
+name: 'Kim Jong Il'
+native_name: 김정일
+kind: statesman
+tier: 4
+born: { year: 1941, circa: true }
+died: { year: 2011 }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q10665
+summary: >-
+  The second ruler of North Korea, from 1994 to 2011. He declared his father's ideas a doctrine of
+  their own, apart from Marxism, and put the army before all else. Famine killed hundreds of
+  thousands of people in his first years, while the state went on to test nuclear weapons.
+key_ideas:
+  - title: 'Military first'
+    text: 'The army, and not the working class, leads the revolution and has the first claim on the nation.'
+works:
+  - { title: 'On the Juche Idea', date: { year: 1982 } }
+image:
+  file: kim-jong-il.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kim_Jong-il_on_August_24,_2011.jpg
+  license: cc-by-4.0
+  credit: Presidential Press and Information Office
+relations:
+  - type: influenced_by
+    target: kim-il-sung
+    confidence: documented
+    note: "Took over his father's Juche and made it the sole creed of the state, in a treatise published in his name."
+    sources:
+      - 'Kim Jong Il, On the Juche Idea (1982)'
+      - 'Wikipedia, Juche'
+  - type: studied_under
+    target: hwang-jang-yop
+    confidence: documented
+    note: 'Was taught by Hwang, who later turned against him.'
+    sources:
+      - 'Wikipedia, Hwang Jang-yop'

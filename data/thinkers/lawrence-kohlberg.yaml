@@ -1,0 +1,36 @@
+id: lawrence-kohlberg
+name: 'Lawrence Kohlberg'
+kind: psychologist
+tier: 3
+born: { year: 1927 }
+died: { year: 1987 }
+origin:
+  { place: Bronxville, modern_country: United States, coordinates: { lat: 40.94, lon: -73.83 } }
+eras: [contemporary]
+fields: [psychology, ethics]
+wikidata: Q311745
+summary: >-
+  An American psychologist who asked people to reason about dilemmas, such as whether a man may
+  steal a drug to save his wife. He concluded that moral reasoning develops through six stages,
+  from fear of punishment to principles of justice.
+works:
+  - { title: 'Essays on Moral Development', date: { year: 1981 } }
+relations:
+  - type: influenced_by
+    target: jean-piaget
+    confidence: documented
+    note: "Extended Piaget's study of moral judgment in children, and his way of questioning them, to adolescents and adults."
+    sources:
+      - 'Wikipedia, Lawrence Kohlberg'
+  - type: influenced_by
+    target: george-herbert-mead
+    confidence: documented
+    note: "Built on Mead's account of how we learn to take the point of view of others."
+    sources:
+      - 'Wikipedia, Lawrence Kohlberg'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: "Took up Dewey's claim that the aim of education is development."
+    sources:
+      - 'Wikipedia, Lawrence Kohlberg'

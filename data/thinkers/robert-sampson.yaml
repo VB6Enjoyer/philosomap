@@ -1,0 +1,28 @@
+id: robert-sampson
+name: 'Robert J. Sampson'
+kind: sociologist
+tier: 4
+born: { year: 1956 }
+origin:
+  {
+    place: 'Utica, New York',
+    modern_country: United States,
+    coordinates: { lat: 43.1, lon: -75.23 },
+  }
+eras: [contemporary]
+fields: [politics, law]
+wikidata: Q749704
+summary: >-
+  An American sociologist at Harvard who studies cities and crime. From a long study of Chicago he
+  showed that neighbourhoods where people trust one another and are ready to step in suffer less
+  violence, a quality he calls collective efficacy.
+works:
+  - { title: 'Crime in the Making', date: { year: 1993 } }
+  - { title: 'Great American City', date: { year: 2012 } }
+relations:
+  - type: influenced_by
+    target: jane-jacobs
+    confidence: scholarly
+    note: "Recalls Jacobs's observation of street life and its fear of disorder, and asks what lets residents keep order themselves."
+    sources:
+      - 'Robert J. Sampson and Stephen W. Raudenbush, "Systematic Social Observation of Public Spaces: A New Look at Disorder in Urban Neighborhoods", American Journal of Sociology 105:3 (1999)'

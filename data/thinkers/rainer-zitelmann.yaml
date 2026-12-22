@@ -1,0 +1,35 @@
+id: rainer-zitelmann
+name: 'Rainer Zitelmann'
+kind: writer
+tier: 4
+born: { year: 1957 }
+origin: { place: Frankfurt, modern_country: Germany, coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+fields: [history, economics, politics]
+wikidata: Q90744
+summary: >-
+  A German historian and sociologist, once a man of the left, who first made his name with a study
+  of Hitler's social ideas. He now defends capitalism in books and lectures around the world, and
+  studies what people think of the rich.
+works:
+  - { title: 'Hitler: The Politics of Seduction', date: { year: 1987 } }
+  - { title: 'The Power of Capitalism', date: { year: 2018 } }
+  - { title: 'In Defense of Capitalism', date: { year: 2022 } }
+image:
+  file: rainer-zitelmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zitelmann-pressefoto(schick),mailversand.jpg
+  license: cc-by-sa-4.0
+  credit: MalPau
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Takes from Hayek the view that capitalism was not designed but grew, like a living thing.'
+    sources:
+      - 'Rainer Zitelmann, interview by Jorge Fontevecchia, "No soy un libertario utópico que quiere capitalismo puro", Perfil (June 2023)'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Credits Mises with proving first that an economy cannot work without market prices.'
+    sources:
+      - 'Rainer Zitelmann, interview by Jorge Fontevecchia, "No soy un libertario utópico que quiere capitalismo puro", Perfil (June 2023)'

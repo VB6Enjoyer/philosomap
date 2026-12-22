@@ -1,0 +1,42 @@
+id: frederick-douglass
+name: 'Frederick Douglass'
+kind: writer
+tier: 2
+born: { year: 1818 }
+died: { year: 1895 }
+origin:
+  {
+    place: 'Talbot County, Maryland',
+    modern_country: United States,
+    coordinates: { lat: 38.88, lon: -75.99 },
+  }
+eras: [nineteenth-century]
+fields: [politics, ethics, law]
+wikidata: Q215562
+summary: >-
+  Born into slavery in Maryland, he taught himself to read, escaped in 1838 and became the leading
+  voice against slavery in America. His autobiographies, speeches and newspapers argued from the
+  Declaration of Independence that the nation betrayed its own principles, and he supported votes
+  for women.
+key_ideas:
+  - title: 'No progress without struggle'
+    text: 'Power concedes nothing without a demand; those who want freedom must be ready to agitate for it.'
+  - title: 'An antislavery Constitution'
+    text: 'Read by its words and its preamble, the Constitution gives slavery no support.'
+works:
+  - { title: 'Narrative of the Life of Frederick Douglass', date: { year: 1845 } }
+  - { title: 'What to the Slave Is the Fourth of July?', date: { year: 1852 } }
+  - { title: 'My Bondage and My Freedom', date: { year: 1855 } }
+image:
+  file: frederick-douglass.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frederick_Douglass_as_a_younger_man.jpg
+  license: public-domain
+  credit: Engraved by J.C. Buttre from a daguerreotype.
+relations:
+  - type: influenced_by
+    target: spooner
+    confidence: documented
+    note: 'Gave up the view that the Constitution protected slavery after studying Spooner, among others, and from 1851 read it as a charter of freedom.'
+    sources:
+      - 'Frederick Douglass, "Change of Opinion Announced", The North Star (15 May 1851)'
+      - 'Wikipedia, Frederick Douglass'

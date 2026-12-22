@@ -1,0 +1,46 @@
+id: mitchell-aboulafia
+name: 'Mitchell Aboulafia'
+kind: philosopher
+tier: 4
+born: { year: 1951 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.85, lon: -73.87 } }
+eras: [contemporary]
+schools: [pragmatist]
+fields: [philosophy-of-mind, ethics, politics]
+wikidata: Q112477435
+summary: >-
+  An American philosopher, professor emeritus at Manhattan College, who sets the pragmatists in
+  conversation with European thought and works out a theory of the self and of self-determination
+  from Mead.
+works:
+  - { title: 'The Mediating Self: Mead, Sartre, and Self-Determination', date: { year: 1986 } }
+  - {
+      title: 'The Cosmopolitan Self: George Herbert Mead and Continental Philosophy',
+      date: { year: 2001 },
+    }
+  - { title: 'Transcendence: On Self-Determination and Cosmopolitanism', date: { year: 2010 } }
+image:
+  file: mitchell-aboulafia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mitchell_Aboulafia.jpg
+  license: cc-by-sa-4.0
+  credit: Pirhayati
+relations:
+  - type: influenced_by
+    target: george-herbert-mead
+    confidence: documented
+    note: 'Builds his account of the self on Mead, about whom he has written and edited several books.'
+    sources:
+      - 'Mitchell Aboulafia, The Cosmopolitan Self: George Herbert Mead and Continental Philosophy (University of Illinois Press, 2001)'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: "Plays Sartre's free consciousness against Mead's social self, to explain how a self made by others can still determine itself."
+    sources:
+      - 'Mitchell Aboulafia, The Mediating Self: Mead, Sartre, and Self-Determination (Yale University Press, 1986)'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: "Wrote his thesis and his first book on Hegel's idea of system."
+    sources:
+      - "Mitchell Aboulafia, The Self-Winding Circle: A Study of Hegel's System (W. H. Green, 1982)"

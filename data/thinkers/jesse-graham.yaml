@@ -1,0 +1,21 @@
+id: jesse-graham
+name: 'Jesse Graham'
+kind: psychologist
+tier: 4
+floruit: { year: 2011 }
+eras: [contemporary]
+fields: [psychology, ethics]
+summary: >-
+  An American psychologist at the University of Utah's business school. He helped turn moral
+  foundations theory into a questionnaire that has been answered by hundreds of thousands of
+  people.
+works:
+  - { title: 'Mapping the Moral Domain', date: { year: 2011 } }
+relations:
+  - type: studied_under
+    target: jonathan-haidt
+    confidence: documented
+    note: "Helped develop moral foundations theory as Haidt's graduate student, and has remained his co-author."
+    sources:
+      - '"Jesse Graham", Opinion Science podcast'
+      - 'Jesse Graham, Brian A. Nosek, Jonathan Haidt, Ravi Iyer, Spassena Koleva and Peter H. Ditto, "Mapping the Moral Domain", Journal of Personality and Social Psychology 101:2 (2011)'

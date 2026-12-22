@@ -1,0 +1,44 @@
+id: leonard-read
+name: 'Leonard E. Read'
+alt_names: ['Leonard Read']
+kind: writer
+tier: 3
+born: { year: 1898 }
+died: { year: 1983 }
+origin:
+  { place: Hubbardston, modern_country: United States, coordinates: { lat: 43.09, lon: -84.84 } }
+eras: [contemporary]
+fields: [economics, politics, ethics]
+wikidata: Q3041617
+summary: >-
+  The founder, in 1946, of the Foundation for Economic Education, one of the first American
+  institutes devoted to the free market. His essay I, Pencil has a pencil explain that no single
+  person knows how to make it.
+works:
+  - { title: 'I, Pencil', date: { year: 1958 } }
+  - { title: "Anything That's Peaceful", date: { year: 1964 } }
+relations:
+  - type: collaborated
+    target: hazlitt
+    confidence: documented
+    note: 'Founded the Foundation for Economic Education with Hazlitt in 1946.'
+    sources:
+      - 'Wikipedia, Leonard Read'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Was deeply influenced by Mises, whose work became a mainstay of his foundation.'
+    sources:
+      - 'Wikipedia, Leonard Read'
+  - type: influenced_by
+    target: nock
+    confidence: documented
+    note: 'Was deeply influenced by Nock while he ran the chamber of commerce in Los Angeles.'
+    sources:
+      - 'Wikipedia, Leonard Read'
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Relied on Rand as an adviser in the 1940s; the two called her his ghost.'
+    sources:
+      - 'Jennifer Burns, Goddess of the Market: Ayn Rand and the American Right (Oxford University Press, 2009), pp. 115–120'

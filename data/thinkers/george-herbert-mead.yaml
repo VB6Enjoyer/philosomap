@@ -1,0 +1,52 @@
+id: george-herbert-mead
+name: 'George Herbert Mead'
+kind: philosopher
+tier: 2
+born: { year: 1863 }
+died: { year: 1931 }
+origin:
+  { place: South Hadley, modern_country: United States, coordinates: { lat: 42.26, lon: -72.57 } }
+eras: [contemporary]
+schools: [pragmatist]
+fields: [philosophy-of-mind, psychology, ethics]
+wikidata: Q295978
+summary: >-
+  An American pragmatist who taught at Chicago for more than thirty years. He argued that minds
+  and selves arise in social life, as we learn to see ourselves through the eyes of others. His
+  students published his lectures after his death, and they became a founding text of symbolic
+  interactionism.
+key_ideas:
+  - title: 'The social self'
+    text: 'We become selves by taking the attitude of others toward ourselves; no one is born with a self.'
+  - title: 'The generalized other'
+    text: 'The organised attitude of a whole community, taken up by one person, is what makes self-control and shared rules possible.'
+  - title: 'The I and the Me'
+    text: 'The Me is what we have learned from others; the I is our response to it, never quite predictable.'
+works:
+  - { title: 'Mind, Self, and Society', date: { year: 1934 } }
+  - { title: 'The Philosophy of the Present', date: { year: 1932 } }
+image:
+  file: george-herbert-mead.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Herbert_Mead.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: dewey
+    confidence: documented
+    note: 'Taught beside Dewey at Michigan, followed him to Chicago in 1894, and worked with him there on education and social psychology.'
+    sources:
+      - 'Wikipedia, George Herbert Mead'
+      - 'Stanford Encyclopedia of Philosophy, "George Herbert Mead"'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: "Took over James's distinction between the I and the Me, and made the Me the attitudes of others that we have taken into ourselves."
+    sources:
+      - 'George Herbert Mead, Mind, Self, and Society (Chicago: University of Chicago Press, 1934), part 3'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Came to pragmatism from Hegelian idealism, and kept its view of the self as something that develops through others.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "George Herbert Mead"'

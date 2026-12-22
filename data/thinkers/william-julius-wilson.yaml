@@ -1,0 +1,29 @@
+id: william-julius-wilson
+name: 'William Julius Wilson'
+kind: sociologist
+tier: 3
+born: { year: 1935 }
+origin:
+  {
+    place: 'Derry, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 40.33, lon: -79.3 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q111536
+summary: >-
+  An American sociologist who taught at Chicago and Harvard. He argued that the loss of factory
+  jobs, more than present discrimination, trapped poor Black people in neighbourhoods cut off from
+  work.
+works:
+  - { title: 'The Declining Significance of Race', date: { year: 1978 } }
+  - { title: 'The Truly Disadvantaged', date: { year: 1987 } }
+  - { title: 'When Work Disappears', date: { year: 1996 } }
+relations:
+  - type: collaborated
+    target: robert-sampson
+    confidence: documented
+    note: 'Argued with Sampson that crime follows the concentration of poverty, and has the same causes whatever the race of the residents.'
+    sources:
+      - 'Robert J. Sampson and William Julius Wilson, "Toward a Theory of Race, Crime, and Urban Inequality", in John Hagan and Ruth D. Peterson (eds.), Crime and Inequality (1995)'

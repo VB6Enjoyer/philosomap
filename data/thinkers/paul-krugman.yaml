@@ -1,0 +1,45 @@
+id: paul-krugman
+name: 'Paul Krugman'
+kind: economist
+tier: 3
+born: { year: 1953 }
+origin:
+  {
+    place: 'Albany, New York',
+    modern_country: United States,
+    coordinates: { lat: 42.65, lon: -73.77 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q131112
+summary: >-
+  An American economist who explained why similar countries trade with one another and why
+  industry clusters in a few places, work that won him the Nobel prize in 2008. For more than
+  twenty years he defended Keynesian policy in a column for The New York Times.
+works:
+  - { title: 'Geography and Trade', date: { year: 1991 } }
+  - { title: 'The Return of Depression Economics', date: { year: 1999 } }
+image:
+  file: paul-krugman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Krugman_BBF_2010_Shankbone.jpg
+  license: cc-by-3.0
+  credit: David Shankbone; Shankbone
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Names Keynes among his main influences, and argues that spending in a slump works as Keynes said.'
+    sources:
+      - 'Wikipedia, Paul Krugman'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: "Names Hume's essays among the writings that shaped him."
+    sources:
+      - 'Wikipedia, Paul Krugman'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'Honoured Friedman as an economist, but charged him with claiming too much for markets and for the control of money.'
+    sources:
+      - 'Paul Krugman, "Who Was Milton Friedman?", New York Review of Books (15 February 2007)'

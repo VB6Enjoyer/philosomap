@@ -1,0 +1,23 @@
+id: loren-cobb
+name: 'Loren Cobb'
+kind: scientist
+tier: 4
+floruit: { year: 2006 }
+eras: [contemporary]
+fields: [mathematics, history, economics]
+wikidata: Q57907525
+summary: >-
+  An American mathematician who gave catastrophe theory, the study of sudden jumps, a statistical
+  form that can be tested on data. A Quaker, he edited The Quaker Economist from 2005, writing on
+  war, energy and population.
+works:
+  - { title: 'Stochastic Catastrophe Models and Multimodal Distributions', date: { year: 1978 } }
+  - { title: 'Population Implosion', date: { year: 2006 } }
+  - { title: 'The Icelandic Free State', date: { year: 2008 } }
+relations:
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Answers Malthus that there are good scientific reasons to think his catastrophe unlikely, and expects populations to shrink instead.'
+    sources:
+      - 'Loren Cobb, "Population Implosion", The Quaker Economist 149 (30 October 2006)'
