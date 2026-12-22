@@ -126,9 +126,6 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   contacts with Abdullah Azzam, who is not on the map, are the lead.
 - **Frank G. Slaughter** (1908–2001; Wikidata Q934642), physician and author of medical and biblical
   novels: no documented influence on or from anyone on the map.
-- **F. Eugene Yates** (1927–2015; Wikidata Q27940569), physiologist of self-organizing systems: his
-  documented partners, Arthur Iberall and Peter Kugler, are not on the map. Adding Iberall would
-  connect him, and probably Turvey too.
 
 ## On the map, needing checks
 
@@ -449,6 +446,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Kahneman urging Ariely to take his second doctorate; Wilde's debt to Walter Pater; Browning's
   dispute with Daniel Goldhagen; Walsh's work with Jorge Masetti; Hobsbawm's quarrel with François
   Furet; Legge's work with Wang Tao.
+- **Arthur Iberall and F. Eugene Yates** have no portraits, and their papers were checked by title and
+  abstract only. Leads: Turvey's debt to Iberall (both were at a 1982 symposium Yates co-organised, but no
+  source read states the influence); Iberall's work with Warren McCulloch and Harry Soodak.
 - **James Bessen and Michael J. Meurer** are tied only to each other. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
 - **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
