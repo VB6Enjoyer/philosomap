@@ -1,0 +1,45 @@
+id: jacques-ellul
+name: 'Jacques Ellul'
+kind: philosopher
+tier: 3
+born: { year: 1912 }
+died: { year: 1994 }
+origin: { place: Bordeaux, modern_country: France, coordinates: { lat: 44.84, lon: -0.58 } }
+eras: [contemporary]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q322922
+summary: >-
+  A French thinker, lay theologian and Christian anarchist who had served in the Resistance. He
+  argued that technique, the search for the most efficient means in everything, has become a power
+  of its own that bends politics, work and art to its needs. He rejected violence.
+key_ideas:
+  - title: 'Technique'
+    text: 'Efficiency has stopped being a means and become the rule by which everything else is judged.'
+works:
+  - { title: 'The Technological Society', date: { year: 1954 } }
+  - { title: 'Propaganda', date: { year: 1962 } }
+  - { title: 'Anarchy and Christianity', date: { year: 1988 } }
+image:
+  file: jacques-ellul.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jacques_Ellul,_1990_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Jan van Boeckel, ReRun Productions
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Named Marx as one of the two authors who had marked him most, though he never became a Marxist.'
+    sources:
+      - 'Wikipedia, Jacques Ellul'
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Named Kierkegaard beside Marx as his greatest influence, and read all of his work.'
+    sources:
+      - 'Wikipedia, Jacques Ellul'
+  - type: influenced_by
+    target: karl-barth
+    confidence: documented
+    note: "Took from Barth the idea that God's word both judges the world and renews it."
+    sources:
+      - 'Wikipedia, Jacques Ellul'

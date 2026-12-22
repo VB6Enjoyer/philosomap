@@ -1,0 +1,35 @@
+id: john-zerzan
+name: 'John Zerzan'
+kind: writer
+tier: 4
+born: { year: 1943 }
+origin:
+  {
+    place: 'Salem, Oregon',
+    modern_country: United States,
+    coordinates: { lat: 44.94, lon: -123.04 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics]
+wikidata: Q454268
+summary: >-
+  An American anarchist writer who holds that civilisation itself was the wrong turn: farming, the
+  division of labour, and even number and language opened the way to domination. He looks to
+  hunter-gatherers for a freer life.
+works:
+  - { title: 'Elements of Refusal', date: { year: 1988 } }
+  - { title: 'Future Primitive', date: { year: 1994 } }
+image:
+  file: john-zerzan.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Zerzan,_2010_(cropped).jpg
+  license: cc-by-3.0
+  credit: Cast
+relations:
+  - type: critiqued
+    target: chomsky
+    confidence: documented
+    note: 'Denies that Chomsky is an anarchist at all, calling him a liberal leftist.'
+    sources:
+      - 'John Zerzan, "Who Is Chomsky?"'
+      - 'Wikipedia, John Zerzan'

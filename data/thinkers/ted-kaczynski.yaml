@@ -1,0 +1,41 @@
+id: ted-kaczynski
+name: 'Ted Kaczynski'
+alt_names: ['The Unabomber']
+kind: mathematician
+tier: 3
+born: { year: 1942 }
+died: { year: 2023 }
+origin: { place: Chicago, modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [politics, mathematics]
+wikidata: Q222134
+summary: >-
+  An American mathematician, known as the Unabomber, who left a post at Berkeley for a cabin in
+  Montana and killed three people and injured twenty-three with home-made bombs between 1978 and
+  1995. In his manifesto he argued that industrial society cannot be reformed and robs people of
+  freedom. He died in prison.
+key_ideas:
+  - title: 'The power process'
+    text: 'People need goals that take real effort to reach; modern life, he claimed, leaves them only invented ones.'
+works:
+  - { title: 'Industrial Society and Its Future', date: { year: 1995 } }
+image:
+  file: ted-kaczynski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ted_Kaczynski_2_(cropped).jpg
+  license: public-domain
+  credit: Federal Bureau of Investigation
+relations:
+  - type: influenced_by
+    target: jacques-ellul
+    confidence: documented
+    note: 'Was delighted to find his own thoughts in Ellul, and his brother called The Technological Society his bible. Ellul himself had rejected violence.'
+    sources:
+      - 'Sean Fleming, "The Unabomber and the Origins of Anti-Tech Radicalism", Journal of Political Ideologies (2021)'
+      - 'Wikipedia, Ted Kaczynski'
+  - type: critiqued
+    target: john-zerzan
+    confidence: documented
+    note: 'Fell out with Zerzan and the anarcho-primitivists, and argued that hunter-gatherers were neither equal nor idle as they claim.'
+    sources:
+      - 'Ted Kaczynski, "The Truth About Primitive Life: A Critique of Anarchoprimitivism" (2008)'
+      - 'Wikipedia, John Zerzan'

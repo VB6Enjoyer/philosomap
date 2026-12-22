@@ -1,0 +1,48 @@
+id: alexander-bogdanov
+name: 'Alexander Bogdanov'
+native_name: Александр Богданов
+kind: philosopher
+tier: 3
+born: { year: 1873 }
+died: { year: 1928 }
+origin: { place: Sokółka, modern_country: Poland, coordinates: { lat: 53.41, lon: 23.5 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [philosophy-of-science, politics, literature]
+wikidata: Q335142
+summary: >-
+  A Russian physician, philosopher and novelist, and for a time Lenin's chief rival among the
+  Bolsheviks. His universal science of organisation, tektology, foreshadowed systems theory. He
+  hoped that shared blood would renew the body, and died after a transfusion he tried on himself.
+key_ideas:
+  - title: 'Tektology'
+    text: 'Machines, living bodies, minds and societies are all organised by the same laws, which one science can study.'
+works:
+  - { title: 'Empiriomonism', date: { year: 1904 } }
+  - { title: 'Red Star', date: { year: 1908 } }
+  - { title: 'Tektology', date: { year: 1913 } }
+image:
+  file: alexander-bogdanov.jpg
+  source: https://commons.wikimedia.org/wiki/File:A_A_Bogdanov.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: "Tried to rebuild Marxism on Mach's view that the world is made of the elements of experience."
+    sources:
+      - 'Alexander Bogdanov, Empiriomonism (1904–1906)'
+      - 'Wikipedia, Ernst Mach'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Took Marx's account of labour and class as the frame for his whole philosophy."
+    sources:
+      - 'Alexander Bogdanov, Empiriomonism (1904–1906)'
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'Was second only to Lenin among the early Bolsheviks, until they broke in 1909.'
+    sources:
+      - 'Wikipedia, Alexander Bogdanov'

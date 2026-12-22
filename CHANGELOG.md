@@ -131,6 +131,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Economists of institutions, property and law: Elinor and Vincent Ostrom, Ronald Coase, Harold Demsetz, Frank Knight, Thomas Schelling, Tyler Cowen, Bruce Benson, Edward Stringham, Peter Leeson, Benjamin Powell, Rosolino Candela, Pablo Paniagua, Dawid Megger and Jakub Wiśniewski (`data/thinkers/`).
 - Philosophers of religion, morals and politics: Alvin Plantinga, William Lane Craig, Alexander Pruss, Robert Koons, Alasdair MacIntyre, Thomas Nagel, Philip Pettit, Quentin Skinner, Robert Goodin, David Schmidtz, Thomas Pogge, John Hasnas and David Thunder (`data/thinkers/`).
 - Public figures: Elon Musk, Rosendo Grobocopatel and Tipito Enojado (`data/thinkers/`).
+- Cult leaders, terrorists and extremists, with what they did stated plainly and their ties to serious thinkers sourced: Ted Kaczynski, Charles Manson, Jim Jones, Shoko Asahara, Lyndon LaRouche, Aleister Crowley, Julius Evola, Savitri Devi, Sergei Nechayev and Renaud Camus; also the more mixed cases of Alexander Bogdanov and Wilhelm Reich (`data/thinkers/`).
+- Thinkers they drew on or argued with: Jacques Ellul, John Zerzan, Ernst Mach, Nikolay Chernyshevsky, René Guénon, Oswald Spengler, Ernest Renan, François Rabelais and Roland Barthes (`data/thinkers/`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed

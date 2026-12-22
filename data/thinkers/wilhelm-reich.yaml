@@ -1,0 +1,41 @@
+id: wilhelm-reich
+name: 'Wilhelm Reich'
+kind: psychologist
+tier: 3
+born: { year: 1897 }
+died: { year: 1957 }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q84412
+summary: >-
+  An Austrian psychoanalyst, a pupil of Freud, who traced neurosis and fascism alike to repressed
+  sexuality. In America he claimed to have found a cosmic life energy, orgone, and built boxes to
+  collect it. A court ordered his books burned, and he died in prison for contempt.
+works:
+  - { title: 'Character Analysis', date: { year: 1933 } }
+  - { title: 'The Mass Psychology of Fascism', date: { year: 1933 } }
+  - { title: 'The Sexual Revolution', date: { year: 1936 } }
+image:
+  file: wilhelm-reich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilhelm_Reich.jpg
+  license: public-domain
+  credit: Ludwig Gutmann
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: "Joined Freud's circle while still a student, and became deputy director of his clinic in Vienna."
+    sources:
+      - 'Wikipedia, Wilhelm Reich'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: "Denied that civilisation must repress desire, and rejected Freud's death instinct."
+    sources:
+      - 'Wilhelm Reich, The Function of the Orgasm (1942)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Joined Marx to Freud: the family bends children to obey, and so serves the ruling class.'
+    sources:
+      - 'Wilhelm Reich, The Mass Psychology of Fascism (1933)'
