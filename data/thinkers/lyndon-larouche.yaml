@@ -1,0 +1,57 @@
+id: lyndon-larouche
+name: 'Lyndon LaRouche'
+kind: statesman
+tier: 4
+born: { year: 1922 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'Rochester, New Hampshire',
+    modern_country: United States,
+    coordinates: { lat: 43.3, lon: -70.97 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q550629
+summary: >-
+  An American political leader who ran for president eight times. He began as a Trotskyist and
+  moved to the far right, at the head of a movement often called a cult and known for conspiracy
+  theories, antisemitism and attacks on opponents. He served five years in prison for fraud.
+works:
+  - { title: 'Dialectical Economics', date: { year: 1975 } }
+image:
+  file: lyndon-larouche.jpg
+  source: https://commons.wikimedia.org/wiki/File:LaRouche_1988_(filter).jpg
+  license: public-domain
+  credit: Oregon Secretary of State, distributed to voters without a copyright notice
+relations:
+  - type: influenced_by
+    target: rosa-luxemburg
+    confidence: documented
+    note: "Built his early economics on Luxemburg's account of how capital expands."
+    sources:
+      - 'Wikipedia, Views of Lyndon LaRouche and the LaRouche movement'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Claimed to be almost the only one who had understood Marx, before he turned against the left.'
+    sources:
+      - 'Wikipedia, Views of Lyndon LaRouche and the LaRouche movement'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: "Saw all history as a war between the followers of Plato and those of Aristotle, with himself as a philosopher-king on Plato's side."
+    sources:
+      - 'Wikipedia, Views of Lyndon LaRouche and the LaRouche movement'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: "Said that he had taken up Leibniz's ideas as a boy."
+    sources:
+      - 'Wikipedia, Lyndon LaRouche'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: "Blamed Aristotle's followers for most of the evils of the world, and counted the British empiricists and the royal family among them."
+    sources:
+      - 'Wikipedia, Views of Lyndon LaRouche and the LaRouche movement'

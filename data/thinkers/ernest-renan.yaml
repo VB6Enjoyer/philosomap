@@ -1,0 +1,30 @@
+id: ernest-renan
+name: 'Ernest Renan'
+kind: writer
+tier: 3
+born: { year: 1823 }
+died: { year: 1892 }
+origin: { place: Tréguier, modern_country: France, coordinates: { lat: 48.79, lon: -3.23 } }
+eras: [nineteenth-century]
+fields: [history, philosophy-of-religion, politics]
+wikidata: Q157155
+summary: >-
+  A French scholar of religions and languages. His life of Jesus as a man, without miracles,
+  scandalised Europe, and his lecture on the nation, as a daily vote to live together, is still
+  quoted. He also ranked the Semitic peoples below the Aryan, a contrast that antisemites took up.
+works:
+  - { title: 'Averroes and Averroism', date: { year: 1852 } }
+  - { title: 'The Life of Jesus', date: { year: 1863 } }
+  - { title: 'What Is a Nation?', date: { year: 1882 } }
+image:
+  file: ernest-renan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernest_Renan_1876-84.jpg
+  license: public-domain
+  credit: Antoine Samuel Adam-Salomon; The Art Institute of Chicago
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Turned to Hegel, Kant and Herder in the seminary, and began to lose his faith.'
+    sources:
+      - 'Wikipedia, Ernest Renan'

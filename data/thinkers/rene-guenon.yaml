@@ -1,0 +1,36 @@
+id: rene-guenon
+name: 'René Guénon'
+kind: writer
+tier: 3
+born: { year: 1886 }
+died: { year: 1951 }
+origin: { place: Blois, modern_country: France, coordinates: { lat: 47.59, lon: 1.33 } }
+eras: [contemporary]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q496850
+summary: >-
+  A French writer on religion who became a Sufi and died in Cairo. He held that one timeless truth
+  lies behind all the great religions, that the East has kept it better, and that the modern West
+  is a decline into quantity and matter.
+works:
+  - { title: 'Man and His Becoming According to the Vedanta', date: { year: 1925 } }
+  - { title: 'The Crisis of the Modern World', date: { year: 1927 } }
+  - { title: 'The Reign of Quantity and the Signs of the Times', date: { year: 1945 } }
+image:
+  file: rene-guenon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rene-guenon-1925_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: shankara
+    confidence: documented
+    note: 'Expounds the Vedanta by way of Shankara, whose reading he takes to be the most complete.'
+    sources:
+      - 'René Guénon, Man and His Becoming According to the Vedanta (1925)'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Blames Descartes for splitting mind from matter and so opening the way to a purely mechanical view of the world.'
+    sources:
+      - 'René Guénon, The Reign of Quantity and the Signs of the Times (1945)'

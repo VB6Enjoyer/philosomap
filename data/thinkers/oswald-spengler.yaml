@@ -1,0 +1,39 @@
+id: oswald-spengler
+name: 'Oswald Spengler'
+kind: philosopher
+tier: 2
+born: { year: 1880 }
+died: { year: 1936 }
+origin: { place: Blankenburg, modern_country: Germany, coordinates: { lat: 51.8, lon: 10.96 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q57112
+summary: >-
+  A German writer who saw cultures as living things that are born, flower and die, each closed to
+  the others. The West, he argued, had entered its winter, an age of money, big cities and
+  Caesars. He voted for Hitler in 1932 but despised Nazi race theory.
+key_ideas:
+  - title: 'Cultures as organisms'
+    text: 'Each great culture passes through spring, summer, autumn and winter, and none can escape its own end.'
+works:
+  - { title: 'The Decline of the West', date: { year: 1918 } }
+  - { title: 'Prussianism and Socialism', date: { year: 1919 } }
+  - { title: 'Man and Technics', date: { year: 1931 } }
+image:
+  file: oswald-spengler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R06610,_Oswald_Spengler.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Said that he owed his method to Goethe, whose idea of living form he carried over to history.'
+    sources:
+      - 'Oswald Spengler, The Decline of the West, preface to the revised edition (1922)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Said that he owed to Nietzsche the questions he asked.'
+    sources:
+      - 'Oswald Spengler, The Decline of the West, preface to the revised edition (1922)'

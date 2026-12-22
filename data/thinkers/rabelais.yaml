@@ -1,0 +1,30 @@
+id: rabelais
+name: 'François Rabelais'
+kind: writer
+tier: 2
+born: { year: 1494, circa: true }
+died: { year: 1553 }
+origin: { place: Seuilly, modern_country: France, coordinates: { lat: 47.13, lon: 0.17 } }
+eras: [renaissance]
+fields: [literature, ethics]
+wikidata: Q131018
+summary: >-
+  A French monk, doctor and humanist whose tales of the giants Gargantua and Pantagruel pour scorn
+  on pedants, monks and warlike kings. In them he imagines the Abbey of Thélème, which has a
+  single rule: do what you will.
+works:
+  - { title: 'Pantagruel', date: { year: 1532 } }
+  - { title: 'Gargantua', date: { year: 1534 } }
+image:
+  file: rabelais.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francois_Rabelais_-_Portrait.jpg
+  license: public-domain
+  credit: anonymous / Unidentified painter
+relations:
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'Wrote to Erasmus in 1532 as a son to the father who had formed him.'
+    sources:
+      - 'François Rabelais, letter to Erasmus (30 November 1532)'
+      - 'Wikipedia, François Rabelais'

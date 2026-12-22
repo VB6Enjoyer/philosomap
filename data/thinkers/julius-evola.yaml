@@ -1,0 +1,62 @@
+id: julius-evola
+name: 'Julius Evola'
+kind: philosopher
+tier: 3
+born: { year: 1898 }
+died: { year: 1974 }
+origin: { place: Rome, modern_country: Italy, coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [contemporary]
+fields: [politics, metaphysics, philosophy-of-religion]
+wikidata: Q334147
+summary: >-
+  An Italian writer who set a sacred order of castes and warriors against everything modern:
+  equality, democracy, women's freedom. He wrote in support of the racial laws of 1938 and gave
+  fascism a spiritual racism of its own. After the war he became a guide for the violent far
+  right.
+works:
+  - { title: 'Revolt Against the Modern World', date: { year: 1934 } }
+  - { title: 'The Doctrine of Awakening', date: { year: 1943 } }
+  - { title: 'Ride the Tiger', date: { year: 1961 } }
+image:
+  file: julius-evola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Evola.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: rene-guenon
+    confidence: documented
+    note: 'Took from Guénon the idea of a lost tradition, but prized the warrior above the priest.'
+    sources:
+      - 'Wikipedia, Julius Evola'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read Nietzsche as a youth, and kept his contempt for equality and for Christian morals.'
+    sources:
+      - 'Wikipedia, Julius Evola'
+  - type: influenced_by
+    target: stirner
+    confidence: scholarly
+    note: "Drew early on Stirner's idea of a self that is bound by nothing."
+    sources:
+      - 'Wikipedia, Julius Evola'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Said that an early Buddhist text kept him from suicide, and repaid the debt with a book that recasts the Buddha as an aristocratic ascetic.'
+    sources:
+      - 'Julius Evola, The Doctrine of Awakening (1943)'
+      - 'Wikipedia, Julius Evola'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: scholarly
+    note: 'Translated The Decline of the West into Italian in 1957, bending many of its terms to his own ideas.'
+    sources:
+      - 'Wikipedia (Italian), Julius Evola'
+  - type: collaborated
+    target: mussolini
+    confidence: documented
+    note: "Wrote for the fascist press, and won Mussolini's approval for his book on race."
+    sources:
+      - 'Wikipedia, Julius Evola'

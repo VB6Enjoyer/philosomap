@@ -1,0 +1,30 @@
+id: ernst-mach
+name: 'Ernst Mach'
+kind: scientist
+tier: 2
+born: { year: 1838 }
+died: { year: 1916 }
+origin: { place: Brno, modern_country: Czech Republic, coordinates: { lat: 49.13, lon: 16.65 } }
+eras: [nineteenth-century, contemporary]
+schools: [positivist]
+fields: [philosophy-of-science, natural-philosophy, psychology]
+wikidata: Q93996
+summary: >-
+  An Austrian physicist and philosopher, after whom the speed of sound is counted. He held that
+  science only orders our sensations as economically as it can, and he threw out whatever could
+  not be observed, absolute space and time included.
+works:
+  - { title: 'The Science of Mechanics', date: { year: 1883 } }
+  - { title: 'The Analysis of Sensations', date: { year: 1886 } }
+image:
+  file: ernst-mach.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst-Mach-1900.jpg
+  license: public-domain
+  credit: Charles Scolik; Österreichische Nationalbibliothek
+relations:
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: "Rejected Newton's absolute space and time, since no one could ever observe them."
+    sources:
+      - 'Ernst Mach, The Science of Mechanics (1883), ch. 2'

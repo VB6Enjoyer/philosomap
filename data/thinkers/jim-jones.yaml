@@ -1,0 +1,44 @@
+id: jim-jones
+name: 'Jim Jones'
+kind: religious-leader
+tier: 4
+born: { year: 1931 }
+died: { year: 1978 }
+origin:
+  {
+    place: 'Crete, Indiana',
+    modern_country: United States,
+    coordinates: { lat: 40.04, lon: -84.86 },
+  }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion]
+wikidata: Q213861
+summary: >-
+  An American preacher who built the racially mixed Peoples Temple and used the church, as he put
+  it, to spread Marxism. He led his flock to a commune in Guyana, where in 1978 more than nine
+  hundred people, nearly four hundred of them children, died on his orders, most by poison and
+  some by force.
+image:
+  file: jim-jones.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rev._Jim_Jones,_1977_(cropped)2.jpg
+  license: cc-by-sa-4.0
+  credit: Nancy Wong
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Asked himself how he could show his Marxism, and decided to infiltrate the church.'
+    sources:
+      - 'Wikipedia, Jim Jones'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Told his wife that Mao was his hero.'
+    sources:
+      - 'Wikipedia, Jim Jones'
+  - type: influenced_by
+    target: stalin
+    confidence: scholarly
+    note: 'Read Stalin closely as a young man, and later ran his commune like a small police state.'
+    sources:
+      - 'Wikipedia, Jim Jones'

@@ -1,0 +1,37 @@
+id: chernyshevsky
+name: 'Nikolay Chernyshevsky'
+native_name: Николай Чернышевский
+kind: writer
+tier: 3
+born: { year: 1828 }
+died: { year: 1889 }
+origin: { place: Saratov, modern_country: Russia, coordinates: { lat: 51.53, lon: 46.04 } }
+eras: [nineteenth-century]
+fields: [politics, ethics, aesthetics, literature]
+wikidata: Q192331
+summary: >-
+  A Russian critic and socialist who spent some twenty years in prison and exile. In prison he
+  wrote a novel of new men and women who live by reasoned self-interest and share their work, and
+  it became the handbook of a generation of revolutionaries.
+works:
+  - { title: 'The Aesthetic Relations of Art to Reality', date: { year: 1855 } }
+  - { title: 'The Anthropological Principle in Philosophy', date: { year: 1860 } }
+  - { title: 'What Is to Be Done?', date: { year: 1863 } }
+image:
+  file: chernyshevsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolaj_G._%C4%8Cerny%C5%A1evskij_1888.jpg
+  license: public-domain
+  credit: Studio fotografico di S. I. Klimaševkaja
+relations:
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: 'Built his materialism, and his view of art, on Feuerbach.'
+    sources:
+      - 'Wikipedia, Nikolay Chernyshevsky'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Was drawn as a student to the works of Hegel, before turning to Feuerbach.'
+    sources:
+      - 'Wikipedia, Nikolay Chernyshevsky'

@@ -1,0 +1,38 @@
+id: roland-barthes
+name: 'Roland Barthes'
+kind: writer
+tier: 2
+born: { year: 1915 }
+died: { year: 1980 }
+origin: { place: Cherbourg, modern_country: France, coordinates: { lat: 49.63, lon: -1.6 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, aesthetics]
+wikidata: Q179109
+summary: >-
+  A French critic who read wrestling, soap and steak as signs of what a society believes. He later
+  announced the death of the author: the meaning of a text is made by its readers, not fixed by
+  its writer.
+works:
+  - { title: 'Writing Degree Zero', date: { year: 1953 } }
+  - { title: 'Mythologies', date: { year: 1957 } }
+  - { title: 'The Death of the Author', date: { year: 1967 } }
+  - { title: 'Camera Lucida', date: { year: 1980 } }
+image:
+  file: roland-barthes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roland_Barthes_1969.jpg
+  license: public-domain
+  credit: Unknown; Dagens Nyheter, 27/2 1969 (via)
+relations:
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: "Answered Sartre's call for committed writing: a writer's freedom lies in form, not only in the message."
+    sources:
+      - 'Roland Barthes, Writing Degree Zero (1953)'
+      - 'Wikipedia, Roland Barthes'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Drew on Marx to show how everyday images make the order of society look natural.'
+    sources:
+      - 'Roland Barthes, Mythologies (1957), "Myth Today"'

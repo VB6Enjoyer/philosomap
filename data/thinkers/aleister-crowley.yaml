@@ -1,0 +1,42 @@
+id: aleister-crowley
+name: 'Aleister Crowley'
+kind: religious-leader
+tier: 3
+born: { year: 1875 }
+died: { year: 1947 }
+origin:
+  { place: Leamington Spa, modern_country: United Kingdom, coordinates: { lat: 52.29, lon: -1.54 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, literature]
+wikidata: Q172684
+summary: >-
+  An English occultist, poet and mountaineer who founded the religion of Thelema on a book he said
+  a spirit had dictated to him. Its law, do what thou wilt, bids each person find their true will.
+  He revelled in scandal, and was addicted to heroin for much of his life.
+works:
+  - { title: 'The Book of the Law', date: { year: 1904 } }
+  - { title: 'Magick in Theory and Practice', date: { year: 1929 } }
+image:
+  file: aleister-crowley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_thinker.jpg
+  license: public-domain
+  credit: Aleister Crowley
+relations:
+  - type: influenced_by
+    target: rabelais
+    confidence: documented
+    note: 'Named his abbey in Sicily after the Abbey of Thélème in Rabelais, whose only rule was to do what you will.'
+    sources:
+      - 'Wikipedia, Aleister Crowley'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: "Shares Nietzsche's scorn for Christian pity, his praise of strength and his gay science."
+    sources:
+      - 'Gordan Djurdjevic, "The Birth of the New Aeon: Magick and Mysticism of Thelema from the Perspective of Postmodern A/theology" (CESNUR conference, 2008)'
+  - type: influenced_by
+    target: buddha
+    confidence: scholarly
+    note: 'Studied Buddhist and yogic meditation in Ceylon, and worked its methods into his own training.'
+    sources:
+      - 'Wikipedia, Aleister Crowley'
