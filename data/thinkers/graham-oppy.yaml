@@ -1,0 +1,53 @@
+id: graham-oppy
+name: Graham Oppy
+kind: philosopher
+tier: 3
+born: { year: 1960 }
+origin: { place: Benalla, modern_country: Australia, coordinates: { lat: -36.55, lon: 145.98 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-religion, metaphysics, epistemology]
+wikidata: Q5593123
+summary: >-
+  An Australian philosopher at Monash University and one of the most thorough atheist critics of
+  arguments for God. He holds that no argument on either side should move every reasonable person,
+  and that naturalism wins by explaining as much with less.
+key_ideas:
+  - title: What makes an argument succeed
+    text: An argument about God succeeds only if it ought to change the minds of reasonable people who reject its conclusion; none so far does.
+  - title: The best argument against God
+    text: 'Naturalism is simpler than theism, and there is nothing that theism explains better.'
+works:
+  - { title: Ontological Arguments and Belief in God, date: { year: 1995 } }
+  - { title: Arguing about Gods, date: { year: 2006 } }
+  - { title: The Best Argument against God, date: { year: 2013 } }
+image:
+  file: graham-oppy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Graham_Oppy.jpg
+  license: cc-by-sa-4.0
+  credit: JhOrdanPrado15
+relations:
+  - type: critiqued
+    target: anselm
+    confidence: documented
+    note: Examines the ontological argument from Anselm onwards and finds that no version gives an unbeliever reason to accept its premises.
+    sources:
+      - 'Graham Oppy, Ontological Arguments and Belief in God (Cambridge: Cambridge University Press, 1995)'
+  - type: critiqued
+    target: aquinas
+    confidence: documented
+    note: "Goes through Aquinas's first three ways one by one and judges each of them unsuccessful."
+    sources:
+      - 'Graham Oppy, Arguing about Gods (Cambridge: Cambridge University Press, 2006), section 3.2'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: "Rejects Descartes's argument that only God could have caused his idea of God."
+    sources:
+      - 'Graham Oppy, Arguing about Gods (Cambridge: Cambridge University Press, 2006), section 3.3'
+  - type: critiqued
+    target: pascal
+    confidence: documented
+    note: "Gives a chapter to Pascal's wager and concludes that it gives no reasonable unbeliever cause to bet on God."
+    sources:
+      - 'Graham Oppy, Arguing about Gods (Cambridge: Cambridge University Press, 2006), chapter 5'

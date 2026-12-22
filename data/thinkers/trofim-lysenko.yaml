@@ -1,0 +1,45 @@
+id: trofim-lysenko
+name: Trofim Lysenko
+kind: scientist
+tier: 3
+born: { year: 1898 }
+died: { year: 1976 }
+origin: { place: Karlivka, modern_country: Ukraine, coordinates: { lat: 49.45, lon: 35.13 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q294234
+summary: >-
+  A Soviet agronomist who rejected genetics in favour of the inheritance of acquired characters
+  and, with Stalin's backing, had his doctrine made the only one allowed in Soviet biology in 1948.
+  Geneticists lost their posts, and some their lives; his name now stands for science bent to politics.
+key_ideas:
+  - title: Michurinist biology
+    text: 'Heredity is shaped by the conditions an organism lives in, so a change of environment, such as chilling seed grain, can be passed on. Experiments elsewhere did not bear this out.'
+  - title: Two worlds in biology
+    text: 'Genetics from Mendel to Morgan is a bourgeois, idealist science, opposed to a materialist biology serving socialist farming.'
+works:
+  - { title: The Situation in Biological Science, date: { year: 1948 } }
+image:
+  file: trofim-lysenko.jpg
+  source: https://commons.wikimedia.org/wiki/File:Trofim_Lysenko_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: stalin
+    confidence: documented
+    note: 'Stalin went over the draft of his 1948 address to the agricultural academy line by line, toning down the talk of class science, and gave the doctrine the backing of the state.'
+    sources:
+      - "Kirill O. Rossianov, Stalin as Lysenko's Editor: Reshaping Political Discourse in Soviet Science, Configurations 1 (1993)"
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: "Praised Darwin's materialism but called it a serious error to have brought Malthus's ideas on population into the theory of evolution."
+    sources:
+      - 'T. D. Lysenko, The Situation in Biological Science, report to the Lenin Academy of Agricultural Sciences (1948)'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: "Called Malthus's ideas on population preposterous and reactionary, and blamed them for the notion of a struggle for existence within a species."
+    sources:
+      - 'T. D. Lysenko, The Situation in Biological Science, report to the Lenin Academy of Agricultural Sciences (1948)'

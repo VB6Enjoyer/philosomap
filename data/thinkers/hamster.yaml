@@ -1,0 +1,41 @@
+id: hamster
+name: Hamster
+alt_names: [hamsters]
+kind: writer
+tier: 4
+floruit: { year: 2026 }
+eras: [contemporary]
+fields: [economics, politics, ethics]
+summary: >-
+  The pen name of the author of The Hamster Ball, a newsletter that explains papers in economics and
+  argues with both socialists and the Austrian school, from a market-minded and utilitarian
+  position.
+works:
+  - { title: Did Milton Friedman Really Refute the Austrians?, date: { year: 2026 } }
+  - { title: What Mises Got Wrong About the Fall of Rome, date: { year: 2026 } }
+  - { title: "You Can't Sue Your Way to Clean Air", date: { year: 2026 } }
+relations:
+  - type: critiqued
+    target: mises
+    confidence: documented
+    note: "Argues that later evidence has overtaken Mises's account of Rome falling through price controls and debased coin, and has written against praxeology."
+    sources:
+      - 'hamsters, What Mises Got Wrong About the Fall of Rome, The Hamster Ball (8 August 2026)'
+  - type: critiqued
+    target: rothbard
+    confidence: documented
+    note: 'Argues that suing polluters, as Rothbard proposed, cannot do the work of a tax on pollution.'
+    sources:
+      - "hamsters, You Can't Sue Your Way to Clean Air, The Hamster Ball (12 December 2026)"
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: "Grants that Friedman's plucking model counts as evidence against a crude Austrian theory of the cycle, but denies that it refutes the theory."
+    sources:
+      - 'hamsters, Did Milton Friedman Really Refute the Austrians?, The Hamster Ball (27 September 2026)'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: "Would plug into Nozick's experience machine, and argues that our reluctance is no case against utilitarianism."
+    sources:
+      - "hamsters, Nozick's Experience Machine Sounds Pretty Good, Actually, The Hamster Ball (30 November 2026)"

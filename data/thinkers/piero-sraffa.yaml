@@ -1,0 +1,61 @@
+id: piero-sraffa
+name: Piero Sraffa
+kind: economist
+tier: 3
+born: { year: 1898 }
+died: { year: 1983 }
+origin: { place: Turin, modern_country: Italy, coordinates: { lat: 45.08, lon: 7.68 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q370468
+summary: >-
+  An Italian economist at Cambridge who wrote little and changed several fields. He edited Ricardo,
+  unsettled the theory of supply and capital, stood by Gramsci in prison, and argued with
+  Wittgenstein week after week.
+key_ideas:
+  - title: Prices from production
+    text: 'Given the methods of production and one of the two shares, wages or profits, the prices that let an economy reproduce itself follow without any appeal to marginal changes.'
+  - title: Critique of supply curves
+    text: 'In a competitive market, neither rising nor falling costs fit easily with the independent supply curve of the textbooks.'
+works:
+  - { title: The Laws of Returns under Competitive Conditions, date: { year: 1926 } }
+  - { title: Dr. Hayek on Money and Capital, date: { year: 1932 } }
+  - { title: The Works and Correspondence of David Ricardo (editor), date: { year: 1951 } }
+  - { title: Production of Commodities by Means of Commodities, date: { year: 1960 } }
+image:
+  file: piero-sraffa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Piero_Sraffa_(cropped).jpg
+  license: public-domain
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Spent decades editing Ricardo's works and letters, and revived his question of how the surplus is shared out."
+    sources:
+      - 'Piero Sraffa, introduction to The Works and Correspondence of David Ricardo, vol. 1 (1951)'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'His equations for an economy that reproduces itself take up the classical and Marxian account of surplus, though the book names Marx only in its notes on the literature.'
+    sources:
+      - 'Piero Sraffa, Production of Commodities by Means of Commodities (1960), appendix D'
+  - type: collaborated
+    target: gramsci
+    confidence: documented
+    note: 'Friends since Turin; Sraffa opened an account for him at a bookshop, carried messages through his sister-in-law, and helped to save the prison notebooks.'
+    sources:
+      - 'Antonio Gramsci, Letters from Prison, ed. Frank Rosengarten (1994)'
+  - type: collaborated
+    target: keynes
+    confidence: documented
+    note: Keynes brought him to Cambridge; together they tracked down and published a forgotten abstract by Hume of his own Treatise.
+    sources:
+      - 'J. M. Keynes and P. Sraffa, introduction to Hume, An Abstract of A Treatise of Human Nature (1938)'
+  - type: debated
+    target: hayek
+    confidence: documented
+    note: His review of Prices and Production in 1932 denied that there is a single natural rate of interest in a money economy; Hayek replied and Sraffa answered back.
+    sources:
+      - 'Piero Sraffa, Dr. Hayek on Money and Capital, Economic Journal 42 (1932)'
+      - 'F. A. Hayek, Money and Capital: A Reply, Economic Journal 42 (1932)'
