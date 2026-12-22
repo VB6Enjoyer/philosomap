@@ -1,0 +1,37 @@
+id: frank-knight
+name: 'Frank Knight'
+kind: economist
+tier: 3
+born: { year: 1885 }
+died: { year: 1972 }
+origin:
+  {
+    place: 'McLean County, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 40.49, lon: -88.85 },
+  }
+eras: [contemporary]
+fields: [economics, ethics]
+wikidata: Q355223
+summary: >-
+  An American economist, a founder of the Chicago school and a teacher of several Nobel prize
+  winners. He separated risk, which can be measured, from true uncertainty, which cannot, and
+  found in uncertainty the source of profit. He defended the market while doubting its morals.
+works:
+  - { title: 'Risk, Uncertainty and Profit', date: { year: 1921 } }
+  - { title: 'The Ethics of Competition', date: { year: 1935 } }
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Studied Weber closely, and made the first English translation of one of his books.'
+    sources:
+      - 'Max Weber, General Economic History, translated by Frank H. Knight (1927)'
+      - 'Wikipedia, Frank Knight'
+  - type: debated
+    target: hayek
+    confidence: documented
+    note: "Argued against Hayek's theory of capital in the 1930s, denying that production has a measurable average period."
+    sources:
+      - 'Frank H. Knight, "Professor Hayek and the Theory of Investment", Economic Journal 45 (1935)'
+      - 'F. A. Hayek, "The Mythology of Capital", Quarterly Journal of Economics 50 (1936)'

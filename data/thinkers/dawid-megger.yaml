@@ -1,0 +1,32 @@
+id: dawid-megger
+name: 'Dawid Megger'
+kind: economist
+tier: 4
+floruit: { year: 2019 }
+eras: [contemporary]
+fields: [economics, politics, philosophy-of-science]
+summary: >-
+  A Polish economist at the Nicolaus Copernicus University in Toruń who writes on the method of
+  the Austrian school and on libertarian theory.
+works:
+  - { title: 'Austrian Welfare Economics: A Critical Approach', date: { year: 2019 } }
+  - { title: 'Reinterpreting Libertarianism', date: { year: 2026 } }
+relations:
+  - type: critiqued
+    target: rothbard
+    confidence: documented
+    note: "Argued with Igor Wysocki that Rothbard's theory of welfare, which reads gains off voluntary exchange, does not hold up."
+    sources:
+      - 'Igor Wysocki and Dawid Megger, "Austrian Welfare Economics: A Critical Approach", Ekonomia – Wroclaw Economic Review 25:1 (2019)'
+  - type: collaborated
+    target: dominiak
+    confidence: documented
+    note: 'Edited with Dominiak and others a collection of new Polish work on libertarianism.'
+    sources:
+      - 'Łukasz Dominiak, Igor Wysocki, Stanisław Wójtowicz and Dawid Megger (eds.), Reinterpreting Libertarianism (Routledge, 2026)'
+  - type: collaborated
+    target: stanislaw-wojtowicz
+    confidence: documented
+    note: 'Edited with Wójtowicz and others the same collection.'
+    sources:
+      - 'Łukasz Dominiak, Igor Wysocki, Stanisław Wójtowicz and Dawid Megger (eds.), Reinterpreting Libertarianism (Routledge, 2026)'

@@ -1,0 +1,55 @@
+id: alvin-plantinga
+name: 'Alvin Plantinga'
+kind: philosopher
+tier: 2
+born: { year: 1932 }
+origin:
+  { place: Ann Arbor, modern_country: United States, coordinates: { lat: 42.28, lon: -83.75 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-religion, epistemology, metaphysics]
+wikidata: Q355201
+summary: >-
+  An American philosopher who did much to bring belief in God back into academic debate. He argued
+  that evil does not disprove God, since a world with free beings may be worth its price, and that
+  belief in God can be reasonable without proof, like belief in other minds.
+key_ideas:
+  - title: 'The free will defence'
+    text: "It may not be in God's power to create a world with moral good and no moral evil."
+  - title: 'Properly basic belief'
+    text: 'Belief in God can be as well founded as memory or perception, without resting on proofs.'
+works:
+  - { title: 'God and Other Minds', date: { year: 1967 } }
+  - { title: 'The Nature of Necessity', date: { year: 1974 } }
+  - { title: 'Warranted Christian Belief', date: { year: 2000 } }
+image:
+  file: alvin-plantinga.jpg
+  source: https://commons.wikimedia.org/wiki/File:AlvinPlantinga.JPG
+  license: cc-by-sa-3.0
+  credit: Jonathunder
+relations:
+  - type: critiqued
+    target: mackie
+    confidence: documented
+    note: "Answered Mackie's claim that God and evil cannot both exist: even an almighty God may be unable to make free beings who never do wrong."
+    sources:
+      - 'Alvin Plantinga, God, Freedom, and Evil (1974), part 1'
+      - 'J. L. Mackie, "Evil and Omnipotence", Mind 64 (1955)'
+  - type: influenced_by
+    target: anselm
+    confidence: documented
+    note: "Recast Anselm's ontological argument in terms of possible worlds."
+    sources:
+      - 'Alvin Plantinga, The Nature of Necessity (1974), ch. 10'
+  - type: influenced_by
+    target: john-calvin
+    confidence: documented
+    note: 'Takes from Calvin the idea of a natural sense of the divine, which gives belief in God without argument.'
+    sources:
+      - 'Alvin Plantinga, Warranted Christian Belief (2000), ch. 6'
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: 'Follows Reid in trusting our natural faculties until there is reason to doubt them.'
+    sources:
+      - 'Alvin Plantinga, Warrant and Proper Function (1993)'

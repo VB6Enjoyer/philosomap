@@ -1,0 +1,36 @@
+id: robert-koons
+name: 'Robert C. Koons'
+alt_names: ['Robert Koons']
+kind: philosopher
+tier: 4
+born: { year: 1957 }
+origin:
+  {
+    place: 'Saint Paul, Minnesota',
+    modern_country: United States,
+    coordinates: { lat: 44.94, lon: -93.09 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, logic, philosophy-of-religion]
+wikidata: Q7346446
+summary: >-
+  An American philosopher at the University of Texas at Austin who brings the metaphysics of
+  Aristotle and Aquinas to bear on modern logic and physics.
+works:
+  - { title: 'Realism Regained', date: { year: 2000 } }
+  - { title: 'The Atlas of Reality', date: { year: 2017 } }
+  - { title: "Is St. Thomas's Aristotelian Philosophy of Nature Obsolete?", date: { year: 2022 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: "Defends Aquinas's philosophy of nature, and argues that quantum physics suits it better than the physics of Newton did."
+    sources:
+      - "Robert C. Koons, Is St. Thomas's Aristotelian Philosophy of Nature Obsolete? (St. Augustine's Press, 2022)"
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Revives Aristotle's matter and form as a live option in the philosophy of science."
+    sources:
+      - 'William M. R. Simpson, Robert C. Koons and Nicholas J. Teh (eds.), Neo-Aristotelian Perspectives on Contemporary Science (Routledge, 2018)'

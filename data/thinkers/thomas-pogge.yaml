@@ -1,0 +1,45 @@
+id: thomas-pogge
+name: 'Thomas Pogge'
+kind: philosopher
+tier: 3
+born: { year: 1953 }
+eras: [contemporary]
+fields: [ethics, politics]
+wikidata: Q66820
+summary: >-
+  A German philosopher at Yale who applies justice to the whole world. He argues that rich
+  countries do not merely fail to help the poor but harm them, through trade, debt and patent
+  rules that they impose.
+works:
+  - { title: 'Realizing Rawls', date: { year: 1989 } }
+  - { title: 'World Poverty and Human Rights', date: { year: 2002 } }
+image:
+  file: thomas-pogge.jpg
+  source: https://commons.wikimedia.org/wiki/File:2014-01-08_Thomas_Pogge_4737-cropped.JPG
+  license: cc-by-3.0
+  credit: 'You may re-use this image under the terms of the license using the following reference: Image: Wikipedia / Tobias Klenze / CC-BY-SA 4.0. The license must be a link!'
+relations:
+  - type: studied_under
+    target: rawls
+    confidence: documented
+    note: 'Wrote his thesis on Kant, Rawls and global justice under Rawls at Harvard.'
+    sources:
+      - 'Wikipedia, Thomas Pogge'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Holds that Rawls should have applied his principles to the world as a whole, and not one country at a time.'
+    sources:
+      - 'Thomas Pogge, "An Egalitarian Law of Peoples", Philosophy and Public Affairs 23:3 (1994)'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'Defends Rawls against Nozick, whom he thinks to have misread him.'
+    sources:
+      - 'Thomas Pogge, Realizing Rawls (Cornell University Press, 1989), part 1'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Has written widely on Kant, whose ethics lies behind his idea of a duty not to uphold unjust rules.'
+    sources:
+      - 'Wikipedia, Thomas Pogge'

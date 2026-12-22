@@ -1,0 +1,49 @@
+id: harold-demsetz
+name: 'Harold Demsetz'
+kind: economist
+tier: 3
+born: { year: 1930 }
+died: { year: 2019 }
+origin: { place: Chicago, modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics, law]
+wikidata: Q1585807
+summary: >-
+  An American economist of the Chicago school who taught for many years at the University of
+  California, Los Angeles. He explained property rights as arising when it pays to bring outside
+  effects under someone's control, and warned against judging real institutions by an ideal that
+  no one can reach.
+works:
+  - { title: 'Toward a Theory of Property Rights', date: { year: 1967 } }
+  - { title: 'Information and Efficiency: Another Viewpoint', date: { year: 1969 } }
+image:
+  file: harold-demsetz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Demsetzatgmu.jpg
+  license: cc-by-sa-3.0
+  credit: Kat Walsh
+relations:
+  - type: influenced_by
+    target: frank-knight
+    confidence: documented
+    note: 'Counted Knight among the main influences on his work.'
+    sources:
+      - 'Wikipedia, Harold Demsetz'
+  - type: influenced_by
+    target: ronald-coase
+    confidence: documented
+    note: "Built his theory of property on Coase's insight that rights matter because bargaining is costly."
+    sources:
+      - 'Wikipedia, Harold Demsetz'
+  - type: critiqued
+    target: ronald-coase
+    confidence: documented
+    note: 'Argued late in life that Coase, like Pigou before him, had seen a problem of social cost where private ownership leaves none.'
+    sources:
+      - 'Harold Demsetz, "The Problem of Social Cost: What Problem? A Critique of the Reasoning of A.C. Pigou and R.H. Coase", Review of Law and Economics 7:1 (2011)'
+  - type: debated
+    target: walter-block
+    confidence: documented
+    note: 'Defended against Block, over two decades, the weighing of efficiency in questions of property.'
+    sources:
+      - 'Harold Demsetz, "Ethics and Efficiency in Property Rights Systems", in Mario Rizzo (ed.), Time, Uncertainty, and Disequilibrium (1979)'
+      - 'Harold Demsetz, "Block''s Erroneous Interpretations", Review of Austrian Economics 10:2 (1997)'
