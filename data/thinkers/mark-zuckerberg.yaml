@@ -1,0 +1,31 @@
+id: mark-zuckerberg
+name: 'Mark Zuckerberg'
+kind: entrepreneur
+tier: 3
+born: { year: 1984 }
+origin:
+  {
+    place: 'White Plains, New York',
+    modern_country: United States,
+    coordinates: { lat: 41.03, lon: -73.77 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q36215
+summary: >-
+  The American founder of Facebook, now Meta, whose networks join more than three billion people.
+  He has presented connection as a good in itself and governs what may be said on them; critics
+  hold the company to account for its part in spreading hatred, in Myanmar above all, and in harm
+  to the young.
+image:
+  file: mark-zuckerberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg
+  license: public-domain
+  credit: The White House; P20260929DT-1655
+relations:
+  - type: collaborated
+    target: peter-thiel
+    confidence: documented
+    note: 'Had his first outside money from Thiel in 2004; Thiel then sat on the board until 2022.'
+    sources:
+      - 'Wikipedia, Mark Zuckerberg'

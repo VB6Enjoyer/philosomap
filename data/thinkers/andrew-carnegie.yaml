@@ -1,0 +1,36 @@
+id: andrew-carnegie
+name: 'Andrew Carnegie'
+kind: entrepreneur
+tier: 3
+born: { year: 1835 }
+died: { year: 1919 }
+origin:
+  { place: Dunfermline, modern_country: United Kingdom, coordinates: { lat: 56.07, lon: -3.46 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, politics, ethics]
+wikidata: Q484265
+summary: >-
+  A Scottish weaver's son who made a fortune in American steel and gave nearly all of it away,
+  much of it for libraries. The rich, he wrote, are trustees for the poor, and to die rich is to
+  die disgraced. His firm broke the steelworkers' union at Homestead in 1892, in a fight that cost
+  lives.
+key_ideas:
+  - title: 'The gospel of wealth'
+    text: 'A fortune is held in trust, and its owner should spend it for the public while alive.'
+works:
+  - { title: 'Triumphant Democracy', date: { year: 1886 } }
+  - { title: 'The Gospel of Wealth', date: { year: 1889 } }
+  - { title: 'Autobiography', date: { year: 1920 } }
+image:
+  file: andrew-carnegie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_three-quarter_length_portrait,_seated,_facing_slightly_left,_1913-crop.jpg
+  license: public-domain
+  credit: Theodore C. Marceau; Library of Congress
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "Called himself Spencer's disciple and befriended him; Spencer, he wrote, gave him the truth of evolution in place of theology."
+    sources:
+      - 'Andrew Carnegie, Autobiography (1920)'
+      - 'Wikipedia, Andrew Carnegie'

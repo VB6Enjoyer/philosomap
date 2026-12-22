@@ -1,0 +1,46 @@
+id: roger-ver
+name: 'Roger Ver'
+kind: entrepreneur
+tier: 4
+born: { year: 1979 }
+origin:
+  {
+    place: 'San Jose, California',
+    modern_country: United States,
+    coordinates: { lat: 37.3, lon: -121.87 },
+  }
+eras: [contemporary]
+schools: [anarcho-capitalist]
+fields: [economics, politics]
+wikidata: Q19600251
+summary: >-
+  An American-born investor, one of the first in bitcoin, who calls himself a voluntaryist: all
+  dealings between people should be free of force. He argues that bitcoin was meant to be cash and
+  was turned aside from it.
+works:
+  - { title: 'Hijacking Bitcoin', date: { year: 2024 } }
+image:
+  file: roger-ver.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roger_Ver.jpg
+  license: cc-by-sa-4.0
+  credit: Roger Ver
+relations:
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: 'Names Rothbard as the writer who influenced him most.'
+    sources:
+      - 'Roger Ver, interview, Foundation for Economic Education'
+      - 'Cointelegraph, "Roger Ver''s Next Life: Cryonics Meets Crypto"'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Says he would not be where he is without Mises, whose book on socialism he found as a schoolboy.'
+    sources:
+      - 'Roger Ver, interview, Foundation for Economic Education'
+  - type: influenced_by
+    target: bastiat
+    confidence: documented
+    note: 'Puts Bastiat with Mises and Rothbard among the writers every student should read.'
+    sources:
+      - 'Roger Ver, interview, Foundation for Economic Education'

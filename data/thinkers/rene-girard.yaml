@@ -1,0 +1,43 @@
+id: rene-girard
+name: 'René Girard'
+kind: philosopher
+tier: 2
+born: { year: 1923 }
+died: { year: 2015 }
+origin: { place: Avignon, modern_country: France, coordinates: { lat: 43.95, lon: 4.81 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-religion, psychology]
+wikidata: Q129228
+summary: >-
+  A French literary scholar who taught in the United States. He argued that we want things because
+  others want them, that shared wanting breeds rivalry and violence, and that early societies
+  ended the violence by turning on a scapegoat. The Bible, he held, exposes the scapegoat's
+  innocence.
+key_ideas:
+  - title: 'Mimetic desire'
+    text: 'We borrow our desires from the people we admire, and so end up as their rivals.'
+  - title: 'The scapegoat'
+    text: 'A group at war with itself finds peace by blaming one victim, and later makes that victim sacred.'
+works:
+  - { title: 'Deceit, Desire and the Novel', date: { year: 1961 } }
+  - { title: 'Violence and the Sacred', date: { year: 1972 } }
+  - { title: 'Things Hidden Since the Foundation of the World', date: { year: 1978 } }
+  - { title: 'The Scapegoat', date: { year: 1982 } }
+image:
+  file: rene-girard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Girard.jpg
+  license: public-domain
+  credit: Vicq
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: "Drew mimetic desire in part from Dostoevsky's novels, and came back to Christianity while reading him for his first book."
+    sources:
+      - 'Wikipedia, René Girard'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Rejects the Oedipus complex: the child does not desire the mother first, but copies what the father desires.'
+    sources:
+      - 'René Girard, Violence and the Sacred (1972), ch. 7'

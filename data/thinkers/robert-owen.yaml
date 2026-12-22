@@ -1,0 +1,45 @@
+id: robert-owen
+name: 'Robert Owen'
+kind: entrepreneur
+tier: 2
+born: { year: 1771 }
+died: { year: 1858 }
+origin:
+  {
+    place: 'Newtown, Powys',
+    modern_country: United Kingdom,
+    coordinates: { lat: 52.51, lon: -3.31 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics, ethics]
+wikidata: Q179374
+summary: >-
+  A Welsh mill owner who cut hours, stopped employing young children and opened a school at New
+  Lanark, and still made a profit. Since circumstances form character, he argued, society can be
+  remade. His villages of cooperation, such as New Harmony in Indiana, failed; the cooperative
+  movement did not.
+key_ideas:
+  - title: 'Character is formed'
+    text: 'People do not make their own characters, so blame and punishment are misplaced; change the surroundings.'
+works:
+  - { title: 'A New View of Society', date: { year: 1813 } }
+  - { title: 'Report to the County of Lanark', date: { year: 1821 } }
+  - { title: 'The Book of the New Moral World', date: { year: 1836 } }
+image:
+  file: robert-owen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Owen_by_William_Henry_Brooke.jpg
+  license: public-domain
+  credit: William Henry Brooke
+relations:
+  - type: influenced_by
+    target: godwin
+    confidence: scholarly
+    note: 'Knew Godwin, whose view that character is made by circumstances and whose hope for a society without coercion are held to have shaped his own.'
+    sources:
+      - 'Mark Philp, "William Godwin", Stanford Encyclopedia of Philosophy'
+  - type: collaborated
+    target: bentham
+    confidence: documented
+    note: "Had Bentham as a partner in the New Lanark mills from 1813, on terms that capped the owners' return at five per cent."
+    sources:
+      - 'Wikipedia, Robert Owen'

@@ -1,0 +1,41 @@
+id: alex-karp
+name: 'Alex Karp'
+kind: entrepreneur
+tier: 4
+born: { year: 1967 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-language]
+wikidata: Q19560940
+summary: >-
+  The American head of Palantir, whose software sifts data for armies, spies and police. He took a
+  doctorate in social theory in Frankfurt. He argues that Silicon Valley owes its talent to the
+  defence of the West; critics see tools of surveillance and war.
+works:
+  - { title: 'Aggression in der Lebenswelt', date: { year: 2002 } }
+  - { title: 'The Technological Republic', date: { year: 2025 } }
+image:
+  file: alex-karp.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alex_Karp_attends_AI_Summit_(53302457013)_4-5_ratio.jpg
+  license: cc-by-2.0
+  credit: UK Government
+relations:
+  - type: influenced_by
+    target: adorno
+    confidence: scholarly
+    note: 'Made Adorno his own in his doctoral thesis on jargon and aggression, according to its supervisor, Karola Brede.'
+    sources:
+      - 'Karola Brede, interview, Le Grand Continent (18 March 2026)'
+  - type: influenced_by
+    target: habermas
+    confidence: scholarly
+    note: 'Took the idea of the lifeworld from Habermas, but was not his doctoral student, as is often said.'
+    sources:
+      - 'Karola Brede, interview, Le Grand Continent (18 March 2026)'
+  - type: collaborated
+    target: peter-thiel
+    confidence: documented
+    note: 'Became friends with Thiel at Stanford law school, and founded Palantir with him and others in 2003.'
+    sources:
+      - 'Wikipedia, Alex Karp'

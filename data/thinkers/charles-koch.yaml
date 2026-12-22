@@ -1,0 +1,53 @@
+id: charles-koch
+name: 'Charles Koch'
+kind: entrepreneur
+tier: 3
+born: { year: 1935 }
+origin:
+  {
+    place: 'Wichita, Kansas',
+    modern_country: United States,
+    coordinates: { lat: 37.69, lon: -97.34 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q1066551
+summary: >-
+  The American head of Koch Industries, who has spent decades and large sums on libertarian
+  institutes, university programmes and campaigns against regulation, climate rules among them. He
+  describes his way of running the firm as a market inside the company.
+works:
+  - { title: 'The Science of Success', date: { year: 2007 } }
+  - { title: 'Good Profit', date: { year: 2015 } }
+  - { title: 'Believe in People', date: { year: 2020 } }
+image:
+  file: charles-koch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Koch_portrait_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Gavin Peters
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Names Human Action among the books that taught him how the world works.'
+    sources:
+      - 'Wikipedia, Charles Koch'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Tries to apply Hayek's spontaneous order within a company, by leaving decisions to those with the knowledge."
+    sources:
+      - 'Charles G. Koch, The Science of Success (2007)'
+      - 'Wikipedia, Charles Koch'
+  - type: influenced_by
+    target: kirzner
+    confidence: scholarly
+    note: 'Draws on the Austrian theory of the entrepreneur, that of Kirzner included, in his method of management.'
+    sources:
+      - 'Wikipedia, Charles Koch'
+  - type: collaborated
+    target: rothbard
+    confidence: documented
+    note: 'Founded the Cato Institute with Rothbard and Ed Crane; Rothbard was forced out in 1981 and turned on them both.'
+    sources:
+      - 'Wikipedia, Cato Institute'

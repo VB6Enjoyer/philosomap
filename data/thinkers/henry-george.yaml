@@ -1,0 +1,47 @@
+id: henry-george
+name: 'Henry George'
+kind: economist
+tier: 2
+born: { year: 1839 }
+died: { year: 1897 }
+origin:
+  { place: Philadelphia, modern_country: United States, coordinates: { lat: 39.95, lon: -75.16 } }
+eras: [nineteenth-century]
+fields: [economics, politics, ethics]
+wikidata: Q355245
+summary: >-
+  An American journalist who asked why poverty grows beside progress. His answer was that rising
+  land values, made by everyone, go to those who merely own the land; he would tax them and
+  abolish other taxes. His first book sold in the millions.
+key_ideas:
+  - title: 'The single tax'
+    text: 'Tax the value of bare land, which no one made, and leave work and trade free.'
+works:
+  - { title: 'Progress and Poverty', date: { year: 1879 } }
+  - { title: 'Protection or Free Trade', date: { year: 1886 } }
+  - { title: 'The Condition of Labor', date: { year: 1891 } }
+  - { title: 'A Perplexed Philosopher', date: { year: 1892 } }
+image:
+  file: henry-george.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_George_c1885_retouched.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Builds his case on Ricardo's law of rent."
+    sources:
+      - 'Henry George, Progress and Poverty (1879), book 3, ch. 2'
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: 'Wrote a whole book against Spencer for taking back his early view that land belongs to all.'
+    sources:
+      - 'Henry George, A Perplexed Philosopher (1892)'
+  - type: critiqued
+    target: leo-xiii
+    confidence: documented
+    note: 'Answered the encyclical on labour with an open letter, arguing that property in what one makes does not justify property in land.'
+    sources:
+      - 'Henry George, The Condition of Labor: An Open Letter to Pope Leo XIII (1891)'

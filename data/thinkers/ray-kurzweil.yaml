@@ -1,0 +1,30 @@
+id: ray-kurzweil
+name: 'Ray Kurzweil'
+kind: scientist
+tier: 3
+born: { year: 1948 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -73.83 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, natural-philosophy]
+wikidata: Q298341
+summary: >-
+  An American inventor of machines that read print aloud and play like a piano. He argues that
+  computing power grows ever faster, that machines will match human minds by 2029, and that around
+  2045 the two will merge. Critics find a religious hope beneath the graphs.
+works:
+  - { title: 'The Age of Spiritual Machines', date: { year: 1999 } }
+  - { title: 'The Singularity Is Near', date: { year: 2005 } }
+  - { title: 'The Singularity Is Nearer', date: { year: 2024 } }
+image:
+  file: ray-kurzweil.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ray_Kurzweil_@_SXSW_2017_(32594766664).jpg
+  license: cc-by-sa-2.0
+  credit: nrkbeta; Ray Kurzweil @ SXSW 2017
+relations:
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: "Takes Turing's test as the mark of a machine with a mind, and has bet that one will pass it by 2029."
+    sources:
+      - 'Wikipedia, Ray Kurzweil'

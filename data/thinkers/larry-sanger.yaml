@@ -1,0 +1,37 @@
+id: larry-sanger
+name: 'Larry Sanger'
+kind: philosopher
+tier: 4
+born: { year: 1968 }
+origin:
+  {
+    place: 'Bellevue, Washington',
+    modern_country: United States,
+    coordinates: { lat: 47.61, lon: -122.19 },
+  }
+eras: [contemporary]
+fields: [epistemology, philosophy-of-religion]
+wikidata: Q185
+summary: >-
+  An American philosopher who named Wikipedia and wrote many of its first rules. He left in 2002,
+  and has since argued that it gives experts too little say and has lost its neutrality.
+works:
+  - { title: 'Essays on Free Knowledge', date: { year: 2020 } }
+image:
+  file: larry-sanger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Larry-Sanger-headshot-768x1024.jpg
+  license: cc-by-sa-4.0
+  credit: Larry Sanger
+relations:
+  - type: collaborated
+    target: jimmy-wales
+    confidence: documented
+    note: 'Started Wikipedia with Wales in 2001 as a side project to a slower encyclopedia; Wales has since disputed his title of co-founder.'
+    sources:
+      - 'Wikipedia, Larry Sanger'
+  - type: debated
+    target: jimmy-wales
+    confidence: documented
+    note: "First met Wales arguing against Objectivism on Wales's own mailing list."
+    sources:
+      - 'Wikipedia, Jimmy Wales'

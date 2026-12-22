@@ -1,0 +1,48 @@
+id: nick-land
+name: 'Nick Land'
+kind: philosopher
+tier: 3
+born: { year: 1962 }
+origin:
+  {
+    place: Sutton Coldfield,
+    modern_country: United Kingdom,
+    coordinates: { lat: 52.56, lon: -1.82 },
+  }
+eras: [contemporary]
+fields: [politics, metaphysics]
+wikidata: Q7027450
+summary: >-
+  An English philosopher who left Warwick in 1998 and later moved to Shanghai. He treats
+  capitalism and technology as a runaway process that is using people rather than serving them,
+  and wants it to go faster. Since the 2010s he has championed the Dark Enlightenment, which
+  rejects democracy and equality, and racial theories.
+works:
+  - { title: 'The Thirst for Annihilation', date: { year: 1992 } }
+  - { title: 'Fanged Noumena', date: { year: 2011 } }
+  - { title: 'The Dark Enlightenment', date: { year: 2012 } }
+image:
+  file: nick-land.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nick_Land_in_2025.jpg
+  license: cc-by-3.0
+  credit: Three Billion Nances
+relations:
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: "Took from Deleuze and Guattari the thought of pushing capitalism's flows further instead of holding them back."
+    sources:
+      - 'Wikipedia, Nick Land'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Attacks Kant for walling human thought off from whatever lies outside it.'
+    sources:
+      - 'Nick Land, "Kant, Capital, and the Prohibition of Incest" (1988)'
+      - 'Wikipedia, Nick Land'
+  - type: influenced_by
+    target: curtis-yarvin
+    confidence: documented
+    note: "Wrote his essay on the Dark Enlightenment as a commentary on Yarvin's blog."
+    sources:
+      - 'Nick Land, The Dark Enlightenment (2012)'

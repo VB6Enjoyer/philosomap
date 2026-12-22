@@ -1,0 +1,42 @@
+id: peter-thiel
+name: 'Peter Thiel'
+kind: entrepreneur
+tier: 3
+born: { year: 1967 }
+origin: { place: Frankfurt, modern_country: Germany, coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q705525
+summary: >-
+  A German-born American investor who co-founded PayPal and Palantir and was the first outside
+  backer of Facebook. He holds that competition is for losers and that technology has stalled
+  since the 1970s. In 2009 he wrote that he no longer thought freedom and democracy compatible,
+  and he has funded candidates of the right.
+works:
+  - { title: 'The Straussian Moment', date: { year: 2007 } }
+  - { title: 'Zero to One', date: { year: 2014 } }
+image:
+  file: peter-thiel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Thiel_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: influenced_by
+    target: rene-girard
+    confidence: documented
+    note: 'Met Girard as a student at Stanford, and credits him with teaching him to distrust rivalry.'
+    sources:
+      - 'Peter Thiel, Zero to One (2014)'
+      - 'Wikipedia, Peter Thiel'
+  - type: influenced_by
+    target: leo-strauss
+    confidence: documented
+    note: 'Turns to Strauss, in an essay after the attacks of 2001, for what modern politics hides from itself about violence.'
+    sources:
+      - 'Peter Thiel, "The Straussian Moment", in Politics and Apocalypse, ed. Robert Hamerton-Kelly (2007)'
+  - type: collaborated
+    target: elon-musk
+    confidence: documented
+    note: "Ran PayPal, formed when his company merged with Musk's; he replaced Musk as its head in 2000."
+    sources:
+      - 'Wikipedia, Peter Thiel'

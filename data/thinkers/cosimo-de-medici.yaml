@@ -1,0 +1,34 @@
+id: cosimo-de-medici
+name: "Cosimo de' Medici"
+alt_names: ['Cosimo the Elder']
+kind: statesman
+tier: 3
+born: { year: 1389 }
+died: { year: 1464 }
+origin: { place: Florence, modern_country: Italy, coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+fields: [politics, visual-arts]
+wikidata: Q48544
+summary: >-
+  A Florentine banker who ruled his city from behind the scenes for thirty years. He spent much of
+  the family fortune on books, libraries and buildings, and paid for the first complete
+  translation of Plato into Latin.
+image:
+  file: cosimo-de-medici.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pontormo_-_Ritratto_di_Cosimo_il_Vecchio_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Pontormo
+relations:
+  - type: collaborated
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Gave Ficino a house and Greek manuscripts, and set him to translate Plato.'
+    sources:
+      - "Wikipedia, Cosimo de' Medici"
+  - type: influenced_by
+    target: gemistus-pletho
+    confidence: traditional
+    note: "Is said to have had the idea of a Platonic academy from Pletho's lectures in Florence in 1439; the story is Ficino's, and scholars doubt it."
+    sources:
+      - 'Marsilio Ficino, preface to his translation of Plotinus (1492)'
+      - "Wikipedia, Cosimo de' Medici"

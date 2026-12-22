@@ -1,0 +1,52 @@
+id: bell-hooks
+name: 'bell hooks'
+alt_names: ['Gloria Jean Watkins']
+kind: writer
+tier: 3
+born: { year: 1952 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'Hopkinsville, Kentucky',
+    modern_country: United States,
+    coordinates: { lat: 36.85, lon: -87.49 },
+  }
+eras: [contemporary]
+fields: [politics, literature, ethics]
+wikidata: Q259507
+summary: >-
+  An American writer and teacher who chose to write her name in small letters. She argued that
+  sexism, racism and class rule work together, that mainstream feminism had spoken for well-off
+  white women, and that love is a practice of freedom.
+works:
+  - { title: "Ain't I a Woman?", date: { year: 1981 } }
+  - { title: 'Feminist Theory: From Margin to Center', date: { year: 1984 } }
+  - { title: 'Teaching to Transgress', date: { year: 1994 } }
+  - { title: 'All About Love', date: { year: 2000 } }
+image:
+  file: bell-hooks.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bellhooks.jpg
+  license: public-domain
+  credit: Cmongirl
+relations:
+  - type: influenced_by
+    target: freire
+    confidence: documented
+    note: 'Credits Freire with shaping her teaching, while objecting to his sexist language.'
+    sources:
+      - 'bell hooks, Teaching to Transgress (1994)'
+      - 'Wikipedia, Bell hooks'
+  - type: influenced_by
+    target: thich-nhat-hanh
+    confidence: documented
+    note: 'Named the Zen monk among the teachers who joined contemplation to action for her.'
+    sources:
+      - 'bell hooks, Teaching to Transgress (1994)'
+      - 'Wikipedia, Bell hooks'
+  - type: critiqued
+    target: sheryl-sandberg
+    confidence: documented
+    note: 'Called Sandberg''s message "faux feminism", which leaves race, class and the system itself untouched.'
+    sources:
+      - 'bell hooks, "Dig Deep: Beyond Lean In", The Feminist Wire (28 October 2013)'
+      - 'Wikipedia, Lean In'

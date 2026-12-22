@@ -37,6 +37,77 @@ describe('checkIntegrity', () => {
     ]);
   });
 
+  it('reports two thinkers with the same Wikidata ID', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('confucius', { name: 'Confucius', wikidata: 'Q4604' }),
+        makeThinker('kongzi', { name: 'Kongzi', wikidata: 'Q4604' }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      {
+        level: 'error',
+        entity: 'kongzi',
+        message: 'has the same Wikidata ID (Q4604) as "confucius"; merge the two files',
+      },
+    ]);
+  });
+
+  it('reports two thinkers whose names differ only in case, accents or hyphens', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('leon', { name: 'Jean-León Pérez' }),
+        makeThinker('jean-leon-perez', { name: 'Jean Leon Perez' }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({
+        level: 'error',
+        entity: 'jean-leon-perez',
+        message: expect.stringContaining('same name as "leon"'),
+      }),
+    ]);
+  });
+
+  it("reports a thinker named like another thinker's alternative name", () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('savitri-devi', { name: 'Savitri Devi', alt_names: ['Maximiani Portas'] }),
+        makeThinker('portas', { name: 'Maximiani Portas' }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({ level: 'error', entity: 'portas' }),
+    ]);
+  });
+
+  it("reports a thinker whose alternative name is another thinker's name", () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('portas', { name: 'Maximiani Portas' }),
+        makeThinker('savitri-devi', { name: 'Savitri Devi', alt_names: ['Maximiani Portas'] }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([
+      expect.objectContaining({ level: 'error', entity: 'savitri-devi' }),
+    ]);
+  });
+
+  it('allows two thinkers to share an alternative name', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('shen-buhai', { name: 'Shen Buhai', alt_names: ['Shenzi'] }),
+        makeThinker('shen-dao', { name: 'Shen Dao', alt_names: ['Shenzi'] }),
+      ],
+    });
+
+    expect(checkIntegrity(dataset)).toEqual([]);
+  });
+
   it('reports an era defined twice', () => {
     const era = { id: 'classical-greek', name: 'Classical Greek' };
 

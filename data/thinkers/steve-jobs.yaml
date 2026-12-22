@@ -1,0 +1,41 @@
+id: steve-jobs
+name: 'Steve Jobs'
+kind: entrepreneur
+tier: 3
+born: { year: 1955 }
+died: { year: 2011 }
+origin:
+  { place: San Francisco, modern_country: United States, coordinates: { lat: 37.78, lon: -122.42 } }
+eras: [contemporary]
+fields: [aesthetics]
+wikidata: Q19837
+summary: >-
+  The American co-founder of Apple, who treated computers as things to be felt as well as used. He
+  wanted technology to stand where it meets the humanities, and thought simplicity harder to reach
+  than complexity.
+image:
+  file: steve-jobs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steve_Jobs_with_red_shawl_edit.jpg
+  license: cc-by-2.0
+  credit: 'File:ProjectRED: Steve Jurvetson from Menlo Park, USA'
+relations:
+  - type: influenced_by
+    target: shunryu-suzuki
+    confidence: documented
+    note: "Had Suzuki's book of talks among his favourites as a student, and sat at the zendo in Los Altos where they had been given; he called Zen a deep influence on his life."
+    sources:
+      - 'Walter Isaacson, Steve Jobs (2011)'
+      - 'Steve Silberman, "What Kind of Buddhist Was Steve Jobs, Really?" (2011)'
+  - type: influenced_by
+    target: edwin-land
+    confidence: documented
+    note: 'Named Land as a hero, and took from him the ambition to stand where the humanities and the sciences meet.'
+    sources:
+      - 'Walter Isaacson, Steve Jobs (2011)'
+      - 'Wikipedia, Steve Jobs'
+  - type: influenced_by
+    target: the-beatles
+    confidence: documented
+    note: "Said his model for business was the Beatles: four people who kept each other's faults in check and together were greater than the sum of the parts."
+    sources:
+      - 'Steve Jobs, interview on 60 Minutes, CBS (2003)'

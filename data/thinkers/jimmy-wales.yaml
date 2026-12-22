@@ -1,0 +1,36 @@
+id: jimmy-wales
+name: 'Jimmy Wales'
+kind: entrepreneur
+tier: 3
+born: { year: 1966 }
+origin:
+  {
+    place: 'Huntsville, Alabama',
+    modern_country: United States,
+    coordinates: { lat: 34.71, lon: -86.59 },
+  }
+eras: [contemporary]
+fields: [epistemology, economics]
+wikidata: Q181
+summary: >-
+  The American co-founder of Wikipedia, an encyclopedia that anyone may edit. He bet that many
+  people with a little knowledge each, working under simple rules, would do better than a board of
+  experts.
+image:
+  file: jimmy-wales.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jimmy_Wales_by_Philip_Romano_(3x4_cropped).jpg
+  license: cc-by-sa-4.0
+  credit: PhilipRomano
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Said that no one can understand his ideas about Wikipedia without understanding Hayek, whose essay on dispersed knowledge he read as a student.'
+    sources:
+      - 'Katherine Mangu-Ward, "Wikipedia and Beyond", Reason (June 2007)'
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: "Ran an online discussion group on Rand's philosophy in the early 1990s."
+    sources:
+      - 'Wikipedia, Jimmy Wales'

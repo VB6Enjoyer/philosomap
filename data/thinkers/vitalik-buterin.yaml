@@ -1,0 +1,35 @@
+id: vitalik-buterin
+name: 'Vitalik Buterin'
+native_name: Виталий Бутерин
+kind: entrepreneur
+tier: 3
+born: { year: 1994 }
+origin: { place: Kolomna, modern_country: Russia, coordinates: { lat: 55.08, lon: 38.78 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q16197959
+summary: >-
+  A Russian-born Canadian programmer who proposed Ethereum at nineteen, a shared computer that
+  runs contracts without a trusted middleman. He writes on voting, public goods and how to spread
+  power, and warns that some technology should be sped up and some not.
+works:
+  - { title: 'Ethereum Whitepaper', date: { year: 2013 } }
+  - { title: 'Proof of Stake', date: { year: 2022 } }
+image:
+  file: vitalik-buterin.jpg
+  source: https://commons.wikimedia.org/wiki/File:VitalikButerinProfile.jpg
+  license: cc-by-sa-4.0
+  credit: Romanpoet
+relations:
+  - type: critiqued
+    target: marc-andreessen
+    confidence: documented
+    note: "Shares Andreessen's hopes for technology, but answered his manifesto with a call to favour tools of defence and to take the dangers of artificial intelligence seriously."
+    sources:
+      - 'Vitalik Buterin, "My techno-optimism" (27 November 2023)'
+  - type: critiqued
+    target: balaji-srinivasan
+    confidence: documented
+    note: "Welcomes network states as experiments, but doubts Srinivasan's reading of history and asks who would look after those left outside."
+    sources:
+      - 'Vitalik Buterin, "What do I think about network states?" (13 July 2022)'

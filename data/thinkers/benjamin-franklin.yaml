@@ -1,0 +1,53 @@
+id: benjamin-franklin
+name: 'Benjamin Franklin'
+kind: statesman
+tier: 2
+born: { year: 1706 }
+died: { year: 1790 }
+origin: { place: Boston, modern_country: United States, coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [politics, natural-philosophy, ethics]
+wikidata: Q34969
+summary: >-
+  An American printer who made enough by forty-two to retire into science and politics. He showed
+  that lightning is electric, founded a library and a learned society, and helped to win American
+  independence. A slave owner for much of his life, he ended it as president of an abolition
+  society.
+key_ideas:
+  - title: 'Moral bookkeeping'
+    text: 'He listed thirteen virtues and marked his failings against them each day.'
+works:
+  - { title: "Poor Richard's Almanack", date: { year: 1732 } }
+  - { title: 'Experiments and Observations on Electricity', date: { year: 1751 } }
+  - { title: 'The Way to Wealth', date: { year: 1758 } }
+  - { title: 'Autobiography', date: { year: 1791 } }
+image:
+  file: benjamin-franklin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Joseph-Siffred Duplessis
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "Lists Locke's essay on the understanding among the books that formed him at about sixteen."
+    sources:
+      - 'Benjamin Franklin, Autobiography (1791), part 1'
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Dropped flat contradiction for Socratic questions after reading Xenophon, and later set himself to imitate Jesus and Socrates.'
+    sources:
+      - 'Benjamin Franklin, Autobiography (1791), parts 1 and 2'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Sat with Jefferson on the committee that drew up the Declaration of Independence, and corrected his draft.'
+    sources:
+      - 'Wikipedia, Benjamin Franklin'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Met Paine in London in 1774 and gave him the letter of introduction that started him in Philadelphia.'
+    sources:
+      - 'Wikipedia, Thomas Paine'

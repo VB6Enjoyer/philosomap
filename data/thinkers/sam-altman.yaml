@@ -1,0 +1,39 @@
+id: sam-altman
+name: 'Sam Altman'
+kind: entrepreneur
+tier: 3
+born: { year: 1985 }
+origin: { place: Chicago, modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics, ethics]
+wikidata: Q7407093
+summary: >-
+  The American head of OpenAI, the company behind ChatGPT. He expects artificial intelligence to
+  do most work, and has proposed taxing companies and land to share out the gains. His board
+  dismissed him in 2023 for not being candid with it, and took him back within days.
+works:
+  - { title: "Moore's Law for Everything", date: { year: 2021 } }
+image:
+  file: sam-altman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg
+  license: cc-by-2.0
+  credit: Steve Jurvetson
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "Takes over George's tax on land values for an age in which machines do the work."
+    sources:
+      - 'Sam Altman, "Moore''s Law for Everything" (2021)'
+  - type: influenced_by
+    target: paul-graham
+    confidence: documented
+    note: 'Had Graham as a mentor, and followed him as president of Y Combinator in 2014.'
+    sources:
+      - 'Wikipedia, Sam Altman'
+  - type: collaborated
+    target: elon-musk
+    confidence: documented
+    note: 'Founded OpenAI with Musk and others in 2015; Musk left in 2018 and later sued over its turn to profit.'
+    sources:
+      - 'Wikipedia, Sam Altman'

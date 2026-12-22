@@ -1,0 +1,35 @@
+id: henry-ford
+name: 'Henry Ford'
+kind: entrepreneur
+tier: 3
+born: { year: 1863 }
+died: { year: 1947 }
+origin:
+  {
+    place: 'Springwells Township, Michigan',
+    modern_country: United States,
+    coordinates: { lat: 42.32, lon: -83.15 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [economics, politics]
+wikidata: Q8768
+summary: >-
+  The American carmaker who put the assembly line to work and doubled wages to five dollars a day.
+  In the 1920s his newspaper printed ninety-one articles against the Jews, built on the forged
+  Protocols of the Elders of Zion; bound as The International Jew, they were spread in Germany by
+  the Nazis, and Hitler praised him.
+works:
+  - { title: 'My Life and Work', date: { year: 1922 } }
+image:
+  file: henry-ford.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg
+  license: public-domain
+  credit: Fred Hartsook
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: scholarly
+    note: "Was led to Emerson in 1913 by the naturalist John Burroughs; one study reads his ideas on work as a version of Emerson's."
+    sources:
+      - 'Watt, "Ford’s Metaphysics: On the Transcendental Origins of Henry Ford’s Fordism", Organization (2020)'
+      - 'Wikipedia, Henry Ford'

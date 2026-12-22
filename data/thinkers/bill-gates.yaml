@@ -1,0 +1,42 @@
+id: bill-gates
+name: 'Bill Gates'
+kind: entrepreneur
+tier: 3
+born: { year: 1955 }
+origin: { place: Seattle, modern_country: United States, coordinates: { lat: 47.61, lon: -122.33 } }
+eras: [contemporary]
+fields: [economics, ethics]
+wikidata: Q5284
+summary: >-
+  The American co-founder of Microsoft, whose foundation became one of the largest in the world
+  and put its weight behind vaccines, sanitation and farming in poor countries. He wrote on
+  avoiding climate disaster and the next pandemic. American courts found in 2000 that Microsoft
+  had illegally protected its monopoly.
+works:
+  - { title: 'The Road Ahead', date: { year: 1995 } }
+  - { title: 'How to Avoid a Climate Disaster', date: { year: 2021 } }
+  - { title: 'Source Code', date: { year: 2025 } }
+image:
+  file: bill-gates.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_(cropped).jpg
+  license: cc-by-4.0
+  credit: Bogdan Hoyaux / European Union
+relations:
+  - type: influenced_by
+    target: vaclav-smil
+    confidence: documented
+    note: "Has read nearly all of Smil's books, and says he waits for a new one as others wait for the next Star Wars film."
+    sources:
+      - 'Wikipedia, Vaclav Smil'
+  - type: influenced_by
+    target: steven-pinker
+    confidence: documented
+    note: "Said that Pinker's history of violence had affected his work in philanthropy, and in 2018 named Enlightenment Now his favourite book."
+    sources:
+      - 'World Economic Forum, book lists of Bill Gates (2015, 2018)'
+  - type: collaborated
+    target: warren-buffett
+    confidence: documented
+    note: 'Founded the Giving Pledge with Buffett in 2010, by which the very rich promise to give away at least half of their wealth.'
+    sources:
+      - 'Wikipedia, Bill Gates'

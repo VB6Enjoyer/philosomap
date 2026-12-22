@@ -1,0 +1,32 @@
+id: sheryl-sandberg
+name: 'Sheryl Sandberg'
+kind: entrepreneur
+tier: 4
+born: { year: 1969 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: United States,
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q234653
+summary: >-
+  An American executive, second in command at Facebook from 2008 to 2022. She told women not to
+  hold themselves back at work, and started an argument over how far the fault lies with women's
+  habits and how far with institutions.
+works:
+  - { title: 'Lean In', date: { year: 2013 } }
+image:
+  file: sheryl-sandberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sheryl_Sandberg_WEF_2013_(crop_by_James_Tamim).jpg
+  license: cc-by-sa-2.0
+  credit: World Economic Forum from Cologny, Switzerland
+relations:
+  - type: collaborated
+    target: mark-zuckerberg
+    confidence: documented
+    note: "Built Facebook's advertising business as his chief operating officer for fourteen years."
+    sources:
+      - 'Wikipedia, Sheryl Sandberg'

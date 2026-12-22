@@ -1,0 +1,49 @@
+id: steven-pinker
+name: 'Steven Pinker'
+kind: psychologist
+tier: 3
+born: { year: 1954 }
+origin: { place: Montreal, modern_country: Canada, coordinates: { lat: 45.5, lon: -73.59 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-language, philosophy-of-mind]
+wikidata: Q212730
+summary: >-
+  A Canadian-born psychologist at Harvard. He presents language as an instinct shaped by
+  evolution, attacks the idea that the mind starts as a blank slate, and argues from long
+  statistics that violence has fallen and life improved.
+works:
+  - { title: 'The Language Instinct', date: { year: 1994 } }
+  - { title: 'The Blank Slate', date: { year: 2002 } }
+  - { title: 'The Better Angels of Our Nature', date: { year: 2011 } }
+  - { title: 'Enlightenment Now', date: { year: 2018 } }
+image:
+  file: steven-pinker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steven_Pinker_in_2023_A_04_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Christopher Michel
+relations:
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Calls his ideas "deeply influenced" by Chomsky, though he parts from him in holding that language evolved by natural selection.'
+    sources:
+      - 'Steven Pinker, The Language Instinct (1994)'
+      - 'Wikipedia, Steven Pinker'
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Takes from Hobbes the idea that a state with a monopoly of force is a chief cause of peace.'
+    sources:
+      - 'Steven Pinker, The Better Angels of Our Nature (2011)'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: "Names Rousseau's noble savage as one of three false dogmas about human nature."
+    sources:
+      - 'Steven Pinker, The Blank Slate (2002)'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Names the blank slate, usually traced to Locke, as the first of those dogmas.'
+    sources:
+      - 'Steven Pinker, The Blank Slate (2002)'

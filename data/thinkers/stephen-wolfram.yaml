@@ -1,0 +1,35 @@
+id: stephen-wolfram
+name: 'Stephen Wolfram'
+kind: scientist
+tier: 3
+born: { year: 1959 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [mathematics, natural-philosophy, philosophy-of-science]
+wikidata: Q310798
+summary: >-
+  A British-born physicist and software maker, creator of Mathematica. From the discovery that
+  very simple rules can produce endless complexity, he argues that the universe itself is a
+  computation, and that much of it can be known only by running it. Many physicists are
+  unconvinced.
+works:
+  - { title: 'A New Kind of Science', date: { year: 2002 } }
+  - { title: 'A Project to Find the Fundamental Theory of Physics', date: { year: 2020 } }
+image:
+  file: stephen-wolfram.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stephen_Wolfram_PR.jpg
+  license: cc-by-sa-3.0
+  credit: Stephen Wolfram's PR team/Stephen Faust
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: "Sees in Leibniz's dream of settling questions by calculation the ancestor of his own software, three centuries too early."
+    sources:
+      - 'Stephen Wolfram, "Dropping In on Gottfried Leibniz" (14 May 2013)'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: "Builds on Turing's universal machine, holding that almost any process that is not plainly simple can do as much."
+    sources:
+      - 'Stephen Wolfram, A New Kind of Science (2002), ch. 11–12'

@@ -137,6 +137,10 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Sidney Gottlieb** (1918–1999), chemist, head of the CIA's MK-ULTRA drug experiments. A young socialist, and in old age a member of a Zen study group, but no tie to a thinker found. Lead: Stephen Kinzer, _Poisoner in Chief_ (2019).
 - **Andrew Joseph Stack III** (1956–2010) flew a plane into a tax office in Austin, killing one person. His note quotes Marx's "from each according to his ability", which is a quotation and not an influence.
 
+- **Walther Rathenau**: industrialist, author of _In Days to Come_ and foreign minister, murdered in 1922. Needs a source for whom he drew on; Robert Musil based Arnheim in _The Man Without Qualities_ on him in part, so he could join if Musil does.
+- **Muhammad Yunus**, **Anita Roddick**, **Josiah Wedgwood**, **Ernest Solvay**, **Kazuo Inamori** and **Kōnosuke Matsushita**: entrepreneurs who wrote or argued for ideas of their own. Each needs a sourced tie to someone on the map.
+- **Marcos Galperin**, **John D. Rockefeller** and **Erik Voorhees**: no written contribution or sourced tie found yet.
+
 ## On the map, needing checks
 
 - **Axel Kaiser**: his only relation is his book with Gloria Álvarez. His own influences need a
@@ -491,11 +495,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Timothy Sandefur** is tied to Jefferson, Douglass and Rand by the subjects and arguments of his books as their publisher describes them; each tie needs a passage. He also wrote a life of Jacob Bronowski, who is not on the map.
 - **Yanis Varoufakis**: his debts to Marx and Keynes rest on reports of "How I Became an Erratic Marxist" (_The Guardian_, 18 February 2015), which could not be opened; check them against the text.
 - **Robert Sampson**'s tie to Jane Jacobs is one remark in the paper cited, read only in a search extract; _Great American City_ may give a firmer one.
+- **Entrepreneurs and the wave around them**: many of the ties rest on the person's own statements in the press or on Wikipedia; a biography would be firmer. Weakest: Ford and Emerson (one study), Olivetti and Maritain and Weil (one article), Karp and Adorno and Habermas (one interview with his supervisor), Owen and Godwin, and Cosimo and Pletho, which is Ficino's story. Zuckerberg has only business ties: Ibn Khaldun, Kuhn and Pinker were picks of his 2015 book club, which is not influence. Yarvin's birthplace is unknown and O'Neill has no usable portrait.
 - **Kaczynski, Evola, Crowley and the wave around them**: Savitri Devi's tie to Renan, Crowley's to Nietzsche and the Buddha, Evola's to Stirner, Jones's to Stalin and Asahara's to the Buddha are marked scholarly; each needs a passage. Much of LaRouche rests on Wikipedia's account of his views. Keep the harm done in every summary. Savitri Devi and Asahara have no portraits. Leads: Desmond Morris and Martin Seligman for Kaczynski; Dale Carnegie, L. Ron Hubbard and Robert Heinlein for Manson; Father Divine for Jones; Otto Weininger for Evola; Alfred Rosenberg for Savitri Devi; Jean Raspail and Enoch Powell for Renaud Camus; Félix Guattari.
 - **Ostrom, Coase, Craig and the wave around them**: Benson's ties to Rothbard and David Friedman, Stringham's to Rothbard and Leeson's to Mises rest on lists of influences in Wikipedia; each needs a passage. Tipito Enojado's rest on an announced line-up; an interview naming his influences would be better, and his real name is left out on purpose. Craig's debate with Oppy is known from write-ups, not the recording. Benson, Coase, Knight, Vincent Ostrom, Koons, Schmidtz, Hasnas, Candela, Paniagua, Megger, Wiśniewski, Thunder, Grobocopatel and Tipito Enojado have no portraits. Leads: Powell's teachers at George Mason; Pigou, whom Coase and Demsetz both answer; Alchian, Demsetz's co-author; Peter Singer and Pogge on world poverty.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
-- **David T. Beito**, **David Thunder** and **Eugen Richter** have no relations yet; see
+- **David T. Beito** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.

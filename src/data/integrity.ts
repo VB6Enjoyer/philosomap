@@ -22,6 +22,7 @@ export interface Issue {
 export function checkIntegrity(dataset: Dataset): Issue[] {
   return [
     ...checkUniqueIds(dataset),
+    ...checkUniquePeople(dataset.thinkers),
     ...checkEraReferences(dataset),
     ...checkSchoolReferences(dataset),
     ...checkRelations(dataset),
@@ -56,6 +57,56 @@ function checkUniqueIds({ eras, thinkers, schools, concepts }: Dataset): Issue[]
     seenNodes.add(id);
   }
   return issues;
+}
+
+/**
+ * One person must not have two files under different IDs. A main name may not
+ * match any name of another thinker; two alternative names may match, since
+ * different people do share nicknames.
+ */
+function checkUniquePeople(thinkers: Thinker[]): Issue[] {
+  const idByWikidata = new Map<string, string>();
+  const idByMainName = new Map<string, string>();
+  const idByAnyName = new Map<string, string>();
+  const issues: Issue[] = [];
+
+  for (const { id, name, alt_names, wikidata } of thinkers) {
+    const mainName = comparableName(name);
+    const altNames = alt_names.map(comparableName);
+    const sameItem = wikidata && idByWikidata.get(wikidata);
+    const namesake =
+      idByAnyName.get(mainName) ??
+      altNames.map((altName) => idByMainName.get(altName)).find((match) => match !== undefined);
+
+    if (sameItem) {
+      issues.push({
+        level: 'error',
+        entity: id,
+        message: `has the same Wikidata ID (${wikidata}) as "${sameItem}"; merge the two files`,
+      });
+    } else if (namesake) {
+      issues.push({
+        level: 'error',
+        entity: id,
+        message: `has the same name as "${namesake}"; merge the two files, or tell the two people apart in \`name\``,
+      });
+    }
+
+    if (wikidata) idByWikidata.set(wikidata, id);
+    idByMainName.set(mainName, id);
+    for (const anyName of [mainName, ...altNames]) idByAnyName.set(anyName, id);
+  }
+  return issues;
+}
+
+/** Drops case, accents, hyphens and punctuation, which vary between spellings of one name. */
+function comparableName(name: string): string {
+  return name
+    .normalize('NFKD')
+    .replace(/\p{Mark}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, ' ')
+    .trim();
 }
 
 function checkEraReferences({ eras, thinkers, schools }: Dataset): Issue[] {

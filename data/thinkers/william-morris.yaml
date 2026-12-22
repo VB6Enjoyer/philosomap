@@ -1,0 +1,43 @@
+id: william-morris
+name: 'William Morris'
+kind: artist
+tier: 2
+born: { year: 1834 }
+died: { year: 1896 }
+origin:
+  { place: Walthamstow, modern_country: United Kingdom, coordinates: { lat: 51.58, lon: -0.02 } }
+eras: [nineteenth-century]
+fields: [visual-arts, literature, politics, aesthetics]
+wikidata: Q182589
+summary: >-
+  An English designer, poet and socialist whose firm made wallpaper, textiles and furniture by
+  hand. He wanted useful work to be a pleasure and art to belong to everyone, and saw that his own
+  beautiful goods went mostly to the rich.
+works:
+  - { title: 'Useful Work versus Useless Toil', date: { year: 1884 } }
+  - { title: 'A Dream of John Ball', date: { year: 1888 } }
+  - { title: 'News from Nowhere', date: { year: 1890 } }
+image:
+  file: william-morris.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Morris_age_53.jpg
+  license: public-domain
+  credit: Frederick Hollyer
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: "Found his creed in Ruskin's chapter on Gothic, where the free workman counts for more than the perfect finish."
+    sources:
+      - 'Wikipedia, William Morris'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read Capital in the 1880s and became a revolutionary socialist; he loved the history in it, and suffered agonies of confusion over the economics.'
+    sources:
+      - 'William Morris, "How I Became a Socialist" (1894)'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Read George on land before Marx, on his way to socialism.'
+    sources:
+      - 'Wikipedia, William Morris'

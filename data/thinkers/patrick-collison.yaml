@@ -1,0 +1,27 @@
+id: patrick-collison
+name: 'Patrick Collison'
+kind: entrepreneur
+tier: 4
+born: { year: 1988 }
+origin: { place: Limerick, modern_country: Ireland, coordinates: { lat: 52.67, lon: -8.62 } }
+eras: [contemporary]
+fields: [economics, philosophy-of-science]
+wikidata: Q7146257
+summary: >-
+  The Irish co-founder of the payments company Stripe. He asks why science costs more and yields
+  less than it did, and why some times and places move so much faster than others.
+works:
+  - { title: 'Science Is Getting Less Bang for Its Buck', date: { year: 2018 } }
+  - { title: 'We Need a New Science of Progress', date: { year: 2019 } }
+image:
+  file: patrick-collison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patrick_Collison.jpg
+  license: cc-by-2.0
+  credit: JD Lasica
+relations:
+  - type: collaborated
+    target: tyler-cowen
+    confidence: documented
+    note: 'Called with Cowen for a new field, progress studies, to find out what makes societies advance.'
+    sources:
+      - 'Patrick Collison and Tyler Cowen, "We Need a New Science of Progress", The Atlantic (30 July 2019)'

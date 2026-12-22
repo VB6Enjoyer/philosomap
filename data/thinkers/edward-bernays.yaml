@@ -1,0 +1,45 @@
+id: edward-bernays
+name: 'Edward Bernays'
+kind: entrepreneur
+tier: 3
+born: { year: 1891 }
+died: { year: 1995 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [psychology, rhetoric, politics]
+wikidata: Q434839
+summary: >-
+  An Austrian-born American who made public relations a business. The masses, he wrote, are
+  steered by an invisible government of persuaders, and this is how a democracy keeps order. He
+  sold cigarettes to women as torches of freedom, and helped United Fruit to turn opinion against
+  Guatemala's elected government.
+works:
+  - { title: 'Crystallizing Public Opinion', date: { year: 1923 } }
+  - { title: 'Propaganda', date: { year: 1928 } }
+  - { title: 'The Engineering of Consent', date: { year: 1955 } }
+image:
+  file: edward-bernays.png
+  source: https://commons.wikimedia.org/wiki/File:Edward_Bernays_cropped.png
+  license: public-domain
+  credit: Bain News Service
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Used the ideas of Freud, his uncle twice over, to sell to desires that people do not admit to.'
+    sources:
+      - 'Wikipedia, Edward Bernays'
+  - type: influenced_by
+    target: gustave-le-bon
+    confidence: documented
+    note: 'Took from Le Bon the picture of a public ruled by impulse and habit.'
+    sources:
+      - 'Edward Bernays, Propaganda (1928)'
+      - 'Wikipedia, Edward Bernays'
+  - type: influenced_by
+    target: walter-lippmann
+    confidence: documented
+    note: "Built on Lippmann's account of public opinion, and turned a warning into a trade."
+    sources:
+      - 'Edward Bernays, Crystallizing Public Opinion (1923)'
+      - 'Wikipedia, Edward Bernays'
