@@ -1,0 +1,51 @@
+id: nikos-kazantzakis
+name: 'Nikos Kazantzakis'
+kind: writer
+tier: 3
+born: { year: 1883 }
+died: { year: 1957 }
+origin: { place: 'Heraklion', modern_country: 'Greece', coordinates: { lat: 35.34, lon: 25.13 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-religion, ethics]
+wikidata: Q214622
+nobel:
+  nominated: [literature]
+summary: >-
+  The Cretan who wandered through Christ, Buddha, Lenin and Nietzsche looking for a way to turn
+  matter into spirit. He wrote Zorba, who dances when he fails, and a Jesus tempted by an ordinary
+  life, for which the churches tried to ban him. His grave says: I hope for nothing, I fear
+  nothing, I am free.
+works:
+  - { title: 'The Saviors of God', date: { year: 1927 } }
+  - { title: 'Zorba the Greek', date: { year: 1946 } }
+  - { title: 'The Last Temptation', date: { year: 1955 } }
+image:
+  file: nikos-kazantzakis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikos_Kazantzakis_(1956).jpg
+  license: cc-by-4.0
+  credit: Chaillet, Henri (L' Ajoupa) Κάννες, rue de Roche
+relations:
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: 'Heard his lectures in Paris from 1907, and took from him the life force that climbs through plants, animals and men.'
+    sources:
+      - 'Wikipedia, Nikos Kazantzakis'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Wrote his doctoral thesis on his philosophy of right and the state, and fought with him ever after.'
+    sources:
+      - 'Kazantzakis, Friedrich Nietzsche on the Philosophy of Right and the State (1909)'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Wrote a sequel to the Odyssey in 33,333 lines.'
+    sources:
+      - 'Kazantzakis, The Odyssey: A Modern Sequel (1938)'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Struggled with him for years as the most dangerous of his teachers, and wrote a play about him.'
+    sources:
+      - 'Kazantzakis, Report to Greco (1961)'

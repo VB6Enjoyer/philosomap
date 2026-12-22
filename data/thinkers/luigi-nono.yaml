@@ -1,0 +1,42 @@
+id: luigi-nono
+name: 'Luigi Nono'
+kind: musician
+tier: 3
+born: { year: 1924 }
+died: { year: 1990 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q160451
+summary: >-
+  The Venetian communist who put the letters of condemned resistance fighters to music and played
+  in factories. In his last years he turned towards silence, and asked listeners to wake up the
+  ear.
+works:
+  - { title: 'Il canto sospeso', date: { year: 1956 } }
+  - { title: "Al gran sole carico d'amore", date: { year: 1975 } }
+  - { title: 'Prometeo', date: { year: 1984 } }
+image:
+  file: luigi-nono.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Nono_(1979).jpg
+  license: cc-by-sa-3.0-nl
+  credit: Fernando Pereira / Anefo; Nationaal Archief
+relations:
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Took from him that an artist belongs inside the struggle of his class.'
+    sources:
+      - 'Wikipedia, Luigi Nono'
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: documented
+    note: 'Built Prometeo, a tragedy of listening, on his weak messianic power.'
+    sources:
+      - 'Nono, Prometeo (1984)'
+  - type: influenced_by
+    target: schoenberg
+    confidence: documented
+    note: 'Wrote on a row from his Ode to Napoleon, and married his daughter Nuria.'
+    sources:
+      - 'Wikipedia, Luigi Nono'

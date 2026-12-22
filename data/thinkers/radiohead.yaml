@@ -1,0 +1,48 @@
+id: radiohead
+name: 'Radiohead'
+kind: band
+tier: 4
+born: { year: 1985 }
+origin:
+  { place: 'Abingdon', modern_country: 'United Kingdom', coordinates: { lat: 51.67, lon: -1.28 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q44190
+summary: >-
+  The schoolfriends from Oxfordshire who gave the unease of life among machines its sound. OK
+  Computer, with its airbags, elevator noises and a computer voice reading out how to be fitter
+  and happier, came out just before everybody went online.
+works:
+  - { title: 'OK Computer', date: { year: 1997 } }
+  - { title: 'Kid A', date: { year: 2000 } }
+  - { title: 'Hail to the Thief', date: { year: 2003 } }
+image:
+  file: radiohead.jpg
+  source: https://commons.wikimedia.org/wiki/File:RadioheadO2211125_composite.jpg
+  license: cc-by-4.0
+  credit: Raph_PH
+relations:
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Named as a source for the words of OK Computer.'
+    sources:
+      - 'Wikipedia, OK Computer'
+  - type: influenced_by
+    target: eric-hobsbawm
+    confidence: documented
+    note: 'His Age of Extremes was another book behind the record.'
+    sources:
+      - 'Wikipedia, OK Computer'
+  - type: influenced_by
+    target: philip-k-dick
+    confidence: documented
+    note: 'His VALIS lies behind some of the songs on the same record.'
+    sources:
+      - 'Wikipedia, OK Computer'
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Opened Hail to the Thief with a song called after a sum in Nineteen Eighty-Four.'
+    sources:
+      - 'Radiohead, "2 + 2 = 5" (2003)'

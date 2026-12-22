@@ -1,0 +1,37 @@
+id: natsume-soseki
+name: 'Natsume Sōseki'
+native_name: 夏目 漱石
+kind: writer
+tier: 2
+born: { year: 1867 }
+died: { year: 1916 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.7, lon: 139.72 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, ethics, aesthetics]
+wikidata: Q180903
+summary: >-
+  The unhappy student in London lodgings who came home to become Japan's great modern novelist.
+  Kokoro shows the price of a new age of selves: loneliness, he says, is what we pay for being
+  born in a time so full of freedom, independence and ourselves.
+works:
+  - { title: 'I Am a Cat', date: { year: 1905 } }
+  - { title: 'Kokoro', date: { year: 1914 } }
+  - { title: 'My Individualism', date: { year: 1914 } }
+image:
+  file: natsume-soseki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Natsume_Soseki_photo.jpg
+  license: public-domain
+  credit: Ogawa Kazumasa
+relations:
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Read him in London and again when he nearly died in 1910, and used his stream of consciousness in his theory of literature.'
+    sources:
+      - 'Soseki, Recollecting and Such (1910–1911)'
+  - type: influenced_by
+    target: laurence-sterne
+    confidence: documented
+    note: 'Wrote the essay that introduced Tristram Shandy to Japan; his talking cat wanders in the same way.'
+    sources:
+      - 'Natsume Sōseki, Tristram Shandy (essay, 1897)'

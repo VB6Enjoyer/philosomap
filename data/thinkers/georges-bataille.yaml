@@ -1,0 +1,55 @@
+id: georges-bataille
+name: 'Georges Bataille'
+kind: philosopher
+tier: 2
+born: { year: 1897 }
+died: { year: 1962 }
+origin: { place: 'Billom', modern_country: 'France', coordinates: { lat: 45.72, lon: 3.34 } }
+eras: [contemporary]
+fields: [metaphysics, ethics, philosophy-of-religion, economics]
+wikidata: Q207359
+summary: >-
+  The librarian who thought about what reason throws away: excrement, laughter, sacrifice, sex and
+  death. Societies, he argued, are shaped less by what they produce than by how they waste the
+  surplus. Refused by Sartre as a mystic, he became a source for almost everyone after him.
+works:
+  - { title: 'Story of the Eye', date: { year: 1928 } }
+  - { title: 'Inner Experience', date: { year: 1943 } }
+  - { title: 'The Accursed Share', date: { year: 1949 } }
+  - { title: 'Erotism', date: { year: 1957 } }
+image:
+  file: georges-bataille.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georges_Bataille_vers_1943.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Wrote a whole book to be alone with him, and founded a journal to win him back from the Nazis.'
+    sources:
+      - 'Bataille, On Nietzsche (1945)'
+  - type: influenced_by
+    target: kojeve
+    confidence: documented
+    note: 'Attended his Hegel lectures, and wrote to him to ask what is left for the negative to do when history is over.'
+    sources:
+      - 'Bataille, letter to X., lecturer on Hegel (6 December 1937)'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'Turned to him for the thought of a pleasure that spends without return.'
+    sources:
+      - 'Bataille, Literature and Evil (1957)'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Went through analysis in the 1920s, and used him to explain the pull of fascism.'
+    sources:
+      - 'Bataille, "The Psychological Structure of Fascism" (1933)'
+  - type: critiqued
+    target: andre-breton
+    confidence: documented
+    note: 'Found his Surrealism too fond of the sublime; they insulted each other in print, then made peace against fascism.'
+    sources:
+      - 'Breton, Second Manifesto of Surrealism (1929)'

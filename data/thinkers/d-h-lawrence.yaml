@@ -1,0 +1,44 @@
+id: d-h-lawrence
+name: 'D. H. Lawrence'
+kind: writer
+tier: 3
+born: { year: 1885 }
+died: { year: 1930 }
+origin:
+  { place: 'Eastwood', modern_country: 'United Kingdom', coordinates: { lat: 53.02, lon: -1.31 } }
+eras: [contemporary]
+fields: [literature, psychology, ethics]
+wikidata: Q34970
+summary: >-
+  The miner's son who believed in the wisdom of the blood. His novels were banned for sex, which
+  he took for a sacrament. He could be wise about flowers and foolish about leaders, and wrote
+  cruel things about crowds that sound worse now than they did then.
+works:
+  - { title: 'The Rainbow', date: { year: 1915 } }
+  - { title: 'Women in Love', date: { year: 1920 } }
+  - { title: "Lady Chatterley's Lover", date: { year: 1928 } }
+image:
+  file: d-h-lawrence.jpg
+  source: https://commons.wikimedia.org/wiki/File:D_H_Lawrence_passport_photograph.jpg
+  license: public-domain
+  credit: Unknown author (passport office)
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Found him in Croydon library about 1908; his talk of power and the body answers him.'
+    sources:
+      - 'Wikipedia, D. H. Lawrence'
+      - 'Colin Milton, Lawrence and Nietzsche: A Study in Influence (1987)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Wrote two books against his unconscious, which he called a cellar where the mind keeps its own dirt.'
+    sources:
+      - 'Lawrence, Psychoanalysis and the Unconscious (1921)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'Read his essay on love as a young man.'
+    sources:
+      - 'Jessie Chambers, D. H. Lawrence: A Personal Record (1935)'

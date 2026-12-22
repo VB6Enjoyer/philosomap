@@ -1,0 +1,49 @@
+id: tom-stoppard
+name: 'Tom Stoppard'
+kind: writer
+tier: 3
+born: { year: 1937 }
+died: { year: 2025 }
+origin: { place: 'Zlín', modern_country: 'Czech Republic', coordinates: { lat: 49.23, lon: 17.67 } }
+eras: [contemporary]
+fields: [literature, ethics, philosophy-of-science]
+wikidata: Q294773
+summary: >-
+  The refugee from Czechoslovakia by way of Singapore and India who made philosophy funny on
+  stage. He has given parts to two extras from Hamlet, a moral philosopher in a farce of gymnasts,
+  the heat death of the universe, and the Russian anarchists.
+works:
+  - { title: 'Rosencrantz and Guildenstern Are Dead', date: { year: 1966 } }
+  - { title: 'Jumpers', date: { year: 1972 } }
+  - { title: 'Arcadia', date: { year: 1993 } }
+  - { title: 'The Coast of Utopia', date: { year: 2002 } }
+image:
+  file: tom-stoppard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tom_Stoppard.jpg
+  license: cc-by-sa-4.0
+  credit: Philip Romano
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: "Built a whole play on a scene from the Philosophical Investigations, in which builders' words turn out to mean something else."
+    sources:
+      - "Stoppard, Dogg's Hamlet, Cahoot's Macbeth (1979), preface"
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: 'Learned from Waiting for Godot how little a play needs.'
+    sources:
+      - 'Wikipedia, Tom Stoppard'
+  - type: influenced_by
+    target: isaiah-berlin
+    confidence: documented
+    note: 'His Russian thinkers led him to write a trilogy about Herzen and Bakunin.'
+    sources:
+      - 'Stoppard, The Coast of Utopia (2002)'
+  - type: collaborated
+    target: vaclav-havel
+    confidence: documented
+    note: 'Friends from 1977; he campaigned for him, dedicated a play to him, and translated him.'
+    sources:
+      - 'Wikipedia, Tom Stoppard'

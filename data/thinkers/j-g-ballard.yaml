@@ -1,0 +1,32 @@
+id: j-g-ballard
+name: 'J. G. Ballard'
+kind: writer
+tier: 3
+born: { year: 1930 }
+died: { year: 2009 }
+origin: { place: 'Shanghai', modern_country: 'China', coordinates: { lat: 31.23, lon: 121.47 } }
+eras: [contemporary]
+fields: [literature, psychology, aesthetics]
+wikidata: Q140201
+summary: >-
+  The boy from a Japanese camp in Shanghai who saw the future in motorways, empty pools and
+  advertising. The one truly alien planet is Earth, he said, and science fiction should explore
+  inner space. In Crash people fall in love with car accidents.
+works:
+  - { title: 'The Atrocity Exhibition', date: { year: 1970 } }
+  - { title: 'Crash', date: { year: 1973 } }
+  - { title: 'High-Rise', date: { year: 1975 } }
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'He and the Surrealists taught him that the world outside can be read like a dream.'
+    sources:
+      - 'Ballard, Miracles of Life (2008)'
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Called him the most important writer since the war; Burroughs wrote the preface to The Atrocity Exhibition.'
+    sources:
+      - 'Wikipedia, William S. Burroughs'
+      - 'Wikipedia, The Atrocity Exhibition'

@@ -1,0 +1,68 @@
+id: ezra-pound
+name: 'Ezra Pound'
+kind: writer
+tier: 3
+born: { year: 1885 }
+died: { year: 1972 }
+origin:
+  {
+    place: 'Hailey, Idaho',
+    modern_country: 'United States',
+    coordinates: { lat: 43.52, lon: -114.31 },
+  }
+eras: [contemporary]
+fields: [literature, aesthetics, economics, politics]
+wikidata: Q163366
+nobel:
+  nominated: [literature]
+summary: >-
+  The American who taught modern poetry to make it new, and helped Joyce, Eliot and many others
+  into print. He came to blame the world's wars on usury, and usury on the Jews. He broadcast for
+  Mussolini during the war, was charged with treason, and spent twelve years in an asylum.
+  Antisemitism runs through the Cantos.
+works:
+  - { title: 'Cathay', date: { year: 1915 } }
+  - { title: 'ABC of Reading', date: { year: 1934 } }
+  - { title: 'The Cantos', date: { year: 1962 } }
+image:
+  file: ezra-pound.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ezra_Pound_by_Alvin_Langdon_Coburn,_1913,_collotype_photograph,_from_the_National_Portrait_Gallery_-_NPG-NPG_78_14Pound-000001.jpg
+  license: cc0
+  credit: Alvin Langdon Coburn; National Portrait Gallery
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Translated the Great Learning and the Analects, and wanted a state run by them.'
+    sources:
+      - 'Wikipedia, Ezra Pound'
+  - type: influenced_by
+    target: mussolini
+    confidence: documented
+    note: 'Met him in 1933, thought him an artist in government, and spoke for him on Rome radio.'
+    sources:
+      - 'Pound, Jefferson and/or Mussolini (1935)'
+  - type: influenced_by
+    target: silvio-gesell
+    confidence: documented
+    note: 'Preached his money that loses value if it is hoarded.'
+    sources:
+      - 'Pound, The Cantos, LXXIV'
+  - type: collaborated
+    target: ts-eliot
+    confidence: documented
+    note: 'Cut The Waste Land by almost half; Eliot dedicated it to him as the better craftsman.'
+    sources:
+      - 'T. S. Eliot, The Waste Land (1922), dedication'
+  - type: collaborated
+    target: yeats
+    confidence: documented
+    note: 'Shared a cottage in Sussex for three winters, where they read Japanese Noh plays.'
+    sources:
+      - 'Wikipedia, Ezra Pound'
+  - type: collaborated
+    target: joyce
+    confidence: documented
+    note: 'Got A Portrait of the Artist and Ulysses into print.'
+    sources:
+      - 'Wikipedia, Ezra Pound'

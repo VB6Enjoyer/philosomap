@@ -1,0 +1,37 @@
+id: clarice-lispector
+name: 'Clarice Lispector'
+kind: writer
+tier: 3
+born: { year: 1920 }
+died: { year: 1977 }
+origin: { place: 'Chechelnyk', modern_country: 'Ukraine', coordinates: { lat: 48.21, lon: 29.36 } }
+eras: [contemporary]
+fields: [literature, metaphysics]
+wikidata: Q235955
+summary: >-
+  The Brazilian born to Jewish refugees from Ukraine who wrote about the instant before words. In
+  The Passion According to G.H. a woman crushes a cockroach, looks at it, and loses everything
+  that she took to be herself.
+works:
+  - { title: 'Near to the Wild Heart', date: { year: 1943 } }
+  - { title: 'The Passion According to G.H.', date: { year: 1964 } }
+  - { title: 'The Hour of the Star', date: { year: 1977 } }
+image:
+  file: clarice-lispector.png
+  source: https://commons.wikimedia.org/wiki/File:(1920-1977)_Clarice_Lispector_6zxkp_please_credit(palette.fm)_(cropped).png
+  license: cc-by-sa-4.0
+  credit: Ishiai
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Owned and marked a book on him, and has a character of her first novel think through his ideas.'
+    sources:
+      - 'Lispector, Near to the Wild Heart (1943)'
+      - 'Benjamin Moser, Why This World (2009)'
+  - type: influenced_by
+    target: hermann-hesse
+    confidence: documented
+    note: 'Read Steppenwolf at thirteen, and said that it had set her on fire to write.'
+    sources:
+      - 'Wikipedia, Clarice Lispector'

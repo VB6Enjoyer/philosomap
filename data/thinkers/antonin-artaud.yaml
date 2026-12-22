@@ -1,0 +1,35 @@
+id: antonin-artaud
+name: 'Antonin Artaud'
+kind: writer
+tier: 3
+born: { year: 1896 }
+died: { year: 1948 }
+origin: { place: 'Marseille', modern_country: 'France', coordinates: { lat: 43.3, lon: 5.38 } }
+eras: [contemporary]
+fields: [aesthetics, literature, philosophy-of-mind]
+wikidata: Q187166
+summary: >-
+  The actor and poet who wanted a theatre as total as the plague, one that would strike the nerves
+  before the mind. He spent nine years in asylums and was given electric shocks. His attacks on
+  reason, doctors and God were taken up by French philosophy after his death.
+key_ideas:
+  - title: 'Theatre of cruelty'
+    text: 'A theatre of cries, light and movement that works on the whole body. The cruelty is not bloodshed but rigour, and the shock of seeing life as it is.'
+  - title: 'Body without organs'
+    text: 'A body set free from its automatic reactions, named in his last radio piece and remade into a concept by Deleuze and Guattari.'
+works:
+  - { title: 'The Theatre and Its Double', date: { year: 1938 } }
+  - { title: 'Van Gogh, the Man Suicided by Society', date: { year: 1947 } }
+  - { title: 'To Have Done with the Judgment of God', date: { year: 1947 } }
+image:
+  file: antonin-artaud.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antonin_Artaud_1926.jpg
+  license: public-domain
+  credit: Agence de presse Meurisse
+relations:
+  - type: collaborated
+    target: andre-breton
+    confidence: documented
+    note: 'Directed the Surrealist research bureau in 1925, and was expelled the next year when the group turned to communism.'
+    sources:
+      - 'Wikipedia, Antonin Artaud'

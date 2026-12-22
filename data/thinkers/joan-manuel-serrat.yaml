@@ -1,0 +1,28 @@
+id: joan-manuel-serrat
+name: 'Joan Manuel Serrat'
+kind: musician
+tier: 3
+born: { year: 1943 }
+origin: { place: 'Barcelona', modern_country: 'Spain', coordinates: { lat: 41.38, lon: 2.18 } }
+eras: [contemporary]
+fields: [music, literature, politics]
+wikidata: Q312753
+summary: >-
+  The Barcelona boy from Poble-sec who sang in Catalan when that was a statement, and gave Spanish
+  poets back to the people. In 1975 he spoke against Franco's last executions, and could not go
+  home for a year.
+works:
+  - { title: 'Dedicado a Antonio Machado, poeta', date: { year: 1969 } }
+  - { title: 'Mediterráneo', date: { year: 1971 } }
+image:
+  file: joan-manuel-serrat.jpg
+  source: https://commons.wikimedia.org/wiki/File:Serrat_portrait.jpg
+  license: cc-by-2.0
+  credit: Presidencia de la Nación Argentina
+relations:
+  - type: influenced_by
+    target: antonio-machado
+    confidence: documented
+    note: 'Set his poems in an album that taught whole generations to sing: walker, there is no road.'
+    sources:
+      - 'Wikipedia, Joan Manuel Serrat'

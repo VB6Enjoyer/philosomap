@@ -1,0 +1,30 @@
+id: du-fu
+name: 'Du Fu'
+native_name: 杜甫
+kind: writer
+tier: 3
+born: { year: 712 }
+died: { year: 770 }
+origin: { place: 'Gongyi', modern_country: 'China', coordinates: { lat: 34.75, lon: 112.99 } }
+eras: [later-east-asian]
+fields: [literature, ethics]
+wikidata: Q33772
+summary: >-
+  The poet the Chinese call the poet-historian and the poet-sage. He failed his exams, lost a
+  child to hunger, and wrote through a civil war about the wine and meat going bad behind red
+  gates while the bones of the frozen lay in the road.
+works:
+  - { title: 'Spring View', date: { year: 757 } }
+  - { title: 'Ballad of the Army Carts', date: { year: 750 } }
+image:
+  file: du-fu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dufu.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Raised on the Confucian classics, he judged rulers and himself by their standard of care for the people.'
+    sources:
+      - 'Wikipedia, Du Fu'

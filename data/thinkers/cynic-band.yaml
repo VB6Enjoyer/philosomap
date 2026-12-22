@@ -1,0 +1,43 @@
+id: cynic-band
+name: 'Cynic'
+kind: band
+tier: 4
+born: { year: 1987 }
+origin:
+  { place: 'Miami', modern_country: 'United States', coordinates: { lat: 25.76, lon: -80.19 } }
+eras: [contemporary]
+fields: [music, metaphysics, philosophy-of-religion]
+wikidata: Q370835
+summary: >-
+  The Florida band that crossed death metal with jazz and a robot voice, and sang about the self
+  as an illusion while others sang about corpses. Paul Masvidal, a Buddhist for decades, says that
+  the name honours Greek sages who were homeless and content. Two members came out as gay in 2014,
+  which was rare in metal.
+works:
+  - { title: 'Focus', date: { year: 1993 } }
+  - { title: 'Traced in Air', date: { year: 2008 } }
+image:
+  file: cynic-band.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cynic_live_2009-2.jpg
+  license: cc-by-2.0
+  credit: Shadowgate
+relations:
+  - type: influenced_by
+    target: diogenes-of-sinope
+    confidence: documented
+    note: 'Named after his school, whom Masvidal calls the yogis of ancient Greece.'
+    sources:
+      - 'Tricycle, "The Heavy Metta of a Buddhist Rocker" (2018)'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Masvidal has practised Tibetan Buddhism for some twenty years and writes from it.'
+    sources:
+      - 'Tricycle, "The Heavy Metta of a Buddhist Rocker" (2018)'
+  - type: influenced_by
+    target: boethius
+    confidence: scholarly
+    note: 'Traced in Air opens with Nunc Fluens and closes with Nunc Stans, the flowing and the standing now, a pair that goes back to him.'
+    sources:
+      - 'Cynic, Traced in Air (2008)'
+      - 'Boethius, The Consolation of Philosophy, book V'

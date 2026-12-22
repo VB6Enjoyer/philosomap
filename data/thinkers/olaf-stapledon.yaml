@@ -1,0 +1,32 @@
+id: olaf-stapledon
+name: 'Olaf Stapledon'
+kind: writer
+tier: 3
+born: { year: 1886 }
+died: { year: 1950 }
+origin:
+  { place: 'Wallasey', modern_country: 'United Kingdom', coordinates: { lat: 53.42, lon: -3.06 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-science, ethics]
+wikidata: Q337373
+summary: >-
+  The Liverpool philosophy lecturer who told the story of the next two billion years through
+  eighteen human species, and then thought that too small. Star Maker ends before a creator who
+  makes universes as an artist does, without love, and is not to be blamed.
+works:
+  - { title: 'A Modern Theory of Ethics', date: { year: 1929 } }
+  - { title: 'Last and First Men', date: { year: 1930 } }
+  - { title: 'Star Maker', date: { year: 1937 } }
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Strongly influenced by him: his Star Maker is to be contemplated, not begged.'
+    sources:
+      - 'Wikipedia, Olaf Stapledon'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Wrote to him that he owed him so much that he had forgotten to say so.'
+    sources:
+      - 'Robert Crossley (ed.), The Correspondence of Olaf Stapledon and H. G. Wells (1982)'

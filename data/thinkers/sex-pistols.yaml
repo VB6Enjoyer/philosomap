@@ -1,0 +1,31 @@
+id: sex-pistols
+name: 'Sex Pistols'
+kind: band
+tier: 4
+born: { year: 1975 }
+died: { year: 1978 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.5, lon: -0.13 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q82545
+summary: >-
+  The band that lasted two and a half years, made one album, and called the Queen's government a
+  fascist regime in the week of her Jubilee. It was half art prank by its manager, half real rage
+  by its singer, and the two never agreed on which half counted.
+works:
+  - { title: 'God Save the Queen', date: { year: 1977 } }
+  - { title: 'Never Mind the Bollocks', date: { year: 1977 } }
+image:
+  file: sex-pistols.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg
+  license: cc0
+  credit: 'Photograph: Koen Suyk. In: Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, b…'
+relations:
+  - type: influenced_by
+    target: guy-debord
+    confidence: contested
+    note: 'Their manager and designer loved the Situationists; John Lydon says that any link with punk is nonsense.'
+    sources:
+      - 'Wikipedia, Sex Pistols'
+      - 'Wikipedia, Situationist International'

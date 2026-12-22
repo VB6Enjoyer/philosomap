@@ -1,0 +1,38 @@
+id: eugene-ionesco
+name: 'Eugène Ionesco'
+kind: writer
+tier: 3
+born: { year: 1909 }
+died: { year: 1994 }
+origin: { place: 'Slatina', modern_country: 'Romania', coordinates: { lat: 44.43, lon: 24.36 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q46706
+nobel:
+  nominated: [literature]
+summary: >-
+  The Romanian-French playwright who, copying out phrases from an English phrasebook, heard
+  language go mad. In Rhinoceros a whole town turns into beasts one by one, each with good
+  reasons. He had watched friends in Bucharest do the same in the 1930s.
+works:
+  - { title: 'The Bald Soprano', date: { year: 1950 } }
+  - { title: 'The Chairs', date: { year: 1952 } }
+  - { title: 'Rhinoceros', date: { year: 1959 } }
+image:
+  file: eugene-ionesco.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugene_Ionesco_04.jpg
+  license: cc-by-sa-3.0
+  credit: Gorupdebesanez
+relations:
+  - type: critiqued
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Accused him of a theatre with only one dimension, that puts lessons before people.'
+    sources:
+      - 'Ionesco, Notes and Counter Notes (1962)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Wrote an essay on him, and used it to give the word absurd its theatrical sense: cut off from religious and metaphysical roots, a person is lost.'
+    sources:
+      - 'Ionesco, "Dans les armes de la ville" (1957)'

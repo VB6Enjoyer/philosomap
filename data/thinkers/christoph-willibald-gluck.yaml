@@ -1,0 +1,28 @@
+id: christoph-willibald-gluck
+name: 'Christoph Willibald von Gluck'
+kind: musician
+tier: 3
+born: { year: 1714 }
+died: { year: 1787 }
+origin: { place: 'Erasbach', modern_country: 'Germany', coordinates: { lat: 49.15, lon: 11.42 } }
+eras: [early-modern]
+fields: [music, aesthetics]
+wikidata: Q130759
+summary: >-
+  The composer who cleaned opera of its show-off singing. He wanted, he said in a famous preface,
+  simplicity, truth and naturalness. Paris split into parties over him.
+works:
+  - { title: 'Orfeo ed Euridice', date: { year: 1762 } }
+  - { title: 'Alceste', date: { year: 1767 } }
+image:
+  file: christoph-willibald-gluck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gluck2.jpg
+  license: cc-by-sa-4.0
+  credit: Didier Descouens
+relations:
+  - type: influenced_by
+    target: euripides
+    confidence: documented
+    note: 'Took his tragedies as the ground for Alceste and the two Iphigenias.'
+    sources:
+      - 'Wikipedia, Alceste (Gluck)'

@@ -1,0 +1,53 @@
+id: michel-houellebecq
+name: 'Michel Houellebecq'
+kind: writer
+tier: 3
+born: { year: 1956 }
+origin:
+  {
+    place: 'Saint-Pierre, Réunion',
+    modern_country: 'France',
+    coordinates: { lat: -21.34, lon: 55.48 },
+  }
+eras: [contemporary]
+fields: [literature, ethics, politics]
+wikidata: Q103114
+summary: >-
+  The most read and most argued-over French novelist of his time, chronicler of lonely men in
+  supermarkets and sex clubs. The free market, he says, has spread to love, and there too it makes
+  most people poor. He has been sued, and acquitted, for insulting Islam, and accused of contempt
+  for women.
+works:
+  - { title: 'Whatever', date: { year: 1994 } }
+  - { title: 'Atomised', date: { year: 1998 } }
+  - { title: 'Submission', date: { year: 2015 } }
+image:
+  file: michel-houellebecq.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michel_Houellebecq_no_Fronteiras_do_Pensamento_Porto_Alegre_2016_(30895029365)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Found him in a library in his mid-twenties, and says that he knows no philosopher so consoling and so true.'
+    sources:
+      - 'Houellebecq, In the Presence of Schopenhauer (2017)'
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'Wrote his first book on him: against the world, against life.'
+    sources:
+      - 'Houellebecq, H. P. Lovecraft: Against the World, Against Life (1991)'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Came to think with him that no society can last without a religion.'
+    sources:
+      - 'Houellebecq, Interventions (1998–2020)'
+  - type: influenced_by
+    target: joris-karl-huysmans
+    confidence: documented
+    note: 'The hero of Submission is an expert on him.'
+    sources:
+      - 'Houellebecq, Submission (2015)'

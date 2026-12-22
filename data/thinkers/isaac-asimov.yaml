@@ -1,0 +1,33 @@
+id: isaac-asimov
+name: 'Isaac Asimov'
+kind: writer
+tier: 3
+born: { year: 1920 }
+died: { year: 1992 }
+origin: { place: 'Petrovichi', modern_country: 'Russia', coordinates: { lat: 53.98, lon: 32.16 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-science, ethics]
+wikidata: Q34981
+summary: >-
+  The Brooklyn candy-store boy who wrote or edited some five hundred books. His three laws for
+  robots are the first thing people think of when they ask how to make machines behave, and most
+  of his stories show how the laws go wrong. He was also known for groping women at conventions.
+key_ideas:
+  - title: 'Three Laws of Robotics'
+    text: 'A robot may not harm a human being; must obey, unless that causes harm; and must protect itself, unless that breaks the first two.'
+works:
+  - { title: 'I, Robot', date: { year: 1950 } }
+  - { title: 'Foundation', date: { year: 1951 } }
+  - { title: 'The Last Question', date: { year: 1956 } }
+image:
+  file: isaac-asimov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Isaac.Asimov01.jpg
+  license: public-domain
+  credit: Phillip Leonian [ 1 ] from New York World-Telegram & Sun. [ 2 ]
+relations:
+  - type: influenced_by
+    target: karel-capek
+    confidence: documented
+    note: 'Took his word robot, though he thought his play a terribly bad one.'
+    sources:
+      - 'Wikipedia, R.U.R.'

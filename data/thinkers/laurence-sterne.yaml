@@ -1,0 +1,35 @@
+id: laurence-sterne
+name: 'Laurence Sterne'
+kind: writer
+tier: 3
+born: { year: 1713 }
+died: { year: 1768 }
+origin: { place: 'Clonmel', modern_country: 'Ireland', coordinates: { lat: 52.35, lon: -7.71 } }
+eras: [early-modern]
+fields: [literature, philosophy-of-mind]
+wikidata: Q218960
+summary: >-
+  The Yorkshire clergyman whose Tristram Shandy tries to tell his life and has barely been born by
+  the third volume. A joke about how minds wander, it broke the rules of the novel before they
+  were settled.
+works:
+  - { title: 'Tristram Shandy', date: { year: 1759 } }
+  - { title: 'A Sentimental Journey', date: { year: 1768 } }
+image:
+  file: laurence-sterne.jpg
+  source: https://commons.wikimedia.org/wiki/File:Laurence_Sterne_by_Sir_Joshua_Reynolds.jpg
+  license: public-domain
+  credit: Joshua Reynolds (died 1792)
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "Joked throughout Tristram Shandy with his theory of the association of ideas, and called his Essay a history book of what passes in a man's own mind."
+    sources:
+      - 'Sterne, Tristram Shandy (1759–1767), book II, ch. 2'
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Swore by his ashes, and made Uncle Toby a gentle Quixote.'
+    sources:
+      - 'Sterne, Tristram Shandy (1759–1767)'

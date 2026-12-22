@@ -1,0 +1,28 @@
+id: luigi-russolo
+name: 'Luigi Russolo'
+kind: artist
+tier: 3
+born: { year: 1885 }
+died: { year: 1947 }
+origin: { place: 'Portogruaro', modern_country: 'Italy', coordinates: { lat: 45.78, lon: 12.83 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q434916
+summary: >-
+  The Futurist painter who declared that music was too narrow a circle of pure sounds and built
+  boxes that roared, hissed and gurgled. Trams, engines and crowds were the orchestra of the
+  modern ear. The Art of Noises is where noise music starts.
+works:
+  - { title: 'The Art of Noises', date: { year: 1913 } }
+image:
+  file: luigi-russolo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Russolo_and_Ugo_Piatti_in_Milan,_Italy,_1913.jpg
+  license: public-domain
+  credit: Luigi Russolo
+relations:
+  - type: collaborated
+    target: filippo-tommaso-marinetti
+    confidence: documented
+    note: 'Fellow Futurists; the manifesto quotes his sound poem of the siege of Adrianople.'
+    sources:
+      - 'Russolo, The Art of Noises (1913)'

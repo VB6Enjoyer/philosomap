@@ -1,0 +1,55 @@
+id: joy-division
+name: 'Joy Division'
+kind: band
+tier: 4
+born: { year: 1976 }
+origin:
+  { place: 'Salford', modern_country: 'United Kingdom', coordinates: { lat: 53.48, lon: -2.29 } }
+eras: [contemporary]
+fields: [music, literature, metaphysics]
+wikidata: Q172763
+summary: >-
+  The Manchester band whose singer Ian Curtis danced like the epileptic he was, read Dostoevsky,
+  and hanged himself at twenty-three on the eve of an American tour. Their name, from a novel
+  about brothels in the camps, was a young men's provocation that has never stopped being
+  uncomfortable.
+works:
+  - { title: 'Unknown Pleasures', date: { year: 1979 } }
+  - { title: 'Closer', date: { year: 1980 } }
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Among the authors that Ian Curtis read and drew on.'
+    sources:
+      - 'Wikipedia, Joy Division'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Another of the books on his shelf.'
+    sources:
+      - 'Wikipedia, Joy Division'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Colony shares its title and its cruelty with his penal colony.'
+    sources:
+      - 'Joy Division, "Colony" (1980)'
+  - type: influenced_by
+    target: nikolai-gogol
+    confidence: documented
+    note: 'Named a song Dead Souls after his novel.'
+    sources:
+      - 'Joy Division, "Dead Souls" (1980)'
+  - type: influenced_by
+    target: j-g-ballard
+    confidence: documented
+    note: 'Took the title of The Atrocity Exhibition for a song.'
+    sources:
+      - 'Joy Division, "Atrocity Exhibition" (1980)'
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Named by Curtis among his favourite writers.'
+    sources:
+      - 'Wikipedia, Joy Division'

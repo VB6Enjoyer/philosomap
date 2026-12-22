@@ -1,0 +1,29 @@
+id: george-gurdjieff
+name: 'George Gurdjieff'
+kind: theologian
+tier: 3
+born: { year: 1866, circa: true }
+died: { year: 1949, circa: true }
+origin: { place: 'Gyumri', modern_country: 'Armenia', coordinates: { lat: 40.78, lon: 43.83 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-religion, psychology]
+wikidata: Q217771
+summary: >-
+  The Greek-Armenian teacher who told his pupils that they were asleep, machines who only think
+  they choose. He tried to wake them with sacred dances, hard labour and insults. Admirers found a
+  master in him; others, a tyrant with a good story.
+works:
+  - { title: "Beelzebub's Tales to His Grandson", date: { year: 1950 } }
+  - { title: 'Meetings with Remarkable Men', date: { year: 1963 } }
+image:
+  file: george-gurdjieff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georges_Gurdjieff.JPG
+  license: public-domain
+  credit: Janet Flanner-Solita Solano papers.
+relations:
+  - type: influenced_by
+    target: rumi
+    confidence: scholarly
+    note: 'Lived beside the dervishes of his order in Constantinople, and worked their turning into his dances.'
+    sources:
+      - 'Wikipedia, George Gurdjieff'

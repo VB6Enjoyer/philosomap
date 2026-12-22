@@ -1,0 +1,48 @@
+id: ingeborg-bachmann
+name: 'Ingeborg Bachmann'
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 1973 }
+origin:
+  {
+    place: 'Klagenfurt am Wörthersee',
+    modern_country: 'Austria',
+    coordinates: { lat: 46.62, lon: 14.3 },
+  }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, ethics]
+wikidata: Q78506
+nobel:
+  nominated: [literature]
+summary: >-
+  The Austrian poet with a doctorate in philosophy who asked what language is good for after it
+  has served murderers. Fascism, she said, does not begin with the first bombs but in relations
+  between a man and a woman.
+works:
+  - { title: 'Mortgaged Time', date: { year: 1953 } }
+  - { title: 'Malina', date: { year: 1971 } }
+image:
+  file: ingeborg-bachmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ingeborg_Bachmann_1962_(cropped1).jpg
+  license: public-domain
+  credit: Mario Dondero
+relations:
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Wrote her doctoral thesis in 1949 against him: what he tried to say about dread belongs to art.'
+    sources:
+      - 'Bachmann, The Critical Reception of the Existential Philosophy of Martin Heidegger (1949)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Wrote one of the first essays that made him known in the German-speaking world after the war.'
+    sources:
+      - 'Bachmann, "Ludwig Wittgenstein: On a Chapter of the Most Recent History of Philosophy" (1953)'
+  - type: collaborated
+    target: paul-celan
+    confidence: documented
+    note: 'Lovers in Vienna in 1948, and correspondents until 1961; their poems answer one another.'
+    sources:
+      - 'Bachmann and Celan, Correspondence (2008)'

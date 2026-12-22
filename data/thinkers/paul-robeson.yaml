@@ -1,0 +1,53 @@
+id: paul-robeson
+name: 'Paul Robeson'
+kind: musician
+tier: 3
+born: { year: 1898 }
+died: { year: 1976 }
+origin:
+  {
+    place: 'Princeton, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.35, lon: -74.66 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q273233
+summary: >-
+  The athlete, lawyer, actor and bass who changed the words of Ol' Man River from giving up to
+  fighting on. The artist must take sides, he said over Spain. Washington took away his passport
+  for eight years. He never spoke in public about the terror he knew of in the Soviet Union.
+works:
+  - { title: "Ol' Man River", date: { year: 1928 } }
+  - { title: 'Othello', date: { year: 1943 } }
+  - { title: 'Here I Stand', date: { year: 1958 } }
+image:
+  file: paul-robeson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Robeson_1942_crop.jpg
+  license: public-domain
+  credit: Gordon Parks, Office of War Information; cropped by Beyond My Ken 07:13, 3 February 2011 (UTC)
+relations:
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: 'Allies on Africa and against the Cold War, both without passports.'
+    sources:
+      - 'Wikipedia, Paul Robeson'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read him in London in the 1930s, and took from him a science of what he had felt.'
+    sources:
+      - 'Wikipedia, Paul Robeson'
+  - type: collaborated
+    target: eugene-oneill
+    confidence: documented
+    note: "Made his name in The Emperor Jones and All God's Chillun Got Wings."
+    sources:
+      - 'Wikipedia, Paul Robeson'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Played Othello for the longest run of any Shakespeare play on Broadway.'
+    sources:
+      - 'Wikipedia, Paul Robeson'

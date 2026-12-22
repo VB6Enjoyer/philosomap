@@ -1,0 +1,43 @@
+id: cesar-vallejo
+name: 'César Vallejo'
+kind: writer
+tier: 3
+born: { year: 1892 }
+died: { year: 1938 }
+origin:
+  { place: 'Santiago de Chuco', modern_country: 'Peru', coordinates: { lat: -8.15, lon: -78.18 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q222744
+summary: >-
+  The Peruvian of two indigenous grandmothers who broke Spanish apart to make it say pain. There
+  are blows in life so hard, I don't know, his first book starts. He went hungry in Paris, joined
+  the communists, and wrote his last poems for the Spanish Republic.
+works:
+  - { title: 'The Black Heralds', date: { year: 1919 } }
+  - { title: 'Trilce', date: { year: 1922 } }
+  - { title: 'Human Poems', date: { year: 1939 } }
+image:
+  file: cesar-vallejo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cesar_Vallejo_(1930)_-_Restored.jpg
+  license: public-domain
+  credit: Prefecture of Police of Paris
+relations:
+  - type: influenced_by
+    target: gonzalez-prada
+    confidence: documented
+    note: 'Visited and admired the old rebel in Lima, and dedicated a poem to him.'
+    sources:
+      - 'Wikipedia, César Vallejo'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Studied him in Paris from the late 1920s, and visited the Soviet Union three times.'
+    sources:
+      - 'Wikipedia, César Vallejo'
+  - type: collaborated
+    target: mariategui
+    confidence: documented
+    note: 'Wrote for his journal Amauta; Mariátegui praised his poetry as the dawn of a new one in Peru.'
+    sources:
+      - 'Mariátegui, Seven Interpretive Essays on Peruvian Reality (1928)'

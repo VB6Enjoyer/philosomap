@@ -1,0 +1,40 @@
+id: talking-heads
+name: 'Talking Heads'
+kind: band
+tier: 4
+born: { year: 1975 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q205001
+summary: >-
+  Art students in polo shirts who sounded anxious at first and then, with Brian Eno, taught four
+  white New Yorkers and a crowd of guests to play like many people thinking at once. And you may
+  ask yourself: well, how did I get here?
+works:
+  - { title: 'Fear of Music', date: { year: 1979 } }
+  - { title: 'Remain in Light', date: { year: 1980 } }
+  - { title: 'Stop Making Sense', date: { year: 1984 } }
+image:
+  file: talking-heads.jpg
+  source: https://commons.wikimedia.org/wiki/File:Talking_Heads_Remain_In_Light_(1980_Sire_publicity_photo)_(5-4_cropped).jpg
+  license: public-domain
+  credit: Distributed by Sire Records. Photographer uncredited.
+relations:
+  - type: influenced_by
+    target: fela-kuti
+    confidence: documented
+    note: 'Studied his Afrodisiac as the pattern for Remain in Light.'
+    sources:
+      - 'Wikipedia, Remain in Light'
+  - type: influenced_by
+    target: brian-eno
+    confidence: documented
+    note: 'Producer and almost a fifth member from 1978 to 1980.'
+    sources:
+      - 'Wikipedia, Talking Heads'

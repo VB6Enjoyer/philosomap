@@ -1,0 +1,30 @@
+id: aeschylus
+name: 'Aeschylus'
+kind: writer
+tier: 2
+born: { year: -525, circa: true }
+died: { year: -456, circa: true }
+origin: { place: 'Eleusis', modern_country: 'Greece', coordinates: { lat: 38.04, lon: 23.55 } }
+eras: [classical-greek]
+fields: [literature, ethics]
+wikidata: Q40939
+summary: >-
+  The oldest tragedian whose plays survive, a veteran of Marathon. The Oresteia follows a chain of
+  revenge until a court of citizens ends it, one of the first works to show law taking over from
+  blood.
+works:
+  - { title: 'The Persians', date: { year: -472 } }
+  - { title: 'Oresteia', date: { year: -458 } }
+  - { title: 'Prometheus Bound' }
+image:
+  file: aeschylus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aeschylusathens.jpg
+  license: cc-by-sa-2.0
+  credit: Tilemachos Efthimiadis
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: traditional
+    note: 'Is said to have called his tragedies slices from the great banquets of Homer.'
+    sources:
+      - 'Athenaeus, The Deipnosophists VIII, 347e'

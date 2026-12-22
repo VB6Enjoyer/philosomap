@@ -1,0 +1,43 @@
+id: stanislaw-lem
+name: 'Stanisław Lem'
+kind: writer
+tier: 3
+born: { year: 1921 }
+died: { year: 2006 }
+origin:
+  { place: 'Lwów (now Lviv)', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-science, epistemology]
+wikidata: Q6530
+summary: >-
+  The Polish doctor who used spaceships and robots to do philosophy. In Solaris an ocean that may
+  be alive defeats every science sent to study it. His Summa Technologiae of 1964 discussed
+  virtual reality and artificial intelligence before either had a name that stuck.
+works:
+  - { title: 'Solaris', date: { year: 1961 } }
+  - { title: 'Summa Technologiae', date: { year: 1964 } }
+  - { title: "His Master's Voice", date: { year: 1968 } }
+image:
+  file: stanislaw-lem.jpg
+  source: https://commons.wikimedia.org/wiki/File:St_Lem_resize.jpg
+  license: cc-by-sa-3.0
+  credit: Courtesy of Lem's secretary, Wojciech Zemek. Resize and digital processing by Masur.; Stanislaw Lem
+relations:
+  - type: influenced_by
+    target: russell
+    confidence: scholarly
+    note: 'Named him among the philosophers he admired, and shared his plain, sceptical style.'
+    sources:
+      - 'Wikipedia, Stanisław Lem'
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Wrote an essay on him, admiring his perfect logic; his own reviews of books that do not exist play the same game.'
+    sources:
+      - 'Lem, "Unitas Oppositorum: The Prose of Jorge Luis Borges" (1971)'
+  - type: influenced_by
+    target: olaf-stapledon
+    confidence: documented
+    note: 'Gave him a chapter of praise in his study of science fiction as a lonely and undefeated creation.'
+    sources:
+      - 'Lem, Fantastyka i futurologia (1970)'

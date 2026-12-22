@@ -1,0 +1,35 @@
+id: charles-peguy
+name: 'Charles Péguy'
+kind: writer
+tier: 3
+born: { year: 1873 }
+died: { year: 1914 }
+origin: { place: 'Orléans', modern_country: 'France', coordinates: { lat: 47.9, lon: 1.9 } }
+eras: [contemporary]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q334965
+summary: >-
+  The peasant's grandson who printed his own journal in a shop near the Sorbonne, a socialist,
+  then a Catholic, and never obedient. Everything begins in mysticism and ends in politics, he
+  wrote. He was killed in the first weeks of the First World War.
+works:
+  - { title: 'Notre Jeunesse', date: { year: 1910 } }
+  - { title: 'The Portal of the Mystery of Hope', date: { year: 1911 } }
+image:
+  file: charles-peguy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean-Pierre_Laurens-P%C3%A9guy.jpg
+  license: public-domain
+  credit: Jean-Pierre Laurens; Centre Charles Péguy r
+relations:
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: 'Heard him at the École normale, and defended him in his last essays, when the Church was putting him on its Index.'
+    sources:
+      - 'Péguy, Note on Bergson and Bergsonian Philosophy (1914)'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Praised him in his last work as the French knight who set off at such a fine pace.'
+    sources:
+      - 'Péguy, Note conjointe on Descartes (1914)'

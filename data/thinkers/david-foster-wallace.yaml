@@ -1,0 +1,42 @@
+id: david-foster-wallace
+name: 'David Foster Wallace'
+kind: writer
+tier: 3
+born: { year: 1962 }
+died: { year: 2008 }
+origin:
+  {
+    place: 'Ithaca, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 42.44, lon: -76.5 },
+  }
+eras: [contemporary]
+fields: [literature, ethics, logic]
+wikidata: Q313246
+summary: >-
+  The student of modal logic who became the novelist of boredom, addiction and screens. The most
+  obvious realities, he told graduates in a speech about two fish who don't know what water is,
+  are the hardest to see. Mary Karr has said that he was violent to her. He took his own life in
+  2008.
+works:
+  - { title: 'Infinite Jest', date: { year: 1996 } }
+  - { title: 'This Is Water', date: { year: 2005 } }
+  - { title: 'Fate, Time, and Language', date: { year: 2010 } }
+image:
+  file: david-foster-wallace.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Foster_Wallace_in_2006_(cropped).jpg
+  license: cc-by-2.0
+  credit: Steve Rhodes
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Called the argument against private language the most beautiful one ever made against solipsism, and built his first novel on the fear that we are only words.'
+    sources:
+      - 'Larry McCaffery, "An Interview with David Foster Wallace" (1993)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Praised him for daring to be serious about what matters, and modelled the Incandenza brothers partly on the Karamazovs.'
+    sources:
+      - 'Wallace, "Joseph Frank''s Dostoevsky" (1996)'

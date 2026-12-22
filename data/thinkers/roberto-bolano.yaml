@@ -1,0 +1,42 @@
+id: roberto-bolano
+name: 'Roberto Bolaño'
+kind: writer
+tier: 3
+born: { year: 1953 }
+died: { year: 2003 }
+origin: { place: 'Santiago', modern_country: 'Chile', coordinates: { lat: -33.44, lon: -70.65 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q297532
+summary: >-
+  The Chilean who cleaned dishes and guarded campsites while he wrote, and became famous when he
+  had little time left. His poets chase one another through Mexico, and his novel 2666 walks
+  around the murders of women in a border city, asking what literature is worth beside them.
+works:
+  - { title: 'The Savage Detectives', date: { year: 1998 } }
+  - { title: 'By Night in Chile', date: { year: 2000 } }
+  - { title: '2666', date: { year: 2004 } }
+image:
+  file: roberto-bolano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roberto_Bola%C3%B1o_%C3%81valos.jpg
+  license: cc-by-sa-3.0
+  credit: Alexandrapociello
+relations:
+  - type: influenced_by
+    target: borges
+    confidence: documented
+    note: 'Said that he could live under a table reading him.'
+    sources:
+      - 'Bolaño, Between Parentheses (2004)'
+  - type: influenced_by
+    target: julio-cortazar
+    confidence: documented
+    note: 'The Savage Detectives follows the open, wandering form of Hopscotch.'
+    sources:
+      - 'Wikipedia, Roberto Bolaño'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Took from him the motto of 2666: an oasis of horror in a desert of boredom.'
+    sources:
+      - 'Bolaño, 2666 (2004)'

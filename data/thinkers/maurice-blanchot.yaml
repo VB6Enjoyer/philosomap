@@ -1,0 +1,55 @@
+id: maurice-blanchot
+name: 'Maurice Blanchot'
+kind: philosopher
+tier: 2
+born: { year: 1907 }
+died: { year: 2003 }
+origin: { place: 'Devrouze', modern_country: 'France', coordinates: { lat: 46.76, lon: 5.16 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, ethics]
+wikidata: Q315210
+summary: >-
+  The writer who almost nobody saw. Before the war he wrote for far-right papers; later he stood
+  with the students and against the war in Algeria. Literature begins, he said, when it becomes a
+  question: it speaks from a space where nobody is there to say I.
+works:
+  - { title: 'Thomas the Obscure', date: { year: 1941 } }
+  - { title: 'The Space of Literature', date: { year: 1955 } }
+  - { title: 'The Infinite Conversation', date: { year: 1969 } }
+  - { title: 'The Writing of the Disaster', date: { year: 1980 } }
+image:
+  file: maurice-blanchot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maurice_Blanchot_1927_identity_document_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Being and Time, read with Levinas in the late 1920s, came as a shock; he later condemned his Nazism without excuses.'
+    sources:
+      - 'Wikipedia, Maurice Blanchot'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Turned his lines on the power of death into an account of what words do: they kill the thing in naming it.'
+    sources:
+      - 'Blanchot, "Literature and the Right to Death" (1949)'
+  - type: influenced_by
+    target: stephane-mallarme
+    confidence: documented
+    note: 'His great example of a writer for whom the work wipes out its author.'
+    sources:
+      - 'Blanchot, The Space of Literature (1955)'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Returned to him all his life, in enough essays to fill a book.'
+    sources:
+      - 'Blanchot, De Kafka à Kafka (1981)'
+  - type: collaborated
+    target: georges-bataille
+    confidence: documented
+    note: 'Close friends from 1940; each changed how the other wrote.'
+    sources:
+      - 'Wikipedia, Maurice Blanchot'

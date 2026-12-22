@@ -1,0 +1,31 @@
+id: vincenzo-galilei
+name: 'Vincenzo Galilei'
+kind: musician
+tier: 3
+born: { year: 1520 }
+died: { year: 1591 }
+origin:
+  { place: 'Santa Maria a Monte', modern_country: 'Italy', coordinates: { lat: 43.7, lon: 10.68 } }
+eras: [renaissance, early-modern]
+fields: [music, aesthetics, natural-philosophy]
+wikidata: Q313765
+summary: >-
+  The lutenist of Florence who wanted music to move people as the Greeks said theirs had, with one
+  voice and clear words. He tested strings by hanging weights on them and found old rules of
+  harmony wrong. His son Galileo watched.
+works:
+  - { title: 'Dialogue on Ancient and Modern Music', date: { year: 1581 } }
+relations:
+  - type: critiqued
+    target: pythagoras
+    confidence: documented
+    note: 'Showed by experiment that the ratios ascribed to him do not hold for the tension of strings.'
+    sources:
+      - "Vincenzo Galilei, Discorso intorno all'opere di Gioseffo Zarlino (1589)"
+      - 'Wikipedia, Vincenzo Galilei'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'The Florentine circle he worked in leaned on his view that in song the words should lead.'
+    sources:
+      - 'Claude Palisca, Humanism in Italian Renaissance Musical Thought (1985)'

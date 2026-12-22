@@ -1,0 +1,46 @@
+id: thomas-pynchon
+name: 'Thomas Pynchon'
+kind: writer
+tier: 3
+born: { year: 1937 }
+origin:
+  {
+    place: 'Glen Cove, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 40.87, lon: -73.63 },
+  }
+eras: [contemporary]
+fields: [literature, philosophy-of-science]
+wikidata: Q35155
+summary: >-
+  The American novelist who has not let himself be photographed for some seventy years. His books
+  are full of rockets, songs, corporations and entropy, and of people who cannot tell if there is
+  a plot against them or no plot at all, which might be worse.
+works:
+  - { title: 'Entropy', date: { year: 1960 } }
+  - { title: 'The Crying of Lot 49', date: { year: 1966 } }
+  - { title: "Gravity's Rainbow", date: { year: 1973 } }
+image:
+  file: thomas-pynchon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Pynchon,_high_school_yearbook_editor,_1953.jpg
+  license: public-domain
+  credit: Photo presumably taken by "Mr. DiLillo", who was identified as staff photographer of The Oysterette (Mead 1989, p. 170).
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: "Gravity's Rainbow borrows his charisma and its routinisation to talk about power."
+    sources:
+      - "Pynchon, Gravity's Rainbow (1973)"
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Has a decoded message in V. turn out to be the first line of the Tractatus.'
+    sources:
+      - 'Pynchon, V. (1963)'
+  - type: influenced_by
+    target: vladimir-nabokov
+    confidence: scholarly
+    note: 'Was in his classes at Cornell; Nabokov did not remember him.'
+    sources:
+      - 'Wikipedia, Thomas Pynchon'

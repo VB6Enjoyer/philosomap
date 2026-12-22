@@ -1,0 +1,42 @@
+id: glenn-gould
+name: 'Glenn Gould'
+kind: musician
+tier: 3
+born: { year: 1932 }
+died: { year: 1982 }
+origin: { place: 'Toronto', modern_country: 'Canada', coordinates: { lat: 43.67, lon: -79.39 } }
+eras: [contemporary]
+fields: [music, aesthetics, philosophy-of-mind]
+wikidata: Q216924
+summary: >-
+  The Toronto pianist who hummed as he played, wore gloves in summer, and gave up concerts at
+  thirty-one because he thought applause was evil. The purpose of art, he wrote, is not a brief
+  shot of adrenaline but the lifelong building of a state of wonder and serenity.
+works:
+  - { title: 'Goldberg Variations', date: { year: 1955 } }
+  - { title: 'The Prospects of Recording', date: { year: 1966 } }
+  - { title: 'The Idea of North', date: { year: 1967 } }
+image:
+  file: glenn-gould.jpg
+  source: https://commons.wikimedia.org/wiki/File:Glenn_Gould_1961_(cropped).jpg
+  license: public-domain
+  credit: Richard Avedon
+relations:
+  - type: influenced_by
+    target: johann-sebastian-bach
+    confidence: documented
+    note: 'Made his name with one work of his in 1955, and recorded it again, slower, in the year before he died.'
+    sources:
+      - 'Wikipedia, Glenn Gould'
+  - type: influenced_by
+    target: schoenberg
+    confidence: documented
+    note: 'Played and defended him all his life, and wrote a small book on him.'
+    sources:
+      - 'Gould, Arnold Schoenberg: A Perspective (1964)'
+  - type: influenced_by
+    target: natsume-soseki
+    confidence: documented
+    note: 'His Three-Cornered World obsessed him for his last fifteen years; he read its first chapter on Canadian radio.'
+    sources:
+      - 'Damian Flanagan, The Three-Cornered World of Glenn Gould and Natsume Soseki (Kitaab, 2 March 2015)'

@@ -1,0 +1,52 @@
+id: lu-xun
+name: 'Lu Xun'
+native_name: 鲁迅
+kind: writer
+tier: 2
+born: { year: 1881 }
+died: { year: 1936 }
+origin: { place: 'Shaoxing', modern_country: 'China', coordinates: { lat: 30.0, lon: 120.58 } }
+eras: [contemporary]
+fields: [literature, politics, ethics]
+wikidata: Q23114
+nobel:
+  nominated: [literature]
+summary: >-
+  The Chinese medical student who decided that his people's minds needed treatment before their
+  bodies. His madman reads the Confucian classics and finds two words between the lines on every
+  page: eat people. Mao made a saint of him after his death; it is doubtful that he would have
+  survived Mao.
+works:
+  - { title: "A Madman's Diary", date: { year: 1918 } }
+  - { title: 'The True Story of Ah Q', date: { year: 1921 } }
+  - { title: 'Wild Grass', date: { year: 1927 } }
+image:
+  file: lu-xun.jpg
+  source: https://commons.wikimedia.org/wiki/File:LuXun1930.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read him in Japan; his early essays call for strong spirits against the crowd.'
+    sources:
+      - 'Lu Xun, "On the Power of Mara Poetry" (1908)'
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: 'Attacked his teaching as a feast at which the young, the poor and women are served up.'
+    sources:
+      - 'Lu Xun, "A Madman''s Diary" (1918)'
+  - type: influenced_by
+    target: nikolai-gogol
+    confidence: documented
+    note: "Took the title of A Madman's Diary from him, and translated Dead Souls."
+    sources:
+      - 'Wikipedia, Lu Xun'
+  - type: collaborated
+    target: hu-shih
+    confidence: documented
+    note: 'Fellow fighters in New Youth for writing in the spoken language, who later parted ways over politics.'
+    sources:
+      - 'Wikipedia, Lu Xun'

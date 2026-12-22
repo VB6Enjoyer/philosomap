@@ -1,0 +1,37 @@
+id: marquis-de-sade
+name: 'Marquis de Sade'
+kind: writer
+tier: 2
+born: { year: 1740 }
+died: { year: 1814 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.34 } }
+eras: [early-modern]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q123867
+summary: >-
+  The aristocrat who spent some thirty years locked up under kings, republic and empire. His
+  novels argue that if nature is all there is, cruelty is as natural as kindness. He also
+  practised it: he was imprisoned after abusing women, among them servants and a beggar. Later
+  thinkers read him as the Enlightenment's nightmare.
+works:
+  - { title: 'Justine', date: { year: 1791 } }
+  - { title: 'Philosophy in the Bedroom', date: { year: 1795 } }
+  - { title: 'The 120 Days of Sodom', date: { year: 1904 } }
+image:
+  file: marquis-de-sade.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marquis_de_sade.jpg
+  license: public-domain
+  credit: Charles-Amédée-Philippe van Loo
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Answered his faith in natural goodness point by point, with virtue always punished.'
+    sources:
+      - 'Wikipedia, Marquis de Sade'
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: "His determinism is one of the sources scholars name for Sade's."
+    sources:
+      - 'Wikipedia, Marquis de Sade'

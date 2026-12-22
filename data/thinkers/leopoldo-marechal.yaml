@@ -1,0 +1,49 @@
+id: leopoldo-marechal
+name: 'Leopoldo Marechal'
+kind: writer
+tier: 3
+born: { year: 1900 }
+died: { year: 1970 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature, metaphysics, philosophy-of-religion]
+wikidata: Q1819994
+summary: >-
+  The Argentine Catholic and Peronist whose Adam Buenosayres sends a poet through the streets of
+  1920s Buenos Aires and down into a comic hell. Ignored for years because of his politics, it is
+  now counted among the great novels of the city.
+works:
+  - { title: 'Descent and Ascent of the Soul through Beauty', date: { year: 1939 } }
+  - { title: 'Adam Buenosayres', date: { year: 1948 } }
+image:
+  file: leopoldo-marechal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retrato_de_Leopoldo_Marechal.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'His treatise on beauty climbs from things to the One, following the Symposium.'
+    sources:
+      - 'Marechal, Descenso y ascenso del alma por la belleza (1939)'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'The other guide of the same climb.'
+    sources:
+      - 'Marechal, Descenso y ascenso del alma por la belleza (1939)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Ends his novel with a trip through the hell of Cacodelphia.'
+    sources:
+      - 'Marechal, Adán Buenosayres (1948)'
+  - type: influenced_by
+    target: joyce
+    confidence: scholarly
+    note: 'Critics have argued since 1948 over how much his city novel owes to Ulysses; Marechal himself pointed to the epic instead.'
+    sources:
+      - 'Adolfo Prieto, Los dos mundos de Adán Buenosayres (1959)'
+      - 'Leopoldo Marechal, Claves de Adán Buenosayres (1966)'

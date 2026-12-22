@@ -1,0 +1,42 @@
+id: victor-jara
+name: 'Víctor Jara'
+kind: musician
+tier: 3
+born: { year: 1932 }
+died: { year: 1973 }
+origin: { place: 'Lonquén', modern_country: 'Chile', coordinates: { lat: -36.8, lon: -72.03 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q125133
+summary: >-
+  The farm worker's son and theatre director who put down the script to sing. After the coup of
+  September 1973 he was held in a Santiago stadium with thousands of others, tortured, and shot
+  more than forty times. The stadium now carries his name.
+works:
+  - { title: 'Te recuerdo Amanda', date: { year: 1969 } }
+  - { title: 'El derecho de vivir en paz', date: { year: 1971 } }
+  - { title: 'Manifiesto', date: { year: 1974 } }
+image:
+  file: victor-jara.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victor-Jara-in-Helsinki-1969_(cropped)2.jpg
+  license: public-domain
+  credit: Hannu Lindroos / Lehtikuva
+relations:
+  - type: influenced_by
+    target: violeta-parra
+    confidence: documented
+    note: 'She heard him sing in her café in Santiago, and told him to go on.'
+    sources:
+      - 'Wikipedia, Víctor Jara'
+  - type: influenced_by
+    target: neruda
+    confidence: documented
+    note: 'Set his poems, and directed the homage for his Nobel Prize in 1972.'
+    sources:
+      - 'Wikipedia, Víctor Jara'
+  - type: influenced_by
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Worked on a staging of The Caucasian Chalk Circle in 1963.'
+    sources:
+      - 'Wikipedia, Víctor Jara'

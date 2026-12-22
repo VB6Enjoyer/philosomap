@@ -1,0 +1,43 @@
+id: machado-de-assis
+name: 'Machado de Assis'
+kind: writer
+tier: 3
+born: { year: 1839 }
+died: { year: 1908 }
+origin:
+  { place: 'Rio de Janeiro', modern_country: 'Brazil', coordinates: { lat: -22.91, lon: -43.21 } }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q311145
+summary: >-
+  The grandson of freed slaves who taught himself French, English and German and founded the
+  Brazilian Academy of Letters. One of his narrators writes from beyond the grave, glad to have
+  had no children to whom he might pass on the legacy of our misery.
+works:
+  - { title: 'The Posthumous Memoirs of Brás Cubas', date: { year: 1881 } }
+  - { title: 'Quincas Borba', date: { year: 1891 } }
+  - { title: 'Dom Casmurro', date: { year: 1899 } }
+image:
+  file: machado-de-assis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Machado_de_Assis_aos_57_anos.jpg
+  license: public-domain
+  credit: Unknown author; Fundação Biblioteca Nacional
+relations:
+  - type: influenced_by
+    target: laurence-sterne
+    confidence: documented
+    note: 'Names him at the start of Brás Cubas as the source of its wandering manner.'
+    sources:
+      - 'Machado de Assis, The Posthumous Memoirs of Brás Cubas (1881), "To the Reader"'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'His pessimism has often been traced to him.'
+    sources:
+      - 'Wikipedia, Machado de Assis'
+  - type: critiqued
+    target: comte
+    confidence: scholarly
+    note: 'His mad philosopher Quincas Borba, with his doctrine of Humanitism, makes fun of positivism and of the survival of the fittest.'
+    sources:
+      - 'Machado de Assis, Quincas Borba (1891)'

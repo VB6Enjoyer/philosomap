@@ -1,0 +1,33 @@
+id: the-velvet-underground
+name: 'The Velvet Underground'
+kind: band
+tier: 3
+born: { year: 1965 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics, politics]
+wikidata: Q103550
+summary: >-
+  Andy Warhol's house band, which put a viola drone under songs about heroin, whips and waiting
+  for a dealer. Hardly anyone bought the first record, goes a saying of Brian Eno's, but everyone
+  who did started a band. One of those bands, in Prague, helped to start a revolution.
+works:
+  - { title: 'The Velvet Underground & Nico', date: { year: 1967 } }
+  - { title: 'White Light/White Heat', date: { year: 1968 } }
+image:
+  file: the-velvet-underground.png
+  source: https://commons.wikimedia.org/wiki/File:Velvet_Underground_1968_by_Billy_Name.png
+  license: public-domain
+  credit: Name, Billy
+relations:
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: "John Cale had played in his eighteen-hour performance of Satie's Vexations in 1963."
+    sources:
+      - 'Wikipedia, The Velvet Underground'

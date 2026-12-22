@@ -1,0 +1,47 @@
+id: walker-percy
+name: 'Walker Percy'
+kind: writer
+tier: 3
+born: { year: 1916 }
+died: { year: 1990 }
+origin:
+  {
+    place: 'Birmingham, Alabama',
+    modern_country: 'United States',
+    coordinates: { lat: 33.52, lon: -86.81 },
+  }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, philosophy-of-religion]
+wikidata: Q176909
+summary: >-
+  The doctor from Alabama who caught tuberculosis, read philosophers in bed and became a Catholic
+  novelist. Why, he asked, is a man apt to feel bad in a good environment, and how is it that we
+  can speak at all?
+works:
+  - { title: 'The Moviegoer', date: { year: 1961 } }
+  - { title: 'The Message in the Bottle', date: { year: 1975 } }
+  - { title: 'Lost in the Cosmos', date: { year: 1983 } }
+image:
+  file: walker-percy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walker_Percy.jpg
+  license: cc0
+  credit: Aspen Institute Pictures
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Said that the essay on the difference between a genius and an apostle was as important to him as anything; The Moviegoer opens with a line of his.'
+    sources:
+      - 'Percy, The Moviegoer (1961), epigraph'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Built his theory of language on his signs of three parts, and called himself a thief of Peirce.'
+    sources:
+      - 'Patrick Samway (ed.), A Thief of Peirce (1995)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Learned from him how a novel can think about faith.'
+    sources:
+      - 'Wikipedia, Walker Percy'

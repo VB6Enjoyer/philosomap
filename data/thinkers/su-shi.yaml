@@ -1,0 +1,42 @@
+id: su-shi
+name: 'Su Shi'
+alt_names: ['Su Dongpo']
+native_name: 蘇軾
+kind: writer
+tier: 3
+born: { year: 1037 }
+died: { year: 1101 }
+origin: { place: 'Meishan', modern_country: 'China', coordinates: { lat: 30.06, lon: 103.84 } }
+eras: [later-east-asian]
+fields: [literature, politics, aesthetics]
+wikidata: Q36020
+summary: >-
+  The Song dynasty poet, painter, engineer and cook who was exiled three times for speaking his
+  mind and made each exile into a place to live. He thought painting should catch the idea and not
+  the likeness.
+works:
+  - { title: 'Red Cliff Rhapsodies', date: { year: 1082 } }
+image:
+  file: su-shi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Su_shi.jpg
+  license: public-domain
+  credit: Zhao Mengfu; Not stated by uploader
+relations:
+  - type: influenced_by
+    target: tao-yuanming
+    confidence: documented
+    note: 'Wrote poems to match the rhymes of nearly all of his, and claimed to be him reborn.'
+    sources:
+      - 'Su Shi, Poems Matching Tao Yuanming (1092–1100)'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Said that on reading him he found the words for what he had always felt.'
+    sources:
+      - 'Su Zhe, epitaph for Su Shi (1102)'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Took up Buddhist meditation in exile and named himself the lay Buddhist of the Eastern Slope.'
+    sources:
+      - 'Wikipedia, Su Shi'

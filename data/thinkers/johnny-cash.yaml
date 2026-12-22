@@ -1,0 +1,48 @@
+id: johnny-cash
+name: 'Johnny Cash'
+kind: musician
+tier: 3
+born: { year: 1932 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Kingsland, Arkansas',
+    modern_country: 'United States',
+    coordinates: { lat: 33.86, lon: -92.29 },
+  }
+eras: [contemporary]
+fields: [music, ethics, politics]
+wikidata: Q42775
+summary: >-
+  The cotton farmer's son who wore black for the poor and the beaten down, for the prisoner who
+  has long paid for his crime. He sang in Folsom and San Quentin, asked the Senate for prison
+  reform, and recorded a whole album on the wrongs done to Native Americans when radio did not
+  want it.
+works:
+  - { title: 'Bitter Tears', date: { year: 1964 } }
+  - { title: 'At Folsom Prison', date: { year: 1968 } }
+  - { title: 'Man in Black', date: { year: 1971 } }
+image:
+  file: johnny-cash.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johnny_Cash_%22The_Johnny_Cash_Spring_Special%22_(1979_CBS_press_photo).jpg
+  license: public-domain
+  credit: CBS Television
+relations:
+  - type: collaborated
+    target: bob-dylan
+    confidence: documented
+    note: 'Defended him in print in 1964, sang with him and gave him a guitar.'
+    sources:
+      - 'Wikipedia, Johnny Cash'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Made a film and wrote songs about him; faith ran beside the pills all his life.'
+    sources:
+      - 'Cash, The Gospel Road (1973)'
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Wrote a novel about his conversion.'
+    sources:
+      - 'Cash, Man in White (1986)'

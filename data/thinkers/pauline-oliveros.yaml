@@ -1,0 +1,30 @@
+id: pauline-oliveros
+name: 'Pauline Oliveros'
+kind: musician
+tier: 3
+born: { year: 1932 }
+died: { year: 2016 }
+origin:
+  { place: 'Houston', modern_country: 'United States', coordinates: { lat: 29.76, lon: -95.38 } }
+eras: [contemporary]
+fields: [music, aesthetics, philosophy-of-mind]
+wikidata: Q444857
+summary: >-
+  The accordionist from Houston who asked herself to listen to everything all the time, and to
+  remind herself when she was not listening. After playing in an underground cistern where every
+  note hung for forty-five seconds, she called the practice deep listening.
+works:
+  - { title: 'Sonic Meditations', date: { year: 1971 } }
+  - { title: 'Deep Listening', date: { year: 1989 } }
+image:
+  file: pauline-oliveros.jpg
+  source: https://commons.wikimedia.org/wiki/File:POliveros2010.JPG
+  license: cc-by-sa-3.0
+  credit: Allan J. Cronin
+relations:
+  - type: collaborated
+    target: john-cage
+    confidence: documented
+    note: 'Friends; he said that through her he at last knew what harmony is: it is about the pleasure of making music.'
+    sources:
+      - 'Wikipedia, Pauline Oliveros'

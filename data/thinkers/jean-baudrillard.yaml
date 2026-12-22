@@ -1,0 +1,57 @@
+id: jean-baudrillard
+name: 'Jean Baudrillard'
+kind: philosopher
+tier: 2
+born: { year: 1929 }
+died: { year: 2007 }
+origin: { place: 'Reims', modern_country: 'France', coordinates: { lat: 49.27, lon: 4.03 } }
+eras: [contemporary]
+fields: [politics, aesthetics, philosophy-of-language]
+wikidata: Q182847
+summary: >-
+  The French sociologist who said that images no longer hide reality but the fact that there is
+  none left behind them. Critics took his line that the Gulf War did not take place as a joke
+  about the dead; he meant that viewers had been sold a television show.
+key_ideas:
+  - title: 'Simulacrum'
+    text: 'A copy with no original: a map that comes before the land it seems to show.'
+works:
+  - { title: 'The System of Objects', date: { year: 1968 } }
+  - { title: 'Symbolic Exchange and Death', date: { year: 1976 } }
+  - { title: 'Simulacra and Simulation', date: { year: 1981 } }
+image:
+  file: jean-baudrillard.png
+  source: https://commons.wikimedia.org/wiki/File:WikipediaBaudrillard20040612-cropped.png
+  license: cc-by-sa-3.0
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: roland-barthes
+    confidence: documented
+    note: 'He was on the jury of his thesis, The System of Objects, whose way of reading things comes from him.'
+    sources:
+      - 'Wikipedia, Jean Baudrillard'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Started from his commodity, then argued that he had only mirrored the capitalism he attacked.'
+    sources:
+      - 'Baudrillard, The Mirror of Production (1973)'
+  - type: influenced_by
+    target: georges-bataille
+    confidence: documented
+    note: 'Took from him a world of gift, waste and challenge to set against trade.'
+    sources:
+      - 'Wikipedia, Jean Baudrillard'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read him in German as a young man, and said that he stayed with him underneath everything.'
+    sources:
+      - 'Wikipedia, Jean Baudrillard'
+  - type: influenced_by
+    target: j-g-ballard
+    confidence: documented
+    note: 'Called Crash the first great novel of the universe of simulation.'
+    sources:
+      - 'Baudrillard, Simulacra and Simulation (1981)'

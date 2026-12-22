@@ -1,0 +1,79 @@
+id: rage-against-the-machine
+name: 'Rage Against the Machine'
+kind: band
+tier: 3
+born: { year: 1991 }
+origin:
+  {
+    place: 'Los Angeles',
+    modern_country: 'United States',
+    coordinates: { lat: 34.05, lon: -118.24 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q72092
+summary: >-
+  Four musicians from Los Angeles who put a guitar that sounds like a turntable under shouted
+  lessons on Zapata, Mumia Abu-Jamal and the FBI. The inside of Evil Empire shows a pile of books,
+  from Marx to Joyce: a reading list, sold in the millions by a major label, as critics never
+  tired of saying.
+works:
+  - { title: 'Rage Against the Machine', date: { year: 1992 } }
+  - { title: 'Evil Empire', date: { year: 1996 } }
+  - { title: 'The Battle of Los Angeles', date: { year: 1999 } }
+image:
+  file: rage-against-the-machine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rage_Against_The_Machine.jpg
+  license: cc-by-sa-3.0
+  credit: Penner
+relations:
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'The Wretched of the Earth is in the pile of books in the sleeve of Evil Empire.'
+    sources:
+      - 'Wikipedia, Evil Empire (album)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Capital is in the same pile.'
+    sources:
+      - 'Wikipedia, Evil Empire (album)'
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Put his books in the sleeve and quoted him on stage, saying that by the Nuremberg standard every American president since the war would have hanged; the guitarist interviewed him on radio.'
+    sources:
+      - 'Wikipedia, Evil Empire (album)'
+      - 'Wikipedia, Wake Up (Rage Against the Machine song)'
+  - type: influenced_by
+    target: che-guevara
+    confidence: documented
+    note: 'Used his face on the cover of Bombtrack, and put his Guerrilla Warfare on the reading list of Evil Empire.'
+    sources:
+      - 'Wikipedia, Bombtrack'
+      - 'Wikipedia, Evil Empire (album)'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: "Wake Up tells of the FBI's war on him and on Martin Luther King."
+    sources:
+      - 'Rage Against the Machine, "Wake Up" (1992)'
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Took a slogan of Nineteen Eighty-Four into a song: who controls the past now controls the future.'
+    sources:
+      - 'Rage Against the Machine, "Testify" (1999)'
+  - type: influenced_by
+    target: public-enemy
+    confidence: documented
+    note: 'Mixed rap and noise after them, and toured with them.'
+    sources:
+      - 'Wikipedia, Rage Against the Machine'
+  - type: influenced_by
+    target: nwa
+    confidence: documented
+    note: 'Recorded their best-known song against the police.'
+    sources:
+      - 'Rage Against the Machine, live B-side of "Killing in the Name" (1993)'

@@ -1,0 +1,40 @@
+id: saul-bellow
+name: 'Saul Bellow'
+kind: writer
+tier: 3
+born: { year: 1915 }
+died: { year: 2005 }
+origin:
+  { place: 'Lachine, Quebec', modern_country: 'Canada', coordinates: { lat: 45.43, lon: -73.68 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q83059
+nobel:
+  won:
+    - { prize: literature, year: 1976 }
+summary: >-
+  The Chicago novelist whose talkative heroes write letters to dead philosophers and worry about
+  their souls amid divorces and swindles. Late in life his remark about the Tolstoy of the Zulus
+  did him no credit.
+works:
+  - { title: 'The Adventures of Augie March', date: { year: 1953 } }
+  - { title: 'Herzog', date: { year: 1964 } }
+  - { title: "Humboldt's Gift", date: { year: 1975 } }
+image:
+  file: saul-bellow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Saul_Bellow_(Herzog_portrait).jpg
+  license: public-domain
+  credit: Photograph by Jeff Lowenthal. Published by Viking Press.
+relations:
+  - type: collaborated
+    target: allan-bloom
+    confidence: documented
+    note: 'Taught together in Chicago; Bellow wrote the foreword to his bestseller, and a novel about his death.'
+    sources:
+      - 'Bellow, Ravelstein (2000)'
+  - type: influenced_by
+    target: rudolf-steiner
+    confidence: documented
+    note: "Read him in the 1970s, and gave his ideas to the hero of Humboldt's Gift."
+    sources:
+      - 'Wikipedia, Saul Bellow'

@@ -1,0 +1,50 @@
+id: philip-k-dick
+name: 'Philip K. Dick'
+kind: writer
+tier: 2
+born: { year: 1928 }
+died: { year: 1982 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [literature, metaphysics, epistemology]
+wikidata: Q171091
+summary: >-
+  The Californian who wrote fast, for little money, about people who find that their world is a
+  fake. Two questions held him, he said: what is real, and what is a human being? After visions in
+  1974 he filled eight thousand pages trying to answer.
+works:
+  - { title: 'The Man in the High Castle', date: { year: 1962 } }
+  - { title: 'Do Androids Dream of Electric Sheep?', date: { year: 1968 } }
+  - { title: 'Ubik', date: { year: 1969 } }
+  - { title: 'VALIS', date: { year: 1981 } }
+image:
+  file: philip-k-dick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_(photo_by_Arthur_Knight)_(cropped).jpg
+  license: public-domain
+  credit: Arthur Knight (photographer)
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Said that reading him at college taught him that there may be a truer world behind this one.'
+    sources:
+      - 'Wikipedia, Philip K. Dick'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Read all of him that was in English, and used his archetypes.'
+    sources:
+      - 'Wikipedia, Philip K. Dick'
+  - type: influenced_by
+    target: parmenides
+    confidence: documented
+    note: 'Liked to cite him as proof that what we see is not what is.'
+    sources:
+      - 'Dick, "How to Build a Universe That Doesn''t Fall Apart Two Days Later" (1978)'
+  - type: influenced_by
+    target: heraclitus
+    confidence: documented
+    note: 'Quotes his line that latent structure is master of obvious structure.'
+    sources:
+      - 'Dick, VALIS (1981)'

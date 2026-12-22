@@ -1,0 +1,46 @@
+id: scritti-politti
+name: 'Scritti Politti'
+kind: band
+tier: 4
+born: { year: 1977 }
+origin: { place: 'Leeds', modern_country: 'United Kingdom', coordinates: { lat: 53.8, lon: -1.55 } }
+eras: [contemporary]
+fields: [music, politics, philosophy-of-language]
+wikidata: Q1632762
+summary: >-
+  Green Gartside began in a Camden squat with a band that printed the cost of its records on the
+  sleeve, fell ill, read French philosophy, and came back to make perfect pop about not trusting
+  words. One song is simply called Jacques Derrida.
+works:
+  - { title: 'Songs to Remember', date: { year: 1982 } }
+  - { title: 'Cupid & Psyche 85', date: { year: 1985 } }
+image:
+  file: scritti-politti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Scritti_Politti.jpg
+  license: cc-by-2.0
+  credit: mike de rigueur from brooklyn, usa
+relations:
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Took their name from the Italian for his political writings, bent to sound like Tutti Frutti.'
+    sources:
+      - 'Wikipedia, Scritti Politti'
+  - type: influenced_by
+    target: derrida
+    confidence: documented
+    note: "I'm in love with a Jacques Derrida, runs a song; the two later met over dinner."
+    sources:
+      - 'Scritti Politti, "Jacques Derrida" (1982)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Started as a young communist collective.'
+    sources:
+      - 'Wikipedia, Scritti Politti'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'One of the thinkers whose names turn up in their songs.'
+    sources:
+      - 'Wikipedia, Scritti Politti'

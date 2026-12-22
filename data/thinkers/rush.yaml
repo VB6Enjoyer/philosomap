@@ -1,0 +1,43 @@
+id: rush
+name: 'Rush'
+kind: band
+tier: 4
+born: { year: 1968 }
+died: { year: 2015 }
+origin: { place: 'Toronto', modern_country: 'Canada', coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+fields: [music, politics, literature]
+wikidata: Q203871
+summary: >-
+  The Canadian trio whose drummer, Neil Peart, read more than most professors. He put a novelist
+  of selfishness into 2112, in which a man finds a guitar in a world run by priests. He later
+  cooled on her, called himself a bleeding-heart libertarian, and wrote as well about chance,
+  kindness and growing old.
+works:
+  - { title: '2112', date: { year: 1976 } }
+  - { title: 'Permanent Waves', date: { year: 1980 } }
+  - { title: 'Moving Pictures', date: { year: 1981 } }
+image:
+  file: rush.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rush_band_1970s.jpg
+  license: public-domain
+  credit: PolyGram
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Thanked the genius of Ayn Rand in the sleeve of 2112, whose story follows Anthem.'
+    sources:
+      - 'Rush, 2112 (1976), sleeve note'
+  - type: influenced_by
+    target: coleridge
+    confidence: documented
+    note: 'Turned Kubla Khan into Xanadu.'
+    sources:
+      - 'Rush, "Xanadu" (1977)'
+  - type: influenced_by
+    target: hemingway
+    confidence: documented
+    note: 'Took from him the phrase grace under pressure.'
+    sources:
+      - 'Wikipedia, Rush (band)'

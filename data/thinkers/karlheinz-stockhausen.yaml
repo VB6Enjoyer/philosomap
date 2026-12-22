@@ -1,0 +1,48 @@
+id: karlheinz-stockhausen
+name: 'Karlheinz Stockhausen'
+kind: musician
+tier: 3
+born: { year: 1928 }
+died: { year: 2007 }
+origin:
+  {
+    place: 'Mödrath, near Kerpen',
+    modern_country: 'Germany',
+    coordinates: { lat: 50.89, lon: 6.72 },
+  }
+eras: [contemporary]
+fields: [music, metaphysics]
+wikidata: Q154556
+summary: >-
+  The German pioneer who made music out of sine waves, short-wave radios and four helicopters. His
+  mother was murdered by the Nazis as mentally ill. He came to say that he had been trained on
+  Sirius. In 2001 he called the attacks on New York the greatest work of art there has ever been,
+  and then said that he had meant Lucifer's.
+works:
+  - { title: 'Gesang der Jünglinge', date: { year: 1956 } }
+  - { title: 'Stimmung', date: { year: 1968 } }
+  - { title: 'Licht', date: { year: 2003 } }
+image:
+  file: karlheinz-stockhausen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stockhausen_March_2004_excerpt.jpg
+  license: cc-by-sa-3.0
+  credit: Kathinka Pasveer
+relations:
+  - type: studied_under
+    target: olivier-messiaen
+    confidence: documented
+    note: 'Attended his classes in Paris in 1952.'
+    sources:
+      - 'Wikipedia, Karlheinz Stockhausen'
+  - type: influenced_by
+    target: aurobindo
+    confidence: documented
+    note: 'Read a book on him in the crisis of May 1968, and wrote the pieces of intuitive music From the Seven Days.'
+    sources:
+      - 'Wikipedia, Karlheinz Stockhausen'
+  - type: collaborated
+    target: john-cage
+    confidence: documented
+    note: 'Brought him to Darmstadt in 1958, and thought about chance because of him.'
+    sources:
+      - 'Wikipedia, Karlheinz Stockhausen'

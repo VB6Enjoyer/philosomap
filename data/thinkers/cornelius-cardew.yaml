@@ -1,0 +1,55 @@
+id: cornelius-cardew
+name: 'Cornelius Cardew'
+kind: musician
+tier: 3
+born: { year: 1936 }
+died: { year: 1981 }
+origin:
+  { place: 'Winchcombe', modern_country: 'United Kingdom', coordinates: { lat: 51.95, lon: -1.97 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q1133758
+summary: >-
+  The English composer who worked for Stockhausen, drew a score of pure pictures, and founded an
+  orchestra anybody could join. He then turned Maoist, denounced his old teacher and himself, and
+  wrote plain songs for the workers. He was killed by a hit-and-run driver in 1981.
+works:
+  - { title: 'Treatise', date: { year: 1967 } }
+  - { title: 'The Great Learning', date: { year: 1970 } }
+  - { title: 'Stockhausen Serves Imperialism', date: { year: 1974 } }
+image:
+  file: cornelius-cardew.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cornelius_Cardew_at_Grunwick_march.jpg
+  license: cc-by-sa-4.0
+  credit: User AndyScott
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Set all seven paragraphs of the Great Learning for trained and untrained voices.'
+    sources:
+      - 'Wikipedia, Cornelius Cardew'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Named his 193-page graphic score after the Tractatus, and thought about its signs with it.'
+    sources:
+      - 'Wikipedia, Cornelius Cardew'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Joined a Maoist party, and judged music by whom it serves.'
+    sources:
+      - 'Cardew, Stockhausen Serves Imperialism (1974)'
+  - type: critiqued
+    target: karlheinz-stockhausen
+    confidence: documented
+    note: 'His assistant for two years, he later called his mysticism a tool of the ruling class.'
+    sources:
+      - 'Cardew, Stockhausen Serves Imperialism (1974)'
+  - type: critiqued
+    target: john-cage
+    confidence: documented
+    note: 'Once a champion of his, he turned on him as well.'
+    sources:
+      - 'Cardew, Stockhausen Serves Imperialism (1974)'

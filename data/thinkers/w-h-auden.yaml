@@ -1,0 +1,56 @@
+id: w-h-auden
+name: 'W. H. Auden'
+kind: writer
+tier: 3
+born: { year: 1907 }
+died: { year: 1973 }
+origin: { place: 'York', modern_country: 'United Kingdom', coordinates: { lat: 53.95, lon: -1.08 } }
+eras: [contemporary]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q178698
+nobel:
+  nominated: [literature]
+summary: >-
+  The poet of the anxious 1930s, first of the left and then of the Church of England. We must love
+  one another or die, he wrote in 1939; he then decided that the line was a lie, since we die
+  anyway, and cut it. Poetry, he said, makes nothing happen.
+works:
+  - { title: 'Spain', date: { year: 1937 } }
+  - { title: 'The Age of Anxiety', date: { year: 1947 } }
+  - { title: "The Dyer's Hand", date: { year: 1962 } }
+image:
+  file: w-h-auden.jpg
+  source: https://commons.wikimedia.org/wiki/File:AudenVanVechten1939.jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Reading him brought him back to Christianity about 1940; he edited a selection of his writings.'
+    sources:
+      - 'Auden (ed.), The Living Thoughts of Kierkegaard (1952)'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Wrote his elegy: he is no more a person now but a whole climate of opinion.'
+    sources:
+      - 'Auden, "In Memory of Sigmund Freud" (1939)'
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: documented
+    note: "His theology shaped the poet's return to faith; Auden dedicated a book of poems to the Niebuhrs."
+    sources:
+      - 'Wikipedia, W. H. Auden'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Used him in the 1930s as a doctor uses a diagnosis, and never joined the party.'
+    sources:
+      - 'Wikipedia, W. H. Auden'
+  - type: collaborated
+    target: arendt
+    confidence: documented
+    note: 'Friends in New York from 1958; he proposed marriage to her, and she declined.'
+    sources:
+      - 'Arendt, "Remembering Wystan H. Auden" (1975)'

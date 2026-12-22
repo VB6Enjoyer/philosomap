@@ -1,0 +1,30 @@
+id: stendhal
+name: 'Stendhal'
+kind: writer
+tier: 2
+born: { year: 1783 }
+died: { year: 1842 }
+origin: { place: 'Grenoble', modern_country: 'France', coordinates: { lat: 45.19, lon: 5.73 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, ethics]
+wikidata: Q502
+summary: >-
+  The dragoon and diplomat who wrote quickly, clearly and for readers of a hundred years later.
+  The Red and the Black follows a carpenter's clever son climbing through a hypocritical society.
+  He called beauty the promise of happiness.
+works:
+  - { title: 'On Love', date: { year: 1822 } }
+  - { title: 'The Red and the Black', date: { year: 1830 } }
+  - { title: 'The Charterhouse of Parma', date: { year: 1839 } }
+image:
+  file: stendhal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stendhal.jpg
+  license: public-domain
+  credit: Olof Johan Södermark
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'His hero Julien takes the Confessions as one of his holy books, as the young Stendhal had.'
+    sources:
+      - 'Stendhal, The Red and the Black (1830), I.5'

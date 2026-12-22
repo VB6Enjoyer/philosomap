@@ -1,0 +1,41 @@
+id: gertrude-stein
+name: 'Gertrude Stein'
+kind: writer
+tier: 3
+born: { year: 1874 }
+died: { year: 1946 }
+origin:
+  {
+    place: 'Allegheny, Pennsylvania',
+    modern_country: 'United States',
+    coordinates: { lat: 40.45, lon: -80.02 },
+  }
+eras: [contemporary]
+fields: [literature, aesthetics, psychology]
+wikidata: Q188385
+summary: >-
+  The American in Paris whose sitting room held Picasso, Matisse and Hemingway. She wrote as if
+  words were paint: a rose is a rose is a rose. During the war she lived in France under the
+  protection of a Vichy official, whose master Pétain she translated.
+works:
+  - { title: 'Three Lives', date: { year: 1909 } }
+  - { title: 'Tender Buttons', date: { year: 1914 } }
+  - { title: 'The Autobiography of Alice B. Toklas', date: { year: 1933 } }
+image:
+  file: gertrude-stein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gertrude_Stein_1934_(facecrop).jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: documented
+    note: 'Worked in his Harvard laboratory on automatic writing; she called him the important person of her student life.'
+    sources:
+      - 'Wikipedia, Gertrude Stein'
+  - type: influenced_by
+    target: otto-weininger
+    confidence: documented
+    note: 'Was struck by Sex and Character in 1908, in spite of its hatred of women and Jews, while writing on types of people.'
+    sources:
+      - 'Leon Katz, "Weininger and The Making of Americans" (1978)'

@@ -1,0 +1,42 @@
+id: sadegh-hedayat
+name: 'Sadegh Hedayat'
+native_name: صادق هدایت
+kind: writer
+tier: 3
+born: { year: 1902 }
+died: { year: 1951 }
+origin: { place: 'Tehran', modern_country: 'Iran', coordinates: { lat: 35.69, lon: 51.39 } }
+eras: [contemporary]
+fields: [literature, metaphysics]
+wikidata: Q315017
+summary: >-
+  Iran's great modernist, whose Blind Owl tells its terrible dream to a shadow on the wall. He was
+  a vegetarian who mocked mullahs and shahs alike, and he killed himself in Paris in 1951. His
+  books are still censored at home.
+works:
+  - { title: 'The Blind Owl', date: { year: 1936 } }
+  - { title: 'The Message of Kafka', date: { year: 1948 } }
+image:
+  file: sadegh-hedayat.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sadeq-Hedayat.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: omar-khayyam
+    confidence: documented
+    note: 'Edited his quatrains twice, and claimed him as an Iranian free spirit in revolt.'
+    sources:
+      - 'Wikipedia, Sadegh Hedayat'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Met him at school; he shaped his thoughts on animals and suffering.'
+    sources:
+      - 'Wikipedia, Sadegh Hedayat'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Translated him, and wrote an essay on his message.'
+    sources:
+      - 'Hedayat, The Message of Kafka (1948)'

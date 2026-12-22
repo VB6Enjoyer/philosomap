@@ -1,0 +1,48 @@
+id: thomas-bernhard
+name: 'Thomas Bernhard'
+kind: writer
+tier: 3
+born: { year: 1931 }
+died: { year: 1989 }
+origin: { place: 'Heerlen', modern_country: 'Netherlands', coordinates: { lat: 50.88, lon: 5.98 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q44336
+summary: >-
+  The Austrian whose narrators rage without paragraph breaks against Austria, art, Catholics and
+  themselves until fury turns into comedy. Everything is ridiculous, he told a hall of
+  dignitaries, when one thinks of death. His will banned the staging of his plays in his homeland.
+works:
+  - { title: 'Correction', date: { year: 1975 } }
+  - { title: "Wittgenstein's Nephew", date: { year: 1982 } }
+  - { title: 'Extinction', date: { year: 1986 } }
+image:
+  file: thomas-bernhard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Bernhard_(1987).jpg
+  license: cc-by-sa-4.0
+  credit: Monozigote
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Built Correction around a man like him who designs a house for his sister, and a memoir around his nephew Paul.'
+    sources:
+      - 'Bernhard, Correction (1975)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'His grandfather gave him Schopenhauer to read; his characters live in his books.'
+    sources:
+      - 'Wikipedia, Thomas Bernhard (German)'
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: 'Another of the thinkers whom his grandfather opened to him.'
+    sources:
+      - 'Wikipedia, Thomas Bernhard (German)'
+  - type: influenced_by
+    target: glenn-gould
+    confidence: documented
+    note: 'Made him a character: the genius whose playing destroys the lives of two friends who hear it.'
+    sources:
+      - 'Bernhard, The Loser (1983)'

@@ -160,8 +160,33 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   who are known for office and events more than for ideas. Add them if a source ties them to a
   thinker's work.
 
+- **Bands and musicians left out of the music wave**: Woods of Ypres and Katatonia (no source found
+  that ties their work to a thinker). Not looked up closely yet: Liturgy and Haela Hunt-Hendrix (own
+  essays on black metal; a good lead), Wolves in the Throne Room, The Clash, Dead Kennedys, Bad
+  Religion, Minor Threat, Fugazi, Ton Steine Scherben, Kraftwerk, Immortal Technique, The Coup,
+  Linton Kwesi Johnson, Phil Ochs, Wolf Biermann, Laurie Anderson, Ornette Coleman, John Lennon on
+  his own, Silvio Rodríguez, Charly García and Patricio Rey y sus Redonditos de Ricota.
+- **Writers left out of the writers' wave**, not looked up closely yet: Ferdowsi, Li Bai, Cao
+  Xueqin, Ghalib, John Donne, Molière, Jane Austen, John Keats, Jules Verne, Lautréamont, Alfred
+  Jarry, Paulo Coelho, Adonis and Octavia Butler.
+- **Ties taken out because the source did not hold them**: Manic Street Preachers to Roland Barthes,
+  Roberto Arlt to Nietzsche, William Golding to Rousseau, Hermann Broch to Plato, and Karel Čapek to
+  H. G. Wells. Each is plausible, and could come back with a source.
+
 ## On the map, needing checks
 
+- **The writers and music wave**: dates, birthplaces and the ties that cite Wikipedia were checked
+  against the articles, and those that the article did not bear out were given another source,
+  reworded or taken out. Ties that cite a poem, novel, letter, song or interview instead were mostly
+  written from memory of it and need checking against the text, quotations first.
+- **Weak ties in the music wave**: Agalloch to Thoreau (listeners hear it; the band has not said
+  so), Meshuggah (only by way of Rush), Napalm Death (only by way of Crass), Wire to John Cage and
+  Brian Eno (a critic's reading), Refused to Debord (a reading of their record), Sex Pistols to
+  Debord (John Lydon denies it). Gorguts is there for Colored Sands; nothing was found on the ideas
+  behind Obscura.
+- **Portraits to find for the writers and music wave**: Vincenzo Galilei, Olaf Stapledon, Pierre
+  Klossowski, Iris Murdoch, J. G. Ballard, Thomas Ligotti, Joy Division, Have a Nice Life and
+  Deathspell Omega. Luigi Russolo's shows him with his assistant Ugo Piatti.
 - **The American wave**: dates, birthplaces and the ties that cite Wikipedia were checked against the
   English articles. Those that cite a letter, speech, court opinion or older book instead were mostly
   written from memory of the passage and need checking against the text. Thin or disputed ones first:

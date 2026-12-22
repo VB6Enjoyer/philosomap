@@ -1,0 +1,36 @@
+id: anton-chekhov
+name: 'Anton Chekhov'
+kind: writer
+tier: 2
+born: { year: 1860 }
+died: { year: 1904 }
+origin: { place: 'Taganrog', modern_country: 'Russia', coordinates: { lat: 47.23, lon: 38.9 } }
+eras: [nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q5685
+summary: >-
+  The country doctor who treated peasants for nothing and changed both the short story and the
+  play by leaving things unsaid. An artist, he held, should pose the question correctly; answering
+  it is not his job.
+works:
+  - { title: 'Ward No. 6', date: { year: 1892 } }
+  - { title: 'The Seagull', date: { year: 1896 } }
+  - { title: 'The Cherry Orchard', date: { year: 1904 } }
+image:
+  file: anton-chekhov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anton_Chekhov_with_bow-tie_sepia_image.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Said that his philosophy had possessed him for six or seven years, and then stopped: there was more love for people in electricity and steam than in chastity and abstaining from meat.'
+    sources:
+      - 'Chekhov, letter to Suvorin (27 March 1894)'
+  - type: critiqued
+    target: marcus-aurelius
+    confidence: scholarly
+    note: 'Ward No. 6 tests his calm on a doctor who preaches it until he is locked up himself.'
+    sources:
+      - 'Chekhov, Ward No. 6 (1892)'

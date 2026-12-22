@@ -1,0 +1,36 @@
+id: astor-piazzolla
+name: 'Astor Piazzolla'
+kind: musician
+tier: 3
+born: { year: 1921 }
+died: { year: 1992 }
+origin:
+  { place: 'Mar del Plata', modern_country: 'Argentina', coordinates: { lat: -38.0, lon: -57.55 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q172505
+summary: >-
+  The bandoneonist from Mar del Plata who put Bach and Stravinsky into the tango, and was spat at
+  for it by taxi drivers. In Argentina, he said, everything may change except the tango.
+works:
+  - { title: 'Adiós Nonino', date: { year: 1959 } }
+  - { title: 'María de Buenos Aires', date: { year: 1968 } }
+  - { title: 'Libertango', date: { year: 1974 } }
+image:
+  file: astor-piazzolla.jpg
+  source: https://commons.wikimedia.org/wiki/File:Astor_Piazzolla.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Set his poems and milongas in 1965; the two did not get on.'
+    sources:
+      - 'Piazzolla and Borges, El tango (1965)'
+  - type: collaborated
+    target: ernesto-sabato
+    confidence: scholarly
+    note: 'Wrote an introduction on the theme of On Heroes and Tombs.'
+    sources:
+      - 'Wikipedia, Ástor Piazzolla (Spanish)'

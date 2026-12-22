@@ -1,0 +1,37 @@
+id: karel-capek
+name: 'Karel Čapek'
+kind: writer
+tier: 3
+born: { year: 1890 }
+died: { year: 1938 }
+origin:
+  {
+    place: 'Malé Svatoňovice',
+    modern_country: 'Czech Republic',
+    coordinates: { lat: 50.53, lon: 16.05 },
+  }
+eras: [contemporary]
+fields: [literature, ethics, epistemology]
+wikidata: Q155855
+nobel:
+  nominated: [literature]
+summary: >-
+  The Czech who gave the world the word robot (his brother Josef's idea) in a play where
+  artificial workers rise against their makers. He wrote about gardens, dogs and President Masaryk
+  with equal care, and hated every faith that needed enemies.
+works:
+  - { title: 'R.U.R.', date: { year: 1920 } }
+  - { title: 'War with the Newts', date: { year: 1936 } }
+  - { title: 'Conversations with T. G. Masaryk', date: { year: 1935 } }
+image:
+  file: karel-capek.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karel_%C4%8Capek_podepisuje_prvn%C3%AD_v%C3%BDtisky_Pov%C4%9Btron%C4%9B,_Pestr%C3%BD_t%C3%BDden_27.1.1934.jpg
+  license: public-domain
+  credit: Unknown author; National Library of the Czech Republic
+relations:
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Wrote a university thesis on pragmatism, and kept its respect for many partial truths.'
+    sources:
+      - 'Čapek, Pragmatism, or A Philosophy for Practical Life (1918)'

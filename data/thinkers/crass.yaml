@@ -1,0 +1,54 @@
+id: crass
+name: 'Crass'
+kind: band
+tier: 3
+born: { year: 1977 }
+origin:
+  {
+    place: 'Epping, Essex',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.7, lon: 0.11 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [music, politics, ethics]
+wikidata: Q842336
+summary: >-
+  The commune in an Essex farmhouse that took punk at its word. They wore black, sold records at
+  cost, stencilled the Underground, and faked a phone call between Thatcher and Reagan that
+  Washington blamed on the KGB. Anarchism and peace were not a pose for them, and a whole movement
+  grew out of it.
+works:
+  - { title: 'The Feeding of the 5000', date: { year: 1978 } }
+  - { title: 'Stations of the Crass', date: { year: 1979 } }
+  - { title: 'Yes Sir, I Will', date: { year: 1983 } }
+image:
+  file: crass.png
+  source: https://commons.wikimedia.org/wiki/File:Crass_pete_steve_andy.png
+  license: cc-by-sa-3.0
+  credit: Trunt; Sent to Yintan
+relations:
+  - type: influenced_by
+    target: john-cage
+    confidence: documented
+    note: 'Named with Stockhausen among the composers behind their tape collages.'
+    sources:
+      - 'Wikipedia, Crass'
+  - type: influenced_by
+    target: karlheinz-stockhausen
+    confidence: documented
+    note: 'The other composer of tape they learned from.'
+    sources:
+      - 'Wikipedia, Crass'
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'His poetry is among the sources that band members name.'
+    sources:
+      - 'Wikipedia, Crass'
+  - type: influenced_by
+    target: guy-debord
+    confidence: scholarly
+    note: 'Situationism is among the influences they name.'
+    sources:
+      - 'Wikipedia, Crass'

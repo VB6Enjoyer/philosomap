@@ -1,0 +1,42 @@
+id: kahlil-gibran
+name: 'Kahlil Gibran'
+native_name: جبران خليل جبران
+kind: writer
+tier: 3
+born: { year: 1883 }
+died: { year: 1931 }
+origin: { place: 'Bsharri', modern_country: 'Lebanon', coordinates: { lat: 34.25, lon: 36.01 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-religion, ethics]
+wikidata: Q47737
+summary: >-
+  The Lebanese immigrant in Boston and New York whose Prophet has never been out of print. Your
+  children are not your children, it says at a million weddings and funerals. Critics wince;
+  readers have not cared.
+works:
+  - { title: 'Spirits Rebellious', date: { year: 1908 } }
+  - { title: 'The Prophet', date: { year: 1923 } }
+image:
+  file: kahlil-gibran.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kahlil_Gibran_1913.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Said that Zarathustra was one of the greatest books he knew; The Prophet borrows its frame.'
+    sources:
+      - 'Wikipedia, Kahlil Gibran'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Felt close to him as poet and painter in one, and was called the Blake of the twentieth century by his publisher.'
+    sources:
+      - 'Wikipedia, Kahlil Gibran'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Wrote of him as a strong and tender rebel, seen by those who had known him.'
+    sources:
+      - 'Gibran, Jesus, the Son of Man (1928)'

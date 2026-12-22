@@ -1,0 +1,30 @@
+id: hafez
+name: 'Hafez'
+native_name: حافظ
+kind: writer
+tier: 2
+born: { year: 1325, circa: true }
+died: { year: 1389, circa: true }
+origin: { place: 'Shiraz', modern_country: 'Iran', coordinates: { lat: 29.61, lon: 52.53 } }
+eras: [medieval]
+schools: [sufism]
+fields: [literature, philosophy-of-religion]
+wikidata: Q6240
+summary: >-
+  The poet of Shiraz whose ghazals praise wine, love and the honest sinner over the pious fraud.
+  Whether his wine is God or wine is still argued over. Iranians open his book at random to ask
+  what will become of them.
+works:
+  - { title: 'Divan' }
+image:
+  file: hafez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hafiz_at_a_party_(detail)._Divan_of_Hafez,_1570,_Shiraz_(BNF_Suppl._persan_1477).jpg
+  license: public-domain
+  credit: 1570 author, Shiraz; Mandragore
+relations:
+  - type: influenced_by
+    target: saadi-shirazi
+    confidence: scholarly
+    note: 'Followed him in the ghazal, the form both brought to its height in the same city.'
+    sources:
+      - 'Wikipedia, Hafez'

@@ -1,0 +1,44 @@
+id: haruki-murakami
+name: 'Haruki Murakami'
+native_name: 村上 春樹
+kind: writer
+tier: 3
+born: { year: 1949 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 34.94, lon: 135.76 } }
+eras: [contemporary]
+fields: [literature, metaphysics]
+wikidata: Q134798
+summary: >-
+  The former jazz-bar owner whose lonely, polite narrators cook spaghetti, lose their cats and
+  climb down wells into other worlds. Critics at home called him too Western. He told an audience
+  in Jerusalem that between a high wall and the egg that breaks against it, he would always stand
+  with the egg.
+works:
+  - { title: 'Norwegian Wood', date: { year: 1987 } }
+  - { title: 'The Wind-Up Bird Chronicle', date: { year: 1994 } }
+  - { title: 'Underground', date: { year: 1997 } }
+  - { title: 'Kafka on the Shore', date: { year: 2002 } }
+image:
+  file: haruki-murakami.jpg
+  source: https://commons.wikimedia.org/wiki/File:Conversatorio_Haruki_Murakami_(12_de_12)_(45747009452)_(cropped).jpg
+  license: public-domain
+  credit: Ministerio Cultura y Patrimonio from Quito, Ecuador; Conversatorio Haruki Murakami (12 de 12)
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Named a novel for him, and says that he takes apart in his own way the world that Kafka had taken apart.'
+    sources:
+      - 'Murakami, Kafka on the Shore (2002)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Reads and rereads The Brothers Karamazov, and calls it his ideal of the complete novel.'
+    sources:
+      - 'Wikipedia, Haruki Murakami'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Has a prostitute quote him, and Bergson, to a truck driver in Kafka on the Shore, on how a self is made by its relation to others.'
+    sources:
+      - 'Murakami, Kafka on the Shore (2002), ch. 28'

@@ -1,0 +1,53 @@
+id: leopoldo-lugones
+name: 'Leopoldo Lugones'
+kind: writer
+tier: 3
+born: { year: 1874 }
+died: { year: 1938 }
+origin:
+  {
+    place: 'Villa de María del Río Seco',
+    modern_country: 'Argentina',
+    coordinates: { lat: -29.91, lon: -63.72 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q188875
+summary: >-
+  Argentina's great modernist poet, who travelled from anarchist-tinged socialism to calling, in
+  1924, for the hour of the sword. He backed the coup of 1930, which put an end to seventy years
+  of constitutional government, and killed himself eight years later.
+works:
+  - { title: 'The Mountains of Gold', date: { year: 1897 } }
+  - { title: 'Strange Forces', date: { year: 1906 } }
+  - { title: 'El payador', date: { year: 1916 } }
+image:
+  file: leopoldo-lugones.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leopoldo_Lugones,_Ministerio_de_Cultura.jpg
+  license: cc-by-sa-2.0
+  credit: Ministerio de Cultura de la Nación
+relations:
+  - type: collaborated
+    target: ruben-dario
+    confidence: documented
+    note: 'Friends in Buenos Aires; Darío introduced him to the public.'
+    sources:
+      - 'Wikipedia, Leopoldo Lugones (Spanish)'
+  - type: influenced_by
+    target: jose-hernandez
+    confidence: documented
+    note: 'His lectures of 1913 raised Martín Fierro to the rank of a national epic.'
+    sources:
+      - 'Lugones, El payador (1916)'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Translated parts of him, and thought that the gauchos came down from the Greeks through the troubadours.'
+    sources:
+      - 'Lugones, El payador (1916)'
+  - type: influenced_by
+    target: sarmiento
+    confidence: documented
+    note: 'Wrote his official biography for the centenary of his birth.'
+    sources:
+      - 'Lugones, Historia de Sarmiento (1911)'

@@ -1,0 +1,44 @@
+id: andre-malraux
+name: 'André Malraux'
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1976 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.89, lon: 2.34 } }
+eras: [contemporary]
+fields: [literature, aesthetics, politics]
+wikidata: Q151164
+nobel:
+  nominated: [literature]
+summary: >-
+  The adventurer jailed for looting a Khmer temple, who then wrote novels of revolution in China
+  and Spain, flew with the Republicans, joined the Resistance, and became de Gaulle's minister of
+  culture. Art, for him, is an anti-destiny: the human answer to death.
+works:
+  - { title: "Man's Fate", date: { year: 1933 } }
+  - { title: "Man's Hope", date: { year: 1937 } }
+  - { title: 'The Voices of Silence', date: { year: 1951 } }
+image:
+  file: andre-malraux.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Malraux,_Pic,_22.jpg
+  license: public-domain
+  credit: Roger Pic; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Took the death of God as the question of the century, and asked whether man had died too.'
+    sources:
+      - 'Malraux, The Temptation of the West (1926)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Has a character say that three books hold their own against prison: Robinson Crusoe, Don Quixote and The Idiot.'
+    sources:
+      - 'Malraux, The Walnut Trees of Altenburg (1943)'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: scholarly
+    note: 'Argued against his sealed cultures, whose arts, he held, still speak to one another.'
+    sources:
+      - 'André Malraux, The Voices of Silence (1951)'

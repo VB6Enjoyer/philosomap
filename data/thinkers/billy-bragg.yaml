@@ -1,0 +1,35 @@
+id: billy-bragg
+name: 'Billy Bragg'
+kind: musician
+tier: 4
+born: { year: 1957 }
+origin:
+  { place: 'Barking', modern_country: 'United Kingdom', coordinates: { lat: 51.54, lon: 0.08 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q508412
+summary: >-
+  The one-man Clash from Essex, with an electric guitar and a bad voice that he uses well. He sang
+  for the striking miners in 1984, and argues that the left should not leave England's flag to its
+  enemies.
+works:
+  - { title: 'Talking with the Taxman about Poetry', date: { year: 1986 } }
+  - { title: 'Mermaid Avenue', date: { year: 1998 } }
+image:
+  file: billy-bragg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Billy_Bragg,_May_2010_1.jpg
+  license: cc-by-2.0
+  credit: Flickr user Ben Sutherland
+relations:
+  - type: influenced_by
+    target: woody-guthrie
+    confidence: documented
+    note: 'Asked by his daughter to set words he had left without tunes, he made Mermaid Avenue with Wilco.'
+    sources:
+      - 'Wikipedia, Billy Bragg'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Named an album after him.'
+    sources:
+      - 'Bragg, William Bloke (1996)'

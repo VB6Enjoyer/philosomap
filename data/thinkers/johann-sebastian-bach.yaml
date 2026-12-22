@@ -1,0 +1,30 @@
+id: johann-sebastian-bach
+name: 'Johann Sebastian Bach'
+kind: musician
+tier: 2
+born: { year: 1685 }
+died: { year: 1750 }
+origin: { place: 'Eisenach', modern_country: 'Germany', coordinates: { lat: 50.97, lon: 10.32 } }
+eras: [early-modern]
+fields: [music, philosophy-of-religion]
+wikidata: Q1339
+summary: >-
+  The Leipzig cantor who signed his scores to the glory of God alone and wove voices together as
+  if working out a proof. Forgotten by most after his death, he became for later thinkers the
+  example of music that seems to think.
+works:
+  - { title: 'St Matthew Passion', date: { year: 1727 } }
+  - { title: 'Mass in B minor', date: { year: 1749 } }
+  - { title: 'The Art of Fugue', date: { year: 1751 } }
+image:
+  file: johann-sebastian-bach.png
+  source: https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.png
+  license: public-domain
+  credit: Elias Gottlob Haussmann
+relations:
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: 'Owned two editions of his works, and set his chorales all his life.'
+    sources:
+      - 'Wikipedia, Johann Sebastian Bach'

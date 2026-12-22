@@ -1,0 +1,47 @@
+id: robert-a-heinlein
+name: 'Robert A. Heinlein'
+kind: writer
+tier: 3
+born: { year: 1907 }
+died: { year: 1988 }
+origin:
+  {
+    place: 'Butler, Missouri',
+    modern_country: 'United States',
+    coordinates: { lat: 38.26, lon: -94.33 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q123078
+summary: >-
+  The navy man whose science fiction taught generations of libertarians that there ain't no such
+  thing as a free lunch. The same writer gave Vietnam's hippies a free-love messiah, and soldiers
+  a republic where only veterans vote.
+works:
+  - { title: 'Starship Troopers', date: { year: 1959 } }
+  - { title: 'Stranger in a Strange Land', date: { year: 1961 } }
+  - { title: 'The Moon Is a Harsh Mistress', date: { year: 1966 } }
+image:
+  file: robert-a-heinlein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_A._Heinlein_(Doubleday_photo)_(retouched).jpg
+  license: public-domain
+  credit: Photographer unknown, published by Doubleday
+relations:
+  - type: influenced_by
+    target: kipling
+    confidence: documented
+    note: 'Learned from him how to let a strange world explain itself; Stranger began as a Mowgli raised by Martians.'
+    sources:
+      - 'Wikipedia, Robert A. Heinlein'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Grew up on his stories, and shared in youth his socialism.'
+    sources:
+      - 'Wikipedia, Robert A. Heinlein'
+  - type: influenced_by
+    target: upton-sinclair
+    confidence: documented
+    note: 'Worked in his campaign for governor of California in 1934, long before he turned to the right.'
+    sources:
+      - 'Wikipedia, Robert A. Heinlein'

@@ -1,0 +1,43 @@
+id: charles-dickens
+name: 'Charles Dickens'
+kind: writer
+tier: 2
+born: { year: 1812 }
+died: { year: 1870 }
+origin:
+  { place: 'Portsmouth', modern_country: 'United Kingdom', coordinates: { lat: 50.8, lon: -1.09 } }
+eras: [nineteenth-century]
+fields: [literature, ethics, economics]
+wikidata: Q5686
+summary: >-
+  The boy sent to paste labels in a blacking factory, who became the best-loved novelist in
+  English and never forgave a world run by numbers. His Mr Gradgrind wants nothing but Facts, and
+  his Scrooge would let the poor die to decrease the surplus population.
+works:
+  - { title: 'A Christmas Carol', date: { year: 1843 } }
+  - { title: 'Hard Times', date: { year: 1854 } }
+  - { title: 'Great Expectations', date: { year: 1861 } }
+image:
+  file: charles-dickens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg
+  license: public-domain
+  credit: Jeremiah Gurney; Heritage Auction Gallery
+relations:
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Dedicated Hard Times to him, and used his history for A Tale of Two Cities.'
+    sources:
+      - 'Dickens, Hard Times (1854), dedication'
+  - type: critiqued
+    target: malthus
+    confidence: scholarly
+    note: 'Scrooge talks like him, and the Ghost of Christmas Present throws the words back.'
+    sources:
+      - 'Dickens, A Christmas Carol (1843)'
+  - type: critiqued
+    target: bentham
+    confidence: scholarly
+    note: "Gradgrind's school of Facts is usually read as an attack on his followers."
+    sources:
+      - 'Dickens, Hard Times (1854)'

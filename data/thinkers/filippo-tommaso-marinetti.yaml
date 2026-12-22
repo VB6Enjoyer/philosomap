@@ -1,0 +1,35 @@
+id: filippo-tommaso-marinetti
+name: 'Filippo Tommaso Marinetti'
+kind: writer
+tier: 3
+born: { year: 1876 }
+died: { year: 1944 }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.89 } }
+eras: [contemporary]
+fields: [aesthetics, politics, literature]
+wikidata: Q216582
+summary: >-
+  The Italian who founded Futurism with a manifesto in a Paris newspaper: a racing car is more
+  beautiful than the Victory of Samothrace, and war is the world's only hygiene. He meant it. He
+  helped to found the Fascist movement in 1919, and stayed with Mussolini to the end.
+works:
+  - { title: 'The Manifesto of Futurism', date: { year: 1909 } }
+  - { title: 'Zang Tumb Tumb', date: { year: 1914 } }
+image:
+  file: filippo-tommaso-marinetti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emilio_Sommariva_(1883_-_1956)_Ritratto_di_Filippo_Tommaso_Marinetti,_intellettuale_futurista_(1913).jpg
+  license: public-domain
+  credit: Emilio Sommariva
+relations:
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'Answered those who called the Futurists his heirs that he was a lover of the past who walked on the tombs of the Greeks.'
+    sources:
+      - 'Marinetti, "What Separates Us from Nietzsche" (1910)'
+  - type: collaborated
+    target: mussolini
+    confidence: documented
+    note: 'Stood with him in 1919, shared a list of candidates and a prison cell, and sat in his Academy.'
+    sources:
+      - 'Wikipedia, Filippo Tommaso Marinetti'

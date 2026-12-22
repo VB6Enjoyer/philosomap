@@ -1,0 +1,41 @@
+id: jean-philippe-rameau
+name: 'Jean-Philippe Rameau'
+kind: musician
+tier: 3
+born: { year: 1683 }
+died: { year: 1764 }
+origin: { place: 'Dijon', modern_country: 'France', coordinates: { lat: 47.32, lon: 5.04 } }
+eras: [early-modern]
+fields: [music, aesthetics, natural-philosophy]
+wikidata: Q1145
+summary: >-
+  The organist from Dijon who explained harmony from the physics of a single sounding string, and
+  then, past fifty, became France's leading opera composer. Reason and nature, for him, were heard
+  in every chord.
+works:
+  - { title: 'Treatise on Harmony', date: { year: 1722 } }
+  - { title: 'Hippolyte et Aricie', date: { year: 1733 } }
+image:
+  file: jean-philippe-rameau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Attribu%C3%A9_%C3%A0_Joseph_Aved,_Portrait_de_Jean-Philippe_Rameau_(vers_1728)_-_001.jpg
+  license: public-domain
+  credit: Attributed to Joseph Aved / Formerly attributed to Jean-Baptiste-Siméon Chardin
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Set out to give music one clear first principle, as Descartes had given philosophy.'
+    sources:
+      - "Rameau, Démonstration du principe de l'harmonie (1750)"
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'Wrote stage works together; their Samson was banned before it could be sung.'
+    sources:
+      - 'Wikipedia, Jean-Philippe Rameau'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Attacked the errors in his articles on music for the Encyclopédie.'
+    sources:
+      - "Rameau, Erreurs sur la musique dans l'Encyclopédie (1755)"

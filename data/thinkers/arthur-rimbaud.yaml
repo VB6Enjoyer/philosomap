@@ -1,0 +1,30 @@
+id: arthur-rimbaud
+name: 'Arthur Rimbaud'
+kind: writer
+tier: 3
+born: { year: 1854 }
+died: { year: 1891 }
+origin: { place: 'Charleville', modern_country: 'France', coordinates: { lat: 49.76, lon: 4.72 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics]
+wikidata: Q493
+summary: >-
+  The poet who wrote everything he had to write before he was twenty-one, then left for Africa to
+  trade in coffee and guns. He wanted to become a seer by a long, immense and reasoned derangement
+  of all the senses. "I is another", he wrote.
+works:
+  - { title: 'Letters of the Seer', date: { year: 1871 } }
+  - { title: 'A Season in Hell', date: { year: 1873 } }
+  - { title: 'Illuminations', date: { year: 1886 } }
+image:
+  file: arthur-rimbaud.png
+  source: https://commons.wikimedia.org/wiki/File:Rimbaud.PNG
+  license: public-domain
+  credit: Étienne Carjat
+relations:
+  - type: influenced_by
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Called him the first seer, king of poets, a real god.'
+    sources:
+      - 'Rimbaud, letter to Paul Demeny (15 May 1871)'

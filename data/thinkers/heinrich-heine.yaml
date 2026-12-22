@@ -1,0 +1,54 @@
+id: heinrich-heine
+name: 'Heinrich Heine'
+kind: writer
+tier: 2
+born: { year: 1797 }
+died: { year: 1856 }
+origin: { place: 'Düsseldorf', modern_country: 'Germany', coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [nineteenth-century]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q44403
+summary: >-
+  The German Jewish poet of love songs with a sting in the last line, exiled in Paris for his
+  politics. He told the French that German philosophy was a revolution in disguise, and wrote, a
+  century too early, that where they burn books they will in the end burn people.
+works:
+  - { title: 'Book of Songs', date: { year: 1827 } }
+  - { title: 'On the History of Religion and Philosophy in Germany', date: { year: 1834 } }
+  - { title: "Germany. A Winter's Tale", date: { year: 1844 } }
+image:
+  file: heinrich-heine.png
+  source: https://commons.wikimedia.org/wiki/File:Heinrich_Heine.PNG
+  license: public-domain
+  credit: Moritz Daniel Oppenheim
+relations:
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: 'Heard his lectures in Berlin from 1821 to 1823.'
+    sources:
+      - 'Wikipedia, Heinrich Heine'
+  - type: collaborated
+    target: marx
+    confidence: documented
+    note: 'Friends in Paris in 1844, where Marx printed his poem for the Silesian weavers.'
+    sources:
+      - 'Wikipedia, Heinrich Heine'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Called him the Robespierre of thought, who put God to death and then brought him back to please his old servant.'
+    sources:
+      - 'Heine, On the History of Religion and Philosophy in Germany (1834)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Said that all our modern philosophers see, perhaps without knowing it, through glasses that he ground.'
+    sources:
+      - 'Heine, The Romantic School (1836)'
+  - type: influenced_by
+    target: saint-simon
+    confidence: scholarly
+    note: 'Drawn to Paris by his followers, whose hope of happiness on earth he took over.'
+    sources:
+      - 'Wikipedia, Heinrich Heine'

@@ -1,0 +1,40 @@
+id: the-fall
+name: 'The Fall'
+kind: band
+tier: 4
+born: { year: 1976 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'Prestwich, Manchester',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.53, lon: -2.28 },
+  }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q909916
+summary: >-
+  Forty years of Mark E. Smith, a Salford docks clerk with a reader's head, ranting over a
+  repeating riff while members came and went by the dozen. If it's me and your granny on bongos,
+  he said, it's the Fall.
+works:
+  - { title: 'Grotesque', date: { year: 1980 } }
+  - { title: 'Hex Enduction Hour', date: { year: 1982 } }
+image:
+  file: the-fall.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Fall-10.jpg
+  license: cc-by-sa-2.0
+  credit: Commonorgarden
+relations:
+  - type: influenced_by
+    target: camus
+    confidence: documented
+    note: 'Took their name from his novel.'
+    sources:
+      - 'Wikipedia, The Fall (band)'
+  - type: influenced_by
+    target: lovecraft
+    confidence: documented
+    note: 'His weird, half-human England owes something to stories that Smith loved and read aloud for the BBC.'
+    sources:
+      - 'Wikipedia, The Fall (band)'

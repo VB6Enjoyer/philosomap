@@ -1,0 +1,60 @@
+id: richard-wright
+name: 'Richard Wright'
+kind: writer
+tier: 3
+born: { year: 1908 }
+died: { year: 1960 }
+origin:
+  {
+    place: 'Roxie, Mississippi',
+    modern_country: 'United States',
+    coordinates: { lat: 31.56, lon: -91.4 },
+  }
+eras: [contemporary]
+fields: [literature, politics, ethics]
+wikidata: Q319820
+summary: >-
+  The sharecropper's grandson from Mississippi who made America look at what it had made. Bigger
+  Thomas, in Native Son, kills out of fear and finds in the killing the first thing that is his
+  own. He left the Communist Party, then the country, and died in Paris.
+works:
+  - { title: 'Native Son', date: { year: 1940 } }
+  - { title: 'Black Boy', date: { year: 1945 } }
+  - { title: 'The Outsider', date: { year: 1953 } }
+  - { title: 'The Color Curtain', date: { year: 1956 } }
+image:
+  file: richard-wright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Wright.jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Friends in Paris, who printed him in Les Temps modernes.'
+    sources:
+      - 'Wikipedia, Richard Wright (author)'
+  - type: collaborated
+    target: beauvoir
+    confidence: documented
+    note: 'Friends in New York and Paris; his picture of being black in America helped her to write on being a woman.'
+    sources:
+      - 'Beauvoir, America Day by Day (1948)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Crime and Punishment stands behind Native Son.'
+    sources:
+      - 'Wikipedia, Richard Wright (author)'
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Pointed to a shelf of his books and said that everything he found there he had known before he read it.'
+    sources:
+      - 'C. L. R. James, "Black Studies and the Contemporary Student" (1969)'
+  - type: influenced_by
+    target: mencken
+    confidence: documented
+    note: 'Reading him at eighteen showed him that words could be used as weapons.'
+    sources:
+      - 'Wright, Black Boy (1945)'

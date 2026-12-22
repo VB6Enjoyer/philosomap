@@ -1,0 +1,47 @@
+id: andrei-bely
+name: 'Andrei Bely'
+kind: writer
+tier: 3
+born: { year: 1880 }
+died: { year: 1934 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [literature, philosophy-of-religion, aesthetics]
+wikidata: Q212632
+summary: >-
+  The mathematician's son who made Russian symbolism think. His novel Petersburg, with a bomb
+  ticking in a sardine tin and a city that may be only a thought in someone's head, has been set
+  beside Ulysses.
+works:
+  - { title: 'Symbolism', date: { year: 1910 } }
+  - { title: 'Petersburg', date: { year: 1913 } }
+image:
+  file: andrei-bely.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrei_Bely_in_Brussels_(1912).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'Grew up near him, met him, and took over his hope of a divine Wisdom that would transform the world.'
+    sources:
+      - 'Wikipedia, Andrei Bely'
+  - type: influenced_by
+    target: rudolf-steiner
+    confidence: documented
+    note: 'Followed him from 1912, and helped to build his Goetheanum in Dornach.'
+    sources:
+      - 'Wikipedia, Andrei Bely'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Called him one of the forces that shaped his youth, and wrote an essay on him.'
+    sources:
+      - 'Bely, "Friedrich Nietzsche" (1907)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Studied him and the neo-Kantians for years; the senator's son in Petersburg is a Kantian."
+    sources:
+      - 'Wikipedia, Andrei Bely'

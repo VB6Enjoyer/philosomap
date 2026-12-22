@@ -1,0 +1,43 @@
+id: alexander-pope
+name: 'Alexander Pope'
+kind: writer
+tier: 3
+born: { year: 1688 }
+died: { year: 1744 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q164047
+summary: >-
+  The small, crippled, Catholic poet who ruled English verse for thirty years. His Essay on Man
+  put into couplets the Enlightenment's comfort: a great chain of being, self-love that serves
+  society, and a world where whatever is, is right.
+works:
+  - { title: 'The Rape of the Lock', date: { year: 1712 } }
+  - { title: 'An Essay on Man', date: { year: 1734 } }
+  - { title: 'The Dunciad', date: { year: 1743 } }
+image:
+  file: alexander-pope.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Pope_by_Michael_Dahl.jpg
+  license: public-domain
+  credit: Michael Dahl
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Translated the Iliad and most of the Odyssey, and lived on the profits.'
+    sources:
+      - 'Wikipedia, Alexander Pope'
+  - type: influenced_by
+    target: shaftesbury
+    confidence: scholarly
+    note: 'His harmonious nature and social affections stand behind the Essay on Man, with those of his friend Bolingbroke.'
+    sources:
+      - 'Maynard Mack (ed.), An Essay on Man (1950)'
+  - type: influenced_by
+    target: horace
+    confidence: documented
+    note: 'Imitated his satires and epistles to talk about his own England.'
+    sources:
+      - 'Wikipedia, Alexander Pope'

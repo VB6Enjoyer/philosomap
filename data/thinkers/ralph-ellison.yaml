@@ -1,0 +1,52 @@
+id: ralph-ellison
+name: 'Ralph Ellison'
+kind: writer
+tier: 3
+born: { year: 1914 }
+died: { year: 1994 }
+origin:
+  {
+    place: 'Oklahoma City',
+    modern_country: 'United States',
+    coordinates: { lat: 35.48, lon: -97.54 },
+  }
+eras: [contemporary]
+fields: [literature, politics, aesthetics]
+wikidata: Q299965
+summary: >-
+  The trumpeter from Oklahoma whose Invisible Man lives in a cellar lit by 1,369 light bulbs,
+  because people refuse to see him. He wanted a black writer to be free of every school of
+  protest, and was attacked for it.
+works:
+  - { title: 'Invisible Man', date: { year: 1952 } }
+  - { title: 'Shadow and Act', date: { year: 1964 } }
+image:
+  file: ralph-ellison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ralph_Ellison_photo_portrait_seated.jpg
+  license: public-domain
+  credit: United States Information Agency staff photographer
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'His hero speaks from underground, like the man of Notes from Underground.'
+    sources:
+      - 'Wikipedia, Ralph Ellison'
+  - type: collaborated
+    target: richard-wright
+    confidence: documented
+    note: 'Wright pushed him to write; he later argued that a man is more than his injuries.'
+    sources:
+      - 'Ellison, "The World and the Jug" (1963)'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Named after him, he struggled in public with that gift, and with self-reliance.'
+    sources:
+      - 'Ellison, "Hidden Name and Complex Fate" (1964)'
+  - type: influenced_by
+    target: ts-eliot
+    confidence: documented
+    note: 'The Waste Land seized his mind as a student, and seemed to him close to jazz.'
+    sources:
+      - 'Ellison, "Hidden Name and Complex Fate" (1964)'

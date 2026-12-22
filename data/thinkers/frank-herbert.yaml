@@ -1,0 +1,46 @@
+id: frank-herbert
+name: 'Frank Herbert'
+kind: writer
+tier: 3
+born: { year: 1920 }
+died: { year: 1986 }
+origin:
+  {
+    place: 'Tacoma, Washington',
+    modern_country: 'United States',
+    coordinates: { lat: 47.25, lon: -122.45 },
+  }
+eras: [contemporary]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q7934
+summary: >-
+  The newspaperman who saw an army of sand dunes creeping over an Oregon town and turned it into
+  Dune. It is a warning against heroes: a saviour should come with a label, he said, that he may
+  be dangerous to your health.
+works:
+  - { title: 'Dune', date: { year: 1965 } }
+  - { title: 'Dune Messiah', date: { year: 1969 } }
+image:
+  file: frank-herbert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'Learned his ideas from two analyst friends, and used his archetypes to build a messiah.'
+    sources:
+      - 'Wikipedia, Frank Herbert'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Read him, and put his ideas to work in The Santaroga Barrier.'
+    sources:
+      - 'Wikipedia, Frank Herbert'
+  - type: influenced_by
+    target: karl-jaspers
+    confidence: documented
+    note: 'Another source for The Santaroga Barrier.'
+    sources:
+      - 'Wikipedia, Frank Herbert'

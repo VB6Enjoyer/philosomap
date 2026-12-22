@@ -1,0 +1,40 @@
+id: swans
+name: 'Swans'
+kind: band
+tier: 4
+born: { year: 1982 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q573017
+summary: >-
+  Michael Gira's New York band, first famous for concerts so loud and slow that people were sick.
+  The early songs are about work, money and power as one body on top of another; the late ones go
+  on for half an hour and reach for something like grace.
+works:
+  - { title: 'Filth', date: { year: 1983 } }
+  - { title: 'Children of God', date: { year: 1987 } }
+  - { title: 'To Be Kind', date: { year: 2014 } }
+image:
+  file: swans.jpg
+  source: https://commons.wikimedia.org/wiki/File:Swans_warsaw_10_12_2010_poland_m_kutera.jpg
+  license: cc-by-sa-4.0
+  credit: M kutera; Marcin Kutera Own work
+relations:
+  - type: influenced_by
+    target: jean-genet
+    confidence: documented
+    note: 'A source of the violent, humbled voice of the early songs.'
+    sources:
+      - 'Wikipedia, Swans (band)'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'The other model for those lyrics on power and flesh.'
+    sources:
+      - 'Wikipedia, Swans (band)'

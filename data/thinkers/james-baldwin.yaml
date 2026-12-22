@@ -1,0 +1,60 @@
+id: james-baldwin
+name: 'James Baldwin'
+kind: writer
+tier: 2
+born: { year: 1924 }
+died: { year: 1987 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.81, lon: -73.95 },
+  }
+eras: [contemporary]
+fields: [ethics, politics, literature]
+wikidata: Q273210
+summary: >-
+  The boy preacher from Harlem who left the pulpit and kept the voice. He told white Americans
+  that they were trapped in a history they did not understand, and that he could love the country
+  only by criticising it for ever. Not everything that is faced can be changed, he wrote; but
+  nothing can be changed until it is faced.
+works:
+  - { title: 'Notes of a Native Son', date: { year: 1955 } }
+  - { title: "Giovanni's Room", date: { year: 1956 } }
+  - { title: 'The Fire Next Time', date: { year: 1963 } }
+image:
+  file: james-baldwin.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Baldwin_37_Allan_Warren_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Allan warren
+relations:
+  - type: debated
+    target: william-f-buckley
+    confidence: documented
+    note: 'Won their debate at the Cambridge Union in 1965, on whether the American dream was at the expense of the American Negro, by 544 votes to 164.'
+    sources:
+      - 'Wikipedia, James Baldwin'
+  - type: critiqued
+    target: richard-wright
+    confidence: documented
+    note: 'His mentor, whose Native Son he charged with turning a man into a monster to prove a point.'
+    sources:
+      - 'Baldwin, "Everybody''s Protest Novel" (1949)'
+  - type: collaborated
+    target: malcolm-x
+    confidence: documented
+    note: 'Debated and befriended him, disagreed over separation, and wrote a film about his life.'
+    sources:
+      - 'Baldwin, One Day When I Was Lost (1972)'
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: 'Marched with him from Selma, and wrote about him.'
+    sources:
+      - 'Wikipedia, James Baldwin'
+  - type: influenced_by
+    target: henry-james
+    confidence: documented
+    note: 'Learned from him how an American sees himself from abroad.'
+    sources:
+      - 'Wikipedia, James Baldwin'

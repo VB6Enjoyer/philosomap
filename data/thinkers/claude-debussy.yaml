@@ -1,0 +1,53 @@
+id: claude-debussy
+name: 'Claude Debussy'
+kind: musician
+tier: 3
+born: { year: 1862 }
+died: { year: 1918 }
+origin:
+  {
+    place: 'Saint-Germain-en-Laye',
+    modern_country: 'France',
+    coordinates: { lat: 48.9, lon: 2.09 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [music, aesthetics]
+wikidata: Q4700
+summary: >-
+  The French composer who listened to the sea, to Javanese gongs and to his own ear before any
+  rule. Music, he said, is the space between the notes. He freed the chord from having to lead
+  somewhere.
+works:
+  - { title: 'Prelude to the Afternoon of a Faun', date: { year: 1894 } }
+  - { title: 'Pelléas et Mélisande', date: { year: 1902 } }
+  - { title: 'La Mer', date: { year: 1905 } }
+image:
+  file: claude-debussy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg
+  license: public-domain
+  credit: Adam Cuerden
+relations:
+  - type: influenced_by
+    target: stephane-mallarme
+    confidence: documented
+    note: 'Wrote his Prelude for his poem; Mallarmé said that the music went further into the longing and the light.'
+    sources:
+      - 'Wikipedia, Claude Debussy'
+  - type: collaborated
+    target: maeterlinck
+    confidence: documented
+    note: 'Set his Pelléas almost word for word, then fell out with him over who should sing it.'
+    sources:
+      - 'Wikipedia, Claude Debussy'
+  - type: critiqued
+    target: wagner
+    confidence: documented
+    note: 'Went to Bayreuth twice, and came to call him a beautiful sunset mistaken for a dawn.'
+    sources:
+      - 'Wikipedia, Claude Debussy'
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Worked for years on an opera of The Fall of the House of Usher.'
+    sources:
+      - 'Wikipedia, Claude Debussy'

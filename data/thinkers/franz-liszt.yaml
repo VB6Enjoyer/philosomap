@@ -1,0 +1,42 @@
+id: franz-liszt
+name: 'Franz Liszt'
+kind: musician
+tier: 3
+born: { year: 1811 }
+died: { year: 1886 }
+origin: { place: 'Raiding', modern_country: 'Austria', coordinates: { lat: 47.57, lon: 16.53 } }
+eras: [nineteenth-century]
+fields: [music, aesthetics, philosophy-of-religion]
+wikidata: Q41309
+summary: >-
+  The first superstar of the piano, over whom ladies fainted. He gave it up to conduct, teach for
+  nothing and write music that thinks aloud about poems. He took minor orders in the Church late
+  in life, and pushed harmony to where it nearly comes apart.
+works:
+  - { title: 'Faust Symphony', date: { year: 1857 } }
+  - { title: 'Dante Symphony', date: { year: 1857 } }
+  - { title: 'Années de pèlerinage', date: { year: 1855 } }
+image:
+  file: franz-liszt.jpg
+  source: https://commons.wikimedia.org/wiki/File:FLisztFXD.jpg
+  license: public-domain
+  credit: Franz Hanfstaengl
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Went to the meetings of his followers in Paris, and kept their belief that artists should serve humanity.'
+    sources:
+      - 'Wikipedia, Franz Liszt'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Drew Faust, Gretchen and Mephistopheles in a symphony.'
+    sources:
+      - 'Wikipedia, Faust Symphony'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Wrote a sonata and a symphony after reading him.'
+    sources:
+      - 'Wikipedia, Dante Symphony'

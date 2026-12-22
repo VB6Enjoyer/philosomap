@@ -1,0 +1,30 @@
+id: baltasar-gracian
+name: 'Baltasar Gracián'
+kind: philosopher
+tier: 3
+born: { year: 1601 }
+died: { year: 1658 }
+origin:
+  { place: 'Belmonte de Gracián', modern_country: 'Spain', coordinates: { lat: 41.31, lon: -1.54 } }
+eras: [early-modern]
+fields: [ethics, politics, literature]
+wikidata: Q360512
+summary: >-
+  The Spanish Jesuit who taught how to live among people who do not mean what they say. His three
+  hundred maxims on prudence are still sold to managers. His order punished him for publishing his
+  bleak allegorical novel without leave.
+works:
+  - { title: 'The Art of Worldly Wisdom', date: { year: 1647 } }
+  - { title: 'El Criticón', date: { year: 1651 } }
+image:
+  file: baltasar-gracian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Graci%C3%A1n_Graus_(detalle).jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: influenced_by
+    target: seneca
+    confidence: scholarly
+    note: 'Quarried his sayings for the treatise on wit, and wrote as tersely as he did.'
+    sources:
+      - 'Wikipedia, Baltasar Gracián (Spanish)'

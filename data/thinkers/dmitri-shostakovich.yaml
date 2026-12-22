@@ -1,0 +1,37 @@
+id: dmitri-shostakovich
+name: 'Dmitri Shostakovich'
+kind: musician
+tier: 3
+born: { year: 1906 }
+died: { year: 1975 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+fields: [music, politics, ethics]
+wikidata: Q80135
+summary: >-
+  The Soviet composer who slept with a packed suitcase by the door. His Seventh Symphony was
+  played in starving Leningrad; his Fifth was called a reply to just criticism. What he truly
+  meant, and to whom, has been argued over ever since.
+works:
+  - { title: 'Symphony No. 5', date: { year: 1937 } }
+  - { title: 'Symphony No. 7, Leningrad', date: { year: 1941 } }
+  - { title: 'Symphony No. 13, Babi Yar', date: { year: 1962 } }
+image:
+  file: dmitri-shostakovich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dmitri_Shostakovich_credit_Deutsche_Fotothek_adjusted.jpg
+  license: cc-by-sa-3.0-de
+  credit: Roger & Renate Rössing, credit Deutsche Fotothek., derivative work by Improvist
+relations:
+  - type: influenced_by
+    target: gustav-mahler
+    confidence: documented
+    note: 'His model for a symphony in which circus and funeral meet.'
+    sources:
+      - 'Wikipedia, Dmitri Shostakovich'
+  - type: influenced_by
+    target: nikolai-gogol
+    confidence: documented
+    note: 'Turned his tale of a runaway nose into an opera at twenty-one.'
+    sources:
+      - 'Wikipedia, Dmitri Shostakovich'

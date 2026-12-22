@@ -1,0 +1,52 @@
+id: allen-ginsberg
+name: 'Allen Ginsberg'
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 1997 }
+origin:
+  {
+    place: 'Newark, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.74, lon: -74.17 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q6711
+summary: >-
+  The New Jersey poet who saw the best minds of his generation destroyed by madness, and said so
+  in a long howl that a judge had to rule was not obscene. He chanted at police, wrote on Moloch
+  and on his mother, and defended the free speech of people nobody else would.
+works:
+  - { title: 'Howl', date: { year: 1956 } }
+  - { title: 'Kaddish', date: { year: 1961 } }
+image:
+  file: allen-ginsberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Allen_Ginsberg_1979_-_cropped.jpg
+  license: cc0
+  credit: Hans van Dijk for Anefo
+relations:
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Heard his voice reciting poems in a Harlem flat in 1948, and spent years trying to get back there.'
+    sources:
+      - 'Wikipedia, Allen Ginsberg'
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Took over his long line, and met him in a poem among the vegetables of a California supermarket.'
+    sources:
+      - 'Ginsberg, "A Supermarket in California" (1955)'
+  - type: collaborated
+    target: timothy-leary
+    confidence: documented
+    note: 'Helped him to plan the spread of psychedelic drugs from 1960.'
+    sources:
+      - 'Wikipedia, Allen Ginsberg'
+  - type: collaborated
+    target: bob-dylan
+    confidence: documented
+    note: 'Friends from 1963, who toured and recorded together.'
+    sources:
+      - 'Wikipedia, Allen Ginsberg'

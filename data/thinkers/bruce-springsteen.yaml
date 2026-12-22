@@ -1,0 +1,59 @@
+id: bruce-springsteen
+name: 'Bruce Springsteen'
+kind: musician
+tier: 3
+born: { year: 1949 }
+origin:
+  {
+    place: 'Long Branch, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.3, lon: -73.99 },
+  }
+eras: [contemporary]
+fields: [music, politics, ethics]
+wikidata: Q1225
+summary: >-
+  The bus driver's son from New Jersey who sings about what becomes of a promise. Born in the
+  U.S.A., a bitter song about a Vietnam veteran, was taken by Ronald Reagan and many others for a
+  cheer. He has measured the distance, he says, between American reality and the American dream.
+works:
+  - { title: 'Born to Run', date: { year: 1975 } }
+  - { title: 'Nebraska', date: { year: 1982 } }
+  - { title: 'Born in the U.S.A.', date: { year: 1984 } }
+  - { title: 'The Ghost of Tom Joad', date: { year: 1995 } }
+image:
+  file: bruce-springsteen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_2025.jpg
+  license: cc-by-4.0
+  credit: Raph_PH
+relations:
+  - type: influenced_by
+    target: steinbeck
+    confidence: documented
+    note: "Named an album for his Tom Joad, and gave the hero's vow to the poor of modern California."
+    sources:
+      - 'Springsteen, "The Ghost of Tom Joad" (1995)'
+  - type: influenced_by
+    target: woody-guthrie
+    confidence: documented
+    note: 'Learned from him that a song could look past the self to a country; sang the lost verses of his best-known one at an inauguration.'
+    sources:
+      - 'Wikipedia, Bruce Springsteen'
+  - type: influenced_by
+    target: pete-seeger
+    confidence: documented
+    note: 'Made an album of the songs he had sung.'
+    sources:
+      - 'Springsteen, We Shall Overcome: The Seeger Sessions (2006)'
+  - type: influenced_by
+    target: bob-dylan
+    confidence: documented
+    note: 'Said that he freed your mind the way Elvis freed your body.'
+    sources:
+      - 'Springsteen, Rock and Roll Hall of Fame speech (1988)'
+  - type: critiqued
+    target: ronald-reagan
+    confidence: documented
+    note: 'Answered his praise in 1984 by asking which album he had been listening to, and playing a song about a laid-off car worker.'
+    sources:
+      - 'Wikipedia, Bruce Springsteen'

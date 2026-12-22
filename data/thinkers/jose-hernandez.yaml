@@ -1,0 +1,34 @@
+id: jose-hernandez
+name: 'José Hernández'
+kind: writer
+tier: 3
+born: { year: 1834 }
+died: { year: 1886 }
+origin:
+  {
+    place: 'San Martín, Buenos Aires Province',
+    modern_country: 'Argentina',
+    coordinates: { lat: -34.0, lon: -64.0 },
+  }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q377623
+summary: >-
+  The Argentine journalist, soldier and federalist who gave the gaucho a voice. Martín Fierro is
+  drafted, robbed by the state and hunted as an outlaw, and sings about it. It became the national
+  poem of the country that had wiped his kind out.
+works:
+  - { title: 'Martín Fierro', date: { year: 1872 } }
+  - { title: 'The Return of Martín Fierro', date: { year: 1879 } }
+image:
+  file: jose-hernandez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Hern%C3%A1ndez.jpg
+  license: public-domain
+  credit: Unknown author; Biblioteca Virtual Cervantes
+relations:
+  - type: critiqued
+    target: sarmiento
+    confidence: documented
+    note: 'Fought him in print and in arms; where Sarmiento saw barbarism in the gaucho, he saw a wronged man.'
+    sources:
+      - 'Wikipedia, José Hernández (writer)'

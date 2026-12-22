@@ -1,0 +1,35 @@
+id: e-t-a-hoffmann
+name: 'E. T. A. Hoffmann'
+kind: writer
+tier: 3
+born: { year: 1776 }
+died: { year: 1822 }
+origin:
+  {
+    place: 'Königsberg (now Kaliningrad)',
+    modern_country: 'Russia',
+    coordinates: { lat: 54.71, lon: 20.51 },
+  }
+eras: [nineteenth-century]
+fields: [literature, aesthetics, music]
+wikidata: Q150471
+summary: >-
+  The judge, composer and critic who wrote tales where the ordinary world cracks: a student loves
+  a clockwork doll, a cat writes its memoirs. His review of Beethoven's Fifth, praising music
+  without words as the most romantic of the arts, helped to make instrumental music a matter for
+  philosophy.
+works:
+  - { title: 'The Golden Pot', date: { year: 1814 } }
+  - { title: 'The Sandman', date: { year: 1816 } }
+image:
+  file: e-t-a-hoffmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:E._T._A._Hoffmann,_autorretrato.jpg
+  license: public-domain
+  credit: E. T. A. Hoffmann; Alte Nationalgalerie
+relations:
+  - type: influenced_by
+    target: beethoven
+    confidence: documented
+    note: 'His 1810 essay on the Fifth Symphony heard in it the opening of an infinite realm.'
+    sources:
+      - "Hoffmann, review of Beethoven's Fifth Symphony (1810)"

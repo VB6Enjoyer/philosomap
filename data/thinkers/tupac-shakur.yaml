@@ -1,0 +1,48 @@
+id: tupac-shakur
+name: 'Tupac Shakur'
+kind: musician
+tier: 3
+born: { year: 1971 }
+died: { year: 1996 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.8, lon: -73.94 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q6107
+summary: >-
+  The son of a Black Panther who studied ballet and Shakespeare in Baltimore, wrote tenderly about
+  his mother, and was shot dead at twenty-five. THUG LIFE, he explained, meant that the hate you
+  give little children comes back on everyone. In 1995 he was sent to prison for sexual abuse,
+  which he denied.
+works:
+  - { title: '2Pacalypse Now', date: { year: 1991 } }
+  - { title: 'Me Against the World', date: { year: 1995 } }
+  - { title: 'The Don Killuminati', date: { year: 1996 } }
+image:
+  file: tupac-shakur.png
+  source: https://commons.wikimedia.org/wiki/File:Tupac_Shakur_driver%27s_license_photo_(1996)_(cropped).png
+  license: public-domain
+  credit: State of California DMV
+relations:
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: 'Read him in prison, and came out as Makaveli.'
+    sources:
+      - 'Wikipedia, Tupac Shakur'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: scholarly
+    note: 'Grew up among people who had carried on his fight.'
+    sources:
+      - 'Wikipedia, Tupac Shakur'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Loved the feuds of Romeo and Juliet, and called him the writer of some of the rawest stories there are.'
+    sources:
+      - 'Wikipedia, Tupac Shakur'

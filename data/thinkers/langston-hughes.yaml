@@ -1,0 +1,47 @@
+id: langston-hughes
+name: 'Langston Hughes'
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'Joplin, Missouri',
+    modern_country: 'United States',
+    coordinates: { lat: 37.08, lon: -94.51 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q188093
+summary: >-
+  The poet of Harlem who wrote as people talked and as the blues sang. What happens to a dream
+  deferred? He asked younger black artists to climb the racial mountain and be themselves, whether
+  white people were pleased or not.
+works:
+  - { title: 'The Weary Blues', date: { year: 1926 } }
+  - { title: 'The Negro Artist and the Racial Mountain', date: { year: 1926 } }
+  - { title: 'Montage of a Dream Deferred', date: { year: 1951 } }
+image:
+  file: langston-hughes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Langston_Hughes_by_Carl_Van_Vechten_(cropped).jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Named him as a chief influence, and answered him: I, too, sing America.'
+    sources:
+      - 'Hughes, "I, Too" (1926)'
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: 'His first famous poem, The Negro Speaks of Rivers, came out in his magazine and was later dedicated to him.'
+    sources:
+      - 'Wikipedia, Langston Hughes'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: "Moved close to the communists in the 1930s, visited the Soviet Union, and told McCarthy's committee in 1953 that he had left that behind."
+    sources:
+      - 'Wikipedia, Langston Hughes'

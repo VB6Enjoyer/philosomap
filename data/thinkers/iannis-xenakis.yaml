@@ -1,0 +1,41 @@
+id: iannis-xenakis
+name: 'Iannis Xenakis'
+kind: musician
+tier: 3
+born: { year: 1922 }
+died: { year: 2001 }
+origin: { place: 'Brăila', modern_country: 'Romania', coordinates: { lat: 45.27, lon: 27.96 } }
+eras: [contemporary]
+fields: [music, mathematics, natural-philosophy]
+wikidata: Q152880
+summary: >-
+  The Greek resistance fighter who lost an eye to a British shell, was condemned to death, and
+  escaped to France, where he worked for Le Corbusier. Refusing both old harmony and new rows of
+  twelve notes, he built music from probability, like the sound of cicadas or hail.
+works:
+  - { title: 'Metastaseis', date: { year: 1954 } }
+  - { title: 'Formalized Music', date: { year: 1963 } }
+image:
+  file: iannis-xenakis.jpg
+  source: https://commons.wikimedia.org/wiki/File:XenakisMDaniel_crop.jpg
+  license: cc-by-2.5
+  credit: The Friends of Xenakis (permission link)
+relations:
+  - type: studied_under
+    target: olivier-messiaen
+    confidence: documented
+    note: 'Was told by him not to study harmony: you are almost thirty, Greek, an architect; use it.'
+    sources:
+      - 'Wikipedia, Iannis Xenakis'
+  - type: influenced_by
+    target: parmenides
+    confidence: documented
+    note: 'Set his question of being against the chance of Epicurus in his theory of music.'
+    sources:
+      - 'Xenakis, Formalized Music (1963)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Read him all his life, and put his myth of Er into a show of light and sound.'
+    sources:
+      - "Xenakis, La Légende d'Eer (1978)"

@@ -1,0 +1,38 @@
+id: iron-maiden
+name: 'Iron Maiden'
+kind: band
+tier: 4
+born: { year: 1975 }
+origin:
+  {
+    place: 'Leyton, London',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.57, lon: -0.01 },
+  }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q42482
+summary: >-
+  East London's great metal band, whose history lessons and literary ballads sent more teenagers
+  to the library than most teachers did. Their singer flew the tour plane.
+works:
+  - { title: 'Powerslave', date: { year: 1984 } }
+  - { title: 'Brave New World', date: { year: 2000 } }
+image:
+  file: iron-maiden.jpg
+  source: https://commons.wikimedia.org/wiki/File:Iron_Maiden_Irvine_2008.jpg
+  license: cc-by-2.0
+  credit: Anne Varak
+relations:
+  - type: influenced_by
+    target: coleridge
+    confidence: documented
+    note: 'Set his Rime of the Ancient Mariner in thirteen minutes, quoting whole verses.'
+    sources:
+      - 'Iron Maiden, "Rime of the Ancient Mariner" (1984)'
+  - type: influenced_by
+    target: aldous-huxley
+    confidence: documented
+    note: 'Took the title and theme of Brave New World from him.'
+    sources:
+      - 'Iron Maiden, "Brave New World" (2000)'

@@ -1,0 +1,41 @@
+id: federico-garcia-lorca
+name: 'Federico García Lorca'
+kind: writer
+tier: 3
+born: { year: 1898 }
+died: { year: 1936 }
+origin:
+  { place: 'Fuente Vaqueros', modern_country: 'Spain', coordinates: { lat: 37.22, lon: -3.78 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q41408
+summary: >-
+  The poet and playwright from Granada who mixed the gypsy ballad with the avant-garde. All that
+  has dark sounds has duende, he said: a power that climbs up from the soles of the feet and does
+  not come until it sees that death is possible. Franco's side shot him in August 1936.
+key_ideas:
+  - title: 'Duende'
+    text: 'The dark force in art that is neither muse nor angel, and that comes only where there is a risk of death.'
+works:
+  - { title: 'Gypsy Ballads', date: { year: 1928 } }
+  - { title: 'Poet in New York', date: { year: 1940 } }
+  - { title: 'Blood Wedding', date: { year: 1933 } }
+  - { title: 'Theory and Play of the Duende', date: { year: 1933 } }
+image:
+  file: federico-garcia-lorca.jpg
+  source: https://commons.wikimedia.org/wiki/File:Federico_Garc%C3%ADa_Lorca._Huerta_de_San_Vicente,_Granada.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: "His duende has often been compared with Nietzsche's Dionysus; he names Nietzsche in the lecture."
+    sources:
+      - 'Lorca, "Theory and Play of the Duende" (1933)'
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Wrote him an ode in New York.'
+    sources:
+      - 'Lorca, "Ode to Walt Whitman" (1930)'

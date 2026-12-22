@@ -1,0 +1,51 @@
+id: fernando-pessoa
+name: 'Fernando Pessoa'
+kind: writer
+tier: 2
+born: { year: 1888 }
+died: { year: 1935 }
+origin: { place: 'Lisbon', modern_country: 'Portugal', coordinates: { lat: 38.71, lon: -9.14 } }
+eras: [contemporary]
+fields: [literature, metaphysics, philosophy-of-mind]
+wikidata: Q173481
+summary: >-
+  The office clerk of Lisbon who was several poets at once. He gave each a name, a horoscope and a
+  philosophy: Caeiro who sees things and nothing behind them, Reis the sad pagan, Campos the
+  engineer who screams. When he died, a trunk of some 25,000 pages was found.
+key_ideas:
+  - title: 'Heteronyms'
+    text: 'Invented authors with lives, styles and beliefs of their own, as distinct from mere pen names.'
+works:
+  - { title: 'The Keeper of Sheep', date: { year: 1925 } }
+  - { title: 'Message', date: { year: 1934 } }
+  - { title: 'The Book of Disquiet', date: { year: 1982 } }
+image:
+  file: fernando-pessoa.jpg
+  source: https://commons.wikimedia.org/wiki/File:216_2310-Fernando-Pessoa.jpg
+  license: public-domain
+  credit: S.A. e Maria José de Lencastre
+relations:
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Álvaro de Campos salutes him as a brother in the universe.'
+    sources:
+      - 'Pessoa (Álvaro de Campos), "Salutation to Walt Whitman" (1915)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'His weariness, and the dream-like world of The Book of Disquiet, are often traced to him.'
+    sources:
+      - 'Wikipedia, Fernando Pessoa'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Read about him early, attacked and imitated him.'
+    sources:
+      - 'Wikipedia, Fernando Pessoa'
+  - type: collaborated
+    target: aleister-crowley
+    confidence: documented
+    note: 'Corrected a mistake in his horoscope by post, and in 1930 helped him to fake his own suicide near Lisbon.'
+    sources:
+      - 'Wikipedia, Fernando Pessoa'

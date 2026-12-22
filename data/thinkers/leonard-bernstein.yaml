@@ -1,0 +1,53 @@
+id: leonard-bernstein
+name: 'Leonard Bernstein'
+kind: musician
+tier: 3
+born: { year: 1918 }
+died: { year: 1990 }
+origin:
+  {
+    place: 'Lawrence, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.71, lon: -71.16 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics, politics]
+wikidata: Q152505
+summary: >-
+  The conductor of the leaping feet, who taught music to America on television and gave it West
+  Side Story. He asked, in his lectures at Harvard, whether music has a grammar we are born with.
+  The FBI kept a file of hundreds of pages on his politics.
+works:
+  - { title: "Serenade after Plato's Symposium", date: { year: 1954 } }
+  - { title: 'Candide', date: { year: 1956 } }
+  - { title: 'The Unanswered Question', date: { year: 1976 } }
+image:
+  file: leonard-bernstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg
+  license: cc-by-sa-4.0
+  credit: Jack Mitchell; X4n6
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wrote a violin concerto in five speeches after the Symposium.'
+    sources:
+      - 'Bernstein, Serenade (1954)'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: "Made an operetta of Candide with Lillian Hellman, aimed at McCarthy's hearings."
+    sources:
+      - 'Bernstein, Candide (1956)'
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Borrowed his deep structures and inborn grammar to explain why music means anything.'
+    sources:
+      - 'Bernstein, The Unanswered Question (1976)'
+  - type: influenced_by
+    target: gustav-mahler
+    confidence: documented
+    note: 'Did more than anyone to bring him back into the concert hall, and was buried with his Fifth Symphony.'
+    sources:
+      - 'Wikipedia, Leonard Bernstein'

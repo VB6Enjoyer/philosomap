@@ -1,0 +1,36 @@
+id: violeta-parra
+name: 'Violeta Parra'
+kind: musician
+tier: 3
+born: { year: 1917 }
+died: { year: 1967 }
+origin: { place: 'San Carlos', modern_country: 'Chile', coordinates: { lat: -36.42, lon: -71.96 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q230499
+summary: >-
+  The seamstress's daughter who walked through Chile with a notebook and tape recorder, saving
+  songs from old people who were about to die with them, then wrote her own. She showed her
+  embroideries in the Louvre. Gracias a la vida thanks life for everything; she took hers a year
+  later.
+works:
+  - { title: 'Gracias a la vida', date: { year: 1966 } }
+  - { title: 'Volver a los 17', date: { year: 1966 } }
+image:
+  file: violeta-parra.png
+  source: https://commons.wikimedia.org/wiki/File:Parra01f.PNG
+  license: public-domain
+  credit: Revista Argentina "Panorama"
+relations:
+  - type: collaborated
+    target: nicanor-parra
+    confidence: documented
+    note: 'Her elder brother, who pushed her to collect the songs of the people.'
+    sources:
+      - 'Wikipedia, Violeta Parra'
+  - type: collaborated
+    target: neruda
+    confidence: documented
+    note: 'Sang in his house in Santiago in 1953, and he wrote her an elegy.'
+    sources:
+      - 'Wikipedia, Violeta Parra'

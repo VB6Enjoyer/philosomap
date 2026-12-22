@@ -1,0 +1,43 @@
+id: pierre-klossowski
+name: 'Pierre Klossowski'
+kind: philosopher
+tier: 3
+born: { year: 1905 }
+died: { year: 2001 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.83, lon: 2.33 } }
+eras: [contemporary]
+fields: [metaphysics, ethics, aesthetics]
+wikidata: Q203674
+summary: >-
+  The painter Balthus's elder brother, by turns translator, Dominican novice, novelist and
+  draughtsman. He read Sade as a tormented believer in God, and Nietzsche's eternal return as
+  something that breaks every self into a crowd of masks.
+works:
+  - { title: 'Sade My Neighbour', date: { year: 1947 } }
+  - { title: 'Nietzsche and the Vicious Circle', date: { year: 1969 } }
+  - { title: 'Living Currency', date: { year: 1970 } }
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Translated and rethought him for thirty years.'
+    sources:
+      - 'Klossowski, Nietzsche and the Vicious Circle (1969)'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'Read his atheism as a quarrel with God that cannot do without him.'
+    sources:
+      - 'Klossowski, Sade My Neighbour (1947)'
+  - type: collaborated
+    target: georges-bataille
+    confidence: documented
+    note: 'Joined his journal Acéphale and his College of Sociology in the 1930s.'
+    sources:
+      - 'Wikipedia, Pierre Klossowski'
+  - type: collaborated
+    target: walter-benjamin
+    confidence: documented
+    note: 'Made the first French translation of his essay on the work of art.'
+    sources:
+      - 'Wikipedia, Pierre Klossowski'

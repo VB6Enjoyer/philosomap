@@ -1,0 +1,40 @@
+id: nicanor-parra
+name: 'Nicanor Parra'
+kind: writer
+tier: 3
+born: { year: 1914 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'San Fabián de Alico',
+    modern_country: 'Chile',
+    coordinates: { lat: -36.56, lon: -71.55 },
+  }
+eras: [contemporary]
+fields: [literature, mathematics]
+wikidata: Q360832
+summary: >-
+  The Chilean professor of physics who came down from Olympus with his antipoems, made of clichés,
+  jokes, news and curses. Poetry was the paradise of the solemn fool, he wrote, until he came
+  along with his roller coaster.
+works:
+  - { title: 'Poems and Antipoems', date: { year: 1954 } }
+  - { title: 'Sermons and Homilies of the Christ of Elqui', date: { year: 1977 } }
+image:
+  file: nicanor-parra.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nicanor_Parra_(cropped).jpg
+  license: cc-by-3.0-cl
+  credit: Biblioteca del Congreso Nacional; William Turpin Thayer Arteaga
+relations:
+  - type: critiqued
+    target: neruda
+    confidence: documented
+    note: 'Set his flat, joking voice against the grand manner of the man who had helped him to publish.'
+    sources:
+      - 'Wikipedia, Nicanor Parra'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'His humour, along with the films of Chaplin, is named among the sources of the antipoem.'
+    sources:
+      - 'Wikipedia, Nicanor Parra (Spanish)'

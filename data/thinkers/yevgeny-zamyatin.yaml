@@ -1,0 +1,36 @@
+id: yevgeny-zamyatin
+name: 'Yevgeny Zamyatin'
+kind: writer
+tier: 3
+born: { year: 1884 }
+died: { year: 1937 }
+origin: { place: 'Lebedyan', modern_country: 'Russia', coordinates: { lat: 53.01, lon: 39.13 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q204868
+summary: >-
+  The Russian naval engineer jailed by the Tsar's police and then by the Bolsheviks. His novel We,
+  about a glass city where people have numbers and happiness is mathematically exact, was the
+  first book banned by the Soviet censorship office. Real literature, he wrote, is made by madmen,
+  hermits and heretics.
+works:
+  - { title: 'We', date: { year: 1924 } }
+  - { title: 'On Literature, Revolution, Entropy', date: { year: 1923 } }
+image:
+  file: yevgeny-zamyatin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zamjatin.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Rebuilt the Grand Inquisitor and the crystal palace of the Underground Man in his glass city.'
+    sources:
+      - 'Wikipedia, We (novel)'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Edited and introduced him in Russian, and learned from him the uses of the fantastic.'
+    sources:
+      - 'Zamyatin, Herbert Wells (1922)'

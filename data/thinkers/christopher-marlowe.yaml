@@ -1,0 +1,37 @@
+id: christopher-marlowe
+name: 'Christopher Marlowe'
+kind: writer
+tier: 3
+born: { year: 1564 }
+died: { year: 1593 }
+origin:
+  { place: 'Canterbury', modern_country: 'United Kingdom', coordinates: { lat: 51.28, lon: 1.08 } }
+eras: [renaissance, early-modern]
+fields: [literature, philosophy-of-religion]
+wikidata: Q28975
+summary: >-
+  The shoemaker's son, spy and playwright who gave the English stage its great line and Doctor
+  Faustus, who sells his soul for knowledge. Accused of atheism, he was stabbed to death in a room
+  in Deptford at twenty-nine.
+works:
+  - { title: 'Tamburlaine the Great', date: { year: 1590 } }
+  - { title: 'Doctor Faustus', date: { year: 1592 } }
+  - { title: 'The Jew of Malta', date: { year: 1590 } }
+image:
+  file: christopher-marlowe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christopher_Marlowe.jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: 'Brings him on stage to speak the prologue of The Jew of Malta and to say that religion is a childish toy.'
+    sources:
+      - 'Marlowe, The Jew of Malta (c. 1590), prologue'
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: 'Translated his Amores; the bishops had the book burned.'
+    sources:
+      - 'Wikipedia, Christopher Marlowe'

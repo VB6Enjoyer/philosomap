@@ -1,0 +1,41 @@
+id: anton-webern
+name: 'Anton Webern'
+kind: musician
+tier: 3
+born: { year: 1883 }
+died: { year: 1945 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q190933
+summary: >-
+  The most silent of Schoenberg's pupils, whose whole life's work fits in a few hours. He looked
+  for one law behind a leaf, a crystal and a row of twelve notes. He welcomed Hitler's victories
+  even as the Nazis banned his music, and was shot by mistake by an American soldier in 1945.
+works:
+  - { title: 'Symphony, Op. 21', date: { year: 1928 } }
+  - { title: 'The Path to the New Music', date: { year: 1933 } }
+image:
+  file: anton-webern.png
+  source: https://commons.wikimedia.org/wiki/File:Anton_Webern_(1883%E2%80%931945)_1927_%C2%A9_Georg_Fayer_(1891%E2%80%931950)_OeNB_10450290.png
+  license: public-domain
+  credit: Georg Fayer
+relations:
+  - type: studied_under
+    target: schoenberg
+    confidence: documented
+    note: 'One of his first pupils, from 1904.'
+    sources:
+      - 'Wikipedia, Anton Webern'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Took from his theory of colours and his primal plant the idea that art, like nature, unfolds from one seed.'
+    sources:
+      - 'Webern, The Path to the New Music (1933)'
+  - type: influenced_by
+    target: swedenborg
+    confidence: scholarly
+    note: 'Read him before the war, and wrote a play full of his heavenly correspondences.'
+    sources:
+      - 'Wikipedia, Anton Webern'

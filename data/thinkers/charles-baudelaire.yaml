@@ -1,0 +1,48 @@
+id: charles-baudelaire
+name: 'Charles Baudelaire'
+kind: writer
+tier: 2
+born: { year: 1821 }
+died: { year: 1867 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [literature, aesthetics]
+wikidata: Q501
+summary: >-
+  The poet of Paris, spleen and sin, fined in 1857 for The Flowers of Evil. As a critic he told
+  painters to look for the eternal in the passing fashions of the day, and gave the arts the word
+  modernity.
+works:
+  - { title: 'The Flowers of Evil', date: { year: 1857 } }
+  - { title: 'The Painter of Modern Life', date: { year: 1863 } }
+  - { title: 'Paris Spleen', date: { year: 1869 } }
+image:
+  file: charles-baudelaire.jpg
+  source: https://commons.wikimedia.org/wiki/File:Baudelaire_crop.jpg
+  license: public-domain
+  credit: Notwist
+relations:
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: documented
+    note: 'Translated him for years, and found there his own thoughts, already written down.'
+    sources:
+      - 'Wikipedia, Charles Baudelaire'
+  - type: influenced_by
+    target: joseph-de-maistre
+    confidence: documented
+    note: 'Said that he and Poe had taught him to reason.'
+    sources:
+      - 'Baudelaire, Intimate Journals (1887)'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Defended Tannhäuser in Paris; the music seemed to be his own.'
+    sources:
+      - 'Baudelaire, "Richard Wagner and Tannhäuser in Paris" (1861)'
+  - type: influenced_by
+    target: swedenborg
+    confidence: scholarly
+    note: 'His poem "Correspondences" takes up the idea that visible things answer to spiritual ones.'
+    sources:
+      - 'Baudelaire, "Correspondences" (1857)'

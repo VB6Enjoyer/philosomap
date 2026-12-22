@@ -1,0 +1,76 @@
+id: bertolt-brecht
+name: 'Bertolt Brecht'
+kind: writer
+tier: 2
+born: { year: 1898 }
+died: { year: 1956 }
+origin: { place: 'Augsburg', modern_country: 'Germany', coordinates: { lat: 48.37, lon: 10.9 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [literature, aesthetics, politics]
+wikidata: Q38757
+nobel:
+  nominated: [literature]
+summary: >-
+  The playwright who wanted audiences to think and not to weep. His epic theatre breaks its own
+  spell with songs, placards and actors who step out of their parts, so that the world on stage
+  looks strange, and therefore changeable. A communist, he lived out his last years in East
+  Berlin, praised by a state he teased in private.
+key_ideas:
+  - title: 'Epic theatre'
+    text: 'A theatre that tells rather than casts a spell, and leaves the audience awake enough to judge.'
+  - title: 'Estrangement effect'
+    text: 'Showing something familiar so that it looks odd, and so open to question and change.'
+works:
+  - { title: 'The Threepenny Opera', date: { year: 1928 } }
+  - { title: 'Mother Courage and Her Children', date: { year: 1941 } }
+  - { title: 'Life of Galileo', date: { year: 1943 } }
+  - { title: 'A Short Organum for the Theatre', date: { year: 1949 } }
+image:
+  file: bertolt-brecht.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0409-300,_Bertolt_Brecht.jpg
+  license: cc-by-sa-3.0-de
+  credit: Kolbe, Jörg
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Said that on reading Capital he understood his own plays, and that Marx was the only spectator for them he had ever come across.'
+    sources:
+      - 'Brecht on Theatre, ed. John Willett (1964)'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Set his epic theatre against the Poetics, whose pity and fear, he thought, leave the world as it is.'
+    sources:
+      - 'Brecht, A Short Organum for the Theatre (1949)'
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'Wrote a play on him and rewrote it after Hiroshima, turning a cunning survivor into a scientist who betrayed the people.'
+    sources:
+      - 'Brecht, Life of Galileo (1938–1956)'
+  - type: debated
+    target: lukacs
+    confidence: documented
+    note: 'Quarrelled in the 1930s over what realism is: great novels in the old manner, or any form that shows how society works.'
+    sources:
+      - 'Ernst Bloch and others, Aesthetics and Politics (1977)'
+  - type: influenced_by
+    target: diderot
+    confidence: scholarly
+    note: "His cool actor who feels nothing is often compared with Brecht's."
+    sources:
+      - 'Wikipedia, Paradox of the Actor'
+  - type: influenced_by
+    target: karl-kraus
+    confidence: scholarly
+    note: 'Admired his use of quotation as evidence; Kraus defended The Threepenny Opera against a charge of theft.'
+    sources:
+      - 'Wikipedia, Karl Kraus (writer)'
+  - type: influenced_by
+    target: schiller
+    confidence: documented
+    note: 'Parodied him in Saint Joan of the Stockyards, and answered his idea of the stage as a moral institution.'
+    sources:
+      - 'Brecht, Saint Joan of the Stockyards (1931)'

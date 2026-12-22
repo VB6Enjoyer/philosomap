@@ -1,0 +1,36 @@
+id: wire
+name: 'Wire'
+kind: band
+tier: 4
+born: { year: 1976 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.5, lon: -0.13 } }
+eras: [contemporary]
+fields: [music, aesthetics]
+wikidata: Q1135620
+summary: >-
+  Older than most punks and more curious, they put twenty-one songs into thirty-five minutes on
+  Pink Flag, stopping each when the words ran out. Then they never played the same way again;
+  asked for the old songs on tour, they once hired a tribute band to do it.
+works:
+  - { title: 'Pink Flag', date: { year: 1977 } }
+  - { title: 'Chairs Missing', date: { year: 1978 } }
+  - { title: '154', date: { year: 1979 } }
+image:
+  file: wire.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wire_sept_2013.jpg
+  license: cc-by-sa-2.0
+  credit: Fergus Kelly
+relations:
+  - type: influenced_by
+    target: john-cage
+    confidence: scholarly
+    note: 'Critics count him, as much as the Ramones, among the sources of their stripped, idea-driven songs.'
+    sources:
+      - 'Greg Kot, interview with Colin Newman, Chicago Tribune (2000)'
+  - type: influenced_by
+    target: brian-eno
+    confidence: scholarly
+    note: 'Named beside Cage as part of the avant-garde line they drew on; Newman, like him, prized ideas over skill.'
+    sources:
+      - 'Greg Kot, interview with Colin Newman, Chicago Tribune (2000)'

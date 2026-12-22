@@ -1,0 +1,40 @@
+id: stereolab
+name: 'Stereolab'
+kind: band
+tier: 4
+born: { year: 1990 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.5, lon: -0.13 } }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q334652
+summary: >-
+  The London band, half French, that sang about boom, slump and war over the hum of old organs, so
+  sweetly that few noticed that they were getting a lecture on economics.
+works:
+  - { title: 'Mars Audiac Quintet', date: { year: 1994 } }
+  - { title: 'Emperor Tomato Ketchup', date: { year: 1996 } }
+image:
+  file: stereolab.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stereolab_(1994).jpg
+  license: cc-by-2.0
+  credit: Greg Neate from Sussex, UK; Stereoloab
+relations:
+  - type: influenced_by
+    target: guy-debord
+    confidence: scholarly
+    note: 'Critics hear the Situationists in the words of Lætitia Sadier.'
+    sources:
+      - 'Wikipedia, Stereolab'
+  - type: influenced_by
+    target: cornelius-castoriadis
+    confidence: documented
+    note: 'The singer has named him as a guide; one song sets out how societies make themselves up.'
+    sources:
+      - 'Wikipedia, Stereolab'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Often called Marxist; she says that she has read little of him.'
+    sources:
+      - 'Wikipedia, Stereolab'

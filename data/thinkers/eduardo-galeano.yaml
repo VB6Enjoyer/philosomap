@@ -1,0 +1,32 @@
+id: eduardo-galeano
+name: 'Eduardo Galeano'
+kind: writer
+tier: 3
+born: { year: 1940 }
+died: { year: 2015 }
+origin:
+  { place: 'Montevideo', modern_country: 'Uruguay', coordinates: { lat: -34.91, lon: -56.19 } }
+eras: [contemporary]
+fields: [history, politics, literature]
+wikidata: Q44575
+summary: >-
+  The Uruguayan journalist who told the continent's history as five centuries of plunder, in a
+  book banned by three dictatorships. Late in life he said that he had not known enough economics
+  to write it, though he did not take back its anger. He also wrote beautifully about football.
+works:
+  - { title: 'Open Veins of Latin America', date: { year: 1971 } }
+  - { title: 'Memory of Fire', date: { year: 1982 } }
+  - { title: 'Football in Sun and Shadow', date: { year: 1995 } }
+image:
+  file: eduardo-galeano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eduardo_Galeano_(2858983926).jpg
+  license: cc-by-sa-2.0
+  credit: Mariela De Marchi Moyano from Vicenza, Italy; Eduardo Galeano
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'His account of trade and mines rests on Marxist ideas, by way of dependency theory.'
+    sources:
+      - 'Eduardo Galeano, Open Veins of Latin America (1971)'
+      - 'Wikipedia, Open Veins of Latin America'

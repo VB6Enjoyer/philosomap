@@ -1,0 +1,42 @@
+id: throbbing-gristle
+name: 'Throbbing Gristle'
+kind: band
+tier: 4
+born: { year: 1975 }
+died: { year: 2010 }
+origin:
+  {
+    place: 'Kingston upon Hull',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.74, lon: -0.33 },
+  }
+eras: [contemporary]
+fields: [music, aesthetics, politics]
+wikidata: Q1165655
+summary: >-
+  The art collective a Conservative MP called wreckers of civilisation. They made music from tape,
+  noise and dread, named a genre by founding Industrial Records, and used the pictures of camps
+  and murderers to ask how control works. Cosey Fanni Tutti later wrote of the abuse she had
+  suffered from Genesis P-Orridge inside the band.
+works:
+  - { title: 'The Second Annual Report', date: { year: 1977 } }
+  - { title: '20 Jazz Funk Greats', date: { year: 1979 } }
+image:
+  file: throbbing-gristle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Throbbing_Gristle-New_York.jpg
+  license: cc-by-sa-2.0
+  credit: Seth Tisue; Image on Flickr
+relations:
+  - type: influenced_by
+    target: william-s-burroughs
+    confidence: documented
+    note: 'Friend and elder; they used his cut-ups on tape, and put out his early recordings.'
+    sources:
+      - 'Wikipedia, Throbbing Gristle'
+  - type: influenced_by
+    target: aleister-crowley
+    confidence: documented
+    note: 'P-Orridge read him from their school days, and later built a network of followers on his magic.'
+    sources:
+      - 'Wikipedia, Genesis P-Orridge'
+      - 'Wikipedia, Thee Temple ov Psychick Youth'

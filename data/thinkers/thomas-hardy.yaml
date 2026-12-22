@@ -1,0 +1,55 @@
+id: thomas-hardy
+name: 'Thomas Hardy'
+kind: writer
+tier: 3
+born: { year: 1840 }
+died: { year: 1928 }
+origin:
+  {
+    place: 'Higher Bockhampton',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.71, lon: -2.44 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [literature, metaphysics]
+wikidata: Q132805
+nobel:
+  nominated: [literature]
+summary: >-
+  The stonemason's son whose Wessex people are ground down by chance, law and marriage while the
+  sky looks on. He denied being a pessimist. He was only, he said, exploring reality; if a way to
+  the better there be, it exacts a full look at the worst.
+works:
+  - { title: "Tess of the d'Urbervilles", date: { year: 1891 } }
+  - { title: 'Jude the Obscure', date: { year: 1895 } }
+  - { title: 'The Dynasts', date: { year: 1904 } }
+image:
+  file: thomas-hardy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomashardy_restored.jpg
+  license: public-domain
+  credit: Bain News Service, publisher
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Claimed to be among the first to welcome The Origin of Species.'
+    sources:
+      - 'Wikipedia, Thomas Hardy'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'The blind Immanent Will of The Dynasts resembles his, though Hardy played the debt down.'
+    sources:
+      - 'Wikipedia, Arthur Schopenhauer'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Knew On Liberty almost by heart as a young man, and has Sue Bridehead quote it.'
+    sources:
+      - 'Hardy, Jude the Obscure (1895), IV.3'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'Took from him the idea that the ground of things may be unknowable.'
+    sources:
+      - 'Wikipedia, Thomas Hardy'

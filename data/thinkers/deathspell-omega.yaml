@@ -1,0 +1,31 @@
+id: deathspell-omega
+name: 'Deathspell Omega'
+kind: band
+tier: 4
+born: { year: 1998 }
+origin: { place: 'Poitiers', modern_country: 'France', coordinates: { lat: 46.58, lon: 0.34 } }
+eras: [contemporary]
+fields: [music, philosophy-of-religion, metaphysics]
+wikidata: Q903033
+summary: >-
+  The faceless French band that treats Satan as a problem in theology. Their records quote
+  scripture, Hegel and a French librarian of ecstasy over music that seems to fall downstairs. The
+  singer on many of them, never credited by the band, is Mikko Aspa, who runs a far-right label;
+  some listeners stop there, with good reason.
+works:
+  - { title: 'Si Monvmentvm Reqvires, Circvmspice', date: { year: 2004 } }
+  - { title: 'Fas – Ite, Maledicti, in Ignem Aeternum', date: { year: 2007 } }
+  - { title: 'Paracletus', date: { year: 2010 } }
+relations:
+  - type: influenced_by
+    target: georges-bataille
+    confidence: documented
+    note: 'Took whole passages of Inner Experience and other books of his as the words of Fas.'
+    sources:
+      - 'Wikipedia, Fas – Ite, Maledicti, in Ignem Aeternum'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Named among the thinkers behind their account of evil as a needed moment.'
+    sources:
+      - 'Wikipedia, Deathspell Omega'

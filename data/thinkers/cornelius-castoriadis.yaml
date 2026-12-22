@@ -1,0 +1,48 @@
+id: cornelius-castoriadis
+name: 'Cornelius Castoriadis'
+kind: philosopher
+tier: 2
+born: { year: 1922 }
+died: { year: 1997 }
+origin:
+  { place: 'Constantinople', modern_country: 'Turkey', coordinates: { lat: 41.01, lon: 28.98 } }
+eras: [contemporary]
+fields: [politics, psychology, metaphysics]
+wikidata: Q158030
+summary: >-
+  The Greek who was by day an economist at the OECD and by night, under false names, the brain of
+  the group Socialism or Barbarism. He gave up Marx to stay a revolutionary. Societies, he argued,
+  invent themselves by imagination, and are free when they know it.
+works:
+  - { title: 'The Imaginary Institution of Society', date: { year: 1975 } }
+  - { title: 'Crossroads in the Labyrinth', date: { year: 1978 } }
+image:
+  file: cornelius-castoriadis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cornelius_Castoriadis.jpg
+  license: cc-by-sa-3.0
+  credit: David Ames Curtis
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Began as a Trotskyist, and ended by saying that one had to choose between staying a Marxist and staying a revolutionary.'
+    sources:
+      - 'Castoriadis, The Imaginary Institution of Society (1975)'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Practised as a psychoanalyst from 1973, and took from him a psyche that never stops imagining.'
+    sources:
+      - 'Wikipedia, Cornelius Castoriadis'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Went back to him on imagination and on money and justice.'
+    sources:
+      - 'Castoriadis, "The Discovery of the Imagination" (1978)'
+  - type: critiqued
+    target: lacan
+    confidence: documented
+    note: 'Joined his school in 1964, then left it and attacked its master for denying change.'
+    sources:
+      - 'Wikipedia, Cornelius Castoriadis'

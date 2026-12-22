@@ -1,0 +1,49 @@
+id: paul-celan
+name: 'Paul Celan'
+kind: writer
+tier: 2
+born: { year: 1920 }
+died: { year: 1970 }
+origin:
+  {
+    place: 'Czernowitz (now Chernivtsi)',
+    modern_country: 'Ukraine',
+    coordinates: { lat: 48.29, lon: 25.93 },
+  }
+eras: [contemporary]
+fields: [literature, philosophy-of-language, ethics]
+wikidata: Q153905
+nobel:
+  nominated: [literature]
+summary: >-
+  The poet from Czernowitz whose parents died in the camps, and who went on writing in German,
+  their murderers' language. "Death Fugue" made him famous; his later poems grow so short and dark
+  that philosophers have built whole books on single lines. He drowned himself in the Seine.
+works:
+  - { title: 'Death Fugue', date: { year: 1948 } }
+  - { title: 'The Meridian', date: { year: 1960 } }
+  - { title: 'Breathturn', date: { year: 1967 } }
+image:
+  file: paul-celan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Celan_(1938).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Read and marked him closely for years, and visited his hut in 1967 hoping for a word about the past that never came.'
+    sources:
+      - 'Celan, "Todtnauberg" (1967)'
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Took from him the poem as an address to a You; their meeting in Paris in 1960 disappointed him.'
+    sources:
+      - 'Celan, The Meridian (1960)'
+  - type: influenced_by
+    target: holderlin
+    confidence: scholarly
+    note: 'His late poems answer the poet whose madness and rivers he knew by heart.'
+    sources:
+      - 'Celan, "Tübingen, January" (1963)'

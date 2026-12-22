@@ -1,0 +1,49 @@
+id: pier-paolo-pasolini
+name: 'Pier Paolo Pasolini'
+kind: artist
+tier: 3
+born: { year: 1922 }
+died: { year: 1975 }
+origin: { place: 'Bologna', modern_country: 'Italy', coordinates: { lat: 44.49, lon: 11.34 } }
+eras: [contemporary]
+fields: [aesthetics, politics, literature, visual-arts]
+wikidata: Q25120
+summary: >-
+  The Italian poet and film-maker who loved the slums, the Gospel and Marx, and was expelled from
+  the Communist Party for being homosexual. Consumerism, he argued in his last newspaper columns,
+  was destroying the poor more completely than Fascism had. He was murdered on a beach at Ostia.
+works:
+  - { title: "Gramsci's Ashes", date: { year: 1957 } }
+  - { title: 'The Gospel According to St. Matthew', date: { year: 1964 } }
+  - { title: 'Salò, or the 120 Days of Sodom', date: { year: 1975 } }
+  - { title: 'Corsair Writings', date: { year: 1975 } }
+image:
+  file: pier-paolo-pasolini.jpg
+  source: https://commons.wikimedia.org/wiki/File:PierPaoloPasolini.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Named his most important book of poems after standing at his grave, torn between him and his own love of the dark life of the poor.'
+    sources:
+      - "Pasolini, Gramsci's Ashes (1957)"
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Called himself a Marxist, of a stubbornly private kind, to the end.'
+    sources:
+      - 'Wikipedia, Pier Paolo Pasolini'
+  - type: influenced_by
+    target: marquis-de-sade
+    confidence: documented
+    note: 'Moved his 120 Days of Sodom to the last republic of Mussolini, to show power treating bodies as things.'
+    sources:
+      - 'Pasolini, Salò (1975)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Tried to write his own Divine Comedy for the age of the consumer.'
+    sources:
+      - 'Pasolini, The Divine Mimesis (1975)'

@@ -1,0 +1,41 @@
+id: alexander-scriabin
+name: 'Alexander Scriabin'
+kind: musician
+tier: 3
+born: { year: 1872 }
+died: { year: 1915 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century, contemporary]
+fields: [music, metaphysics, philosophy-of-religion]
+wikidata: Q185647
+summary: >-
+  The Russian who came to believe that his music would end the world, kindly. He planned a
+  week-long rite in the Himalayas with scents, colours and bells, after which mankind would melt
+  into bliss. A shaving cut or pimple turned septic, and killed him first.
+works:
+  - { title: 'The Poem of Ecstasy', date: { year: 1908 } }
+  - { title: 'Prometheus: The Poem of Fire', date: { year: 1910 } }
+image:
+  file: alexander-scriabin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Skrjabin_Alexander.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: helena-blavatsky
+    confidence: documented
+    note: 'Read The Secret Doctrine closely, and joined theosophical circles in Brussels.'
+    sources:
+      - 'Wikipedia, Alexander Scriabin'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Began an opera about a superman-artist under his influence.'
+    sources:
+      - 'Wikipedia, Alexander Scriabin'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Studied his philosophy in the 1890s, before Nietzsche.'
+    sources:
+      - 'Wikipedia, Alexander Scriabin'

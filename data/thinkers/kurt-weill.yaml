@@ -1,0 +1,29 @@
+id: kurt-weill
+name: 'Kurt Weill'
+kind: musician
+tier: 3
+born: { year: 1900 }
+died: { year: 1950 }
+origin: { place: 'Dessau', modern_country: 'Germany', coordinates: { lat: 51.83, lon: 12.25 } }
+eras: [contemporary]
+fields: [music, politics, aesthetics]
+wikidata: Q55004
+summary: >-
+  The cantor's son from Dessau who gave Brecht the sour, sweet tunes of The Threepenny Opera.
+  Driven out by the Nazis, he became a Broadway composer and denied that he had come down in the
+  world: there is only good music and bad.
+works:
+  - { title: 'The Threepenny Opera', date: { year: 1928 } }
+  - { title: 'Rise and Fall of the City of Mahagonny', date: { year: 1930 } }
+image:
+  file: kurt-weill.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0119,_Kurt_Weill.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Partners from 1927 until 1933, though Weill said that he could not set the Communist Manifesto to music.'
+    sources:
+      - 'Wikipedia, Kurt Weill'

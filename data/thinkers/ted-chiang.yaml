@@ -1,0 +1,34 @@
+id: ted-chiang
+name: 'Ted Chiang'
+kind: writer
+tier: 3
+born: { year: 1967 }
+origin:
+  {
+    place: 'Port Jefferson, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 40.95, lon: -73.06 },
+  }
+eras: [contemporary]
+fields: [literature, metaphysics, philosophy-of-mind]
+wikidata: Q503095
+summary: >-
+  The technical writer whose few, perfect stories each take one idea and follow it home. If you
+  learned a language that let you see all of time, would you still choose your life? He has also
+  become a sharp critic of claims that chatbots think.
+works:
+  - { title: 'Story of Your Life', date: { year: 1998 } }
+  - { title: 'Exhalation', date: { year: 2008 } }
+  - { title: "What's Expected of Us", date: { year: 2005 } }
+image:
+  file: ted-chiang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ted_Chiang_at_World_Fantasy_Convention_2026.jpg
+  license: cc-by-sa-4.0
+  credit: Rosiestep
+relations:
+  - type: influenced_by
+    target: borges
+    confidence: scholarly
+    note: 'Often set beside him as a writer of thought experiments with a heart.'
+    sources:
+      - 'Wikipedia, Ted Chiang'

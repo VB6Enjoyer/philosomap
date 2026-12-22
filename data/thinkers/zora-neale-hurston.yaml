@@ -1,0 +1,48 @@
+id: zora-neale-hurston
+name: 'Zora Neale Hurston'
+kind: writer
+tier: 3
+born: { year: 1891 }
+died: { year: 1960 }
+origin:
+  {
+    place: 'Notasulga, Alabama',
+    modern_country: 'United States',
+    coordinates: { lat: 32.56, lon: -85.67 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q220480
+summary: >-
+  The novelist and anthropologist who drove the South with a pistol in her bag collecting black
+  folk tales. In Their Eyes Were Watching God a woman learns to speak for herself. She refused to
+  write about black life as a problem, disliked the New Deal, and was forgotten until Alice Walker
+  found her grave.
+works:
+  - { title: 'Mules and Men', date: { year: 1935 } }
+  - { title: 'Their Eyes Were Watching God', date: { year: 1937 } }
+  - { title: 'How It Feels to Be Colored Me', date: { year: 1928 } }
+image:
+  file: zora-neale-hurston.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hurston,_Zora_Neale_4_(cropped).jpg
+  license: public-domain
+  credit: Carl Van Vechten
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'Studied anthropology with him at Barnard and Columbia; he wrote the preface to Mules and Men.'
+    sources:
+      - 'Wikipedia, Zora Neale Hurston'
+  - type: collaborated
+    target: langston-hughes
+    confidence: documented
+    note: 'Travelled and wrote together until they fell out over a play, Mule Bone.'
+    sources:
+      - 'Wikipedia, Zora Neale Hurston'
+  - type: collaborated
+    target: ruth-benedict
+    confidence: documented
+    note: 'Worked with her among the pupils of Boas.'
+    sources:
+      - 'Wikipedia, Zora Neale Hurston'

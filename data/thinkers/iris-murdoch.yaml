@@ -1,0 +1,59 @@
+id: iris-murdoch
+name: 'Iris Murdoch'
+kind: philosopher
+tier: 2
+born: { year: 1919 }
+died: { year: 1999 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [contemporary]
+fields: [ethics, metaphysics, literature]
+wikidata: Q217495
+summary: >-
+  The Oxford philosopher who wrote twenty-six novels about clever people deceiving themselves.
+  Moral life, she argued, is less about choosing than about looking: to see another person justly,
+  past the fat relentless ego, is already to be good.
+key_ideas:
+  - title: 'Attention'
+    text: 'Patient, unselfish looking at another person or thing until one sees it as it is, not as one would like it to be.'
+works:
+  - { title: 'Sartre: Romantic Rationalist', date: { year: 1953 } }
+  - { title: 'The Sovereignty of Good', date: { year: 1970 } }
+  - { title: 'The Sea, the Sea', date: { year: 1978 } }
+  - { title: 'Metaphysics as a Guide to Morals', date: { year: 1992 } }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Put back in his place at the centre of ethics a Good that draws us like the sun.'
+    sources:
+      - 'Murdoch, The Sovereignty of Good (1970)'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: 'Took from her the word attention: a just and loving gaze directed upon an individual reality.'
+    sources:
+      - 'Murdoch, The Sovereignty of Good (1970)'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Wrote the first English book on him, and found his lonely choosing hero vain.'
+    sources:
+      - 'Murdoch, Sartre: Romantic Rationalist (1953)'
+  - type: collaborated
+    target: anscombe
+    confidence: documented
+    note: 'With Philippa Foot and Mary Midgley, they went to war as students in Oxford on a philosophy that had no room for right and wrong.'
+    sources:
+      - 'Clare Mac Cumhaill and Rachael Wiseman, Metaphysical Animals (2022)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Met him in Cambridge in 1947, admired him and struggled against his picture of the inner life.'
+    sources:
+      - 'Murdoch, Metaphysics as a Guide to Morals (1992)'
+  - type: influenced_by
+    target: elias-canetti
+    confidence: documented
+    note: 'Lover and friend in the 1950s, and the pattern for the enchanters who rule her novels.'
+    sources:
+      - 'Peter Conradi, Iris Murdoch: A Life (2001)'

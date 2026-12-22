@@ -1,0 +1,33 @@
+id: primo-levi
+name: 'Primo Levi'
+kind: writer
+tier: 2
+born: { year: 1919 }
+died: { year: 1987 }
+origin: { place: 'Turin', modern_country: 'Italy', coordinates: { lat: 45.08, lon: 7.68 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q153670
+summary: >-
+  The chemist from Turin who survived Auschwitz and described it as exactly as an experiment. He
+  refused to hate, and refused to forgive those who had not changed. His "grey zone", where
+  victims were made to help their tormentors, has become a central idea in ethics.
+key_ideas:
+  - title: 'The grey zone'
+    text: 'The space in the camps between victims and murderers, filled by prisoners forced or tempted into helping. Levi asks us to describe it before we judge it.'
+works:
+  - { title: 'If This Is a Man', date: { year: 1947 } }
+  - { title: 'The Periodic Table', date: { year: 1975 } }
+  - { title: 'The Drowned and the Saved', date: { year: 1986 } }
+image:
+  file: primo-levi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Primo_Levi.jpg
+  license: public-domain
+  credit: Unknown (Mondadori Publishers)
+relations:
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Tried to recite the canto of Ulysses to a fellow prisoner in Auschwitz, as if his life depended on it.'
+    sources:
+      - 'Levi, If This Is a Man (1947), "The Canto of Ulysses"'

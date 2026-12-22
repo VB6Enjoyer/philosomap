@@ -1,0 +1,42 @@
+id: alban-berg
+name: 'Alban Berg'
+kind: musician
+tier: 3
+born: { year: 1885 }
+died: { year: 1935 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [music, literature]
+wikidata: Q78475
+summary: >-
+  The Viennese pupil of Schoenberg who made the new music weep. Wozzeck, from Büchner's play about
+  a poor soldier, proved that an atonal opera could move a full house. The Nazis banned him as a
+  cultural Bolshevik.
+works:
+  - { title: 'Wozzeck', date: { year: 1925 } }
+  - { title: 'Violin Concerto', date: { year: 1935 } }
+  - { title: 'Lulu', date: { year: 1937 } }
+image:
+  file: alban-berg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alban_Berg_(1885%E2%80%931935)_~1930_%C2%A9_Max_Fenichel_(1885%E2%80%931942).jpg
+  license: public-domain
+  credit: Max Fenichel
+relations:
+  - type: studied_under
+    target: schoenberg
+    confidence: documented
+    note: 'His pupil from 1904, for six years.'
+    sources:
+      - 'Wikipedia, Alban Berg'
+  - type: influenced_by
+    target: georg-buchner
+    confidence: documented
+    note: 'Saw his Woyzeck in 1914 and knew at once that he had to set it.'
+    sources:
+      - 'Wikipedia, Wozzeck'
+  - type: influenced_by
+    target: karl-kraus
+    confidence: documented
+    note: 'Read The Torch from the start, and heard Lulu first through him, at a private staging of Wedekind.'
+    sources:
+      - 'Wikipedia, Alban Berg'

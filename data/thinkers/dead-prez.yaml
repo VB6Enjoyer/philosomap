@@ -1,0 +1,38 @@
+id: dead-prez
+name: 'dead prez'
+kind: band
+tier: 4
+born: { year: 1996 }
+origin:
+  {
+    place: 'Tallahassee, Florida',
+    modern_country: 'United States',
+    coordinates: { lat: 30.44, lon: -84.28 },
+  }
+eras: [contemporary]
+fields: [music, politics]
+wikidata: Q1180841
+summary: >-
+  The duo of stic.man and M-1, who mix revolution with advice on diet and exercise. On one song
+  animals throw out their farmer; on another school teaches everything except what they needed.
+works:
+  - { title: "Let's Get Free", date: { year: 2000 } }
+image:
+  file: dead-prez.jpg
+  source: https://commons.wikimedia.org/wiki/File:NLN_M1_Dead_Prez.jpg
+  license: cc-by-sa-3.0
+  credit: Thomas Good; Next Left Notes (Own work by uploader)
+relations:
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Animal in Man retells Animal Farm.'
+    sources:
+      - 'dead prez, "Animal in Man" (2000)'
+  - type: influenced_by
+    target: malcolm-x
+    confidence: documented
+    note: 'His speeches and the Black Panthers shaped them.'
+    sources:
+      - 'Wikipedia, Dead Prez'
+      - 'It’s Bigger than Hip Hop (Upping the Anti, no. 6)'

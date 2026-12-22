@@ -1,0 +1,35 @@
+id: matsuo-basho
+name: 'Matsuo Bashō'
+native_name: 松尾 芭蕉
+kind: writer
+tier: 2
+born: { year: 1644 }
+died: { year: 1694 }
+origin: { place: 'Iga', modern_country: 'Japan', coordinates: { lat: 34.77, lon: 136.14 } }
+eras: [later-east-asian]
+fields: [literature, aesthetics]
+wikidata: Q5676
+summary: >-
+  The Japanese master who made the haiku a serious art, then walked the back roads with a
+  notebook. He told pupils to learn of the pine from the pine, and not to follow the ancients but
+  to seek what they sought.
+works:
+  - { title: 'The Narrow Road to the Deep North', date: { year: 1702 } }
+image:
+  file: matsuo-basho.jpg
+  source: https://commons.wikimedia.org/wiki/File:Basho_by_Buson.jpg
+  license: public-domain
+  credit: unknown
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: scholarly
+    note: 'Filled his verse and prose with his butterflies and useless trees.'
+    sources:
+      - 'Peipei Qiu, Basho and the Dao (2005)'
+  - type: influenced_by
+    target: du-fu
+    confidence: documented
+    note: 'Took him as a master, wept over his lines at the ruins of Hiraizumi, and died on the road as he had.'
+    sources:
+      - 'Basho, The Narrow Road to the Deep North (1702)'

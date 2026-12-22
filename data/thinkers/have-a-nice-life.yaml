@@ -1,0 +1,28 @@
+id: have-a-nice-life
+name: 'Have a Nice Life'
+kind: band
+tier: 4
+born: { year: 2000 }
+origin:
+  {
+    place: 'Middletown, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.56, lon: -72.65 },
+  }
+eras: [contemporary]
+fields: [music, metaphysics]
+wikidata: Q5683479
+summary: >-
+  Two friends from Connecticut who spent five years and under a thousand dollars on a double album
+  about death, and gave it a booklet of invented history about a heretic sect. Found on the
+  internet by unhappy people, Deathconsciousness has never stopped finding them.
+works:
+  - { title: 'Deathconsciousness', date: { year: 2008 } }
+  - { title: 'The Unnatural World', date: { year: 2014 } }
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Named by the band as one of the thinkers on their minds.'
+    sources:
+      - 'Wikipedia, Have a Nice Life'

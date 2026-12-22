@@ -1,0 +1,35 @@
+id: alexander-pushkin
+name: 'Alexander Pushkin'
+kind: writer
+tier: 2
+born: { year: 1799 }
+died: { year: 1837 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century]
+fields: [literature]
+wikidata: Q7200
+summary: >-
+  The poet from whom modern Russian literature starts, great-grandson of an African brought to the
+  court of Peter the Great. He was exiled for his verses on liberty, wrote Eugene Onegin, a novel
+  in stanzas about a bored man and an honest woman, and died in a duel.
+works:
+  - { title: 'Eugene Onegin', date: { year: 1833 } }
+  - { title: 'The Bronze Horseman', date: { year: 1833 } }
+image:
+  file: alexander-pushkin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kiprensky_Pushkin.jpg
+  license: public-domain
+  credit: Orest Kiprensky
+relations:
+  - type: influenced_by
+    target: lord-byron
+    confidence: documented
+    note: 'His southern poems follow him; Onegin wears his pose and shows it up.'
+    sources:
+      - 'Wikipedia, Alexander Pushkin'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: "Read him through as a boy in his father's library, and called him the giant of his age."
+    sources:
+      - 'Wikipedia, Alexander Pushkin'

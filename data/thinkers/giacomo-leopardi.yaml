@@ -1,0 +1,42 @@
+id: giacomo-leopardi
+name: 'Giacomo Leopardi'
+kind: writer
+tier: 2
+born: { year: 1798 }
+died: { year: 1837 }
+origin: { place: 'Recanati', modern_country: 'Italy', coordinates: { lat: 43.4, lon: 13.55 } }
+eras: [nineteenth-century]
+fields: [literature, metaphysics, ethics]
+wikidata: Q172599
+summary: >-
+  The sickly count from a small town who read his father's library to pieces and became Italy's
+  deepest pessimist. Nature, he thought, neither hates nor loves us, and we are unhappy because we
+  want an infinite pleasure. The one decent answer is for human beings to stand together.
+works:
+  - { title: 'Canti', date: { year: 1831 } }
+  - { title: 'Small Moral Works', date: { year: 1827 } }
+  - { title: 'Zibaldone', date: { year: 1898 } }
+image:
+  file: giacomo-leopardi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giacomo_Leopardi_Morelli.jpg
+  license: public-domain
+  credit: Domenico Morelli
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Thought that the ancients, he above all, still had the illusions that make great poetry possible.'
+    sources:
+      - 'Leopardi, Zibaldone (1817–1832)'
+  - type: influenced_by
+    target: lucretius
+    confidence: scholarly
+    note: 'His volcano and his indifferent universe recall him.'
+    sources:
+      - 'Leopardi, "The Broom" (1836)'
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Went beyond him: not society alone but nature itself makes us unhappy.'
+    sources:
+      - 'Wikipedia, Giacomo Leopardi'

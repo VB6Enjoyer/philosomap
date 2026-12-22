@@ -1,0 +1,29 @@
+id: claudio-monteverdi
+name: 'Claudio Monteverdi'
+kind: musician
+tier: 3
+born: { year: 1567 }
+died: { year: 1643 }
+origin: { place: 'Cremona', modern_country: 'Italy', coordinates: { lat: 45.13, lon: 10.02 } }
+eras: [renaissance, early-modern]
+fields: [music, aesthetics]
+wikidata: Q53068
+summary: >-
+  The composer who took opera out of its cradle. Accused of breaking the rules of harmony, he
+  answered that he had a second practice, in which the words are mistress of the music and not its
+  servant.
+works:
+  - { title: "L'Orfeo", date: { year: 1607 } }
+  - { title: 'The Coronation of Poppaea', date: { year: 1643 } }
+image:
+  file: claudio-monteverdi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Claudio_Monteverdi_(c.1630).jpg
+  license: public-domain
+  credit: Bernardo Strozzi
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Appealed to the Republic for putting words before harmony and rhythm, and looked there for the lost warlike style.'
+    sources:
+      - 'Monteverdi, Madrigals, Book VIII (1638), preface'

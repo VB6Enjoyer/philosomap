@@ -1,0 +1,41 @@
+id: john-coltrane
+name: 'John Coltrane'
+kind: musician
+tier: 3
+born: { year: 1926 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'Hamlet, North Carolina',
+    modern_country: 'United States',
+    coordinates: { lat: 34.89, lon: -79.71 },
+  }
+eras: [contemporary]
+fields: [music, philosophy-of-religion]
+wikidata: Q7346
+summary: >-
+  The saxophonist who beat heroin and drink in 1957 through what he called a spiritual awakening,
+  and spent his last ten years playing his thanks. A Love Supreme is a prayer. A church in San
+  Francisco has made him its saint.
+works:
+  - { title: 'Giant Steps', date: { year: 1960 } }
+  - { title: 'Alabama', date: { year: 1963 } }
+  - { title: 'A Love Supreme', date: { year: 1965 } }
+image:
+  file: john-coltrane.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Coltrane_1963_cropped_ver2.jpg
+  license: cc0
+  credit: Gelderen, Hugo van / Anefo
+relations:
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: scholarly
+    note: 'Alabama, for four girls killed by a bomb in church, is said to follow the rhythms of his eulogy for them.'
+    sources:
+      - 'Wikipedia, John Coltrane'
+  - type: influenced_by
+    target: einstein
+    confidence: scholarly
+    note: 'Read him, and spoke of the universe with friends in his terms.'
+    sources:
+      - 'Stephon Alexander, The Jazz of Physics (2016)'

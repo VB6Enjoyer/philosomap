@@ -1,0 +1,41 @@
+id: alejo-carpentier
+name: 'Alejo Carpanter'
+kind: writer
+tier: 3
+born: { year: 1904 }
+died: { year: 1980 }
+origin: { place: 'Lausanne', modern_country: 'Switzerland', coordinates: { lat: 46.53, lon: 6.63 } }
+eras: [contemporary]
+fields: [literature, aesthetics, music]
+wikidata: Q216466
+nobel:
+  nominated: [literature]
+summary: >-
+  The Cuban novelist and historian of music who argued that Latin America has no need to invent
+  the marvellous, since its real history, with its slave kings and baroque jungles, is marvellous
+  already.
+key_ideas:
+  - title: 'The marvellous real'
+    text: 'The idea that in the Americas wonder is a fact of history and faith, not a trick of style.'
+works:
+  - { title: 'The Kingdom of This World', date: { year: 1949 } }
+  - { title: 'The Lost Steps', date: { year: 1953 } }
+  - { title: 'Explosion in a Cathedral', date: { year: 1962 } }
+image:
+  file: alejo-carpentier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alejo_Carpentier_c._1955.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Took from him the thought that Europe was tired and that youth lay elsewhere.'
+    sources:
+      - 'Wikipedia, Alejo Carpentier'
+  - type: critiqued
+    target: andre-breton
+    confidence: documented
+    note: 'Lived among the Surrealists in Paris, then set the marvellous of real America against their marvels made to order.'
+    sources:
+      - 'Carpentier, The Kingdom of This World (1949), prologue'
