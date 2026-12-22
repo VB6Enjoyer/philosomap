@@ -1,0 +1,45 @@
+id: alexandra-kollontai
+name: 'Alexandra Kollontai'
+kind: statesman
+tier: 4
+born: { year: 1872 }
+died: { year: 1952 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics]
+wikidata: Q179558
+nobel:
+  nominated: [peace]
+summary: >-
+  The first woman in Lenin's government, who sought to free women from the private household and
+  love from ownership. She led the Workers' Opposition against rule by party officials, was
+  silenced, and spent the Stalin years as an ambassador, keeping her doubts private.
+works:
+  - { title: 'The Social Basis of the Woman Question', date: { year: 1909 } }
+  - { title: "The Workers' Opposition", date: { year: 1921 } }
+image:
+  file: alexandra-kollontai.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexandra_Kollontai_1946.jpg
+  license: public-domain
+  credit: Unknown (Sovfoto)
+relations:
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'Backed him in 1917, voted for the insurrection and joined his government.'
+    sources:
+      - 'Wikipedia, Alexandra Kollontai'
+  - type: critiqued
+    target: trotsky
+    confidence: documented
+    note: "Tried to bring the Workers' Opposition's appeal before the Comintern in 1922; he had her name struck from the list of speakers."
+    sources:
+      - 'Wikipedia, Alexandra Kollontai'
+  - type: critiqued
+    target: grigory-zinoviev
+    confidence: documented
+    note: 'He joined Trotsky in stopping her from speaking to the Comintern.'
+    sources:
+      - 'Wikipedia, Alexandra Kollontai'

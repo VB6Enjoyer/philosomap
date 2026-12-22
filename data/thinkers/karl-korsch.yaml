@@ -1,0 +1,43 @@
+id: karl-korsch
+name: 'Karl Korsch'
+kind: philosopher
+tier: 4
+born: { year: 1886 }
+died: { year: 1961 }
+origin: { place: 'Tostedt', modern_country: 'Germany', coordinates: { lat: 53.28, lon: 9.72 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-science, law]
+wikidata: Q60208
+summary: >-
+  The German jurist who asked in 1923 why Marxists had forgotten philosophy, and turned Marx's
+  method on Marxism itself. The Communist International condemned him; he became a teacher of
+  dissident Marxism, first of all to Bertolt Brecht.
+works:
+  - { title: 'Marxism and Philosophy', date: { year: 1923 } }
+  - { title: 'Karl Marx', date: { year: 1938 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Used his method to explain the history of Marxism.'
+    sources:
+      - 'Wikipedia, Karl Korsch'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Held that Marxism cannot be understood without what it took from him.'
+    sources:
+      - 'Wikipedia, Karl Korsch'
+  - type: critiqued
+    target: karl-kautsky
+    confidence: documented
+    note: 'Dismissed his mixture of Marx and evolution as "Darwino-Marxism".'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: collaborated
+    target: lukacs
+    confidence: documented
+    note: 'Took part with him in the First Marxist Workweek, from which the Frankfurt institute grew.'
+    sources:
+      - 'Wikipedia, Frankfurt School'

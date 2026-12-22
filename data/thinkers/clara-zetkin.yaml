@@ -1,0 +1,45 @@
+id: clara-zetkin
+name: 'Clara Zetkin'
+kind: statesman
+tier: 4
+born: { year: 1857 }
+died: { year: 1933 }
+origin: { place: 'Wiederau', modern_country: 'Germany', coordinates: { lat: 50.97, lon: 12.84 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, ethics]
+wikidata: Q75823
+summary: >-
+  The editor and organiser who built the socialist women's movement in Germany and proposed an
+  international women's day. She refused alliances with middle-class feminists, became a communist
+  deputy, and in 1932 opened the Reichstag with a call to unite against fascism.
+image:
+  file: clara-zetkin.jpg
+  source: https://commons.wikimedia.org/wiki/File:C_Zetkin_1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'Friends for twenty years and allies on the far left of the party.'
+    sources:
+      - 'Wikipedia, Clara Zetkin'
+  - type: critiqued
+    target: eduard-bernstein
+    confidence: documented
+    note: 'Attacked his reformist theses together with Luxemburg.'
+    sources:
+      - 'Wikipedia, Clara Zetkin'
+  - type: collaborated
+    target: karl-kautsky
+    confidence: documented
+    note: 'A friend who used her seat on the control commission to help him against the party executive.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'One of only three members of the Comintern executive to vote against his line in December 1928.'
+    sources:
+      - 'Wikipedia, Clara Zetkin'

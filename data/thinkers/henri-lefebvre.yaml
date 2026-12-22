@@ -1,0 +1,49 @@
+id: henri-lefebvre
+name: 'Henri Lefebvre'
+kind: philosopher
+tier: 3
+born: { year: 1901 }
+died: { year: 1991 }
+origin: { place: 'Hagetmau', modern_country: 'France', coordinates: { lat: 43.66, lon: -0.59 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, aesthetics, history]
+wikidata: Q162597
+summary: >-
+  The taxi driver, resistance fighter and philosopher who turned Marxism toward everyday life and
+  the city. Space, he argued, is made by society; and city dwellers have a right to the city they
+  make.
+works:
+  - { title: 'Critique of Everyday Life', date: { year: 1947 } }
+  - { title: 'The Right to the City', date: { year: 1968 } }
+  - { title: 'The Production of Space', date: { year: 1974 } }
+image:
+  file: henri-lefebvre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henri_Lefebvre_1971.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Bert Verhoeff for Anefo
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Spent decades presenting him to French readers as a philosopher.'
+    sources:
+      - 'Wikipedia, Henri Lefebvre'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: "Wrote the Communist Party's attacks on his existentialism."
+    sources:
+      - 'Wikipedia, Henri Lefebvre'
+  - type: critiqued
+    target: louis-althusser
+    confidence: documented
+    note: 'Opposed his structuralism.'
+    sources:
+      - 'Wikipedia, Henri Lefebvre'
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: 'One of his first critics.'
+    sources:
+      - 'Wikipedia, Henri Lefebvre'

@@ -1,0 +1,55 @@
+id: nicos-poulantzas
+name: 'Nicos Poulantzas'
+kind: sociologist
+tier: 4
+born: { year: 1936 }
+died: { year: 1979 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [contemporary]
+schools: [marxist, structural-marxism]
+fields: [politics, law]
+wikidata: Q505296
+summary: >-
+  The Greek who, in Paris, gave Marxism a theory of the state: not a tool in the hands of the rich
+  but a field on which classes fight. He came in the end to a democratic road to socialism.
+works:
+  - { title: 'Political Power and Social Classes', date: { year: 1968 } }
+  - { title: 'Fascism and Dictatorship', date: { year: 1970 } }
+  - { title: 'State, Power, Socialism', date: { year: 1978 } }
+relations:
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Began within his existentialist Marxism.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'
+  - type: influenced_by
+    target: lukacs
+    confidence: documented
+    note: 'Another early source, in his book on law.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'
+  - type: influenced_by
+    target: louis-althusser
+    confidence: documented
+    note: 'Applied his structural Marxism to the state.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Drew on him for his strategy of politics.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Took over his view of power as a relation.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: 'Objected that he neglected class and the violence of the state.'
+    sources:
+      - 'Wikipedia, Nicos Poulantzas'

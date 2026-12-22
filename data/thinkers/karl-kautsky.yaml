@@ -1,0 +1,76 @@
+id: karl-kautsky
+name: 'Karl Kautsky'
+kind: philosopher
+tier: 3
+born: { year: 1854 }
+died: { year: 1938 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, economics, history]
+wikidata: Q76586
+nobel:
+  nominated: [peace]
+summary: >-
+  The editor of Die Neue Zeit who, after Engels, told the socialist parties of Europe what Marxism
+  meant. He held that socialism needs a mature economy and a parliament, and from 1918 he called
+  Bolshevik rule a dictatorship that betrayed it.
+works:
+  - { title: 'The Class Struggle', date: { year: 1892 } }
+  - { title: 'The Agrarian Question', date: { year: 1899 } }
+  - { title: 'The Dictatorship of the Proletariat', date: { year: 1918 } }
+image:
+  file: karl-kautsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Kautsky.jpg
+  license: public-domain
+  credit: Unknown; SPD portrait
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read Capital in 1875 and became the leading interpreter of his theory.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: 'Became his close friend while living in London from 1885 to 1890.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: collaborated
+    target: eduard-bernstein
+    confidence: documented
+    note: 'Close friends who studied the main texts of Marxism together, until revisionism divided them.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: critiqued
+    target: eduard-bernstein
+    confidence: documented
+    note: 'Led the defence of orthodox Marxism against his revisionism.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Formed his view of the world on Darwin's work before he came to Marx."
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: 'Was given The History of Creation in 1874 and studied it.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: debated
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'Opposed her faith in the spontaneous mass strike.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Called the October Revolution a premature coup that had set up a new dictatorship.'
+    sources:
+      - 'Wikipedia, Karl Kautsky'

@@ -1,0 +1,43 @@
+id: david-harvey
+name: 'David Harvey'
+kind: sociologist
+tier: 4
+born: { year: 1935 }
+origin:
+  { place: 'Gillingham', modern_country: 'United Kingdom', coordinates: { lat: 51.38, lon: 0.55 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q343055
+summary: >-
+  The geographer who has taught Capital for half a century. He explains cities, debt and
+  neoliberalism as ways in which capital solves its crises by moving them elsewhere, and calls the
+  result accumulation by dispossession.
+works:
+  - { title: 'Social Justice and the City', date: { year: 1973 } }
+  - { title: 'The Limits to Capital', date: { year: 1982 } }
+  - { title: 'A Brief History of Neoliberalism', date: { year: 2005 } }
+image:
+  file: david-harvey.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Harvey2.jpg
+  license: cc-by-3.0
+  credit: readingcapital
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Teaches and writes about Capital chapter by chapter.'
+    sources:
+      - 'Wikipedia, David Harvey'
+  - type: influenced_by
+    target: henri-lefebvre
+    confidence: documented
+    note: 'Took up his slogan of the right to the city.'
+    sources:
+      - 'Harvey, "The Right to the City", New Left Review 53 (2008)'
+  - type: critiqued
+    target: antonio-negri
+    confidence: documented
+    note: 'Disputed the picture of capitalism and its alternatives in his books with Hardt.'
+    sources:
+      - 'Wikipedia, Antonio Negri'

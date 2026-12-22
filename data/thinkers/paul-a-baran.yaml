@@ -1,0 +1,31 @@
+id: paul-a-baran
+name: 'Paul A. Baran'
+kind: economist
+tier: 4
+born: { year: 1909 }
+died: { year: 1964 }
+origin: { place: 'Mykolaiv', modern_country: 'Ukraine', coordinates: { lat: 46.98, lon: 32.0 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q968139
+summary: >-
+  The Ukrainian-born economist who was for years the only Marxist with tenure in American
+  economics. The Political Economy of Growth blamed the poverty of poor countries on what foreign
+  capital and local elites do with their surplus.
+works:
+  - { title: 'The Political Economy of Growth', date: { year: 1957 } }
+  - { title: 'Monopoly Capital', date: { year: 1966 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned his surplus value into a broader idea of economic surplus.'
+    sources:
+      - 'Wikipedia, Paul A. Baran'
+  - type: collaborated
+    target: rudolf-hilferding
+    confidence: documented
+    note: "Met him, and wrote for the Social Democrats' review Die Gesellschaft."
+    sources:
+      - 'Wikipedia, Paul A. Baran'

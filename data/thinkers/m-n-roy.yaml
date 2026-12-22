@@ -1,0 +1,47 @@
+id: m-n-roy
+name: 'M. N. Roy'
+kind: philosopher
+tier: 4
+born: { year: 1887 }
+died: { year: 1954 }
+origin:
+  {
+    place: '24 Parganas district',
+    modern_country: 'India',
+    coordinates: { lat: 22.53, lon: 88.33 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics]
+wikidata: Q313313
+summary: >-
+  The Bengali revolutionary who helped to found communist parties in Mexico and India and argued
+  with Lenin over how to free the colonies. Expelled from the Comintern, he gave up Marxism for a
+  radical humanism centred on the individual.
+works:
+  - { title: 'Revolution and Counter-Revolution in China', date: { year: 1930 } }
+  - { title: 'Reason, Romanticism and Revolution', date: { year: 1952 } }
+image:
+  file: m-n-roy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mn_roy2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: aurobindo
+    confidence: documented
+    note: 'Studied at the National College in Calcutta when he taught there.'
+    sources:
+      - 'Wikipedia, M. N. Roy'
+  - type: debated
+    target: lenin
+    confidence: documented
+    note: 'Wrote, at his request, theses of his own on the colonial question for the congress of 1920.'
+    sources:
+      - 'Wikipedia, M. N. Roy'
+  - type: critiqued
+    target: trotsky
+    confidence: documented
+    note: 'Voted to expel him from the Comintern executive.'
+    sources:
+      - 'Wikipedia, M. N. Roy'

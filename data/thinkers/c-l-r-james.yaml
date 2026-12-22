@@ -1,0 +1,60 @@
+id: c-l-r-james
+name: 'C. L. R. James'
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1989 }
+origin:
+  {
+    place: 'Tunapuna',
+    modern_country: 'Trinidad and Tobago',
+    coordinates: { lat: 10.63, lon: -61.38 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics, literature]
+wikidata: Q773828
+summary: >-
+  The Trinidadian who wrote the history of the slave revolution in Haiti, the best book on
+  cricket, and Marxism without a ruling party. He rejected both Stalin's Russia and Trotsky's
+  defence of it, and taught a generation of anticolonial leaders.
+works:
+  - { title: 'The Black Jacobins', date: { year: 1938 } }
+  - { title: 'Notes on Dialectics', date: { year: 1948 } }
+  - { title: 'Beyond a Boundary', date: { year: 1963 } }
+image:
+  file: c-l-r-james.jpg
+  source: https://commons.wikimedia.org/wiki/File:CLR-James-in-1946.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: 'Joined his movement and discussed with him the struggle of black Americans in 1939.'
+    sources:
+      - 'Wikipedia, C. L. R. James'
+  - type: critiqued
+    target: trotsky
+    confidence: documented
+    note: "Rejected his view that Russia was still a workers' state."
+    sources:
+      - 'Wikipedia, C. L. R. James'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Called himself a Leninist, without the vanguard party.'
+    sources:
+      - 'Wikipedia, C. L. R. James'
+  - type: collaborated
+    target: cornelius-castoriadis
+    confidence: documented
+    note: 'Wrote Facing Reality with him and Grace Lee Boggs.'
+    sources:
+      - 'Wikipedia, C. L. R. James'
+  - type: collaborated
+    target: paul-robeson
+    confidence: documented
+    note: 'Robeson played Toussaint Louverture in his play in London in 1936.'
+    sources:
+      - 'Wikipedia, C. L. R. James'

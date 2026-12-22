@@ -1,0 +1,44 @@
+id: louis-althusser
+name: 'Louis Althusser'
+kind: philosopher
+tier: 3
+born: { year: 1918 }
+died: { year: 1990 }
+origin: { place: 'Birmendreïs', modern_country: 'Algeria', coordinates: { lat: 36.74, lon: 3.05 } }
+eras: [contemporary]
+schools: [marxist, structural-marxism]
+fields: [politics, epistemology, philosophy-of-science]
+wikidata: Q184169
+summary: >-
+  The teacher at the École Normale who read Marx as a scientist of structures, with no place for
+  humanism, and described how schools and churches make subjects of us. In 1980, in a bout of
+  mental illness, he strangled his wife, Hélène Rytmann; he was judged unfit for trial.
+works:
+  - { title: 'For Marx', date: { year: 1965 } }
+  - { title: 'Reading Capital', date: { year: 1965 } }
+  - { title: 'Ideology and Ideological State Apparatuses', date: { year: 1970 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Argued that a break divides his young humanist writings from his mature science.'
+    sources:
+      - 'Wikipedia, Louis Althusser'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Wrote his first thesis on him, and spent his later work freeing Marx from him.'
+    sources:
+      - 'Wikipedia, Louis Althusser'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Opened French Marxism to psychoanalysis with "Freud and Lacan" in 1964.'
+    sources:
+      - 'Wikipedia, Louis Althusser'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Defended him, and brought his seminar to the École Normale.'
+    sources:
+      - 'Wikipedia, Louis Althusser'

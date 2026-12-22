@@ -1,0 +1,36 @@
+id: milovan-djilas
+name: 'Milovan Djilas'
+kind: writer
+tier: 4
+born: { year: 1911 }
+died: { year: 1995 }
+origin: { place: 'Podbišće', modern_country: 'Montenegro', coordinates: { lat: 42.94, lon: 19.57 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics, literature]
+wikidata: Q153909
+summary: >-
+  The Montenegrin partisan who stood beside Tito at the top of Yugoslavia and gave it up to tell
+  the truth as he saw it. The New Class argued that communist officials had become the owners of
+  everything. It cost him years in prison.
+works:
+  - { title: 'The New Class', date: { year: 1957 } }
+  - { title: 'Conversations with Stalin', date: { year: 1962 } }
+image:
+  file: milovan-djilas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Milovan_%C4%90ilas_(1950).jpg
+  license: cc-by-sa-3.0-rs
+  credit: Stevan Kragujević
+relations:
+  - type: critiqued
+    target: josip-broz-tito
+    confidence: documented
+    note: 'Attacked the rule of his party, and was expelled, then jailed.'
+    sources:
+      - 'Wikipedia, Milovan Djilas'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Began as a devoted Stalinist, and later published his talks with him as a warning.'
+    sources:
+      - 'Wikipedia, Milovan Djilas'

@@ -1,0 +1,59 @@
+id: eleanor-marx
+name: 'Eleanor Marx'
+kind: writer
+tier: 4
+born: { year: 1855 }
+died: { year: 1898 }
+origin: { place: 'Soho', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+schools: [marxist]
+fields: [politics, literature, ethics]
+wikidata: Q61412
+summary: >-
+  Marx's youngest daughter: her father's secretary, an organiser of unskilled workers, and the
+  first translator of Madame Bovary into English. She edited and helped to publish Capital in
+  English, and asked what socialism would do for women.
+works:
+  - { title: 'The Woman Question', date: { year: 1886 } }
+image:
+  file: eleanor-marx.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eleanor_Marx.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Became his secretary at sixteen, and later edited his lectures and his papers.'
+    sources:
+      - 'Wikipedia, Eleanor Marx'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: 'Prepared the first English edition of Capital under his supervision.'
+    sources:
+      - 'Wikipedia, Eleanor Marx'
+  - type: collaborated
+    target: william-morris
+    confidence: documented
+    note: 'Founding members of the Socialist League.'
+    sources:
+      - 'Wikipedia, Eleanor Marx'
+  - type: influenced_by
+    target: henrik-ibsen
+    confidence: documented
+    note: "Learned Norwegian to translate him, and read Nora in A Doll's House."
+    sources:
+      - 'Wikipedia, Eleanor Marx'
+  - type: collaborated
+    target: george-bernard-shaw
+    confidence: documented
+    note: "Read A Doll's House with her in 1886, with Shaw as Krogstad."
+    sources:
+      - 'Wikipedia, Eleanor Marx'
+  - type: influenced_by
+    target: gustave-flaubert
+    confidence: documented
+    note: 'Made the first English translation of Madame Bovary.'
+    sources:
+      - 'Wikipedia, Eleanor Marx'

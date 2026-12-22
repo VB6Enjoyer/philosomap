@@ -1,0 +1,48 @@
+id: etienne-balibar
+name: 'Étienne Balibar'
+kind: philosopher
+tier: 4
+born: { year: 1942 }
+origin: { place: 'Avallon', modern_country: 'France', coordinates: { lat: 47.49, lon: 3.91 } }
+eras: [contemporary]
+schools: [marxist, structural-marxism]
+fields: [politics, law, philosophy-of-language]
+wikidata: Q289333
+summary: >-
+  The youngest author of Reading Capital, who went on to ask who counts as a citizen in a Europe
+  of borders and migrants. The French Communist Party expelled him in 1981 after he attacked its
+  line on immigration.
+works:
+  - { title: 'Reading Capital', date: { year: 1965 } }
+  - { title: 'Race, Nation, Class', date: { year: 1988 } }
+  - { title: 'Spinoza and Politics', date: { year: 1985 } }
+image:
+  file: etienne-balibar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Etienne_Balibar_in_Berkeley_-2014.jpg
+  license: cc-by-sa-4.0
+  credit: Feministstruggles
+relations:
+  - type: studied_under
+    target: louis-althusser
+    confidence: documented
+    note: 'His student, and his co-author in Reading Capital.'
+    sources:
+      - 'Wikipedia, Étienne Balibar'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Took part in the seminar of 1965 on Capital.'
+    sources:
+      - 'Wikipedia, Étienne Balibar'
+  - type: collaborated
+    target: immanuel-wallerstein
+    confidence: documented
+    note: 'Wrote Race, Nation, Class with him.'
+    sources:
+      - 'Balibar and Wallerstein, Race, Nation, Class: Ambiguous Identities (1988)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Wrote a book on his politics.'
+    sources:
+      - 'Balibar, Spinoza and Politics (1985)'

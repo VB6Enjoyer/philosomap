@@ -1,0 +1,61 @@
+id: ernst-bloch
+name: 'Ernst Bloch'
+kind: philosopher
+tier: 3
+born: { year: 1885 }
+died: { year: 1977 }
+origin: { place: 'Ludwigshafen', modern_country: 'Germany', coordinates: { lat: 49.48, lon: 8.44 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-religion, aesthetics]
+wikidata: Q57240
+summary: >-
+  The philosopher of hope, who found in daydreams, fairy tales, music and religion a sense of what
+  is not yet. He defended the Moscow trials in the 1930s and admitted the error late; East Germany
+  forced him to retire, and he stayed in the West when the Berlin Wall went up.
+works:
+  - { title: 'The Spirit of Utopia', date: { year: 1918 } }
+  - { title: 'The Principle of Hope', date: { year: 1954 } }
+  - { title: 'Atheism in Christianity', date: { year: 1968 } }
+image:
+  file: ernst-bloch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-35545-0009,_Berlin,_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg
+  license: cc-by-sa-3.0-de
+  credit: Krueger
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'One of the two main sources of his thought.'
+    sources:
+      - 'Wikipedia, Ernst Bloch'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read him as the thinker who made utopia concrete.'
+    sources:
+      - 'Wikipedia, Ernst Bloch'
+  - type: collaborated
+    target: lukacs
+    confidence: documented
+    note: "Friends from Max Weber's circle in Heidelberg."
+    sources:
+      - 'Wikipedia, György Lukács'
+  - type: collaborated
+    target: walter-benjamin
+    confidence: documented
+    note: 'Friends.'
+    sources:
+      - 'Wikipedia, Ernst Bloch'
+  - type: collaborated
+    target: bertolt-brecht
+    confidence: documented
+    note: 'Friends.'
+    sources:
+      - 'Wikipedia, Ernst Bloch'
+  - type: collaborated
+    target: adorno
+    confidence: documented
+    note: 'Friends.'
+    sources:
+      - 'Wikipedia, Ernst Bloch'

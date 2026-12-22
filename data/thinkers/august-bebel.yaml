@@ -1,0 +1,53 @@
+id: august-bebel
+name: 'August Bebel'
+kind: statesman
+tier: 4
+born: { year: 1840 }
+died: { year: 1913 }
+origin: { place: 'Deutz', modern_country: 'Germany', coordinates: { lat: 50.93, lon: 6.99 } }
+eras: [nineteenth-century]
+schools: [marxist]
+fields: [politics, ethics]
+wikidata: Q76520
+summary: >-
+  The wood turner who led the German Social Democrats for four decades and made them the largest
+  socialist party in the world. In prison he read Marx; his Woman and Socialism argued that women
+  would be free only when labour was.
+works:
+  - { title: 'Woman and Socialism', date: { year: 1879 } }
+image:
+  file: august-bebel.jpg
+  source: https://commons.wikimedia.org/wiki/File:August_Bebel,_head-and-shoulders_portrait,_facing_left,_in_oval_LCCN91786289_(cropped).tif
+  license: public-domain
+  credit: George Grantham Bain Collection
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read him in prison at Hubertusburg.'
+    sources:
+      - 'Wikipedia, August Bebel'
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Another of the authors he studied while serving his sentence.'
+    sources:
+      - 'Wikipedia, August Bebel'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Also on his reading list in prison.'
+    sources:
+      - 'Wikipedia, August Bebel'
+  - type: critiqued
+    target: eduard-bernstein
+    confidence: documented
+    note: "Defended the party's Marxist principles against his revisionism."
+    sources:
+      - 'Wikipedia, August Bebel'
+  - type: collaborated
+    target: magnus-hirschfeld
+    confidence: documented
+    note: 'Took the petition against the law punishing homosexuality to the Reichstag in 1898.'
+    sources:
+      - 'Wikipedia, August Bebel'

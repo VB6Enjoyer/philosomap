@@ -1,0 +1,74 @@
+id: sidney-hook
+name: 'Sidney Hook'
+kind: philosopher
+tier: 4
+born: { year: 1902 }
+died: { year: 1989 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+schools: [pragmatist]
+fields: [politics, ethics, philosophy-of-science]
+wikidata: Q947456
+summary: >-
+  The Brooklyn pragmatist who was among the first American scholars to take Marx's philosophy
+  seriously, and became one of communism's hardest opponents while remaining a social democrat. He
+  held that party members could not be trusted to teach freely.
+works:
+  - { title: 'Towards the Understanding of Karl Marx', date: { year: 1933 } }
+  - { title: 'The Hero in History', date: { year: 1943 } }
+  - { title: 'Out of Step', date: { year: 1987 } }
+image:
+  file: sidney-hook.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sidney_Hook_1944.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: 'Took his doctorate with him at Columbia, and followed him for life.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: studied_under
+    target: karl-korsch
+    confidence: documented
+    note: 'Attended his lectures in Berlin in 1928.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read him as an experimental thinker close to Dewey.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Shared his view that human action helps to make the world.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: collaborated
+    target: burnham
+    confidence: documented
+    note: 'Organised the American Workers Party with him in 1933.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: debated
+    target: max-eastman
+    confidence: documented
+    note: 'Disputed in public with him about what Marxism means.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: 'Helped to set up the commission that cleared him of the Moscow charges.'
+    sources:
+      - 'Wikipedia, Sidney Hook'
+  - type: critiqued
+    target: angela-davis
+    confidence: documented
+    note: 'Defended her dismissal from the University of California.'
+    sources:
+      - 'Wikipedia, Sidney Hook'

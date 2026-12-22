@@ -1,0 +1,55 @@
+id: herman-gorter
+name: 'Herman Gorter'
+kind: writer
+tier: 4
+born: { year: 1864 }
+died: { year: 1927 }
+origin:
+  { place: 'Wormerveer', modern_country: 'Netherlands', coordinates: { lat: 52.48, lon: 4.78 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist, left-communism]
+fields: [literature, politics]
+wikidata: Q325191
+summary: >-
+  The Dutch poet of May, who gave up the cult of beauty for socialism. In 1920 he answered Lenin's
+  attack on the left: in Western Europe, he wrote, workers stand alone and must rule through their
+  own councils.
+works:
+  - { title: 'May', date: { year: 1889 } }
+  - { title: 'Open Letter to Comrade Lenin', date: { year: 1920 } }
+image:
+  file: herman-gorter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Herman_Gorter.jpg
+  license: public-domain
+  credit: Unknown author, probably Thérèse Schwartze.
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Found his way out of a spiritual crisis through him, and translated the Ethics.'
+    sources:
+      - 'Wikipedia, Herman Gorter'
+  - type: influenced_by
+    target: karl-kautsky
+    confidence: documented
+    note: 'Came to socialism by studying him and Marx.'
+    sources:
+      - 'Wikipedia, Herman Gorter'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned from poetry to the study of his work.'
+    sources:
+      - 'Wikipedia, Herman Gorter'
+  - type: collaborated
+    target: pannekoek
+    confidence: documented
+    note: 'Led with him the Dutch left, from which council communism came.'
+    sources:
+      - 'Wikipedia, Herman Gorter'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Answered his pamphlet against left-wing communism.'
+    sources:
+      - 'Gorter, Open Letter to Comrade Lenin (1920)'

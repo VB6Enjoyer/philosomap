@@ -1,0 +1,43 @@
+id: andre-gunder-frank
+name: 'Andre Gunder Frank'
+kind: economist
+tier: 4
+born: { year: 1929 }
+died: { year: 2005 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [dependency-theory, world-systems-theory]
+fields: [economics, history]
+wikidata: Q58040
+summary: >-
+  The German-born economist who said that poor countries are not undeveloped but have been
+  underdeveloped by the rich ones. He advised Allende's Chile, fled the coup, and at the end of
+  his life argued that the world economy had always centred on Asia.
+works:
+  - { title: 'Capitalism and Underdevelopment in Latin America', date: { year: 1967 } }
+  - { title: 'ReOrient', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Used some of his concepts and rejected his stages of history.'
+    sources:
+      - 'Wikipedia, Andre Gunder Frank'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'Harshly criticised the economics of his old department in Chicago.'
+    sources:
+      - 'Wikipedia, Andre Gunder Frank'
+  - type: collaborated
+    target: salvador-allende
+    confidence: documented
+    note: 'Took part in the reforms of his government.'
+    sources:
+      - 'Wikipedia, Andre Gunder Frank'
+  - type: collaborated
+    target: samir-amin
+    confidence: documented
+    note: 'Wrote with him on crisis and on social movements.'
+    sources:
+      - 'Wikipedia, Samir Amin'

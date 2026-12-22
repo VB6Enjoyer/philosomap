@@ -1,0 +1,48 @@
+id: otto-bauer
+name: 'Otto Bauer'
+kind: statesman
+tier: 4
+born: { year: 1881 }
+died: { year: 1938 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [marxist, austro-marxism]
+fields: [politics, economics, law]
+wikidata: Q11730
+summary: >-
+  The leader of Austrian Social Democracy between the wars. He proposed that nations share one
+  state through cultural autonomy, sought a path between reform and Bolshevism, and hesitated
+  until the Dollfuss dictatorship had crushed his party.
+works:
+  - { title: 'The Question of Nationalities and Social Democracy', date: { year: 1907 } }
+image:
+  file: otto-bauer.png
+  source: https://commons.wikimedia.org/wiki/File:Otto_Bauer_circa_1920.png
+  license: public-domain
+  credit: Albert Hilscher
+relations:
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: 'One of his students, though he went in the opposite direction.'
+    sources:
+      - 'Wikipedia (German), Eugen Böhm von Bawerk'
+      - 'Wikipedia (German), Otto Bauer'
+  - type: debated
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Argued with him about the theory of value through the whole first semester of his seminar.'
+    sources:
+      - 'Mises, Memoirs (2009)'
+  - type: debated
+    target: mises
+    confidence: documented
+    note: 'Fellow students. Mises wrote that he talked him out of a Bolshevik turn in the winter of 1918–19, and that Bauer never forgave him.'
+    sources:
+      - 'Mises, Memoirs (2009)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Applied his method to nationality, on which Marx had left little.'
+    sources:
+      - 'Wikipedia, Austromarxism'

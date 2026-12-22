@@ -1,0 +1,59 @@
+id: leszek-kolakowski
+name: 'Leszek Kołakowski'
+kind: philosopher
+tier: 3
+born: { year: 1927 }
+died: { year: 2009 }
+origin: { place: 'Radom', modern_country: 'Poland', coordinates: { lat: 51.42, lon: 21.15 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion, history, ethics]
+wikidata: Q157318
+summary: >-
+  The Polish philosopher who started as a party believer and ended as the great historian of
+  Marxism's rise and breakdown. Stalinism, he concluded, was no accident but one logical outcome
+  of it. Expelled from his chair in 1968, he inspired Solidarity from Oxford.
+works:
+  - { title: 'Main Currents of Marxism', date: { year: 1976 } }
+  - { title: 'Religion: If There Is No God', date: { year: 1982 } }
+image:
+  file: leszek-kolakowski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leszek_Ko%C5%82akowski_Anefo.jpg
+  license: cc0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Wrote his doctorate on him.'
+    sources:
+      - 'Wikipedia, Leszek Kołakowski'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Began as a humanist reader of him.'
+    sources:
+      - 'Wikipedia, Leszek Kołakowski'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Traced the road from his ideas to Stalinism in three volumes.'
+    sources:
+      - 'Wikipedia, Leszek Kołakowski'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Broke with Stalinism in the 1950s.'
+    sources:
+      - 'Wikipedia, Leszek Kołakowski'
+  - type: critiqued
+    target: e-p-thompson
+    confidence: documented
+    note: 'Answered his open letter with "My Correct Views on Everything" in 1974.'
+    sources:
+      - 'Wikipedia, E. P. Thompson'
+  - type: critiqued
+    target: herbert-marcuse
+    confidence: documented
+    note: "Objected that he had given up the class struggle and Marx's concern with labour."
+    sources:
+      - 'Wikipedia, Herbert Marcuse'

@@ -1,0 +1,38 @@
+id: li-dazhao
+name: 'Li Dazhao'
+native_name: 李大釗
+kind: philosopher
+tier: 4
+born: { year: 1889 }
+died: { year: 1927 }
+origin:
+  { place: 'Laoting County', modern_country: 'China', coordinates: { lat: 39.42, lon: 118.91 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, history]
+wikidata: Q378036
+summary: >-
+  The head librarian of Peking University who welcomed the October Revolution before anyone else
+  of note in China and taught Marxism to his young assistant, Mao. He put his hope in the peasants
+  and in human will. A warlord had him hanged in 1927.
+works:
+  - { title: 'The Victory of Bolshevism', date: { year: 1918 } }
+  - { title: 'My Marxist Views', date: { year: 1919 } }
+image:
+  file: li-dazhao.jpg
+  source: https://commons.wikimedia.org/wiki/File:1930_Li_Dazhao_Chinese_comintern.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Set up the first group to study him at Peking University.'
+    sources:
+      - 'Wikipedia, Li Dazhao'
+  - type: debated
+    target: hu-shih
+    confidence: documented
+    note: 'Answered his call for "more study of problems, less talk of isms" in 1919.'
+    sources:
+      - 'Wikipedia, Li Dazhao'

@@ -1,0 +1,50 @@
+id: chen-duxiu
+name: 'Chen Duxiu'
+native_name: 陳獨秀
+kind: writer
+tier: 4
+born: { year: 1879 }
+died: { year: 1942 }
+origin:
+  { place: 'Huaining County', modern_country: 'China', coordinates: { lat: 30.73, lon: 116.82 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics, literature]
+wikidata: Q369681
+summary: >-
+  The editor of New Youth who told young Chinese to trade Confucius for "Mr Science and Mr
+  Democracy". He co-founded the Chinese Communist Party and led it, was blamed for the defeats of
+  1927, expelled as a Trotskyist, and ended by defending democracy against all dictatorships.
+works:
+  - { title: 'Call to Youth', date: { year: 1915 } }
+  - { title: 'On the Literary Revolution', date: { year: 1917 } }
+image:
+  file: chen-duxiu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chen_Duxiu4.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: li-dazhao
+    confidence: documented
+    note: 'Edited reviews with him and founded the Chinese Communist Party with him.'
+    sources:
+      - 'Wikipedia, Chen Duxiu'
+  - type: collaborated
+    target: hu-shih
+    confidence: documented
+    note: 'Backed his call for literature in the spoken language in the pages of New Youth.'
+    sources:
+      - 'Wikipedia, Chen Duxiu'
+  - type: collaborated
+    target: lu-xun
+    confidence: documented
+    note: 'Published him in New Youth, where he joined the editors.'
+    sources:
+      - 'Wikipedia, Chen Duxiu'
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: 'Read him from about 1929, and joined his Left Opposition.'
+    sources:
+      - 'Wikipedia, Chen Duxiu'

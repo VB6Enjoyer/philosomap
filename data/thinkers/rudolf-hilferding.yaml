@@ -1,0 +1,67 @@
+id: rudolf-hilferding
+name: 'Rudolf Hilferding'
+kind: economist
+tier: 3
+born: { year: 1877 }
+died: { year: 1941 }
+origin:
+  { place: 'Leopoldstadt', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.41 } }
+eras: [contemporary]
+schools: [marxist, austro-marxism]
+fields: [economics, politics]
+wikidata: Q57848
+summary: >-
+  The Viennese doctor who described how banks and industry fuse into finance capital, and twice
+  became Germany's finance minister. A Jew and a socialist, he fled the Nazis and died in the
+  custody of the Gestapo in Paris.
+works:
+  - { title: "Böhm-Bawerk's Criticism of Marx", date: { year: 1904 } }
+  - { title: 'Finance Capital', date: { year: 1910 } }
+image:
+  file: rudolf-hilferding.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rudolf_Hilferding.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Extended his economics to the age of banks and cartels.'
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Attended his seminar in Vienna in 1905–06.'
+    sources:
+      - 'Wikipedia, Eugen von Böhm-Bawerk'
+  - type: critiqued
+    target: bohm-bawerk
+    confidence: documented
+    note: "Wrote the best-known Marxist reply to his attack on Marx's theory of value."
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'
+  - type: studied_under
+    target: ernst-mach
+    confidence: documented
+    note: 'Attended his lectures, which influenced him significantly.'
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'
+  - type: collaborated
+    target: otto-bauer
+    confidence: documented
+    note: 'Fellow students, friends and founders of the Viennese Marxist school.'
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'
+  - type: collaborated
+    target: karl-kautsky
+    confidence: documented
+    note: "Wrote regularly for Kautsky's review, Die Neue Zeit."
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Disagreed with the Bolsheviks and opposed the October Revolution.'
+    sources:
+      - 'Wikipedia, Rudolf Hilferding'

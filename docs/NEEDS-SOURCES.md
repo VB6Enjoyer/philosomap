@@ -193,9 +193,28 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Crumb, Ken Loach to Trotsky, Le Corbusier to Ruskin, Steve Ditko to Aristotle, Will Eisner to
   George Herriman, Keiji Nakazawa to Osamu Tezuka, and Jean Cocteau to André Breton. Several are
   likely, and could come back with a source.
+- **Marxists and communists for a second pass**: James Connolly, Daniel De Leon, Joseph Dietzgen,
+  Yevgeni Preobrazhensky, Evald Ilyenkov, Liu Shaoqi, Samora Machel, Julio Antonio Mella, Luis
+  Emilio Recabarren, Nahuel Moreno, Marta Harnecker, Mario Tronti, Tony Cliff, Jon Elster, Moishe
+  Postone and Michael Löwy. Nothing speaks against them; they were held back to keep the first batch
+  to a size that could be checked. Not looked at yet: Alexander Dubček, Luís Carlos Prestes, Carlos
+  Marighella, John Roemer, Christopher Hill, Abram Deborin and Maurice Thorez.
 
 ## On the map, needing checks
 
+- **The wave of Marxists and communists**: every tie that cites Wikipedia was read against the
+  article. A few cite a book known only through articles about it, and need the text itself:
+  Anderson on Gramsci (_The Antinomies of Antonio Gramsci_), Gorter's _Open Letter to Comrade
+  Lenin_, Lenin's _Renegade Kautsky_, Luxemburg's _Social Reform or Revolution?_, Trotsky's
+  _Terrorism and Communism_, Balibar's two books, Jameson on Mandel, Harvey on Lefebvre, and
+  Marcuse's epilogue on Fromm. That Negri wrote _The Savage Anomaly_ in prison is also to be
+  confirmed.
+- **Otto Bauer and Mises**: that Mises talked Bauer out of a Bolshevik turn in the winter of 1918–19
+  is told by Mises alone, in his _Memoirs_. A second witness, or Bauer's own account, is wanted.
+- **Portraits to find for that wave**: André Gorz, Andre Gunder Frank, Karl Korsch, Louis Althusser,
+  Nicolae Ceaușescu, Nicos Poulantzas, Paul A. Baran, Paul Mattick and Paul Sweezy. Commons has
+  files for Gorz, Korsch and Sweezy, but the licences they claim are doubtful; its photos of
+  Ceaușescu carry a licence that the map does not accept.
 - **The wave of artists, filmmakers, comics and games**: every tie that cites Wikipedia was read
   against the article, and those that it did not bear out were given another source, reworded or
   taken out. The 74 or so ties of newcomers that cite a book, film, game, essay or interview instead
@@ -456,15 +475,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Weil, Tolkien and Kierkegaard's critics**: P. L. Møller has no portrait. Check: Weil's essay on
   Lenin's _Materialism and Empiriocriticism_ (in _Oppression and Liberty_; first date and venue
   unconfirmed); Tolkien's debt to Chesterton's "Mooreeffoc" (scholarly); Adorno's debt to Lukács
-  (scholarly). Leads: Mynster's 1851 remark pairing Kierkegaard with Goldschmidt; Horkheimer,
-  Marcuse, Benjamin and Fromm for the Frankfurt School; Gustave Thibon and Iris Murdoch for Weil.
+  (scholarly). Leads: Mynster's 1851 remark pairing Kierkegaard with Goldschmidt; Gustave
+  Thibon and Iris Murdoch for Weil.
 - **Artists wave**: Vitruvius has only a floruit, and his bust is a modern imagining. Geulincx has
   no portrait (Commons offers only a GIF) and Horkheimer none, since Commons's photo of him is a
   group shot. Lewis Carroll and Duchamp have no outgoing relations of their own. Check: Proust's
   debt to Bergson (contested; Proust denied it), Leonardo's to Alberti, Michelangelo's to Ficino,
   Lovecraft's to Nietzsche and Schopenhauer, Bradley's to Hegel, Russell's use of Carroll, Adorno's
-  debt to Beckett and Heidegger's to Rilke (all scholarly). Leads: Marcuse, Fromm and Bloch for the
-  Frankfurt School; Guattari for Deleuze; Wordsworth and Byron for the Romantics; Picasso, Mahler,
+  debt to Beckett and Heidegger's to Rilke (all scholarly). Leads: Wordsworth and Byron for the Romantics; Picasso, Mahler,
   Lennon and Dylan, held back for want of a documented tie to a thinker.
 - **Bands**: the Beatles' dates are those of the band (1960–1970), and Laibach's start is its
   founding year. Check: the Beatles' debt to John Cage (scholarly, through McCartney's interest in

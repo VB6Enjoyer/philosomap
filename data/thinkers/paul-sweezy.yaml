@@ -1,0 +1,55 @@
+id: paul-sweezy
+name: 'Paul Sweezy'
+kind: economist
+tier: 3
+born: { year: 1910 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q715127
+summary: >-
+  The banker's son who became the leading American Marxist economist and founded Monthly Review.
+  With Baran he argued that giant firms produce more surplus than they can spend, so that
+  capitalism stagnates unless waste and war absorb it.
+works:
+  - { title: 'The Theory of Capitalist Development', date: { year: 1942 } }
+  - { title: 'Monopoly Capital', date: { year: 1966 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Explained his economics to English readers.'
+    sources:
+      - 'Wikipedia, Paul Sweezy'
+  - type: collaborated
+    target: paul-a-baran
+    confidence: documented
+    note: 'Wrote Monopoly Capital with him.'
+    sources:
+      - 'Wikipedia, Paul Sweezy'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Published his "Why Socialism?" in the first issue of Monthly Review.'
+    sources:
+      - 'Wikipedia, Paul Sweezy'
+  - type: collaborated
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'His assistant at Harvard, loved like a son.'
+    sources:
+      - 'Wikipedia, Joseph Schumpeter'
+      - 'Wikipedia, Paul Sweezy'
+  - type: debated
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Held opposite views, and debated the laws of capitalism with him at Harvard.'
+    sources:
+      - 'Wikipedia, Paul Sweezy'

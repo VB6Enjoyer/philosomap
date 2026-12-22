@@ -1,0 +1,29 @@
+id: imre-nagy
+name: 'Imre Nagy'
+kind: statesman
+tier: 4
+born: { year: 1896 }
+died: { year: 1958 }
+origin: { place: 'Kaposvár', modern_country: 'Hungary', coordinates: { lat: 46.37, lon: 17.78 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, economics]
+wikidata: Q177917
+summary: >-
+  The Hungarian communist who had once informed for the Soviet secret police and who, as prime
+  minister from 1953, softened Stalinist rule. In the revolution of 1956 he let other parties into
+  government and left the Warsaw Pact. Soviet tanks ended it, and he was tried and hanged.
+works:
+  - { title: 'On Communism', date: { year: 1957 } }
+image:
+  file: imre-nagy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Imre_Nagy_portrait.jpg
+  license: public-domain
+  credit: ismeretlen szerző (Nagy Imre Emlékház tulajdona)
+relations:
+  - type: collaborated
+    target: lukacs
+    confidence: documented
+    note: 'Took him into his government as a minister in 1956.'
+    sources:
+      - 'Wikipedia, György Lukács'

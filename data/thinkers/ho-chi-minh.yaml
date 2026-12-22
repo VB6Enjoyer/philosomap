@@ -1,0 +1,35 @@
+id: ho-chi-minh
+name: 'Ho Chi Minh'
+kind: statesman
+tier: 3
+born: { year: 1890 }
+died: { year: 1969 }
+origin: { place: 'Kim Liên', modern_country: 'Vietnam', coordinates: { lat: 18.68, lon: 105.56 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q36014
+summary: >-
+  The sailor, cook and Comintern agent who led Vietnam against France and then the United States.
+  The land reform of 1953 to 1956 put to death many who were labelled landlords, and his state
+  allowed no opposition.
+works:
+  - { title: 'The Case Against French Colonisation', date: { year: 1925 } }
+image:
+  file: ho-chi-minh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Took up his stand against colonialism from 1919, and joined his International.'
+    sources:
+      - 'Wikipedia, Ho Chi Minh'
+  - type: collaborated
+    target: mao-zedong
+    confidence: documented
+    note: 'Met him and Stalin in Moscow in February 1950, at the turn of the war against France.'
+    sources:
+      - 'Wikipedia, Ho Chi Minh'

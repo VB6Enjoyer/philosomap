@@ -1,0 +1,41 @@
+id: palmiro-togliatti
+name: 'Palmiro Togliatti'
+kind: statesman
+tier: 4
+born: { year: 1893 }
+died: { year: 1964 }
+origin: { place: 'Genoa', modern_country: 'Italy', coordinates: { lat: 44.41, lon: 8.93 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q310158
+summary: >-
+  The leader who made Italian communism the largest communist party in the West and set it on a
+  peaceful, parliamentary road. During the war years in Moscow he was a high official of Stalin's
+  Comintern.
+works:
+  - { title: 'Lectures on Fascism', date: { year: 1935 } }
+image:
+  file: palmiro-togliatti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Palmiro-Togliatti-00504708.jpg
+  license: public-domain
+  credit: Unknown photographer; Camera Press Ltd. via IMS Vintage Photos
+relations:
+  - type: collaborated
+    target: gramsci
+    confidence: documented
+    note: "Friends in Turin, where they founded L'Ordine Nuovo."
+    sources:
+      - 'Wikipedia, Antonio Gramsci'
+  - type: influenced_by
+    target: antonio-labriola
+    confidence: documented
+    note: 'First met Marxism in his writings.'
+    sources:
+      - 'Wikipedia, Palmiro Togliatti'
+  - type: collaborated
+    target: stalin
+    confidence: documented
+    note: 'Served in his Comintern, but refused his offer to head the Cominform in 1951.'
+    sources:
+      - 'Wikipedia, Palmiro Togliatti'

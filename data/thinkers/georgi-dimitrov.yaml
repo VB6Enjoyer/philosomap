@@ -1,0 +1,35 @@
+id: georgi-dimitrov
+name: 'Georgi Dimitrov'
+kind: statesman
+tier: 4
+born: { year: 1882 }
+died: { year: 1949 }
+origin:
+  { place: 'Kovachevtsi', modern_country: 'Bulgaria', coordinates: { lat: 42.55, lon: 22.82 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q155074
+summary: >-
+  The Bulgarian printer who defended himself against Göring in the Reichstag fire trial of 1933
+  and won. Stalin then put him at the head of the Comintern, where he launched the popular front
+  against fascism. As ruler of Bulgaria from 1946 he built a one-party state; the opposition
+  leader Nikola Petkov was hanged.
+image:
+  file: georgi-dimitrov.png
+  source: https://commons.wikimedia.org/wiki/File:Georgi_Dimitrow.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: stalin
+    confidence: documented
+    note: 'Chosen by him to lead the Communist International.'
+    sources:
+      - 'Wikipedia, Georgi Dimitrov'
+  - type: collaborated
+    target: zhou-enlai
+    confidence: documented
+    note: 'Wrote to Mao to defend him from being cast out of the party.'
+    sources:
+      - 'Wikipedia, Zhou Enlai'

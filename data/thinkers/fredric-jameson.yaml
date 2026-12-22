@@ -1,0 +1,66 @@
+id: fredric-jameson
+name: 'Fredric Jameson'
+kind: philosopher
+tier: 3
+born: { year: 1934 }
+died: { year: 2024 }
+origin:
+  { place: 'Cleveland', modern_country: 'United States', coordinates: { lat: 41.5, lon: -81.69 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [literature, aesthetics, politics]
+wikidata: Q347362
+summary: >-
+  The American critic whose rule was "Always historicize!" He read postmodern culture, with its
+  flatness and nostalgia, as the cultural logic of late capitalism.
+works:
+  - { title: 'The Political Unconscious', date: { year: 1981 } }
+  - { title: 'Postmodernism, or, the Cultural Logic of Late Capitalism', date: { year: 1991 } }
+image:
+  file: fredric-jameson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fredric_Jameson_no_Fronteiras_Porto_Alegre_(5765587378)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Wrote his thesis and first book on his style.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Made Marxist criticism a live tradition in American universities.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Wrote a commentary on the Phenomenology.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: lukacs
+    confidence: documented
+    note: 'One of the critics on whom his own method draws.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: louis-althusser
+    confidence: documented
+    note: 'Another main source, along with the Frankfurt School.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: adorno
+    confidence: documented
+    note: 'Presented him to American readers.'
+    sources:
+      - 'Wikipedia, Fredric Jameson'
+  - type: influenced_by
+    target: ernest-mandel
+    confidence: documented
+    note: 'Took the idea of late capitalism from his book of that name.'
+    sources:
+      - 'Jameson, Postmodernism, or, the Cultural Logic of Late Capitalism (1991)'
