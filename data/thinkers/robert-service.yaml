@@ -1,0 +1,29 @@
+id: robert-service
+name: Robert Service
+kind: writer
+tier: 4
+born: { year: 1947 }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q2749421
+summary: >-
+  A British historian of Russia at Oxford and the Hoover Institution who wrote biographies of Lenin,
+  Stalin and Trotsky and a history of world communism, stressing how much the three shared in
+  ideology and ruthlessness.
+works:
+  - { title: 'Lenin: A Biography', date: { year: 2000 } }
+  - { title: 'Stalin: A Biography', date: { year: 2004 } }
+  - { title: 'Comrades: A World History of Communism', date: { year: 2007 } }
+  - { title: 'Trotsky: A Biography', date: { year: 2009 } }
+image:
+  file: robert-service.jpg
+  source: https://commons.wikimedia.org/wiki/File:Service,_Robert.IMG_1910.JPG
+  license: cc-by-3.0
+  credit: Ave Maria Mõistlik
+relations:
+  - type: critiqued
+    target: trotsky
+    confidence: documented
+    note: "Wrote a biography challenging the image of Trotsky as a democratic alternative to Stalin, portraying him as an arrogant and dictatorial Bolshevik who shared the regime's methods."
+    sources:
+      - 'Robert Service, Trotsky: A Biography (London: Macmillan, 2009)'
