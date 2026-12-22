@@ -1,0 +1,52 @@
+id: nelson-mandela
+name: 'Nelson Mandela'
+kind: statesman
+tier: 1
+born: { year: 1918 }
+died: { year: 2013 }
+origin: { place: 'Mvezo', modern_country: 'South Africa', coordinates: { lat: -31.95, lon: 28.52 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q8023
+nobel:
+  won:
+    - { prize: peace, year: 1993 }
+summary: >-
+  A lawyer and leader of the African National Congress who spent twenty-seven years in prison for
+  fighting apartheid, came out without calling for revenge, and became South Africa's first Black
+  president. He had first tried peaceful protest, and in 1961 helped found the armed wing of his
+  movement.
+works:
+  - { title: 'No Easy Walk to Freedom', date: { year: 1965 } }
+  - { title: 'Long Walk to Freedom', date: { year: 1994 } }
+image:
+  file: nelson-mandela.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg
+  license: cc-by-sa-2.0
+  credit: Kingkongphoto & from Laurel
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Took part in campaigns built on his example, but held nonviolence to be a tactic, to be kept only while it worked.'
+    sources:
+      - 'Wikipedia, Nelson Mandela'
+      - 'Nelson Mandela, The Sacred Warrior, Time (31 December 1999)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read him in the 1950s and was drawn to the idea of a classless society; he was for a time a member of the Communist Party.'
+    sources:
+      - 'Wikipedia, Nelson Mandela'
+  - type: collaborated
+    target: nyerere
+    confidence: documented
+    note: 'Met him in 1962 when he left South Africa in secret to seek support.'
+    sources:
+      - 'Wikipedia, Nelson Mandela'
+  - type: collaborated
+    target: desmond-tutu
+    confidence: documented
+    note: 'Named him in 1995 to lead the Truth and Reconciliation Commission; they could also criticize each other sharply.'
+    sources:
+      - 'Wikipedia, Desmond Tutu'

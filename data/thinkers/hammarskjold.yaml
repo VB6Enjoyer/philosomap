@@ -1,0 +1,43 @@
+id: hammarskjold
+name: 'Dag Hammarskjöld'
+kind: statesman
+tier: 2
+born: { year: 1905 }
+died: { year: 1961 }
+origin: { place: 'Jönköping', modern_country: 'Sweden', coordinates: { lat: 57.78, lon: 14.17 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion]
+wikidata: Q1267
+nobel:
+  won:
+    - { prize: peace, year: 1961 }
+summary: >-
+  A Swedish economist who, as the second head of the United Nations, turned a post meant for a
+  clerk into an independent force for peace. He died when his plane crashed on the way to Congo
+  ceasefire talks, in circumstances still under inquiry. Only then was his spiritual diary found.
+works:
+  - { title: 'Markings', date: { year: 1963 } }
+image:
+  file: hammarskjold.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Met him in Jerusalem, and was translating I and Thou when he died.'
+    sources:
+      - 'Wikipedia, Dag Hammarskjöld'
+  - type: influenced_by
+    target: meister-eckhart
+    confidence: documented
+    note: 'Said he had found in him, and in the mystics of his time, how to live a life of service.'
+    sources:
+      - 'Wikipedia, Dag Hammarskjöld'
+  - type: influenced_by
+    target: schweitzer
+    confidence: documented
+    note: 'Named his ethics as one of the two sources of his own faith.'
+    sources:
+      - 'Dag Hammarskjöld, Old Creeds in a New World, in This I Believe, ed. Edward R. Murrow (1954)'

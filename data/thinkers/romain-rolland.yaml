@@ -1,0 +1,69 @@
+id: romain-rolland
+name: 'Romain Rolland'
+kind: writer
+tier: 3
+born: { year: 1866 }
+died: { year: 1944 }
+origin: { place: 'Clamecy', modern_country: 'France', coordinates: { lat: 47.46, lon: 3.52 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q47162
+nobel:
+  won:
+    - { prize: literature, year: 1915 }
+summary: >-
+  A French novelist and historian of music who condemned the First World War while it raged, from
+  Switzerland. He made Gandhi and the Hindu reformers known in Europe. For years he also defended
+  Stalin's Russia, keeping his doubts for his diary.
+works:
+  - { title: 'Jean-Christophe', date: { year: 1904 } }
+  - { title: 'Above the Battle', date: { year: 1915 } }
+  - { title: 'Mahatma Gandhi', date: { year: 1924 } }
+image:
+  file: romain-rolland.jpg
+  source: https://commons.wikimedia.org/wiki/File:Romain_Rolland_1915.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Wrote to him as a troubled student in 1887, and got a long reply that set his course.'
+    sources:
+      - 'Romain Rolland, The Life of Tolstoy (1911)'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Wrote the first widely read life of him in Europe (1924), and was his host in 1931.'
+    sources:
+      - 'Wikipedia, Romain Rolland'
+  - type: influenced_by
+    target: vivekananda
+    confidence: documented
+    note: 'Came to Vedanta mostly through him, and wrote his life in 1930.'
+    sources:
+      - 'Wikipedia, Romain Rolland'
+  - type: influenced_by
+    target: ramakrishna
+    confidence: documented
+    note: 'Wrote his life in 1929.'
+    sources:
+      - 'Romain Rolland, The Life of Ramakrishna (1929)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Told how reading the Ethics at sixteen struck him like lightning.'
+    sources:
+      - 'Romain Rolland, The Lightning of Spinoza, in Journey Within'
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'Friends and correspondents, joined in his Declaration of the Independence of the Mind (1919).'
+    sources:
+      - 'Wikipedia, Romain Rolland'
+  - type: debated
+    target: freud
+    confidence: documented
+    note: 'Wrote to him in 1927 of an "oceanic feeling" at the root of religion, which Freud answered in Civilization and Its Discontents.'
+    sources:
+      - 'Sigmund Freud, Civilization and Its Discontents (1930), ch. 1'

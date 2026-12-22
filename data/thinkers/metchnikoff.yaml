@@ -1,0 +1,52 @@
+id: metchnikoff
+name: 'Élie Metchnikoff'
+alt_names: ['Ilya Mechnikov']
+native_name: Ілля Мечников
+kind: scientist
+tier: 3
+born: { year: 1845 }
+died: { year: 1916 }
+origin: { place: 'Ivanivka', modern_country: 'Ukraine', coordinates: { lat: 49.82, lon: 37.97 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, ethics]
+wikidata: Q172254
+nobel:
+  won:
+    - { prize: medicine, year: 1908 }
+summary: >-
+  A biologist from what is now Ukraine who found, by pricking starfish larvae with a thorn, that
+  some cells eat invaders: the start of the science of immunity. He hoped that science, and
+  yogurt, would let people live until they were content to die.
+works:
+  - { title: 'The Nature of Man', date: { year: 1903 } }
+  - { title: 'The Prolongation of Life', date: { year: 1907 } }
+image:
+  file: metchnikoff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ilya_Mechnikov_nobel.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read him early, and drew from the struggle for life his idea of a struggle among the cells of one body.'
+    sources:
+      - 'Wikipedia, Élie Metchnikoff'
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: "Haeckel's report of cells swallowing particles pointed the way to his own discovery."
+    sources:
+      - 'Wikipedia, Élie Metchnikoff'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: "Took Darwin's evolution, but not the overcrowding that Darwin had got from Malthus."
+    sources:
+      - 'Wikipedia, Élie Metchnikoff'
+  - type: debated
+    target: tolstoy
+    confidence: documented
+    note: 'Visited him in 1909: the champion of science and the critic of it, each polite and unmoved.'
+    sources:
+      - 'Olga Metchnikoff, Life of Elie Metchnikoff (1921)'

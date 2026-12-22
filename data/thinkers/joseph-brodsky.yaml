@@ -1,0 +1,40 @@
+id: joseph-brodsky
+name: 'Joseph Brodsky'
+native_name: Иосиф Бродский
+kind: writer
+tier: 3
+born: { year: 1940 }
+died: { year: 1996 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q862
+nobel:
+  won:
+    - { prize: literature, year: 1987 }
+summary: >-
+  A Russian poet who taught himself, was tried in Leningrad as a "social parasite" and sent to
+  forced labour, and was put on a plane out of the country in 1972. In America he wrote essays in
+  English and became its poet laureate. For him language, not the state, was what a poet serves.
+works:
+  - { title: 'A Part of Speech', date: { year: 1977 } }
+  - { title: 'Less Than One', date: { year: 1986 } }
+image:
+  file: joseph-brodsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Brodsky_1988.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Anefo / Croes, R.C.
+relations:
+  - type: influenced_by
+    target: milosz
+    confidence: documented
+    note: 'Learned Polish to translate him; Miłosz wrote to welcome him into exile, and called their friendship one of his great gains.'
+    sources:
+      - 'Wikipedia, Joseph Brodsky'
+  - type: influenced_by
+    target: ts-eliot
+    confidence: documented
+    note: 'Mourned him from northern exile in Verses on the Death of T. S. Eliot (1965).'
+    sources:
+      - 'Joseph Brodsky, Verses on the Death of T. S. Eliot (1965)'

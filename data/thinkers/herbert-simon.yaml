@@ -1,0 +1,51 @@
+id: herbert-simon
+name: 'Herbert Simon'
+kind: economist
+tier: 1
+born: { year: 1916 }
+died: { year: 2001 }
+origin:
+  { place: 'Milwaukee', modern_country: 'United States', coordinates: { lat: 43.05, lon: -87.95 } }
+eras: [contemporary]
+fields: [economics, psychology, philosophy-of-mind]
+wikidata: Q181529
+nobel:
+  won:
+    - { prize: economics, year: 1978 }
+summary: >-
+  An American who moved freely between politics, economics, psychology and computing with one
+  question: how do people with limited minds decide? They do not find the best, he answered, but
+  stop at what is good enough. With Allen Newell he wrote some of the first programs that could be
+  said to reason.
+key_ideas:
+  - title: 'Bounded rationality'
+    text: 'People have too little time, knowledge and computing power to find the best choice, so they settle for one that will do.'
+works:
+  - { title: 'Administrative Behavior', date: { year: 1947 } }
+  - { title: 'The Sciences of the Artificial', date: { year: 1969 } }
+  - { title: 'Human Problem Solving', date: { year: 1972 } }
+  - { title: 'Models of My Life', date: { year: 1991 } }
+image:
+  file: herbert-simon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg
+  license: public-domain
+  credit: Rochester Institute of Technology
+relations:
+  - type: studied_under
+    target: carnap
+    confidence: documented
+    note: 'Attended his lectures at Chicago, and took from him the wish for an exact science of behaviour.'
+    sources:
+      - 'Wikipedia, Herbert A. Simon'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Argued for the land tax in his school years, and always called himself in part a Georgist.'
+    sources:
+      - 'Wikipedia, Herbert A. Simon'
+  - type: influenced_by
+    target: norman-angell
+    confidence: documented
+    note: 'The Great Illusion was among the books that drew him as a boy to social questions.'
+    sources:
+      - 'Wikipedia, Herbert A. Simon'

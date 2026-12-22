@@ -1,0 +1,39 @@
+id: maeterlinck
+name: 'Maurice Maeterlinck'
+kind: writer
+tier: 4
+born: { year: 1862 }
+died: { year: 1949 }
+origin: { place: 'Ghent', modern_country: 'Belgium', coordinates: { lat: 51.05, lon: 3.73 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature]
+wikidata: Q49747
+nobel:
+  won:
+    - { prize: literature, year: 1911 }
+summary: >-
+  A Belgian poet and playwright of the unseen, whose hushed, static plays, such as Pelléas and
+  Mélisande and The Blue Bird, made him the master of Symbolist theatre. His book on termites was
+  taken in large part from the South African Eugène Marais.
+works:
+  - { title: 'Pelléas and Mélisande', date: { year: 1892 } }
+  - { title: 'The Treasure of the Humble', date: { year: 1896 } }
+  - { title: 'The Blue Bird', date: { year: 1908 } }
+image:
+  file: maeterlinck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Picture_of_Maurice_Maeterlinck.jpg
+  license: public-domain
+  credit: Gerschel; The Lamp
+relations:
+  - type: influenced_by
+    target: novalis
+    confidence: documented
+    note: 'Translated his Fragments and The Novices at Sais into French, with a long introduction.'
+    sources:
+      - 'Wikipedia, Maurice Maeterlinck'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Wrote the preface to a French translation of seven of his essays, reprinted in The Treasure of the Humble.'
+    sources:
+      - 'Maurice Maeterlinck, The Treasure of the Humble (1896)'

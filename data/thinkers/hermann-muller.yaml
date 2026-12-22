@@ -1,0 +1,45 @@
+id: hermann-muller
+name: 'Hermann Muller'
+kind: scientist
+tier: 3
+born: { year: 1890 }
+died: { year: 1967 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q83598
+nobel:
+  won:
+    - { prize: medicine, year: 1946 }
+summary: >-
+  An American geneticist who showed that X-rays cause mutations, and warned the world about
+  radiation. A socialist, he moved to Moscow, urged on Stalin a plan for breeding better people,
+  and had to flee when genetics was crushed.
+works:
+  - { title: 'Artificial Transmutation of the Gene', date: { year: 1927 } }
+  - { title: 'Out of the Night', date: { year: 1935 } }
+image:
+  file: hermann-muller.jpg
+  source: https://commons.wikimedia.org/wiki/File:HJ_Muller_1952.jpg
+  license: public-domain
+  credit: 'Alfred De Bat; The Journal of Science Fiction #4, 1953'
+relations:
+  - type: studied_under
+    target: thomas-hunt-morgan
+    confidence: documented
+    note: 'Worked in his fly room, though he felt he got too little credit.'
+    sources:
+      - 'Wikipedia, Hermann Joseph Muller'
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Faced him in the public debates of 1936, when to do so was dangerous.'
+    sources:
+      - 'Wikipedia, Hermann Joseph Muller'
+  - type: influenced_by
+    target: francis-galton
+    confidence: scholarly
+    note: "Wanted a socialist version of Galton's aim: willing couples using the seed of gifted men."
+    sources:
+      - 'Hermann J. Muller, Out of the Night (1935)'

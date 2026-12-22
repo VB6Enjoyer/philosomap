@@ -1,0 +1,44 @@
+id: john-eccles
+name: 'John Eccles'
+kind: scientist
+tier: 3
+born: { year: 1903 }
+died: { year: 1997 }
+origin:
+  { place: 'Melbourne', modern_country: 'Australia', coordinates: { lat: -37.81, lon: 144.96 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, natural-philosophy]
+wikidata: Q273223
+nobel:
+  won:
+    - { prize: medicine, year: 1963 }
+summary: >-
+  An Australian physiologist who worked out how nerve cells signal across the gap between them,
+  and remained convinced that the mind is something more than the brain and can act on it.
+works:
+  - { title: 'The Self and Its Brain', date: { year: 1977 } }
+  - { title: 'How the Self Controls Its Brain', date: { year: 1994 } }
+image:
+  file: john-eccles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_John_Eccles_Wellcome_L0026812.jpg
+  license: cc-by-4.0
+  credit: Gallery
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Popper taught him in New Zealand that a theory proved wrong is a gain; they later wrote The Self and Its Brain together.'
+    sources:
+      - 'Wikipedia, John Eccles (neurophysiologist)'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Defended, almost alone among brain scientists, a mind distinct from the body.'
+    sources:
+      - 'John C. Eccles, How the Self Controls Its Brain (1994)'
+  - type: influenced_by
+    target: ramon-y-cajal
+    confidence: documented
+    note: 'Built on the neuron theory, whose maker he called one of the immortals.'
+    sources:
+      - 'John C. Eccles, The Physiology of Synapses (1964)'

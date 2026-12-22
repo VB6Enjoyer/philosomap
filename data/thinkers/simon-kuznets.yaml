@@ -1,0 +1,33 @@
+id: simon-kuznets
+name: 'Simon Kuznets'
+kind: economist
+tier: 2
+born: { year: 1901 }
+died: { year: 1985 }
+origin: { place: 'Pinsk', modern_country: 'Belarus', coordinates: { lat: 52.12, lon: 26.1 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q192577
+nobel:
+  won:
+    - { prize: economics, year: 1971 }
+summary: >-
+  An American economist, born in Pinsk, who built the first full accounts of a nation's income,
+  and warned Congress that the figure says little of its welfare. He also found that inequality
+  seemed to rise and then fall as countries grow rich.
+works:
+  - { title: 'National Income, 1929–1932', date: { year: 1934 } }
+  - { title: 'Economic Growth and Income Inequality', date: { year: 1955 } }
+image:
+  file: simon-kuznets.jpg
+  source: https://commons.wikimedia.org/wiki/File:Simon_Kuznets_1971b.jpg
+  license: public-domain
+  credit: Unknown (Associated Press)
+relations:
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: "Met his theory of innovation as a student in Kharkiv, wrote his master's essay at Columbia on it, and later tested his theory of cycles and found it wanting."
+    sources:
+      - 'Wikipedia, Simon Kuznets'
+      - "Simon Kuznets, Schumpeter's Business Cycles, American Economic Review 30 (1940)"

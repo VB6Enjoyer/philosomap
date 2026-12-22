@@ -1,0 +1,41 @@
+id: gunnar-myrdal
+name: 'Gunnar Myrdal'
+kind: economist
+tier: 2
+born: { year: 1898 }
+died: { year: 1987 }
+origin: { place: 'Gustafs', modern_country: 'Sweden', coordinates: { lat: 61.18, lon: 14.85 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q152452
+nobel:
+  won:
+    - { prize: economics, year: 1974 }
+  nominated: [peace]
+summary: >-
+  A Swedish economist and politician who helped design his country's welfare state. An American
+  Dilemma laid bare the gap between America's creed of equality and its treatment of Black
+  citizens, and was cited when school segregation was struck down. With his wife Alva he had also
+  supported sterilization of those held unfit.
+works:
+  - { title: 'An American Dilemma', date: { year: 1944 } }
+  - { title: 'Asian Drama', date: { year: 1968 } }
+image:
+  file: gunnar-myrdal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gunnar_Myrdal_1964_002_(cropped).jpg
+  license: public-domain
+  credit: Uppsala-Bild / Upplandsmuseet
+relations:
+  - type: debated
+    target: hayek
+    confidence: documented
+    note: 'Shared the prize in 1974 with his political opposite, and three years later called for it to be abolished.'
+    sources:
+      - 'Wikipedia, Gunnar Myrdal'
+      - 'Gunnar Myrdal, The Nobel Prize in Economic Science, Challenge 20 (1977)'
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: 'Took further his question of values in social science: they cannot be removed, so they must be declared.'
+    sources:
+      - 'Gunnar Myrdal, Objectivity in Social Research (1969)'

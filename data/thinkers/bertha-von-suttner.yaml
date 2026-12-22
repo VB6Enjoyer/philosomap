@@ -1,0 +1,63 @@
+id: bertha-von-suttner
+name: 'Bertha von Suttner'
+kind: writer
+tier: 3
+born: { year: 1843 }
+died: { year: 1914 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, literature]
+wikidata: Q18456
+nobel:
+  won:
+    - { prize: peace, year: 1905 }
+summary: >-
+  An Austrian novelist whose Lay Down Your Arms! told of war from the side of a woman who loses
+  everyone to it, and became one of the most read books of its time. She led the peace movement
+  for twenty-five years, persuaded Alfred Nobel to take it up, and died a week before the shots at
+  Sarajevo.
+works:
+  - { title: 'Lay Down Your Arms!', date: { year: 1889 } }
+image:
+  file: bertha-von-suttner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_nobel.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Drew on his writings for her idea of peace as something to be built by law.'
+    sources:
+      - 'Wikipedia, Bertha von Suttner'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read him as showing that mankind evolves away from war.'
+    sources:
+      - 'Wikipedia, Bertha von Suttner'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'Took from him the idea of society evolving from the warlike to the peaceful.'
+    sources:
+      - 'Wikipedia, Bertha von Suttner'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: "Drew on him, and was praised by him: he hoped her book would do for war what Uncle Tom's Cabin did for slavery."
+    sources:
+      - 'Wikipedia, Bertha von Suttner'
+  - type: collaborated
+    target: ernest-renan
+    confidence: documented
+    note: 'Corresponded with him.'
+    sources:
+      - 'Wikipedia, Bertha von Suttner'
+  - type: collaborated
+    target: herzl
+    confidence: documented
+    note: 'He paid her way to the Hague Conference of 1899 as a reporter for his newspaper.'
+    sources:
+      - 'Wikipedia, Bertha von Suttner'

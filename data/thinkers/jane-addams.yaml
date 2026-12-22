@@ -1,0 +1,54 @@
+id: jane-addams
+name: 'Jane Addams'
+kind: sociologist
+tier: 2
+born: { year: 1860 }
+died: { year: 1935 }
+origin:
+  { place: 'Cedarville', modern_country: 'United States', coordinates: { lat: 42.38, lon: -89.63 } }
+eras: [nineteenth-century, contemporary]
+schools: [pragmatist]
+fields: [politics, ethics]
+wikidata: Q180989
+nobel:
+  won:
+    - { prize: peace, year: 1931 }
+summary: >-
+  A founder of social work, who opened Hull House in a slum of Chicago in 1889 and lived there for
+  the rest of her life. She learned from her neighbours before she tried to help them, and thought
+  democracy a way of living, not only of voting. Her pacifism in 1917 cost her her fame for a
+  time.
+works:
+  - { title: 'Democracy and Social Ethics', date: { year: 1902 } }
+  - { title: 'Newer Ideals of Peace', date: { year: 1907 } }
+  - { title: 'Twenty Years at Hull-House', date: { year: 1910 } }
+image:
+  file: jane-addams.jpg
+  source: https://commons.wikimedia.org/wiki/File:ADDAMS,_JANE_21664v_(cropped2).jpg
+  license: public-domain
+  credit: Harris Ewing, publisher
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Visited him in 1896 to ask how to live rightly among the poor; he wondered at her sleeves.'
+    sources:
+      - 'Jane Addams, Twenty Years at Hull-House (1910), ch. 12'
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Her reading of him at college helped lead her to the settlement.'
+    sources:
+      - 'Wikipedia, Jane Addams'
+  - type: collaborated
+    target: dewey
+    confidence: documented
+    note: 'He sat on the board of Hull House and named a daughter after her; they worked out their idea of democracy together.'
+    sources:
+      - 'Wikipedia, Jane Addams'
+  - type: collaborated
+    target: george-herbert-mead
+    confidence: documented
+    note: "Worked together on strikes, child labour and women's rights in Chicago."
+    sources:
+      - 'Wikipedia, Jane Addams'

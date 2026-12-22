@@ -1,0 +1,81 @@
+id: yeats
+name: 'W. B. Yeats'
+alt_names: ['William Butler Yeats']
+kind: writer
+tier: 2
+born: { year: 1865 }
+died: { year: 1939 }
+origin:
+  {
+    place: 'Sandymount, Dublin',
+    modern_country: 'Ireland',
+    coordinates: { lat: 53.33, lon: -6.21 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [literature, philosophy-of-religion]
+wikidata: Q40213
+nobel:
+  won:
+    - { prize: literature, year: 1923 }
+summary: >-
+  An Irish poet and senator, a founder of the Abbey Theatre, whose verse grew harder and greater
+  as he aged. He took magic seriously all his life and built a whole system of history out of his
+  wife's automatic writing. Late in life he flirted with fascism and eugenics.
+works:
+  - { title: 'The Wind Among the Reeds', date: { year: 1899 } }
+  - { title: 'A Vision', date: { year: 1925 } }
+  - { title: 'The Tower', date: { year: 1928 } }
+image:
+  file: yeats.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Butler_Yeats_by_George_Charles_Beresford.jpg
+  license: public-domain
+  credit: George Charles Beresford; National Portrait Gallery
+relations:
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Edited his works in 1893 and learned from him how to build a private mythology.'
+    sources:
+      - 'Wikipedia, W. B. Yeats'
+  - type: influenced_by
+    target: percy-shelley
+    confidence: documented
+    note: "His first master in verse; he wrote The Philosophy of Shelley's Poetry (1900)."
+    sources:
+      - 'Wikipedia, W. B. Yeats'
+  - type: influenced_by
+    target: helena-blavatsky
+    confidence: documented
+    note: 'Joined her circle in London in 1887 and was asked to leave it in 1890 for his experiments.'
+    sources:
+      - 'W. B. Yeats, The Trembling of the Veil (1922)'
+  - type: influenced_by
+    target: swedenborg
+    confidence: documented
+    note: 'Wrote on him and on spirits in Swedenborg, Mediums, and the Desolate Places (1914).'
+    sources:
+      - 'Wikipedia, W. B. Yeats'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read him from 1902, and called him a strong enchanter who completed Blake.'
+    sources:
+      - 'W. B. Yeats, letter to Lady Gregory (December 1902)'
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: 'Praised him in the 1930s as the Irish answer to Newton and Locke, and wrote an introduction to a book on him.'
+    sources:
+      - 'W. B. Yeats, introduction to J. M. Hone and M. M. Rossi, Bishop Berkeley (1931)'
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'Helped revise Gitanjali and wrote the introduction that carried it to the Nobel Prize.'
+    sources:
+      - 'Wikipedia, W. B. Yeats'
+  - type: debated
+    target: aleister-crowley
+    confidence: documented
+    note: 'On opposite sides when the Golden Dawn split in 1900; Yeats helped turn Crowley out of its London rooms.'
+    sources:
+      - 'Wikipedia, W. B. Yeats'

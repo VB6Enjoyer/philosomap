@@ -1,0 +1,52 @@
+id: arthur-lewis
+name: 'Arthur Lewis'
+kind: economist
+tier: 2
+born: { year: 1915 }
+died: { year: 1991 }
+origin:
+  { place: 'Castries', modern_country: 'Saint Lucia', coordinates: { lat: 14.01, lon: -60.99 } }
+eras: [contemporary]
+fields: [economics, history, politics]
+wikidata: Q272519
+nobel:
+  won:
+    - { prize: economics, year: 1979 }
+summary: >-
+  An economist from Saint Lucia, the first Black winner of a Nobel Prize outside peace, who
+  explained how poor countries grow by drawing labour off crowded farms into industry. He advised
+  Nkrumah's Ghana and left when his advice was not heeded.
+works:
+  - { title: 'Economic Development with Unlimited Supplies of Labour', date: { year: 1954 } }
+  - { title: 'The Theory of Economic Growth', date: { year: 1955 } }
+image:
+  file: arthur-lewis.jpg
+  source: https://commons.wikimedia.org/wiki/File:W_Arthur_Lewis_speaking_at_a_press_conference_(The_Trenton_Times,_1979).jpg
+  license: public-domain
+  credit: Staff photo by Bill Saunders; The Times (Trenton, NJ 17 Oct 1979)
+relations:
+  - type: studied_under
+    target: hayek
+    confidence: documented
+    note: 'Studied at the LSE when he taught there. Hayek later had him lecture on what had happened between the wars.'
+    sources:
+      - 'Wikipedia, W. Arthur Lewis'
+      - 'W. Arthur Lewis, Biographical, Les Prix Nobel (1979)'
+  - type: studied_under
+    target: john-hicks
+    confidence: documented
+    note: 'Studied under him at the LSE.'
+    sources:
+      - 'Wikipedia, W. Arthur Lewis'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Went back to the classical economists, for whom labour could be had without limit at a bare living wage.'
+    sources:
+      - 'W. Arthur Lewis, Economic Development with Unlimited Supplies of Labour (1954)'
+  - type: debated
+    target: nkrumah
+    confidence: documented
+    note: 'Advised him in 1957–58, and left over projects he thought were for show.'
+    sources:
+      - 'Robert L. Tignor, W. Arthur Lewis and the Birth of Development Economics (2006)'

@@ -1,0 +1,46 @@
+id: gorbachev
+name: 'Mikhail Gorbachev'
+native_name: Михаил Горбачёв
+kind: statesman
+tier: 2
+born: { year: 1931 }
+died: { year: 2022 }
+origin: { place: 'Privolnoye', modern_country: 'Russia', coordinates: { lat: 45.92, lon: 41.31 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q30487
+nobel:
+  won:
+    - { prize: peace, year: 1990 }
+summary: >-
+  The last leader of the Soviet Union, who set out to save communism with openness and
+  restructuring and ended by letting it go. He withdrew from Afghanistan and refused to use force
+  to hold Eastern Europe, though troops killed protesters in Tbilisi, Vilnius and Baku on his
+  watch.
+works:
+  - { title: 'Perestroika', date: { year: 1987 } }
+  - { title: 'Memoirs', date: { year: 1995 } }
+image:
+  file: gorbachev.jpg
+  source: https://commons.wikimedia.org/wiki/File:GorbachevMS.jpg
+  license: cc-by-sa-4.0
+  credit: Leo Medvedev/Лев Леонидович Медведев; Leo Medvedev’s Archive
+relations:
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: "Presented his reforms as a return to Lenin's late thought, above all the New Economic Policy."
+    sources:
+      - 'Mikhail Gorbachev, Perestroika (1987), ch. 1'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Read him in the 1970s, in restricted translations that came to a regional party secretary.'
+    sources:
+      - 'Wikipedia, Mikhail Gorbachev'
+  - type: collaborated
+    target: sakharov
+    confidence: documented
+    note: 'Rang him in 1986 to end his exile; two years later they clashed in the new parliament.'
+    sources:
+      - 'Wikipedia, Andrei Sakharov'

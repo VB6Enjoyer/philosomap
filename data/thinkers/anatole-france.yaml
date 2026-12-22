@@ -1,0 +1,39 @@
+id: anatole-france
+name: 'Anatole France'
+kind: writer
+tier: 3
+born: { year: 1844 }
+died: { year: 1924 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature]
+wikidata: Q42443
+nobel:
+  won:
+    - { prize: literature, year: 1921 }
+summary: >-
+  A French novelist and sceptic, famous in his day for his smooth irony. He signed Zola's appeal
+  for Dreyfus, mocked church and state in Penguin Island, and showed how virtue turns to murder in
+  The Gods Are Athirst.
+works:
+  - { title: 'Thaïs', date: { year: 1890 } }
+  - { title: 'Penguin Island', date: { year: 1908 } }
+  - { title: 'The Gods Are Athirst', date: { year: 1912 } }
+image:
+  file: anatole-france.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anatole_France_young_years.jpg
+  license: public-domain
+  credit: 'Photographer: Wilhelm Benque. Tucker Collection; New York Public Library Archives'
+relations:
+  - type: influenced_by
+    target: ernest-renan
+    confidence: scholarly
+    note: "His gentle doubt about religion is Renan's; he spoke at the unveiling of Renan's statue in 1903."
+    sources:
+      - 'Anatole France, Discourse at the unveiling of the statue of Renan at Tréguier (1903)'
+  - type: critiqued
+    target: robespierre
+    confidence: documented
+    note: "The Gods Are Athirst (1912) follows a painter who serves the Terror out of love for mankind, under Robespierre's spell."
+    sources:
+      - 'Wikipedia, Anatole France'

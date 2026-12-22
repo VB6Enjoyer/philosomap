@@ -1,0 +1,58 @@
+id: wolfgang-pauli
+name: 'Wolfgang Pauli'
+kind: scientist
+tier: 2
+born: { year: 1900 }
+died: { year: 1958 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, psychology]
+wikidata: Q65989
+nobel:
+  won:
+    - { prize: physics, year: 1945 }
+summary: >-
+  A Viennese physicist famous for his exclusion principle and for merciless criticism: one paper,
+  he said, was not even wrong. In a crisis he turned to Jung, and spent years with him on dreams,
+  numbers and coincidences that mean something.
+works:
+  - {
+      title: 'The Influence of Archetypal Ideas on the Scientific Theories of Kepler',
+      date: { year: 1952 },
+    }
+image:
+  file: wolfgang-pauli.jpg
+  source: https://commons.wikimedia.org/wiki/File:ETH-BIB-Pauli,_Wolfgang.tif
+  license: cc-by-sa-4.0
+  credit: Bettina Katzenstein
+relations:
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'Sent him over a thousand dreams, and joined him in a book on synchronicity (1952).'
+    sources:
+      - 'Wikipedia, Wolfgang Pauli'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'His godfather, whose distrust of whatever cannot be observed he took in early.'
+    sources:
+      - 'Wikipedia, Wolfgang Pauli'
+  - type: collaborated
+    target: bohr
+    confidence: documented
+    note: "Bohr's most valued critic for thirty years, by letter."
+    sources:
+      - 'Wikipedia, Wolfgang Pauli'
+  - type: collaborated
+    target: heisenberg
+    confidence: documented
+    note: 'Fellow students in Munich; Heisenberg tested most of his ideas on him first.'
+    sources:
+      - 'Wikipedia, Wolfgang Pauli'
+  - type: influenced_by
+    target: kepler
+    confidence: documented
+    note: 'Traced in him how archetypal images, such as the Trinity, guided a scientific discovery.'
+    sources:
+      - 'Wolfgang Pauli, The Influence of Archetypal Ideas on the Scientific Theories of Kepler (1952)'

@@ -1,0 +1,34 @@
+id: saramago
+name: 'José Saramago'
+kind: writer
+tier: 3
+born: { year: 1922 }
+died: { year: 2010 }
+origin: { place: 'Azinhaga', modern_country: 'Portugal', coordinates: { lat: 39.35, lon: -8.53 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q37060
+nobel:
+  won:
+    - { prize: literature, year: 1998 }
+summary: >-
+  A Portuguese novelist who left school early for lack of money and found fame at sixty. His
+  fables start from one impossible event, such as a whole city going blind, and follow it to the
+  end. A Communist and an atheist, he moved to the Canaries after his government barred his Gospel
+  from a prize.
+works:
+  - { title: 'Baltasar and Blimunda', date: { year: 1982 } }
+  - { title: 'The Gospel According to Jesus Christ', date: { year: 1991 } }
+  - { title: 'Blindness', date: { year: 1995 } }
+image:
+  file: saramago.jpg
+  source: https://commons.wikimedia.org/wiki/File:JSJoseSaramago.jpg
+  license: cc-by-2.0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'A member of the Communist Party from 1969; in the crash of 2008 he said Marx had never been so right.'
+    sources:
+      - 'Wikipedia, José Saramago'

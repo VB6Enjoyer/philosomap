@@ -1,0 +1,58 @@
+id: elie-wiesel
+name: 'Elie Wiesel'
+kind: writer
+tier: 2
+born: { year: 1928 }
+died: { year: 2016 }
+origin:
+  { place: 'Sighetu Marmației', modern_country: 'Romania', coordinates: { lat: 47.93, lon: 23.89 } }
+eras: [contemporary]
+fields: [literature, ethics, philosophy-of-religion]
+wikidata: Q18391
+nobel:
+  won:
+    - { prize: peace, year: 1986 }
+summary: >-
+  A Romanian-born Jewish writer who survived Auschwitz and Buchenwald as a boy and made it his
+  life's work that they should not be forgotten. Night tells how his faith died there. To be
+  neutral, he said, always helps the oppressor.
+works:
+  - { title: 'Night', date: { year: 1960 } }
+  - { title: 'The Trial of God', date: { year: 1979 } }
+  - { title: 'All Rivers Run to the Sea', date: { year: 1994 } }
+image:
+  file: elie-wiesel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elie_Wiesel_2012_Shankbone.JPG
+  license: cc-by-3.0
+  credit: David Shankbone
+relations:
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Heard his lectures at the Sorbonne, and like him retold the Hasidic masters.'
+    sources:
+      - 'Wikipedia, Elie Wiesel'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Heard his lectures at the Sorbonne.'
+    sources:
+      - 'Wikipedia, Elie Wiesel'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Read him through the nights as a student in Paris.'
+    sources:
+      - 'Wikipedia, Elie Wiesel'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Read him through the nights as a student in Paris.'
+    sources:
+      - 'Wikipedia, Elie Wiesel'
+  - type: influenced_by
+    target: baal-shem-tov
+    confidence: documented
+    note: 'Grew up among Hasidim, and told the lives of their founder and his heirs in Souls on Fire.'
+    sources:
+      - 'Elie Wiesel, Souls on Fire (1972)'

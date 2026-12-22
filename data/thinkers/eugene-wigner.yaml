@@ -1,0 +1,41 @@
+id: eugene-wigner
+name: 'Eugene Wigner'
+kind: scientist
+tier: 3
+born: { year: 1902 }
+died: { year: 1995 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q155790
+nobel:
+  won:
+    - { prize: physics, year: 1963 }
+summary: >-
+  A Hungarian-American physicist who put symmetry at the heart of quantum theory and helped start
+  the bomb project. He is known to philosophers for wondering why mathematics, made up for its
+  beauty, should fit the world so well.
+works:
+  - {
+      title: 'The Unreasonable Effectiveness of Mathematics in the Natural Sciences',
+      date: { year: 1960 },
+    }
+  - { title: 'Symmetries and Reflections', date: { year: 1967 } }
+image:
+  file: eugene-wigner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wigner.jpg
+  license: public-domain
+  credit: Nobel foundation
+relations:
+  - type: collaborated
+    target: john-von-neumann
+    confidence: documented
+    note: 'Schoolfellows in Budapest and friends for life; they worked together on the mathematics of quantum theory.'
+    sources:
+      - 'Wikipedia, John von Neumann'
+  - type: influenced_by
+    target: hilbert
+    confidence: documented
+    note: 'Went to Göttingen as his assistant.'
+    sources:
+      - 'Wikipedia, Eugene Wigner'

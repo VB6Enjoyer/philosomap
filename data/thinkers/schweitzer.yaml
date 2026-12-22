@@ -1,0 +1,75 @@
+id: schweitzer
+name: 'Albert Schweitzer'
+kind: theologian
+tier: 2
+born: { year: 1875 }
+died: { year: 1965 }
+origin: { place: 'Kaysersberg', modern_country: 'France', coordinates: { lat: 48.14, lon: 7.26 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-religion, music]
+wikidata: Q49325
+nobel:
+  won:
+    - { prize: peace, year: 1952 }
+  nominated: [literature]
+summary: >-
+  An Alsatian theologian, organist and doctor who at thirty gave up two careers to found a
+  hospital at Lambaréné in Gabon. His study of the lives of Jesus ended a century of attempts to
+  write one. He made reverence for life the ground of ethics. African visitors also described how
+  he treated them as children.
+key_ideas:
+  - title: 'Reverence for life'
+    text: 'I am life that wills to live, amid life that wills to live. Good is to keep and help life; evil is to destroy or stunt it.'
+works:
+  - { title: 'J. S. Bach', date: { year: 1905 } }
+  - { title: 'The Quest of the Historical Jesus', date: { year: 1906 } }
+  - { title: 'The Philosophy of Civilization', date: { year: 1923 } }
+  - { title: 'The Mysticism of Paul the Apostle', date: { year: 1930 } }
+image:
+  file: schweitzer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-D0116-0041-019,_Albert_Schweitzer.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Wrote his doctoral thesis on Kant's philosophy of religion."
+    sources:
+      - 'Wikipedia, Albert Schweitzer'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Said that Goethe's feeling for nature and practical work was his guide."
+    sources:
+      - 'Albert Schweitzer, Goethe: Four Studies (1949)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Starts, like him, from the will to live, but turns from denying it to affirming it.'
+    sources:
+      - 'Wikipedia, Albert Schweitzer'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Loved his music from youth, and knew the family at Bayreuth.'
+    sources:
+      - 'Wikipedia, Albert Schweitzer'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Ranked him among the great moral thinkers for asking what a person owes himself, though he left out devotion to others.'
+    sources:
+      - 'Albert Schweitzer, The Philosophy of Civilization (1923), Part II'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Saw him as a prophet who expected the end of the world soon, and followed him all the same.'
+    sources:
+      - 'Albert Schweitzer, The Quest of the Historical Jesus (1906)'
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Put being "in Christ", not justification by faith, at the centre of Paul.'
+    sources:
+      - 'Wikipedia, Albert Schweitzer'

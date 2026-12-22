@@ -1,0 +1,39 @@
+id: sakharov
+name: 'Andrei Sakharov'
+native_name: Андрей Сахаров
+kind: scientist
+tier: 2
+born: { year: 1921 }
+died: { year: 1989 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q997
+nobel:
+  won:
+    - { prize: peace, year: 1975 }
+summary: >-
+  A physicist who helped design the Soviet hydrogen bomb, then came to fear what he had made. He
+  argued that peace, progress and human rights cannot be had apart, defended prisoners of
+  conscience, and was shut away in the city of Gorky for denouncing the war in Afghanistan.
+works:
+  - { title: 'Progress, Coexistence, and Intellectual Freedom', date: { year: 1968 } }
+  - { title: 'My Country and the World', date: { year: 1975 } }
+image:
+  file: sakharov.jpg
+  source: https://commons.wikimedia.org/wiki/File:RIAN_archive_25981_Academician_Sakharov.jpg
+  license: cc-by-sa-3.0
+  credit: Vladimir Fedorenko / Владимир Федоренко
+relations:
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: "Spoke in the Academy of Sciences in 1964 to stop the election of one of Lysenko's men, for what they had done to science and to scientists."
+    sources:
+      - 'Wikipedia, Andrei Sakharov'
+  - type: debated
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Allies in dissent who disagreed about the way out: Sakharov wanted an open, democratic world, not a national and religious revival.'
+    sources:
+      - "Andrei Sakharov, On Aleksandr Solzhenitsyn's Letter to the Soviet Leaders (1974)"

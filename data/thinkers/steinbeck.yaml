@@ -1,0 +1,33 @@
+id: steinbeck
+name: 'John Steinbeck'
+kind: writer
+tier: 3
+born: { year: 1902 }
+died: { year: 1968 }
+origin:
+  { place: 'Salinas', modern_country: 'United States', coordinates: { lat: 36.68, lon: -121.66 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q39212
+nobel:
+  won:
+    - { prize: literature, year: 1962 }
+summary: >-
+  An American novelist of farm hands, drifters and migrants. The Grapes of Wrath made the misery
+  of families driven west by dust and debt impossible to ignore, and was burned and banned for it.
+works:
+  - { title: 'Of Mice and Men', date: { year: 1937 } }
+  - { title: 'The Grapes of Wrath', date: { year: 1939 } }
+  - { title: 'East of Eden', date: { year: 1952 } }
+image:
+  file: steinbeck.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Steinbeck_1939_(cropped).jpg
+  license: public-domain
+  credit: McFadden Publications, Inc.; no photographer credited; photo likely the work of Sonya Noskowiak, as Steinbeck is wearing the same clothes from her 1935 studio session that produced the work shown here
+relations:
+  - type: influenced_by
+    target: emerson
+    confidence: scholarly
+    note: "The preacher Casy's idea that all people share one big soul is commonly read as Emerson's Over-Soul."
+    sources:
+      - 'Frederic I. Carpenter, The Philosophical Joads, College English 2 (1941)'

@@ -1,0 +1,37 @@
+id: joel-mokyr
+name: 'Joel Mokyr'
+kind: economist
+tier: 3
+born: { year: 1946 }
+origin: { place: 'Leiden', modern_country: 'Netherlands', coordinates: { lat: 52.16, lon: 4.49 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q2899100
+nobel:
+  won:
+    - { prize: economics, year: 2025 }
+summary: >-
+  A Dutch-born, American-Israeli historian of technology who holds that the Industrial Revolution
+  was made by ideas: a culture that believed in useful knowledge, and shared it across borders.
+works:
+  - { title: 'The Lever of Riches', date: { year: 1990 } }
+  - { title: 'The Gifts of Athena', date: { year: 2002 } }
+  - { title: 'A Culture of Growth', date: { year: 2016 } }
+image:
+  file: joel-mokyr.png
+  source: https://commons.wikimedia.org/wiki/File:Joel_Mokyr.png
+  license: cc-by-sa-3.0
+  credit: יואל מוקיר (המצולם); תכתובת מייל
+relations:
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: 'A Culture of Growth makes him the prophet who persuaded Europe that knowledge should serve to better human life.'
+    sources:
+      - 'Joel Mokyr, A Culture of Growth (2016), ch. 7'
+  - type: collaborated
+    target: mccloskey
+    confidence: documented
+    note: 'Allies in tracing modern wealth to ideas rather than capital, who weigh the ideas differently. She praised A Culture of Growth.'
+    sources:
+      - 'Wikipedia, Joel Mokyr'

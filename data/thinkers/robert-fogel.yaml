@@ -1,0 +1,51 @@
+id: robert-fogel
+name: 'Robert Fogel'
+kind: economist
+tier: 3
+born: { year: 1926 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q237821
+nobel:
+  won:
+    - { prize: economics, year: 1993 }
+summary: >-
+  An American who brought counting and counterfactuals into history. He argued that railways
+  mattered less than thought, and that slavery was efficient and profitable, so that it had to be
+  ended by conscience and war, not by the market. Time on the Cross was attacked for playing down
+  its cruelty; he answered in a later book.
+works:
+  - { title: 'Railroads and American Economic Growth', date: { year: 1964 } }
+  - { title: 'Time on the Cross', date: { year: 1974 } }
+  - { title: 'Without Consent or Contract', date: { year: 1989 } }
+image:
+  file: robert-fogel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_William_Fogel.jpg
+  license: cc-by-sa-3.0
+  credit: Michael Fogel
+relations:
+  - type: studied_under
+    target: simon-kuznets
+    confidence: documented
+    note: 'Wrote his doctorate under him at Johns Hopkins.'
+    sources:
+      - 'Wikipedia, Robert Fogel'
+  - type: collaborated
+    target: mccloskey
+    confidence: documented
+    note: 'Colleagues at Chicago in the new economic history.'
+    sources:
+      - 'Wikipedia, Robert Fogel'
+  - type: collaborated
+    target: douglass-north
+    confidence: documented
+    note: 'Shared the prize in 1993 for bringing economic theory to history.'
+    sources:
+      - 'Wikipedia, Robert Fogel'

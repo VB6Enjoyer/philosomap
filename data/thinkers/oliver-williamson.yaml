@@ -1,0 +1,45 @@
+id: oliver-williamson
+name: 'Oliver E. Williamson'
+kind: economist
+tier: 3
+born: { year: 1932 }
+died: { year: 2020 }
+origin:
+  { place: 'Superior', modern_country: 'United States', coordinates: { lat: 46.72, lon: -92.1 } }
+eras: [contemporary]
+fields: [economics, law]
+wikidata: Q232062
+nobel:
+  won:
+    - { prize: economics, year: 2009 }
+summary: >-
+  An American economist who asked why some work is done inside a firm and some bought outside, and
+  answered: whichever makes it cheaper to deal with people who are neither all-knowing nor always
+  honest.
+works:
+  - { title: 'Markets and Hierarchies', date: { year: 1975 } }
+  - { title: 'The Economic Institutions of Capitalism', date: { year: 1985 } }
+image:
+  file: oliver-williamson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-42.jpg
+  license: cc-by-sa-3.0
+  credit: Prolineserver
+relations:
+  - type: influenced_by
+    target: ronald-coase
+    confidence: documented
+    note: 'Took up his question of 1937, why there are firms at all, and made it testable.'
+    sources:
+      - 'Wikipedia, Oliver E. Williamson'
+  - type: studied_under
+    target: herbert-simon
+    confidence: documented
+    note: "Studied at Carnegie, where he took over Simon's idea of bounded rationality."
+    sources:
+      - 'Wikipedia, Oliver E. Williamson'
+  - type: collaborated
+    target: elinor-ostrom
+    confidence: documented
+    note: 'Shared the prize in 2009, she for the commons and he for the firm.'
+    sources:
+      - 'Wikipedia, Oliver E. Williamson'

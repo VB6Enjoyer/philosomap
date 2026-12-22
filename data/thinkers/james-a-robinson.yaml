@@ -1,0 +1,38 @@
+id: james-a-robinson
+name: 'James A. Robinson'
+kind: economist
+tier: 3
+born: { year: 1960 }
+origin:
+  { place: 'Chelmsford', modern_country: 'United Kingdom', coordinates: { lat: 51.74, lon: 0.48 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q19520018
+nobel:
+  won:
+    - { prize: economics, year: 2024 }
+summary: >-
+  A British economist and political scientist, at home in the history of Latin America and Africa,
+  who with Daron Acemoglu traces today's wealth and poverty to the institutions that colonizers
+  and rulers left behind.
+works:
+  - { title: 'Why Nations Fail', date: { year: 2012 } }
+  - { title: 'The Narrow Corridor', date: { year: 2019 } }
+image:
+  file: james-a-robinson.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_A._Robinson,_2024_Nobel_Prize_Laureate_in_Economics_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: John Sears
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'The Narrow Corridor starts from his Leviathan: a state strong enough to protect must be shackled by a society as strong.'
+    sources:
+      - 'Daron Acemoglu and James A. Robinson, The Narrow Corridor (2019)'
+  - type: critiqued
+    target: piketty
+    confidence: documented
+    note: 'Wrote with Acemoglu against his general laws of capitalism.'
+    sources:
+      - 'Daron Acemoglu and James A. Robinson, The Rise and Decline of General Laws of Capitalism, Journal of Economic Perspectives 29 (2015)'

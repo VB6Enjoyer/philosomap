@@ -1,0 +1,41 @@
+id: toni-morrison
+name: 'Toni Morrison'
+kind: writer
+tier: 2
+born: { year: 1931 }
+died: { year: 2019 }
+origin:
+  { place: 'Lorain', modern_country: 'United States', coordinates: { lat: 41.45, lon: -82.17 } }
+eras: [contemporary]
+fields: [literature, history]
+wikidata: Q72334
+nobel:
+  won:
+    - { prize: literature, year: 1993 }
+summary: >-
+  An American novelist and editor who wrote of Black lives without explaining them to white
+  readers. Beloved is built on the true story of a mother who killed her child rather than see her
+  taken back into slavery.
+works:
+  - { title: 'The Bluest Eye', date: { year: 1970 } }
+  - { title: 'Song of Solomon', date: { year: 1977 } }
+  - { title: 'Beloved', date: { year: 1987 } }
+  - { title: 'Playing in the Dark', date: { year: 1992 } }
+image:
+  file: toni-morrison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Toni_Morrison.jpg
+  license: cc-by-sa-2.0
+  credit: John Mathew Smith (celebrity-photos.com); Flickr (archive)
+relations:
+  - type: influenced_by
+    target: faulkner
+    confidence: documented
+    note: "Wrote her master's thesis on him and Virginia Woolf, though she resisted being read as his heir."
+    sources:
+      - 'Wikipedia, Toni Morrison'
+  - type: influenced_by
+    target: virginia-woolf
+    confidence: documented
+    note: "Wrote her master's thesis at Cornell on the outsiders in Woolf and Faulkner."
+    sources:
+      - 'Wikipedia, Toni Morrison'

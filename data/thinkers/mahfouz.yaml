@@ -1,0 +1,47 @@
+id: mahfouz
+name: 'Naguib Mahfouz'
+native_name: نجيب محفوظ
+kind: writer
+tier: 3
+born: { year: 1911 }
+died: { year: 2006 }
+origin: { place: 'Al-Jamāliyah', modern_country: 'Egypt', coordinates: { lat: 30.05, lon: 31.26 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q7176
+nobel:
+  won:
+    - { prize: literature, year: 1988 }
+summary: >-
+  An Egyptian novelist who studied philosophy, worked as a civil servant, and set nearly all his
+  books in the lanes of Cairo. The Cairo Trilogy follows a family through two wars and a
+  revolution. An extremist stabbed him in 1994 over an allegory that religious authorities had
+  condemned.
+works:
+  - { title: 'The Cairo Trilogy', date: { year: 1956 } }
+  - { title: 'Children of Gebelawi', date: { year: 1959 } }
+  - { title: 'Mirrors', date: { year: 1972 } }
+image:
+  file: mahfouz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Read him in youth with the other modernists.'
+    sources:
+      - 'Wikipedia, Naguib Mahfouz'
+  - type: influenced_by
+    target: proust
+    confidence: documented
+    note: 'Read him in youth with the other modernists.'
+    sources:
+      - 'Wikipedia, Naguib Mahfouz'
+  - type: critiqued
+    target: qutb
+    confidence: documented
+    note: 'Knew Qutb when he was still a literary critic, and later drew an unkind portrait of him in Mirrors.'
+    sources:
+      - 'Wikipedia, Naguib Mahfouz'

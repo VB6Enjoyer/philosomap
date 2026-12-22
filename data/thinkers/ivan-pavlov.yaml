@@ -1,0 +1,43 @@
+id: ivan-pavlov
+name: 'Ivan Pavlov'
+native_name: Иван Павлов
+kind: scientist
+tier: 1
+born: { year: 1849 }
+died: { year: 1936 }
+origin: { place: 'Ryazan', modern_country: 'Russia', coordinates: { lat: 54.63, lon: 39.74 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, natural-philosophy]
+wikidata: Q42985
+nobel:
+  won:
+    - { prize: medicine, year: 1904 }
+summary: >-
+  A Russian physiologist who studied digestion, saw his dogs drool at the mere sound of the man
+  who fed them, and from this built an exact science of learning. He denounced the Bolsheviks to
+  their faces, and was left alone because he was Pavlov. One of his pupils repeated the
+  experiments on children.
+key_ideas:
+  - title: 'Conditioned reflex'
+    text: 'A signal that has often come before food brings on the response to food by itself, and loses its power if nothing follows.'
+works:
+  - { title: 'The Work of the Digestive Glands', date: { year: 1897 } }
+  - { title: 'Conditioned Reflexes', date: { year: 1927 } }
+image:
+  file: ivan-pavlov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read him as a seminarist along with the Russian materialists, and left the priesthood for science.'
+    sources:
+      - 'Daniel P. Todes, Ivan Pavlov: A Russian Life in Science (2014)'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Wrote to the Soviet leaders, Stalin among them, against the arrests and the persecution of scholars.'
+    sources:
+      - 'Wikipedia, Ivan Pavlov'

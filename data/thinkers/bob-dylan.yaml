@@ -1,0 +1,39 @@
+id: bob-dylan
+name: 'Bob Dylan'
+kind: musician
+tier: 3
+born: { year: 1941 }
+origin:
+  { place: 'Duluth', modern_country: 'United States', coordinates: { lat: 46.78, lon: -92.11 } }
+eras: [contemporary]
+fields: [literature, music]
+wikidata: Q392
+nobel:
+  won:
+    - { prize: literature, year: 2016 }
+summary: >-
+  An American songwriter who brought the reach of poetry into folk and rock music, and whose early
+  songs became anthems of the civil rights and anti-war movements. He was the first songwriter to
+  win the literature prize.
+works:
+  - { title: "The Freewheelin' Bob Dylan", date: { year: 1963 } }
+  - { title: 'Highway 61 Revisited', date: { year: 1965 } }
+  - { title: 'Blonde on Blonde', date: { year: 1966 } }
+image:
+  file: bob-dylan.jpg
+  source: https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg
+  license: cc-by-2.0
+  credit: Raph_PH; DylanYoungKilkenny140719v2 (50 of 52)
+relations:
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: 'Named a song of 2020, I Contain Multitudes, after a line of Song of Myself.'
+    sources:
+      - 'Bob Dylan, I Contain Multitudes, Rough and Rowdy Ways (2020)'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'Likens his own songs to Songs of Experience in I Contain Multitudes.'
+    sources:
+      - 'Bob Dylan, I Contain Multitudes, Rough and Rowdy Ways (2020)'

@@ -1,0 +1,78 @@
+id: george-bernard-shaw
+name: 'George Bernard Shaw'
+kind: writer
+tier: 2
+born: { year: 1856 }
+died: { year: 1950 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, politics]
+wikidata: Q19185
+nobel:
+  won:
+    - { prize: literature, year: 1925 }
+summary: >-
+  An Irish playwright and critic who used comedy to argue: about class, war, marriage and
+  medicine. A founder of Fabian socialism, he helped start the London School of Economics. His
+  judgement could fail badly: he opposed vaccination, favoured eugenics, and praised Mussolini and
+  Stalin.
+works:
+  - { title: 'Man and Superman', date: { year: 1903 } }
+  - { title: 'Major Barbara', date: { year: 1905 } }
+  - { title: 'Pygmalion', date: { year: 1913 } }
+  - { title: 'Saint Joan', date: { year: 1923 } }
+image:
+  file: george-bernard-shaw.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Bernard_Shaw.jpg
+  license: public-domain
+  credit: Bain News Service, publisher
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Heard him lecture in London in 1882, read Progress and Poverty, and turned to economics.'
+    sources:
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read Capital in the British Museum and became a socialist, though he later dropped the labor theory of value.'
+    sources:
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Took the superman into Man and Superman, giving him a socialist and evolutionary turn.'
+    sources:
+      - 'George Bernard Shaw, Man and Superman (1903)'
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Championed him as a critic and read the Ring as a parable of capitalism in The Perfect Wagnerite (1898).'
+    sources:
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Followed his example in criticizing art by its moral worth.'
+    sources:
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Admired him above almost anyone, and spoke at his socialist meetings.'
+    sources:
+      - 'Wikipedia, George Bernard Shaw'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: "His creed of a Life Force striving upwards stands close to Bergson's creative evolution."
+    sources:
+      - 'George Bernard Shaw, Back to Methuselah (1921), preface'
+  - type: debated
+    target: chesterton
+    confidence: documented
+    note: 'Friends who disagreed about nearly everything, in print and on public platforms, for thirty years.'
+    sources:
+      - 'G. K. Chesterton, George Bernard Shaw (1909)'

@@ -1,0 +1,46 @@
+id: harold-pinter
+name: 'Harold Pinter'
+kind: writer
+tier: 3
+born: { year: 1930 }
+died: { year: 2008 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q41042
+nobel:
+  won:
+    - { prize: literature, year: 2005 }
+summary: >-
+  An English playwright whose characters threaten one another with small talk and silence. He
+  wrote films as well as plays, and spent his last years denouncing the wars of the United States
+  and Britain.
+works:
+  - { title: 'The Birthday Party', date: { year: 1957 } }
+  - { title: 'The Caretaker', date: { year: 1960 } }
+  - { title: 'The Homecoming', date: { year: 1964 } }
+image:
+  file: harold-pinter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harold_Pinter_1962.jpg
+  license: cc0
+  credit: Jack de Nijs for Anefo
+relations:
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: 'Admired him from 1949, became his friend, and sent him his plays before anyone else.'
+    sources:
+      - 'Wikipedia, Harold Pinter'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Read The Trial at seventeen, and wrote the script for the film of 1993.'
+    sources:
+      - 'Wikipedia, Harold Pinter'
+  - type: influenced_by
+    target: proust
+    confidence: documented
+    note: 'Spent a year in the 1970s turning the whole of In Search of Lost Time into The Proust Screenplay.'
+    sources:
+      - 'Wikipedia, Harold Pinter'

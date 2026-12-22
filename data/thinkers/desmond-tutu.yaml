@@ -1,0 +1,34 @@
+id: desmond-tutu
+name: 'Desmond Tutu'
+kind: religious-leader
+tier: 2
+born: { year: 1931 }
+died: { year: 2021 }
+origin:
+  { place: 'Klerksdorp', modern_country: 'South Africa', coordinates: { lat: -26.87, lon: 26.67 } }
+eras: [contemporary]
+fields: [politics, ethics, philosophy-of-religion]
+wikidata: Q43033
+nobel:
+  won:
+    - { prize: peace, year: 1984 }
+summary: >-
+  The Anglican archbishop of Cape Town who preached against apartheid, called for sanctions, and
+  stepped between crowds and their victims. He led the Truth and Reconciliation Commission, which
+  offered amnesty in return for the truth, and later criticized the new rulers as freely as the
+  old.
+works:
+  - { title: 'Hope and Suffering', date: { year: 1983 } }
+  - { title: 'No Future Without Forgiveness', date: { year: 1999 } }
+image:
+  file: desmond-tutu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium.jpg
+  license: public-domain
+  credit: Benny Gool
+relations:
+  - type: collaborated
+    target: biko
+    confidence: documented
+    note: "Preached at his funeral in 1977, and called Black Consciousness a movement by which God had raised Black people's sense of their own worth."
+    sources:
+      - 'Wikipedia, Desmond Tutu'

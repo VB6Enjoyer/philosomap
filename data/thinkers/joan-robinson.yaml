@@ -1,0 +1,50 @@
+id: joan-robinson
+name: 'Joan Robinson'
+kind: economist
+tier: 2
+born: { year: 1903 }
+died: { year: 1983 }
+origin:
+  { place: 'Camberley', modern_country: 'United Kingdom', coordinates: { lat: 51.34, lon: -0.74 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q234793
+summary: >-
+  A Cambridge economist of Keynes's circle who worked out how markets behave between monopoly and
+  perfect competition, and later attacked the idea that "capital" can be measured apart from
+  profit. Often thought to have been denied a Nobel Prize she deserved. She praised Mao's Cultural
+  Revolution and Kim's Korea.
+works:
+  - { title: 'The Economics of Imperfect Competition', date: { year: 1933 } }
+  - { title: 'An Essay on Marxian Economics', date: { year: 1942 } }
+  - { title: 'The Accumulation of Capital', date: { year: 1956 } }
+image:
+  file: joan-robinson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joan_Robinson_(1973).jpg
+  license: cc0
+  credit: W. Punt for Anefo; Derived from Nationaal Archief
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'One of the small group that argued through the drafts of the General Theory with him.'
+    sources:
+      - 'Wikipedia, Joan Robinson'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Wrote the first serious account of him by a Cambridge economist, and kept his questions while dropping the labor theory of value.'
+    sources:
+      - 'Joan Robinson, An Essay on Marxian Economics (1942)'
+  - type: influenced_by
+    target: piero-sraffa
+    confidence: documented
+    note: 'His paper of 1926 led her to imperfect competition, and his later work to the controversy over capital.'
+    sources:
+      - 'Joan Robinson, The Economics of Imperfect Competition (1933), foreword'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Defended his Cultural Revolution in a book of 1969.'
+    sources:
+      - 'Joan Robinson, The Cultural Revolution in China (1969)'

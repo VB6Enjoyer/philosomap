@@ -1,0 +1,52 @@
+id: coetzee
+name: 'J. M. Coetzee'
+kind: writer
+tier: 3
+born: { year: 1940 }
+origin:
+  { place: 'Cape Town', modern_country: 'South Africa', coordinates: { lat: -33.93, lon: 18.42 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q43293
+nobel:
+  won:
+    - { prize: literature, year: 2003 }
+summary: >-
+  A South African novelist, now an Australian, who also trained as a mathematician and linguist.
+  His spare books look at power from the side of those who have it and are ashamed. The Lives of
+  Animals puts the case against the slaughter of animals into a novelist's mouth.
+works:
+  - { title: 'Waiting for the Barbarians', date: { year: 1980 } }
+  - { title: 'Life & Times of Michael K', date: { year: 1983 } }
+  - { title: 'Disgrace', date: { year: 1999 } }
+  - { title: 'The Lives of Animals', date: { year: 1999 } }
+image:
+  file: coetzee.jpg
+  source: https://commons.wikimedia.org/wiki/File:J.M._Coetzee.JPG
+  license: cc-by-2.5
+  credit: Mariusz Kubik
+relations:
+  - type: influenced_by
+    target: beckett
+    confidence: documented
+    note: "Wrote his doctoral thesis on the style of Beckett's English fiction."
+    sources:
+      - 'Wikipedia, J. M. Coetzee'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: "Has written on Kafka's handling of time, and named his hero Michael K."
+    sources:
+      - 'J. M. Coetzee, Doubling the Point (1992)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Made him the hero of The Master of Petersburg (1994).'
+    sources:
+      - 'J. M. Coetzee, The Master of Petersburg (1994)'
+  - type: collaborated
+    target: peter-singer
+    confidence: documented
+    note: 'Singer wrote one of the replies printed with The Lives of Animals, himself in the form of a story.'
+    sources:
+      - 'J. M. Coetzee, The Lives of Animals, ed. Amy Gutmann (1999)'

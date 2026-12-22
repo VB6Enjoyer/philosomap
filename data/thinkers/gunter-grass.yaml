@@ -1,0 +1,40 @@
+id: gunter-grass
+name: 'Günter Grass'
+kind: writer
+tier: 3
+born: { year: 1927 }
+died: { year: 2015 }
+origin:
+  { place: 'Danzig (Gdańsk)', modern_country: 'Poland', coordinates: { lat: 54.4, lon: 18.66 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q6538
+nobel:
+  won:
+    - { prize: literature, year: 1999 }
+summary: >-
+  A German novelist from Danzig whose Tin Drum, told by a boy who refuses to grow, forced his
+  country to look at how ordinary people had gone along. For decades he demanded frankness about
+  the past; in 2006 he admitted that he had served in the Waffen-SS at seventeen.
+works:
+  - { title: 'The Tin Drum', date: { year: 1959 } }
+  - { title: 'Dog Years', date: { year: 1963 } }
+  - { title: 'Peeling the Onion', date: { year: 2006 } }
+image:
+  file: gunter-grass.jpg
+  source: https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Grass_auf_dem_Blauen_Sofa.jpg
+  license: cc-by-2.0
+  credit: Blaues Sofa from Berlin, Deutschland
+relations:
+  - type: influenced_by
+    target: camus
+    confidence: documented
+    note: 'Took Sisyphus as his patron: the stone will not stay at the top, and one goes on pushing.'
+    sources:
+      - 'Günter Grass, Headbirths, or The Germans Are Dying Out (1980)'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: "Dog Years (1963) parodies Heidegger's language, with soldiers who speak of rats and corpses in his terms."
+    sources:
+      - 'Günter Grass, Dog Years (1963)'

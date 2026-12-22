@@ -1,0 +1,44 @@
+id: vernon-smith
+name: 'Vernon Smith'
+kind: economist
+tier: 2
+born: { year: 1927 }
+origin:
+  { place: 'Wichita', modern_country: 'United States', coordinates: { lat: 37.69, lon: -97.34 } }
+eras: [contemporary]
+fields: [economics, psychology]
+wikidata: Q295717
+nobel:
+  won:
+    - { prize: economics, year: 2002 }
+summary: >-
+  An American economist who brought markets into the laboratory, and found that even a few
+  ignorant traders with the right rules arrive at the price the theory predicts.
+works:
+  - { title: 'An Experimental Study of Competitive Market Behavior', date: { year: 1962 } }
+  - { title: 'Rationality in Economics', date: { year: 2007 } }
+  - { title: 'Humanomics', date: { year: 2019 } }
+image:
+  file: vernon-smith.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vernon_L._Smith_2011.jpg
+  license: cc-by-sa-3.0
+  credit: Dstringer71
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Sees his experiments as showing what Hayek said: markets use knowledge that no one in them has.'
+    sources:
+      - 'Vernon L. Smith, Constructivist and Ecological Rationality in Economics (Nobel Lecture, 2002)'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Humanomics (2019), with Bart Wilson, reads The Theory of Moral Sentiments as a better guide to his results than self-interest.'
+    sources:
+      - 'Vernon L. Smith and Bart J. Wilson, Humanomics (2019)'
+  - type: debated
+    target: daniel-kahneman
+    confidence: documented
+    note: 'Shared the prize in 2002: one had found in the laboratory that markets work, the other that minds err.'
+    sources:
+      - 'Wikipedia, Vernon L. Smith'

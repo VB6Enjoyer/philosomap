@@ -1,0 +1,46 @@
+id: douglass-north
+name: 'Douglass North'
+kind: economist
+tier: 2
+born: { year: 1920 }
+died: { year: 2015 }
+origin:
+  { place: 'Cambridge', modern_country: 'United States', coordinates: { lat: 42.38, lon: -71.11 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q243193
+nobel:
+  won:
+    - { prize: economics, year: 1993 }
+summary: >-
+  An American economic historian who began as a Marxist and spent his life asking why some
+  societies grow and most do not. His answer: the rules of the game, written and unwritten, and
+  the beliefs behind them.
+works:
+  - { title: 'The Rise of the Western World', date: { year: 1973 } }
+  - { title: 'Institutions, Institutional Change and Economic Performance', date: { year: 1990 } }
+  - { title: 'Violence and Social Orders', date: { year: 2009 } }
+image:
+  file: douglass-north.jpg
+  source: https://commons.wikimedia.org/wiki/File:Douglass_North.jpg
+  license: cc-by-2.0
+  credit: UNU-WIDER
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Was a Marxist as a student, and kept from him the question of how whole societies change.'
+    sources:
+      - 'Douglass C. North, Autobiographical, Les Prix Nobel (1993)'
+  - type: influenced_by
+    target: ronald-coase
+    confidence: documented
+    note: 'Put the cost of making and enforcing bargains at the centre of history.'
+    sources:
+      - 'Wikipedia, Douglass North'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Later turned to belief and learning, and drew on Hayek's account of the mind and of cultural evolution."
+    sources:
+      - 'Douglass C. North, Understanding the Process of Economic Change (2005)'

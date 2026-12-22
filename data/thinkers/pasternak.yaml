@@ -1,0 +1,46 @@
+id: pasternak
+name: 'Boris Pasternak'
+native_name: Борис Пастернак
+kind: writer
+tier: 2
+born: { year: 1890 }
+died: { year: 1960 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q41223
+nobel:
+  won:
+    - { prize: literature, year: 1958 }
+summary: >-
+  A Russian poet who studied philosophy before he chose verse. Doctor Zhivago, his novel of a man
+  crushed by the revolution, had to be published in Italy. The Soviet state forced him to refuse
+  the Nobel Prize; his son collected it in 1989.
+works:
+  - { title: 'My Sister, Life', date: { year: 1922 } }
+  - { title: 'Doctor Zhivago', date: { year: 1957 } }
+image:
+  file: pasternak.jpg
+  source: https://commons.wikimedia.org/wiki/File:Boris_Pasternak_1958_photo.jpg
+  license: public-domain
+  credit: Владимир Савостьянов / ТАСС
+relations:
+  - type: studied_under
+    target: hermann-cohen
+    confidence: documented
+    note: 'Studied under him at Marburg in 1912, and gave up a career in philosophy that Cohen encouraged.'
+    sources:
+      - 'Wikipedia, Boris Pasternak'
+      - 'Boris Pasternak, Safe Conduct (1931)'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'His father illustrated Resurrection, and Tolstoy was a guest of the house whose ideals the family shared.'
+    sources:
+      - 'Wikipedia, Boris Pasternak'
+  - type: influenced_by
+    target: rilke
+    confidence: documented
+    note: 'Met him as a boy, wrote to him in 1926, and dedicated Safe Conduct to his memory.'
+    sources:
+      - 'Boris Pasternak, Safe Conduct (1931)'

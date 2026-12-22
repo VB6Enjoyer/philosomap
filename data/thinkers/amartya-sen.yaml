@@ -1,0 +1,69 @@
+id: amartya-sen
+name: 'Amartya Sen'
+kind: economist
+tier: 1
+born: { year: 1933 }
+origin: { place: 'Santiniketan', modern_country: 'India', coordinates: { lat: 23.68, lon: 87.69 } }
+eras: [contemporary]
+fields: [economics, ethics, politics]
+wikidata: Q132489
+nobel:
+  won:
+    - { prize: economics, year: 1998 }
+summary: >-
+  An Indian economist and philosopher who saw the Bengal famine as a boy, and showed that people
+  starve not for lack of food in the country but for lack of a claim on it. He measures
+  development by what people are able to do and be, and asks how to make the world less unjust
+  rather than what a perfect world would be.
+key_ideas:
+  - title: 'Capabilities'
+    text: 'What matters is neither income nor pleasure, but what a person is really able to do and to be.'
+  - title: 'Entitlement and famine'
+    text: 'Famines come when groups lose the means to command food, even where there is enough of it. No working democracy, he adds, has had a major one.'
+works:
+  - { title: 'Collective Choice and Social Welfare', date: { year: 1970 } }
+  - { title: 'Poverty and Famines', date: { year: 1981 } }
+  - { title: 'Development as Freedom', date: { year: 1999 } }
+  - { title: 'The Idea of Justice', date: { year: 2009 } }
+image:
+  file: amartya-sen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Amartya_Sen_2012.jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: influenced_by
+    target: kenneth-arrow
+    confidence: documented
+    note: "Arrow's book on social choice, read as a student in Calcutta, set the course of his work."
+    sources:
+      - 'Wikipedia, Amartya Sen'
+  - type: influenced_by
+    target: tagore
+    confidence: documented
+    note: "Tagore gave him his name; he was born and schooled at the poet's Santiniketan."
+    sources:
+      - 'Wikipedia, Amartya Sen'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Reads The Theory of Moral Sentiments as the forgotten half of Smith, and takes his impartial spectator as a guide.'
+    sources:
+      - 'Amartya Sen, The Idea of Justice (2009)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Takes from his Critique of the Gotha Programme that people's needs differ, so that equal shares are not equal treatment."
+    sources:
+      - 'Amartya Sen, On Economic Inequality (1973)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Owes him more than any other philosopher, but rejects the search for one set of perfectly just institutions.'
+    sources:
+      - 'Amartya Sen, The Idea of Justice (2009)'
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: 'Argues that happiness is a poor measure, since the very poor learn to be content with little.'
+    sources:
+      - 'Amartya Sen, Development as Freedom (1999), ch. 3'

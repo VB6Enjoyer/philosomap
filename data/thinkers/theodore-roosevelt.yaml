@@ -1,0 +1,52 @@
+id: theodore-roosevelt
+name: 'Theodore Roosevelt'
+kind: statesman
+tier: 2
+born: { year: 1858 }
+died: { year: 1919 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, history]
+wikidata: Q33866
+nobel:
+  won:
+    - { prize: peace, year: 1906 }
+summary: >-
+  An American president, historian, hunter and soldier who broke up trusts, saved vast lands as
+  parks and forests, and won the peace prize for ending the war between Russia and Japan. He also
+  glorified war and empire, and wrote of a hierarchy of races.
+works:
+  - { title: 'The Winning of the West', date: { year: 1889 } }
+  - { title: 'The Strenuous Life', date: { year: 1899 } }
+  - { title: 'The New Nationalism', date: { year: 1910 } }
+image:
+  file: theodore-roosevelt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg
+  license: public-domain
+  credit: Adam Cuerden
+relations:
+  - type: debated
+    target: henry-george
+    confidence: documented
+    note: 'Rivals for mayor of New York in 1886. George came second and Roosevelt third.'
+    sources:
+      - 'Wikipedia, Theodore Roosevelt'
+  - type: collaborated
+    target: booker-t-washington
+    confidence: documented
+    note: 'Invited him to dinner at the White House in 1901, to the fury of the white South, and took his advice on appointments.'
+    sources:
+      - 'Wikipedia, Theodore Roosevelt'
+  - type: critiqued
+    target: tolstoy
+    confidence: documented
+    note: 'Thought his fiction great and his moral teaching foolish and harmful.'
+    sources:
+      - 'Theodore Roosevelt, Tolstoy, The Outlook (15 May 1909)'
+  - type: debated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Opponents in the election of 1912, and bitter ones once war began in Europe.'
+    sources:
+      - 'Wikipedia, Theodore Roosevelt'

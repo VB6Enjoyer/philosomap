@@ -1,0 +1,32 @@
+id: edmund-phelps
+name: 'Edmund Phelps'
+kind: economist
+tier: 3
+born: { year: 1933 }
+died: { year: 2026 }
+origin:
+  { place: 'Evanston', modern_country: 'United States', coordinates: { lat: 42.05, lon: -87.69 } }
+eras: [contemporary]
+fields: [economics, ethics]
+wikidata: Q192566
+nobel:
+  won:
+    - { prize: economics, year: 2006 }
+summary: >-
+  An American economist who showed that inflation buys less unemployment only until people come to
+  expect it. Later he wrote on work as a source of dignity, and on why countries stop inventing.
+works:
+  - { title: 'Rewarding Work', date: { year: 1997 } }
+  - { title: 'Mass Flourishing', date: { year: 2013 } }
+image:
+  file: edmund-phelps.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edmund_Phelps_2008-01-23.jpg
+  license: cc-by-2.0
+  credit: Robert Scoble
+relations:
+  - type: influenced_by
+    target: rawls
+    confidence: documented
+    note: 'Spent a year beside him in 1969–70, and turned to economic justice.'
+    sources:
+      - 'Wikipedia, Edmund Phelps'

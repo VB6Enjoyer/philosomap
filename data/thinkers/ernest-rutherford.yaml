@@ -1,0 +1,37 @@
+id: ernest-rutherford
+name: 'Ernest Rutherford'
+kind: scientist
+tier: 2
+born: { year: 1871 }
+died: { year: 1937 }
+origin:
+  {
+    place: 'Spring Grove',
+    modern_country: 'New Zealand',
+    coordinates: { lat: -41.39, lon: 173.08 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q9123
+nobel:
+  won:
+    - { prize: chemistry, year: 1908 }
+  nominated: [physics]
+summary: >-
+  A farmer's son from New Zealand who found that atoms decay into other atoms, that nearly all
+  their weight sits in a tiny core, and how to break that core. He was vexed to be given the prize
+  for chemistry.
+works:
+  - { title: 'Radio-activity', date: { year: 1904 } }
+image:
+  file: ernest-rutherford.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernest_Rutherford_LOC.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection (Library of Congress)
+relations:
+  - type: collaborated
+    target: frederick-soddy
+    confidence: documented
+    note: 'Discovered together in Montreal that radioactivity turns one element into another.'
+    sources:
+      - 'Wikipedia, Ernest Rutherford'

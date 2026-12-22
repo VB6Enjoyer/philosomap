@@ -1,0 +1,40 @@
+id: robert-lucas
+name: 'Robert Lucas'
+kind: economist
+tier: 2
+born: { year: 1937 }
+died: { year: 2023 }
+origin:
+  { place: 'Yakima', modern_country: 'United States', coordinates: { lat: 46.6, lon: -120.51 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q107264
+nobel:
+  won:
+    - { prize: economics, year: 1995 }
+summary: >-
+  A Chicago economist who held that people learn from what governments do, so that a policy cannot
+  go on fooling them, and that models which forget it are useless as guides. He changed how most
+  economists work, and declared in 2003 that the problem of preventing depressions had been
+  solved.
+works:
+  - { title: 'Econometric Policy Evaluation: A Critique', date: { year: 1976 } }
+  - { title: 'On the Mechanics of Economic Development', date: { year: 1988 } }
+image:
+  file: robert-lucas.jpg
+  source: https://commons.wikimedia.org/wiki/File:La_Revoluci%C3%B3n_Industrial_Pasado_y_Futuro,_Robert_E._Lucas_Jr._screenshot_(cropped).jpg
+  license: cc-by-3.0
+  credit: Centro de Estudios Públicos
+relations:
+  - type: influenced_by
+    target: milton-friedman
+    confidence: documented
+    note: 'Took his course at Chicago, and gave exact form to his claim that money moves prices alone in the long run.'
+    sources:
+      - 'Wikipedia, Robert Lucas Jr.'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: "Attacked the models that Keynes's followers used to steer economies, and announced in 1980 the death of Keynesian economics."
+    sources:
+      - 'Wikipedia, Robert Lucas Jr.'

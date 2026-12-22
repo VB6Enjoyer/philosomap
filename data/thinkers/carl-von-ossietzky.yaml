@@ -1,0 +1,44 @@
+id: carl-von-ossietzky
+name: 'Carl von Ossietzky'
+kind: writer
+tier: 3
+born: { year: 1889 }
+died: { year: 1938 }
+origin: { place: 'Hamburg', modern_country: 'Germany', coordinates: { lat: 53.55, lon: 10.0 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q76358
+nobel:
+  won:
+    - { prize: peace, year: 1935 }
+summary: >-
+  A German editor who exposed the secret rebuilding of his country's air force and went to prison
+  for it. The Nazis put him in a concentration camp, where he was tortured and caught
+  tuberculosis. He won the peace prize there; Hitler then forbade Germans to accept any Nobel
+  Prize.
+works:
+  - { title: 'Die Weltbühne (editor)', date: { year: 1927 } }
+image:
+  file: carl-von-ossietzky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-93516-0010,_Carl_von_Ossietzky.jpg
+  license: cc-by-sa-3.0-de
+  credit: Sohst, Walter / Kurzbein, Heiner
+relations:
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Warned against him week after week, and refused to flee when he took power.'
+    sources:
+      - 'Wikipedia, Carl von Ossietzky'
+  - type: critiqued
+    target: houston-stewart-chamberlain
+    confidence: documented
+    note: 'Blamed him for giving antisemitism its respectable, literary dress.'
+    sources:
+      - 'Wikipedia, Carl von Ossietzky'
+  - type: critiqued
+    target: gobineau
+    confidence: documented
+    note: 'Named his "fantasies" as the source of the race doctrine that Chamberlain made modern.'
+    sources:
+      - 'Wikipedia, Carl von Ossietzky'

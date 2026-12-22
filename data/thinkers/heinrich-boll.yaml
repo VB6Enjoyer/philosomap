@@ -1,0 +1,33 @@
+id: heinrich-boll
+name: 'Heinrich Böll'
+kind: writer
+tier: 3
+born: { year: 1917 }
+died: { year: 1985 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q42747
+nobel:
+  won:
+    - { prize: literature, year: 1972 }
+summary: >-
+  A Catholic novelist from Cologne, drafted into the war he hated, who wrote of ruins, guilt and
+  the smugness of the new prosperity. The Lost Honour of Katharina Blum attacks a press that
+  destroys people.
+works:
+  - { title: 'Billiards at Half-Past Nine', date: { year: 1959 } }
+  - { title: 'The Clown', date: { year: 1963 } }
+  - { title: 'The Lost Honour of Katharina Blum', date: { year: 1974 } }
+image:
+  file: heinrich-boll.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F062164-0004,_Bonn,_Heinrich_B%C3%B6ll.jpg
+  license: cc-by-sa-3.0-de
+  credit: Hoffmann, Harald
+relations:
+  - type: collaborated
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Smuggled manuscripts out for him, and took him in on his first night of exile in 1974.'
+    sources:
+      - 'Wikipedia, Heinrich Böll'

@@ -1,0 +1,56 @@
+id: harsanyi
+name: 'John Harsanyi'
+kind: economist
+tier: 2
+born: { year: 1920 }
+died: { year: 2000 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [utilitarian]
+fields: [economics, ethics, mathematics]
+wikidata: Q272510
+nobel:
+  won:
+    - { prize: economics, year: 1994 }
+summary: >-
+  A Hungarian philosopher who survived the Nazis by escaping a deportation train, fled the
+  Communists, and worked in an Australian factory before he became an economist. He showed how to
+  analyse games where players do not know each other, and argued for utilitarianism from what one
+  would choose without knowing who one is to be.
+works:
+  - {
+      title: 'Games with Incomplete Information Played by "Bayesian" Players',
+      date: { year: 1967 },
+    }
+  - { title: 'Morality and the Theory of Rational Behaviour', date: { year: 1977 } }
+relations:
+  - type: influenced_by
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Wrote his second doctorate at Stanford under Arrow, who was a year younger.'
+    sources:
+      - 'Wikipedia, Kenneth Arrow'
+  - type: influenced_by
+    target: john-nash
+    confidence: documented
+    note: 'Extended his equilibrium to games where players lack information; they shared the prize in 1994.'
+    sources:
+      - 'Wikipedia, John Forbes Nash Jr.'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Sought to join him with Smith and the utilitarians in one theory of morals.'
+    sources:
+      - 'Wikipedia, John Harsanyi'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Took from him the impartial and sympathetic observer.'
+    sources:
+      - 'Wikipedia, John Harsanyi'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: "From the same veil of ignorance he drew the greatest average good, and thought Rawls's rule absurd for real choices."
+    sources:
+      - 'John C. Harsanyi, Can the Maximin Principle Serve as a Basis for Morality?, American Political Science Review 69 (1975)'

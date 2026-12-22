@@ -1,0 +1,39 @@
+id: niko-tinbergen
+name: 'Niko Tinbergen'
+kind: scientist
+tier: 3
+born: { year: 1907 }
+died: { year: 1988 }
+origin:
+  { place: 'The Hague', modern_country: 'Netherlands', coordinates: { lat: 52.08, lon: 4.31 } }
+eras: [contemporary]
+fields: [natural-philosophy, psychology]
+wikidata: Q153890
+nobel:
+  won:
+    - { prize: medicine, year: 1973 }
+summary: >-
+  A Dutch biologist who watched gulls and sticklebacks in the wild and asked four questions of any
+  behaviour: how it works, how it grows, what it is for, and how it evolved. He was held hostage
+  by the Germans during the war.
+works:
+  - { title: 'The Study of Instinct', date: { year: 1951 } }
+  - { title: 'On Aims and Methods of Ethology', date: { year: 1963 } }
+image:
+  file: niko-tinbergen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolaas_Tinbergen_1978.jpg
+  license: cc-by-sa-3.0
+  credit: Max Planck Gesellschaft, derivative work by Materialscientist
+relations:
+  - type: collaborated
+    target: konrad-lorenz
+    confidence: documented
+    note: 'Founded the study of animal behaviour together from 1936. The war put them on opposite sides, and they made up after it.'
+    sources:
+      - 'Wikipedia, Nikolaas Tinbergen'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Two of his four questions, what a trait is for and how it evolved, are Darwin's."
+    sources:
+      - 'Niko Tinbergen, On Aims and Methods of Ethology (1963)'

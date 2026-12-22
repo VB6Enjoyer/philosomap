@@ -1,0 +1,34 @@
+id: hemingway
+name: 'Ernest Hemingway'
+kind: writer
+tier: 3
+born: { year: 1899 }
+died: { year: 1961 }
+origin:
+  { place: 'Oak Park', modern_country: 'United States', coordinates: { lat: 41.89, lon: -87.79 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q23434
+nobel:
+  won:
+    - { prize: literature, year: 1954 }
+summary: >-
+  An American novelist and war reporter whose short, bare sentences leave out what matters most
+  and trust the reader to feel it. Courage, loss and war run through his books.
+works:
+  - { title: 'The Sun Also Rises', date: { year: 1926 } }
+  - { title: 'A Farewell to Arms', date: { year: 1929 } }
+  - { title: 'For Whom the Bell Tolls', date: { year: 1940 } }
+  - { title: 'The Old Man and the Sea', date: { year: 1952 } }
+image:
+  file: hemingway.jpg
+  source: https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg
+  license: public-domain
+  credit: Lloyd Arnold
+relations:
+  - type: influenced_by
+    target: joyce
+    confidence: documented
+    note: 'Knew him well in the Paris of the 1920s and admired his work.'
+    sources:
+      - 'Wikipedia, Ernest Hemingway'

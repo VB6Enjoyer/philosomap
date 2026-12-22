@@ -1,0 +1,38 @@
+id: elfriede-jelinek
+name: 'Elfriede Jelinek'
+kind: writer
+tier: 4
+born: { year: 1946 }
+origin:
+  { place: 'Mürzzuschlag', modern_country: 'Austria', coordinates: { lat: 47.61, lon: 15.67 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q47243
+nobel:
+  won:
+    - { prize: literature, year: 2004 }
+summary: >-
+  An Austrian novelist and playwright who takes apart the language of advertising, pornography and
+  patriotism. Much of her country has never forgiven her for saying it buried its Nazi past.
+works:
+  - { title: 'The Piano Teacher', date: { year: 1983 } }
+  - { title: 'Lust', date: { year: 1989 } }
+  - { title: 'The Children of the Dead', date: { year: 1995 } }
+image:
+  file: elfriede-jelinek.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elfriede_jelinek_2004_small.jpg
+  license: cc-by-sa-3.0
+  credit: Ghuengsberg at English Wikipedia
+relations:
+  - type: influenced_by
+    target: elias-canetti
+    confidence: documented
+    note: 'Counts him, with Karl Kraus and Jewish cabaret, in the satirical line she comes from.'
+    sources:
+      - 'Wikipedia, Elfriede Jelinek'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Put him on stage with Hannah Arendt in Totenauberg (1991), to attack his talk of homeland.'
+    sources:
+      - 'Elfriede Jelinek, Totenauberg (1991)'

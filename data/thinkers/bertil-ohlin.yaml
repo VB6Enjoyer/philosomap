@@ -1,0 +1,30 @@
+id: bertil-ohlin
+name: 'Bertil Ohlin'
+kind: economist
+tier: 4
+born: { year: 1899 }
+died: { year: 1979 }
+origin: { place: 'Klippan', modern_country: 'Sweden', coordinates: { lat: 56.15, lon: 13.1 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q179493
+nobel:
+  won:
+    - { prize: economics, year: 1977 }
+summary: >-
+  A Swedish economist and leader of his country's Liberals for over twenty years, who explained
+  trade by what each land has most of: countries export what their plentiful resources make cheap.
+works:
+  - { title: 'Interregional and International Trade', date: { year: 1933 } }
+image:
+  file: bertil-ohlin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bertil-Ohlin-in-the-second-chambers-speaker-chair-391842586514.jpg
+  license: public-domain
+  credit: Gunnar Lantz; Svenska Dagbladet via IMS Vintage Photos
+relations:
+  - type: debated
+    target: keynes
+    confidence: documented
+    note: 'Disputed with him in 1929 whether Germany could pay its reparations; Ohlin thought the burden could be borne.'
+    sources:
+      - 'Wikipedia, Bertil Ohlin'

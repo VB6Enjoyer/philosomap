@@ -1,0 +1,33 @@
+id: john-nash
+name: 'John Nash'
+kind: mathematician
+tier: 2
+born: { year: 1928 }
+died: { year: 2015 }
+origin:
+  { place: 'Bluefield', modern_country: 'United States', coordinates: { lat: 37.26, lon: -81.22 } }
+eras: [contemporary]
+fields: [mathematics, economics]
+wikidata: Q128736
+nobel:
+  won:
+    - { prize: economics, year: 1994 }
+summary: >-
+  An American mathematician who proved, in a thesis of under thirty pages, that every finite game
+  has a point where no player gains by changing course alone. He then solved deep problems in
+  geometry. Schizophrenia took decades from him, before he recovered enough to receive the prize.
+works:
+  - { title: 'Non-Cooperative Games', date: { year: 1951 } }
+  - { title: 'Equilibrium Points in N-Person Games', date: { year: 1950 } }
+image:
+  file: john-nash.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Forbes_Nash,_Jr._by_Peter_Badge.jpg
+  license: cc-by-sa-3.0
+  credit: Peter Badge / Typos1
+relations:
+  - type: influenced_by
+    target: john-von-neumann
+    confidence: documented
+    note: 'Went beyond his theory of games between two enemies. Von Neumann waved the result away as just a fixed-point theorem.'
+    sources:
+      - 'Sylvia Nasar, A Beautiful Mind (1998), ch. 11'

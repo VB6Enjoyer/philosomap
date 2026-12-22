@@ -1,0 +1,43 @@
+id: george-stigler
+name: 'George Stigler'
+kind: economist
+tier: 2
+born: { year: 1911 }
+died: { year: 1991 }
+origin:
+  { place: 'Renton', modern_country: 'United States', coordinates: { lat: 47.48, lon: -122.2 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q243534
+nobel:
+  won:
+    - { prize: economics, year: 1982 }
+summary: >-
+  A Chicago economist, and the wittiest of them, who asked what regulation really does and found
+  that it is often got by the industry it is meant to restrain, for its own good. He also made the
+  search for information a part of economics.
+key_ideas:
+  - title: 'Regulatory capture'
+    text: 'Regulation is as a rule acquired by the industry, and designed and run mainly for its benefit.'
+works:
+  - { title: 'The Economics of Information', date: { year: 1961 } }
+  - { title: 'The Theory of Economic Regulation', date: { year: 1971 } }
+relations:
+  - type: studied_under
+    target: frank-knight
+    confidence: documented
+    note: 'Wrote his thesis on the history of theory under him.'
+    sources:
+      - 'Wikipedia, George Stigler'
+  - type: collaborated
+    target: milton-friedman
+    confidence: documented
+    note: 'Friends for over fifty years; wrote a pamphlet against rent control together in 1946.'
+    sources:
+      - 'Wikipedia, George Stigler'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Called The Wealth of Nations a stupendous palace built on the granite of self-interest.'
+    sources:
+      - "George Stigler, Smith's Travels on the Ship of State (1971)"

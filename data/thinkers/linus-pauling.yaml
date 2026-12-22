@@ -1,0 +1,41 @@
+id: linus-pauling
+name: 'Linus Pauling'
+kind: scientist
+tier: 2
+born: { year: 1901 }
+died: { year: 1994 }
+origin:
+  { place: 'Portland', modern_country: 'United States', coordinates: { lat: 45.52, lon: -122.68 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q48983
+nobel:
+  won:
+    - { prize: chemistry, year: 1954 }
+    - { prize: peace, year: 1962 }
+  nominated: [medicine]
+summary: >-
+  An American chemist who explained how atoms hold together and how proteins fold, then led
+  scientists against nuclear tests: the only person to win two Nobel Prizes alone. In old age he
+  claimed that large doses of vitamin C cure cancer, which trials did not bear out.
+works:
+  - { title: 'The Nature of the Chemical Bond', date: { year: 1939 } }
+  - { title: 'No More War!', date: { year: 1958 } }
+image:
+  file: linus-pauling.jpg
+  source: https://commons.wikimedia.org/wiki/File:Linus_Pauling_1962.jpg
+  license: public-domain
+  credit: Nobel Foundation
+relations:
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Joined his committee of atomic scientists in 1946.'
+    sources:
+      - 'Wikipedia, Linus Pauling'
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: 'Signed the manifesto by Russell and Einstein against nuclear war in 1955.'
+    sources:
+      - 'Wikipedia, Linus Pauling'

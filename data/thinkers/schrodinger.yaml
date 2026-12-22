@@ -1,0 +1,64 @@
+id: schrodinger
+name: 'Erwin Schrödinger'
+kind: scientist
+tier: 1
+born: { year: 1887 }
+died: { year: 1961 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-mind]
+wikidata: Q9130
+nobel:
+  won:
+    - { prize: physics, year: 1933 }
+summary: >-
+  An Austrian physicist who wrote the equation that rules the quantum world, and then mocked its
+  usual reading with a cat both dead and alive. In What Is Life? he guessed that heredity is
+  written in a code. He held that there is only one consciousness. After his death he was accused
+  of sexually abusing several girls, charges that are partly disputed.
+works:
+  - { title: 'What Is Life?', date: { year: 1944 } }
+  - { title: 'Nature and the Greeks', date: { year: 1954 } }
+  - { title: 'Mind and Matter', date: { year: 1958 } }
+image:
+  file: schrodinger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Read him closely as a young man, and came through him to the Upanishads.'
+    sources:
+      - 'Wikipedia, Erwin Schrödinger'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Shared his belief that all is one.'
+    sources:
+      - 'Wikipedia, Erwin Schrödinger'
+  - type: influenced_by
+    target: shankara
+    confidence: documented
+    note: 'Held with Advaita Vedanta that the many minds are one.'
+    sources:
+      - 'Wikipedia, Erwin Schrödinger'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Grew up on his philosophy in Vienna, and kept the idea that mind and matter are made of the same elements.'
+    sources:
+      - 'Wikipedia, Erwin Schrödinger'
+  - type: influenced_by
+    target: louis-de-broglie
+    confidence: documented
+    note: "Built his wave mechanics on de Broglie's matter waves."
+    sources:
+      - 'Wikipedia, Louis de Broglie'
+  - type: debated
+    target: bohr
+    confidence: documented
+    note: 'Argued with him day and night in Copenhagen in 1926, until he fell ill, against the idea of quantum jumps.'
+    sources:
+      - 'Werner Heisenberg, Physics and Beyond (1971), ch. 6'

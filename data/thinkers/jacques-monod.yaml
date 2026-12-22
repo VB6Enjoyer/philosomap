@@ -1,0 +1,54 @@
+id: jacques-monod
+name: 'Jacques Monod'
+kind: scientist
+tier: 2
+born: { year: 1910 }
+died: { year: 1976 }
+origin:
+  {
+    place: '17th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.31 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, ethics]
+wikidata: Q231402
+nobel:
+  won:
+    - { prize: medicine, year: 1965 }
+summary: >-
+  A French biologist and Resistance fighter who showed how genes are switched on and off. In
+  Chance and Necessity he drew the moral: life is an accident, no plan includes us, and we must
+  choose our values alone.
+works:
+  - { title: 'Chance and Necessity', date: { year: 1970 } }
+image:
+  file: jacques-monod.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jacques_Monod_1971.jpg
+  license: public-domain
+  credit: Farabola
+relations:
+  - type: collaborated
+    target: camus
+    confidence: documented
+    note: 'Friends from the Resistance press; Chance and Necessity opens with the last lines of The Myth of Sisyphus.'
+    sources:
+      - 'Wikipedia, Jacques Monod'
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Denounced him in Combat in 1948, and broke with the Communist Party over it.'
+    sources:
+      - 'Wikipedia, Jacques Monod'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Counted dialectical materialism among the animisms that read a purpose into nature.'
+    sources:
+      - 'Jacques Monod, Chance and Necessity (1970), ch. 2'
+  - type: critiqued
+    target: teilhard-de-chardin
+    confidence: documented
+    note: 'Found his cosmic evolution without rigour, and marked by a wish to conciliate.'
+    sources:
+      - 'Jacques Monod, Chance and Necessity (1970), ch. 2'

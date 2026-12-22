@@ -1,0 +1,36 @@
+id: liu-xiaobo
+name: 'Liu Xiaobo'
+native_name: 刘晓波
+kind: writer
+tier: 2
+born: { year: 1955 }
+died: { year: 2017 }
+origin: { place: 'Changchun', modern_country: 'China', coordinates: { lat: 43.88, lon: 125.32 } }
+eras: [contemporary]
+fields: [politics, aesthetics]
+wikidata: Q41617
+nobel:
+  won:
+    - { prize: peace, year: 2010 }
+summary: >-
+  A Chinese literary critic who first made his name by attacking his country's culture and its
+  leading philosopher, then went on hunger strike in Tiananmen Square and talked the last students
+  into leaving alive. He helped write Charter 08, which asked for free elections, and died a
+  prisoner.
+works:
+  - { title: 'Criticism of the Choice: Dialogues with Li Zehou', date: { year: 1987 } }
+  - { title: 'Charter 08', date: { year: 2008 } }
+  - { title: 'I Have No Enemies', date: { year: 2009 } }
+relations:
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: 'His first book attacked the Confucian tradition for submerging the individual.'
+    sources:
+      - 'Wikipedia, Liu Xiaobo'
+  - type: critiqued
+    target: mao-zedong
+    confidence: documented
+    note: "Wrote that the cult of Mao and class struggle had poisoned the nation's mind with hatred."
+    sources:
+      - 'Liu Xiaobo, I Have No Enemies: My Final Statement (2009)'

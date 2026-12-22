@@ -1,0 +1,51 @@
+id: steven-weinberg
+name: 'Steven Weinberg'
+kind: scientist
+tier: 2
+born: { year: 1933 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-religion]
+wikidata: Q179282
+nobel:
+  won:
+    - { prize: physics, year: 1979 }
+summary: >-
+  An American physicist who helped show that two forces of nature are one, and wrote with rare
+  clarity on the first moments of the universe. The more it seems comprehensible, he wrote, the
+  more it also seems pointless. He argued firmly against religion and against the philosophers of
+  science.
+works:
+  - { title: 'The First Three Minutes', date: { year: 1977 } }
+  - { title: 'Dreams of a Final Theory', date: { year: 1992 } }
+  - { title: 'To Explain the World', date: { year: 2015 } }
+image:
+  file: steven-weinberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steven_Weinberg_2010.jpg
+  license: cc-by-4.0
+  credit: Larry D. Moore
+relations:
+  - type: critiqued
+    target: kuhn
+    confidence: documented
+    note: 'Admired his history but rejected his claim that science does not move toward truth.'
+    sources:
+      - "Steven Weinberg, The Revolution That Didn't Happen, The New York Review of Books (8 October 1998)"
+  - type: critiqued
+    target: ernst-mach
+    confidence: documented
+    note: "Blamed Mach's positivism for holding physics back, by making it doubt the atom."
+    sources:
+      - 'Steven Weinberg, Dreams of a Final Theory (1992), ch. 7'
+  - type: collaborated
+    target: abdus-salam
+    confidence: documented
+    note: 'Reached the same theory on his own; they shared the prize with Sheldon Glashow in 1979.'
+    sources:
+      - 'Wikipedia, Steven Weinberg'

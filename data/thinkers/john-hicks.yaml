@@ -1,0 +1,44 @@
+id: john-hicks
+name: 'John Richard Hicks'
+kind: economist
+tier: 2
+born: { year: 1904 }
+died: { year: 1989 }
+origin:
+  {
+    place: 'Leamington Spa',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.29, lon: -1.54 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q184862
+nobel:
+  won:
+    - { prize: economics, year: 1972 }
+summary: >-
+  An English economist who boiled Keynes's book down to two crossing curves that students still
+  draw, and late in life disowned them. He put the theory of choice on a firmer base, with no need
+  to measure satisfaction.
+works:
+  - { title: 'Mr. Keynes and the Classics', date: { year: 1937 } }
+  - { title: 'Value and Capital', date: { year: 1939 } }
+  - { title: 'The Crisis in Keynesian Economics', date: { year: 1974 } }
+image:
+  file: john-hicks.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Hicks_1972b.jpg
+  license: public-domain
+  credit: Unknown (Associated Press)
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Turned the General Theory into the diagram known as IS–LM.'
+    sources:
+      - 'Wikipedia, John Hicks'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Worked beside him at the LSE in the early 1930s, when Hayek's ideas on time and capital marked him."
+    sources:
+      - 'Wikipedia, John Hicks'

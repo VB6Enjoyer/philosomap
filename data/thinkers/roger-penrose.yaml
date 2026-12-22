@@ -1,0 +1,51 @@
+id: roger-penrose
+name: 'Roger Penrose'
+kind: scientist
+tier: 2
+born: { year: 1931 }
+origin:
+  { place: 'Colchester', modern_country: 'United Kingdom', coordinates: { lat: 51.89, lon: 0.9 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-mind, mathematics]
+wikidata: Q193803
+nobel:
+  won:
+    - { prize: physics, year: 2020 }
+summary: >-
+  An English mathematician who proved that dying stars must collapse to a point where physics
+  breaks down. He found tiles that cover a plane without ever repeating. He believes the mind does
+  what no computer can, a view most experts reject.
+works:
+  - { title: "The Emperor's New Mind", date: { year: 1989 } }
+  - { title: 'Shadows of the Mind', date: { year: 1994 } }
+  - { title: 'The Road to Reality', date: { year: 2004 } }
+image:
+  file: roger-penrose.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roger_Penrose_9560.JPG
+  license: cc-by-3.0
+  credit: Biswarup Ganguly
+relations:
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: 'Argues from his theorem that human understanding cannot be computation.'
+    sources:
+      - 'Wikipedia, Roger Penrose'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Believes mathematical truths exist on their own and are found, not made.'
+    sources:
+      - 'Roger Penrose, The Road to Reality (2004), ch. 1'
+  - type: critiqued
+    target: turing
+    confidence: documented
+    note: "Uses Turing's own proof of what machines cannot decide against the idea of a thinking machine."
+    sources:
+      - 'Wikipedia, Roger Penrose'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: "His theorem of 1965 showed that Einstein's equations lead to singularities."
+    sources:
+      - 'Wikipedia, Roger Penrose'

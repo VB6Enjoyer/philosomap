@@ -1,0 +1,46 @@
+id: gary-becker
+name: 'Gary S. Becker'
+kind: economist
+tier: 2
+born: { year: 1930 }
+died: { year: 2014 }
+origin:
+  { place: 'Pottsville', modern_country: 'United States', coordinates: { lat: 40.69, lon: -76.2 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q191020
+nobel:
+  won:
+    - { prize: economics, year: 1992 }
+summary: >-
+  A Chicago economist who applied the logic of choice to what no one had thought economic:
+  prejudice, crime, marriage, children. Many were offended; much of social science has since taken
+  it up.
+works:
+  - { title: 'The Economics of Discrimination', date: { year: 1957 } }
+  - { title: 'Human Capital', date: { year: 1964 } }
+  - { title: 'A Treatise on the Family', date: { year: 1981 } }
+image:
+  file: gary-becker.jpg
+  source: https://commons.wikimedia.org/wiki/File:GaryBecker-May24-2008.jpg
+  license: public-domain
+  credit: MAR; I created this image entirely by myself.
+relations:
+  - type: studied_under
+    target: milton-friedman
+    confidence: documented
+    note: 'Taking his course at Chicago in 1951 renewed his excitement about economics.'
+    sources:
+      - 'Gary S. Becker, Biographical, Les Prix Nobel (1992)'
+  - type: collaborated
+    target: george-stigler
+    confidence: documented
+    note: 'Wrote with him De Gustibus Non Est Disputandum (1977): do not explain by tastes what prices can explain.'
+    sources:
+      - 'Wikipedia, Gary Becker'
+  - type: collaborated
+    target: posner
+    confidence: documented
+    note: 'Wrote a weekly blog together from 2004 until Becker died.'
+    sources:
+      - 'Wikipedia, Gary Becker'

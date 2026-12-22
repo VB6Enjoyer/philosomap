@@ -1,0 +1,45 @@
+id: george-akerlof
+name: 'George Akerlof'
+kind: economist
+tier: 3
+born: { year: 1940 }
+origin:
+  { place: 'New Haven', modern_country: 'United States', coordinates: { lat: 41.31, lon: -72.92 } }
+eras: [contemporary]
+fields: [economics, psychology]
+wikidata: Q222541
+nobel:
+  won:
+    - { prize: economics, year: 2001 }
+summary: >-
+  An American economist who explained through the market in used cars how bad goods can drive out
+  good when only the seller knows which is which. He has since brought fairness, identity and
+  trickery into economics.
+works:
+  - { title: 'The Market for "Lemons"', date: { year: 1970 } }
+  - { title: 'Animal Spirits', date: { year: 2009 } }
+  - { title: 'Phishing for Phools', date: { year: 2015 } }
+image:
+  file: george-akerlof.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Akerlof.jpg
+  license: cc-by-3.0
+  credit: Yan Chi Vinci Chow
+relations:
+  - type: studied_under
+    target: robert-solow
+    confidence: documented
+    note: 'Wrote his thesis under him at MIT.'
+    sources:
+      - 'Wikipedia, George Akerlof'
+  - type: collaborated
+    target: robert-shiller
+    confidence: documented
+    note: 'Wrote Animal Spirits (2009) and Phishing for Phools (2015) together.'
+    sources:
+      - 'Wikipedia, George Akerlof'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Animal Spirits takes its title and its argument from him: confidence and stories move economies.'
+    sources:
+      - 'George Akerlof and Robert Shiller, Animal Spirits (2009)'

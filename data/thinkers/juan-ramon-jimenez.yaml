@@ -1,0 +1,37 @@
+id: juan-ramon-jimenez
+name: 'Juan Ramón Jiménez'
+kind: writer
+tier: 4
+born: { year: 1881 }
+died: { year: 1958 }
+origin: { place: 'Moguer', modern_country: 'Spain', coordinates: { lat: 37.27, lon: -6.84 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q131318
+nobel:
+  won:
+    - { prize: literature, year: 1956 }
+summary: >-
+  A Spanish poet from Andalusia in search of a "naked" poetry, and the author of Platero and I,
+  about a donkey. He left Spain in the civil war and died in Puerto Rico.
+works:
+  - { title: 'Platero and I', date: { year: 1914 } }
+  - { title: 'Diary of a Newlywed Poet', date: { year: 1917 } }
+image:
+  file: juan-ramon-jimenez.jpg
+  source: https://commons.wikimedia.org/wiki/File:JRJimenez.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: tagore
+    confidence: documented
+    note: 'Worked with his wife Zenobia Camprubí on the Spanish versions of Tagore that made him loved across the Hispanic world.'
+    sources:
+      - 'Rabindranath Tagore, La luna nueva, trans. Zenobia Camprubí (1915)'
+  - type: debated
+    target: neruda
+    confidence: documented
+    note: 'Called him "a great bad poet", and was answered by Neruda''s call for an impure poetry.'
+    sources:
+      - 'Juan Ramón Jiménez, Pablo Neruda, in Españoles de tres mundos (1942)'

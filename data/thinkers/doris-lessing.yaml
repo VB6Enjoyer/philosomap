@@ -1,0 +1,33 @@
+id: doris-lessing
+name: 'Doris Lessing'
+kind: writer
+tier: 3
+born: { year: 1919 }
+died: { year: 2013 }
+origin: { place: 'Kermanshah', modern_country: 'Iran', coordinates: { lat: 34.32, lon: 47.07 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q40874
+nobel:
+  won:
+    - { prize: literature, year: 2007 }
+summary: >-
+  A British novelist raised in Southern Rhodesia, who was banned from it for opposing white rule.
+  The Golden Notebook, about a woman keeping her life in separate books, was claimed by feminists,
+  to her annoyance. She left the Communist Party over Hungary and turned to Sufism.
+works:
+  - { title: 'The Grass Is Singing', date: { year: 1950 } }
+  - { title: 'The Golden Notebook', date: { year: 1962 } }
+  - { title: 'Shikasta', date: { year: 1979 } }
+image:
+  file: doris-lessing.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dorisa_Lesinga_(cropped).JPG
+  license: public-domain
+  credit: Oskars Vizbulis
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Was a Communist from the war years until 1956; The Golden Notebook tells of losing that faith.'
+    sources:
+      - 'Wikipedia, Doris Lessing'

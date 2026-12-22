@@ -1,0 +1,45 @@
+id: barack-obama
+name: 'Barack Obama'
+kind: statesman
+tier: 2
+born: { year: 1961 }
+origin:
+  { place: 'Honolulu', modern_country: 'United States', coordinates: { lat: 21.3, lon: -157.83 } }
+eras: [contemporary]
+fields: [politics, law]
+wikidata: Q76
+nobel:
+  won:
+    - { prize: peace, year: 2009 }
+summary: >-
+  The first Black president of the United States, a law teacher and a gifted writer about his own
+  mixed inheritance. He won the peace prize in his first year, and accepted it with a speech on
+  when war is just. His government widened health insurance, and also the use of drones to kill.
+works:
+  - { title: 'Dreams from My Father', date: { year: 1995 } }
+  - { title: 'The Audacity of Hope', date: { year: 2006 } }
+  - { title: 'A Promised Land', date: { year: 2020 } }
+image:
+  file: barack-obama.jpg
+  source: https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg
+  license: public-domain
+  credit: Official White House Photo by Pete Souza
+relations:
+  - type: influenced_by
+    target: reinhold-niebuhr
+    confidence: documented
+    note: 'Called him one of his favourite philosophers, for the thought that there is evil in the world and that we should be humble about ending it.'
+    sources:
+      - 'David Brooks, Obama, Gospel and Verse, The New York Times (26 April 2007)'
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: documented
+    note: "Called himself a living result of King's work in his Nobel lecture, yet held that a head of state cannot live by nonviolence alone."
+    sources:
+      - 'Barack Obama, A Just and Lasting Peace (Nobel Lecture, 2009)'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Named him with King as his moral example, and marked in the same speech where he must part from them.'
+    sources:
+      - 'Barack Obama, A Just and Lasting Peace (Nobel Lecture, 2009)'

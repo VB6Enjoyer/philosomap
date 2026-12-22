@@ -1,0 +1,31 @@
+id: eugene-fama
+name: 'Eugene Fama'
+kind: economist
+tier: 3
+born: { year: 1939 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q359317
+nobel:
+  won:
+    - { prize: economics, year: 2013 }
+summary: >-
+  A Chicago economist who argued that prices of shares already hold what is known, so that no one
+  can count on beating the market. The spread of index funds rests on it, and so, critics say, did
+  much blindness before 2008.
+works:
+  - { title: 'Efficient Capital Markets', date: { year: 1970 } }
+image:
+  file: eugene-fama.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugene_Fama_at_Nobel_Prize,_2013.jpg
+  license: cc-by-2.0
+  credit: Bengt Nyman
+relations:
+  - type: critiqued
+    target: keynes
+    confidence: scholarly
+    note: "His efficient market is the opposite of Keynes's casino, where prices follow what crowds think of crowds."
+    sources:
+      - 'Justin Fox, The Myth of the Rational Market (2009)'

@@ -1,0 +1,37 @@
+id: percy-bridgman
+name: 'Percy Bridgman'
+kind: scientist
+tier: 3
+born: { year: 1882 }
+died: { year: 1961 }
+origin:
+  { place: 'Cambridge', modern_country: 'United States', coordinates: { lat: 42.38, lon: -71.11 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q172118
+nobel:
+  won:
+    - { prize: physics, year: 1946 }
+  nominated: [chemistry]
+summary: >-
+  An American physicist who squeezed matter harder than anyone before him, and out of the shock of
+  relativity drew a rule for clear thinking: a concept means no more than the operations by which
+  we measure it.
+key_ideas:
+  - title: 'Operationalism'
+    text: 'A concept is the same as the set of operations by which it is measured; what no operation could settle is not a real question.'
+works:
+  - { title: 'The Logic of Modern Physics', date: { year: 1927 } }
+  - { title: 'The Way Things Are', date: { year: 1959 } }
+image:
+  file: percy-bridgman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bridgman.jpg
+  license: public-domain
+  credit: Nobel foundation
+relations:
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: "Drew operationalism from Einstein's question of how one can tell that two distant events are simultaneous."
+    sources:
+      - 'Percy W. Bridgman, The Logic of Modern Physics (1927), ch. 1'

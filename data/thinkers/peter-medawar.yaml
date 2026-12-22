@@ -1,0 +1,45 @@
+id: peter-medawar
+name: 'Peter Medawar'
+kind: scientist
+tier: 3
+born: { year: 1915 }
+died: { year: 1987 }
+origin: { place: 'Petrópolis', modern_country: 'Brazil', coordinates: { lat: -22.5, lon: -43.18 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q214209
+nobel:
+  won:
+    - { prize: medicine, year: 1960 }
+summary: >-
+  A British biologist, born in Brazil, who found how the body can be taught to accept another's
+  tissue, and so made transplants possible. He wrote some of the wittiest essays on science there
+  are.
+works:
+  - { title: 'The Art of the Soluble', date: { year: 1967 } }
+  - { title: 'Advice to a Young Scientist', date: { year: 1979 } }
+  - { title: "Pluto's Republic", date: { year: 1982 } }
+image:
+  file: peter-medawar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Brian_Medawar.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Called him incomparably the greatest philosopher of science there had ever been.'
+    sources:
+      - 'Wikipedia, Peter Medawar'
+  - type: critiqued
+    target: teilhard-de-chardin
+    confidence: documented
+    note: 'His review of The Phenomenon of Man called it nonsense, tricked out with tedious metaphysical conceits.'
+    sources:
+      - 'Wikipedia, Peter Medawar'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Called psychoanalysis the most stupendous intellectual confidence trick of the century.'
+    sources:
+      - 'Peter Medawar, Victims of Psychiatry, The New York Review of Books (23 January 1975)'

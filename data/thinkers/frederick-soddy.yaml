@@ -1,0 +1,33 @@
+id: frederick-soddy
+name: 'Frederick Soddy'
+kind: scientist
+tier: 3
+born: { year: 1877 }
+died: { year: 1956 }
+origin:
+  { place: 'Eastbourne', modern_country: 'United Kingdom', coordinates: { lat: 50.77, lon: 0.29 } }
+eras: [contemporary]
+fields: [natural-philosophy, economics]
+wikidata: Q102830
+nobel:
+  won:
+    - { prize: chemistry, year: 1921 }
+summary: >-
+  An English chemist who explained isotopes, then left chemistry to ask how money, which can grow
+  for ever, squares with a world of finite energy. Ecological economists rediscovered him. His
+  books on finance also repeat antisemitic conspiracy claims and cite the forged Protocols.
+works:
+  - { title: 'The Interpretation of Radium', date: { year: 1909 } }
+  - { title: 'Wealth, Virtual Wealth and Debt', date: { year: 1926 } }
+image:
+  file: frederick-soddy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frederick_Soddy.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Took up his attack on economists for confusing wealth, which sustains life, with claims to it.'
+    sources:
+      - 'Frederick Soddy, Wealth, Virtual Wealth and Debt (1926)'

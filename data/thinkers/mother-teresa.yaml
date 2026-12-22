@@ -1,0 +1,33 @@
+id: mother-teresa
+name: 'Mother Teresa'
+kind: religious-leader
+tier: 2
+born: { year: 1910 }
+died: { year: 1997 }
+origin:
+  { place: 'Skopje', modern_country: 'North Macedonia', coordinates: { lat: 42.0, lon: 21.43 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q30547
+nobel:
+  won:
+    - { prize: peace, year: 1979 }
+summary: >-
+  An Albanian nun who left her convent school in Calcutta to live among the dying and founded an
+  order now at work in over a hundred countries. Critics faulted the poor medical care in her
+  homes, her praise of suffering and the company of dictators. Her letters show decades in which
+  she felt no presence of God.
+works:
+  - { title: 'Come Be My Light', date: { year: 2007 } }
+image:
+  file: mother-teresa.jpg
+  source: https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg
+  license: cc-by-sa-2.0-de
+  credit: Túrelio
+relations:
+  - type: collaborated
+    target: john-paul-ii
+    confidence: documented
+    note: 'Close allies: he visited her home for the dying in 1986, and beatified her six years after her death.'
+    sources:
+      - 'Wikipedia, Mother Teresa'

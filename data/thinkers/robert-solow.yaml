@@ -1,0 +1,38 @@
+id: robert-solow
+name: 'Robert Solow'
+kind: economist
+tier: 2
+born: { year: 1924 }
+died: { year: 2023 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q157268
+nobel:
+  won:
+    - { prize: economics, year: 1987 }
+summary: >-
+  An American economist who showed that piling up machines cannot keep a country growing for ever;
+  most growth comes from better ways of doing things. He was as feared for his wit as for his
+  theory.
+works:
+  - { title: 'A Contribution to the Theory of Economic Growth', date: { year: 1956 } }
+image:
+  file: robert-solow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Solow_by_Olaf_Storbeck.jpg
+  license: cc-by-sa-2.0
+  credit: Olaf Storbeck from Düsseldorf, Deutschland; Robert Solow
+relations:
+  - type: studied_under
+    target: leontief
+    confidence: documented
+    note: 'Learned to do economics as his assistant at Harvard, computing coefficients for the great table.'
+    sources:
+      - 'Wikipedia, Robert Solow'
+  - type: critiqued
+    target: robert-lucas
+    confidence: documented
+    note: 'Refused to argue details with him: if a man says he is Napoleon, one does not discuss cavalry tactics at Austerlitz.'
+    sources:
+      - 'Arjo Klamer, Conversations with Economists (1983)'
