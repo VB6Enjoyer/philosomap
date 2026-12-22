@@ -1,0 +1,58 @@
+id: karl-jaspers
+name: 'Karl Jaspers'
+kind: philosopher
+tier: 2
+born: { year: 1883 }
+died: { year: 1969 }
+origin: { place: Oldenburg, modern_country: Germany, coordinates: { lat: 53.14, lon: 8.21 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [metaphysics, psychology, politics]
+wikidata: Q76509
+summary: >-
+  A German psychiatrist turned philosopher, who wrote of the limit situations, such as death and
+  guilt, in which a person becomes himself. The Nazis removed him from his chair because his wife
+  was Jewish. In 1946 he asked the Germans to face their guilt: criminal, political, moral and
+  metaphysical, each to be judged in its own way.
+key_ideas:
+  - title: 'Limit situations'
+    text: 'Death, suffering, struggle and guilt cannot be solved, only faced; in facing them we come to be ourselves.'
+  - title: 'Four kinds of guilt'
+    text: 'Crimes are for courts, political liability falls on every citizen, moral guilt is for the conscience, and metaphysical guilt is the failure to stand by a fellow human being.'
+  - title: 'The Axial Age'
+    text: 'Between about 800 and 200 BC, China, India, Iran, Israel and Greece each began to ask the questions mankind has lived by since.'
+works:
+  - { title: 'General Psychopathology', date: { year: 1913 } }
+  - { title: 'Philosophy', date: { year: 1932 } }
+  - { title: 'The Question of German Guilt', date: { year: 1946 } }
+  - { title: 'The Origin and Goal of History', date: { year: 1949 } }
+image:
+  file: karl-jaspers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Jaspers_1910.jpg
+  license: public-domain
+  credit: Unknown (Mondadori Publishers)
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Took from Kierkegaard the single person who has to choose.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Karl Jaspers"'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Called Kant the philosopher for him above all others, and kept his limit between what we can know and what we can only be aware of.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Karl Jaspers"'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'A close friend of the Webers in Heidelberg, he saw in Max Weber the true philosopher of the age.'
+    sources:
+      - 'Wikipedia, Karl Jaspers'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: "Told the commission of 1945 that his old friend's way of thinking was unfree and would do harm to students, which weighed in the ban on his teaching."
+    sources:
+      - 'Karl Jaspers, letter to Friedrich Oehlkers (22 December 1945)'

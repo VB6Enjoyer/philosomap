@@ -1,0 +1,44 @@
+id: ernst-junger
+name: 'Ernst Jünger'
+kind: writer
+tier: 3
+born: { year: 1895 }
+died: { year: 1998 }
+origin: { place: Heidelberg, modern_country: Germany, coordinates: { lat: 49.41, lon: 8.69 } }
+eras: [contemporary]
+schools: [conservative-revolution]
+fields: [literature, politics]
+wikidata: Q76727
+summary: >-
+  A German soldier and writer who made the trenches of the First World War into a hard, cold
+  beauty, and wrote against the Weimar Republic. He never joined the Nazis, refused the seat they
+  offered him, and turned away from them, though his early books had helped to clear their path.
+works:
+  - { title: 'Storm of Steel', date: { year: 1920 } }
+  - { title: 'The Worker', date: { year: 1932 } }
+  - { title: 'On the Marble Cliffs', date: { year: 1939 } }
+  - { title: 'The Forest Passage', date: { year: 1951 } }
+image:
+  file: ernst-junger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_J%C3%BCnger_vers_1920_(cropped).jpg
+  license: public-domain
+  credit: Magnus Merck
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Took from Nietzsche the love of danger and the wish to go through nihilism and out the other side.'
+    sources:
+      - 'Ernst Jünger, Über die Linie (Frankfurt: Klostermann, 1950)'
+  - type: critiqued
+    target: hitler
+    confidence: scholarly
+    note: 'On the Marble Cliffs, with its brutal Head Forester, was widely read as a parable against Hitler. He denied it was only that.'
+    sources:
+      - 'Wikipedia, Ernst Jünger'
+  - type: collaborated
+    target: carl-schmitt
+    confidence: documented
+    note: 'A friend of Schmitt for half a century, with whom he traded letters from 1930 to 1983.'
+    sources:
+      - 'Ernst Jünger and Carl Schmitt, Briefe 1930–1983 (Stuttgart: Klett-Cotta, 1999)'

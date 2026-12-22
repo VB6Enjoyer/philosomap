@@ -1,0 +1,30 @@
+id: theodor-mommsen
+name: 'Theodor Mommsen'
+kind: writer
+tier: 3
+born: { year: 1817 }
+died: { year: 1903 }
+origin: { place: Garding, modern_country: Germany, coordinates: { lat: 54.33, lon: 8.78 } }
+eras: [nineteenth-century]
+fields: [history, law]
+wikidata: Q25351
+summary: >-
+  The German historian of Rome, the second winner of the Nobel Prize in Literature. When
+  Treitschke gave antisemitism the blessing of a Berlin chair, he answered him in public, though
+  he too expected Jews to give up their separateness. Near the end of his life he said that reason
+  was no use against antisemites, who hear only their own hatred.
+works:
+  - { title: 'History of Rome', date: { year: 1854 } }
+  - { title: 'Auch ein Wort über unser Judenthum', date: { year: 1880 } }
+image:
+  file: theodor-mommsen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodor_Mommsen_02.jpg
+  license: public-domain
+  credit: Louis Jacoby; Deutsche Fotothek, Nr. df_0078580
+relations:
+  - type: critiqued
+    target: treitschke
+    confidence: documented
+    note: 'Accused his colleague of making hatred respectable, and defended the Jews as German citizens.'
+    sources:
+      - 'Theodor Mommsen, Auch ein Wort über unser Judenthum (Berlin: Weidmann, 1880)'

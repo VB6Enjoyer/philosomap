@@ -1,0 +1,30 @@
+id: treitschke
+name: 'Heinrich von Treitschke'
+kind: writer
+tier: 4
+born: { year: 1834 }
+died: { year: 1896 }
+origin: { place: Dresden, modern_country: Germany, coordinates: { lat: 51.05, lon: 13.74 } }
+eras: [nineteenth-century]
+fields: [history, politics]
+wikidata: Q62400
+summary: >-
+  A Prussian historian who taught a generation that the state is power and war its health. In 1879
+  he wrote that the Jews are our misfortune, which made antisemitism respectable in the
+  universities and later ran on the front page of Der Stürmer. His figures on Jewish immigration
+  were shown to be wrong at the time.
+works:
+  - { title: 'Deutsche Geschichte im neunzehnten Jahrhundert', date: { year: 1879 } }
+  - { title: 'Politics', date: { year: 1897 } }
+image:
+  file: treitschke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinrich_von_Treitschke.jpg
+  license: public-domain
+  credit: Original uploader was Dilerius at de.wikipedia Second version was uploaded by Phrood at de.wikipedia.
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Took from Hegel the state as something higher than its citizens.'
+    sources:
+      - 'Wikipedia, Heinrich von Treitschke'

@@ -1,0 +1,46 @@
+id: dietrich-eckart
+name: 'Dietrich Eckart'
+kind: writer
+tier: 4
+born: { year: 1868 }
+died: { year: 1923 }
+origin:
+  {
+    place: Neumarkt in der Oberpfalz,
+    modern_country: Germany,
+    coordinates: { lat: 49.28, lon: 11.47 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [national-socialism]
+fields: [politics, literature]
+wikidata: Q60259
+summary: >-
+  A German playwright and drunkard who turned Ibsen's Peer Gynt into a nationalist and antisemitic
+  success. He helped to found the party that became the Nazis, edited its paper, and was the man
+  who made something of Hitler.
+works:
+  - { title: 'Peer Gynt', date: { year: 1912 } }
+image:
+  file: dietrich-eckart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dietrich_Eckart.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: otto-weininger
+    confidence: documented
+    note: "Weininger was his hero, from whom he drew the trolls of his Peer Gynt as an image of 'Jewishness'. Weininger was himself of Jewish birth."
+    sources:
+      - 'Wikipedia, Dietrich Eckart'
+  - type: influenced_by
+    target: lanz-von-liebenfels
+    confidence: scholarly
+    note: "Drew on Lanz for his dream of a 'genius superman'."
+    sources:
+      - 'Wikipedia, Dietrich Eckart'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'Liked to place himself in the line of Schopenhauer.'
+    sources:
+      - 'Wikipedia, Dietrich Eckart'

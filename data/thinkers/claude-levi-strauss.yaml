@@ -1,0 +1,62 @@
+id: claude-levi-strauss
+name: 'Claude Lévi-Strauss'
+kind: scientist
+tier: 2
+born: { year: 1908 }
+died: { year: 2009 }
+origin: { place: Brussels, modern_country: Belgium, coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, philosophy-of-language, natural-philosophy]
+wikidata: Q128126
+summary: >-
+  A French anthropologist who looked beneath myths and marriage rules for the shared structures of
+  the human mind. Driven from France by the race laws in 1941, he wrote Race and History for
+  UNESCO: cultures owe their progress to one another, and none is the summit. Later he also
+  defended the wish of peoples to keep their distance, which displeased some of his allies.
+works:
+  - { title: 'The Elementary Structures of Kinship', date: { year: 1949 } }
+  - { title: 'Race and History', date: { year: 1952 } }
+  - { title: 'Tristes Tropiques', date: { year: 1955 } }
+  - { title: 'The Savage Mind', date: { year: 1962 } }
+image:
+  file: claude-levi-strauss.jpg
+  source: https://commons.wikimedia.org/wiki/File:Levi-strauss_260_(cropped2).jpg
+  license: cc-by-3.0
+  credit: UNESCO/Michel Ravassard
+relations:
+  - type: influenced_by
+    target: franz-boas
+    confidence: documented
+    note: 'Knew Boas in New York, and was beside him when he died at table in 1942. He learned from him that culture works below the level of awareness.'
+    sources:
+      - 'Wikipedia, Claude Lévi-Strauss'
+  - type: critiqued
+    target: gobineau
+    confidence: documented
+    note: "Called it anthropology's original sin to confuse the biological notion of race with what cultures make, the trap into which Gobineau fell."
+    sources:
+      - 'Claude Lévi-Strauss, Race and History (Paris: UNESCO, 1952)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Honoured Rousseau as the founder of the sciences of man.'
+    sources:
+      - 'Claude Lévi-Strauss, Tristes Tropiques (1955), ch. 38'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Named Marx, with Freud and geology, as one of the three teachers who showed him that the truth lies beneath the surface.'
+    sources:
+      - 'Claude Lévi-Strauss, Tristes Tropiques (1955), ch. 6'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Named Freud as another of those three teachers.'
+    sources:
+      - 'Claude Lévi-Strauss, Tristes Tropiques (1955), ch. 6'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: "Denied Sartre's claim that peoples without a written history are any less rational, and called his history the myth of the West."
+    sources:
+      - 'Claude Lévi-Strauss, The Savage Mind (1962), ch. 9'

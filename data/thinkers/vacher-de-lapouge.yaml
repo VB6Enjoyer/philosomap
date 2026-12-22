@@ -1,0 +1,43 @@
+id: vacher-de-lapouge
+name: 'Georges Vacher de Lapouge'
+kind: writer
+tier: 4
+born: { year: 1854 }
+died: { year: 1936 }
+origin:
+  { place: Neuville-de-Poitou, modern_country: France, coordinates: { lat: 46.69, lon: 0.25 } }
+eras: [nineteenth-century]
+fields: [politics, natural-philosophy]
+wikidata: Q2589859
+summary: >-
+  A French jurist, socialist and measurer of skulls, who made history a contest between long heads
+  and round ones and foresaw that men would be slaughtered in their millions over a point or two
+  of the cephalic index. The shape of the head turned out to change within a generation, with food
+  and surroundings.
+works:
+  - { title: 'Les Sélections sociales', date: { year: 1896 } }
+  - { title: "L'Aryen, son rôle social", date: { year: 1899 } }
+image:
+  file: vacher-de-lapouge.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georges_Vacher_de_Lapouge_(vers_1900).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: francis-galton
+    confidence: documented
+    note: "Taught Galton's eugenics at Montpellier."
+    sources:
+      - 'Wikipedia, Georges Vacher de Lapouge'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read Darwin and Spencer as a law student, and thought that society was selecting the wrong people.'
+    sources:
+      - 'Wikipedia, Georges Vacher de Lapouge'
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: "Translated Haeckel's booklet on monism into French."
+    sources:
+      - 'Wikipedia, Georges Vacher de Lapouge'

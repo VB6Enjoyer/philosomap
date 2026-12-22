@@ -1,0 +1,39 @@
+id: david-duke
+name: 'David Duke'
+kind: writer
+tier: 4
+born: { year: 1950 }
+origin:
+  {
+    place: 'Tulsa, Oklahoma',
+    modern_country: United States,
+    coordinates: { lat: 36.13, lon: -95.94 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q163042
+summary: >-
+  An American white supremacist who led a branch of the Ku Klux Klan in the 1970s, swapped the
+  robe for a suit and won a seat in the Louisiana legislature in 1989. He writes of a Jewish plot
+  to rule the world and spoke at Iran's conference of Holocaust deniers in 2006. He has pleaded
+  guilty to cheating his own donors.
+works:
+  - { title: 'My Awakening', date: { year: 1998 } }
+image:
+  file: david-duke.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Duke_speaks_to_press_1989.jpg
+  license: public-domain
+  credit: Matt Rose
+relations:
+  - type: influenced_by
+    target: hitler
+    confidence: scholarly
+    note: "Paraded as a student in a Nazi uniform and held parties on Hitler's birthday."
+    sources:
+      - 'Wikipedia, David Duke'
+  - type: influenced_by
+    target: kevin-macdonald
+    confidence: scholarly
+    note: "Praises MacDonald's books, and has had him on his radio programme."
+    sources:
+      - 'Wikipedia, Kevin MacDonald (evolutionary psychologist)'

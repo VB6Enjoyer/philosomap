@@ -1,0 +1,51 @@
+id: stephen-jay-gould
+name: 'Stephen Jay Gould'
+kind: scientist
+tier: 3
+born: { year: 1941 }
+died: { year: 2002 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -73.83 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q180619
+summary: >-
+  An American palaeontologist and essayist who argued with Niles Eldredge that species change in
+  bursts. The Mismeasure of Man told how skulls and test scores were bent to rank races and
+  classes. Later work found errors in his own treatment of one skull collection; the case against
+  ranking people by a single number does not rest on it.
+works:
+  - { title: 'Ontogeny and Phylogeny', date: { year: 1977 } }
+  - { title: 'The Mismeasure of Man', date: { year: 1981 } }
+  - { title: 'Wonderful Life', date: { year: 1989 } }
+  - { title: 'The Structure of Evolutionary Theory', date: { year: 2002 } }
+image:
+  file: stephen-jay-gould.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stephen_Jay_Gould.jpg
+  license: public-domain
+  credit: Lawrence Lipke
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Called himself a Darwinian who wanted to widen the theory, with chance, history and constraint beside selection.'
+    sources:
+      - 'Stephen Jay Gould, The Structure of Evolutionary Theory (2002)'
+  - type: critiqued
+    target: ernst-haeckel
+    confidence: documented
+    note: "Took apart Haeckel's law that embryos climb the family tree, and showed how it had served to call other races childish."
+    sources:
+      - 'Stephen Jay Gould, Ontogeny and Phylogeny (1977)'
+  - type: critiqued
+    target: francis-galton
+    confidence: documented
+    note: 'Presented Galton as a man who would measure anything, and who mistook privilege for inherited worth.'
+    sources:
+      - 'Stephen Jay Gould, The Mismeasure of Man (1981), ch. 3'
+  - type: collaborated
+    target: richard-lewontin
+    confidence: documented
+    note: 'Wrote with Lewontin the paper on spandrels: not every trait was selected for something.'
+    sources:
+      - 'Stephen Jay Gould and Richard Lewontin, "The Spandrels of San Marco and the Panglossian Paradigm" (1979)'

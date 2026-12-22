@@ -1,0 +1,47 @@
+id: carl-schmitt
+name: 'Carl Schmitt'
+kind: philosopher
+tier: 2
+born: { year: 1888 }
+died: { year: 1985 }
+origin: { place: Plettenberg, modern_country: Germany, coordinates: { lat: 51.21, lon: 7.87 } }
+eras: [contemporary]
+schools: [conservative-revolution, national-socialism]
+fields: [politics, law]
+wikidata: Q77148
+summary: >-
+  A German jurist, the sharpest modern critic of liberal democracy. He joined the Nazi Party in
+  1933, defended Hitler's murders of 1934 as justice, and called for German law to be purged of
+  the 'Jewish spirit'. He never recanted. His ideas on sovereignty and enmity are still studied on
+  both left and right.
+key_ideas:
+  - title: 'Friend and enemy'
+    text: 'Politics is defined by the distinction between friend and enemy, and by the real chance of killing. Critics reply that this mistakes its breakdown for its essence.'
+  - title: 'Sovereign is he who decides on the exception'
+    text: 'What rules a state is not its laws but whoever can suspend them. In 1933 the exception became the rule, and he supplied the arguments.'
+  - title: 'Political theology'
+    text: 'All the main concepts of the modern theory of the state are theological concepts made worldly.'
+works:
+  - { title: 'Political Theology', date: { year: 1922 } }
+  - { title: 'The Concept of the Political', date: { year: 1932 } }
+  - { title: 'Legality and Legitimacy', date: { year: 1932 } }
+  - { title: 'The Leviathan in the State Theory of Thomas Hobbes', date: { year: 1938 } }
+  - { title: 'The Nomos of the Earth', date: { year: 1950 } }
+image:
+  file: carl-schmitt.jpg
+  source: https://commons.wikimedia.org/wiki/File:1929_report_on_Carl_Schmitt.jpg
+  license: public-domain
+  credit: ABC
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Saw in Hobbes the great thinker of decision and of protection in return for obedience, and wrote a book on the Leviathan, marred by its antisemitism.'
+    sources:
+      - 'Carl Schmitt, The Leviathan in the State Theory of Thomas Hobbes (1938)'
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: "Attended Weber's lectures in Munich, and turned his account of the modern state and its leaders against the liberalism Weber held to."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Carl Schmitt"'

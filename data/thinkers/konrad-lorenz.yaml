@@ -1,0 +1,47 @@
+id: konrad-lorenz
+name: 'Konrad Lorenz'
+kind: scientist
+tier: 3
+born: { year: 1903 }
+died: { year: 1989 }
+origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [natural-philosophy, epistemology, psychology]
+wikidata: Q78496
+summary: >-
+  An Austrian zoologist who founded the study of animal behaviour and shared a Nobel Prize in
+  1973. He joined the Nazi Party in 1938 and wrote papers calling for people 'degenerate' through
+  civilization to be weeded out, by a false likeness to tame geese. He later regretted it. He also
+  argued that our forms of thought are inherited fittings to the world.
+works:
+  - {
+      title: "Kant's Doctrine of the A Priori in the Light of Contemporary Biology",
+      date: { year: 1941 },
+    }
+  - { title: "King Solomon's Ring", date: { year: 1949 } }
+  - { title: 'On Aggression', date: { year: 1963 } }
+  - { title: 'Behind the Mirror', date: { year: 1973 } }
+image:
+  file: konrad-lorenz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Konrad_Lorenz.JPG
+  license: cc-by-sa-3.0
+  credit: Max Planck Gesellschaft (Eurobas)
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read instincts as Darwin read organs: as products of selection that can be compared from species to species.'
+    sources:
+      - 'Konrad Lorenz, On Aggression (1963)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Holding Kant's old chair at Königsberg, he recast the a priori: innate for the person, but learned by the species."
+    sources:
+      - 'Konrad Lorenz, "Kant''s Doctrine of the A Priori in the Light of Contemporary Biology" (1941)'
+  - type: collaborated
+    target: popper
+    confidence: documented
+    note: 'A friend of Popper since childhood; their late talks on evolution and knowledge became a book.'
+    sources:
+      - 'Karl Popper and Konrad Lorenz, Die Zukunft ist offen (Munich: Piper, 1985)'

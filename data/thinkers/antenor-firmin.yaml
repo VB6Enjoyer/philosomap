@@ -1,0 +1,39 @@
+id: antenor-firmin
+name: 'Anténor Firmin'
+kind: writer
+tier: 3
+born: { year: 1850 }
+died: { year: 1911 }
+origin: { place: Cap-Haïtien, modern_country: Haiti, coordinates: { lat: 19.75, lon: -72.2 } }
+eras: [nineteenth-century]
+schools: [positivist]
+fields: [politics, natural-philosophy, history]
+wikidata: Q1584205
+summary: >-
+  A Haitian lawyer and statesman who joined the Anthropological Society of Paris and heard its
+  members explain that he was inferior. He answered in 1885 with On the Equality of the Human
+  Races: the skull measurements contradict one another, no pure race exists, and Haiti and Egypt
+  give the lie to the rest. It was ignored for a century, and he was right.
+key_ideas:
+  - title: 'The equality of races'
+    text: 'All peoples have the same gifts, and differ by circumstance. A doctrine of inferior races exists to excuse those who exploit them.'
+works:
+  - { title: 'The Equality of the Human Races', date: { year: 1885 } }
+image:
+  file: antenor-firmin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antenor_Firmin.jpg
+  license: public-domain
+  credit: C. Liebert
+relations:
+  - type: critiqued
+    target: gobineau
+    confidence: documented
+    note: "Turned the title of Gobineau's essay round and took its case apart, point by point."
+    sources:
+      - 'Anténor Firmin, The Equality of the Human Races (1885)'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: "Held to Comte's rule that science must rest on facts, and showed that the theorists of race did not."
+    sources:
+      - 'Wikipedia, Anténor Firmin'

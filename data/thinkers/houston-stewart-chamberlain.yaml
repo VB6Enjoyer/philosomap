@@ -1,0 +1,48 @@
+id: houston-stewart-chamberlain
+name: 'Houston Stewart Chamberlain'
+kind: writer
+tier: 3
+born: { year: 1855 }
+died: { year: 1927 }
+origin: { place: Southsea, modern_country: United Kingdom, coordinates: { lat: 50.79, lon: -1.07 } }
+eras: [nineteenth-century]
+fields: [history, politics]
+wikidata: Q57737
+summary: >-
+  An English-born writer who became a German, married Wagner's daughter and told all of history as
+  the struggle of Germans against Jews. His Foundations, a best seller, argued even that Jesus was
+  no Jew. He waved away the lack of proof: race, he said, is felt. He greeted Hitler in 1923 as a
+  saviour.
+works:
+  - { title: 'The Foundations of the Nineteenth Century', date: { year: 1899 } }
+  - { title: 'Immanuel Kant', date: { year: 1905 } }
+image:
+  file: houston-stewart-chamberlain.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-1600-06,_Houston_Stewart_Chamberlain.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: "Moved to Germany out of love for Wagner's work, wrote his life, and joined his family at Bayreuth."
+    sources:
+      - 'Wikipedia, Houston Stewart Chamberlain'
+  - type: influenced_by
+    target: gobineau
+    confidence: documented
+    note: "Took over Gobineau's master race on Cosima Wagner's advice, but not his gloom: for him a race could still be bred."
+    sources:
+      - 'Wikipedia, Houston Stewart Chamberlain'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote a long book on Kant, whom he claimed as the thinker of the Germanic soul.'
+    sources:
+      - 'Houston Stewart Chamberlain, Immanuel Kant (Munich: Bruckmann, 1905)'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Set Goethe's way of seeing whole forms against Darwin and the methods of science."
+    sources:
+      - 'Wikipedia, Houston Stewart Chamberlain'

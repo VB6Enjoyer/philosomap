@@ -1,0 +1,30 @@
+id: ernst-krieck
+name: 'Ernst Krieck'
+kind: philosopher
+tier: 4
+born: { year: 1882 }
+died: { year: 1947 }
+origin: { place: Vögisheim, modern_country: Germany, coordinates: { lat: 47.79, lon: 7.62 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q69169
+summary: >-
+  A German schoolteacher who became, with Baeumler, the leading Nazi theorist of education and
+  rector at Frankfurt and Heidelberg. Schooling was to serve the race and nation, not the pupil's
+  own mind.
+works:
+  - { title: 'Philosophie der Erziehung', date: { year: 1922 } }
+  - { title: 'Nationalpolitische Erziehung', date: { year: 1932 } }
+image:
+  file: ernst-krieck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R24765,_Prof._Dr._Ernst_Krieck.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Attacked Heidegger in his journal in 1934 as a nihilist whose philosophy was of no use to the movement: a quarrel between two party members.'
+    sources:
+      - 'Ernst Krieck, "Germanischer Mythos und Heideggersche Philosophie", Volk im Werden 2 (1934)'

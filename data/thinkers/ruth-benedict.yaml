@@ -1,0 +1,50 @@
+id: ruth-benedict
+name: 'Ruth Benedict'
+kind: scientist
+tier: 3
+born: { year: 1887 }
+died: { year: 1948 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+fields: [natural-philosophy, ethics]
+wikidata: Q228822
+summary: >-
+  An American anthropologist who compared cultures to personalities, each choosing its own arc
+  from the range of human gifts. In 1940 she wrote a history of racism as a modern superstition,
+  and a pamphlet of hers for soldiers was withdrawn after a congressman objected that it showed
+  northern blacks outscoring southern whites on army tests.
+works:
+  - { title: 'Patterns of Culture', date: { year: 1934 } }
+  - { title: 'Race: Science and Politics', date: { year: 1940 } }
+  - { title: 'The Chrysanthemum and the Sword', date: { year: 1946 } }
+image:
+  file: ruth-benedict.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ruth_Benedict.jpg
+  license: public-domain
+  credit: World Telegram staff photographer
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'Took her doctorate with Boas at Columbia and became his closest colleague.'
+    sources:
+      - 'Wikipedia, Ruth Benedict'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Used his Apollonian and Dionysian to contrast the Pueblo peoples with their neighbours.'
+    sources:
+      - 'Ruth Benedict, Patterns of Culture (1934), ch. 4'
+  - type: critiqued
+    target: gobineau
+    confidence: documented
+    note: "Traced racism from Gobineau's defence of the nobility to the nationalists who put whole nations in its place."
+    sources:
+      - 'Ruth Benedict, Race: Science and Politics (New York: Modern Age Books, 1940)'
+  - type: critiqued
+    target: houston-stewart-chamberlain
+    confidence: documented
+    note: 'Showed that Chamberlain could not say how a Teuton was to be known, and fell back on feeling.'
+    sources:
+      - 'Ruth Benedict, Race: Science and Politics (New York: Modern Age Books, 1940)'

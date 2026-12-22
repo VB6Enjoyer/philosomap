@@ -1,0 +1,54 @@
+id: kevin-macdonald
+name: 'Kevin MacDonald'
+kind: psychologist
+tier: 4
+born: { year: 1944 }
+origin:
+  {
+    place: 'Oshkosh, Wisconsin',
+    modern_country: United States,
+    coordinates: { lat: 44.02, lon: -88.56 },
+  }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q1380706
+summary: >-
+  An American psychologist, retired from California State University, who claims that Judaism is
+  an evolved strategy for competing with other groups, and that Jewish thinkers undermined the
+  West. White supremacists rely on him. His university's academic senate dissociated itself
+  from his work, and scholars of evolution find that he picks his evidence and assumes what he
+  should prove.
+works:
+  - { title: 'A People That Shall Dwell Alone', date: { year: 1994 } }
+  - { title: 'The Culture of Critique', date: { year: 1998 } }
+image:
+  file: kevin-macdonald.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kevin_MacDonald_at_American_Freedom_Party_Conference.jpg
+  license: cc-by-3.0
+  credit: American Freedom Party
+relations:
+  - type: critiqued
+    target: franz-boas
+    confidence: documented
+    note: "Treats Boas's anthropology as a Jewish campaign and not as science. The charge says nothing against Boas's findings, which others have tested."
+    sources:
+      - 'Kevin MacDonald, The Culture of Critique (Westport: Praeger, 1998)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Reads psychoanalysis as a weapon against gentile culture.'
+    sources:
+      - 'Kevin MacDonald, The Culture of Critique (Westport: Praeger, 1998)'
+  - type: critiqued
+    target: adorno
+    confidence: documented
+    note: "Casts the Frankfurt School in the same plot. Joan Braune traces his version to the antisemitic myth of 'Cultural Marxism'."
+    sources:
+      - 'Kevin MacDonald, The Culture of Critique (Westport: Praeger, 1998)'
+      - 'Joan Braune, "Who''s Afraid of the Frankfurt School?", Journal of Social Justice 9 (2019)'
+  - type: collaborated
+    target: david-irving
+    confidence: documented
+    note: 'Testified for Irving in his failed libel suit of 2000, the only witness to do so willingly.'
+    sources:
+      - 'Wikipedia, Kevin MacDonald (evolutionary psychologist)'

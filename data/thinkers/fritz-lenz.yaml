@@ -1,0 +1,24 @@
+id: fritz-lenz
+name: 'Fritz Lenz'
+kind: scientist
+tier: 4
+born: { year: 1887 }
+died: { year: 1976 }
+origin: { place: Pflugrade, modern_country: Poland, coordinates: { lat: 53.58, lon: 15.08 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, politics]
+wikidata: Q111712
+summary: >-
+  A German geneticist who held the first chair of racial hygiene, in Munich, and boasted in 1931
+  that Hitler had taken his main ideas. He ranked races by mental worth and backed sterilization.
+  After the war he became professor of genetics at Göttingen.
+works:
+  - { title: 'Human Heredity', date: { year: 1921 } }
+relations:
+  - type: studied_under
+    target: alfred-ploetz
+    confidence: documented
+    note: "Ploetz was his teacher in racial hygiene, and he edited Ploetz's journal."
+    sources:
+      - 'Wikipedia, Fritz Lenz'

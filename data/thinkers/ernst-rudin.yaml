@@ -1,0 +1,31 @@
+id: ernst-rudin
+name: 'Ernst Rüdin'
+kind: scientist
+tier: 4
+born: { year: 1874 }
+died: { year: 1952 }
+origin: { place: St. Gallen, modern_country: Switzerland, coordinates: { lat: 47.42, lon: 9.38 } }
+eras: [nineteenth-century, contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, psychology]
+wikidata: Q124822
+summary: >-
+  A Swiss-born psychiatrist who studied how schizophrenia runs in families, and helped to write
+  and defend the Nazi law of 1933 under which some four hundred thousand people were sterilized by
+  force. He also supported the killing of disabled patients. His own data showed no simple
+  inheritance of the kind that law assumed.
+works:
+  - { title: 'On the Inheritance and New Development of Dementia Praecox', date: { year: 1916 } }
+image:
+  file: ernst-rudin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_R%C3%BCdin.jpg
+  license: public-domain
+  credit: anonymous/unknown
+relations:
+  - type: collaborated
+    target: alfred-ploetz
+    confidence: documented
+    note: 'Founded the German Society for Racial Hygiene with Ploetz, who was married to his sister.'
+    sources:
+      - 'Wikipedia, Alfred Ploetz'
+      - 'Wikipedia, Ernst Rüdin'

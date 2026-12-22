@@ -1,0 +1,62 @@
+id: ernst-cassirer
+name: 'Ernst Cassirer'
+kind: philosopher
+tier: 2
+born: { year: 1874 }
+died: { year: 1945 }
+origin: { place: Wrocław, modern_country: Poland, coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [contemporary]
+fields: [epistemology, philosophy-of-language, philosophy-of-science]
+wikidata: Q57188
+summary: >-
+  A German Jewish philosopher who held that we live in a world of symbols: language, myth, art and
+  science are each a way of giving form. He was one of the first Jewish rectors of a German
+  university, at Hamburg, and left Germany in 1933. His last book asks how myth, thought to be
+  overcome, was manufactured like machine guns and took over a modern state.
+works:
+  - { title: 'Substance and Function', date: { year: 1910 } }
+  - { title: 'The Philosophy of Symbolic Forms', date: { year: 1923 } }
+  - { title: 'An Essay on Man', date: { year: 1944 } }
+  - { title: 'The Myth of the State', date: { year: 1946 } }
+image:
+  file: ernst-cassirer.jpg
+  source: https://commons.wikimedia.org/wiki/File:ErnstCassirer.jpg
+  license: public-domain
+  credit: Contemporary photograph
+relations:
+  - type: studied_under
+    target: hermann-cohen
+    confidence: documented
+    note: "Studied with Cohen at Marburg, and led his school's thought from science to all of culture."
+    sources:
+      - 'Wikipedia, Ernst Cassirer'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Turned Kant's critique of reason into a critique of culture."
+    sources:
+      - 'Ernst Cassirer, The Philosophy of Symbolic Forms (1923–1929)'
+  - type: debated
+    target: heidegger
+    confidence: documented
+    note: 'Met Heidegger at Davos in 1929 before an audience of students: reason and culture against finitude and dread.'
+    sources:
+      - 'Wikipedia, Ernst Cassirer'
+  - type: critiqued
+    target: gobineau
+    confidence: documented
+    note: "Showed how Gobineau's worship of race eats up every other value, religion and the nation included."
+    sources:
+      - 'Ernst Cassirer, The Myth of the State (1946), ch. 16'
+  - type: critiqued
+    target: thomas-carlyle
+    confidence: documented
+    note: "Traced one root of the cult of the leader to Carlyle's lectures on heroes, while clearing him of what others made of it."
+    sources:
+      - 'Ernst Cassirer, The Myth of the State (1946), ch. 15'
+  - type: critiqued
+    target: oswald-spengler
+    confidence: documented
+    note: "Read Spengler's fated decline as fortune-telling that taught Germans to give up on acting."
+    sources:
+      - 'Ernst Cassirer, The Myth of the State (1946), ch. 18'

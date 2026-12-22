@@ -1,0 +1,42 @@
+id: moeller-van-den-bruck
+name: 'Arthur Moeller van den Bruck'
+kind: writer
+tier: 4
+born: { year: 1876 }
+died: { year: 1925 }
+origin: { place: Solingen, modern_country: Germany, coordinates: { lat: 51.17, lon: 7.08 } }
+eras: [nineteenth-century, contemporary]
+schools: [conservative-revolution]
+fields: [politics, history]
+wikidata: Q77466
+summary: >-
+  A German critic whose book The Third Reich gave the Nazis their name for the state. He wanted a
+  conservatism that would create things worth conserving, neither liberal nor Marxist. He met
+  Hitler in 1922 and thought him crude; the Nazis used his title and dropped his thought. He
+  killed himself in 1925.
+works:
+  - { title: 'Das dritte Reich', date: { year: 1923 } }
+image:
+  file: moeller-van-den-bruck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Moeller_van_den_Bruck.jpg
+  license: cc-by-sa-4.0
+  credit: Bennorey
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Read Nietzsche in place of his schoolbooks.'
+    sources:
+      - 'Wikipedia, Arthur Moeller van den Bruck'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'Edited the first full German edition of Dostoevsky, and took from him the hope of a young people against the old West.'
+    sources:
+      - 'Wikipedia, Arthur Moeller van den Bruck'
+  - type: critiqued
+    target: hitler
+    confidence: scholarly
+    note: "Turned Hitler down after hearing him in 1922, for his 'proletarian primitiveness'."
+    sources:
+      - 'Wikipedia, Arthur Moeller van den Bruck'

@@ -1,0 +1,46 @@
+id: oswald-mosley
+name: 'Oswald Mosley'
+kind: statesman
+tier: 4
+born: { year: 1896 }
+died: { year: 1980 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q332400
+summary: >-
+  An English politician who went from the Conservatives to Labour to the British Union of
+  Fascists, which he led in marches against the Jews of east London, stopped at Cable Street in
+  1936. He was interned in 1940. After the war he preached a united white Europe.
+works:
+  - { title: 'The Greater Britain', date: { year: 1932 } }
+image:
+  file: oswald-mosley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oswald_mosley_MP.jpg
+  license: public-domain
+  credit: Bassano Ltd
+relations:
+  - type: influenced_by
+    target: mussolini
+    confidence: documented
+    note: 'Came back from a visit to Rome in 1932 sure that fascism was the way for Britain, and founded his party within the year.'
+    sources:
+      - 'Wikipedia, Oswald Mosley'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Took from Keynes, in the 1920s, the case for public works and credit to end unemployment. Keynes had praise for his Labour plans, and none for his fascism.'
+    sources:
+      - 'Robert Skidelsky, Oswald Mosley (London: Macmillan, 1975)'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: scholarly
+    note: "Answered Spengler's decline of the West with fascism as the cure."
+    sources:
+      - 'Robert Skidelsky, Oswald Mosley (London: Macmillan, 1975)'
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: "Married in Goebbels's house in Berlin in 1936 with Hitler as a guest, and sought his leave for a radio station."
+    sources:
+      - 'Wikipedia, Oswald Mosley'

@@ -1,0 +1,45 @@
+id: hans-gunther
+name: 'Hans F. K. Günther'
+alt_names: ['Hans Friedrich Karl Günther']
+kind: writer
+tier: 4
+born: { year: 1891 }
+died: { year: 1968 }
+origin:
+  { place: Freiburg im Breisgau, modern_country: Germany, coordinates: { lat: 48, lon: 7.85 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q62757
+summary: >-
+  A German philologist, not a biologist, whose handbooks on the 'racial science' of the German
+  people sold in the hundreds of thousands and earned him the name Race-Pope. The Nazis had a
+  chair made for him. He sorted Europeans into types by skull and hair; the types do not match
+  real lines of descent. He went on to deny the Holocaust.
+works:
+  - { title: 'Ritter, Tod und Teufel', date: { year: 1920 } }
+  - { title: 'Rassenkunde des deutschen Volkes', date: { year: 1922 } }
+image:
+  file: hans-gunther.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0912-500,_Prof._Hans_G%C3%BCnther.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: gobineau
+    confidence: documented
+    note: 'Gobineau was the chief source of his theories.'
+    sources:
+      - 'Wikipedia, Hans F. K. Günther'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Worked ideas from Darwin into his theory. Darwin himself had stressed how far human races shade into one another.'
+    sources:
+      - 'Wikipedia, Hans F. K. Günther'
+  - type: influenced_by
+    target: eugen-fischer
+    confidence: scholarly
+    note: 'Learned his racial anthropology from Fischer in Freiburg.'
+    sources:
+      - 'Wikipedia, Hans F. K. Günther'

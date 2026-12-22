@@ -1,0 +1,35 @@
+id: alfred-ploetz
+name: 'Alfred Ploetz'
+kind: scientist
+tier: 4
+born: { year: 1860 }
+died: { year: 1940 }
+origin: { place: Świnoujście, modern_country: Poland, coordinates: { lat: 53.91, lon: 14.25 } }
+eras: [nineteenth-century, contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, politics]
+wikidata: Q66296
+summary: >-
+  A German doctor who coined the term racial hygiene and organized the movement for it. He began
+  among socialists who planned a commune in America, and ended in the Nazi Party. He wanted the
+  birth of the 'unfit' prevented, and took hardship to be proof of poor blood.
+works:
+  - { title: 'Grundlinien einer Rassenhygiene', date: { year: 1895 } }
+image:
+  file: alfred-ploetz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfred_Ploetz.jpg
+  license: public-domain
+  credit: J.F. Lehmann (1864-1935), Munich, Galerie Hervorr.
+relations:
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: 'Read Haeckel with his circle of student friends, and heard him lecture.'
+    sources:
+      - 'Wikipedia, Alfred Ploetz'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Drew from his reading of Darwin the fear that medicine and welfare were undoing selection.'
+    sources:
+      - 'Wikipedia, Alfred Ploetz'

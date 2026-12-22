@@ -1,0 +1,42 @@
+id: magnus-hirschfeld
+name: 'Magnus Hirschfeld'
+kind: scientist
+tier: 3
+born: { year: 1868 }
+died: { year: 1935 }
+origin: { place: Kołobrzeg, modern_country: Poland, coordinates: { lat: 54.18, lon: 15.58 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, ethics, politics]
+wikidata: Q57592
+summary: >-
+  A German Jewish doctor who began the first movement for the rights of homosexuals and founded an
+  institute for the science of sex in Berlin. The Nazis wrecked it and burned its library in May
+  1933. In exile he wrote Racism, one of the first books to use the word as its title, finding the
+  theory of race empty as science and deadly as politics.
+works:
+  - { title: 'Die Homosexualität des Mannes und des Weibes', date: { year: 1914 } }
+  - { title: 'Racism', date: { year: 1938 } }
+image:
+  file: magnus-hirschfeld.jpg
+  source: https://commons.wikimedia.org/wiki/File:Magnus_Hirschfeld_(1928).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: gobineau
+    confidence: scholarly
+    note: 'Named Gobineau among the fathers of the creed he set out to refute.'
+    sources:
+      - 'Magnus Hirschfeld, Racism (London: Victor Gollancz, 1938)'
+  - type: critiqued
+    target: houston-stewart-chamberlain
+    confidence: scholarly
+    note: 'Named Chamberlain as the man who carried it into Germany.'
+    sources:
+      - 'Magnus Hirschfeld, Racism (London: Victor Gollancz, 1938)'
+  - type: critiqued
+    target: hans-gunther
+    confidence: scholarly
+    note: 'Mocked the racial types of Günther, whose own looks did not fit the ideal.'
+    sources:
+      - 'Magnus Hirschfeld, Racism (London: Victor Gollancz, 1938)'

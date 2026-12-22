@@ -1,0 +1,35 @@
+id: philipp-lenard
+name: 'Philipp Lenard'
+kind: scientist
+tier: 4
+born: { year: 1862 }
+died: { year: 1947 }
+origin: { place: Bratislava, modern_country: Slovakia, coordinates: { lat: 48.15, lon: 17.11 } }
+eras: [nineteenth-century, contemporary]
+schools: [national-socialism]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q57063
+summary: >-
+  A Nobel laureate in physics for his work on cathode rays, whose envy and antisemitism led him to
+  found 'German physics', which rejected relativity as a Jewish fraud. Relativity has passed every
+  test, and it was Einstein who explained Lenard's own best result.
+works:
+  - { title: 'Deutsche Physik', date: { year: 1936 } }
+image:
+  file: philipp-lenard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Phillipp_Lenard_in_1900.jpg
+  license: public-domain
+  credit: Not mentioned in any source
+relations:
+  - type: debated
+    target: einstein
+    confidence: documented
+    note: 'Faced Einstein in a public dispute over relativity at Bad Nauheim in 1920. He had begun as an admirer and ended by calling it a Jewish fraud.'
+    sources:
+      - 'Wikipedia, Philipp Lenard'
+  - type: influenced_by
+    target: hitler
+    confidence: documented
+    note: 'Declared for Hitler with Johannes Stark in 1924, long before the party had power.'
+    sources:
+      - 'Wikipedia, Philipp Lenard'

@@ -1,0 +1,40 @@
+id: julius-streicher
+name: 'Julius Streicher'
+kind: writer
+tier: 4
+born: { year: 1885 }
+died: { year: 1946 }
+origin: { place: Fleinhausen, modern_country: Germany, coordinates: { lat: 48.36, lon: 10.57 } }
+eras: [contemporary]
+schools: [national-socialism]
+fields: [politics]
+wikidata: Q76984
+summary: >-
+  The publisher of Der Stürmer, a weekly that fed its readers obscene lies about Jews, among them
+  the medieval tale of ritual murder. The court at Nuremberg found that he had called for their
+  extermination year after year while knowing it was under way, and hanged him: a rare case of a
+  man executed for his words.
+image:
+  file: julius-streicher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1997-011-24,_Julius_Streicher.jpg
+  license: cc-by-sa-3.0-de
+  credit: Hoffmann, Heinrich
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Brought his own following over to Hitler in 1922, and marched beside him in the Munich putsch.'
+    sources:
+      - 'Wikipedia, Julius Streicher'
+  - type: influenced_by
+    target: treitschke
+    confidence: documented
+    note: "Printed Treitschke's line that the Jews are our misfortune at the foot of every front page."
+    sources:
+      - 'Wikipedia, Heinrich von Treitschke'
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: 'Told the court at Nuremberg that Luther would be in the dock beside him for his book on the Jews.'
+    sources:
+      - 'Trial of the Major War Criminals before the International Military Tribunal, vol. 12 (29 April 1946)'
