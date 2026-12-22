@@ -124,6 +124,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Leonard E. Read, author of I, Pencil, now linked to spontaneous order and to Milton Friedman, with Jacob Hornberger; and Joseph Salerno, on whom Kristoffer Mousten Hansen builds (`data/thinkers/leonard-read.yaml`, `data/thinkers/jacob-hornberger.yaml`, `data/thinkers/joseph-salerno.yaml`).
 - Nicolás Cachanosky, co-author of the dollarization plan Milei endorsed, and Oscar Grau, Milei's critic among the followers of Hoppe (`data/thinkers/nicolas-cachanosky.yaml`, `data/thinkers/oscar-grau.yaml`).
 - Fourteen more contemporary writers and scholars: Iskra Fileva, Jonathan Mirsky, Loren Cobb, Karol Zdybel, Juan Fernando Carpio, Jacek Sierpiński, Joseph Solis-Mullen, Lipton Matthews, Handre van Heerden, Neil Lock, Marian Halcombe, Greg Guevara (Jreg), Emil Kirkegaard and Bryan Pesta (`data/thinkers/`).
+- Moral psychology: Jonathan Haidt, with Jesse Graham, Peter Ditto, Ravi Iyer and Sena Koleva, his partners in moral foundations theory, and the thinkers behind it: Émile Durkheim, Jean Piaget, Lawrence Kohlberg and Richard Shweder (`data/thinkers/`).
+- Sociologists of the city: William Julius Wilson, Robert Sampson, Patrick Sharkey, Gerard Torrats-Espinosa and Delaram Takyar (`data/thinkers/`).
+- North Korea's three rulers, Kim Il Sung, Kim Jong Il and Kim Jong Un, and Hwang Jang-yop, the philosopher who shaped Juche and later fled (`data/thinkers/`).
+- Economists, writers and lawyers: Paul Krugman, Yanis Varoufakis, Stefan Karlsson, William L. Anderson, David Graeber, Frederick Douglass, Timothy Sandefur, William Gillis, Stanisław Wójtowicz, Rainer Zitelmann, Paul H. Lewis and Ricardo Kirschbaum (`data/thinkers/`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed

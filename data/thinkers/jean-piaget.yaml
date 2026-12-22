@@ -1,0 +1,41 @@
+id: jean-piaget
+name: 'Jean Piaget'
+kind: psychologist
+tier: 2
+born: { year: 1896 }
+died: { year: 1980 }
+origin: { place: Neuchâtel, modern_country: Switzerland, coordinates: { lat: 46.99, lon: 6.93 } }
+eras: [contemporary]
+fields: [psychology, epistemology]
+wikidata: Q123190
+summary: >-
+  A Swiss psychologist who watched and questioned children to learn how knowledge grows. He found
+  that they do not just know less than adults but think differently, and build their understanding
+  in stages by acting on the world. He called his whole project genetic epistemology.
+key_ideas:
+  - title: 'Stages of development'
+    text: 'Children pass, in the same order, from acting on things to reasoning about what is merely possible.'
+  - title: 'Assimilation and accommodation'
+    text: 'We fit new experience into what we know, and change what we know when it will not fit.'
+works:
+  - { title: 'The Moral Judgment of the Child', date: { year: 1932 } }
+  - { title: 'The Construction of Reality in the Child', date: { year: 1937 } }
+  - { title: 'Genetic Epistemology', date: { year: 1970 } }
+image:
+  file: jean-piaget.png
+  source: https://commons.wikimedia.org/wiki/File:Jean_Piaget_in_Ann_Arbor_(cropped).png
+  license: public-domain
+  credit: Unidentified (Ensian published by University of Michigan)
+relations:
+  - type: debated
+    target: chomsky
+    confidence: documented
+    note: "Met Chomsky at Royaumont in October 1975, and held that language grows out of a child's general intelligence and is not inborn."
+    sources:
+      - 'Massimo Piattelli-Palmarini (ed.), Language and Learning: The Debate between Jean Piaget and Noam Chomsky (Harvard University Press, 1980)'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: "Kept Kant's view that the mind gives experience its form, but held that these forms are built up in childhood."
+    sources:
+      - "Richard F. Kitchener, Piaget's Theory of Knowledge (Yale University Press, 1986)"

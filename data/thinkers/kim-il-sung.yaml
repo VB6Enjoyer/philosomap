@@ -1,0 +1,48 @@
+id: kim-il-sung
+name: 'Kim Il Sung'
+native_name: 김일성
+kind: statesman
+tier: 3
+born: { year: 1912 }
+died: { year: 1994 }
+origin: { place: Pyongyang, modern_country: North Korea, coordinates: { lat: 38.99, lon: 125.66 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q41117
+summary: >-
+  The founder of North Korea, who ruled it from 1948 until his death. A guerrilla against Japan,
+  he was put in place by the Soviet Union, and invaded the South in 1950. He proclaimed Juche, or
+  self-reliance, and built a one-party state with prison camps and a cult around his family.
+key_ideas:
+  - title: 'Juche'
+    text: 'A nation must be the master of its own revolution, independent in politics, economy and defence.'
+works:
+  - {
+      title: 'On Eliminating Dogmatism and Formalism and Establishing Juche in Ideological Work',
+      date: { year: 1955 },
+    }
+image:
+  file: kim-il-sung.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alt_Kim_Il_Sung_portrait.jpeg
+  license: cc-by-2.0
+  credit: Mark Fahey
+relations:
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Presented his doctrine as Marxism-Leninism applied to Korea, before his state put its own name on it.'
+    sources:
+      - 'Wikipedia, Juche'
+  - type: influenced_by
+    target: stalin
+    confidence: documented
+    note: "Came to power with Stalin's backing, and took over his model of party, plan and purge."
+    sources:
+      - 'Wikipedia, Kim Il Sung'
+      - 'Wikipedia, Juche'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: scholarly
+    note: "Fought beside the Chinese communists in Manchuria, and gave his speech on Juche during a purge much like Mao's campaign at Yan'an."
+    sources:
+      - 'Wikipedia, On Eliminating Dogmatism and Formalism and Establishing Juche in Ideological Work'

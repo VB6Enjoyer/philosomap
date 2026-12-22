@@ -1,0 +1,45 @@
+id: david-graeber
+name: 'David Graeber'
+kind: sociologist
+tier: 3
+born: { year: 1961 }
+died: { year: 2020 }
+origin:
+  { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [economics, politics, history]
+wikidata: Q1174579
+summary: >-
+  An American anthropologist and anarchist who taught at the London School of Economics and helped
+  start Occupy Wall Street. He argued that debt is older than money, that many modern jobs are
+  pointless, and that people have lived without rulers far more often than we suppose.
+works:
+  - { title: 'Toward an Anthropological Theory of Value', date: { year: 2001 } }
+  - { title: 'Debt: The First 5,000 Years', date: { year: 2011 } }
+  - { title: 'Bullshit Jobs', date: { year: 2018 } }
+  - { title: 'The Dawn of Everything', date: { year: 2021 } }
+image:
+  file: david-graeber.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Graeber_2015-03-07_(16741093492)_(cropped).jpg
+  license: cc-by-2.0
+  credit: Guido van Nispen from amsterdam, the netherlands; L1002769
+relations:
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Calls the story that money arose from barter, which Smith made famous, a myth that no anthropologist has ever confirmed.'
+    sources:
+      - 'David Graeber, Debt: The First 5,000 Years (2011), ch. 2'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "Wrote with Andrej Grubačić an introduction to Kropotkin's Mutual Aid, as a book whose time had come again."
+    sources:
+      - 'David Graeber and Andrej Grubačić, introduction to Peter Kropotkin, Mutual Aid: An Illuminated Factor of Evolution (PM Press, 2021)'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: "Tried to join Marx's theory of value to Marcel Mauss's study of the gift."
+    sources:
+      - 'Wikipedia, David Graeber'

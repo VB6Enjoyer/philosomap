@@ -1,0 +1,52 @@
+id: emile-durkheim
+name: 'Émile Durkheim'
+kind: sociologist
+tier: 2
+born: { year: 1858 }
+died: { year: 1917 }
+origin: { place: Épinal, modern_country: France, coordinates: { lat: 48.17, lon: 6.45 } }
+eras: [contemporary]
+fields: [ethics, philosophy-of-religion, law, politics]
+wikidata: Q15948
+summary: >-
+  A founder of sociology, who made it a university subject in France. He held that a society is
+  more than the people in it: its rules, beliefs and rites act on each of us from outside. He
+  studied the division of labour, suicide and religion to show how societies hold together, and
+  how they come apart.
+key_ideas:
+  - title: 'Social facts'
+    text: 'Laws, customs and beliefs exist before each of us and press on us; they are to be studied as things.'
+  - title: 'Anomie'
+    text: 'When the rules that limit our wishes break down, freedom turns into distress.'
+  - title: 'The sacred'
+    text: 'In worship a society honours, without knowing it, its own power over its members.'
+works:
+  - { title: 'The Division of Labour in Society', date: { year: 1893 } }
+  - { title: 'The Rules of Sociological Method', date: { year: 1895 } }
+  - { title: 'Suicide', date: { year: 1897 } }
+  - { title: 'The Elementary Forms of the Religious Life', date: { year: 1912 } }
+image:
+  file: emile-durkheim.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Took from Comte the idea of a science of society built on facts, while finding Comte himself too fond of grand laws of history.'
+    sources:
+      - 'Émile Durkheim, The Rules of Sociological Method (1895), chs. 1–2'
+      - 'Wikipedia, Émile Durkheim'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Wrote his Latin thesis on Montesquieu, whom he counted among the forerunners of sociology.'
+    sources:
+      - 'Wikipedia, Émile Durkheim'
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: 'Answered Spencer that a society cannot rest on private contracts alone, since every contract relies on rules that nobody agreed to one by one.'
+    sources:
+      - 'Émile Durkheim, The Division of Labour in Society (1893), book 1, ch. 7'

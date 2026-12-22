@@ -128,6 +128,11 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   novels: no documented influence on or from anyone on the map.
 
 - **J. R. Donner**: no writer or article of this name was found. Needs a title or a link.
+- **Steven Greenhut**, R Street Institute; _Abuse of Power_ (2004), _Plunder!_ (2009). In _Reason_ he quotes Tocqueville (3 July 2026) and Orwell's _1984_ (21 August 2026), but a quotation is not a debt. Leads: his books on eminent domain and public-sector unions; interviews on what shaped him.
+- **Roger Cohen** (born 1955, London; Wikidata Q1566314), _New York Times_ columnist; _Hearts Grown Brutal_ (1998), _The Girl from Human Street_ (2015), _An Affirming Flame_ (2023, titled after Auden). A column of July 2011 opens with a remark of Isaiah Berlin's, no more. Leads: the introductions to his books.
+- **Patrick A. Testa**, economist, Tulane; "The Economic Legacy of Expulsion" (_Economic Journal_, 2021), "The Other Great Migration" (with Bazzi, Ferrara, Fiszbein and Pearson). Leads: whether his papers build on Krugman's economic geography, which their abstracts do not say.
+- **Serge Kernbach**, roboticist, Cybertronica Research, Stuttgart; "Unconventional Research in USSR and Russia" (arXiv, 2013). No tie found. Leads: his dissertation on self-organisation in groups of robots, which may draw on Prigogine.
+- **Unai Cano** (born 1999, Irún), journalist, _The Objective_, then _La Gaceta_. No text on a thinker found. Needs a title or a link.
 
 ## On the map, needing checks
 
@@ -480,6 +485,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Zanotti and Peter Lewin; Fileva on Moore's paradox and on John Doris; Neil Lock and Frank van Dun;
   Mirsky against Edgar Snow; Kirkegaard and Pesta on Arthur Jensen and Richard Lynn; Mead's studies
   with Josiah Royce.
+- **Timothy Sandefur** is tied to Jefferson, Douglass and Rand by the subjects and arguments of his books as their publisher describes them; each tie needs a passage. He also wrote a life of Jacob Bronowski, who is not on the map.
+- **Yanis Varoufakis**: his debts to Marx and Keynes rest on reports of "How I Became an Erratic Marxist" (_The Guardian_, 18 February 2015), which could not be opened; check them against the text.
+- **Robert Sampson**'s tie to Jane Jacobs is one remark in the paper cited, read only in a search extract; _Great American City_ may give a firmer one.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
