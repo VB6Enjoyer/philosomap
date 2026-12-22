@@ -1,0 +1,42 @@
+id: thomas-nagel
+name: 'Thomas Nagel'
+kind: philosopher
+tier: 2
+born: { year: 1937 }
+origin: { place: Belgrade, modern_country: Serbia, coordinates: { lat: 44.82, lon: 20.46 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, ethics, politics]
+wikidata: Q350239
+summary: >-
+  An American philosopher, born in Belgrade, who taught at New York University. In asking what it
+  is like to be a bat, he argued that no outside description can capture experience itself. The
+  pull between the personal view and the view from nowhere runs through all his work.
+key_ideas:
+  - title: 'What it is like'
+    text: 'A creature is conscious if there is something it is like to be that creature, and this no objective account can include.'
+  - title: 'Moral luck'
+    text: 'We blame people for what is partly out of their control, and cannot stop doing so.'
+works:
+  - { title: 'The Possibility of Altruism', date: { year: 1970 } }
+  - { title: 'What Is It Like to Be a Bat?', date: { year: 1974 } }
+  - { title: 'The View from Nowhere', date: { year: 1986 } }
+  - { title: 'Mind and Cosmos', date: { year: 2012 } }
+image:
+  file: thomas-nagel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Nagel_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Nagelt
+relations:
+  - type: studied_under
+    target: rawls
+    confidence: documented
+    note: 'Studied with Rawls at Cornell, and wrote his thesis under him at Harvard.'
+    sources:
+      - 'Wikipedia, Thomas Nagel'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'Objected that Nozick assumes absolute rights without giving them any foundation.'
+    sources:
+      - 'Thomas Nagel, "Libertarianism without Foundations", Yale Law Journal 85 (1975)'

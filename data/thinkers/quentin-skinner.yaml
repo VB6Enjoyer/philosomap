@@ -1,0 +1,48 @@
+id: quentin-skinner
+name: 'Quentin Skinner'
+kind: writer
+tier: 3
+born: { year: 1940 }
+origin: { place: Oldham, modern_country: United Kingdom, coordinates: { lat: 53.54, lon: -2.12 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q465807
+summary: >-
+  An English historian of political thought. He reads old texts as moves in the arguments of their
+  day, and recovered from Rome and Renaissance Italy the idea that to be free is to have no
+  master, not merely to be left alone.
+works:
+  - { title: 'The Foundations of Modern Political Thought', date: { year: 1978 } }
+  - { title: 'Liberty before Liberalism', date: { year: 1998 } }
+  - { title: 'Hobbes and Republican Liberty', date: { year: 2008 } }
+image:
+  file: quentin-skinner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Quentin_skinner_david_cobley.jpg
+  license: cc-by-sa-4.0
+  credit: Peter Stone; David Cobley
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Took from the later Wittgenstein the idea that words are deeds, so that to understand a text is to see what its author was doing.'
+    sources:
+      - 'Quentin Skinner, "Meaning and Understanding in the History of Ideas", History and Theory 8:1 (1969)'
+      - 'Wikipedia, Quentin Skinner'
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: "Found in Machiavelli's Discourses a view of liberty that later liberals had forgotten."
+    sources:
+      - 'Quentin Skinner, "The Republican Ideal of Political Liberty", in Gisela Bock, Quentin Skinner and Maurizio Viroli (eds.), Machiavelli and Republicanism (1990)'
+  - type: critiqued
+    target: isaiah-berlin
+    confidence: documented
+    note: "Added to Berlin's two concepts of liberty a third, freedom from dependence on the will of another."
+    sources:
+      - 'Quentin Skinner, "A Third Concept of Liberty", Proceedings of the British Academy 117 (2002)'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Presents Hobbes as the deliberate enemy of republican liberty, who redefined freedom as the mere absence of outside obstacles.'
+    sources:
+      - 'Quentin Skinner, Hobbes and Republican Liberty (Cambridge University Press, 2008)'

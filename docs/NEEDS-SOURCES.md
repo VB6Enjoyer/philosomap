@@ -467,7 +467,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   about Gods_. Dreamy Moon and Hamster are pen names: do not add a real name. Bagus, Hansen, Sharp,
   Drum, Filip, Ramin, Vance, Flynn, Andreen, McCollum, Toptschij, Williams, Calderón, Zaheer and
   Kriger have no portraits. Leads: an exchange between Bagus and Hansen himself (only Bagus's with
-  Hülsmann was found); Oppy's debates with Edward Feser and William Lane Craig; Ramin's comparison of
+  Hülsmann was found); Oppy's debates with Edward Feser; Ramin's comparison of
   Anselm and Avicenna; Sharp's work with A. J. Muste; Zaheer's other teachers, Amin Ahsan Islahi and
   Israr Ahmed; Bayly on García Márquez.
 - **Mead, Read, Salerno and the wave around them**: Lipton Matthews's ties come from one list of
@@ -488,6 +488,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Timothy Sandefur** is tied to Jefferson, Douglass and Rand by the subjects and arguments of his books as their publisher describes them; each tie needs a passage. He also wrote a life of Jacob Bronowski, who is not on the map.
 - **Yanis Varoufakis**: his debts to Marx and Keynes rest on reports of "How I Became an Erratic Marxist" (_The Guardian_, 18 February 2015), which could not be opened; check them against the text.
 - **Robert Sampson**'s tie to Jane Jacobs is one remark in the paper cited, read only in a search extract; _Great American City_ may give a firmer one.
+- **Ostrom, Coase, Craig and the wave around them**: Benson's ties to Rothbard and David Friedman, Stringham's to Rothbard and Leeson's to Mises rest on lists of influences in Wikipedia; each needs a passage. Tipito Enojado's rest on an announced line-up; an interview naming his influences would be better, and his real name is left out on purpose. Craig's debate with Oppy is known from write-ups, not the recording. Benson, Coase, Knight, Vincent Ostrom, Koons, Schmidtz, Hasnas, Candela, Paniagua, Megger, Wiśniewski, Thunder, Grobocopatel and Tipito Enojado have no portraits. Leads: Powell's teachers at George Mason; Pigou, whom Coase and Demsetz both answer; Alchian, Demsetz's co-author; Peter Singer and Pogge on world poverty.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.

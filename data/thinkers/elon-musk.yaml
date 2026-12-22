@@ -1,0 +1,32 @@
+id: elon-musk
+name: 'Elon Musk'
+kind: statesman
+tier: 3
+born: { year: 1971 }
+origin: { place: Pretoria, modern_country: South Africa, coordinates: { lat: -25.75, lon: 28.19 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q317521
+summary: >-
+  A businessman born in South Africa, head of Tesla and SpaceX and the richest person in the
+  world. He bought Twitter in 2022, backed Donald Trump, and in 2025 led a drive to cut the
+  American government. Admirers call him a champion of free speech and progress; critics charge
+  him with spreading falsehoods and helping the far right.
+image:
+  file: elon-musk.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg
+  license: cc-by-sa-4.0
+  credit: Gage Skidmore
+relations:
+  - type: collaborated
+    target: milei
+    confidence: documented
+    note: "Waved at a conservative conference in February 2025 the chainsaw that Milei had just given him, Milei's own emblem for cutting the state."
+    sources:
+      - '"Elon Musk Wields ''Chainsaw for Bureaucracy'' on Stage Before Speaking at CPAC", PBS News (20 February 2025)'
+  - type: influenced_by
+    target: tolkien
+    confidence: documented
+    note: 'Has put his success down in part to books read as a boy, The Lord of the Rings among them.'
+    sources:
+      - 'Wikipedia, Elon Musk'

@@ -1,0 +1,59 @@
+id: alasdair-macintyre
+name: 'Alasdair MacIntyre'
+kind: philosopher
+tier: 2
+born: { year: 1929 }
+died: { year: 2025 }
+origin: { place: Glasgow, modern_country: United Kingdom, coordinates: { lat: 55.86, lon: -4.25 } }
+eras: [contemporary]
+fields: [ethics, politics]
+wikidata: Q310178
+summary: >-
+  A Scottish-American philosopher who moved from Marxism to Aristotle and then to the Catholic
+  Church. He argued that modern moral debate is made of fragments from lost traditions, and that
+  virtues make sense only within shared practices and the story of a whole life.
+key_ideas:
+  - title: 'Practices and their goods'
+    text: 'Chess, farming or medicine have goods of their own, which only the virtues let us reach.'
+  - title: 'Life as a story'
+    text: 'To know what I should do, I must first know of what stories I am a part.'
+works:
+  - { title: 'After Virtue', date: { year: 1981 } }
+  - { title: 'Whose Justice? Which Rationality?', date: { year: 1988 } }
+  - { title: 'Dependent Rational Animals', date: { year: 1999 } }
+image:
+  file: alasdair-macintyre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alasdair_MacIntyre.jpg
+  license: cc-by-2.0
+  credit: Sean O'Connor
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Holds that the only way out of modern moral confusion is a return to Aristotle's virtues and his idea of human purpose."
+    sources:
+      - 'Alasdair MacIntyre, After Virtue (1981), chs. 9–12'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Came to think that Aquinas had joined Aristotle and Augustine in the best tradition of moral enquiry so far.'
+    sources:
+      - 'Alasdair MacIntyre, Whose Justice? Which Rationality? (1988), chs. 10–11'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Began as a Marxist, and kept Marx's sense that capitalism wears away common life."
+    sources:
+      - 'Alasdair MacIntyre, Marxism: An Interpretation (1953)'
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'Credits Nietzsche with seeing through Enlightenment morality, but holds that his answer fails once Aristotle is back in play.'
+    sources:
+      - 'Alasdair MacIntyre, After Virtue (1981), chs. 9 and 18'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Objects that Rawls, like Nozick, leaves desert out of justice, since both start from individuals with no shared good.'
+    sources:
+      - 'Alasdair MacIntyre, After Virtue (1981), ch. 17'

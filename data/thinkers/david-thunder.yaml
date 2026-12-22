@@ -1,0 +1,40 @@
+id: david-thunder
+name: 'David Thunder'
+kind: philosopher
+tier: 4
+floruit: { year: 2025 }
+eras: [contemporary]
+fields: [politics, ethics]
+summary: >-
+  An Irish political philosopher at the University of Navarra. He argues that the sovereign state
+  claims too much, and that a free society is a federation of many self-governing communities.
+works:
+  - { title: 'Citizenship and the Pursuit of the Worthy Life', date: { year: 2014 } }
+  - { title: 'The Polycentric Republic', date: { year: 2025 } }
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Traces to Hobbes the mistake of making one sovereign the source of all civil order.'
+    sources:
+      - '"The Case Against the Sovereign State: In Conversation with David Thunder", Governance Podcast, King''s College London (17 February 2020)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Finds that Rawls, like the older contract theorists, passes over the associations between the citizen and the state.'
+    sources:
+      - '"The Case Against the Sovereign State: In Conversation with David Thunder", Governance Podcast, King''s College London (17 February 2020)'
+  - type: influenced_by
+    target: alasdair-macintyre
+    confidence: documented
+    note: "Builds on MacIntyre's account of the moral failure of the modern state."
+    sources:
+      - 'David Thunder, The Polycentric Republic (Routledge, 2025)'
+      - 'Review of The Polycentric Republic, City Journal'
+  - type: influenced_by
+    target: vincent-ostrom
+    confidence: documented
+    note: 'Draws on Ostrom for the idea that self-government is practised in many associations, not only in politics.'
+    sources:
+      - '"The Case Against the Sovereign State: In Conversation with David Thunder", Governance Podcast, King''s College London (17 February 2020)'
+      - 'Review of The Polycentric Republic, City Journal'

@@ -1,0 +1,47 @@
+id: tyler-cowen
+name: 'Tyler Cowen'
+kind: economist
+tier: 3
+born: { year: 1962 }
+origin:
+  {
+    place: 'Bergen County, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.96, lon: -74.07 },
+  }
+eras: [contemporary]
+fields: [economics, aesthetics, politics]
+wikidata: Q602278
+summary: >-
+  An American economist at George Mason University, known for the blog Marginal Revolution, which
+  he writes with Alex Tabarrok. He holds that lasting growth should be almost the first aim of
+  policy, and that markets need a capable state.
+works:
+  - { title: 'In Praise of Commercial Culture', date: { year: 1998 } }
+  - { title: 'The Great Stagnation', date: { year: 2011 } }
+  - { title: 'Stubborn Attachments', date: { year: 2018 } }
+image:
+  file: tyler-cowen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tyler_Cowen_1.jpg
+  license: cc-by-sa-3.0
+  credit: Tyler Cowen
+relations:
+  - type: studied_under
+    target: thomas-schelling
+    confidence: documented
+    note: 'Took his doctorate at Harvard in 1987 with Schelling as his adviser.'
+    sources:
+      - 'Wikipedia, Tyler Cowen'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Named Plato when asked who had most influenced the way he thinks.'
+    sources:
+      - 'Sean Illing, "9 Questions for Tyler Cowen", Vox (3 June 2017)'
+  - type: debated
+    target: david-friedman
+    confidence: documented
+    note: 'Argued that private protection agencies would tend to merge into a state; Friedman replied that law can be a private good.'
+    sources:
+      - 'Tyler Cowen, "Law as a Public Good: The Economics of Anarchy", Economics and Philosophy 8:2 (1992)'
+      - 'David D. Friedman, "Law as a Private Good: A Response to Tyler Cowen on the Economics of Anarchy", Economics and Philosophy 10:2 (1994), pp. 319–327'

@@ -1,0 +1,51 @@
+id: william-lane-craig
+name: 'William Lane Craig'
+kind: philosopher
+tier: 3
+born: { year: 1949 }
+origin: { place: Peoria, modern_country: United States, coordinates: { lat: 40.69, lon: -89.59 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q1233528
+summary: >-
+  An American philosopher and Christian apologist, known for his public debates with atheists. He
+  revived the kalam argument of medieval Islam: whatever begins to exist has a cause; the universe
+  began to exist; so it has a cause.
+works:
+  - { title: 'The Kalam Cosmological Argument', date: { year: 1979 } }
+  - { title: 'Reasonable Faith', date: { year: 1984 } }
+  - { title: 'Time and Eternity', date: { year: 2001 } }
+image:
+  file: william-lane-craig.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Lane_Craig.jpg
+  license: cc-by-3.0
+  credit: ReasonableFaith.org; Reasonable Faith Press Kit
+relations:
+  - type: influenced_by
+    target: al-ghazali
+    confidence: documented
+    note: 'Takes the kalam argument from al-Ghazali, and with him holds that only a free choice could explain why the world began when it did.'
+    sources:
+      - 'William Lane Craig, The Kalam Cosmological Argument (1979)'
+      - 'Wikipedia, Kalam cosmological argument'
+  - type: influenced_by
+    target: molina
+    confidence: documented
+    note: "Defends Molina's doctrine that God knows what every free creature would do in any situation."
+    sources:
+      - 'William Lane Craig, The Only Wise God (1987)'
+      - 'Wikipedia, William Lane Craig'
+  - type: influenced_by
+    target: alvin-plantinga
+    confidence: documented
+    note: 'Follows Plantinga in holding that a believer can know Christianity to be true without argument.'
+    sources:
+      - 'William Lane Craig, Reasonable Faith, 3rd ed. (2008), ch. 1'
+  - type: debated
+    target: graham-oppy
+    confidence: documented
+    note: 'Debated with Oppy in May 2020 whether the usefulness of mathematics in describing nature points to God.'
+    sources:
+      - 'William Lane Craig and Graham Oppy, debate hosted by Capturing Christianity (May 2020)'
+      - '"Does Math Point to God?", Triablogue (14 May 2020)'

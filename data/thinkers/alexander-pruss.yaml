@@ -1,0 +1,42 @@
+id: alexander-pruss
+name: 'Alexander Pruss'
+kind: philosopher
+tier: 4
+born: { year: 1973 }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, philosophy-of-religion, ethics, mathematics]
+wikidata: Q14949517
+summary: >-
+  A Canadian philosopher and mathematician, born in Poland, who teaches at Baylor University. He
+  defends the principle that everything has an explanation, and builds on it arguments for God.
+works:
+  - { title: 'The Principle of Sufficient Reason: A Reassessment', date: { year: 2006 } }
+  - { title: 'Actuality, Possibility, and Worlds', date: { year: 2011 } }
+  - { title: 'Infinity, Causation, and Paradox', date: { year: 2018 } }
+image:
+  file: alexander-pruss.png
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Pruss.png
+  license: cc-by-3.0
+  credit: arpruss
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: "Defends Leibniz's principle of sufficient reason, and like him places possible worlds in the mind of God."
+    sources:
+      - 'Alexander R. Pruss, The Principle of Sufficient Reason: A Reassessment (Cambridge University Press, 2006)'
+      - 'Alexander R. Pruss, Actuality, Possibility, and Worlds (2011)'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Answers Hume, who held that we can conceive of a thing coming to be without any cause.'
+    sources:
+      - 'Alexander R. Pruss, The Principle of Sufficient Reason: A Reassessment (Cambridge University Press, 2006)'
+      - 'Wikipedia, Alexander Pruss'
+  - type: collaborated
+    target: robert-koons
+    confidence: documented
+    note: 'Argued with Koons that to give up the principle of sufficient reason is to lose our knowledge of the world as well.'
+    sources:
+      - 'Robert C. Koons and Alexander R. Pruss, "Skepticism and the Principle of Sufficient Reason", Philosophical Studies 178 (2021), pp. 1079–1099'

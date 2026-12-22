@@ -128,6 +128,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sociologists of the city: William Julius Wilson, Robert Sampson, Patrick Sharkey, Gerard Torrats-Espinosa and Delaram Takyar (`data/thinkers/`).
 - North Korea's three rulers, Kim Il Sung, Kim Jong Il and Kim Jong Un, and Hwang Jang-yop, the philosopher who shaped Juche and later fled (`data/thinkers/`).
 - Economists, writers and lawyers: Paul Krugman, Yanis Varoufakis, Stefan Karlsson, William L. Anderson, David Graeber, Frederick Douglass, Timothy Sandefur, William Gillis, Stanisław Wójtowicz, Rainer Zitelmann, Paul H. Lewis and Ricardo Kirschbaum (`data/thinkers/`).
+- Economists of institutions, property and law: Elinor and Vincent Ostrom, Ronald Coase, Harold Demsetz, Frank Knight, Thomas Schelling, Tyler Cowen, Bruce Benson, Edward Stringham, Peter Leeson, Benjamin Powell, Rosolino Candela, Pablo Paniagua, Dawid Megger and Jakub Wiśniewski (`data/thinkers/`).
+- Philosophers of religion, morals and politics: Alvin Plantinga, William Lane Craig, Alexander Pruss, Robert Koons, Alasdair MacIntyre, Thomas Nagel, Philip Pettit, Quentin Skinner, Robert Goodin, David Schmidtz, Thomas Pogge, John Hasnas and David Thunder (`data/thinkers/`).
+- Public figures: Elon Musk, Rosendo Grobocopatel and Tipito Enojado (`data/thinkers/`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
 
 ### Changed

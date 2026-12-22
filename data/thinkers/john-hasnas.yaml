@@ -1,0 +1,33 @@
+id: john-hasnas
+name: 'John Hasnas'
+kind: philosopher
+tier: 4
+floruit: { year: 2005 }
+eras: [contemporary]
+fields: [law, ethics, politics]
+summary: >-
+  An American legal philosopher at Georgetown University. He argues that the rule of law is a
+  myth, since legal texts can be made to support opposite answers, and that rights and good rules
+  grow out of the settling of real disputes, as in the old common law.
+works:
+  - { title: 'The Myth of the Rule of Law', date: { year: 1995 } }
+  - { title: 'Common Law Liberalism', date: { year: 2024 } }
+relations:
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'Holds that Hayek, by giving judges the leading part, misread the common law and undid his own idea of an unplanned order.'
+    sources:
+      - 'John Hasnas, "Hayek, the Common Law, and Fluid Drive", New York University Journal of Law and Liberty 1 (2005)'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'Finds the natural rights that Nozick starts from poorly grounded, and puts in their place rights that evolve as people solve their quarrels.'
+    sources:
+      - 'John Hasnas, "Toward a Theory of Empirical Natural Rights", Social Philosophy and Policy 22:1 (2005)'
+  - type: debated
+    target: timothy-sandefur
+    confidence: documented
+    note: "Defended the idea of spontaneous order against Sandefur, blaming the trouble on Hayek's use of it."
+    sources:
+      - 'John Hasnas, "Four Solutions to Sandefur''s Problems", Cato Unbound (9 December 2009)'

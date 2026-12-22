@@ -1,0 +1,35 @@
+id: david-schmidtz
+name: 'David Schmidtz'
+kind: philosopher
+tier: 4
+born: { year: 1955 }
+eras: [contemporary]
+fields: [ethics, politics, economics]
+wikidata: Q5239544
+summary: >-
+  A Canadian-American philosopher at West Virginia University. He holds that justice is not one
+  principle but several, desert, reciprocity, equality and need, each with its own ground, and
+  that its rules should help people live well together.
+works:
+  - { title: 'Elements of Justice', date: { year: 2006 } }
+  - { title: 'Living Together', date: { year: 2023 } }
+relations:
+  - type: debated
+    target: robert-goodin
+    confidence: documented
+    note: 'Argued for individual responsibility, with Goodin for social provision, in a book written for and against the welfare state.'
+    sources:
+      - 'David Schmidtz and Robert E. Goodin, Social Welfare and Individual Responsibility: For and Against (Cambridge University Press, 1998)'
+  - type: influenced_by
+    target: nozick
+    confidence: documented
+    note: "Reworks Nozick's contrast between history and pattern in justice, and has edited a volume on him."
+    sources:
+      - 'David Schmidtz, "History and Pattern", Social Philosophy and Policy 22:1 (2005)'
+      - 'David Schmidtz (ed.), Robert Nozick (Cambridge University Press, 2002)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: "Grants the appeal of Rawls's theory, but rejects any single principle of distribution as the whole of justice."
+    sources:
+      - 'David Schmidtz, Elements of Justice (Cambridge University Press, 2006), part 6'

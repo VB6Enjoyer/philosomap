@@ -1,0 +1,34 @@
+id: peter-leeson
+name: 'Peter Leeson'
+kind: economist
+tier: 4
+born: { year: 1979 }
+eras: [contemporary]
+fields: [economics, history, law]
+wikidata: Q2593193
+summary: >-
+  An American economist at George Mason University who finds good sense in customs that look
+  absurd. He has explained the elected captains and written articles of pirates, trial by ordeal,
+  and how Somalia fared without a government.
+works:
+  - { title: 'The Invisible Hook', date: { year: 2009 } }
+  - { title: 'Anarchy Unbound', date: { year: 2014 } }
+  - { title: 'WTF?!', date: { year: 2017 } }
+image:
+  file: peter-leeson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_T._Leeson.jpg
+  license: cc-by-3.0
+  credit: Peter Leeson
+relations:
+  - type: studied_under
+    target: peter-boettke
+    confidence: documented
+    note: 'Took his doctorate at George Mason University under Boettke in 2005.'
+    sources:
+      - 'Wikipedia, Peter Leeson'
+  - type: influenced_by
+    target: mises
+    confidence: scholarly
+    note: 'Counts Mises among his influences, and like him takes all human action to be reasoned choice.'
+    sources:
+      - 'Wikipedia, Peter Leeson'

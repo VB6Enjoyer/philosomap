@@ -1,0 +1,48 @@
+id: elinor-ostrom
+name: 'Elinor Ostrom'
+kind: economist
+tier: 2
+born: { year: 1933 }
+died: { year: 2012 }
+origin:
+  { place: Los Angeles, modern_country: United States, coordinates: { lat: 34.05, lon: -118.24 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q153761
+summary: >-
+  An American political scientist, and in 2009 the first woman to win the Nobel prize in
+  economics. By studying irrigation systems, fisheries and village pastures around the world, she
+  showed that people who share a resource can often look after it by rules of their own making,
+  without either private owners or the state.
+key_ideas:
+  - title: 'Governing the commons'
+    text: 'Between the market and the state there is a third way: users who make, watch over and enforce their own rules.'
+  - title: 'Design principles'
+    text: 'Lasting commons have clear boundaries, rules that fit the place, a voice for users, and penalties that start small.'
+works:
+  - { title: 'Governing the Commons', date: { year: 1990 } }
+  - { title: 'Understanding Institutional Diversity', date: { year: 2005 } }
+image:
+  file: elinor-ostrom.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg
+  license: cc-by-sa-3.0
+  credit: Holger Motzkau
+relations:
+  - type: critiqued
+    target: hardin
+    confidence: documented
+    note: "Answered Hardin's tragedy of the commons with cases of shared pastures, forests and waters that their users had kept in good order for centuries."
+    sources:
+      - 'Elinor Ostrom, Governing the Commons (Cambridge University Press, 1990), ch. 1'
+  - type: collaborated
+    target: vincent-ostrom
+    confidence: documented
+    note: 'Founded with her husband Vincent, in 1973, the workshop at Indiana University where they studied how people govern themselves.'
+    sources:
+      - 'Wikipedia, Elinor Ostrom'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Showed by experiment and field study that people can keep agreements without the sword that Hobbes thought they needed.'
+    sources:
+      - 'Elinor Ostrom, James Walker and Roy Gardner, "Covenants With and Without a Sword: Self-Governance Is Possible", American Political Science Review 86:2 (1992)'
