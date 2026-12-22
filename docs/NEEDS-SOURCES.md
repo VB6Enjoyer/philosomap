@@ -127,9 +127,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Frank G. Slaughter** (1908–2001; Wikidata Q934642), physician and author of medical and biblical
   novels: no documented influence on or from anyone on the map.
 
-- **Greg Guevara (Jreg)** (b. 1997, Ottawa; Wikidata Q106434519), Canadian satirist behind _Centricide_
-  and "anti-centrism": he has parodied the Peterson–Žižek debate, but no source read states whom he
-  draws on or answers. Leads: his interviews with Joshua Citarella (_Doomscroll_).
+- **J. R. Donner**: no writer or article of this name was found. Needs a title or a link.
 
 ## On the map, needing checks
 
@@ -455,9 +453,9 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   source read states the influence); Iberall's work with Warren McCulloch and Harry Soodak.
 - **Bagus, Sraffa, Oppy, Sharp and the latest wave**: mises.org, Medium and IslamiCity refuse automated
   reading, so the Mises Institute essays (Bagus, Hülsmann, Hansen, Filip, Toptschij, Andreen, Vance,
-  McCollum) were checked through search extracts, reprints or feeds. **Boris Kriger**'s two ties rest
-  on the title of an essay that could not be opened, and it was not confirmed that the Medium author
-  and the author of recent papers on complex systems are the same person. **Khalid Zaheer**'s essay
+  McCollum) were checked through search extracts, reprints or feeds. **Boris Kriger**'s two ties were checked
+  against the abstract of the essay only, and it was not confirmed that the Medium author and the
+  author of recent papers on complex systems are the same person. **Khalid Zaheer**'s essay
   was read only in extracts from a copy on ghamidi.tv, and his dates are a guess. Flynn's targets come
   from the review in _Publishers Weekly_, Raisbeck's and Ghamidi's ties from Wikipedia. Sraffa, Sharp
   and Oppy are cited from well-known books that were not opened, apart from the contents of _Arguing
@@ -467,6 +465,21 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Hülsmann was found); Oppy's debates with Edward Feser and William Lane Craig; Ramin's comparison of
   Anselm and Avicenna; Sharp's work with A. J. Muste; Zaheer's other teachers, Amin Ahsan Islahi and
   Israr Ahmed; Bayly on García Márquez.
+- **Mead, Read, Salerno and the wave around them**: Lipton Matthews's ties come from one list of
+  favourite writers in an interview read only in a search extract, and Hornberger's from the opening
+  of his essay. Read's ties rest on Wikipedia. Mead, Habermas, Friedman and Salerno are cited from
+  well-known books that were not opened, and Aboulafia's and Cachanosky's works were checked by title
+  and abstract. **Greg Guevara (Jreg)** is tied only by a parody of the Peterson–Žižek debate; in an
+  interview with Know Your Meme he claims Rand, Evola and Che Guevara as favourites, but as a joke.
+  His old site, jreg.net, now belongs to a gambling page: do not link to it. **Emil Kirkegaard** and
+  **Bryan Pesta** are tied only to each other; keep their entries to what courts, universities and
+  journals have published. Pesta asked the Supreme Court to hear his case in 2026, and the outcome was
+  not checked. **Marian Halcombe** shares a name with a heroine of Wilkie Collins and may be a pen
+  name. The Wikidata entry used for **Jacek Sierpiński** (a Polish journalist) is assumed to be the
+  same person. Leads: Matthews against Eric Williams on slavery; Cachanosky's work with Gabriel
+  Zanotti and Peter Lewin; Fileva on Moore's paradox and on John Doris; Neil Lock and Frank van Dun;
+  Mirsky against Edgar Snow; Kirkegaard and Pesta on Arthur Jensen and Richard Lynn; Mead's studies
+  with Josiah Royce.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or
   birthplace. Leads: Bessen's _Learning by Doing_ (2015) and whom it builds on.
