@@ -1,0 +1,35 @@
+id: jose-marmol
+name: José Mármol
+kind: writer
+tier: 4
+born: { year: 1817 }
+died: { year: 1871 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+schools: [generation-of-37]
+fields: [literature, politics]
+wikidata: Q1709528
+summary: >-
+  Poet whom Rosas jailed at twenty-one and who wrote verses against him on the wall of his cell
+  with burnt sticks. In exile in Montevideo he published Amalia, a love story set in the terror of
+  1840 and often called the first Argentine novel. He ended his days, blind, as director of the
+  National Library.
+key_ideas:
+  - title: 'A novel as an accusation'
+    text: 'He put the dictator and his family into the book under their own names while they still ruled.'
+works:
+  - { title: 'Amalia', date: { year: 1851 } }
+  - { title: 'Cantos del peregrino', date: { year: 1847 } }
+image:
+  file: jose-marmol.png
+  source: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_M%C3%A1rmol.png
+  license: public-domain
+  credit: Unknown author, derivative work by Shooke
+relations:
+  - type: critiqued
+    target: juan-manuel-de-rosas
+    confidence: documented
+    note: 'Put him, his daughter and his secret police into Amalia, and cursed him in verse from exile.'
+    sources:
+      - 'Wikipedia, José Mármol'

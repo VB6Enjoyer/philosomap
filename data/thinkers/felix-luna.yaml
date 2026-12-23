@@ -1,0 +1,48 @@
+id: felix-luna
+name: Félix Luna
+kind: writer
+tier: 4
+born: { year: 1925 }
+died: { year: 2009 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [history, literature, music]
+wikidata: Q226053
+summary: >-
+  Radical lawyer who was jailed and tortured under Perón and grew into the best-read historian of
+  his country. He founded the magazine Todo es Historia and wrote the book that most Argentines
+  know on 1945. With the composer Ariel Ramírez he wrote the songs of Mujeres argentinas, among
+  them Alfonsina y el mar.
+key_ideas:
+  - title: 'History for everyone'
+    text: 'The past belongs to those who buy a magazine at the kiosk as much as to professors.'
+works:
+  - { title: 'El 45', date: { year: 1969 } }
+  - { title: 'Soy Roca', date: { year: 1989 } }
+  - { title: 'Alfonsina y el mar', date: { year: 1969 } }
+image:
+  file: felix-luna.jpg
+  source: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Luna.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: "Wrote the standard account of how he came to power, and judged him with a Radical's memory of prison."
+    sources:
+      - 'Félix Luna, El 45 (1969)'
+      - 'Nicolás Márquez, Perón: el fetiche de las masas, pdf pp. 23, 44'
+  - type: influenced_by
+    target: hipolito-yrigoyen
+    confidence: documented
+    note: 'Wrote his life as his own first book.'
+    sources:
+      - 'Wikipedia, Félix Luna'
+  - type: influenced_by
+    target: julio-argentino-roca
+    confidence: documented
+    note: 'Let Roca tell his own story in the first person in his best-selling book.'
+    sources:
+      - 'Félix Luna, Soy Roca (1989)'

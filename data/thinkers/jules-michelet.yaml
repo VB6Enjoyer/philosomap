@@ -1,0 +1,36 @@
+id: jules-michelet
+name: Jules Michelet
+kind: writer
+tier: 2
+born: { year: 1798 }
+died: { year: 1874 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [history, literature]
+wikidata: Q310791
+summary: >-
+  Printer's son who wrote the history of France as the life of a person, the people, whom he
+  wanted to raise from the dead. He made Vico known in France and gave the word Renaissance its
+  modern use. He lost his chair for refusing an oath to Napoleon III, and went on to write about
+  birds, the sea, women and witches.
+key_ideas:
+  - title: 'Resurrection'
+    text: 'History should bring back whole lives: soil, food, song and fear along with laws and battles.'
+  - title: 'The people as hero'
+    text: 'The great days of the Revolution belonged to the crowd and not to its leaders.'
+works:
+  - { title: 'Histoire de France', date: { year: 1833 } }
+  - { title: 'Histoire de la Révolution française', date: { year: 1847 } }
+  - { title: 'La Sorcière', date: { year: 1862 } }
+image:
+  file: jules-michelet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jules_Michelet_par_Thomas_Couture.jpg
+  license: public-domain
+  credit: Thomas Couture
+relations:
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: 'Learned Italian to translate the New Science, and said that he had no master but Vico.'
+    sources:
+      - 'Wikipedia, Jules Michelet'

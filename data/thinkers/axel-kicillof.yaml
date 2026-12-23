@@ -1,0 +1,39 @@
+id: axel-kicillof
+name: Axel Kicillof
+kind: economist
+tier: 4
+born: { year: 1971 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q3754443
+summary: >-
+  Economist who wrote his thesis at the University of Buenos Aires on Keynes's General Theory. As
+  minister of Cristina Kirchner he ran the nationalisation of the oil company YPF, a case that
+  ended up before a court in New York, and settled with the Paris Club. He has governed the
+  province of Buenos Aires since 2019.
+key_ideas:
+  - title: 'Back to the General Theory'
+    text: 'Textbooks have tamed Keynes. Read whole, he breaks with the theory he came from.'
+works:
+  - { title: 'Fundamentos de la Teoría general', date: { year: 2007 } }
+  - { title: 'De Smith a Keynes', date: { year: 2010 } }
+image:
+  file: axel-kicillof.jpg
+  source: https://commons.wikimedia.org/wiki/File:Axel_Kicillof_20190328.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Wrote his thesis on the origin and structure of the General Theory.'
+    sources:
+      - 'Wikipedia, Axel Kicillof'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Mixes Marx with Keynes in his teaching and writing.'
+    sources:
+      - 'Wikipedia, Axel Kicillof'

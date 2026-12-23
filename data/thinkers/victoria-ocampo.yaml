@@ -1,0 +1,61 @@
+id: victoria-ocampo
+name: Victoria Ocampo
+kind: writer
+tier: 3
+born: { year: 1890 }
+died: { year: 1979 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q72790
+summary: >-
+  Essayist who spent an inheritance on the magazine and publishing house Sur, where Argentines
+  first read Virginia Woolf, Camus and Huxley and where Borges printed his best stories. She
+  helped to found the Argentine Women's Union. The government of Perón jailed her for some weeks
+  in 1953. She was the first woman in the Argentine Academy of Letters.
+key_ideas:
+  - title: 'A bridge'
+    text: 'A magazine should bring the best writing of Europe and the two Americas into one conversation.'
+  - title: 'A woman in the first person'
+    text: 'Women had always been described by men, so it was time that they testified for themselves.'
+works:
+  - { title: 'Testimonios', date: { year: 1935 } }
+  - { title: 'Autobiografía', date: { year: 1979 } }
+image:
+  file: victoria-ocampo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victoria_Ocampo_y_Sur.jpg
+  license: public-domain
+  credit: Desconocida
+relations:
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Published him in Sur from the first year on, and had him made head of the National Library.'
+    sources:
+      - 'Wikipedia, Victoria Ocampo'
+  - type: collaborated
+    target: tagore
+    confidence: documented
+    note: 'Took him in when he fell ill in Buenos Aires in 1924 and wrote a book about his stay on the river.'
+    sources:
+      - 'Victoria Ocampo, Tagore en las barrancas de San Isidro (1961)'
+  - type: collaborated
+    target: ortega-y-gasset
+    confidence: documented
+    note: 'Printed him in Sur and had him as a guest in her house.'
+    sources:
+      - 'Wikipedia, Victoria Ocampo'
+  - type: influenced_by
+    target: virginia-woolf
+    confidence: documented
+    note: 'Wrote to her and about her, met her several times, and gave her a book of her own.'
+    sources:
+      - 'Wikipedia, Victoria Ocampo'
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Opposed his government and was jailed under it in 1953.'
+    sources:
+      - 'Wikipedia, Victoria Ocampo'
+      - 'Alicia Poderti, Perón: la construcción del mito político, pdf p. 92'

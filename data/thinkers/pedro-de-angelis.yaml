@@ -1,0 +1,47 @@
+id: pedro-de-angelis
+name: Pedro de Angelis
+alt_names: ['Pietro de Angelis']
+kind: writer
+tier: 4
+born: { year: 1784 }
+died: { year: 1859 }
+origin: { place: 'Naples', modern_country: Italy, coordinates: { lat: 40.85, lon: 14.27 } }
+eras: [nineteenth-century]
+fields: [history, literature]
+wikidata: Q6070420
+summary: >-
+  Neapolitan scholar who came to Buenos Aires in 1827 at Rivadavia's invitation and became the
+  chief pen of Rosas. His collection of documents on the River Plate is the first great printed
+  archive of the region. The exiles despised him and used his books.
+key_ideas:
+  - title: 'Print the papers'
+    text: 'He believed that the history of a new country should start by publishing its old maps, diaries and reports.'
+works:
+  - {
+      title: 'Colección de obras y documentos relativos a la historia antigua y moderna de las provincias del Río de la Plata',
+      date: { year: 1836 },
+    }
+image:
+  file: pedro-de-angelis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pedro_de_Angelis.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: juan-manuel-de-rosas
+    confidence: documented
+    note: 'Edited the newspapers of his government and answered its enemies in three languages.'
+    sources:
+      - 'Wikipedia (Spanish), Pedro de Angelis'
+  - type: collaborated
+    target: bernardino-rivadavia
+    confidence: documented
+    note: 'Came to Buenos Aires at his invitation to edit a government newspaper.'
+    sources:
+      - 'Wikipedia (Spanish), Pedro de Angelis'
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: 'Planned to make the work of his fellow Neapolitan known in Buenos Aires, a plan that the young Alberdi welcomed.'
+    sources:
+      - 'Juan Bautista Alberdi, Obras completas, vol. I (1886), pdf p. 176'

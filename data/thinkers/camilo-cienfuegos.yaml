@@ -1,0 +1,36 @@
+id: camilo-cienfuegos
+name: Camilo Cienfuegos
+kind: statesman
+tier: 4
+born: { year: 1932 }
+died: { year: 1959 }
+origin: { place: 'Havana', modern_country: Cuba, coordinates: { lat: 23.11, lon: -82.37 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q26853
+summary: >-
+  Tailor's son who came on the Granma and led one of the two columns that decided the Cuban war.
+  With his beard, hat and jokes he was perhaps the best loved of the rebels. In October 1959,
+  after going to Camagüey to arrest Huber Matos, he vanished with his plane over the sea. Nothing
+  was ever found, and rumours have never stopped.
+relations:
+  - type: collaborated
+    target: fidel-castro
+    confidence: documented
+    note: 'Commanded one of his columns and was the most popular of his officers.'
+    sources:
+      - 'Wikipedia, Camilo Cienfuegos'
+  - type: collaborated
+    target: che-guevara
+    confidence: documented
+    note: "Marched west in 1958 while Guevara's column took the centre; Guevara dedicated Guerrilla Warfare to him after his death."
+    sources:
+      - 'Che Guevara, Guerrilla Warfare (1960), dedication'
+      - 'Nicolás Márquez, La máquina de matar, pdf p. 47'
+      - 'Wikipedia, Camilo Cienfuegos'
+  - type: critiqued
+    target: huber-matos
+    confidence: documented
+    note: "Went to arrest him on Castro's orders in October 1959, and vanished on the flight home."
+    sources:
+      - 'Wikipedia, Camilo Cienfuegos'

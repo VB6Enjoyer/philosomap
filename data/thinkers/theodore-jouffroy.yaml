@@ -1,0 +1,37 @@
+id: theodore-jouffroy
+name: Théodore Jouffroy
+kind: philosopher
+tier: 4
+born: { year: 1796 }
+died: { year: 1842 }
+origin: { place: 'Les Pontets', modern_country: France, coordinates: { lat: 46.72, lon: 6.16 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [ethics, philosophy-of-mind, aesthetics]
+wikidata: Q610240
+summary: >-
+  Pupil of Cousin who lost his faith in one night and told of it in a famous page. He translated
+  the Scottish philosophers Reid and Stewart, taught that the mind can be studied by watching
+  itself, and gave a course on natural law that young South Americans read as a guide to their
+  time.
+key_ideas:
+  - title: 'How dogmas end'
+    text: 'A belief dies when people first stop examining it, then doubt it, and at last look for a new one.'
+  - title: 'Inner observation'
+    text: 'Facts of consciousness are facts, and psychology can rest on them without waiting for physiology.'
+works:
+  - { title: 'Mélanges philosophiques', date: { year: 1833 } }
+  - { title: 'Cours de droit naturel', date: { year: 1834 } }
+relations:
+  - type: studied_under
+    target: victor-cousin
+    confidence: documented
+    note: 'Studied with him at the École Normale and lost his faith there.'
+    sources:
+      - 'Wikipedia, Théodore Jouffroy'
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: 'Translated his complete works into French and took over his method of inner observation.'
+    sources:
+      - 'Wikipedia, Théodore Jouffroy'

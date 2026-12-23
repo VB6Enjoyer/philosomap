@@ -1,0 +1,81 @@
+id: arturo-jauretche
+name: Arturo Jauretche
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1974 }
+origin:
+  {
+    place: 'Lincoln, Buenos Aires',
+    modern_country: Argentina,
+    coordinates: { lat: -34.87, lon: -61.53 },
+  }
+eras: [contemporary]
+schools: [peronist]
+fields: [politics, history]
+wikidata: Q715315
+summary: >-
+  Country lawyer who fought in a Radical uprising of 1933 and wrote about it in gaucho verse with
+  a foreword by Borges. He founded FORJA with Scalabrini Ortiz, joined Perón in 1945 and ran the
+  bank of Buenos Aires province. After 1955 he turned plain talk and mockery into a weapon against
+  an educated class that, he said, saw its own country with foreign eyes.
+key_ideas:
+  - title: 'Colonial schooling'
+    text: 'A country can lose its independence in the classroom and the newspaper without a single foreign soldier.'
+  - title: 'Zonceras'
+    text: "Nonsense learned as a child passes for wisdom. The mother of them all is Sarmiento's civilisation and barbarism."
+works:
+  - { title: 'Los profetas del odio', date: { year: 1957 } }
+  - { title: 'El medio pelo en la sociedad argentina', date: { year: 1966 } }
+  - { title: 'Manual de zonceras argentinas', date: { year: 1968 } }
+image:
+  file: arturo-jauretche.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arturo_jauretche_retrato.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: peron
+    confidence: documented
+    note: 'Joined him from the Radical group FORJA, and ran the bank of Buenos Aires province under his government. Perón later used his analysis of the Prebisch plan.'
+    sources:
+      - 'Juan Domingo Perón, 1967: Correspondencia, entrevistas, escritos, mensajes (Biblioteca del Congreso de la Nación edition), pdf p. 24'
+      - 'Juan Domingo Perón, Los vendepatria (1957)'
+  - type: collaborated
+    target: raul-scalabrini-ortiz
+    confidence: documented
+    note: "Founded FORJA in 1935, which spread Scalabrini's studies of British power, and wrote with him in Qué."
+    sources:
+      - 'Juan Domingo Perón, 1967: Correspondencia, entrevistas, escritos, mensajes (Biblioteca del Congreso de la Nación edition), pdf p. 24'
+      - 'Wikipedia, Arturo Jauretche'
+  - type: critiqued
+    target: prebisch
+    confidence: documented
+    note: 'Answered his plan of 1955 with a book that called it a return to colonial status.'
+    sources:
+      - 'Arturo Jauretche, El Plan Prebisch: retorno al coloniaje (1955)'
+      - 'Juan Domingo Perón, Los vendepatria (1957)'
+  - type: critiqued
+    target: sarmiento
+    confidence: documented
+    note: 'Called civilisation and barbarism the mother of all Argentine nonsense: it takes whatever is foreign for good.'
+    sources:
+      - 'Arturo Jauretche, Manual de zonceras argentinas (1968)'
+  - type: critiqued
+    target: ezequiel-martinez-estrada
+    confidence: documented
+    note: 'Made him a chief target of Los profetas del odio, a thinker who hated the crowd he claimed to explain.'
+    sources:
+      - 'Arturo Jauretche, Los profetas del odio (1957)'
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'Had Borges write the foreword to his gaucho poem on the rising of 1933; politics later put them on opposite sides.'
+    sources:
+      - 'Wikipedia, Arturo Jauretche'
+  - type: influenced_by
+    target: hipolito-yrigoyen
+    confidence: documented
+    note: 'Followed his wing of the Radical party and fought for it with arms in 1933.'
+    sources:
+      - 'Wikipedia, Arturo Jauretche'

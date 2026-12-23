@@ -1,0 +1,45 @@
+id: tomas-eloy-martinez
+name: Tomás Eloy Martínez
+kind: writer
+tier: 4
+born: { year: 1934 }
+died: { year: 2010 }
+origin:
+  {
+    place: 'San Miguel de Tucumán',
+    modern_country: Argentina,
+    coordinates: { lat: -26.82, lon: -65.22 },
+  }
+eras: [contemporary]
+fields: [literature, history]
+wikidata: Q1362119
+summary: >-
+  Journalist who recorded Perón's memories in Madrid and later turned them into a novel that
+  corrects them. Santa Evita follows the embalmed body of Eva Perón, stolen by the army, and
+  invented so well that people quote its inventions as fact. The Triple A drove him into exile in
+  1975.
+key_ideas:
+  - title: 'Fiction against official memory'
+    text: 'When the powerful write their own past, a novel may get closer to the truth than a document.'
+works:
+  - { title: 'La novela de Perón', date: { year: 1985 } }
+  - { title: 'Santa Evita', date: { year: 1995 } }
+image:
+  file: tomas-eloy-martinez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tom%C3%A1s_Eloy_Mart%C3%ADnez.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Recorded his memoirs, found how much they left out, and answered with a novel.'
+    sources:
+      - 'Tomás Eloy Martínez, La novela de Perón (1985)'
+      - 'Alicia Poderti, Perón: la construcción del mito político, pdf p. 75'
+  - type: influenced_by
+    target: eva-peron
+    confidence: documented
+    note: 'Turned the travels of her corpse into the most translated Argentine novel of its time.'
+    sources:
+      - 'Tomás Eloy Martínez, Santa Evita (1995)'

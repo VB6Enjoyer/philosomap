@@ -1,0 +1,35 @@
+id: juan-lavalle
+name: Juan Lavalle
+kind: statesman
+tier: 4
+born: { year: 1797 }
+died: { year: 1841 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q2528692
+summary: >-
+  Cavalry officer who crossed the Andes with San Martín. Back from the war with Brazil he deposed
+  Dorrego, governor of Buenos Aires, and had him shot on his own order, urged on by friends who
+  wrote him letters. He later led an army against Rosas and was killed in Jujuy while retreating
+  north.
+image:
+  file: juan-lavalle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lavalle.jpg
+  license: public-domain
+  credit: Juan Manuel Estrada (1842-1894)
+relations:
+  - type: critiqued
+    target: manuel-dorrego
+    confidence: documented
+    note: 'Overthrew him in December 1828 and had him shot twelve days later without a trial.'
+    sources:
+      - 'Domingo Faustino Sarmiento, Facundo (1845; elaleph edition), pdf pp. 135–139'
+      - 'Wikipedia, Juan Lavalle'
+  - type: critiqued
+    target: juan-manuel-de-rosas
+    confidence: documented
+    note: 'Invaded Buenos Aires province against him in 1840 with French help and turned back near the city.'
+    sources:
+      - 'Wikipedia, Juan Lavalle'

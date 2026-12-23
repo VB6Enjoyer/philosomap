@@ -1,0 +1,57 @@
+id: carlos-astrada
+name: Carlos Astrada
+kind: philosopher
+tier: 4
+born: { year: 1894 }
+died: { year: 1970 }
+origin: { place: 'Córdoba', modern_country: Argentina, coordinates: { lat: -31.42, lon: -64.18 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [metaphysics]
+wikidata: Q2939300
+summary: >-
+  Philosopher from Córdoba who studied in Germany with Scheler, Husserl and Heidegger and taught
+  in Buenos Aires until Perón fell. He read the gaucho Martín Fierro as the founding myth of
+  Argentina and helped to organise the national philosophy congress of 1949. He went on from
+  Heidegger to Hegel and Marx, and met Mao in Beijing.
+key_ideas:
+  - title: 'The myth of the gaucho'
+    text: 'A people lives from a myth that sets it a task. The Argentine one is told in Martín Fierro.'
+  - title: 'Existence at play'
+    text: 'Human life is a wager without a guarantee, and it finds its form in action.'
+works:
+  - { title: 'El juego existencial', date: { year: 1933 } }
+  - { title: 'El mito gaucho', date: { year: 1948 } }
+image:
+  file: carlos-astrada.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carlos_astrada.jpg
+  license: public-domain
+  credit: Primitivojumento
+relations:
+  - type: collaborated
+    target: peron
+    confidence: documented
+    note: "Spoke for the existentialists at the congress of philosophy that Perón closed in 1949. He is one of several men said to have had a hand in Perón's speech."
+    sources:
+      - 'Juan Domingo Perón, La comunidad organizada (1949; Biblioteca del Congreso de la Nación edition), pdf pp. 11, 49, 53'
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'Followed his courses in Freiburg and remained in touch with him.'
+    sources:
+      - 'Wikipedia, Carlos Astrada'
+      - 'Juan Domingo Perón, La comunidad organizada (1949; Biblioteca del Congreso de la Nación edition), pdf pp. 53, 73'
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Studied with him in Freiburg.'
+    sources:
+      - 'Wikipedia, Carlos Astrada'
+      - 'Juan Domingo Perón, La comunidad organizada (1949; Biblioteca del Congreso de la Nación edition), pdf p. 73'
+  - type: influenced_by
+    target: jose-hernandez
+    confidence: documented
+    note: 'Read his Martín Fierro as the myth that founds Argentina.'
+    sources:
+      - 'Carlos Astrada, El mito gaucho (1948)'
+      - 'Juan Domingo Perón, La comunidad organizada (1949; Biblioteca del Congreso de la Nación edition), pdf p. 53'

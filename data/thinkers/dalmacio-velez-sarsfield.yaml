@@ -1,0 +1,39 @@
+id: dalmacio-velez-sarsfield
+name: Dalmacio Vélez Sarsfield
+kind: writer
+tier: 4
+born: { year: 1800 }
+died: { year: 1875 }
+origin:
+  { place: 'Amboy, Córdoba', modern_country: Argentina, coordinates: { lat: -32.17, lon: -64.57 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q437289
+summary: >-
+  Lawyer from Córdoba who wrote the Argentine Civil Code almost alone. It came into force in 1871
+  and stayed there until 2015. He borrowed widely, above all from the Brazilian Freitas and the
+  French commentators, and said so in long notes that judges cited as if they were law. He was
+  minister under Mitre and Sarmiento.
+key_ideas:
+  - title: 'Notes to the law'
+    text: 'Each article came with its sources, so that a judge could follow the argument behind the rule.'
+works:
+  - { title: 'Código Civil de la República Argentina', date: { year: 1869 } }
+image:
+  file: dalmacio-velez-sarsfield.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dalmacio_velezsarsfield_daguerrotipo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: bartolome-mitre
+    confidence: documented
+    note: 'Was his finance minister, and received from his government the task of writing the Civil Code.'
+    sources:
+      - 'Wikipedia, Dalmacio Vélez Sarsfield'
+  - type: collaborated
+    target: sarmiento
+    confidence: documented
+    note: 'Was interior minister in his government, which put the Civil Code into force.'
+    sources:
+      - 'Wikipedia, Dalmacio Vélez Sarsfield'
