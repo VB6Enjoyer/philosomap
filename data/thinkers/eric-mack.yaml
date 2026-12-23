@@ -1,0 +1,39 @@
+id: eric-mack
+name: Eric Mack
+kind: philosopher
+tier: 4
+born: { year: 1946 }
+eras: [contemporary]
+fields: [ethics, politics]
+wikidata: Q112553991
+summary: >-
+  American philosopher at Tulane who has worked for decades on the foundations of libertarian
+  rights. If each person has their own life to live and it is rational for them to pursue their
+  own good, then others have reason not to treat them as material for theirs.
+key_ideas:
+  - title: 'Agent-relative value'
+    text: 'Something can be truly good for me without giving everybody a reason to bring it about.'
+  - title: 'The self-ownership proviso'
+    text: 'People may be wronged when property is used to shut them out of using their own powers, even if nobody touches them.'
+works:
+  - { title: 'John Locke', date: { year: 2009 } }
+  - { title: 'Libertarianism', date: { year: 2018 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Wrote a short book on him and has long defended his natural right of property.'
+    sources:
+      - 'Eric Mack, John Locke (2009)'
+  - type: influenced_by
+    target: nozick
+    confidence: documented
+    note: 'Works from his view that persons are separate and may not be used, and wrote the standard survey of his politics.'
+    sources:
+      - "Eric Mack, Robert Nozick's Political Philosophy (Stanford Encyclopedia of Philosophy)"
+  - type: critiqued
+    target: ga-cohen
+    confidence: documented
+    note: 'Answered his attack on self-ownership in two long articles.'
+    sources:
+      - 'Eric Mack, Self-Ownership, Marxism, and Egalitarianism (2002)'

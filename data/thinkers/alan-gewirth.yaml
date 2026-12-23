@@ -1,0 +1,36 @@
+id: alan-gewirth
+name: Alan Gewirth
+kind: philosopher
+tier: 3
+born: { year: 1912 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.78, lon: -73.97 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, politics]
+wikidata: Q1687674
+summary: >-
+  American philosopher at Chicago who tried to prove a moral principle that nobody who acts can
+  deny. Whoever acts must claim the freedom and well-being that acting needs, and must then grant
+  the same to every other agent. He took this to support a welfare state.
+key_ideas:
+  - title: 'The principle of generic consistency'
+    text: 'Act in accord with the generic rights of those affected by what you do, as well as your own.'
+  - title: 'Rights to freedom and well-being'
+    text: 'Both are needed for any action at all, so every agent has a claim to them.'
+works:
+  - { title: 'Reason and Morality', date: { year: 1978 } }
+  - { title: 'Human Rights', date: { year: 1982 } }
+  - { title: 'The Community of Rights', date: { year: 1996 } }
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Kept his ambition of a supreme principle binding on every rational agent, but began from action and not from pure reason.'
+    sources:
+      - 'Wikipedia, Alan Gewirth'

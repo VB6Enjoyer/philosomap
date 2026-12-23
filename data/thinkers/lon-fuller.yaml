@@ -1,0 +1,48 @@
+id: lon-fuller
+name: Lon L. Fuller
+kind: philosopher
+tier: 3
+born: { year: 1902 }
+died: { year: 1978 }
+origin:
+  {
+    place: 'Hereford, Texas',
+    modern_country: United States,
+    coordinates: { lat: 34.82, lon: -102.4 },
+  }
+eras: [contemporary]
+fields: [law, ethics]
+wikidata: Q286431
+summary: >-
+  American jurist at Harvard who argued that law has a morality built into it. Rules that are
+  secret, retroactive, contradictory or impossible to obey fail to be law at all, as he showed
+  with the tale of a King Rex who fails in eight ways. His quarrel with Hart began over what to
+  make of Nazi statutes.
+key_ideas:
+  - title: 'The inner morality of law'
+    text: 'Rules must be general, public, clear, stable and possible to follow, and officials must keep to them.'
+  - title: 'Polycentric problems'
+    text: "Some disputes are like a spider's web, where a pull on one strand moves them all, and a court cannot settle them well."
+works:
+  - { title: 'The Law in Quest of Itself', date: { year: 1940 } }
+  - { title: 'The Case of the Speluncean Explorers', date: { year: 1949 } }
+  - { title: 'The Morality of Law', date: { year: 1964 } }
+relations:
+  - type: debated
+    target: h-l-a-hart
+    confidence: documented
+    note: 'Argued with him in 1958 over a wife who had denounced her husband under a Nazi statute. Hart held that it had been law, though evil. Fuller doubted that it had been law at all.'
+    sources:
+      - 'Wikipedia, Lon L. Fuller'
+  - type: critiqued
+    target: hans-kelsen
+    confidence: documented
+    note: 'Thought that his pure theory throws out what matters most about law, the purpose it serves.'
+    sources:
+      - 'Lon L. Fuller, The Law in Quest of Itself (1940)'
+  - type: influenced_by
+    target: michael-polanyi
+    confidence: documented
+    note: 'Took from him the notion of polycentric tasks, which no single authority can direct step by step.'
+    sources:
+      - 'Lon L. Fuller, The Forms and Limits of Adjudication (1978)'

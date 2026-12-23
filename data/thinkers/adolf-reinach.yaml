@@ -1,0 +1,36 @@
+id: adolf-reinach
+name: Adolf Reinach
+kind: philosopher
+tier: 3
+born: { year: 1883 }
+died: { year: 1917 }
+origin: { place: 'Mainz', modern_country: Germany, coordinates: { lat: 50.0, lon: 8.27 } }
+eras: [nineteenth-century, contemporary]
+schools: [phenomenologist]
+fields: [law, metaphysics, philosophy-of-language]
+wikidata: Q66061
+summary: >-
+  German philosopher, Husserl's right hand at Göttingen and by many accounts the best teacher
+  among the early phenomenologists. He described promises, orders and requests as acts that exist
+  only in being addressed to someone, four decades before Austin. He was killed in Flanders in the
+  First World War.
+key_ideas:
+  - title: 'Social acts'
+    text: 'To promise is to do something with words that must be heard, and it brings a claim and an obligation into being.'
+  - title: 'A priori foundations of law'
+    text: 'What a claim, a promise or ownership is does not depend on any statute, though statutes may depart from it.'
+works:
+  - { title: 'The A Priori Foundations of Civil Law', date: { year: 1913 } }
+relations:
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Came to him from Munich with other pupils of Lipps, and became his closest assistant at Göttingen.'
+    sources:
+      - 'Wikipedia, Adolf Reinach'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: "Defended him against Kant's reading: Hume had asked about the tie between cause and effect, not about pure reason."
+    sources:
+      - "Adolf Reinach, Kant's Interpretation of Hume's Problem (1911)"

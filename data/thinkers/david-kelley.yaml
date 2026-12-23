@@ -1,0 +1,47 @@
+id: david-kelley
+name: David Kelley
+kind: philosopher
+tier: 4
+born: { year: 1949 }
+origin:
+  {
+    place: 'Shaker Heights, Ohio',
+    modern_country: United States,
+    coordinates: { lat: 41.47, lon: -81.54 },
+  }
+eras: [contemporary]
+schools: [objectivist]
+fields: [epistemology, logic, ethics]
+wikidata: Q5235902
+summary: >-
+  American philosopher who defended the reliability of the senses in his thesis and wrote a widely
+  used logic textbook. Expelled from the main Objectivist institute in 1989 for speaking to
+  libertarians, he argued that Rand's philosophy is open to revision and founded what became the
+  Atlas Society.
+key_ideas:
+  - title: 'An open system'
+    text: 'Objectivism is a set of principles that can be corrected and extended, like any other body of knowledge.'
+  - title: 'Toleration'
+    text: 'Being mistaken is not the same as being wicked, and debate with those who disagree lends them no sanction.'
+works:
+  - { title: 'The Evidence of the Senses', date: { year: 1986 } }
+  - { title: 'Truth and Toleration', date: { year: 1990 } }
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Belonged to her circle, read her favourite poem at her funeral, and thinks her philosophy can be improved.'
+    sources:
+      - 'Wikipedia, David Kelley (philosopher)'
+  - type: studied_under
+    target: richard-rorty
+    confidence: documented
+    note: 'Wrote a defence of the senses under him at Princeton, against nearly everything Rorty came to stand for.'
+    sources:
+      - 'Wikipedia, David Kelley (philosopher)'
+  - type: studied_under
+    target: roderick-chisholm
+    confidence: documented
+    note: 'Studied with him at Brown.'
+    sources:
+      - 'Wikipedia, David Kelley (philosopher)'

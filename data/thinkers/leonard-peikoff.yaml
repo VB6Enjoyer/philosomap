@@ -1,0 +1,58 @@
+id: leonard-peikoff
+name: Leonard Peikoff
+kind: philosopher
+tier: 3
+born: { year: 1933 }
+origin: { place: 'Winnipeg', modern_country: Canada, coordinates: { lat: 49.9, lon: -97.14 } }
+eras: [contemporary]
+schools: [objectivist]
+fields: [metaphysics, epistemology, politics]
+wikidata: Q1235503
+summary: >-
+  Canadian-American philosopher, for thirty years a student and associate of Ayn Rand, who made
+  him her heir. He wrote the first systematic account of her philosophy, helped found the Ayn Rand
+  Institute, and holds that Objectivism is what she wrote, with nothing to be added.
+key_ideas:
+  - title: 'A closed system'
+    text: "A philosophy named for its author is complete when the author stops writing, and later ideas are someone else's."
+  - title: 'Kant and the camps'
+    text: "He blamed the rise of Nazism on German philosophy, above all on Kant's attack on reason and praise of duty."
+works:
+  - { title: 'The Ominous Parallels', date: { year: 1982 } }
+  - { title: 'Objectivism: The Philosophy of Ayn Rand', date: { year: 1991 } }
+image:
+  file: leonard-peikoff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leonard_Peikoff.tiff
+  license: cc-by-sa-3.0
+  credit: Leonard Peikoff; Leonard Peikoff via email
+relations:
+  - type: studied_under
+    target: ayn-rand
+    confidence: documented
+    note: 'Met her at seventeen, moved to New York to study near her and stayed until her death.'
+    sources:
+      - 'Wikipedia, Leonard Peikoff'
+  - type: studied_under
+    target: sidney-hook
+    confidence: documented
+    note: 'Wrote his thesis on the law of contradiction under him, a pragmatist who shared none of his views.'
+    sources:
+      - 'Wikipedia, Leonard Peikoff'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Held him responsible, through a century of followers, for the readiness of Germans to obey.'
+    sources:
+      - 'Leonard Peikoff, The Ominous Parallels (1982)'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'Saw in his worship of the state the second root of Nazism.'
+    sources:
+      - 'Leonard Peikoff, The Ominous Parallels (1982)'
+  - type: debated
+    target: david-kelley
+    confidence: documented
+    note: 'Answered his plea for tolerance with Fact and Value: false ideas on such a scale are dishonest, and to sanction them is to betray Rand. The movement split in 1989.'
+    sources:
+      - 'Wikipedia, Leonard Peikoff'

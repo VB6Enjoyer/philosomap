@@ -1,0 +1,33 @@
+id: linus-torvalds
+name: Linus Torvalds
+kind: scientist
+tier: 3
+born: { year: 1969 }
+origin: { place: 'Helsinki', modern_country: Finland, coordinates: { lat: 60.17, lon: 24.94 } }
+eras: [contemporary]
+fields: [mathematics]
+wikidata: Q34253
+summary: >-
+  Finnish-American programmer who as a student in Helsinki wrote the Linux kernel and put it on
+  the internet for others to improve. It now runs most servers and phones. He also wrote Git, with
+  which most programmers share their work. He prefers to talk of better engineering than of
+  freedom.
+key_ideas:
+  - title: 'Released early, improved by many'
+    text: 'Put unfinished work where strangers can read it, and the best repairs will come back.'
+  - title: 'Tools, not causes'
+    text: 'Open code is worth having because it works better, whatever one thinks of its politics.'
+works:
+  - { title: 'Just for Fun', date: { year: 2001 } }
+image:
+  file: linus-torvalds.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lc3_2018_(263682303)_(cropped).jpeg
+  license: cc-by-3.0
+  credit: Lf Asia
+relations:
+  - type: influenced_by
+    target: richard-stallman
+    confidence: documented
+    note: 'Moved Linux to the licence Stallman had written, after hearing him speak in Helsinki.'
+    sources:
+      - 'Wikipedia, Linus Torvalds'

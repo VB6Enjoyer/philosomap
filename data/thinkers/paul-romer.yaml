@@ -1,0 +1,60 @@
+id: paul-romer
+name: Paul Romer
+kind: economist
+tier: 3
+born: { year: 1955 }
+origin:
+  {
+    place: 'Denver, Colorado',
+    modern_country: United States,
+    coordinates: { lat: 39.74, lon: -104.99 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q509262
+nobel:
+  won:
+    - { prize: economics, year: 2018 }
+summary: >-
+  American economist who brought ideas inside the theory of growth. A recipe can be used by
+  everyone at once, unlike an oven, so an economy that keeps finding recipes need not slow down.
+  He shared the Nobel prize of 2018, later attacked colleagues for hiding politics in mathematics,
+  and proposed cities run under borrowed laws.
+key_ideas:
+  - title: 'Ideas are not used up'
+    text: "One person's use of an idea leaves it whole for the next, so its first copy is dear and the rest are cheap."
+  - title: 'Growth from within'
+    text: 'Discovery is something people do for gain, so policy can speed or slow it.'
+works:
+  - { title: 'Increasing Returns and Long-Run Growth', date: { year: 1986 } }
+  - { title: 'Endogenous Technological Change', date: { year: 1990 } }
+image:
+  file: paul-romer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Romer,_2005_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Doerrb at English Wikipedia
+relations:
+  - type: studied_under
+    target: robert-lucas
+    confidence: documented
+    note: 'Wrote the thesis that began the new theory of growth under him at Chicago.'
+    sources:
+      - 'Wikipedia, Paul Romer'
+  - type: influenced_by
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Started from his idea of learning by doing, that work itself leaves knowledge behind.'
+    sources:
+      - 'Paul Romer, Increasing Returns and Long-Run Growth (1986)'
+  - type: critiqued
+    target: robert-lucas
+    confidence: documented
+    note: 'Accused his former teacher, among others, of mathiness: equations that lend their dignity to loose words.'
+    sources:
+      - 'Paul Romer, Mathiness in the Theory of Economic Growth (2015)'
+  - type: influenced_by
+    target: robert-solow
+    confidence: documented
+    note: 'Set out to explain from within what he had left outside his model as the progress of technology.'
+    sources:
+      - 'Paul Romer, Endogenous Technological Change (1990)'

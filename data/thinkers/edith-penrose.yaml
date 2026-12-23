@@ -1,0 +1,37 @@
+id: edith-penrose
+name: Edith Penrose
+kind: economist
+tier: 3
+born: { year: 1914 }
+died: { year: 1996 }
+origin:
+  { place: 'Los Angeles', modern_country: United States, coordinates: { lat: 34.05, lon: -118.24 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q453859
+summary: >-
+  American-born British economist who asked how firms grow and answered from inside them. Managers
+  learn, and what they learn leaves resources idle that call for new uses. She had begun with the
+  economics of patents, and left the United States after defending Owen Lattimore against
+  McCarthy.
+key_ideas:
+  - title: 'The firm as a bundle of resources'
+    text: 'What a company can do depends on what its people know together, which cannot simply be bought.'
+  - title: 'A limit to growth'
+    text: 'A firm can only grow as fast as new managers can learn to work with the old.'
+works:
+  - { title: 'The Economics of the International Patent System', date: { year: 1951 } }
+  - { title: 'The Theory of the Growth of the Firm', date: { year: 1959 } }
+relations:
+  - type: studied_under
+    target: fritz-machlup
+    confidence: documented
+    note: 'Took both her higher degrees under him at Johns Hopkins.'
+    sources:
+      - 'Wikipedia, Edith Penrose'
+  - type: collaborated
+    target: fritz-machlup
+    confidence: documented
+    note: 'Wrote with him the history of the nineteenth-century campaign to abolish patents, which nearly succeeded.'
+    sources:
+      - 'Julio H. Cole, Patents and Copyrights: Do the Benefits Exceed the Costs? (2001), p. 84 n. 11'

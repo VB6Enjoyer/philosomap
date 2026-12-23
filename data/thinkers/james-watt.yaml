@@ -1,0 +1,48 @@
+id: james-watt
+name: James Watt
+kind: scientist
+tier: 2
+born: { year: 1736 }
+died: { year: 1819 }
+origin:
+  {
+    place: 'Greenock, Scotland',
+    modern_country: United Kingdom,
+    coordinates: { lat: 55.95, lon: -4.76 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [natural-philosophy, mathematics]
+wikidata: Q9041
+summary: >-
+  Scottish instrument maker who saw that Newcomen's steam engine wasted most of its heat by
+  cooling its own cylinder, and gave it a separate condenser. With Matthew Boulton he sold engines
+  to mines and mills. An act of Parliament stretched his patent to 1800, and whether that hastened
+  or delayed steam is still disputed.
+key_ideas:
+  - title: 'The separate condenser'
+    text: 'Let the steam turn back to water in another vessel, and the cylinder can stay hot.'
+  - title: 'Horsepower'
+    text: 'He measured engines by the horses they replaced, so that a mine owner could see what was saved.'
+works:
+  - {
+      title: 'A Method of Lessening the Consumption of Steam in Fire Engines',
+      date: { year: 1769 },
+    }
+image:
+  file: james-watt.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Watt_by_Henry_Howard.jpg
+  license: public-domain
+  credit: Henry Howard
+relations:
+  - type: collaborated
+    target: adam-smith
+    confidence: documented
+    note: 'Was his friend at Glasgow, where the university gave Watt a workshop. Late in life he carved a small head of Smith with a machine of his own.'
+    sources:
+      - 'Wikipedia, James Watt'
+  - type: collaborated
+    target: joseph-priestley
+    confidence: documented
+    note: 'Met with him in the Lunar Society of Birmingham and shared his work on the gases.'
+    sources:
+      - 'Wikipedia, Lunar Society of Birmingham'

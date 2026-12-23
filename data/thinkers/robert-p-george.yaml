@@ -1,0 +1,51 @@
+id: robert-p-george
+name: Robert P. George
+kind: philosopher
+tier: 4
+born: { year: 1955 }
+origin:
+  {
+    place: 'Morgantown, West Virginia',
+    modern_country: United States,
+    coordinates: { lat: 39.63, lon: -79.96 },
+  }
+eras: [contemporary]
+fields: [law, ethics, politics]
+wikidata: Q472881
+summary: >-
+  American legal philosopher at Princeton and a leading Catholic conservative. He argues from
+  reason, without appeal to scripture, that some goods are plain to everyone, that the law may
+  protect public morals, and that abortion and same-sex marriage are wrong. Critics reply that his
+  premises carry the religion in with them.
+key_ideas:
+  - title: 'Making men moral'
+    text: 'Law cannot make people good, but it can keep a moral environment in which being good is easier.'
+  - title: 'Basic goods'
+    text: 'Life, knowledge and friendship are worth wanting for themselves, and need no proof from a theory of human nature.'
+works:
+  - { title: 'Making Men Moral', date: { year: 1993 } }
+  - { title: 'In Defense of Natural Law', date: { year: 1999 } }
+image:
+  file: robert-p-george.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_P._George_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: debated
+    target: martha-nussbaum
+    confidence: documented
+    note: 'Disputed what she had told a Colorado court in 1993 about the ancient Greeks and homosexuality, and became one of her sternest critics.'
+    sources:
+      - 'Wikipedia, Martha Nussbaum'
+  - type: studied_under
+    target: john-finnis
+    confidence: documented
+    note: 'Wrote his Oxford thesis under him and carried the new natural law theory into American politics.'
+    sources:
+      - 'Wikipedia, Robert P. George'
+  - type: studied_under
+    target: joseph-raz
+    confidence: documented
+    note: 'Had him as his other supervisor at Oxford.'
+    sources:
+      - 'Wikipedia, Robert P. George'

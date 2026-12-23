@@ -1,0 +1,52 @@
+id: barry-smith
+name: Barry Smith
+alt_names: ['Barry Smith (ontologist)']
+kind: philosopher
+tier: 4
+born: { year: 1952 }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, philosophy-of-science]
+wikidata: Q809101
+summary: >-
+  British-American philosopher who recovered the realist wing of the school of Brentano and
+  Husserl, and then put its theory of parts and wholes to work. His Basic Formal Ontology gives
+  biologists, doctors and engineers a shared way to say what kinds of things their data are about.
+key_ideas:
+  - title: 'Applied ontology'
+    text: 'Databases can be joined only if they agree on what there is, which is a task for philosophers.'
+  - title: 'Austrian realism'
+    text: "Menger's economics and Reinach's law share the belief that there are intelligible structures in the social world."
+works:
+  - { title: 'Austrian Philosophy: The Legacy of Franz Brentano', date: { year: 1994 } }
+  - { title: 'Building Ontologies with Basic Formal Ontology', date: { year: 2015 } }
+image:
+  file: barry-smith.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barry_Smith.jpg
+  license: cc-by-sa-3.0
+  credit: Barry Smith
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Wrote his thesis on him and turned his logic of parts and wholes into applied ontology.'
+    sources:
+      - 'Wikipedia, Barry Smith (academic)'
+  - type: influenced_by
+    target: adolf-reinach
+    confidence: documented
+    note: 'Edited studies of him and showed that he had described speech acts long before Austin.'
+    sources:
+      - 'Wikipedia, Barry Smith (academic)'
+  - type: influenced_by
+    target: carl-menger
+    confidence: documented
+    note: 'Read his economics as an Aristotelian science of essences, at home beside Brentano.'
+    sources:
+      - 'Barry Smith, Austrian Philosophy (1994), ch. 10'
+  - type: critiqued
+    target: derrida
+    confidence: documented
+    note: 'Organised the letter to The Times that asked Cambridge not to give him an honorary degree in 1992.'
+    sources:
+      - 'Barry Smith and others, Derrida Degree: A Question of Honour (The Times, 9 May 1992)'

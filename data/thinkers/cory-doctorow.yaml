@@ -1,0 +1,49 @@
+id: cory-doctorow
+name: Cory Doctorow
+kind: writer
+tier: 3
+born: { year: 1971 }
+origin: { place: 'Toronto', modern_country: Canada, coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+schools: [free-culture]
+fields: [literature, politics, law]
+wikidata: Q110436
+summary: >-
+  Canadian-British novelist and campaigner for digital rights who gives away many of his books
+  under Creative Commons licences. Little Brother sends teenage hackers against a surveillance
+  state. His word enshittification names how platforms first please their users, then sell them,
+  then squeeze everyone.
+key_ideas:
+  - title: 'Enshittification'
+    text: 'A platform woos users, then favours business customers at their expense, then takes everything for itself, and dies.'
+  - title: 'Obscurity is the danger'
+    text: 'For most writers being unread is a greater threat than being copied.'
+works:
+  - { title: 'Down and Out in the Magic Kingdom', date: { year: 2003 } }
+  - { title: 'Little Brother', date: { year: 2008 } }
+  - { title: "Information Doesn't Want to Be Free", date: { year: 2014 } }
+image:
+  file: cory-doctorow.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cory_Doctorow_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: collaborated
+    target: aaron-swartz
+    confidence: documented
+    note: 'Swartz, a friend, wrote an afterword for his novel Homeland shortly before he died.'
+    sources:
+      - 'Cory Doctorow, Homeland (2013), afterword by Aaron Swartz'
+  - type: influenced_by
+    target: lawrence-lessig
+    confidence: documented
+    note: 'Released his first novel under the licences that Lessig had just launched, on the day it appeared.'
+    sources:
+      - 'Wikipedia, Cory Doctorow'
+      - 'Cory Doctorow, Down and Out in the Magic Kingdom (2003), a note about this book'
+  - type: influenced_by
+    target: orwell
+    confidence: documented
+    note: 'Took the title and the fear of Little Brother from Nineteen Eighty-Four.'
+    sources:
+      - 'Cory Doctorow, Little Brother (2008)'
