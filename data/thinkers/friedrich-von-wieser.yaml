@@ -1,0 +1,44 @@
+id: friedrich-von-wieser
+name: Friedrich von Wieser
+kind: economist
+tier: 3
+born: { year: 1851 }
+died: { year: 1926 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [austrian-school]
+fields: [economics, politics]
+wikidata: Q84482
+summary: >-
+  With his friend and brother-in-law Böhm-Bawerk, the second generation of the Austrian School. He
+  took Menger's chair in Vienna, gave marginal utility its name and explained cost as the use one
+  gives up. Closer to the reformers than to the liberals, he taught Hayek, and ended his career
+  with a study of power.
+key_ideas:
+  - title: 'Cost as the use forgone'
+    text: 'What a thing costs is the value of the best other use its means could have been put to.'
+  - title: 'Imputation'
+    text: 'The value of land, labour and machines is read back from the value of the goods they help to make.'
+works:
+  - { title: 'Natural Value', date: { year: 1889 } }
+  - { title: 'Theory of Social Economy', date: { year: 1914 } }
+  - { title: 'The Law of Power', date: { year: 1926 } }
+image:
+  file: friedrich-von-wieser.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_von_Wieser_Portrait.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: carl-menger
+    confidence: documented
+    note: "Turned from law to economics after reading Menger's Principles, and followed him in his Vienna chair in 1903."
+    sources:
+      - 'Wikipedia, Friedrich von Wieser'
+  - type: collaborated
+    target: bohm-bawerk
+    confidence: documented
+    note: "Close friends and brothers-in-law. Between them they split Menger's teaching into two branches, one leading to Mises and the other to Hans Mayer."
+    sources:
+      - 'F. A. Hayek, The Fortunes of Liberalism, ed. Peter G. Klein (1992), ch. 4'
+      - 'Wikipedia, Friedrich von Wieser'

@@ -1,0 +1,40 @@
+id: gottfried-haberler
+name: Gottfried Haberler
+kind: economist
+tier: 4
+born: { year: 1900 }
+died: { year: 1995 }
+origin: { place: 'Purkersdorf', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.18 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q89408
+summary: >-
+  An economist from Mises's circle in Vienna who taught at Harvard from 1936. He restated the case
+  for free trade without the labour theory of value, through what each country gives up to make a
+  good, and surveyed the rival theories of boom and slump for the League of Nations.
+key_ideas:
+  - title: 'Trade and opportunity cost'
+    text: 'A country gains by trading what costs it least in other goods forgone, whatever the labour involved.'
+works:
+  - { title: 'The Theory of International Trade', date: { year: 1933 } }
+  - { title: 'Prosperity and Depression', date: { year: 1937 } }
+relations:
+  - type: studied_under
+    target: mises
+    confidence: documented
+    note: 'Attended his private seminar in Vienna. Mises had found him and Hayek jobs in the building where he worked.'
+    sources:
+      - 'F. A. Hayek, The Fortunes of Liberalism, ed. Peter G. Klein (1992), prologue to part 1'
+  - type: collaborated
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Colleagues at Harvard from 1936.'
+    sources:
+      - 'Wikipedia, Gottfried Haberler'
+  - type: influenced_by
+    target: friedrich-von-wieser
+    confidence: scholarly
+    note: "Carried Wieser's idea of cost as the use forgone into the theory of trade between countries."
+    sources:
+      - 'Wikipedia, Gottfried Haberler'
