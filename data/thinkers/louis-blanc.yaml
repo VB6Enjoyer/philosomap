@@ -1,0 +1,47 @@
+id: louis-blanc
+name: 'Louis Blanc'
+kind: statesman
+tier: 3
+born: { year: 1811 }
+died: { year: 1882 }
+origin: { place: 'Madrid', modern_country: 'Spain', coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [nineteenth-century]
+fields: [politics, economics, history]
+wikidata: Q355112
+summary: >-
+  The small man with the big plan. Competition ruins everybody, he wrote in 1839; let the state
+  found workshops that belong to those who work in them. In 1848 he sat in the government, and was
+  given a talking shop, while others ran workshops designed to fail and laid the failure at his
+  door. He spent twenty years in exile in London.
+key_ideas:
+  - title: 'The right to work'
+    text: 'A society that forbids theft must offer work to those who have none.'
+  - title: 'From each, to each'
+    text: 'Let each produce by his powers and take by his needs.'
+works:
+  - { title: 'The Organization of Labour', date: { year: 1839 } }
+  - { title: 'History of the French Revolution', date: { year: 1847 } }
+image:
+  file: louis-blanc.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louis_Blanc_by_Carjat_1848.jpg
+  license: public-domain
+  credit: Étienne Carjat
+relations:
+  - type: influenced_by
+    target: robespierre
+    confidence: documented
+    note: 'Set out in his history to clear his name.'
+    sources:
+      - 'Louis Blanc, Histoire de la Révolution française (1847–1862)'
+  - type: debated
+    target: proudhon
+    confidence: documented
+    note: 'Fought in 1849 over the state: servant of the poor, said Blanc; master of all, said Proudhon.'
+    sources:
+      - 'Pierre-Joseph Proudhon, Resistance to the Revolution: Louis Blanc and Pierre Leroux (1849)'
+  - type: influenced_by
+    target: saint-simon
+    confidence: scholarly
+    note: 'Took from his school the wish to organize work, and turned round its rule of pay.'
+    sources:
+      - 'Louis Blanc, Organisation du travail (1839)'

@@ -1,0 +1,49 @@
+id: pierre-leroux
+name: 'Pierre Leroux'
+kind: philosopher
+tier: 4
+born: { year: 1797 }
+died: { year: 1871 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [saint-simonian, utopian-socialist]
+fields: [politics, philosophy-of-religion]
+wikidata: Q704649
+summary: >-
+  The printer who claimed to have made the word socialism, and meant it as a warning: he set it
+  against individualism as an equal evil. He wished for a third thing, in which each lives by the
+  others, and called it solidarity. Against Malthus he had a theory of manure: give back to the
+  soil what you take, and nobody need starve.
+works:
+  - { title: 'On Individualism and Socialism', date: { year: 1834 } }
+  - { title: 'On Humanity', date: { year: 1840 } }
+image:
+  file: pierre-leroux.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Pierre_Leroux_by_F%C3%A9lix_Nadar.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Gave his newspaper, Le Globe, to the school; left when Enfantin turned it into a church.'
+    sources:
+      - 'Wikipedia, Pierre Leroux'
+  - type: critiqued
+    target: prosper-enfantin
+    confidence: documented
+    note: 'Walked out over his new morals and his claim to be a pope.'
+    sources:
+      - 'Wikipedia (French), Pierre Leroux'
+  - type: debated
+    target: proudhon
+    confidence: documented
+    note: 'Traded insults with him in the press in 1849.'
+    sources:
+      - 'Pierre-Joseph Proudhon, Resistance to the Revolution: Louis Blanc and Pierre Leroux (1849)'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Answered that each human being gives back to the soil enough to grow his food.'
+    sources:
+      - 'Pierre Leroux, Malthus et les économistes (1848)'

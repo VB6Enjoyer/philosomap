@@ -1,0 +1,36 @@
+id: charles-hall
+name: 'Charles Hall'
+kind: economist
+tier: 4
+born: { year: 1740, circa: true }
+died: { year: 1825, circa: true }
+origin: { place: 'England', modern_country: 'United Kingdom' }
+eras: [early-modern, nineteenth-century]
+schools: [ricardian-socialist]
+fields: [economics, politics]
+wikidata: Q3567541
+summary: >-
+  The Devon doctor who counted who does the work of the country and who eats the fruit. Eight in
+  ten produce everything, he found, and get an eighth of it. Wealth is power over other people's
+  labour. He spent nine years in the Fleet for a debt of £157, and died soon after he came out.
+works:
+  - { title: 'The Effects of Civilization on the People in European States', date: { year: 1805 } }
+relations:
+  - type: collaborated
+    target: thomas-spence
+    confidence: documented
+    note: 'Friends by letter who agreed on the land and quarrelled over luxury.'
+    sources:
+      - 'Wikipedia, Charles Hall (economist)'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Added an answer to him: the poor die of the rich, and not of their own numbers.'
+    sources:
+      - 'Charles Hall, The Effects of Civilization (1805)'
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Used his figures and denied his conclusion that trade serves the poor.'
+    sources:
+      - 'Charles Hall, The Effects of Civilization (1805)'

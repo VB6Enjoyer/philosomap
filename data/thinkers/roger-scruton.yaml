@@ -1,0 +1,92 @@
+id: roger-scruton
+name: 'Roger Scruton'
+kind: philosopher
+tier: 2
+born: { year: 1944 }
+died: { year: 2020 }
+origin:
+  {
+    place: 'Buslingthorpe',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.35, lon: -0.37 },
+  }
+eras: [contemporary]
+schools: [traditional-conservative]
+fields: [aesthetics, politics, philosophy-of-mind, ethics]
+wikidata: Q445939
+summary: >-
+  In May 1968 he watched students overturn cars in Paris, and knew that he was on the other side.
+  He wrote on beauty, sex, Kant, wine, foxes and Wagner. Good things are easily destroyed and not
+  easily made: that is all of conservatism. In the 1980s he carried books and lectures to the
+  secret seminars of Prague and Brno, until the police threw him out. He also took a tobacco
+  company's money without saying so, and paid for it.
+key_ideas:
+  - title: 'Oikophilia'
+    text: 'The love of home, which looks after rivers and churches better than any plan.'
+  - title: 'The culture of repudiation'
+    text: 'His name for the habit of despising what one has inherited.'
+works:
+  - { title: 'Art and Imagination', date: { year: 1974 } }
+  - { title: 'The Meaning of Conservatism', date: { year: 1980 } }
+  - { title: 'Beauty', date: { year: 2009 } }
+  - { title: 'How to Be a Conservative', date: { year: 2014 } }
+image:
+  file: roger-scruton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roger_Scruton_by_Pete_Helme.jpg
+  license: cc-by-sa-3.0
+  credit: Pete Helme
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: documented
+    note: 'Read him after Paris: society is a trust between the dead, the living and the unborn.'
+    sources:
+      - 'Wikipedia, Roger Scruton'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote a short book on him, and built on him his idea of the person and of taste.'
+    sources:
+      - 'Roger Scruton, Kant (1982)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Learned from him that the self is made in a shared language.'
+    sources:
+      - 'Roger Scruton, Art and Imagination (1974)'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Took from him home, family and the state as one ladder.'
+    sources:
+      - 'Roger Scruton, The Meaning of Conservatism (1980)'
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Wrote three books on his operas, as a religion for people without one.'
+    sources:
+      - 'Roger Scruton, The Ring of Truth (2016)'
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: 'Read The Order of Things in that same May, and thought it a clever fraud.'
+    sources:
+      - 'Roger Scruton, Fools, Frauds and Firebrands (2015)'
+  - type: critiqued
+    target: peter-singer
+    confidence: documented
+    note: 'Disputed his case for the rights of animals: they are owed care, but they have no duties.'
+    sources:
+      - 'Roger Scruton, Animal Rights and Wrongs (1996)'
+  - type: influenced_by
+    target: ts-eliot
+    confidence: documented
+    note: 'Took him for a mentor: a tradition has to be won again to be kept.'
+    sources:
+      - 'Roger Scruton, A Political Philosophy (2006)'
+  - type: critiqued
+    target: eric-hobsbawm
+    confidence: documented
+    note: 'Charged him and other Marxist historians with being forgiven what no one on the right would be.'
+    sources:
+      - 'Roger Scruton, Fools, Frauds and Firebrands (2015)'

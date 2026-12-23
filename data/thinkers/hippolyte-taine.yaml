@@ -1,0 +1,58 @@
+id: hippolyte-taine
+name: 'Hippolyte Taine'
+kind: philosopher
+tier: 2
+born: { year: 1828 }
+died: { year: 1893 }
+origin: { place: 'Vouziers', modern_country: 'France', coordinates: { lat: 49.4, lon: 4.7 } }
+eras: [nineteenth-century]
+fields: [history, aesthetics, psychology, politics]
+wikidata: Q297726
+summary: >-
+  The best student of his year, failed for his opinions, who wished to study men as a naturalist
+  studies plants. Race, surroundings and moment make a book or a nation, he held. Then came the
+  Commune, and he spent his last twenty years dissecting the Revolution with a cold hatred, the
+  old kings hardly less. The right took the hatred, and Zola the method.
+key_ideas:
+  - title: 'Race, surroundings, moment'
+    text: 'Know the stock, the soil and the hour, and you will know why the work is as it is.'
+works:
+  - { title: 'History of English Literature', date: { year: 1864 } }
+  - { title: 'On Intelligence', date: { year: 1870 } }
+  - { title: 'The Origins of Contemporary France', date: { year: 1875 } }
+image:
+  file: hippolyte-taine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hippolyte_taine.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Read him day after day as a lonely young teacher in the provinces.'
+    sources:
+      - 'Hippolyte Taine, Les philosophes français du XIXe siècle (1857)'
+  - type: influenced_by
+    target: spinoza
+    confidence: scholarly
+    note: 'Vice and virtue are products like vitriol and sugar: a line that Spinoza would have signed.'
+    sources:
+      - 'Hippolyte Taine, History of English Literature (1864)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Wrote a small book on him as the voice of English thought.'
+    sources:
+      - 'Hippolyte Taine, Le positivisme anglais: étude sur Stuart Mill (1870)'
+  - type: influenced_by
+    target: burke
+    confidence: scholarly
+    note: 'Closer to him in the end than to any Frenchman on what the Jacobins had done.'
+    sources:
+      - 'Hippolyte Taine, The Origins of Contemporary France (1875–1893)'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Traced the Terror to an idea of man in general that fits no man.'
+    sources:
+      - 'Hippolyte Taine, The Ancient Regime (1875)'

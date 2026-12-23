@@ -1,0 +1,42 @@
+id: jules-guesde
+name: 'Jules Guesde'
+kind: statesman
+tier: 4
+born: { year: 1845 }
+died: { year: 1922 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q379699
+summary: >-
+  The gaunt apostle who brought Marx to the French workers in short words. He went to London in
+  1880 and came back with a programme that Marx had dictated. It was of his party that Marx said
+  that, if this was Marxism, he was no Marxist. The enemy of all ministries, he became a minister
+  in 1914.
+works:
+  - { title: 'Collectivism and Revolution', date: { year: 1879 } }
+image:
+  file: jules-guesde.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jules_Guesde.jpg
+  license: public-domain
+  credit: Nazal?; NYPL
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Wrote the party programme with him in his study.'
+    sources:
+      - 'Wikipedia, Jules Guesde'
+  - type: collaborated
+    target: paul-lafargue
+    confidence: documented
+    note: "Founded the French Workers' Party with him."
+    sources:
+      - 'Wikipedia, Jules Guesde'
+  - type: critiqued
+    target: benoit-malon
+    confidence: documented
+    note: 'Split the party with him in 1882 over whether half a loaf is treason.'
+    sources:
+      - 'Wikipedia, Jules Guesde'

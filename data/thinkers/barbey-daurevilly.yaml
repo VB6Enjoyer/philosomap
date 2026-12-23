@@ -1,0 +1,47 @@
+id: barbey-daurevilly
+name: "Jules Barbey d'Aurevilly"
+kind: writer
+tier: 4
+born: { year: 1808 }
+died: { year: 1889 }
+origin:
+  {
+    place: 'Saint-Sauveur-le-Vicomte',
+    modern_country: 'France',
+    coordinates: { lat: 49.39, lon: -1.53 },
+  }
+eras: [nineteenth-century]
+schools: [counter-revolutionary]
+fields: [literature, aesthetics]
+wikidata: Q314963
+summary: >-
+  The Constable of Letters, a Norman dandy in lace and corset at seventy, poor and unbowed. He
+  told tales of the devil's work among well-bred women, for which the court seized his book, and
+  wrote that he was a Catholic. He defended Baudelaire when it cost something.
+works:
+  - { title: 'On Dandyism and George Brummell', date: { year: 1845 } }
+  - { title: 'Les Diaboliques', date: { year: 1874 } }
+image:
+  file: barbey-daurevilly.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barbey.jpg
+  license: public-domain
+  credit: Émile Lévy
+relations:
+  - type: influenced_by
+    target: joseph-de-maistre
+    confidence: documented
+    note: 'Called him and Bonald prophets of the past.'
+    sources:
+      - "Jules Barbey d'Aurevilly, Les Prophètes du passé (1851)"
+  - type: influenced_by
+    target: honore-de-balzac
+    confidence: documented
+    note: 'Wrote to restore his fame.'
+    sources:
+      - "Wikipedia, Jules Barbey d'Aurevilly"
+  - type: collaborated
+    target: charles-baudelaire
+    confidence: documented
+    note: 'Stood up for The Flowers of Evil: after such a book there is only the pistol or the foot of the Cross.'
+    sources:
+      - "Jules Barbey d'Aurevilly, Les Œuvres et les Hommes: Les Poètes (1862)"

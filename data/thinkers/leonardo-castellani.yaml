@@ -1,0 +1,51 @@
+id: leonardo-castellani
+name: 'Leonardo Castellani'
+kind: theologian
+tier: 3
+born: { year: 1897 }
+died: { year: 1981 }
+origin:
+  { place: 'Reconquista', modern_country: 'Argentina', coordinates: { lat: -29.14, lon: -59.64 } }
+eras: [contemporary]
+schools: [argentine-nationalist]
+fields: [philosophy-of-religion, literature, politics]
+wikidata: Q6525945
+summary: >-
+  The priest from Reconquista who wrote detective stories, fables, a commentary on the Apocalypse
+  and the sharpest prose in Catholic Argentina. The Jesuits shut him up in Spain and threw him out
+  in 1949. In May 1976 he lunched with General Videla beside Borges and Sabato, and was the one
+  who asked after a kidnapped writer, Haroldo Conti.
+works:
+  - { title: 'Las nueve muertes del padre Metri', date: { year: 1942 } }
+  - { title: 'El Evangelio de Jesucristo', date: { year: 1957 } }
+  - { title: 'Su Majestad Dulcinea', date: { year: 1956 } }
+image:
+  file: leonardo-castellani.jpg
+  source: https://commons.wikimedia.org/wiki/File:PadreCastellani.jpg
+  license: public-domain
+  credit: Pablo Hernandez; Conversaciones con Leonardo Castellani
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'My Danish brother, he called him, and gave him one of his last books.'
+    sources:
+      - 'Wikipedia, Leonardo Castellani'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Translated part of the Summa with notes.'
+    sources:
+      - 'Wikipedia, Leonardo Castellani'
+  - type: influenced_by
+    target: chesterton
+    confidence: scholarly
+    note: 'Father Metri is Father Brown on the pampas, and just as fond of God and common sense.'
+    sources:
+      - 'Leonardo Castellani, Las nueve muertes del padre Metri (1942)'
+  - type: collaborated
+    target: jacques-maritain
+    confidence: documented
+    note: 'Knew him in person.'
+    sources:
+      - 'Wikipedia (Spanish), Leonardo Castellani'

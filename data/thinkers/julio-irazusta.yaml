@@ -1,0 +1,66 @@
+id: julio-irazusta
+name: 'Julio Irazusta'
+kind: philosopher
+tier: 4
+born: { year: 1899 }
+died: { year: 1982 }
+origin:
+  { place: 'Gualeguaychú', modern_country: 'Argentina', coordinates: { lat: -33.01, lon: -58.51 } }
+eras: [contemporary]
+schools: [argentine-nationalist]
+fields: [history, politics, literature]
+wikidata: Q6309352
+summary: >-
+  From Gualeguaychú to Balliol College and back, to help overthrow a government. His brother
+  Rodolfo's paper, La Nueva República, begun in 1927, gave Argentine nationalism its first voice,
+  and he was half of it. The general they helped to power in 1930 let them down, and he turned to
+  history: Rosas had been right, and the bargains with Britain wrong. He once called Hitler a
+  sensible man.
+works:
+  - { title: 'La Argentina y el imperialismo británico', date: { year: 1934 } }
+  - {
+      title: 'Vida política de Juan Manuel de Rosas a través de su correspondencia',
+      date: { year: 1941 },
+    }
+image:
+  file: julio-irazusta.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julio_Irazusta.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: charles-maurras
+    confidence: documented
+    note: 'Met him in France, and was won.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'
+  - type: influenced_by
+    target: benedetto-croce
+    confidence: documented
+    note: 'Read him for balance.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'
+  - type: influenced_by
+    target: ramiro-de-maeztu
+    confidence: documented
+    note: 'Listened to him when he was ambassador in Buenos Aires.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'
+  - type: influenced_by
+    target: juan-manuel-de-rosas
+    confidence: documented
+    note: 'Published his papers in volume after volume: the last great statesman, he thought.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Wrote against him in 1956.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'
+  - type: collaborated
+    target: borges
+    confidence: scholarly
+    note: 'Both wrote for Criterio in its first years, Borges on literature only.'
+    sources:
+      - 'Wikipedia, Julio Irazusta'

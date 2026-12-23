@@ -1,0 +1,34 @@
+id: prosper-enfantin
+name: 'Prosper Enfantin'
+kind: philosopher
+tier: 4
+born: { year: 1796 }
+died: { year: 1864 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [saint-simonian, utopian-socialist]
+fields: [economics, politics, philosophy-of-religion]
+wikidata: Q809420
+summary: >-
+  The banker's son who became a pope. As Father of the Saint-Simonians he led forty men in blue
+  tunics, buttoned at the back so that none could dress without a brother, to wait for a female
+  Messiah. The court sent him to prison for his views on marriage. Then he dreamed of a canal at
+  Suez, and ended as a railway director.
+key_ideas:
+  - title: 'The end of inheritance'
+    text: 'Let a bank hold all the tools and hand them to whoever can use them best.'
+works:
+  - { title: 'Doctrine of Saint-Simon', date: { year: 1830 } }
+  - { title: 'Political Economy and Politics', date: { year: 1831 } }
+image:
+  file: prosper-enfantin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barth%C3%A9lemy_Prosper_Enfantin.jpg
+  license: public-domain
+  credit: Unknown author; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Met him in the last year of his life, and made a church of his ideas.'
+    sources:
+      - 'Wikipedia, Barthélemy Prosper Enfantin'

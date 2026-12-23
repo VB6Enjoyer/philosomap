@@ -1,0 +1,54 @@
+id: w-h-mallock
+name: 'W. H. Mallock'
+kind: writer
+tier: 4
+born: { year: 1849 }
+died: { year: 1923 }
+origin:
+  {
+    place: 'Cheriton Bishop',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.73, lon: -3.73 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [traditional-conservative]
+fields: [economics, politics, literature]
+wikidata: Q4309820
+summary: >-
+  He made his name at twenty-eight with a country-house novel that mocked the wise men of the age
+  by letting them talk. Then he took on the socialists with figures. Not labour but ability makes
+  wealth, he argued: the few who direct the many. Shaw answered him with relish.
+works:
+  - { title: 'The New Republic', date: { year: 1877 } }
+  - { title: 'Is Life Worth Living?', date: { year: 1879 } }
+  - { title: 'A Critical Examination of Socialism', date: { year: 1907 } }
+image:
+  file: w-h-mallock.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Hurrell_Mallock.jpg
+  license: public-domain
+  credit: 'Elliot & Fry (Life time: (1835-1903) - Clarence Edmund Fry (1840-1897))'
+relations:
+  - type: critiqued
+    target: thomas-huxley
+    confidence: documented
+    note: 'Put him into his novel, and wrote against his agnosticism.'
+    sources:
+      - 'Wikipedia, William Hurrell Mallock'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Denied that hands alone make the surplus.'
+    sources:
+      - 'W. H. Mallock, A Critical Examination of Socialism (1907)'
+  - type: critiqued
+    target: thomas-carlyle
+    confidence: scholarly
+    note: 'Caricatured him in The New Republic, under a false name.'
+    sources:
+      - 'Wikipedia, William Hurrell Mallock'
+  - type: critiqued
+    target: henry-george
+    confidence: documented
+    note: 'Answered Progress and Poverty with statistics.'
+    sources:
+      - 'W. H. Mallock, Property and Progress (1884)'

@@ -1,0 +1,30 @@
+id: john-francis-bray
+name: 'John Francis Bray'
+kind: economist
+tier: 4
+born: { year: 1809 }
+died: { year: 1897 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [nineteenth-century]
+schools: [ricardian-socialist]
+fields: [economics, politics]
+wikidata: Q595640
+summary: >-
+  The printer who was born in Washington, tramped through Yorkshire looking for work, and wrote
+  one book there. Workers and masters, he said, do not trade equal for equal: one gives his labour
+  and gets back a part of what he made last week. He went back to America, to a farm in Michigan,
+  and never stopped writing for the cause.
+works:
+  - { title: "Labour's Wrongs and Labour's Remedy", date: { year: 1839 } }
+relations:
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'Saw a world of common property at the end, and shares in companies on the way there.'
+    sources:
+      - "John Francis Bray, Labour's Wrongs and Labour's Remedy (1839)"

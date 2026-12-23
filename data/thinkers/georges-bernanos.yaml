@@ -1,0 +1,42 @@
+id: georges-bernanos
+name: 'Georges Bernanos'
+kind: writer
+tier: 3
+born: { year: 1888 }
+died: { year: 1948 }
+origin:
+  {
+    place: '9th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.34 },
+  }
+eras: [contemporary]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q315072
+summary: >-
+  The novelist of priests at the edge of despair, for whom all is grace. A royalist who had
+  brawled in the streets for Maurras, he was on Majorca in 1936, saw Franco's men shoot the poor
+  with a bishop's blessing, and said so. He spent the war in Brazil, raging on the radio against
+  Vichy.
+works:
+  - { title: 'Under the Sun of Satan', date: { year: 1926 } }
+  - { title: 'Diary of a Country Priest', date: { year: 1936 } }
+  - { title: 'Great Cemeteries under the Moon', date: { year: 1938 } }
+image:
+  file: georges-bernanos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georges-Bernanos.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: charles-maurras
+    confidence: documented
+    note: 'One of his street fighters in youth; broke with him in public in 1932.'
+    sources:
+      - 'Wikipedia, Georges Bernanos'
+  - type: influenced_by
+    target: edouard-drumont
+    confidence: documented
+    note: 'Wrote his life with praise in 1931; he never quite unsaid it.'
+    sources:
+      - 'Georges Bernanos, La Grande Peur des bien-pensants (1931)'

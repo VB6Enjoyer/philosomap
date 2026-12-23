@@ -1,0 +1,71 @@
+id: eric-voegelin
+name: 'Eric Voegelin'
+kind: philosopher
+tier: 2
+born: { year: 1901 }
+died: { year: 1985 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+fields: [politics, history, philosophy-of-religion]
+wikidata: Q704039
+summary: >-
+  The Viennese professor who wrote two books against race science, and got out over the border in
+  1938 with the Gestapo at the door of his flat. The modern political religions, he taught in
+  Louisiana, are an old heresy: men who cannot bear the world, and claim to know how to end its
+  evil. Do not immanentize the eschaton, students printed on badges.
+key_ideas:
+  - title: 'Modern gnosticism'
+    text: 'The belief that a few who know can make heaven on earth.'
+works:
+  - { title: 'The Political Religions', date: { year: 1938 } }
+  - { title: 'The New Science of Politics', date: { year: 1952 } }
+  - { title: 'Order and History', date: { year: 1956 } }
+relations:
+  - type: studied_under
+    target: othmar-spann
+    confidence: documented
+    note: 'Wrote his thesis under him and Hans Kelsen, who could not stand each other.'
+    sources:
+      - 'Wikipedia, Eric Voegelin'
+  - type: collaborated
+    target: alfred-schutz
+    confidence: documented
+    note: 'Friends for life; their letters fill a book.'
+    sources:
+      - 'Wikipedia, Eric Voegelin'
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: 'Friends from the Vienna of private seminars.'
+    sources:
+      - 'Wikipedia, Eric Voegelin'
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: 'Learned from him, and went to look for the values that he had left to choice.'
+    sources:
+      - 'Eric Voegelin, The New Science of Politics (1952)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Found in him the soul as the measure of the city.'
+    sources:
+      - 'Wikipedia, Eric Voegelin'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'His chief case of the modern gnostic: a swindler, he said, who forbade questions.'
+    sources:
+      - 'Eric Voegelin, Science, Politics and Gnosticism (1959)'
+  - type: debated
+    target: leo-strauss
+    confidence: documented
+    note: 'Exchanged letters for thirty years on whether faith and philosophy can live together.'
+    sources:
+      - 'Wikipedia, Eric Voegelin'
+  - type: debated
+    target: arendt
+    confidence: documented
+    note: 'Reviewed her Origins of Totalitarianism, and she answered him.'
+    sources:
+      - 'Eric Voegelin, "The Origins of Totalitarianism", The Review of Politics (1953)'

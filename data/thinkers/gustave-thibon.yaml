@@ -1,0 +1,55 @@
+id: gustave-thibon
+name: 'Gustave Thibon'
+kind: philosopher
+tier: 4
+born: { year: 1903 }
+died: { year: 2001 }
+origin:
+  {
+    place: "Saint-Marcel-d'Ardèche",
+    modern_country: 'France',
+    coordinates: { lat: 44.33, lon: 4.62 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q3121336
+nobel:
+  nominated: [literature]
+summary: >-
+  The winegrower of the Ardèche who left school at thirteen and taught himself Latin, Greek,
+  German and mathematics. In 1941 he took in a Jewish teacher who wished to work in the fields;
+  she gave him her notebooks. He made out of them Gravity and Grace, and the world learned who
+  Simone Weil was. He had praise for Pétain all the same.
+works:
+  - { title: 'Diagnostics', date: { year: 1940 } }
+  - { title: 'Retour au réel', date: { year: 1943 } }
+image:
+  file: gustave-thibon.png
+  source: https://commons.wikimedia.org/wiki/File:Gustave_Thibon_1982.png
+  license: cc-by-sa-3.0
+  credit: Bohémond
+relations:
+  - type: collaborated
+    target: simone-weil
+    confidence: documented
+    note: 'Gave her work and shelter in 1941, and published her after her death.'
+    sources:
+      - 'Wikipedia, Gustave Thibon'
+  - type: influenced_by
+    target: leon-bloy
+    confidence: documented
+    note: 'Read him on the way to the Church, together with Maritain.'
+    sources:
+      - 'Wikipedia, Gustave Thibon'
+  - type: influenced_by
+    target: jacques-maritain
+    confidence: documented
+    note: 'Read him on the way to the Church, together with Bloy.'
+    sources:
+      - 'Wikipedia, Gustave Thibon'
+  - type: collaborated
+    target: charles-maurras
+    confidence: documented
+    note: 'Supported him, though he never joined.'
+    sources:
+      - 'Wikipedia, Gustave Thibon'

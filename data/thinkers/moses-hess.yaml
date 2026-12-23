@@ -1,0 +1,68 @@
+id: moses-hess
+name: 'Moses Hess'
+kind: philosopher
+tier: 3
+born: { year: 1812 }
+died: { year: 1875 }
+origin: { place: 'Bonn', modern_country: 'Germany', coordinates: { lat: 50.74, lon: 7.1 } }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [politics, metaphysics, history]
+wikidata: Q213565
+summary: >-
+  The Communist Rabbi, as his friends called him: a self-taught man from Bonn who converted
+  Engels, impressed Marx, and was then laughed at by both. Money, he wrote, is the blood that we
+  have sweated out and now drink. Late in life he turned to his own people, and asked for a Jewish
+  and socialist commonwealth in Palestine thirty years before Herzl.
+works:
+  - { title: 'The Holy History of Mankind', date: { year: 1837 } }
+  - { title: 'The Essence of Money', date: { year: 1845 } }
+  - { title: 'Rome and Jerusalem', date: { year: 1862 } }
+image:
+  file: moses-hess.jpg
+  source: https://commons.wikimedia.org/wiki/File:Moses_Hess.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Signed his first book a disciple of Spinoza.'
+    sources:
+      - 'Wikipedia, Moses Hess'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Turned his history towards the future and the deed.'
+    sources:
+      - 'Wikipedia, Moses Hess'
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: 'Used his account of God on money: a power of ours that we have put outside us.'
+    sources:
+      - 'Moses Hess, The Essence of Money (1845)'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: 'Boasted that he had left him an eager communist after one talk in 1842.'
+    sources:
+      - 'Wikipedia, Moses Hess'
+  - type: critiqued
+    target: proudhon
+    confidence: documented
+    note: 'Fought his doctrine in the International, though they had been friends.'
+    sources:
+      - 'Wikipedia, Moses Hess'
+  - type: critiqued
+    target: bakunin
+    confidence: documented
+    note: 'Attacked him in the International on behalf of Marx; Bakunin answered with abuse of Jews.'
+    sources:
+      - 'Wikipedia, Moses Hess'
+  - type: debated
+    target: alexander-herzen
+    confidence: documented
+    note: 'Argued with him over whether old Europe was finished.'
+    sources:
+      - 'Wikipedia, Moses Hess'

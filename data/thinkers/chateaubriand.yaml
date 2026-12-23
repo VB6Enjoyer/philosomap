@@ -1,0 +1,43 @@
+id: chateaubriand
+name: 'François-René de Chateaubriand'
+kind: writer
+tier: 2
+born: { year: 1768 }
+died: { year: 1848 }
+origin: { place: 'Saint-Malo', modern_country: 'France', coordinates: { lat: 48.65, lon: -2.03 } }
+eras: [early-modern, nineteenth-century]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q49767
+summary: >-
+  The Breton viscount who made Christianity beautiful again when it could no longer be taken for
+  granted, and made melancholy a fashion. He served kings whom he despised out of honour, broke
+  with Napoleon over a murder, and fought for the freedom of the press. His memoirs speak from
+  beyond the grave, and still speak.
+works:
+  - { title: 'The Genius of Christianity', date: { year: 1802 } }
+  - { title: 'René', date: { year: 1802 } }
+  - { title: 'Memoirs from Beyond the Grave', date: { year: 1849 } }
+image:
+  file: chateaubriand.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Ren%C3%A9_de_Chateaubriand_by_Anne-Louis_Girodet_de_Roucy_Trioson.jpg
+  license: public-domain
+  credit: Anne-Louis Girodet
+relations:
+  - type: influenced_by
+    target: milton
+    confidence: documented
+    note: 'Read him in exile, and put Paradise Lost into French prose.'
+    sources:
+      - 'Wikipedia, François-René de Chateaubriand'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'His first master in solitude and savages; he renounced him after his conversion.'
+    sources:
+      - 'François-René de Chateaubriand, Essai sur les révolutions (1797)'
+  - type: influenced_by
+    target: pascal
+    confidence: scholarly
+    note: "Called him a frightening genius, and took his heart's reasons further than he would have liked."
+    sources:
+      - 'François-René de Chateaubriand, The Genius of Christianity (1802)'

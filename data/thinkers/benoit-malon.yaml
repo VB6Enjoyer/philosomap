@@ -1,0 +1,40 @@
+id: benoit-malon
+name: 'Benoît Malon'
+kind: writer
+tier: 4
+born: { year: 1841 }
+died: { year: 1893 }
+origin: { place: 'Précieux', modern_country: 'France', coordinates: { lat: 45.59, lon: 4.15 } }
+eras: [nineteenth-century]
+fields: [politics, ethics]
+wikidata: Q2015151
+summary: >-
+  The shepherd who learned to read late, dyed cloth, led a strike, sat in the Commune, and ended
+  as the editor of the best socialist review in France. He wanted a whole socialism, he said:
+  bread, but justice, kindness and beauty as well.
+works:
+  - { title: 'Le socialisme intégral', date: { year: 1890 } }
+image:
+  file: benoit-malon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Beno%C3%AEt_Malon_(1890_portrait_de_face_par_Pierre_Petit_et_fils).jpg
+  license: public-domain
+  credit: Atelier Pierre Petit et fils (1858-1909)
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'Of his school in the first International.'
+    sources:
+      - 'Wikipedia, Benoît Malon'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Took his side there against the London council.'
+    sources:
+      - 'Wikipedia, Benoît Malon'
+  - type: critiqued
+    target: marx
+    confidence: scholarly
+    note: 'Said that he had put the stomach where the heart should also have a say.'
+    sources:
+      - 'Benoît Malon, Le socialisme intégral (1890)'

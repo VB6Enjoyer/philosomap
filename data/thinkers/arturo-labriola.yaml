@@ -1,0 +1,47 @@
+id: arturo-labriola
+name: 'Arturo Labriola'
+kind: economist
+tier: 4
+born: { year: 1873 }
+died: { year: 1959 }
+origin: { place: 'Naples', modern_country: 'Italy', coordinates: { lat: 40.84, lon: 14.25 } }
+eras: [contemporary]
+schools: [revolutionary-syndicalist]
+fields: [economics, politics]
+wikidata: Q2245903
+summary: >-
+  Not to be confused with Antonio: this Labriola, from Naples, brought Sorel to Italy and saw in
+  the general strike of 1904 the state brought to its knees. He then became a deputy, a minister
+  of labour and an exile from Fascism, whose war in Ethiopia he nonetheless approved.
+works:
+  - { title: 'Riforme e rivoluzione sociale', date: { year: 1904 } }
+image:
+  file: arturo-labriola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arturo_Labriola.jpg
+  license: cc-by-3.0-it
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: georges-sorel
+    confidence: documented
+    note: 'Leader of his followers in Italy.'
+    sources:
+      - 'Wikipedia (Italian), Arturo Labriola'
+  - type: collaborated
+    target: vilfredo-pareto
+    confidence: documented
+    note: "Worked with him in Swiss exile, and learned to doubt Marx's sums."
+    sources:
+      - 'Wikipedia, Arturo Labriola'
+  - type: critiqued
+    target: filippo-turati
+    confidence: documented
+    note: 'Fought his patient reformism from Milan in a paper called Socialist Vanguard.'
+    sources:
+      - 'Wikipedia, Arturo Labriola'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Wrote on him all his life, as a historian and not as an economist to be followed.'
+    sources:
+      - "Arturo Labriola, Karl Marx, l'économiste, le socialiste (1910)"

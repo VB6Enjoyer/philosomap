@@ -1,0 +1,48 @@
+id: bill-haywood
+name: 'Bill Haywood'
+kind: statesman
+tier: 3
+born: { year: 1869 }
+died: { year: 1928 }
+origin:
+  {
+    place: 'Salt Lake City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.75, lon: -111.88 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [revolutionary-syndicalist]
+fields: [politics]
+wikidata: Q1398819
+summary: >-
+  Big Bill, who went down the mine as a boy, with one eye and a voice that filled a prairie. In
+  1905 he opened the founding congress of the Industrial Workers of the World: one union for all,
+  women, blacks and immigrants too. He was tried for the murder of a governor and set free, then
+  sentenced for opposing the war. He jumped bail to Moscow, and was lonely there.
+works:
+  - { title: 'Industrial Socialism', date: { year: 1911 } }
+  - { title: "Bill Haywood's Book", date: { year: 1929 } }
+image:
+  file: bill-haywood.png
+  source: https://commons.wikimedia.org/wiki/File:Bill_haywood_from_langdon_page243.png
+  license: public-domain
+  credit: Emma Florence Langdon
+relations:
+  - type: collaborated
+    target: eugene-debs
+    confidence: documented
+    note: 'On the platform with him in 1905; they parted over sabotage.'
+    sources:
+      - 'Wikipedia, Industrial Workers of the World'
+  - type: debated
+    target: daniel-de-leon
+    confidence: documented
+    note: 'Allies for three years; then the lecturer was shown the door.'
+    sources:
+      - 'Wikipedia, Industrial Workers of the World'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Largely a Marxist in outlook, by way of the mine rather than the library.'
+    sources:
+      - 'Wikipedia, Bill Haywood'

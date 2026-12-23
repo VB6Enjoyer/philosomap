@@ -1,0 +1,49 @@
+id: thomas-spence
+name: 'Thomas Spence'
+kind: writer
+tier: 4
+born: { year: 1750 }
+died: { year: 1814 }
+origin:
+  {
+    place: 'Newcastle upon Tyne',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.98, lon: -1.61 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics, economics, law]
+wikidata: Q327729
+summary: >-
+  The Newcastle schoolmaster, one of nineteen children, who stamped his politics on pennies. Let
+  each parish take back its land, rent it out, and share the rent among all, women and babies too.
+  He went to jail for selling such things from a barrow in London.
+key_ideas:
+  - title: 'The parish land plan'
+    text: 'One landlord, the parish; one tax, the rent; and what is left over to every soul alike.'
+works:
+  - { title: "Property in Land Every One's Right", date: { year: 1775 } }
+  - { title: 'The Rights of Infants', date: { year: 1797 } }
+image:
+  file: thomas-spence.png
+  source: https://commons.wikimedia.org/wiki/File:ThomasSpence.png
+  license: public-domain
+  credit: Thomas Bewick
+relations:
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Paine would give the poor a sum at twenty-one; Spence called that selling a birthright for a mess of pottage.'
+    sources:
+      - 'Thomas Spence, The Rights of Infants (1797)'
+  - type: influenced_by
+    target: james-harrington
+    confidence: documented
+    note: 'Printed pieces of Oceana in his penny weekly.'
+    sources:
+      - "Thomas Spence, Pigs' Meat (1793–1795)"
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Quoted him on the earth given to all in common.'
+    sources:
+      - "Thomas Spence, Pigs' Meat (1793–1795)"

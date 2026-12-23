@@ -1,0 +1,45 @@
+id: harold-laski
+name: 'Harold Laski'
+kind: philosopher
+tier: 3
+born: { year: 1893 }
+died: { year: 1950 }
+origin:
+  { place: 'Manchester', modern_country: 'United Kingdom', coordinates: { lat: 53.48, lon: -2.25 } }
+eras: [contemporary]
+schools: [fabian]
+fields: [politics, law]
+wikidata: Q470890
+summary: >-
+  The boy wonder from Manchester who taught politics at the London School of Economics to half the
+  future leaders of the new nations. He began by splitting up sovereignty among churches, unions
+  and clubs, and ended by calling for the state to own the works. In the campaign of 1945
+  Churchill made a bogey of him. Orwell chose a sentence of his as a model of how not to write.
+works:
+  - { title: 'Studies in the Problem of Sovereignty', date: { year: 1917 } }
+  - { title: 'A Grammar of Politics', date: { year: 1925 } }
+  - { title: 'The State in Theory and Practice', date: { year: 1935 } }
+image:
+  file: harold-laski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harold_Laski_1936.JPG
+  license: public-domain
+  credit: Unknown author; Nordisk familjebok
+relations:
+  - type: collaborated
+    target: oliver-wendell-holmes-jr
+    confidence: documented
+    note: 'Wrote to him for nearly twenty years; fifty-two years lay between them.'
+    sources:
+      - 'Wikipedia, Harold Laski'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Came round to him in the slump: owners will not give way for votes.'
+    sources:
+      - 'Wikipedia, Harold Laski'
+  - type: collaborated
+    target: sidney-webb
+    confidence: documented
+    note: 'A colleague at the school the Webbs had founded, and in the Fabian Society.'
+    sources:
+      - 'Wikipedia, Harold Laski'

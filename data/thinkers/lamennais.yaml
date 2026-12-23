@@ -1,0 +1,36 @@
+id: lamennais
+name: 'Félicité de Lamennais'
+kind: theologian
+tier: 3
+born: { year: 1782 }
+died: { year: 1854 }
+origin: { place: 'Saint-Malo', modern_country: 'France', coordinates: { lat: 48.65, lon: -2.03 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, politics]
+wikidata: Q334973
+summary: >-
+  The priest who crossed the whole field. He began by wanting the pope above kings, went on to
+  want a free Church in a free state, and ended without the pope, among the poor. When Rome
+  condemned his newspaper he answered with the Words of a Believer, in the voice of a prophet. He
+  was buried at his own wish in a common grave, without a cross.
+works:
+  - { title: 'Essay on Indifference in Matters of Religion', date: { year: 1817 } }
+  - { title: 'Words of a Believer', date: { year: 1834 } }
+image:
+  file: lamennais.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lanc%C3%B4me_-_Portrait_de_F%C3%A9licit%C3%A9_Robert_de_Lamennais_(1782-1854),_%C3%A9crivain_et_philosophe_-_P848_-_Mus%C3%A9e_Carnavalet_(cropped).jpg
+  license: cc0
+  credit: L. D. Lancôme
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: "Read him as a boy, locked in his uncle's library; later blamed him, and later still came near him."
+    sources:
+      - 'Wikipedia, Félicité de La Mennais'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'His method leaves each man alone with his doubt.'
+    sources:
+      - 'Wikipedia, Félicité de La Mennais'

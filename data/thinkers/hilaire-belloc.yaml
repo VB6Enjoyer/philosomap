@@ -1,0 +1,65 @@
+id: hilaire-belloc
+name: 'Hilaire Belloc'
+kind: writer
+tier: 3
+born: { year: 1870 }
+died: { year: 1953 }
+origin:
+  {
+    place: 'La Celle-Saint-Cloud',
+    modern_country: 'France',
+    coordinates: { lat: 48.85, lon: 2.15 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [distributist]
+fields: [history, politics, economics, literature]
+wikidata: Q333106
+summary: >-
+  Half French, wholly quarrelsome, he sailed, walked to Rome, sat in Parliament, and wrote some
+  hundred and fifty books, many of them against somebody. Neither capitalism nor socialism would
+  last, he said in 1912: both lead to a state in which most are made to work for a few in return
+  for safety. The cure is property for all. His verses for children are loved; what he wrote about
+  the Jews is a stain.
+key_ideas:
+  - title: 'The servile state'
+    text: 'A society in which most are bound by law to work for others, and are kept fed for it.'
+works:
+  - { title: 'The Path to Rome', date: { year: 1902 } }
+  - { title: 'The Servile State', date: { year: 1912 } }
+  - { title: 'Europe and the Faith', date: { year: 1920 } }
+image:
+  file: hilaire-belloc.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hilaire_Belloc_(side_view,_1910).jpg
+  license: public-domain
+  credit: T. & R. Annan & Sons
+relations:
+  - type: collaborated
+    target: chesterton
+    confidence: documented
+    note: 'Shaw rolled the two into one beast and named it the Chesterbelloc.'
+    sources:
+      - 'Wikipedia, Hilaire Belloc'
+  - type: debated
+    target: george-bernard-shaw
+    confidence: documented
+    note: 'Argued with him on platforms for twenty years, with Chesterton at his side or in the chair.'
+    sources:
+      - 'Wikipedia, Hilaire Belloc'
+  - type: debated
+    target: h-g-wells
+    confidence: documented
+    note: 'Fought a paper war with him over The Outline of History.'
+    sources:
+      - 'Wikipedia, Hilaire Belloc'
+  - type: influenced_by
+    target: leo-xiii
+    confidence: documented
+    note: 'Went back to his letter of 1891: as many as possible should own something.'
+    sources:
+      - 'Wikipedia, Distributism'
+  - type: influenced_by
+    target: john-henry-newman
+    confidence: documented
+    note: 'Educated at the school that he had founded in Birmingham.'
+    sources:
+      - 'Wikipedia, Hilaire Belloc'

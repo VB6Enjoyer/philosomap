@@ -1,0 +1,37 @@
+id: hendrik-de-man
+name: 'Hendrik de Man'
+kind: psychologist
+tier: 3
+born: { year: 1885 }
+died: { year: 1953 }
+origin: { place: 'Antwerp', modern_country: 'Belgium', coordinates: { lat: 51.22, lon: 4.4 } }
+eras: [contemporary]
+fields: [politics, psychology, economics]
+wikidata: Q666890
+summary: >-
+  The Flemish socialist who went beyond Marx and ended beside the Germans. Workers want dignity
+  more than wages, he wrote in 1926. His Labour Plan of 1933 was copied across Europe. In 1940,
+  head of his party, he told it to dissolve itself since the German victory was a deliverance. He
+  fled to Switzerland in 1944, was sentenced for treason in his absence, and died when a train
+  struck his car.
+works:
+  - { title: 'The Psychology of Socialism', date: { year: 1926 } }
+  - { title: 'The Labour Plan', date: { year: 1933 } }
+image:
+  file: hendrik-de-man.jpg
+  source: https://commons.wikimedia.org/wiki/File:HendrikDeMan1935.jpg
+  license: public-domain
+  credit: Unknown photographer; Letterenhuis Antwerpen, Databank Agrippa
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Named his chief book in French Beyond Marxism: interest does not explain why people hope.'
+    sources:
+      - 'Wikipedia, Henri de Man'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: "Used the new psychology, Adler's above all, on the worker's sense of being less."
+    sources:
+      - 'Hendrik de Man, Zur Psychologie des Sozialismus (1926)'

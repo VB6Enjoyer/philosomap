@@ -1,0 +1,49 @@
+id: louis-veuillot
+name: 'Louis Veuillot'
+kind: writer
+tier: 4
+born: { year: 1813 }
+died: { year: 1883 }
+origin: { place: 'Le Mans', modern_country: 'France', coordinates: { lat: 48.0, lon: 0.2 } }
+eras: [nineteenth-century]
+schools: [counter-revolutionary]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2404639
+summary: >-
+  The cooper's son who taught himself and became the most feared journalist in France. His paper,
+  L'Univers, was for the pope against everyone, bishops included. From the 1840s it also spread
+  lies about the Jews, ritual murder among them, that Drumont would take up. The charge is an old
+  fiction, denied by popes since the thirteenth century.
+works:
+  - { title: 'Les libres penseurs', date: { year: 1848 } }
+  - { title: 'The Liberal Illusion', date: { year: 1866 } }
+image:
+  file: louis-veuillot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louis_Veuillot.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: collaborated
+    target: donoso-cortes
+    confidence: documented
+    note: 'An intimate friend, who urged him to write his Essay and printed it.'
+    sources:
+      - 'Wikipedia, Louis Veuillot'
+  - type: influenced_by
+    target: joseph-de-maistre
+    confidence: scholarly
+    note: 'Brought his papal cause to the country priests.'
+    sources:
+      - 'Wikipedia, Louis Veuillot'
+  - type: collaborated
+    target: pius-ix
+    confidence: documented
+    note: "The pope's loudest voice in France, praised and at times scolded by him."
+    sources:
+      - 'Wikipedia, Louis Veuillot'
+  - type: critiqued
+    target: victor-hugo
+    confidence: documented
+    note: 'Traded blows with him for decades; Hugo put him into Les Châtiments.'
+    sources:
+      - 'Victor Hugo, Les Châtiments (1853)'

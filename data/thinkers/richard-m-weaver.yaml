@@ -1,0 +1,45 @@
+id: richard-m-weaver
+name: 'Richard M. Weaver'
+kind: philosopher
+tier: 3
+born: { year: 1910 }
+died: { year: 1963 }
+origin:
+  { place: 'Asheville', modern_country: 'United States', coordinates: { lat: 35.6, lon: -82.55 } }
+eras: [contemporary]
+schools: [traditional-conservative]
+fields: [rhetoric, politics, ethics]
+wikidata: Q2483598
+summary: >-
+  The bachelor from North Carolina who had the family garden ploughed by mule, on principle. The
+  West went wrong, he said, when William of Ockham denied that general words name anything real;
+  from there it is a straight road to jazz and the atom bomb. He loved the Old South more than he
+  looked at what it did to its slaves.
+works:
+  - { title: 'Ideas Have Consequences', date: { year: 1948 } }
+  - { title: 'The Ethics of Rhetoric', date: { year: 1953 } }
+relations:
+  - type: critiqued
+    target: ockham
+    confidence: documented
+    note: 'Dated the decline of the West from him.'
+    sources:
+      - 'Wikipedia, Richard M. Weaver'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Took from him the noble rhetoric that makes men better.'
+    sources:
+      - 'Wikipedia, Richard M. Weaver'
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: 'Called him, to the horror of conservatives, a man who argued like a liberal, from circumstance.'
+    sources:
+      - 'Richard M. Weaver, The Ethics of Rhetoric (1953)'
+  - type: influenced_by
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Praised him instead: he argued from what a man is.'
+    sources:
+      - 'Richard M. Weaver, The Ethics of Rhetoric (1953)'

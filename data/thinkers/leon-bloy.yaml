@@ -1,0 +1,50 @@
+id: leon-bloy
+name: 'Léon Bloy'
+kind: writer
+tier: 3
+born: { year: 1846 }
+died: { year: 1917 }
+origin: { place: 'Périgueux', modern_country: 'France', coordinates: { lat: 45.18, lon: 0.72 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, philosophy-of-religion]
+wikidata: Q462666
+summary: >-
+  The Ungrateful Beggar, as he signed himself, who lived on alms and bit the hands that gave them.
+  Zola, the rich, the comfortable priests: all were flayed in splendid prose. Two of his children
+  died in the poverty he had chosen. There is only one sadness, he wrote, that of not being
+  saints. His book on the Jews reviles them on one page and calls them the root of salvation on
+  the next.
+works:
+  - { title: 'Le Désespéré', date: { year: 1887 } }
+  - { title: 'Salvation through the Jews', date: { year: 1892 } }
+  - { title: 'The Woman Who Was Poor', date: { year: 1897 } }
+image:
+  file: leon-bloy.jpg
+  source: https://commons.wikimedia.org/wiki/File:L%C3%A9on_Bloy_-_Dornac.jpg
+  license: public-domain
+  credit: Dornac
+relations:
+  - type: studied_under
+    target: barbey-daurevilly
+    confidence: documented
+    note: 'His neighbour in rue Rousselet, who became his mentor and brought him to the faith.'
+    sources:
+      - 'Wikipedia, Léon Bloy'
+  - type: critiqued
+    target: emile-zola
+    confidence: documented
+    note: "Answered J'accuse with a book named I Accuse Myself."
+    sources:
+      - 'Wikipedia, Léon Bloy'
+  - type: critiqued
+    target: victor-hugo
+    confidence: documented
+    note: 'Danced on his grave in print.'
+    sources:
+      - 'Wikipedia, Léon Bloy'
+  - type: critiqued
+    target: ernest-renan
+    confidence: documented
+    note: 'Counted him among his chosen enemies.'
+    sources:
+      - 'Wikipedia, Léon Bloy'

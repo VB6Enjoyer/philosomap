@@ -1,0 +1,46 @@
+id: bossuet
+name: 'Jacques-Bénigne Bossuet'
+kind: theologian
+tier: 3
+born: { year: 1627 }
+died: { year: 1704 }
+origin: { place: 'Dijon', modern_country: 'France', coordinates: { lat: 47.32, lon: 5.04 } }
+eras: [early-modern]
+schools: [counter-revolutionary]
+fields: [politics, history, philosophy-of-religion, rhetoric]
+wikidata: Q294100
+summary: >-
+  The Eagle of Meaux, preacher at the court of Louis XIV and teacher of his dull son. Kings hold
+  their power from God, he proved out of Scripture, and must answer to Him alone, which is not the
+  same as doing as they please. He read all history as a plan. He praised the driving out of the
+  Huguenots, and hounded gentle Fénelon to Rome.
+key_ideas:
+  - title: 'Divine right'
+    text: 'The throne of the king is the throne of God Himself; to rise against it is sacrilege.'
+works:
+  - { title: 'Discourse on Universal History', date: { year: 1681 } }
+  - { title: 'Politics Drawn from the Words of Holy Scripture', date: { year: 1709 } }
+image:
+  file: bossuet.png
+  source: https://commons.wikimedia.org/wiki/File:Jacques-B%C3%A9nigne_Bossuet_1.PNG
+  license: public-domain
+  credit: Hyacinthe Rigaud
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'His own special master.'
+    sources:
+      - 'Wikipedia, Jacques-Bénigne Bossuet'
+  - type: influenced_by
+    target: hobbes
+    confidence: scholarly
+    note: 'Took over his argument that any power is better than none, and baptized it.'
+    sources:
+      - 'Jacques-Bénigne Bossuet, Politics Drawn from the Words of Holy Scripture (1709)'
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: 'Wrote new, strange, false in the margin of his book on grace.'
+    sources:
+      - 'Wikipedia, Jacques-Bénigne Bossuet'

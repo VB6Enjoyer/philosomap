@@ -1,0 +1,54 @@
+id: manuel-ugarte
+name: 'Manuel Ugarte'
+kind: writer
+tier: 4
+born: { year: 1875 }
+died: { year: 1951 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, literature]
+wikidata: Q507453
+summary: >-
+  The Argentine who spent a rich man's fortune, his own, preaching from Mexico to Patagonia that
+  twenty republics are one nation. The socialists expelled him for saying fatherland. He starved
+  in Nice on newspaper articles, and came home to be Perón's ambassador for a few years.
+works:
+  - { title: 'El porvenir de la América Latina', date: { year: 1910 } }
+  - { title: 'La patria grande', date: { year: 1922 } }
+image:
+  file: manuel-ugarte.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_Ugarte.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection (Library of Congress)
+relations:
+  - type: collaborated
+    target: ingenieros
+    confidence: documented
+    note: 'Friends from their youth in Buenos Aires.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'
+  - type: collaborated
+    target: ruben-dario
+    confidence: documented
+    note: 'Friends in Paris; Ugarte put him in his anthology of the young writers of Latin America.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'
+  - type: collaborated
+    target: alfredo-palacios
+    confidence: documented
+    note: 'Fellow socialists from 1903; Palacios asked him back into the party thirty years later.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'
+  - type: influenced_by
+    target: jean-jaures
+    confidence: documented
+    note: 'Became a socialist by listening to him.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'
+  - type: collaborated
+    target: peron
+    confidence: documented
+    note: 'Served him as ambassador in Mexico, Nicaragua and Cuba, and resigned.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'

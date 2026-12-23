@@ -1,0 +1,37 @@
+id: augustin-barruel
+name: 'Augustin Barruel'
+kind: writer
+tier: 4
+born: { year: 1741 }
+died: { year: 1820 }
+origin:
+  { place: 'Villeneuve-de-Berg', modern_country: 'France', coordinates: { lat: 44.56, lon: 4.5 } }
+eras: [early-modern, nineteenth-century]
+schools: [counter-revolutionary]
+fields: [history, politics]
+wikidata: Q721700
+summary: >-
+  The Jesuit who gave the modern world its favourite plot. The Revolution, he said in four
+  volumes, had been planned by philosophers, Freemasons and the Illuminati of Bavaria. In 1806 a
+  letter told him that Jews stood behind them all; he spread it by word of mouth. None of it is
+  true: the Illuminati had been shut down in 1785, and historians have found no plot.
+works:
+  - { title: 'Memoirs Illustrating the History of Jacobinism', date: { year: 1797 } }
+image:
+  file: augustin-barruel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barruel,_8B6291074_(cropped).jpg
+  license: public-domain
+  credit: Barruel, Augustin, S.J. (1741-1820) (depicted)
+relations:
+  - type: critiqued
+    target: voltaire
+    confidence: documented
+    note: 'Named him first among the conspirators.'
+    sources:
+      - "Augustin Barruel, Mémoires pour servir à l'histoire du jacobinisme (1797)"
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Put him with the conspirators against thrones.'
+    sources:
+      - "Augustin Barruel, Mémoires pour servir à l'histoire du jacobinisme (1797)"

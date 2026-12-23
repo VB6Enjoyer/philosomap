@@ -1,0 +1,35 @@
+id: alfredo-palacios
+name: 'Alfredo Palacios'
+kind: statesman
+tier: 4
+born: { year: 1880 }
+died: { year: 1965 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q2880118
+summary: >-
+  With his musketeer's hat, long moustache and dueller's honour, he won the port quarter of La
+  Boca in 1904 and became the first socialist in any parliament of America. He gave Argentina its
+  Sunday rest and its laws for working women and children. The party threw him out for duelling.
+works:
+  - { title: 'El nuevo derecho', date: { year: 1920 } }
+image:
+  file: alfredo-palacios.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfredo_palacios_young.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: juan-b-justo
+    confidence: documented
+    note: 'In and out of his party, which found him too patriotic.'
+    sources:
+      - 'Wikipedia (Spanish), Alfredo Palacios'
+  - type: collaborated
+    target: ingenieros
+    confidence: documented
+    note: 'Fellow socialists in Buenos Aires in the first years of the century.'
+    sources:
+      - 'Wikipedia (Spanish), Manuel Baldomero Ugarte'

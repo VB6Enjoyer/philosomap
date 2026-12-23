@@ -1,0 +1,35 @@
+id: friedrich-julius-stahl
+name: 'Friedrich Julius Stahl'
+kind: philosopher
+tier: 4
+born: { year: 1802 }
+died: { year: 1861 }
+origin: { place: 'Würzburg', modern_country: 'Germany', coordinates: { lat: 49.79, lon: 9.93 } }
+eras: [nineteenth-century]
+fields: [law, politics, philosophy-of-religion]
+wikidata: Q71322
+summary: >-
+  Born Joel Jolson, a Jew of Bavaria, and baptized at seventeen, he became the thinker of the
+  Prussian throne and altar. Authority, not majority, was his motto; yet the king himself was to
+  stand under the law. He gave the phrase state under law its classic German meaning.
+works:
+  - { title: 'The Philosophy of Law', date: { year: 1830 } }
+  - { title: 'The Monarchical Principle', date: { year: 1845 } }
+image:
+  file: friedrich-julius-stahl.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Julius_Stahl-1-.JPG
+  license: public-domain
+  credit: Stich
+relations:
+  - type: influenced_by
+    target: schelling
+    confidence: documented
+    note: 'Freed by him from the spell of logic: God is a person who acts.'
+    sources:
+      - 'Wikipedia, Friedrich Julius Stahl'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'Called to Berlin by the king to fight his school at the university.'
+    sources:
+      - 'Wikipedia, Friedrich Julius Stahl'

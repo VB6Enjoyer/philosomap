@@ -1,0 +1,49 @@
+id: benjamin-disraeli
+name: 'Benjamin Disraeli'
+kind: statesman
+tier: 2
+born: { year: 1804 }
+died: { year: 1881 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+schools: [traditional-conservative]
+fields: [politics, literature]
+wikidata: Q82006
+summary: >-
+  The novelist with ringlets and debts who climbed, as he said, to the top of the greasy pole.
+  England, he wrote in Sybil, was two nations, the rich and the poor, who knew nothing of each
+  other. As prime minister he gave the town workers their first real protections and Queen
+  Victoria an empire. Baptized at twelve, he was proud of his Jewish blood, and had to hear about
+  it all his life.
+key_ideas:
+  - title: 'Two nations'
+    text: 'The rich and the poor of one country can be as strange to each other as the people of two planets.'
+works:
+  - { title: 'Coningsby', date: { year: 1844 } }
+  - { title: 'Sybil, or The Two Nations', date: { year: 1845 } }
+  - { title: 'Tancred', date: { year: 1847 } }
+image:
+  file: benjamin-disraeli.png
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli_(1804%E2%80%931881)_cropped.png
+  license: public-domain
+  credit: Cornelius Jabez Hughes
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: scholarly
+    note: 'Set his party against abstract rights, and for a nation of orders with duties to each other.'
+    sources:
+      - 'Benjamin Disraeli, Vindication of the English Constitution (1835)'
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: 'Began his politics with an attack on the Utilitarians, who would govern men by a theory.'
+    sources:
+      - 'Benjamin Disraeli, Vindication of the English Constitution (1835)'
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: scholarly
+    note: 'Shared his question about the condition of England; Carlyle repaid him with insults.'
+    sources:
+      - 'Benjamin Disraeli, Sybil, or The Two Nations (1845)'

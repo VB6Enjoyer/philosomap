@@ -1,0 +1,42 @@
+id: victor-griffuelhes
+name: 'Victor Griffuelhes'
+kind: statesman
+tier: 4
+born: { year: 1874 }
+died: { year: 1922 }
+origin: { place: 'Nérac', modern_country: 'France', coordinates: { lat: 44.14, lon: 0.34 } }
+eras: [nineteenth-century, contemporary]
+schools: [revolutionary-syndicalist]
+fields: [politics]
+wikidata: Q929238
+summary: >-
+  The shoemaker who led the French unions in their boldest years. In 1906 at Amiens he and Pouget
+  wrote the page that is still their charter: the union needs no party; today it fights for the
+  eight-hour day, and tomorrow, after the general strike, it will run the workshop.
+works:
+  - { title: 'The Charter of Amiens', date: { year: 1906 } }
+  - { title: "L'action syndicaliste", date: { year: 1908 } }
+image:
+  file: victor-griffuelhes.png
+  source: https://commons.wikimedia.org/wiki/File:Victor_Griffuelhes,_syndicaliste_fran%C3%A7ais,.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: emile-pouget
+    confidence: documented
+    note: 'His deputy, with whom he wrote the Charter of Amiens.'
+    sources:
+      - 'Wikipedia, Charter of Amiens'
+  - type: influenced_by
+    target: auguste-blanqui
+    confidence: documented
+    note: 'Came to the unions from the Blanquist party.'
+    sources:
+      - 'Wikipedia, Victor Griffuelhes'
+  - type: influenced_by
+    target: fernand-pelloutier
+    confidence: scholarly
+    note: 'Finished what he had begun: unions that owe nothing to politicians.'
+    sources:
+      - 'Wikipedia, Charter of Amiens'

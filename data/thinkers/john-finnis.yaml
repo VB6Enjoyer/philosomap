@@ -1,0 +1,52 @@
+id: john-finnis
+name: 'John Finnis'
+kind: philosopher
+tier: 3
+born: { year: 1940 }
+origin: { place: 'Adelaide', modern_country: 'Australia', coordinates: { lat: -34.93, lon: 138.6 } }
+eras: [contemporary]
+fields: [law, ethics, politics]
+wikidata: Q3312283
+summary: >-
+  The Australian in Oxford who gave natural law back to lawyers. There are basic goods, such as
+  life, knowledge, play and friendship, that need no proof from nature: anyone who thinks sees
+  that they are worth having. None may be attacked for the sake of another. From this he drew a
+  condemnation of abortion, the bomb and, most disputed, homosexual acts.
+key_ideas:
+  - title: 'Basic goods'
+    text: 'Several, equal, and none to be traded against another.'
+works:
+  - { title: 'Natural Law and Natural Rights', date: { year: 1980 } }
+  - { title: 'Fundamentals of Ethics', date: { year: 1983 } }
+  - { title: 'Aquinas', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Reads him anew, with the goods seen by reason and not read off from nature.'
+    sources:
+      - 'Wikipedia, John Finnis'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Took from him friendship and practical wisdom.'
+    sources:
+      - 'Wikipedia, John Finnis'
+  - type: studied_under
+    target: h-l-a-hart
+    confidence: documented
+    note: 'Asked by him to write the book on natural law.'
+    sources:
+      - 'John Finnis, Natural Law and Natural Rights (1980)'
+  - type: critiqued
+    target: anscombe
+    confidence: scholarly
+    note: 'Close to her in faith, and parted from her on what it is to intend.'
+    sources:
+      - 'Wikipedia, John Finnis'
+  - type: critiqued
+    target: leo-strauss
+    confidence: documented
+    note: 'No danger to the city can make the killing of the innocent right.'
+    sources:
+      - 'Wikipedia, John Finnis'

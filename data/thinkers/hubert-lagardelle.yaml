@@ -1,0 +1,42 @@
+id: hubert-lagardelle
+name: 'Hubert Lagardelle'
+kind: writer
+tier: 4
+born: { year: 1874 }
+died: { year: 1958 }
+origin: { place: 'Le Burgaud', modern_country: 'France', coordinates: { lat: 43.79, lon: 1.16 } }
+eras: [contemporary]
+schools: [revolutionary-syndicalist]
+fields: [politics, law]
+wikidata: Q552471
+summary: >-
+  The lawyer whose review, Le Mouvement socialiste, gave the syndicalists a theory. Parties gather
+  opinions, he taught, and unions gather those who work. His road is a warning: he went to Rome in
+  the 1930s as go-between to Mussolini, and served Vichy as minister of labour. After the war he
+  was sentenced to prison for life, and let out.
+works:
+  - { title: 'Le socialisme ouvrier', date: { year: 1911 } }
+image:
+  file: hubert-lagardelle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hubert_Lagardelle_(1912).jpg
+  license: public-domain
+  credit: Hubert Rouger
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'One of his three sources.'
+    sources:
+      - 'Wikipedia, Hubert Lagardelle'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Took from him the class that must free itself.'
+    sources:
+      - 'Wikipedia, Hubert Lagardelle'
+  - type: collaborated
+    target: robert-michels
+    confidence: documented
+    note: 'Printed him in his review, and shared his disgust with parties.'
+    sources:
+      - 'Robert Michels, Political Parties (1911)'

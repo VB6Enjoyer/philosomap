@@ -1,0 +1,38 @@
+id: christopher-dawson
+name: 'Christopher Dawson'
+kind: philosopher
+tier: 3
+born: { year: 1889 }
+died: { year: 1970 }
+origin:
+  { place: 'Hay-on-Wye', modern_country: 'United Kingdom', coordinates: { lat: 52.08, lon: -3.13 } }
+eras: [contemporary]
+fields: [history, philosophy-of-religion]
+wikidata: Q2707044
+summary: >-
+  The shy squire who read everything and held a university chair for the first time at sixty-eight.
+  Religion, he held, is what makes a culture; when it goes, the culture lives for a while on its
+  savings. The Dark Ages were for him the seed-time of Europe, not its night.
+works:
+  - { title: 'The Age of the Gods', date: { year: 1928 } }
+  - { title: 'Progress and Religion', date: { year: 1929 } }
+  - { title: 'The Making of Europe', date: { year: 1932 } }
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'The City of God turned him towards the history of the world at nineteen.'
+    sources:
+      - 'Christopher Dawson, "St. Augustine and His Age", in A Monument to Saint Augustine (1930)'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Began where he began, with cultures; refused to believe that they are closed.'
+    sources:
+      - 'Wikipedia, Christopher Dawson'
+  - type: influenced_by
+    target: john-henry-newman
+    confidence: documented
+    note: 'Came into the Church by his road, and wrote on his movement.'
+    sources:
+      - 'Christopher Dawson, The Spirit of the Oxford Movement (1933)'

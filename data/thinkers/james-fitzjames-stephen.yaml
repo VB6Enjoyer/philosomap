@@ -1,0 +1,55 @@
+id: james-fitzjames-stephen
+name: 'James Fitzjames Stephen'
+kind: philosopher
+tier: 3
+born: { year: 1829 }
+died: { year: 1894 }
+origin:
+  { place: 'Kensington', modern_country: 'United Kingdom', coordinates: { lat: 51.5, lon: -0.19 } }
+eras: [nineteenth-century]
+schools: [traditional-conservative]
+fields: [law, politics, ethics]
+wikidata: Q680631
+summary: >-
+  The judge with a prize-fighter's face who wrote the best answer to Mill's On Liberty, much of it
+  on a ship coming home from India. Men obey because they are made to: by law, by opinion, by the
+  fear of hell. Take one away and another must do the work. Virginia Woolf was his niece.
+works:
+  - { title: 'Liberty, Equality, Fraternity', date: { year: 1873 } }
+  - { title: 'A History of the Criminal Law of England', date: { year: 1883 } }
+image:
+  file: james-fitzjames-stephen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_James_Fitzjames_Stephen.jpg
+  license: public-domain
+  credit: George Frederic Watts; Government Art Collection
+relations:
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Once his friend and pupil; held that liberty is the name of what is left when force has done its work.'
+    sources:
+      - 'Wikipedia, James Fitzjames Stephen'
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Of all philosophers the closest to him on power and fear.'
+    sources:
+      - 'James Fitzjames Stephen, Horae Sabbaticae (1892)'
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: 'Stayed a utilitarian of the hard old kind.'
+    sources:
+      - 'James Fitzjames Stephen, Liberty, Equality, Fraternity (1873)'
+  - type: collaborated
+    target: henry-maine
+    confidence: documented
+    note: 'Friends since Cambridge, and one after the other in the same seat in India.'
+    sources:
+      - 'Wikipedia, James Fitzjames Stephen'
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Came under his spell, as his brother Leslie noticed.'
+    sources:
+      - 'Wikipedia, James Fitzjames Stephen'

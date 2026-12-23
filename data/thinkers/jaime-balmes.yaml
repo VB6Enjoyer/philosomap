@@ -1,0 +1,47 @@
+id: jaime-balmes
+name: 'Jaime Balmes'
+kind: philosopher
+tier: 3
+born: { year: 1810 }
+died: { year: 1848 }
+origin: { place: 'Vic', modern_country: 'Spain', coordinates: { lat: 41.93, lon: 2.25 } }
+eras: [nineteenth-century]
+schools: [scholastic, spanish-traditionalist]
+fields: [philosophy-of-religion, epistemology, politics]
+wikidata: Q2439397
+summary: >-
+  The priest from Vic who died at thirty-seven and had by then written enough for three men.
+  Civilization owes the Church more than it owes Luther, he answered to Guizot. He started
+  philosophy from common sense, and tried in vain to marry off the two branches of the Spanish
+  royal house to end their wars.
+works:
+  - {
+      title: 'Protestantism and Catholicity Compared in Their Effects on the Civilization of Europe',
+      date: { year: 1842 },
+    }
+  - { title: 'El criterio', date: { year: 1845 } }
+  - { title: 'Fundamental Philosophy', date: { year: 1846 } }
+image:
+  file: jaime-balmes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jaime_Balmes_(Real_Academia_de_la_Historia),_cropped.jpg
+  license: public-domain
+  credit: Luis Brochetón y Muguruza
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Knew him well, and followed him freely.'
+    sources:
+      - 'Wikipedia, Jaime Balmes'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'The I think is a feeling before it is an argument.'
+    sources:
+      - 'Wikipedia, Jaime Balmes'
+  - type: critiqued
+    target: kant
+    confidence: scholarly
+    note: 'One of the first in Spain to answer him with his books open.'
+    sources:
+      - 'Jaime Balmes, Fundamental Philosophy (1846)'

@@ -1,0 +1,38 @@
+id: thomas-molnar
+name: 'Thomas Molnar'
+kind: philosopher
+tier: 4
+born: { year: 1921 }
+died: { year: 2010 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [traditional-conservative]
+fields: [politics, philosophy-of-religion]
+wikidata: Q730061
+summary: >-
+  The Hungarian who came through Dachau and wrote in America against every heaven on earth.
+  Intellectuals, he said, lost their job when they stopped serving truth and began to sell
+  futures. The counter-revolutionary, he warned his own side, always speaks well and loses.
+works:
+  - { title: 'The Decline of the Intellectual', date: { year: 1961 } }
+  - { title: 'Utopia, the Perennial Heresy', date: { year: 1967 } }
+  - { title: 'The Counter-Revolution', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: russell-kirk
+    confidence: documented
+    note: 'Brought to his path by The Conservative Mind.'
+    sources:
+      - 'Wikipedia, Thomas Molnar'
+  - type: influenced_by
+    target: charles-maurras
+    confidence: documented
+    note: 'Admired him, and blamed France for burying him alive.'
+    sources:
+      - 'Wikipedia, Thomas Molnar'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Wrote a book on him as the ideologist of his age.'
+    sources:
+      - 'Thomas Molnar, Sartre: Ideologue of Our Time (1968)'

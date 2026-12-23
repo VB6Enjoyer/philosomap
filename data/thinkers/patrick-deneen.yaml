@@ -1,0 +1,48 @@
+id: patrick-deneen
+name: 'Patrick Deneen'
+kind: philosopher
+tier: 3
+born: { year: 1964 }
+origin:
+  {
+    place: 'Windsor, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.85, lon: -72.64 },
+  }
+eras: [contemporary]
+schools: [postliberal]
+fields: [politics, history]
+wikidata: Q47490750
+summary: >-
+  The professor at Notre Dame who said that liberalism failed because it succeeded: it freed men
+  from place, kin and past, and left them alone with the market and the state. Barack Obama put the
+  book on his summer list. In the next one he asked for a new elite, by Machiavellian means if need
+  be, to serve the many. Critics ask who would guard it.
+works:
+  - { title: 'Why Liberalism Failed', date: { year: 2018 } }
+  - { title: 'Regime Change', date: { year: 2023 } }
+relations:
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Founded a forum in his name; the lonely democrat is his theme.'
+    sources:
+      - 'Wikipedia, Patrick Deneen'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Blames him for a man without debts to anybody.'
+    sources:
+      - 'Patrick Deneen, Why Liberalism Failed (2018)'
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Reads On Liberty as a charter for the few who can bear to be free.'
+    sources:
+      - 'Patrick Deneen, Why Liberalism Failed (2018)'
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: 'Returns to his mixed regime.'
+    sources:
+      - 'Patrick Deneen, Regime Change (2023)'

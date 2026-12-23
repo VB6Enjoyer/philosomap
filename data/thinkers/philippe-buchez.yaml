@@ -1,0 +1,44 @@
+id: philippe-buchez
+name: 'Philippe Buchez'
+kind: philosopher
+tier: 4
+born: { year: 1796 }
+died: { year: 1865 }
+origin:
+  { place: 'Matagne-la-Petite', modern_country: 'Belgium', coordinates: { lat: 50.12, lon: 4.65 } }
+eras: [nineteenth-century]
+schools: [saint-simonian]
+fields: [politics, history, philosophy-of-religion]
+wikidata: Q577445
+summary: >-
+  The doctor who came from the secret societies by way of Saint-Simon to the Catholic faith, and
+  stayed on the left. The Revolution, he held, was the Gospel carried out. He told craftsmen to
+  pool their tools and never divide the capital, and so became a father of French workers'
+  cooperatives.
+works:
+  - { title: 'Introduction to the Science of History', date: { year: 1833 } }
+  - { title: 'Parliamentary History of the French Revolution', date: { year: 1838 } }
+image:
+  file: philippe-buchez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philippe_Buchez_by_Charles_Bour.jpg
+  license: public-domain
+  credit: Charles Bour (1814-1881)
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Joined his school after his death.'
+    sources:
+      - 'Wikipedia, Philippe Buchez'
+  - type: critiqued
+    target: prosper-enfantin
+    confidence: documented
+    note: 'Left when the doctrine began to make a god of nature.'
+    sources:
+      - 'Wikipedia (French), Philippe Buchez'
+  - type: influenced_by
+    target: robespierre
+    confidence: documented
+    note: 'Printed the debates of the Revolution in forty volumes, and took his side.'
+    sources:
+      - 'Wikipedia, Philippe Buchez'

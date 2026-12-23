@@ -1,0 +1,42 @@
+id: karl-rodbertus
+name: 'Johann Karl Rodbertus'
+kind: economist
+tier: 4
+born: { year: 1805 }
+died: { year: 1875 }
+origin: { place: 'Greifswald', modern_country: 'Germany', coordinates: { lat: 54.08, lon: 13.38 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q63695
+summary: >-
+  The Pomeranian landowner who was a socialist and a Prussian monarchist at once. Labour makes all
+  goods, and its share of them falls as output grows; hence crises. The cure would take five
+  hundred years, he thought, and only a king's state could give it. He accused Marx of having
+  robbed him.
+works:
+  - { title: 'Social Letters to von Kirchmann', date: { year: 1850 } }
+  - { title: 'The Normal Working Day', date: { year: 1871 } }
+image:
+  file: karl-rodbertus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rodbertus.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Began from his theory of value and drew the workers' conclusion."
+    sources:
+      - 'Johann Karl Rodbertus, Sociale Briefe an von Kirchmann (1850)'
+  - type: collaborated
+    target: ferdinand-lassalle
+    confidence: documented
+    note: 'Wrote letters to him for years, and would not join his party.'
+    sources:
+      - 'Ferdinand Lassalle, Briefe von Ferdinand Lassalle an Carl Rodbertus-Jagetzow (1878)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Claimed that he had shown before him where surplus value comes from; Engels answered for his dead friend.'
+    sources:
+      - 'Friedrich Engels, preface to Karl Marx, Capital, volume 2 (1885)'

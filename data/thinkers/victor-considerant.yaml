@@ -1,0 +1,41 @@
+id: victor-considerant
+name: 'Victor Considerant'
+kind: philosopher
+tier: 4
+born: { year: 1808 }
+died: { year: 1893 }
+origin:
+  { place: 'Salins-les-Bains', modern_country: 'France', coordinates: { lat: 46.94, lon: 5.88 } }
+eras: [nineteenth-century]
+schools: [utopian-socialist]
+fields: [politics, economics]
+wikidata: Q2628355
+summary: >-
+  The engineer officer who gave up his commission to make Fourier readable. He cut out the lions
+  and the lemonade seas and kept the right to work and the common kitchen. He took a colony to
+  Texas in 1855, where La Réunion failed near a village called Dallas. He was also the man who
+  proposed votes for women in 1848.
+works:
+  - { title: 'Social Destiny', date: { year: 1834 } }
+  - {
+      title: 'Principles of Socialism: Manifesto of Nineteenth-Century Democracy',
+      date: { year: 1847 },
+    }
+image:
+  file: victor-considerant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victor_Considerant.jpg
+  license: public-domain
+  credit: Jean Gigoux; Painting from my private collection
+relations:
+  - type: studied_under
+    target: charles-fourier
+    confidence: documented
+    note: 'His first disciple, and head of the school after his death.'
+    sources:
+      - 'Wikipedia, Victor Prosper Considerant'
+  - type: debated
+    target: proudhon
+    confidence: documented
+    note: 'Fell out with him over property, and later over everything.'
+    sources:
+      - 'Pierre-Joseph Proudhon, Warning to Proprietors (1842)'
