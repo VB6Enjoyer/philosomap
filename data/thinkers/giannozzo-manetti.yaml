@@ -1,0 +1,35 @@
+id: giannozzo-manetti
+name: 'Giannozzo Manetti'
+kind: writer
+tier: 4
+born: { year: 1396 }
+died: { year: 1459 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q1234681
+summary: >-
+  The Florentine merchant, diplomat and Hebraist whose On the Dignity and Excellence of Man
+  answers a pope's treatise on human misery by praising the body, the hand and the mind. He
+  translated the New Testament from Greek half a century before Erasmus.
+works:
+  - { title: 'On the Dignity and Excellence of Man' }
+image:
+  file: giannozzo-manetti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giannozzo_manetti.jpg
+  license: public-domain
+  credit: Giannozzo Manetti
+relations:
+  - type: influenced_by
+    target: leonardo-bruni
+    confidence: documented
+    note: 'Took Bruni as his model and mentor.'
+    sources:
+      - 'Wikipedia, Giannozzo Manetti'
+  - type: critiqued
+    target: leonardo-bruni
+    confidence: documented
+    note: 'Rejected his view that Hebrew has no poetry or philosophy worth learning.'
+    sources:
+      - 'Wikipedia, Giannozzo Manetti'

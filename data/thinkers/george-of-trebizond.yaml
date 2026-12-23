@@ -1,0 +1,40 @@
+id: george-of-trebizond
+name: 'George of Trebizond'
+kind: writer
+tier: 4
+born: { year: 1395 }
+died: { year: 1472 }
+origin: { place: 'Crete', modern_country: 'Greece', coordinates: { lat: 35.21, lon: 24.91 } }
+eras: [medieval, renaissance]
+fields: [rhetoric, metaphysics]
+wikidata: Q533514
+summary: >-
+  The quarrelsome Cretan who translated Aristotle, Plato and Ptolemy into Latin, and then wrote
+  against Plato with such fury that he blamed him for the ruin of the Greeks.
+works:
+  - { title: 'Comparison of the Philosophers Plato and Aristotle', date: { year: 1458 } }
+  - { title: 'Five Books of Rhetoric' }
+image:
+  file: george-of-trebizond.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Georg_Trapezuntius,_RP-P-1909-4357.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: studied_under
+    target: vittorino-da-feltre
+    confidence: documented
+    note: 'Learned his Latin from him.'
+    sources:
+      - 'Wikipedia, George of Trebizond'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'His Comparison sets Aristotle above him and makes Plato the source of every corruption.'
+    sources:
+      - 'Wikipedia, George of Trebizond'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated him and championed him against the Platonists.'
+    sources:
+      - 'Wikipedia, George of Trebizond'

@@ -206,9 +206,28 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Ravachol and Émile Henry. Most are known for what they did rather than for a documented tie to a
   thinker on the map. Not looked at yet: Francesc Pi i Margall, Peter Maurin, Victor
   Serge, Alfredo Bonanno, Errico Arrigoni and Sam Dolgoff.
+- **Renaissance and Enlightenment names for a second pass**: Pomponio Leto, Platina, Filelfo,
+  Vergerio, Aretino, Beatus Rhenanus, Pirckheimer, Bucer, Henri Estienne, Casaubon, Luis de León, El
+  Brocense, Arias Montano and Linacre; Peuerbach, Digges, Aldrovandi, Guericke, Swammerdam, Borelli
+  and the Bernoullis; Damaris Masham, Glanvill and Hartlib; Duclos, Marmontel, Fréret, Du Marsais,
+  Bonnet, Burlamaqui, Beaumarchais, Necker, Marat and Sophie de Grouchy; Edward Gibbon; Alessandro
+  Verri, Maria Theresa and Joseph II; Forner, Cabarrús and Meléndez Valdés. Nothing speaks against
+  them; they were held back to keep the batch to a size that could be checked.
 
 ## On the map, needing checks
 
+- **The wave of the Renaissance and the Enlightenment**: every tie that cites an encyclopedia was
+  read against an article. Some cite a book from memory and need its text: Comenius on Campanella,
+  Vives and Bacon (preface to _Physicae synopsis_), Boulanger on Montesquieu, Sieyès on Adam Smith
+  and Rousseau (Sewell), Galiani and Vico (Venturi), Say and Tracy (Kennedy), Saint-Simon and
+  Condorcet (Manuel), Descartes and Clavius (letters), Digby on Aristotle and Descartes (_Two
+  Treatises_), Lambert on Wolff and Locke, Cadalso on Cervantes, and Goethe and Böhme (Gray). Some
+  details in the summaries also go beyond the articles read.
+- **Portraits to find for that wave**: Anne Conway, Étienne-Gabriel Morelly, Georg Joachim Rheticus,
+  Giambattista Benedetti, Henri de Boulainvilliers, Jan Baptist van Helmont, Josefa Amar y Borbón,
+  Giulio Cesare Vanini, Nicolas Antoine Boulanger and Robert Hooke. No certain portrait of Hooke is
+  known, the ones on Commons of Morelly, Boulainvilliers and Anne Conway are presumed or disputed,
+  and the pictures that Wikidata gives for Rheticus and Benedetti are title pages.
 - **The wave of anarchists**: every tie that cites Wikipedia was read against an article, and those
   that it did not bear out were given another source, reworded or taken out. A few cite a book from
   memory and need its text: Albert Parsons on Marx, Hennacy on Berkman (_The Book of Ammon_), Colin

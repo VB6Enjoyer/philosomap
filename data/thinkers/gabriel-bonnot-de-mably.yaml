@@ -1,0 +1,44 @@
+id: gabriel-bonnot-de-mably
+name: 'Gabriel Bonnot de Mably'
+kind: philosopher
+tier: 3
+born: { year: 1709 }
+died: { year: 1785 }
+origin: { place: 'Grenoble', modern_country: 'France', coordinates: { lat: 45.19, lon: 5.73 } }
+eras: [early-modern]
+fields: [politics, ethics, history]
+wikidata: Q202555
+summary: >-
+  Condillac's elder brother, a diplomat who came to detest the court. Property, he thought, is the
+  source of avarice and war, and Sparta had understood what modern commerce forgets. He advised
+  Poles and Americans on their constitutions.
+works:
+  - { title: 'Entretiens de Phocion', date: { year: 1763 } }
+  - { title: 'De la législation, ou principes des lois', date: { year: 1776 } }
+  - { title: 'Des droits et des devoirs du citoyen', date: { year: 1789 } }
+image:
+  file: gabriel-bonnot-de-mably.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabriel_Bonnot_de_Mably,_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise_-_Vizille.jpg
+  license: cc-by-sa-4.0
+  credit: Pierre-Michel Alix; Museum of the French Revolution
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Praised him and the austere laws of the ancients.'
+    sources:
+      - 'Wikipedia, Gabriel Bonnot de Mably'
+  - type: collaborated
+    target: rousseau
+    confidence: documented
+    note:
+      'Friends from the time Rousseau taught his nephews, until Rousseau complained that Phocion was
+      put together from his own books.'
+    sources:
+      - 'Wikipedia, Gabriel Bonnot de Mably'
+  - type: critiqued
+    target: quesnay
+    confidence: documented
+    note: "Doubted that property and the 'natural order' of the économistes belong to nature."
+    sources:
+      - 'Gabriel Bonnot de Mably, Doutes proposés aux philosophes économistes (1768)'

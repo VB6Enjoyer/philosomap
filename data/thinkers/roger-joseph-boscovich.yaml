@@ -1,0 +1,38 @@
+id: roger-joseph-boscovich
+name: 'Roger Joseph Boscovich'
+alt_names: ['Ruđer Bošković']
+kind: scientist
+tier: 3
+born: { year: 1711 }
+died: { year: 1787 }
+origin: { place: 'Dubrovnik', modern_country: 'Croatia', coordinates: { lat: 42.64, lon: 18.11 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, metaphysics]
+wikidata: Q310757
+summary: >
+  The Jesuit from Ragusa for whom matter is made of points without size, each the centre of a force
+  that pulls or pushes with distance. He also advised the pope on how to mend the cracked dome of St
+  Peter's.
+key_ideas:
+  - title: 'Points of force'
+    text: 'A body is not little hard grains but a swarm of points that hold one another at a distance.'
+works:
+  - { title: 'Theory of Natural Philosophy', date: { year: 1758 } }
+image:
+  file: roger-joseph-boscovich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rudjer_Boskovic.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Kept his attraction, and added repulsion at very small distances.'
+    sources:
+      - 'Wikipedia, Roger Joseph Boscovich'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Kept his simple, unextended elements, and dropped their inner life.'
+    sources:
+      - 'Wikipedia, Roger Joseph Boscovich'

@@ -1,0 +1,35 @@
+id: simon-stevin
+name: 'Simon Stevin'
+kind: mathematician
+tier: 4
+born: { year: 1548 }
+died: { year: 1620 }
+origin: { place: 'Bruges', modern_country: 'Belgium', coordinates: { lat: 51.21, lon: 3.22 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy, politics]
+wikidata: Q23696
+summary: >-
+  The bookkeeper from Bruges who taught Europe to write fractions as decimals, dropped lead balls
+  from a Delft tower, and invented Dutch words for science. Mathematics is still wiskunde in Dutch,
+  the art of what is certain.
+works:
+  - { title: 'De Thiende', date: { year: 1585 } }
+  - { title: 'De Beghinselen der Weeghconst', date: { year: 1586 } }
+image:
+  file: simon-stevin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Simon-stevin.jpeg
+  license: public-domain
+  credit: Unknown author; Digitool Leiden University Library
+relations:
+  - type: influenced_by
+    target: archimedes
+    confidence: documented
+    note: 'Took up the science of levers and floating bodies where he had left it.'
+    sources:
+      - Simon Stevin, De Beghinselen des Waterwichts (1586)
+  - type: influenced_by
+    target: vincenzo-galilei
+    confidence: scholarly
+    note: 'Seems to have found in his writings the case for dividing the octave into twelve equal steps.'
+    sources:
+      - 'Wikipedia, Simon Stevin'

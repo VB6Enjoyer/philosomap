@@ -8,6 +8,7 @@ born: { year: 1548 }
 died: { year: 1600 }
 origin: { place: Nola, modern_country: Italy, coordinates: { lat: 40.93, lon: 14.53 } }
 eras: [renaissance]
+schools: [renaissance-naturalist]
 fields: [metaphysics, natural-philosophy, philosophy-of-religion]
 wikidata: Q36330
 summary: >-
@@ -53,3 +54,15 @@ relations:
     note: Attacked Aristotle's finite cosmos and his arguments against the void and other worlds.
     sources:
       - Bruno, On the Infinite Universe and Worlds
+  - type: influenced_by
+    target: heinrich-cornelius-agrippa
+    confidence: documented
+    note: 'Built his books on magic from the Occult Philosophy.'
+    sources:
+      - 'Wikipedia, Heinrich Cornelius Agrippa'
+  - type: influenced_by
+    target: bernardino-telesio
+    confidence: documented
+    note: 'Praised him for his honest war on Aristotle.'
+    sources:
+      - 'Giordano Bruno, De la causa, principio et uno (1584)'

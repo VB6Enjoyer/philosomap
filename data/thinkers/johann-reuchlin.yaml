@@ -1,0 +1,37 @@
+id: johann-reuchlin
+name: 'Johann Reuchlin'
+kind: writer
+tier: 3
+born: { year: 1455 }
+died: { year: 1522 }
+origin: { place: 'Pforzheim', modern_country: 'Germany', coordinates: { lat: 48.89, lon: 8.7 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q61067
+summary: >-
+  The German lawyer who gave Christians their first real Hebrew grammar and looked for wisdom in
+  the Kabbalah. When a campaign was raised to burn Jewish books he told the emperor that it was
+  unjust, and the long trial that followed united the humanists behind him.
+works:
+  - { title: 'De verbo mirifico', date: { year: 1494 } }
+  - { title: 'De rudimentis hebraicis', date: { year: 1506 } }
+  - { title: 'De arte cabalistica', date: { year: 1517 } }
+image:
+  file: johann-reuchlin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johannes_Reuchlin_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: pico-della-mirandola
+    confidence: documented
+    note: 'Met him in Italy and carried on his search for Christian truth in the Kabbalah.'
+    sources:
+      - 'Wikipedia, Johann Reuchlin'
+  - type: studied_under
+    target: john-argyropoulos
+    confidence: documented
+    note: 'Heard him lecture in Rome.'
+    sources:
+      - 'Wikipedia, John Argyropoulos'

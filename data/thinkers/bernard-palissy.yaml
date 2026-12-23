@@ -1,0 +1,28 @@
+id: bernard-palissy
+name: 'Bernard Palissy'
+kind: artist
+tier: 4
+born: { year: 1510, circa: true }
+died: { year: 1589, circa: true }
+origin: { place: 'Agen', modern_country: 'France', coordinates: { lat: 44.2, lon: 0.62 } }
+eras: [renaissance]
+fields: [natural-philosophy, visual-arts]
+wikidata: Q524252
+summary: >-
+  The Huguenot potter who burned his furniture to keep the kiln going while he hunted for a white
+  glaze. He made dishes alive with snakes and frogs, and lectured in Paris that fossils were once
+  animals and that springs come from rain. He died in the Bastille for his faith.
+works:
+  - { title: 'Discours admirables', date: { year: 1580 } }
+image:
+  file: bernard-palissy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernard_Palissy_self-portrait.jpg
+  license: public-domain
+  credit: Bernard Palissy (artist). Carle Delange et C. Borneman (lithographers).
+relations:
+  - type: critiqued
+    target: gerolamo-cardano
+    confidence: documented
+    note: 'Rejected, from his own digging, what Cardano had written about fossil shells.'
+    sources:
+      - 'Bernard Palissy, Discours admirables (1580)'

@@ -1,0 +1,42 @@
+id: johann-heinrich-lambert
+name: 'Johann Heinrich Lambert'
+kind: mathematician
+tier: 4
+born: { year: 1728 }
+died: { year: 1777 }
+origin: { place: 'Mulhouse', modern_country: 'France', coordinates: { lat: 47.75, lon: 7.34 } }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [mathematics, epistemology, logic, natural-philosophy]
+wikidata: Q122999
+summary: >-
+  The tailor's son, wholly self-taught, who proved that pi is irrational and measured the strength
+  of light. Asked by Frederick what he knew, he said: everything. His New Organon has a part called
+  phenomenology, the study of how things appear.
+works:
+  - { title: 'Photometria', date: { year: 1760 } }
+  - { title: 'Neues Organon', date: { year: 1764 } }
+image:
+  file: johann-heinrich-lambert.png
+  source: https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Lambert_1829_Engelmann.png
+  license: public-domain
+  credit: Godefroy Engelmann the Elder; The Open Court, vol. 30 (1916), p. 611
+relations:
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: 'Wished to give his philosophy the sound foundations that it lacked.'
+    sources:
+      - Johann Heinrich Lambert, Anlage zur Architectonic (1771)
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: "Wished to join his simple ideas to Wolff's proofs."
+    sources:
+      - 'Johann Heinrich Lambert, Neues Organon (1764)'
+  - type: collaborated
+    target: leonhard-euler
+    confidence: documented
+    note: 'Colleagues in the Berlin Academy.'
+    sources:
+      - 'Wikipedia, Johann Heinrich Lambert'

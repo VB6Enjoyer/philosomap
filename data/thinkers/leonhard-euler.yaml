@@ -1,0 +1,53 @@
+id: leonhard-euler
+name: 'Leonhard Euler'
+kind: mathematician
+tier: 3
+born: { year: 1707 }
+died: { year: 1783 }
+origin: { place: 'Basel', modern_country: 'Switzerland', coordinates: { lat: 47.56, lon: 7.59 } }
+eras: [early-modern]
+fields: [mathematics, natural-philosophy, music]
+wikidata: Q7604
+summary: >-
+  The Swiss who wrote more mathematics than anyone before him, much of it after he went blind,
+  with children on his knee. We owe him e, i, f(x) and the bridges of Königsberg. His letters to a
+  princess explain light, sound, syllogisms and the soul.
+works:
+  - { title: 'Introductio in analysin infinitorum', date: { year: 1748 } }
+  - { title: 'Letters to a German Princess', date: { year: 1768 } }
+image:
+  file: leonhard-euler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
+  license: public-domain
+  credit: Jakob Emanuel Handmann; Kunstmuseum Basel
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Put his mechanics into the language of calculus.'
+    sources:
+      - 'Wikipedia, Leonhard Euler'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Worked with his calculus.'
+    sources:
+      - 'Wikipedia, Leonhard Euler'
+  - type: critiqued
+    target: leibniz
+    confidence: documented
+    note: 'Ridiculed his monads as contrary to a world with extension.'
+    sources:
+      - 'Wikipedia, Leonhard Euler'
+  - type: critiqued
+    target: christian-wolff
+    confidence: documented
+    note: 'Thought his philosophy heathen and atheistic.'
+    sources:
+      - 'Wikipedia, Leonhard Euler'
+  - type: influenced_by
+    target: pierre-de-fermat
+    confidence: documented
+    note: 'Proved many of the theorems that Fermat had only stated.'
+    sources:
+      - 'Wikipedia, Leonhard Euler'

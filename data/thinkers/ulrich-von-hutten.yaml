@@ -1,0 +1,49 @@
+id: ulrich-von-hutten
+name: 'Ulrich von Hutten'
+kind: writer
+tier: 4
+born: { year: 1488 }
+died: { year: 1523 }
+origin:
+  { place: 'Steckelberg Castle', modern_country: 'Germany', coordinates: { lat: 50.34, lon: 9.62 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [politics, literature]
+wikidata: Q77107
+summary: >-
+  The imperial knight and poet who fought the Roman clergy with satire and then with a sword. He
+  helped to write the Letters of Obscure Men, which made Reuchlin's enemies a laughing stock, and
+  died of syphilis, hunted and poor, on an island near Zurich.
+works:
+  - { title: 'Letters of Obscure Men', date: { year: 1515 } }
+  - { title: 'Arminius', date: { year: 1529 } }
+image:
+  file: ulrich-von-hutten.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hutten.jpg
+  license: public-domain
+  credit: Erhard Schön (ca. 1491-1542)
+relations:
+  - type: collaborated
+    target: johann-reuchlin
+    confidence: documented
+    note: 'Took up his cause against the Dominicans of Cologne.'
+    sources:
+      - 'Wikipedia, Johann Reuchlin'
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: 'Became his follower and hoped to win the Reformation by arms.'
+    sources:
+      - 'Wikipedia, Ulrich von Hutten'
+  - type: influenced_by
+    target: lorenzo-valla
+    confidence: documented
+    note: "Reprinted Valla's proof that the Donation of Constantine is a forgery, with a scathing preface to the pope."
+    sources:
+      - 'Wikipedia, Ulrich von Hutten'
+  - type: critiqued
+    target: erasmus
+    confidence: documented
+    note: 'Published an Expostulation against him in 1523 for backing away from Luther.'
+    sources:
+      - 'Wikipedia, Ulrich von Hutten'

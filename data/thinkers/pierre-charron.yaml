@@ -1,0 +1,38 @@
+id: pierre-charron
+name: 'Pierre Charron'
+kind: philosopher
+tier: 3
+born: { year: 1541 }
+died: { year: 1603 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [renaissance]
+fields: [ethics, epistemology]
+wikidata: Q463846
+summary: >-
+  The Bordeaux preacher who turned Montaigne's talk into a system. On Wisdom separates being good
+  from being pious: a wise man is honest because nature and reason ask it, and would be so if
+  there were no paradise. The clergy were not amused.
+key_ideas:
+  - title: 'Honesty without paradise'
+    text: 'I want a man to be good even if he should never enter paradise.'
+works:
+  - { title: 'The Three Truths', date: { year: 1593 } }
+  - { title: 'On Wisdom', date: { year: 1601 } }
+image:
+  file: pierre-charron.jpg
+  source: https://commons.wikimedia.org/wiki/File:CharronDet.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: 'His friend and heir, who built whole chapters of On Wisdom from the Essays.'
+    sources:
+      - 'Wikipedia, Pierre Charron'
+  - type: influenced_by
+    target: justus-lipsius
+    confidence: documented
+    note: 'Took his Stoicism from him.'
+    sources:
+      - 'Wikipedia, Pierre Charron'

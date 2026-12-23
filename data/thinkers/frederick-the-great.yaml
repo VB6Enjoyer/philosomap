@@ -1,0 +1,60 @@
+id: frederick-the-great
+name: 'Frederick the Great'
+alt_names: ['Frederick II of Prussia']
+kind: statesman
+tier: 3
+born: { year: 1712 }
+died: { year: 1786 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [politics, history, music]
+wikidata: Q33550
+summary: >-
+  The King of Prussia who played the flute, abolished most torture, let everyone be saved in their
+  own way, and took Silesia by a war of aggression. He wrote against Machiavelli the year before. He
+  called himself the first servant of the state and answered to nobody.
+key_ideas:
+  - title: 'First servant of the state'
+    text: 'The ruler is not the owner of the people but their first servant.'
+works:
+  - { title: 'Anti-Machiavel', date: { year: 1740 } }
+  - { title: 'History of My Own Times', date: { year: 1775 } }
+image:
+  file: frederick-the-great.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_(1781_or_1786)_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Anton Graff
+relations:
+  - type: critiqued
+    target: machiavelli
+    confidence: documented
+    note: 'The Anti-Machiavel answers The Prince chapter by chapter.'
+    sources:
+      - 'Wikipedia, Frederick the Great'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note:
+      'His master in style and thought, who corrected his French verses and saw the Anti-Machiavel
+      into print.'
+    sources:
+      - 'Wikipedia, Frederick the Great'
+  - type: collaborated
+    target: dalembert
+    confidence: documented
+    note: 'Tried for years to make him president of his academy, and wrote to him to the end.'
+    sources:
+      - 'Wikipedia, Frederick the Great'
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: 'Read him in French as crown prince, and called him back to Prussia as soon as he was king.'
+    sources:
+      - Wikipedia, Christian Wolff (philosopher)
+  - type: collaborated
+    target: pierre-louis-maupertuis
+    confidence: documented
+    note: 'Put him at the head of the Berlin Academy.'
+    sources:
+      - 'Wikipedia, Frederick the Great'

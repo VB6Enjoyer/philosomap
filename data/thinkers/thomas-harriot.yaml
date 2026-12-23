@@ -1,0 +1,36 @@
+id: thomas-harriot
+name: 'Thomas Harriot'
+kind: mathematician
+tier: 4
+born: { year: 1560 }
+died: { year: 1621 }
+origin:
+  { place: 'Oxford', modern_country: 'United Kingdom', coordinates: { lat: 51.75, lon: -1.26 } }
+eras: [renaissance, early-modern]
+fields: [mathematics, natural-philosophy]
+wikidata: Q315402
+summary: >-
+  The Oxford man who learned Algonquian and described Virginia for Walter Raleigh. He drew the
+  Moon through a telescope months before Galileo and found the law of refraction, and published
+  almost none of it.
+works:
+  - { title: 'A Briefe and True Report of the New Found Land of Virginia', date: { year: 1588 } }
+  - { title: 'Artis analyticae praxis', date: { year: 1631 } }
+image:
+  file: thomas-harriot.jpg
+  source: https://commons.wikimedia.org/wiki/File:ThomasHarriot.jpg
+  license: public-domain
+  credit: Unidentified painter
+relations:
+  - type: collaborated
+    target: kepler
+    confidence: documented
+    note: 'Exchanged letters with him on light and rainbows.'
+    sources:
+      - 'Wikipedia, Thomas Harriot'
+  - type: influenced_by
+    target: francois-viete
+    confidence: scholarly
+    note: 'Carried his algebra further and gave it signs still in use, such as < and >.'
+    sources:
+      - 'Wikipedia, Thomas Harriot'

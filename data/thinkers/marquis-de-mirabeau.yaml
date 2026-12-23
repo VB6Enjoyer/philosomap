@@ -1,0 +1,37 @@
+id: marquis-de-mirabeau
+name: 'Marquis de Mirabeau'
+alt_names: ['Victor de Riqueti, Marquis de Mirabeau', 'Mirabeau the Elder']
+kind: economist
+tier: 4
+born: { year: 1715 }
+died: { year: 1789 }
+origin: { place: 'Pertuis', modern_country: 'France', coordinates: { lat: 43.69, lon: 5.5 } }
+eras: [early-modern]
+schools: [physiocrat]
+fields: [economics, politics]
+wikidata: Q947485
+summary: >-
+  The self-styled Friend of Man, who believed that a crowded countryside makes a rich nation, and
+  who had his own son locked up again and again. Won over by Quesnay in one afternoon, he became
+  the loudest of the physiocrats.
+works:
+  - { title: "L'Ami des hommes", date: { year: 1756 } }
+  - { title: 'Philosophie rurale', date: { year: 1763 } }
+image:
+  file: marquis-de-mirabeau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mirabeau_p%C3%A8re.jpg
+  license: public-domain
+  credit: Joseph Aved
+relations:
+  - type: influenced_by
+    target: cantillon
+    confidence: documented
+    note: 'Sat for years on the manuscript of his Essay and began by commenting on it.'
+    sources:
+      - 'Wikipedia, Victor de Riqueti, marquis de Mirabeau'
+  - type: influenced_by
+    target: quesnay
+    confidence: documented
+    note: 'His first convert and his partner in the Rural Philosophy.'
+    sources:
+      - 'Wikipedia, François Quesnay'

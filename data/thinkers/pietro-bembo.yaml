@@ -1,0 +1,42 @@
+id: pietro-bembo
+name: 'Pietro Bembo'
+kind: writer
+tier: 4
+born: { year: 1470 }
+died: { year: 1547 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, philosophy-of-language, aesthetics]
+wikidata: Q334188
+summary: >-
+  The Venetian cardinal who fixed literary Italian for centuries by telling writers to follow
+  Petrarch in verse and Boccaccio in prose. Before the red hat he wrote dialogues on love and some
+  very worldly letters.
+works:
+  - { title: 'Gli Asolani', date: { year: 1505 } }
+  - { title: 'Prose della volgar lingua', date: { year: 1525 } }
+image:
+  file: pietro-bembo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Titian_%E2%80%93_Cardinal_Pietro_Bembo_%E2%80%93_Google_Art_Project.jpg
+  license: public-domain
+  credit: Titian
+relations:
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: 'Edited his poems and made him the model for all Italian verse.'
+    sources:
+      - 'Wikipedia, Pietro Bembo'
+  - type: influenced_by
+    target: giovanni-boccaccio
+    confidence: documented
+    note: 'Made him the model for Italian prose.'
+    sources:
+      - 'Wikipedia, Pietro Bembo'
+  - type: collaborated
+    target: titian
+    confidence: documented
+    note: 'Commissioned a portrait from him when he became a cardinal.'
+    sources:
+      - 'Wikipedia, Pietro Bembo'

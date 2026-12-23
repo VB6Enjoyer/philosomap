@@ -1,0 +1,35 @@
+id: conrad-celtes
+name: 'Conrad Celtes'
+kind: writer
+tier: 4
+born: { year: 1459 }
+died: { year: 1508 }
+origin: { place: 'Wipfeld', modern_country: 'Germany', coordinates: { lat: 49.92, lon: 10.17 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, history]
+wikidata: Q60625
+summary: >-
+  The first German to be crowned poet by the emperor. He founded learned societies up and down the
+  Rhine and Danube, taught in Vienna, and printed Tacitus's Germania and the forgotten plays of
+  the nun Hrotsvitha to give his countrymen a past of their own.
+works:
+  - { title: 'Amores', date: { year: 1502 } }
+image:
+  file: conrad-celtes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Conrad_celtes.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: rodolphus-agricola
+    confidence: documented
+    note: 'Taught by him at Heidelberg.'
+    sources:
+      - 'Wikipedia, Conrad Celtes'
+  - type: influenced_by
+    target: horace
+    confidence: documented
+    note: 'Wrote four books of odes on his plan and called himself the German Horace.'
+    sources:
+      - 'Wikipedia (German), Conrad Celtis'

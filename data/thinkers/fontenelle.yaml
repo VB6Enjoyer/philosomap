@@ -1,0 +1,41 @@
+id: fontenelle
+name: 'Bernard Le Bovier de Fontenelle'
+kind: writer
+tier: 3
+born: { year: 1657 }
+died: { year: 1757 }
+origin: { place: 'Rouen', modern_country: 'France', coordinates: { lat: 49.44, lon: 1.1 } }
+eras: [early-modern]
+fields: [natural-philosophy, literature, history]
+wikidata: Q310309
+summary: >-
+  The nephew of Corneille who taught a marquise astronomy by moonlight and lived one month short
+  of a hundred years. He showed that oracles were frauds, took the side of the moderns, and in
+  forty years of eulogies for dead academicians made science a part of polite culture.
+works:
+  - { title: 'Conversations on the Plurality of Worlds', date: { year: 1686 } }
+  - { title: 'History of Oracles', date: { year: 1686 } }
+image:
+  file: fontenelle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fontenelle.jpg
+  license: public-domain
+  credit: Nicolas de Largillière
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Stayed with his whirlpools of matter all his life, even when Newton had won.'
+    sources:
+      - 'Wikipedia, Bernard Le Bovier de Fontenelle'
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: 'Doubted in print whether God is the only true cause.'
+    sources:
+      - 'Wikipedia, Bernard Le Bovier de Fontenelle'
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'Explained the turning earth to people who had never opened a book of science.'
+    sources:
+      - 'Bernard Le Bovier de Fontenelle, Entretiens sur la pluralité des mondes (1686)'

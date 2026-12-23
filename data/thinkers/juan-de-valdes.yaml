@@ -1,0 +1,36 @@
+id: juan-de-valdes
+name: 'Juan de Valdés'
+kind: writer
+tier: 4
+born: { year: 1505, circa: true }
+died: { year: 1541, circa: true }
+origin: { place: 'Cuenca', modern_country: 'Spain', coordinates: { lat: 40.07, lon: -2.13 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-language, philosophy-of-religion]
+wikidata: Q666687
+summary: >-
+  The Castilian who left for Naples ahead of the Inquisition and gathered nobles and preachers
+  around an inward, quiet religion of grace. His Dialogue on Language tells friends how to write
+  Spanish: I write as I speak.
+works:
+  - { title: 'Dialogue on Christian Doctrine', date: { year: 1529 } }
+  - { title: 'Dialogue on Language', date: { year: 1535 } }
+image:
+  file: juan-de-valdes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juan_de_Vald%C3%A9s_(1505-1541).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'His first book is steeped in Erasmus, with whom he and his brother exchanged letters.'
+    sources:
+      - 'Wikipedia (Spanish), Juan de Valdés'
+  - type: critiqued
+    target: antonio-de-nebrija
+    confidence: documented
+    note: 'Will not accept an Andalusian as the judge of Castilian usage.'
+    sources:
+      - 'Juan de Valdés, Diálogo de la lengua (c. 1535)'

@@ -1,0 +1,28 @@
+id: thomas-a-kempis
+name: 'Thomas à Kempis'
+kind: religious-leader
+tier: 3
+born: { year: 1380, circa: true }
+died: { year: 1471, circa: true }
+origin: { place: 'Kempen', modern_country: 'Germany', coordinates: { lat: 51.37, lon: 6.42 } }
+eras: [medieval]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q220976
+summary: >-
+  The canon of the Low Countries to whom The Imitation of Christ is credited, among the most read
+  Christian books after the Bible. It prefers a contrite heart to a clever definition: on the last
+  day we shall be asked not what we have read but what we have done.
+works:
+  - { title: 'The Imitation of Christ', date: { year: 1427 } }
+image:
+  file: thomas-a-kempis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Thomas_%C3%A0_Kempis,_RP-P-OB-26.661.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: bernard-of-clairvaux
+    confidence: scholarly
+    note: 'Writes in his line of affective devotion to the human Christ.'
+    sources:
+      - 'Thomas à Kempis, The Imitation of Christ (c. 1427)'

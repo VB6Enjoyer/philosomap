@@ -1,0 +1,40 @@
+id: manuel-chrysoloras
+name: 'Manuel Chrysoloras'
+kind: writer
+tier: 4
+born: { year: 1350, circa: true }
+died: { year: 1415, circa: true }
+origin:
+  {
+    place: 'Constantinople (Istanbul)',
+    modern_country: 'Turkey',
+    coordinates: { lat: 41.01, lon: 28.96 },
+  }
+eras: [medieval, renaissance]
+schools: [renaissance-humanist]
+fields: [rhetoric, literature]
+wikidata: Q434356
+summary: >-
+  The Byzantine diplomat who brought Greek back to the West. Invited to Florence in 1396, he
+  taught a generation of humanists, and his Erotemata was the first Greek grammar in use in
+  Western Europe.
+works:
+  - { title: 'Erotemata' }
+image:
+  file: manuel-chrysoloras.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_Chrysoloras_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Nicolas III de Larmessin (1640–1725)
+relations:
+  - type: collaborated
+    target: coluccio-salutati
+    confidence: documented
+    note: 'Salutati, as chancellor, invited him to teach in Florence and sat among his pupils.'
+    sources:
+      - 'Wikipedia, Manuel Chrysoloras'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Turned the Republic into Latin.'
+    sources:
+      - 'Wikipedia, Manuel Chrysoloras'

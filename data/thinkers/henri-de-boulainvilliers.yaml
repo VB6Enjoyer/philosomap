@@ -1,0 +1,31 @@
+id: henri-de-boulainvilliers
+name: 'Henri de Boulainvilliers'
+kind: writer
+tier: 4
+born: { year: 1658 }
+died: { year: 1722 }
+origin: { place: 'Saint-Saire', modern_country: 'France', coordinates: { lat: 49.69, lon: 1.49 } }
+eras: [early-modern]
+fields: [history, politics, metaphysics]
+wikidata: Q1035338
+summary: >-
+  The impoverished count who told France's history as the conquest of Gauls by Franks, with the
+  nobles as heirs of the conquerors. In private he translated Spinoza and wrote the first admiring
+  French life of Muhammad.
+works:
+  - { title: 'Essai de métaphysique', date: { year: 1731 } }
+  - { title: 'État de la France', date: { year: 1727 } }
+  - { title: 'La Vie de Mahomed', date: { year: 1730 } }
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Translated the Ethics, and spread it in clandestine copies under cover of refuting it.'
+    sources:
+      - 'Wikipedia, Henri de Boulainvilliers'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Read him alongside Descartes and Gassendi.'
+    sources:
+      - 'Wikipedia, Henri de Boulainvilliers'

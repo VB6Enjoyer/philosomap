@@ -1,0 +1,29 @@
+id: conrad-gessner
+name: 'Conrad Gessner'
+kind: scientist
+tier: 4
+born: { year: 1516 }
+died: { year: 1565 }
+origin: { place: 'Zurich', modern_country: 'Switzerland', coordinates: { lat: 47.37, lon: 8.54 } }
+eras: [renaissance]
+fields: [natural-philosophy, history]
+wikidata: Q60116
+summary: >-
+  The Zurich physician who tried to list every book ever printed and then every animal ever
+  described. The History of Animals gathers fable, proverb and observation, and has the best
+  pictures of its time.
+works:
+  - { title: 'Bibliotheca universalis', date: { year: 1545 } }
+  - { title: 'Historia animalium', date: { year: 1551 } }
+image:
+  file: conrad-gessner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Conrad_Gesner_by_Tobias_Stimmer2.jpg
+  license: public-domain
+  credit: Tobias Stimmer
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Built on his zoology and gathered around it everything that had been written since.'
+    sources:
+      - 'Wikipedia, Conrad Gessner'

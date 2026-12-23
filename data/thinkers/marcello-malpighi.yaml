@@ -1,0 +1,35 @@
+id: marcello-malpighi
+name: 'Marcello Malpighi'
+kind: scientist
+tier: 4
+born: { year: 1628 }
+died: { year: 1694 }
+origin: { place: 'Crevalcore', modern_country: 'Italy', coordinates: { lat: 44.72, lon: 11.15 } }
+eras: [early-modern]
+fields: [natural-philosophy]
+wikidata: Q232583
+summary: >
+  The Bolognese physician who turned the microscope on living tissue and found, in the lung of a
+  frog, the hair-thin vessels that join arteries to veins. Colleagues who stood by Galen fought him
+  all his life.
+works:
+  - { title: 'De pulmonibus', date: { year: 1661 } }
+  - { title: 'Anatome plantarum', date: { year: 1675 } }
+image:
+  file: marcello-malpighi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcello_Malpighi_large.jpg
+  license: public-domain
+  credit: User Magnus Manske on en.wikipedia
+relations:
+  - type: influenced_by
+    target: william-harvey
+    confidence: documented
+    note: 'Supplied the missing link, the capillaries, in his circle of the blood.'
+    sources:
+      - 'Wikipedia, Marcello Malpighi'
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: 'Wrote dialogues against his followers in the medical schools.'
+    sources:
+      - 'Wikipedia, Marcello Malpighi'

@@ -1,0 +1,59 @@
+id: ralph-cudworth
+name: 'Ralph Cudworth'
+kind: philosopher
+tier: 3
+born: { year: 1617 }
+died: { year: 1688 }
+origin:
+  { place: 'Aller', modern_country: 'United Kingdom', coordinates: { lat: 51.06, lon: -2.86 } }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [metaphysics, ethics, philosophy-of-mind, philosophy-of-religion]
+wikidata: Q528261
+summary: >-
+  The Cambridge scholar who set out to answer every atheist who had ever lived and got through a
+  thousand pages of volume one. Right and wrong, he held, are part of the nature of things, and
+  not even God's will could make cruelty good. He was the first to use 'consciousness' as a term
+  of philosophy.
+key_ideas:
+  - title: 'Plastic nature'
+    text: 'God does not push every blade of grass by hand. A blind formative life works through the world on his behalf.'
+works:
+  - { title: 'The True Intellectual System of the Universe', date: { year: 1678 } }
+  - { title: 'A Treatise concerning Eternal and Immutable Morality', date: { year: 1731 } }
+image:
+  file: ralph-cudworth.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ralph_Cudworth.jpg
+  license: public-domain
+  credit: User Magnus Manske on en.wikipedia
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'His chief modern atheist, for whom all is body and all law is command.'
+    sources:
+      - 'Wikipedia, Ralph Cudworth'
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: 'Took from him the idea of consciousness as an inner sense of oneself.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Ralph Cudworth"'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Truth and goodness are eternal ideas in the divine mind.'
+    sources:
+      - 'Wikipedia, Ralph Cudworth'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Kept his atoms and motion, but would not have animals be machines.'
+    sources:
+      - 'Wikipedia, Ralph Cudworth'
+  - type: collaborated
+    target: henry-more
+    confidence: documented
+    note: "Colleagues at Christ's College; they nearly fell out when each planned a book on ethics."
+    sources:
+      - 'Wikipedia, Ralph Cudworth'

@@ -1,0 +1,36 @@
+id: niccolo-tartaglia
+name: 'Niccolò Tartaglia'
+alt_names: ['Niccolò Fontana']
+kind: mathematician
+tier: 3
+born: { year: 1499, circa: true }
+died: { year: 1557, circa: true }
+origin: { place: 'Brescia', modern_country: 'Italy', coordinates: { lat: 45.54, lon: 10.22 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy]
+wikidata: Q201543
+summary: >-
+  The self-taught teacher whose face was cut open by a French soldier when he was a boy; the wound
+  left him his nickname, the stammerer. He solved the cubic equation, asked at what angle a cannon
+  shoots farthest, and put Euclid into Italian.
+works:
+  - { title: 'Nova Scientia', date: { year: 1537 } }
+  - { title: 'Quesiti et inventioni diverse', date: { year: 1546 } }
+image:
+  file: niccolo-tartaglia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Niccolo_Tartaglia_Nicolavs_Tartaglia_Brixianvs_(titel_op_object)_Portretten_van_beroemde_Europese_geleerden_(serietitel)_Virorum_doctorum_de_Disciplinis_benemerentium_effigies_(serietitel),_RP-P-1909-4459.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Made the first translation of the Elements into a modern European language.'
+    sources:
+      - 'Wikipedia, Nicolo Tartaglia'
+  - type: influenced_by
+    target: archimedes
+    confidence: documented
+    note: 'Published him, and brought his way of joining mathematics to machines to gunners and builders.'
+    sources:
+      - 'Wikipedia, Nicolo Tartaglia'

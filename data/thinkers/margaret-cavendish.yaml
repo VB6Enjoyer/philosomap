@@ -1,0 +1,55 @@
+id: margaret-cavendish
+name: 'Margaret Cavendish'
+kind: philosopher
+tier: 3
+born: { year: 1623 }
+died: { year: 1673 }
+origin:
+  { place: 'Colchester', modern_country: 'United Kingdom', coordinates: { lat: 51.89, lon: 0.9 } }
+eras: [early-modern]
+fields: [metaphysics, natural-philosophy, philosophy-of-mind, literature]
+wikidata: Q242640
+summary: >-
+  The Duchess of Newcastle, who published under her own name on atoms, fame, animals and marriage
+  and was called mad for it. Matter, she held, moves and thinks by itself, and does not need to be
+  pushed about like clockwork. Her Blazing World is an early science fiction.
+works:
+  - { title: 'Philosophical Letters', date: { year: 1664 } }
+  - { title: 'Observations upon Experimental Philosophy', date: { year: 1666 } }
+  - { title: 'The Blazing World', date: { year: 1666 } }
+image:
+  file: margaret-cavendish.jpg
+  source: https://commons.wikimedia.org/wiki/File:Margaret_Cavendish,_Duchess_of_Newcastle,_by_Peter_Lely.jpg
+  license: public-domain
+  credit: Peter Lely
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: scholarly
+    note: "A guest of her husband's; she shared his view that nothing in nature is incorporeal."
+    sources:
+      - 'Wikipedia, Margaret Cavendish, Duchess of Newcastle-upon-Tyne'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Philosophical Letters disputes his mechanical account of motion and the senses.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Margaret Lucas Cavendish"'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Denied that motion can be handed from one body to another, and that animals lack reason.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Margaret Lucas Cavendish"'
+  - type: critiqued
+    target: henry-more
+    confidence: documented
+    note: 'Argued against his immaterial spirits. He told Anne Conway that she need fear no reply.'
+    sources:
+      - 'Wikipedia, Margaret Cavendish, Duchess of Newcastle-upon-Tyne'
+  - type: critiqued
+    target: robert-hooke
+    confidence: documented
+    note: 'Observations mocks the microscope as an art that shows monsters, not the inside of things.'
+    sources:
+      - 'Margaret Cavendish, Observations upon Experimental Philosophy (1666)'

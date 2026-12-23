@@ -1,0 +1,42 @@
+id: judah-leon-abravanel
+name: 'Judah Leon Abravanel'
+alt_names: ['Leone Ebreo', 'Judah Abrabanel']
+kind: philosopher
+tier: 3
+born: { year: 1460, circa: true }
+died: { year: 1530, circa: true }
+origin: { place: 'Lisbon', modern_country: 'Portugal', coordinates: { lat: 38.71, lon: -9.14 } }
+eras: [renaissance]
+schools: [renaissance-platonist]
+fields: [metaphysics, aesthetics, philosophy-of-religion]
+wikidata: Q467062
+summary: >-
+  The Jewish physician, driven from Portugal and then from Spain, who became known as Leone Ebreo.
+  His Dialogues of Love, between Philo and Sophia, make love the force that binds God, the heavens
+  and the smallest creature.
+works:
+  - { title: 'Dialogues of Love', date: { year: 1535 } }
+image:
+  file: judah-leon-abravanel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dialoghi_d%27amore_(cropped).tif
+  license: public-domain
+  credit: Abrabanel, Juda ben Isaac
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'The dialogues work out the love of the Symposium on a cosmic scale.'
+    sources:
+      - 'Wikipedia, Judah Leon Abravanel'
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: "Brought his own tradition's philosophy with him, above all Maimonides."
+    sources:
+      - 'Wikipedia, Judah Leon Abravanel'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: scholarly
+    note: "Writes in the wake of his commentary on Plato's Symposium, and answers it from a Jewish side."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Judah Abrabanel"'

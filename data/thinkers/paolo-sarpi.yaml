@@ -1,0 +1,53 @@
+id: paolo-sarpi
+name: 'Paolo Sarpi'
+kind: philosopher
+tier: 3
+born: { year: 1552 }
+died: { year: 1623 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance]
+fields: [politics, history, philosophy-of-religion, natural-philosophy]
+wikidata: Q1349158
+summary: >-
+  The Venetian friar who defended his republic when the pope put it under interdict, survived the
+  daggers sent after him, and wrote the history of the Council of Trent as the story of a reform
+  betrayed. In private notes he doubted nearly everything.
+works:
+  - { title: 'History of the Council of Trent', date: { year: 1619 } }
+  - { title: 'Pensieri' }
+image:
+  file: paolo-sarpi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paolo_Sarpi_2.jpg
+  license: cc-by-4.0
+  credit: Mezzotint by William Dickinson, 1777, after F. Zucchero, 1777
+relations:
+  - type: collaborated
+    target: galileo
+    confidence: documented
+    note: 'His friend and patron at Padua.'
+    sources:
+      - 'Wikipedia, Paolo Sarpi'
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: 'Read him and was marked by his scepticism.'
+    sources:
+      - 'Wikipedia, Paolo Sarpi'
+  - type: influenced_by
+    target: pierre-charron
+    confidence: documented
+    note: 'Read him with Montaigne, as a guide to doubt.'
+    sources:
+      - 'Wikipedia, Paolo Sarpi'
+  - type: critiqued
+    target: robert-bellarmine
+    confidence: documented
+    note: 'Answered his defence of papal power during the interdict of 1606.'
+    sources:
+      - 'Wikipedia, Venetian Interdict'
+  - type: influenced_by
+    target: francois-viete
+    confidence: documented
+    note: 'Wrote notes on his algebra.'
+    sources:
+      - 'Wikipedia, Paolo Sarpi'

@@ -1,0 +1,43 @@
+id: agostino-nifo
+name: 'Agostino Nifo'
+kind: philosopher
+tier: 4
+born: { year: 1470, circa: true }
+died: { year: 1538, circa: true }
+origin: { place: 'Sessa Aurunca', modern_country: 'Italy', coordinates: { lat: 41.23, lon: 13.93 } }
+eras: [renaissance]
+schools: [renaissance-aristotelian]
+fields: [metaphysics, natural-philosophy, politics]
+wikidata: Q395689
+summary: >-
+  The lecturer of Padua, Naples and Pisa who began as a follower of Averroes and ended as the pope's
+  champion of the immortal soul. In 1523 he printed a Latin book on ruling that lifts much of
+  Machiavelli's still unpublished Prince.
+works:
+  - { title: 'De immortalitate animae', date: { year: 1518 } }
+  - { title: 'De regnandi peritia', date: { year: 1523 } }
+image:
+  file: agostino-nifo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philosophus_Augustinus_Niphus_Suessanus.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Edited and explained him, and drew closer to orthodoxy as he did so.'
+    sources:
+      - 'Wikipedia, Agostino Nifo'
+  - type: critiqued
+    target: pomponazzi
+    confidence: documented
+    note: 'Chosen by Leo X to answer his claim that reason cannot prove the soul immortal.'
+    sources:
+      - 'Wikipedia, Agostino Nifo'
+  - type: influenced_by
+    target: machiavelli
+    confidence: scholarly
+    note: 'His De regnandi peritia is often called a plagiarism of The Prince, which he had seen in
+      manuscript.'
+    sources:
+      - 'Wikipedia (Italian), Agostino Nifo'

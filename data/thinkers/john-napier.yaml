@@ -1,0 +1,30 @@
+id: john-napier
+name: 'John Napier'
+kind: mathematician
+tier: 4
+born: { year: 1550 }
+died: { year: 1617 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.93, lon: -3.21 } }
+eras: [renaissance]
+fields: [mathematics, philosophy-of-religion]
+wikidata: Q159592
+summary: >-
+  The laird of Merchiston who spent twenty years on a table that turns multiplying into adding. He
+  valued his logarithms less than his calculation from the Book of Revelation that the world would
+  end by 1700.
+works:
+  - { title: 'A Plaine Discovery of the Whole Revelation of St John', date: { year: 1593 } }
+  - { title: 'Mirifici logarithmorum canonis descriptio', date: { year: 1614 } }
+image:
+  file: john-napier.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Napier.jpg
+  license: public-domain
+  credit: Unknown author; This scan from
+relations:
+  - type: influenced_by
+    target: simon-stevin
+    confidence: scholarly
+    note: "Used Stevin's decimals and gave them the point."
+    sources:
+      - 'Wikipedia, John Napier'

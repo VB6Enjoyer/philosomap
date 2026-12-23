@@ -1,0 +1,41 @@
+id: isotta-nogarola
+name: 'Isotta Nogarola'
+kind: writer
+tier: 4
+born: { year: 1418 }
+died: { year: 1466 }
+origin: { place: 'Verona', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 10.99 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-religion, literature]
+wikidata: Q275044
+summary: >-
+  The scholar of Verona who was slandered for writing to learned men, and withdrew to her books.
+  Her dialogue on whether Adam or Eve sinned more argues that if women are as weak as men say,
+  then Eve bears the lesser guilt.
+works:
+  - { title: 'Dialogue on the Equal or Unequal Sin of Adam and Eve', date: { year: 1451 } }
+image:
+  file: isotta-nogarola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Isotta_nogarola_XV_c..jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: collaborated
+    target: guarino-da-verona
+    confidence: documented
+    note: 'Wrote to him for recognition. He left her unanswered for a year, then told her to show a manly soul.'
+    sources:
+      - 'Wikipedia, Isotta Nogarola'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Quotes him throughout her early letters.'
+    sources:
+      - 'Wikipedia, Isotta Nogarola'
+  - type: critiqued
+    target: augustine
+    confidence: scholarly
+    note: 'Turns his view that Eve sinned out of weakness into a defence of her.'
+    sources:
+      - 'Isotta Nogarola, Dialogue on the Equal or Unequal Sin of Adam and Eve (1451)'

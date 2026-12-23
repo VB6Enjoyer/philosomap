@@ -1,0 +1,49 @@
+id: bessarion
+name: 'Bessarion'
+alt_names: ['Basilios Bessarion']
+kind: theologian
+tier: 3
+born: { year: 1403 }
+died: { year: 1472 }
+origin:
+  { place: 'Trebizond (Trabzon)', modern_country: 'Turkey', coordinates: { lat: 41.0, lon: 39.72 } }
+eras: [medieval, renaissance]
+schools: [renaissance-platonist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q299446
+summary: >-
+  The Greek monk who became a Roman cardinal and nearly pope. He argued that Plato and Aristotle
+  can be reconciled with each other and with Christianity, sheltered scholars who fled the fall of
+  Constantinople, and gave Venice the Greek books that began its great library.
+works:
+  - { title: 'Against the Calumniator of Plato', date: { year: 1469 } }
+image:
+  file: bessarion.png
+  source: https://commons.wikimedia.org/wiki/File:Johannes_Bessarion_aport012.png
+  license: public-domain
+  credit: Theodor de Bry
+relations:
+  - type: studied_under
+    target: gemistus-pletho
+    confidence: documented
+    note: 'Studied under him at Mistra, and kept a calmer version of his Platonism.'
+    sources:
+      - 'Wikipedia, Bessarion'
+  - type: critiqued
+    target: george-of-trebizond
+    confidence: documented
+    note: "Against the Calumniator of Plato answers George's attack on Plato point by point."
+    sources:
+      - 'Wikipedia, Bessarion'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Defended him before Latin readers who mostly knew him at second hand.'
+    sources:
+      - 'Wikipedia, Bessarion'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Metaphysics and wished to reconcile him with Plato.'
+    sources:
+      - 'Wikipedia, Bessarion'

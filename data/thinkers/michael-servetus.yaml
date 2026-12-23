@@ -1,0 +1,40 @@
+id: michael-servetus
+name: 'Michael Servetus'
+kind: theologian
+tier: 3
+born: { year: 1511 }
+died: { year: 1553 }
+origin:
+  {
+    place: 'Villanueva de Sigena',
+    modern_country: 'Spain',
+    coordinates: { lat: 41.72, lon: -0.01 },
+  }
+eras: [renaissance]
+fields: [philosophy-of-religion, natural-philosophy]
+wikidata: Q185914
+summary: >-
+  The Spanish physician who denied the Trinity and described how blood passes through the lungs,
+  both in the same book. Condemned by Catholics and Protestants alike, he was burned at Geneva at
+  the instance of Calvin's council, with the book tied to him.
+works:
+  - { title: 'On the Errors of the Trinity', date: { year: 1531 } }
+  - { title: 'The Restoration of Christianity', date: { year: 1553 } }
+image:
+  file: michael-servetus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michael_Servetus.jpg
+  license: public-domain
+  credit: Christian Fritzsch
+relations:
+  - type: debated
+    target: john-calvin
+    confidence: documented
+    note: 'Exchanged letters that ended in insults. Calvin pressed the charges when he came to Geneva.'
+    sources:
+      - 'Wikipedia, Michael Servetus'
+  - type: influenced_by
+    target: erasmus
+    confidence: scholarly
+    note: "Studied in a school shaped by Erasmus's return to the text of scripture."
+    sources:
+      - 'Wikipedia, Michael Servetus'

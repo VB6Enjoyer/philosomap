@@ -1,0 +1,60 @@
+id: philip-melanchthon
+name: 'Philip Melanchthon'
+kind: theologian
+tier: 3
+born: { year: 1497 }
+died: { year: 1560 }
+origin: { place: 'Bretten', modern_country: 'Germany', coordinates: { lat: 49.04, lon: 8.71 } }
+eras: [renaissance]
+schools: [renaissance-humanist, reformation]
+fields: [philosophy-of-religion, ethics, natural-philosophy]
+wikidata: Q76325
+summary: >-
+  Luther's quieter partner at Wittenberg, who put the Reformation into order in the first Lutheran
+  textbook of theology and in the Augsburg Confession. He also rebuilt schools and universities on
+  humanist lines, with Aristotle back on the shelf, and was called the teacher of Germany.
+works:
+  - { title: 'Loci communes', date: { year: 1521 } }
+  - { title: 'Augsburg Confession', date: { year: 1530 } }
+image:
+  file: philip-melanchthon.jpg
+  source: https://commons.wikimedia.org/wiki/File:PhilippMelanchthon.jpg
+  license: public-domain
+  credit: Lucas Cranach the Elder and workshop
+relations:
+  - type: collaborated
+    target: martin-luther
+    confidence: documented
+    note: 'Worked beside him at Wittenberg for almost thirty years.'
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'
+  - type: influenced_by
+    target: johann-reuchlin
+    confidence: documented
+    note: 'His great-uncle and patron, who gave him his Greek name. The Reformation parted them.'
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'Convinced by him that Christianity was something other than scholastic theology.'
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'
+  - type: influenced_by
+    target: rodolphus-agricola
+    confidence: scholarly
+    note: 'Heir to his kind of dialectic and to his ethical idea of learning.'
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'
+  - type: critiqued
+    target: zwingli
+    confidence: documented
+    note: "Called his doctrine of the Lord's Supper an impious dogma."
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Drew his ethics more from him than from Aristotle.'
+    sources:
+      - 'Wikipedia, Philipp Melanchthon'

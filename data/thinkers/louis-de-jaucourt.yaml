@@ -1,0 +1,47 @@
+id: louis-de-jaucourt
+name: 'Louis de Jaucourt'
+kind: writer
+tier: 4
+born: { year: 1704 }
+died: { year: 1779 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [politics, history, natural-philosophy]
+wikidata: Q584990
+summary: >-
+  The knight who wrote a quarter of the Encyclopédie, seventeen thousand articles, unpaid, and
+  sold a house to pay his secretaries. Under 'Slave Trade' he says that it breaks religion,
+  morality and every human right.
+works:
+  - { title: 'Articles for the Encyclopédie', date: { year: 1765 } }
+image:
+  file: louis-de-jaucourt.jpg
+  source: https://commons.wikimedia.org/wiki/File:ChevalierLouisJaucourt.jpg
+  license: public-domain
+  credit: Unknown engraver
+relations:
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: 'Carried the Encyclopédie with him to its last volume.'
+    sources:
+      - 'Wikipedia, Louis de Jaucourt'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'His article on government is taken almost word for word from the Second Treatise.'
+    sources:
+      - 'Wikipedia, Louis de Jaucourt'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'His political articles condense The Spirit of the Laws for a wider public.'
+    sources:
+      - 'Wikipedia, Louis de Jaucourt'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Wrote his life, and edited the Theodicy.'
+    sources:
+      - 'Wikipedia, Louis de Jaucourt'

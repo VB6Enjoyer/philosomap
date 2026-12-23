@@ -1,0 +1,42 @@
+id: cristoforo-landino
+name: 'Cristoforo Landino'
+kind: writer
+tier: 4
+born: { year: 1424 }
+died: { year: 1498 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+schools: [renaissance-humanist, renaissance-platonist]
+fields: [literature, ethics]
+wikidata: Q711964
+summary: >-
+  The Florentine professor who read Dante, Virgil and Horace as Platonic philosophers in disguise.
+  His Camaldulensian Disputations weigh the active life against the contemplative, with Lorenzo
+  de' Medici and Alberti as the speakers.
+works:
+  - { title: 'Camaldulensian Disputations' }
+  - { title: 'Commentary on the Divine Comedy', date: { year: 1481 } }
+image:
+  file: cristoforo-landino.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cristoforo_Landino_-_Angel_Appearing_to_Zacharias_(detail).jpg
+  license: public-domain
+  credit: Domenico Ghirlandaio
+relations:
+  - type: studied_under
+    target: george-of-trebizond
+    confidence: documented
+    note: 'Studied Greek under him.'
+    sources:
+      - 'Wikipedia, Cristoforo Landino'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Belonged to his Platonic circle.'
+    sources:
+      - 'Wikipedia, Cristoforo Landino'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'His commentary became the standard way to read the Comedy in Renaissance Florence.'
+    sources:
+      - 'Wikipedia, Cristoforo Landino'

@@ -1,0 +1,37 @@
+id: john-colet
+name: 'John Colet'
+kind: theologian
+tier: 4
+born: { year: 1467 }
+died: { year: 1519 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q957527
+summary: >-
+  The dean of St Paul's who lectured at Oxford on Paul's letters as a man writing to people he
+  knew. He spent his fortune on a school for 153 boys and told the English clergy to their faces
+  to reform themselves.
+works:
+  - { title: 'Lectures on Romans' }
+  - { title: 'Convocation Sermon', date: { year: 1512 } }
+image:
+  file: john-colet.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Colet.jpg
+  license: public-domain
+  credit: Hans Holbein the Younger
+relations:
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Wrote to him, and used his Platonism to read scripture.'
+    sources:
+      - 'Wikipedia, John Colet'
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: "More's friend and spiritual guide in London."
+    sources:
+      - 'Wikipedia, John Colet'

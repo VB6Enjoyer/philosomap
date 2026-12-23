@@ -10,8 +10,8 @@ fields: [literature, ethics]
 wikidata: Q131018
 summary: >-
   A French monk, doctor and humanist whose tales of the giants Gargantua and Pantagruel pour scorn
-  on pedants, monks and warlike kings. In them he imagines the Abbey of Thélème, which has a
-  single rule: do what you will.
+  on pedants, monks and warlike kings. In them he imagines the Abbey of Thélème, which has a single
+  rule: do what you will.
 works:
   - { title: 'Pantagruel', date: { year: 1532 } }
   - { title: 'Gargantua', date: { year: 1534 } }
@@ -28,3 +28,15 @@ relations:
     sources:
       - 'François Rabelais, letter to Erasmus (30 November 1532)'
       - 'Wikipedia, François Rabelais'
+  - type: collaborated
+    target: marguerite-de-navarre
+    confidence: documented
+    note: 'Among the writers she protected; he dedicated his Third Book to her spirit.'
+    sources:
+      - 'Wikipedia, Marguerite de Navarre'
+  - type: collaborated
+    target: etienne-dolet
+    confidence: documented
+    note: 'Friends in the Lyon circle until Dolet printed Gargantua without his leave.'
+    sources:
+      - 'Wikipedia, Étienne Dolet'

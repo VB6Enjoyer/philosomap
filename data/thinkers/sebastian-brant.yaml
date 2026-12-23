@@ -1,0 +1,29 @@
+id: sebastian-brant
+name: 'Sebastian Brant'
+kind: writer
+tier: 4
+born: { year: 1458, circa: true }
+died: { year: 1521, circa: true }
+origin: { place: 'Strasbourg', modern_country: 'France', coordinates: { lat: 48.57, lon: 7.75 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, ethics]
+wikidata: Q60351
+summary: >-
+  The Basel lawyer who loaded every kind of human folly onto a ship bound for a fool's paradise.
+  The Ship of Fools, with woodcuts often credited to the young Dürer, was the best-selling German
+  book before Luther's Bible.
+works:
+  - { title: 'The Ship of Fools', date: { year: 1494 } }
+image:
+  file: sebastian-brant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Duerer_brant.jpg
+  license: public-domain
+  credit: Albrecht Dürer
+relations:
+  - type: collaborated
+    target: durer
+    confidence: scholarly
+    note: 'Dürer, then working in Basel, is generally held to have cut many of the pictures.'
+    sources:
+      - 'Wikipedia, Ship of Fools (satire)'

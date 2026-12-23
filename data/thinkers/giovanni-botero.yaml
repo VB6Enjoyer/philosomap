@@ -1,0 +1,49 @@
+id: giovanni-botero
+name: 'Giovanni Botero'
+kind: philosopher
+tier: 3
+born: { year: 1544 }
+died: { year: 1617 }
+origin: { place: 'Bene Vagienna', modern_country: 'Italy', coordinates: { lat: 44.55, lon: 7.83 } }
+eras: [renaissance]
+fields: [politics, economics]
+wikidata: Q963339
+summary: >-
+  The Piedmontese priest who put 'reason of state' into a title in order to tame it: a prince
+  keeps power better by justice, religion and prosperous cities than by fraud. He saw that skilled
+  work makes a country richer than its mines, and that food sets the limit to how large cities can
+  grow.
+works:
+  - { title: 'On the Causes of the Greatness of Cities', date: { year: 1588 } }
+  - { title: 'The Reason of State', date: { year: 1589 } }
+  - { title: 'Universal Relations', date: { year: 1591 } }
+image:
+  file: giovanni-botero.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Giovanni_Botero_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: machiavelli
+    confidence: documented
+    note: 'Wrote against a politics that lets a prince only seem just.'
+    sources:
+      - 'Wikipedia, Giovanni Botero'
+  - type: influenced_by
+    target: bodin
+    confidence: documented
+    note: 'Learned from the Six Books of the Republic, though he disliked its strong sovereign.'
+    sources:
+      - 'Wikipedia, Giovanni Botero'
+  - type: influenced_by
+    target: domingo-de-soto
+    confidence: scholarly
+    note: 'His idea of justice came from the natural law taught by the Dominicans of Salamanca in Jesuit schools.'
+    sources:
+      - 'Wikipedia, Giovanni Botero'
+  - type: influenced_by
+    target: vitoria
+    confidence: scholarly
+    note: 'Met the natural law of Salamanca through his Jesuit teachers.'
+    sources:
+      - 'Wikipedia, Giovanni Botero'

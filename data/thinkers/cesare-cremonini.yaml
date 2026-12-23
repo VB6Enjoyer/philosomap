@@ -1,0 +1,41 @@
+id: cesare-cremonini
+name: 'Cesare Cremonini'
+kind: philosopher
+tier: 4
+born: { year: 1550 }
+died: { year: 1631 }
+origin: { place: 'Cento', modern_country: 'Italy', coordinates: { lat: 44.73, lon: 11.28 } }
+eras: [renaissance]
+schools: [renaissance-aristotelian]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q936308
+summary: >-
+  The best paid professor of Padua, a strict Aristotelian and a friend and rival of Galileo's. He
+  declined to look through the telescope, which gave him a headache, and told inquisitors that he
+  was paid to explain Aristotle, not to defend the faith.
+works:
+  - { title: 'Disputatio de caelo', date: { year: 1613 } }
+image:
+  file: cesare-cremonini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cesare_Cremonini.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Would teach nothing else, even when it touched the soul's immortality."
+    sources:
+      - 'Wikipedia, Cesare Cremonini (philosopher)'
+  - type: influenced_by
+    target: jacopo-zabarella
+    confidence: documented
+    note: 'Took over his chair and his way of reading Aristotle.'
+    sources:
+      - 'Wikipedia, Cesare Cremonini (philosopher)'
+  - type: debated
+    target: galileo
+    confidence: documented
+    note: 'Colleagues who lent each other money and disagreed about the heavens.'
+    sources:
+      - 'Wikipedia, Cesare Cremonini (philosopher)'

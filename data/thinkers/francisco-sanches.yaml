@@ -1,0 +1,37 @@
+id: francisco-sanches
+name: 'Francisco Sanches'
+kind: philosopher
+tier: 3
+born: { year: 1551 }
+died: { year: 1623 }
+origin: { place: 'Tui', modern_country: 'Spain', coordinates: { lat: 42.05, lon: -8.64 } }
+eras: [renaissance]
+fields: [epistemology, natural-philosophy]
+wikidata: Q973196
+summary: >-
+  The physician of Toulouse, born to a converted Jewish family on the Galician and Portuguese
+  border. That Nothing Is Known takes Aristotle's idea of perfect science and shows that nobody
+  has any: what we can have is patient experience and judgment.
+key_ideas:
+  - title: 'Nothing is known'
+    text: 'I do not even know this one thing, that I know nothing. I guess, however, that neither I nor others do.'
+works:
+  - { title: 'That Nothing Is Known', date: { year: 1581 } }
+image:
+  file: francisco-sanches.png
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Fran%C3%A7ois_Sanchez_-_attribu%C3%A9_%C3%A0_Jean_Chalette_(universit%C3%A9_Paul-Sabatier_Toulouse_III).png
+  license: public-domain
+  credit: Unknown author; POP - Plateforme ouverte du patrimoine]
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Aims at the syllogism and at the definition of science that rests on it.'
+    sources:
+      - 'Wikipedia, Francisco Sanches'
+  - type: influenced_by
+    target: juan-luis-vives
+    confidence: documented
+    note: 'Cites with approval his attack on the scholastic logicians.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Francisco Sanches"'

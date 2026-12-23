@@ -1,0 +1,47 @@
+id: pierre-de-ronsard
+name: 'Pierre de Ronsard'
+kind: writer
+tier: 4
+born: { year: 1524 }
+died: { year: 1585 }
+origin:
+  {
+    place: 'La Possonnière Castle',
+    modern_country: 'France',
+    coordinates: { lat: 47.75, lon: 0.69 },
+  }
+eras: [renaissance]
+fields: [literature]
+wikidata: Q49752
+summary: >-
+  The prince of poets of the French Renaissance. Deaf from his youth, he led the Pléiade, who
+  meant to raise French to the height of Greek and Latin, and wrote the sonnets to Hélène that
+  tell her to gather the roses of life today.
+works:
+  - { title: 'Odes', date: { year: 1550 } }
+  - { title: 'Les Amours', date: { year: 1552 } }
+  - { title: 'Sonnets pour Hélène', date: { year: 1578 } }
+image:
+  file: pierre-de-ronsard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Ronsard_par_Benjamin_Foulon.jpg
+  license: public-domain
+  credit: Benjamin Foulon
+relations:
+  - type: influenced_by
+    target: horace
+    confidence: documented
+    note: 'Prided himself on giving France odes in the manner of Pindar and Horace.'
+    sources:
+      - 'Pierre de Ronsard, Les Quatre premiers livres des Odes, preface (1550)'
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: "Wrote his Amours in Petrarch's manner before growing out of it."
+    sources:
+      - 'Pierre de Ronsard, Les Amours (1552)'
+  - type: collaborated
+    target: torquato-tasso
+    confidence: documented
+    note: 'Met him in Paris.'
+    sources:
+      - 'Wikipedia, Torquato Tasso'

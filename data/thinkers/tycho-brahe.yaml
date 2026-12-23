@@ -1,0 +1,35 @@
+id: tycho-brahe
+name: 'Tycho Brahe'
+kind: scientist
+tier: 3
+born: { year: 1546 }
+died: { year: 1601 }
+origin: { place: 'Knutstorp', modern_country: 'Sweden', coordinates: { lat: 55.99, lon: 13.18 } }
+eras: [renaissance]
+fields: [natural-philosophy, mathematics]
+wikidata: Q36620
+summary: >-
+  The Danish nobleman with a metal nose who measured the sky for twenty years, before telescopes,
+  more exactly than anyone had. A new star and a comet showed him that the heavens change, yet he
+  kept the earth still and sent the other planets round the sun.
+works:
+  - { title: 'De nova stella', date: { year: 1573 } }
+  - { title: 'De mundi aetherei recentioribus phaenomenis', date: { year: 1588 } }
+image:
+  file: tycho-brahe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif
+  license: public-domain
+  credit: Unknown author; LSH 90153 (sm_dig3678)
+relations:
+  - type: critiqued
+    target: copernicus
+    confidence: documented
+    note: 'Admired him and taught him, but found a moving earth against physics and scripture.'
+    sources:
+      - 'Wikipedia, Tycho Brahe'
+  - type: influenced_by
+    target: paracelsus
+    confidence: documented
+    note: 'Took up his chemical medicine and the bond between the heavens and the human body.'
+    sources:
+      - 'Wikipedia, Tycho Brahe'

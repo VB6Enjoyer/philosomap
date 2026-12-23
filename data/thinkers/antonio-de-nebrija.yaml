@@ -1,0 +1,36 @@
+id: antonio-de-nebrija
+name: 'Antonio de Nebrija'
+kind: writer
+tier: 3
+born: { year: 1444 }
+died: { year: 1522 }
+origin: { place: 'Lebrija', modern_country: 'Spain', coordinates: { lat: 36.92, lon: -6.08 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-language, rhetoric]
+wikidata: Q380804
+summary: >-
+  The Andalusian who learned his Latin in Bologna and came home to fight barbarism. In 1492 he
+  gave Castilian the first printed grammar of a modern European language, and told Queen Isabella
+  in the preface that language has always been the companion of empire.
+works:
+  - { title: 'Introductiones latinae', date: { year: 1481 } }
+  - { title: 'Gramática de la lengua castellana', date: { year: 1492 } }
+image:
+  file: antonio-de-nebrija.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retrato_de_Antonio_de_Nebrija_(fondo_blanco).jpg
+  license: public-domain
+  credit: Antonio Ramiro, derivative work by Escarlati
+relations:
+  - type: influenced_by
+    target: lorenzo-valla
+    confidence: documented
+    note: "His example shaped Nebrija's Latin teaching and his habit of correcting scripture by its manuscripts."
+    sources:
+      - 'Wikipedia, Antonio de Nebrija'
+  - type: collaborated
+    target: francisco-jimenez-de-cisneros
+    confidence: documented
+    note: 'Joined his Polyglot Bible at Alcalá and left when the Latin text was not to be corrected.'
+    sources:
+      - 'Wikipedia, Antonio de Nebrija'

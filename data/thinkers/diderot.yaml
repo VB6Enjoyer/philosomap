@@ -7,7 +7,7 @@ born: { year: 1713 }
 died: { year: 1784 }
 origin: { place: Langres, modern_country: France, coordinates: { lat: 47.86, lon: 5.33 } }
 eras: [early-modern]
-schools: [encyclopedist]
+schools: [encyclopedist, french-materialist]
 fields: [philosophy-of-science, aesthetics, ethics, literature]
 wikidata: Q448
 summary: >-
@@ -46,3 +46,51 @@ relations:
     note: 'Helped at first to spread his theory, then let his good-for-nothing nephew mock him in a dialogue.'
     sources:
       - "Diderot, Rameau's Nephew (1805)"
+  - type: collaborated
+    target: dalembert
+    confidence: documented
+    note: "Edited the Encyclopédie with him until d'Alembert withdrew."
+    sources:
+      - "Wikipedia, Jean Le Rond d'Alembert"
+  - type: critiqued
+    target: dalembert
+    confidence: documented
+    note: "Made him the sceptic who talks in his sleep in D'Alembert's Dream."
+    sources:
+      - "Denis Diderot, Le Rêve de d'Alembert (1769)"
+  - type: collaborated
+    target: baron-dholbach
+    confidence: documented
+    note: 'The mainstay of his dinners, and a reader of his secret manuscripts.'
+    sources:
+      - "Wikipedia, Baron d'Holbach"
+  - type: critiqued
+    target: helvetius
+    confidence: documented
+    note: 'Wrote a long refutation: a man is more than what his senses and his schooling put in.'
+    sources:
+      - "Denis Diderot, Réfutation d'Helvétius (1773–1775)"
+  - type: critiqued
+    target: condillac
+    confidence: documented
+    note: 'Pointed out that his account of sensation has no answer to Berkeley.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Étienne Bonnot de Condillac"'
+  - type: critiqued
+    target: la-mettrie
+    confidence: documented
+    note: 'Called him a writer without judgment who had done harm to their cause.'
+    sources:
+      - 'Denis Diderot, Essai sur les règnes de Claude et de Néron (1782)'
+  - type: influenced_by
+    target: buffon
+    confidence: documented
+    note: 'Shared his turn from mathematics to the sciences of life.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Denis Diderot"'
+  - type: influenced_by
+    target: pierre-louis-maupertuis
+    confidence: documented
+    note: 'Takes up his thinking molecules in the Thoughts on the Interpretation of Nature, and presses them further.'
+    sources:
+      - "Denis Diderot, Pensées sur l'interprétation de la nature (1754)"

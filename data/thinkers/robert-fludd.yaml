@@ -1,0 +1,45 @@
+id: robert-fludd
+name: 'Robert Fludd'
+kind: scientist
+tier: 4
+born: { year: 1574 }
+died: { year: 1637 }
+origin:
+  {
+    place: 'Bearsted, Kent',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.26, lon: 0.59 },
+  }
+eras: [early-modern]
+fields: [natural-philosophy, metaphysics, music]
+wikidata: Q453697
+summary: >-
+  The London physician who drew the universe as a one-stringed instrument tuned by the hand of
+  God. He defended the Rosicrucians, whether or not they existed, and was among the first to back
+  Harvey on the blood.
+works:
+  - { title: 'Utriusque cosmi historia', date: { year: 1617 } }
+image:
+  file: robert-fludd.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Fludd._Oil_painting._Wellcome_V0017861_(cropped).jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: paracelsus
+    confidence: documented
+    note: 'Practised his chemical medicine.'
+    sources:
+      - 'Wikipedia, Robert Fludd'
+  - type: debated
+    target: kepler
+    confidence: documented
+    note: 'Exchanged books with him on whether the harmony of the world is a symbol or a measurement.'
+    sources:
+      - 'Wikipedia, Robert Fludd'
+  - type: collaborated
+    target: william-harvey
+    confidence: documented
+    note: 'Friends at the College of Physicians; Fludd was quick to support the circulation in print.'
+    sources:
+      - 'Wikipedia, Robert Fludd'

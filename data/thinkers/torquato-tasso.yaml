@@ -1,0 +1,35 @@
+id: torquato-tasso
+name: 'Torquato Tasso'
+kind: writer
+tier: 3
+born: { year: 1544 }
+died: { year: 1595 }
+origin: { place: 'Sorrento', modern_country: 'Italy', coordinates: { lat: 40.63, lon: 14.37 } }
+eras: [renaissance]
+fields: [literature, ethics]
+wikidata: Q168962
+summary: >-
+  The poet of Jerusalem Delivered, an epic of the First Crusade torn between duty and desire.
+  Seven years locked in a madhouse at Ferrara, where Montaigne saw him, made him a legend for the
+  Romantics.
+works:
+  - { title: 'Aminta', date: { year: 1573 } }
+  - { title: 'Jerusalem Delivered', date: { year: 1581 } }
+image:
+  file: torquato-tasso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Torquato_Tasso,_aged_22,_by_Jacopo_da_Ponte,_called_Jacopo_Bassano_(cropped).jpg
+  license: public-domain
+  credit: Jacopo Bassano; Sotheby's
+relations:
+  - type: influenced_by
+    target: virgil
+    confidence: scholarly
+    note: 'Wrote his epic on the classical plan, one action and one hero, that Ariosto had ignored.'
+    sources:
+      - 'Torquato Tasso, Discorsi del poema eroico (1594)'
+  - type: influenced_by
+    target: ludovico-ariosto
+    confidence: scholarly
+    note: 'Wrote in the shadow of the Furioso, and his age argued endlessly over which was the better poem.'
+    sources:
+      - 'Torquato Tasso, Discorsi del poema eroico (1594)'

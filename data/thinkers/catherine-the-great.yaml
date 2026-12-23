@@ -1,0 +1,47 @@
+id: catherine-the-great
+name: 'Catherine the Great'
+alt_names: ['Catherine II of Russia']
+kind: statesman
+tier: 3
+born: { year: 1729 }
+died: { year: 1796 }
+origin: { place: 'Szczecin', modern_country: 'Poland', coordinates: { lat: 53.42, lon: 14.56 } }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q36450
+summary: >-
+  The German princess who took the Russian throne from her husband and wrote her laws with
+  Montesquieu open before her. She bought Diderot's library and left it to him for life. Under her
+  the serfs lost what little protection they had, and Poland vanished from the map.
+works:
+  - { title: 'Nakaz (Instruction)', date: { year: 1767 } }
+image:
+  file: catherine-the-great.jpg
+  source: https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg
+  license: public-domain
+  credit: After Alexander Roslin; Kunsthistorisches Museum
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Admitted that she had pillaged him for her Instruction.'
+    sources:
+      - 'Wikipedia, Catherine the Great'
+  - type: influenced_by
+    target: beccaria
+    confidence: documented
+    note: 'Copied into the Instruction his case against torture and the penalty of death.'
+    sources:
+      - 'Wikipedia, Catherine the Great'
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: 'Bought his library, paid him to look after it, and heard him out for months in Petersburg.'
+    sources:
+      - 'Wikipedia, Catherine the Great'
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'Fifteen years of flattering letters, in which he forgave her a good deal.'
+    sources:
+      - 'Wikipedia, Catherine the Great'

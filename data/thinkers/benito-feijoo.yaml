@@ -1,0 +1,43 @@
+id: benito-feijoo
+name: 'Benito Jerónimo Feijóo'
+alt_names: ['Benito Jerónimo Feijoo']
+kind: philosopher
+tier: 3
+born: { year: 1676 }
+died: { year: 1764 }
+origin: { place: 'Casdemiro', modern_country: 'Spain', coordinates: { lat: 42.4, lon: -7.79 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [epistemology, natural-philosophy, ethics, philosophy-of-religion]
+wikidata: Q379753
+summary: >
+  The Benedictine of Oviedo who spent forty years of essays on correcting common errors: false
+  miracles, comets as omens, bad medicine, and the low opinion of women's minds. By some counts half
+  a million copies were sold, and the king forbade anyone to attack him in print.
+works:
+  - { title: 'Teatro crítico universal', date: { year: 1726 } }
+  - { title: 'Cartas eruditas y curiosas', date: { year: 1742 } }
+image:
+  file: benito-feijoo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retrato_p%C3%B3stumo_del_padre_Benito_Jer%C3%B3nimo_Feijoo_(Mariano_Salvador_Maella).jpg
+  license: cc-by-sa-4.0
+  credit: Mariano Salvador Maella
+relations:
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: "Kept the New Organon at his bedside and hunted Bacon's idols through Spain."
+    sources:
+      - 'Wikipedia (Spanish), Benito Jerónimo Feijoo'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Among the first in Spain to praise him in print.'
+    sources:
+      - 'Wikipedia (Spanish), Benito Jerónimo Feijoo'
+  - type: influenced_by
+    target: bayle
+    confidence: documented
+    note: 'Used his Dictionary, with care, as a storehouse of doubts.'
+    sources:
+      - 'Wikipedia (Spanish), Benito Jerónimo Feijoo'

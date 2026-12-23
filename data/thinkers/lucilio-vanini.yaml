@@ -1,0 +1,32 @@
+id: lucilio-vanini
+name: 'Giulio Cesare Vanini'
+alt_names: ['Lucilio Vanini']
+kind: philosopher
+tier: 4
+born: { year: 1585 }
+died: { year: 1619 }
+origin: { place: 'Taurisano', modern_country: 'Italy', coordinates: { lat: 39.96, lon: 18.22 } }
+eras: [early-modern]
+schools: [renaissance-aristotelian, renaissance-naturalist]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q553128
+summary: >-
+  The former Carmelite who wrote dialogues on nature, 'the queen and goddess of mortals'. In
+  Toulouse he was convicted of atheism, had his tongue cut out, and was strangled and burned at
+  thirty-three.
+works:
+  - { title: 'Amphitheatre of Eternal Providence', date: { year: 1615 } }
+  - { title: 'On the Wonderful Secrets of Nature', date: { year: 1616 } }
+relations:
+  - type: influenced_by
+    target: pomponazzi
+    confidence: documented
+    note: 'Called him his divine teacher, and denied with him that reason can prove the soul immortal.'
+    sources:
+      - 'Wikipedia, Lucilio Vanini'
+  - type: influenced_by
+    target: gerolamo-cardano
+    confidence: documented
+    note: 'Borrowed freely from him, sometimes while pretending to refute him.'
+    sources:
+      - 'Wikipedia, Lucilio Vanini'

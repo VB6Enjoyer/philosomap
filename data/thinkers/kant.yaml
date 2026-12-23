@@ -7,6 +7,7 @@ born: { year: 1724 }
 died: { year: 1804 }
 origin: { place: Königsberg, modern_country: Russia, coordinates: { lat: 54.71, lon: 20.51 } }
 eras: [early-modern]
+schools: [german-enlightenment]
 fields: [epistemology, metaphysics, ethics, aesthetics, politics]
 wikidata: Q9312
 summary: >-
@@ -93,3 +94,51 @@ relations:
     note: 'Lectured from his textbooks for decades, and answered his hope for a science of beauty with the third Critique.'
     sources:
       - 'Wikipedia, Alexander Gottlieb Baumgarten'
+  - type: influenced_by
+    target: abbe-de-saint-pierre
+    confidence: scholarly
+    note: 'Toward Perpetual Peace takes up his plan, without a prince to impose it.'
+    sources:
+      - 'Wikipedia, Charles-Irénée Castel de Saint-Pierre'
+  - type: influenced_by
+    target: pierre-louis-maupertuis
+    confidence: contested
+    note: 'Schopenhauer charged him with having found the ideality of space in Maupertuis.'
+    sources:
+      - 'Wikipedia, Pierre Louis Maupertuis'
+  - type: critiqued
+    target: emilie-du-chatelet
+    confidence: documented
+    note: 'His first book discusses at length her case about the force of moving bodies.'
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'
+  - type: influenced_by
+    target: johann-heinrich-lambert
+    confidence: documented
+    note: 'Corresponded with him on method and meant to dedicate the first Critique to him.'
+    sources:
+      - 'Wikipedia, Johann Heinrich Lambert'
+  - type: influenced_by
+    target: johann-georg-hamann
+    confidence: documented
+    note: 'First pointed to Hume and Rousseau by him.'
+    sources:
+      - 'Wikipedia, Johann Georg Hamann'
+  - type: critiqued
+    target: johann-gottfried-herder
+    confidence: documented
+    note: "Reviewed his old pupil's Ideas coldly in 1785 and ended the friendship."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Johann Gottfried von Herder"'
+  - type: critiqued
+    target: friedrich-heinrich-jacobi
+    confidence: documented
+    note: 'Answered his leap of faith in What Does It Mean to Orient Oneself in Thinking?'
+    sources:
+      - 'Immanuel Kant, What Does It Mean to Orient Oneself in Thinking? (1786)'
+  - type: influenced_by
+    target: leonhard-euler
+    confidence: documented
+    note: "His early essay on regions in space starts from Euler's reflections on space and time."
+    sources:
+      - 'Immanuel Kant, Concerning the Ultimate Ground of the Differentiation of Directions in Space (1768)'

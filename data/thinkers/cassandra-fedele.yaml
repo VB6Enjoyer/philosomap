@@ -1,0 +1,29 @@
+id: cassandra-fedele
+name: 'Cassandra Fedele'
+kind: writer
+tier: 4
+born: { year: 1465 }
+died: { year: 1558 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [rhetoric, literature]
+wikidata: Q442458
+summary: >-
+  The Venetian prodigy who gave a Latin oration at Padua at twenty-two, was invited to the court
+  of Spain and was not allowed to leave. After marriage she wrote little, and at ninety she was
+  asked to welcome the queen of Poland to Venice.
+works:
+  - { title: 'Oration in Praise of Letters', date: { year: 1487 } }
+image:
+  file: cassandra-fedele.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fedele.jpg
+  license: public-domain
+  credit: Sardi
+relations:
+  - type: collaborated
+    target: poliziano
+    confidence: documented
+    note: "Exchanged letters with him; he called her the glory of Italy and praised her to Lorenzo de' Medici."
+    sources:
+      - 'Wikipedia, Cassandra Fedele'

@@ -1,0 +1,43 @@
+id: jose-cadalso
+name: 'José Cadalso'
+kind: writer
+tier: 4
+born: { year: 1741 }
+died: { year: 1782 }
+origin: { place: 'Cádiz', modern_country: 'Spain', coordinates: { lat: 36.53, lon: -6.3 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [literature, politics, ethics]
+wikidata: Q919098
+summary: >-
+  The dragoon colonel who had Moroccan visitors describe Spain to one another, fairly and with
+  sorrow. His Lugubrious Nights, in which a man tries to dig up his beloved, were read as his own
+  story. A grenade killed him at the siege of Gibraltar.
+works:
+  - { title: 'Los eruditos a la violeta', date: { year: 1772 } }
+  - { title: 'Cartas marruecas', date: { year: 1789 } }
+  - { title: 'Noches lúgubres', date: { year: 1789 } }
+image:
+  file: jose-cadalso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Josecadalso.jpg
+  license: public-domain
+  credit: Pablo de Castas Romero
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Took the form of the Moroccan Letters from the Persian Letters.'
+    sources:
+      - 'Wikipedia (Spanish), José Cadalso'
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'Defended Spain against the seventy-eighth of the Persian Letters.'
+    sources:
+      - 'Wikipedia (Spanish), José Cadalso'
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Read Don Quixote as a book with a second, serious sense beneath the jokes.'
+    sources:
+      - 'José Cadalso, Cartas marruecas, LXI (1789)'

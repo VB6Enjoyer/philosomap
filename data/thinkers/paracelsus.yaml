@@ -1,0 +1,52 @@
+id: paracelsus
+name: 'Paracelsus'
+alt_names: ['Theophrastus von Hohenheim']
+kind: scientist
+tier: 3
+born: { year: 1493 }
+died: { year: 1541 }
+origin:
+  { place: 'Einsiedeln', modern_country: 'Switzerland', coordinates: { lat: 47.13, lon: 8.75 } }
+eras: [renaissance]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q83428
+summary: >-
+  The Swiss physician who threw a medical classic on a student bonfire, lectured in German, and
+  claimed that his shoe buckles knew more than Galen. He treated disease as something from outside
+  to be fought with chemical remedies, and saw in the human body a small copy of the cosmos.
+key_ideas:
+  - title: 'The dose'
+    text: 'All things are poison, and nothing is without poison. The dose alone makes a thing not a poison.'
+works:
+  - { title: 'Die grosse Wundartzney', date: { year: 1536 } }
+  - { title: 'Astronomia magna', date: { year: 1571 } }
+image:
+  file: paracelsus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paracelsus.jpg
+  license: public-domain
+  credit: After Quinten Massijs
+relations:
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: 'Rejected the four humours that all of medicine rested on.'
+    sources:
+      - 'Wikipedia, Paracelsus'
+  - type: critiqued
+    target: avicenna
+    confidence: documented
+    note: "Burned his Canon, by most accounts, in the St John's fire at Basel."
+    sources:
+      - 'Wikipedia, Paracelsus'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: scholarly
+    note: 'Shares his picture of a living cosmos mirrored in the human being.'
+    sources:
+      - 'Wikipedia, Paracelsus'
+  - type: collaborated
+    target: erasmus
+    confidence: documented
+    note: 'Advised him on his ailments; the two exchanged letters at Basel.'
+    sources:
+      - 'Wikipedia, Paracelsus'

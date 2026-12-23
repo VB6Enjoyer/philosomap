@@ -1,0 +1,42 @@
+id: girolamo-savonarola
+name: 'Girolamo Savonarola'
+kind: religious-leader
+tier: 3
+born: { year: 1452 }
+died: { year: 1498 }
+origin: { place: 'Ferrara', modern_country: 'Italy', coordinates: { lat: 44.84, lon: 11.62 } }
+eras: [renaissance]
+fields: [politics, philosophy-of-religion, ethics]
+wikidata: Q164823
+summary: >-
+  The Dominican preacher who foretold a scourge on Italy, and after the Medici fled gave Florence
+  a wider republic and a rule of virtue enforced by bands of boys. He had books, mirrors and
+  paintings burned on the bonfire of the vanities, defied the pope, and was hanged and burned in
+  the same square.
+works:
+  - { title: 'The Triumph of the Cross', date: { year: 1497 } }
+  - { title: 'Treatise on the Government of Florence', date: { year: 1498 } }
+image:
+  file: girolamo-savonarola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Girolamo_Savonarola.jpg
+  license: public-domain
+  credit: Fra Bartolomeo; Florence, Museo di San Marco
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Studied him in the Dominican schools and drew his politics from him.'
+    sources:
+      - 'Wikipedia, Girolamo Savonarola'
+  - type: collaborated
+    target: pico-della-mirandola
+    confidence: documented
+    note: 'Pico heard him preach and persuaded Lorenzo to bring him to Florence.'
+    sources:
+      - 'Wikipedia, Girolamo Savonarola'
+  - type: critiqued
+    target: lorenzo-de-medici
+    confidence: documented
+    note: 'Preached against tyrants and the pagan taste of the Medici city.'
+    sources:
+      - 'Wikipedia, Girolamo Savonarola'

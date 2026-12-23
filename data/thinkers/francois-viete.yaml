@@ -1,0 +1,35 @@
+id: francois-viete
+name: 'François Viète'
+kind: mathematician
+tier: 3
+born: { year: 1540 }
+died: { year: 1603 }
+origin:
+  { place: 'Fontenay-le-Comte', modern_country: 'France', coordinates: { lat: 46.47, lon: -0.81 } }
+eras: [renaissance]
+fields: [mathematics]
+wikidata: Q188623
+summary: >-
+  The French royal lawyer who did algebra in his spare time and gave it its letters: vowels for
+  the unknown, consonants for the known. He also read the King of Spain's ciphers, so well that
+  Philip complained to the pope of witchcraft.
+works:
+  - { title: 'In artem analyticem isagoge', date: { year: 1591 } }
+image:
+  file: francois-viete.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francois_Viete.jpeg
+  license: public-domain
+  credit: Dr. Manuel at German Wikipedia
+relations:
+  - type: influenced_by
+    target: gerolamo-cardano
+    confidence: scholarly
+    note: 'Took up the equations of the Italian algebraists and put them in general form.'
+    sources:
+      - 'Wikipedia, François Viète'
+  - type: critiqued
+    target: joseph-justus-scaliger
+    confidence: documented
+    note: 'Refuted his claim to have squared the circle.'
+    sources:
+      - 'Wikipedia, François Viète'

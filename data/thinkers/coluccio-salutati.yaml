@@ -1,0 +1,43 @@
+id: coluccio-salutati
+name: 'Coluccio Salutati'
+kind: writer
+tier: 3
+born: { year: 1331 }
+died: { year: 1406 }
+origin: { place: 'Stignano', modern_country: 'Italy', coordinates: { lat: 43.92, lon: 10.41 } }
+eras: [medieval, renaissance]
+schools: [renaissance-humanist]
+fields: [politics, rhetoric, literature]
+wikidata: Q93113
+summary: >-
+  Chancellor of Florence for three decades, whose Latin letters of state were said to be worth a
+  troop of horse. He carried Petrarch's love of the ancients into public life, hunted down lost
+  manuscripts and brought Manuel Chrysoloras to the city, so that Western scholars could read
+  Greek again.
+works:
+  - { title: 'On Tyranny', date: { year: 1400 } }
+  - { title: 'On Fate and Fortune' }
+image:
+  file: coluccio-salutati.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salutati.jpg
+  license: public-domain
+  credit: Apollonio di Giovanni
+relations:
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: 'Wrote to him as an admirer and carried on his collecting of ancient books.'
+    sources:
+      - 'Wikipedia, Coluccio Salutati'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Found his lost Letters to His Friends and modelled his own style on them.'
+    sources:
+      - 'Wikipedia, Coluccio Salutati'
+  - type: influenced_by
+    target: seneca
+    confidence: documented
+    note: "One of his treatises is a meditation on the first of Seneca's letters to Lucilius."
+    sources:
+      - 'Wikipedia, Coluccio Salutati'

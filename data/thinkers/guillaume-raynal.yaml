@@ -1,0 +1,36 @@
+id: guillaume-raynal
+name: 'Guillaume-Thomas Raynal'
+alt_names: ['Abbé Raynal']
+kind: writer
+tier: 3
+born: { year: 1713 }
+died: { year: 1796 }
+origin: { place: 'Lapanouse', modern_country: 'France', coordinates: { lat: 44.34, lon: 3.03 } }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [history, politics, economics]
+wikidata: Q727782
+summary: >-
+  The ex-Jesuit whose name stands on the great history of Europe's trade and crimes in the Indies.
+  With Diderot's pages in it, the book grew angrier in every edition, called for a Black
+  Spartacus, and was burned by the hangman. The Revolution disgusted him.
+works:
+  - { title: 'History of the Two Indies', date: { year: 1770 } }
+image:
+  file: guillaume-raynal.png
+  source: https://commons.wikimedia.org/wiki/File:Guillaume-Thomas_Raynal.png
+  license: public-domain
+  credit: Charles-Nicolas Cochin / Jean-Michel Moreau
+relations:
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: 'Diderot wrote perhaps a third of it, including the fiercest pages on slavery.'
+    sources:
+      - 'Wikipedia, Guillaume Thomas François Raynal'
+  - type: collaborated
+    target: baron-dholbach
+    confidence: documented
+    note: 'One of his table, who also had a hand in the History.'
+    sources:
+      - 'Wikipedia, Guillaume Thomas François Raynal'

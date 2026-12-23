@@ -1,0 +1,30 @@
+id: athanasius-kircher
+name: 'Athanasius Kircher'
+kind: scientist
+tier: 4
+born: { year: 1602 }
+died: { year: 1680 }
+origin: { place: 'Geisa', modern_country: 'Germany', coordinates: { lat: 50.72, lon: 9.97 } }
+eras: [early-modern]
+fields: [natural-philosophy, history, music, philosophy-of-religion]
+wikidata: Q76738
+summary: >-
+  The Jesuit who wrote forty large books on magnets, volcanoes, China, music and Noah's ark, had
+  himself lowered into Vesuvius, and read Egyptian hieroglyphs with complete confidence and almost
+  always wrongly. His museum in Rome was the wonder of the age.
+works:
+  - { title: 'Musurgia universalis', date: { year: 1650 } }
+  - { title: 'Oedipus Aegyptiacus', date: { year: 1652 } }
+  - { title: 'Mundus subterraneus', date: { year: 1665 } }
+image:
+  file: athanasius-kircher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Athanasius_Kircher.jpg
+  license: public-domain
+  credit: Cornelis Bloemaert
+relations:
+  - type: influenced_by
+    target: giambattista-della-porta
+    confidence: documented
+    note: "His cabinet of curiosities inspired Kircher's own museum."
+    sources:
+      - 'Wikipedia, Giambattista della Porta'

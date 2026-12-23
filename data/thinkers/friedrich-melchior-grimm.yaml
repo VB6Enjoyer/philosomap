@@ -1,0 +1,35 @@
+id: friedrich-melchior-grimm
+name: 'Friedrich Melchior Grimm'
+kind: writer
+tier: 4
+born: { year: 1723 }
+died: { year: 1807 }
+origin: { place: 'Regensburg', modern_country: 'Germany', coordinates: { lat: 49.02, lon: 12.08 } }
+eras: [early-modern, nineteenth-century]
+schools: [encyclopedist]
+fields: [literature, aesthetics]
+wikidata: Q61852
+summary: >-
+  The parson's son from Regensburg who sold Paris gossip and criticism twice a month, in
+  manuscript, to the crowned heads of Europe. He sent Diderot to look at paintings, and Mozart
+  home.
+works:
+  - { title: 'Correspondance littéraire', date: { year: 1753 } }
+image:
+  file: friedrich-melchior-grimm.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Melchior_von_Grimm.jpg
+  license: public-domain
+  credit: Carmontelle delineat, Lecerf sculpsit
+relations:
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: "His closest friend, whose Salons and novels first appeared in Grimm's newsletter. In the end Diderot broke with him over tyranny."
+    sources:
+      - 'Wikipedia, Friedrich Melchior, Baron von Grimm'
+  - type: collaborated
+    target: catherine-the-great
+    confidence: documented
+    note: 'Her agent, shopper and pen friend for twenty years.'
+    sources:
+      - 'Wikipedia, Catherine the Great'

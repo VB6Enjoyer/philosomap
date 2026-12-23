@@ -1,0 +1,48 @@
+id: john-dee
+name: 'John Dee'
+kind: mathematician
+tier: 3
+born: { year: 1527 }
+died: { year: 1609 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy, metaphysics]
+wikidata: Q201484
+summary: >
+  Queen Elizabeth's adviser on navigation, calendars and the stars, who owned the largest library in
+  England. Convinced that books had run out of answers, he asked the angels, who spoke to him
+  through a crystal and a hired medium.
+works:
+  - { title: 'Monas Hieroglyphica', date: { year: 1564 } }
+  - { title: 'Mathematical Preface to Euclid', date: { year: 1570 } }
+image:
+  file: john-dee.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Dee_Ashmolean.jpg
+  license: public-domain
+  credit: Unidentified painter
+relations:
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Made no distinction, as his student, between mathematics and natural magic.'
+    sources:
+      - 'Wikipedia, John Dee'
+  - type: influenced_by
+    target: heinrich-cornelius-agrippa
+    confidence: documented
+    note: 'Kept the Occult Philosophy open on his desk.'
+    sources:
+      - 'Wikipedia, Heinrich Cornelius Agrippa'
+  - type: collaborated
+    target: gerolamo-cardano
+    confidence: documented
+    note: 'Met him in London in 1552 and tested a perpetual motion machine with him.'
+    sources:
+      - 'Wikipedia, John Dee'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'His preface to the first English Euclid argues that mathematics underlies every craft.'
+    sources:
+      - 'Wikipedia, John Dee'

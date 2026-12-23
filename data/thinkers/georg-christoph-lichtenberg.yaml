@@ -1,0 +1,49 @@
+id: georg-christoph-lichtenberg
+name: 'Georg Christoph Lichtenberg'
+kind: scientist
+tier: 3
+born: { year: 1742 }
+died: { year: 1799 }
+origin:
+  { place: 'Ober-Ramstadt', modern_country: 'Germany', coordinates: { lat: 49.83, lon: 8.75 } }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [epistemology, natural-philosophy, ethics, literature]
+wikidata: Q57554
+summary: >-
+  The hunchbacked physics professor of Göttingen who filled waste books with sentences that others
+  built philosophies on. We should say 'it thinks', he noted, as we say 'it lightens'. He also
+  found the tree-like figures that sparks draw in dust.
+works:
+  - { title: 'Waste Books' }
+  - { title: 'Ausführliche Erklärung der Hogarthischen Kupferstiche', date: { year: 1794 } }
+image:
+  file: georg-christoph-lichtenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georg_Christoph_Lichtenberg.jpg
+  license: public-domain
+  credit: After Johann Ludwig Strecker
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Exchanged letters with him and put his questions in his own words.'
+    sources:
+      - 'Wikipedia, Georg Christoph Lichtenberg'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Named him, with Kant, as the philosopher closest to his heart.'
+    sources:
+      - 'Wikipedia, Georg Christoph Lichtenberg'
+  - type: critiqued
+    target: descartes
+    confidence: scholarly
+    note: "Said that 'I think' already claims too much: only 'it thinks' is certain."
+    sources:
+      - 'Georg Christoph Lichtenberg, Sudelbücher, K 76'
+  - type: influenced_by
+    target: william-hogarth
+    confidence: documented
+    note: 'Wrote the liveliest commentary on his engravings.'
+    sources:
+      - 'Georg Christoph Lichtenberg, Ausführliche Erklärung der Hogarthischen Kupferstiche (1794–1799)'

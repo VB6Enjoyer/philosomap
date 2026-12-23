@@ -1,0 +1,47 @@
+id: justus-lipsius
+name: 'Justus Lipsius'
+kind: philosopher
+tier: 3
+born: { year: 1547 }
+died: { year: 1606 }
+origin: { place: 'Overijse', modern_country: 'Belgium', coordinates: { lat: 50.78, lon: 4.53 } }
+eras: [renaissance]
+schools: [renaissance-humanist, stoic]
+fields: [ethics, politics, history]
+wikidata: Q315871
+summary: >-
+  The Flemish editor of Tacitus and Seneca who made Stoicism fit for Christians in an age of civil
+  war. On Constancy teaches the refugee to change his mind rather than his country, and his
+  Politics, a mosaic of ancient quotations, allows a prince a little deceit.
+key_ideas:
+  - title: 'Constancy'
+    text: 'A right and immovable strength of mind, neither lifted up nor pressed down by what happens outside it.'
+works:
+  - { title: 'On Constancy', date: { year: 1584 } }
+  - { title: 'Politica', date: { year: 1589 } }
+  - { title: 'Manuductio ad Stoicam philosophiam', date: { year: 1604 } }
+image:
+  file: justus-lipsius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Justus_Lipsius_by_Peter_Paul_Rubens.jpg
+  license: public-domain
+  credit: After Abraham Janssens I / After Peter Paul Rubens / Peter Paul Rubens
+relations:
+  - type: influenced_by
+    target: seneca
+    confidence: documented
+    note: 'Edited him and rebuilt a philosophy for his own time out of him.'
+    sources:
+      - 'Wikipedia, Justus Lipsius'
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: 'Named him with respect when few dared, and took over a measured dose of his prudence.'
+    sources:
+      - 'Wikipedia, Justus Lipsius'
+      - 'Stanford Encyclopedia of Philosophy, "Justus Lipsius"'
+  - type: collaborated
+    target: montaigne
+    confidence: documented
+    note: 'Exchanged letters; Montaigne ranked him with the most learned men alive.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Justus Lipsius"'

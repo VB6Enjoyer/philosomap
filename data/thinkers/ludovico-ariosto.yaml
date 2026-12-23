@@ -1,0 +1,34 @@
+id: ludovico-ariosto
+name: 'Ludovico Ariosto'
+kind: writer
+tier: 3
+born: { year: 1474 }
+died: { year: 1533 }
+origin: { place: 'Reggio Emilia', modern_country: 'Italy', coordinates: { lat: 44.7, lon: 10.63 } }
+eras: [renaissance]
+fields: [literature]
+wikidata: Q48900
+summary: >-
+  The poet of Ferrara whose Orlando Furioso sends knights chasing love, madness and a lost wit kept
+  in a jar on the moon. It was the most read poem of the sixteenth century.
+works:
+  - { title: 'Orlando Furioso', date: { year: 1516 } }
+  - { title: 'I suppositi', date: { year: 1509 } }
+image:
+  file: ludovico-ariosto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto,_di_Cristofano_dell%27Altissimo,_1552-68_-FG.jpg
+  license: cc0
+  credit: Fabrizio Garrisi
+relations:
+  - type: influenced_by
+    target: virgil
+    confidence: scholarly
+    note: 'Orlando Furioso ends on the last scene of the Aeneid, a duel to the death.'
+    sources:
+      - 'Ludovico Ariosto, Orlando Furioso (1532)'
+  - type: collaborated
+    target: pietro-bembo
+    confidence: documented
+    note: "Met at the court of Ferrara; he later revised his poem toward Bembo's Tuscan."
+    sources:
+      - 'Wikipedia, Pietro Bembo'

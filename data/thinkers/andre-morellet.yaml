@@ -1,0 +1,48 @@
+id: andre-morellet
+name: 'André Morellet'
+kind: economist
+tier: 4
+born: { year: 1727 }
+died: { year: 1820 }
+origin: { place: 'Lyon', modern_country: 'France', coordinates: { lat: 45.77, lon: 4.83 } }
+eras: [early-modern, nineteenth-century]
+schools: [encyclopedist]
+fields: [economics, law, politics]
+wikidata: Q178653
+summary: >-
+  The abbé whom Voltaire called Bite-Them. He put Beccaria into French and rearranged him on the
+  way, wrote for free trade and against the monopoly of the Indies company, went to the Bastille
+  over a pamphlet, and lived to bury the old regime.
+works:
+  - { title: 'Traité des délits et des peines (translation of Beccaria)', date: { year: 1765 } }
+  - { title: 'Mémoires', date: { year: 1821 } }
+image:
+  file: andre-morellet.png
+  source: https://commons.wikimedia.org/wiki/File:Andre_Morellet_by_Massol.png
+  license: public-domain
+  credit: A. B. Massol (17..-1831). Graveur
+relations:
+  - type: influenced_by
+    target: beccaria
+    confidence: documented
+    note: 'Made him famous in Europe, in a French version that Beccaria thanked him for.'
+    sources:
+      - 'Wikipedia, André Morellet'
+  - type: collaborated
+    target: turgot
+    confidence: documented
+    note: 'Friends from their years at the Sorbonne and allies for free trade.'
+    sources:
+      - 'André Morellet, Mémoires (1821)'
+  - type: critiqued
+    target: ferdinando-galiani
+    confidence: documented
+    note: 'Refuted his Dialogues on the grain trade.'
+    sources:
+      - "André Morellet, Réfutation de l'ouvrage qui a pour titre Dialogues sur le commerce des bleds (1770)"
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Close friends who traded drinking songs at Auteuil.'
+    sources:
+      - 'Wikipedia, André Morellet'

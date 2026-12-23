@@ -1,0 +1,48 @@
+id: kenelm-digby
+name: 'Kenelm Digby'
+kind: philosopher
+tier: 4
+born: { year: 1603 }
+died: { year: 1665 }
+origin:
+  { place: 'Gayhurst', modern_country: 'United Kingdom', coordinates: { lat: 52.11, lon: -0.76 } }
+eras: [early-modern]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q45838
+summary: >-
+  The swashbuckling Catholic whose father was hanged for the Gunpowder Plot. He beat a Venetian
+  fleet, mourned his wife in an elegant collection of letters and invented the modern wine bottle.
+  His treatise on bodies and souls marries Aristotle to the new atoms.
+works:
+  - { title: 'Two Treatises', date: { year: 1644 } }
+image:
+  file: kenelm-digby.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Kenelm_Digby_by_Sir_Anthony_Van_Dyck.jpg
+  license: public-domain
+  credit: Anthony van Dyck
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Claimed to be his true follower while explaining nature by particles.'
+    sources:
+      - 'Kenelm Digby, Two Treatises (1644)'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Argues with him at length, and like him sets an immaterial soul against a world of bodies
+      explained by their parts.'
+    sources:
+      - 'Kenelm Digby, Two Treatises (1644)'
+  - type: collaborated
+    target: hobbes
+    confidence: documented
+    note: "Friends in Paris; he had sent him a copy of Descartes's Discourse in 1637."
+    sources:
+      - 'Wikipedia, Kenelm Digby'
+  - type: collaborated
+    target: pierre-de-fermat
+    confidence: documented
+    note: "Carried on a correspondence that preserves Fermat's only complete proof in number theory."
+    sources:
+      - 'Wikipedia, Kenelm Digby'

@@ -1,0 +1,54 @@
+id: francesco-algarotti
+name: 'Francesco Algarotti'
+kind: writer
+tier: 4
+born: { year: 1712 }
+died: { year: 1764 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [aesthetics, literature]
+wikidata: Q439081
+summary: >-
+  The Venetian charmer who explained Newton to ladies, or at least to those who read novels.
+  Frederick made him a count and wrote verses to him. His essay on opera asks that the music serve
+  the drama, twenty years before Gluck's reform bore fruit.
+works:
+  - { title: 'Newtonianism for the Ladies', date: { year: 1737 } }
+  - { title: 'An Essay on the Opera', date: { year: 1755 } }
+image:
+  file: francesco-algarotti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Portret_van_Graaf_Francesco_Algarotti.jpg
+  license: public-domain
+  credit: Jean-Étienne Liotard
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Repeated his experiments with light as a student, and carried them into the drawing room.'
+    sources:
+      - 'Wikipedia, Francesco Algarotti'
+  - type: influenced_by
+    target: fontenelle
+    confidence: documented
+    note: "Copied the form of his dialogue with a marquise, dedicated the book to him, and took Newton's side against him."
+    sources:
+      - 'Wikipedia, Francesco Algarotti'
+  - type: collaborated
+    target: emilie-du-chatelet
+    confidence: documented
+    note: 'Worked on his book as her guest at Cirey. She thought the result rather light.'
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'His swan of Padua, a friend from Cirey to Potsdam.'
+    sources:
+      - 'Wikipedia, Francesco Algarotti'
+  - type: collaborated
+    target: frederick-the-great
+    confidence: documented
+    note: 'His friend and chamberlain.'
+    sources:
+      - 'Wikipedia, Francesco Algarotti'

@@ -7,6 +7,7 @@ born: { year: 1738 }
 died: { year: 1794 }
 origin: { place: Milan, modern_country: Italy, coordinates: { lat: 45.47, lon: 9.19 } }
 eras: [early-modern]
+schools: [italian-enlightenment]
 fields: [law, politics, economics]
 wikidata: Q223723
 summary: >-
@@ -30,3 +31,15 @@ relations:
     note: Says in his introduction that he follows the immortal Montesquieu.
     sources:
       - Beccaria, On Crimes and Punishments, introduction
+  - type: influenced_by
+    target: helvetius
+    confidence: documented
+    note: 'Owed to him, he said, a large part of his ideas and his turn to philosophy.'
+    sources:
+      - 'Wikipedia, Claude Adrien Helvétius'
+  - type: collaborated
+    target: pietro-verri
+    confidence: documented
+    note: 'Verri drew him into his circle, set him the subject of prisons and helped to edit the book.'
+    sources:
+      - 'Wikipedia, Pietro Verri'

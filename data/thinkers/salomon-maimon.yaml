@@ -1,0 +1,72 @@
+id: salomon-maimon
+name: 'Salomon Maimon'
+kind: philosopher
+tier: 3
+born: { year: 1754 }
+died: { year: 1800 }
+origin:
+  {
+    place: 'Zhukov Borok, near Mir',
+    modern_country: 'Belarus',
+    coordinates: { lat: 53.45, lon: 26.68 },
+  }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [epistemology, metaphysics]
+wikidata: Q465763
+summary: >-
+  The rabbi's son from Lithuania who begged his way to Berlin with a commentary on Maimonides in
+  his bag. Kant said that no critic had understood him so well. How, asked Maimon, can concepts
+  and sensations meet at all, unless both come from one understanding of which ours is a small
+  part?
+works:
+  - { title: 'Essay on Transcendental Philosophy', date: { year: 1790 } }
+  - { title: 'Autobiography', date: { year: 1792 } }
+image:
+  file: salomon-maimon.png
+  source: https://commons.wikimedia.org/wiki/File:Salomon_Maimon_portrait_(cropped).png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: 'Took his name from him, and his model of how far reason may go.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Salomon Maimon"'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote his Essay as notes on the Critique; Kant praised its keenness.'
+    sources:
+      - 'Wikipedia, Salomon Maimon'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Doubted that his categories can be shown to apply to experience at all.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Salomon Maimon"'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Kept his doubt about cause and effect after Kant claimed to have answered it.'
+    sources:
+      - 'Wikipedia, Salomon Maimon'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Read the Kabbalah as Spinozism, and thought him a denier of the world, not of God.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Salomon Maimon"'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Brought back his infinite understanding to bridge the gap in Kant.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Salomon Maimon"'
+  - type: debated
+    target: karl-leonhard-reinhold
+    confidence: documented
+    note: 'Published their angry letters without asking him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Salomon Maimon"'

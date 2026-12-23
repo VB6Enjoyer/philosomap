@@ -1,0 +1,58 @@
+id: condillac
+name: 'Étienne Bonnot de Condillac'
+kind: philosopher
+tier: 3
+born: { year: 1714 }
+died: { year: 1780 }
+origin: { place: 'Grenoble', modern_country: 'France', coordinates: { lat: 45.19, lon: 5.73 } }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [epistemology, philosophy-of-mind, philosophy-of-language, economics]
+wikidata: Q272119
+summary: >-
+  The abbé who gave a marble statue one sense after another, smell first, to show that the whole
+  mind grows out of sensation. Language, he thought, does not only express thought but makes it
+  possible. His last book founds value on use, not labour.
+key_ideas:
+  - title: 'The statue'
+    text: 'Give a statue a nose and hold a rose to it: to itself, it is the smell of a rose. Add the other senses, and you have a person.'
+works:
+  - { title: 'Essay on the Origin of Human Knowledge', date: { year: 1746 } }
+  - { title: 'Treatise on Sensations', date: { year: 1754 } }
+  - { title: 'Commerce and Government', date: { year: 1776 } }
+image:
+  file: condillac.png
+  source: https://commons.wikimedia.org/wiki/File:Etienne_Bonnot_de_Condillac_by_Pierre-Michel_Alix_after_Giuseppe_Baldrighi.png
+  license: public-domain
+  credit: Pierre-Michel Alix / After Giuseppe Baldrighi; Heritage images
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Began as his French disciple, and then did away with reflection as a second source of ideas.'
+    sources:
+      - 'Wikipedia, Étienne Bonnot de Condillac'
+  - type: critiqued
+    target: leibniz
+    confidence: documented
+    note: 'The Treatise on Systems takes apart his monads.'
+    sources:
+      - 'Wikipedia, Étienne Bonnot de Condillac'
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: "The Treatise on Systems takes apart his theory of the mind's faculties."
+    sources:
+      - 'Wikipedia, Étienne Bonnot de Condillac'
+  - type: critiqued
+    target: buffon
+    confidence: documented
+    note: 'Accused him of giving feeling to animals that were supposed to be machines.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Étienne Bonnot de Condillac"'
+  - type: influenced_by
+    target: berkeley
+    confidence: documented
+    note: 'Came round to his view that sight must learn from touch.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Étienne Bonnot de Condillac"'

@@ -1,0 +1,29 @@
+id: girolamo-fracastoro
+name: 'Girolamo Fracastoro'
+kind: scientist
+tier: 4
+born: { year: 1478, circa: true }
+died: { year: 1553, circa: true }
+origin: { place: 'Verona', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 10.99 } }
+eras: [renaissance]
+fields: [natural-philosophy, literature]
+wikidata: Q318593
+summary: >-
+  The physician of Verona who named syphilis in a Latin poem about a shepherd who insulted the
+  sun. He explained contagion by tiny seeds that pass by touch, by clothing or through the air,
+  three centuries before anyone saw a germ.
+works:
+  - { title: 'Syphilis, or the French Disease', date: { year: 1530 } }
+  - { title: 'On Contagion', date: { year: 1546 } }
+image:
+  file: girolamo-fracastoro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Titian_Girolamo_Fracastoro.jpg
+  license: public-domain
+  credit: Attributed to Titian
+relations:
+  - type: influenced_by
+    target: lucretius
+    confidence: scholarly
+    note: 'His seeds of contagion recall the seeds of disease in On the Nature of Things.'
+    sources:
+      - 'Vivian Nutton, "The Reception of Fracastoro''s Theory of Contagion", Osiris 6 (1990)'

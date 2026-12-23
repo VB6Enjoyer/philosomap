@@ -1,0 +1,36 @@
+id: thomas-elyot
+name: 'Thomas Elyot'
+kind: writer
+tier: 4
+born: { year: 1490, circa: true }
+died: { year: 1546, circa: true }
+origin:
+  { place: 'Wiltshire', modern_country: 'United Kingdom', coordinates: { lat: 51.3, lon: -1.9 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [politics, ethics]
+wikidata: Q504016
+summary: >-
+  The diplomat who set out to put classical wisdom into English, and invented words where English
+  had none. The Book Named the Governor tells how to bring up those who will rule.
+works:
+  - { title: 'The Book Named the Governor', date: { year: 1531 } }
+  - { title: 'The Defence of Good Women', date: { year: 1540 } }
+image:
+  file: thomas-elyot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Holbein_Sir_Thomas_Elyot.jpg
+  license: public-domain
+  credit: Hans Holbein the Younger
+relations:
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'Acknowledges his debt to The Education of a Christian Prince.'
+    sources:
+      - 'Wikipedia, Thomas Elyot'
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: 'A friend of his circle, who shared his belief in learned women.'
+    sources:
+      - 'Wikipedia, Thomas Elyot'

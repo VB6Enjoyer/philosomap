@@ -1,0 +1,41 @@
+id: roger-ascham
+name: 'Roger Ascham'
+kind: writer
+tier: 4
+born: { year: 1515 }
+died: { year: 1569 }
+origin:
+  {
+    place: 'Kirby Wiske',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.26, lon: -1.42 },
+  }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [ethics, rhetoric]
+wikidata: Q965811
+summary: >-
+  Queen Elizabeth's tutor, who wrote plain English about archery and schooling. The Schoolmaster
+  argues that children learn by gentleness rather than beating, and by translating Cicero into
+  English and back again.
+works:
+  - { title: 'Toxophilus', date: { year: 1545 } }
+  - { title: 'The Schoolmaster', date: { year: 1570 } }
+image:
+  file: roger-ascham.png
+  source: https://commons.wikimedia.org/wiki/File:Roger_Ascham_-_Project_Gutenberg_eText_12788.png
+  license: public-domain
+  credit: not stated
+relations:
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: "His method of double translation is built on Cicero's letters."
+    sources:
+      - 'Wikipedia, Roger Ascham'
+  - type: influenced_by
+    target: baldassare-castiglione
+    confidence: documented
+    note: 'Told young men to read The Courtier rather than spend three years in Italy.'
+    sources:
+      - 'Wikipedia, Baldassare Castiglione'

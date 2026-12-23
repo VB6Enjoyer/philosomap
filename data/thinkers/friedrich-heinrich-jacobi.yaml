@@ -1,0 +1,69 @@
+id: friedrich-heinrich-jacobi
+name: 'Friedrich Heinrich Jacobi'
+kind: philosopher
+tier: 3
+born: { year: 1743 }
+died: { year: 1819 }
+origin: { place: 'Düsseldorf', modern_country: 'Germany', coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [early-modern, nineteenth-century]
+fields: [epistemology, metaphysics, philosophy-of-religion]
+wikidata: Q168004
+summary: >-
+  The merchant's son who announced that Lessing had died a Spinozist and set German philosophy on
+  fire. All reasoning carried to the end, he argued, leads to a world without freedom or God, and
+  the word he used for that was nihilism. The only way out is a leap.
+key_ideas:
+  - title: 'Nihilism'
+    text: 'A philosophy that will accept only what it can prove ends by proving that there is nothing.'
+works:
+  - { title: 'On the Doctrine of Spinoza', date: { year: 1785 } }
+  - { title: 'David Hume on Faith', date: { year: 1787 } }
+  - { title: 'Open Letter to Fichte', date: { year: 1799 } }
+image:
+  file: friedrich-heinrich-jacobi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Heinrich_Jacobi_portrait.jpg
+  license: public-domain
+  credit: Unidentified painter
+relations:
+  - type: debated
+    target: moses-mendelssohn
+    confidence: documented
+    note: 'Fought him by letter over whether Lessing had been a Spinozist.'
+    sources:
+      - 'Wikipedia, Friedrich Heinrich Jacobi'
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: 'Held that his is the one consistent philosophy, and so a refutation of philosophy.'
+    sources:
+      - 'Wikipedia, Friedrich Heinrich Jacobi'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Without the thing in itself one cannot enter his system, and with it one cannot stay.'
+    sources:
+      - 'Wikipedia, Friedrich Heinrich Jacobi'
+  - type: critiqued
+    target: fichte
+    confidence: documented
+    note: 'Called his idealism an inverted Spinozism, and nihilism.'
+    sources:
+      - 'Wikipedia, Friedrich Heinrich Jacobi'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: "Took his word 'belief' and put it to pious use."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Friedrich Heinrich Jacobi"'
+  - type: influenced_by
+    target: johann-georg-hamann
+    confidence: documented
+    note: 'Friends by letter, and allies against the reign of proofs.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Johann Georg Hamann"'
+  - type: collaborated
+    target: adam-smith
+    confidence: scholarly
+    note: "Defended his free trade in two essays after serving in Bavaria's government, though the two never met."
+    sources:
+      - 'Wikipedia, Friedrich Heinrich Jacobi'

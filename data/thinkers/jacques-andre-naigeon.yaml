@@ -1,0 +1,41 @@
+id: jacques-andre-naigeon
+name: 'Jacques-André Naigeon'
+kind: writer
+tier: 4
+born: { year: 1738 }
+died: { year: 1810 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern, nineteenth-century]
+schools: [french-materialist, encyclopedist]
+fields: [philosophy-of-religion, history]
+wikidata: Q279912
+summary: >
+  Diderot's literary executor and d'Holbach's accomplice and a missionary of atheism. He edited
+  Montaigne, Seneca and Diderot, and asked the National Assembly to leave God out of the Declaration
+  of Rights.
+works:
+  - { title: 'Le militaire philosophe', date: { year: 1768 } }
+image:
+  file: jacques-andre-naigeon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jacques-Andr%C3%A9_Naigeon.jpg
+  license: public-domain
+  credit: Jean-Honoré Fragonard; Louvre, Paris, France
+relations:
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: 'His friend and helper, who published the first collected works.'
+    sources:
+      - 'Wikipedia, Jacques-André Naigeon'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Thought that the Revolution would not be safe until his influence was broken.'
+    sources:
+      - 'Wikipedia, Jacques-André Naigeon'
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: 'The Military Philosopher puts to him the difficulties of religion.'
+    sources:
+      - 'Wikipedia, Jacques-André Naigeon'

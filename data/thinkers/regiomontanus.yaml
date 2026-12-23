@@ -1,0 +1,41 @@
+id: regiomontanus
+name: 'Regiomontanus'
+alt_names: ['Johannes Müller']
+kind: mathematician
+tier: 3
+born: { year: 1436 }
+died: { year: 1476 }
+origin:
+  {
+    place: 'Königsberg in Bayern',
+    modern_country: 'Germany',
+    coordinates: { lat: 50.08, lon: 10.57 },
+  }
+eras: [medieval, renaissance]
+fields: [mathematics, natural-philosophy]
+wikidata: Q76365
+summary: >-
+  Johannes Müller of Königsberg in Franconia, who made trigonometry a subject in its own right and
+  set up the first press for scientific books. His digest of Ptolemy was on the desk of
+  Copernicus.
+works:
+  - { title: 'On Triangles', date: { year: 1464 } }
+  - { title: 'Epitome of the Almagest', date: { year: 1496 } }
+image:
+  file: regiomontanus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johannes_Regiomontanus2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: bessarion
+    confidence: documented
+    note: 'The cardinal took him to Italy, taught him Greek and set him to work on Ptolemy.'
+    sources:
+      - 'Wikipedia, Regiomontanus'
+  - type: critiqued
+    target: george-of-trebizond
+    confidence: documented
+    note: 'Exposed the errors in his version of Ptolemy and his commentary.'
+    sources:
+      - 'Wikipedia, Regiomontanus'

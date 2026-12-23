@@ -1,0 +1,49 @@
+id: antonio-genovesi
+name: 'Antonio Genovesi'
+kind: economist
+tier: 3
+born: { year: 1713 }
+died: { year: 1769 }
+origin:
+  {
+    place: 'Castiglione del Genovesi',
+    modern_country: 'Italy',
+    coordinates: { lat: 40.73, lon: 14.85 },
+  }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [economics, ethics, metaphysics]
+wikidata: Q602201
+summary: >-
+  The Neapolitan priest whose metaphysics made Rome uneasy, so he taught economics instead, in
+  1754, in what is often called the first university chair of the subject, and in Italian.
+  Markets, he held, rest on mutual help and public trust.
+key_ideas:
+  - title: 'Public trust'
+    text: 'Trust is the rope that ties a society together. Pull out a strand and trade, law and friendship all go slack.'
+works:
+  - { title: 'Lezioni di commercio, o sia di economia civile', date: { year: 1765 } }
+image:
+  file: antonio-genovesi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Antonio_Genovesi,_RP-P-1909-5607_(cropped).jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: 'Knew him in Naples and thought of himself as a follower.'
+    sources:
+      - 'Wikipedia, Antonio Genovesi'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Leaned on him even more than on Vico, which got him into trouble.'
+    sources:
+      - 'Wikipedia, Antonio Genovesi'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Drew on his political essays for his lectures.'
+    sources:
+      - 'Wikipedia (Italian), Antonio Genovesi'

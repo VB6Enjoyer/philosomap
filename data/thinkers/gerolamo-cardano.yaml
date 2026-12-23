@@ -1,0 +1,37 @@
+id: gerolamo-cardano
+name: 'Gerolamo Cardano'
+kind: mathematician
+tier: 3
+born: { year: 1501 }
+died: { year: 1576 }
+origin: { place: 'Pavia', modern_country: 'Italy', coordinates: { lat: 45.19, lon: 9.15 } }
+eras: [renaissance]
+schools: [renaissance-naturalist]
+fields: [mathematics, natural-philosophy, ethics]
+wikidata: Q184530
+summary: >-
+  The physician, gambler and astrologer of Milan. His Ars Magna published the solutions of cubic
+  and quartic equations and stumbled on imaginary numbers, his book on dice is the first study of
+  chance, and he left one of the frankest autobiographies ever written.
+works:
+  - { title: 'Ars Magna', date: { year: 1545 } }
+  - { title: 'De subtilitate', date: { year: 1550 } }
+  - { title: 'The Book of My Life', date: { year: 1576 } }
+image:
+  file: gerolamo-cardano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: debated
+    target: niccolo-tartaglia
+    confidence: documented
+    note: 'Printed the solution of the cubic that Tartaglia said he had given him under oath, and ten years of insults followed.'
+    sources:
+      - 'Wikipedia, Gerolamo Cardano'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Cut the elements from four to three and shook much else in his physics.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Girolamo [Geronimo] Cardano"'
