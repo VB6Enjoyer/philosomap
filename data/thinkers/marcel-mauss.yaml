@@ -1,0 +1,61 @@
+id: marcel-mauss
+name: 'Marcel Mauss'
+kind: sociologist
+tier: 2
+born: { year: 1872 }
+died: { year: 1950 }
+origin: { place: 'Épinal', modern_country: 'France', coordinates: { lat: 48.17, lon: 6.45 } }
+eras: [contemporary]
+schools: [durkheimian]
+fields: [philosophy-of-religion, economics, history]
+wikidata: Q295393
+summary: >-
+  Durkheim's nephew and heir, who read a dozen languages, never finished his thesis, and changed
+  anthropology with one long essay. A gift is never free: one must give, must take, must give
+  back, or lose face and friends. A socialist and a boxer, he had to watch the Nazis empty his
+  circle of the living, as the first war had.
+key_ideas:
+  - title: 'The gift'
+    text: 'To refuse a gift is to refuse the giver. To give back is to begin again.'
+  - title: 'Total social facts'
+    text: 'A feast may be at once law, trade, worship and politics.'
+works:
+  - { title: 'Outline of a General Theory of Magic', date: { year: 1904 } }
+  - { title: 'The Gift', date: { year: 1925 } }
+  - { title: 'Techniques of the Body', date: { year: 1934 } }
+image:
+  file: marcel-mauss.jpg
+  source: https://commons.wikimedia.org/wiki/File:M.Mauss_1872-1950.jpg
+  license: cc0
+  credit: Société des Amis du Centre d'Études Sociologiques (SACES)
+relations:
+  - type: studied_under
+    target: emile-durkheim
+    confidence: documented
+    note: 'His uncle and teacher, with whom he wrote Primitive Classification.'
+    sources:
+      - 'Wikipedia, Marcel Mauss'
+  - type: collaborated
+    target: henri-hubert
+    confidence: documented
+    note: 'His working twin, as he called him: together they wrote on sacrifice and on magic.'
+    sources:
+      - 'Wikipedia, Marcel Mauss'
+  - type: collaborated
+    target: georges-sorel
+    confidence: documented
+    note: 'Edited a socialist review with him in his youth.'
+    sources:
+      - 'Wikipedia, Marcel Mauss'
+  - type: influenced_by
+    target: franz-boas
+    confidence: documented
+    note: 'Found in his reports of the potlatch the gift turned into a duel.'
+    sources:
+      - 'Marcel Mauss, The Gift (1925)'
+  - type: influenced_by
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Found in his Trobriand islands a trade in shells that is not trade.'
+    sources:
+      - 'Marcel Mauss, The Gift (1925)'

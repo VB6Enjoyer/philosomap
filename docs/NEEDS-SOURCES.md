@@ -213,9 +213,41 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Bonnet, Burlamaqui, Beaumarchais, Necker, Marat and Sophie de Grouchy; Edward Gibbon; Alessandro
   Verri, Maria Theresa and Joseph II; Forner, Cabarrús and Meléndez Valdés. Nothing speaks against
   them; they were held back to keep the batch to a size that could be checked.
+- **Analytic philosophers for a second pass**: Béla Juhos, Eino Kaila, Leonard Nelson, Stuart
+  Hampshire, G. J. Warnock, John Wisdom, Richard Montague, David Kaplan, Robert Stalnaker, Tyler
+  Burge, Crispin Wright, Peter Hacker, Susan Haack, Eugenio Bulygin and Carlos Alchourrón. Nothing
+  speaks against them; they were held back to keep the batch to a size that could be checked.
+- **Sociologists, anthropologists and linguists for a second pass**: Adolphe Quetelet, Frédéric Le
+  Play, Fustel de Coulanges, Heinrich Rickert, Edward Shils, Ernesto Quesada, Meyer Fortes, Marcel
+  Griaule, Georges Balandier and Eduardo Viveiros de Castro; Ferdinand de Saussure, Roman Jakobson
+  and Leonard Bloomfield, who belong in a batch on linguistics; and Hans-Georg Gadamer, in one on
+  hermeneutics.
 
 ## On the map, needing checks
 
+- **The wave of analytic philosophy, sociology and anthropology**: every tie that cites an
+  encyclopedia was checked for a mention of the other person in an article. Many others cite a
+  book from memory and need its text, among them Cooley on Emerson, Goethe and William James, Karl
+  Polanyi on Robert Owen and Malthus, Sorokin on Spengler, Pierre Clastres on Mauss, Lowie and
+  Godelier, Leach on Pareto, Frazier and Du Bois (Platt), Lowie on Mach (his memoir), Karl Menger
+  on Gödel and Wittgenstein (_Reminiscences_), and Rawls and Malcolm (Pogge). Some details in the
+  summaries also go beyond the articles read.
+- **Ties taken out of that wave for want of a source**: Sombart to Hitler, whose rule he welcomed
+  in _Deutscher Sozialismus_ (1934); Fodor to Descartes; Dumont to Evans-Pritchard; Midgley to
+  Aristotle; Charles Stevenson to Hume; Evans-Pritchard to Collingwood; Othmar Spann to Fichte.
+- **Portraits to find for that wave**: A. J. Ayer, Alfred Tarski, Alonzo Church, Arnold van
+  Gennep, Bas van Fraassen, Bernard Williams, Clarence Irving Lewis, C. Wright Mills, Carl Gustav
+  Hempel, Charles L. Stevenson, Charles W. Morris, Clifford Geertz, Daniel Bell, Donald Davidson,
+  Edmund Leach, Eric Wolf, Ernest Nagel, Felix Kaufmann, Friedrich Waismann, Gaetano Mosca, Gareth
+  Evans, Gilbert Ryle, Gino Germani, Gustav Bergmann, H. L. A. Hart, Hans Hahn, Herbert Blumer,
+  Herbert Feigl, Imre Lakatos, John Langshaw Austin, John Ferguson McLennan, Judith Jarvis
+  Thomson, Julian Steward, Kurt Grelling, Leslie White, Louis Dumont, Marvin Harris, Mary Douglas,
+  Max Gluckman, Norman Malcolm, Olga Hahn-Neurath, P. F. Strawson, Paul Churchland, Paul Grice,
+  Peter Geach, Peter L. Berger, Peter Winch, Philipp Frank, Philippa Foot, Raymond Firth, Robert
+  Lowie, Rose Rand, Stephen Toulmin, Susan Stebbing, Thomas Luckmann, Victor Kraft and Victor
+  Turner. Commons has none under a free licence that could be believed; several there (Ayer, Hart,
+  Hahn, Geertz, Lowie) carry a licence given by someone who did not take the picture, and those of
+  Lakatos, Tarski, Firth and Peter Berger have terms that the data does not accept.
 - **The wave of the Renaissance and the Enlightenment**: every tie that cites an encyclopedia was
   read against an article. Some cite a book from memory and need its text: Comenius on Campanella,
   Vives and Bacon (preface to _Physicae synopsis_), Boulanger on Montesquieu, Sieyès on Adam Smith

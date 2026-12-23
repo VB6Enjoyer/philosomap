@@ -1,0 +1,37 @@
+id: henri-hubert
+name: 'Henri Hubert'
+kind: sociologist
+tier: 4
+born: { year: 1872 }
+died: { year: 1927 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.33 } }
+eras: [contemporary]
+schools: [durkheimian]
+fields: [philosophy-of-religion, history]
+wikidata: Q2440796
+summary: >-
+  The archaeologist of the Durkheim circle who knew the Celts, the Germans and the uses of time.
+  With his friend Mauss he showed what a sacrifice does: it opens a door between the holy and the
+  everyday and shuts it again. As keeper at Saint-Germain he set out a great museum hall by
+  cultures.
+works:
+  - { title: 'Sacrifice: Its Nature and Function', date: { year: 1899 } }
+  - { title: 'The Greatness and Decline of the Celts', date: { year: 1932 } }
+image:
+  file: henri-hubert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henri_Hubert_vers_1900.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: emile-durkheim
+    confidence: documented
+    note: 'Ran the section on religion of his Année sociologique.'
+    sources:
+      - 'Wikipedia, Henri Hubert'
+  - type: influenced_by
+    target: william-robertson-smith
+    confidence: documented
+    note: 'Began, with Mauss, from his theory of sacrifice, and put another in its place.'
+    sources:
+      - 'Henri Hubert and Marcel Mauss, Sacrifice: Its Nature and Function (1899)'

@@ -1,0 +1,67 @@
+id: michel-leiris
+name: 'Michel Leiris'
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1990 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.28 } }
+eras: [contemporary]
+fields: [literature, aesthetics, psychology]
+wikidata: Q462591
+summary: >-
+  The surrealist who joined an expedition across Africa as its secretary, and published, instead
+  of science, his diary: boredom, dreams, desire, and how the masks were stolen from the villages.
+  He then turned the same eye on himself for fifty years. Writing, he said, should be like
+  bullfighting: there must be a horn.
+works:
+  - { title: "L'Afrique fantôme", date: { year: 1934 } }
+  - { title: 'Manhood', date: { year: 1939 } }
+  - { title: 'Rules of the Game', date: { year: 1948 } }
+image:
+  file: michel-leiris.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michel_Leiris.JJ.1984.jpg
+  license: cc-by-sa-3.0
+  credit: Charles Mallison
+relations:
+  - type: collaborated
+    target: georges-bataille
+    confidence: documented
+    note: 'Friends who made the review Documents, and the College of Sociology, together.'
+    sources:
+      - 'Wikipedia, Michel Leiris'
+  - type: influenced_by
+    target: andre-breton
+    confidence: documented
+    note: 'Joined his movement in 1924, and helped to write a pamphlet against him five years later.'
+    sources:
+      - 'Wikipedia, Michel Leiris'
+  - type: studied_under
+    target: marcel-mauss
+    confidence: documented
+    note: 'Learned ethnography from him.'
+    sources:
+      - 'Wikipedia, Marcel Mauss'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Sat with him on the board of Les Temps modernes.'
+    sources:
+      - 'Wikipedia, Michel Leiris'
+  - type: collaborated
+    target: roger-caillois
+    confidence: documented
+    note: 'The third founder of the College of Sociology.'
+    sources:
+      - 'Wikipedia, Roger Caillois'
+  - type: collaborated
+    target: cesaire
+    confidence: documented
+    note: 'Friends from 1945, and allies against colonial rule.'
+    sources:
+      - 'Michel Leiris, Contacts de civilisations en Martinique et en Guadeloupe (1955)'
+  - type: collaborated
+    target: francis-bacon-painter
+    confidence: documented
+    note: 'Sat for him, and wrote on his pictures.'
+    sources:
+      - 'Wikipedia, Michel Leiris'

@@ -1,0 +1,52 @@
+id: niklas-luhmann
+name: 'Niklas Luhmann'
+kind: sociologist
+tier: 3
+born: { year: 1927 }
+died: { year: 1998 }
+origin: { place: 'Lüneburg', modern_country: 'Germany', coordinates: { lat: 53.25, lon: 10.41 } }
+eras: [contemporary]
+fields: [politics, law, epistemology]
+wikidata: Q57238
+summary: >-
+  The civil servant from Lüneburg who, asked for his research project in 1969, wrote: theory of
+  society; term, thirty years; costs, none. He kept to it, with seventy books and a cabinet of
+  ninety thousand cards that answered him. Society, he held, consists of communications and not of
+  people.
+key_ideas:
+  - title: 'Social systems'
+    text: 'Law asks only what is legal, business only what pays. No one speaks for the whole.'
+works:
+  - { title: 'Social Systems', date: { year: 1984 } }
+  - { title: 'The Reality of the Mass Media', date: { year: 1996 } }
+  - { title: 'Theory of Society', date: { year: 1997 } }
+image:
+  file: niklas-luhmann.png
+  source: https://commons.wikimedia.org/wiki/File:HSGH_022-000941_Niklas_Luhmann_(cropped).png
+  license: cc-by-sa-4.0
+  credit: Universitätsarchiv St.Gallen (HSG); Pressestelle HSG
+relations:
+  - type: studied_under
+    target: talcott-parsons
+    confidence: documented
+    note: 'Spent a year at Harvard with him, and then built a system of his own.'
+    sources:
+      - 'Wikipedia, Niklas Luhmann'
+  - type: debated
+    target: habermas
+    confidence: documented
+    note: 'Began their long quarrel in a joint book in 1971: is society a system to be described or a talk that can be set right?'
+    sources:
+      - 'Wikipedia, Niklas Luhmann'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Took from him how meaning points beyond itself to what might have been chosen.'
+    sources:
+      - 'Niklas Luhmann, Social Systems (1984)'
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: 'Kept his rule that science should not preach.'
+    sources:
+      - 'Wikipedia, Niklas Luhmann'

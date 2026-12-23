@@ -1,0 +1,34 @@
+id: rose-rand
+name: 'Rose Rand'
+kind: philosopher
+tier: 4
+born: { year: 1903 }
+died: { year: 1980 }
+origin: { place: 'Lviv', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [logic, philosophy-of-language]
+wikidata: Q7367915
+summary: >-
+  The student who kept the minutes of the Vienna Circle and marked in coloured pencil who agreed
+  with which sentence. She never had a post. In exile she nursed children and worked in a factory,
+  and later lived by translating Polish logicians.
+relations:
+  - type: studied_under
+    target: moritz-schlick
+    confidence: documented
+    note: 'Attended his lectures and his Circle.'
+    sources:
+      - 'Wikipedia, Rose Rand'
+  - type: studied_under
+    target: carnap
+    confidence: documented
+    note: 'Another of her teachers in Vienna.'
+    sources:
+      - 'Wikipedia, Rose Rand'
+  - type: influenced_by
+    target: tadeusz-kotarbinski
+    confidence: documented
+    note: 'Wrote her doctorate on his philosophy, and later translated him.'
+    sources:
+      - 'Wikipedia, Rose Rand'

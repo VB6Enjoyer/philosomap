@@ -1,0 +1,42 @@
+id: tadeusz-kotarbinski
+name: 'Tadeusz Kotarbiński'
+kind: philosopher
+tier: 4
+born: { year: 1886 }
+died: { year: 1981 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [ethics, logic, philosophy-of-language]
+wikidata: Q714839
+summary: >-
+  The philosopher of things. There are bodies, he said, and no such items as justice or redness;
+  sentences that seem to name them are short for longer ones about people and roses. He also
+  founded a science of doing things well, and spoke out against the ghetto benches of the 1930s.
+key_ideas:
+  - title: 'Reism'
+    text: 'Whatever there is, is a thing. Properties, relations and events are ways of speaking.'
+works:
+  - {
+      title: 'Elements of the Theory of Knowledge, Formal Logic and Methodology',
+      date: { year: 1929 },
+    }
+  - { title: 'Praxiology: Treatise on Good Work', date: { year: 1955 } }
+image:
+  file: tadeusz-kotarbinski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tadeusz_Kotarbi%C5%84ski.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: kazimierz-twardowski
+    confidence: documented
+    note: 'One of his circle in Lwów.'
+    sources:
+      - 'Wikipedia, Tadeusz Kotarbiński'
+  - type: influenced_by
+    target: stanislaw-lesniewski
+    confidence: documented
+    note: "Built his doctrine that only things exist on Leśniewski's logic of names."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Lvov-Warsaw School"'

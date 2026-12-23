@@ -1,0 +1,56 @@
+id: t-m-scanlon
+name: 'T. M. Scanlon'
+kind: philosopher
+tier: 4
+born: { year: 1940 }
+origin:
+  {
+    place: 'Indianapolis',
+    modern_country: 'United States',
+    coordinates: { lat: 39.77, lon: -86.16 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, politics]
+wikidata: Q1773977
+summary: >-
+  The philosopher whose question became the title of a television comedy's lesson: what do we owe
+  to each other? An act is wrong, he answers, if it would be ruled out by any principles that no
+  one could reasonably reject. He began as a logician.
+key_ideas:
+  - title: 'What no one could reject'
+    text: 'Before you act, look for a rule you could defend to each person whom it touches.'
+works:
+  - { title: 'A Theory of Freedom of Expression', date: { year: 1972 } }
+  - { title: 'What We Owe to Each Other', date: { year: 1998 } }
+  - { title: 'Why Does Inequality Matter?', date: { year: 2018 } }
+image:
+  file: t-m-scanlon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kissel_Lecture_with_Philippe_Van_Parijs_(41326690252).jpg
+  license: cc-by-2.0
+  credit: Edmond J. Safra Center for Ethics; Kissel Lecture with Philippe Van Parijs
+relations:
+  - type: influenced_by
+    target: rawls
+    confidence: documented
+    note: 'Colleagues at Harvard; moved his contract from the design of a society to right and wrong as such.'
+    sources:
+      - 'Wikipedia, T. M. Scanlon'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: 'Stands with him in a line of thinkers of the contract.'
+    sources:
+      - 'Wikipedia, T. M. Scanlon'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'His rights are too bare, he argued: they leave out why we value liberty in the first place.'
+    sources:
+      - 'T. M. Scanlon, Nozick on Rights, Liberty, and Property (1976)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Named the core of his theory of free speech the Millian principle, and later loosened it.'
+    sources:
+      - 'T. M. Scanlon, A Theory of Freedom of Expression (1972)'

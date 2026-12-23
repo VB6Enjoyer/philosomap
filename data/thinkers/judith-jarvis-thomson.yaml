@@ -1,0 +1,41 @@
+id: judith-jarvis-thomson
+name: 'Judith Jarvis Thomson'
+kind: philosopher
+tier: 3
+born: { year: 1929 }
+died: { year: 2020 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, metaphysics]
+wikidata: Q3120860
+summary: >-
+  The New Yorker who woke her reader up attached to a famous violinist who needs their kidneys for
+  nine months. It would be kind to stay, she argued, but he has no right to it: so she defended
+  abortion while granting that the fetus is a person. She also pushed a fat man off a bridge, to
+  see why we may not.
+key_ideas:
+  - title: 'The violinist'
+    text: "A right to life is not a right to the use of another person's body."
+works:
+  - { title: 'A Defense of Abortion', date: { year: 1971 } }
+  - { title: 'The Trolley Problem', date: { year: 1985 } }
+  - { title: 'The Realm of Rights', date: { year: 1990 } }
+relations:
+  - type: influenced_by
+    target: philippa-foot
+    confidence: documented
+    note: 'Took over her trolley, gave the problem its name, and ended by denying that a bystander may turn it.'
+    sources:
+      - 'Wikipedia, Judith Jarvis Thomson'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'Agreed that we have rights, and denied that he had shown where property rights come from or that they are absolute.'
+    sources:
+      - 'Judith Jarvis Thomson, Some Ruminations on Rights (1977)'

@@ -1,0 +1,81 @@
+id: daniel-dennett
+name: 'Daniel Dennett'
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+died: { year: 2024 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, philosophy-of-science, philosophy-of-religion]
+wikidata: Q215263
+summary: >-
+  The big-bearded philosopher who thought of himself as a sculptor of ideas and of Darwin's as the
+  best that anyone ever had. There is no little viewer in the head; consciousness is many drafts
+  written at once and none final. We have free will of every kind worth wanting, he said. He was
+  happiest at sea in his boat Xanthippe.
+key_ideas:
+  - title: 'The intentional stance'
+    text: 'We predict the chess computer best by asking what it wants and believes. That is all it takes to have beliefs.'
+  - title: 'Multiple drafts'
+    text: "There is no moment and no place where the brain's work becomes conscious."
+works:
+  - { title: 'The Intentional Stance', date: { year: 1987 } }
+  - { title: 'Consciousness Explained', date: { year: 1991 } }
+  - { title: "Darwin's Dangerous Idea", date: { year: 1995 } }
+  - { title: 'Breaking the Spell', date: { year: 2006 } }
+image:
+  file: daniel-dennett.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Dennett_2.jpg
+  license: cc-by-sa-3.0
+  credit: Dmitry Rozhkov
+relations:
+  - type: studied_under
+    target: gilbert-ryle
+    confidence: documented
+    note: 'Wrote his Oxford thesis under him.'
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: studied_under
+    target: quine
+    confidence: documented
+    note: 'Transferred to Harvard as an undergraduate to argue with him.'
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Called natural selection a universal acid that eats through every old idea of design.'
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Mocked the Cartesian theatre, where it all comes together for someone to watch.'
+    sources:
+      - 'Daniel Dennett, Consciousness Explained (1991)'
+  - type: critiqued
+    target: stephen-jay-gould
+    confidence: documented
+    note: 'Gave a whole chapter to defending adaptation against him.'
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: collaborated
+    target: douglas-hofstadter
+    confidence: documented
+    note: "Edited The Mind's I with him."
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: collaborated
+    target: richard-dawkins
+    confidence: documented
+    note: 'Friend and fellow campaigner against religion; took up his memes.'
+    sources:
+      - 'Wikipedia, Daniel Dennett'
+  - type: critiqued
+    target: chalmers
+    confidence: documented
+    note: 'Denied that there is a hard problem left once the easy ones are solved.'
+    sources:
+      - 'Daniel Dennett, Facing Backwards on the Problem of Consciousness (1996)'

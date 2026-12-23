@@ -1,0 +1,65 @@
+id: robert-brandom
+name: 'Robert Brandom'
+kind: philosopher
+tier: 4
+born: { year: 1950 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [analytic, pragmatist]
+fields: [philosophy-of-language, logic, epistemology]
+wikidata: Q1312168
+summary: >-
+  The Pittsburgh philosopher, bearded like a prophet, who wrote seven hundred pages on what it is
+  to give and ask for reasons. A parrot can say 'red'. We mean it, since we know what follows from
+  it, and others keep score of what we owe. He has led Hegel into rooms where he was not welcome.
+works:
+  - { title: 'Making It Explicit', date: { year: 1994 } }
+  - { title: 'Articulating Reasons', date: { year: 2000 } }
+  - { title: 'A Spirit of Trust', date: { year: 2019 } }
+image:
+  file: robert-brandom.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Brandom.jpg
+  license: cc-by-sa-3.0
+  credit: Barbara Wendeborn Brandom
+relations:
+  - type: studied_under
+    target: richard-rorty
+    confidence: documented
+    note: 'His thesis adviser at Princeton, who joked that he took analytic philosophy from its Kantian to its Hegelian stage.'
+    sources:
+      - 'Wikipedia, Robert Brandom'
+  - type: studied_under
+    target: david-lewis
+    confidence: documented
+    note: 'His other adviser; from him came the idea of keeping score in a conversation.'
+    sources:
+      - 'Wikipedia, Robert Brandom'
+  - type: influenced_by
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Took from him that to have a concept is to master its place among reasons.'
+    sources:
+      - 'Wikipedia, Robert Brandom'
+  - type: influenced_by
+    target: michael-dummett
+    confidence: documented
+    note: 'Learned from him to seek meaning in what a claim commits us to.'
+    sources:
+      - 'Wikipedia, Robert Brandom'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Worked on a book about the Phenomenology for some thirty years.'
+    sources:
+      - 'Robert Brandom, A Spirit of Trust (2019)'
+  - type: collaborated
+    target: john-mcdowell
+    confidence: documented
+    note: 'Colleagues in Pittsburgh who differ over their shared heroes.'
+    sources:
+      - 'Wikipedia, Robert Brandom'

@@ -1,0 +1,40 @@
+id: benjamin-lee-whorf
+name: 'Benjamin Lee Whorf'
+kind: sociologist
+tier: 3
+born: { year: 1897 }
+died: { year: 1941 }
+origin:
+  { place: 'Winthrop', modern_country: 'United States', coordinates: { lat: 42.38, lon: -70.98 } }
+eras: [contemporary]
+schools: [boasian]
+fields: [philosophy-of-language, psychology]
+wikidata: Q331853
+summary: >-
+  The fire inspector who noticed that people smoked beside 'empty' petrol drums, which are full of
+  vapour: the word had burned the house down. He learned Hopi in his spare time and thought that
+  it had another idea of time. Linguists still argue over how far he was right; most say, a
+  little.
+key_ideas:
+  - title: 'Linguistic relativity'
+    text: 'We cut nature up along lines laid down by our native languages.'
+works:
+  - { title: 'Language, Thought, and Reality', date: { year: 1956 } }
+image:
+  file: benjamin-lee-whorf.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Lee_Whorf_by_Bachrach_(cropped).jpg
+  license: public-domain
+  credit: Bachrach Studios
+relations:
+  - type: studied_under
+    target: edward-sapir
+    confidence: documented
+    note: 'Studied with him at Yale, and drove his thought further than he had.'
+    sources:
+      - 'Wikipedia, Benjamin Lee Whorf'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: "Named his principle after Einstein's: observers with other grammars see another universe."
+    sources:
+      - 'Wikipedia, Benjamin Lee Whorf'

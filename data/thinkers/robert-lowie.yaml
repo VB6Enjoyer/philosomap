@@ -1,0 +1,44 @@
+id: robert-lowie
+name: 'Robert Lowie'
+kind: sociologist
+tier: 3
+born: { year: 1883 }
+died: { year: 1957 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [boasian]
+fields: [history, politics]
+wikidata: Q44968
+summary: >-
+  The Viennese boy from New York who learned Crow and laughed at grand theories. Civilization, he
+  wrote, is a thing of shreds and patches. He went through Morgan's stages one by one with facts in
+  hand, and little was left standing.
+works:
+  - { title: 'Primitive Society', date: { year: 1920 } }
+  - { title: 'The Origin of the State', date: { year: 1927 } }
+  - { title: 'The Crow Indians', date: { year: 1935 } }
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'One of his first students.'
+    sources:
+      - 'Wikipedia, Robert Lowie'
+  - type: critiqued
+    target: lewis-h-morgan
+    confidence: documented
+    note: 'Took apart his ladder of family forms.'
+    sources:
+      - 'Robert H. Lowie, Primitive Society (1920)'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Read and wrote to him, and kept his distrust of what cannot be seen.'
+    sources:
+      - 'Robert H. Lowie, Robert H. Lowie, Ethnologist: A Personal Record (1959)'
+  - type: collaborated
+    target: alfred-kroeber
+    confidence: documented
+    note: 'Built up the department at Berkeley with him.'
+    sources:
+      - 'Wikipedia, Robert Lowie'

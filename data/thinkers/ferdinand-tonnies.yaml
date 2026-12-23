@@ -1,0 +1,58 @@
+id: ferdinand-tonnies
+name: 'Ferdinand Tönnies'
+kind: sociologist
+tier: 3
+born: { year: 1855 }
+died: { year: 1936 }
+origin: { place: 'Oldenswort', modern_country: 'Germany', coordinates: { lat: 54.37, lon: 8.94 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, history]
+wikidata: Q21163
+summary: >-
+  The farmer's son from the North Sea marshes who gave sociology its most used pair of words,
+  Gemeinschaft and Gesellschaft: the bond of village and kin, and the contract among strangers. He
+  looked at the change with sorrow and no illusions. At seventy-eight he was thrown out of his
+  post for having warned against the Nazis.
+key_ideas:
+  - title: 'Community and society'
+    text: 'In the one we are joined in spite of all that divides us, in the other divided in spite of all that joins us.'
+works:
+  - { title: 'Community and Society', date: { year: 1887 } }
+  - { title: 'Thomas Hobbes', date: { year: 1896 } }
+  - { title: 'Critique of Public Opinion', date: { year: 1922 } }
+image:
+  file: ferdinand-tonnies.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ferdinand_T%C3%B6nnies.jpg
+  license: public-domain
+  credit: Ferdinand Urbahns
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: "Found lost manuscripts of his in England and edited them; his picture of society is Hobbes's."
+    sources:
+      - 'Wikipedia, Ferdinand Tönnies'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Admired his account of capital, and wrote a book on him.'
+    sources:
+      - 'Wikipedia, Ferdinand Tönnies'
+  - type: influenced_by
+    target: henry-maine
+    confidence: scholarly
+    note: 'His passage from status to contract is one of the sources of the famous pair.'
+    sources:
+      - 'Ferdinand Tönnies, Community and Society (1887)'
+  - type: collaborated
+    target: max-weber
+    confidence: documented
+    note: 'Founded the German Society for Sociology with him and Simmel; Weber took over his pair in his own terms.'
+    sources:
+      - 'Wikipedia, Ferdinand Tönnies'
+  - type: collaborated
+    target: georg-simmel
+    confidence: documented
+    note: 'The third of those founders, and a friend by letter.'
+    sources:
+      - 'Wikipedia, Ferdinand Tönnies'

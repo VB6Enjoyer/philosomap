@@ -1,0 +1,64 @@
+id: margaret-mead
+name: 'Margaret Mead'
+kind: sociologist
+tier: 2
+born: { year: 1901 }
+died: { year: 1978 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+schools: [boasian]
+fields: [psychology, politics, ethics]
+wikidata: Q180099
+summary: >-
+  The most famous anthropologist who ever lived, with a cape and a forked stick. At twenty-three
+  she went to Samoa and reported that growing up need not hurt. After her death Derek Freeman said
+  that the girls had fooled her; most who have gone through her notes think he was unfair, though
+  her picture was too sunny. America asked her advice on everything for fifty years.
+key_ideas:
+  - title: 'Sex and temperament'
+    text: 'Much of what we call manly or womanly is put on us as lightly as clothing.'
+works:
+  - { title: 'Coming of Age in Samoa', date: { year: 1928 } }
+  - { title: 'Sex and Temperament in Three Primitive Societies', date: { year: 1935 } }
+  - { title: 'Culture and Commitment', date: { year: 1970 } }
+image:
+  file: margaret-mead.jpg
+  source: https://commons.wikimedia.org/wiki/File:Congres_Wereldraad_van_Kerken_in_Utrecht,_antropologe_Margaret_Mead,_Bestanddeelnr_925-8084.jpg
+  license: cc0
+  credit: Rob Croes for Anefo
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'Sent by him to Samoa to test if youth is stormy everywhere.'
+    sources:
+      - 'Wikipedia, Margaret Mead'
+  - type: studied_under
+    target: ruth-benedict
+    confidence: documented
+    note: 'Her teacher, lover and lifelong friend, whose life she wrote.'
+    sources:
+      - 'Wikipedia, Margaret Mead'
+  - type: collaborated
+    target: gregory-bateson
+    confidence: documented
+    note: 'Worked in Bali with him, with notebook and camera; they were married for fourteen years.'
+    sources:
+      - 'Wikipedia, Margaret Mead'
+  - type: collaborated
+    target: edward-sapir
+    confidence: scholarly
+    note: 'Close for a time, and bitter afterwards.'
+    sources:
+      - 'Wikipedia, Margaret Mead'
+  - type: debated
+    target: james-baldwin
+    confidence: documented
+    note: 'Talked with him about race for seven and a half hours in 1970; it became a book.'
+    sources:
+      - 'Wikipedia, Margaret Mead'

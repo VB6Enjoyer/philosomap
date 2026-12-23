@@ -1,0 +1,74 @@
+id: hilary-putnam
+name: 'Hilary Putnam'
+kind: philosopher
+tier: 2
+born: { year: 1926 }
+died: { year: 2016 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+schools: [analytic, pragmatist]
+fields: [philosophy-of-mind, philosophy-of-language, philosophy-of-science, mathematics]
+wikidata: Q221697
+summary: >-
+  The philosopher who refuted himself more often than anyone else did. He invented functionalism
+  and buried it. On Twin Earth, he showed, a man with your very thoughts means something else by
+  'water': meanings just ain't in the head. He worked for a Maoist party around 1970, and in later
+  life learned Hebrew and kept the Jewish prayers.
+key_ideas:
+  - title: 'Twin Earth'
+    text: 'On a planet where another liquid fills the seas, the word "water" means that liquid, though no one there can tell.'
+  - title: 'Multiple realizability'
+    text: 'Pain could be had by creatures with no brain like ours. So it is not a state of our brain.'
+works:
+  - { title: 'The Nature of Mental States', date: { year: 1967 } }
+  - { title: 'The Meaning of "Meaning"', date: { year: 1975 } }
+  - { title: 'Reason, Truth and History', date: { year: 1981 } }
+image:
+  file: hilary-putnam.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hilary_Putnam.jpg
+  license: cc-by-sa-2.5
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: hans-reichenbach
+    confidence: documented
+    note: 'Wrote his thesis on probability under him in Los Angeles.'
+    sources:
+      - 'Wikipedia, Hilary Putnam'
+  - type: studied_under
+    target: quine
+    confidence: documented
+    note: 'Studied a year with him at Harvard, and later made his case for numbers famous.'
+    sources:
+      - 'Wikipedia, Hilary Putnam'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: 'Took the mind for a kind of program that could run on many machines.'
+    sources:
+      - 'Hilary Putnam, Minds and Machines (1960)'
+  - type: critiqued
+    target: carnap
+    confidence: documented
+    note: 'Turned on the positivism that he had been raised in, as a view that refutes itself.'
+    sources:
+      - 'Wikipedia, Hilary Putnam'
+  - type: debated
+    target: richard-rorty
+    confidence: documented
+    note: 'Both called themselves pragmatists; Putnam thought that Rorty had thrown out truth with the bathwater.'
+    sources:
+      - 'Wikipedia, Richard Rorty'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'In later years taught and defended him.'
+    sources:
+      - 'Hilary Putnam, Pragmatism: An Open Question (1995)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Drew nearer to him the older he grew.'
+    sources:
+      - 'Hilary Putnam, The Threefold Cord (1999)'

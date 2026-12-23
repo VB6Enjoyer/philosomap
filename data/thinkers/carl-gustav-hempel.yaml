@@ -1,0 +1,43 @@
+id: carl-gustav-hempel
+name: 'Carl Gustav Hempel'
+kind: philosopher
+tier: 3
+born: { year: 1905 }
+died: { year: 1997 }
+origin: { place: 'Oranienburg', modern_country: 'Germany', coordinates: { lat: 52.75, lon: 13.24 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, logic]
+wikidata: Q61885
+summary: >-
+  The gentlest of the logical empiricists and their hardest critic. To explain, he said, is to
+  show that a law and the facts led us to expect it. His black ravens still caw: if a black raven
+  confirms that ravens are black, so does a white shoe.
+key_ideas:
+  - title: 'Covering laws'
+    text: 'An event is explained when it follows from general laws together with the circumstances.'
+  - title: 'The raven paradox'
+    text: '"All ravens are black" says the same as "whatever is not black is no raven", so a white shoe seems to support it.'
+works:
+  - { title: 'Studies in the Logic of Confirmation', date: { year: 1945 } }
+  - { title: 'Aspects of Scientific Explanation', date: { year: 1965 } }
+  - { title: 'Philosophy of Natural Science', date: { year: 1966 } }
+relations:
+  - type: studied_under
+    target: hans-reichenbach
+    confidence: documented
+    note: 'Began his doctorate under him in Berlin; the Nazis removed Reichenbach before it was done.'
+    sources:
+      - 'Wikipedia, Carl Gustav Hempel'
+  - type: influenced_by
+    target: carnap
+    confidence: documented
+    note: 'Went to Vienna in 1929 to hear him, and worked as his assistant in Chicago.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Carl Hempel"'
+  - type: collaborated
+    target: kuhn
+    confidence: scholarly
+    note: 'Colleagues at Princeton, where talking with him softened his faith in timeless rules of method.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Carl Hempel"'

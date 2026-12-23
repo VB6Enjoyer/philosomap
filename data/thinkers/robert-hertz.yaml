@@ -1,0 +1,36 @@
+id: robert-hertz
+name: 'Robert Hertz'
+kind: sociologist
+tier: 4
+born: { year: 1881 }
+died: { year: 1915 }
+origin: { place: 'Saint-Cloud', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.22 } }
+eras: [contemporary]
+schools: [durkheimian]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q1972058
+summary: >-
+  The most gifted of the young Durkheimians, who asked why the right hand is honoured and the left
+  kept down: the body bears the mark of society. He climbed to an Alpine shrine to study a saint.
+  He was killed leading his men in April 1915, at thirty-three.
+works:
+  - { title: 'The Collective Representation of Death', date: { year: 1907 } }
+  - { title: 'The Pre-eminence of the Right Hand', date: { year: 1909 } }
+image:
+  file: robert-hertz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Hertz_1881-1915_(M%C3%A9diHAL_541267).tiff
+  license: public-domain
+  credit: . Inconnu; Robert Hertz 1881-1915
+relations:
+  - type: studied_under
+    target: emile-durkheim
+    confidence: documented
+    note: 'Of his school in method and spirit.'
+    sources:
+      - 'Wikipedia (French), Robert Hertz'
+  - type: collaborated
+    target: marcel-mauss
+    confidence: documented
+    note: 'His friend and editor, who published his papers after the war.'
+    sources:
+      - 'Wikipedia (French), Robert Hertz'

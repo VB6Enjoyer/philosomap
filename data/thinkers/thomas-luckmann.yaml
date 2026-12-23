@@ -1,0 +1,31 @@
+id: thomas-luckmann
+name: 'Thomas Luckmann'
+kind: sociologist
+tier: 4
+born: { year: 1927 }
+died: { year: 2016 }
+origin: { place: 'Jesenice', modern_country: 'Slovenia', coordinates: { lat: 46.44, lon: 14.06 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q60412
+summary: >-
+  The Slovene-Austrian who saw that religion had not gone away but gone private. Empty churches do
+  not mean empty heavens; people now put together a sacred world of their own, from the family to
+  the self. He finished the book that his teacher Schutz had left in notes.
+works:
+  - { title: 'The Social Construction of Reality', date: { year: 1966 } }
+  - { title: 'The Invisible Religion', date: { year: 1967 } }
+  - { title: 'The Structures of the Life-World', date: { year: 1973 } }
+relations:
+  - type: studied_under
+    target: alfred-schutz
+    confidence: documented
+    note: 'His student in New York, who completed his last work.'
+    sources:
+      - 'Wikipedia, Thomas Luckmann'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: scholarly
+    note: 'Followed him in looking for religion wherever a society puts what it holds highest.'
+    sources:
+      - 'Wikipedia, Thomas Luckmann'

@@ -1,0 +1,71 @@
+id: karl-polanyi
+name: 'Karl Polanyi'
+kind: sociologist
+tier: 2
+born: { year: 1886 }
+died: { year: 1964 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [economics, history, politics]
+wikidata: Q318029
+summary: >-
+  The journalist from Budapest who, after Vienna and Vermont, set out to say what had gone wrong
+  with the nineteenth century. Markets are old; a society run by the market is new, and was made
+  by law. Land, labour and money are not made for sale, and people will defend them, by good means
+  or by fascism. Economists in the line of Mises answered that he had the history wrong.
+key_ideas:
+  - title: 'Embeddedness'
+    text: 'Through most of history the economy was part of life with others. We turned that round.'
+  - title: 'The double movement'
+    text: 'Each time the market spreads, society reaches out to protect itself.'
+works:
+  - { title: 'The Great Transformation', date: { year: 1944 } }
+  - { title: 'Trade and Market in the Early Empires', date: { year: 1957 } }
+image:
+  file: karl-polanyi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pol%C3%A1nyi_K%C3%A1roly.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: mises
+    confidence: documented
+    note: 'Debated the accounts of a socialist economy with him in Vienna in the 1920s; his great book is an answer to him.'
+    sources:
+      - 'Karl Polanyi, The Great Transformation (1944)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Shared his anger at labour for sale, and not his faith in the class struggle.'
+    sources:
+      - 'Wikipedia, Karl Polanyi'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Credited him with seeing first that household and gain are two different things.'
+    sources:
+      - 'Karl Polanyi, Aristotle Discovers the Economy (1957)'
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'The one man, he thought, who saw what the machine would do to society.'
+    sources:
+      - 'Karl Polanyi, The Great Transformation (1944)'
+  - type: influenced_by
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Leaned on his islanders, who trade necklaces for bracelets with no thought of profit.'
+    sources:
+      - 'Karl Polanyi, The Great Transformation (1944)'
+  - type: collaborated
+    target: lukacs
+    confidence: documented
+    note: 'Friends in the student circles of Budapest.'
+    sources:
+      - 'Wikipedia, Karl Polanyi'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Blamed him and Ricardo for treating hunger as a law of nature.'
+    sources:
+      - 'Karl Polanyi, The Great Transformation (1944)'

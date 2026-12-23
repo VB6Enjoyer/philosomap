@@ -1,0 +1,49 @@
+id: pitirim-sorokin
+name: 'Pitirim Sorokin'
+kind: sociologist
+tier: 3
+born: { year: 1889 }
+died: { year: 1968 }
+origin: { place: 'Turya', modern_country: 'Russia', coordinates: { lat: 62.82, lon: 50.65 } }
+eras: [contemporary]
+fields: [history, ethics, politics]
+wikidata: Q319816
+summary: >-
+  The peasant boy from the Komi forests who was jailed by the tsar three times and by the
+  Bolsheviks three times, and once waited weeks to be shot. Lenin let him go. At Harvard he
+  charted two and a half thousand years of cultures swinging from faith to the senses and back,
+  fell out with nearly everyone, and ended by studying love.
+works:
+  - { title: 'Social Mobility', date: { year: 1927 } }
+  - { title: 'Social and Cultural Dynamics', date: { year: 1937 } }
+  - { title: 'The Ways and Power of Love', date: { year: 1954 } }
+image:
+  file: pitirim-sorokin.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%82%D0%B8%D1%80%D0%B8%D0%BC_%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: talcott-parsons
+    confidence: documented
+    note: 'Colleagues who could not stand each other; he hinted that Parsons had borrowed from him.'
+    sources:
+      - 'Wikipedia, Pitirim Sorokin'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Fought him in print and underground; his study of famine was destroyed by the censors.'
+    sources:
+      - 'Wikipedia, Pitirim Sorokin'
+  - type: influenced_by
+    target: tolstoy
+    confidence: scholarly
+    note: 'His late work on unselfish love has Tolstoy behind it.'
+    sources:
+      - 'Wikipedia, Pitirim Sorokin'
+  - type: critiqued
+    target: oswald-spengler
+    confidence: documented
+    note: 'Shared his sense of a dying age, and denied that cultures are born and die like plants.'
+    sources:
+      - 'Pitirim Sorokin, Social Philosophies of an Age of Crisis (1950)'

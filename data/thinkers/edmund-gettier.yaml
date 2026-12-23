@@ -1,0 +1,51 @@
+id: edmund-gettier
+name: 'Edmund Gettier'
+kind: philosopher
+tier: 4
+born: { year: 1927 }
+died: { year: 2021 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology]
+wikidata: Q450940
+summary: >-
+  The author of three pages. In 1963, urged to publish something so as to get tenure, he described
+  two people who believe a truth for good reasons, and only by luck. So knowledge is not justified
+  true belief. He wrote almost nothing more on it; others have written thousands of papers.
+key_ideas:
+  - title: 'Gettier cases'
+    text: 'A stopped clock shows noon, and you look at it at noon. You are right, and with good reason. Did you know?'
+works:
+  - { title: 'Is Justified True Belief Knowledge?', date: { year: 1963 } }
+image:
+  file: edmund-gettier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edmund_L_Gettier_III_ca_1960s_umass.jpg
+  license: cc-by-sa-4.0
+  credit: DaveGettier
+relations:
+  - type: studied_under
+    target: norman-malcolm
+    confidence: documented
+    note: 'Wrote his thesis on Russell under him at Cornell.'
+    sources:
+      - 'Wikipedia, Edmund Gettier'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Named the Theaetetus and the Meno as early homes of the definition that he upset.'
+    sources:
+      - 'Edmund Gettier, Is Justified True Belief Knowledge? (1963)'
+  - type: critiqued
+    target: a-j-ayer
+    confidence: documented
+    note: 'Quoted his definition of knowledge as one of his two targets.'
+    sources:
+      - 'Edmund Gettier, Is Justified True Belief Knowledge? (1963)'
+  - type: critiqued
+    target: roderick-chisholm
+    confidence: documented
+    note: 'Quoted his as the other.'
+    sources:
+      - 'Edmund Gettier, Is Justified True Belief Knowledge? (1963)'

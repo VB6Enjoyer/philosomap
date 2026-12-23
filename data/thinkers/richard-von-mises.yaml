@@ -1,0 +1,39 @@
+id: richard-von-mises
+name: 'Richard von Mises'
+kind: mathematician
+tier: 4
+born: { year: 1883 }
+died: { year: 1953 }
+origin: { place: 'Lviv', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [mathematics, philosophy-of-science]
+wikidata: Q84292
+summary: >-
+  The engineer of flight and probability, and the younger brother of the economist Ludwig, with
+  whom he agreed on little. To speak of probability, he taught, we need a long run of cases; of a
+  single event it means nothing. He owned one of the great Rilke collections.
+key_ideas:
+  - title: 'Probability as frequency'
+    text: 'A probability is the limit toward which the share of cases tends in an endless irregular series.'
+works:
+  - { title: 'Probability, Statistics and Truth', date: { year: 1928 } }
+  - { title: 'Positivism: A Study in Human Understanding', date: { year: 1939 } }
+image:
+  file: richard-von-mises.jpg
+  source: https://commons.wikimedia.org/wiki/File:Von_Mises,Richard_1930_Jena.jpg
+  license: cc-by-3.0
+  credit: GFHund
+relations:
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: "Held himself Mach's heir, and wrote a short textbook of positivism in that spirit."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: collaborated
+    target: philipp-frank
+    confidence: documented
+    note: 'Friends and co-authors of a standard work on the equations of physics.'
+    sources:
+      - 'Wikipedia, Philipp Frank'

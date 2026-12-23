@@ -1,0 +1,40 @@
+id: fernando-ortiz
+name: 'Fernando Ortiz'
+kind: sociologist
+tier: 3
+born: { year: 1881 }
+died: { year: 1969 }
+origin: { place: 'Havana', modern_country: 'Cuba', coordinates: { lat: 23.14, lon: -82.36 } }
+eras: [contemporary]
+fields: [history, law, music]
+wikidata: Q535415
+summary: >-
+  The Havana lawyer who first wrote on Black Cubans as cases for the police, and spent the next
+  fifty years taking it back. Cuba is an ajiaco, he said, a stew that never stops cooking. Sugar
+  and tobacco, one white and one dark, tell its story. Peoples who meet do not simply lose one
+  culture for another; both are changed.
+key_ideas:
+  - title: 'Transculturation'
+    text: 'Each people loses something, takes something, and out of the two comes a third thing.'
+works:
+  - { title: 'Los negros brujos', date: { year: 1906 } }
+  - { title: 'Cuban Counterpoint: Tobacco and Sugar', date: { year: 1940 } }
+  - { title: 'El engaño de las razas', date: { year: 1946 } }
+image:
+  file: fernando-ortiz.jpg
+  source: https://commons.wikimedia.org/wiki/File:1919,_Cubans_of_to-day,_Fernando_Ortiz_y_Fern%C3%A1ndez_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Friends from 1929; Malinowski wrote the preface to his Counterpoint and praised its new word. They differed on what it meant.'
+    sources:
+      - 'Wikipedia, Fernando Ortiz Fernández'
+  - type: influenced_by
+    target: marti
+    confidence: documented
+    note: 'Made his word that a Cuban is more than white and more than black a program for research.'
+    sources:
+      - 'Fernando Ortiz, Martí y las razas (1941)'

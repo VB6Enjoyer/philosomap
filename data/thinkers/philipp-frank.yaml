@@ -1,0 +1,44 @@
+id: philipp-frank
+name: 'Philipp Frank'
+kind: philosopher
+tier: 4
+born: { year: 1884 }
+died: { year: 1966 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, natural-philosophy]
+wikidata: Q79177
+summary: >-
+  The physicist who took over Einstein's chair in Prague and wrote his life. With Hahn and Neurath
+  he had met in a Vienna coffee house as early as 1907. In America he tried to hold the exiled
+  movement together, and warned that every science hides a philosophy.
+works:
+  - { title: 'The Law of Causality and Its Limits', date: { year: 1932 } }
+  - { title: 'Einstein: His Life and Times', date: { year: 1947 } }
+  - { title: 'Philosophy of Science', date: { year: 1957 } }
+relations:
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Among the Machists whom Lenin attacked by name.'
+    sources:
+      - 'Wikipedia, Philipp Frank'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Succeeded him in Prague in 1912 on his word, and became his biographer.'
+    sources:
+      - 'Wikipedia, Philipp Frank'
+  - type: collaborated
+    target: otto-neurath
+    confidence: documented
+    note: 'Friends since the first Vienna circle of 1907, and allies in the unity of science.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: collaborated
+    target: hans-hahn
+    confidence: documented
+    note: 'The third of the coffee-house circle of 1907.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'

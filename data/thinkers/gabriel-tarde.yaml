@@ -1,0 +1,34 @@
+id: gabriel-tarde
+name: 'Gabriel Tarde'
+kind: sociologist
+tier: 3
+born: { year: 1843 }
+died: { year: 1904 }
+origin:
+  { place: 'Sarlat-la-Canéda', modern_country: 'France', coordinates: { lat: 44.89, lon: 1.22 } }
+eras: [nineteenth-century]
+fields: [psychology, law, history]
+wikidata: Q315372
+summary: >-
+  The provincial judge who watched crimes and saw fashions. A society is people copying each
+  other, he wrote, and now and then someone invents. He lost the argument with Durkheim so
+  thoroughly that it took a century, and the internet, for readers to come back.
+key_ideas:
+  - title: 'Imitation'
+    text: 'An idea spreads through a people as a wave does through a pond.'
+works:
+  - { title: 'The Laws of Imitation', date: { year: 1890 } }
+  - { title: 'Monadology and Sociology', date: { year: 1893 } }
+  - { title: 'The Public and the Crowd', date: { year: 1901 } }
+image:
+  file: gabriel-tarde.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gtarde_web.jpg
+  license: public-domain
+  credit: Unknown author; Collection privée de Mme Bergeret
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Took over his monads and opened their windows: each thing is a society of smaller ones.'
+    sources:
+      - 'Gabriel Tarde, Monadologie et sociologie (1893)'

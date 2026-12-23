@@ -7,7 +7,7 @@ born: { year: 1891 }
 died: { year: 1970 }
 origin: { place: Ronsdorf, modern_country: Germany, coordinates: { lat: 51.23, lon: 7.2 } }
 eras: [contemporary]
-schools: [analytic]
+schools: [analytic, logical-empiricist]
 fields: [logic, philosophy-of-science, philosophy-of-language, epistemology]
 wikidata: Q76519
 summary: >-
@@ -55,3 +55,15 @@ relations:
     note: Took Heidegger's sentence "the nothing itself nothings" as his chief example of a pseudo-statement.
     sources:
       - Carnap, The Elimination of Metaphysics through Logical Analysis of Language (1932)
+  - type: influenced_by
+    target: alfred-tarski
+    confidence: documented
+    note: 'Turned from syntax to semantics after learning of his work on truth.'
+    sources:
+      - 'Rudolf Carnap, Intellectual Autobiography (1963)'
+  - type: influenced_by
+    target: moritz-schlick
+    confidence: documented
+    note: 'Came to Vienna at his call in 1926, and wrote his Logical Structure of the World in the air of his Circle.'
+    sources:
+      - 'Wikipedia, Rudolf Carnap'

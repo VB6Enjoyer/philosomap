@@ -1,0 +1,51 @@
+id: peter-geach
+name: 'Peter Geach'
+kind: philosopher
+tier: 4
+born: { year: 1916 }
+died: { year: 2013 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.49, lon: -0.17 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-language, ethics, philosophy-of-religion]
+wikidata: Q725797
+summary: >-
+  The combative Catholic logician who was sure that Frege and Aquinas would have got on. No thing
+  is simply good, he said: there are good knives and good burglars. He refused to serve in the
+  war, felled timber instead, and with Elizabeth Anscombe raised seven children.
+works:
+  - { title: 'Good and Evil', date: { year: 1956 } }
+  - { title: 'Mental Acts', date: { year: 1957 } }
+  - { title: 'Reference and Generality', date: { year: 1962 } }
+relations:
+  - type: collaborated
+    target: anscombe
+    confidence: documented
+    note: 'Husband and wife; wrote Three Philosophers with her.'
+    sources:
+      - 'Wikipedia, Peter Geach'
+  - type: studied_under
+    target: wittgenstein
+    confidence: documented
+    note: 'Among those who sat with him at Cambridge.'
+    sources:
+      - 'Wikipedia, Peter Geach'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: 'Translated him, and thought his clean break of subject and predicate the start of modern logic.'
+    sources:
+      - 'Wikipedia, Peter Geach'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Read him as a living partner in argument.'
+    sources:
+      - 'Wikipedia, Peter Geach'
+  - type: critiqued
+    target: r-m-hare
+    confidence: documented
+    note: "If 'wrong' only prescribes, what does it do in 'if lying is wrong'? The puzzle bears his name and Frege's."
+    sources:
+      - 'Wikipedia, Peter Geach'

@@ -1,0 +1,60 @@
+id: bruno-latour
+name: 'Bruno Latour'
+kind: sociologist
+tier: 3
+born: { year: 1947 }
+died: { year: 2022 }
+origin: { place: 'Beaune', modern_country: 'France', coordinates: { lat: 47.02, lon: 4.84 } }
+eras: [contemporary]
+fields: [philosophy-of-science, politics, metaphysics]
+wikidata: Q355237
+summary: >-
+  The wine-grower's son from Beaune who watched scientists in their laboratory as if they were a
+  tribe. Facts are made, he said, which does not mean made up: it takes people, mice, machines and
+  money. Physicists were furious. Later, seeing the same words in the mouths of those who deny
+  climate change, he asked if critique had run out of steam.
+key_ideas:
+  - title: 'Actor-network theory'
+    text: 'Follow the door-closer, the microbe and the form in triplicate: they act too.'
+  - title: 'Never modern'
+    text: 'We say that nature and society are apart, and fill the world with things that are both.'
+works:
+  - { title: 'Laboratory Life', date: { year: 1979 } }
+  - { title: 'We Have Never Been Modern', date: { year: 1991 } }
+  - { title: 'Reassembling the Social', date: { year: 2005 } }
+image:
+  file: bruno-latour.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bruno_Latour_in_Taiwan_P1250394_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: KOKUYO
+relations:
+  - type: influenced_by
+    target: gabriel-tarde
+    confidence: documented
+    note: 'Named him the forgotten grandfather of actor-network theory.'
+    sources:
+      - 'Wikipedia, Bruno Latour'
+  - type: critiqued
+    target: emile-durkheim
+    confidence: documented
+    note: 'Society explains nothing, he told his heirs; it is what needs explaining.'
+    sources:
+      - 'Bruno Latour, Reassembling the Social (2005)'
+  - type: influenced_by
+    target: harold-garfinkel
+    confidence: documented
+    note: 'Followed the actors as he had taught, and let them explain themselves.'
+    sources:
+      - 'Wikipedia, Bruno Latour'
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: scholarly
+    note: 'Took from him that things as well as people do something in the world.'
+    sources:
+      - "Bruno Latour, Pandora's Hope (1999)"
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Blamed his split of things from minds for the modern age that never was.'
+    sources:
+      - 'Bruno Latour, We Have Never Been Modern (1991)'

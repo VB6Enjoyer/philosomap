@@ -1,0 +1,50 @@
+id: harriet-martineau
+name: 'Harriet Martineau'
+kind: sociologist
+tier: 3
+born: { year: 1802 }
+died: { year: 1876 }
+origin:
+  { place: 'Norwich', modern_country: 'United Kingdom', coordinates: { lat: 52.63, lon: 1.29 } }
+eras: [nineteenth-century]
+fields: [economics, politics, literature]
+wikidata: Q234570
+summary: >-
+  The deaf woman from Norwich who made her living by her pen, and explained economics to Britain
+  in stories that outsold Dickens. In America she measured the republic by its own promises and
+  found it wanting on slaves and women. She put Comte into two English volumes so clear that he
+  had them translated back.
+works:
+  - { title: 'Illustrations of Political Economy', date: { year: 1834 } }
+  - { title: 'Society in America', date: { year: 1837 } }
+  - { title: 'How to Observe Morals and Manners', date: { year: 1838 } }
+image:
+  file: harriet-martineau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harriet_Martineau_by_Richard_Evans.jpg
+  license: public-domain
+  credit: Richard Evans
+relations:
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'Turned his law of population into a story about fishermen on a Scottish island.'
+    sources:
+      - 'Wikipedia, Harriet Martineau'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Explained the division of labour and free trade in his spirit.'
+    sources:
+      - 'Harriet Martineau, Illustrations of Political Economy (1832–1834)'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Condensed and translated his Positive Philosophy in 1853.'
+    sources:
+      - 'Wikipedia, Harriet Martineau'
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'Stood up at a meeting of abolitionists in Boston in 1835, a mob outside, and stayed an ally for life.'
+    sources:
+      - 'Harriet Martineau, Autobiography (1877)'

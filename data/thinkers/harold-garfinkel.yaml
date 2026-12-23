@@ -1,0 +1,44 @@
+id: harold-garfinkel
+name: 'Harold Garfinkel'
+kind: sociologist
+tier: 4
+born: { year: 1917 }
+died: { year: 2011 }
+origin:
+  { place: 'Newark', modern_country: 'United States', coordinates: { lat: 40.74, lon: -74.17 } }
+eras: [contemporary]
+fields: [philosophy-of-science, psychology]
+wikidata: Q461121
+summary: >-
+  The professor who told his students to behave at home as lodgers and to haggle in department
+  stores, and to note how fast people got angry. Order in everyday life is hard work, his mischief
+  showed, and we all do it without noticing. He called the study of it ethnomethodology.
+key_ideas:
+  - title: 'Breaching'
+    text: 'Ask "what do you mean, how am I?" and you will learn what holds the world together.'
+works:
+  - { title: 'Studies in Ethnomethodology', date: { year: 1967 } }
+image:
+  file: harold-garfinkel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Garfinkel2.TIF
+  license: cc-by-3.0
+  credit: Arlene Garfinkel; Garfinkel's family
+relations:
+  - type: studied_under
+    target: talcott-parsons
+    confidence: documented
+    note: 'Took his doctorate at Harvard under him, and turned his question of order upside down.'
+    sources:
+      - 'Wikipedia, Harold Garfinkel'
+  - type: influenced_by
+    target: alfred-schutz
+    confidence: documented
+    note: 'Learned from him to look at what we take for granted.'
+    sources:
+      - 'Wikipedia, Alfred Schutz'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Read him, as he put it, wrongly on purpose, for use in the field.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred Schutz"'

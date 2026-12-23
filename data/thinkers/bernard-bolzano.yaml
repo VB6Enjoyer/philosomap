@@ -1,0 +1,41 @@
+id: bernard-bolzano
+name: 'Bernard Bolzano'
+kind: philosopher
+tier: 3
+born: { year: 1781 }
+died: { year: 1848 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [nineteenth-century]
+fields: [logic, mathematics, philosophy-of-religion, ethics]
+wikidata: Q184735
+summary: >-
+  The priest of Prague who was dismissed in 1819 for preaching against war and rank. In the
+  leisure this gave him he put calculus on firm ground, wrote on the infinite before Cantor, and
+  set out a logic of truths that hold whether or not anyone thinks them. Hardly a soul noticed for
+  fifty years.
+key_ideas:
+  - title: 'Propositions in themselves'
+    text: 'What a sentence says is neither the words nor the thought in my head. It would be true if nobody had ever said it.'
+works:
+  - { title: 'Purely Analytic Proof', date: { year: 1817 } }
+  - { title: 'Theory of Science', date: { year: 1837 } }
+  - { title: 'Paradoxes of the Infinite', date: { year: 1851 } }
+image:
+  file: bernard-bolzano.jpg
+  source: https://commons.wikimedia.org/wiki/File:BBolzano.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Rejected his pure intuition: mathematics rests on concepts, not on pictures in time and space.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Bernard Bolzano"'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: "His propositions in themselves carry on Leibniz's thought of a realm of truths."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Bernard Bolzano"'

@@ -1,0 +1,28 @@
+id: arnold-van-gennep
+name: 'Arnold van Gennep'
+kind: sociologist
+tier: 4
+born: { year: 1873 }
+died: { year: 1957 }
+origin: { place: 'Ludwigsburg', modern_country: 'Germany', coordinates: { lat: 48.9, lon: 9.19 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, history]
+wikidata: Q385288
+summary: >-
+  The outsider whom the Durkheim school shut out of every post in France, and who gave the world
+  one of its most useful ideas. Birth, coming of age, marriage and death are thresholds. We take
+  leave, stand a while in between, and are let in on the other side. He later walked France,
+  collecting its customs.
+key_ideas:
+  - title: 'Rites of passage'
+    text: 'Every change of standing has three beats: parting, threshold and return.'
+works:
+  - { title: 'The Rites of Passage', date: { year: 1909 } }
+  - { title: 'Manuel de folklore français contemporain', date: { year: 1937 } }
+relations:
+  - type: critiqued
+    target: emile-durkheim
+    confidence: documented
+    note: 'Reviewed his book on religion without mercy: he makes too much of society, and reads the reports badly.'
+    sources:
+      - 'Arnold van Gennep, review of Les Formes élémentaires de la vie religieuse, Mercure de France (1913)'

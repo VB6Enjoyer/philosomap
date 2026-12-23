@@ -1,0 +1,32 @@
+id: charles-stevenson
+name: 'Charles L. Stevenson'
+kind: philosopher
+tier: 4
+born: { year: 1908 }
+died: { year: 1979 }
+origin:
+  { place: 'Cincinnati', modern_country: 'United States', coordinates: { lat: 39.1, lon: -84.51 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, philosophy-of-language]
+wikidata: Q264334
+summary: >-
+  The American who gave the theory that morals are feelings its full dress. 'This is good' means
+  roughly 'I approve of this; do so as well', and moral talk works by the pull of words. Yale
+  thought that corrupting and denied him tenure in 1946.
+works:
+  - { title: 'The Emotive Meaning of Ethical Terms', date: { year: 1937 } }
+  - { title: 'Ethics and Language', date: { year: 1944 } }
+relations:
+  - type: studied_under
+    target: moore
+    confidence: documented
+    note: 'Studied under him at Cambridge, and turned his open question to another end.'
+    sources:
+      - 'Wikipedia, Charles Stevenson (philosopher)'
+  - type: studied_under
+    target: wittgenstein
+    confidence: documented
+    note: 'Among his students at Cambridge.'
+    sources:
+      - 'Wikipedia, Charles Stevenson (philosopher)'

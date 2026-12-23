@@ -1,0 +1,45 @@
+id: stephen-toulmin
+name: 'Stephen Toulmin'
+kind: philosopher
+tier: 4
+born: { year: 1922 }
+died: { year: 2009 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [rhetoric, ethics, philosophy-of-science, history]
+wikidata: Q472676
+summary: >-
+  The philosopher who asked how people argue when they are not doing geometry. In court or in the
+  clinic a claim rests on grounds, a warrant and an 'unless'. British logicians sniffed; American
+  teachers of debate took him up at once.
+works:
+  - { title: 'The Uses of Argument', date: { year: 1958 } }
+  - { title: 'Human Understanding', date: { year: 1972 } }
+  - { title: 'Cosmopolis', date: { year: 1990 } }
+relations:
+  - type: studied_under
+    target: wittgenstein
+    confidence: documented
+    note: 'Heard him at Cambridge, and later put him back in the Vienna that he came from.'
+    sources:
+      - "Allan Janik and Stephen Toulmin, Wittgenstein's Vienna (1973)"
+  - type: critiqued
+    target: kuhn
+    confidence: documented
+    note: 'Rejected his revolutions: ideas in science change piece by piece, as species do.'
+    sources:
+      - 'Wikipedia, Stephen Toulmin'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Blamed his hunger for certainty on the religious wars, and preferred the humanists before him.'
+    sources:
+      - 'Stephen Toulmin, Cosmopolis (1990)'
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: 'The hero of his other, humbler modern age.'
+    sources:
+      - 'Stephen Toulmin, Cosmopolis (1990)'

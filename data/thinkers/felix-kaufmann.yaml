@@ -1,0 +1,43 @@
+id: felix-kaufmann
+name: 'Felix Kaufmann'
+kind: philosopher
+tier: 4
+born: { year: 1895 }
+died: { year: 1949 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [law, philosophy-of-science, economics]
+wikidata: Q84914
+summary: >-
+  The jurist and oil executive who sat in two Vienna circles at once, Schlick's and Mises's, and
+  tried to explain each to the other. His own loyalty was to Husserl. He asked what kind of rules
+  social scientists follow when they accept a sentence or drop it.
+works:
+  - { title: 'The Infinite in Mathematics', date: { year: 1930 } }
+  - { title: 'Methodology of the Social Sciences', date: { year: 1936 } }
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Read phenomenology into law and mathematics, and corresponded with him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred Schutz"'
+  - type: collaborated
+    target: mises
+    confidence: documented
+    note: 'Regular at his private seminar, for which he wrote comic songs.'
+    sources:
+      - 'Ludwig von Mises, Notes and Recollections (1978)'
+  - type: collaborated
+    target: moritz-schlick
+    confidence: documented
+    note: 'Sat in his Circle without calling himself a member.'
+    sources:
+      - 'Wikipedia (German), Felix Kaufmann'
+  - type: collaborated
+    target: alfred-schutz
+    confidence: documented
+    note: 'Friends who read Husserl together.'
+    sources:
+      - 'Wikipedia, Alfred Schutz'

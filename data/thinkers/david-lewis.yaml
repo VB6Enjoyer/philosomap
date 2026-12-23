@@ -1,0 +1,68 @@
+id: david-lewis
+name: 'David Lewis'
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+died: { year: 2001 }
+origin:
+  { place: 'Oberlin', modern_country: 'United States', coordinates: { lat: 41.29, lon: -82.22 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, philosophy-of-language, philosophy-of-mind, philosophy-of-science]
+wikidata: Q384522
+summary: >-
+  The Princeton philosopher with the beard and the model trains who held, and meant it, that every
+  way a world could be is a way that some world is. He was often met with an incredulous stare,
+  and said that he did not know how to refute it. He went to Australia nearly every year, and
+  argued best there.
+key_ideas:
+  - title: 'Modal realism'
+    text: 'Talk of what might have been is talk of other worlds, as solid as this one, that we can never visit.'
+  - title: 'Counterfactuals'
+    text: '"If kangaroos had no tails they would topple over": look at the worlds most like ours where they have none.'
+works:
+  - { title: 'Convention', date: { year: 1969 } }
+  - { title: 'Counterfactuals', date: { year: 1973 } }
+  - { title: 'On the Plurality of Worlds', date: { year: 1986 } }
+image:
+  file: david-lewis.webp
+  source: https://commons.wikimedia.org/wiki/File:David_Lewis_(1962)_(cropped).webp
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: quine
+    confidence: documented
+    note: 'Wrote his thesis on convention at Harvard to answer him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "David Lewis"'
+  - type: influenced_by
+    target: thomas-schelling
+    confidence: documented
+    note: 'Built convention on his games of meeting without a word.'
+    sources:
+      - 'Wikipedia, David Lewis (philosopher)'
+  - type: influenced_by
+    target: smart
+    confidence: documented
+    note: 'Heard him as a student at Harvard, and was won over to the mind as brain.'
+    sources:
+      - 'Wikipedia, David Lewis (philosopher)'
+  - type: collaborated
+    target: armstrong
+    confidence: documented
+    note: 'Friends and best of rivals over what the world must contain.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "David Lewis"'
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Took possible worlds from him, but made them all real and none the best.'
+    sources:
+      - 'David Lewis, On the Plurality of Worlds (1986)'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'All there is, he said in his honour, is a vast mosaic of local matters of fact, one little thing and then another.'
+    sources:
+      - 'David Lewis, Philosophical Papers, vol. II (1986)'

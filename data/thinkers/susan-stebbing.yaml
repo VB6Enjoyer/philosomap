@@ -1,0 +1,45 @@
+id: susan-stebbing
+name: 'Susan Stebbing'
+kind: philosopher
+tier: 3
+born: { year: 1885 }
+died: { year: 1943 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.62, lon: -0.17 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-science, politics]
+wikidata: Q2106841
+summary: >-
+  The first woman to hold a chair of philosophy in Britain. She wrote the first textbook of the
+  new logic, brought the Vienna Circle to London, and then used analysis on headlines, sermons and
+  speeches, because a democracy at war cannot afford muddled thinking.
+works:
+  - { title: 'A Modern Introduction to Logic', date: { year: 1930 } }
+  - { title: 'Philosophy and the Physicists', date: { year: 1937 } }
+  - { title: 'Thinking to Some Purpose', date: { year: 1939 } }
+relations:
+  - type: influenced_by
+    target: moore
+    confidence: documented
+    note: 'He pulled her paper to pieces in 1917, and she counted that as the start of her life in philosophy.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Susan Stebbing"'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Made the logic of Principia fit for students.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Susan Stebbing"'
+  - type: collaborated
+    target: carnap
+    confidence: documented
+    note: 'Invited him to lecture in London in 1934.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Susan Stebbing"'
+  - type: critiqued
+    target: wittgenstein
+    confidence: scholarly
+    note: 'Held against him and the Vienna Circle that analysis must reach facts and not only language.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Susan Stebbing"'

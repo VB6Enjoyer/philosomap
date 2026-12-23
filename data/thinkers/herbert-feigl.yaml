@@ -1,0 +1,50 @@
+id: herbert-feigl
+name: 'Herbert Feigl'
+kind: philosopher
+tier: 4
+born: { year: 1902 }
+died: { year: 1988 }
+origin:
+  { place: 'Liberec', modern_country: 'Czech Republic', coordinates: { lat: 50.77, lon: 15.05 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, philosophy-of-mind, epistemology]
+wikidata: Q93678
+summary: >-
+  The first of the Vienna Circle to cross the Atlantic, in 1930, and the one who gave its creed
+  the name logical positivism. In Minnesota he built the first centre for the philosophy of
+  science, and argued that a pain and what goes on in the brain are one thing known in two ways.
+works:
+  - { title: 'Logical Positivism', date: { year: 1931 } }
+  - { title: 'The "Mental" and the "Physical"', date: { year: 1958 } }
+relations:
+  - type: studied_under
+    target: moritz-schlick
+    confidence: documented
+    note: 'Studied in Vienna under him from 1922.'
+    sources:
+      - 'Wikipedia, Herbert Feigl'
+  - type: studied_under
+    target: hans-hahn
+    confidence: documented
+    note: 'Heard him in Vienna too.'
+    sources:
+      - 'Wikipedia, Herbert Feigl'
+  - type: collaborated
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Edited Readings in Philosophical Analysis and founded a journal with him.'
+    sources:
+      - 'Wikipedia, Herbert Feigl'
+  - type: collaborated
+    target: carnap
+    confidence: documented
+    note: 'Friends from the Vienna days, and allies in America.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Herbert Feigl"'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: "His first book, on theory and experience in physics, came out of Einstein's work."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Herbert Feigl"'

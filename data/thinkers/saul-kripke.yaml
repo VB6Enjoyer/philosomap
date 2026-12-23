@@ -1,0 +1,74 @@
+id: saul-kripke
+name: 'Saul Kripke'
+kind: philosopher
+tier: 2
+born: { year: 1940 }
+died: { year: 2022 }
+origin:
+  { place: 'Bay Shore', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.25 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, metaphysics, philosophy-of-language]
+wikidata: Q298521
+summary: >-
+  The rabbi's son from Omaha who proved a theorem in modal logic at seventeen and was asked, the
+  story goes, to apply for a post at Harvard; his mother, he replied, wanted him to finish school.
+  In three lectures without notes he brought necessity back: water could not have been anything
+  but H2O, though we had to find that out.
+key_ideas:
+  - title: 'Rigid designators'
+    text: 'A proper name picks out the same person in every way that the world might have gone.'
+  - title: 'Necessary and yet discovered'
+    text: 'That Hesperus is Phosphorus took astronomers to learn, and could not have been false.'
+works:
+  - { title: 'A Completeness Theorem in Modal Logic', date: { year: 1959 } }
+  - { title: 'Naming and Necessity', date: { year: 1980 } }
+  - { title: 'Wittgenstein on Rules and Private Language', date: { year: 1982 } }
+image:
+  file: saul-kripke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kripke.JPG
+  license: public-domain
+  credit: Oursipan
+relations:
+  - type: critiqued
+    target: frege
+    confidence: documented
+    note: 'A name is no shorthand for a description: Aristotle would have been Aristotle had he never taught Alexander.'
+    sources:
+      - 'Saul Kripke, Naming and Necessity (1980)'
+  - type: critiqued
+    target: russell
+    confidence: documented
+    note: 'The same lectures are aimed at his theory of names.'
+    sources:
+      - 'Saul Kripke, Naming and Necessity (1980)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Went back to his view that names point and do not describe.'
+    sources:
+      - 'Saul Kripke, Naming and Necessity (1980)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: "Found in him the most radical doubt that philosophy has seen: nothing in me fixes what I mean by 'plus'."
+    sources:
+      - 'Wikipedia, Saul Kripke'
+  - type: critiqued
+    target: smart
+    confidence: documented
+    note: 'If pain is a brain state it must be so of necessity, and it does not seem to be.'
+    sources:
+      - 'Saul Kripke, Naming and Necessity (1980)'
+  - type: critiqued
+    target: alfred-tarski
+    confidence: documented
+    note: 'Offered a theory in which a language can speak of its own truth, with gaps where the liar speaks.'
+    sources:
+      - 'Saul Kripke, Outline of a Theory of Truth (1975)'
+  - type: influenced_by
+    target: ruth-barcan-marcus
+    confidence: contested
+    note: 'Quentin Smith claimed in 1994 that ideas of Naming and Necessity were hers. Others, Scott Soames among them, rejected the charge; Kripke, as a student, had been in the room in 1962.'
+    sources:
+      - 'James H. Fetzer and Paul W. Humphreys (eds.), The New Theory of Reference: Kripke, Marcus, and Its Origins (1998)'

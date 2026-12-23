@@ -1,0 +1,61 @@
+id: wilfrid-sellars
+name: 'Wilfrid Sellars'
+kind: philosopher
+tier: 3
+born: { year: 1912 }
+died: { year: 1989 }
+origin:
+  { place: 'Ann Arbor', modern_country: 'United States', coordinates: { lat: 42.28, lon: -83.75 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, philosophy-of-mind, philosophy-of-science, philosophy-of-language]
+wikidata: Q712462
+summary: >-
+  The Pittsburgh philosopher who set himself to join two pictures of us: the one where we are
+  persons who mean things, and the one where we are clouds of particles. Nothing is simply given
+  to the mind, he argued; to see that a thing is red is already to stand among reasons.
+key_ideas:
+  - title: 'The myth of the given'
+    text: 'No bare feeling can justify a belief, since only what has the form of a claim can be a reason.'
+  - title: 'Manifest and scientific image'
+    text: 'Philosophy must see how things hang together, table and atoms at once.'
+works:
+  - { title: 'Empiricism and the Philosophy of Mind', date: { year: 1956 } }
+  - { title: 'Philosophy and the Scientific Image of Man', date: { year: 1962 } }
+  - { title: 'Science and Metaphysics', date: { year: 1968 } }
+image:
+  file: wilfrid-sellars.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilfrid_Sellars_Faculty_Photo.jpg
+  license: public-domain
+  credit: S. Edgerton
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Meant his work to lead analytic philosophy from its Humean to its Kantian stage.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilfrid Sellars"'
+  - type: critiqued
+    target: russell
+    confidence: documented
+    note: "The given that he called a myth includes Russell's direct acquaintance."
+    sources:
+      - 'Wilfrid Sellars, Empiricism and the Philosophy of Mind (1956)'
+  - type: influenced_by
+    target: carnap
+    confidence: documented
+    note: 'Formed himself by wrestling with his writings.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilfrid Sellars"'
+  - type: debated
+    target: roderick-chisholm
+    confidence: documented
+    note: 'Traded letters on which comes first, meaning in thought or meaning in words.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilfrid Sellars"'
+  - type: influenced_by
+    target: ernst-cassirer
+    confidence: contested
+    note: 'His talk of a myth is said to owe something to Cassirer.'
+    sources:
+      - 'Wikipedia, Wilfrid Sellars'

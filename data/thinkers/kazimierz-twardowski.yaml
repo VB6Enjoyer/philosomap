@@ -1,0 +1,45 @@
+id: kazimierz-twardowski
+name: 'Kazimierz Twardowski'
+kind: philosopher
+tier: 3
+born: { year: 1866 }
+died: { year: 1938 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [philosophy-of-mind, logic]
+wikidata: Q381994
+summary: >-
+  The man who gave Poland a philosophy by teaching it. In Lwów he started at seven in the morning,
+  asked two things of his students, clarity and reasons, and let them believe what they liked. Out
+  came a school of logicians known all over the world.
+key_ideas:
+  - title: 'Content and object'
+    text: 'The thought of a city is in my head; the city is not. To mix up the two is the start of much bad philosophy.'
+works:
+  - { title: 'On the Content and Object of Presentations', date: { year: 1894 } }
+  - { title: 'Actions and Products', date: { year: 1912 } }
+image:
+  file: kazimierz-twardowski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kazimierz_Twardowski_1933.jpg
+  license: public-domain
+  credit: Nieznany/Unknown
+relations:
+  - type: studied_under
+    target: franz-brentano
+    confidence: documented
+    note: 'His student in Vienna, and the bearer of his method to Poland.'
+    sources:
+      - 'Wikipedia, Kazimierz Twardowski'
+  - type: influenced_by
+    target: bernard-bolzano
+    confidence: documented
+    note: 'Used his idea of presentations without an object, and disagreed with it.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Kazimierz Twardowski"'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: "Wrote his thesis on Descartes's clear and distinct ideas."
+    sources:
+      - 'Wikipedia, Kazimierz Twardowski'

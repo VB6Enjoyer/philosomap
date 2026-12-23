@@ -1,0 +1,59 @@
+id: frank-ramsey
+name: 'Frank P. Ramsey'
+kind: philosopher
+tier: 3
+born: { year: 1903 }
+died: { year: 1930 }
+origin:
+  { place: 'Cambridge', modern_country: 'United Kingdom', coordinates: { lat: 52.21, lon: 0.12 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [mathematics, logic, economics, epistemology]
+wikidata: Q315387
+summary: >-
+  The Cambridge prodigy who translated the Tractatus as a student and was dead at twenty-six. In
+  that time he mended Russell's logic, founded the theory of choice under risk, and wrote two papers
+  that economists still teach. A belief, he said, is a map by which we steer.
+key_ideas:
+  - title: 'Belief and betting'
+    text: 'How strongly you believe something shows in the odds at which you would act on it.'
+  - title: 'Redundancy of truth'
+    text: '"It is true that Caesar was murdered" says no more than that Caesar was murdered.'
+works:
+  - { title: 'The Foundations of Mathematics', date: { year: 1925 } }
+  - { title: 'Truth and Probability', date: { year: 1926 } }
+  - { title: 'A Mathematical Theory of Saving', date: { year: 1928 } }
+image:
+  file: frank-ramsey.jpg
+  source: https://commons.wikimedia.org/wiki/File:FrankPlumptonRamseySktch.jpg
+  license: cc-by-sa-4.0
+  credit: ELApro
+relations:
+  - type: collaborated
+    target: wittgenstein
+    confidence: documented
+    note:
+      'Translated his book, went to find him in an Austrian village school, and was his most feared
+      critic at Cambridge in 1929.'
+    sources:
+      - 'Wikipedia, Frank Ramsey (mathematician)'
+  - type: critiqued
+    target: russell
+    confidence: documented
+    note: 'Repaired the logic of Principia, and denied that the world divides into particulars and
+      universals.'
+    sources:
+      - 'Wikipedia, Frank Ramsey (mathematician)'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Told his patron that he could find in himself no logical relations of probability; Keynes
+      gave way.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Frank Ramsey"'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Learned from reading him to judge beliefs by what they lead us to do.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Frank Ramsey"'

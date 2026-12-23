@@ -1,0 +1,49 @@
+id: c-i-lewis
+name: 'Clarence Irving Lewis'
+kind: philosopher
+tier: 3
+born: { year: 1883 }
+died: { year: 1964 }
+origin:
+  { place: 'Stoneham', modern_country: 'United States', coordinates: { lat: 42.48, lon: -71.1 } }
+eras: [contemporary]
+schools: [analytic, pragmatist]
+fields: [epistemology, logic, ethics]
+wikidata: Q725642
+summary: >-
+  The Harvard philosopher whom everyone had read and few now name. Russell's 'if' bothered him: by
+  it a false statement implies everything. His cure founded modern modal logic. Experience is
+  given, he held, but the concepts we meet it with are ours, and we may change them when they no
+  longer serve.
+key_ideas:
+  - title: 'Strict implication'
+    text: 'A implies B when A could not be true and B false, and not merely when they are not so.'
+works:
+  - { title: 'A Survey of Symbolic Logic', date: { year: 1918 } }
+  - { title: 'Mind and the World Order', date: { year: 1929 } }
+  - { title: 'An Analysis of Knowledge and Valuation', date: { year: 1946 } }
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'His lifelong guide, with the forms of the mind made plural and open to change.'
+    sources:
+      - 'Wikipedia, C. I. Lewis'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Spent two years with his unpublished papers at Harvard, and came out a pragmatist.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Clarence Irving Lewis"'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Heard him as a student.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Clarence Irving Lewis"'
+  - type: critiqued
+    target: russell
+    confidence: documented
+    note: "Would not let his material conditional pass for 'implies'."
+    sources:
+      - 'Wikipedia, C. I. Lewis'

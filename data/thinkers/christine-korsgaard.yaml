@@ -1,0 +1,56 @@
+id: christine-korsgaard
+name: 'Christine Korsgaard'
+kind: philosopher
+tier: 4
+born: { year: 1952 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, metaphysics]
+wikidata: Q467518
+summary: >-
+  The Kantian who asks why the word 'ought' should have any hold on us. Because we step back from
+  our wishes and must choose, she says, we have to be someone to ourselves, and that cannot be
+  done without valuing the human in everyone. She has since carried the argument on to the
+  animals.
+works:
+  - { title: 'The Sources of Normativity', date: { year: 1996 } }
+  - { title: 'Self-Constitution', date: { year: 2009 } }
+  - { title: 'Fellow Creatures', date: { year: 2018 } }
+image:
+  file: christine-korsgaard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christine_Korsgaard_at_Amherst_College_2.jpg
+  license: cc-by-sa-4.0
+  credit: Rose Lenehan
+relations:
+  - type: studied_under
+    target: rawls
+    confidence: documented
+    note: 'Wrote her thesis at Harvard with him.'
+    sources:
+      - 'Wikipedia, Christine Korsgaard'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Has spent her life making his ethics speak in the present tense.'
+    sources:
+      - 'Wikipedia, Christine Korsgaard'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Against him: we owe duties to animals themselves, and not only to our own character.'
+    sources:
+      - 'Christine Korsgaard, Fellow Creatures (2018)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Joined to Kant his thought that an action makes the one who does it.'
+    sources:
+      - 'Christine Korsgaard, Self-Constitution (2009)'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Took on his claim that reason only serves our wants: even choosing means needs a rule that reason sets.'
+    sources:
+      - 'Christine Korsgaard, The Normativity of Instrumental Reason (1997)'

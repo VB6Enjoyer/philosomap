@@ -1,0 +1,60 @@
+id: edvard-westermarck
+name: 'Edvard Westermarck'
+kind: sociologist
+tier: 3
+born: { year: 1862 }
+died: { year: 1939 }
+origin: { place: 'Helsinki', modern_country: 'Finland', coordinates: { lat: 60.17, lon: 24.94 } }
+eras: [nineteenth-century, contemporary]
+fields: [ethics, psychology, history]
+wikidata: Q722835
+nobel:
+  nominated: [literature]
+summary: >-
+  The Finn who found that people who grow up together do not want each other. So the horror of
+  incest needs no law and no Oedipus. He spent years in Morocco with one friend from the hills,
+  held chairs in London and Åbo, and argued that good and evil are our feelings, dressed up as
+  facts.
+key_ideas:
+  - title: 'The Westermarck effect'
+    text: 'Children raised as brother and sister seldom marry, even if they may.'
+works:
+  - { title: 'The History of Human Marriage', date: { year: 1891 } }
+  - { title: 'The Origin and Development of the Moral Ideas', date: { year: 1906 } }
+  - { title: 'Ethical Relativity', date: { year: 1932 } }
+image:
+  file: edvard-westermarck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edward_westermarck.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'The Descent of Man made him learn English, and his work applies it to marriage.'
+    sources:
+      - 'Wikipedia, Edvard Westermarck'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'The other master of his student years.'
+    sources:
+      - 'Wikipedia, Edvard Westermarck'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Placed him above all other moralists for grounding morals in sympathy.'
+    sources:
+      - 'Edvard Westermarck, Ethical Relativity (1932)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Oedipus gets it backwards, he held: closeness in childhood kills desire.'
+    sources:
+      - 'Edvard Westermarck, Three Essays on Sex and Marriage (1934)'
+  - type: critiqued
+    target: lewis-h-morgan
+    confidence: documented
+    note: 'Denied that there had ever been a time of group marriage.'
+    sources:
+      - 'Edvard Westermarck, The History of Human Marriage (1891)'

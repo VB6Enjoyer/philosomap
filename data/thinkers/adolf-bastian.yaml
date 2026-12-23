@@ -1,0 +1,37 @@
+id: adolf-bastian
+name: 'Adolf Bastian'
+kind: sociologist
+tier: 4
+born: { year: 1826 }
+died: { year: 1905 }
+origin: { place: 'Bremen', modern_country: 'Germany', coordinates: { lat: 53.08, lon: 8.81 } }
+eras: [nineteenth-century]
+fields: [psychology, history]
+wikidata: Q58793
+summary: >-
+  The ship's doctor who spent twenty-five years at sea and on the road, and died on his last
+  voyage at seventy-eight. Everywhere he found the same few thoughts in different dress. He filled
+  Berlin's museum with things made by peoples who, he feared, would soon be gone.
+key_ideas:
+  - title: 'Elementary ideas'
+    text: 'The human mind is one, so the same thoughts arise everywhere; land and history give them their local colour.'
+works:
+  - { title: 'Man in History', date: { year: 1860 } }
+image:
+  file: adolf-bastian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adolf_Bastian2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: johann-gottfried-herder
+    confidence: scholarly
+    note: 'Belongs to the line that he began, of peoples each with a mind of its own.'
+    sources:
+      - 'Wikipedia, Adolf Bastian'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Was a declared enemy of descent from the apes.'
+    sources:
+      - 'Wikipedia (German), Adolf Bastian'

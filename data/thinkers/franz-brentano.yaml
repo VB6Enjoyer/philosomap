@@ -1,0 +1,52 @@
+id: franz-brentano
+name: 'Franz Brentano'
+kind: philosopher
+tier: 2
+born: { year: 1838 }
+died: { year: 1917 }
+origin: { place: 'Boppard', modern_country: 'Germany', coordinates: { lat: 50.23, lon: 7.59 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-mind, metaphysics, ethics, psychology]
+wikidata: Q57196
+summary: >-
+  The priest who left the Church over papal infallibility, and then lost his chair for marrying.
+  What marks the mind, he taught, is that it is always about something: we do not just love, we
+  love someone. His lecture room in Vienna sent out Husserl, Freud, Meinong and Twardowski, each a
+  different way.
+key_ideas:
+  - title: 'Intentionality'
+    text: 'Every act of the mind is directed at an object. Nothing merely physical is about something.'
+works:
+  - { title: 'On the Several Senses of Being in Aristotle', date: { year: 1862 } }
+  - { title: 'Psychology from an Empirical Standpoint', date: { year: 1874 } }
+  - { title: 'The Origin of Our Knowledge of Right and Wrong', date: { year: 1889 } }
+image:
+  file: franz-brentano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franz_Brentano.jpeg
+  license: public-domain
+  credit: svencb
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Wrote his first books on him and never stopped thinking with him.'
+    sources:
+      - 'Wikipedia, Franz Brentano'
+  - type: influenced_by
+    target: aquinas
+    confidence: scholarly
+    note: "Took the word for the mind's directedness from the scholastics."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Franz Brentano"'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Ranked him, with the idealists after him, among the signs of decline.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Franz Brentano"'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Wrote on him with sympathy: philosophy should use the method of the sciences.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Franz Brentano"'

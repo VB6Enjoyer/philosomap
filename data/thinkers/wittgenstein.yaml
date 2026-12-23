@@ -7,7 +7,7 @@ born: { year: 1889 }
 died: { year: 1951 }
 origin: { place: Vienna, modern_country: Austria, coordinates: { lat: 48.24, lon: 16.29 } }
 eras: [contemporary]
-schools: [analytic]
+schools: [analytic, ordinary-language]
 fields: [philosophy-of-language, logic, philosophy-of-mind, epistemology]
 wikidata: Q9391
 summary: >-
@@ -90,3 +90,15 @@ relations:
     sources:
       - 'G. H. von Wright, "Georg Christoph Lichtenberg als Philosoph", Theoria 8 (1942)'
       - 'Wikipedia, Georg Christoph Lichtenberg'
+  - type: influenced_by
+    target: frank-ramsey
+    confidence: documented
+    note: 'Thanked him, in the preface to the Investigations, for a criticism that showed him his mistakes.'
+    sources:
+      - 'Ludwig Wittgenstein, Philosophical Investigations (1953)'
+  - type: critiqued
+    target: james-george-frazer
+    confidence: documented
+    note: 'Noted of him: he is much more savage than most of his savages. A rite is no mistaken theory; it says something.'
+    sources:
+      - "Ludwig Wittgenstein, Remarks on Frazer's Golden Bough (1967)"

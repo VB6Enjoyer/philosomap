@@ -1,0 +1,64 @@
+id: clifford-geertz
+name: 'Clifford Geertz'
+kind: sociologist
+tier: 2
+born: { year: 1926 }
+died: { year: 2006 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: 'United States',
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-religion, politics, literature]
+wikidata: Q310956
+summary: >-
+  The writer among the anthropologists. On Bali he and his wife ran from a police raid on a
+  cockfight, and the village, which had ignored them, took them in. A culture, he said, is a text
+  that people have written and we read over their shoulders. The point is not to find laws but to
+  tell a wink from a twitch.
+key_ideas:
+  - title: 'Thick description'
+    text: 'A camera sees an eyelid move. Was it a wink, a parody of a wink, or a rehearsal?'
+works:
+  - { title: 'The Religion of Java', date: { year: 1960 } }
+  - { title: 'The Interpretation of Cultures', date: { year: 1973 } }
+  - { title: 'Local Knowledge', date: { year: 1983 } }
+relations:
+  - type: studied_under
+    target: talcott-parsons
+    confidence: documented
+    note: 'Studied in his department at Harvard.'
+    sources:
+      - 'Wikipedia, Clifford Geertz'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Believed with him that man is an animal hung in webs of meaning that he has spun himself.'
+    sources:
+      - 'Clifford Geertz, The Interpretation of Cultures (1973)'
+  - type: influenced_by
+    target: gilbert-ryle
+    confidence: documented
+    note: 'Took from him thick description, and the boy who winks.'
+    sources:
+      - 'Wikipedia, Clifford Geertz'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'His master, he said, for the attack on private meanings.'
+    sources:
+      - 'Wikipedia, Clifford Geertz'
+  - type: influenced_by
+    target: susanne-langer
+    confidence: documented
+    note: 'Began from her idea of the symbol.'
+    sources:
+      - 'Wikipedia, Clifford Geertz'
+  - type: critiqued
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Called his science of the mind an infernal culture machine.'
+    sources:
+      - 'Clifford Geertz, The Interpretation of Cultures (1973)'

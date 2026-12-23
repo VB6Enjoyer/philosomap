@@ -1,0 +1,40 @@
+id: friedrich-waismann
+name: 'Friedrich Waismann'
+kind: philosopher
+tier: 4
+born: { year: 1896 }
+died: { year: 1959 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-language, mathematics, logic]
+wikidata: Q93826
+summary: >-
+  Schlick's assistant, sent to sit with Wittgenstein and turn his talk into a book. Each time he
+  had it down, Wittgenstein had changed his mind. Exiled in Oxford, he found his own voice: words
+  have an open texture, and no rule foresees every case.
+key_ideas:
+  - title: 'Open texture'
+    text: 'However carefully we define a word, a case can turn up that the definition does not decide.'
+works:
+  - { title: 'Introduction to Mathematical Thinking', date: { year: 1936 } }
+  - { title: 'The Principles of Linguistic Philosophy', date: { year: 1965 } }
+relations:
+  - type: studied_under
+    target: moritz-schlick
+    confidence: documented
+    note: 'Came under his wing in 1922.'
+    sources:
+      - 'Wikipedia, Friedrich Waismann'
+  - type: studied_under
+    target: hans-hahn
+    confidence: documented
+    note: 'Studied mathematics with him in Vienna.'
+    sources:
+      - 'Wikipedia, Friedrich Waismann'
+  - type: collaborated
+    target: wittgenstein
+    confidence: documented
+    note: 'Took down his conversations from 1929 and worked for years on a joint book that never came out as one.'
+    sources:
+      - 'Wikipedia, Friedrich Waismann'

@@ -1,0 +1,56 @@
+id: gilbert-ryle
+name: 'Gilbert Ryle'
+kind: philosopher
+tier: 2
+born: { year: 1900 }
+died: { year: 1976 }
+origin:
+  { place: 'Brighton', modern_country: 'United Kingdom', coordinates: { lat: 50.82, lon: -0.14 } }
+eras: [contemporary]
+schools: [analytic, ordinary-language]
+fields: [philosophy-of-mind, philosophy-of-language, metaphysics]
+wikidata: Q313386
+summary: >-
+  The Oxford don who drove the ghost out of the machine. To say that someone is clever, he argued,
+  does not report a hidden inner event; it tells what they can and will do. From his chair and as
+  editor of Mind he ran much of British philosophy for a generation.
+key_ideas:
+  - title: 'Category mistake'
+    text: 'A visitor sees the colleges and the library, and asks where the university is. So we ask where the mind is.'
+  - title: 'Knowing how'
+    text: 'To know how to ride is not to know a list of truths about riding.'
+works:
+  - { title: 'Systematically Misleading Expressions', date: { year: 1932 } }
+  - { title: 'The Concept of Mind', date: { year: 1949 } }
+  - { title: 'Dilemmas', date: { year: 1954 } }
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Named his picture of mind and body the official doctrine, and the dogma of the ghost in the machine.'
+    sources:
+      - 'Wikipedia, Gilbert Ryle'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: scholarly
+    note: 'Friends who walked together; how much Ryle owed him is still disputed.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Gilbert Ryle"'
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: 'His account of skills and tempers follows the Ethics.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Gilbert Ryle"'
+  - type: critiqued
+    target: husserl
+    confidence: documented
+    note: 'Studied the phenomenologists early, visited him, and turned against his essences.'
+    sources:
+      - 'Wikipedia, Gilbert Ryle'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Reviewed Being and Time in 1929 with admiration, and foresaw a march to disaster in a windy mysticism.'
+    sources:
+      - 'Gilbert Ryle, review of Sein und Zeit, Mind (1929)'

@@ -1,0 +1,59 @@
+id: jan-lukasiewicz
+name: 'Jan Łukasiewicz'
+kind: mathematician
+tier: 3
+born: { year: 1878 }
+died: { year: 1956 }
+origin: { place: 'Lviv', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [logic, mathematics, history]
+wikidata: Q313454
+summary: >-
+  The logician who made room for a third value between true and false, because tomorrow is not yet
+  settled. He read the ancients with modern eyes and found that the Stoics had a logic of their
+  own. The notation without brackets is his. He was Poland's minister of education in 1919, and
+  died an exile in Dublin.
+key_ideas:
+  - title: 'The third value'
+    text: 'If it were already true that I shall be in Warsaw next year, I could do nothing about it. So it is neither true nor false.'
+works:
+  - { title: 'On the Principle of Contradiction in Aristotle', date: { year: 1910 } }
+  - { title: 'On Three-Valued Logic', date: { year: 1920 } }
+  - { title: "Aristotle's Syllogistic", date: { year: 1951 } }
+image:
+  file: jan-lukasiewicz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jan_%C5%81ukasiewicz.jpg
+  license: public-domain
+  credit: unknown-anonymous
+relations:
+  - type: studied_under
+    target: kazimierz-twardowski
+    confidence: documented
+    note: 'Wrote his thesis on induction under him in Lwów.'
+    sources:
+      - 'Wikipedia, Jan Łukasiewicz'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'His sea battle tomorrow led him to three-valued logic, and his syllogistic to a late book.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Jan Łukasiewicz"'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Took apart his proofs of the principle of contradiction.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Jan Łukasiewicz"'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: 'Thought him the greatest logician of the age, and built on his calculus of propositions.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Jan Łukasiewicz"'
+  - type: influenced_by
+    target: chrysippus
+    confidence: scholarly
+    note: 'Showed that the Stoics had studied whole propositions, and not a poor copy of the syllogism.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Jan Łukasiewicz"'

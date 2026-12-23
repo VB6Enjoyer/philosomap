@@ -1,0 +1,47 @@
+id: arne-naess
+name: 'Arne Næss'
+kind: philosopher
+tier: 3
+born: { year: 1912 }
+died: { year: 2009 }
+origin: { place: 'Slemdal', modern_country: 'Norway', coordinates: { lat: 59.95, lon: 10.7 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, philosophy-of-language, politics]
+wikidata: Q335152
+summary: >-
+  The Norwegian who sat with the Vienna Circle at twenty-two, asked schoolchildren what they meant
+  by truth, and climbed in the Himalaya. From a hut high on Hallingskarvet he thought out deep
+  ecology: every living thing has worth of its own, and to care for a river is to care for a wider
+  self.
+key_ideas:
+  - title: 'Deep ecology'
+    text: 'Shallow ecology fights pollution for the sake of people. Deep ecology asks what nature is worth when no one is using it.'
+works:
+  - { title: 'Interpretation and Preciseness', date: { year: 1953 } }
+  - { title: 'The Shallow and the Deep, Long-Range Ecology Movement', date: { year: 1973 } }
+  - { title: 'Ecology, Community and Lifestyle', date: { year: 1976 } }
+image:
+  file: arne-naess.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arne_N%C3%A6ss,_2003_(cropped)_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Vindheim
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Found in him nature as one, and joy as growth in power; wrote on him for decades.'
+    sources:
+      - "Arne Næss, Freedom, Emotion and Self-Subsistence: The Structure of a Central Part of Spinoza's Ethics (1975)"
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Set out his non-violence as a system, and practised it chained to the rocks of a waterfall.'
+    sources:
+      - 'Wikipedia, Arne Næss'
+  - type: collaborated
+    target: moritz-schlick
+    confidence: documented
+    note: "Attended the Circle's meetings in 1934 and 1935."
+    sources:
+      - 'Wikipedia, Vienna Circle'

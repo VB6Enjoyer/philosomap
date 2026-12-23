@@ -1,0 +1,58 @@
+id: marvin-harris
+name: 'Marvin Harris'
+kind: sociologist
+tier: 3
+born: { year: 1927 }
+died: { year: 2001 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.65, lon: -73.95 },
+  }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q334842
+summary: >-
+  The showman of cultural materialism, who had an answer for every riddle, and it was protein, dung
+  or fuel. India's cows are holy because a live ox that ploughs is worth more than beef. Critics
+  said that he forgot what people themselves believe. He said that they had been asking the wrong
+  people.
+key_ideas:
+  - title: 'Emic and etic'
+    text: 'What the farmer says about his calves is one thing. How many bull calves live is another.'
+works:
+  - { title: 'The Rise of Anthropological Theory', date: { year: 1968 } }
+  - { title: 'Cows, Pigs, Wars and Witches', date: { year: 1974 } }
+  - { title: 'Cultural Materialism', date: { year: 1979 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Kept his base and superstructure and threw out his dialectic.'
+    sources:
+      - 'Wikipedia, Marvin Harris'
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'Added the pressure of numbers to the pressure of production.'
+    sources:
+      - 'Wikipedia, Marvin Harris'
+  - type: influenced_by
+    target: julian-steward
+    confidence: documented
+    note: "One of the scholars whom Steward's ecology won over."
+    sources:
+      - 'Wikipedia, Julian Steward'
+  - type: influenced_by
+    target: skinner
+    confidence: scholarly
+    note: 'Trusted like him in what can be seen from outside.'
+    sources:
+      - 'Marvin Harris, Cultural Materialism (1979)'
+  - type: critiqued
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Called his structures a flight into the clouds.'
+    sources:
+      - 'Marvin Harris, The Rise of Anthropological Theory (1968)'

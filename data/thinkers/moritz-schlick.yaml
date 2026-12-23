@@ -1,0 +1,63 @@
+id: moritz-schlick
+name: 'Moritz Schlick'
+kind: philosopher
+tier: 3
+born: { year: 1882 }
+died: { year: 1936 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [epistemology, philosophy-of-science, ethics]
+wikidata: Q57193
+summary: >-
+  The physicist turned philosopher around whom the Vienna Circle met on Thursday evenings. The
+  meaning of a sentence, he held, is the way we would check it. On 22 June 1936 a former student
+  shot him dead on the steps of the university, and part of the Austrian press excused the killer.
+key_ideas:
+  - title: 'Verification'
+    text: 'To know what a sentence means is to know what experience would show it to be true.'
+works:
+  - { title: 'General Theory of Knowledge', date: { year: 1918 } }
+  - { title: 'Problems of Ethics', date: { year: 1930 } }
+image:
+  file: moritz-schlick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Schlick_sitting.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: max-planck
+    confidence: documented
+    note: 'Wrote his doctorate in physics under him in Berlin in 1904.'
+    sources:
+      - 'Wikipedia, Moritz Schlick'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Read the Tractatus aloud with the Circle, sought its author out, and brought him back to philosophy.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'One of the first philosophers to explain relativity, and in friendly letters with its author.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Moritz Schlick"'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Relativity, he argued, leaves no room for truths about the world that are known in advance.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Moritz Schlick"'
+  - type: critiqued
+    target: husserl
+    confidence: scholarly
+    note: 'Denied that we can see essences; what Husserl offers as insight is only the rules of our words.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Moritz Schlick"'
+  - type: debated
+    target: otto-neurath
+    confidence: documented
+    note: 'Quarrelled over what knowledge rests on: observation, said Schlick; only other sentences, said Neurath.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'

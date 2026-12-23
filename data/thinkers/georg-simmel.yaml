@@ -1,0 +1,60 @@
+id: georg-simmel
+name: 'Georg Simmel'
+kind: sociologist
+tier: 2
+born: { year: 1858 }
+died: { year: 1918 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, economics, aesthetics, ethics]
+wikidata: Q76849
+summary: >-
+  The Berlin lecturer whose classes were society events, and whom the university kept without a
+  chair until he was fifty-six; a report held against him that he was 'an Israelite through and
+  through'. Society, he saw, is nothing but people dealing with each other. He wrote on money, the
+  stranger, the city, fashion, and the difference that a third person makes.
+key_ideas:
+  - title: 'The stranger'
+    text: 'Not one who comes today and goes tomorrow, but one who comes today and stays, near and far at once.'
+  - title: 'The blasé city'
+    text: 'So much rushes at us in a great town that we learn not to react.'
+works:
+  - { title: 'The Philosophy of Money', date: { year: 1900 } }
+  - { title: 'The Metropolis and Mental Life', date: { year: 1903 } }
+  - { title: 'Sociology', date: { year: 1908 } }
+image:
+  file: georg-simmel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Simmel_01.JPG
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote his doctorate on him, and asked in his manner how society is possible at all.'
+    sources:
+      - 'Wikipedia, Georg Simmel'
+  - type: collaborated
+    target: max-weber
+    confidence: documented
+    note: 'Friends; founded the German Society for Sociology together. Weber tried in vain to get him a chair in Heidelberg.'
+    sources:
+      - 'Wikipedia, Georg Simmel'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Lectured on him and Schopenhauer together, and made life the word of his last years.'
+    sources:
+      - 'Georg Simmel, Schopenhauer and Nietzsche (1907)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'The other half of those lectures.'
+    sources:
+      - 'Georg Simmel, Schopenhauer and Nietzsche (1907)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Said that he wanted to build a floor beneath historical materialism: the economy itself rests on how we value.'
+    sources:
+      - 'Georg Simmel, The Philosophy of Money (1900)'

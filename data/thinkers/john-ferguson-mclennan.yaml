@@ -1,0 +1,30 @@
+id: john-ferguson-mclennan
+name: 'John Ferguson McLennan'
+kind: sociologist
+tier: 4
+born: { year: 1827 }
+died: { year: 1881 }
+origin:
+  { place: 'Inverness', modern_country: 'United Kingdom', coordinates: { lat: 57.48, lon: -4.23 } }
+eras: [nineteenth-century]
+fields: [law, history]
+wikidata: Q3499017
+summary: >-
+  The Scottish lawyer who asked why bridegrooms, in so many places, pretend to steal the bride.
+  Once they really did, he concluded, and coined exogamy for the rule of marrying out. He gave the
+  study of totems its start. Much was guesswork; the words have stayed.
+works:
+  - { title: 'Primitive Marriage', date: { year: 1865 } }
+relations:
+  - type: critiqued
+    target: henry-maine
+    confidence: documented
+    note: "Wrote against his view that the father's rule stood at the beginning."
+    sources:
+      - 'Wikipedia, John Ferguson McLennan'
+  - type: debated
+    target: lewis-h-morgan
+    confidence: documented
+    note: 'Dismissed his tables of kin as mere forms of greeting; Morgan answered at length in Ancient Society.'
+    sources:
+      - 'Lewis H. Morgan, Ancient Society (1877)'

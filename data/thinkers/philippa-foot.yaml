@@ -1,0 +1,58 @@
+id: philippa-foot
+name: 'Philippa Foot'
+kind: philosopher
+tier: 3
+born: { year: 1920 }
+died: { year: 2010 }
+origin:
+  {
+    place: 'Owston Ferry',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.5, lon: -0.79 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics]
+wikidata: Q297493
+summary: >-
+  The philosopher who set the runaway trolley rolling in 1967. When she learned of the camps in
+  1945, she decided that it could not all be a matter of attitude. Vices, she came to say, are a
+  kind of natural defect, as a wolf that will not hunt with the pack has something wrong with it.
+key_ideas:
+  - title: 'The trolley'
+    text: 'May the driver steer from the track with five people to the track with one? And if so, why may a surgeon not kill one to save five?'
+works:
+  - { title: 'The Problem of Abortion and the Doctrine of the Double Effect', date: { year: 1967 } }
+  - { title: 'Virtues and Vices', date: { year: 1978 } }
+  - { title: 'Natural Goodness', date: { year: 2001 } }
+relations:
+  - type: critiqued
+    target: r-m-hare
+    confidence: documented
+    note: "Against him: not just anything can be a moral reason. No one can think it wrong to clasp one's hands three times an hour."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Philippa Foot"'
+  - type: collaborated
+    target: iris-murdoch
+    confidence: documented
+    note: 'Friends at Oxford, and flatmates in wartime London.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Philippa Foot"'
+  - type: influenced_by
+    target: anscombe
+    confidence: documented
+    note: 'Argued with her most days at Somerville and lost, by her own account.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Philippa Foot"'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: "On Anscombe's advice she read him, and found him useful to an atheist."
+    sources:
+      - 'Philippa Foot, Virtues and Vices (1978)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Brought back his question of what a human being needs in order to live well.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Philippa Foot"'

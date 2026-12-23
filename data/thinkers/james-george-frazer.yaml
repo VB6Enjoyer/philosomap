@@ -1,0 +1,44 @@
+id: james-george-frazer
+name: 'James George Frazer'
+kind: sociologist
+tier: 3
+born: { year: 1854 }
+died: { year: 1941 }
+origin:
+  { place: 'Glasgow', modern_country: 'United Kingdom', coordinates: { lat: 55.86, lon: -4.25 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-religion, history, literature]
+wikidata: Q151936
+nobel:
+  nominated: [literature]
+summary: >-
+  The shy Fellow of Trinity who worked twelve hours a day for sixty years among his books, and
+  never met a savage: heaven forbid, he is said to have replied. From one strange rule about a
+  priest in a grove he spun twelve volumes on dying gods. People first tried magic, then religion,
+  then science. Anthropologists dropped him; poets did not.
+key_ideas:
+  - title: 'Magic, religion, science'
+    text: 'Magic is a false science: it believes, as we do, that nature keeps to rules.'
+  - title: 'Two kinds of magic'
+    text: 'Like makes like, and what has once touched stays joined.'
+works:
+  - { title: 'The Golden Bough', date: { year: 1890 } }
+  - { title: 'Totemism and Exogamy', date: { year: 1910 } }
+image:
+  file: james-george-frazer.jpg
+  source: https://commons.wikimedia.org/wiki/File:JamesGeorgeFrazer.jpg
+  license: public-domain
+  credit: Contemporary photograph
+relations:
+  - type: influenced_by
+    target: edward-burnett-tylor
+    confidence: documented
+    note: 'Reading Primitive Culture made him an anthropologist.'
+    sources:
+      - 'Wikipedia, James George Frazer'
+  - type: influenced_by
+    target: william-robertson-smith
+    confidence: documented
+    note: 'His friend at Trinity, who gave him the articles on taboo and totem to write.'
+    sources:
+      - 'Wikipedia, James George Frazer'

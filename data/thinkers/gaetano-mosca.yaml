@@ -1,0 +1,41 @@
+id: gaetano-mosca
+name: 'Gaetano Mosca'
+kind: sociologist
+tier: 3
+born: { year: 1858 }
+died: { year: 1941 }
+origin: { place: 'Palermo', modern_country: 'Italy', coordinates: { lat: 38.12, lon: 13.36 } }
+eras: [nineteenth-century, contemporary]
+schools: [elite-theory]
+fields: [politics, law, history]
+wikidata: Q351527
+summary: >-
+  The Sicilian jurist who noticed that in every society, whatever it calls itself, there are two
+  classes: those who rule and those who are ruled. An organized few beat a crowd. He distrusted
+  elections, sat in parliament, and yet in 1925 stood up in the Senate as an old man to defend
+  that parliament against Mussolini.
+key_ideas:
+  - title: 'The political class'
+    text: 'A hundred who act together will always win against a thousand who must be dealt with one by one.'
+works:
+  - { title: 'Sulla teorica dei governi', date: { year: 1884 } }
+  - { title: 'The Ruling Class', date: { year: 1896 } }
+relations:
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: 'Spoke in the Senate against his bills to end rule by parliament.'
+    sources:
+      - 'Wikipedia, Gaetano Mosca'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'The sovereign people is a myth that a ruling class tells: a political formula.'
+    sources:
+      - 'Gaetano Mosca, The Ruling Class (1896)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Do away with property, and those who run the common goods will be the masters.'
+    sources:
+      - 'Gaetano Mosca, The Ruling Class (1896)'

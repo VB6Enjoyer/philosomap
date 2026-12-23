@@ -1,0 +1,54 @@
+id: norbert-elias
+name: 'Norbert Elias'
+kind: sociologist
+tier: 3
+born: { year: 1897 }
+died: { year: 1990 }
+origin: { place: 'Wrocław', modern_country: 'Poland', coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [contemporary]
+fields: [history, psychology]
+wikidata: Q75812
+summary: >-
+  The refugee whose masterpiece came out in 1939, when no one was reading German Jews; fame
+  reached him at seventy. Table manners tell the story of the state: as kings took the sword out
+  of private hands, people learned to watch themselves, and grew ashamed of what their
+  grandparents did in public. His mother was murdered at Treblinka.
+key_ideas:
+  - title: 'The civilizing process'
+    text: 'The fork, the handkerchief and the tax office belong to one history.'
+  - title: 'Figurations'
+    text: 'People are like dancers. There is no dance without them, and no telling their steps without the dance.'
+works:
+  - { title: 'The Civilizing Process', date: { year: 1939 } }
+  - { title: 'The Court Society', date: { year: 1969 } }
+  - { title: 'The Established and the Outsiders', date: { year: 1965 } }
+image:
+  file: norbert-elias.jpg
+  source: https://commons.wikimedia.org/wiki/File:Norbert_Elias,_1987_(cropped).jpg
+  license: cc0
+  credit: Rob Bogaerts for Anefo
+relations:
+  - type: studied_under
+    target: karl-mannheim
+    confidence: documented
+    note: 'His assistant in Frankfurt, and his friend.'
+    sources:
+      - 'Wikipedia, Norbert Elias'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Gave his self-control a history.'
+    sources:
+      - 'Wikipedia, Norbert Elias'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Added to his state with its monopoly of force the habits that grow up in its shade.'
+    sources:
+      - 'Norbert Elias, The Civilizing Process (1939)'
+  - type: influenced_by
+    target: johan-huizinga
+    confidence: scholarly
+    note: 'Drew on his picture of the late Middle Ages, all tears and fury.'
+    sources:
+      - 'Norbert Elias, The Civilizing Process (1939)'

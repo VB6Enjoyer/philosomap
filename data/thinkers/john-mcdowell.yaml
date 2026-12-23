@@ -1,0 +1,60 @@
+id: john-mcdowell
+name: 'John McDowell'
+kind: philosopher
+tier: 4
+born: { year: 1942 }
+origin:
+  { place: 'Boksburg', modern_country: 'South Africa', coordinates: { lat: -26.22, lon: 28.25 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, ethics, philosophy-of-mind]
+wikidata: Q1252398
+summary: >-
+  The South African who wants to cure philosophy of a worry rather than answer it. How can the
+  mind touch the world at all? Only if seeing is already shot through with concepts, he says.
+  Upbringing gives us a second nature, and reasons are as real to it as light is to the eye.
+works:
+  - { title: 'Mind and World', date: { year: 1994 } }
+  - { title: 'Mind, Value, and Reality', date: { year: 1998 } }
+image:
+  file: john-mcdowell.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_McDowell.JPG
+  license: cc-by-3.0
+  credit: a.zielinska
+relations:
+  - type: influenced_by
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Began from his attack on the given.'
+    sources:
+      - 'Wikipedia, John McDowell'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Learned from him to dissolve a problem and leave it there.'
+    sources:
+      - 'Wikipedia, John McDowell'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Thoughts without content are empty, intuitions without concepts are blind: his book is a comment on that line.'
+    sources:
+      - 'Wikipedia, John McDowell'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Found second nature in his ethics.'
+    sources:
+      - 'Wikipedia, John McDowell'
+  - type: critiqued
+    target: donald-davidson
+    confidence: documented
+    note: 'If only beliefs can support beliefs, thought spins in the void.'
+    sources:
+      - 'John McDowell, Mind and World (1994)'
+  - type: collaborated
+    target: gareth-evans
+    confidence: documented
+    note: 'Friend and colleague, who finished editing his book after he died.'
+    sources:
+      - 'Gareth Evans, The Varieties of Reference (1982)'

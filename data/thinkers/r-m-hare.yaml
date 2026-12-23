@@ -1,0 +1,48 @@
+id: r-m-hare
+name: 'R. M. Hare'
+kind: philosopher
+tier: 3
+born: { year: 1919 }
+died: { year: 2002 }
+origin:
+  { place: 'Backwell', modern_country: 'United Kingdom', coordinates: { lat: 51.41, lon: -2.74 } }
+eras: [contemporary]
+schools: [analytic, ordinary-language]
+fields: [ethics, philosophy-of-language]
+wikidata: Q471923
+summary: >-
+  The moral philosopher who worked out his ethics as a prisoner of the Japanese on the Burma
+  railway. To say 'you ought' is to prescribe, and to prescribe for everyone in the same place,
+  oneself included. Think that through, he held, and you arrive at counting everybody's wishes
+  alike.
+key_ideas:
+  - title: 'Prescriptivism'
+    text: 'A moral word does not describe; it tells us what to do, and it tells everyone.'
+works:
+  - { title: 'The Language of Morals', date: { year: 1952 } }
+  - { title: 'Freedom and Reason', date: { year: 1963 } }
+  - { title: 'Moral Thinking', date: { year: 1981 } }
+image:
+  file: r-m-hare.png
+  source: https://commons.wikimedia.org/wiki/File:R._M._Hare_(c._1988).png
+  license: public-domain
+  credit: Ellin Hare
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Took from him that a moral judgement must hold for all.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Richard Mervyn Hare"'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Hoped to show that Kant and the utilitarians, rightly read, agree.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Richard Mervyn Hare"'
+  - type: influenced_by
+    target: j-l-austin
+    confidence: scholarly
+    note: 'Built on his study of what we do in speaking.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Richard Mervyn Hare"'
