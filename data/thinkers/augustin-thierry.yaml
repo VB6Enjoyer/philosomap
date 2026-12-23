@@ -1,0 +1,48 @@
+id: augustin-thierry
+name: Augustin Thierry
+kind: writer
+tier: 3
+born: { year: 1795 }
+died: { year: 1856 }
+origin: { place: 'Blois', modern_country: France, coordinates: { lat: 47.59, lon: 1.34 } }
+eras: [nineteenth-century]
+schools: [french-liberal-school]
+fields: [history, politics]
+wikidata: Q381092
+summary: >-
+  French historian, once Saint-Simon's secretary, who wrote history as a long struggle between
+  conquerors and conquered. The nobles descend from the Franks and the Normans, and the commoners
+  from those they robbed. With Charles Comte and Dunoyer he opposed the productive classes to
+  those who live off them. He went blind and dictated his later books.
+key_ideas:
+  - title: 'Conquest behind class'
+    text: 'Rulers and ruled were once two peoples, and rank is what is left of an old invasion.'
+  - title: 'A history of the many'
+    text: 'The past of a country is the past of its towns and its serfs as well as of its kings.'
+works:
+  - { title: 'History of the Conquest of England by the Normans', date: { year: 1825 } }
+  - { title: 'Letters on the History of France', date: { year: 1827 } }
+image:
+  file: augustin-thierry.jpg
+  source: https://commons.wikimedia.org/wiki/File:AugustinThierry.jpg
+  license: public-domain
+  credit: Émile Lassalle
+relations:
+  - type: collaborated
+    target: saint-simon
+    confidence: documented
+    note: 'Was his secretary and called himself his adopted son, until they parted in 1817.'
+    sources:
+      - 'Wikipedia, Augustin Thierry'
+  - type: collaborated
+    target: charles-comte
+    confidence: documented
+    note: 'Wrote for his journal Le Censeur européen on the war between those who work and those who rule.'
+    sources:
+      - 'Wikipedia, Augustin Thierry'
+  - type: collaborated
+    target: dunoyer
+    confidence: documented
+    note: 'Worked out with him and Comte a theory of classes based on conquest and privilege, before Marx.'
+    sources:
+      - 'Ralph Raico, Classical Liberal Roots of the Marxist Doctrine of Classes, in Requiem for Marx (1992)'

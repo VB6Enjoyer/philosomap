@@ -1,0 +1,34 @@
+id: max-nomad
+name: Max Nomad
+kind: writer
+tier: 4
+born: { year: 1881 }
+died: { year: 1973 }
+origin: { place: 'Buchach', modern_country: Ukraine, coordinates: { lat: 49.06, lon: 25.39 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q1914046
+summary: >-
+  Born Maximilian Nacht in Galicia, he passed through anarchism, Machajski's workers' conspiracy
+  and support for Moscow, and ended as a mocking historian of all three in New York. Every rebel
+  party, he wrote, is a group of educated outsiders on their way to becoming the next masters.
+key_ideas:
+  - title: 'Rebels and renegades'
+    text: 'Leaders of the poor go over to the rulers or become the rulers, and there will always be new rebels.'
+works:
+  - { title: 'Rebels and Renegades', date: { year: 1932 } }
+  - { title: 'Apostles of Revolution', date: { year: 1939 } }
+relations:
+  - type: influenced_by
+    target: jan-waclaw-machajski
+    confidence: documented
+    note: 'Belonged to his group in Kraków, and spread his theory in English long afterwards.'
+    sources:
+      - 'Karl Marx, Glosas marginales sobre la obra de Bakunin (Spanish edition), pdf pp. 18–19'
+      - 'Wikipedia, Max Nomad'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Followed Machajski in holding that socialism would replace the old masters with educated ones. He saw no end to it, only a permanent protest from below.'
+    sources:
+      - 'Karl Marx, Glosas marginales sobre la obra de Bakunin (Spanish edition), pdf p. 19'

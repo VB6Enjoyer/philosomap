@@ -1,0 +1,36 @@
+id: maximilien-rubel
+name: Maximilien Rubel
+kind: writer
+tier: 4
+born: { year: 1905 }
+died: { year: 1996 }
+origin: { place: 'Chernivtsi', modern_country: Ukraine, coordinates: { lat: 48.29, lon: 25.94 } }
+eras: [contemporary]
+schools: [left-communism]
+fields: [history, politics]
+wikidata: Q1394376
+summary: >-
+  Historian from Chernivtsi who edited Marx for the French Pléiade library and used Marx against
+  the Marxists. Marxism, he said, was put together by Engels and his heirs, and Marx himself was a
+  moralist who wanted the state gone and can be called a theorist of anarchism.
+key_ideas:
+  - title: 'Marx without the myth'
+    text: 'Read the unfinished and scattered writings first, and forget the doctrine made in his name.'
+  - title: 'Marx, theorist of anarchism'
+    text: 'The planned book on the state was never written, and what we have of it aims at having none.'
+works:
+  - { title: 'Karl Marx: An Intellectual Biography', date: { year: 1957 } }
+  - { title: 'Marx, Theoretician of Anarchism', date: { year: 1973 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Edited him for the Pléiade, and found an ethics and a theory of anarchism in him.'
+    sources:
+      - 'Karl Marx, Glosas marginales sobre la obra de Bakunin (Spanish edition), pdf pp. 17, 52'
+  - type: critiqued
+    target: engels
+    confidence: documented
+    note: 'Named him the founder of Marxism, which he thought a mistake that Marx himself had not made.'
+    sources:
+      - 'Maximilien Rubel, Marx critique du marxisme (1974)'

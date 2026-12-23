@@ -1,0 +1,45 @@
+id: john-austin
+name: John Austin
+kind: philosopher
+tier: 3
+born: { year: 1790 }
+died: { year: 1859 }
+origin:
+  {
+    place: 'Creeting St Mary',
+    modern_country: United Kingdom,
+    coordinates: { lat: 52.17, lon: 1.07 },
+  }
+eras: [nineteenth-century]
+schools: [legal-positivist, utilitarian]
+fields: [law, politics]
+wikidata: Q60837
+summary: >-
+  English jurist, a friend and neighbour of Bentham, who defined law as the command of a
+  sovereign, backed by a threat, to people in the habit of obeying. His lectures in London were a
+  failure, and the book made of them ruled English legal thought for a century.
+key_ideas:
+  - title: 'Law as command'
+    text: 'A law is an order from someone whom most people obey and who obeys nobody.'
+  - title: 'Existence and merit'
+    text: 'That a law exists is one thing, and whether it is good is another.'
+works:
+  - { title: 'The Province of Jurisprudence Determined', date: { year: 1832 } }
+image:
+  file: john-austin.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Austin_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: 'Lived next door to him, owed him his chair, and gave his idea of law as command its strict form.'
+    sources:
+      - 'Wikipedia, John Austin (legal philosopher)'
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Followed him in holding that a sovereign has no legal limit, and was a great admirer.'
+    sources:
+      - 'Herbert Spencer, El hombre contra el estado (Spanish edition of The Man versus the State), pdf p. 98'

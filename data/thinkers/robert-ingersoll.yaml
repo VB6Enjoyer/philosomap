@@ -1,0 +1,52 @@
+id: robert-ingersoll
+name: Robert G. Ingersoll
+kind: writer
+tier: 3
+born: { year: 1833 }
+died: { year: 1899 }
+origin:
+  {
+    place: 'Dresden, New York',
+    modern_country: United States,
+    coordinates: { lat: 42.68, lon: -76.96 },
+  }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, rhetoric, politics]
+wikidata: Q469882
+summary: >-
+  American lawyer and Civil War colonel, known as the Great Agnostic, who filled halls across the
+  country with lectures against hell, miracles and the clergy. He brought Thomas Paine back into
+  favour, and spoke at the grave of his friend Walt Whitman. The Republicans used his voice and
+  denied him office.
+key_ideas:
+  - title: 'We do not know'
+    text: 'An honest person says so, and does not threaten those who say so with fire.'
+  - title: 'Happiness is the only good'
+    text: 'The time to be happy is now, the place is here, and the way is to make others so.'
+works:
+  - { title: 'Some Mistakes of Moses', date: { year: 1879 } }
+  - { title: 'Why I Am an Agnostic', date: { year: 1896 } }
+image:
+  file: robert-ingersoll.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_G._Ingersoll_-_Brady-Handy.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady / Levin Corbin Handy
+relations:
+  - type: influenced_by
+    target: paine
+    confidence: documented
+    note: "Gave The Age of Reason new readers after decades when Paine's name had been a byword."
+    sources:
+      - 'Wikipedia, Robert G. Ingersoll'
+  - type: collaborated
+    target: walt-whitman
+    confidence: documented
+    note: 'His friend, who thought him the greatest speaker of the age. Ingersoll spoke at his funeral.'
+    sources:
+      - 'Wikipedia, Robert G. Ingersoll'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Used him in lecture after lecture against the story of the Fall.'
+    sources:
+      - 'Wikipedia, Robert G. Ingersoll'
