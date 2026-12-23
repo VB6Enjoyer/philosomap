@@ -178,6 +178,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - An "Entrepreneur" kind for people known first for building businesses. Elon Musk, filed until now as a statesman, moves to it, and `npm run import` recognises it (`src/data/vocabulary.ts`, `scripts/wikidata/draft.ts`).
 - A Nobel Prize filter shows only winners, or only those nominated who never won (`src/explore/filters.ts`, `src/explore/FilterPanel.tsx`), and links to the map keep it. The drawer and each thinker's page name the prizes and years. 72 thinkers already on the map are marked, with nominations taken from the Nobel archive, which opens after 50 years (`nobel` in `data/thinkers/`).
 - A Random button beside the search opens a thinker picked at random from those the filters leave on the map, never the one already open (`src/explore/random.ts`, `src/Controls.tsx`).
+- Adam Ferguson, Franz Mesmer, Lionel Robbins, Caroline Robbins and Joseph Needham (`data/thinkers/`), and over 40 new ties, most of them read out of Hayek's _The Fatal Conceit_, Rothbard's unpublished letters and Szasz's _The Myth of Psychotherapy_, most with page numbers: Hayek's debts to Adam Smith, Mandeville and Ferguson and his quarrels with Aristotle, Descartes, Rousseau, Mill, Marx, Einstein and Rawls; Rothbard's attack on _The Constitution of Liberty_ and on Leo Strauss; and Szasz on Mesmer, Jung and Karl Kraus.
 
 ### Changed
 

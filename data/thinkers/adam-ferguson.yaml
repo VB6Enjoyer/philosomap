@@ -1,0 +1,54 @@
+id: adam-ferguson
+name: Adam Ferguson
+kind: philosopher
+tier: 3
+born: { year: 1723 }
+died: { year: 1816 }
+origin:
+  { place: Logierait, modern_country: United Kingdom, coordinates: { lat: 56.65, lon: -3.69 } }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [politics, history, ethics]
+wikidata: Q183094
+summary: >-
+  A Gaelic-speaking Highland chaplain who became professor of moral philosophy at Edinburgh. He
+  traced how societies pass from rude to polished, held that their institutions grow without anyone
+  planning them, and feared that commerce and the division of labour would leave citizens rich, divided and
+  unfit to defend their freedom. He is often called a father of sociology.
+key_ideas:
+  - title: Action without design
+    text: 'Nations stumble upon their institutions, which are the result of human action but not the execution of any human design.'
+  - title: The price of commerce
+    text: 'The division of labour makes nations wealthy but narrows the worker and loosens the bonds between citizens.'
+works:
+  - { title: An Essay on the History of Civil Society, date: { year: 1767 } }
+  - { title: Institutes of Moral Philosophy, date: { year: 1769 } }
+  - {
+      title: The History of the Progress and Termination of the Roman Republic,
+      date: { year: 1783 },
+    }
+  - { title: Principles of Moral and Political Science, date: { year: 1792 } }
+image:
+  file: adam-ferguson.jpg
+  source: https://commons.wikimedia.org/wiki/File:ProfAdamFerguson.jpg
+  license: public-domain
+  credit: Joshua Reynolds
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Followed him in politics, and wrote that after The Spirit of the Laws he hardly knew why he should write at all.'
+    sources:
+      - 'Adam Ferguson, An Essay on the History of Civil Society (1767), part 1'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: "A friend from Edinburgh's Select Society, where the two argued, and his forerunner as librarian to the city's advocates."
+    sources:
+      - 'Wikipedia, Adam Ferguson'
+  - type: influenced_by
+    target: adam-smith
+    confidence: scholarly
+    note: "Joined his friend's idea of mutual sympathy to his own law of society, and shared his fear of what commerce does to courage."
+    sources:
+      - 'Wikipedia, Adam Ferguson'

@@ -1,0 +1,47 @@
+id: lionel-robbins
+name: Lionel Robbins
+kind: economist
+tier: 3
+born: { year: 1898 }
+died: { year: 1984 }
+origin: { place: Sipson, modern_country: United Kingdom, coordinates: { lat: 51.49, lon: -0.46 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q335199
+summary: >-
+  A British economist who built up the department at the London School of Economics and brought Hayek
+  there. He defined economics as the study of choice under scarcity, blamed the Great Depression on
+  easy credit and state meddling, and later made his peace with Keynes. His report of 1963 opened
+  British universities to many more students.
+key_ideas:
+  - title: Economics as choice
+    text: 'Economics studies human behaviour as a relationship between ends and scarce means which have alternative uses.'
+works:
+  - { title: An Essay on the Nature and Significance of Economic Science, date: { year: 1932 } }
+  - { title: The Great Depression, date: { year: 1934 } }
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: "Blamed the Depression on easy credit, as Mises's theory of the cycle had it. Rothbard ranked him second only to Hayek among Mises's followers of the time."
+    sources:
+      - 'Murray N. Rothbard, Rothbard vs. the Philosophers, ed. Roberta A. Modugno (2009), pp. 79–82'
+      - 'Lionel Robbins, The Great Depression (1934)'
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: 'Brought him to the London School of Economics in 1931, and stood with him there against Keynes.'
+    sources:
+      - 'Wikipedia, Lionel Robbins'
+  - type: debated
+    target: keynes
+    confidence: documented
+    note: "Refused to sign Keynes's advice to the government in 1930, tariffs and all. Years later he said he had been wrong about the slump."
+    sources:
+      - 'Wikipedia, Lionel Robbins'
+  - type: studied_under
+    target: harold-laski
+    confidence: documented
+    note: 'Was taught by him at the London School of Economics after the First World War.'
+    sources:
+      - 'Wikipedia, Lionel Robbins'
