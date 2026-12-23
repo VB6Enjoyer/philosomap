@@ -1,0 +1,41 @@
+id: ezra-heywood
+name: 'Ezra Heywood'
+kind: writer
+tier: 4
+born: { year: 1829 }
+died: { year: 1893 }
+origin:
+  {
+    place: 'United States',
+    modern_country: 'United States',
+    coordinates: { lat: 39.83, lon: -98.58 },
+  }
+eras: [nineteenth-century]
+schools: [anarchist, individualist-anarchist]
+fields: [politics, economics, ethics]
+wikidata: Q2981065
+summary: >-
+  American abolitionist who carried the anti-slavery argument on to wages, rent and marriage. His
+  paper The Word defended free love and labour reform. His pamphlet Cupid's Yokes, which calls
+  marriage a form of legal bondage, sent him to prison under the Comstock laws. President Hayes
+  pardoned him, and he was later jailed again.
+works:
+  - { title: "Cupid's Yokes", date: { year: 1876 } }
+image:
+  file: ezra-heywood.jpg
+  source: https://commons.wikimedia.org/wiki/File:EzraHeywood_(cropped).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: josiah-warren
+    confidence: documented
+    note: "He reprinted Warren's works and welcomed him into the New England Labor Reform League."
+    sources:
+      - Wikipedia, Individualist anarchism in the United States
+  - type: collaborated
+    target: benjamin-tucker
+    confidence: documented
+    note: "He published Tucker's translation of Proudhon's What Is Property? in 1876."
+    sources:
+      - Wikipedia, Benjamin Tucker

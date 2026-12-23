@@ -1,0 +1,71 @@
+id: georges-sorel
+name: 'Georges Sorel'
+kind: philosopher
+tier: 3
+born: { year: 1847 }
+died: { year: 1922 }
+origin: { place: 'Cherbourg', modern_country: 'France', coordinates: { lat: 49.63, lon: -1.6 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarcho-syndicalist]
+fields: [politics, philosophy-of-science, ethics]
+wikidata: Q313666
+summary: >-
+  French engineer who retired early to write philosophy. He held that people are moved by myths
+  rather than by plans, and that the general strike was such a myth, able to keep workers heroic
+  and apart from a decadent middle class. His loyalties travelled: from Marxism to syndicalism, to
+  the royalist right, and then to praise of both Lenin and Mussolini. Readers on the far left and
+  among fascists claimed him.
+key_ideas:
+  - title: 'Myth'
+    text: 'An image of the coming battle that cannot be refuted, because it expresses the will of a group and is not a forecast.'
+works:
+  - { title: 'Reflections on Violence', date: { year: 1908 } }
+  - { title: 'The Illusions of Progress', date: { year: 1908 } }
+image:
+  file: georges-sorel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georges_Sorel.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: "Proudhon's moral view of labour runs through his work."
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'He came to socialism through Marx, whose theory he then took apart.'
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: influenced_by
+    target: fernand-pelloutier
+    confidence: documented
+    note: 'His friend Pelloutier gave him his picture of the syndicates.'
+    sources:
+      - 'Wikipedia, Fernand Pelloutier'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: "He attended Bergson's lectures and took from him the idea of intuition behind his theory of myth."
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: 'He wrote a long study of Vico, whose cycles of decline he adopted.'
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: "James's pragmatism informed his later writing on truth."
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: collaborated
+    target: benedetto-croce
+    confidence: documented
+    note: 'They corresponded for decades, and Croce introduced his work to Italy.'
+    sources:
+      - 'Wikipedia, Georges Sorel'

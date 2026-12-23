@@ -1,0 +1,50 @@
+id: jean-grave
+name: 'Jean Grave'
+kind: writer
+tier: 4
+born: { year: 1854 }
+died: { year: 1939 }
+origin:
+  { place: 'Le Breuil-sur-Couze', modern_country: 'France', coordinates: { lat: 45.47, lon: 3.26 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q732964
+summary: >-
+  French shoemaker turned editor, whose papers Le Révolté, La Révolte and Les Temps nouveaux were
+  for thirty years the main organ of anarchist communism in France. Painters such as Pissarro and
+  Signac drew for him. He was jailed for one of his books in 1894, and lost many friends when he
+  backed the Allies in 1916.
+works:
+  - { title: 'The Dying Society and Anarchy', date: { year: 1892 } }
+  - { title: 'The Future Society', date: { year: 1895 } }
+image:
+  file: jean-grave.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gravejean_police.jpg
+  license: public-domain
+  credit: Unknown author Préfecture de police
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "He took over Kropotkin's paper and spread his ideas, and both signed the Manifesto of the Sixteen in favour of the Allies."
+    sources:
+      - 'Wikipedia (French), Jean Grave'
+  - type: collaborated
+    target: elisee-reclus
+    confidence: documented
+    note: 'Reclus wrote for his papers and supported them.'
+    sources:
+      - 'Wikipedia (French), Jean Grave'
+  - type: collaborated
+    target: octave-mirbeau
+    confidence: documented
+    note: 'Mirbeau wrote the preface to his Dying Society and defended him in court.'
+    sources:
+      - 'Wikipedia (French), Jean Grave'
+  - type: influenced_by
+    target: joseph-dejacque
+    confidence: documented
+    note: "He republished Déjacque's utopia in 1899, though he cut passages."
+    sources:
+      - 'Wikipedia, Joseph Déjacque'

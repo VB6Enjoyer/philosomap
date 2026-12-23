@@ -1,0 +1,38 @@
+id: osvaldo-bayer
+name: 'Osvaldo Bayer'
+kind: writer
+tier: 4
+born: { year: 1927 }
+died: { year: 2018 }
+origin: { place: 'Santa Fe', modern_country: 'Argentina', coordinates: { lat: -31.63, lon: -60.7 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [history, politics]
+wikidata: Q366890
+summary: >-
+  Argentine historian who recovered the story of some fifteen hundred farm workers shot by the
+  army in Patagonia in 1921 and 1922. The book and the film made from it drove him into exile in
+  Germany under threat of death. He called himself an ultra-pacifist anarchist, and yet wrote with
+  sympathy about avengers. He spent his old age on a campaign to take down the statues of General
+  Roca.
+works:
+  - { title: 'Severino Di Giovanni: The Idealist of Violence', date: { year: 1970 } }
+  - { title: 'Rebel Patagonia', date: { year: 1972 } }
+image:
+  file: osvaldo-bayer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Osvaldo_Bayer.jpg
+  license: cc-by-3.0
+  credit: Eduardo Montes-Bradley
+relations:
+  - type: influenced_by
+    target: severino-di-giovanni
+    confidence: documented
+    note: 'His biography brought Di Giovanni back into public memory.'
+    sources:
+      - 'Wikipedia, Osvaldo Bayer'
+  - type: critiqued
+    target: ernesto-sabato
+    confidence: documented
+    note: "When Sabato dismissed Argentina's exiles as the ones who had run away, he answered by trying to fly a planeload of them home in 1981."
+    sources:
+      - 'Wikipedia, Osvaldo Bayer'

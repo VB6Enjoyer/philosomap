@@ -1,0 +1,50 @@
+id: bart-de-ligt
+name: 'Bart de Ligt'
+kind: philosopher
+tier: 4
+born: { year: 1883 }
+died: { year: 1938 }
+origin: { place: 'Utrecht', modern_country: 'Netherlands', coordinates: { lat: 52.09, lon: 5.12 } }
+eras: [contemporary]
+schools: [anarchist, christian-anarchist]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q809218
+summary: >-
+  Dutch pastor who was banned from the war zone for preaching refusal, left the Church, and worked
+  out how a whole people could resist without arms. His motto was the more violence, the less
+  revolution. The Conquest of Violence ends with a detailed plan of campaign against war.
+works:
+  - { title: 'The Conquest of Violence', date: { year: 1935 } }
+  - { title: 'Erasmus', date: { year: 1936 } }
+image:
+  file: bart-de-ligt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Photo_7_Council_1938,_WRI_Bart_de_Ligt.jpg
+  license: cc-by-sa-3.0
+  credit: Devi Prasad
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note:
+      "Gandhi's campaigns were his great example, though he reproached him for helping Britain in
+      its wars."
+    sources:
+      - 'Wikipedia, Bart de Ligt'
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'He saw a kindred spirit in Erasmus and wrote his life.'
+    sources:
+      - 'Wikipedia, Bart de Ligt'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: "In the 1930s he helped to spread Weil's essay on war."
+    sources:
+      - 'Wikipedia, Bart de Ligt'
+  - type: collaborated
+    target: aldous-huxley
+    confidence: documented
+    note: 'Huxley wrote the introduction to the English edition of his Conquest of Violence.'
+    sources:
+      - 'Wikipedia, Bart de Ligt'

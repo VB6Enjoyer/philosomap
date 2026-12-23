@@ -1,0 +1,59 @@
+id: otto-gross
+name: 'Otto Gross'
+kind: psychologist
+tier: 4
+born: { year: 1877 }
+died: { year: 1920 }
+origin:
+  {
+    place: 'Gniebing-Weißenbach',
+    modern_country: 'Austria',
+    coordinates: { lat: 46.97, lon: 15.85 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [psychology, politics, ethics]
+wikidata: Q89538
+summary: >-
+  Austrian doctor and early follower of Freud who thought neurosis was the mark left by an
+  authoritarian family, so that psychoanalysis ought to prepare revolution. He preached and
+  practised free love in Munich and Ascona. His father, a famous criminologist, had him locked up
+  in an asylum. Addicted to drugs, he died in a Berlin street.
+works:
+  - { title: 'On Overcoming the Cultural Crisis', date: { year: 1913 } }
+image:
+  file: otto-gross.jpg
+  source: https://commons.wikimedia.org/wiki/File:Otto_Gross.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: "He was one of Freud's early disciples, and Freud first counted him among his most original."
+    sources:
+      - 'Wikipedia, Otto Gross'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: "He rejected Freud's view that civilization must rest on repression."
+    sources:
+      - 'Wikipedia, Otto Gross'
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: 'Stirner was a major influence on his politics.'
+    sources:
+      - 'Wikipedia, Otto Gross'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Nietzsche stands beside Stirner as a source of his ethics.'
+    sources:
+      - 'Wikipedia, Otto Gross'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'His political theory came from Kropotkin.'
+    sources:
+      - 'Wikipedia, Otto Gross'

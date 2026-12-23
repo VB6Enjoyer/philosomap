@@ -1,0 +1,59 @@
+id: paul-signac
+name: 'Paul Signac'
+kind: artist
+tier: 4
+born: { year: 1863 }
+died: { year: 1935 }
+origin:
+  {
+    place: '2nd arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.87, lon: 2.34 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [visual-arts, politics]
+wikidata: Q151573
+summary: >-
+  French painter who, with Seurat, built pictures from dots of pure colour. He sailed from port to
+  port, wrote the group's theory of colour and presided over the Salon des Indépendants. His large
+  canvas In the Time of Harmony was first to be called In the Time of Anarchy.
+works:
+  - { title: 'In the Time of Harmony', date: { year: 1895 } }
+  - { title: 'From Eugène Delacroix to Neo-Impressionism', date: { year: 1899 } }
+image:
+  file: paul-signac.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Signac_1923.jpg
+  license: public-domain
+  credit: Agence de presse Meurisse; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: claude-monet
+    confidence: documented
+    note: "An exhibition of Monet's work decided him to become a painter."
+    sources:
+      - 'Wikipedia, Paul Signac'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'He came to anarchist communism by reading Kropotkin.'
+    sources:
+      - 'Wikipedia, Paul Signac'
+  - type: influenced_by
+    target: elisee-reclus
+    confidence: documented
+    note: 'Reclus was among the anarchists he read.'
+    sources:
+      - 'Wikipedia, Paul Signac'
+  - type: collaborated
+    target: jean-grave
+    confidence: documented
+    note: "He contributed works and money to Grave's paper."
+    sources:
+      - 'Wikipedia, Paul Signac'
+  - type: collaborated
+    target: camille-pissarro
+    confidence: documented
+    note: 'Pissarro joined him and Seurat in the pointillist style for some years.'
+    sources:
+      - 'Wikipedia, Paul Signac'

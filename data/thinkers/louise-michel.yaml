@@ -1,0 +1,49 @@
+id: louise-michel
+name: 'Louise Michel'
+kind: writer
+tier: 3
+born: { year: 1830 }
+died: { year: 1905 }
+origin:
+  { place: 'Vroncourt-la-Côte', modern_country: 'France', coordinates: { lat: 48.15, lon: 5.51 } }
+eras: [nineteenth-century]
+schools: [anarchist]
+fields: [politics, literature]
+wikidata: Q216092
+summary: >-
+  French schoolteacher who fought on the barricades of the Paris Commune and dared the court to
+  shoot her. Deported to New Caledonia, she taught the Kanak people and took their side when they
+  rose in 1878. Back in France she carried a black flag through Paris in 1883, was jailed again,
+  and spent her last decades lecturing.
+works:
+  - { title: 'The Commune', date: { year: 1898 } }
+image:
+  file: louise-michel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louise_Michel,_grayscale.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: victor-hugo
+    confidence: documented
+    note: 'She wrote to Hugo from her youth, and he wrote a poem in her honour after the Commune.'
+    sources:
+      - 'Wikipedia, Louise Michel'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: "The school she ran in London followed Bakunin's principles of education."
+    sources:
+      - 'Wikipedia, Louise Michel'
+  - type: collaborated
+    target: emile-pouget
+    confidence: documented
+    note: 'They led the demonstration of 1883 together and were both jailed for it.'
+    sources:
+      - 'Wikipedia, Louise Michel'
+  - type: collaborated
+    target: kropotkin
+    confidence: documented
+    note: 'She was a friend of Kropotkin and moved in his London circle.'
+    sources:
+      - 'Wikipedia, Louise Michel'

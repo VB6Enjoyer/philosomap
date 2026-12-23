@@ -1,0 +1,43 @@
+id: max-nettlau
+name: 'Max Nettlau'
+kind: writer
+tier: 4
+born: { year: 1865 }
+died: { year: 1944 }
+origin: { place: 'Neuwaldegg', modern_country: 'Austria', coordinates: { lat: 48.24, lon: 16.29 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [history, politics]
+wikidata: Q77339
+summary: >-
+  Austrian linguist who spent his inheritance on gathering the papers of the anarchist movement and
+  his life on writing its history in many volumes. He interviewed the survivors and tracked down
+  lost pamphlets. Inflation ruined him, and he sold the collection to the institute in Amsterdam
+  that still holds it.
+works:
+  - { title: 'Michael Bakunin: A Biography', date: { year: 1900 } }
+  - { title: 'A Short History of Anarchism', date: { year: 1935 } }
+image:
+  file: max-nettlau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Nettlau.jpg
+  license: public-domain
+  credit: Pellier?
+relations:
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'He wrote the first great biography of Bakunin, from documents and interviews.'
+    sources:
+      - 'Wikipedia, Max Nettlau'
+  - type: collaborated
+    target: malatesta
+    confidence: documented
+    note: 'He knew Malatesta and wrote his life.'
+    sources:
+      - Wikipedia (German), Max Nettlau
+  - type: influenced_by
+    target: elisee-reclus
+    confidence: documented
+    note: 'He wrote a biography of Reclus, whom he admired.'
+    sources:
+      - 'Wikipedia, Max Nettlau'

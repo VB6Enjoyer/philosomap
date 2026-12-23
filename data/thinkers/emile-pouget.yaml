@@ -1,0 +1,37 @@
+id: emile-pouget
+name: 'Émile Pouget'
+kind: writer
+tier: 4
+born: { year: 1860 }
+died: { year: 1931 }
+origin:
+  { place: 'Pont-de-Salars', modern_country: 'France', coordinates: { lat: 44.28, lon: 2.73 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-syndicalist]
+fields: [politics, economics]
+wikidata: Q286358
+summary: >-
+  French union organizer whose paper Le Père Peinard spoke the slang of the workshop. As an
+  officer of the CGT he made direct action and the general strike its doctrine, and he gave the
+  word sabotage its place in the vocabulary of labour.
+works:
+  - { title: 'Direct Action', date: { year: 1910 } }
+  - { title: 'Sabotage', date: { year: 1911 } }
+image:
+  file: emile-pouget.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pouget._%C3%89mile,_Jean,_Joseph._31_ans,_n%C3%A9_le_12-10-60_%C3%A0_Rodez_(Aveyron)._Publiciste._Anarchiste._26-4-92._MET_DP290755.jpg
+  license: cc0
+  credit: Alphonse Bertillon
+relations:
+  - type: influenced_by
+    target: malatesta
+    confidence: documented
+    note: 'He met Malatesta in exile in London, along with the British unions, and came back a syndicalist.'
+    sources:
+      - 'Wikipedia, Émile Pouget'
+  - type: collaborated
+    target: fernand-pelloutier
+    confidence: documented
+    note: 'They worked closely together to bring anarchists into the unions.'
+    sources:
+      - 'Wikipedia, Émile Pouget'

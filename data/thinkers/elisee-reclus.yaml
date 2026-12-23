@@ -1,0 +1,47 @@
+id: elisee-reclus
+name: 'Élisée Reclus'
+kind: scientist
+tier: 3
+born: { year: 1830 }
+died: { year: 1905 }
+origin:
+  {
+    place: 'Sainte-Foy-la-Grande',
+    modern_country: 'France',
+    coordinates: { lat: 44.84, lon: 0.22 },
+  }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-communist]
+fields: [natural-philosophy, politics, history]
+wikidata: Q20951
+summary: >-
+  French geographer who described the whole inhabited earth in nineteen volumes and the place of
+  people within it, ending with the thought that humanity is nature becoming conscious of itself. He
+  was imprisoned for his part in the Paris Commune and banished, after scientists such as Darwin
+  pleaded for him. He was a vegetarian and refused church and state marriage for himself and his
+  daughters.
+works:
+  - { title: 'The New Universal Geography', date: { year: 1876 } }
+  - { title: 'Evolution and Revolution', date: { year: 1880 } }
+  - { title: 'Man and the Earth', date: { year: 1905 } }
+image:
+  file: elisee-reclus.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%89lis%C3%A9e_Reclus,_photo_par_Nadar,_1889.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: collaborated
+    target: kropotkin
+    confidence: documented
+    note:
+      "The two geographers worked together on Le Révolté, and Reclus gathered and titled Kropotkin's
+      Words of a Rebel."
+    sources:
+      - 'Wikipedia, Élisée Reclus'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'He met Bakunin in 1864 and joined his secret brotherhood, and later published God and the
+      State.'
+    sources:
+      - Wikipedia (French), Élisée Reclus

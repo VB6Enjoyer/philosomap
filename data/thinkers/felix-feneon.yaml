@@ -1,0 +1,37 @@
+id: felix-feneon
+name: 'Félix Fénéon'
+kind: writer
+tier: 4
+born: { year: 1861 }
+died: { year: 1944 }
+origin: { place: 'Turin', modern_country: 'Italy', coordinates: { lat: 45.08, lon: 7.68 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [visual-arts, literature, politics]
+wikidata: Q432101
+summary: >-
+  French critic who gave Neo-Impressionism its name and wrote news stories in three lines that
+  read like tiny novels. A clerk at the War Ministry by day, he was tried with thirty others in
+  1894 on suspicion of a bombing, mocked the judge and was acquitted. He edited Rimbaud's
+  Illuminations.
+works:
+  - { title: 'The Impressionists in 1886', date: { year: 1886 } }
+  - { title: 'Novels in Three Lines', date: { year: 1906 } }
+image:
+  file: felix-feneon.jpg
+  source: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_F%C3%A9n%C3%A9on.jpg
+  license: public-domain
+  credit: Photographer non-identified, anonymous
+relations:
+  - type: influenced_by
+    target: arthur-rimbaud
+    confidence: documented
+    note: "He edited and published Rimbaud's Illuminations in 1886."
+    sources:
+      - 'Wikipedia, Félix Fénéon'
+  - type: collaborated
+    target: paul-signac
+    confidence: documented
+    note: 'He was the leading advocate of Signac and his friends, and Signac painted his portrait.'
+    sources:
+      - 'Wikipedia, Félix Fénéon'

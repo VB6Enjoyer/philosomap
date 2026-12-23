@@ -1,0 +1,36 @@
+id: raoul-vaneigem
+name: 'Raoul Vaneigem'
+kind: philosopher
+tier: 3
+born: { year: 1934 }
+died: { year: 2026 }
+origin: { place: 'Lessines', modern_country: 'Belgium', coordinates: { lat: 50.71, lon: 3.83 } }
+eras: [contemporary]
+fields: [politics, ethics, aesthetics]
+wikidata: Q537924
+summary: >-
+  Belgian writer whose Revolution of Everyday Life supplied many of the slogans on the walls of
+  Paris in May 1968. Where Debord analysed the spectacle, he wrote about boredom, play and
+  pleasure, and warned that those who talk of revolution without referring to daily life have a
+  corpse in their mouth.
+works:
+  - { title: 'The Revolution of Everyday Life', date: { year: 1967 } }
+  - { title: 'The Movement of the Free Spirit', date: { year: 1986 } }
+image:
+  file: raoul-vaneigem.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raoul_Vaneigem.jpg
+  license: cc-by-2.0
+  credit: Arturo Espinosa
+relations:
+  - type: collaborated
+    target: guy-debord
+    confidence: documented
+    note: 'They were the leading theorists of the Situationist International until Vaneigem resigned in 1970 and Debord denounced him.'
+    sources:
+      - 'Wikipedia, Raoul Vaneigem'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Nietzsche is a constant presence in his book on everyday life.'
+    sources:
+      - 'Wikipedia, Raoul Vaneigem'

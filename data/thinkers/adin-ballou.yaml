@@ -1,0 +1,32 @@
+id: adin-ballou
+name: 'Adin Ballou'
+kind: theologian
+tier: 4
+born: { year: 1803 }
+died: { year: 1890 }
+origin:
+  { place: 'Cumberland', modern_country: 'United States', coordinates: { lat: 41.97, lon: -71.43 } }
+eras: [nineteenth-century]
+schools: [christian-anarchist]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q1104729
+summary: >-
+  American Universalist minister who founded the Hopedale Community in Massachusetts as a working
+  model of practical Christianity. He argued that the command not to resist evil rules out war,
+  capital punishment and any office that rests on force, while leaving room for uninjurious
+  restraint. In old age he exchanged letters with Tolstoy, who praised his book but would not grant
+  even that exception.
+works:
+  - { title: 'Christian Non-Resistance', date: { year: 1846 } }
+image:
+  file: adin-ballou.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adin_Ballou_cph.3b02632.jpg
+  license: public-domain
+  credit: Engraving by H. W. Smith
+relations:
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'The two led the American nonresistants, and Tolstoy presents them side by side.'
+    sources:
+      - Wikipedia, The Kingdom of God Is Within You

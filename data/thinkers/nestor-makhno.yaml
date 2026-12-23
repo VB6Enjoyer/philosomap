@@ -1,0 +1,47 @@
+id: nestor-makhno
+name: 'Nestor Makhno'
+kind: statesman
+tier: 3
+born: { year: 1888 }
+died: { year: 1934 }
+origin: { place: 'Huliaipole', modern_country: 'Ukraine', coordinates: { lat: 47.66, lon: 36.26 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q47900
+summary: >-
+  Ukrainian peasant who led an insurgent army through the civil war of 1918 to 1921, against the
+  Germans, the nationalists, the Whites and finally the Bolsheviks who had been his allies. In the
+  land he held, peasants shared out estates and elected free soviets. His troops also massacred
+  Mennonite colonists. Historians dispute how far they took part in pogroms, which he punished with
+  death. He died poor in Paris.
+works:
+  - {
+      title: 'The Organizational Platform of the General Union of Anarchists',
+      date: { year: 1926 },
+    }
+image:
+  file: nestor-makhno.jpg
+  source: https://commons.wikimedia.org/wiki/File:1921._%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80_%D0%9C%D0%B0%D1%85%D0%BD%D0%BE_%D0%B2_%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D0%B5_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D0%BB%D0%B8%D1%86_%D0%B2_%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D0%B8.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: peter-arshinov
+    confidence: documented
+    note: 'Arshinov taught him in Butyrka prison, where they shared a cell.'
+    sources:
+      - 'Wikipedia, Nestor Makhno'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'He read Mutual Aid in prison and called on Kropotkin in Moscow in 1918.'
+    sources:
+      - 'Wikipedia, Nestor Makhno'
+  - type: debated
+    target: volin
+    confidence: documented
+    note: 'Volin had served with him, and in exile fought his plan for a disciplined union of
+      anarchists.'
+    sources:
+      - 'Wikipedia, Nestor Makhno'

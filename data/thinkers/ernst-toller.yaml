@@ -1,0 +1,38 @@
+id: ernst-toller
+name: 'Ernst Toller'
+kind: writer
+tier: 4
+born: { year: 1893 }
+died: { year: 1939 }
+origin: { place: 'Szamocin', modern_country: 'Poland', coordinates: { lat: 53.03, lon: 17.12 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q57266
+summary: >-
+  German playwright whom the trenches turned into a pacifist. At twenty-five he was briefly head of
+  the Munich council republic, and he wrote his best-known plays in the prison where he paid for it.
+  They ask whether a revolution can use force without becoming what it fights. He killed himself in
+  exile in New York.
+works:
+  - { title: 'Transformation', date: { year: 1919 } }
+  - { title: 'Masses Man', date: { year: 1921 } }
+  - { title: 'I Was a German', date: { year: 1933 } }
+image:
+  file: ernst-toller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Toller_1923.jpg
+  license: public-domain
+  credit: Unknown author; Sennacieca Revuo oktobro 1923
+relations:
+  - type: influenced_by
+    target: gustav-landauer
+    confidence: documented
+    note: "Landauer's Call to Socialism decided his politics, and they led the council republic
+      together."
+    sources:
+      - 'Wikipedia, Ernst Toller'
+  - type: collaborated
+    target: erich-muhsam
+    confidence: documented
+    note: 'They took part in the same council republic and were jailed for it.'
+    sources:
+      - Wikipedia, Erich Mühsam

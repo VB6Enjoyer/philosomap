@@ -1,0 +1,36 @@
+id: francesco-saverio-merlino
+name: 'Francesco Saverio Merlino'
+kind: writer
+tier: 4
+born: { year: 1856 }
+died: { year: 1930 }
+origin: { place: 'Naples', modern_country: 'Italy', coordinates: { lat: 40.84, lon: 14.25 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [politics, law, economics]
+wikidata: Q1170132
+summary: >-
+  Neapolitan lawyer who defended Malatesta in court for fifty years and spent much of that time
+  arguing with him. He left anarchism in 1897 for a libertarian socialism that would keep
+  elections, courts and markets, and criticized Marxism early for its iron laws of history. In his
+  last years he defended political prisoners under fascism.
+works:
+  - { title: 'For and Against Socialism', date: { year: 1897 } }
+image:
+  file: francesco-saverio-merlino.jpg
+  source: https://commons.wikimedia.org/wiki/File:Merlino.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: debated
+    target: malatesta
+    confidence: documented
+    note: 'Their exchange of 1897 on whether anarchists should vote is still in print.'
+    sources:
+      - 'Wikipedia, Francesco Saverio Merlino'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "He attacked the Marxist belief in historical necessity and in a workers' state."
+    sources:
+      - 'Wikipedia, Francesco Saverio Merlino'

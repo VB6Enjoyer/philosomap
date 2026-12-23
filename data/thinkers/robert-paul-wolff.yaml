@@ -1,0 +1,61 @@
+id: robert-paul-wolff
+name: 'Robert Paul Wolff'
+kind: philosopher
+tier: 3
+born: { year: 1933 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [anarchist, analytic]
+fields: [politics, ethics, epistemology]
+wikidata: Q739540
+summary: >
+  American philosopher whose short book In Defense of Anarchism poses a plain dilemma: if I have a
+  duty to decide for myself, no state can have a right to my obedience. He was also a scholar of
+  Kant and Marx. In 1992 he moved from the philosophy department at Amherst to that of Afro-American
+  studies, and wrote a book on what the change taught him.
+key_ideas:
+  - title: 'Autonomy against authority'
+    text: 'The duty to be autonomous and the right of the state to command cannot both hold.'
+works:
+  - { title: 'In Defense of Anarchism', date: { year: 1970 } }
+  - { title: 'Understanding Rawls', date: { year: 1977 } }
+  - { title: 'Understanding Marx', date: { year: 1984 } }
+image:
+  file: robert-paul-wolff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Paul_Wolff.jpg
+  license: cc-by-sa-4.0
+  credit: Ufopp
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note:
+      "His argument against the state starts from Kant's idea of autonomy, on which he had written
+      two books."
+    sources:
+      - 'Wikipedia, Robert Paul Wolff'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'He taught and wrote on Marx for decades, and called himself a Marxist in economics.'
+    sources:
+      - 'Wikipedia, Robert Paul Wolff'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Understanding Rawls reads A Theory of Justice as a defence of the existing order.'
+    sources:
+      - 'Wikipedia, Robert Paul Wolff'
+  - type: critiqued
+    target: allan-bloom
+    confidence: documented
+    note: 'His review treats The Closing of the American Mind as a comic novel by Saul Bellow, with
+      Bloom as its hero.'
+    sources:
+      - 'Wikipedia, Robert Paul Wolff'

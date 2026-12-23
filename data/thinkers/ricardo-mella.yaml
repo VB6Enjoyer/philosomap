@@ -1,0 +1,37 @@
+id: ricardo-mella
+name: 'Ricardo Mella'
+kind: writer
+tier: 4
+born: { year: 1861 }
+died: { year: 1925 }
+origin: { place: 'Vigo', modern_country: 'Spain', coordinates: { lat: 42.24, lon: -8.73 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [politics, ethics]
+wikidata: Q3049391
+summary: >-
+  Galician surveyor who was perhaps the most original anarchist theorist to write in Spanish. He
+  argued that no economic system, collectivist or communist, should be laid down in advance, since
+  free people will try several. He also took apart majority rule, and the criminology that claimed
+  to read rebellion in the shape of a skull.
+works:
+  - { title: 'The Law of Number', date: { year: 1899 } }
+  - { title: 'Lombroso and the Anarchists', date: { year: 1896 } }
+image:
+  file: ricardo-mella.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ricardo_Mella.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'He translated God and the State into Spanish.'
+    sources:
+      - 'Wikipedia, Ricardo Mella'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "He translated Kropotkin's Modern Science and Anarchism, though not without reserve."
+    sources:
+      - 'Wikipedia, Ricardo Mella'

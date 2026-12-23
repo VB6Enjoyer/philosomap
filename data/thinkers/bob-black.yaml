@@ -1,0 +1,36 @@
+id: bob-black
+name: 'Bob Black'
+kind: writer
+tier: 4
+born: { year: 1951 }
+origin:
+  { place: 'Detroit', modern_country: 'United States', coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, ethics]
+wikidata: Q1266007
+summary: >-
+  American lawyer and pamphleteer whose essay The Abolition of Work declares that no one should ever
+  work, and that what is useful should be turned into play. He is as well known for his quarrels.
+  His book Anarchy After Leftism answers Bookchin's attack on lifestyle anarchists line by line.
+works:
+  - { title: 'The Abolition of Work', date: { year: 1985 } }
+  - { title: 'Anarchy after Leftism', date: { year: 1997 } }
+image:
+  file: bob-black.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bob_Black,_2011_BAAB,_cropped.jpg
+  license: cc-by-sa-3.0
+  credit: Cast
+relations:
+  - type: critiqued
+    target: bookchin
+    confidence: documented
+    note: 'Anarchy After Leftism is a book-length reply to Bookchin.'
+    sources:
+      - 'Wikipedia, Bob Black (anarchist)'
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: 'His plan to turn work into play follows Fourier.'
+    sources:
+      - Wikipedia, Charles Fourier

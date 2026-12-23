@@ -1,0 +1,37 @@
+id: petr-chelcicky
+name: 'Petr Chelčický'
+kind: theologian
+tier: 4
+born: { year: 1390, circa: true }
+died: { year: 1460, circa: true }
+origin:
+  { place: 'Chelčice', modern_country: 'Czech Republic', coordinates: { lat: 49.12, lon: 14.17 } }
+eras: [medieval, renaissance]
+schools: [christian-anarchist]
+fields: [philosophy-of-religion, politics, ethics]
+wikidata: Q713261
+summary: >-
+  Czech lay thinker who broke with the Hussites over war. He held that a Christian may not kill,
+  hold office or live off another person's labour, and that church and state had torn the net of
+  faith like two whales when Constantine joined them. The Unity of the Brethren grew out of his
+  followers, and Tolstoy later saw in him a forerunner.
+works:
+  - { title: 'The Net of Faith', date: { year: 1443 } }
+image:
+  file: petr-chelcicky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chelcicky_and_Masters2.jpg
+  license: public-domain
+  credit: Unknown author; Petra Chelčického Síť víry
+relations:
+  - type: influenced_by
+    target: jan-hus
+    confidence: documented
+    note: 'His thought grew out of the Hussite movement, though he refused its turn to arms.'
+    sources:
+      - 'Wikipedia, Petr Chelčický'
+  - type: influenced_by
+    target: john-wycliffe
+    confidence: documented
+    note: 'He drew on Wycliffe, but rejected his defence of the three estates.'
+    sources:
+      - 'Wikipedia, Petr Chelčický'

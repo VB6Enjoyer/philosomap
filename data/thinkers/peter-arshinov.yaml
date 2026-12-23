@@ -1,0 +1,37 @@
+id: peter-arshinov
+name: 'Peter Arshinov'
+alt_names: ['Pyotr Arshinov']
+kind: writer
+tier: 4
+born: { year: 1887 }
+died: { year: 1940, circa: true }
+origin: { place: 'Nizhny Lomov', modern_country: 'Russia', coordinates: { lat: 53.53, lon: 43.68 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics, history]
+wikidata: Q721177
+summary: >-
+  Russian locksmith who blew up a police station in 1906 and was twice sentenced to death or hard
+  labour. He wrote the first history of Makhno's movement from inside it. In Paris he led the
+  group behind the Platform, which asked anarchists for unity of theory and tactics. In the 1930s
+  he went back to the Soviet Union, where he was arrested and probably executed.
+works:
+  - { title: 'History of the Makhnovist Movement', date: { year: 1923 } }
+image:
+  file: peter-arshinov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Piotr_Archinov.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: nestor-makhno
+    confidence: documented
+    note: "They ran the movement's cultural work and later wrote the Platform together."
+    sources:
+      - 'Wikipedia, Peter Arshinov'
+  - type: debated
+    target: malatesta
+    confidence: documented
+    note: 'Malatesta wrote that the Platform smelled of government and church, and Arshinov replied.'
+    sources:
+      - 'Wikipedia, Peter Arshinov'

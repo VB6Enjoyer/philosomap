@@ -1,0 +1,61 @@
+id: han-ryner
+name: 'Han Ryner'
+kind: philosopher
+tier: 4
+born: { year: 1861 }
+died: { year: 1938 }
+origin: { place: 'Nemours', modern_country: 'France', coordinates: { lat: 48.27, lon: 2.69 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, individualist-anarchist]
+fields: [ethics, literature]
+wikidata: Q268322
+summary: >-
+  French novelist and schoolteacher, voted prince of storytellers by his peers, who revived the
+  ancient sages as models of an inner anarchism. For him the wise person obeys no one, commands no
+  one and harms no one. He defended conscientious objectors and wrote plain parables in the manner
+  of the Stoics and the Cynics.
+works:
+  - { title: 'Little Manual of Individualism', date: { year: 1905 } }
+  - { title: 'The Parables of a Cynic', date: { year: 1913 } }
+image:
+  file: han-ryner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Han_Ryner_(photo).jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Epicurean ethics was one of his two main guides.'
+    sources:
+      - 'Wikipedia, Han Ryner'
+  - type: influenced_by
+    target: epictetus
+    confidence: documented
+    note: 'His manual of individualism is modelled on the Stoicism of Epictetus.'
+    sources:
+      - 'Wikipedia, Han Ryner'
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Socrates was among his models of the free sage.'
+    sources:
+      - 'Wikipedia, Han Ryner'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'He read Jesus as a teacher of freedom, and wrote a novel that retells the gospel.'
+    sources:
+      - 'Wikipedia, Han Ryner'
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'His harsh criticism of Nietzsche cost him the goodwill of the literary press.'
+    sources:
+      - 'Wikipedia, Han Ryner'
+  - type: collaborated
+    target: emile-armand
+    confidence: documented
+    note: 'Both wrote for the individualist papers, and they knew each other.'
+    sources:
+      - 'Wikipedia, Émile Armand'

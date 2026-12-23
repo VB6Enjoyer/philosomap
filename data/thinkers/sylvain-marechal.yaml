@@ -1,0 +1,42 @@
+id: sylvain-marechal
+name: 'Sylvain Maréchal'
+kind: writer
+tier: 4
+born: { year: 1750 }
+died: { year: 1803 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion, literature]
+wikidata: Q561212
+summary: >-
+  French poet and militant atheist who dreamed of a golden age without masters. His Manifesto of
+  the Equals, written for Babeuf's conspiracy, calls the French Revolution the forerunner of a
+  greater one and asks that rulers and ruled disappear. The same egalitarian also published a mock
+  bill that would forbid women to learn to read.
+works:
+  - { title: 'Manifesto of the Equals', date: { year: 1796 } }
+  - { title: 'Dictionary of Atheists', date: { year: 1800 } }
+image:
+  file: sylvain-marechal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sylvain_Marechal.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'He admired Rousseau, whose golden age he turned into pastoral verse.'
+    sources:
+      - 'Wikipedia, Sylvain Maréchal'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: 'Voltaire was among the writers who formed his attack on religion.'
+    sources:
+      - 'Wikipedia, Sylvain Maréchal'
+  - type: collaborated
+    target: gracchus-babeuf
+    confidence: documented
+    note: "He wrote the Manifesto of the Equals for Babeuf's conspiracy."
+    sources:
+      - 'Wikipedia, Sylvain Maréchal'

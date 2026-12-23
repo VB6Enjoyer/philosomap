@@ -1,0 +1,38 @@
+id: erich-muhsam
+name: 'Erich Mühsam'
+alt_names: ['Erich Muehsam']
+kind: writer
+tier: 4
+born: { year: 1878 }
+died: { year: 1934 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [literature, politics]
+wikidata: Q61722
+summary: >-
+  German poet, cabaret singer and editor of the Berlin bohemia. He helped to proclaim the council
+  republic in Munich and spent five years in a fortress for it. In the Weimar years he mocked
+  Hitler in verse. The SA arrested him the night the Reichstag burned, tortured him for more than
+  a year, and hanged him in the camp at Oranienburg.
+works:
+  - { title: 'The Revoluzzer', date: { year: 1907 } }
+  - { title: 'The Liberation of Society from the State', date: { year: 1932 } }
+image:
+  file: erich-muhsam.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1981-003-08,_Erich_M%C3%BChsam.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: gustav-landauer
+    confidence: documented
+    note: 'Landauer was his friend and teacher, and they took part together in the Munich council republic.'
+    sources:
+      - 'Wikipedia, Erich Mühsam'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'He satirized Hitler from the early 1920s, which the Nazis did not forget.'
+    sources:
+      - 'Wikipedia, Erich Mühsam'

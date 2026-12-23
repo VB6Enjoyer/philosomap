@@ -1,0 +1,60 @@
+id: dorothy-day
+name: 'Dorothy Day'
+kind: writer
+tier: 3
+born: { year: 1897 }
+died: { year: 1980 }
+origin:
+  {
+    place: 'Brooklyn Heights',
+    modern_country: 'United States',
+    coordinates: { lat: 40.7, lon: -74.0 },
+  }
+eras: [contemporary]
+schools: [anarchist, christian-anarchist]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q150281
+summary: >-
+  American journalist who became a Catholic in 1927 without giving up her radical politics. With
+  Peter Maurin she started the Catholic Worker, a penny newspaper and a chain of houses where the
+  poor are guests rather than cases. She refused to pay federal tax or to approve any war, and was
+  jailed for the last time at seventy-five. The Church has opened her cause for sainthood.
+works:
+  - { title: 'The Long Loneliness', date: { year: 1952 } }
+  - { title: 'Loaves and Fishes', date: { year: 1963 } }
+image:
+  file: dorothy-day.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dorothy_Day,_1916_(cropped).jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Tolstoy was among the writers who joined faith and radicalism for her.'
+    sources:
+      - 'Wikipedia, Dorothy Day'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "Kropotkin's mutual aid fed into the farms and houses of the Catholic Worker."
+    sources:
+      - 'Wikipedia, Dorothy Day'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: "She quoted Father Zosima's line on love in action all her life."
+    sources:
+      - 'Wikipedia, Dorothy Day'
+  - type: influenced_by
+    target: eugene-oneill
+    confidence: documented
+    note: "O'Neill, a friend of her Village years, recited The Hound of Heaven to her and stirred her sense of religion."
+    sources:
+      - 'Wikipedia, Dorothy Day'
+  - type: collaborated
+    target: ammon-hennacy
+    confidence: documented
+    note: 'They fasted, picketed and edited the Catholic Worker together.'
+    sources:
+      - 'Wikipedia, Dorothy Day'

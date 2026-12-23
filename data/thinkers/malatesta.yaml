@@ -12,7 +12,7 @@ origin:
     coordinates: { lat: 41.08, lon: 14.25 },
   }
 eras: [contemporary]
-schools: [anarchist]
+schools: [anarchist, anarcho-communist]
 fields: [politics, ethics]
 wikidata: Q215673
 summary: >-
@@ -25,11 +25,16 @@ key_ideas:
   - title: Anarchy
     text: Anarchy is a society organized without authority, by the free agreement of its members.
   - title: Will over necessity
-    text: Anarchism is not the inevitable result of natural or historical laws but a human aspiration that must be willed and fought for.
+    text:
+      Anarchism is not the inevitable result of natural or historical laws but a human aspiration
+      that must be willed and fought for.
   - title: Means and ends
-    text: The end does not justify the means; violence is justified only in defence, and a liberty imposed by force is no liberty.
+    text: The end does not justify the means; violence is justified only in defence, and a liberty
+      imposed by force is no liberty.
   - title: Organization
-    text: Anarchists must organize, and work within unions and popular movements without mistaking them for the goal.
+    text:
+      Anarchists must organize, and work within unions and popular movements without mistaking them
+      for the goal.
 works:
   - { title: Among Peasants, date: { year: 1884 } }
   - { title: Anarchy, date: { year: 1891 } }
@@ -48,6 +53,20 @@ relations:
   - type: critiqued
     target: kropotkin
     confidence: documented
-    note: Praised Kropotkin as a friend but faulted his scientific fatalism and his optimism that nature guarantees harmony.
+    note:
+      Praised Kropotkin as a friend but faulted his scientific fatalism and his optimism that nature
+      guarantees harmony.
     sources:
       - 'Malatesta, Peter Kropotkin: Recollections and Criticisms of an Old Friend (1931)'
+  - type: influenced_by
+    target: carlo-pisacane
+    confidence: documented
+    note: 'Pisacane was among the Italian sources of his circle.'
+    sources:
+      - 'Wikipedia, Camillo Berneri'
+  - type: collaborated
+    target: elisee-reclus
+    confidence: documented
+    note: 'They were friends from the years of Swiss exile.'
+    sources:
+      - 'Wikipedia, Élisée Reclus'

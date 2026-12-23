@@ -1,0 +1,65 @@
+id: ba-jin
+name: 'Ba Jin'
+alt_names: ['Pa Chin', 'Li Yaotang']
+native_name: 巴金
+kind: writer
+tier: 3
+born: { year: 1904 }
+died: { year: 2005 }
+origin: { place: 'Chengdu', modern_country: 'China', coordinates: { lat: 30.66, lon: 104.06 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [literature, politics, ethics]
+wikidata: Q13005
+summary: >-
+  Chinese novelist whose Family, on three brothers crushed or freed by a great household, taught a
+  generation to leave home. He was an anarchist in his youth and took a pen name long said to join
+  the first and last syllables of Bakunin and Kropotkin; he himself confirmed only the second. In
+  the Cultural Revolution he was made to kneel on broken glass. Afterwards he wrote the plainest
+  account of his own cowardice under Mao, and called for a museum of those years.
+works:
+  - { title: 'Family', date: { year: 1933 } }
+  - { title: 'Cold Nights', date: { year: 1947 } }
+  - { title: 'Random Thoughts', date: { year: 1986 } }
+image:
+  file: ba-jin.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E5%B7%B4%E9%87%911938.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'An Appeal to the Young made him an anarchist at fifteen, and he translated the Ethics.'
+    sources:
+      - 'Wikipedia, Ba Jin'
+  - type: influenced_by
+    target: emma-goldman
+    confidence: documented
+    note: 'He wrote to her as a young man and called her his spiritual mother.'
+    sources:
+      - 'Wikipedia, Ba Jin'
+  - type: influenced_by
+    target: bakunin
+    confidence: contested
+    note: 'The first half of his pen name is commonly traced to Bakunin, but he said that it recalled a fellow student who had died.'
+    sources:
+      - 'Wikipedia, Ba Jin'
+  - type: influenced_by
+    target: emile-zola
+    confidence: documented
+    note: "He read all of Zola's Rougon-Macquart novels in France, and they shaped his own family cycle."
+    sources:
+      - 'Wikipedia, Ba Jin'
+  - type: influenced_by
+    target: ivan-turgenev
+    confidence: documented
+    note: 'He translated Turgenev and admired his young rebels.'
+    sources:
+      - 'Wikipedia, Ba Jin'
+  - type: influenced_by
+    target: alexander-herzen
+    confidence: documented
+    note: "He translated Herzen's memoirs in his old age."
+    sources:
+      - 'Wikipedia, Ba Jin'

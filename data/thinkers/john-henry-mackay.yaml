@@ -1,0 +1,38 @@
+id: john-henry-mackay
+name: 'John Henry Mackay'
+kind: writer
+tier: 4
+born: { year: 1864 }
+died: { year: 1933 }
+origin:
+  { place: 'Greenock', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -4.77 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, individualist-anarchist]
+fields: [literature, politics, ethics]
+wikidata: Q62258
+summary: >-
+  Scottish-born German poet who rescued Max Stirner from oblivion with a biography, and set out
+  individualist anarchism in a novel of ideas on London, The Anarchists. Richard Strauss set his
+  verses to music. Under the pen name Sagitta he campaigned for what he called the nameless love
+  of men for adolescent boys, books that German courts banned.
+works:
+  - { title: 'The Anarchists', date: { year: 1891 } }
+  - { title: 'Max Stirner: His Life and His Work', date: { year: 1898 } }
+image:
+  file: john-henry-mackay.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Anarchists_-_John_Henry_Mackay.jpg
+  license: public-domain
+  credit: Author John Henry Mackay Translator George Schumm
+relations:
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: "He came upon Stirner's forgotten book in London, wrote his life and edited his essays."
+    sources:
+      - 'Wikipedia, John Henry Mackay'
+  - type: collaborated
+    target: benjamin-tucker
+    confidence: documented
+    note: 'Tucker was his friend, printed him in Liberty and published The Anarchists in America.'
+    sources:
+      - 'Wikipedia, John Henry Mackay'

@@ -1,0 +1,37 @@
+id: lucy-parsons
+name: 'Lucy Parsons'
+kind: writer
+tier: 4
+born: { year: 1851, circa: true }
+died: { year: 1942 }
+origin:
+  { place: 'Virginia', modern_country: 'United States', coordinates: { lat: 37.5, lon: -79.0 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-syndicalist]
+fields: [politics]
+wikidata: Q3090218
+summary: >-
+  American speaker whom the Chicago police were said to call more dangerous than a thousand
+  rioters. She was probably born a slave, though she always denied it. After her husband's hanging
+  she lectured for half a century, helped to found the Industrial Workers of the World and led
+  marches of the hungry. She placed class before every other cause.
+works:
+  - { title: 'The Life of Albert R. Parsons', date: { year: 1889 } }
+image:
+  file: lucy-parsons.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucy_Parsons.1920.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: eugene-debs
+    confidence: documented
+    note: 'Both were among the founders of the Industrial Workers of the World in 1905.'
+    sources:
+      - 'Wikipedia, Lucy Parsons'
+  - type: debated
+    target: emma-goldman
+    confidence: documented
+    note: 'They disagreed openly on whether free love belonged in the anarchist cause.'
+    sources:
+      - 'Wikipedia, Lucy Parsons'

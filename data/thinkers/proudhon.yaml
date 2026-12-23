@@ -7,7 +7,7 @@ born: { year: 1809 }
 died: { year: 1865 }
 origin: { place: Besançon, modern_country: France, coordinates: { lat: 47.24, lon: 6.02 } }
 eras: [nineteenth-century]
-schools: [anarchist]
+schools: [anarchist, mutualist]
 fields: [politics, economics]
 wikidata: Q5749
 summary: >-
@@ -51,3 +51,9 @@ relations:
     sources:
       - "Pierre-Joseph Proudhon, Du principe de l'art et de sa destination sociale (1865)"
       - 'Wikipedia, Gustave Courbet'
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: "As a young printer he saw Fourier's book through the press, and said that for weeks he was captive to that bizarre genius."
+    sources:
+      - 'Wikipedia, Pierre-Joseph Proudhon'

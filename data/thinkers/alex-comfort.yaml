@@ -1,0 +1,33 @@
+id: alex-comfort
+name: 'Alex Comfort'
+kind: scientist
+tier: 4
+born: { year: 1920 }
+died: { year: 2000 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [ethics, politics, literature, natural-philosophy]
+wikidata: Q621458
+summary: >
+  English physician, poet and student of ageing who became famous for The Joy of Sex. He held that
+  power attracts delinquents, and that modern states give them office. A pacifist in the Second
+  World War, he publicly condemned the Allied bombing of civilians. He was jailed with Bertrand
+  Russell in 1961 for organizing a sit-down against the bomb.
+works:
+  - { title: 'Authority and Delinquency in the Modern State', date: { year: 1950 } }
+  - { title: 'The Joy of Sex', date: { year: 1972 } }
+relations:
+  - type: debated
+    target: orwell
+    confidence: documented
+    note: 'They fought over pacifism in prose and in verse in 1942 and 1943, then became friendly.'
+    sources:
+      - 'Wikipedia, Alex Comfort'
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: 'Both were in the Committee of 100 and were jailed for its protest.'
+    sources:
+      - 'Wikipedia, Alex Comfort'
