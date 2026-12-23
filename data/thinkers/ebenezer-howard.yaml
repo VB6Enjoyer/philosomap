@@ -1,0 +1,44 @@
+id: ebenezer-howard
+name: Ebenezer Howard
+kind: writer
+tier: 3
+born: { year: 1850 }
+died: { year: 1928 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, visual-arts]
+wikidata: Q23766
+summary: >-
+  London shorthand writer who tried farming in Nebraska, read Bellamy and Henry George, and at
+  forty-eight published a plan for new towns. He lived to see two of them, Letchworth and Welwyn,
+  and died in the second. Planners have copied him ever since, often keeping the gardens and
+  forgetting the common ownership of land.
+key_ideas:
+  - title: 'The garden city'
+    text: 'A town of about thirty thousand with its own work, ringed by farmland and owned in common, joins the good of town and country; when it is full, found another.'
+works:
+  - { title: 'To-Morrow: A Peaceful Path to Real Reform', date: { year: 1898 } }
+image:
+  file: ebenezer-howard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ebenezer_Howard.jpg
+  license: public-domain
+  credit: Marnanel at English Wikipedia
+relations:
+  - type: influenced_by
+    target: edward-bellamy
+    confidence: documented
+    note: 'Read Looking Backward and at first planned to try its ideas on a small scale.'
+    sources:
+      - 'Wikipedia, Ebenezer Howard'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Read Progress and Poverty and kept from it the idea that rising land values belong to the community.'
+    sources:
+      - 'Wikipedia, Ebenezer Howard'
+  - type: influenced_by
+    target: james-silk-buckingham
+    confidence: scholarly
+    note: 'Mumford holds that Howard rebuilt his old utopia and made it practical.'
+    sources:
+      - 'Lewis Mumford, Historia de las utopías (Spanish edition of The Story of Utopias), pdf p. 120'

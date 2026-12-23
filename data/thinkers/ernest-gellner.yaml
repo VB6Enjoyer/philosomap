@@ -1,0 +1,46 @@
+id: ernest-gellner
+name: Ernest Gellner
+kind: philosopher
+tier: 3
+born: { year: 1925 }
+died: { year: 1995 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [politics, history, philosophy-of-language]
+wikidata: Q170078
+summary: >-
+  Raised in Prague, which he fled in 1939, he made his name by mocking the linguistic philosophy
+  of Oxford and then studied the Berber saints of the High Atlas. He taught in London and
+  Cambridge and returned to Prague at the end of his life to direct a centre on nationalism.
+key_ideas:
+  - title: 'Nationalism makes nations'
+    text: 'Industrial society needs mobile people schooled in one standard culture; states supply it, and invent the nation they claim to awaken.'
+works:
+  - { title: 'Words and Things', date: { year: 1959 } }
+  - { title: 'Saints of the Atlas', date: { year: 1969 } }
+  - { title: 'Nations and Nationalism', date: { year: 1983 } }
+relations:
+  - type: influenced_by
+    target: ibn-khaldun
+    confidence: documented
+    note: 'Rebuilt his cycle of tribe and city as a model of traditional Muslim society.'
+    sources:
+      - 'Ernest Gellner, Muslim Society (1981)'
+  - type: studied_under
+    target: raymond-firth
+    confidence: documented
+    note: 'Wrote his doctorate on the Berber saints of the Atlas under him.'
+    sources:
+      - 'Wikipedia, Ernest Gellner'
+  - type: critiqued
+    target: j-l-austin
+    confidence: documented
+    note: 'Attacked the linguistic philosophy of Oxford, with Austin at its centre, as a way of making thought trivial.'
+    sources:
+      - 'Wikipedia, Ernest Gellner'
+  - type: critiqued
+    target: wittgenstein
+    confidence: documented
+    note: 'Thought the philosophy inspired by him totally misguided.'
+    sources:
+      - 'Wikipedia, Ernest Gellner'

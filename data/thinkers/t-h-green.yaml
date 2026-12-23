@@ -1,0 +1,46 @@
+id: t-h-green
+name: T. H. Green
+alt_names: ['Thomas Hill Green']
+kind: philosopher
+tier: 3
+born: { year: 1836 }
+died: { year: 1882 }
+origin: { place: 'Birkin', modern_country: United Kingdom, coordinates: { lat: 53.73, lon: -1.2 } }
+eras: [nineteenth-century]
+fields: [ethics, politics, metaphysics]
+wikidata: Q369621
+summary: >-
+  Oxford teacher who brought Kant and Hegel to bear against the empiricism of Hume. He argued that
+  freedom is a positive power to do something worth doing, and that the state may limit contracts
+  to give it to all. He sat on the Oxford town council and campaigned for temperance and for
+  schools. His pupils carried his ideas into the reforms of the next generation.
+key_ideas:
+  - title: 'Positive freedom'
+    text: 'Being left alone is not enough: people are free when they have the power to make the best of themselves in common with others.'
+works:
+  - { title: 'Prolegomena to Ethics', date: { year: 1883 } }
+  - { title: 'Lectures on the Principles of Political Obligation', date: { year: 1886 } }
+image:
+  file: t-h-green.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomashillgreen.jpg
+  license: public-domain
+  credit: Unknown author; Liberal Democrat History Group
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Took from him the idea that spirit works itself out in history and institutions.'
+    sources:
+      - 'Wikipedia, Thomas Hill Green'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Built his ethics on a self that is more than its desires.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, Thomas Hill Green'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Edited his works and prefaced them with a book-length attack on his empiricism.'
+    sources:
+      - 'Wikipedia, Thomas Hill Green'

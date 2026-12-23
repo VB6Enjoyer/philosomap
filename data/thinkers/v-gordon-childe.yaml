@@ -1,0 +1,34 @@
+id: v-gordon-childe
+name: V. Gordon Childe
+kind: scientist
+tier: 3
+born: { year: 1892 }
+died: { year: 1957 }
+origin: { place: 'Sydney', modern_country: Australia, coordinates: { lat: -33.87, lon: 151.21 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics]
+wikidata: Q154655
+summary: >-
+  Australian archaeologist who dug the Neolithic village of Skara Brae in Orkney and drew the
+  first broad picture of European prehistory. He used Marxism as a tool to explain how tools and
+  food changed society, and attacked the racial archaeology of the Nazis. Back in Australia, he
+  ended his life at a cliff in the Blue Mountains.
+key_ideas:
+  - title: 'Two revolutions'
+    text: 'Farming was a revolution, and so was the city, with its surplus, its writing and its rulers: humanity made itself by changing how it lived.'
+works:
+  - { title: 'Man Makes Himself', date: { year: 1936 } }
+  - { title: 'What Happened in History', date: { year: 1942 } }
+image:
+  file: v-gordon-childe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gordon_Childe.jpg
+  license: public-domain
+  credit: Swan Watson, Andrew; The National Library of Australia ()
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Used Marxist ideas to interpret the past, as he said, because and in so far as they worked.'
+    sources:
+      - 'Wikipedia, V. Gordon Childe'

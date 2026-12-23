@@ -1,0 +1,39 @@
+id: fernand-braudel
+name: Fernand Braudel
+kind: writer
+tier: 2
+born: { year: 1902 }
+died: { year: 1985 }
+origin:
+  { place: 'Luméville-en-Ornois', modern_country: France, coordinates: { lat: 48.52, lon: 5.53 } }
+eras: [contemporary]
+fields: [history, economics]
+wikidata: Q185105
+summary: >-
+  French historian who taught in Algiers and São Paulo and drafted his great book on the
+  Mediterranean from memory in German prison camps. As head of the Annales school he turned
+  historians from kings and battles to climate, roads, prices and daily bread.
+key_ideas:
+  - title: 'The long duration'
+    text: 'Under the quick time of events run the slow time of economies and societies and the almost motionless time of mountains, seas and habits.'
+  - title: 'Capitalism above the market'
+    text: 'Capitalism is the top floor, where great merchants and states escape competition; the market of ordinary exchange lies below it.'
+works:
+  - {
+      title: 'The Mediterranean and the Mediterranean World in the Age of Philip II',
+      date: { year: 1949 },
+    }
+  - { title: 'Civilization and Capitalism', date: { year: 1979 } }
+relations:
+  - type: collaborated
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Taught with him in the French mission that helped to found the University of São Paulo.'
+    sources:
+      - 'Wikipedia, Fernand Braudel'
+  - type: influenced_by
+    target: werner-sombart
+    confidence: documented
+    note: 'Drew on his history of capitalism for the third volume of Civilization and Capitalism.'
+    sources:
+      - 'Wikipedia, Fernand Braudel'

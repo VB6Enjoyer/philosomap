@@ -1,0 +1,33 @@
+id: harold-lasswell
+name: Harold Lasswell
+kind: sociologist
+tier: 4
+born: { year: 1902 }
+died: { year: 1978 }
+origin:
+  {
+    place: 'Donnellson, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 39.03, lon: -89.47 },
+  }
+eras: [contemporary]
+fields: [politics, psychology]
+wikidata: Q314462
+summary: >-
+  Chicago-trained political scientist who studied the propaganda of the First World War, brought
+  psychoanalysis into the study of politicians and helped to found the study of communication. In
+  an encyclopaedia article of the 1930s he warned against dogmas about men being the best judges
+  of their own interests.
+key_ideas:
+  - title: 'Who says what'
+    text: 'Study an act of communication by asking who says what, in which channel, to whom, with what effect.'
+works:
+  - { title: 'Propaganda Technique in the World War', date: { year: 1927 } }
+  - { title: 'Politics: Who Gets What, When, How', date: { year: 1936 } }
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Met his work through an uncle and brought it into the study of politicians.'
+    sources:
+      - 'Wikipedia, Harold Lasswell'

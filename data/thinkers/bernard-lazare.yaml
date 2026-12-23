@@ -1,0 +1,40 @@
+id: bernard-lazare
+name: Bernard Lazare
+kind: writer
+tier: 3
+born: { year: 1865 }
+died: { year: 1903 }
+origin: { place: 'Nîmes', modern_country: France, coordinates: { lat: 43.84, lon: 4.36 } }
+eras: [nineteenth-century]
+schools: [anarchist]
+fields: [politics, literature, history]
+wikidata: Q822562
+summary: >-
+  Anarchist critic whose early history of antisemitism laid part of the blame on the Jews
+  themselves. The Dreyfus case changed him: he wrote the first pamphlet for the condemned captain,
+  joined Herzl's cause, and broke with him over how it was run. He died at thirty-eight, and Péguy
+  wrote his memorial.
+key_ideas:
+  - title: 'The conscious pariah'
+    text: 'A Jew should neither beg admission as a parvenu nor suffer quietly, but rebel as an outcast on behalf of all the oppressed.'
+works:
+  - { title: 'Antisemitism: Its History and Causes', date: { year: 1894 } }
+  - { title: "Une erreur judiciaire: la vérité sur l'affaire Dreyfus", date: { year: 1896 } }
+image:
+  file: bernard-lazare.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lazare_bernard01.jpg
+  license: cc-by-sa-3.0
+  credit: unknown
+relations:
+  - type: critiqued
+    target: edouard-drumont
+    confidence: documented
+    note: 'Answered him in print and fought a duel with him.'
+    sources:
+      - 'Wikipedia, Bernard Lazare'
+  - type: collaborated
+    target: herzl
+    confidence: documented
+    note: 'Travelled with him for the Zionist cause, then broke with him over its tendencies, processes and actions.'
+    sources:
+      - 'Wikipedia, Bernard Lazare'

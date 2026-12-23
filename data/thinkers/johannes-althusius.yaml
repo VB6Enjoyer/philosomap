@@ -1,0 +1,32 @@
+id: johannes-althusius
+name: Johannes Althusius
+alt_names: ['Johannes Althaus']
+kind: philosopher
+tier: 3
+born: { year: 1563 }
+died: { year: 1638 }
+origin: { place: 'Diedenshausen', modern_country: Germany, coordinates: { lat: 51.0, lon: 8.47 } }
+eras: [renaissance, early-modern]
+fields: [politics, law]
+wikidata: Q60389
+summary: >-
+  Calvinist jurist who taught at Herborn and then served for over thirty years as legal officer of
+  Emden, defending the city against its count. Against Bodin he placed sovereignty in the people
+  as an organised body. Theorists of federalism have reclaimed him as an ancestor.
+key_ideas:
+  - title: 'A society of societies'
+    text: 'Families, guilds, cities and provinces join by agreement into ever larger bodies, each keeping its own government, and the commonwealth is made of them, not of single persons.'
+works:
+  - { title: 'Politica', date: { year: 1603 } }
+image:
+  file: johannes-althusius.png
+  source: https://commons.wikimedia.org/wiki/File:JohannesAlthusius.png
+  license: public-domain
+  credit: Jean-Jacques Boissard (?)
+relations:
+  - type: critiqued
+    target: bodin
+    confidence: documented
+    note: 'Denied that sovereignty belongs to the ruler, as Bodin taught, and gave it to the people as a body.'
+    sources:
+      - 'Johannes Althusius, Politica (1603)'

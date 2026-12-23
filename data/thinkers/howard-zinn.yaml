@@ -1,0 +1,44 @@
+id: howard-zinn
+name: Howard Zinn
+kind: writer
+tier: 3
+born: { year: 1922 }
+died: { year: 2010 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q119546
+summary: >-
+  Shipyard worker and bombardier who became a historian, taught at Spelman College and was
+  dismissed for siding with his black students. His history of the United States from below has
+  sold millions of copies. Historians praise what it brought in and fault it for flattening the
+  rest.
+key_ideas:
+  - title: 'History from below'
+    text: 'Tell the discovery of America from the side of the Arawaks and the constitution from that of the slaves; there is no neutral place to stand on a moving train.'
+works:
+  - { title: "A People's History of the United States", date: { year: 1980 } }
+  - { title: "You Can't Be Neutral on a Moving Train", date: { year: 1994 } }
+image:
+  file: howard-zinn.jpg
+  source: https://commons.wikimedia.org/wiki/File:Howard_Zinn,_2009_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Jim from Stevens Point, WI, USA
+relations:
+  - type: collaborated
+    target: chomsky
+    confidence: documented
+    note: 'Was his friend and ally in the movement against the Vietnam War; together they edited and annotated the Pentagon Papers.'
+    sources:
+      - 'Wikipedia, Howard Zinn'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Was moved by the vision of the young Marx and disliked his later dogmatism.'
+    sources:
+      - 'Wikipedia, Howard Zinn'

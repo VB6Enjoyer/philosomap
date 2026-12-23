@@ -1,0 +1,46 @@
+id: raymond-unwin
+name: Raymond Unwin
+kind: artist
+tier: 4
+born: { year: 1863 }
+died: { year: 1940 }
+origin:
+  { place: 'Rotherham', modern_country: United Kingdom, coordinates: { lat: 53.43, lon: -1.36 } }
+eras: [nineteenth-century, contemporary]
+fields: [visual-arts, politics]
+wikidata: Q977815
+summary: >-
+  Socialist engineer, follower of Morris and friend of Edward Carpenter, who with Barry Parker
+  laid out Letchworth and Hampstead Garden Suburb. His rules on light, space and gardens shaped
+  the public housing that Britain built after the First World War.
+key_ideas:
+  - title: 'Nothing gained by overcrowding'
+    text: 'Fewer roads and more open ground cost no more than packed terraces, and give each family air.'
+works:
+  - { title: 'Town Planning in Practice', date: { year: 1909 } }
+  - { title: 'Nothing Gained by Overcrowding!', date: { year: 1912 } }
+image:
+  file: raymond-unwin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raymondunwin.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: ebenezer-howard
+    confidence: documented
+    note: 'Designed Letchworth, the first of his garden cities, with Barry Parker.'
+    sources:
+      - 'Lewis Mumford, La ciudad en la historia (Spanish edition of The City in History), pdf p. 238'
+      - 'Wikipedia, Raymond Unwin'
+  - type: influenced_by
+    target: edward-carpenter
+    confidence: documented
+    note: 'Was a close friend of his and learned from him the plain communal life.'
+    sources:
+      - 'Wikipedia, Raymond Unwin'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Was inspired by his lectures and became secretary of the Manchester branch of his Socialist League.'
+    sources:
+      - 'Wikipedia, Raymond Unwin'
