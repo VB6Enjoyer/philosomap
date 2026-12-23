@@ -1,0 +1,59 @@
+id: alexandre-koyre
+name: 'Alexandre Koyré'
+native_name: Александр Койре
+kind: philosopher
+tier: 3
+born: { year: 1892 }
+died: { year: 1964 }
+origin: { place: 'Taganrog', modern_country: 'Russia', coordinates: { lat: 47.23, lon: 38.9 } }
+eras: [contemporary]
+schools: [phenomenologist]
+fields: [philosophy-of-science, history, philosophy-of-religion]
+wikidata: Q319243
+summary: >-
+  Alexander Koyra of Taganrog, who had been in a tsarist prison at seventeen with a copy of the
+  Logical Investigations, taught the French that science is made in the head. Galileo did not roll
+  balls first and think afterwards; he changed what a world is, and most of his experiments could
+  not have worked as told. Between the closed world and the infinite universe lies a revolution of
+  philosophy. Kuhn learned from him what a revolution is.
+works:
+  - { title: 'Galileo Studies', date: { year: 1939 } }
+  - { title: 'From the Closed World to the Infinite Universe', date: { year: 1957 } }
+  - { title: 'Newtonian Studies', date: { year: 1965 } }
+relations:
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'His student at Göttingen, though Husserl turned down his thesis.'
+    sources:
+      - 'Wikipedia, Alexandre Koyré'
+  - type: studied_under
+    target: hilbert
+    confidence: documented
+    note: 'Took his courses in Göttingen.'
+    sources:
+      - 'Wikipedia, Alexandre Koyré'
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: 'Heard him in Paris.'
+    sources:
+      - 'Wikipedia, Alexandre Koyré'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Held that modern science was won when Galileo sided with Plato against Aristotle.'
+    sources:
+      - 'Alexandre Koyré, Galileo and Plato (1943)'
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'His three studies of 1939 began a new way of writing the history of science.'
+    sources:
+      - 'Wikipedia, Alexandre Koyré'
+  - type: collaborated
+    target: kojeve
+    confidence: documented
+    note: 'A friend, who took over his course on Hegel in 1933 and made it famous.'
+    sources:
+      - 'Wikipedia, Alexandre Koyré'

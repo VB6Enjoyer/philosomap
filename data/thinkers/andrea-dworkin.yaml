@@ -1,0 +1,48 @@
+id: andrea-dworkin
+name: 'Andrea Dworkin'
+kind: writer
+tier: 3
+born: { year: 1946 }
+died: { year: 2005 }
+origin:
+  { place: 'Camden', modern_country: 'United States', coordinates: { lat: 39.94, lon: -75.11 } }
+eras: [contemporary]
+schools: [second-wave-feminist, radical-feminist]
+fields: [politics, literature]
+wikidata: Q241398
+summary: >-
+  In overalls, and in a voice that shook halls, she told men to give her a twenty-four-hour truce
+  during which there would be no rape. Pornography, she held, is not speech about women but
+  something done to women. She and MacKinnon wrote a law that let them sue, which conservatives
+  liked and the courts struck out. She had been a battered wife and, for a time, a prostitute, and
+  wrote as one who had been there. She never said that all intercourse is rape, but was quoted for
+  it every day.
+works:
+  - { title: 'Woman Hating', date: { year: 1974 } }
+  - { title: 'Pornography: Men Possessing Women', date: { year: 1981 } }
+  - { title: 'Right-Wing Women', date: { year: 1983 } }
+  - { title: 'Intercourse', date: { year: 1987 } }
+image:
+  file: andrea-dworkin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrea_Dworkin_1985_(facecrop).jpg
+  license: cc-by-sa-4.0
+  credit: MaryMotleyKalergisPhotography
+relations:
+  - type: collaborated
+    target: catharine-mackinnon
+    confidence: documented
+    note: 'Wrote with her the civil rights ordinances of Minneapolis and Indianapolis.'
+    sources:
+      - 'Wikipedia, Andrea Dworkin'
+  - type: influenced_by
+    target: kate-millett
+    confidence: scholarly
+    note: 'Said that the world had been asleep and Kate Millett woke it up.'
+    sources:
+      - 'Andrea Dworkin, in the New Statesman (2003)'
+  - type: influenced_by
+    target: jean-genet
+    confidence: documented
+    note: 'One of the writers she admired most, for all her war on what such men wrote.'
+    sources:
+      - 'Wikipedia, Andrea Dworkin'

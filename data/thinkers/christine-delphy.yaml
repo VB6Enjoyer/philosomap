@@ -1,0 +1,49 @@
+id: christine-delphy
+name: 'Christine Delphy'
+kind: sociologist
+tier: 3
+born: { year: 1941 }
+origin:
+  {
+    place: '14th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.83, lon: 2.33 },
+  }
+eras: [contemporary]
+schools: [second-wave-feminist, materialist-feminist]
+fields: [politics, economics]
+wikidata: Q376066
+summary: >-
+  She was asked in 1970 what the main enemy was, and answered: not capital but the husband. A
+  farmer's wife who raises hens for sale works, and he sells the hens; the same work without a
+  wage is what marriage is everywhere. That is a way of producing and has a class of its own.
+  Gender comes before sex, she added: the division makes the difference. She opposed the French
+  law against the veil.
+works:
+  - { title: 'The Main Enemy', date: { year: 1970 } }
+  - { title: 'Close to Home', date: { year: 1984 } }
+  - { title: 'Classer, dominer', date: { year: 2008 } }
+image:
+  file: christine-delphy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christine_Delphy.jpeg
+  license: cc-by-sa-4.0
+  credit: Matthisvalerie
+relations:
+  - type: collaborated
+    target: beauvoir
+    confidence: documented
+    note: 'Founded Nouvelles questions féministes with her.'
+    sources:
+      - 'Wikipedia, Christine Delphy'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned his method on the household, where he had seen no economy.'
+    sources:
+      - 'Wikipedia, Christine Delphy'
+  - type: studied_under
+    target: pierre-bourdieu
+    confidence: documented
+    note: 'Her adviser, who told her that nobody could direct a thesis on women. She took inheritance instead, and found the family at work there.'
+    sources:
+      - 'Wikipedia, Christine Delphy'

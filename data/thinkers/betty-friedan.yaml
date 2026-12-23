@@ -1,0 +1,55 @@
+id: betty-friedan
+name: 'Betty Friedan'
+kind: writer
+tier: 2
+born: { year: 1921 }
+died: { year: 2006 }
+origin:
+  { place: 'Peoria', modern_country: 'United States', coordinates: { lat: 40.69, lon: -89.59 } }
+eras: [contemporary]
+schools: [second-wave-feminist]
+fields: [politics, psychology]
+wikidata: Q234604
+summary: >-
+  Is this all? Each suburban wife, she wrote in 1963, asked it of herself while she made the beds.
+  The problem had no name, so she gave it one, the feminine mystique, and three million copies
+  went out. She had written for union papers before, a thing she kept quiet about. She founded the
+  National Organization for Women on a napkin, led fifty thousand down Fifth Avenue, and
+  quarrelled with nearly everyone who came after her.
+key_ideas:
+  - title: 'The feminine mystique'
+    text: 'The belief that a woman finds herself only as a wife and mother, sold to her by magazines, doctors and professors.'
+works:
+  - { title: 'The Feminine Mystique', date: { year: 1963 } }
+  - { title: 'It Changed My Life', date: { year: 1976 } }
+  - { title: 'The Second Stage', date: { year: 1981 } }
+image:
+  file: betty-friedan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Betty_Friedan_1960.jpg
+  license: public-domain
+  credit: Fred Palumbo, World Telegram staff photographer. Restored by Adam Cuerden
+relations:
+  - type: studied_under
+    target: erik-erikson
+    confidence: documented
+    note: "Studied with him at Berkeley in 1943; his identity crisis became her housewife's."
+    sources:
+      - 'Wikipedia, Betty Friedan'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Gave him a chapter, as the man whose theory had sent women back to the kitchen.'
+    sources:
+      - 'Wikipedia, Betty Friedan'
+  - type: influenced_by
+    target: beauvoir
+    confidence: scholarly
+    note: 'Had read The Second Sex, and admitted late how much she owed to it. A meeting in 1975 went badly.'
+    sources:
+      - 'Betty Friedan, It Changed My Life (1976)'
+  - type: debated
+    target: gloria-steinem
+    confidence: documented
+    note: "Allies in the Women's Political Caucus and rivals for the ear of the country."
+    sources:
+      - 'Wikipedia, Betty Friedan'

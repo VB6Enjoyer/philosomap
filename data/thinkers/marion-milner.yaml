@@ -1,0 +1,42 @@
+id: marion-milner
+name: 'Marion Milner'
+alt_names: ['Joanna Field']
+kind: psychologist
+tier: 4
+born: { year: 1900 }
+died: { year: 1998 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology, visual-arts]
+wikidata: Q3293662
+summary: >-
+  What do I really like? At twenty-six she found that she did not know, so she began to write down
+  each day what had made her happy, and was surprised: hardly anything that she was supposed to
+  want. The book came out in 1934 as by Joanna Field. Later, as an analyst, she wrote on why one
+  cannot paint, and on Susan, a patient who drew thousands of pictures over sixteen years. She was
+  still making collages at ninety-eight.
+works:
+  - { title: 'A Life of One’s Own', date: { year: 1934 } }
+  - { title: 'On Not Being Able to Paint', date: { year: 1950 } }
+  - { title: 'The Hands of the Living God', date: { year: 1969 } }
+relations:
+  - type: studied_under
+    target: joan-riviere
+    confidence: documented
+    note: 'Supervised by her in her training.'
+    sources:
+      - 'Wikipedia, Marion Milner'
+  - type: collaborated
+    target: donald-winnicott
+    confidence: scholarly
+    note: 'Friends, who learned from each other what play is. He sent her Susan.'
+    sources:
+      - 'Marion Milner, The Hands of the Living God (1969)'
+  - type: influenced_by
+    target: jean-piaget
+    confidence: documented
+    note: 'Studied him in the thirties, and the Jungians as well.'
+    sources:
+      - 'Wikipedia, Marion Milner'

@@ -1,0 +1,44 @@
+id: frieda-fromm-reichmann
+name: 'Frieda Fromm-Reichmann'
+kind: psychologist
+tier: 3
+born: { year: 1889 }
+died: { year: 1957 }
+origin: { place: 'Karlsruhe', modern_country: 'Germany', coordinates: { lat: 49.02, lon: 8.4 } }
+eras: [contemporary]
+schools: [neo-freudian]
+fields: [psychology, natural-philosophy]
+wikidata: Q63406
+summary: >-
+  Four foot ten, and afraid of nobody. She ran a kosher sanatorium in Heidelberg, and at Chestnut
+  Lodge in Maryland she sat down beside people whom no one had spoken to for years, on the floor
+  if they sat on the floor. One of them got well and wrote I Never Promised You a Rose Garden,
+  where she is Dr Fried. The patient needs an experience, she used to say, not an explanation. Her
+  phrase about the schizophrenogenic mother was a mistake, and hurt many.
+works:
+  - { title: 'Principles of Intensive Psychotherapy', date: { year: 1950 } }
+relations:
+  - type: collaborated
+    target: erich-fromm
+    confidence: documented
+    note: 'He was her patient, then her husband for a few years, and her friend for good.'
+    sources:
+      - 'Wikipedia, Frieda Fromm-Reichmann'
+  - type: collaborated
+    target: harry-stack-sullivan
+    confidence: documented
+    note: 'Friends and allies in Washington in the talking cure of psychosis.'
+    sources:
+      - 'Wikipedia, Frieda Fromm-Reichmann'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Told him that she worked with the mad. He replied that he did not envy her.'
+    sources:
+      - 'Wikipedia, Frieda Fromm-Reichmann'
+  - type: collaborated
+    target: georg-groddeck
+    confidence: scholarly
+    note: 'One of the friends who went to stay with him at Baden-Baden, and learned from his boldness.'
+    sources:
+      - 'Gail A. Hornstein, To Redeem One Person Is to Redeem the World (2000)'

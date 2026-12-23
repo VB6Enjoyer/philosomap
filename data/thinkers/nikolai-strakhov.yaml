@@ -1,0 +1,56 @@
+id: nikolai-strakhov
+name: 'Nikolai Strakhov'
+alt_names: ['Nikolay Strakhov']
+native_name: Николай Страхов
+kind: philosopher
+tier: 4
+born: { year: 1828 }
+died: { year: 1896 }
+origin: { place: 'Belgorod', modern_country: 'Russia', coordinates: { lat: 50.6, lon: 36.6 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-science, literature]
+wikidata: Q2636293
+summary: >-
+  The friend of two giants, who published Dostoevsky's life and corrected Tolstoy's proofs, and
+  told each what he thought of the other. A biologist by training, he spent his own strength on a
+  struggle against the West in Russian literature. After Dostoevsky's death he wrote Tolstoy a
+  letter so ugly about him that scholars still argue whether it was slander.
+works:
+  - { title: 'The World as a Whole', date: { year: 1872 } }
+  - { title: 'The Struggle with the West in Our Literature', date: { year: 1882 } }
+image:
+  file: nikolai-strakhov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolay_Strakhov.jpg
+  license: public-domain
+  credit: unknown/не известно
+relations:
+  - type: collaborated
+    target: tolstoy
+    confidence: documented
+    note: 'The closest reader he had for twenty-five years: Anna Karenina passed through his hands.'
+    sources:
+      - 'Wikipedia, Nikolay Strakhov'
+  - type: collaborated
+    target: dostoevsky
+    confidence: documented
+    note: 'Fellow editors of Time and The Epoch; he wrote his first biography.'
+    sources:
+      - 'Wikipedia, Nikolay Strakhov'
+  - type: influenced_by
+    target: nikolai-danilevsky
+    confidence: documented
+    note: 'Published Russia and Europe, and defended it to the end.'
+    sources:
+      - 'Wikipedia, Nikolay Strakhov'
+  - type: debated
+    target: solovyov
+    confidence: documented
+    note: 'Quarrelled with him in print for years about Danilevsky.'
+    sources:
+      - 'Vladimir Solovyov, The National Question in Russia (1891)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Counted himself a Hegelian of the kind that looks for the whole in the living thing.'
+    sources:
+      - 'Wikipedia (Russian), Николай Страхов'

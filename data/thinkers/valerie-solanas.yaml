@@ -1,0 +1,43 @@
+id: valerie-solanas
+name: 'Valerie Solanas'
+kind: writer
+tier: 4
+born: { year: 1936 }
+died: { year: 1988 }
+origin:
+  {
+    place: 'Ventnor City',
+    modern_country: 'United States',
+    coordinates: { lat: 39.34, lon: -74.48 },
+  }
+eras: [contemporary]
+schools: [radical-feminist]
+fields: [literature, politics]
+wikidata: Q11093
+summary: >-
+  Life being a bore, the SCUM Manifesto begins, there is nothing left for public-spirited women
+  but to overthrow the government, eliminate the money system, institute complete automation and
+  destroy the male sex. She sold it on the street, and men paid more. On 3 June 1968 she shot Andy
+  Warhol, who had lost a play of hers and never fully recovered. Some feminists took her up,
+  others said that she was ill. She was, and she had meant it to be funny, and also not.
+works:
+  - { title: 'SCUM Manifesto', date: { year: 1967 } }
+  - { title: 'Up Your Ass', date: { year: 1965 } }
+image:
+  file: valerie-solanas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Valerie_Solanas_1968_2.jpg
+  license: public-domain
+  credit: Associated Press
+relations:
+  - type: critiqued
+    target: andy-warhol
+    confidence: documented
+    note: 'Believed that he and her publisher were stealing her work, and tried to kill him.'
+    sources:
+      - 'Wikipedia, Valerie Solanas'
+  - type: influenced_by
+    target: jonathan-swift
+    confidence: scholarly
+    note: 'Readers who take the Manifesto as satire set it beside his Modest Proposal.'
+    sources:
+      - 'Wikipedia, Valerie Solanas'

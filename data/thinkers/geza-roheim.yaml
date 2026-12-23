@@ -1,0 +1,46 @@
+id: geza-roheim
+name: 'Géza Róheim'
+native_name: Róheim Géza
+kind: sociologist
+tier: 4
+born: { year: 1891 }
+died: { year: 1953 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [history, psychology]
+wikidata: Q955121
+summary: >-
+  The first analyst to do fieldwork. With money from a princess he went to Central Australia in
+  1929, learned Aranda and asked the elders for their dreams. Culture, he concluded, is a thing
+  which a creature that is born too early makes up to bear the dark, so all peoples have the same
+  childhood in different clothes. The anthropologists liked his dreams better than his theory.
+works:
+  - { title: 'Animism, Magic, and the Divine King', date: { year: 1930 } }
+  - { title: 'The Riddle of the Sphinx', date: { year: 1934 } }
+  - { title: 'Psychoanalysis and Anthropology', date: { year: 1950 } }
+relations:
+  - type: studied_under
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'Analysed by him in Budapest, in 1915 and 1916.'
+    sources:
+      - 'Wikipedia, Géza Róheim'
+  - type: debated
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Went to the field to prove against him that Oedipus is everywhere, and found that he was.'
+    sources:
+      - 'Wikipedia, Géza Róheim'
+  - type: collaborated
+    target: marie-bonaparte
+    confidence: documented
+    note: 'She paid for the expedition.'
+    sources:
+      - 'Wikipedia, Marie Bonaparte'
+  - type: influenced_by
+    target: james-george-frazer
+    confidence: scholarly
+    note: 'Began in his library with magic and dying kings.'
+    sources:
+      - 'Géza Róheim, Animism, Magic, and the Divine King (1930)'

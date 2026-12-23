@@ -1,0 +1,52 @@
+id: harry-stack-sullivan
+name: 'Harry Stack Sullivan'
+kind: psychologist
+tier: 3
+born: { year: 1892 }
+died: { year: 1949 }
+origin:
+  { place: 'Norwich', modern_country: 'United States', coordinates: { lat: 42.53, lon: -75.52 } }
+eras: [contemporary]
+schools: [neo-freudian]
+fields: [psychology, natural-philosophy]
+wikidata: Q354331
+summary: >-
+  A lonely farm boy from upstate New York who may once have been ill himself, and could talk with
+  schizophrenics. On his ward near Baltimore nurses might not come in and nearly all the patients
+  got better. A personality, he held, is what goes on between people; the one alone in the skull
+  is a fiction. We are all much more simply human than otherwise. He died in Paris, back from a
+  meeting on how to prevent war.
+works:
+  - { title: 'Conceptions of Modern Psychiatry', date: { year: 1940 } }
+  - { title: 'The Interpersonal Theory of Psychiatry', date: { year: 1953 } }
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Used what he could, and put anxiety between people where Freud had put it inside.'
+    sources:
+      - 'Wikipedia, Harry Stack Sullivan'
+  - type: influenced_by
+    target: sandor-ferenczi
+    confidence: scholarly
+    note: 'The one European he wanted: sent Clara Thompson to Budapest to learn from him.'
+    sources:
+      - 'Helen Swick Perry, Psychiatrist of America (1982)'
+  - type: influenced_by
+    target: george-herbert-mead
+    confidence: scholarly
+    note: 'Had from Chicago that the self is made of how others see us.'
+    sources:
+      - 'Harry Stack Sullivan, Conceptions of Modern Psychiatry (1940)'
+  - type: collaborated
+    target: edward-sapir
+    confidence: scholarly
+    note: 'His great friend, with whom he tried to marry psychiatry to the study of culture.'
+    sources:
+      - 'Helen Swick Perry, Psychiatrist of America (1982)'
+  - type: collaborated
+    target: erich-fromm
+    confidence: scholarly
+    note: 'Founded the William Alanson White Institute with him in New York.'
+    sources:
+      - 'Wikipedia, Harry Stack Sullivan'

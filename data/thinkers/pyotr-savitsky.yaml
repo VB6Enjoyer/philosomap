@@ -1,0 +1,45 @@
+id: pyotr-savitsky
+name: 'Pyotr Savitsky'
+alt_names: ['Petr Savitsky']
+native_name: Пётр Савицкий
+kind: scientist
+tier: 4
+born: { year: 1895 }
+died: { year: 1968 }
+origin: { place: 'Chernihiv', modern_country: 'Ukraine', coordinates: { lat: 51.49, lon: 31.29 } }
+eras: [contemporary]
+schools: [eurasianist]
+fields: [history, economics, politics]
+wikidata: Q4404092
+summary: >-
+  The geographer of the Eurasianists. Russia, his maps said, is neither Europe nor Asia but a
+  third continent, four bands of tundra, forest, steppe and desert, which whoever rides the steppe
+  is bound to unite. The Soviets took him from Prague in 1945 to the camps, and from there,
+  through a fellow prisoner, he found his heir in Lev Gumilev.
+works:
+  - { title: 'The Steppe and Settled Life', date: { year: 1922 } }
+  - { title: 'The Geographical Peculiarities of Russia', date: { year: 1927 } }
+image:
+  file: pyotr-savitsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%91%D1%82%D1%80_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%B8%D0%B9.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: peter-struve
+    confidence: documented
+    note: 'His pupil at the Polytechnic and his secretary in the Crimea.'
+    sources:
+      - 'Wikipedia (Russian), Пётр Савицкий'
+  - type: influenced_by
+    target: nikolai-trubetzkoy
+    confidence: documented
+    note: 'Reviewed Europe and Mankind and founded the movement with its author.'
+    sources:
+      - 'Wikipedia (Russian), Пётр Савицкий'
+  - type: influenced_by
+    target: nikolai-danilevsky
+    confidence: scholarly
+    note: "His Eurasia is one of Danilevsky's closed worlds, with rainfall tables."
+    sources:
+      - 'Marlène Laruelle, Russian Eurasianism: An Ideology of Empire (2008)'

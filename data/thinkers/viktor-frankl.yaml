@@ -1,0 +1,53 @@
+id: viktor-frankl
+name: 'Viktor Frankl'
+kind: psychologist
+tier: 2
+born: { year: 1905 }
+died: { year: 1997 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [psychology, ethics]
+wikidata: Q154723
+summary: >-
+  He had a visa for America in 1941, and stayed for his parents. In the camps, he wrote, those who
+  had something to live for held out longer; and he saw men who walked through the huts and gave
+  away their last piece of bread. Everything can be taken from a man but how he takes it. He
+  dictated the book in nine days in 1945 and it has sold by the million. Historians have since
+  questioned parts of it, among them how long he was in Auschwitz: a few days.
+key_ideas:
+  - title: 'Logotherapy'
+    text: 'What people want most is neither pleasure nor power but a meaning; and life asks it of us, not we of life.'
+works:
+  - { title: 'Man’s Search for Meaning', date: { year: 1946 } }
+  - { title: 'The Doctor and the Soul', date: { year: 1946 } }
+image:
+  file: viktor-frankl.jpg
+  source: https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg
+  license: cc-by-sa-3.0-de
+  credit: Prof. Dr. Franz Vesely
+relations:
+  - type: studied_under
+    target: alfred-adler
+    confidence: documented
+    note: 'Belonged to his circle, and was put out of it in 1927 for wanting something higher than power.'
+    sources:
+      - 'Wikipedia, Viktor Frankl'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Sent him a paper as a schoolboy, and Freud had it printed. His own school set out from what he missed.'
+    sources:
+      - 'Wikipedia, Viktor Frankl'
+  - type: influenced_by
+    target: max-scheler
+    confidence: scholarly
+    note: 'Carried his book on values about with him like a Bible.'
+    sources:
+      - 'Viktor Frankl, Recollections: An Autobiography (1995)'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'He who has a why to live for can bear almost any how, he quoted.'
+    sources:
+      - 'Viktor Frankl, Man’s Search for Meaning (1946)'

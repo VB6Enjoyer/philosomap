@@ -1,0 +1,57 @@
+id: ellen-key
+name: 'Ellen Key'
+kind: writer
+tier: 3
+born: { year: 1849 }
+died: { year: 1926 }
+origin: { place: 'Västervik', modern_country: 'Sweden', coordinates: { lat: 57.76, lon: 16.63 } }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist, difference-feminist]
+fields: [ethics, politics]
+wikidata: Q238443
+summary: >-
+  The Swede who named the twentieth century the century of the child before it had begun, and hoped
+  too much. Children should be left to grow, not beaten and not even too much taught. Love makes a
+  marriage moral, and nothing else does. Mothers should be paid by the state. Feminists called her a
+  wise fool for finding that woman's genius is for motherhood; moralists called her a corrupter of
+  youth. Her hopes for better children had eugenics in them.
+works:
+  - { title: 'The Century of the Child', date: { year: 1900 } }
+  - { title: 'Love and Marriage', date: { year: 1903 } }
+  - { title: 'The Woman Movement', date: { year: 1909 } }
+image:
+  file: ellen-key.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ellen_Key_1910.jpg
+  license: public-domain
+  credit: Rudolf Dührkoop
+relations:
+  - type: influenced_by
+    target: henrik-ibsen
+    confidence: documented
+    note: 'His plays gave her, as a girl, her belief in the free person.'
+    sources:
+      - 'Wikipedia, Ellen Key'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Studied him from 1879 and lost her Christianity.'
+    sources:
+      - 'Wikipedia, Ellen Key'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'Another master of those years; she met other evolutionists in London.'
+    sources:
+      - 'Wikipedia, Ellen Key'
+  - type: collaborated
+    target: rilke
+    confidence: documented
+    note: 'Discovered and helped the young poet, who found her in the end a little tiring.'
+    sources:
+      - 'Wikipedia, Ellen Key'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: 'The Century of the Child is Émile over again, with girls.'
+    sources:
+      - 'Ellen Key, The Century of the Child (1900)'

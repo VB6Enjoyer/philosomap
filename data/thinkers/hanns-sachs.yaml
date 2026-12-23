@@ -1,0 +1,45 @@
+id: hanns-sachs
+name: 'Hanns Sachs'
+kind: psychologist
+tier: 4
+born: { year: 1881 }
+died: { year: 1947 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, visual-arts]
+wikidata: Q79062
+summary: >-
+  A Viennese lawyer who said that The Interpretation of Dreams was the first thing he had found
+  worth living for. He wore one of the six rings, was the wittiest of the party, and hated
+  politics. In Berlin he trained the trainers. He helped G. W. Pabst with the first film about
+  psychoanalysis, Secrets of a Soul, against the wish of Freud, who thought that it could not be
+  shown. A daydream, he said, becomes a poem when others can dream it too.
+works:
+  - { title: 'The Community of Daydreams', date: { year: 1920 } }
+  - { title: 'The Creative Unconscious', date: { year: 1942 } }
+  - { title: 'Freud: Master and Friend', date: { year: 1944 } }
+image:
+  file: hanns-sachs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hanns_Sachs.jpg
+  license: public-domain
+  credit: photograph by walter becker (died 1931) from becker-maas photostudio berlin
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'A member of his secret committee, and one of the few to see him on his deathbed.'
+    sources:
+      - 'Wikipedia, Hanns Sachs'
+  - type: collaborated
+    target: otto-rank
+    confidence: documented
+    note: 'Founded the journal Imago together, on psychoanalysis and the arts.'
+    sources:
+      - 'Wikipedia, Hanns Sachs'
+  - type: collaborated
+    target: ernest-jones
+    confidence: documented
+    note: 'The closest friend that Jones had among the Viennese.'
+    sources:
+      - 'Wikipedia, Hanns Sachs'

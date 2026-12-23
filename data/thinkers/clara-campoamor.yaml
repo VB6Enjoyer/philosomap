@@ -1,0 +1,38 @@
+id: clara-campoamor
+name: 'Clara Campoamor'
+kind: statesman
+tier: 3
+born: { year: 1888 }
+died: { year: 1972 }
+origin: { place: 'Madrid', modern_country: 'Spain', coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [contemporary]
+schools: [first-wave-feminist]
+fields: [law, politics]
+wikidata: Q3321142
+summary: >-
+  A seamstress's daughter, who became a lawyer at thirty-six and won the vote for the women of
+  Spain in one speech, on 1 October 1931, against her own party and against the other woman deputy
+  who spoke, who feared that the priests would do the voting. They blamed her for the defeat of
+  1933. My mortal sin, she called her book on it. She died in Lausanne, never allowed home without
+  going to prison.
+works:
+  - { title: 'My Mortal Sin: Women’s Votes and I', date: { year: 1936 } }
+  - { title: 'The Spanish Revolution Seen by a Republican', date: { year: 1937 } }
+image:
+  file: clara-campoamor.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg
+  license: public-domain
+  credit: Virgilio Muro (1891-1967)
+relations:
+  - type: influenced_by
+    target: concepcion-arenal
+    confidence: documented
+    note: 'Wrote her life in exile, as that of a forerunner.'
+    sources:
+      - 'Wikipedia, Clara Campoamor'
+  - type: influenced_by
+    target: sor-juana
+    confidence: documented
+    note: 'Wrote on her too, in Buenos Aires.'
+    sources:
+      - 'Wikipedia, Clara Campoamor'

@@ -1,0 +1,63 @@
+id: yuri-lotman
+name: 'Yuri Lotman'
+alt_names: ['Juri Lotman']
+native_name: Юрий Лотман
+kind: scientist
+tier: 3
+born: { year: 1922 }
+died: { year: 1993 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [semiotic]
+fields: [philosophy-of-language, literature, history]
+wikidata: Q360084
+summary: >-
+  Moscow would not have him, as a Jew, so he went to Tartu in Estonia and made a small town the
+  capital of a science. A poem, a duel, a ball, a visiting card: everything in a culture is a text
+  in some language, and one can learn to read it. The summer schools he held there were the freest
+  places in Soviet learning. Late in life he told Pushkin's Russia, on television, to a country
+  that was falling apart.
+key_ideas:
+  - title: 'The semiosphere'
+    text: 'Signs live only in a whole space of signs, as an animal lives only in a biosphere. It is at the borders that new things happen.'
+works:
+  - { title: 'The Structure of the Artistic Text', date: { year: 1970 } }
+  - { title: 'Universe of the Mind', date: { year: 1990 } }
+  - { title: 'Culture and Explosion', date: { year: 1992 } }
+image:
+  file: yuri-lotman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yuri_Lotman._Portrait._1980.jpg
+  license: cc-by-sa-3.0
+  credit: 'sculpture: Lev Razumovsky; image: Maria Razumovskaya'
+relations:
+  - type: studied_under
+    target: vladimir-propp
+    confidence: documented
+    note: 'Studied with him in Leningrad.'
+    sources:
+      - 'Wikipedia, Juri Lotman'
+  - type: influenced_by
+    target: mikhail-bakhtin
+    confidence: scholarly
+    note: 'Often set beside him, since each made meaning a meeting of languages.'
+    sources:
+      - 'Wikipedia, Juri Lotman'
+  - type: influenced_by
+    target: vladimir-vernadsky
+    confidence: scholarly
+    note: 'Made his semiosphere after the biosphere: no sign lives alone.'
+    sources:
+      - 'Yuri Lotman, On the Semiosphere (1984)'
+  - type: influenced_by
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Wrote his life and the great commentary to Onegin.'
+    sources:
+      - 'Wikipedia, Juri Lotman'
+  - type: collaborated
+    target: umberto-eco
+    confidence: documented
+    note: 'Eco wrote the introduction to his Universe of the Mind.'
+    sources:
+      - 'Wikipedia, Juri Lotman'

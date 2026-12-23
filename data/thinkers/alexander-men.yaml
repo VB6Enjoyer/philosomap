@@ -1,0 +1,49 @@
+id: alexander-men
+name: 'Alexander Men'
+alt_names: ['Aleksandr Men']
+native_name: Александр Мень
+kind: theologian
+tier: 4
+born: { year: 1935 }
+died: { year: 1990 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+schools: [russian-religious-philosophy]
+fields: [philosophy-of-religion, history]
+wikidata: Q712471
+summary: >-
+  A village priest near Moscow, baptized in secret by the catacomb church, who told a generation
+  of doctors and dissidents about Christ as if it were news. He wrote a history of religions in
+  seven volumes, first printed abroad under other names. In 1990 he could at last speak on the
+  radio and in schools. On a Sunday that September he was killed with an axe on the path to his
+  church. No one has been convicted.
+works:
+  - { title: 'Son of Man', date: { year: 1969 } }
+  - {
+      title: 'History of Religion: In Search of the Way, the Truth and the Life',
+      date: { year: 1970 },
+    }
+image:
+  file: alexander-men.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9C%D0%B5%D0%BD%D1%8C.jpg
+  license: cc-by-sa-4.0
+  credit: Marianna Vekhova (1937-2013); Family archive
+relations:
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'Set out to write the history of religion that Solovyov had planned, and took his motto from him.'
+    sources:
+      - 'Alexander Men, Russian Religious Philosophy: Lectures (2003)'
+  - type: influenced_by
+    target: sergei-bulgakov
+    confidence: scholarly
+    note: 'In the line of that open and learned Orthodoxy, which he taught in his lectures.'
+    sources:
+      - 'Alexander Men, Russian Religious Philosophy: Lectures (2003)'
+  - type: collaborated
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Knew him in the 1960s and was one of the priests around him.'
+    sources:
+      - 'Wikipedia, Alexander Men'

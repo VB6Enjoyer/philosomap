@@ -1,0 +1,51 @@
+id: boris-chicherin
+name: 'Boris Chicherin'
+native_name: Борис Чичерин
+kind: philosopher
+tier: 4
+born: { year: 1828 }
+died: { year: 1904 }
+origin: { place: 'Tambov', modern_country: 'Russia', coordinates: { lat: 52.72, lon: 41.45 } }
+eras: [nineteenth-century]
+schools: [westernizer]
+fields: [law, politics, metaphysics]
+wikidata: Q2619530
+summary: >-
+  The rare Russian who was a liberal and loved the state. Freedom needs law, and law needs a
+  strong power: liberal measures and a firm hand, was his formula, and it pleased neither side. As
+  mayor of Moscow he said a polite word about representation at the coronation of 1883 and was
+  told to resign. Liberals were few in the country, and he was the one who had thought it through.
+works:
+  - { title: 'On Popular Representation', date: { year: 1866 } }
+  - { title: 'Property and the State', date: { year: 1882 } }
+  - { title: 'Philosophy of Law', date: { year: 1900 } }
+image:
+  file: boris-chicherin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Boris_Chicherin.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'The most faithful Hegelian in Russia, who put a fourth step under the three.'
+    sources:
+      - 'Wikipedia (Russian), Борис Чичерин'
+  - type: studied_under
+    target: timofey-granovsky
+    confidence: documented
+    note: 'His teacher in Moscow, at whose house he met the Westernizers.'
+    sources:
+      - 'Wikipedia, Boris Chicherin'
+  - type: debated
+    target: alexander-herzen
+    confidence: documented
+    note: 'Called on him in London in 1858 and wrote that he was playing with axes. Herzen printed the letter, and they were done with each other.'
+    sources:
+      - 'Wikipedia (Russian), Борис Чичерин'
+  - type: critiqued
+    target: solovyov
+    confidence: documented
+    note: "Wrote a whole book against Solovyov's mixing of law with charity."
+    sources:
+      - 'Boris Chicherin, Mysticism in Science (1880)'

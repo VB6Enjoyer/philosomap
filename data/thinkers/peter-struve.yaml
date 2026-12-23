@@ -1,0 +1,51 @@
+id: peter-struve
+name: 'Peter Struve'
+alt_names: ['Pyotr Struve']
+native_name: Пётр Струве
+kind: economist
+tier: 3
+born: { year: 1870 }
+died: { year: 1944 }
+origin: { place: 'Perm', modern_country: 'Russia', coordinates: { lat: 58.01, lon: 56.25 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q377725
+summary: >-
+  He wrote the first manifesto of the Russian Social Democrats, and it was the last thing he did
+  for them. The poor in the land, his first book ended, must learn from capitalism. From there he
+  moved step by step to liberty, to the nation and to the Whites, editing a journal at every stop.
+  Lenin, who had once worked with him, never forgave him a step of it.
+works:
+  - { title: 'Critical Notes on the Economic Development of Russia', date: { year: 1894 } }
+  - { title: 'Economy and Price', date: { year: 1913 } }
+  - { title: 'Patriotica', date: { year: 1911 } }
+image:
+  file: peter-struve.jpg
+  source: https://commons.wikimedia.org/wiki/File:StruvePB.jpg
+  license: public-domain
+  credit: Unknown author; Искры, 1907, № 8
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'The chief of the legal Marxists in the 1890s, and among the first to say publicly where Marx was wrong.'
+    sources:
+      - 'Wikipedia, Peter Struve'
+  - type: debated
+    target: lenin
+    confidence: documented
+    note: 'Fellow workers from 1895 and enemies from 1901. He later wrote down his contacts and conflicts with him.'
+    sources:
+      - 'Wikipedia, Peter Struve'
+  - type: collaborated
+    target: vera-zasulich
+    confidence: documented
+    note: 'Friends in the days when he helped the exiles with money and paper.'
+    sources:
+      - 'Wikipedia, Peter Struve'
+  - type: collaborated
+    target: berdyaev
+    confidence: documented
+    note: 'Gathered him, Bulgakov and Frank for the symposium that asked the intelligentsia to repent.'
+    sources:
+      - 'Vekhi (1909)'

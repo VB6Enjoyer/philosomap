@@ -1,0 +1,38 @@
+id: angelina-grimke
+name: 'Angelina Grimké'
+kind: writer
+tier: 4
+born: { year: 1805 }
+died: { year: 1879 }
+origin:
+  { place: 'Charleston', modern_country: 'United States', coordinates: { lat: 32.78, lon: -79.93 } }
+eras: [nineteenth-century]
+schools: [first-wave-feminist]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2849426
+summary: >-
+  The first woman to speak to a legislature in the United States, in 1838, on slavery and as an
+  eyewitness. Two days after her wedding she spoke in Philadelphia for an hour while the crowd
+  outside threw stones through the windows; the next night they burnt the hall down. Whatever it
+  is morally right for a man to do, she wrote, it is morally right for a woman to do.
+works:
+  - { title: 'An Appeal to the Christian Women of the South', date: { year: 1836 } }
+  - { title: 'Letters to Catherine E. Beecher', date: { year: 1838 } }
+image:
+  file: angelina-grimke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Angelina_Emily_Grimke.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'He published her private letter to him in The Liberator, and she became a public woman overnight.'
+    sources:
+      - 'Wikipedia, Angelina Grimké'
+  - type: collaborated
+    target: lucretia-mott
+    confidence: documented
+    note: 'Fellow Quakers of the Philadelphia society against slavery.'
+    sources:
+      - 'Gerda Lerner, The Grimké Sisters from South Carolina (1967)'

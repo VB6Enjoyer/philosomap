@@ -1,0 +1,51 @@
+id: joan-riviere
+name: 'Joan Riviere'
+kind: psychologist
+tier: 4
+born: { year: 1883 }
+died: { year: 1962 }
+origin:
+  { place: 'Brighton', modern_country: 'United Kingdom', coordinates: { lat: 50.82, lon: -0.14 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology]
+wikidata: Q3179615
+summary: >-
+  A tall dressmaker with an Edwardian hat and a savage tongue, who gave English its Freud before
+  Strachey did. Womanliness, she wrote in 1929, may be worn as a mask, by a woman who has given a
+  brilliant lecture and is afraid that the men will want it back. If you ask where the real one
+  is, under the mask, the answer is that there is no difference. Lacan and Judith Butler have
+  lived on that page.
+key_ideas:
+  - title: 'Womanliness as a masquerade'
+    text: 'Femininity may be put on to ward off revenge; and there may be nothing but the putting on.'
+works:
+  - { title: 'Womanliness as a Masquerade', date: { year: 1929 } }
+  - {
+      title: 'A Contribution to the Analysis of the Negative Therapeutic Reaction',
+      date: { year: 1936 },
+    }
+image:
+  file: joan-riviere.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joan_Riviere_1952.jpg
+  license: cc-by-4.0
+  credit: Gallery
+relations:
+  - type: studied_under
+    target: ernest-jones
+    confidence: documented
+    note: 'Her first analyst, who made a mess of it and passed her on to Freud.'
+    sources:
+      - 'Wikipedia, Joan Riviere'
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'Analysed by him in Vienna in 1922, and his translator after that.'
+    sources:
+      - 'Wikipedia, Joan Riviere'
+  - type: collaborated
+    target: melanie-klein
+    confidence: documented
+    note: 'Her first great ally in England.'
+    sources:
+      - 'Wikipedia, Joan Riviere'

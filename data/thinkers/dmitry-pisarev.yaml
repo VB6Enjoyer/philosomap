@@ -1,0 +1,50 @@
+id: dmitry-pisarev
+name: 'Dmitry Pisarev'
+native_name: Дмитрий Писарев
+kind: writer
+tier: 4
+born: { year: 1840 }
+died: { year: 1868 }
+origin: { place: 'Znamenskoe', modern_country: 'Russia', coordinates: { lat: 53.29, lon: 39.4 } }
+eras: [nineteenth-century]
+fields: [literature, natural-philosophy]
+wikidata: Q378753
+summary: >-
+  What can be smashed should be smashed; what stands the blow is good. He wrote it at twenty-one
+  and spent the next four years in a fortress, from where he became the favourite author of the
+  young. A pair of boots, his party was said to hold, is worth more than Shakespeare. He accepted
+  the name of nihilist, wept over Bazarov, and drowned at twenty-seven.
+works:
+  - { title: 'Bazarov', date: { year: 1862 } }
+  - { title: 'The Realists', date: { year: 1864 } }
+  - { title: 'Pushkin and Belinsky', date: { year: 1865 } }
+image:
+  file: dmitry-pisarev.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dimitri_Pisarev.jpg
+  license: public-domain
+  credit: 'Collection: George Kennan Papers (Library of Congress)'
+relations:
+  - type: influenced_by
+    target: chernyshevsky
+    confidence: documented
+    note: 'Took from him the theory of rational egoism and drove it to the end.'
+    sources:
+      - 'Wikipedia, Dmitry Pisarev'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Wrote a long popular account of him in 1864, among the first in Russian.'
+    sources:
+      - 'Dmitry Pisarev, Progress in the World of Animals and Plants (1864)'
+  - type: critiqued
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Dethroned him, for a frivolous versifier, in two essays of 1865.'
+    sources:
+      - 'Dmitry Pisarev, Pushkin and Belinsky (1865)'
+  - type: influenced_by
+    target: ivan-turgenev
+    confidence: documented
+    note: 'Accepted Bazarov as a portrait of his own generation, while the rest of the radicals cried slander.'
+    sources:
+      - 'Dmitry Pisarev, Bazarov (1862)'

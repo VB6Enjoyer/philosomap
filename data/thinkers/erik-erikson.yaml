@@ -1,0 +1,69 @@
+id: erik-erikson
+name: 'Erik Erikson'
+kind: psychologist
+tier: 2
+born: { year: 1902 }
+died: { year: 1994 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+schools: [psychoanalytic, ego-psychology]
+fields: [psychology, history]
+wikidata: Q58074
+summary: >-
+  He never knew who his father was, and invented the identity crisis. The son of a Danish mother
+  and a stranger, brought up by a Jewish stepfather, he was too blond for the synagogue and a Jew
+  at school; so in America he called himself the son of Erik. Life has eight ages, he taught, each
+  with its danger, from trust to the wisdom of having been. Luther in the choir and Gandhi at the
+  mill are his great cases. He held no degree but a certificate from the Montessori school.
+key_ideas:
+  - title: 'The identity crisis'
+    text: 'At the end of childhood one must find out who one is, and who will see it.'
+  - title: 'The eight ages'
+    text: 'Trust, autonomy, initiative, industry, identity, intimacy, generativity, integrity: each is won, or half won, against its opposite.'
+works:
+  - { title: 'Childhood and Society', date: { year: 1950 } }
+  - { title: 'Young Man Luther', date: { year: 1958 } }
+  - { title: 'Identity: Youth and Crisis', date: { year: 1968 } }
+  - { title: 'Gandhi’s Truth', date: { year: 1969 } }
+image:
+  file: erik-erikson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erik_Erikson.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: anna-freud
+    confidence: documented
+    note: 'She analysed him in Vienna and made an analyst out of a wandering painter.'
+    sources:
+      - 'Wikipedia, Erik Erikson'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Took his stages of the body and led them on through society, up to old age.'
+    sources:
+      - 'Wikipedia, Erik Erikson'
+  - type: collaborated
+    target: margaret-mead
+    confidence: documented
+    note: 'Among the anthropologists who taught him, on his arrival, to look at how others bring up children.'
+    sources:
+      - 'Wikipedia, Erik Erikson'
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: 'The subject of his first psychobiography, on a young man who could not obey.'
+    sources:
+      - 'Wikipedia, Erik Erikson'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Wrote a book on his first fast, with a letter of reproach to him in the middle.'
+    sources:
+      - 'Wikipedia, Erik Erikson'
+  - type: studied_under
+    target: heinz-hartmann
+    confidence: documented
+    note: 'One of his teachers at the Vienna institute.'
+    sources:
+      - 'Wikipedia, Erik Erikson'

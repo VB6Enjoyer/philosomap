@@ -1,0 +1,45 @@
+id: emmeline-pankhurst
+name: 'Emmeline Pankhurst'
+kind: statesman
+tier: 3
+born: { year: 1858 }
+died: { year: 1928 }
+origin:
+  { place: 'Manchester', modern_country: 'United Kingdom', coordinates: { lat: 53.48, lon: -2.25 } }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist]
+fields: [politics]
+wikidata: Q211519
+summary: >-
+  Deeds, not words. When forty years of petitions had come to nothing, she founded a union of
+  women that heckled ministers, broke the windows of Bond Street and burnt empty houses. She was
+  let out of prison starving and taken back when she had eaten, twelve times in a year. In 1914
+  she turned the whole army over to the war, and she ended as a Conservative candidate. The law
+  for equal votes passed as she was dying.
+works:
+  - { title: 'Freedom or Death', date: { year: 1913 } }
+  - { title: 'My Own Story', date: { year: 1914 } }
+image:
+  file: emmeline-pankhurst.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg
+  license: public-domain
+  credit: Adam Cuerden
+relations:
+  - type: collaborated
+    target: keir-hardie
+    confidence: documented
+    note: 'Joined his Independent Labour Party, fed the unemployed with it, and left it when it was slow about the vote.'
+    sources:
+      - 'Wikipedia, Emmeline Pankhurst'
+  - type: influenced_by
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Read his French Revolution at nine, and called it a source of inspiration all her life.'
+    sources:
+      - 'Wikipedia, Emmeline Pankhurst'
+  - type: influenced_by
+    target: harriet-beecher-stowe
+    confidence: documented
+    note: "Uncle Tom's Cabin was her bedtime story."
+    sources:
+      - 'Wikipedia, Emmeline Pankhurst'

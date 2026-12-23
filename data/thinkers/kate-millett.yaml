@@ -1,0 +1,46 @@
+id: kate-millett
+name: 'Kate Millett'
+kind: writer
+tier: 3
+born: { year: 1934 }
+died: { year: 2017 }
+origin:
+  { place: 'Saint Paul', modern_country: 'United States', coordinates: { lat: 44.94, lon: -93.09 } }
+eras: [contemporary]
+schools: [second-wave-feminist, radical-feminist]
+fields: [politics, literature, visual-arts]
+wikidata: Q292268
+summary: >-
+  A doctoral thesis at Columbia put her on the cover of Time in 1970. She read the love scenes of
+  the great modern novelists as reports from an occupied country: sex has a politics, and its name
+  is patriarchy. Time then took back its praise on learning that she loved women. She fought
+  psychiatry as well, which had locked her up, and grew Christmas trees on a farm for women
+  artists.
+works:
+  - { title: 'Sexual Politics', date: { year: 1970 } }
+  - { title: 'Flying', date: { year: 1974 } }
+  - { title: 'The Loony-Bin Trip', date: { year: 1990 } }
+image:
+  file: kate-millett.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kate_millet_1.jpg
+  license: cc-by-sa-3.0
+  credit: Linda Wolf
+relations:
+  - type: influenced_by
+    target: beauvoir
+    confidence: scholarly
+    note: 'Did for the novelists what The Second Sex had done in one chapter.'
+    sources:
+      - 'Kate Millett, Sexual Politics (1970)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: scholarly
+    note: 'Set him against Ruskin in the longest historical chapter of her book, as the one who saw.'
+    sources:
+      - 'Kate Millett, Sexual Politics (1970)'
+  - type: critiqued
+    target: freud
+    confidence: scholarly
+    note: 'Held him to be the strongest individual force of the counter-revolution against women.'
+    sources:
+      - 'Kate Millett, Sexual Politics (1970)'

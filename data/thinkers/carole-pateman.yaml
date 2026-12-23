@@ -1,0 +1,47 @@
+id: carole-pateman
+name: 'Carole Pateman'
+kind: philosopher
+tier: 3
+born: { year: 1940 }
+origin:
+  { place: 'Maresfield', modern_country: 'United Kingdom', coordinates: { lat: 51.0, lon: 0.09 } }
+eras: [contemporary]
+schools: [second-wave-feminist]
+fields: [politics]
+wikidata: Q299627
+summary: >-
+  The philosophers tell half of a story. Before men made the social contract that freed them from
+  their fathers, there was another, not mentioned, which gave them access to women. So the free
+  individual of the theory has a wife at home. She came to it as an adult student from a job in an
+  office; the first of her books asked for democracy at work, where people actually spend the day.
+key_ideas:
+  - title: 'The sexual contract'
+    text: 'The contract among brothers is also a contract about women, who were not asked.'
+works:
+  - { title: 'Participation and Democratic Theory', date: { year: 1970 } }
+  - { title: 'The Sexual Contract', date: { year: 1988 } }
+  - { title: 'Contract and Domination', date: { year: 2007 } }
+image:
+  file: carole-pateman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carole_Pateman_in_Brazil_2015_02.jpg
+  license: cc-by-3.0-br
+  credit: Marcelo Camargo/Agência Brasil
+relations:
+  - type: critiqued
+    target: locke
+    confidence: scholarly
+    note: 'Locke took the crown from the father and left the husband his.'
+    sources:
+      - 'Carole Pateman, The Sexual Contract (1988)'
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Honoured him for participation, and showed where he left Sophie.'
+    sources:
+      - 'Carole Pateman, The Sexual Contract (1988)'
+  - type: critiqued
+    target: hobbes
+    confidence: scholarly
+    note: 'The only one of them who knew that women, too, were once free and equal.'
+    sources:
+      - 'Carole Pateman, The Sexual Contract (1988)'

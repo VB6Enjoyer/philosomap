@@ -1,0 +1,43 @@
+id: nikolai-stankevich
+name: 'Nikolai Stankevich'
+native_name: Николай Станкевич
+kind: philosopher
+tier: 4
+born: { year: 1813 }
+died: { year: 1840 }
+origin: { place: 'Ostrogozhsk', modern_country: 'Russia', coordinates: { lat: 50.87, lon: 39.07 } }
+eras: [nineteenth-century]
+schools: [westernizer]
+fields: [metaphysics, literature]
+wikidata: Q983724
+summary: >-
+  He wrote almost nothing and died of consumption at twenty-six, in a village inn in Italy. But
+  the students who met in his rooms in Moscow to read Schelling and Hegel aloud were Belinsky,
+  Bakunin, Granovsky and Aksakov, and all of them said that he had made them. Russian thought of
+  every colour goes back to that circle.
+works:
+  - { title: 'Correspondence', date: { year: 1857 } }
+image:
+  file: nikolai-stankevich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stankevich.jpg
+  license: public-domain
+  credit: Акварель Беккер (Scan Alma Pater 16:32, 8 January 2007 (UTC))
+relations:
+  - type: influenced_by
+    target: schelling
+    confidence: documented
+    note: 'Introduced to him by Professor Pavlov, and passed him on to the circle.'
+    sources:
+      - 'Wikipedia (Russian), Николай Станкевич'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Moved the circle on to him and went to Berlin to hear his pupils.'
+    sources:
+      - 'Wikipedia (Russian), Николай Станкевич'
+  - type: collaborated
+    target: bakunin
+    confidence: documented
+    note: 'Read Kant and Hegel together; Stankevich gave him philosophy, and Bakunin gave it fire.'
+    sources:
+      - 'Wikipedia (Russian), Николай Станкевич'

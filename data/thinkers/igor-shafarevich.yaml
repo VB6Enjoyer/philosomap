@@ -1,0 +1,51 @@
+id: igor-shafarevich
+name: 'Igor Shafarevich'
+native_name: Игорь Шафаревич
+kind: mathematician
+tier: 3
+born: { year: 1923 }
+died: { year: 2017 }
+origin: { place: 'Zhytomyr', modern_country: 'Ukraine', coordinates: { lat: 50.25, lon: 28.66 } }
+eras: [contemporary]
+fields: [mathematics, history, politics]
+wikidata: Q710920
+summary: >-
+  One of the great algebraists of his century, who proved that every solvable group is the
+  symmetry of some equation, and stood on the human rights committee with Sakharov. Socialism,
+  said his famous book, is as old as the Incas, and is at bottom a wish to die. His other famous
+  essay blames the misfortunes of great peoples on a small one inside them. It is antisemitic, as
+  his colleagues in America told him when they asked him to resign.
+works:
+  - { title: 'Basic Algebraic Geometry', date: { year: 1972 } }
+  - { title: 'The Socialist Phenomenon', date: { year: 1975 } }
+  - { title: 'Russophobia', date: { year: 1982 } }
+image:
+  file: igor-shafarevich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Igor_Shafarevich.jpeg
+  license: cc-by-sa-2.0-de
+  credit: Konrad Jacobs, Erlangen
+relations:
+  - type: collaborated
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Wrote for his volume From under the Rubble; Solzhenitsyn quoted The Socialist Phenomenon at Harvard.'
+    sources:
+      - 'Wikipedia, Igor Shafarevich'
+  - type: collaborated
+    target: sakharov
+    confidence: documented
+    note: 'Sat with him on the Human Rights Committee in the 1970s.'
+    sources:
+      - 'Wikipedia, Igor Shafarevich'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'His Republic opens the long file of socialist wishes against property, family and the self.'
+    sources:
+      - 'Wikipedia, Igor Shafarevich'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Read the Manifesto as one more case, and not a new one.'
+    sources:
+      - 'Igor Shafarevich, The Socialist Phenomenon (1975)'

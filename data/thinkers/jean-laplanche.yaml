@@ -1,0 +1,43 @@
+id: jean-laplanche
+name: 'Jean Laplanche'
+kind: psychologist
+tier: 3
+born: { year: 1924 }
+died: { year: 2012 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q611015
+summary: >-
+  He made Burgundy at Pommard, the only wine in the world, said an advertisement, grown by a
+  former disciple of Lacan. With Pontalis he wrote the dictionary of Freud's words that everyone
+  uses. And he went back to the theory Freud had dropped, that of seduction, and made it general:
+  every adult who bathes a child sends it messages that he does not understand himself. The child
+  spends its life translating, and what is left over is the unconscious.
+key_ideas:
+  - title: 'Enigmatic messages'
+    text: 'What wakes desire in a child comes from grown-ups who do not know what they are saying.'
+works:
+  - { title: 'The Language of Psycho-Analysis', date: { year: 1967 } }
+  - { title: 'Life and Death in Psychoanalysis', date: { year: 1970 } }
+  - { title: 'New Foundations for Psychoanalysis', date: { year: 1987 } }
+relations:
+  - type: studied_under
+    target: lacan
+    confidence: documented
+    note: 'His patient and pupil, until 1964. The unconscious is not structured like a language, he then said; it is the condition of it.'
+    sources:
+      - 'Wikipedia, Jean Laplanche'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Put him to work on himself, and edited all of him in a French nobody else speaks.'
+    sources:
+      - 'Wikipedia, Jean Laplanche'
+  - type: collaborated
+    target: cornelius-castoriadis
+    confidence: documented
+    note: 'One of the founders of Socialisme ou Barbarie with him in 1948; he soon left.'
+    sources:
+      - 'Wikipedia, Jean Laplanche'

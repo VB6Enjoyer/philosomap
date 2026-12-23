@@ -1,0 +1,39 @@
+id: oskar-pfister
+name: 'Oskar Pfister'
+kind: theologian
+tier: 4
+born: { year: 1873 }
+died: { year: 1956 }
+origin: { place: 'Zürich', modern_country: 'Switzerland', coordinates: { lat: 47.37, lon: 8.54 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, philosophy-of-religion]
+wikidata: Q115868
+summary: >-
+  A Zürich pastor who read Freud in 1908 and thanked God. He used him in confirmation class. You
+  are a better Christian than most, he told him in effect, and the godless Jew was touched and
+  wrote to him for thirty years. When Freud called religion an illusion, he answered with The
+  Illusion of a Future. Love and not fear had been the message, before the theologians got hold of
+  it.
+works:
+  - { title: 'The Psychoanalytic Method', date: { year: 1913 } }
+  - { title: 'The Illusion of a Future', date: { year: 1928 } }
+  - { title: 'Christianity and Fear', date: { year: 1944 } }
+image:
+  file: oskar-pfister.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oskar_Pfister_(1911).jpg
+  license: public-domain
+  credit: de:Franz Vältl, photographer, Weimar
+relations:
+  - type: debated
+    target: freud
+    confidence: documented
+    note: "Friends from 1909 until Freud's death. The Future of an Illusion was a talk with him, and he answered it."
+    sources:
+      - 'Wikipedia, Oskar Pfister'
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'One of the Zürich circle; he stayed with Freud when Jung left.'
+    sources:
+      - 'Wikipedia, Oskar Pfister'

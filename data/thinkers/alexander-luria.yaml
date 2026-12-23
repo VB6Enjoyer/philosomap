@@ -1,0 +1,49 @@
+id: alexander-luria
+name: 'Alexander Luria'
+native_name: Александр Лурия
+kind: psychologist
+tier: 3
+born: { year: 1902 }
+died: { year: 1977 }
+origin: { place: 'Kazan', modern_country: 'Russia', coordinates: { lat: 55.79, lon: 49.11 } }
+eras: [contemporary]
+fields: [psychology, natural-philosophy]
+wikidata: Q350778
+summary: >-
+  With Vygotsky he set out to show that the mind is made of history as much as of nerves, and went
+  to Uzbekistan in 1931 to ask peasants riddles, which was held against him. So he became a
+  doctor, and from the head wounds of a war learned how the brain works as an orchestra and not as
+  a set of drawers. His two books on single lives, the man who forgot nothing and the man whose
+  world was shattered, made Oliver Sacks a writer.
+key_ideas:
+  - title: 'Functional systems'
+    text: 'No faculty sits in one spot of the brain. Several regions work together, and a wound shows which part each one plays.'
+works:
+  - { title: 'The Nature of Human Conflicts', date: { year: 1932 } }
+  - { title: 'Higher Cortical Functions in Man', date: { year: 1962 } }
+  - { title: 'The Mind of a Mnemonist', date: { year: 1968 } }
+  - { title: 'The Man with a Shattered World', date: { year: 1972 } }
+image:
+  file: alexander-luria.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Luria.jpg
+  license: public-domain
+  credit: Unknown (picture taken around 1940s); UCSD Luria Homepage
+relations:
+  - type: collaborated
+    target: lev-vygotsky
+    confidence: documented
+    note: 'Heard him speak in 1924 and divided his life into before and after.'
+    sources:
+      - 'Wikipedia, Alexander Luria'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Founded a psychoanalytic circle in Kazan as a student and had letters from him; he had to recant it.'
+    sources:
+      - 'Wikipedia, Alexander Luria'
+  - type: critiqued
+    target: ivan-pavlov
+    confidence: scholarly
+    note: 'Kept a distance from the reflexes that were state doctrine, and paid for it with his laboratory.'
+    sources:
+      - 'Wikipedia, Alexander Luria'

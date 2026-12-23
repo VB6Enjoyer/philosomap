@@ -1,0 +1,29 @@
+id: mary-ainsworth
+name: 'Mary Ainsworth'
+kind: psychologist
+tier: 3
+born: { year: 1913 }
+died: { year: 1999 }
+origin:
+  { place: 'Glendale', modern_country: 'United States', coordinates: { lat: 39.27, lon: -84.46 } }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q242625
+summary: >-
+  She counted. In Uganda, and then in Baltimore, she sat in homes for hundreds of hours and
+  watched who crawled where. Then came the test: twenty minutes, a room with toys, a stranger, and
+  a mother who goes out and comes back. It is not the crying that matters, she found, but the
+  return. Some run to her, some look away, and some want to be picked up and then kick.
+key_ideas:
+  - title: 'The Strange Situation'
+    text: 'Watch what a one-year-old does when its mother comes back. You will see what it has learned to expect of her.'
+works:
+  - { title: 'Infancy in Uganda', date: { year: 1967 } }
+  - { title: 'Patterns of Attachment', date: { year: 1978 } }
+relations:
+  - type: collaborated
+    target: john-bowlby
+    confidence: documented
+    note: 'Answered his advertisement in London in 1950, and gave his theory its evidence.'
+    sources:
+      - 'Wikipedia, Mary Ainsworth'

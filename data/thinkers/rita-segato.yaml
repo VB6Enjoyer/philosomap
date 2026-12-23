@@ -1,0 +1,44 @@
+id: rita-segato
+name: 'Rita Segato'
+alt_names: ['Rita Laura Segato']
+kind: sociologist
+tier: 3
+born: { year: 1951 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [postcolonial-feminist]
+fields: [history, politics]
+wikidata: Q28791291
+summary: >-
+  She talked for years with convicted rapists in the prison of Brasília, and learned that desire
+  had little to do with it. Rape is a sentence written on a woman's body and addressed to other
+  men. In Ciudad Juárez she read the murders as a signature on a territory. Four students of
+  Valparaíso made a song out of her pages, The Rapist Is You, and women danced it before
+  courthouses from Santiago to Istanbul.
+key_ideas:
+  - title: 'The mandate of masculinity'
+    text: 'Manhood must be proved to other men, again and again; and the proof is cruelty.'
+works:
+  - { title: 'The Elementary Structures of Violence', date: { year: 2003 } }
+  - { title: 'The War against Women', date: { year: 2016 } }
+  - { title: 'Counter-Pedagogies of Cruelty', date: { year: 2018 } }
+relations:
+  - type: influenced_by
+    target: quijano
+    confidence: documented
+    note: 'Works from his coloniality of power, and holds that it changed what men and women were.'
+    sources:
+      - 'Wikipedia, Rita Laura Segato'
+  - type: influenced_by
+    target: claude-levi-strauss
+    confidence: scholarly
+    note: 'Her title answers his, with violence in the place of kinship.'
+    sources:
+      - 'Rita Segato, Las estructuras elementales de la violencia (2003)'
+  - type: debated
+    target: maria-lugones
+    confidence: scholarly
+    note: 'There was patriarchy before the conquest, she answers her, but of a low intensity.'
+    sources:
+      - 'Rita Segato, La guerra contra las mujeres (2016)'

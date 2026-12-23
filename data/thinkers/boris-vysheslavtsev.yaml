@@ -1,0 +1,52 @@
+id: boris-vysheslavtsev
+name: 'Boris Vysheslavtsev'
+native_name: Борис Вышеславцев
+kind: philosopher
+tier: 4
+born: { year: 1877 }
+died: { year: 1954 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+schools: [russian-religious-philosophy]
+fields: [ethics, philosophy-of-religion, psychology]
+wikidata: Q4129997
+summary: >-
+  An eloquent Moscow lawyer who told the moralists that the law has never made anyone good. A
+  commandment provokes the thing it forbids, as St Paul knew; only an image that one loves can
+  turn a desire upward. He brought Freud's sublimation to church. During the war he worked for the
+  Germans' propaganda, and had to spend his last years in Switzerland.
+works:
+  - { title: 'The Ethics of Fichte', date: { year: 1914 } }
+  - { title: 'The Ethics of Transfigured Eros', date: { year: 1931 } }
+  - { title: 'The Crisis of Industrial Culture', date: { year: 1953 } }
+relations:
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: 'Wrote his thesis on him, and found in him what cannot be reasoned out.'
+    sources:
+      - 'Wikipedia, Boris Vysheslavtsev'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Kept his sublimation and changed its direction: the low is explained by the high.'
+    sources:
+      - 'Wikipedia, Boris Vysheslavtsev'
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'Knew him in Switzerland and helped to bring him out in Russian.'
+    sources:
+      - 'Wikipedia (Russian), Борис Вышеславцев'
+  - type: collaborated
+    target: berdyaev
+    confidence: documented
+    note: 'Joined his academy in Berlin and went with it to Paris.'
+    sources:
+      - 'Wikipedia (Russian), Борис Вышеславцев'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Wrote a small sharp book on the poverty of his philosophy.'
+    sources:
+      - 'Boris Vysheslavtsev, The Philosophical Poverty of Marxism (1952)'

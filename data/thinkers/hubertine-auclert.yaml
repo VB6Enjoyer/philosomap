@@ -1,0 +1,38 @@
+id: hubertine-auclert
+name: 'Hubertine Auclert'
+kind: writer
+tier: 4
+born: { year: 1848 }
+died: { year: 1914 }
+origin:
+  {
+    place: 'Saint-Priest-en-Murat',
+    modern_country: 'France',
+    coordinates: { lat: 46.35, lon: 2.91 },
+  }
+eras: [nineteenth-century]
+schools: [first-wave-feminist]
+fields: [politics]
+wikidata: Q448953
+summary: >-
+  I have no rights, so I have no taxes to pay. She stopped paying in 1880, had her furniture
+  seized, and made the front pages. In her paper La Citoyenne she used the word feminist of
+  herself, one of the first anywhere to do so. In 1908, a grey lady of sixty, she walked into a
+  polling station and threw the ballot box on the floor. She also wrote for Drumont's antisemitic
+  daily. French women voted in 1945.
+works:
+  - { title: 'La Citoyenne', date: { year: 1881 } }
+  - { title: 'Arab Women in Algeria', date: { year: 1900 } }
+  - { title: 'Women’s Suffrage', date: { year: 1908 } }
+image:
+  file: hubertine-auclert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Agence_Rol_-_1910_-_Madame_Hubertine_Auclert.jpg
+  license: public-domain
+  credit: Agence Rol
+relations:
+  - type: influenced_by
+    target: olympe-de-gouges
+    confidence: scholarly
+    note: 'Looked back to the women of 1789 who had been voted out of the rights of man.'
+    sources:
+      - 'Steven C. Hause, Hubertine Auclert: The French Suffragette (1987)'

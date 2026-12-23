@@ -1,0 +1,50 @@
+id: victoria-woodhull
+name: 'Victoria Woodhull'
+kind: statesman
+tier: 3
+born: { year: 1838 }
+died: { year: 1927 }
+origin: { place: 'Ohio', modern_country: 'United States', coordinates: { lat: 40.5, lon: -82.5 } }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist]
+fields: [politics, economics, ethics]
+wikidata: Q260378
+summary: >-
+  Medium, stockbroker, publisher, and the first woman to run for president, in 1872, when she
+  could not vote. She spent election day in prison for telling the truth about a preacher's
+  adultery. Yes, I am a free lover, she told a hissing hall in New York: I have an inalienable
+  right to love whom I may. Her paper printed the Communist Manifesto, and Marx had her thrown out
+  of the International. She ended as a banker's widow in the English country, writing on eugenics.
+works:
+  - { title: 'The Origin, Tendencies and Principles of Government', date: { year: 1871 } }
+  - { title: 'The Principles of Social Freedom', date: { year: 1871 } }
+image:
+  file: victoria-woodhull.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victoria_Claflin_Woodhull_by_Mathew_Brady_-_Oval_Portrait.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady / Adam Cuerden
+relations:
+  - type: debated
+    target: marx
+    confidence: documented
+    note: 'Printed the Manifesto in English in 1871. He called hers a section of cranks and approved when it was expelled.'
+    sources:
+      - 'Wikipedia, Victoria Woodhull'
+  - type: debated
+    target: susan-b-anthony
+    confidence: documented
+    note: 'Anthony welcomed her, then had the gas turned off at a meeting that she was taking over.'
+    sources:
+      - 'Wikipedia, Victoria Woodhull'
+  - type: collaborated
+    target: elizabeth-cady-stanton
+    confidence: documented
+    note: 'Stanton stood by her longer than the rest: women have crucified enough of their own kind.'
+    sources:
+      - 'Wikipedia, Victoria Woodhull'
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Her party named him for vice-president. He never answered.'
+    sources:
+      - 'Wikipedia, Victoria Woodhull'

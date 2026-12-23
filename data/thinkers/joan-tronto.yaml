@@ -1,0 +1,37 @@
+id: joan-tronto
+name: 'Joan Tronto'
+kind: philosopher
+tier: 3
+born: { year: 1952 }
+origin:
+  { place: 'Minnesota', modern_country: 'United States', coordinates: { lat: 46.0, lon: -94.0 } }
+eras: [contemporary]
+schools: [ethics-of-care]
+fields: [ethics, politics]
+wikidata: Q21230000
+summary: >-
+  Care, as she and Berenice Fisher put it, is everything that we do to keep up, continue and
+  repair our world, so that we can live in it as well as possible. So it is not a virtue of women
+  but work, and one can ask who does it, for what wages, and who has a pass to get out of it. A
+  democracy, she says, is where we settle that together.
+works:
+  - { title: 'Moral Boundaries: A Political Argument for an Ethic of Care', date: { year: 1993 } }
+  - { title: 'Caring Democracy', date: { year: 2013 } }
+image:
+  file: joan-tronto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joan_Tronto_on_Zorg_Ethiek.jpg
+  license: cc-by-3.0
+  credit: Zorgethiek
+relations:
+  - type: debated
+    target: carol-gilligan
+    confidence: scholarly
+    note: "Took over the idea of care and denied that it is a woman's voice: it is the voice of those who do the work."
+    sources:
+      - 'Joan Tronto, Beyond Gender Difference to a Theory of Care (1987)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Began with a thesis on him, Hobbes and Adam Smith.'
+    sources:
+      - 'Wikipedia, Joan Tronto'

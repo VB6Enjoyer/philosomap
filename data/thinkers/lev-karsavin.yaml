@@ -1,0 +1,54 @@
+id: lev-karsavin
+name: 'Lev Karsavin'
+native_name: Лев Карсавин
+kind: philosopher
+tier: 4
+born: { year: 1882 }
+died: { year: 1952 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [russian-religious-philosophy, eurasianist]
+fields: [history, metaphysics, philosophy-of-religion]
+wikidata: Q1962049
+summary: >-
+  The brother of the ballerina was the most brilliant medievalist in Petersburg, and wrote a book
+  of metaphysics as love letters to a student. Persons, he held, are only whole in a whole: the
+  family, the people, the Church, in the end the All. He gave the Eurasianists their philosophy,
+  refused a chair in Oxford for one in Lithuania, and died in the camp at Abez, teaching till the
+  last week.
+works:
+  - { title: 'The Culture of the Middle Ages', date: { year: 1918 } }
+  - { title: 'Noctes Petropolitanae', date: { year: 1922 } }
+  - { title: 'On Personality', date: { year: 1929 } }
+  - { title: 'Poem on Death', date: { year: 1931 } }
+image:
+  file: lev-karsavin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wassili_Nikolajewitsch_Masjutin_Lew_Platonowitsch_Karsawin_1925.jpg
+  license: public-domain
+  credit: Wassili Nikolajewitsch Masjutin
+relations:
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'Built on his all-unity.'
+    sources:
+      - 'Wikipedia, Lev Karsavin'
+  - type: influenced_by
+    target: nicholas-of-cusa
+    confidence: scholarly
+    note: 'His symphonic persons fold and unfold like the God of Cusanus.'
+    sources:
+      - 'Wikipedia (Russian), Лев Карсавин'
+  - type: debated
+    target: berdyaev
+    confidence: documented
+    note: 'Answered his attack on the Eurasianists.'
+    sources:
+      - 'Wikipedia, Lev Karsavin'
+  - type: influenced_by
+    target: origen
+    confidence: documented
+    note: 'Among the Fathers whom he went back to, with Gregory of Nyssa.'
+    sources:
+      - 'Wikipedia, Lev Karsavin'

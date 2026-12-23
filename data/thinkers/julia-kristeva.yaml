@@ -5,6 +5,7 @@ tier: 3
 born: { year: 1941 }
 origin: { place: 'Sliven', modern_country: 'Bulgaria', coordinates: { lat: 42.68, lon: 26.33 } }
 eras: [contemporary]
+schools: [poststructuralist-feminist, psychoanalytic]
 fields: [literature, philosophy-of-language, psychology]
 wikidata: Q159876
 summary: >-
@@ -45,3 +46,15 @@ relations:
     note: 'Wrote a life of her, the first of three on female genius.'
     sources:
       - 'Julia Kristeva, Hannah Arendt (1999)'
+  - type: influenced_by
+    target: mikhail-bakhtin
+    confidence: documented
+    note: 'Brought him to Paris in 1966, and made his dialogue into intertextuality.'
+    sources:
+      - 'Wikipedia, Mikhail Bakhtin'
+  - type: influenced_by
+    target: melanie-klein
+    confidence: documented
+    note: 'Wrote her life as the second volume of Female Genius.'
+    sources:
+      - 'Julia Kristeva, Melanie Klein (2000)'

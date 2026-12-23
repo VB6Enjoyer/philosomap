@@ -1,0 +1,33 @@
+id: wilhelm-fliess
+name: 'Wilhelm Fliess'
+kind: scientist
+tier: 4
+born: { year: 1858 }
+died: { year: 1928 }
+origin: { place: 'Choszczno', modern_country: 'Poland', coordinates: { lat: 53.17, lon: 15.42 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy]
+wikidata: Q68726
+summary: >-
+  Freud's only audience for ten years was a nose doctor in Berlin, who believed that the nose is
+  tied to the genitals and that life runs in tides of twenty-three days and twenty-eight. He
+  operated on a patient of Freud's and left a strip of gauze in her. He also gave him the idea that
+  everybody is bisexual, and wanted it back. The princess who bought the letters refused to burn
+  them. His tides have been tested and are not there.
+works:
+  - { title: 'The Relations between the Nose and the Female Sexual Organs', date: { year: 1897 } }
+  - { title: 'The Course of Life', date: { year: 1906 } }
+image:
+  file: wilhelm-fliess.jpg
+  source: https://commons.wikimedia.org/wiki/File:FreudFliess1890_(cropped).jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note:
+      'The closest friend of the years when psychoanalysis was made, by letter and at congresses of
+      two. It ended in 1904 in a quarrel about who had thought of bisexuality.'
+    sources:
+      - 'Wikipedia, Wilhelm Fliess'

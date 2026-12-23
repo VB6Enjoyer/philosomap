@@ -1,0 +1,41 @@
+id: david-cooper
+name: 'David Cooper'
+kind: psychologist
+tier: 4
+born: { year: 1931 }
+died: { year: 1986 }
+origin:
+  { place: 'Cape Town', modern_country: 'South Africa', coordinates: { lat: -33.93, lon: 18.42 } }
+eras: [contemporary]
+schools: [anti-psychiatry]
+fields: [psychology, politics]
+wikidata: Q558122
+summary: >-
+  The South African who invented the word antipsychiatry, which Laing disliked. In a big hospital
+  outside London he ran Villa 21, where the young patients could stay in bed and the staff could
+  stop pretending. In 1967 he and Laing called poets, Black Power and Marcuse to the Roundhouse to
+  talk about liberation for two weeks. Then he wrote that the family was dying and should be
+  helped to it, and moved to Paris.
+works:
+  - { title: 'Psychiatry and Anti-Psychiatry', date: { year: 1967 } }
+  - { title: 'The Dialectics of Liberation', date: { year: 1968 } }
+  - { title: 'The Death of the Family', date: { year: 1971 } }
+relations:
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Explained the late Sartre to the English, with Laing.'
+    sources:
+      - 'Wikipedia, David Cooper (psychiatrist)'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Wrote the introduction to the English Madness and Civilization.'
+    sources:
+      - 'Wikipedia, David Cooper (psychiatrist)'
+  - type: collaborated
+    target: herbert-marcuse
+    confidence: documented
+    note: 'A speaker at his congress on the Dialectics of Liberation.'
+    sources:
+      - 'Wikipedia, David Cooper (psychiatrist)'

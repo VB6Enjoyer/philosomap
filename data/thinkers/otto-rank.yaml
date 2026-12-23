@@ -1,0 +1,49 @@
+id: otto-rank
+name: 'Otto Rank'
+kind: psychologist
+tier: 3
+born: { year: 1884 }
+died: { year: 1939 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, visual-arts]
+wikidata: Q84172
+summary: >-
+  The locksmith who knocked at Freud's door at twenty-one with a manuscript on the artist, and
+  became his secretary and almost his son. Myths tell of a hero put out on the water because each
+  of us has been: before the father comes the mother, and the first terror is being born. That
+  book cost him his place. In exile he gave therapy a time limit and the patient a will, and wrote
+  that the artist is one who has made his peace with leaving.
+key_ideas:
+  - title: 'Fear of life, fear of death'
+    text: 'To stand out is to be alone, to belong is to disappear. We go between the two all our lives.'
+works:
+  - { title: 'The Myth of the Birth of the Hero', date: { year: 1909 } }
+  - { title: 'The Double', date: { year: 1914 } }
+  - { title: 'The Trauma of Birth', date: { year: 1924 } }
+  - { title: 'Art and Artist', date: { year: 1932 } }
+image:
+  file: otto-rank.png
+  source: https://commons.wikimedia.org/wiki/File:Otto_Rank_obituary_photo.png
+  license: public-domain
+  credit: Salni
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'Twenty years at his side, until The Trauma of Birth moved the root of fear from the father to the mother.'
+    sources:
+      - 'Wikipedia, Otto Rank'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Gave Freud his collected works for a seventieth birthday, which was also a goodbye.'
+    sources:
+      - 'E. James Lieberman, Acts of Will: The Life and Work of Otto Rank (1985)'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: scholarly
+    note: 'Pointed him out to Freud as one who had known about repression.'
+    sources:
+      - 'E. James Lieberman, Acts of Will: The Life and Work of Otto Rank (1985)'

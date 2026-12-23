@@ -1,0 +1,43 @@
+id: otto-kernberg
+name: 'Otto Kernberg'
+kind: psychologist
+tier: 3
+born: { year: 1928 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology, natural-philosophy]
+wikidata: Q78731
+summary: >-
+  From Vienna to Chile to Kansas to New York. He made sense of a kind of patient who is charming
+  on Monday and murderous on Tuesday, and called it a borderline organization: such people love
+  and hate in separate boxes. He joined Klein to the Americans, wrote down a treatment that could
+  be tested, and tested it. In old age he explains to newspapers how a malignant narcissist leads
+  a crowd.
+works:
+  - { title: 'Borderline Conditions and Pathological Narcissism', date: { year: 1975 } }
+  - { title: 'Severe Personality Disorders', date: { year: 1984 } }
+image:
+  file: otto-kernberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Otto_F._Kernberg,_MD.jpg
+  license: cc-by-sa-3.0
+  credit: Lopezda
+relations:
+  - type: influenced_by
+    target: melanie-klein
+    confidence: documented
+    note: 'Her split objects, put together with the ego of the Americans.'
+    sources:
+      - 'Wikipedia, Otto F. Kernberg'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Kept the drives, when others were dropping them.'
+    sources:
+      - 'Wikipedia, Otto F. Kernberg'
+  - type: debated
+    target: heinz-kohut
+    confidence: documented
+    note: 'Where Kohut would give warmth, he would name the envy.'
+    sources:
+      - 'Wikipedia, Otto F. Kernberg'

@@ -1,0 +1,75 @@
+id: roman-jakobson
+name: 'Roman Jakobson'
+native_name: Роман Якобсон
+kind: scientist
+tier: 2
+born: { year: 1896 }
+died: { year: 1982 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+schools: [russian-formalist, semiotic]
+fields: [philosophy-of-language, literature]
+wikidata: Q156201
+nobel:
+  nominated: [literature]
+summary: >-
+  Everywhere he arrived as a refugee he founded a school: Moscow, Prague, New York, Harvard. Poetry
+  was his way in: it is speech that looks at itself. From it he learned to split the phoneme into
+  yes and no, to read in the loss of speech the plan of its growth, and to find six jobs in one
+  sentence. He spoke Russian, it was said, in six languages. Structuralism is what Lévi-Strauss
+  heard in his lectures.
+key_ideas:
+  - title: 'Metaphor and metonymy'
+    text:
+      'Speech has two axes, choosing and joining. Aphasia damages one or the other, and poets lean
+      to one or the other.'
+  - title: 'The poetic function'
+    text: 'A message is poetry when it draws attention to its own making.'
+works:
+  - { title: 'Remarks on the Phonological Evolution of Russian', date: { year: 1929 } }
+  - { title: 'Child Language, Aphasia and Phonological Universals', date: { year: 1941 } }
+  - { title: 'Fundamentals of Language', date: { year: 1956 } }
+  - { title: 'Linguistics and Poetics', date: { year: 1960 } }
+image:
+  file: roman-jakobson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roman_Yakobson.jpg
+  license: public-domain
+  credit: anonimous
+relations:
+  - type: collaborated
+    target: claude-levi-strauss
+    confidence: documented
+    note: "Exiles in New York, who sat in each other's lectures. Later they took apart a sonnet by
+      Baudelaire together."
+    sources:
+      - 'Wikipedia, Roman Jakobson'
+  - type: influenced_by
+    target: husserl
+    confidence: scholarly
+    note: 'Read him as a student, and kept to the search for what cannot be otherwise in a language.'
+    sources:
+      - 'Elmar Holenstein, Roman Jakobson’s Approach to Language (1976)'
+  - type: influenced_by
+    target: peirce
+    confidence: scholarly
+    note: 'Called him the greatest of American thinkers, whom nobody had told him about.'
+    sources:
+      - 'Roman Jakobson, Quest for the Essence of Language (1965)'
+  - type: collaborated
+    target: ernst-cassirer
+    confidence: documented
+    note: 'Crossed the Atlantic on the same ship in 1941 and talked all the way.'
+    sources:
+      - 'Wikipedia, Roman Jakobson'
+  - type: collaborated
+    target: kazimir-malevich
+    confidence: documented
+    note: 'Friends in the Moscow avant-garde; he took the idea of pure form from the painters.'
+    sources:
+      - 'Wikipedia, Roman Jakobson'
+  - type: collaborated
+    target: franz-boas
+    confidence: documented
+    note: 'Boas helped him in New York; he wrote on his view of grammar after his death.'
+    sources:
+      - 'Wikipedia, Roman Jakobson'

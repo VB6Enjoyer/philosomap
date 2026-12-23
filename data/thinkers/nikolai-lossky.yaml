@@ -1,0 +1,54 @@
+id: nikolai-lossky
+name: 'Nikolai Lossky'
+alt_names: ['Nikolay Lossky', 'N. O. Lossky']
+native_name: Николай Лосский
+kind: philosopher
+tier: 4
+born: { year: 1870 }
+died: { year: 1965 }
+origin: { place: 'Krāslava', modern_country: 'Latvia', coordinates: { lat: 55.9, lon: 27.16 } }
+eras: [contemporary]
+schools: [russian-religious-philosophy]
+fields: [epistemology, metaphysics, ethics]
+wikidata: Q380256
+summary: >-
+  Expelled from school for atheism and from Russia for religion. The world, he taught, is not
+  copied in our heads but is itself there, in the original, when we know it: he named it
+  intuitivism. Everything is made of free agents, down to the electron, each choosing nearer to
+  God or further off. He wrote the history of Russian philosophy that the West used, and lived to
+  ninety-four.
+works:
+  - { title: 'The Intuitive Basis of Knowledge', date: { year: 1906 } }
+  - { title: 'The World as an Organic Whole', date: { year: 1917 } }
+  - { title: 'Freedom of Will', date: { year: 1927 } }
+  - { title: 'History of Russian Philosophy', date: { year: 1951 } }
+image:
+  file: nikolai-lossky.jpg
+  source: https://commons.wikimedia.org/wiki/File:1900_nikolai_onufrijewitsch_losski.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'His world of substantival agents is the monads, with windows.'
+    sources:
+      - 'Nikolai Lossky, History of Russian Philosophy (1951)'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Wrote a book on him, and took intuition further, to all knowing.'
+    sources:
+      - 'Wikipedia, Nikolay Lossky'
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'Put himself in his line, with Kireevsky and Khomyakov.'
+    sources:
+      - 'Wikipedia, Nikolay Lossky'
+  - type: collaborated
+    target: pitirim-sorokin
+    confidence: documented
+    note: 'A colleague in Petrograd whom he met again in America.'
+    sources:
+      - 'Wikipedia, Nikolay Lossky'

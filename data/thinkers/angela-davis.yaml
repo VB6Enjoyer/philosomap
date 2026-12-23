@@ -6,7 +6,7 @@ born: { year: 1944 }
 origin:
   { place: 'Birmingham', modern_country: 'United States', coordinates: { lat: 33.52, lon: -86.81 } }
 eras: [contemporary]
-schools: [marxist]
+schools: [marxist, black-feminist]
 fields: [politics, ethics]
 wikidata: Q160456
 summary: >-
@@ -28,3 +28,15 @@ relations:
     note: 'Met him at a rally and became his student.'
     sources:
       - 'Wikipedia, Angela Davis'
+  - type: critiqued
+    target: susan-brownmiller
+    confidence: documented
+    note: 'Charged her with bringing back the myth of the Black rapist.'
+    sources:
+      - 'Wikipedia, Susan Brownmiller'
+  - type: critiqued
+    target: shulamith-firestone
+    confidence: documented
+    note: 'Found that her psychology of racism made Black men into rapists by theory.'
+    sources:
+      - 'Angela Davis, Women, Race and Class (1981)'

@@ -1,0 +1,52 @@
+id: helene-deutsch
+name: 'Helene Deutsch'
+kind: psychologist
+tier: 3
+born: { year: 1884 }
+died: { year: 1982 }
+origin: { place: 'Przemyśl', modern_country: 'Poland', coordinates: { lat: 49.78, lon: 22.78 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q78733
+summary: >-
+  The lawyer's daughter from Przemyśl who ran away from home until they let her study, and was a
+  socialist before she was a doctor. She was the first analyst to write a book on women, two fat
+  volumes later on, with passivity and masochism in them, for which the feminists of the seventies
+  made her pay. Her finest find is the as-if person, who is charming and correct, and nobody is at
+  home.
+key_ideas:
+  - title: 'The as-if personality'
+    text: 'Someone who lives by imitation, warm with the warm and cold with the cold.'
+works:
+  - { title: 'Psychoanalysis of the Sexual Functions of Women', date: { year: 1925 } }
+  - {
+      title: 'Some Forms of Emotional Disturbance and Their Relationship to Schizophrenia',
+      date: { year: 1942 },
+    }
+  - { title: 'The Psychology of Women', date: { year: 1944 } }
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'His patient for a year and one of his assistants. He gave her hour away to the Wolf Man.'
+    sources:
+      - 'Wikipedia, Helene Deutsch'
+  - type: studied_under
+    target: karl-abraham
+    confidence: documented
+    note: 'Went to Berlin for a second analysis with him.'
+    sources:
+      - 'Wikipedia, Helene Deutsch'
+  - type: collaborated
+    target: victor-tausk
+    confidence: documented
+    note: 'Treated him in 1919 until Freud told her to choose. He died three months later.'
+    sources:
+      - 'Wikipedia, Helene Deutsch'
+  - type: influenced_by
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'Met her at the congress of the International in 1910, and never forgot it.'
+    sources:
+      - 'Wikipedia, Helene Deutsch'

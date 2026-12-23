@@ -6,7 +6,7 @@ born: { year: 1900 }
 died: { year: 1980 }
 origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
 eras: [contemporary]
-schools: [frankfurt-school, marxist]
+schools: [frankfurt-school, marxist, psychoanalytic, neo-freudian]
 fields: [psychology, ethics, politics, philosophy-of-religion]
 wikidata: Q57085
 summary: >-
@@ -54,3 +54,15 @@ relations:
     note: "Used his world of mothers against Freud's of fathers."
     sources:
       - 'Wikipedia, Johann Jakob Bachofen'
+  - type: studied_under
+    target: hanns-sachs
+    confidence: scholarly
+    note: 'Finished his training with him in Berlin.'
+    sources:
+      - 'Wikipedia, Hanns Sachs'
+  - type: influenced_by
+    target: sandor-ferenczi
+    confidence: scholarly
+    note: 'Defended him against the tale of his madness, and learned from his warmth.'
+    sources:
+      - 'Erich Fromm, Sigmund Freud’s Mission (1959)'

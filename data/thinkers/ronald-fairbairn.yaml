@@ -1,0 +1,33 @@
+id: ronald-fairbairn
+name: 'Ronald Fairbairn'
+alt_names: ['W. R. D. Fairbairn']
+kind: psychologist
+tier: 3
+born: { year: 1889 }
+died: { year: 1964 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology]
+wikidata: Q939271
+summary: >-
+  He worked alone in Edinburgh, far from both parties. The libido does not look for pleasure, he
+  said; it looks for somebody. A child with cruel parents will take the badness on itself, for it is
+  better to be a sinner in a world ruled by God than to live in a world ruled by the Devil. From
+  that he drew a whole new anatomy of the self, with no id in it.
+works:
+  - { title: 'Psychoanalytic Studies of the Personality', date: { year: 1952 } }
+relations:
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Turned his theory over: people first, pleasure second.'
+    sources:
+      - 'Wikipedia, Ronald Fairbairn'
+  - type: influenced_by
+    target: melanie-klein
+    confidence: scholarly
+    note: 'Started from her inner objects, and did without the death drive.'
+    sources:
+      - 'W. R. D. Fairbairn, Psychoanalytic Studies of the Personality (1952)'

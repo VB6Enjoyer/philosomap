@@ -1,0 +1,44 @@
+id: siegfried-bernfeld
+name: 'Siegfried Bernfeld'
+kind: psychologist
+tier: 4
+born: { year: 1892 }
+died: { year: 1953 }
+origin: { place: 'Lviv', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q23914
+summary: >-
+  In 1919 he took three hundred Jewish war orphans, wild as cats, into some barracks at Baumgarten
+  in Vienna, and let them make their own laws. It lasted six months, until the administration won.
+  Then he wrote the wittiest book ever printed against pedagogy: the teacher faces two children,
+  the one before him and the one within, and Sisyphus had it easier. In San Francisco he dug out
+  the young Freud from the archives.
+works:
+  - { title: 'Kinderheim Baumgarten', date: { year: 1921 } }
+  - { title: 'Sisyphus, or the Limits of Education', date: { year: 1925 } }
+image:
+  file: siegfried-bernfeld.jpg
+  source: https://commons.wikimedia.org/wiki/File:Siegfried_bernfeld.JPG
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'One of his Viennese followers, and the first historian of his youth.'
+    sources:
+      - 'Wikipedia, Siegfried Bernfeld'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Sisyphus puts him beside Freud: the school is run by the class that pays for it.'
+    sources:
+      - 'Wikipedia, Siegfried Bernfeld'
+  - type: collaborated
+    target: anna-freud
+    confidence: scholarly
+    note: 'Joined him and Aichhorn on Saturday nights to talk about neglected children.'
+    sources:
+      - 'Elisabeth Young-Bruehl, Anna Freud: A Biography (1988)'

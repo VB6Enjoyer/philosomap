@@ -1,0 +1,46 @@
+id: nikolai-karamzin
+name: 'Nikolai Karamzin'
+alt_names: ['Nikolay Karamzin']
+native_name: Николай Карамзин
+kind: writer
+tier: 3
+born: { year: 1766 }
+died: { year: 1826 }
+origin: { place: 'Karamzinka', modern_country: 'Russia', coordinates: { lat: 54.06, lon: 48.0 } }
+eras: [early-modern, nineteenth-century]
+fields: [history, literature]
+wikidata: Q191598
+summary: >-
+  The sentimental traveller who called on Kant without an appointment, taught Russia to weep over
+  a drowned flower girl, and then shut himself up for twenty-two years to write its history. The
+  state, he concluded, was made by autocrats and would be unmade without them. Pushkin said that
+  he found old Russia as Columbus found America.
+works:
+  - { title: 'Letters of a Russian Traveller', date: { year: 1791 } }
+  - { title: 'Poor Liza', date: { year: 1792 } }
+  - { title: 'Memoir on Ancient and Modern Russia', date: { year: 1811 } }
+  - { title: 'History of the Russian State', date: { year: 1818 } }
+image:
+  file: nikolai-karamzin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karamzin_by_Tropinin_(1818,_Tretyakov_gallery).jpg
+  license: public-domain
+  credit: Vasily Andreevich Tropinin
+relations:
+  - type: influenced_by
+    target: laurence-sterne
+    confidence: documented
+    note: 'His Letters of a Russian Traveller were modelled on the Sentimental Journey.'
+    sources:
+      - 'Wikipedia, Nikolay Karamzin'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Knocked at his door in Königsberg in 1789 and carried home three hours of talk about the moral law.'
+    sources:
+      - 'Nikolai Karamzin, Letters of a Russian Traveller (1791–1792)'
+  - type: critiqued
+    target: mikhail-speransky
+    confidence: documented
+    note: "Wrote his Memoir of 1811 against Speransky's reforms, and helped to bring him down."
+    sources:
+      - 'Wikipedia, Nikolay Karamzin'

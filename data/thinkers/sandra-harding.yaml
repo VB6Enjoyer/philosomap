@@ -1,0 +1,52 @@
+id: sandra-harding
+name: 'Sandra Harding'
+kind: philosopher
+tier: 3
+born: { year: 1935 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: 'United States',
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+schools: [second-wave-feminist]
+fields: [philosophy-of-science, epistemology, politics]
+wikidata: Q469565
+summary: >-
+  Whose science, whose knowledge? A view from below, she held, shows more than the view from above,
+  since the servants know the house and the masters know only their servants' manners. Asking who is
+  asking gives a stronger objectivity, not a weaker one. In an early book she asked why Newton's
+  laws should not as honestly be called a rape manual, and was never allowed to forget it.
+key_ideas:
+  - title: 'Strong objectivity'
+    text: 'Examine the standpoint of those who study as closely as the thing studied.'
+works:
+  - { title: 'The Science Question in Feminism', date: { year: 1986 } }
+  - { title: 'Whose Science? Whose Knowledge?', date: { year: 1991 } }
+relations:
+  - type: influenced_by
+    target: quine
+    confidence: scholarly
+    note: 'Wrote on him first: since theory and fact hang together, politics can sit in the theory.'
+    sources:
+      - 'Sandra Harding (ed.), Can Theories Be Refuted? (1976)'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'The slave who knows the master is the root of standpoint theory.'
+    sources:
+      - 'Sandra Harding, The Science Question in Feminism (1986)'
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: 'The unlucky line about his Principia.'
+    sources:
+      - 'Wikipedia, Sandra Harding'
+  - type: critiqued
+    target: francis-bacon
+    confidence: documented
+    note: 'Heard force and seduction in his images of nature.'
+    sources:
+      - 'Wikipedia, Sandra Harding'

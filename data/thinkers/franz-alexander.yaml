@@ -1,0 +1,50 @@
+id: franz-alexander
+name: 'Franz Alexander'
+native_name: Alexander Ferenc
+kind: psychologist
+tier: 3
+born: { year: 1891 }
+died: { year: 1964 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, natural-philosophy]
+wikidata: Q557605
+summary: >-
+  Freud's pick for the best of the young in Berlin became the first professor of psychoanalysis at
+  a university, in Chicago, and shook the house. Ulcers, asthma and high blood pressure each had
+  their own inner conflict, he thought, which has not held. What heals is not to remember, he also
+  thought, but to live the old thing through with someone who behaves otherwise than one's father
+  had; which has held rather well. The orthodox called that acting.
+key_ideas:
+  - title: 'The corrective emotional experience'
+    text: 'Meet the old situation again with someone who answers in a new way.'
+works:
+  - { title: 'The Criminal, the Judge and the Public', date: { year: 1929 } }
+  - { title: 'Psychoanalytic Therapy', date: { year: 1946 } }
+  - { title: 'Psychosomatic Medicine', date: { year: 1950 } }
+relations:
+  - type: collaborated
+    target: karen-horney
+    confidence: documented
+    note: 'Brought her to Chicago in 1932 as his deputy. They fell out.'
+    sources:
+      - 'Wikipedia, Franz Alexander'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Freud praised him, sent him a son as a patient, and disliked America for taking him.'
+    sources:
+      - 'Wikipedia, Franz Alexander'
+  - type: influenced_by
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'With him and Rank behind him, he made the treatment short and warm.'
+    sources:
+      - 'Wikipedia, Franz Alexander'
+  - type: studied_under
+    target: karl-abraham
+    confidence: documented
+    note: 'One of the Berlin group that had been formed by him.'
+    sources:
+      - 'Wikipedia, Franz Alexander'

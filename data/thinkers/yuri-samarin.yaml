@@ -1,0 +1,46 @@
+id: yuri-samarin
+name: 'Yuri Samarin'
+native_name: Юрий Самарин
+kind: philosopher
+tier: 4
+born: { year: 1819 }
+died: { year: 1876 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [nineteenth-century]
+schools: [slavophile]
+fields: [philosophy-of-religion, politics]
+wikidata: Q2993112
+summary: >-
+  The most practical of the Slavophiles. He sat on the commissions that freed the serfs, and
+  insisted that they be freed with land. Before that he had been locked in a fortress for twelve
+  days for writing against the German barons of Riga, and driven from there straight to the tsar
+  for a scolding.
+works:
+  - { title: 'Stefan Yavorsky and Feofan Prokopovich', date: { year: 1844 } }
+  - { title: 'Letters from Riga', date: { year: 1849 } }
+  - { title: 'The Borderlands of Russia', date: { year: 1868 } }
+image:
+  file: yuri-samarin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yuri_Fyodorovich_Samarin_Kramskoi.jpg
+  license: public-domain
+  credit: Ivan Kramskoi
+relations:
+  - type: influenced_by
+    target: alexei-khomyakov
+    confidence: documented
+    note: 'His pupil and editor, who wished to have him named a doctor of the Church.'
+    sources:
+      - 'Wikipedia, Yuri Samarin'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Tried for years to join Hegel and Orthodoxy before Khomyakov cured him of it.'
+    sources:
+      - 'Wikipedia, Yuri Samarin'
+  - type: collaborated
+    target: konstantin-aksakov
+    confidence: documented
+    note: 'Friends from their student days, who went over to the Slavophiles together.'
+    sources:
+      - 'Wikipedia, Yuri Samarin'

@@ -1,0 +1,31 @@
+id: heinz-hartmann
+name: 'Heinz Hartmann'
+kind: psychologist
+tier: 4
+born: { year: 1894 }
+died: { year: 1970 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, ego-psychology]
+fields: [psychology]
+wikidata: Q79172
+summary: >-
+  The grandson of a famous surgeon and the son of a minister, offered by Freud a free analysis so
+  that he would stay in Vienna. Not all of the mind is a war, he taught: seeing, talking and
+  walking grow up in a sphere without conflict, and fit us for the world. American psychiatry took
+  it up as the official doctrine. In Paris a certain Lacan made it his favourite enemy.
+works:
+  - { title: 'Ego Psychology and the Problem of Adaptation', date: { year: 1939 } }
+  - { title: 'Essays on Ego Psychology', date: { year: 1964 } }
+image:
+  file: heinz-hartmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinz_Hartmann.JPG
+  license: cc-by-sa-3.0
+  credit: Stilfehler
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'Analysed by him for nothing, a favourite of his last years.'
+    sources:
+      - 'Wikipedia, Heinz Hartmann'

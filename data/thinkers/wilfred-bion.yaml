@@ -1,0 +1,57 @@
+id: wilfred-bion
+name: 'Wilfred Bion'
+alt_names: ['W. R. Bion']
+kind: psychologist
+tier: 3
+born: { year: 1897 }
+died: { year: 1979 }
+origin: { place: 'Mathura', modern_country: 'India', coordinates: { lat: 27.49, lon: 77.67 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology]
+wikidata: Q526206
+summary: >-
+  He said that he had died on the road to Amiens on 8 August 1918, commanding a tank. In the next
+  war he put soldiers in a circle and said nothing, and wrote down how a group will do anything to
+  avoid its work: wait for a leader, fight, or hope for a couple. A mother takes in her baby's
+  terror and gives it back bearable; that is how one learns to think. An analyst should come to each
+  hour without memory or desire. He ended in Los Angeles, asking questions about O.
+key_ideas:
+  - title: 'Container and contained'
+    text:
+      'A feeling too big to bear can be put into another, held there, and given back in a size one
+      can think about.'
+works:
+  - { title: 'Experiences in Groups', date: { year: 1961 } }
+  - { title: 'Learning from Experience', date: { year: 1962 } }
+  - { title: 'Attention and Interpretation', date: { year: 1970 } }
+image:
+  file: wilfred-bion.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilfred_Bion_1916.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: melanie-klein
+    confidence: documented
+    note: 'Analysed by her for eight years, and the boldest of her heirs.'
+    sources:
+      - 'Wikipedia, Wilfred Bion'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Went back to his few pages on thinking and built a grid on them.'
+    sources:
+      - 'Wikipedia, Wilfred Bion'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'His thoughts are there first, and look for someone to think them.'
+    sources:
+      - 'W. R. Bion, Second Thoughts (1967)'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'O is the thing in itself.'
+    sources:
+      - 'W. R. Bion, Transformations (1965)'

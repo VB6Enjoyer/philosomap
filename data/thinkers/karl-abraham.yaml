@@ -1,0 +1,43 @@
+id: karl-abraham
+name: 'Karl Abraham'
+kind: psychologist
+tier: 3
+born: { year: 1877 }
+died: { year: 1925 }
+origin: { place: 'Bremen', modern_country: 'Germany', coordinates: { lat: 53.08, lon: 8.81 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q71027
+summary: >-
+  A clear head among prophets. He was the first analyst in Germany, had seen through Jung before
+  Freud would, and analysed half of the next generation. Depression, he found, is a mourning that
+  has swallowed the one it hates and loves. He drew the timetable of early wishes, sucking and
+  biting, holding and letting go. He told Freud what he thought even when it was not welcome, and
+  died at forty-eight.
+works:
+  - { title: 'A Short Study of the Development of the Libido', date: { year: 1924 } }
+image:
+  file: karl-abraham.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Abraham_(cropped).jpg
+  license: public-domain
+  credit: Becker & Maass / Marie Boehm
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'Worked out melancholia with him; Freud said he was his best pupil.'
+    sources:
+      - 'Wikipedia, Karl Abraham'
+  - type: collaborated
+    target: eugen-bleuler
+    confidence: documented
+    note: 'His assistant at the Burghölzli, before he settled in Berlin.'
+    sources:
+      - 'Wikipedia, Karl Abraham'
+  - type: debated
+    target: jung
+    confidence: documented
+    note: 'Fell out with him at Salzburg in 1908, about dementia praecox, and never trusted him.'
+    sources:
+      - 'Wikipedia, Karl Abraham'

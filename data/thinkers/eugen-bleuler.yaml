@@ -1,0 +1,45 @@
+id: eugen-bleuler
+name: 'Eugen Bleuler'
+kind: scientist
+tier: 3
+born: { year: 1857 }
+died: { year: 1939 }
+origin: { place: 'Zollikon', modern_country: 'Switzerland', coordinates: { lat: 47.34, lon: 8.58 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, natural-philosophy]
+wikidata: Q115506
+nobel:
+  nominated: [medicine]
+summary: >-
+  He lived with his patients at the Rheinau for twelve years, ate and played cards with them, and
+  learned that they were not lost. So he took away the name of premature dementia and called it
+  the schizophrenias, a splitting of the mind. The words autism and ambivalence are his too. For a
+  few years he gave Freud a great public hospital, and then left, since such a sect was no place
+  for a scientist. He also spoke for the sterilization of the sick, which clouds his name.
+works:
+  - { title: 'Dementia Praecox, or the Group of Schizophrenias', date: { year: 1911 } }
+  - { title: 'Textbook of Psychiatry', date: { year: 1916 } }
+image:
+  file: eugen-bleuler.png
+  source: https://commons.wikimedia.org/wiki/File:Eugen_Bleuler.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: jean-martin-charcot
+    confidence: documented
+    note: 'Went to hear him in Paris on his travels in 1884.'
+    sources:
+      - 'Wikipedia, Eugen Bleuler'
+  - type: debated
+    target: freud
+    confidence: documented
+    note: 'The first professor to take him seriously. He left the association in 1911: all or nothing is for churches.'
+    sources:
+      - 'Wikipedia, Eugen Bleuler'
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'His chief at the Burghölzli, who set him on the association tests.'
+    sources:
+      - 'Wikipedia, Eugen Bleuler'

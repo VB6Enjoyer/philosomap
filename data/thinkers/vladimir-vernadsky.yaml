@@ -1,0 +1,45 @@
+id: vladimir-vernadsky
+name: 'Vladimir Vernadsky'
+alt_names: ['Volodymyr Vernadsky']
+native_name: Владимир Вернадский
+kind: scientist
+tier: 3
+born: { year: 1863 }
+died: { year: 1945 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [nineteenth-century, contemporary]
+schools: [russian-cosmism]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q316371
+summary: >-
+  He saw life as a geologist: a thin film that has made the air, the soil and the limestone. That
+  film is the biosphere, and thought, the youngest force in it, is changing the planet as a
+  glacier does. A liberal who left one university in protest and founded an academy in Ukraine in
+  1918, he pressed the Soviet government to look for uranium, and wrote in his last article, as
+  the war was won, of an age of reason.
+key_ideas:
+  - title: 'The biosphere'
+    text: 'Life is not on the earth but of it: a single geological force, driven by the sun.'
+works:
+  - { title: 'The Biosphere', date: { year: 1926 } }
+  - { title: 'Scientific Thought as a Planetary Phenomenon', date: { year: 1938 } }
+  - { title: 'A Few Words about the Noosphere', date: { year: 1943 } }
+image:
+  file: vladimir-vernadsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:1934-V_I_Vernadsky.jpg
+  license: public-domain
+  credit: АН СССР; Архив АН СССР
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Read him early; his own question was what all of life together does to the rocks.'
+    sources:
+      - 'Wikipedia, Vladimir Vernadsky'
+  - type: collaborated
+    target: teilhard-de-chardin
+    confidence: documented
+    note: 'Teilhard and Le Roy heard him lecture in Paris in the 1920s, and the word noosphere came out of those years. They gave it to God and he to science.'
+    sources:
+      - 'Vladimir Vernadsky, A Few Words about the Noosphere (1943)'

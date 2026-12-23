@@ -1,0 +1,45 @@
+id: otto-fenichel
+name: 'Otto Fenichel'
+kind: psychologist
+tier: 4
+born: { year: 1897 }
+died: { year: 1946 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, politics]
+wikidata: Q113126
+summary: >-
+  The encyclopaedia of the movement on legs. He knew it all, had been to every meeting with a
+  notebook, and packed it into six hundred pages which every candidate had to read. In secret he
+  was also something else. From 1934 to 1945 he sent the scattered Marxist analysts a hundred and
+  nineteen circular letters, to be burnt after reading. He died at forty-eight, on night duty in
+  Los Angeles, as he was working for a doctor's licence again.
+works:
+  - { title: 'The Psychoanalytic Theory of Neurosis', date: { year: 1945 } }
+  - { title: '119 Rundbriefe', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Sat in his lectures as a schoolboy and put his house in order.'
+    sources:
+      - 'Wikipedia, Otto Fenichel'
+  - type: debated
+    target: wilhelm-reich
+    confidence: documented
+    note: 'Friends and allies on the left in Berlin, until Reich demanded that he should follow.'
+    sources:
+      - 'Wikipedia, Otto Fenichel'
+  - type: collaborated
+    target: erich-fromm
+    confidence: documented
+    note: 'Another of the Marxist analysts of the Berlin group.'
+    sources:
+      - 'Wikipedia, Otto Fenichel'
+  - type: collaborated
+    target: siegfried-bernfeld
+    confidence: documented
+    note: 'Comrades from the Vienna youth movement on, through Berlin to California.'
+    sources:
+      - 'Wikipedia, Otto Fenichel'

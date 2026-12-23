@@ -1,0 +1,44 @@
+id: marie-bonaparte
+name: 'Marie Bonaparte'
+kind: psychologist
+tier: 3
+born: { year: 1882 }
+died: { year: 1962 }
+origin: { place: 'Saint-Cloud', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.22 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, literature]
+wikidata: Q115472
+summary: >-
+  The great-grandniece of Napoleon, the wife of a prince of Greece who preferred his uncle, and
+  heiress to the casino of Monte Carlo. She measured two hundred women to find out why she felt
+  nothing, had herself operated three times, and went to Freud. He asked her what woman wants. She
+  founded psychoanalysis in France, bought his letters to Fliess and would not give them to him to
+  burn, and in 1938 paid the Nazis for his life.
+works:
+  - { title: 'The Life and Works of Edgar Allan Poe', date: { year: 1933 } }
+  - { title: 'Female Sexuality', date: { year: 1951 } }
+image:
+  file: marie-bonaparte.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marie_Bonaparte_1907.jpg
+  license: public-domain
+  credit: Carl Boehringer
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'His patient from 1925, his pupil, and the one who got him out of Vienna.'
+    sources:
+      - 'Wikipedia, Marie Bonaparte'
+  - type: influenced_by
+    target: edgar-allan-poe
+    confidence: scholarly
+    note: 'Read his tales as one long mourning for his mother, in the largest study of the kind.'
+    sources:
+      - 'Marie Bonaparte, Edgar Poe, sa vie, son œuvre (1933)'
+  - type: critiqued
+    target: lacan
+    confidence: scholarly
+    note: 'Led the party that drove him out of the Paris society in 1953.'
+    sources:
+      - 'Élisabeth Roudinesco, Jacques Lacan (1993)'

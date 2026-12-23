@@ -1,0 +1,64 @@
+id: ludwig-binswanger
+name: 'Ludwig Binswanger'
+kind: psychologist
+tier: 3
+born: { year: 1881 }
+died: { year: 1966 }
+origin:
+  { place: 'Kreuzlingen', modern_country: 'Switzerland', coordinates: { lat: 47.65, lon: 9.18 } }
+eras: [contemporary]
+schools: [phenomenologist, existentialist]
+fields: [psychology, metaphysics]
+wikidata: Q116614
+summary: >-
+  The heir of a sanatorium on Lake Constance, where Nijinsky and Aby Warburg were guests, asked
+  not what was wrong with a patient but in what world this person lived. How does time go there,
+  and is there room to breathe? He had it from Heidegger, who told him that he had misunderstood
+  him, and he agreed that it had been a productive mistake. He was the only one to differ from
+  Freud and remain his friend.
+works:
+  - { title: 'Dream and Existence', date: { year: 1930 } }
+  - { title: 'Basic Forms and Knowledge of Human Existence', date: { year: 1942 } }
+  - { title: 'The Case of Ellen West', date: { year: 1944 } }
+image:
+  file: ludwig-binswanger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ludwig_Binswanger_(1911).jpg
+  license: public-domain
+  credit: de:Franz Vältl, photographer, Weimar
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Took his being-in-the-world to the bedside. It lacked love, he felt, and he added some.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'From him came the rule to describe before explaining.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Put the We of I and Thou where Heidegger had only care.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'Friends for life. He offered him a refuge in 1938.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'
+  - type: studied_under
+    target: eugen-bleuler
+    confidence: documented
+    note: 'Trained with him at the Burghölzli.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'
+  - type: studied_under
+    target: jung
+    confidence: documented
+    note: 'Took his doctorate under him, and went with him on the first visit to Freud.'
+    sources:
+      - 'Wikipedia, Ludwig Binswanger'

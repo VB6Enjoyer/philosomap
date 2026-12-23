@@ -1,0 +1,71 @@
+id: john-bowlby
+name: 'John Bowlby'
+kind: psychologist
+tier: 2
+born: { year: 1907 }
+died: { year: 1990 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [psychology, natural-philosophy]
+wikidata: Q128868
+summary: >-
+  The surgeon's son who saw his mother for one hour a day after tea, and lost his nurse at four. Of
+  forty-four young thieves, he found, the coldest had all been parted from their mothers early. A
+  baby does not love for the milk. It holds on to one person as a duckling follows, since those that
+  did not were eaten. The analysts treated him as a traitor and the hospitals let the parents in.
+key_ideas:
+  - title: 'Attachment'
+    text: 'The bond to a mother is not a by-product of being fed. It is a need of its own, made by
+      evolution for safety.'
+works:
+  - { title: 'Maternal Care and Mental Health', date: { year: 1951 } }
+  - { title: 'Attachment and Loss', date: { year: 1969 } }
+  - { title: 'A Secure Base', date: { year: 1988 } }
+relations:
+  - type: debated
+    target: melanie-klein
+    confidence: documented
+    note:
+      "She supervised him and would not let him talk to a boy's mother. He held that the real family
+      matters."
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: influenced_by
+    target: konrad-lorenz
+    confidence: documented
+    note:
+      'His goslings, which follow the first thing they see, showed that a bond can be made without
+      food.'
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: collaborated
+    target: niko-tinbergen
+    confidence: documented
+    note: 'In touch with him from the 1950s; he learned from the ethologists to watch before explaining.'
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Put the cradle into natural selection, and wrote his life as his last book.'
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: influenced_by
+    target: rene-spitz
+    confidence: documented
+    note: 'His orphans, fed and washed and dying, were part of the evidence.'
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: influenced_by
+    target: anna-freud
+    confidence: documented
+    note: 'Used her reports on the wartime nurseries; she did not return the interest.'
+    sources:
+      - 'Wikipedia, John Bowlby'
+  - type: influenced_by
+    target: donald-winnicott
+    confidence: documented
+    note: 'Trusted his eye; each said of the other that he had come to the same place by another road.'
+    sources:
+      - 'Wikipedia, John Bowlby'

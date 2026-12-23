@@ -1,0 +1,46 @@
+id: alexander-zinoviev
+name: 'Alexander Zinoviev'
+native_name: Александр Зиновьев
+kind: philosopher
+tier: 3
+born: { year: 1922 }
+died: { year: 2006 }
+origin: { place: 'Pakhtino', modern_country: 'Russia', coordinates: { lat: 58.64, lon: 42.98 } }
+eras: [contemporary]
+fields: [logic, politics, literature]
+wikidata: Q449538
+summary: >-
+  A peasant's son, a wartime bomber pilot and the best logician in Moscow, who threw it all away
+  for a novel. The Yawning Heights shows a country of Ibansk where everybody is called Ibanov and
+  nothing ever will happen. He was put out of the USSR in 1978, and looked back from Munich with
+  growing regret. In the end he aimed at communism and hit Russia, he said, and he defended Stalin
+  and Milošević.
+works:
+  - { title: 'Philosophical Problems of Many-Valued Logic', date: { year: 1960 } }
+  - { title: 'The Yawning Heights', date: { year: 1976 } }
+  - { title: 'Homo Sovieticus', date: { year: 1982 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'His thesis on the logic of Capital had to go round in typed copies.'
+    sources:
+      - 'Wikipedia, Alexander Zinoviev'
+  - type: debated
+    target: evald-ilyenkov
+    confidence: documented
+    note: 'Friends from the same student years, then rivals: logic for the one, dialectic for the other.'
+    sources:
+      - 'Wikipedia, Alexander Zinoviev'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Despised his Materialism and Empirio-Criticism, and said so aloud at the Institute of Philosophy.'
+    sources:
+      - 'Wikipedia, Alexander Zinoviev'
+  - type: collaborated
+    target: merab-mamardashvili
+    confidence: documented
+    note: 'Two of the four founders of the Moscow Logical Circle, about 1952.'
+    sources:
+      - 'Wikipedia, Alexander Zinoviev'

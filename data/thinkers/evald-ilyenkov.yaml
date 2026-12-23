@@ -1,0 +1,61 @@
+id: evald-ilyenkov
+name: 'Evald Ilyenkov'
+native_name: Эвальд Ильенков
+kind: philosopher
+tier: 3
+born: { year: 1924 }
+died: { year: 1979 }
+origin: { place: 'Smolensk', modern_country: 'Russia', coordinates: { lat: 54.78, lon: 32.05 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [metaphysics, logic]
+wikidata: Q1382977
+summary: >-
+  The philosopher who made Marxism think again after Stalin. A line of thought, he said, is not in
+  the skull but in what the hand does along the shape of things; the ideal is real as money is
+  real, and nobody finds it in the metal. He was thrown out of the university for it in 1955. He
+  helped four deaf-blind students to a degree, bound his own books, played Wagner very loudly, and
+  cut his throat.
+works:
+  - {
+      title: 'The Dialectics of the Abstract and the Concrete in Marx’s Capital',
+      date: { year: 1960 },
+    }
+  - { title: 'The Concept of the Ideal', date: { year: 1962 } }
+  - { title: 'Dialectical Logic', date: { year: 1974 } }
+image:
+  file: evald-ilyenkov.png
+  source: https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E9%87%8C%E5%9B%A0%E7%A7%91%E5%A4%AB%E5%A4%B4%E5%83%8F.png
+  license: cc0
+  credit: 叶莲娜·伊列什; 叶莲娜·伊列什提供
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: "His thinking body, which moves along the form of other bodies, is Spinoza's."
+    sources:
+      - 'Wikipedia, Evald Ilyenkov'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "Read Marx's Capital with him open beside it."
+    sources:
+      - 'Wikipedia, Evald Ilyenkov'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Defended the method of Capital against its official keepers.'
+    sources:
+      - 'Wikipedia, Evald Ilyenkov'
+  - type: critiqued
+    target: lenin
+    confidence: scholarly
+    note: 'Wrote a last book in his defence, against the positivists, that said more about the computer age than about 1908.'
+    sources:
+      - 'Evald Ilyenkov, Leninist Dialectics and the Metaphysics of Positivism (1980)'
+  - type: influenced_by
+    target: lev-vygotsky
+    confidence: scholarly
+    note: 'Worked with his school on how a mind is made by joint action.'
+    sources:
+      - 'David Bakhurst, Consciousness and Revolution in Soviet Philosophy (1991)'
