@@ -1,0 +1,47 @@
+id: nassau-william-senior
+name: Nassau William Senior
+kind: economist
+tier: 3
+born: { year: 1790 }
+died: { year: 1864 }
+origin:
+  {
+    place: 'Compton, Berkshire',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.52, lon: -1.24 },
+  }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics, law, politics]
+wikidata: Q687552
+summary: >-
+  English lawyer, Oxford's first professor of political economy, who tried to deduce the science
+  from a few plain truths about wanting more for less trouble. He explained profit as the reward
+  of abstinence, had a large hand in the harsh Poor Law of 1834, and argued that the last hour of
+  the working day made all the profit.
+key_ideas:
+  - title: 'Four propositions'
+    text: 'Economics can be deduced from a few general facts, the first being that everyone wants more wealth for as little sacrifice as possible.'
+  - title: 'Abstinence'
+    text: 'Capital costs its owner something: the pleasure put off by not consuming it.'
+works:
+  - { title: 'An Outline of the Science of Political Economy', date: { year: 1836 } }
+  - { title: 'Letters on the Factory Act', date: { year: 1837 } }
+image:
+  file: nassau-william-senior.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nassau_William_Senior_(portrait).jpg
+  license: public-domain
+  credit: Original uploader was Milneg at en.wikipedia
+relations:
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Pointed out where his premises were false and where his words changed their sense.'
+    sources:
+      - 'Wikipedia, Nassau William Senior'
+  - type: influenced_by
+    target: jean-baptiste-say
+    confidence: scholarly
+    note: 'Explained value by utility and scarcity, and was one of the few in England to name Say as a source.'
+    sources:
+      - 'Murray N. Rothbard, Classical Economics (1995), ch. 4.6'

@@ -1,0 +1,44 @@
+id: rexford-tugwell
+name: Rexford Tugwell
+kind: economist
+tier: 4
+born: { year: 1891 }
+died: { year: 1979 }
+origin:
+  {
+    place: 'Sinclairville, New York',
+    modern_country: United States,
+    coordinates: { lat: 42.26, lon: -79.26 },
+  }
+eras: [contemporary]
+schools: [institutional-economics]
+fields: [economics, politics]
+wikidata: Q887045
+summary: >-
+  The planner in Franklin Roosevelt's Brain Trust, who had watched the war economy of 1917 with
+  envy and wanted the same in peace. He helped design the farm programme and built the greenbelt
+  towns, was forced out in 1936, and later governed Puerto Rico.
+key_ideas:
+  - title: 'Planning in place of competition'
+    text: 'Industry has grown into one machine, and only a public hand can keep its parts in step.'
+works:
+  - { title: 'The Industrial Discipline and the Governmental Arts', date: { year: 1933 } }
+  - { title: 'The Stricken Land', date: { year: 1947 } }
+image:
+  file: rexford-tugwell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rexford_G_Tugwell_08e03507t.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'One of the three Columbia professors of his first Brain Trust, then a member of his government until 1936.'
+    sources:
+      - 'Wikipedia, Rexford Tugwell'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: 'His philosophy left its mark on Tugwell as a student.'
+    sources:
+      - 'Wikipedia, Rexford Tugwell'

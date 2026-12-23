@@ -1,0 +1,55 @@
+id: alfred-marshall
+name: Alfred Marshall
+kind: economist
+tier: 2
+born: { year: 1842 }
+died: { year: 1924 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+schools: [neoclassical-economics]
+fields: [economics]
+wikidata: Q13529
+summary: >-
+  English economist whose Principles taught the subject to the English-speaking world for forty
+  years. He joined the old costs to the new utility, as two blades of one pair of scissors, and
+  gave economics its curves of supply and demand, elasticity and external economies. He made
+  Cambridge the centre of the science, Pigou and Keynes among his pupils.
+key_ideas:
+  - title: 'The two blades'
+    text: 'To ask whether utility or cost governs value is like asking which blade of the scissors cuts the paper.'
+  - title: 'Time in economics'
+    text: 'The shorter the period, the more demand rules the price; the longer, the more cost does.'
+works:
+  - { title: 'Principles of Economics', date: { year: 1890 } }
+  - { title: 'Industry and Trade', date: { year: 1919 } }
+image:
+  file: alfred-marshall.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfred_Marshall.jpg
+  license: public-domain
+  credit: Emery Walker
+relations:
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: "Began by turning Mill's Principles into mathematics, and presented his work as carrying the classical line forward."
+    sources:
+      - 'Wikipedia, Alfred Marshall'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Defended him against Jevons and kept a place for the cost of production in the long run.'
+    sources:
+      - "Alfred Marshall, Principles of Economics (1890), appendix on Ricardo's theory of value"
+  - type: influenced_by
+    target: antoine-augustin-cournot
+    confidence: documented
+    note: 'Named him, in the preface to the Principles, among those who had guided him most.'
+    sources:
+      - 'Alfred Marshall, Principles of Economics (1890), preface'
+  - type: influenced_by
+    target: william-stanley-jevons
+    confidence: scholarly
+    note: 'Acknowledged the debt only grudgingly, saying he had reached the idea of marginal utility by himself.'
+    sources:
+      - 'Wikipedia, Alfred Marshall'
+      - 'Murray N. Rothbard, Keynes, the Man (2010 ed.), p. 28'

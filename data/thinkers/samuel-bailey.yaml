@@ -1,0 +1,42 @@
+id: samuel-bailey
+name: Samuel Bailey
+kind: philosopher
+tier: 4
+born: { year: 1791 }
+died: { year: 1870 }
+origin:
+  { place: 'Sheffield', modern_country: United Kingdom, coordinates: { lat: 53.38, lon: -1.47 } }
+eras: [nineteenth-century]
+fields: [economics, philosophy-of-mind, logic]
+wikidata: Q3305906
+summary: >-
+  Sheffield merchant and banker who published, without signing it, the sharpest attack on
+  Ricardo's theory of value. Value, he said, is a relation between things as people esteem them,
+  and no more has an absolute measure than distance does.
+key_ideas:
+  - title: 'Value is a relation'
+    text: 'To speak of the value of one thing alone, or of a value that never varies, is to say nothing.'
+works:
+  - {
+      title: 'A Critical Dissertation on the Nature, Measures, and Causes of Value',
+      date: { year: 1825 },
+    }
+image:
+  file: samuel-bailey.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Poole_(c.1798-1888)_-_Samuel_Bailey_(1791%E2%80%931870),_Poet_and_Philosopher_-_VIS.LI.817_-_Sheffield_Galleries_and_Museums_Trust.jpg
+  license: public-domain
+  credit: William Poole; Art UK
+relations:
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Denied that labour could be an unchanging measure of value: value lies in how things are esteemed against one another.'
+    sources:
+      - 'Murray N. Rothbard, Classical Economics (1995), ch. 4.5'
+      - 'Wikipedia, Samuel Bailey'
+  - type: critiqued
+    target: berkeley
+    confidence: documented
+    note: 'Disputed his theory that we learn to see distance, and drew a reply from John Stuart Mill.'
+    sources:
+      - 'Wikipedia, Samuel Bailey'

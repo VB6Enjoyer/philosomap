@@ -1,0 +1,49 @@
+id: knut-wicksell
+name: Knut Wicksell
+kind: economist
+tier: 3
+born: { year: 1851 }
+died: { year: 1926 }
+origin: { place: 'Stockholm', modern_country: Sweden, coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [nineteenth-century, contemporary]
+schools: [neoclassical-economics]
+fields: [economics, mathematics]
+wikidata: Q365858
+summary: >-
+  Swedish economist who asked what happens when banks lend below the rate that saving would bear,
+  and answered that prices climb and climb. Austrians and Keynesians both start from there. A
+  campaigner for birth control and against church and crown, he went to prison for making fun of
+  the virgin birth.
+key_ideas:
+  - title: 'The natural rate of interest'
+    text: 'There is a rate at which loans equal savings. Lend below it and prices rise without end; above it, and they fall.'
+  - title: 'Taxes by consent'
+    text: 'A public expense is just only if those who pay for it would nearly all agree to it.'
+works:
+  - { title: 'Value, Capital and Rent', date: { year: 1893 } }
+  - { title: 'Interest and Prices', date: { year: 1898 } }
+  - { title: 'Lectures on Political Economy', date: { year: 1901 } }
+image:
+  file: knut-wicksell.png
+  source: https://commons.wikimedia.org/wiki/File:Knut_Wicksell_av_Albert_Rahmn.tif
+  license: public-domain
+  credit: Albert Wilhelm Rahmn; Alvin
+relations:
+  - type: influenced_by
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Took from him the theory of capital and time, and set it inside a general equilibrium.'
+    sources:
+      - 'Wikipedia, Knut Wicksell'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: 'Worked from his general equilibrium, which he tried to join to Böhm-Bawerk and Ricardo.'
+    sources:
+      - 'Wikipedia, Knut Wicksell'
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'An ardent neo-Malthusian, who preached birth control all his life as the cure for poverty.'
+    sources:
+      - 'Wikipedia, Knut Wicksell'

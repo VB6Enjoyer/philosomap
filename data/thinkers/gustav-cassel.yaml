@@ -1,0 +1,33 @@
+id: gustav-cassel
+name: Gustav Cassel
+kind: economist
+tier: 4
+born: { year: 1866 }
+died: { year: 1945 }
+origin: { place: 'Stockholm', modern_country: Sweden, coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics]
+wikidata: Q1555719
+summary: >-
+  Swedish economist, among the most consulted in the world between the wars, who argued that
+  exchange rates should follow what each currency buys at home. He dropped utility from economics
+  as a needless extra, and warned against socialism and planning.
+key_ideas:
+  - title: 'Purchasing power parity'
+    text: 'The rate between two currencies tends to where the same basket costs the same in both.'
+works:
+  - { title: 'The Theory of Social Economy', date: { year: 1918 } }
+  - { title: 'Money and Foreign Exchange after 1914', date: { year: 1922 } }
+image:
+  file: gustav-cassel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gustav_Cassel_SvD.JPG
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: 'Took over his system of equations while leaving out utility.'
+    sources:
+      - 'Wikipedia, Léon Walras'

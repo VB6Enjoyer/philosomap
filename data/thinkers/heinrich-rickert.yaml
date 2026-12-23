@@ -1,0 +1,46 @@
+id: heinrich-rickert
+name: Heinrich Rickert
+kind: philosopher
+tier: 3
+born: { year: 1863 }
+died: { year: 1936 }
+origin: { place: 'Gdańsk', modern_country: Poland, coordinates: { lat: 54.35, lon: 18.65 } }
+eras: [nineteenth-century, contemporary]
+schools: [neo-kantian]
+fields: [epistemology, philosophy-of-science, history]
+wikidata: Q77012
+summary: >-
+  German philosopher of the Baden school, who asked how history can be a science if it deals with
+  what never repeats. Historians, he answered, pick out what matters by the values of a culture,
+  and can do so without judging. Weber built his method on this, and Heidegger wrote his second
+  thesis under him.
+key_ideas:
+  - title: 'Relevance to values'
+    text: 'History selects its facts by what a culture cares about, which is not the same as praising or blaming.'
+works:
+  - { title: 'The Limits of Concept Formation in Natural Science', date: { year: 1896 } }
+  - { title: 'Science and History', date: { year: 1899 } }
+image:
+  file: heinrich-rickert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinrich_Rickert.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: wilhelm-windelband
+    confidence: documented
+    note: 'Took his doctorate with him at Strasbourg, and with him led the Baden school.'
+    sources:
+      - 'Wikipedia, Heinrich Rickert'
+  - type: critiqued
+    target: wilhelm-dilthey
+    confidence: documented
+    note: 'Divided the sciences by their way of forming concepts and not, as Dilthey did, by whether they study mind.'
+    sources:
+      - 'Wikipedia, Heinrich Rickert'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Sought, as Kant had for physics, the conditions that make a science of history possible.'
+    sources:
+      - 'Wikipedia, Heinrich Rickert'

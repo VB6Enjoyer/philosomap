@@ -1,0 +1,43 @@
+id: lujo-brentano
+name: Lujo Brentano
+kind: economist
+tier: 4
+born: { year: 1844 }
+died: { year: 1931 }
+origin: { place: 'Aschaffenburg', modern_country: Germany, coordinates: { lat: 49.98, lon: 9.15 } }
+eras: [nineteenth-century, contemporary]
+schools: [german-historical-school]
+fields: [economics, politics, history]
+wikidata: Q62830
+summary: >-
+  German economist who came back from England convinced that free trade unions could raise wages
+  without revolution. He was the philosopher Franz Brentano's younger brother, and the most
+  liberal of the professors nicknamed socialists of the chair.
+key_ideas:
+  - title: 'Unions within the market'
+    text: 'A worker alone cannot wait and must take what is offered. Combined, workers bargain as any seller does.'
+works:
+  - {
+      title: 'On the History and Development of Gilds and the Origin of Trade-Unions',
+      date: { year: 1870 },
+    }
+  - { title: 'The Labour Guilds of the Present', date: { year: 1871 } }
+image:
+  file: lujo-brentano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1986-107-28A,_Ludwig_Joseph_Brentano.jpg
+  license: cc-by-sa-3.0-de
+  credit: Unknown
+relations:
+  - type: debated
+    target: marx
+    confidence: documented
+    note: "Accused him in 1872 of making up a line in Gladstone's budget speech of 1863, and the two argued it out in print."
+    sources:
+      - 'Wikipedia, Lujo Brentano'
+  - type: debated
+    target: engels
+    confidence: documented
+    note: "Kept up the quarrel over the Gladstone quotation with him after Marx's death."
+    sources:
+      - 'Friedrich Engels, In the Case of Brentano versus Marx (1891)'
+      - 'Wikipedia, Lujo Brentano'

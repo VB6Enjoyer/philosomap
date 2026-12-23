@@ -1,0 +1,64 @@
+id: william-stanley-jevons
+name: William Stanley Jevons
+kind: economist
+tier: 2
+born: { year: 1835 }
+died: { year: 1882 }
+origin:
+  { place: 'Liverpool', modern_country: United Kingdom, coordinates: { lat: 53.41, lon: -2.98 } }
+eras: [nineteenth-century]
+schools: [neoclassical-economics]
+fields: [economics, logic, philosophy-of-science]
+wikidata: Q312546
+summary: >-
+  English economist and logician who announced that value depends entirely upon utility, and wrote
+  economics as a mathematics of pleasure and pain. He built a machine that reasoned in Boole's
+  logic, and warned that engines which use coal better end by burning more of it. He drowned at
+  46.
+key_ideas:
+  - title: 'Final utility'
+    text: 'What fixes a price is the use of the last portion of a thing, not of the whole of it nor the labour in it.'
+  - title: 'The coal paradox'
+    text: 'Using a fuel more thriftily makes it cheaper to use, so more of it is burned.'
+works:
+  - { title: 'The Coal Question', date: { year: 1865 } }
+  - { title: 'The Theory of Political Economy', date: { year: 1871 } }
+  - { title: 'The Principles of Science', date: { year: 1874 } }
+image:
+  file: william-stanley-jevons.jpg
+  source: https://commons.wikimedia.org/wiki/File:Picture_of_jevons.jpg
+  license: public-domain
+  credit: A. Brothers (photographer)
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: "Built his economics on Bentham's measures of pleasure and pain."
+    sources:
+      - 'William Stanley Jevons, The Theory of Political Economy (1871), ch. 2'
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Called him the able but wrong-headed man who had shunted the car of economic science on to a wrong line.'
+    sources:
+      - 'William Stanley Jevons, The Theory of Political Economy, 2nd ed. (1879), preface'
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: "Blamed him for pushing economics further down Ricardo's wrong line, and in 1877 began a series of articles against his logic."
+    sources:
+      - 'William Stanley Jevons, The Theory of Political Economy, 2nd ed. (1879), preface'
+      - 'Wikipedia, William Stanley Jevons'
+  - type: influenced_by
+    target: george-boole
+    confidence: documented
+    note: 'Took over his logic, stripped of what he thought its false mathematical dress.'
+    sources:
+      - 'William Stanley Jevons, Pure Logic (1864)'
+      - 'Wikipedia, William Stanley Jevons'
+  - type: influenced_by
+    target: cantillon
+    confidence: documented
+    note: 'Found his forgotten Essay in 1881 and called it the cradle of political economy.'
+    sources:
+      - 'William Stanley Jevons, "Richard Cantillon and the Nationality of Political Economy", Contemporary Review (January 1881)'

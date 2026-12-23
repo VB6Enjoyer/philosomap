@@ -1,0 +1,41 @@
+id: john-ramsay-mcculloch
+name: John Ramsay McCulloch
+kind: economist
+tier: 4
+born: { year: 1789 }
+died: { year: 1864 }
+origin:
+  { place: 'Whithorn', modern_country: United Kingdom, coordinates: { lat: 54.73, lon: -4.42 } }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics]
+wikidata: Q1388348
+summary: >-
+  Scottish editor, first professor of political economy in London, who led Ricardo's school after
+  the master's death and taught his doctrine to the reading public. He also gathered trade figures
+  and old economic books on a scale nobody had tried.
+key_ideas:
+  - title: 'Labour all the way down'
+    text: 'Even the profit on stored wine is labour, since the forces at work in the cask do what a hand would do.'
+works:
+  - { title: 'The Principles of Political Economy', date: { year: 1825 } }
+  - { title: 'The Literature of Political Economy', date: { year: 1845 } }
+image:
+  file: john-ramsay-mcculloch.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Ramsay_McCulloch_by_Sir_Daniel_Macnee_detail.jpg
+  license: public-domain
+  credit: Daniel Macnee
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Led the Ricardians after his death, though he let go of several of the master's doctrines."
+    sources:
+      - 'Wikipedia, John Ramsay McCulloch'
+      - 'Murray N. Rothbard, Classical Economics (1995), ch. 4.2'
+  - type: debated
+    target: malthus
+    confidence: documented
+    note: 'Malthus charged him with loose use of terms in his Definitions of 1827, and McCulloch hit back.'
+    sources:
+      - 'Wikipedia, John Ramsay McCulloch'

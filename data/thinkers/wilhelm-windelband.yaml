@@ -1,0 +1,34 @@
+id: wilhelm-windelband
+name: Wilhelm Windelband
+kind: philosopher
+tier: 3
+born: { year: 1848 }
+died: { year: 1915 }
+origin: { place: 'Potsdam', modern_country: Germany, coordinates: { lat: 52.4, lon: 13.06 } }
+eras: [nineteenth-century]
+schools: [neo-kantian]
+fields: [epistemology, history, philosophy-of-science]
+wikidata: Q77045
+summary: >-
+  German philosopher, founder of the Baden school. In a speech of 1894 he set the sciences that
+  look for laws beside those that describe what happened once, and denied that the second kind are
+  a failed attempt at the first. His history of philosophy, told by problems and not by names, was
+  read for generations.
+key_ideas:
+  - title: 'Laws and events'
+    text: 'Natural science seeks what always holds, history what happened only once, and each is knowledge in its own right.'
+works:
+  - { title: 'A History of Philosophy', date: { year: 1892 } }
+  - { title: 'History and Natural Science', date: { year: 1894 } }
+image:
+  file: wilhelm-windelband.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilhelm_Windelband.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Held that to understand Kant is to go beyond him.'
+    sources:
+      - 'Wikipedia, Wilhelm Windelband'

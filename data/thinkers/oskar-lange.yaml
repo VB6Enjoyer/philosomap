@@ -1,0 +1,53 @@
+id: oskar-lange
+name: Oskar Lange
+kind: economist
+tier: 3
+born: { year: 1904 }
+died: { year: 1965 }
+origin:
+  { place: 'Tomaszów Mazowiecki', modern_country: Poland, coordinates: { lat: 51.53, lon: 20.01 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q455664
+summary: >-
+  Polish socialist who answered Mises with the very economics Mises's opponents used. A planning
+  board could set prices, watch where goods run short and correct them, just as a market does.
+  After the war he gave up his American citizenship to serve communist Poland as ambassador and
+  minister.
+key_ideas:
+  - title: 'Prices by trial and error'
+    text: 'A planner need not solve every equation, only raise the price of what runs short and lower that of what piles up.'
+works:
+  - { title: 'On the Economic Theory of Socialism', date: { year: 1936 } }
+image:
+  file: oskar-lange.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oskar_Lange_20-65.jpg
+  license: public-domain
+  credit: Władysław Miernicki
+relations:
+  - type: debated
+    target: mises
+    confidence: documented
+    note: 'Said the socialists owed him a statue for showing them they needed prices, then claimed that planners could find them.'
+    sources:
+      - 'Oskar Lange, "On the Economic Theory of Socialism", Review of Economic Studies 4 (1936)'
+      - 'Wikipedia, Oskar R. Lange'
+  - type: debated
+    target: hayek
+    confidence: documented
+    note: 'Hayek granted that the equations might be solved, but answered that the knowledge they need is scattered among millions and never given to anyone whole.'
+    sources:
+      - 'Friedrich A. Hayek, "Socialist Calculation: The Competitive Solution", Economica 7 (1940)'
+      - 'Wikipedia, Oskar R. Lange'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: "His planning board gropes for prices as Walras's market does."
+    sources:
+      - 'Oskar Lange, "On the Economic Theory of Socialism", Review of Economic Studies 4 (1936)'
+  - type: collaborated
+    target: abba-lerner
+    confidence: documented
+    note: "Answered each other's drafts in 1936–1937, so that market socialism is often called the Lange–Lerner solution."
+    sources:
+      - 'Abba P. Lerner, "A Note on Socialist Economics", Review of Economic Studies 4 (1936)'

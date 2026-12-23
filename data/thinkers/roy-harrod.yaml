@@ -1,0 +1,32 @@
+id: roy-harrod
+name: Roy Harrod
+kind: economist
+tier: 4
+born: { year: 1900 }
+died: { year: 1978 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q554317
+summary: >-
+  Oxford economist, a friend of Keynes from his youth and his first biographer. He turned Keynes's
+  theory from a snapshot into a theory of growth, in which a small slip off the steady path widens
+  by itself.
+key_ideas:
+  - title: 'Growth on a knife edge'
+    text: 'If firms invest more than the steady rate needs, demand outruns them and they invest still more; if less, the reverse.'
+works:
+  - { title: 'Towards a Dynamic Economics', date: { year: 1948 } }
+  - { title: 'The Life of John Maynard Keynes', date: { year: 1951 } }
+image:
+  file: roy-harrod.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Roy_Forbes_Harrod.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Set his theory in motion, and wrote the authorised life, which later biographers found too kind.'
+    sources:
+      - 'Wikipedia, Roy Harrod'

@@ -1,0 +1,42 @@
+id: william-petty
+name: William Petty
+kind: economist
+tier: 3
+born: { year: 1623 }
+died: { year: 1687 }
+origin: { place: 'Romsey', modern_country: United Kingdom, coordinates: { lat: 50.99, lon: -1.5 } }
+eras: [early-modern]
+fields: [economics, politics, natural-philosophy]
+wikidata: Q278699
+summary: >-
+  English physician and founder member of the Royal Society who wanted to argue about the state in
+  number, weight and measure, and called it political arithmetic. He mapped Ireland so that land
+  taken from the Irish could be handed to Cromwell's soldiers and creditors, and came out of it a
+  great landowner there.
+key_ideas:
+  - title: 'Political arithmetic'
+    text: 'Questions of state are to be settled by counting people, land and trade.'
+  - title: 'Land and labour'
+    text: 'Labour is the father of wealth and land its mother, so value can be reckoned in either.'
+works:
+  - { title: 'A Treatise of Taxes and Contributions', date: { year: 1662 } }
+  - { title: 'Political Arithmetick', date: { year: 1690 } }
+image:
+  file: william-petty.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_William_Petty._Mezzotint_by_J._Smith,_1696,_after_J._Clo_Wellcome_V0004638.jpg
+  license: cc-by-4.0
+  credit: John Closterman
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Worked beside him in Paris as a young man, and took from him the wish to reason about the state as one reasons about bodies.'
+    sources:
+      - 'Wikipedia, William Petty'
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: "Followed Bacon's programme of gathering facts, and carried it from nature to the state."
+    sources:
+      - 'Wikipedia, William Petty'
+      - 'Murray N. Rothbard, Economic Thought Before Adam Smith (1995), ch. 10.7'

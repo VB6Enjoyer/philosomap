@@ -1,0 +1,56 @@
+id: james-mill
+name: James Mill
+kind: philosopher
+tier: 3
+born: { year: 1773 }
+died: { year: 1836 }
+origin:
+  {
+    place: 'Northwater Bridge',
+    modern_country: United Kingdom,
+    coordinates: { lat: 56.77, lon: -2.56 },
+  }
+eras: [nineteenth-century]
+schools: [utilitarian, classical-economics]
+fields: [politics, economics, philosophy-of-mind, history]
+wikidata: Q271666
+summary: >-
+  A Scottish shoemaker's son who became Bentham's lieutenant, Ricardo's prompter and John Stuart
+  Mill's schoolmaster. He made of the utilitarians a party with a programme. His History of
+  British India, written without having gone there or learned its languages, helped the Company to
+  rule a people he thought rude.
+key_ideas:
+  - title: 'Government by its interest'
+    text: 'Whoever holds power will use it for himself, so rulers must be made to answer to nearly everyone.'
+  - title: 'Mind as association'
+    text: 'Thought is built up from sensations linked by habit, which is why education can do almost anything.'
+works:
+  - { title: 'The History of British India', date: { year: 1817 } }
+  - { title: 'Elements of Political Economy', date: { year: 1821 } }
+  - { title: 'Essay on Government', date: { year: 1820 } }
+  - { title: 'Analysis of the Phenomena of the Human Mind', date: { year: 1829 } }
+image:
+  file: james-mill.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Mill.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: 'Met him in 1808, took his principles whole and made it his business to spread them.'
+    sources:
+      - 'Wikipedia, James Mill'
+      - 'Murray N. Rothbard, Classical Economics (1995), ch. 3.1'
+  - type: collaborated
+    target: bentham
+    confidence: documented
+    note: 'Lived beside him for years as companion and ally, and drew the old Tory over to democracy.'
+    sources:
+      - 'Murray N. Rothbard, Classical Economics (1995), ch. 3.1'
+  - type: collaborated
+    target: ricardo
+    confidence: documented
+    note: 'Coaxed and hectored him into writing the Principles and entering Parliament.'
+    sources:
+      - 'Murray N. Rothbard, Classical Economics (1995), chs. 3.1 and 3.3'
