@@ -1,0 +1,39 @@
+id: jorge-masetti
+name: Jorge Masetti
+alt_names: ['Jorge Ricardo Masetti']
+kind: writer
+tier: 4
+born: { year: 1929 }
+died: { year: 1964 }
+origin:
+  { place: 'Avellaneda', modern_country: Argentina, coordinates: { lat: -34.66, lon: -58.37 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q3183872
+summary: >-
+  Argentine journalist who climbed the Sierra Maestra to interview Castro and Guevara and founded
+  the news agency Prensa Latina, with García Márquez and Walsh on its staff. In 1963 Guevara sent
+  him to start a guerrilla in Salta. It had two of its own men shot, met no enemy but hunger, and
+  was broken up by police. He walked into the forest and was not seen again.
+works:
+  - { title: 'Los que luchan y los que lloran', date: { year: 1958 } }
+relations:
+  - type: collaborated
+    target: che-guevara
+    confidence: documented
+    note: 'Interviewed him in the Sierra Maestra, and led the guerrilla in Salta that Guevara meant to join.'
+    sources:
+      - 'Nicolás Márquez, El canalla: la verdadera historia del Che, pdf p. 143'
+      - 'Wikipedia, Jorge Masetti'
+  - type: collaborated
+    target: rodolfo-walsh
+    confidence: documented
+    note: 'Brought him to Havana to work at Prensa Latina.'
+    sources:
+      - 'Wikipedia, Jorge Masetti'
+  - type: collaborated
+    target: garcia-marquez
+    confidence: documented
+    note: 'Hired him for Prensa Latina in Bogotá and New York.'
+    sources:
+      - 'Wikipedia, Jorge Masetti'

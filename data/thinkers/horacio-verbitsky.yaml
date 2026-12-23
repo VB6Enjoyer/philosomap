@@ -1,0 +1,53 @@
+id: horacio-verbitsky
+name: Horacio Verbitsky
+kind: writer
+tier: 4
+born: { year: 1942 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q1337241
+summary: >-
+  Journalist who belonged to the Montoneros in his youth and later exposed the corruption of the
+  Menem years. In 1995 he published the confession of the navy officer Adolfo Scilingo, who had
+  thrown drugged prisoners from aircraft into the sea. He led the human rights centre CELS for two
+  decades and has written a long history of the Argentine Church and politics.
+key_ideas:
+  - title: 'The flights'
+    text: 'He let a man who had done it describe it, and the army had to admit what it had denied.'
+works:
+  - { title: 'El vuelo', date: { year: 1995 } }
+  - { title: 'Robo para la corona', date: { year: 1991 } }
+  - { title: 'El silencio', date: { year: 2005 } }
+image:
+  file: horacio-verbitsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Verbitsky_en_el_Museo_Nacional_de_Bellas_Artes_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Ministerio de Cultura de la Nación
+relations:
+  - type: critiqued
+    target: carlos-menem
+    confidence: documented
+    note: 'Exposed one scandal of his government after another; Robo para la corona sold in the hundreds of thousands.'
+    sources:
+      - 'Horacio Verbitsky, Robo para la corona (1991)'
+  - type: collaborated
+    target: rodolfo-walsh
+    confidence: documented
+    note: 'Worked under him in the intelligence section of the Montoneros during the dictatorship.'
+    sources:
+      - 'Wikipedia, Horacio Verbitsky'
+  - type: critiqued
+    target: pope-francis
+    confidence: documented
+    note: 'Accused the future pope of leaving two Jesuits without protection in 1976. Bergoglio denied it, and one of the two later said that he had not denounced them.'
+    sources:
+      - 'Horacio Verbitsky, El silencio (2005)'
+      - 'Wikipedia, Pope Francis'
+  - type: critiqued
+    target: jorge-rafael-videla
+    confidence: documented
+    note: 'Made the death flights public through the confession of one of the men who flew them.'
+    sources:
+      - 'Horacio Verbitsky, El vuelo (1995)'

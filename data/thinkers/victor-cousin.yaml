@@ -1,0 +1,51 @@
+id: victor-cousin
+name: Victor Cousin
+kind: philosopher
+tier: 2
+born: { year: 1792 }
+died: { year: 1867 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [metaphysics, history, politics]
+wikidata: Q434346
+summary: >-
+  Philosopher who filled the Sorbonne with his lectures, brought Kant, Schelling and Hegel to
+  France and decided for thirty years who taught philosophy in its schools. As minister he sent
+  state philosophers into every lycée. His report on schooling in Prussia and Holland was read as
+  far away as Boston and San Juan.
+key_ideas:
+  - title: 'Eclecticism'
+    text: 'Every great system is right in what it affirms and wrong in what it denies, so philosophy should gather the truths and drop the exclusions.'
+  - title: 'The true, the beautiful and the good'
+    text: 'Reason is not mine or yours. It shows us principles that do not depend on the senses.'
+works:
+  - { title: 'Du vrai, du beau et du bien', date: { year: 1853 } }
+  - {
+      title: "Rapport sur l'état de l'instruction publique dans quelques pays de l'Allemagne",
+      date: { year: 1832 },
+    }
+image:
+  file: victor-cousin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victor_Cousin_by_Gustave_Le_Gray,_late_1850s-crop.jpg
+  license: public-domain
+  credit: Gustave Le Gray; MFA Boston
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Met Hegel in Heidelberg in 1817, stayed his friend and brought his idea of history to Paris.'
+    sources:
+      - 'Wikipedia, Victor Cousin'
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: "Learned Reid's philosophy of common sense from his teacher Royer-Collard and lectured on it."
+    sources:
+      - 'Wikipedia, Victor Cousin'
+  - type: influenced_by
+    target: schelling
+    confidence: documented
+    note: 'Spent a month with Schelling in Munich in 1818 and took from him the idea of an impersonal reason.'
+    sources:
+      - 'Wikipedia, Victor Cousin'

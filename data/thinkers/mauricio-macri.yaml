@@ -1,0 +1,37 @@
+id: mauricio-macri
+name: Mauricio Macri
+kind: statesman
+tier: 4
+born: { year: 1959 }
+origin: { place: 'Tandil', modern_country: Argentina, coordinates: { lat: -37.33, lon: -59.14 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q561837
+summary: >-
+  Engineer, heir to a construction firm and president of the football club Boca Juniors who
+  governed Buenos Aires and then, from 2015 to 2019, Argentina. He lifted currency controls and
+  settled with the last holders of defaulted debt. When the loans stopped in 2018 he took the
+  largest credit the IMF had ever given. In 2023 he backed Milei in the second round.
+key_ideas:
+  - title: 'Gradualism'
+    text: 'He tried to shrink the deficit slowly while borrowing to cover it. He later called that his mistake.'
+works:
+  - { title: 'Primer tiempo', date: { year: 2021 } }
+image:
+  file: mauricio-macri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mauricio_Macri_2016.jpg
+  license: cc-by-2.5-ar
+  credit: Casa Rosada (Argentina Presidency of the Nation)
+relations:
+  - type: critiqued
+    target: cristina-kirchner
+    confidence: documented
+    note: 'Ended her years in government at the election of 2015 and undid her currency controls.'
+    sources:
+      - 'Wikipedia, Mauricio Macri'
+  - type: collaborated
+    target: milei
+    confidence: documented
+    note: "Supported him in the second round of 2023, after his own party's candidate had been left out."
+    sources:
+      - 'Wikipedia, Mauricio Macri'

@@ -1,0 +1,35 @@
+id: charles-de-gaulle
+name: Charles de Gaulle
+kind: statesman
+tier: 1
+born: { year: 1890 }
+died: { year: 1970 }
+origin: { place: 'Lille', modern_country: France, coordinates: { lat: 50.63, lon: 3.06 } }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q2042
+summary: >-
+  Officer who refused defeat in 1940 and spoke for France from a London microphone. He came back
+  in 1958 to end the Algerian war, against the settlers who had called him, and wrote a
+  constitution with a strong president. He kept both Washington and Moscow at arm's length and
+  built his own bomb. The students of May 1968 shook him, and a lost referendum sent him home.
+key_ideas:
+  - title: 'A certain idea of France'
+    text: 'A nation is more than the people alive in it, and it dies when it no longer decides for itself.'
+  - title: 'Between the blocs'
+    text: 'France should be an ally of the Americans and not their subject, and speak to the Third World on its own account.'
+works:
+  - { title: "Vers l'armée de métier", date: { year: 1934 } }
+  - { title: 'Mémoires de guerre', date: { year: 1954 } }
+image:
+  file: charles-de-gaulle.jpg
+  source: https://commons.wikimedia.org/wiki/File:De_Gaulle_1961_(cropped).jpg
+  license: cc-by-sa-3.0-de
+  credit: Steiner, Egon
+relations:
+  - type: collaborated
+    target: andre-malraux
+    confidence: documented
+    note: 'Made him his minister of culture and kept him at his right hand.'
+    sources:
+      - 'Wikipedia, Charles de Gaulle'

@@ -1,0 +1,41 @@
+id: vicente-fidel-lopez
+name: Vicente Fidel López
+kind: writer
+tier: 4
+born: { year: 1815 }
+died: { year: 1903 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+schools: [generation-of-37]
+fields: [history, literature, law]
+wikidata: Q3080230
+summary: >-
+  Son of the author of the Argentine anthem, a friend of Alberdi in the Salón Literario and an
+  exile in Chile, where he took part in the quarrel over Romanticism. His history of Argentina, in
+  ten volumes, leans on what his father's generation told him. Mitre attacked it for its thin
+  sources, and the dispute is counted as the start of Argentine historical method.
+key_ideas:
+  - title: 'History as living memory'
+    text: 'The passions and faces of a time survive in what its people tell, and a history without them is dead.'
+works:
+  - { title: 'Historia de la República Argentina', date: { year: 1883 } }
+  - { title: 'La novia del hereje', date: { year: 1854 } }
+image:
+  file: vicente-fidel-lopez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vicente_Fidel_L%C3%B3pez_01.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: sarmiento
+    confidence: documented
+    note: 'Founded a private school with him in Chile during their exile.'
+    sources:
+      - 'Wikipedia, Vicente Fidel López'
+  - type: debated
+    target: bartolome-mitre
+    confidence: documented
+    note: "Quarrelled with him over Belgrano's biography: López trusted tradition and the storyteller's eye, Mitre the documents."
+    sources:
+      - 'Wikipedia, Vicente Fidel López'

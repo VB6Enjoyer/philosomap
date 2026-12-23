@@ -1,0 +1,42 @@
+id: jose-pablo-feinmann
+name: José Pablo Feinmann
+kind: philosopher
+tier: 4
+born: { year: 1943 }
+died: { year: 2021 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [peronist]
+fields: [ethics, literature, politics]
+wikidata: Q1418232
+summary: >-
+  Philosopher, crime novelist and screenwriter who belonged to the Peronist left and spent years
+  explaining it, in a history of Peronism that came with the Sunday paper. He taught philosophy on
+  public television to a wide audience. He argued with Heidegger, Foucault and his own
+  generation's faith in guns.
+key_ideas:
+  - title: 'The blood spilt'
+    text: 'Violence always finds a good reason. He asked his comrades to look again at theirs.'
+works:
+  - { title: 'Filosofía y nación', date: { year: 1982 } }
+  - { title: 'La sangre derramada', date: { year: 1998 } }
+  - { title: 'Peronismo: filosofía política de una persistencia argentina', date: { year: 2010 } }
+image:
+  file: jose-pablo-feinmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retratro_Juan_Pablo_Feimann_-_Foro_Tucum%C3%A1n_(19498874006)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Ministerio de Cultura de la Nación
+relations:
+  - type: collaborated
+    target: nestor-kirchner
+    confidence: documented
+    note: 'Talked with him often at the start of his government and made a book of it.'
+    sources:
+      - 'José Pablo Feinmann, El Flaco: diálogos irreverentes con Néstor Kirchner (2011)'
+  - type: influenced_by
+    target: sartre
+    confidence: scholarly
+    note: 'Took Sartre as his model of a philosopher who answers for his time.'
+    sources:
+      - 'José Pablo Feinmann, La filosofía y el barro de la historia (2008)'

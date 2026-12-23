@@ -1,0 +1,43 @@
+id: robert-barro
+name: Robert Barro
+kind: economist
+tier: 3
+born: { year: 1944 }
+origin:
+  { place: 'New York', modern_country: United States, coordinates: { lat: 40.71, lon: -74.01 } }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics]
+wikidata: Q439687
+summary: >-
+  Harvard economist who began in physics and asked why public debt should make anyone feel richer.
+  If parents care for their children they will save today what the state must tax tomorrow. He
+  went on to compare growth across a hundred countries and to study religion with his wife, Rachel
+  McCleary.
+key_ideas:
+  - title: 'Debt is a tax put off'
+    text: 'People see through a deficit and save for the bill, so borrowing does not stir demand. He took up an idea that Ricardo had doubted.'
+  - title: 'Rules for central banks'
+    text: 'A bank that can surprise people will be tempted to, so they expect it, and all that is left is inflation.'
+works:
+  - { title: 'Are Government Bonds Net Wealth?', date: { year: 1974 } }
+  - { title: 'Determinants of Economic Growth', date: { year: 1997 } }
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Gave new life to a proposition on public debt that Ricardo had stated and doubted.'
+    sources:
+      - 'Wikipedia, Robert Barro'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Argued that borrowing to spend does not make people feel richer, against the policy drawn from Keynes.'
+    sources:
+      - 'Robert Barro, "Are Government Bonds Net Wealth?", Journal of Political Economy 82 (1974)'
+  - type: collaborated
+    target: gary-becker
+    confidence: documented
+    note: 'Wrote with him on how parents choose the number of their children.'
+    sources:
+      - 'Robert Barro and Gary Becker, "Fertility Choice in a Model of Economic Growth", Econometrica 57 (1989)'

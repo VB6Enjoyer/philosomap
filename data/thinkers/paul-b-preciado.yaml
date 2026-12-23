@@ -1,0 +1,55 @@
+id: paul-b-preciado
+name: Paul B. Preciado
+kind: philosopher
+tier: 3
+born: { year: 1970 }
+origin: { place: 'Burgos', modern_country: Spain, coordinates: { lat: 42.34, lon: -3.7 } }
+eras: [contemporary]
+schools: [poststructuralist-feminist]
+fields: [politics, ethics, aesthetics]
+wikidata: Q468609
+summary: >-
+  Spanish philosopher and curator who studied with Derrida and Ágnes Heller in New York. He wrote
+  a manifesto that takes apart the difference between natural and artificial sex, and then took
+  testosterone without a prescription and wrote down what it did. In 2023 he filmed Woolf's
+  Orlando with twenty-six trans and non-binary people.
+key_ideas:
+  - title: 'Countersexuality'
+    text: 'Sex organs and roles are a technology that was built, so they can be rebuilt by agreement.'
+  - title: 'Pharmacopornography'
+    text: 'Since the war, power works less by forbidding than by pills, hormones and images that go into the body.'
+works:
+  - { title: 'Manifiesto contrasexual', date: { year: 2000 } }
+  - { title: 'Testo yonqui', date: { year: 2008 } }
+  - { title: 'Dysphoria mundi', date: { year: 2022 } }
+image:
+  file: paul-b-preciado.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_B._Preciado,_with_Special_Jury_Award,_Berlinale_2023.jpg
+  license: cc-by-sa-3.0
+  credit: Elena Ternovaja
+relations:
+  - type: studied_under
+    target: derrida
+    confidence: documented
+    note: 'Studied with him at the New School in New York.'
+    sources:
+      - 'Wikipedia, Paul B. Preciado'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Named his contrasexual practice after a hint of Foucault, that resistance lies in other pleasures and not in fighting the ban.'
+    sources:
+      - 'Paul B. Preciado, Manifiesto contrasexual (2002 Spanish edition)'
+      - 'Nicolás Márquez and Agustín Laje, El libro negro de la nueva izquierda (2016), pdf p. 76'
+  - type: influenced_by
+    target: judith-butler
+    confidence: documented
+    note: 'Builds on her idea of gender as performance, and insists on the body and its techniques besides.'
+    sources:
+      - 'Paul B. Preciado, Manifiesto contrasexual (2002 Spanish edition)'
+  - type: influenced_by
+    target: virginia-woolf
+    confidence: documented
+    note: 'Answered her Orlando with a film in which many people play the part.'
+    sources:
+      - 'Paul B. Preciado, Orlando, My Political Biography (2023)'

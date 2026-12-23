@@ -1,0 +1,47 @@
+id: bartolome-mitre
+name: Bartolomé Mitre
+kind: statesman
+tier: 3
+born: { year: 1821 }
+died: { year: 1906 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+schools: [generation-of-37]
+fields: [politics, history, literature]
+wikidata: Q314362
+summary: >-
+  General, newspaper founder and president of Argentina from 1862 to 1868, who united the country
+  under Buenos Aires and led the allied armies against Paraguay in a war that destroyed much of
+  that nation. He founded La Nación, translated Dante and wrote lives of Belgrano and San Martín
+  that set how Argentines were taught their past.
+key_ideas:
+  - title: 'History from documents'
+    text: 'A nation should know its founders from the archives, not from legend. His critics answered that his archives spoke for Buenos Aires.'
+works:
+  - { title: 'Historia de Belgrano y de la independencia argentina', date: { year: 1857 } }
+  - { title: 'Historia de San Martín y de la emancipación sudamericana', date: { year: 1887 } }
+image:
+  file: bartolome-mitre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Mitre_01.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: justo-jose-de-urquiza
+    confidence: documented
+    note: 'Led Buenos Aires against his Confederation, lost to him at Cepeda in 1859 and won at Pavón in 1861.'
+    sources:
+      - 'Wikipedia, Bartolomé Mitre'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Translated the Divine Comedy into Spanish verse.'
+    sources:
+      - 'Wikipedia, Bartolomé Mitre'
+  - type: influenced_by
+    target: belgrano
+    confidence: documented
+    note: "Made Belgrano's life the thread of his history of Argentine independence."
+    sources:
+      - 'Wikipedia, Bartolomé Mitre'

@@ -1,0 +1,44 @@
+id: nimio-de-anquin
+name: Nimio de Anquín
+kind: philosopher
+tier: 4
+born: { year: 1896 }
+died: { year: 1979 }
+origin: { place: 'Córdoba', modern_country: Argentina, coordinates: { lat: -31.42, lon: -64.18 } }
+eras: [contemporary]
+schools: [argentine-nationalist]
+fields: [metaphysics, politics]
+wikidata: Q11695732
+summary: >-
+  Thomist from Córdoba who read Hegel and Heidegger closely and wrote about being as seen from
+  America. He was also a leader of Argentine fascism in the 1930s, at the head of the Unión
+  Nacional Fascista in his province. His admirers often leave the second fact out.
+key_ideas:
+  - title: 'The being seen from America'
+    text: 'Greek thought starts from a being that always was. In America thought can start at dawn, without that weight.'
+works:
+  - { title: 'Ente y ser', date: { year: 1962 } }
+image:
+  file: nimio-de-anquin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nimiodeanquin.jpg
+  license: public-domain
+  credit: Unknown author; Rev. Pajaro de fuego,nro 12
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Taught and wrote as a Thomist.'
+    sources:
+      - 'Wikipedia, Nimio de Anquín'
+  - type: influenced_by
+    target: charles-maurras
+    confidence: documented
+    note: 'Became a follower of Maurras before he led his own fascist groups.'
+    sources:
+      - 'Wikipedia, Nimio de Anquín'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Tried to join Hegel to Saint Thomas, and drew a syndicalist state from the mixture.'
+    sources:
+      - 'Wikipedia, Nimio de Anquín'

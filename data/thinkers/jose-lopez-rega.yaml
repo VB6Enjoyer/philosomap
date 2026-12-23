@@ -1,0 +1,37 @@
+id: jose-lopez-rega
+name: José López Rega
+alt_names: ['El Brujo']
+kind: statesman
+tier: 4
+born: { year: 1916 }
+died: { year: 1989 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q1371282
+summary: >-
+  Police corporal and writer on astrology who became Perón's secretary in Madrid and then a
+  minister of the government of 1973. From the ministry of social welfare he organised the Triple
+  A, a death squad that murdered hundreds of people on the left. He fled abroad in 1975, was sent
+  back from the United States in 1986 and died in prison before his trial.
+works:
+  - { title: 'Astrología esotérica', date: { year: 1962 } }
+image:
+  file: jose-lopez-rega.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lopez_rega_en_1975.jpg
+  license: public-domain
+  credit: 'Unknown author; Gente y la Actualidad #527'
+relations:
+  - type: collaborated
+    target: peron
+    confidence: documented
+    note: 'Ran his house in Madrid as secretary and butler and came back with him as a minister.'
+    sources:
+      - 'Wikipedia, José López Rega'
+  - type: critiqued
+    target: carlos-mugica
+    confidence: documented
+    note: "Clashed with him over the shanty towns when both worked at the ministry. The priest's murder is laid to the Triple A."
+    sources:
+      - 'Wikipedia (Spanish), Carlos Mugica'

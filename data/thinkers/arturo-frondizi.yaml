@@ -1,0 +1,44 @@
+id: arturo-frondizi
+name: Arturo Frondizi
+kind: statesman
+tier: 3
+born: { year: 1908 }
+died: { year: 1995 }
+origin:
+  {
+    place: 'Paso de los Libres',
+    modern_country: Argentina,
+    coordinates: { lat: -29.71, lon: -57.09 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q346658
+summary: >-
+  Lawyer who wrote a book against foreign oil companies and signed contracts with them once he was
+  president. He had won in 1958 with the votes that Perón lent him. With Frigerio he bet on steel,
+  cars and oil, and made room for private universities. He received Guevara in secret, survived
+  some thirty military threats, and was removed by the army in 1962.
+key_ideas:
+  - title: 'Developmentalism'
+    text: 'A country stays poor while it sells raw goods. It should bring in capital from anywhere to build heavy industry fast.'
+works:
+  - { title: 'Petróleo y política', date: { year: 1954 } }
+image:
+  file: arturo-frondizi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arturo_Frondizi.jpg
+  license: public-domain
+  credit: Unknown author; Pink House Museum
+relations:
+  - type: collaborated
+    target: rogelio-frigerio
+    confidence: documented
+    note: 'Took his economic programme from him and kept him close, although the army would not have him in office.'
+    sources:
+      - 'José Luis Espert, La Argentina devorada (2017), pdf p. 37'
+      - 'Wikipedia, Arturo Frondizi'
+  - type: debated
+    target: che-guevara
+    confidence: documented
+    note: 'Received him in secret in Olivos in August 1961, in the hope of mediating between Cuba and Washington.'
+    sources:
+      - 'Wikipedia, Arturo Frondizi'

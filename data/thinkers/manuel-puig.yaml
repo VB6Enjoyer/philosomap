@@ -1,0 +1,44 @@
+id: manuel-puig
+name: Manuel Puig
+kind: writer
+tier: 3
+born: { year: 1932 }
+died: { year: 1990 }
+origin:
+  {
+    place: 'General Villegas',
+    modern_country: Argentina,
+    coordinates: { lat: -35.03, lon: -63.01 },
+  }
+eras: [contemporary]
+fields: [literature, visual-arts]
+wikidata: Q284560
+summary: >-
+  Novelist from a dusty town who learned to live at the cinema. He built his books out of letters,
+  gossip, serials and film plots. In Kiss of the Spider Woman a gay window dresser tells films to
+  a revolutionary in their cell, while footnotes report what psychoanalysis has said about
+  homosexuality. Threats from the Triple A made him leave Argentina.
+key_ideas:
+  - title: 'Low forms, serious matter'
+    text: 'Tango, radio serials and Hollywood taught people how to love, so a novel should speak in their voices.'
+works:
+  - { title: 'Boquitas pintadas', date: { year: 1969 } }
+  - { title: 'El beso de la mujer araña', date: { year: 1976 } }
+image:
+  file: manuel-puig.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_Puig,_1979.jpg
+  license: cc-by-sa-2.0
+  credit: Elisa Cabot
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Set Freud and his followers on homosexuality in footnotes below the talk of two prisoners.'
+    sources:
+      - 'Manuel Puig, El beso de la mujer araña (1976)'
+  - type: influenced_by
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Uses his Eros and Civilization in the footnotes of the same novel.'
+    sources:
+      - 'Manuel Puig, El beso de la mujer araña (1976)'

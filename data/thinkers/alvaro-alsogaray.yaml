@@ -1,0 +1,47 @@
+id: alvaro-alsogaray
+name: Álvaro Alsogaray
+kind: economist
+tier: 4
+born: { year: 1913 }
+died: { year: 2005 }
+origin:
+  {
+    place: 'Esperanza, Santa Fe',
+    modern_country: Argentina,
+    coordinates: { lat: -31.45, lon: -60.93 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q8076665
+summary: >-
+  Engineer and officer who preached the free market on Argentine television with a pointer and a
+  blackboard. As minister of Frondizi in 1959 he told the country that it had to get through the
+  winter, and was never allowed to forget it. He served Onganía as ambassador, founded the liberal
+  party UCeDé and gave Menem his advice, while his daughter sat in Menem's government.
+key_ideas:
+  - title: 'A social market economy'
+    text: 'He took the German recovery under Erhard as the model: sound money, open trade and no planners.'
+works:
+  - {
+      title: 'Experiencias de cincuenta años de política y economía argentina',
+      date: { year: 1993 },
+    }
+relations:
+  - type: collaborated
+    target: arturo-frondizi
+    confidence: documented
+    note: 'Was made his economy minister under army pressure in 1959, the opposite of everything Frigerio wanted.'
+    sources:
+      - 'José Luis Espert, La Argentina devorada (2017), pdf p. 37'
+  - type: collaborated
+    target: juan-carlos-ongania
+    confidence: documented
+    note: 'Was his ambassador in Washington.'
+    sources:
+      - 'Wikipedia, Álvaro Alsogaray'
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: "Fought Peronism for forty years as the cause of the country's decline."
+    sources:
+      - 'Wikipedia, Álvaro Alsogaray'
