@@ -1,0 +1,49 @@
+id: richard-jones
+name: Richard Jones
+kind: economist
+tier: 4
+born: { year: 1790 }
+died: { year: 1855 }
+origin:
+  {
+    place: 'Tunbridge Wells',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.13, lon: 0.26 },
+  }
+eras: [nineteenth-century]
+fields: [economics, history]
+wikidata: Q4160426
+summary: >-
+  English clergyman who followed Malthus in the chair at Haileybury, where the East India Company
+  trained its officials. He objected that Ricardo had taken the farms of England for the whole
+  world. Most rents on earth, he showed, are paid by serfs, sharecroppers and peasants, by other
+  rules.
+key_ideas:
+  - title: 'Look and see'
+    text: 'Economists should find out how people actually live in different countries before they announce laws for all of them.'
+  - title: 'Many kinds of rent'
+    text: 'Rents paid in labour, in shares of a crop or in money belong to different societies, and only the last fits Ricardo.'
+works:
+  - {
+      title: 'An Essay on the Distribution of Wealth and on the Sources of Taxation',
+      date: { year: 1831 },
+    }
+image:
+  file: richard-jones.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Jones00.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Objected that his theory of rent fits only the capitalist farms of England.'
+    sources:
+      - 'Richard Jones, An Essay on the Distribution of Wealth (1831)'
+      - 'Wikipedia, Richard Jones (economist)'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Doubted that people multiply until want stops them, since comfort itself slows them down. He later took his chair at Haileybury.'
+    sources:
+      - 'Wikipedia, Richard Jones (economist)'

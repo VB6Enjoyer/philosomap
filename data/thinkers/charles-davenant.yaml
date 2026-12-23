@@ -1,0 +1,33 @@
+id: charles-davenant
+name: Charles Davenant
+kind: economist
+tier: 4
+born: { year: 1656 }
+died: { year: 1714 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [economics, politics]
+wikidata: Q2372111
+summary: >-
+  English tax official and son of the poet William Davenant, who used the new art of political
+  arithmetic to argue about trade and war. He wrote in favour of the East India trade that
+  commerce finds its own channels, and elsewhere that a nation lives by selling more than it buys.
+  He saved Gregory King's figures on the wealth of England by printing them.
+key_ideas:
+  - title: 'Trade is in its nature free'
+    text: 'It finds its own channel, and laws that try to steer it seldom help the public.'
+  - title: 'Reasoning by figures'
+    text: 'Decisions of state should rest on counts of people, land and money.'
+works:
+  - { title: 'An Essay on the East-India Trade', date: { year: 1696 } }
+  - {
+      title: 'Discourses on the Publick Revenues, and on the Trade of England',
+      date: { year: 1698 },
+    }
+relations:
+  - type: influenced_by
+    target: william-petty
+    confidence: documented
+    note: 'Carried on his political arithmetic, the art of reasoning about government by figures.'
+    sources:
+      - 'Charles Davenant, Discourses on the Publick Revenues (1698), "Of the Use of Political Arithmetick"'

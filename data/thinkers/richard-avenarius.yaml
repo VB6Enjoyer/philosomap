@@ -1,0 +1,35 @@
+id: richard-avenarius
+name: Richard Avenarius
+kind: philosopher
+tier: 4
+born: { year: 1843 }
+died: { year: 1896 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [positivist]
+fields: [epistemology, philosophy-of-science]
+wikidata: Q76516
+summary: >-
+  German-Swiss philosopher in Zurich who invented the name empirio-criticism. He wanted to strip
+  knowledge back to pure experience, before we split it into an inner world and an outer one.
+  Young Russian Marxists took him up with enthusiasm, and Lenin wrote a book to stop them.
+key_ideas:
+  - title: 'Introjection'
+    text: 'We suppose that other people carry pictures of the world inside them, then suppose it of ourselves, and so lose the one world we share.'
+  - title: 'Least effort'
+    text: 'The mind describes what happens with as little expenditure as it can.'
+works:
+  - { title: 'Kritik der reinen Erfahrung', date: { year: 1888 } }
+  - { title: 'Der menschliche Weltbegriff', date: { year: 1891 } }
+image:
+  file: richard-avenarius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Avenarius_(1843-1896).jpg
+  license: public-domain
+  credit: Ohne Angabe
+relations:
+  - type: critiqued
+    target: carl-vogt
+    confidence: documented
+    note: 'Opposed the materialism that made thought a product of the brain like any other.'
+    sources:
+      - 'Wikipedia, Richard Avenarius'

@@ -1,0 +1,47 @@
+id: abram-deborin
+name: Abram Deborin
+kind: philosopher
+tier: 4
+born: { year: 1881 }
+died: { year: 1963 }
+origin: { place: 'Upyna', modern_country: Lithuania, coordinates: { lat: 55.45, lon: 22.43 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [metaphysics, epistemology, politics]
+wikidata: Q129126
+summary: >-
+  Soviet philosopher from Lithuania, a former Menshevik and follower of Plekhanov, who taught that
+  Marxism needs Hegel's dialectic to make sense of science. His group ran Soviet philosophy in the
+  1920s. In 1930 Stalin branded them 'Menshevising idealists', and he recanted.
+key_ideas:
+  - title: 'Dialectic before facts'
+    text: 'Modern physics and biology had shown nature moving by contradictions, so scientists should learn Hegel.'
+works:
+  - { title: 'Introduction to the Philosophy of Dialectical Materialism', date: { year: 1916 } }
+  - { title: 'Lenin the Thinker', date: { year: 1924 } }
+relations:
+  - type: influenced_by
+    target: georgi-plekhanov
+    confidence: documented
+    note: 'Was his disciple in politics and in philosophy.'
+    sources:
+      - 'Wikipedia, Abram Deborin'
+      - 'Néstor Kohan, foreword to Georg Lukács, Lenin (Spanish edition), pdf p. 8'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Wanted scientists to learn the dialectic from him, and was condemned for it in 1930.'
+    sources:
+      - 'Wikipedia, Abram Deborin'
+  - type: critiqued
+    target: lukacs
+    confidence: documented
+    note: 'Attacked History and Class Consciousness in 1924 in the name of an older materialism.'
+    sources:
+      - 'Néstor Kohan, foreword to Georg Lukács, Lenin (Spanish edition), pdf p. 8'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: "Introduced his philosophical book to German and English readers as Marxism's victory over the followers of Mach."
+    sources:
+      - 'Anton Pannekoek, Lenin filósofo (Spanish edition of Lenin as Philosopher), pdf pp. 91–92'

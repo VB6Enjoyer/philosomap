@@ -1,0 +1,50 @@
+id: nadezhda-krupskaya
+name: Nadezhda Krupskaya
+kind: statesman
+tier: 3
+born: { year: 1869 }
+died: { year: 1939 }
+origin:
+  { place: 'Saint Petersburg', modern_country: Russia, coordinates: { lat: 59.94, lon: 30.31 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q215637
+summary: >-
+  Teacher and revolutionary who ran the secret correspondence of Lenin's party from exile, and
+  married him in Siberia. After 1917 she worked on schools and libraries, and drew up lists of
+  books to be removed from them. She quarrelled with Stalin, sided briefly with his opponents, and
+  then kept silent.
+key_ideas:
+  - title: 'School and work together'
+    text: 'Children should learn through real labour of many kinds, and not be trained for one machine.'
+  - title: 'Libraries for everyone'
+    text: 'Reading is how a people comes to govern itself, though she let the party decide what it should read.'
+works:
+  - { title: 'Public Education and Democracy', date: { year: 1915 } }
+  - { title: 'Reminiscences of Lenin', date: { year: 1933 } }
+image:
+  file: nadezhda-krupskaya.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nadezhda_Krupskaya_portrait.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'His wife, who ran the letters and ciphers of Iskra.'
+    sources:
+      - 'Leon Trotsky, Stalin (Spanish edition), pdf p. 41'
+      - 'Archie Brown, The Rise and Fall of Communism (2009), pdf p. 58'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Was drawn to his free school for peasant children.'
+    sources:
+      - 'Wikipedia, Nadezhda Krupskaya'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Sided with the opposition against him in 1925, then gave way.'
+    sources:
+      - 'Wikipedia, Nadezhda Krupskaya'

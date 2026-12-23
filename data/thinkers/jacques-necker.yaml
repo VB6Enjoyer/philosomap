@@ -1,0 +1,36 @@
+id: jacques-necker
+name: Jacques Necker
+kind: statesman
+tier: 3
+born: { year: 1732 }
+died: { year: 1804 }
+origin: { place: 'Geneva', modern_country: Switzerland, coordinates: { lat: 46.2, lon: 6.14 } }
+eras: [early-modern]
+fields: [economics, politics]
+wikidata: Q123062
+summary: >-
+  Genevan banker who ran the finances of Louis XVI and was the first to publish the accounts of
+  the French crown. When the king dismissed him in July 1789, Paris rose and took the Bastille. He
+  distrusted free trade in grain, because hungry people cannot wait for a market to settle. Madame
+  de Staël was his daughter.
+key_ideas:
+  - title: 'Owners and workers'
+    text: 'Those who own can wait and those who work must eat today, so the bargain over wages is never an equal one.'
+  - title: 'Public opinion'
+    text: 'A government that borrows needs to be believed, and has to show its books.'
+works:
+  - { title: 'Sur la législation et le commerce des grains', date: { year: 1775 } }
+  - { title: 'Compte rendu au roi', date: { year: 1781 } }
+  - { title: "De l'administration des finances de la France", date: { year: 1784 } }
+image:
+  file: jacques-necker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Necker,_Jacques,_par_Boillet,_BNF_Gallica.jpg
+  license: public-domain
+  credit: Boillet graveur. Upload, stitch and restoration by Jebulon; Bibliothèque nationale de France
+relations:
+  - type: critiqued
+    target: turgot
+    confidence: documented
+    note: 'Came out against his free trade in grain in the very weeks of the bread riots of 1775.'
+    sources:
+      - 'Wikipedia, Jacques Necker'

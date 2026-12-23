@@ -1,0 +1,53 @@
+id: roy-medvedev
+name: Roy Medvedev
+kind: writer
+tier: 4
+born: { year: 1925 }
+died: { year: 2026 }
+origin: { place: 'Tbilisi', modern_country: Georgia, coordinates: { lat: 41.72, lon: 44.79 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics]
+wikidata: Q729983
+summary: >-
+  Russian historian, twin brother of the biologist Zhores, whose father died in a Soviet camp. He
+  wrote the first large study of Stalin's crimes from inside the Soviet Union, on the strength of
+  survivors' accounts, and was expelled from the party for it. He blamed Stalin and spared Lenin,
+  and hoped for a democratic socialism.
+key_ideas:
+  - title: 'Stalinism was not necessary'
+    text: "Lenin's party could have gone another way, and one man's lust for power had much to do with why it did not."
+works:
+  - { title: 'Let History Judge', date: { year: 1971 } }
+  - { title: 'On Socialist Democracy', date: { year: 1972 } }
+image:
+  file: roy-medvedev.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%B9_%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2.jpg
+  license: cc-by-4.0
+  credit: Главархив Москвы
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Gathered the testimony of survivors for the first big history of his crimes to come from inside the Soviet Union.'
+    sources:
+      - 'Archie Brown, The Rise and Fall of Communism (2009), pdf p. 419'
+      - 'Wikipedia, Roy Medvedev'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Held him apart from Stalin, in too kind a light.'
+    sources:
+      - 'Archie Brown, The Rise and Fall of Communism (2009), pdf p. 419'
+  - type: collaborated
+    target: sakharov
+    confidence: documented
+    note: 'Signed an open letter to the Soviet leaders with him in 1970. They later disagreed about what the West could do.'
+    sources:
+      - 'Wikipedia, Roy Medvedev'
+  - type: collaborated
+    target: zhores-medvedev
+    confidence: documented
+    note: 'His twin. Together they wrote A Question of Madness about the time that Zhores was shut in a psychiatric hospital.'
+    sources:
+      - 'Wikipedia, Roy Medvedev'

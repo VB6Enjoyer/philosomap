@@ -1,0 +1,42 @@
+id: francis-jeanson
+name: Francis Jeanson
+kind: philosopher
+tier: 4
+born: { year: 1922 }
+died: { year: 2009 }
+origin: { place: 'Bordeaux', modern_country: France, coordinates: { lat: 44.84, lon: -0.58 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [ethics, politics]
+wikidata: Q3081521
+summary: >-
+  French philosopher whose harsh review of The Rebel in Sartre's magazine set off the break
+  between Sartre and Camus. During the Algerian war he ran a network that carried money and false
+  papers for the independence fighters, and was sentenced to ten years in his absence. He was
+  later pardoned, and worked in theatre and psychiatry.
+key_ideas:
+  - title: 'The suitcase carriers'
+    text: 'Being French obliged one to help those whom France was torturing.'
+works:
+  - { title: 'Le Problème moral et la pensée de Sartre', date: { year: 1947 } }
+  - { title: 'Notre guerre', date: { year: 1960 } }
+relations:
+  - type: critiqued
+    target: camus
+    confidence: documented
+    note: 'Wrote the harsh review of The Rebel that began the quarrel with Sartre.'
+    sources:
+      - 'Raymond Aron, El opio de los intelectuales (Spanish edition of The Opium of the Intellectuals), pdf pp. 56–60'
+      - 'Wikipedia, Francis Jeanson'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Edited Les Temps modernes with him, and had his public support when he was tried.'
+    sources:
+      - 'Wikipedia, Francis Jeanson'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Wrote a first book on the ethics to be found in his philosophy, which Sartre introduced.'
+    sources:
+      - 'Francis Jeanson, Le Problème moral et la pensée de Sartre (1947)'

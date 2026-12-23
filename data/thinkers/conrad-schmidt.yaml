@@ -1,0 +1,47 @@
+id: conrad-schmidt
+name: Conrad Schmidt
+kind: economist
+tier: 4
+born: { year: 1863 }
+died: { year: 1932 }
+origin:
+  {
+    place: 'Königsberg (now Kaliningrad)',
+    modern_country: Russia,
+    coordinates: { lat: 54.71, lon: 20.51 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q1126986
+summary: >-
+  German economist and brother of the artist Käthe Kollwitz. He began by preferring Rodbertus to
+  Marx, changed sides, and took up the riddle that Engels had set the learned: how goods can sell
+  above or below their labour value while every capital earns the same profit. His turn towards
+  Kant fed the revisionism of Bernstein.
+key_ideas:
+  - title: 'Equal profits'
+    text: 'He tried to square the law of value with an average rate of profit by treating the surplus product as the part that sells for what is left over.'
+works:
+  - {
+      title: "Die Durchschnittsprofitrate auf Grundlage des Marx'schen Werthgesetzes",
+      date: { year: 1889 },
+    }
+image:
+  file: conrad-schmidt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Conrad_Schmidt.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: karl-rodbertus
+    confidence: documented
+    note: 'Preferred him to Marx in his thesis on natural wages, before changing his mind.'
+    sources:
+      - 'Wikipedia, Conrad Schmidt (economist)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Came round to him on reading Capital again, and tried to finish what it had left open.'
+    sources:
+      - 'Wikipedia, Conrad Schmidt (economist)'
