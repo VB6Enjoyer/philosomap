@@ -1,0 +1,47 @@
+id: arthur-seldon
+name: Arthur Seldon
+kind: economist
+tier: 4
+born: { year: 1916 }
+died: { year: 2005 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q711495
+summary: >-
+  Son of Jewish refugees from Kiev, born poor in London's East End, who ran the publications of
+  the Institute of Economic Affairs for some thirty years. He edited economists into plain English
+  and argued that schools, health care and pensions would serve the poor better if they could
+  choose and pay for them.
+key_ideas:
+  - title: 'Choice in welfare'
+    text: 'Give people the money and let them choose, and services will answer to them.'
+works:
+  - { title: 'Charge', date: { year: 1977 } }
+  - { title: 'Capitalism', date: { year: 1990 } }
+  - { title: 'The State Is Rolling Back', date: { year: 1994 } }
+relations:
+  - type: studied_under
+    target: lionel-robbins
+    confidence: scholarly
+    note: 'Read economics under him and his colleagues at the London School of Economics.'
+    sources:
+      - 'Wikipedia, Arthur Seldon'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Came to Austrian economics through Hayek's books, and served the institute founded on his advice."
+    sources:
+      - 'Wikipedia, Arthur Seldon'
+  - type: collaborated
+    target: milton-friedman
+    confidence: documented
+    note: 'Brought him to the institute in 1970 and spread his monetary ideas in Britain.'
+    sources:
+      - 'Wikipedia, Arthur Seldon'
+  - type: collaborated
+    target: hoppe
+    confidence: documented
+    note: "As honorary president of the Mont Pelerin Society he backed Hoppe's application in the 1990s. It was turned down."
+    sources:
+      - 'Hans-Hermann Hoppe, "The Property and Freedom Society: Reflections After Five Years" (2010)'

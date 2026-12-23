@@ -1,0 +1,36 @@
+id: richard-von-strigl
+name: Richard von Strigl
+kind: economist
+tier: 4
+born: { year: 1891 }
+died: { year: 1942 }
+origin: { place: 'Moravia', modern_country: Czech Republic }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q2911361
+summary: >-
+  An Austrian economist who earned his living running unemployment insurance while teaching at the
+  University of Vienna. He held that economic theory stands on its own, before any history, and
+  wrote one of the clearest accounts of capital. The next generation of the school, Hayek among
+  them, passed through his classes.
+key_ideas:
+  - title: 'Theory before history'
+    text: 'The basic concepts of economics hold wherever people economize, and do not have to be gathered from the facts of one age.'
+works:
+  - { title: 'Economic Categories and the Organization of the Economy', date: { year: 1923 } }
+  - { title: 'Capital and Production', date: { year: 1934 } }
+relations:
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: "Admitted very young to Böhm-Bawerk's private seminar, whose theory of capital he later restated."
+    sources:
+      - 'Wikipedia, Richard von Strigl'
+  - type: collaborated
+    target: mises
+    confidence: documented
+    note: "One of the few trained economists among the regulars of Mises's private seminar, and close to him on method."
+    sources:
+      - 'Ludwig von Mises, Memoirs, trans. Arlene Oost-Zinner (2009), introduction by F. A. Hayek'
+      - 'Wikipedia, Richard von Strigl'

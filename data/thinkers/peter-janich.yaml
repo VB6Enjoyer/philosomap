@@ -1,0 +1,35 @@
+id: peter-janich
+name: Peter Janich
+kind: philosopher
+tier: 4
+born: { year: 1942 }
+died: { year: 2016 }
+origin: { place: 'Munich', modern_country: Germany, coordinates: { lat: 48.14, lon: 11.58 } }
+eras: [contemporary]
+schools: [erlangen-constructivism]
+fields: [philosophy-of-science]
+wikidata: Q89063
+summary: >-
+  German philosopher who carried the Erlangen programme to Marburg and called it methodical
+  culturalism. Science grows out of crafts: somebody must first be able to make a clock before
+  time can be measured. He took the same line against talk of information in genes and against
+  brain science that explains away the person.
+key_ideas:
+  - title: 'Handwork before headwork'
+    text: 'Knowledge comes from making things that work, and theories are answerable to that skill.'
+works:
+  - { title: 'Protophysics of Time', date: { year: 1969 } }
+  - { title: 'What Is Information?', date: { year: 2006 } }
+  - { title: 'Handicraft and Mouthwork', date: { year: 2015 } }
+image:
+  file: peter-janich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Janich_2011_by_Justus_Nussbaum.jpg
+  license: cc-by-sa-4.0
+  credit: Justus Nussbaum
+relations:
+  - type: collaborated
+    target: lorenzen
+    confidence: documented
+    note: 'Worked out protophysics, the theory of what must be settled before measuring can begin, together with him.'
+    sources:
+      - 'Wikipedia, Peter Janich'

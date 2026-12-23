@@ -1,0 +1,41 @@
+id: hugo-dingler
+name: Hugo Dingler
+kind: philosopher
+tier: 3
+born: { year: 1881 }
+died: { year: 1954 }
+origin: { place: 'Munich', modern_country: Germany, coordinates: { lat: 48.14, lon: 11.58 } }
+eras: [contemporary]
+fields: [philosophy-of-science, mathematics]
+wikidata: Q216036
+summary: >-
+  German philosopher who held that physics does not find geometry in nature but puts it there, by
+  the way its instruments are made. From that he concluded that Euclid and Newton could never be
+  overthrown, and so fought relativity. He wrote both for and against the Jews, lost his post in
+  1934 and joined the Nazi party in 1940.
+key_ideas:
+  - title: 'Geometry by manufacture'
+    text: 'A plane is what comes of grinding three slabs against one another. Such rules of making come before all measuring.'
+works:
+  - { title: 'The Foundations of Physics', date: { year: 1919 } }
+  - { title: 'The Collapse of Science and the Primacy of Philosophy', date: { year: 1926 } }
+  - { title: 'The Grasp of the Real', date: { year: 1955 } }
+relations:
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Heard him at Göttingen, along with Hilbert and Klein.'
+    sources:
+      - 'Wikipedia, Hugo Dingler'
+  - type: studied_under
+    target: hilbert
+    confidence: documented
+    note: 'Heard him at Göttingen, along with Husserl and Klein.'
+    sources:
+      - 'Wikipedia, Hugo Dingler'
+  - type: critiqued
+    target: einstein
+    confidence: documented
+    note: 'Rejected relativity, since in his view no measurement could ever refute the geometry by which the instruments were built.'
+    sources:
+      - 'Wikipedia, Hugo Dingler'
