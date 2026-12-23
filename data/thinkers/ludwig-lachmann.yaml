@@ -1,0 +1,57 @@
+id: ludwig-lachmann
+name: Ludwig Lachmann
+kind: economist
+tier: 3
+born: { year: 1906 }
+died: { year: 1990 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.4 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, philosophy-of-science]
+wikidata: Q61265
+summary: >-
+  German-born economist who fled Hitler, studied with Hayek in London and taught in Johannesburg.
+  He pushed the Austrian idea that value lies in the mind to its limit: expectations are
+  subjective too, so the future cannot be known and markets need not settle into balance. With
+  Kirzner and Rothbard he led the Austrian revival of the 1970s.
+key_ideas:
+  - title: 'Subjective expectations'
+    text: 'People plan by what they expect, expectations differ, and nothing guarantees that the plans will ever fit together.'
+  - title: 'Capital as structure'
+    text: 'Capital is no lump sum but a pattern of unlike goods that must fit one another, and is reshuffled whenever plans fail.'
+works:
+  - { title: 'Capital and Its Structure', date: { year: 1956 } }
+  - { title: 'The Legacy of Max Weber', date: { year: 1970 } }
+  - { title: 'The Market as an Economic Process', date: { year: 1986 } }
+relations:
+  - type: studied_under
+    target: werner-sombart
+    confidence: documented
+    note: 'Studied under him in Berlin, and was led by him to Weber.'
+    sources:
+      - 'Wikipedia, Ludwig Lachmann'
+  - type: studied_under
+    target: hayek
+    confidence: documented
+    note: 'His student and then colleague at the London School of Economics.'
+    sources:
+      - 'Wikipedia, Ludwig Lachmann'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'A lifelong influence: he sought to put the plan where Weber had put the ideal type.'
+    sources:
+      - 'Ludwig M. Lachmann, The Legacy of Max Weber (1970)'
+      - 'Wikipedia, Ludwig Lachmann'
+  - type: collaborated
+    target: kirzner
+    confidence: documented
+    note: 'Spoke beside him and Rothbard at South Royalton in 1974, the conference that began the Austrian revival.'
+    sources:
+      - 'Wikipedia, Ludwig Lachmann'
+  - type: collaborated
+    target: rothbard
+    confidence: documented
+    note: 'Spoke beside him and Kirzner at South Royalton in 1974, though they drew the school in opposite directions.'
+    sources:
+      - 'Wikipedia, Ludwig Lachmann'

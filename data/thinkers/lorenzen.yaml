@@ -7,6 +7,7 @@ born: { year: 1915 }
 died: { year: 1994 }
 origin: { place: Kiel, modern_country: Germany, coordinates: { lat: 54.32, lon: 10.14 } }
 eras: [contemporary]
+schools: [erlangen-constructivism]
 fields: [logic, mathematics, philosophy-of-science, ethics]
 wikidata: Q72998
 summary: >-
@@ -29,3 +30,10 @@ image:
   source: https://commons.wikimedia.org/wiki/File:Paullorenzen.jpg
   license: cc-by-sa-2.0-de
   credit: Konrad Jacobs, Erlangen, Copyright is with MFO
+relations:
+  - type: influenced_by
+    target: hugo-dingler
+    confidence: documented
+    note: 'Followed him in founding geometry and physics on the making of instruments, while building logic on dialogue.'
+    sources:
+      - 'Wikipedia, Hugo Dingler'

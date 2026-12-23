@@ -1,0 +1,44 @@
+id: carl-von-clausewitz
+name: Carl von Clausewitz
+alt_names: ['Carl Philipp Gottlieb von Clausewitz']
+kind: writer
+tier: 2
+born: { year: 1780 }
+died: { year: 1831 }
+origin:
+  { place: 'Burg bei Magdeburg', modern_country: Germany, coordinates: { lat: 52.27, lon: 11.85 } }
+eras: [nineteenth-century]
+fields: [history, politics, philosophy-of-science]
+wikidata: Q76430
+summary: >-
+  Prussian officer who fought Napoleon and spent his last years thinking about what war is. It is
+  never a thing by itself, he wrote, but policy carried on with other means, pulled about by
+  passion, chance and reason. He distrusted systems that reduced it to geometry. His widow Marie
+  published the unfinished work.
+key_ideas:
+  - title: 'War as policy by other means'
+    text: 'A war takes its aim and its measure from the political end it serves.'
+  - title: 'Friction'
+    text: 'Everything in war is simple, but the simplest thing is hard, for chance and fear get into every plan.'
+  - title: 'The trinity'
+    text: 'Hatred, chance and reason meet in every war, and roughly answer to people, army and government.'
+works:
+  - { title: 'On War', date: { year: 1832 } }
+image:
+  file: carl-von-clausewitz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clausewitz.jpg
+  license: public-domain
+  credit: Wilhelm Wach
+relations:
+  - type: influenced_by
+    target: fichte
+    confidence: scholarly
+    note: 'Wrote him an anonymous letter in 1809 on his essay about Machiavelli, taking up its lesson that a beaten nation needs spirit more than forms.'
+    sources:
+      - 'Wikipedia, Carl von Clausewitz (letter to Fichte, 1809)'
+  - type: influenced_by
+    target: kant
+    confidence: contested
+    note: "Probably studied Kant's thought in Berlin as a young officer. How far it shaped On War is argued over."
+    sources:
+      - 'Wikipedia, Carl von Clausewitz'

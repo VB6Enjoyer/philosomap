@@ -1,0 +1,42 @@
+id: gordon-tullock
+name: Gordon Tullock
+kind: economist
+tier: 3
+born: { year: 1922 }
+died: { year: 2014 }
+origin:
+  {
+    place: 'Rockford, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 42.27, lon: -89.09 },
+  }
+eras: [contemporary]
+schools: [public-choice]
+fields: [economics, politics, law]
+wikidata: Q518859
+summary: >-
+  A lawyer and diplomat who never took a degree in economics, and helped found public choice. With
+  James Buchanan he asked what rules of voting self-interested people would agree on. In 1967 he
+  described what is now called rent-seeking: the waste of effort spent on winning favours from the
+  state.
+key_ideas:
+  - title: 'Rent-seeking'
+    text: 'The cost of a tariff or a monopoly includes all that people spend to obtain it or fight it.'
+  - title: 'Politics as exchange'
+    text: 'Voters trade support as buyers and sellers trade goods, and majority rule has costs of its own.'
+works:
+  - { title: 'The Calculus of Consent', date: { year: 1962 } }
+  - { title: 'The Politics of Bureaucracy', date: { year: 1965 } }
+  - { title: 'The Welfare Costs of Tariffs, Monopolies, and Theft', date: { year: 1967 } }
+image:
+  file: gordon-tullock.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gordon_tullock.jpg
+  license: cc-by-2.5
+  credit: Joshua Paquin
+relations:
+  - type: collaborated
+    target: james-buchanan
+    confidence: documented
+    note: 'Wrote The Calculus of Consent with him in 1962 and founded the public choice journal and society alongside him.'
+    sources:
+      - 'Wikipedia, Gordon Tullock'

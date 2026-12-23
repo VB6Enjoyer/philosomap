@@ -1,0 +1,53 @@
+id: brand-blanshard
+name: Brand Blanshard
+kind: philosopher
+tier: 3
+born: { year: 1892 }
+died: { year: 1987 }
+origin:
+  {
+    place: 'Fredericksburg, Ohio',
+    modern_country: United States,
+    coordinates: { lat: 40.68, lon: -81.87 },
+  }
+eras: [contemporary]
+fields: [epistemology, metaphysics, ethics]
+wikidata: Q2923716
+summary: >-
+  American defender of reason at a time when few philosophers trusted it. Against the positivists
+  he held that some truths about the world are necessary and can be seen to be so, and that
+  everything there is hangs together in one intelligible whole. He believed in clear prose as
+  firmly as in reason.
+key_ideas:
+  - title: 'Necessity in the world'
+    text: 'Not every necessary truth is a matter of words, for reason can grasp how things must be.'
+  - title: 'Coherence'
+    text: 'Thinking seeks a system in which each part requires the rest.'
+works:
+  - { title: 'The Nature of Thought', date: { year: 1939 } }
+  - { title: 'Reason and Goodness', date: { year: 1961 } }
+  - { title: 'Reason and Analysis', date: { year: 1962 } }
+image:
+  file: brand-blanshard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr._Brand_Blanshard_in_The_Chatham_College_Yearbook_Cornerstone_(1964).jpg
+  license: public-domain
+  credit: Unknown author; Ancestry.com via Wikipedia Library
+relations:
+  - type: influenced_by
+    target: bradley
+    confidence: documented
+    note: 'Met him at Merton College, and built on his idealism in logic and the theory of knowledge.'
+    sources:
+      - 'Wikipedia, Brand Blanshard'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: 'Worked on one of his field projects as a student at Columbia and counted him a mentor.'
+    sources:
+      - 'Wikipedia, Brand Blanshard'
+  - type: critiqued
+    target: a-j-ayer
+    confidence: scholarly
+    note: 'Spent much of Reason and Analysis on refuting logical positivism, the doctrine Ayer had brought to England.'
+    sources:
+      - 'Brand Blanshard, Reason and Analysis (1962)'
