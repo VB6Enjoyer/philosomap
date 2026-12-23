@@ -1,0 +1,40 @@
+id: jose-bleger
+name: 'José Bleger'
+kind: psychologist
+tier: 4
+born: { year: 1922 }
+died: { year: 1972 }
+origin: { place: 'Ceres', modern_country: 'Argentina', coordinates: { lat: -29.88, lon: -61.95 } }
+eras: [contemporary]
+schools: [psychoanalytic, rioplatense-psychoanalysis]
+fields: [psychology, politics]
+wikidata: Q3186208
+summary: >-
+  The Communist Party of Argentina put him out for his book on psychoanalysis and dialectical
+  materialism, and the analysts looked at him sideways for the same. He taught psychology to a
+  generation in Buenos Aires, in lectures one could follow. The frame of an analysis, the hours,
+  the fee and the couch, is silent as long as it holds, he saw; and the maddest part of the
+  patient lives in it. He died at forty-nine.
+works:
+  - { title: 'Psychoanalysis and Dialectical Materialism', date: { year: 1958 } }
+  - { title: 'Psychology of Conduct', date: { year: 1963 } }
+  - { title: 'Symbiosis and Ambiguity', date: { year: 1967 } }
+relations:
+  - type: studied_under
+    target: enrique-pichon-riviere
+    confidence: scholarly
+    note: 'His pupil, who wrote down much of what he had only said.'
+    sources:
+      - 'José Bleger, Psicología de la conducta (1963)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Tried to join him with psychoanalysis, and paid with his party card.'
+    sources:
+      - 'Wikipedia (Spanish), José Bleger'
+  - type: influenced_by
+    target: melanie-klein
+    confidence: scholarly
+    note: 'Put a third position, the glued one, before her two.'
+    sources:
+      - 'José Bleger, Simbiosis y ambigüedad (1967)'

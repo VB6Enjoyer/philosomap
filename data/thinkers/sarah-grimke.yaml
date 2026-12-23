@@ -1,0 +1,41 @@
+id: sarah-grimke
+name: 'Sarah Grimké'
+kind: writer
+tier: 4
+born: { year: 1792 }
+died: { year: 1873 }
+origin:
+  { place: 'Charleston', modern_country: 'United States', coordinates: { lat: 32.78, lon: -79.93 } }
+eras: [nineteenth-century]
+schools: [first-wave-feminist]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2470678
+summary: >-
+  The daughter of a slave-owning judge in South Carolina, who broke the law as a child by teaching
+  her maid to read, by the fire, with the door locked. All I ask of our brethren, she wrote, is
+  that they will take their feet from off our necks. Her letters on the equality of the sexes
+  argue it from Genesis, eleven years before Seneca Falls.
+works:
+  - {
+      title: 'Letters on the Equality of the Sexes, and the Condition of Woman',
+      date: { year: 1838 },
+    }
+  - { title: 'American Slavery As It Is', date: { year: 1839 } }
+image:
+  file: sarah-grimke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sarah_Moore_Grimke.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: angelina-grimke
+    confidence: documented
+    note: 'Sisters and partners: they lectured, wrote and raised the children together.'
+    sources:
+      - 'Wikipedia, Sarah Moore Grimké'
+  - type: collaborated
+    target: william-lloyd-garrison
+    confidence: documented
+    note: 'His paper printed them, and his wing of the movement kept a place for women.'
+    sources:
+      - 'Wikipedia, Sarah Moore Grimké'

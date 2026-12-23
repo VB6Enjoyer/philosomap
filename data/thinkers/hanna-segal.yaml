@@ -1,0 +1,40 @@
+id: hanna-segal
+name: 'Hanna Segal'
+kind: psychologist
+tier: 4
+born: { year: 1918 }
+died: { year: 2011 }
+origin: { place: 'Łódź', modern_country: 'Poland', coordinates: { lat: 51.75, lon: 19.47 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology, aesthetics]
+wikidata: Q446582
+summary: >-
+  She was on holiday in France when Poland fell, and never went back. She made Klein readable. A
+  patient would not play the violin in public, since to him it was the thing itself, while another
+  dreamed of playing it: for the first a symbol is what it stands for, for the second it only
+  means it. Art, she thought, puts together again a world that one has broken in one's mind. She
+  spent the cold war telling people that they were being mad about the bomb.
+works:
+  - { title: 'A Psycho-Analytical Approach to Aesthetics', date: { year: 1952 } }
+  - { title: 'Notes on Symbol Formation', date: { year: 1957 } }
+  - { title: 'Introduction to the Work of Melanie Klein', date: { year: 1964 } }
+relations:
+  - type: studied_under
+    target: melanie-klein
+    confidence: documented
+    note: 'Analysed by her, and her clearest voice.'
+    sources:
+      - 'Wikipedia, Hanna Segal'
+  - type: studied_under
+    target: joan-riviere
+    confidence: documented
+    note: 'Supervised by her.'
+    sources:
+      - 'Wikipedia, Joan Riviere'
+  - type: collaborated
+    target: wilfred-bion
+    confidence: documented
+    note: 'Worked beside him in the 1950s with patients whom others thought beyond talk.'
+    sources:
+      - 'Wikipedia, Wilfred Bion'

@@ -1,0 +1,58 @@
+id: ivan-kireevsky
+name: 'Ivan Kireevsky'
+alt_names: ['Ivan Kireyevsky']
+native_name: Иван Киреевский
+kind: philosopher
+tier: 4
+born: { year: 1806 }
+died: { year: 1856 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century]
+schools: [slavophile]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q981960
+summary: >-
+  He began with a journal called The European, which the censor closed after two numbers, and
+  ended among the monks of Optina, translating the Fathers. In between he had heard Hegel and
+  Schelling lecture. The West, he decided, had split the soul into faculties and let the cold one
+  rule; Russia had kept a whole knowledge, in which mind and heart are one.
+key_ideas:
+  - title: 'Integral knowledge'
+    text: 'Reason alone sees only a part. Truth is for the whole person: mind, will and heart together.'
+works:
+  - { title: 'The Nineteenth Century', date: { year: 1832 } }
+  - { title: 'On the Nature of European Culture', date: { year: 1852 } }
+  - {
+      title: 'On the Necessity and Possibility of New Principles in Philosophy',
+      date: { year: 1856 },
+    }
+image:
+  file: ivan-kireevsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kireevsky.jpg
+  license: public-domain
+  credit: Ghirlandajo
+relations:
+  - type: studied_under
+    target: schelling
+    confidence: documented
+    note: 'Went to hear him in Munich, and liked his living world better than the reason of Berlin.'
+    sources:
+      - 'Wikipedia, Ivan Kireyevsky'
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: "Heard him in Berlin in 1830 and sat with him at home; later held him to be the last word of Aristotle's rationalism."
+    sources:
+      - 'Wikipedia (Russian), Иван Киреевский'
+  - type: studied_under
+    target: schleiermacher
+    confidence: documented
+    note: 'Heard his lectures on the same journey, and found his faith too much of the head.'
+    sources:
+      - 'Wikipedia, Ivan Kireyevsky'
+  - type: debated
+    target: alexander-herzen
+    confidence: documented
+    note: 'Opponents in the great dispute of the 1840s, who liked each other.'
+    sources:
+      - 'Wikipedia, Ivan Kireyevsky'

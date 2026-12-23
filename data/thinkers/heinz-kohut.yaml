@@ -1,0 +1,42 @@
+id: heinz-kohut
+name: 'Heinz Kohut'
+kind: psychologist
+tier: 3
+born: { year: 1913 }
+died: { year: 1981 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q78642
+summary: >-
+  As a student in 1938 he went to the station in Vienna to take off his hat to Freud, whose train
+  was leaving, and Freud raised his. In Chicago he was Mr Psychoanalysis until, at about sixty, he
+  said that a drive was not the bottom of us. A self needs to be mirrored and to have someone to
+  look up to, as it needs air. Narcissism is not a vice but hunger. The gifted Mr Z. of his most
+  famous case, who had a second and better analysis, was very probably himself.
+key_ideas:
+  - title: 'Self psychology'
+    text: 'People fall ill where they were not seen. The analyst’s first tool is to feel his way in.'
+works:
+  - { title: 'The Analysis of the Self', date: { year: 1971 } }
+  - { title: 'The Restoration of the Self', date: { year: 1977 } }
+  - { title: 'The Two Analyses of Mr. Z', date: { year: 1979 } }
+image:
+  file: heinz-kohut.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinz_Kohut_dust_jacket_author_photo_(1971).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'His first loyalty; in the end he left the drives and the three-storeyed mind behind.'
+    sources:
+      - 'Wikipedia, Heinz Kohut'
+  - type: influenced_by
+    target: heinz-hartmann
+    confidence: documented
+    note: 'A friend who mattered to him. He took his word self from there, and then left that school with it.'
+    sources:
+      - 'Wikipedia, Heinz Kohut'

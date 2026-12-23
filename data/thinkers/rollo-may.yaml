@@ -1,0 +1,58 @@
+id: rollo-may
+name: 'Rollo May'
+kind: psychologist
+tier: 3
+born: { year: 1909 }
+died: { year: 1994 }
+origin: { place: 'Ada', modern_country: 'United States', coordinates: { lat: 40.77, lon: -83.82 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [psychology, metaphysics]
+wikidata: Q1059597
+summary: >-
+  A minister from Ohio with tuberculosis, who noticed in the sanatorium that the patients who
+  fought their illness lived and the ones who were good died. He lay and read Freud on anxiety,
+  and then Kierkegaard, who, he said, knew what it was. So he brought existentialism to America,
+  before it had been translated. Anxiety is not to be cured: it is what freedom feels like. He
+  worried that love had turned into technique.
+works:
+  - { title: 'The Meaning of Anxiety', date: { year: 1950 } }
+  - { title: 'Existence', date: { year: 1958 } }
+  - { title: 'Love and Will', date: { year: 1969 } }
+  - { title: 'The Courage to Create', date: { year: 1975 } }
+image:
+  file: rollo-may.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rollo_May_USD_Alcal%C3%A1_1977.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: paul-tillich
+    confidence: documented
+    note: 'His teacher at Union, then his friend for thirty years. The Courage to Create answers The Courage to Be, and he wrote his memoir.'
+    sources:
+      - 'Wikipedia, Rollo May'
+  - type: studied_under
+    target: alfred-adler
+    confidence: documented
+    note: 'Took his summer seminar in Vienna.'
+    sources:
+      - 'Wikipedia, Rollo May'
+  - type: influenced_by
+    target: kierkegaard
+    confidence: scholarly
+    note: 'Anxiety is the dizziness of freedom: the thought of his first big book.'
+    sources:
+      - 'Rollo May, The Meaning of Anxiety (1950)'
+  - type: influenced_by
+    target: ludwig-binswanger
+    confidence: scholarly
+    note: 'Printed The Case of Ellen West in Existence and so introduced him to America.'
+    sources:
+      - 'Rollo May, Ernest Angel and Henri F. Ellenberger (eds), Existence (1958)'
+  - type: debated
+    target: carl-rogers
+    confidence: scholarly
+    note: 'Wrote him an open letter in 1982: you say that evil comes from society, but who makes society?'
+    sources:
+      - 'Rollo May, The Problem of Evil: An Open Letter to Carl Rogers (1982)'

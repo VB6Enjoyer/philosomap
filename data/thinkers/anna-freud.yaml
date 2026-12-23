@@ -1,0 +1,48 @@
+id: anna-freud
+name: 'Anna Freud'
+kind: psychologist
+tier: 2
+born: { year: 1895 }
+died: { year: 1982 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, ego-psychology]
+fields: [psychology]
+wikidata: Q78485
+summary: >-
+  The youngest child, who listened from the library steps to the Wednesday men and never left
+  home. She put order into the ways a self defends itself: denying, turning round, giving up in
+  favour of another, being the one who frightens. In the war she ran nurseries in Hampstead with
+  Dorothy Burlingham, and showed that the bombs did less harm to a child than being parted from
+  its mother. Her father analysed her, which was already against the rules.
+key_ideas:
+  - title: 'Mechanisms of defence'
+    text: 'The ego has a dozen tricks against what it cannot bear. One can know people by their favourites.'
+works:
+  - { title: 'The Ego and the Mechanisms of Defence', date: { year: 1936 } }
+  - { title: 'Infants without Families', date: { year: 1944 } }
+  - { title: 'Normality and Pathology in Childhood', date: { year: 1965 } }
+image:
+  file: anna-freud.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anna_Freud_1957.jpg
+  license: cc0
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'His daughter, his pupil, his nurse and his heir. He called her his Antigone.'
+    sources:
+      - 'Wikipedia, Anna Freud'
+  - type: collaborated
+    target: lou-andreas-salome
+    confidence: documented
+    note: 'The older friend to whom she talked and knitted.'
+    sources:
+      - 'Wikipedia, Anna Freud'
+  - type: collaborated
+    target: heinz-hartmann
+    confidence: documented
+    note: 'Edited The Psychoanalytic Study of the Child together from 1945.'
+    sources:
+      - 'Wikipedia, Anna Freud'

@@ -1,0 +1,43 @@
+id: victor-tausk
+name: 'Victor Tausk'
+alt_names: ['Viktor Tausk']
+kind: psychologist
+tier: 4
+born: { year: 1879 }
+died: { year: 1919 }
+origin: { place: 'Žilina', modern_country: 'Slovakia', coordinates: { lat: 49.22, lon: 18.73 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q662634
+summary: >-
+  Lawyer, judge, journalist, poor man, the ablest of the Viennese and the one Freud found uncanny.
+  His one great paper is about the mad who feel that a machine with wheels and wires is sending them
+  their thoughts: it is their own body, he showed, which they no longer know. Freud would not
+  analyse him, and stopped the analysis that he sent him to. In July 1919 he killed himself.
+works:
+  - { title: 'On the Origin of the Influencing Machine in Schizophrenia', date: { year: 1919 } }
+image:
+  file: victor-tausk.jpg
+  source: https://commons.wikimedia.org/wiki/File:Viktor_Tausk_(1900).jpg
+  license: public-domain
+  credit: anonymous/unknown; Viktor Tausk Geni profile
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'His pupil from 1909, who came too close to his ideas for comfort.'
+    sources:
+      - 'Wikipedia, Victor Tausk'
+  - type: collaborated
+    target: lou-andreas-salome
+    confidence: documented
+    note: 'Lovers in Vienna in 1912; her diary has the best portrait of him.'
+    sources:
+      - 'Wikipedia, Victor Tausk'
+  - type: influenced_by
+    target: spinoza
+    confidence: scholarly
+    note: 'Wrote a dialogue on him before he had heard of Freud.'
+    sources:
+      - 'Paul Roazen, Brother Animal: The Story of Freud and Tausk (1969)'

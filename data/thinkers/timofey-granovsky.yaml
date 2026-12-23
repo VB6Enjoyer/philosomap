@@ -1,0 +1,43 @@
+id: timofey-granovsky
+name: 'Timofey Granovsky'
+native_name: Тимофей Грановский
+kind: philosopher
+tier: 4
+born: { year: 1813 }
+died: { year: 1855 }
+origin: { place: 'Oryol', modern_country: 'Russia', coordinates: { lat: 52.97, lon: 36.07 } }
+eras: [nineteenth-century]
+schools: [westernizer]
+fields: [history]
+wikidata: Q555693
+summary: >-
+  The historian whose public lectures on the Middle Ages in the winter of 1843 filled the hall in
+  Moscow with ladies and officers, who understood quite well what he meant by feudalism and its
+  end. A gentle, unhappy man, he quarrelled with nobody until he quarrelled with Herzen about the
+  immortality of the soul.
+works:
+  - { title: 'Lectures on the History of the Middle Ages', date: { year: 1843 } }
+image:
+  file: timofey-granovsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:ZakharovPZ_PtTGranovskogoGTG.jpg
+  license: public-domain
+  credit: Pyotr Zakharov-Chechenets
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Learned in Berlin that history moves to a purpose, and that the purpose is a free person.'
+    sources:
+      - 'Wikipedia, Timofey Granovsky'
+  - type: collaborated
+    target: alexander-herzen
+    confidence: documented
+    note: 'Friends of the Moscow circle; Herzen praised the lectures in print. They parted in 1846 over atheism.'
+    sources:
+      - 'Wikipedia, Timofey Granovsky'
+  - type: influenced_by
+    target: nikolai-stankevich
+    confidence: documented
+    note: 'The friend of whom he said that he owed him everything.'
+    sources:
+      - 'Wikipedia, Nikolai Stankevich'

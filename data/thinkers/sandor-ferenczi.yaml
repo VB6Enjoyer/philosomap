@@ -1,0 +1,50 @@
+id: sandor-ferenczi
+name: 'Sándor Ferenczi'
+native_name: Ferenczi Sándor
+kind: psychologist
+tier: 3
+born: { year: 1873 }
+died: { year: 1933 }
+origin: { place: 'Miskolc', modern_country: 'Hungary', coordinates: { lat: 48.1, lon: 20.78 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q335466
+summary: >-
+  The warmest of the first analysts, to whom the others sent the cases they had given up. If a
+  patient does not get well, he thought, it may be the doctor who is resisting; so he tried being
+  kind, and then even let himself be analysed in turn. In his last paper he said that children who
+  tell of abuse are mostly telling the truth, and that the adults speak a language of passion to
+  their tenderness. Freud asked him not to read it. He died the next year, and was called mad.
+key_ideas:
+  - title: 'Confusion of tongues'
+    text: 'The child asks for tenderness, the adult answers with passion, and the child takes the guilt on itself.'
+works:
+  - { title: 'Introjection and Transference', date: { year: 1909 } }
+  - { title: 'Thalassa: A Theory of Genitality', date: { year: 1924 } }
+  - { title: 'Confusion of Tongues between Adults and the Child', date: { year: 1933 } }
+  - { title: 'Clinical Diary', date: { year: 1985 } }
+image:
+  file: sandor-ferenczi.jpg
+  source: https://commons.wikimedia.org/wiki/File:FerencziS%C3%A1ndor.jpg
+  license: public-domain
+  credit: Aladár Székely
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'The dearest of the pupils, with more than a thousand letters between them. The last paper came between them.'
+    sources:
+      - 'Wikipedia, Sándor Ferenczi'
+  - type: collaborated
+    target: otto-rank
+    confidence: documented
+    note: 'Wrote with him in 1924 that a cure must happen now, in the room, and not only in memory.'
+    sources:
+      - 'Wikipedia, Sándor Ferenczi'
+  - type: influenced_by
+    target: ernst-haeckel
+    confidence: documented
+    note: 'Took the way each creature repeats its ancestors into the bedroom: we all want to go back to the sea.'
+    sources:
+      - 'Wikipedia, Sándor Ferenczi'

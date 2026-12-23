@@ -1,0 +1,42 @@
+id: john-meyendorff
+name: 'John Meyendorff'
+alt_names: ['Jean Meyendorff']
+native_name: Иоанн Мейендорф
+kind: theologian
+tier: 4
+born: { year: 1926 }
+died: { year: 1992 }
+origin:
+  { place: 'Neuilly-sur-Seine', modern_country: 'France', coordinates: { lat: 48.89, lon: 2.27 } }
+eras: [contemporary]
+schools: [neopatristic]
+fields: [philosophy-of-religion, history]
+wikidata: Q1701080
+summary: >-
+  A Baltic baron's grandson from the Paris suburbs, who found Gregory Palamas in the manuscripts
+  and gave him back to the Church, and to the universities. In America he helped to make the
+  Russian parishes into a church of the country, and at Dumbarton Oaks he made Byzantium a living
+  thing. He laughed at people who mixed up Orthodoxy with the Orthodox past.
+works:
+  - { title: 'A Study of Gregory Palamas', date: { year: 1959 } }
+  - { title: 'Christ in Eastern Christian Thought', date: { year: 1969 } }
+  - { title: 'Byzantine Theology', date: { year: 1974 } }
+relations:
+  - type: influenced_by
+    target: gregory-palamas
+    confidence: documented
+    note: 'His thesis of 1959 edited and explained him, and started a small industry.'
+    sources:
+      - 'Wikipedia, John Meyendorff'
+  - type: influenced_by
+    target: georges-florovsky
+    confidence: scholarly
+    note: "In his line, and after him the leader of theology at St Vladimir's Seminary."
+    sources:
+      - 'Wikipedia, Georges Florovsky'
+  - type: influenced_by
+    target: vladimir-lossky
+    confidence: scholarly
+    note: 'Agreed with him about the energies, and set the history right.'
+    sources:
+      - 'John Meyendorff, A Study of Gregory Palamas (1959)'

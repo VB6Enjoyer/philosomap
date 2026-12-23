@@ -1,0 +1,40 @@
+id: germaine-greer
+name: 'Germaine Greer'
+kind: writer
+tier: 3
+born: { year: 1939 }
+origin:
+  { place: 'Melbourne', modern_country: 'Australia', coordinates: { lat: -37.81, lon: 144.96 } }
+eras: [contemporary]
+schools: [second-wave-feminist, radical-feminist]
+fields: [politics, literature, history]
+wikidata: Q103591
+summary: >-
+  Women have very little idea of how much men hate them. The Female Eunuch, by an Australian
+  Shakespeare scholar six feet tall and in love with shocking, sold in dozens of languages, and
+  wives hid it in their shoe cupboards. It asked not for equality but for liberty and appetite.
+  She has since written on women painters, the menopause and Mrs Shakespeare, bought a rainforest
+  and planted it again. Her statements about transgender women have been met with protests.
+works:
+  - { title: 'The Female Eunuch', date: { year: 1970 } }
+  - { title: 'The Obstacle Race', date: { year: 1979 } }
+  - { title: 'Sex and Destiny', date: { year: 1984 } }
+  - { title: "Shakespeare's Wife", date: { year: 2007 } }
+image:
+  file: germaine-greer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Germaine_Greer,_28_October_2013_(cropped).jpg
+  license: cc-by-2.0
+  credit: Helen Morgan
+relations:
+  - type: influenced_by
+    target: wollstonecraft
+    confidence: scholarly
+    note: 'Wrote of her as the first of the forgotten ones, whom each generation has to discover again.'
+    sources:
+      - 'Germaine Greer, The Female Eunuch (1970)'
+  - type: critiqued
+    target: betty-friedan
+    confidence: documented
+    note: 'Thought that her book asked for a better place in the same house, and buried her in an unkind obituary.'
+    sources:
+      - 'Wikipedia, Germaine Greer'

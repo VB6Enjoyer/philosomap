@@ -1,0 +1,58 @@
+id: ernest-jones
+name: 'Ernest Jones'
+kind: psychologist
+tier: 3
+born: { year: 1879 }
+died: { year: 1958 }
+origin:
+  { place: 'Gowerton', modern_country: 'United Kingdom', coordinates: { lat: 51.65, lon: -4.03 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q221870
+summary: >-
+  The small, quick Welshman who was Freud's ambassador to the English language. He thought up the
+  secret committee with the rings, invented the word rationalization, and explained why Hamlet
+  waits: his uncle has done what he had wished to do. In March 1938 he flew to Vienna in a hired
+  plane and got the old man out, and dozens of others. Then he wrote the Life in three volumes,
+  where friends do well and rivals are shown to have been ill.
+works:
+  - { title: 'Papers on Psycho-Analysis', date: { year: 1912 } }
+  - { title: 'Hamlet and Oedipus', date: { year: 1949 } }
+  - { title: 'The Life and Work of Sigmund Freud', date: { year: 1953 } }
+image:
+  file: ernest-jones.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernest_Jones_1.jpg
+  license: public-domain
+  credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'Friend from 1908, president of his association, rescuer and biographer.'
+    sources:
+      - 'Wikipedia, Ernest Jones'
+  - type: studied_under
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'Went to Budapest in 1913 to be analysed by him, and wrote forty years later that he had been mentally ill.'
+    sources:
+      - 'Wikipedia, Ernest Jones'
+  - type: collaborated
+    target: melanie-klein
+    confidence: documented
+    note: 'Brought her to London in 1926 and stood up for her to Freud.'
+    sources:
+      - 'Wikipedia, Ernest Jones'
+  - type: debated
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Did the islanders of the Trobriands have an Oedipus complex? He said that they hid it.'
+    sources:
+      - 'Ernest Jones, Mother-Right and the Sexual Ignorance of Savages (1925)'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Spent forty years on Hamlet.'
+    sources:
+      - 'Ernest Jones, Hamlet and Oedipus (1949)'

@@ -1,0 +1,50 @@
+id: nel-noddings
+name: 'Nel Noddings'
+kind: philosopher
+tier: 3
+born: { year: 1929 }
+died: { year: 2022 }
+origin:
+  { place: 'Irvington', modern_country: 'United States', coordinates: { lat: 40.72, lon: -74.23 } }
+eras: [contemporary]
+schools: [ethics-of-care]
+fields: [ethics]
+wikidata: Q467525
+summary: >-
+  She had ten children, five of them adopted, and taught mathematics in schools before she became
+  a philosopher. We were all cared for, or would not be here: ethics starts from that memory, and
+  not from a rule. The one who cares must be moved, and the one cared for must answer. Schools
+  which only teach subjects, she thought, have forgotten what they are for.
+works:
+  - { title: 'Caring: A Feminine Approach to Ethics and Moral Education', date: { year: 1984 } }
+  - { title: 'The Challenge to Care in Schools', date: { year: 1992 } }
+image:
+  file: nel-noddings.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nel_Noddings_2011_(facecrop).jpg
+  license: cc-by-sa-4.0
+  credit: Jim Noddings, Nel Noddings' husband; Nel Noddings
+relations:
+  - type: influenced_by
+    target: carol-gilligan
+    confidence: documented
+    note: 'Wrote her book two years after In a Different Voice, and went from psychology to a whole ethics.'
+    sources:
+      - 'Wikipedia, Nel Noddings'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: 'President of the society named after him; she found his ethics short on what people feel for each other.'
+    sources:
+      - 'Wikipedia, Nel Noddings'
+  - type: influenced_by
+    target: martin-buber
+    confidence: scholarly
+    note: 'To care is to receive the other as a Thou.'
+    sources:
+      - 'Nel Noddings, Caring (1984)'
+  - type: critiqued
+    target: kant
+    confidence: scholarly
+    note: 'What is done out of duty is second best: we act so when caring fails.'
+    sources:
+      - 'Nel Noddings, Caring (1984)'

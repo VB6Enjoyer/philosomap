@@ -1,0 +1,53 @@
+id: alexei-khomyakov
+name: 'Alexei Khomyakov'
+alt_names: ['Aleksey Khomyakov', 'Aleksei Khomiakov']
+native_name: Алексей Хомяков
+kind: theologian
+tier: 3
+born: { year: 1804 }
+died: { year: 1860 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century]
+schools: [slavophile]
+fields: [philosophy-of-religion, history, literature]
+wikidata: Q358497
+summary: >-
+  A landowner who bred hounds, invented a steam engine and an artillery shell, healed his
+  peasants, and out-argued all Moscow in a Russian coat. The Church, he taught, is neither an
+  authority nor a crowd of private consciences but a living agreement in love. The West had chosen
+  Rome's unity without freedom, or Luther's freedom without unity. He died of the cholera he was
+  treating.
+key_ideas:
+  - title: 'Sobornost'
+    text: 'A unity of free persons held together by love, not by command and not by contract.'
+works:
+  - { title: 'The Church Is One', date: { year: 1864 } }
+  - {
+      title: 'Some Words by an Orthodox Christian on the Western Confessions',
+      date: { year: 1853 },
+    }
+  - { title: 'Semiramis', date: { year: 1860 } }
+image:
+  file: alexei-khomyakov.jpg
+  source: https://commons.wikimedia.org/wiki/File:KhomyakovA_AvtoportretABR.jpg
+  license: public-domain
+  credit: Aleksey Khomyakov
+relations:
+  - type: collaborated
+    target: ivan-kireevsky
+    confidence: documented
+    note: 'Founded the Slavophile movement together.'
+    sources:
+      - 'Wikipedia, Aleksey Khomyakov'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'Fought him all his life with his own weapons, as the last word of a reason cut off from life.'
+    sources:
+      - 'Andrzej Walicki, The Slavophile Controversy (1975)'
+  - type: debated
+    target: alexander-herzen
+    confidence: documented
+    note: 'Herzen went to argue with him all night in the Moscow drawing rooms, and called him a born fencer.'
+    sources:
+      - 'Alexander Herzen, My Past and Thoughts (1868), part 4'

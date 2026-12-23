@@ -1,0 +1,51 @@
+id: adriana-cavarero
+name: 'Adriana Cavarero'
+kind: philosopher
+tier: 3
+born: { year: 1947 }
+origin: { place: 'Bra', modern_country: 'Italy', coordinates: { lat: 44.7, lon: 7.85 } }
+eras: [contemporary]
+schools: [difference-feminist]
+fields: [metaphysics, politics]
+wikidata: Q3605651
+summary: >-
+  Penelope weaves by day and undoes it by night, and the philosophers call that vain. In Spite of
+  Plato steals four women from him and gives them a room of their own. Who someone is, she holds,
+  cannot be said in a definition but can be told in a story, and we need another to tell it, as
+  Ulysses wept to hear his. For massacre and suicide bombs she made a word: not terror but
+  horrorism.
+works:
+  - { title: 'In Spite of Plato', date: { year: 1990 } }
+  - { title: 'Relating Narratives', date: { year: 1997 } }
+  - { title: 'Horrorism', date: { year: 2007 } }
+relations:
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Knows him by heart, and robs him.'
+    sources:
+      - 'Wikipedia, Adriana Cavarero'
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: 'Birth and not death is where thinking starts, and a story shows who one was.'
+    sources:
+      - 'Wikipedia, Adriana Cavarero'
+  - type: influenced_by
+    target: luce-irigaray
+    confidence: documented
+    note: 'Brought her sexual difference into Italy and into the Greeks.'
+    sources:
+      - 'Wikipedia, Adriana Cavarero'
+  - type: debated
+    target: judith-butler
+    confidence: scholarly
+    note: 'A long and friendly exchange on what it means to be given over to others.'
+    sources:
+      - 'Judith Butler, Giving an Account of Oneself (2005)'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Against his man who kills she puts the infant who may be hurt or cared for.'
+    sources:
+      - 'Wikipedia, Adriana Cavarero'

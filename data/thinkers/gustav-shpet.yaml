@@ -1,0 +1,39 @@
+id: gustav-shpet
+name: 'Gustav Shpet'
+alt_names: ['Gustav Špet']
+native_name: Густав Шпет
+kind: philosopher
+tier: 4
+born: { year: 1879 }
+died: { year: 1937 }
+origin: { place: 'Kyiv', modern_country: 'Ukraine', coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+schools: [phenomenologist]
+fields: [metaphysics, philosophy-of-language, history]
+wikidata: Q800136
+summary: >-
+  Husserl's man in Moscow. He brought phenomenology home in 1914 and at once asked it what it had
+  forgotten: that things come to us with names, inside a history and among other people. Refused a
+  place on the steamer of 1922 at his own wish, since he could not imagine himself abroad, he
+  translated Hegel in exile in Siberia and was shot at Tomsk.
+works:
+  - { title: 'Appearance and Sense', date: { year: 1914 } }
+  - { title: 'The Inner Form of the Word', date: { year: 1927 } }
+image:
+  file: gustav-shpet.jpg
+  source: https://commons.wikimedia.org/wiki/File:ShpetGG.jpg
+  license: public-domain
+  credit: Unknown author The original uploader was Hunu at Russian Wikipedia.
+relations:
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Heard him at Göttingen in 1912 and 1913, and gave the first Russian account of the Ideas.'
+    sources:
+      - 'Wikipedia, Gustav Shpet'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Put The Phenomenology of Spirit into Russian while he waited for his second arrest.'
+    sources:
+      - 'Wikipedia, Gustav Shpet'

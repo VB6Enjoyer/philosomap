@@ -1,0 +1,44 @@
+id: silvia-federici
+name: 'Silvia Federici'
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+origin: { place: 'Parma', modern_country: 'Italy', coordinates: { lat: 44.8, lon: 10.33 } }
+eras: [contemporary]
+schools: [materialist-feminist, marxist]
+fields: [history, economics, politics]
+wikidata: Q597248
+summary: >-
+  They say it is love. We say it is unwaged work. In 1972 she helped to start a campaign for wages
+  for housework, and in the 1980s, from Nigeria, she saw the commons being fenced in again.
+  Caliban and the Witch joins the two: capitalism had to break the knowledge of women before it
+  could have its workers, and the witch hunt was how. Historians dispute her numbers and her
+  causes, and the book is read from Buenos Aires to Seoul.
+works:
+  - { title: 'Wages against Housework', date: { year: 1975 } }
+  - { title: 'Caliban and the Witch', date: { year: 2004 } }
+  - { title: 'Revolution at Point Zero', date: { year: 2012 } }
+image:
+  file: silvia-federici.jpg
+  source: https://commons.wikimedia.org/wiki/File:La_escritora_y_activista_feminista_Silvia_Federici_(cropped).jpg
+  license: cc-by-sa-3.0-es
+  credit: Marta Jara (eldiario.es)
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'His original accumulation has peasants and slaves in it. She put in the midwives.'
+    sources:
+      - 'Wikipedia, Silvia Federici'
+  - type: critiqued
+    target: foucault
+    confidence: scholarly
+    note: 'Told him that a history of the body which leaves out the witch hunt has missed the body.'
+    sources:
+      - 'Silvia Federici, Caliban and the Witch (2004)'
+  - type: influenced_by
+    target: lukacs
+    confidence: documented
+    note: 'Wrote her dissertation on him at Buffalo.'
+    sources:
+      - 'Wikipedia, Silvia Federici'

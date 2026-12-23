@@ -1,0 +1,37 @@
+id: josef-breuer
+name: 'Josef Breuer'
+kind: scientist
+tier: 3
+born: { year: 1842 }
+died: { year: 1925 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [psychoanalytic]
+fields: [psychology, natural-philosophy]
+wikidata: Q84430
+summary: >-
+  The kindest doctor in Vienna, who had already found out how lungs govern breathing and how the
+  ear keeps us upright. From 1880 a gifted young woman, called Anna O. in the books, talked
+  herself free of one symptom after another in his presence, and named it chimney sweeping. He
+  lent the story, and a good deal of money, to a younger friend. When the friend made everything
+  of sex, he went back to his patients.
+works:
+  - { title: 'Studies on Hysteria', date: { year: 1895 } }
+image:
+  file: josef-breuer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jozef_Breuer,_1877.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'Wrote the Studies on Hysteria together. They parted over whether sex was behind all of it.'
+    sources:
+      - 'Wikipedia, Josef Breuer'
+  - type: collaborated
+    target: ernst-mach
+    confidence: documented
+    note: 'Each found on his own, in 1873, that the semicircular canals tell us when we turn.'
+    sources:
+      - 'Wikipedia, Josef Breuer'

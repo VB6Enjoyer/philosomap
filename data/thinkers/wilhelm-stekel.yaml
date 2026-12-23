@@ -1,0 +1,43 @@
+id: wilhelm-stekel
+name: 'Wilhelm Stekel'
+kind: psychologist
+tier: 4
+born: { year: 1868 }
+died: { year: 1940 }
+origin: { place: 'Boiany', modern_country: 'Ukraine', coordinates: { lat: 48.27, lon: 26.12 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q78612
+summary: >-
+  He had himself cured by Freud in eight sessions and suggested that a few doctors should meet at
+  his house on Wednesdays. That was the first psychoanalytic society. He had a rare gift for reading
+  symbols, and his colleagues did not always believe his cases. In 1912 he and Freud parted for
+  good. Fetishism and short treatments were his subjects.
+works:
+  - { title: 'The Language of Dreams', date: { year: 1911 } }
+  - { title: 'Sexual Aberrations', date: { year: 1922 } }
+image:
+  file: wilhelm-stekel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilhelm_Stekel_(1911).jpg
+  license: public-domain
+  credit: de:Franz Vältl, photographer, Weimar
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'The apostle, he called himself. They broke in 1912.'
+    sources:
+      - 'Wikipedia, Wilhelm Stekel'
+  - type: collaborated
+    target: alfred-adler
+    confidence: documented
+    note: 'Edited the weekly of the movement with him; they left within a year of each other.'
+    sources:
+      - 'Wikipedia, Wilhelm Stekel'
+  - type: collaborated
+    target: otto-gross
+    confidence: documented
+    note: 'One of his patients.'
+    sources:
+      - 'Wikipedia, Wilhelm Stekel'

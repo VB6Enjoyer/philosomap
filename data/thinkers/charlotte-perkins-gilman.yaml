@@ -1,0 +1,53 @@
+id: charlotte-perkins-gilman
+name: 'Charlotte Perkins Gilman'
+kind: writer
+tier: 3
+born: { year: 1860 }
+died: { year: 1935 }
+origin:
+  { place: 'Hartford', modern_country: 'United States', coordinates: { lat: 41.76, lon: -72.69 } }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist]
+fields: [politics, economics, literature]
+wikidata: Q287752
+summary: >-
+  We are the only animal species, she wrote, in which the female depends on the male for food. So
+  women have been bred for sex as cows for milk, and the home is a badly run workshop. She wanted
+  kitchens taken out of houses and cooks paid. A doctor who cured nervous ladies by forbidding
+  them a pen gave her The Yellow Wallpaper. She was also a convinced racist and eugenist, which
+  her utopia of women, Herland, does not hide.
+works:
+  - { title: 'The Yellow Wallpaper', date: { year: 1892 } }
+  - { title: 'Women and Economics', date: { year: 1898 } }
+  - { title: 'The Home', date: { year: 1903 } }
+  - { title: 'Herland', date: { year: 1915 } }
+image:
+  file: charlotte-perkins-gilman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Photo_of_Charlotte_Perkins_Gilman.jpg
+  license: public-domain
+  credit: Hollinger; The Critic
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Turned evolution round: it is society, not nature, that made women small.'
+    sources:
+      - 'Wikipedia, Charlotte Perkins Gilman'
+  - type: influenced_by
+    target: edward-bellamy
+    confidence: documented
+    note: 'Came into politics through his Nationalist clubs, as poet and speaker.'
+    sources:
+      - 'Wikipedia, Charlotte Perkins Gilman'
+  - type: influenced_by
+    target: harriet-beecher-stowe
+    confidence: documented
+    note: 'Her great-aunt, who was part of her childhood after her father had left.'
+    sources:
+      - 'Wikipedia, Charlotte Perkins Gilman'
+  - type: debated
+    target: ellen-key
+    confidence: scholarly
+    note: "Their long dispute in print: a woman's work is the world's work, said one, and motherhood, said the other."
+    sources:
+      - 'Charlotte Perkins Gilman, On Ellen Key and the Woman Movement (1913)'

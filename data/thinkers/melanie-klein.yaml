@@ -1,0 +1,57 @@
+id: melanie-klein
+name: 'Melanie Klein'
+kind: psychologist
+tier: 2
+born: { year: 1882 }
+died: { year: 1960 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology]
+wikidata: Q82999
+summary: >-
+  She had no degree, and watched small children play. A two-year-old who smashes a toy cart, hides
+  it and brings it back mended is doing, she saw, what grown people do in dreams. A baby splits
+  the world into a good breast and a bad one, hates it to pieces, and then finds with horror that
+  the two are one mother. To mend is what we live for from then on. Her own daughter stood up in
+  meetings to denounce her. Half of analysis comes from her, by descent or by quarrel.
+key_ideas:
+  - title: 'The two positions'
+    text: 'First everything is all good or all bad. Later one sees that the loved and the hated are the same person, and wants to make amends.'
+  - title: 'Projective identification'
+    text: 'What one cannot bear in oneself is put into another, who may then begin to feel it.'
+works:
+  - { title: 'The Psycho-Analysis of Children', date: { year: 1932 } }
+  - { title: 'Mourning and Its Relation to Manic-Depressive States', date: { year: 1940 } }
+  - { title: 'Notes on Some Schizoid Mechanisms', date: { year: 1946 } }
+  - { title: 'Envy and Gratitude', date: { year: 1957 } }
+image:
+  file: melanie-klein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Melanie_Klein_1952.jpg
+  license: cc-by-4.0
+  credit: Douglas Glass
+relations:
+  - type: studied_under
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'Her first analyst, in Budapest, who told her to look at children.'
+    sources:
+      - 'Wikipedia, Melanie Klein'
+  - type: studied_under
+    target: karl-abraham
+    confidence: documented
+    note: 'Her second, for the last fifteen months of his life. She built on his early stages.'
+    sources:
+      - 'Wikipedia, Karl Abraham'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Took his death drive in earnest, as few did, and put it in the cradle.'
+    sources:
+      - 'Wikipedia, Melanie Klein'
+  - type: debated
+    target: anna-freud
+    confidence: documented
+    note: 'Can a small child be analysed like an adult? They began in 1927 and nearly split the British society in the war.'
+    sources:
+      - 'Wikipedia, Melanie Klein'

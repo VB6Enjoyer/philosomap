@@ -7,6 +7,7 @@ born: { year: 1856 }
 died: { year: 1939 }
 origin: { place: Příbor, modern_country: Czech Republic, coordinates: { lat: 49.64, lon: 18.15 } }
 eras: [contemporary]
+schools: [psychoanalytic]
 fields: [psychology, philosophy-of-mind, philosophy-of-religion]
 wikidata: Q9215
 nobel:
@@ -98,3 +99,15 @@ relations:
     note: 'Drew most of his cases in Totem and Taboo from him.'
     sources:
       - 'Wikipedia, James George Frazer'
+  - type: studied_under
+    target: jean-martin-charcot
+    confidence: documented
+    note: 'Four months at the Salpêtrière in 1885 turned him from nerves to souls. He translated his lectures and named a son after him.'
+    sources:
+      - 'Wikipedia, Jean-Martin Charcot'
+  - type: critiqued
+    target: pierre-janet
+    confidence: documented
+    note: 'Granted that he had been first, then that he had stopped too early, and at last nothing at all.'
+    sources:
+      - 'Wikipedia, Pierre Janet'

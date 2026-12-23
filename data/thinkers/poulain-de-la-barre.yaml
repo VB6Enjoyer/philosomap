@@ -1,0 +1,37 @@
+id: poulain-de-la-barre
+name: 'François Poulain de la Barre'
+alt_names: ['François Poullain de la Barre']
+kind: philosopher
+tier: 3
+born: { year: 1647 }
+died: { year: 1723 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+schools: [querelle-des-femmes, rationalist]
+fields: [politics, epistemology, ethics]
+wikidata: Q1388233
+summary: >-
+  The mind has no sex. With that sentence a young priest who had read Descartes took the
+  longest-held prejudice of all as his test case for the new method, and found nothing under it
+  but habit and interest: the men who had written on women were judge and party at once. Next he
+  wrote a book against himself, and nobody took it up. He turned Protestant and died in Geneva.
+key_ideas:
+  - title: 'The mind has no sex'
+    text: 'All the differences are of the body and of schooling. Give women the same lessons and they will know the same things.'
+works:
+  - { title: 'On the Equality of the Two Sexes', date: { year: 1673 } }
+  - { title: 'On the Education of Ladies', date: { year: 1674 } }
+  - { title: 'On the Excellence of Men', date: { year: 1675 } }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Applied his doubt to the inequality of the sexes. If mind and body are distinct, the mind has none.'
+    sources:
+      - 'Wikipedia, François Poullain de la Barre'
+  - type: critiqued
+    target: aristotle
+    confidence: scholarly
+    note: 'Turned against the authority of the ancients, who had only repeated the opinion of their street.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "François Poulain de la Barre"'

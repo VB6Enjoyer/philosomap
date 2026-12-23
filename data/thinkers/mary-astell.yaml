@@ -1,0 +1,64 @@
+id: mary-astell
+name: 'Mary Astell'
+kind: philosopher
+tier: 2
+born: { year: 1666 }
+died: { year: 1731 }
+origin:
+  {
+    place: 'Newcastle upon Tyne',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.98, lon: -1.61 },
+  }
+eras: [early-modern]
+schools: [querelle-des-femmes, rationalist]
+fields: [politics, metaphysics]
+wikidata: Q2359434
+summary: >-
+  If all men are born free, how is it that all women are born slaves? The first English feminist
+  asked it as a Tory, to embarrass the Whigs, who had made kings into contractors and left
+  husbands as they were. She proposed a college where ladies could learn to use the soul God gave
+  them. A bishop talked the donor out of the money. She lived in Chelsea on friendship and cold
+  air, and died at her window with her coffin in the room.
+key_ideas:
+  - title: 'Born slaves'
+    text: 'Those who will not have an absolute king in the state should say why they keep one in the house.'
+works:
+  - { title: 'A Serious Proposal to the Ladies', date: { year: 1694 } }
+  - { title: 'Letters Concerning the Love of God', date: { year: 1695 } }
+  - { title: 'Some Reflections upon Marriage', date: { year: 1700 } }
+  - {
+      title: 'The Christian Religion, as Professed by a Daughter of the Church of England',
+      date: { year: 1705 },
+    }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Took from him that every mind can follow a method, whatever body it lives in.'
+    sources:
+      - 'Wikipedia, Mary Astell'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Opposed his politics of resistance, his thinking matter and his idea of why we should love God.'
+    sources:
+      - 'Wikipedia, Mary Astell'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Her love of a truth out of this world came to her through the Cambridge Platonists.'
+    sources:
+      - 'Wikipedia, Mary Astell'
+  - type: influenced_by
+    target: malebranche
+    confidence: scholarly
+    note: 'Began by asking if God is the only cause of our pleasures, in letters with his English follower John Norris.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Mary Astell"'
+  - type: critiqued
+    target: hobbes
+    confidence: scholarly
+    note: 'Mocked the state of nature: we do not spring up like mushrooms.'
+    sources:
+      - 'Mary Astell, The Christian Religion (1705)'

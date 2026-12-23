@@ -7,6 +7,7 @@ born: { year: 1812 }
 died: { year: 1870 }
 origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
 eras: [nineteenth-century]
+schools: [westernizer]
 fields: [politics, literature, history]
 wikidata: Q201221
 summary: >-
@@ -65,3 +66,15 @@ relations:
     note: 'Compared him to the emperor Julian, who also tried to save a world that was over.'
     sources:
       - 'Alexander Herzen, From the Other Shore (1850)'
+  - type: influenced_by
+    target: pyotr-chaadaev
+    confidence: documented
+    note: 'Heard in his letter a shot in the dark night, which woke a sleeper up.'
+    sources:
+      - 'Alexander Herzen, My Past and Thoughts (1868), part 4'
+  - type: collaborated
+    target: vissarion-belinsky
+    confidence: documented
+    note: 'Quarrelled about Hegel, then stood together at the head of the Westernizers. He wrote his finest portrait.'
+    sources:
+      - 'Alexander Herzen, My Past and Thoughts (1868), part 4'

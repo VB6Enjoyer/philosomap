@@ -1,0 +1,38 @@
+id: georg-groddeck
+name: 'Georg Groddeck'
+kind: scientist
+tier: 4
+born: { year: 1866 }
+died: { year: 1934 }
+origin: { place: 'Bad Kösen', modern_country: 'Germany', coordinates: { lat: 51.14, lon: 11.72 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, natural-philosophy, literature]
+wikidata: Q70258
+summary: >-
+  The wild analyst of Baden-Baden treated the incurable with baths, a diet, very strong hands and
+  talk. We do not live, he said, we are lived, by something unknown that can make a sentence, a
+  fever or a stiff neck as it likes. He called it the It. He wrote it all in letters to a lady
+  signed Patrik Troll, full of jokes and dirt, and Freud loved them and took the word.
+works:
+  - { title: 'The Seeker of Souls', date: { year: 1921 } }
+  - { title: 'The Book of the It', date: { year: 1923 } }
+relations:
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: "His It became Freud's id, in the same year and with a bow to him. Freud added two storeys on top."
+    sources:
+      - 'Wikipedia, Georg Groddeck'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'It thinks in me: Freud traced the word back to him.'
+    sources:
+      - 'Sigmund Freud, The Ego and the Id (1923)'
+  - type: collaborated
+    target: sandor-ferenczi
+    confidence: scholarly
+    note: 'Friend and guest at Baden-Baden each summer, in turn doctor and patient.'
+    sources:
+      - 'The Sándor Ferenczi–Georg Groddeck Correspondence, 1921–1933'

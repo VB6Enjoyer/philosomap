@@ -1,0 +1,56 @@
+id: sabina-spielrein
+name: 'Sabina Spielrein'
+native_name: Сабина Шпильрейн
+kind: psychologist
+tier: 3
+born: { year: 1885 }
+died: { year: 1942 }
+origin:
+  { place: 'Rostov-on-Don', modern_country: 'Russia', coordinates: { lat: 47.22, lon: 39.71 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q232336
+summary: >-
+  She was brought to Zürich at nineteen, laughing and crying, was Jung's first analytic patient,
+  recovered in months, studied medicine, and fell in love with him; what passed between them has
+  filled books and films and buried her work. In 1912 she wrote that a wish to be destroyed lives
+  inside the wish to create, eight years before Freud's death drive. She analysed Piaget, went
+  home to Rostov, saw her brothers shot by Stalin, and was murdered with her daughters by the
+  Germans in 1942.
+key_ideas:
+  - title: 'Destruction and becoming'
+    text: 'Nothing new can come to be unless something old gives way. So the drive to create has fear in it.'
+works:
+  - { title: 'Destruction as the Cause of Coming into Being', date: { year: 1912 } }
+  - { title: 'The Origin of the Child’s Words Papa and Mama', date: { year: 1922 } }
+image:
+  file: sabina-spielrein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sabina_Spielrein.jpg
+  license: public-domain
+  credit: Unknown author; Family photo
+relations:
+  - type: studied_under
+    target: jung
+    confidence: documented
+    note: 'His patient, his student and then more than that. He failed her, as he admitted in letters.'
+    sources:
+      - 'Wikipedia, Sabina Spielrein'
+  - type: collaborated
+    target: freud
+    confidence: documented
+    note: 'Joined his society in 1911. He quoted her on destruction in a footnote.'
+    sources:
+      - 'Wikipedia, Sabina Spielrein'
+  - type: studied_under
+    target: eugen-bleuler
+    confidence: documented
+    note: 'Directed the hospital that healed her and the thesis she wrote there.'
+    sources:
+      - 'Wikipedia, Sabina Spielrein'
+  - type: collaborated
+    target: jean-piaget
+    confidence: documented
+    note: 'Analysed him in Geneva, every morning at eight for some months.'
+    sources:
+      - 'Wikipedia, Sabina Spielrein'

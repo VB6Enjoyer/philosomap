@@ -1,0 +1,65 @@
+id: sylvia-pankhurst
+name: 'Sylvia Pankhurst'
+kind: writer
+tier: 4
+born: { year: 1882 }
+died: { year: 1960 }
+origin:
+  { place: 'Trafford', modern_country: 'United Kingdom', coordinates: { lat: 53.43, lon: -2.3 } }
+eras: [contemporary]
+schools: [first-wave-feminist, left-communism]
+fields: [politics, visual-arts]
+wikidata: Q298213
+summary: >-
+  The daughter her mother expelled. She painted the badges of the movement and then took it to the
+  East End, with a milk centre and a toy factory, and would not hear of the war. Lenin scolded her
+  in a famous pamphlet for being too far to the left, and the British Communists threw her out for
+  not giving up her newspaper. Her last cause was Ethiopia, which buried her as one of its own.
+works:
+  - { title: 'The Suffragette', date: { year: 1911 } }
+  - { title: 'Save the Mothers', date: { year: 1930 } }
+  - { title: 'Ethiopia: A Cultural History', date: { year: 1955 } }
+image:
+  file: sylvia-pankhurst.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sylvia_Pankhurst_1909_cropped.jpg
+  license: public-domain
+  credit: Photographe inconnu, 1909 [Public domain]
+relations:
+  - type: collaborated
+    target: keir-hardie
+    confidence: documented
+    note: "Her mother's friend and then her own great love."
+    sources:
+      - 'Wikipedia, Sylvia Pankhurst'
+  - type: debated
+    target: lenin
+    confidence: documented
+    note:
+      'Argued with him in Moscow in 1920 that Communists should stay out of Parliament; he had just
+      written a book against it.'
+    sources:
+      - 'Wikipedia, Sylvia Pankhurst'
+  - type: collaborated
+    target: james-connolly
+    confidence: documented
+    note:
+      'Spoke at a meeting for the Dublin workers beside him, for which her mother and sister put her
+      out.'
+    sources:
+      - 'Wikipedia, Sylvia Pankhurst'
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note:
+      'Followed his crimes from the murder of Matteotti on, and gave her paper to Ethiopia when he
+      invaded it.'
+    sources:
+      - 'Wikipedia, Sylvia Pankhurst'
+  - type: debated
+    target: george-bernard-shaw
+    confidence: documented
+    note:
+      'A friend of her youth. In 1935 she reproached him by letter for being unmoved by the crimes
+      of Fascism.'
+    sources:
+      - 'Wikipedia, Sylvia Pankhurst'

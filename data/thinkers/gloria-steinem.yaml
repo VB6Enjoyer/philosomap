@@ -1,0 +1,40 @@
+id: gloria-steinem
+name: 'Gloria Steinem'
+kind: writer
+tier: 2
+born: { year: 1934 }
+died: { year: 2026 }
+origin:
+  { place: 'Toledo', modern_country: 'United States', coordinates: { lat: 41.65, lon: -83.54 } }
+eras: [contemporary]
+schools: [second-wave-feminist]
+fields: [literature, politics]
+wikidata: Q231178
+summary: >-
+  She put on a rabbit's ears and tail in 1963 to report from inside the Playboy Club, and was
+  offered jokes for it for years. Then she covered a hearing on abortion, remembered her own, and
+  became the face of the movement, on the road for forty years with a speaker from another colour
+  or class beside her. She founded Ms. magazine. In her youth she had run a foundation with money
+  from the CIA, and defended it afterwards.
+works:
+  - { title: 'A Bunny’s Tale', date: { year: 1963 } }
+  - { title: 'Outrageous Acts and Everyday Rebellions', date: { year: 1983 } }
+  - { title: 'My Life on the Road', date: { year: 2015 } }
+image:
+  file: gloria-steinem.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gloria_Steinem_1977_%C2%A9Lynn_Gilbert_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Lynn Gilbert
+relations:
+  - type: collaborated
+    target: betty-friedan
+    confidence: documented
+    note: "Founded the National Women's Political Caucus together in 1971."
+    sources:
+      - 'Wikipedia, Gloria Steinem'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Two years in India taught her to organize village by village, sitting in a circle.'
+    sources:
+      - 'Wikipedia, Gloria Steinem'

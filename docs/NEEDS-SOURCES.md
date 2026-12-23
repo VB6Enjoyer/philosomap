@@ -194,14 +194,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   George Herriman, Keiji Nakazawa to Osamu Tezuka, and Jean Cocteau to André Breton. Several are
   likely, and could come back with a source.
 - **Marxists and communists for a second pass**: Joseph Dietzgen,
-  Yevgeni Preobrazhensky, Evald Ilyenkov, Liu Shaoqi, Samora Machel, Julio Antonio Mella, Nahuel Moreno, Marta Harnecker, Mario Tronti, Tony Cliff, Jon Elster, Moishe
+  Yevgeni Preobrazhensky, Liu Shaoqi, Samora Machel, Julio Antonio Mella, Nahuel Moreno, Marta Harnecker, Mario Tronti, Tony Cliff, Jon Elster, Moishe
   Postone and Michael Löwy. Nothing speaks against them; they were held back to keep the first batch
   to a size that could be checked. Not looked at yet: Alexander Dubček, Luís Carlos Prestes, Carlos
   Marighella, John Roemer, Christopher Hill, Abram Deborin and Maurice Thorez.
 - **Anarchists for a second pass**: Eugène Varlin, August Spies, Carlo Tresca, Joe
   Hill, Sacco and Vanzetti, Fernando Tarrida del Mármol, Práxedis Guerrero, José Oiticica, Salvadora
   Medina Onrubia, Simón Radowitzky, Juana Rouco Buela, Christiaan Cornelissen, Wu Zhihui, Liu Shifu,
-  He-Yin Zhen, M. P. T. Acharya, Paul Avrich, Lorenzo Kom'boa Ervin, John Holloway, Victor Yarros,
+  M. P. T. Acharya, Paul Avrich, Lorenzo Kom'boa Ervin, John Holloway, Victor Yarros,
   Ravachol and Émile Henry. Most are known for what they did rather than for a documented tie to a
   thinker on the map. Not looked at yet: Francesc Pi i Margall, Peter Maurin, Victor
   Serge, Alfredo Bonanno, Errico Arrigoni and Sam Dolgoff.
@@ -217,21 +217,61 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Burge, Crispin Wright, Peter Hacker, Susan Haack, Eugenio Bulygin and Carlos Alchourrón. Nothing
   speaks against them; they were held back to keep the batch to a size that could be checked.
 - **Sociologists, anthropologists and linguists for a second pass**: Adolphe Quetelet, Fustel de Coulanges, Heinrich Rickert, Edward Shils, Ernesto Quesada, Meyer Fortes, Marcel
-  Griaule, Georges Balandier and Eduardo Viveiros de Castro; Ferdinand de Saussure, Roman Jakobson
+  Griaule, Georges Balandier and Eduardo Viveiros de Castro; Ferdinand de Saussure
   and Leonard Bloomfield, who belong in a batch on linguistics; and Hans-Georg Gadamer, in one on
   hermeneutics.
 - **Early socialists and syndicalists for a second pass**: Saint-Amand Bazard, Albert Laponneraye,
   Édouard Vaillant, Paul Brousse, Jean Allemane, William Ogilvie, John Gray (the Ricardian
   socialist), Robert Blatchford, Jim Larkin, Ramsay MacDonald, Clement Attlee, Anthony Crosland,
   Émile Vandervelde, Léon Blum, Giacomo Matteotti, Georges Valois, Sergio Panunzio, Alceste De
-  Ambris, Alicia Moreau de Justo and José Victorino Lastarria. Not looked into closely.
+  Ambris and José Victorino Lastarria. Not looked into closely.
 - **Reactionaries and traditionalists for a second pass**: Pierre-Simon Ballanche, Albert de Mun,
   Henry Edward Manning, Henri Massis, Pierre Boutang, Eugeni d'Ors, Francisco Elías de Tejada,
-  Francisco Franco, Nikolay Karamzin, Mikhail Katkov, Lev Tikhomirov, Rodolfo Irazusta, Ernesto
+  Francisco Franco, Mikhail Katkov, Lev Tikhomirov, Rodolfo Irazusta, Ernesto
   Palacio, Carlos Ibarguren, Carlos Sacheri, Wendell Berry, Christopher Lasch and Germain Grisez.
   The last three would tie Deneen and Finnis to the men they name as their guides.
 
+- **Russian thinkers for a second pass**: Nikolay Ogaryov, Mikhail Petrashevsky, Ivan Aksakov,
+  Apollon Grigoriev, Ivan Lapshin, Boris Eikhenbaum, Yury
+  Tynyanov, Valentin Voloshinov, Pavel Medvedev, Alexander Schmemann, Alexander Chizhevsky and
+  Vladimir Bibikhin. Not looked into closely.
+- **Feminists for a second pass**: Rachel Speght, Alice Paul,
+  Carrie Chapman Catt, Paulina Luisi, Elvira López, Hélène Brion, Kate
+  Sheppard, Ding Ling, Robin Morgan, Ti-Grace Atkinson, Selma
+  James, Mariarosa Dalla Costa, Nancy Hartsock, Dorothy Smith, Uma Narayan, Ochy Curiel, Yuderkys
+  Espinosa and Martha Nussbaum. Not looked into closely.
+- **Analysts for a second pass**: Edward Glover, James and Alix Strachey, Paula Heimann, Harold
+  Searles, Clara Thompson, August Aichhorn, Ernst Kris, Edith Jacobson, Masud Khan, Jean-Bertrand
+  Pontalis, André Green, Octave Mannoni, Serge Leclaire, Franco Basaglia, Arnaldo Rascovsky, David
+  Liberman, Emilio Rodrigué, Silvia Bleichmar, León Rozitchner and Germán García. Not looked into
+  closely.
+
 ## On the map, needing checks
+
+- **The wave of Russian thinkers, feminists and analysts**: every tie that cites an encyclopedia was
+  checked for a mention of the other person in an article. About 175 others cite a book from memory
+  and need its text, among them Khomyakov on Hegel; Belinsky on Khomyakov; Strakhov and Chicherin on
+  Solovyov; Frank on Nicholas of Cusa; Losev on Plotinus; Jakobson on Husserl and Peirce; Lotman on
+  Vernadsky; Astell on Hobbes; Pateman on Hobbes, Locke and Rousseau; Millett on Mill and Freud;
+  Wittig on Marx and Lévi-Strauss; Spivak on Foucault and Deleuze; Rank on Nietzsche and
+  Schopenhauer; Sullivan on Mead, Sapir and Ferenczi; Bion on Plato and Kant; Frankl on Scheler; and
+  Jessica Benjamin on Hegel, Winnicott and Adorno. Some details in the summaries also go beyond the
+  articles read.
+- **Marked as contested in that wave**: Ayn Rand's own memory of a course with Nikolai Lossky.
+- **Ties taken out of that wave for want of a source**: Lev Gumilev to Leontiev and Sergei
+  Trubetskoy to Plato.
+- **Portraits to find for that wave**: Adriana Cavarero, Alexander Zinoviev,
+  Alexandre Koyré, Alexei Losev, Boris Vysheslavtsev, David Cooper, Didier Anzieu, Françoise
+  Dolto, Franz Alexander, Frieda Fromm-Reichmann, Gayatri Chakravorty Spivak, Genevieve Lloyd,
+  Georg Groddeck, Géza Róheim, Hanna Segal, Harry Stack Sullivan, Heinrich Racker, Helene Deutsch,
+  Jean Laplanche, John Bowlby, John Meyendorff, José Bleger, Juliet Mitchell, Margaret Mahler,
+  Marion Milner, Mary Ainsworth, Mary Astell, Mary Daly, Merab Mamardashvili, Nancy Chodorow,
+  Oscar Masotta, Otto Fenichel, Pierre Janet, François Poulain de la Barre, René Spitz, Rita
+  Segato, Ronald Fairbairn, Sandra Harding, Semyon Frank, Sheila Rowbotham, Shulamith Firestone,
+  Susan Moller Okin, Vasily Zenkovsky and Vladimir Lossky. Commons has none under a free licence
+  that could be believed. The one filed for John Bowlby shows a trophy, the one for Oscar Masotta
+  an artist in a dress, and those of Margaret Mahler, Ronald Fairbairn, Vladimir Lossky and
+  Françoise Dolto carry licences that their uploaders could not give.
 
 - **The wave of early socialists, syndicalists and Catholic traditionalists**: every tie that
   cites an encyclopedia was checked for a mention of the other person in an article. About 190

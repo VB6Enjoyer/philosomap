@@ -1,0 +1,46 @@
+id: michael-balint
+name: 'Michael Balint'
+native_name: Bálint Mihály
+kind: psychologist
+tier: 3
+born: { year: 1896 }
+died: { year: 1970 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [psychoanalytic, object-relations]
+fields: [psychology, natural-philosophy]
+wikidata: Q557561
+summary: >-
+  The heir of Ferenczi, who carried his papers to England and waited until 1969 to see them
+  printed. The most used drug in medicine, he told family doctors, is the doctor, and nobody has
+  studied the dose. The groups in which they talk over their patients are named after him all over
+  the world. In fear, some of us cling and some of us jump: he had words for both, from the Greek
+  and the circus.
+works:
+  - { title: 'The Doctor, His Patient and the Illness', date: { year: 1957 } }
+  - { title: 'Thrills and Regressions', date: { year: 1959 } }
+  - { title: 'The Basic Fault', date: { year: 1968 } }
+image:
+  file: michael-balint.jpg
+  source: https://commons.wikimedia.org/wiki/File:B%C3%A1lintMih%C3%A1ly.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'His pupil and patient in Budapest, and the keeper of his papers.'
+    sources:
+      - 'Wikipedia, Michael Balint'
+  - type: studied_under
+    target: hanns-sachs
+    confidence: documented
+    note: 'Began his analysis with him in Berlin.'
+    sources:
+      - 'Wikipedia, Hanns Sachs'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Totem and Taboo, lent to him by his future wife, made up his mind.'
+    sources:
+      - 'Wikipedia, Michael Balint'

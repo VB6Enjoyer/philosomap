@@ -1,0 +1,42 @@
+id: francoise-dolto
+name: 'Françoise Dolto'
+kind: psychologist
+tier: 3
+born: { year: 1908 }
+died: { year: 1988 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [psychoanalytic, lacanian]
+fields: [psychology]
+wikidata: Q63704
+summary: >-
+  When I grow up I shall be a doctor of education, said a girl of eight, and nobody knew what it
+  was. She spoke to newborns as to persons, and told them why their mother was not coming; and
+  France, which heard her on the radio in the seventies, began to speak to its babies. A child is a
+  being of language from the start. Houses where parents and toddlers can drop in are her work. She
+  was also among the signers of the petition of 1977 against the age-of-consent laws.
+works:
+  - { title: 'Dominique: Analysis of an Adolescent', date: { year: 1971 } }
+  - { title: 'Lorsque l’enfant paraît', date: { year: 1977 } }
+  - { title: 'The Unconscious Body Image', date: { year: 1984 } }
+relations:
+  - type: collaborated
+    target: lacan
+    confidence: documented
+    note:
+      'Friend and ally for forty years, who went with him into his own school. Go and see Dolto, he
+      told people with children.'
+    sources:
+      - 'Wikipedia, Françoise Dolto'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'In his line, though she made her peace between him and the Gospel.'
+    sources:
+      - 'Wikipedia, Françoise Dolto'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: 'Signed the petition of 1977 with him, on sexual relations with minors.'
+    sources:
+      - 'Wikipedia, Françoise Dolto'

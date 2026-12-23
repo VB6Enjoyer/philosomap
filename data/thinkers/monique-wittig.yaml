@@ -1,0 +1,57 @@
+id: monique-wittig
+name: 'Monique Wittig'
+kind: writer
+tier: 3
+born: { year: 1935 }
+died: { year: 2003 }
+origin: { place: 'Dannemarie', modern_country: 'France', coordinates: { lat: 47.63, lon: 7.12 } }
+eras: [contemporary]
+schools: [second-wave-feminist, materialist-feminist]
+fields: [literature, politics, philosophy-of-language]
+wikidata: Q263201
+summary: >-
+  In August 1970 she and eight others laid a wreath under the Arc de Triomphe for someone more
+  unknown than the unknown soldier, his wife. Woman, she held, is not a kind of body but the name
+  of a relation to men, as serf is to lord. So lesbians are not women. Her novels make war on the
+  pronouns: in Les Guérillères the subject of all the verbs is a feminine they.
+works:
+  - { title: 'The Opoponax', date: { year: 1964 } }
+  - { title: 'Les Guérillères', date: { year: 1969 } }
+  - { title: 'The Lesbian Body', date: { year: 1973 } }
+  - { title: 'The Straight Mind', date: { year: 1980 } }
+image:
+  file: monique-wittig.jpg
+  source: https://commons.wikimedia.org/wiki/File:Monique_Wittig_(ph._Colette_Geoffrey)_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Succession littéraire de Monique Wittig
+relations:
+  - type: influenced_by
+    target: beauvoir
+    confidence: documented
+    note: 'One is not born a woman, she repeated, and left out that one has to become one.'
+    sources:
+      - 'Wikipedia, Monique Wittig'
+  - type: debated
+    target: helene-cixous
+    confidence: documented
+    note: 'Opposed the idea of a feminine writing, which gives back to nature what was politics.'
+    sources:
+      - 'Wikipedia, Monique Wittig'
+  - type: collaborated
+    target: christine-delphy
+    confidence: documented
+    note: "Fellow founders of the women's movement in Paris and of materialist feminism."
+    sources:
+      - 'Wikipedia, Monique Wittig'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Women are a class, she held, and a class can be abolished.'
+    sources:
+      - 'Monique Wittig, One Is Not Born a Woman (1981)'
+  - type: critiqued
+    target: claude-levi-strauss
+    confidence: scholarly
+    note: 'Refused the exchange of women as the origin of society: that contract can be broken.'
+    sources:
+      - 'Monique Wittig, The Straight Mind (1980)'

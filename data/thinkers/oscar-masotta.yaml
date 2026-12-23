@@ -1,0 +1,53 @@
+id: oscar-masotta
+name: 'Oscar Masotta'
+kind: writer
+tier: 3
+born: { year: 1930 }
+died: { year: 1979 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [psychoanalytic, lacanian, rioplatense-psychoanalysis]
+fields: [psychology, literature, visual-arts]
+wikidata: Q7106131
+summary: >-
+  He never took a degree and never treated much of anybody, and he gave Lacan to the
+  Spanish-speaking world. Before that he had written on Arlt in the style of Sartre, on comics as an
+  art, and paid twenty old people to stand in a hard light on a stage in Buenos Aires for an hour,
+  to be looked at. In 1974 he founded a Freudian School there, one of the first in Spanish, and left
+  under threat for Barcelona, where he began another.
+works:
+  - { title: 'Sex and Treason in Roberto Arlt', date: { year: 1965 } }
+  - { title: 'Happenings', date: { year: 1967 } }
+  - { title: 'Introduction to the Reading of Jacques Lacan', date: { year: 1970 } }
+relations:
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: "Read him in Pichon-Rivière's library and lectured on him first in 1964."
+    sources:
+      - 'Wikipedia, Oscar Masotta'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'His first master, whom he left for structure.'
+    sources:
+      - 'Wikipedia, Oscar Masotta'
+  - type: influenced_by
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'Learned of him through the same small magazine.'
+    sources:
+      - 'Wikipedia, Oscar Masotta'
+  - type: collaborated
+    target: enrique-pichon-riviere
+    confidence: documented
+    note: "Gave him the journal with Lacan's papers in it, and a hall to speak in."
+    sources:
+      - 'Wikipedia, Oscar Masotta'
+  - type: influenced_by
+    target: roberto-arlt
+    confidence: scholarly
+    note: 'Wrote his first book on him, and read it in public as a confession.'
+    sources:
+      - 'Oscar Masotta, Sexo y traición en Roberto Arlt (1965)'

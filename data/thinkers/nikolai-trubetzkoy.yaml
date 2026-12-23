@@ -1,0 +1,50 @@
+id: nikolai-trubetzkoy
+name: 'Nikolai Trubetzkoy'
+alt_names: ['Nikolai Trubetskoy', 'N. S. Trubetzkoy']
+native_name: Николай Трубецкой
+kind: scientist
+tier: 3
+born: { year: 1890 }
+died: { year: 1938 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+schools: [eurasianist, semiotic]
+fields: [philosophy-of-language, history]
+wikidata: Q159491
+summary: >-
+  The son of the first elected rector of Moscow, he published on Finnish paganism at fifteen. In
+  exile he did two things. With Jakobson he found the phoneme, the smallest difference that makes
+  a meaning, and wrote the Principles of Phonology on his deathbed. And he told Europe that its
+  civilization was the self-love of the Romans and Germans, and that Russia should look to the
+  steppe. The Gestapo searched his flat in 1938; the heart attack followed.
+key_ideas:
+  - title: 'The phoneme'
+    text: 'Not a sound but a difference: what matters in p is that it is not b.'
+works:
+  - { title: 'Europe and Mankind', date: { year: 1920 } }
+  - { title: 'The Legacy of Genghis Khan', date: { year: 1925 } }
+  - { title: 'Principles of Phonology', date: { year: 1939 } }
+image:
+  file: nikolai-trubetzkoy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolai_Trubetzkoy.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: roman-jakobson
+    confidence: documented
+    note: 'Friends and fellow workers in the Prague circle; the letters between them are a history of the science.'
+    sources:
+      - 'Wikipedia, Nikolai Trubetzkoy'
+  - type: collaborated
+    target: pyotr-savitsky
+    confidence: documented
+    note: 'The two founders of the Eurasianist movement, in Sofia in 1921.'
+    sources:
+      - 'Wikipedia, Nikolai Trubetzkoy'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Wrote an article against the race theory in 1935, and paid for it after the Anschluss.'
+    sources:
+      - 'Wikipedia, Nikolai Trubetzkoy'

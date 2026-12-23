@@ -1,0 +1,56 @@
+id: ida-b-wells
+name: 'Ida B. Wells'
+alt_names: ['Ida B. Wells-Barnett']
+kind: writer
+tier: 3
+born: { year: 1862 }
+died: { year: 1931 }
+origin:
+  {
+    place: 'Holly Springs',
+    modern_country: 'United States',
+    coordinates: { lat: 34.77, lon: -89.45 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist, black-feminist]
+fields: [literature, politics]
+wikidata: Q289428
+summary: >-
+  In 1892 a mob in Memphis lynched three friends of hers for running a grocery that did too well.
+  She counted. In case after case she showed from the white newspapers themselves that the crime
+  for which men were burnt had not been charged, let alone proved. They wrecked her press, and she
+  bought a pistol and went on from New York and England. At the great suffrage march she was told
+  to walk at the back, and walked with Illinois.
+works:
+  - { title: 'Southern Horrors: Lynch Law in All Its Phases', date: { year: 1892 } }
+  - { title: 'The Red Record', date: { year: 1895 } }
+image:
+  file: ida-b-wells.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg
+  license: public-domain
+  credit: Adam Cuerden
+relations:
+  - type: collaborated
+    target: frederick-douglass
+    confidence: documented
+    note: 'Praised her work, introduced her and helped to pay for it; they wrote a protest together at the Chicago fair.'
+    sources:
+      - 'Wikipedia, Ida B. Wells'
+  - type: debated
+    target: du-bois
+    confidence: documented
+    note: 'Founders together of the NAACP, though her name went missing from the list and she blamed him.'
+    sources:
+      - 'Wikipedia, Ida B. Wells'
+  - type: critiqued
+    target: booker-t-washington
+    confidence: scholarly
+    note: 'Refused his bargain: a trade school does not stop a rope.'
+    sources:
+      - 'Ida B. Wells, Crusade for Justice (1970)'
+  - type: debated
+    target: susan-b-anthony
+    confidence: documented
+    note: 'Friends, who argued about how much to give up to the feelings of the South.'
+    sources:
+      - 'Ida B. Wells, Crusade for Justice (1970)'

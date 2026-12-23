@@ -1,0 +1,40 @@
+id: bruno-bettelheim
+name: 'Bruno Bettelheim'
+kind: psychologist
+tier: 3
+born: { year: 1903 }
+died: { year: 1990 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q84386
+summary: >-
+  He had been in Dachau and Buchenwald, wrote about it when nobody would print it, and became in
+  Chicago the wise man of the disturbed child. The Uses of Enchantment told parents to give the
+  children their wolves and witches back. After he killed himself in 1990, former pupils told how
+  he had hit and humiliated them, his doctorates were found to be padded, and pages of the famous
+  book were traced to another. His theory that cold mothers cause autism was false, and did great
+  harm.
+works:
+  - { title: 'The Informed Heart', date: { year: 1960 } }
+  - { title: 'The Empty Fortress', date: { year: 1967 } }
+  - { title: 'The Uses of Enchantment', date: { year: 1976 } }
+image:
+  file: bruno-bettelheim.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bruno_Bettelheim_(The_Morning_Star,_1961)_(cropped).jpg
+  license: public-domain
+  credit: Morning Star photo
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'His lifelong master, whom he defended against his English translators.'
+    sources:
+      - 'Wikipedia, Bruno Bettelheim'
+  - type: collaborated
+    target: arendt
+    confidence: documented
+    note: 'One of the few to defend her Eichmann in Jerusalem in public.'
+    sources:
+      - 'Wikipedia, Bruno Bettelheim'

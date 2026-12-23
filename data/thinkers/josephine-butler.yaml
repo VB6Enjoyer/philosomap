@@ -1,0 +1,33 @@
+id: josephine-butler
+name: 'Josephine Butler'
+kind: statesman
+tier: 4
+born: { year: 1828 }
+died: { year: 1906 }
+origin:
+  { place: 'Milfield', modern_country: 'United Kingdom', coordinates: { lat: 55.59, lon: -2.1 } }
+eras: [nineteenth-century]
+schools: [first-wave-feminist]
+fields: [politics, philosophy-of-religion]
+wikidata: Q225863
+summary: >-
+  The clergyman's wife who said in public the words that ladies did not know. The Contagious
+  Diseases Acts let the police seize any woman near a barracks and examine her by force; it took
+  her sixteen years, a good many broken windows and once a hayloft to escape from, to have them
+  struck out. The state, she said, may not make vice safe for men at the price of the bodies of
+  women. She helped to have the age of consent raised to sixteen.
+works:
+  - { title: 'Personal Reminiscences of a Great Crusade', date: { year: 1896 } }
+  - { title: 'Government by Police', date: { year: 1879 } }
+image:
+  file: josephine-butler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Josphine_Butler_1869.jpg
+  license: public-domain
+  credit: Josephine Butler
+relations:
+  - type: collaborated
+    target: john-stuart-mill
+    confidence: documented
+    note: 'He spoke for her campaign before the Royal Commission.'
+    sources:
+      - 'Wikipedia, Josephine Butler'

@@ -1,0 +1,47 @@
+id: lucrezia-marinella
+name: 'Lucrezia Marinella'
+kind: writer
+tier: 4
+born: { year: 1571 }
+died: { year: 1653 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance, early-modern]
+schools: [querelle-des-femmes]
+fields: [politics, literature]
+wikidata: Q1873744
+summary: >-
+  When a certain Passi printed a book on the defects of women in 1599, she answered him within
+  months with one on the nobility of women and the defects of men, arranged by vice. She cites
+  Aristotle against Aristotle, who may, she thinks, have been moved by envy or by a scolding from
+  his wife. She wrote an epic on Byzantium too, and at seventy told women to stay at home, perhaps
+  in earnest.
+works:
+  - {
+      title: 'The Nobility and Excellence of Women and the Defects and Vices of Men',
+      date: { year: 1600 },
+    }
+  - { title: 'Enrico, or Byzantium Conquered', date: { year: 1635 } }
+image:
+  file: lucrezia-marinella.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucrezia_Marinella_by_Giacomo_Piccini,_1652_(cropped).jpg
+  license: public-domain
+  credit: Giacomo Piccini
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Used his own logic to show that he had judged women badly.'
+    sources:
+      - 'Wikipedia, Lucrezia Marinella'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'The beauty of women is a ladder to God, as the Symposium says beauty is.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Lucrezia Marinella"'
+  - type: influenced_by
+    target: moderata-fonte
+    confidence: scholarly
+    note: 'Published the same year in the same city, and always read beside her.'
+    sources:
+      - 'Wikipedia, Lucrezia Marinella'

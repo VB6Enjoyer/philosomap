@@ -1,0 +1,34 @@
+id: rene-spitz
+name: 'René Spitz'
+kind: psychologist
+tier: 4
+born: { year: 1887 }
+died: { year: 1974 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, ego-psychology]
+fields: [psychology]
+wikidata: Q78727
+summary: >-
+  He filmed them. In a foundling home where everything was clean and nobody had time, a third of
+  the babies died in two years; in a prison nursery next to it, dirty and full of mothers, all
+  lived. His short silent film of 1947 is called Grief, and strong doctors walked out of it
+  weeping. The smile at three months, the fear of strangers at eight and the first No at fifteen
+  are the organizers of a self.
+works:
+  - { title: 'Hospitalism', date: { year: 1945 } }
+  - { title: 'Grief: A Peril in Infancy', date: { year: 1947 } }
+  - { title: 'The First Year of Life', date: { year: 1965 } }
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'One of the first to be analysed by him as a part of his training, about 1911.'
+    sources:
+      - 'Wikipedia, René Spitz'
+  - type: influenced_by
+    target: sandor-ferenczi
+    confidence: scholarly
+    note: 'Directed to Freud by him, when he was a student in Budapest.'
+    sources:
+      - 'Robert N. Emde (ed.), René A. Spitz: Dialogues from Infancy (1983)'

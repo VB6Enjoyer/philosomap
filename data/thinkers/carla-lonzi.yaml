@@ -1,0 +1,51 @@
+id: carla-lonzi
+name: 'Carla Lonzi'
+kind: writer
+tier: 4
+born: { year: 1931 }
+died: { year: 1982 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [contemporary]
+schools: [difference-feminist, radical-feminist]
+fields: [aesthetics, politics]
+wikidata: Q3658850
+summary: >-
+  The best art critic of the Italian sixties taped her friends the painters, cut up the tapes into
+  one long talk, called it a self-portrait, and gave up art. In July 1970 there was a manifesto on
+  the walls of Rome. Let us spit on Hegel, it was followed up: equality is what the law offers the
+  colonized, and difference is where a woman starts. She split up with her companion in a book as
+  well, four days of conversation entitled Now You Can Go.
+works:
+  - { title: 'Self-Portrait', date: { year: 1969 } }
+  - { title: 'Let’s Spit on Hegel', date: { year: 1970 } }
+  - { title: 'Shut Up, or Rather Speak: Diary of a Feminist', date: { year: 1978 } }
+image:
+  file: carla-lonzi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carla_Lonzi_1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'His master and slave are two men. Woman is not in the fight, and so does not want to win it.'
+    sources:
+      - 'Wikipedia, Carla Lonzi'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'A revolution that leaves the family to later has left women to never.'
+    sources:
+      - 'Carla Lonzi, Sputiamo su Hegel (1970)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Rejected his vaginal ideal as a way to give men what suits them.'
+    sources:
+      - 'Wikipedia, Carla Lonzi'
+  - type: critiqued
+    target: wilhelm-reich
+    confidence: documented
+    note: "Found that his free body was still the man's."
+    sources:
+      - 'Wikipedia, Carla Lonzi'

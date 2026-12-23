@@ -1,0 +1,54 @@
+id: pyotr-lavrov
+name: 'Pyotr Lavrov'
+alt_names: ['Peter Lavrov']
+native_name: Пётр Лавров
+kind: philosopher
+tier: 4
+born: { year: 1823 }
+died: { year: 1900 }
+origin: { place: 'Melekhovo', modern_country: 'Russia', coordinates: { lat: 56.88, lon: 29.46 } }
+eras: [nineteenth-century]
+schools: [narodnik]
+fields: [ethics, politics]
+wikidata: Q337628
+summary: >-
+  A colonel and professor of mathematics who told the educated young what they owed. Every page
+  they had read was paid for by peasants, and the critically thinking person must pay it back. His
+  Historical Letters sent thousands to the villages in the summer of 1874. From exile he pleaded
+  for long preparation, with an impatient Bakunin on one side and Tkachev on the other.
+key_ideas:
+  - title: 'The debt to the people'
+    text: 'Culture is bought with the labour of those who have none of it. Whoever has it owes them.'
+works:
+  - { title: 'Historical Letters', date: { year: 1870 } }
+  - { title: 'Forward!', date: { year: 1873 } }
+image:
+  file: pyotr-lavrov.jpg
+  source: https://commons.wikimedia.org/wiki/File:P_L_Lavrov_old.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: debated
+    target: bakunin
+    confidence: documented
+    note: 'Rivals for the students in Zürich: Lavrov wanted to teach the people, Bakunin to set it alight.'
+    sources:
+      - 'Wikipedia, Pyotr Lavrov'
+  - type: debated
+    target: pyotr-tkachev
+    confidence: documented
+    note: 'Broke with him in 1874 over whether to wait for the people or to act for it.'
+    sources:
+      - 'Wikipedia, Pyotr Lavrov'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'A friend in London, whom he followed in economics and not in the inevitability of history.'
+    sources:
+      - 'Wikipedia, Pyotr Lavrov'
+  - type: influenced_by
+    target: comte
+    confidence: scholarly
+    note: "Took the positivists' respect for fact, and put the moral judgement of the person at the centre."
+    sources:
+      - 'Wikipedia, Pyotr Lavrov'

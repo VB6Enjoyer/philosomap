@@ -1,0 +1,34 @@
+id: konstantin-tsiolkovsky
+name: 'Konstantin Tsiolkovsky'
+native_name: Константин Циолковский
+kind: scientist
+tier: 3
+born: { year: 1857 }
+died: { year: 1935 }
+origin: { place: 'Izhevskoe', modern_country: 'Russia', coordinates: { lat: 54.55, lon: 40.87 } }
+eras: [nineteenth-century, contemporary]
+schools: [russian-cosmism]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q41239
+summary: >-
+  A deaf schoolmaster in Kaluga, who read himself through the sciences in a Moscow library and
+  worked out in 1903 how a rocket could leave the earth, in stages, burning liquid hydrogen. The
+  planet is the cradle of reason, but one does not live in a cradle for ever. His atoms can feel,
+  and the cosmos is full of happy beings. The reverse of the idea, printed at his own cost, is
+  that imperfect and suffering life should be put painlessly out of existence.
+works:
+  - { title: 'Exploration of Outer Space by Means of Reaction Devices', date: { year: 1903 } }
+  - { title: 'Monism of the Universe', date: { year: 1925 } }
+  - { title: 'The Will of the Universe', date: { year: 1928 } }
+image:
+  file: konstantin-tsiolkovsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%A6%D0%B8%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: nikolai-fyodorov
+    confidence: documented
+    note: 'As a boy in Moscow had books and bread from the librarian. He took his resettling of the heavens and left his resurrection.'
+    sources:
+      - 'Wikipedia, Konstantin Tsiolkovsky'

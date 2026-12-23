@@ -1,0 +1,51 @@
+id: theodor-reik
+name: 'Theodor Reik'
+kind: psychologist
+tier: 4
+born: { year: 1888 }
+died: { year: 1969 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology]
+wikidata: Q78734
+summary: >-
+  No doctor, so a former patient sued him for quackery. Freud wrote a book in his defence, and the
+  case fell. One should listen, he taught, with the third ear, not only to what is said but to
+  what goes through one's own head meanwhile. He made his living by that in New York, where the
+  medical analysts would not have him, and wrote it down in a long row of readable books, on
+  guilt, music, love and Goethe.
+works:
+  - { title: 'Ritual', date: { year: 1919 } }
+  - { title: 'Listening with the Third Ear', date: { year: 1948 } }
+  - { title: 'Fragment of a Great Confession', date: { year: 1949 } }
+image:
+  file: theodor-reik.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodor-Reik.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'One of the first students. The Question of Lay Analysis was written for him in 1926.'
+    sources:
+      - 'Wikipedia, Theodor Reik'
+  - type: studied_under
+    target: karl-abraham
+    confidence: documented
+    note: 'Analysed by him in Berlin.'
+    sources:
+      - 'Wikipedia, Theodor Reik'
+  - type: influenced_by
+    target: gustave-flaubert
+    confidence: documented
+    note: 'Wrote his doctorate on The Temptation of Saint Anthony.'
+    sources:
+      - 'Wikipedia, Theodor Reik'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Read his own life in the light of Goethe's, love by love."
+    sources:
+      - 'Theodor Reik, Fragment of a Great Confession (1949)'

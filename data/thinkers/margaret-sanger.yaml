@@ -1,0 +1,60 @@
+id: margaret-sanger
+name: 'Margaret Sanger'
+kind: writer
+tier: 3
+born: { year: 1879 }
+died: { year: 1966 }
+origin:
+  { place: 'Corning', modern_country: 'United States', coordinates: { lat: 42.15, lon: -77.06 } }
+eras: [contemporary]
+schools: [first-wave-feminist]
+fields: [natural-philosophy, politics]
+wikidata: Q285514
+nobel:
+  nominated: [peace]
+summary: >-
+  The sixth of eleven children, whose mother had been pregnant eighteen times and died at fifty.
+  As a nurse in the tenements she saw women do themselves to death with knitting needles. She
+  coined the words birth control, went to jail for a clinic in Brooklyn, and lived to see the
+  pill, for which she had found the scientists and the money. She looked for allies among the
+  eugenists as well, and wrote things about the unfit that her own movement now repudiates.
+works:
+  - { title: 'Family Limitation', date: { year: 1914 } }
+  - { title: 'Woman and the New Race', date: { year: 1920 } }
+  - { title: 'The Pivot of Civilization', date: { year: 1922 } }
+image:
+  file: margaret-sanger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Margaret_Sanger_talks_about_birth_control,_Los_Angeles,_1936.jpg
+  license: cc-by-4.0
+  credit: Los Angeles Times, restored by Adam Cuerden; UCLA Los Angeles Times collection
+relations:
+  - type: influenced_by
+    target: emma-goldman
+    confidence: documented
+    note: 'Learned from her in New York that the question was one of freedom, and was not generous about it later.'
+    sources:
+      - 'Wikipedia, Margaret Sanger'
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'Took the case about too many people from his English followers.'
+    sources:
+      - 'Wikipedia, Margaret Sanger'
+  - type: collaborated
+    target: h-g-wells
+    confidence: documented
+    note: 'Lover, friend and ally, who wrote her a preface.'
+    sources:
+      - 'Wikipedia, Margaret Sanger'
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: 'He wrote for her review and backed the clinic in Harlem.'
+    sources:
+      - 'Wikipedia, Margaret Sanger'
+  - type: collaborated
+    target: gandhi
+    confidence: scholarly
+    note: 'Went to argue with him at Wardha in 1935; he would allow only abstinence.'
+    sources:
+      - 'Margaret Sanger, An Autobiography (1938)'

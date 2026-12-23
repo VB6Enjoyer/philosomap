@@ -1,0 +1,39 @@
+id: anna-maria-van-schurman
+name: 'Anna Maria van Schurman'
+kind: philosopher
+tier: 3
+born: { year: 1607 }
+died: { year: 1678 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [early-modern]
+schools: [querelle-des-femmes]
+fields: [politics, philosophy-of-religion, philosophy-of-language]
+wikidata: Q255261
+summary: >-
+  The most learned woman in Europe wrote Ethiopic grammars, cut portraits in paper, and heard the
+  lectures at Utrecht from behind a curtain, the first woman at a Dutch university. In a chain of
+  syllogisms she proved that a Christian woman may study. At sixty she gave it all up for a poor
+  sect that shared its goods, called her fame vanity, and said that she had chosen the better
+  part.
+works:
+  - { title: 'Whether the Study of Letters Is Fitting for a Christian Woman', date: { year: 1641 } }
+  - { title: 'Opuscula', date: { year: 1648 } }
+  - { title: 'Eukleria', date: { year: 1673 } }
+image:
+  file: anna-maria-van-schurman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jan_Lievens_-_Portrait_of_Anna_Maria_van_Schurman.jpg
+  license: public-domain
+  credit: Jan Lievens; National Gallery, London
+relations:
+  - type: collaborated
+    target: descartes
+    confidence: documented
+    note: 'He called on her in Utrecht, found her reading Genesis in Hebrew, and said that it had nothing clear in it. She thanked God in her diary for keeping her from him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Anna Maria van Schurman"'
+  - type: influenced_by
+    target: marie-de-gournay
+    confidence: scholarly
+    note: 'Praised her in Latin verse and kept her at a distance: equality was more than she had claimed.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Anna Maria van Schurman"'

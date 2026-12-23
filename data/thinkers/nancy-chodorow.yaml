@@ -1,0 +1,51 @@
+id: nancy-chodorow
+name: 'Nancy Chodorow'
+kind: psychologist
+tier: 3
+born: { year: 1944 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [psychoanalytic, second-wave-feminist]
+fields: [psychology, politics]
+wikidata: Q598648
+summary: >-
+  Why do women mother? Not by instinct and not by force, she answered in 1978, but because women
+  have mothered them. A daughter grows up beside someone like herself and stays connected. A son
+  must prove that he is not she, and learns to be a man by leaving. Let fathers bring up children
+  too, and both would change. The book was read by everyone, and she went on to become an analyst
+  and to doubt anything that is said of all women.
+works:
+  - { title: 'The Reproduction of Mothering', date: { year: 1978 } }
+  - { title: 'Feminism and Psychoanalytic Theory', date: { year: 1989 } }
+  - { title: 'The Power of Feelings', date: { year: 1999 } }
+relations:
+  - type: influenced_by
+    target: melanie-klein
+    confidence: documented
+    note: 'From her she had it that we are made by those we take in.'
+    sources:
+      - 'Wikipedia, Nancy Chodorow'
+  - type: influenced_by
+    target: karen-horney
+    confidence: documented
+    note: 'Went back to her as the first to have asked, from inside, about the mother.'
+    sources:
+      - 'Wikipedia, Nancy Chodorow'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Used him to explain what he had taken for granted, that it is women who mother.'
+    sources:
+      - 'Wikipedia, Nancy Chodorow'
+  - type: influenced_by
+    target: erik-erikson
+    confidence: documented
+    note: 'One of the two ancestors of her last book, on listening.'
+    sources:
+      - 'Wikipedia, Nancy Chodorow'

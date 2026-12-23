@@ -1,0 +1,45 @@
+id: vladimir-propp
+name: 'Vladimir Propp'
+native_name: Владимир Пропп
+kind: scientist
+tier: 3
+born: { year: 1895 }
+died: { year: 1970 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [russian-formalist]
+fields: [literature, philosophy-of-language]
+wikidata: Q313455
+summary: >-
+  He laid out a hundred fairy tales and found that they are one. There are thirty-one things that
+  can happen, always in the same order, and seven people for them to happen to; a dragon may be a
+  witch, but someone has to steal the princess. The book came out in 1928 to silence. When it was
+  put into English thirty years later, a new science of stories was waiting for it.
+works:
+  - { title: 'Morphology of the Folktale', date: { year: 1928 } }
+  - { title: 'Historical Roots of the Wonder Tale', date: { year: 1946 } }
+image:
+  file: vladimir-propp.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vladimir_Propp_(1928_year)_(cropped).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Took the word morphology and his mottoes from Goethe's studies of plants."
+    sources:
+      - 'Vladimir Propp, Morphology of the Folktale (1928)'
+  - type: debated
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Lévi-Strauss reviewed him in 1960 as a formalist without content. Propp answered, hurt, that the professor had never studied a tale.'
+    sources:
+      - 'Wikipedia, Vladimir Propp'
+  - type: influenced_by
+    target: james-george-frazer
+    confidence: scholarly
+    note: "Went to him and the anthropologists for the initiation rites behind the witch's hut."
+    sources:
+      - 'Vladimir Propp, Historical Roots of the Wonder Tale (1946)'

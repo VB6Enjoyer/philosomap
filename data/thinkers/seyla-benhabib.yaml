@@ -1,0 +1,56 @@
+id: seyla-benhabib
+name: 'Seyla Benhabib'
+kind: philosopher
+tier: 3
+born: { year: 1950 }
+origin: { place: 'Istanbul', modern_country: 'Turkey', coordinates: { lat: 41.01, lon: 28.96 } }
+eras: [contemporary]
+schools: [frankfurt-school]
+fields: [politics, ethics]
+wikidata: Q263235
+summary: >-
+  A Sephardic Jew from Istanbul, whose family had been taken in by a sultan in 1492, she writes
+  about guests, borders and the right to have rights. The other person is not just anyone, with
+  the same dignity as all; it is also this one, with a history. A universal morality has to hear
+  both. To the postmoderns she says that one cannot free a self that one has just abolished.
+works:
+  - { title: 'Critique, Norm, and Utopia', date: { year: 1986 } }
+  - { title: 'Situating the Self', date: { year: 1992 } }
+  - { title: 'The Reluctant Modernism of Hannah Arendt', date: { year: 1996 } }
+  - { title: 'The Rights of Others', date: { year: 2004 } }
+image:
+  file: seyla-benhabib.jpg
+  source: https://commons.wikimedia.org/wiki/File:Seyla_Benhabib_25.jpg
+  license: cc-by-sa-4.0
+  credit: Ot
+relations:
+  - type: influenced_by
+    target: habermas
+    confidence: documented
+    note: 'Keeps his discourse ethics, and seats real people at the table.'
+    sources:
+      - 'Wikipedia, Seyla Benhabib'
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: 'Thinks on from her right to have rights, in the age of refugees.'
+    sources:
+      - 'Wikipedia, Seyla Benhabib'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Starts from his right of the stranger not to be treated as an enemy.'
+    sources:
+      - 'Wikipedia, Seyla Benhabib'
+  - type: influenced_by
+    target: carol-gilligan
+    confidence: scholarly
+    note: 'Used her against Kohlberg: his generalized other has no face.'
+    sources:
+      - 'Seyla Benhabib, The Generalized and the Concrete Other (1986)'
+  - type: debated
+    target: judith-butler
+    confidence: documented
+    note: 'Their debate of 1990 is still set in class: can there be a politics without a subject?'
+    sources:
+      - 'Wikipedia, Seyla Benhabib'

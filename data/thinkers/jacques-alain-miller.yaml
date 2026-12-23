@@ -1,0 +1,55 @@
+id: jacques-alain-miller
+name: 'Jacques-Alain Miller'
+kind: philosopher
+tier: 3
+born: { year: 1944 }
+origin: { place: 'Châteauroux', modern_country: 'France', coordinates: { lat: 46.81, lon: 1.69 } }
+eras: [contemporary]
+schools: [psychoanalytic, lacanian]
+fields: [psychology, logic]
+wikidata: Q520417
+summary: >-
+  At nineteen, at the École Normale, he asked Lacan in the seminar if his notion of the subject
+  had an ontology, and Lacan noted that the boy was good. He married his daughter, set down his
+  seminars from the shorthand, a volume at a time for half a century, and heads the world
+  association that reads them. His enemies say that he has made a church of it. Without him, his
+  friends answer, there would be no Lacan to read.
+works:
+  - { title: 'Suture: Elements of the Logic of the Signifier', date: { year: 1966 } }
+  - { title: 'Le Neveu de Lacan', date: { year: 2003 } }
+image:
+  file: jacques-alain-miller.jpg
+  source: https://commons.wikimedia.org/wiki/File:J%CC%A0-A_Miller.jpg
+  license: cc0
+  credit: Peyramond
+relations:
+  - type: studied_under
+    target: lacan
+    confidence: documented
+    note: 'Pupil, son-in-law and sole editor of the Seminar.'
+    sources:
+      - 'Wikipedia, Jacques-Alain Miller'
+  - type: studied_under
+    target: louis-althusser
+    confidence: documented
+    note: 'He told him to read Lacan, for a talk at the École Normale.'
+    sources:
+      - 'Wikipedia, Jacques-Alain Miller'
+  - type: collaborated
+    target: roland-barthes
+    confidence: documented
+    note: 'Went to his seminar, and counted him his first friend among writers.'
+    sources:
+      - 'Wikipedia, Jacques-Alain Miller'
+  - type: influenced_by
+    target: frege
+    confidence: scholarly
+    note: 'Read his zero as the place of the subject, which counts and is not counted.'
+    sources:
+      - 'Jacques-Alain Miller, Suture (1966)'
+  - type: collaborated
+    target: zizek
+    confidence: scholarly
+    note: 'Trained and analysed him in Paris in the 1980s.'
+    sources:
+      - 'Tony Myers, Slavoj Žižek (2003)'

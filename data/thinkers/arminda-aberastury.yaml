@@ -1,0 +1,44 @@
+id: arminda-aberastury
+name: 'Arminda Aberastury'
+kind: psychologist
+tier: 4
+born: { year: 1910 }
+died: { year: 1972 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [psychoanalytic, rioplatense-psychoanalysis]
+fields: [psychology]
+wikidata: Q2862262
+summary: >-
+  La Negra, as they called her, taught herself. In a waiting room she began to talk to a little
+  girl who was thought to be slow and was only not being told the truth. She put Klein into
+  Spanish, trained all the child analysts of Argentina, and held that a child knows what ails it
+  and will show it in the first hour of play. She ended her own life in 1972.
+works:
+  - { title: 'Theory and Technique of Child Psychoanalysis', date: { year: 1962 } }
+  - { title: 'Normal Adolescence', date: { year: 1971 } }
+image:
+  file: arminda-aberastury.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arminda_Aberastury.jpg
+  license: public-domain
+  credit: Unknown author; Psicomundo Organizacion
+relations:
+  - type: influenced_by
+    target: melanie-klein
+    confidence: documented
+    note: 'Wrote to her, translated her and brought her to South America, with changes.'
+    sources:
+      - 'Wikipedia (Spanish), Arminda Aberastury'
+  - type: critiqued
+    target: anna-freud
+    confidence: documented
+    note: 'Would not have it that a child must first be educated for analysis.'
+    sources:
+      - 'Wikipedia (Spanish), Arminda Aberastury'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Differed with him on the first year of life, where she set a genital stage of her own.'
+    sources:
+      - 'Wikipedia (Spanish), Arminda Aberastury'

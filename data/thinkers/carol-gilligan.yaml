@@ -1,0 +1,64 @@
+id: carol-gilligan
+name: 'Carol Gilligan'
+kind: psychologist
+tier: 2
+born: { year: 1936 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [ethics-of-care, difference-feminist]
+fields: [psychology, ethics, politics]
+wikidata: Q284025
+summary: >-
+  On Kohlberg's ladder of moral growth the girls kept stopping at step three. She asked if there
+  was something wrong with the ladder. Eleven-year-old Amy, told that a man might steal a drug for
+  his dying wife, does not weigh property against life; she wants the people to go on talking.
+  That is not a weak justice but another voice, of care. Later studies found the gap between the
+  sexes small, and the voice remained.
+key_ideas:
+  - title: 'The different voice'
+    text: 'Besides the morality of rights, which asks what is just, there is one of care, which asks who will be hurt.'
+works:
+  - { title: 'In a Different Voice', date: { year: 1982 } }
+  - { title: 'Meeting at the Crossroads', date: { year: 1992 } }
+  - { title: 'The Birth of Pleasure', date: { year: 2002 } }
+image:
+  file: carol-gilligan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carol_Gilligan_P1010970_-_cropped.jpg
+  license: cc-by-sa-3.0
+  credit: Deror avi; cropped by Ravit; Deror avi
+relations:
+  - type: collaborated
+    target: lawrence-kohlberg
+    confidence: documented
+    note: 'Worked and taught with him at Harvard, on his studies.'
+    sources:
+      - 'Wikipedia, Carol Gilligan'
+  - type: critiqued
+    target: lawrence-kohlberg
+    confidence: documented
+    note: 'Pointed out that his stages had been drawn from boys, and that care falls through them.'
+    sources:
+      - 'Wikipedia, Carol Gilligan'
+  - type: collaborated
+    target: erik-erikson
+    confidence: documented
+    note: 'Taught in his course at Harvard; from him she learned to put a life and its history together.'
+    sources:
+      - 'Wikipedia, Carol Gilligan'
+  - type: influenced_by
+    target: jean-piaget
+    confidence: scholarly
+    note: 'In his line, though he too had watched the boys play marbles and found the girls less interested in rules.'
+    sources:
+      - 'Carol Gilligan, In a Different Voice (1982)'
+  - type: debated
+    target: christina-hoff-sommers
+    confidence: documented
+    note: 'Sommers asked in print to see her data, and denied that girls are in a crisis.'
+    sources:
+      - 'Wikipedia, Carol Gilligan'

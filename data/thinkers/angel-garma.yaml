@@ -1,0 +1,44 @@
+id: angel-garma
+name: 'Ángel Garma'
+kind: psychologist
+tier: 4
+born: { year: 1904 }
+died: { year: 1993 }
+origin: { place: 'Bilbao', modern_country: 'Spain', coordinates: { lat: 43.26, lon: -2.94 } }
+eras: [contemporary]
+schools: [psychoanalytic, rioplatense-psychoanalysis]
+fields: [psychology]
+wikidata: Q3577008
+summary: >-
+  The Basque who brought the trade to Buenos Aires. In Berlin he had told the masters that the mad
+  do not push away the world but their own wishes. Franco's war sent him on. In 1942 he founded
+  with five others the association which has made that city the one with the most analysts per
+  head. A dream, he taught against Freud, is not a wish come true but a small nightmare in a
+  costume.
+works:
+  - { title: 'The Psychoanalysis of Dreams', date: { year: 1940 } }
+  - { title: 'Peptic Ulcer and Psychoanalysis', date: { year: 1954 } }
+image:
+  file: angel-garma.jpg
+  source: https://commons.wikimedia.org/wiki/File:Angel_Garma.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: theodor-reik
+    confidence: documented
+    note: 'Analysed by him in Berlin.'
+    sources:
+      - 'Wikipedia, Ángel Garma'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Differed from him about psychosis in 1931, and about dreams all his life.'
+    sources:
+      - 'Wikipedia, Ángel Garma'
+  - type: influenced_by
+    target: arthur-rimbaud
+    confidence: documented
+    note: 'Gave him a book of his own in 1941.'
+    sources:
+      - 'Wikipedia, Ángel Garma'

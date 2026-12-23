@@ -1,0 +1,45 @@
+id: frances-power-cobbe
+name: 'Frances Power Cobbe'
+kind: philosopher
+tier: 4
+born: { year: 1822 }
+died: { year: 1904 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [nineteenth-century]
+schools: [first-wave-feminist]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q466162
+summary: >-
+  An Irish journalist, stout and merry, who lived with a sculptor and founded two societies
+  against vivisection. She had a theory of duty out of Kant before she was thirty-five, wrote on
+  dogs, wife torture and the hereafter, and got the law changed so that a beaten wife could leave.
+  She made Darwin read Kant, and they ended as public enemies over what may be done to a dog on a
+  table.
+works:
+  - { title: 'An Essay on Intuitive Morals', date: { year: 1855 } }
+  - { title: 'Criminals, Idiots, Women, and Minors', date: { year: 1868 } }
+  - { title: 'Wife-Torture in England', date: { year: 1878 } }
+image:
+  file: frances-power-cobbe.jpg
+  source: https://commons.wikimedia.org/wiki/File:FrancesPowerCobb.jpg
+  license: public-domain
+  credit: Believed to be Elliott & Fry
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Built her theory of intuitive morals on him, with a God who feels.'
+    sources:
+      - 'Wikipedia, Frances Power Cobbe'
+  - type: debated
+    target: darwin
+    confidence: documented
+    note: 'Made him read Kant, reviewed The Descent of Man as a danger to morals, and fought him on vivisection.'
+    sources:
+      - 'Wikipedia, Frances Power Cobbe'
+  - type: debated
+    target: thomas-huxley
+    confidence: documented
+    note: 'The voice of the other side in the war about experiments on animals.'
+    sources:
+      - 'Wikipedia, Frances Power Cobbe'

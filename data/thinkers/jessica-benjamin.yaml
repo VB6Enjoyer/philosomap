@@ -1,0 +1,55 @@
+id: jessica-benjamin
+name: 'Jessica Benjamin'
+kind: psychologist
+tier: 3
+born: { year: 1946 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [psychoanalytic, second-wave-feminist]
+fields: [psychology, politics]
+wikidata: Q459075
+summary: >-
+  Why do people love their chains? Because the infant needs two things at once: to have its way,
+  and to have it with someone who is not just a wall. If that goes wrong, one of the two becomes
+  master and the other slave, and so begins what novels are about. She studied in Frankfurt and
+  took Hegel from there into the nursery. The way out she calls the third: a space which neither
+  has made and both may use.
+works:
+  - { title: 'The Bonds of Love', date: { year: 1988 } }
+  - { title: 'Like Subjects, Love Objects', date: { year: 1995 } }
+  - { title: 'Beyond Doer and Done To', date: { year: 2017 } }
+image:
+  file: jessica-benjamin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jessica_Benjamin.jpg
+  license: cc-by-sa-4.0
+  credit: Drhandel
+relations:
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Revised his account of how domination enters, in which the mother had been only a prize.'
+    sources:
+      - 'Wikipedia, Jessica Benjamin'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'His struggle for recognition, she found, starts at four months.'
+    sources:
+      - 'Jessica Benjamin, The Bonds of Love (1988)'
+  - type: influenced_by
+    target: donald-winnicott
+    confidence: scholarly
+    note: 'Took from him that the other becomes real by surviving our attack.'
+    sources:
+      - 'Jessica Benjamin, The Bonds of Love (1988)'
+  - type: influenced_by
+    target: adorno
+    confidence: scholarly
+    note: 'Read him and Horkheimer at Frankfurt, and asked for a freedom that needs no father.'
+    sources:
+      - 'Jessica Benjamin, The Bonds of Love (1988)'

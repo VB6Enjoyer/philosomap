@@ -1,0 +1,58 @@
+id: marie-langer
+name: 'Marie Langer'
+alt_names: ['Mimi Langer']
+kind: psychologist
+tier: 3
+born: { year: 1910 }
+died: { year: 1987 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [psychoanalytic, rioplatense-psychoanalysis, marxist]
+fields: [psychology, politics]
+wikidata: Q88004
+summary: >-
+  Vienna, 1934: a young Communist doctor in training as an analyst has to choose between the two,
+  since the society forbids politics. She went to the war in Spain as a surgeon's assistant. In
+  Buenos Aires she was a founder, and wrote on motherhood and sex; and in 1971 she tore up the
+  card. This time, she said, we shall not give up either Marx or Freud. Threatened by the Triple
+  A, she fled to Mexico and spent her last years helping Nicaragua set up its clinics.
+works:
+  - { title: 'Motherhood and Sexuality', date: { year: 1951 } }
+  - { title: 'Cuestionamos', date: { year: 1971 } }
+  - { title: 'From Vienna to Managua', date: { year: 1981 } }
+image:
+  file: marie-langer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Langer79.jpg
+  license: cc-by-2.0
+  credit: Julio Ortega B.; Langer
+relations:
+  - type: collaborated
+    target: angel-garma
+    confidence: documented
+    note: 'Two refugees of 1942 at the table where the association was signed.'
+    sources:
+      - 'Wikipedia, Mimí Langer'
+  - type: studied_under
+    target: heinz-hartmann
+    confidence: documented
+    note: 'Trained in psychiatry under him in Vienna.'
+    sources:
+      - 'Wikipedia (Spanish), Marie Langer'
+  - type: collaborated
+    target: anna-freud
+    confidence: documented
+    note: 'She interviewed her for the Vienna institute, and let her in.'
+    sources:
+      - 'Wikipedia (Spanish), Marie Langer'
+  - type: influenced_by
+    target: melanie-klein
+    confidence: scholarly
+    note: "Set her envy of the mother's inside against Freud's envy."
+    sources:
+      - 'Marie Langer, Maternidad y sexo (1951)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Held him together with Freud, against both churches.'
+    sources:
+      - 'Wikipedia, Mimí Langer'

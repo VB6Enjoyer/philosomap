@@ -1,0 +1,38 @@
+id: genevieve-lloyd
+name: 'Genevieve Lloyd'
+kind: philosopher
+tier: 4
+born: { year: 1941 }
+origin:
+  { place: 'Cootamundra', modern_country: 'Australia', coordinates: { lat: -34.64, lon: 148.03 } }
+eras: [contemporary]
+fields: [epistemology, history, politics]
+wikidata: Q5533081
+summary: >-
+  The Man of Reason was a man. Going from the Greeks to Beauvoir, she showed how each age took
+  reason to be what one becomes by leaving something behind, and how that something was always
+  called female. It is not a plot, she insists, and reason is not male; it is a metaphor that has
+  worked too well. She held the first chair of philosophy won by a woman in Australia.
+works:
+  - { title: 'The Man of Reason', date: { year: 1984 } }
+  - { title: 'Part of Nature: Self-Knowledge in Spinoza’s Ethics', date: { year: 1994 } }
+  - { title: 'Providence Lost', date: { year: 2008 } }
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'His method was for everyone, and in fact it left the kitchen to one half.'
+    sources:
+      - 'Wikipedia, Genevieve Lloyd'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Went to him for a reason that does not have to leave the body.'
+    sources:
+      - 'Wikipedia, Genevieve Lloyd'
+  - type: critiqued
+    target: francis-bacon
+    confidence: scholarly
+    note: 'Found knowledge as a chaste marriage with nature, in which one of the two commands.'
+    sources:
+      - 'Genevieve Lloyd, The Man of Reason (1984)'

@@ -1,0 +1,58 @@
+id: evgeny-trubetskoy
+name: 'Evgeny Trubetskoy'
+alt_names: ['Yevgeny Trubetskoy']
+native_name: Евгений Трубецкой
+kind: philosopher
+tier: 4
+born: { year: 1863 }
+died: { year: 1920 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century, contemporary]
+schools: [russian-religious-philosophy]
+fields: [law, philosophy-of-religion, visual-arts]
+wikidata: Q4464161
+summary: >-
+  The younger of the two princes, a jurist who looked at a row of cleaned icons in 1914, saw that
+  Russian painting had been speculation in colours, and said so in three lectures that changed how
+  icons are seen. He wrote The Meaning of Life as the country burned, went south with the Whites,
+  and died of typhus in Novorossiysk.
+works:
+  - { title: 'The World View of V. S. Solovyov', date: { year: 1913 } }
+  - { title: 'Speculation in Colours', date: { year: 1916 } }
+  - { title: 'The Meaning of Life', date: { year: 1918 } }
+image:
+  file: evgeny-trubetskoy.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D1%83%D0%B1%D0%B5%D1%86%D0%BA%D0%BE%D0%B9%D0%95%D0%9D.jpg
+  license: public-domain
+  credit: unknown author
+relations:
+  - type: influenced_by
+    target: solovyov
+    confidence: documented
+    note: 'His follower, and the author of the first great book on him, which did not spare his dreams of theocracy.'
+    sources:
+      - 'Wikipedia, Evgenii Troubetzkoy'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Wrote his thesis on his City of God.'
+    sources:
+      - 'Wikipedia, Evgenii Troubetzkoy'
+  - type: critiqued
+    target: gregory-vii
+    confidence: documented
+    note: "His second thesis weighed the pope's theocracy and found it wanting."
+    sources:
+      - 'Wikipedia, Evgenii Troubetzkoy'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Went after the hidden metaphysics in his critique.'
+    sources:
+      - 'Wikipedia (Russian), Евгений Трубецкой'
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'Gave him a critical book in 1904.'
+    sources:
+      - 'Wikipedia (Russian), Евгений Трубецкой'

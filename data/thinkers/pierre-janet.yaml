@@ -1,0 +1,46 @@
+id: pierre-janet
+name: 'Pierre Janet'
+kind: psychologist
+tier: 3
+born: { year: 1859 }
+died: { year: 1947 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology]
+wikidata: Q328758
+summary: >-
+  Before Freud had a theory, he had shown that memories cut off from the rest of the self can go on
+  living in it and give orders. He called them subconscious, a word of his own. He held the chair of
+  psychology at the Collège de France for over thirty years and had his patients write down
+  everything. In London in 1913 he said politely that psychoanalysis was his own work with too much
+  added. The analysts never forgave him, and he was forgotten until trauma came back.
+key_ideas:
+  - title: 'Dissociation'
+    text:
+      'Under a shock the mind may split, and the part that is split off goes on acting without our
+      knowledge.'
+works:
+  - { title: 'Psychological Automatism', date: { year: 1889 } }
+  - { title: 'The Mental State of Hystericals', date: { year: 1893 } }
+  - { title: 'From Anguish to Ecstasy', date: { year: 1926 } }
+relations:
+  - type: influenced_by
+    target: jean-martin-charcot
+    confidence: documented
+    note: 'Called to the Salpêtrière by him, to run its psychological laboratory.'
+    sources:
+      - 'Wikipedia, Pierre Janet'
+  - type: debated
+    target: freud
+    confidence: documented
+    note:
+      'Freud first acknowledged him and later denied it. The quarrel about who came first broke out
+      in 1913.'
+    sources:
+      - 'Wikipedia, Pierre Janet'
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'Jung heard him in Paris in 1902 and made his fixed ideas into complexes.'
+    sources:
+      - 'Wikipedia, Pierre Janet'

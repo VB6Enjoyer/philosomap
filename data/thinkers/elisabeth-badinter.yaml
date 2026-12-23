@@ -1,0 +1,50 @@
+id: elisabeth-badinter
+name: 'Élisabeth Badinter'
+kind: philosopher
+tier: 3
+born: { year: 1944 }
+origin:
+  {
+    place: 'Boulogne-Billancourt',
+    modern_country: 'France',
+    coordinates: { lat: 48.84, lon: 2.24 },
+  }
+eras: [contemporary]
+schools: [second-wave-feminist]
+fields: [history, politics]
+wikidata: Q274309
+summary: >-
+  Is mother love an instinct? In the Paris of 1780, she found, of twenty-one thousand babies born,
+  all but a couple of thousand were sent out to nurse, and few mothers visited. The heir of a
+  great advertising firm, a scholar of the Enlightenment and a republican of the strict sort, she
+  is against breastfeeding as a duty, against feminism that sees women as victims, and against the
+  veil at school. Many French feminists are against her.
+works:
+  - { title: 'Mother Love: Myth and Reality', date: { year: 1980 } }
+  - { title: 'XY: On Masculine Identity', date: { year: 1992 } }
+  - { title: 'Dead End Feminism', date: { year: 2003 } }
+  - { title: 'The Conflict', date: { year: 2010 } }
+image:
+  file: elisabeth-badinter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elisabeth_Badinter_lors_de_l%27inauguration_du_lyc%C3%A9e_international_Robert-Badinter_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Régis Ventribout
+relations:
+  - type: influenced_by
+    target: beauvoir
+    confidence: documented
+    note: 'Read The Second Sex as a girl, and went to study philosophy because of it.'
+    sources:
+      - 'Wikipedia, Élisabeth Badinter'
+  - type: influenced_by
+    target: condorcet
+    confidence: documented
+    note: 'Wrote his life with her husband, and edited his letters.'
+    sources:
+      - 'Wikipedia, Élisabeth Badinter'
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Blames Émile for having nailed mothers to the cradle.'
+    sources:
+      - 'Élisabeth Badinter, L’Amour en plus (1980)'
