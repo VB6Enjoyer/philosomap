@@ -1,0 +1,45 @@
+id: laurence-bonjour
+name: Laurence BonJour
+kind: philosopher
+tier: 4
+born: { year: 1943 }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology]
+wikidata: Q1807971
+summary: >-
+  American philosopher who defended the view that beliefs are justified by fitting together, with
+  no foundations below them, and later gave it up. He objects to theories on which a clairvoyant
+  who has no reason to trust the gift would still count as knowing, and defends rational insight
+  against empiricists.
+key_ideas:
+  - title: 'Knowledge needs a reason'
+    text: 'It is not enough that a belief comes from a reliable source. The person must have some reason to think it true.'
+works:
+  - { title: 'The Structure of Empirical Knowledge', date: { year: 1985 } }
+  - { title: 'In Defense of Pure Reason', date: { year: 1998 } }
+relations:
+  - type: studied_under
+    target: richard-rorty
+    confidence: documented
+    note: 'Wrote his thesis at Princeton under Rorty, whose pragmatism he later rejected.'
+    sources:
+      - 'Wikipedia, Laurence BonJour'
+  - type: critiqued
+    target: quine
+    confidence: documented
+    note: 'Defends knowledge by reason alone against his empiricism.'
+    sources:
+      - 'Wikipedia, Laurence BonJour'
+  - type: critiqued
+    target: alvin-goldman
+    confidence: documented
+    note: 'Invented a reliable clairvoyant with no reason to trust the gift, to show that reliability is not enough.'
+    sources:
+      - 'Wikipedia, Laurence BonJour'
+  - type: critiqued
+    target: armstrong
+    confidence: documented
+    note: 'Objected to his view that knowledge is a reliable sign of the truth, whether or not the knower is aware of it.'
+    sources:
+      - 'Wikipedia, Laurence BonJour'

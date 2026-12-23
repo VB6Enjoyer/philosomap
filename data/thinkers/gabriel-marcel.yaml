@@ -1,0 +1,35 @@
+id: gabriel-marcel
+name: Gabriel Marcel
+kind: philosopher
+tier: 2
+born: { year: 1889 }
+died: { year: 1973 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [metaphysics, ethics, philosophy-of-religion, literature]
+wikidata: Q154145
+summary: >-
+  French philosopher and playwright who became a Catholic at thirty-nine. Often regarded as the
+  first French existentialist, he came to refuse the name because of Sartre. He warned of a world
+  in which people become the functions they perform.
+key_ideas:
+  - title: 'Problem and mystery'
+    text: 'A problem lies in front of me and can be solved; a mystery is something in which I am myself involved, such as love or death.'
+  - title: 'Being and having'
+    text: 'What I have can be taken from me or can come to own me. What I am is shown in faithfulness and hope.'
+works:
+  - { title: 'Being and Having', date: { year: 1935 } }
+  - { title: 'Homo Viator', date: { year: 1945 } }
+image:
+  file: gabriel-marcel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabriel_Marcel_en_1969.jpg
+  license: cc0
+  credit: Fotograaf Onbekend / Anefo
+relations:
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Drew away from the name of existentialist because of him, and objected to a freedom without hope or others.'
+    sources:
+      - 'Wikipedia, Gabriel Marcel'

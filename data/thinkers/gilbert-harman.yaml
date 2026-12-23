@@ -1,0 +1,40 @@
+id: gilbert-harman
+name: Gilbert Harman
+kind: philosopher
+tier: 3
+born: { year: 1938 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'East Orange, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.77, lon: -74.2 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, ethics, philosophy-of-mind]
+wikidata: Q962148
+summary: >-
+  American philosopher at Princeton, a student of Quine. He gave its name to the inference to the
+  best explanation, and argued that no moral fact is needed to explain our moral judgments and
+  that there is no single true morality.
+key_ideas:
+  - title: 'Inference to the best explanation'
+    text: 'We believe what would best explain what we observe; this, and not counting cases, is how we learn from experience.'
+  - title: 'Moral relativism'
+    text: 'Whether an act is wrong depends on a moral framework, and none is privileged.'
+works:
+  - { title: 'Thought', date: { year: 1973 } }
+  - { title: 'The Nature of Morality', date: { year: 1977 } }
+image:
+  file: gilbert-harman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gilbert_Harman_1960_yearbook_photo_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: quine
+    confidence: documented
+    note: 'Wrote his doctoral thesis at Harvard under Quine.'
+    sources:
+      - 'Wikipedia, Gilbert Harman'

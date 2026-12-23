@@ -1,0 +1,33 @@
+id: james-randi
+name: James Randi
+kind: writer
+tier: 4
+born: { year: 1928 }
+died: { year: 2020 }
+origin: { place: 'Toronto', modern_country: Canada, coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+fields: [epistemology]
+wikidata: Q294918
+summary: >-
+  Stage magician, the Amazing Randi, who used the tricks of his trade to expose spoon benders,
+  faith healers and psychics. For decades he offered a prize, in the end a million dollars, to
+  whoever could show a paranormal power under agreed conditions. Nobody won it.
+key_ideas:
+  - title: 'Set a conjuror to catch one'
+    text: 'Scientists are easily deceived, since nature does not cheat. Someone who deceives for a living knows where to look.'
+works:
+  - { title: 'The Faith Healers', date: { year: 1987 } }
+  - { title: 'Flim-Flam!', date: { year: 1982 } }
+image:
+  file: james-randi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Preferred_official_head-shot_from_James_Randi_Educational_Foundation.jpg
+  license: cc-by-sa-3.0
+  credit: 'James Randi Educational Foundation Photographer: Eduardo Aparicio'
+relations:
+  - type: collaborated
+    target: martin-gardner
+    confidence: documented
+    note: 'Founded with others the committee that examines claims of the paranormal.'
+    sources:
+      - 'Wikipedia, Martin Gardner'
+      - 'Wikipedia, James Randi'

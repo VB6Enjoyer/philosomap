@@ -1,0 +1,37 @@
+id: elliot-aronson
+name: Elliot Aronson
+kind: psychologist
+tier: 4
+born: { year: 1932 }
+origin:
+  {
+    place: 'Chelsea, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.39, lon: -71.03 },
+  }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q449733
+summary: >-
+  American social psychologist, a student of Festinger. With Judson Mills he showed that people
+  who go through an embarrassing entry test like a dull group better. To help newly mixed schools
+  in Texas he devised lessons in which each pupil holds a piece that the others need.
+key_ideas:
+  - title: 'Effort breeds attachment'
+    text: 'We value what cost us dear, so as not to have suffered for nothing.'
+  - title: 'The jigsaw classroom'
+    text: 'Pupils who depend on each other to learn come to like each other more.'
+works:
+  - { title: 'The Social Animal', date: { year: 1972 } }
+image:
+  file: elliot-aronson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elliot_Aronson_1972.jpg
+  license: cc-by-sa-3.0
+  credit: Vera Aronson
+relations:
+  - type: studied_under
+    target: leon-festinger
+    confidence: documented
+    note: 'His doctoral student at Stanford, who made the theory of dissonance more precise.'
+    sources:
+      - 'Wikipedia, Elliot Aronson'

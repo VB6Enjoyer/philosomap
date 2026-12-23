@@ -1,0 +1,39 @@
+id: leon-festinger
+name: Leon Festinger
+kind: psychologist
+tier: 2
+born: { year: 1919 }
+died: { year: 1989 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q315916
+summary: >-
+  American social psychologist, a student of Lewin. He joined a small sect that expected a flood
+  on a given day and saw that, when it did not come, the believers preached harder than before.
+  His theory of cognitive dissonance explained why.
+key_ideas:
+  - title: 'Cognitive dissonance'
+    text: 'Holding two beliefs that clash, or acting against one, is unpleasant, so we change whichever is easier to change, often the belief.'
+  - title: 'Social comparison'
+    text: 'For lack of a measure we judge ourselves by comparison with people like us.'
+works:
+  - { title: 'When Prophecy Fails', date: { year: 1956 } }
+  - { title: 'A Theory of Cognitive Dissonance', date: { year: 1957 } }
+image:
+  file: leon-festinger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leon_Festinger_(Contemporary_Psychology,_1958).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: lewin
+    confidence: documented
+    note: 'Went to Iowa to study under him and followed him to MIT.'
+    sources:
+      - 'Wikipedia, Leon Festinger'

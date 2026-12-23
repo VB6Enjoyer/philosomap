@@ -1,0 +1,44 @@
+id: ludwig-boltzmann
+name: Ludwig Boltzmann
+kind: scientist
+tier: 2
+born: { year: 1844 }
+died: { year: 1906 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q84296
+summary: >-
+  Austrian physicist who explained heat by the motion of atoms when many colleagues still doubted
+  that atoms exist. He read the growth of entropy as a passage from unlikely arrangements to
+  likely ones. He spent his last years defending his theories, and taught philosophy of nature in
+  Vienna after Mach.
+key_ideas:
+  - title: 'Entropy as probability'
+    text: 'A closed system drifts towards disorder because there are far more disordered arrangements of its parts than ordered ones.'
+works:
+  - { title: 'Lectures on Gas Theory', date: { year: 1896 } }
+image:
+  file: ludwig-boltzmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Boltzmann-Ludwig.jpg
+  license: public-domain
+  credit: Unknown author; Universität Wien
+relations:
+  - type: influenced_by
+    target: james-clerk-maxwell
+    confidence: documented
+    note: "Introduced to Maxwell's work by his teacher Stefan, he generalised the law by which the speeds of molecules are spread."
+    sources:
+      - 'Wikipedia, Ludwig Boltzmann'
+  - type: debated
+    target: ernst-mach
+    confidence: documented
+    note: 'They clashed in Vienna over atoms, which Mach took for a mere convenience of thought and Boltzmann for real things.'
+    sources:
+      - 'Wikipedia, Ludwig Boltzmann'
+  - type: critiqued
+    target: schopenhauer
+    confidence: documented
+    note: "Gave a lecture on a thesis of Schopenhauer's in which he defended realism against idealism."
+    sources:
+      - 'Wikipedia, Ludwig Boltzmann'

@@ -1,0 +1,47 @@
+id: gerd-gigerenzer
+name: Gerd Gigerenzer
+kind: psychologist
+tier: 3
+born: { year: 1947 }
+origin: { place: 'Wallersdorf', modern_country: Germany, coordinates: { lat: 48.73, lon: 12.75 } }
+eras: [contemporary]
+fields: [psychology, epistemology]
+wikidata: Q108184
+summary: >-
+  German psychologist and the most persistent critic of Kahneman and Tversky. What they call
+  errors he often sees as sensible rules of thumb, tested against the wrong standard of logic. He
+  would teach people to understand risks rather than have the state nudge them.
+key_ideas:
+  - title: 'Fast and frugal rules'
+    text: 'In an uncertain world a simple rule that ignores most of the information can do better than a complicated calculation.'
+  - title: 'Natural frequencies'
+    text: 'People reason well about risk when told ten in a thousand rather than one per cent.'
+works:
+  - { title: 'Simple Heuristics That Make Us Smart', date: { year: 1999 } }
+  - { title: 'Gut Feelings', date: { year: 2007 } }
+image:
+  file: gerd-gigerenzer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer-7212_(14010720919).jpg
+  license: cc-by-sa-2.0
+  credit: Franz Johann Morgenbesser from Vienna, Austria; Gerd Gigerenzer-7212
+relations:
+  - type: critiqued
+    target: daniel-kahneman
+    confidence: documented
+    note: "Calls many of the errors on Kahneman's list sensible rules of thumb judged by the wrong standard. Kahneman names him his most persistent critic."
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 455'
+      - 'Wikipedia, Gerd Gigerenzer'
+  - type: critiqued
+    target: amos-tversky
+    confidence: documented
+    note: 'Argued that biases vanish when questions speak of frequencies instead of single chances. Tversky answered him in print.'
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 455'
+      - 'Wikipedia, Gerd Gigerenzer'
+  - type: influenced_by
+    target: herbert-simon
+    confidence: documented
+    note: 'Built on his idea that a limited mind does well when it fits its surroundings.'
+    sources:
+      - 'Wikipedia, Gerd Gigerenzer'

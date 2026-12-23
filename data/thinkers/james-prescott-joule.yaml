@@ -1,0 +1,33 @@
+id: james-prescott-joule
+name: James Prescott Joule
+kind: scientist
+tier: 3
+born: { year: 1818 }
+died: { year: 1889 }
+origin:
+  { place: 'Salford', modern_country: United Kingdom, coordinates: { lat: 53.48, lon: -2.29 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q8962
+summary: >-
+  Brewer's son from Salford who had been taught by Dalton and measured, in a laboratory of his
+  own, how much heat a given amount of work produces. The Royal Society's experts and others long
+  ignored him; Thomson listened. With Mayer and Helmholtz he stands behind the law that energy is
+  conserved.
+key_ideas:
+  - title: 'Heat is not a substance'
+    text: 'A weight that falls and turns a paddle in water always warms it by the same amount, so work becomes heat.'
+works:
+  - { title: 'On the Mechanical Equivalent of Heat', date: { year: 1850 } }
+image:
+  file: james-prescott-joule.jpg
+  source: https://commons.wikimedia.org/wiki/File:SS-joule.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: john-dalton
+    confidence: documented
+    note: 'Tutored by the old Dalton in Manchester as a boy.'
+    sources:
+      - 'Wikipedia, James Prescott Joule'

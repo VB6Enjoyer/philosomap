@@ -1,0 +1,30 @@
+id: gregor-mendel
+name: Gregor Mendel
+kind: scientist
+tier: 2
+born: { year: 1822 }
+died: { year: 1884 }
+origin:
+  {
+    place: 'Heinzendorf (now Hynčice)',
+    modern_country: Czech Republic,
+    coordinates: { lat: 49.67, lon: 17.82 },
+  }
+eras: [nineteenth-century]
+fields: [natural-philosophy, mathematics]
+wikidata: Q37970
+summary: >-
+  Augustinian friar in Brno who crossed thousands of pea plants and counted the results. Traits do
+  not blend: they are passed on by separate units that can lie hidden for a generation. The work
+  was overlooked until 1900 and then became the basis of genetics, which Soviet biology under
+  Lysenko condemned by his name.
+key_ideas:
+  - title: 'Inheritance comes in units'
+    text: 'Each parent hands on one of two factors for a trait, whole and unmixed, and chance decides which.'
+works:
+  - { title: 'Experiments on Plant Hybrids', date: { year: 1866 } }
+image:
+  file: gregor-mendel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg
+  license: public-domain
+  credit: Unknown author

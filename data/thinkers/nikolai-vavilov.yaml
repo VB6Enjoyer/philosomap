@@ -1,0 +1,40 @@
+id: nikolai-vavilov
+name: Nikolai Vavilov
+kind: scientist
+tier: 3
+born: { year: 1887 }
+died: { year: 1943 }
+origin: { place: 'Moscow', modern_country: Russia, coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q214926
+summary: >-
+  Russian botanist who travelled five continents to gather the seeds of cultivated plants, a
+  collection meant to end hunger. He first encouraged Lysenko and then stood up to him for
+  genetics. He was arrested in 1940, sentenced to death, and died in prison, probably of hunger.
+  Members of his staff starved in besieged Leningrad beside the seeds they were guarding.
+key_ideas:
+  - title: 'Centres of origin'
+    text: 'A crop was first tamed where its varieties are most diverse, and there breeders should look for useful traits.'
+works:
+  - { title: 'The Centres of Origin of Cultivated Plants', date: { year: 1926 } }
+image:
+  file: nikolai-vavilov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolai_Vavilov_NYWTS.jpg
+  license: public-domain
+  credit: World Telegram staff photographer
+relations:
+  - type: influenced_by
+    target: gregor-mendel
+    confidence: documented
+    note: 'Defended Mendelian genetics in public when it had become dangerous to do so.'
+    sources:
+      - 'Zhores Medvedev, The Rise and Fall of T. D. Lysenko'
+      - 'Wikipedia, Nikolai Vavilov'
+  - type: collaborated
+    target: hermann-muller
+    confidence: documented
+    note: 'Brought him to work in his institute in the Soviet Union, where Muller defended genetics beside him.'
+    sources:
+      - 'Carl Sagan, El mundo y sus demonios (Spanish edition of The Demon-Haunted World), pdf p. 253'
+      - 'Zhores Medvedev, The Rise and Fall of T. D. Lysenko'

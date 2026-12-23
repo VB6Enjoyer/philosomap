@@ -1,0 +1,46 @@
+id: jerome-bruner
+name: Jerome Bruner
+kind: psychologist
+tier: 2
+born: { year: 1915 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind, epistemology]
+wikidata: Q114867
+summary: >-
+  American psychologist who helped to turn his field from behaviour back to the mind. Early
+  experiments showed that need and expectation change what people see; Kuhn used the one with
+  playing cards of the wrong colour. He then studied how children learn and how all of us make
+  sense of life by telling stories.
+key_ideas:
+  - title: 'Any subject, any age'
+    text: 'A child can learn the core of any subject if it is put in a form fit for them, and can return to it later at a higher level.'
+  - title: 'Two ways of knowing'
+    text: 'Argument seeks to convince by proof, story by being true to life, and neither can be reduced to the other.'
+works:
+  - { title: 'The Process of Education', date: { year: 1960 } }
+  - { title: 'Actual Minds, Possible Worlds', date: { year: 1986 } }
+image:
+  file: jerome-bruner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Photo_of_Jerome_S._Bruner_published_in_Technology_Review_(1961).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: lev-vygotsky
+    confidence: documented
+    note: 'Followed him in holding that a child learns to think by talking and working with others.'
+    sources:
+      - 'Wikipedia, Jerome Bruner'
+  - type: critiqued
+    target: jean-piaget
+    confidence: documented
+    note: 'Denied that a child must reach a given stage before learning a given subject.'
+    sources:
+      - 'Wikipedia, Jerome Bruner'

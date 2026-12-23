@@ -1,0 +1,32 @@
+id: john-dalton
+name: John Dalton
+kind: scientist
+tier: 3
+born: { year: 1766 }
+died: { year: 1844 }
+origin:
+  { place: 'Eaglesfield', modern_country: United Kingdom, coordinates: { lat: 54.65, lon: -3.4 } }
+eras: [early-modern, nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q41284
+summary: >-
+  English schoolteacher and Quaker who studied the weather and the air, and concluded that each
+  element is made of atoms with a weight of their own. Kuhn takes him as proof that a new theory
+  can change what counts as a fact: only after Dalton were compounds defined by fixed proportions.
+key_ideas:
+  - title: 'Atoms with weights'
+    text: 'All atoms of one element are alike and differ in weight from those of every other, so elements combine in simple whole-number ratios.'
+works:
+  - { title: 'A New System of Chemical Philosophy', date: { year: 1808 } }
+image:
+  file: john-dalton.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Dalton._Line_engraving_by_W._H._Worthington,_1823,_afte_Wellcome_V0006489.jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: antoine-lavoisier
+    confidence: scholarly
+    note: 'Reached his atomic theory, by one reconstruction from his notebooks, while trying to reconcile analyses made by Cavendish and Lavoisier.'
+    sources:
+      - 'Wikipedia, John Dalton'

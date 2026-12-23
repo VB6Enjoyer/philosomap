@@ -1,0 +1,33 @@
+id: stephen-hawking
+name: Stephen Hawking
+kind: scientist
+tier: 2
+born: { year: 1942 }
+died: { year: 2018 }
+origin: { place: 'Oxford', modern_country: United Kingdom, coordinates: { lat: 51.75, lon: -1.26 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q17714
+summary: >-
+  English physicist who showed with Penrose that general relativity implies a beginning of time,
+  and then that black holes must slowly give off radiation. Paralysed for most of his life by a
+  motor neurone disease, he wrote one of the best-selling science books ever. He once declared
+  philosophy dead for having lost touch with physics.
+key_ideas:
+  - title: 'Black holes are not quite black'
+    text: 'Quantum effects at the edge of a black hole make it radiate and in the end vanish.'
+works:
+  - { title: 'A Brief History of Time', date: { year: 1988 } }
+  - { title: 'The Grand Design', date: { year: 2010 } }
+image:
+  file: stephen-hawking.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg
+  license: public-domain
+  credit: NASA
+relations:
+  - type: collaborated
+    target: roger-penrose
+    confidence: documented
+    note: 'Together they proved that general relativity implies singularities, such as a beginning of the universe.'
+    sources:
+      - 'Wikipedia, Stephen Hawking'

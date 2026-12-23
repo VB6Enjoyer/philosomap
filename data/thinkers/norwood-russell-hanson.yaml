@@ -1,0 +1,37 @@
+id: norwood-russell-hanson
+name: Norwood Russell Hanson
+kind: philosopher
+tier: 4
+born: { year: 1924 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'West New York, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.79, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology]
+wikidata: Q553796
+summary: >-
+  American philosopher of science who had been a boxer, a musician and a fighter pilot. He argued
+  that Tycho and Kepler, watching the same dawn, do not see the same thing. He died at forty-two
+  when his plane crashed in fog.
+key_ideas:
+  - title: 'Observation carries theory'
+    text: 'What we see depends on what we know; there is no neutral record of facts on which to test theories.'
+works:
+  - { title: 'Patterns of Discovery', date: { year: 1958 } }
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Took his seeing-as and turned it into an account of how scientists observe.'
+    sources:
+      - 'Wikipedia, Norwood Russell Hanson'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Used his notion of abduction to describe how a discovery is reasoned out.'
+    sources:
+      - 'Wikipedia, Norwood Russell Hanson'

@@ -27,6 +27,10 @@ Ties taken from these books carry no page numbers.
 - James Burnham, _Los maquiavelistas_ (14)
 - Juan Domingo Perón, _Los vendepatria_ (13)
 - Nicolás Márquez, _La otra parte de la verdad_ (13)
+- Thomas Szasz, _El mito de la enfermedad mental_ (24) and _Ideología y enfermedad mental_ (11)
+- Robert Nozick, _La naturaleza de la racionalidad_ (21)
+- Facundo Manes, _Usar el cerebro_ (16)
+- Zhores Medvedev, _The Rise and Fall of T. D. Lysenko_ (13)
 
 ## Over 10 MB and not opened
 
@@ -60,12 +64,8 @@ Ties taken from these books carry no page numbers.
 
 ### Philosophy, mind, science and culture
 
-- Thomas Szasz, _El mito de la enfermedad mental_ (24) and _Ideología y enfermedad mental_ (11)
-- Robert Nozick, _La naturaleza de la racionalidad_ (21)
 - Blas Jaime and José Pedro Viegas Barros, _La lengua chaná_ (21)
-- Facundo Manes, _Usar el cerebro_ (16)
 - James Legge, _The She King_ (15)
-- Zhores Medvedev, _The Rise and Fall of T. D. Lysenko_ (13)
 - Slavoj Žižek, _Arte, ideología y capitalismo_ (12)
 - Max Stirner, _Escritos menores_ (11)
 

@@ -1,0 +1,46 @@
+id: paul-meehl
+name: Paul Meehl
+kind: psychologist
+tier: 3
+born: { year: 1920 }
+died: { year: 2003 }
+origin:
+  { place: 'Minneapolis', modern_country: United States, coordinates: { lat: 44.98, lon: -93.27 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-science]
+wikidata: Q2059366
+summary: >-
+  Clinical psychologist and philosopher of science in Minnesota. His little book of 1954 found
+  that simple formulas predict what patients and students will do at least as well as trained
+  experts do. He also complained that psychology's routine statistical tests let weak theories
+  live for ever.
+key_ideas:
+  - title: 'Formulas against intuition'
+    text: 'Combining a few facts by a fixed rule beats the overall impression of a clinician, who is inconsistent and too clever.'
+works:
+  - { title: 'Clinical versus Statistical Prediction', date: { year: 1954 } }
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Counted himself a Popperian for a time and took from him the demand that theories run risks.'
+    sources:
+      - 'Wikipedia, Paul E. Meehl'
+  - type: influenced_by
+    target: imre-lakatos
+    confidence: documented
+    note: 'Later drew on Lakatos for a better way to judge theories in psychology.'
+    sources:
+      - 'Wikipedia, Paul E. Meehl'
+  - type: collaborated
+    target: herbert-feigl
+    confidence: documented
+    note: 'Founded with him the centre for philosophy of science in Minnesota.'
+    sources:
+      - 'Wikipedia, Paul E. Meehl'
+  - type: collaborated
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Among the founders of the Minnesota centre for philosophy of science.'
+    sources:
+      - 'Wikipedia, Paul E. Meehl'

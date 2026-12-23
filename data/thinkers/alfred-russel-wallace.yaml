@@ -1,0 +1,73 @@
+id: alfred-russel-wallace
+name: Alfred Russel Wallace
+kind: scientist
+tier: 2
+born: { year: 1823 }
+died: { year: 1913 }
+origin:
+  { place: 'Llanbadoc', modern_country: United Kingdom, coordinates: { lat: 51.69, lon: -2.9 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q160627
+summary: >-
+  Self-taught Welsh-born naturalist who collected animals for a living in the Amazon and the Malay
+  islands, and came upon natural selection by himself during a fever. His paper was read together
+  with Darwin's in 1858. He mapped the line between the animals of Asia and Australia. Later he
+  turned to spiritualism, refused to explain the human mind by selection, and campaigned for
+  common ownership of land and against eugenics.
+key_ideas:
+  - title: 'Natural selection'
+    text: 'Far more creatures are born than can live, so the best suited survive and the kind changes.'
+  - title: 'The geography of animals'
+    text: 'Which species live where records the past joining and parting of lands.'
+works:
+  - {
+      title: 'On the Tendency of Varieties to Depart Indefinitely from the Original Type',
+      date: { year: 1858 },
+    }
+  - { title: 'The Malay Archipelago', date: { year: 1869 } }
+  - { title: 'Land Nationalisation', date: { year: 1882 } }
+image:
+  file: alfred-russel-wallace.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfred-Russel-Wallace-c1895.jpg
+  license: public-domain
+  credit: London Stereoscopic and Photographic Company (active 1855-1922)
+relations:
+  - type: collaborated
+    target: darwin
+    confidence: documented
+    note: 'Reached natural selection on his own and wrote to Darwin about it; their papers were read together in July 1858.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'
+      - 'Carl Sagan, Los dragones del Edén (Spanish edition of The Dragons of Eden), pdf p. 6'
+      - 'Rod Swenson, Evolutionary Theory Developing (1997), pdf p. 7'
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'Remembered Malthus on the checks to population during a fever, and saw in them the cause of new species.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'
+  - type: influenced_by
+    target: charles-lyell
+    confidence: documented
+    note: 'Took his Principles of Geology to the tropics and argued with it in his notebooks.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'
+  - type: influenced_by
+    target: robert-chambers
+    confidence: documented
+    note: 'Won over to evolution in 1845 by the anonymous Vestiges, he left for the Amazon to look for proof.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'Met his ideas as a boy in London halls of science and kept a leaning to socialism all his life.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Called Progress and Poverty the most important book of the century and campaigned for land in common hands.'
+    sources:
+      - 'Wikipedia, Alfred Russel Wallace'

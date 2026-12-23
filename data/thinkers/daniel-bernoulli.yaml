@@ -1,0 +1,33 @@
+id: daniel-bernoulli
+name: Daniel Bernoulli
+kind: scientist
+tier: 3
+born: { year: 1700 }
+died: { year: 1782 }
+origin: { place: 'Groningen', modern_country: Netherlands, coordinates: { lat: 53.22, lon: 6.57 } }
+eras: [early-modern]
+fields: [mathematics, natural-philosophy, economics]
+wikidata: Q122366
+summary: >-
+  Swiss mathematician from a family of them, best known for the physics of flowing liquids. In
+  1738 he explained why nobody pays a fortune for a bet with an infinite expected prize: the same
+  sum matters less to the rich than to the poor. Economists used the idea for two centuries before
+  Kahneman and Tversky found what it leaves out.
+key_ideas:
+  - title: 'Utility, not money'
+    text: 'What a gain is worth depends on how much one has already, so prudent people will pay to avoid a risk.'
+works:
+  - { title: 'Hydrodynamica', date: { year: 1738 } }
+  - { title: 'Exposition of a New Theory on the Measurement of Risk', date: { year: 1738 } }
+image:
+  file: daniel-bernoulli.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Bernoulli_by_Grooth.jpg
+  license: public-domain
+  credit: Johann Nikolaus Grooth
+relations:
+  - type: collaborated
+    target: leonhard-euler
+    confidence: documented
+    note: 'Close friends and colleagues in Saint Petersburg, who worked on the same problems of moving fluids and vibrating bodies.'
+    sources:
+      - 'Wikipedia, Daniel Bernoulli'

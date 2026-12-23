@@ -1,0 +1,40 @@
+id: cass-sunstein
+name: Cass Sunstein
+kind: philosopher
+tier: 3
+born: { year: 1954 }
+origin:
+  {
+    place: 'Salem, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.52, lon: -70.9 },
+  }
+eras: [contemporary]
+fields: [law, politics, economics]
+wikidata: Q956164
+summary: >-
+  American legal scholar who wants regulation judged by its costs and benefits, and who ran the
+  office that reviews federal rules under Obama. With Thaler he proposed that governments nudge
+  people towards better choices without forbidding any. Critics from several sides see in this a
+  government that manages its citizens.
+key_ideas:
+  - title: 'Libertarian paternalism'
+    text: 'Since every form and cafeteria presents choices in some order, let it be the one that helps people, and leave them free to refuse.'
+  - title: 'Availability cascades'
+    text: 'A minor risk, repeated by the media, can grow into a panic that forces the state to act.'
+works:
+  - { title: 'Republic.com', date: { year: 2001 } }
+  - { title: 'Nudge', date: { year: 2008 } }
+image:
+  file: cass-sunstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cass_Sunstein_(2008).jpg
+  license: cc-by-3.0
+  credit: Matthew W. Hutchins, Harvard Law Record
+relations:
+  - type: collaborated
+    target: richard-thaler
+    confidence: documented
+    note: 'Wrote Nudge with him, the manual of a state that guides choices without forbidding any.'
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 363'
+      - 'Wikipedia, Cass Sunstein'

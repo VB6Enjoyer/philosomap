@@ -1,0 +1,38 @@
+id: alan-greenspan
+name: Alan Greenspan
+kind: economist
+tier: 3
+born: { year: 1926 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q193635
+summary: >-
+  American economist who sat for years in Ayn Rand's circle, where he defended the gold standard,
+  and then led the central bank of the United States from 1987 to 2006. Many blame his low
+  interest rates and faith in self-correcting banks for the crisis of 2008. He told Congress that
+  he had found a flaw in his view of the world.
+key_ideas:
+  - title: 'Gold and freedom'
+    text: 'Without gold there is no way to protect savings from being confiscated through inflation. He wrote this in 1966.'
+works:
+  - { title: 'Gold and Economic Freedom', date: { year: 1966 } }
+  - { title: 'The Age of Turbulence', date: { year: 2007 } }
+image:
+  file: alan-greenspan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg
+  license: public-domain
+  credit: While provided by the Bureau of Engraving and Printing, it is a Federal Reserve image.
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Sat in her Collective in the 1950s and wrote for her magazine and her book on capitalism.'
+    sources:
+      - 'Ricardo Manuel Rojas, Realidad, razón y egoísmo, pdf p. 240'
+      - 'Wikipedia, Alan Greenspan'

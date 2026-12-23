@@ -1,0 +1,33 @@
+id: immanuel-velikovsky
+name: Immanuel Velikovsky
+kind: writer
+tier: 4
+born: { year: 1895 }
+died: { year: 1979 }
+origin: { place: 'Vitebsk', modern_country: Belarus, coordinates: { lat: 55.19, lon: 30.2 } }
+eras: [contemporary]
+fields: [history, natural-philosophy]
+wikidata: Q349749
+summary: >-
+  Psychoanalyst born in the Russian Empire who took ancient myths as reports of real disasters:
+  Venus, thrown out of Jupiter as a comet, was supposed to have grazed the Earth in the time of
+  Moses. Physics, geology and archaeology all contradict it. Astronomers' threats to boycott his
+  publisher made him a martyr to many readers.
+key_ideas:
+  - title: 'Worlds in collision'
+    text: 'Legends of flood, fire and darkness in many nations remember near encounters with other planets. No physical evidence supports this.'
+works:
+  - { title: 'Worlds in Collision', date: { year: 1950 } }
+  - { title: 'Ages in Chaos', date: { year: 1952 } }
+image:
+  file: immanuel-velikovsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Immanuel_Velikovsky.jpg
+  license: cc-by-sa-3.0
+  credit: 'Photographer: Donna Foster Roizen. Copyright holder: Frederic Jueneman'
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: "Trained under one of Freud's pupils, and read the legends of the nations as a memory that mankind has repressed."
+    sources:
+      - 'Wikipedia, Immanuel Velikovsky'

@@ -1,0 +1,44 @@
+id: robert-goddard
+name: Robert H. Goddard
+kind: scientist
+tier: 4
+born: { year: 1882 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Worcester, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.26, lon: -71.8 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy]
+wikidata: Q182546
+summary: >-
+  American physicist who launched the first rocket driven by liquid fuel, in 1926 on a farm. At
+  seventeen, up a cherry tree, he had imagined a machine that would go to Mars, and he kept the
+  anniversary all his life. A newspaper mocked him for thinking a rocket could work in empty
+  space.
+key_ideas:
+  - title: 'Rockets work in a vacuum'
+    text: 'A rocket pushes against its own exhaust, not against the air, so it can leave the Earth.'
+works:
+  - { title: 'A Method of Reaching Extreme Altitudes', date: { year: 1919 } }
+image:
+  file: robert-goddard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg
+  license: public-domain
+  credit: NASA; Great Images in NASA Description
+relations:
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Took his interest in space from The War of the Worlds, which he read at sixteen.'
+    sources:
+      - 'Wikipedia, Robert H. Goddard'
+      - 'Carl Sagan, El cerebro de Broca (Spanish edition of Broca’s Brain), pdf p. 147'
+  - type: influenced_by
+    target: percival-lowell
+    confidence: documented
+    note: 'Came to dream of a voyage to Mars, Sagan says, from the pictures of the planet that Lowell and Wells had spread.'
+    sources:
+      - 'Carl Sagan, El cerebro de Broca (Spanish edition of Broca’s Brain), pdf p. 147'

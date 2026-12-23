@@ -1,0 +1,36 @@
+id: rudolf-clausius
+name: Rudolf Clausius
+kind: scientist
+tier: 3
+born: { year: 1822 }
+died: { year: 1888 }
+origin:
+  {
+    place: 'Köslin (now Koszalin)',
+    modern_country: Poland,
+    coordinates: { lat: 54.19, lon: 16.18 },
+  }
+eras: [nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q30693
+summary: >-
+  German physicist, one of the founders of thermodynamics. He reconciled Carnot's account of heat
+  engines with the conservation of energy, and named the quantity that always grows in an isolated
+  system entropy.
+key_ideas:
+  - title: 'The two laws of heat'
+    text: 'The energy of the universe is constant; its entropy strives towards a maximum.'
+works:
+  - { title: 'On the Moving Force of Heat', date: { year: 1850 } }
+image:
+  file: rudolf-clausius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clausius.jpg
+  license: public-domain
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: sadi-carnot
+    confidence: documented
+    note: "Restated Carnot's principle so that it agreed with the conservation of energy, and drew from it the second law."
+    sources:
+      - 'Wikipedia, Rudolf Clausius'

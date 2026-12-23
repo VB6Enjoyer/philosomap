@@ -1,0 +1,41 @@
+id: edward-teller
+name: Edward Teller
+kind: scientist
+tier: 3
+born: { year: 1908 }
+died: { year: 2003 }
+origin: { place: 'Budapest', modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q6733
+summary: >-
+  Physicist, a refugee from Hungary, who worked on the first atomic bomb and then pressed for the
+  hydrogen bomb, whose working design he found with Stanislaw Ulam. His testimony against
+  Oppenheimer in 1954 cost him many friends. He defended nuclear testing and later Reagan's plan
+  for a missile shield; Sagan makes him the central case of a scientist who should have weighed
+  the consequences.
+key_ideas:
+  - title: 'Peace through superior weapons'
+    text: 'Only being stronger than the Soviet Union keeps free countries safe, and knowledge that can be had should not be refused.'
+works:
+  - { title: 'The Legacy of Hiroshima', date: { year: 1962 } }
+  - { title: 'Memoirs: A Twentieth-Century Journey in Science and Politics', date: { year: 2001 } }
+image:
+  file: edward-teller.jpg
+  source: https://commons.wikimedia.org/wiki/File:EdwardTeller1958.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: heisenberg
+    confidence: documented
+    note: 'Took his doctorate under him in Leipzig.'
+    sources:
+      - 'Edward Teller, Memoirs: A Twentieth-Century Journey in Science and Politics (2001)'
+  - type: critiqued
+    target: oppenheimer
+    confidence: documented
+    note: "Told the hearing of 1954 that he would rather see the country's vital interests in other hands than Oppenheimer's."
+    sources:
+      - 'Wikipedia, Edward Teller'
+      - 'Carl Sagan, El mundo y sus demonios (Spanish edition of The Demon-Haunted World), pdf p. 274'

@@ -1,0 +1,32 @@
+id: michael-gazzaniga
+name: Michael Gazzaniga
+kind: scientist
+tier: 3
+born: { year: 1939 }
+origin:
+  { place: 'Los Angeles', modern_country: United States, coordinates: { lat: 34.05, lon: -118.24 } }
+eras: [contemporary]
+fields: [philosophy-of-mind, psychology]
+wikidata: Q738789
+summary: >-
+  American neuroscientist who began the tests on split-brain patients as a student of Sperry. He
+  saw the speaking half of the brain invent at once a reason for what the silent half had done.
+key_ideas:
+  - title: 'The interpreter'
+    text: 'A system in the left half of the brain makes up a story that joins our actions together, whether or not it knows their cause.'
+works:
+  - { title: 'The Social Brain', date: { year: 1985 } }
+  - { title: "Who's in Charge?", date: { year: 2011 } }
+image:
+  file: michael-gazzaniga.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gazzaniga.jpg
+  license: cc0
+  credit: Serene Zaina
+relations:
+  - type: studied_under
+    target: roger-sperry
+    confidence: documented
+    note: 'Tested the first split-brain patients for his thesis under Sperry.'
+    sources:
+      - 'Wikipedia, Michael Gazzaniga'
+      - 'Carl Sagan, Los dragones del Edén (Spanish edition of The Dragons of Eden), pdf p. 57'
