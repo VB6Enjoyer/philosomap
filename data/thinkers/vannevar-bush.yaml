@@ -1,0 +1,37 @@
+id: vannevar-bush
+name: 'Vannevar Bush'
+kind: scientist
+tier: 3
+born: { year: 1890 }
+died: { year: 1974 }
+origin:
+  { place: 'Everett', modern_country: 'United States', coordinates: { lat: 42.41, lon: -71.05 } }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy, politics]
+wikidata: Q299595
+nobel:
+  nominated: [physics]
+summary: >-
+  The engineer who ran American science in the Second World War, from radar to the first steps of
+  the atomic bomb, and who then persuaded the state to pay for basic research in peace. In the
+  last summer of the war he imagined the memex, a desk in which one could join any page to any
+  other and leave a trail for those who come after.
+key_ideas:
+  - title: 'The memex'
+    text: 'The mind works by association, not by the alphabet. A machine for memory should do the same.'
+works:
+  - { title: 'As We May Think', date: { year: 1945 } }
+  - { title: 'Science, the Endless Frontier', date: { year: 1945 } }
+image:
+  file: vannevar-bush.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vannevar_Bush,_1938,_Harris_%26_Ewing_(cropped).jpg
+  license: public-domain
+  credit: Harris & Ewing; MIT Museum, GCP-00003581
+relations:
+  - type: collaborated
+    target: norbert-wiener
+    confidence: scholarly
+    note: "His colleague at MIT, with whom he worked on calculating machines in the 1920s. In 1940 he turned down Wiener's plan for a digital one."
+    sources:
+      - 'Norbert Wiener, I Am a Mathematician (1956)'

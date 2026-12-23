@@ -1,0 +1,54 @@
+id: ludwig-von-bertalanffy
+name: 'Ludwig von Bertalanffy'
+kind: scientist
+tier: 3
+born: { year: 1901 }
+died: { year: 1972 }
+origin: { place: 'Atzgersdorf', modern_country: 'Austria', coordinates: { lat: 48.15, lon: 16.3 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q84345
+summary: >-
+  A biologist from near Vienna who thought that the quarrel between those who took life for a
+  machine and those who gave it a soul was badly put. An organism is an open system: it keeps its
+  form while matter flows through it, like a flame. The same laws of organisation, he hoped, would
+  hold for cells, minds and societies. He joined the Nazi Party in 1938, after Austria was
+  annexed, and later played it down.
+key_ideas:
+  - title: 'The open system'
+    text: 'A living thing is never at rest and never in balance. It holds a steady state by a constant flow, and can reach the same end from different beginnings.'
+works:
+  - { title: 'Modern Theories of Development', date: { year: 1928 } }
+  - { title: 'An Outline of General System Theory', date: { year: 1950 } }
+  - { title: 'General System Theory', date: { year: 1968 } }
+image:
+  file: ludwig-von-bertalanffy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Ludwig_von_Bertalanffy_in_1926.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: studied_under
+    target: moritz-schlick
+    confidence: documented
+    note: 'Wrote his thesis on Fechner under him.'
+    sources:
+      - 'David Pouvreau, The Dialectical Tragedy of the Concept of Wholeness: Ludwig von Bertalanffy’s Biography Revisited (2009)'
+  - type: influenced_by
+    target: jakob-von-uexkull
+    confidence: scholarly
+    note: 'Took up the thought that every animal lives in a world cut to its own senses.'
+    sources:
+      - 'Ludwig von Bertalanffy, General System Theory (1968), chapter 10'
+  - type: critiqued
+    target: norbert-wiener
+    confidence: documented
+    note: 'Held that feedback is only a special case: a machine that corrects itself is still a closed one, and a living being is open.'
+    sources:
+      - 'Ludwig von Bertalanffy, General System Theory (1968)'
+  - type: collaborated
+    target: kenneth-boulding
+    confidence: documented
+    note: 'Founded with him, Rapoport and Ralph Gerard the society for general systems research, in 1954.'
+    sources:
+      - 'Ludwig von Bertalanffy, General System Theory (1968), chapter 1'

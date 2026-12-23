@@ -1,0 +1,51 @@
+id: lelia-gonzalez
+name: 'Lélia Gonzalez'
+kind: philosopher
+tier: 3
+born: { year: 1935 }
+died: { year: 1994 }
+origin:
+  { place: 'Belo Horizonte', modern_country: 'Brazil', coordinates: { lat: -19.93, lon: -43.94 } }
+eras: [contemporary]
+schools: [black-feminist, decolonial]
+fields: [politics, history, metaphysics]
+wikidata: Q10321947
+summary: >-
+  The daughter of a Black railwayman and an indigenous maid, the seventeenth of eighteen children,
+  who became a philosophy teacher and one of the founders of the Unified Black Movement.
+  Brazilians speak pretuguês without noticing, she said, and that is where Africa won: the Black
+  nanny was the mother, and she taught the language. All of us in this America, seen from below,
+  are Amefricans.
+works:
+  - { title: 'Racismo e sexismo na cultura brasileira', date: { year: 1980 } }
+  - { title: 'A categoria político-cultural de amefricanidade', date: { year: 1988 } }
+image:
+  file: lelia-gonzalez.jpg
+  source: https://commons.wikimedia.org/wiki/File:L%C3%A9lia_Gonzalez_by_Cezar_Loureiro.jpg
+  license: public-domain
+  credit: Cezar Loureiro; Revista Cult
+relations:
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Put Brazil on his couch: the country denies its Blackness, and so it speaks through every slip.'
+    sources:
+      - 'Wikipedia, Lélia Gonzalez'
+  - type: influenced_by
+    target: fanon
+    confidence: scholarly
+    note: 'Used him, with Freud, to ask why the oppressed love the ideal that rejects them.'
+    sources:
+      - 'Lélia Gonzalez, A categoria político-cultural de amefricanidade (1988)'
+  - type: critiqued
+    target: freyre
+    confidence: documented
+    note: 'Asked how racism could have been cured by mixture, if the mixture was rape.'
+    sources:
+      - 'Wikipedia (Portuguese), Lélia Gonzalez'
+  - type: collaborated
+    target: abdias-do-nascimento
+    confidence: documented
+    note: 'Her comrade in the Black movement, whose quilombismo she praised.'
+    sources:
+      - 'Lélia Gonzalez, A categoria político-cultural de amefricanidade (1988)'

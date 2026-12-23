@@ -7,6 +7,7 @@ died: { year: 2001 }
 origin:
   { place: 'Milwaukee', modern_country: 'United States', coordinates: { lat: 43.05, lon: -87.95 } }
 eras: [contemporary]
+schools: [artificial-intelligence]
 fields: [economics, psychology, philosophy-of-mind]
 wikidata: Q181529
 nobel:
@@ -49,3 +50,9 @@ relations:
     note: 'The Great Illusion was among the books that drew him as a boy to social questions.'
     sources:
       - 'Wikipedia, Herbert A. Simon'
+  - type: influenced_by
+    target: ross-ashby
+    confidence: scholarly
+    note: 'Read his Design for a Brain with care when he turned to how things are put together from parts.'
+    sources:
+      - 'Herbert A. Simon, The Architecture of Complexity (1962)'

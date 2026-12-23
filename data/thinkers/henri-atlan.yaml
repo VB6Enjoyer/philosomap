@@ -1,0 +1,48 @@
+id: henri-atlan
+name: 'Henri Atlan'
+kind: scientist
+tier: 4
+born: { year: 1931 }
+origin: { place: 'Blida', modern_country: 'Algeria', coordinates: { lat: 36.47, lon: 2.83 } }
+eras: [contemporary]
+schools: [complexity-theory]
+fields: [natural-philosophy, metaphysics, ethics]
+wikidata: Q2896151
+summary: >-
+  A doctor born in Blida who asked how living things can learn from accidents. A little noise, if
+  the system has something to spare, does not destroy order but makes a richer one: between the
+  crystal, which is dead by order, and the smoke, which is dead by disorder. He reads the Talmud
+  beside Spinoza, and sat for years on the French ethics committee.
+works:
+  - { title: 'L’Organisation biologique et la théorie de l’information', date: { year: 1972 } }
+  - { title: 'Entre le cristal et la fumée', date: { year: 1979 } }
+image:
+  file: henri-atlan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salon_du_livre_de_Paris_2011_-_Henri_Atlan_-_004.jpg
+  license: cc-by-sa-3.0
+  credit: Thesupermat
+relations:
+  - type: influenced_by
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Built his principle of complexity from noise on his order from noise.'
+    sources:
+      - 'Wikipedia, Henri Atlan'
+  - type: influenced_by
+    target: claude-shannon
+    confidence: documented
+    note: 'Applied his theory of the channel to the cell.'
+    sources:
+      - 'Henri Atlan, L’Organisation biologique et la théorie de l’information (1972)'
+  - type: influenced_by
+    target: spinoza
+    confidence: scholarly
+    note: 'Follows him: there is no free will, and one can be free without it.'
+    sources:
+      - 'Henri Atlan, Les Étincelles de hasard (1999)'
+  - type: collaborated
+    target: francisco-varela
+    confidence: documented
+    note: 'Took part with him in the meeting on self-organisation at Cerisy in 1981.'
+    sources:
+      - 'Wikipedia, Henri Atlan'

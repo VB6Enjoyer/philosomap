@@ -1,0 +1,37 @@
+id: alvin-toffler
+name: 'Alvin Toffler'
+kind: writer
+tier: 3
+born: { year: 1928 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [media-theory]
+fields: [politics, economics]
+wikidata: Q297425
+summary: >-
+  A former factory worker who wrote bestsellers with his wife Heidi. Too much change in too short
+  a time makes people ill, they said in 1970: this is future shock. After the farm and the factory
+  comes a third wave, in which goods are made to measure, people work at home and consumers are
+  producers too. The Chinese leadership watched the film of it.
+works:
+  - { title: 'Future Shock', date: { year: 1970 } }
+  - { title: 'The Third Wave', date: { year: 1980 } }
+  - { title: 'Powershift', date: { year: 1990 } }
+image:
+  file: alvin-toffler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alvin_Toffler_02.jpg
+  license: cc-by-sa-2.0
+  credit: Vern Evans
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Had been a Marxist in his youth, and kept the thought that tools make society, though not that classes will settle it.'
+    sources:
+      - 'Alvin Toffler, Previews and Premises (1983)'

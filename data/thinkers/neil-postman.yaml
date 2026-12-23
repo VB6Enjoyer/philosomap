@@ -1,0 +1,56 @@
+id: neil-postman
+name: 'Neil Postman'
+kind: sociologist
+tier: 3
+born: { year: 1931 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [media-theory]
+fields: [politics, ethics]
+wikidata: Q436131
+summary: >-
+  The New York professor who warned, without email or a computer, that we were amusing ourselves
+  to death. Orwell feared those who would ban books, he wrote; Huxley feared that nobody would
+  want to read one. Of every new technology he told people to ask: what is the problem to which
+  this is the solution, and whose problem is it?
+works:
+  - { title: 'Teaching as a Subversive Activity', date: { year: 1969 } }
+  - { title: 'Amusing Ourselves to Death', date: { year: 1985 } }
+  - { title: 'Technopoly', date: { year: 1992 } }
+relations:
+  - type: influenced_by
+    target: marshall-mcluhan
+    confidence: scholarly
+    note: 'Named media ecology after his ideas, and changed his saying: the medium is the metaphor.'
+    sources:
+      - 'Neil Postman, Amusing Ourselves to Death (1985), chapter 1'
+  - type: influenced_by
+    target: aldous-huxley
+    confidence: documented
+    note: 'Held that Brave New World, and not Nineteen Eighty-Four, was coming true.'
+    sources:
+      - 'Wikipedia, Neil Postman'
+  - type: critiqued
+    target: orwell
+    confidence: documented
+    note: "His book on television opens by setting Orwell's prophecy against Huxley's, and gives the point to Huxley."
+    sources:
+      - 'Wikipedia, Neil Postman'
+  - type: influenced_by
+    target: jacques-ellul
+    confidence: scholarly
+    note: 'Counted him among those who had seen that technique can swallow a culture.'
+    sources:
+      - 'Neil Postman, Technopoly (1992)'
+  - type: influenced_by
+    target: lewis-mumford
+    confidence: scholarly
+    note: 'Took from him the clock, which has made time out of nothing but minutes.'
+    sources:
+      - 'Neil Postman, Amusing Ourselves to Death (1985), chapter 1'

@@ -7,6 +7,7 @@ born: { year: 1953 }
 origin:
   { place: Manhattan, modern_country: United States, coordinates: { lat: 40.73, lon: -73.99 } }
 eras: [contemporary]
+schools: [free-culture]
 fields: [ethics, law]
 wikidata: Q7439
 summary: >-
@@ -26,3 +27,10 @@ image:
   source: https://commons.wikimedia.org/wiki/File:Richard_Stallman_Bologna_2024_abc1.jpg
   license: cc-by-sa-4.0
   credit: Patafisik
+relations:
+  - type: collaborated
+    target: lawrence-lessig
+    confidence: documented
+    note: 'Had an introduction by him to his essays; his copyleft gave Creative Commons its idea.'
+    sources:
+      - 'Richard M. Stallman, Free Software, Free Society (2002)'

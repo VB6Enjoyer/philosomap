@@ -1,0 +1,52 @@
+id: stuart-kauffman
+name: 'Stuart Kauffman'
+kind: scientist
+tier: 3
+born: { year: 1939 }
+origin:
+  {
+    place: 'Sacramento',
+    modern_country: 'United States',
+    coordinates: { lat: 38.58, lon: -121.49 },
+  }
+eras: [contemporary]
+schools: [complexity-theory]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q516009
+summary: >-
+  A physician who strung light bulbs together at random, and found that the net settles by itself
+  into a few repeating patterns. Perhaps, he thought, cells do that. Life has order for free,
+  which selection only polishes, and it lives best at the edge of chaos. The biosphere builds the
+  next steps that it can take, and nobody could have listed them. He would call that creativity
+  God.
+key_ideas:
+  - title: 'The adjacent possible'
+    text: 'Only what is one step away can happen next, and every step opens new ones. The possible grows as it is used.'
+works:
+  - { title: 'The Origins of Order', date: { year: 1993 } }
+  - { title: 'At Home in the Universe', date: { year: 1995 } }
+  - { title: 'Reinventing the Sacred', date: { year: 2008 } }
+image:
+  file: stuart-kauffman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stuart_Kauffman.jpg
+  license: cc-by-3.0
+  credit: Teemu Rajala
+relations:
+  - type: studied_under
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Lived at his house for months as a young man, and learned from his nets of neurons.'
+    sources:
+      - 'Stuart Kauffman, At Home in the Universe (1995)'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Begins from his remark that in a living being the parts exist for and by means of the whole.'
+    sources:
+      - 'Stuart Kauffman, Investigations (2000)'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Holds that selection is not the only source of order.'
+    sources:
+      - 'Stuart Kauffman, The Origins of Order (1993)'

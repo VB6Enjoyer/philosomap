@@ -1,0 +1,47 @@
+id: harold-innis
+name: 'Harold Innis'
+kind: economist
+tier: 3
+born: { year: 1894 }
+died: { year: 1952 }
+origin: { place: 'Otterville', modern_country: 'Canada', coordinates: { lat: 42.93, lon: -80.6 } }
+eras: [contemporary]
+schools: [media-theory]
+fields: [economics, history, politics]
+wikidata: Q505528
+summary: >-
+  The Canadian who began with furs and codfish and ended with empires. He had paddled down the
+  Mackenzie to see how a country is shaped by what it sends away. Then he asked the same of
+  messages: clay and stone last, and favour priests; papyrus and paper travel, and favour
+  generals. A civilisation stays healthy if it has both.
+key_ideas:
+  - title: 'The bias of a medium'
+    text: 'Heavy media carry power through time and light ones through space. A change of medium brings a new kind of people to the top.'
+works:
+  - { title: 'The Fur Trade in Canada', date: { year: 1930 } }
+  - { title: 'Empire and Communications', date: { year: 1950 } }
+  - { title: 'The Bias of Communication', date: { year: 1951 } }
+image:
+  file: harold-innis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harold_Innis_public-domain_library_archives-canada.jpg
+  license: public-domain
+  credit: H. James that is a pseudonym for William James Jr. according to City of Toroto Archive
+relations:
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: documented
+    note: 'Met his ideas in Chicago, and found in them an economics made for new countries.'
+    sources:
+      - 'Wikipedia, Harold Innis'
+  - type: influenced_by
+    target: robert-e-park
+    confidence: scholarly
+    note: 'Learned in Chicago, where Park taught, to see the newspaper as a force of its own.'
+    sources:
+      - 'Wikipedia, Harold Innis'
+  - type: studied_under
+    target: frank-knight
+    confidence: documented
+    note: 'Had statistics from him, and a lifelong doubt about what they can prove.'
+    sources:
+      - 'Donald Creighton, Harold Adams Innis: Portrait of a Scholar (1957)'

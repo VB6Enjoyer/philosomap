@@ -1,0 +1,42 @@
+id: agostinho-neto
+name: 'Agostinho Neto'
+kind: statesman
+tier: 3
+born: { year: 1922 }
+died: { year: 1979 }
+origin: { place: 'Catete', modern_country: 'Angola', coordinates: { lat: -9.11, lon: 13.69 } }
+eras: [contemporary]
+schools: [third-worldist]
+fields: [literature, politics, natural-philosophy]
+wikidata: Q181665
+summary: >-
+  The doctor and poet who led the war for Angola and became its first president. My mother, says
+  his poem, you taught me to wait and hope; I do not wait now, I am the one who is waited for. The
+  Portuguese jailed him four times, and he governed with Cuban soldiers. After the failed coup of
+  May 1977 his police killed thousands, many of them his own party's young.
+works:
+  - { title: 'Sagrada Esperança', date: { year: 1974 } }
+image:
+  file: agostinho-neto.jpg
+  source: https://commons.wikimedia.org/wiki/File:President_MPLA,_heer_Neto_door_Den_Uyl_ontvangen_premier_Den_Uyl_en_A_Neto_(r),_Bestanddeelnr_927-8518_(cropped).jpg
+  license: cc0
+  credit: Rob Mieremet / Anefo
+relations:
+  - type: collaborated
+    target: cabral
+    confidence: documented
+    note: 'Studied with him in Lisbon, in the house where the empire lodged its students and where they planned its end.'
+    sources:
+      - 'Wikipedia, Agostinho Neto'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Made Marxism-Leninism the creed of the party in 1977.'
+    sources:
+      - 'Wikipedia, Agostinho Neto'
+  - type: influenced_by
+    target: senghor
+    confidence: scholarly
+    note: 'Learned as a student from the poets of Négritude to write of Africa as a home.'
+    sources:
+      - 'Wikipedia (Portuguese), Agostinho Neto'

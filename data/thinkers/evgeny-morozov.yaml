@@ -1,0 +1,48 @@
+id: evgeny-morozov
+name: 'Evgeny Morozov'
+kind: writer
+tier: 3
+born: { year: 1984 }
+origin: { place: 'Salihorsk', modern_country: 'Belarus', coordinates: { lat: 52.78, lon: 27.54 } }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [politics]
+wikidata: Q93054
+summary: >-
+  A Belarusian who worked to spread democracy by the internet, and then explained why it does not.
+  Dictators read Facebook too. His second book went after solutionism, the belief of Silicon
+  Valley that every human muddle is a bug waiting for an app. In a podcast series he later told
+  the story of Allende's cyberneticians.
+works:
+  - { title: 'The Net Delusion', date: { year: 2011 } }
+  - { title: 'To Save Everything, Click Here', date: { year: 2013 } }
+image:
+  file: evgeny-morozov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wer_kann_die_neue_Zukunft_machen%3F_(17333061348).jpg
+  license: cc-by-2.0
+  credit: Rosa Luxemburg-Stiftung from Berlin, Germany; Wer kann die neue Zukunft machen?
+relations:
+  - type: influenced_by
+    target: stafford-beer
+    confidence: documented
+    note: 'Made him the hero of The Santiago Boys, the road that was not taken.'
+    sources:
+      - 'Wikipedia, Evgeny Morozov'
+  - type: critiqued
+    target: shoshana-zuboff
+    confidence: documented
+    note: "Reviewed her surveillance capitalism at sixteen thousand words' length: too much surveillance in it, not enough capitalism."
+    sources:
+      - 'Evgeny Morozov, Capitalism’s New Clothes, The Baffler (4 February 2019)'
+  - type: influenced_by
+    target: ivan-illich
+    confidence: scholarly
+    note: 'Owes him the thought that a cure can breed its own disease.'
+    sources:
+      - 'Evgeny Morozov, To Save Everything, Click Here (2013)'
+  - type: critiqued
+    target: yanis-varoufakis
+    confidence: documented
+    note: 'Told him and others that what they call technofeudalism is only capitalism.'
+    sources:
+      - 'Evgeny Morozov, Critique of Techno-Feudal Reason, New Left Review 133/134 (2022)'

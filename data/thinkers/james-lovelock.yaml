@@ -1,0 +1,53 @@
+id: james-lovelock
+name: 'James Lovelock'
+kind: scientist
+tier: 2
+born: { year: 1919 }
+died: { year: 2022 }
+origin:
+  {
+    place: 'Letchworth Garden City',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.98, lon: -0.23 },
+  }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [natural-philosophy]
+wikidata: Q210898
+summary: >-
+  An independent scientist, with a laboratory in a barn, who had invented the detector that found
+  traces of pesticides and of the gases that eat the ozone layer. Asked by NASA how to look for
+  life on Mars, he answered: from here, by its air. A dead planet's gases are at rest; ours are
+  kept in an impossible balance by life itself. William Golding, his neighbour, told him to call
+  it Gaia. He was for nuclear power, and lived to 103 to the day.
+key_ideas:
+  - title: 'Gaia'
+    text: 'Life and the Earth form one system that keeps the planet fit for life. It does not do it for us, and could do it without us.'
+works:
+  - { title: 'Gaia: A New Look at Life on Earth', date: { year: 1979 } }
+  - { title: 'The Ages of Gaia', date: { year: 1988 } }
+  - { title: 'The Revenge of Gaia', date: { year: 2006 } }
+image:
+  file: james-lovelock.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Lovelock,_2005_(cropped).jpg
+  license: cc-by-sa-1.0
+  credit: Bruno Comby
+relations:
+  - type: collaborated
+    target: lynn-margulis
+    confidence: documented
+    note: 'Developed the Gaia hypothesis with her: he knew the air, and she knew who had made it.'
+    sources:
+      - 'Wikipedia, James Lovelock'
+  - type: collaborated
+    target: william-golding
+    confidence: documented
+    note: 'His neighbour in the village of Bowerchalke, who gave him the name Gaia on a walk.'
+    sources:
+      - 'Wikipedia, James Lovelock'
+  - type: influenced_by
+    target: walter-bradford-cannon
+    confidence: scholarly
+    note: 'Gave the Earth his homeostasis.'
+    sources:
+      - 'James Lovelock, Gaia: A New Look at Life on Earth (1979)'

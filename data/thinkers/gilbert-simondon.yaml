@@ -1,0 +1,56 @@
+id: gilbert-simondon
+name: 'Gilbert Simondon'
+kind: philosopher
+tier: 2
+born: { year: 1924 }
+died: { year: 1989 }
+origin: { place: 'Saint-Étienne', modern_country: 'France', coordinates: { lat: 45.43, lon: 4.39 } }
+eras: [contemporary]
+schools: [philosophy-of-technology, french-epistemology]
+fields: [metaphysics, psychology]
+wikidata: Q1345582
+summary: >-
+  The French philosopher who set up a workshop in his school's cellar and took engines apart with
+  his pupils. Culture treats machines as strangers, he wrote in 1958, as slaves or as monsters,
+  because it does not know them. We should not ask what an individual is, but how it comes to be,
+  as a crystal grows in a liquid that is ready for it. Hardly read in his lifetime, he is read
+  everywhere now.
+key_ideas:
+  - title: 'Individuation'
+    text: 'The individual is not the start but a result, and never the whole result. Something not yet settled always goes with it.'
+  - title: 'The technical object'
+    text: 'A machine has a life of its own: its parts grow together until each does several things at once.'
+works:
+  - { title: 'On the Mode of Existence of Technical Objects', date: { year: 1958 } }
+  - { title: 'Individuation in Light of Notions of Form and Information', date: { year: 1958 } }
+relations:
+  - type: studied_under
+    target: georges-canguilhem
+    confidence: documented
+    note: 'Wrote his thesis on technical objects under him.'
+    sources:
+      - 'Wikipedia, Gilbert Simondon'
+  - type: studied_under
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'Dedicated the larger of his two theses to his memory.'
+    sources:
+      - 'Wikipedia, Gilbert Simondon'
+  - type: critiqued
+    target: norbert-wiener
+    confidence: documented
+    note: 'Praised cybernetics as the first science between the sciences, and blamed it for treating machines as if they were animals.'
+    sources:
+      - 'Wikipedia, Gilbert Simondon'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: 'Took over his thought of becoming, but would not leave matter and technique on the dead side.'
+    sources:
+      - 'Wikipedia (French), Gilbert Simondon'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Fought the pair of form and matter, which sees the brick from outside the workshop, as the master sees it and not as the slave does.'
+    sources:
+      - 'Gilbert Simondon, Individuation in Light of Notions of Form and Information (1958)'

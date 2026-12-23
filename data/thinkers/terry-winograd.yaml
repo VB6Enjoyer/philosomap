@@ -1,0 +1,53 @@
+id: terry-winograd
+name: 'Terry Winograd'
+kind: scientist
+tier: 3
+born: { year: 1946 }
+origin:
+  {
+    place: 'Takoma Park',
+    modern_country: 'United States',
+    coordinates: { lat: 38.98, lon: -77.01 },
+  }
+eras: [contemporary]
+schools: [artificial-intelligence, interactive-computing]
+fields: [natural-philosophy, philosophy-of-language]
+wikidata: Q92826
+summary: >-
+  The student whose program SHRDLU, about 1970, could talk about a table of coloured blocks and do
+  what it was told. It looked like the start of everything. He came to see that it was the end of
+  a road, went over to Heidegger, and taught at Stanford how to design for people. One of his
+  students there, Larry Page, wrote a search engine.
+works:
+  - { title: 'Understanding Natural Language', date: { year: 1972 } }
+  - { title: 'Understanding Computers and Cognition', date: { year: 1986 } }
+image:
+  file: terry-winograd.jpg
+  source: https://commons.wikimedia.org/wiki/File:WinogradSkeleton.jpg
+  license: cc-by-sa-2.0
+  credit: boltron
+relations:
+  - type: influenced_by
+    target: hubert-dreyfus
+    confidence: documented
+    note: 'His lunches with Dreyfus and John Searle helped to turn him away from classical artificial intelligence.'
+    sources:
+      - 'Wikipedia, Terry Winograd'
+  - type: collaborated
+    target: fernando-flores
+    confidence: documented
+    note: 'Wrote with him the book in which computers stop being thinking machines and become tools for making promises to each other.'
+    sources:
+      - 'Wikipedia, Terry Winograd'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Used his hammer, which we notice only when it breaks, to think about software.'
+    sources:
+      - 'Terry Winograd and Fernando Flores, Understanding Computers and Cognition (1986)'
+  - type: influenced_by
+    target: maturana
+    confidence: documented
+    note: 'Took from him that a mind does not represent a world, but is coupled to it.'
+    sources:
+      - 'Terry Winograd and Fernando Flores, Understanding Computers and Cognition (1986)'

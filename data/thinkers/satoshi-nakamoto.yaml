@@ -1,0 +1,32 @@
+id: satoshi-nakamoto
+name: 'Satoshi Nakamoto'
+kind: writer
+tier: 2
+floruit: { year: 2008 }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [natural-philosophy, economics]
+wikidata: Q13382352
+summary: >-
+  A name on nine pages that were posted to a mailing list on 31 October 2008. They showed how
+  strangers could keep one honest ledger without a bank: whoever wants to cheat must outcalculate
+  everyone else. In the first block stands a headline about a second bailout for the banks. In
+  2011 the name fell silent. Its million or so coins have not moved, and nobody knows whose it
+  was.
+key_ideas:
+  - title: 'Proof of work'
+    text: 'A vote costs computing power, so the longest chain is the one on which most work has been done. Honesty pays better than fraud.'
+works:
+  - { title: 'Bitcoin: A Peer-to-Peer Electronic Cash System', date: { year: 2008 } }
+image:
+  file: satoshi-nakamoto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Satoshi_Nakamoto.jpg
+  license: cc-by-sa-4.0
+  credit: Elekes Andor
+relations:
+  - type: influenced_by
+    target: nick-szabo
+    confidence: documented
+    note: "Called bitcoin an implementation of Wei Dai's b-money and of Szabo's bit gold."
+    sources:
+      - 'Satoshi Nakamoto, Bitcointalk forum (20 July 2010)'

@@ -1,0 +1,49 @@
+id: walter-bradford-cannon
+name: 'Walter Bradford Cannon'
+kind: scientist
+tier: 3
+born: { year: 1871 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Prairie du Chien',
+    modern_country: 'United States',
+    coordinates: { lat: 43.05, lon: -91.14 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, psychology]
+wikidata: Q503192
+nobel:
+  nominated: [medicine]
+summary: >-
+  The Harvard physiologist who gave us fight or flight, and the word homeostasis for the way in
+  which a body keeps its heat, water and sugar within bounds. He was one of the first to look
+  inside a living stomach by X-ray, which in time killed him. He ended a book about the wisdom of
+  the body by asking whether a society could learn it.
+works:
+  - { title: 'Bodily Changes in Pain, Hunger, Fear and Rage', date: { year: 1915 } }
+  - { title: 'The Wisdom of the Body', date: { year: 1932 } }
+image:
+  file: walter-bradford-cannon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Bradford_Cannon.jpg
+  license: cc-by-4.0
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: scholarly
+    note: "Wished as a student to take up philosophy with him. Don't do it, James told him; you will be filling your belly with the east wind."
+    sources:
+      - 'Walter B. Cannon, The Way of an Investigator (1945)'
+  - type: critiqued
+    target: william-james
+    confidence: documented
+    note: "Refuted his theory that we feel afraid because we tremble: animals cut off from their bodies' signals still rage and fear."
+    sources:
+      - 'Walter B. Cannon, The James-Lange Theory of Emotions (1927)'
+  - type: collaborated
+    target: ivan-pavlov
+    confidence: documented
+    note: 'Was his friend and his host in America.'
+    sources:
+      - 'Walter B. Cannon, The Way of an Investigator (1945)'

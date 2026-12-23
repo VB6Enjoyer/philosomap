@@ -1,0 +1,28 @@
+id: hans-moravec
+name: 'Hans Moravec'
+kind: scientist
+tier: 4
+born: { year: 1948 }
+origin: { place: 'Kautzen', modern_country: 'Austria', coordinates: { lat: 48.92, lon: 15.23 } }
+eras: [contemporary]
+schools: [transhumanist, artificial-intelligence]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q708003
+summary: >-
+  A builder of robots, born in Austria and raised in Canada, who noticed that what is hard for us
+  is easy for machines, and the other way round: they play chess and cannot cross a room. He
+  looked forward calmly to the day when our mind children take over, and he explained how one
+  could move a mind into one, cell by cell, without its noticing.
+key_ideas:
+  - title: 'Moravec’s paradox'
+    text: 'Reason is young and seeing is old. What evolution has worked on for longest is hardest to copy, and seems to us to need no thought at all.'
+works:
+  - { title: 'Mind Children', date: { year: 1988 } }
+  - { title: 'Robot: Mere Machine to Transcendent Mind', date: { year: 1998 } }
+relations:
+  - type: studied_under
+    target: john-mccarthy
+    confidence: documented
+    note: "Taught a cart at McCarthy's laboratory in Stanford to find its way round chairs. It took five hours to cross the room."
+    sources:
+      - 'Wikipedia, Hans Moravec'

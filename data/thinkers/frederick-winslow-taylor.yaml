@@ -1,0 +1,41 @@
+id: frederick-winslow-taylor
+name: 'Frederick Winslow Taylor'
+kind: scientist
+tier: 3
+born: { year: 1856 }
+died: { year: 1915 }
+origin:
+  { place: 'Germantown', modern_country: 'United States', coordinates: { lat: 40.04, lon: -75.18 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, economics]
+wikidata: Q203906
+summary: >-
+  In the past the man has been first; in the future the system must be first, wrote the engineer
+  with the stopwatch. He broke work into motions, timed them, and took the thinking out of the
+  workshop into the office. He believed that higher wages would make everyone friends. Congress
+  heard him after a strike in 1912. Factories, Lenin and the modern kitchen all took something
+  from him.
+key_ideas:
+  - title: 'Scientific management'
+    text: 'For each job there is one best way. It is found by measuring, not by the habit of the trade, and the manager plans what the worker does.'
+works:
+  - { title: 'Shop Management', date: { year: 1903 } }
+  - { title: 'The Principles of Scientific Management', date: { year: 1911 } }
+image:
+  file: frederick-winslow-taylor.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frederick_Winslow_Taylor_(1).JPG
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: charles-babbage
+    confidence: scholarly
+    note: 'Was accused of borrowing from him; both put the study of work before the wish of the worker.'
+    sources:
+      - 'Harry Braverman, Labor and Monopoly Capital (1974)'
+  - type: collaborated
+    target: louis-brandeis
+    confidence: documented
+    note: 'Brandeis made him famous in 1910 by telling a commission that railways run by his method would not need higher fares.'
+    sources:
+      - 'Wikipedia, Frederick Winslow Taylor'

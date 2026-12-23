@@ -1,0 +1,38 @@
+id: sigfried-giedion
+name: 'Sigfried Giedion'
+kind: writer
+tier: 3
+born: { year: 1888 }
+died: { year: 1968 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+fields: [visual-arts, history]
+wikidata: Q123143
+summary: >-
+  The Swiss historian who wrote the anonymous history of locks, bathtubs, slaughterhouses and
+  kitchens. In 1948 he asked how mechanisation, which began with doors, had reached bread and
+  death. He had first been the spokesman of the modern architects, whose whole story he told as
+  the discovery of space and time.
+works:
+  - { title: 'Space, Time and Architecture', date: { year: 1941 } }
+  - { title: 'Mechanization Takes Command', date: { year: 1948 } }
+relations:
+  - type: studied_under
+    target: heinrich-wolfflin
+    confidence: documented
+    note: 'Took his doctorate under him, and with it the wish to look for a period and not for a master.'
+    sources:
+      - 'Wikipedia, Sigfried Giedion'
+  - type: collaborated
+    target: le-corbusier
+    confidence: documented
+    note: 'Founded with him in 1928 the congresses of modern architecture, and was their secretary to the end.'
+    sources:
+      - 'Wikipedia, Sigfried Giedion'
+  - type: collaborated
+    target: walter-gropius
+    confidence: documented
+    note: 'Met him at the Bauhaus in 1923. Gropius brought him to Harvard for the lectures that became his book.'
+    sources:
+      - 'Wikipedia, Sigfried Giedion'

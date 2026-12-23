@@ -1,0 +1,41 @@
+id: allen-newell
+name: 'Allen Newell'
+kind: scientist
+tier: 3
+born: { year: 1927 }
+died: { year: 1992 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: 'United States',
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+schools: [artificial-intelligence]
+fields: [natural-philosophy, psychology]
+wikidata: Q439245
+summary: >-
+  He left physics and mathematics behind for the mind. Over the Christmas holidays of 1955 he and
+  Herbert Simon worked out a program that proved theorems out of Principia Mathematica, one of
+  them more neatly than the authors. He looked for one theory of the whole mind until he died:
+  psychology, he said, cannot win by playing twenty questions with nature.
+key_ideas:
+  - title: 'Physical symbol systems'
+    text: 'A system that can build, copy and change symbols has all that intelligence needs, whether it is made of nerve or of silicon.'
+works:
+  - { title: 'Human Problem Solving', date: { year: 1972 } }
+  - { title: 'Computer Science as Empirical Inquiry: Symbols and Search', date: { year: 1976 } }
+  - { title: 'Unified Theories of Cognition', date: { year: 1990 } }
+relations:
+  - type: collaborated
+    target: herbert-simon
+    confidence: documented
+    note: 'Worked with him for four decades, on the Logic Theorist, the General Problem Solver and the theory that thinking is search. They shared the Turing Award.'
+    sources:
+      - 'Wikipedia, Allen Newell'
+  - type: studied_under
+    target: herbert-simon
+    confidence: documented
+    note: 'Also took his doctorate with him.'
+    sources:
+      - 'Wikipedia, Allen Newell'

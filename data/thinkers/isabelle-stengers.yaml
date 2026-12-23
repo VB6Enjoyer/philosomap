@@ -1,0 +1,55 @@
+id: isabelle-stengers
+name: 'Isabelle Stengers'
+kind: philosopher
+tier: 3
+born: { year: 1949 }
+origin: { place: 'Brussels', modern_country: 'Belgium', coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [contemporary]
+schools: [actor-network-theory, complexity-theory]
+fields: [philosophy-of-science, politics]
+wikidata: Q444852
+summary: >-
+  A Belgian chemist who found that she was asking questions that would be called lost time, and
+  went to look for people who had time. With Prigogine she told how disorder makes order.
+  Experiments, she holds, are rare successes in letting a thing answer for itself; most of what
+  calls itself science is not that. She has defended witches, and asks us to slow down.
+works:
+  - { title: 'Order out of Chaos', date: { year: 1979 } }
+  - { title: 'Cosmopolitics', date: { year: 1996 } }
+  - { title: 'Thinking with Whitehead', date: { year: 2002 } }
+image:
+  file: isabelle-stengers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Isabelle-stengers.jpg
+  license: cc-by-sa-4.0
+  credit: Pleintrait
+relations:
+  - type: collaborated
+    target: ilya-prigogine
+    confidence: documented
+    note: 'Wrote with him the book in which nature gets back its history.'
+    sources:
+      - 'Wikipedia, Isabelle Stengers'
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: documented
+    note: 'Wrote five hundred pages in order to think with him, and against the split of nature into facts and feelings.'
+    sources:
+      - 'Wikipedia, Isabelle Stengers'
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: 'Drew on him with Prigogine, and never left him.'
+    sources:
+      - 'Wikipedia, Isabelle Stengers'
+  - type: collaborated
+    target: bruno-latour
+    confidence: documented
+    note: "Friends, who made each other's words their own. Hers of cosmopolitics became his."
+    sources:
+      - 'Wikipedia, Isabelle Stengers'
+  - type: collaborated
+    target: donna-haraway
+    confidence: scholarly
+    note: 'The two read each other in public for years, on staying with trouble and making thought in company.'
+    sources:
+      - 'Wikipedia, Isabelle Stengers'

@@ -1,0 +1,37 @@
+id: manuel-sadosky
+name: 'Manuel Sadosky'
+kind: mathematician
+tier: 3
+born: { year: 1914 }
+died: { year: 2005 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [placted]
+fields: [mathematics, natural-philosophy, politics]
+wikidata: Q1164744
+summary: >-
+  The son of Jews who had fled the pogroms of Russia, and the father of computing in Argentina. In
+  1961 he brought to Buenos Aires a machine eighteen metres long; it could hum Oh My Darling,
+  Clementine, and was called so. After the batons of 1966 and the threats of 1974 he went into
+  exile. Alfonsín called him home to look after science.
+works:
+  - { title: 'Elementos de cálculo diferencial e integral', date: { year: 1956 } }
+image:
+  file: manuel-sadosky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_Sadosky_y_Clementina.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: julio-cortazar
+    confidence: documented
+    note: "Sat in the same class at the Mariano Acosta teachers' school, and stayed his friend for life."
+    sources:
+      - 'Wikipedia, Manuel Sadosky'
+  - type: collaborated
+    target: bernardo-houssay
+    confidence: documented
+    note: "Got from Houssay's research council the money for the computer."
+    sources:
+      - 'Wikipedia (Spanish), Manuel Sadosky'

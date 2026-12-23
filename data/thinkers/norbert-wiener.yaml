@@ -1,0 +1,68 @@
+id: norbert-wiener
+name: 'Norbert Wiener'
+kind: mathematician
+tier: 2
+born: { year: 1894 }
+died: { year: 1964 }
+origin:
+  { place: 'Columbia', modern_country: 'United States', coordinates: { lat: 38.95, lon: -92.33 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [mathematics, natural-philosophy, ethics]
+wikidata: Q178577
+nobel:
+  nominated: [physics]
+summary: >-
+  The prodigy who took his doctorate at Harvard at eighteen and gave a name to the science of
+  steering. Working on guns that had to aim at where a plane was going to be, he saw that a
+  machine, an animal and a society all keep their course by feedback: they act, read the result
+  and correct themselves. After Hiroshima he refused to share work that could serve the military,
+  and he warned the unions what automatic factories would do.
+key_ideas:
+  - title: 'Feedback'
+    text: 'A system that is told how far its last act missed its goal can correct the next one. A thermostat does it, and so does a hand that reaches for a glass.'
+  - title: 'Information against disorder'
+    text: 'Living things and messages are islands where order grows for a while in a world that runs down.'
+works:
+  - {
+      title: 'Cybernetics: Or Control and Communication in the Animal and the Machine',
+      date: { year: 1948 },
+    }
+  - { title: 'The Human Use of Human Beings', date: { year: 1950 } }
+  - { title: 'God & Golem, Inc.', date: { year: 1964 } }
+image:
+  file: norbert-wiener.jpg
+  source: https://commons.wikimedia.org/wiki/File:Norbert_wiener.jpg
+  license: cc-by-sa-2.0-de
+  credit: Konrad Jacobs
+relations:
+  - type: studied_under
+    target: russell
+    confidence: documented
+    note: 'Went to Cambridge on a Harvard fellowship in 1913 to study with him, and was told by him to read Einstein.'
+    sources:
+      - 'Wikipedia, Norbert Wiener'
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Took three of his courses in Göttingen in 1914, and found them hard going.'
+    sources:
+      - 'Wikipedia, Norbert Wiener'
+  - type: studied_under
+    target: hilbert
+    confidence: scholarly
+    note: 'Heard him in the same term at Göttingen, and later called him the one universal genius of mathematics that he had met.'
+    sources:
+      - 'Norbert Wiener, Ex-Prodigy (1953)'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Named him the patron saint of cybernetics, for the universal language and the calculus of reasoning.'
+    sources:
+      - 'Norbert Wiener, Cybernetics (1948), introduction'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'The first chapter of Cybernetics sets the time of Newton, which can run backwards, against the time of Bergson, which cannot.'
+    sources:
+      - 'Norbert Wiener, Cybernetics (1948), chapter 1'

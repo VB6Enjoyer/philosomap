@@ -1,0 +1,42 @@
+id: lawrence-lessig
+name: 'Lawrence Lessig'
+kind: writer
+tier: 3
+born: { year: 1961 }
+origin:
+  {
+    place: 'Rapid City',
+    modern_country: 'United States',
+    coordinates: { lat: 44.08, lon: -103.23 },
+  }
+eras: [contemporary]
+schools: [free-culture]
+fields: [law, politics]
+wikidata: Q217790
+summary: >-
+  Code is law, said the professor in 1999: the rules of the internet are written by whoever writes
+  its programs, and no court has looked at them. He lost his case against ever longer copyrights
+  before the Supreme Court, and so founded Creative Commons, whose licences let millions share.
+  Then he took on money in politics, and in 2015 tried to run for president on that alone.
+works:
+  - { title: 'Code and Other Laws of Cyberspace', date: { year: 1999 } }
+  - { title: 'Free Culture', date: { year: 2004 } }
+  - { title: 'Republic, Lost', date: { year: 2011 } }
+image:
+  file: lawrence-lessig.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lawrence_Lessig_May_2017.jpg
+  license: cc-by-2.0
+  credit: Joi Ito
+relations:
+  - type: influenced_by
+    target: richard-stallman
+    confidence: documented
+    note: 'Took the idea, the title and even the fight for culture from his free software.'
+    sources:
+      - 'Lawrence Lessig, Free Culture (2004), preface'
+  - type: collaborated
+    target: aaron-swartz
+    confidence: documented
+    note: 'Worked with him from the age of 15 on the code of Creative Commons, and was turned by him from copyright to corruption.'
+    sources:
+      - 'Wikipedia, Lawrence Lessig'

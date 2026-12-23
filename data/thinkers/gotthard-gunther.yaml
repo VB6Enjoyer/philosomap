@@ -1,0 +1,62 @@
+id: gotthard-gunther
+name: 'Gotthard Günther'
+kind: philosopher
+tier: 4
+born: { year: 1900 }
+died: { year: 1984 }
+origin:
+  {
+    place: 'Miłków, Lower Silesian Voivodeship',
+    modern_country: 'Poland',
+    coordinates: { lat: 50.81, lon: 15.76 },
+  }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [logic, natural-philosophy, metaphysics]
+wikidata: Q68147
+summary: >-
+  A Prussian Hegelian who followed his Jewish wife into exile, read science fiction in America and
+  decided that it was the metaphysics of the country. Two values, true and false, are enough for a
+  world with one subject in it, he argued. For a world of many subjects, of I, you and it, logic
+  needs more, and only machines may be able to think in them.
+works:
+  - { title: 'Grundzüge einer neuen Theorie des Denkens in Hegels Logik', date: { year: 1933 } }
+  - { title: 'Das Bewusstsein der Maschinen', date: { year: 1957 } }
+  - { title: 'Cybernetic Ontology and Transjunctional Operations', date: { year: 1962 } }
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Began with a thesis on his logic, and wished all his life to turn it into something that can be calculated.'
+    sources:
+      - 'Wikipedia, Gotthard Günther'
+  - type: collaborated
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Argued with him about numbers through one whole night, and got through him his place in Illinois.'
+    sources:
+      - 'Wikipedia, Gotthard Günther'
+  - type: collaborated
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Worked for ten years in his laboratory, on logics for beings that reflect.'
+    sources:
+      - 'Wikipedia, Gotthard Günther'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Held that his logic was right for things and too poor for persons.'
+    sources:
+      - 'Gotthard Günther, Idee und Grundriß einer nicht-Aristotelischen Logik (1959)'
+  - type: influenced_by
+    target: isaac-asimov
+    confidence: documented
+    note: 'Was his friend, brought his robots out in German, and wrote the commentary.'
+    sources:
+      - 'Wikipedia (German), Gotthard Günther'
+  - type: collaborated
+    target: ernst-bloch
+    confidence: documented
+    note: 'His friend in Cambridge, Massachusetts, in the years of exile.'
+    sources:
+      - 'Wikipedia (German), Gotthard Günther'

@@ -1,0 +1,58 @@
+id: edgar-morin
+name: 'Edgar Morin'
+kind: sociologist
+tier: 2
+born: { year: 1921 }
+died: { year: 2026 }
+origin:
+  {
+    place: '9th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.34 },
+  }
+eras: [contemporary]
+schools: [complexity-theory]
+fields: [politics, epistemology]
+wikidata: Q317880
+summary: >-
+  He joined the Resistance and the Communist Party in the same years, and was thrown out of the
+  party in 1951. He filmed Parisians asked whether they were happy, tracked down a rumour about
+  Jewish shopkeepers in Orléans, and then spent thirty years on six volumes against thinking in
+  pieces. What has been woven together should not be taught apart. He died in 2026 at 104.
+key_ideas:
+  - title: 'Complex thought'
+    text: 'To join what is held apart without mixing it up, and to live with contradictions that will not go away.'
+works:
+  - { title: 'Autocritique', date: { year: 1959 } }
+  - { title: 'La Méthode', date: { year: 1977 } }
+  - { title: 'Seven Complex Lessons in Education for the Future', date: { year: 1999 } }
+image:
+  file: edgar-morin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edgar_Morin1.jpg
+  license: cc-by-sa-4.0
+  credit: Lisaetwikipedia
+relations:
+  - type: influenced_by
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Took from him the thought of order that grows out of noise.'
+    sources:
+      - 'Edgar Morin, La Méthode 1: La Nature de la nature (1977)'
+  - type: influenced_by
+    target: gregory-bateson
+    confidence: documented
+    note: 'Met his ideas in California in 1969, and with them ecology.'
+    sources:
+      - 'Wikipedia, Edgar Morin'
+  - type: critiqued
+    target: ludwig-von-bertalanffy
+    confidence: documented
+    note: 'Found his theory of systems too peaceful: a whole is also less than its parts, since it holds them down.'
+    sources:
+      - 'Wikipedia, Edgar Morin'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Kept the young Marx, and wrote a book on how he left the party of the old one.'
+    sources:
+      - 'Edgar Morin, Autocritique (1959)'

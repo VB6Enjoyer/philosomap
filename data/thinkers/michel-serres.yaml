@@ -1,0 +1,59 @@
+id: michel-serres
+name: 'Michel Serres'
+kind: philosopher
+tier: 2
+born: { year: 1930 }
+died: { year: 2019 }
+origin: { place: 'Agen', modern_country: 'France', coordinates: { lat: 44.2, lon: 0.62 } }
+eras: [contemporary]
+schools: [french-epistemology]
+fields: [philosophy-of-science, literature, natural-philosophy]
+wikidata: Q364456
+summary: >-
+  A sailor's son from the Garonne who took ship among the sciences. Hermes, god of messengers,
+  thieves and crossroads, is the patron of his books, in which Lucretius meets the physics of
+  turbulence and La Fontaine explains parasites. In 1990 he asked for a contract with the Earth,
+  since the parties in Goya's picture who fight with clubs do not see that both are sinking.
+key_ideas:
+  - title: 'The parasite'
+    text: 'In French it is a guest, a microbe and a noise on the line. Every exchange has a third who eats at the table, and nothing would move without it.'
+works:
+  - { title: 'Hermès', date: { year: 1969 } }
+  - { title: 'The Parasite', date: { year: 1980 } }
+  - { title: 'The Natural Contract', date: { year: 1990 } }
+image:
+  file: michel-serres.jpg
+  source: https://commons.wikimedia.org/wiki/File:16_Michel_Serres_librairie_Dialogues_30_octobre_2014.JPG
+  license: cc-by-sa-3.0
+  credit: Briand
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Wrote his thesis on him, and remained of the view that everything can be reached from everywhere.'
+    sources:
+      - 'Wikipedia, Michel Serres'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: 'Talked with him week after week in Clermont-Ferrand while The Order of Things was being written.'
+    sources:
+      - 'Wikipedia, Michel Serres'
+  - type: collaborated
+    target: rene-girard
+    confidence: documented
+    note: 'Was brought to America by him, and saw in his scapegoat the hidden founding of the sciences too.'
+    sources:
+      - 'Wikipedia, Michel Serres'
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: 'Read his swerve as real physics, the birth of a vortex in a flow.'
+    sources:
+      - 'Michel Serres, The Birth of Physics (1977)'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: 'Said that Gravity and Grace made him leave the Navy for philosophy.'
+    sources:
+      - 'Wikipedia, Michel Serres'

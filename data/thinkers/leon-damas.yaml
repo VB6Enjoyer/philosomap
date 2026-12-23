@@ -1,0 +1,44 @@
+id: leon-damas
+name: 'Léon-Gontran Damas'
+kind: writer
+tier: 3
+born: { year: 1912 }
+died: { year: 1978 }
+origin: { place: 'Cayenne', modern_country: 'France', coordinates: { lat: 4.94, lon: -52.33 } }
+eras: [contemporary]
+schools: [negritude]
+fields: [literature, politics]
+wikidata: Q983363
+summary: >-
+  The third man of Négritude, and the first to publish. His Pigments, short, broken lines with a
+  drum in them, asked in 1937 to be given back his black dolls, and told Senegalese soldiers to
+  invade Senegal rather than Germany; the state seized the book in 1939. In Hiccups a mother from
+  Cayenne scolds a child: a mulatto does not play the banjo.
+works:
+  - { title: 'Pigments', date: { year: 1937 } }
+  - { title: 'Retour de Guyane', date: { year: 1938 } }
+  - { title: 'Black-Label', date: { year: 1956 } }
+image:
+  file: leon-damas.jpg
+  source: https://commons.wikimedia.org/wiki/File:CLR_James_and_L%C3%A9on_Damas,_2nd_Congress_of_African_People,_San_Diego,_1972_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: cesaire
+    confidence: documented
+    note: 'Sat in the same class with him in Martinique, and made Négritude with him in Paris.'
+    sources:
+      - 'Wikipedia, Léon Damas'
+  - type: collaborated
+    target: senghor
+    confidence: documented
+    note: "The three of them made L'Étudiant noir together; he teased Senghor for writing French too well."
+    sources:
+      - 'Wikipedia, Léon Damas'
+  - type: influenced_by
+    target: langston-hughes
+    confidence: scholarly
+    note: 'Knew him in Paris, and brought the rhythm of his blues into French.'
+    sources:
+      - 'Léon-Gontran Damas, Pigments (1937)'

@@ -1,0 +1,53 @@
+id: yuk-hui
+name: 'Yuk Hui'
+native_name: 許煜
+kind: philosopher
+tier: 3
+born: { year: 1985 }
+origin: { place: 'Hong Kong', modern_country: 'China', coordinates: { lat: 22.28, lon: 114.16 } }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [metaphysics]
+wikidata: Q106863978
+summary: >-
+  A computer engineer from Hong Kong who went to study with Stiegler. There is no technology as
+  such, he holds, only techniques that belong each to a view of the cosmos. The cook of the
+  Zhuangzi, whose knife never grows dull, was not on the way to the steam engine. If everyone
+  takes the same road, there will be only one end of the world.
+key_ideas:
+  - title: 'Cosmotechnics'
+    text: 'The union of the order of the world and the order of morals through technical activity. There have been many of them, and there could be again.'
+works:
+  - { title: 'On the Existence of Digital Objects', date: { year: 2016 } }
+  - { title: 'The Question Concerning Technology in China', date: { year: 2016 } }
+  - { title: 'Recursivity and Contingency', date: { year: 2019 } }
+image:
+  file: yuk-hui.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yuk_Hui.jpg
+  license: cc-by-4.0
+  credit: Dani Blanco - Argia fototeka
+relations:
+  - type: studied_under
+    target: bernard-stiegler
+    confidence: documented
+    note: 'Wrote his thesis under him in London; Stiegler wrote the preface to the book.'
+    sources:
+      - 'Wikipedia, Yuk Hui'
+  - type: influenced_by
+    target: gilbert-simondon
+    confidence: documented
+    note: 'His first book is a homage to him: it does for data what Simondon did for engines.'
+    sources:
+      - 'Wikipedia, Yuk Hui'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Answers his question concerning technology from China, which Heidegger had left out.'
+    sources:
+      - 'Wikipedia, Yuk Hui'
+  - type: influenced_by
+    target: mou-zongsan
+    confidence: documented
+    note: 'Takes from him the hope that Chinese thought can go down to modern science by its own stairs.'
+    sources:
+      - 'Yuk Hui, The Question Concerning Technology in China (2016)'

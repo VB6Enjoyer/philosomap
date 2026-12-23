@@ -1,0 +1,36 @@
+id: ervin-laszlo
+name: 'Ervin Laszlo'
+kind: philosopher
+tier: 4
+born: { year: 1932 }
+died: { year: 2026 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [metaphysics, music]
+wikidata: Q964137
+summary: >-
+  A child pianist from Budapest who gave up a concert career for philosophy, and spread systems
+  thinking through the Club of Rome and the United Nations. His later books, on a field that
+  stores the memory of the cosmos, are not accepted by physicists.
+works:
+  - { title: 'Introduction to Systems Philosophy', date: { year: 1972 } }
+  - { title: 'Science and the Akashic Field', date: { year: 2004 } }
+image:
+  file: ervin-laszlo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Laszlo_Ervin.jpg
+  license: cc-by-sa-3.0
+  credit: Lőrincz Gabriella
+relations:
+  - type: influenced_by
+    target: ludwig-von-bertalanffy
+    confidence: documented
+    note: 'Became a leading spokesman of his general systems theory, and drew a whole philosophy from it.'
+    sources:
+      - 'Wikipedia, Ervin László'
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: documented
+    note: 'Began with his philosophy of process, and looked for its science.'
+    sources:
+      - 'Ervin Laszlo, Introduction to Systems Philosophy (1972)'

@@ -1,0 +1,37 @@
+id: raymond-ruyer
+name: 'Raymond Ruyer'
+kind: philosopher
+tier: 3
+born: { year: 1902 }
+died: { year: 1987 }
+origin: { place: 'Plainfaing', modern_country: 'France', coordinates: { lat: 48.17, lon: 7.01 } }
+eras: [contemporary]
+fields: [metaphysics, natural-philosophy]
+wikidata: Q3055498
+summary: >-
+  A philosopher in Nancy who wrote part of his work as a prisoner of war, and found an audience
+  only by a hoax: The Gnosis of Princeton, a report about secret believers among American
+  physicists who did not exist. A living form surveys itself, he held, without standing outside of
+  itself. No machine can do that, so cybernetics cannot say where information comes from.
+works:
+  - { title: 'Néo-finalisme', date: { year: 1952 } }
+  - { title: 'La Cybernétique et l’origine de l’information', date: { year: 1954 } }
+  - { title: 'La Gnose de Princeton', date: { year: 1974 } }
+image:
+  file: raymond-ruyer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Autoportrait_de_Raymond_Ruyer.jpg
+  license: cc-by-sa-4.0
+  credit: Daedalea
+relations:
+  - type: critiqued
+    target: norbert-wiener
+    confidence: documented
+    note: 'Admired his machines, and asked where the message had been before they passed it on.'
+    sources:
+      - 'Wikipedia (French), Raymond Ruyer'
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Came close to his monads, but gave them windows.'
+    sources:
+      - 'Wikipedia (French), Raymond Ruyer'

@@ -1,0 +1,46 @@
+id: walter-rodney
+name: 'Walter Rodney'
+kind: writer
+tier: 2
+born: { year: 1942 }
+died: { year: 1980 }
+origin: { place: 'Georgetown', modern_country: 'Guyana', coordinates: { lat: 6.81, lon: -58.15 } }
+eras: [contemporary]
+schools: [pan-african, marxist, dependency-theory]
+fields: [history, politics]
+wikidata: Q1394990
+summary: >-
+  The Guyanese historian who sat on oil drums in the slums of Kingston and talked about Africa. When
+  Jamaica would not let him back in in 1968 there were riots. Africa was not simply poor, he wrote
+  from Dar es Salaam: it was made poor, by the same process that made Europe rich. At home he built
+  a party of Indian and African workers, and in 1980 he was killed by a bomb in a radio set that he
+  had been given; an official inquiry held the state responsible.
+works:
+  - { title: 'The Groundings with My Brothers', date: { year: 1969 } }
+  - { title: 'How Europe Underdeveloped Africa', date: { year: 1972 } }
+  - { title: 'A History of the Guyanese Working People', date: { year: 1981 } }
+relations:
+  - type: studied_under
+    target: c-l-r-james
+    confidence: documented
+    note: 'Sat in his study circle in London, and learned how to read Marx for the colonies.'
+    sources:
+      - 'Wikipedia, Walter Rodney'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'Took his warning about the new rulers of the freed countries more and more to heart.'
+    sources:
+      - 'Wikipedia, Walter Rodney'
+  - type: collaborated
+    target: nyerere
+    confidence: documented
+    note: 'Taught in his university, supported his socialism, and pushed it from the left.'
+    sources:
+      - 'Wikipedia, Walter Rodney'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Used his history of capital to ask what had been done to the people who paid for it.'
+    sources:
+      - 'Wikipedia, Walter Rodney'

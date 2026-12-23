@@ -1,0 +1,48 @@
+id: langdon-winner
+name: 'Langdon Winner'
+kind: sociologist
+tier: 3
+born: { year: 1944 }
+origin:
+  {
+    place: 'San Luis Obispo',
+    modern_country: 'United States',
+    coordinates: { lat: 35.27, lon: -120.66 },
+  }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [politics, metaphysics]
+wikidata: Q6485823
+summary: >-
+  The political scientist who asked whether artifacts have politics. Some do because someone built
+  them so, others because they can only be run in one way: an atomic power station needs guards,
+  and guards need bosses. We walk through our choices of technology asleep, he says, though they
+  are a kind of legislation. He had been a rock critic, and gave Neil Young a bad review.
+works:
+  - { title: 'Autonomous Technology', date: { year: 1977 } }
+  - { title: 'Do Artifacts Have Politics?', date: { year: 1980 } }
+  - { title: 'The Whale and the Reactor', date: { year: 1986 } }
+image:
+  file: langdon-winner.jpg
+  source: https://commons.wikimedia.org/wiki/File:LangdonWinner.jpg
+  license: cc-by-sa-2.0
+  credit: Kandinski (Candeira)
+relations:
+  - type: influenced_by
+    target: jacques-ellul
+    confidence: documented
+    note: 'Wrote his first book on the fear, put most strongly by Ellul, that technique has slipped out of our hands.'
+    sources:
+      - 'Langdon Winner, Autonomous Technology (1977)'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Read him as the thinker of tools that make forms of life.'
+    sources:
+      - 'Langdon Winner, The Whale and the Reactor (1986)'
+  - type: critiqued
+    target: bruno-latour
+    confidence: documented
+    note: 'Told the sociologists of technology that they open the black box and find it empty: they no longer say who loses.'
+    sources:
+      - 'Langdon Winner, Upon Opening the Black Box and Finding It Empty (1993)'

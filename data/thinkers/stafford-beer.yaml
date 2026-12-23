@@ -1,0 +1,60 @@
+id: stafford-beer
+name: 'Stafford Beer'
+kind: sociologist
+tier: 3
+born: { year: 1926 }
+died: { year: 2002 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [cybernetics, systems-theory]
+fields: [natural-philosophy, economics, politics]
+wikidata: Q796226
+summary: >-
+  The consultant with a Rolls-Royce and cigars who was asked by socialist Chile in 1971 to wire up
+  its economy. Cybersyn linked the factories by telex to a room of seven chairs with buttons in
+  their arms. During the truckers' strike of 1972 it helped to keep food moving; after the coup it
+  was destroyed. He then gave up most of what he owned and lived in a stone cottage in Wales.
+key_ideas:
+  - title: 'What a system is for'
+    text: 'The purpose of a system is what it does. There is no point in claiming that its purpose is something that it constantly fails to do.'
+works:
+  - { title: 'Cybernetics and Management', date: { year: 1959 } }
+  - { title: 'Brain of the Firm', date: { year: 1972 } }
+  - { title: 'Designing Freedom', date: { year: 1974 } }
+image:
+  file: stafford-beer.png
+  source: https://commons.wikimedia.org/wiki/File:HSGH_022-000179-03_gr_Stafford_Beer.png
+  license: cc-by-sa-4.0
+  credit: Universitätsarchiv St.Gallen (HSG)
+relations:
+  - type: influenced_by
+    target: ross-ashby
+    confidence: documented
+    note: "Built his viable system model on Ashby's law of variety: an office cannot govern what is richer than itself, so it must leave freedom below."
+    sources:
+      - 'Wikipedia, Stafford Beer'
+  - type: influenced_by
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Took his nets of nerves as the model for a firm that runs itself, and counted him among his masters.'
+    sources:
+      - 'Andrew Pickering, The Cybernetic Brain (2010), chapter 6'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Wrote to him after reading Cybernetics and visited him. Wiener is said to have called him the father of management cybernetics.'
+    sources:
+      - 'Stafford Beer, Diagnosing the System for Organizations (1985)'
+  - type: collaborated
+    target: salvador-allende
+    confidence: documented
+    note: 'Explained his model to him on paper, box by box. When he drew the last box at the top, Allende leaned back and said: at last, the people.'
+    sources:
+      - 'Wikipedia, Stafford Beer'
+  - type: collaborated
+    target: fernando-flores
+    confidence: documented
+    note: 'Was invited to Chile by Flores, then 28 and the technical head of the state development corporation.'
+    sources:
+      - 'Wikipedia, Stafford Beer'

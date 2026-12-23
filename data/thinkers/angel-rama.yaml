@@ -1,0 +1,46 @@
+id: angel-rama
+name: 'Ángel Rama'
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 1983 }
+origin:
+  { place: 'Montevideo', modern_country: 'Uruguay', coordinates: { lat: -34.91, lon: -56.19 } }
+eras: [contemporary]
+schools: [latin-american-cultural-theory]
+fields: [literature, history]
+wikidata: Q211989
+summary: >-
+  The Uruguayan critic who edited the books pages of Marcha and then a library of classics for the
+  whole continent. The great novels, he showed, are made where a village tongue and a modern form
+  get into each other. The Lettered City, his last book, tells of cities that were drawn on paper
+  before they were built, and of the clerks who have ruled them since. The United States refused
+  him a visa as a subversive, and he died in an air crash near Madrid.
+works:
+  - { title: 'Transculturación narrativa en América Latina', date: { year: 1982 } }
+  - { title: 'La ciudad letrada', date: { year: 1984 } }
+relations:
+  - type: influenced_by
+    target: fernando-ortiz
+    confidence: documented
+    note: 'Took his word transculturation from tobacco and sugar over to the novel.'
+    sources:
+      - 'Wikipedia (Spanish), Ángel Rama'
+  - type: influenced_by
+    target: foucault
+    confidence: scholarly
+    note: 'Thought with him about how the order of signs comes before that of streets.'
+    sources:
+      - 'Ángel Rama, La ciudad letrada (1984)'
+  - type: collaborated
+    target: darcy-ribeiro
+    confidence: documented
+    note: 'His friend in exile in Montevideo, whose types of peoples he used to sort the literatures.'
+    sources:
+      - 'Haydée Ribeiro Coelho and Pablo Rocca (eds.), Diálogos latinoamericanos: Correspondencia entre Ángel Rama, Berta y Darcy Ribeiro (2015)'
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: scholarly
+    note: 'Read the poets of 1900 with him, as people who had to sell on a market.'
+    sources:
+      - 'Ángel Rama, Rubén Darío y el modernismo (1970)'

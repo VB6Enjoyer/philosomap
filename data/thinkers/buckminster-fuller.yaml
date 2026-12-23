@@ -1,0 +1,43 @@
+id: buckminster-fuller
+name: 'Buckminster Fuller'
+kind: philosopher
+tier: 3
+born: { year: 1895 }
+died: { year: 1983 }
+origin:
+  { place: 'Milton', modern_country: 'United States', coordinates: { lat: 42.24, lon: -71.08 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [visual-arts, natural-philosophy, metaphysics]
+wikidata: Q102289
+summary: >-
+  The inventor of the geodesic dome, who at 32, ruined and thinking of suicide by Lake Michigan,
+  decided that he did not belong to himself and would make his life an experiment. Doing more with
+  less, he thought, we could give everyone a good life without ruining anybody. We are all
+  astronauts on a small spaceship that came without a manual. He slept two hours at a time and
+  talked for ten.
+key_ideas:
+  - title: 'Ephemeralization'
+    text: 'Technology can do ever more with ever less, until it does everything with nothing. Poverty is then a mistake in design.'
+works:
+  - { title: 'Operating Manual for Spaceship Earth', date: { year: 1969 } }
+  - { title: 'Synergetics', date: { year: 1975 } }
+  - { title: 'Critical Path', date: { year: 1981 } }
+image:
+  file: buckminster-fuller.jpg
+  source: https://commons.wikimedia.org/wiki/File:BuckminsterFuller1.jpg
+  license: cc-by-3.0
+  credit: 'en: Edgy01 (Dan Lindsay)'
+relations:
+  - type: influenced_by
+    target: margaret-fuller
+    confidence: documented
+    note: 'His great-aunt, in whom he liked to see the first of the family who thought for herself.'
+    sources:
+      - 'Wikipedia, Buckminster Fuller'
+  - type: collaborated
+    target: john-cage
+    confidence: documented
+    note: 'Taught beside him at Black Mountain College in 1948, and acted a baron in the play by Satie that Cage put on there.'
+    sources:
+      - 'Wikipedia, Buckminster Fuller'

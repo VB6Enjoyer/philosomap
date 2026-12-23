@@ -1,0 +1,31 @@
+id: ernst-kapp
+name: 'Ernst Kapp'
+kind: philosopher
+tier: 4
+born: { year: 1808 }
+died: { year: 1896 }
+origin:
+  { place: 'Ludwigsstadt', modern_country: 'Germany', coordinates: { lat: 50.49, lon: 11.39 } }
+eras: [nineteenth-century]
+schools: [philosophy-of-technology]
+fields: [metaphysics, history]
+wikidata: Q92219
+summary: >-
+  The first to write a book called a philosophy of technology. The hammer is a fist, the lens an
+  eye, and the telegraph a nerve: in our tools we project our organs without knowing it, and learn
+  from them what we are. He had thought it out as a farmer in Texas, where he had gone after a
+  book against despotism, and where he spoke up against slavery.
+works:
+  - { title: 'Grundlinien einer Philosophie der Technik', date: { year: 1877 } }
+image:
+  file: ernst-kapp.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Kapp.jpg
+  license: public-domain
+  credit: Jazi at German Wikipedia
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'Fits tools into the story of how spirit comes to know itself by looking at what it has made.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Philosophy of Technology"'

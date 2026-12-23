@@ -1,0 +1,48 @@
+id: anatol-rapoport
+name: 'Anatol Rapoport'
+kind: psychologist
+tier: 3
+born: { year: 1911 }
+died: { year: 2007 }
+origin: { place: 'Lozova', modern_country: 'Ukraine', coordinates: { lat: 48.89, lon: 36.32 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [mathematics, ethics, psychology]
+wikidata: Q487453
+summary: >-
+  A concert pianist from Ukraine who turned to mathematics and used it against war. When Robert
+  Axelrod held a tournament of programs for the prisoner's dilemma, his was the shortest and won:
+  help first, then do what the other did last. He would not let nuclear strategists forget that
+  enemies also have something in common, and he was among the first to organise a teach-in against
+  the war in Vietnam.
+key_ideas:
+  - title: 'Fair criticism'
+    text: 'Put your opponent’s view so well that they thank you for it, say where you agree and what you have learned, and only then object.'
+works:
+  - { title: 'Fights, Games, and Debates', date: { year: 1960 } }
+  - { title: 'Strategy and Conscience', date: { year: 1964 } }
+  - { title: 'Prisoner’s Dilemma', date: { year: 1965 } }
+image:
+  file: anatol-rapoport.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anatol_Rapoport_(1960).jpg
+  license: public-domain
+  credit: Submitted by Rapoport or his agent
+relations:
+  - type: collaborated
+    target: ludwig-von-bertalanffy
+    confidence: documented
+    note: 'One of the four founders of the society for general systems.'
+    sources:
+      - 'Ludwig von Bertalanffy, General System Theory (1968), chapter 1'
+  - type: influenced_by
+    target: john-von-neumann
+    confidence: scholarly
+    note: 'Took up his theory of games, and argued that the most interesting games are those where it does not tell you what to do.'
+    sources:
+      - 'Anatol Rapoport, Strategy and Conscience (1964)'
+  - type: influenced_by
+    target: tolstoy
+    confidence: scholarly
+    note: 'Brought up on him, he put him beside Clausewitz as one of the three great ways of thinking about war.'
+    sources:
+      - 'Anatol Rapoport, introduction to Clausewitz, On War (Penguin, 1968)'

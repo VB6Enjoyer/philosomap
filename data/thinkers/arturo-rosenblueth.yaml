@@ -1,0 +1,40 @@
+id: arturo-rosenblueth
+name: 'Arturo Rosenblueth'
+kind: scientist
+tier: 3
+born: { year: 1900 }
+died: { year: 1970 }
+origin:
+  { place: 'Chihuahua City', modern_country: 'Mexico', coordinates: { lat: 28.64, lon: -106.08 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q121729
+nobel:
+  nominated: [medicine]
+summary: >-
+  The physiologist from Chihuahua who worked beside Cannon at Harvard and argued with Wiener over
+  dinner until cybernetics came out of it. In 1943 the two, with an engineer, brought purpose back
+  into science: an act has a goal if it is guided by how far it still is from it. Back in Mexico
+  he founded the research centre Cinvestav.
+works:
+  - { title: 'Behavior, Purpose and Teleology', date: { year: 1943 } }
+  - { title: 'Mente y cerebro', date: { year: 1970 } }
+image:
+  file: arturo-rosenblueth.png
+  source: https://commons.wikimedia.org/wiki/File:Arturo_Rosenblueth.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: norbert-wiener
+    confidence: documented
+    note: 'Wiener dedicated Cybernetics to him, for many years my companion in science, and wrote much of it in Mexico City.'
+    sources:
+      - 'Wikipedia, Arturo Rosenblueth'
+  - type: collaborated
+    target: walter-bradford-cannon
+    confidence: documented
+    note: 'Shared his laboratory for more than a decade, and wrote with him on how nerves pass on their messages.'
+    sources:
+      - 'Wikipedia, Arturo Rosenblueth'

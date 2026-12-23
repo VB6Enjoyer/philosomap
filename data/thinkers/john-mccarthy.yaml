@@ -1,0 +1,60 @@
+id: john-mccarthy
+name: 'John McCarthy'
+kind: scientist
+tier: 2
+born: { year: 1927 }
+died: { year: 2011 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+schools: [artificial-intelligence]
+fields: [natural-philosophy, logic, philosophy-of-mind]
+wikidata: Q92739
+summary: >-
+  He coined the term artificial intelligence in a request for money, and invented Lisp, the
+  language in which it was written for thirty years. A machine should know things as we do, he
+  held, in sentences of logic, and draw the consequences. Even a thermostat has beliefs: it is too
+  hot, it is too cold, or it is just right.
+works:
+  - {
+      title: 'A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence',
+      date: { year: 1955 },
+    }
+  - { title: 'Programs with Common Sense', date: { year: 1959 } }
+  - { title: 'Ascribing Mental Qualities to Machines', date: { year: 1979 } }
+image:
+  file: john-mccarthy.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg
+  license: cc-by-sa-2.0
+  credit: '"null0"'
+relations:
+  - type: collaborated
+    target: marvin-minsky
+    confidence: documented
+    note: 'Founded the laboratory at MIT with him, before he went west to found one at Stanford.'
+    sources:
+      - 'Wikipedia, John McCarthy (computer scientist)'
+  - type: collaborated
+    target: claude-shannon
+    confidence: documented
+    note: 'Edited Automata Studies with him, and wrote the Dartmouth proposal with him.'
+    sources:
+      - 'Wikipedia, John McCarthy (computer scientist)'
+  - type: influenced_by
+    target: john-von-neumann
+    confidence: documented
+    note: 'A lecture of his at Caltech on automata set the course of his life.'
+    sources:
+      - 'Wikipedia, John McCarthy (computer scientist)'
+  - type: debated
+    target: john-searle
+    confidence: documented
+    note: 'Searle built the Chinese room partly against his thermostat.'
+    sources:
+      - 'Wikipedia, John McCarthy (computer scientist)'
+  - type: influenced_by
+    target: alonzo-church
+    confidence: scholarly
+    note: 'Took the notation of Lisp from his lambda calculus.'
+    sources:
+      - 'John McCarthy, History of Lisp (1978)'

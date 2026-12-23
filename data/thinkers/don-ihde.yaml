@@ -1,0 +1,43 @@
+id: don-ihde
+name: 'Don Ihde'
+kind: philosopher
+tier: 4
+born: { year: 1934 }
+died: { year: 2024 }
+origin: { place: 'Hope', modern_country: 'United States', coordinates: { lat: 38.69, lon: -97.08 } }
+eras: [contemporary]
+schools: [philosophy-of-technology, phenomenologist]
+fields: [metaphysics]
+wikidata: Q5292818
+summary: >-
+  The American who asked not what technology does to us, but what it is like to look through a
+  telescope, to read a thermometer or to argue with a cash machine. Each is another way in which
+  the world comes to us. He dated the whole subject in his country from his own book of 1979.
+works:
+  - { title: 'Technics and Praxis', date: { year: 1979 } }
+  - { title: 'Technology and the Lifeworld', date: { year: 1990 } }
+  - { title: 'Postphenomenology', date: { year: 1993 } }
+image:
+  file: don-ihde.jpg
+  source: https://commons.wikimedia.org/wiki/File:Don_Ihde.jpg
+  license: cc-by-sa-3.0
+  credit: Bozatski
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Kept his careful description, and left out the pure consciousness that was supposed to do it.'
+    sources:
+      - 'Don Ihde, Postphenomenology (1993)'
+  - type: influenced_by
+    target: maurice-merleau-ponty
+    confidence: scholarly
+    note: 'Started from his blind man, whose cane ends at the pavement and not in his hand.'
+    sources:
+      - 'Don Ihde, Technology and the Lifeworld (1990)'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: "Asked in several essays what he had foreseen, and what was only homesickness for the peasant's shoe."
+    sources:
+      - 'Wikipedia, Don Ihde'

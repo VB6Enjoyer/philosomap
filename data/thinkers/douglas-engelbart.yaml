@@ -1,0 +1,37 @@
+id: douglas-engelbart
+name: 'Douglas Engelbart'
+kind: scientist
+tier: 3
+born: { year: 1925 }
+died: { year: 2013 }
+origin:
+  { place: 'Portland', modern_country: 'United States', coordinates: { lat: 45.52, lon: -122.68 } }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy]
+wikidata: Q92614
+summary: >-
+  The man who invented the mouse and was sorry that people remembered only that. His aim was to
+  raise the collective wits of humankind, so that it could deal with problems growing faster than
+  it did. On 9 December 1968 he showed a thousand engineers windows, links, video calls and shared
+  editing, all working, in ninety minutes.
+works:
+  - { title: 'Augmenting Human Intellect: A Conceptual Framework', date: { year: 1962 } }
+image:
+  file: douglas-engelbart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Douglas_Engelbart_in_2008.jpg
+  license: cc-by-sa-2.0
+  credit: Alex Handy from Oakland, Nmibia
+relations:
+  - type: influenced_by
+    target: vannevar-bush
+    confidence: documented
+    note: 'Read As We May Think in a hut on stilts in the Philippines, in 1945, just after the war.'
+    sources:
+      - 'Wikipedia, Douglas Engelbart'
+  - type: influenced_by
+    target: benjamin-lee-whorf
+    confidence: documented
+    note: 'Took from him that the language we have shapes what we can think, and added: so do the tools.'
+    sources:
+      - 'Wikipedia, Douglas Engelbart'

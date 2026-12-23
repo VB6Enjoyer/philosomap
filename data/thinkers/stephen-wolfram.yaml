@@ -5,6 +5,7 @@ tier: 3
 born: { year: 1959 }
 origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
 eras: [contemporary]
+schools: [complexity-theory]
 fields: [mathematics, natural-philosophy, philosophy-of-science]
 wikidata: Q310798
 summary: >-
@@ -33,3 +34,9 @@ relations:
     note: "Builds on Turing's universal machine, holding that almost any process that is not plainly simple can do as much."
     sources:
       - 'Stephen Wolfram, A New Kind of Science (2002), ch. 11–12'
+  - type: influenced_by
+    target: konrad-zuse
+    confidence: scholarly
+    note: "Has gone on with Zuse's question of whether the world is a computation."
+    sources:
+      - 'Stephen Wolfram, A New Kind of Science (2002)'

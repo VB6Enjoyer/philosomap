@@ -1,0 +1,64 @@
+id: claude-shannon
+name: 'Claude Shannon'
+kind: mathematician
+tier: 2
+born: { year: 1916 }
+died: { year: 2001 }
+origin:
+  { place: 'Petoskey', modern_country: 'United States', coordinates: { lat: 45.37, lon: -84.96 } }
+eras: [contemporary]
+schools: [cybernetics, artificial-intelligence]
+fields: [mathematics, natural-philosophy]
+wikidata: Q92760
+nobel:
+  nominated: [physics]
+summary: >-
+  The engineer who measured information. His master's thesis showed that switches can do logic,
+  and so that a circuit can calculate; his paper of 1948 showed that every message, whatever it
+  says, can be counted in bits and sent through noise almost without error. He also juggled on a
+  unicycle, and he built a mechanical mouse that learned its way through a maze.
+key_ideas:
+  - title: 'The bit'
+    text: 'The information of a message is the number of yes-or-no choices that it settles. What it means is another question.'
+  - title: 'Channel capacity'
+    text: 'Every channel has a rate below which one can send with as few errors as one likes, however noisy it is.'
+works:
+  - { title: 'A Symbolic Analysis of Relay and Switching Circuits', date: { year: 1937 } }
+  - { title: 'A Mathematical Theory of Communication', date: { year: 1948 } }
+  - { title: 'Programming a Computer for Playing Chess', date: { year: 1950 } }
+image:
+  file: claude-shannon.jpg
+  source: https://commons.wikimedia.org/wiki/File:ClaudeShannon_MFO3807.jpg
+  license: cc-by-sa-2.0-de
+  credit: Jacobs, Konrad
+relations:
+  - type: studied_under
+    target: vannevar-bush
+    confidence: documented
+    note: 'Ran his differential analyser at MIT as a student, and there met the relays of his thesis.'
+    sources:
+      - 'Wikipedia, Claude Shannon'
+  - type: influenced_by
+    target: george-boole
+    confidence: documented
+    note: 'Took his algebra of true and false out of a philosophy class and put it into telephone relays.'
+    sources:
+      - 'Wikipedia, Claude Shannon'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Thanked him in the paper of 1948 for the statistical view of communication.'
+    sources:
+      - 'Claude Shannon, A Mathematical Theory of Communication (1948), acknowledgments'
+  - type: collaborated
+    target: turing
+    confidence: documented
+    note: 'Had tea with him at Bell Labs in 1943. They talked about whether machines could think; neither could speak of the ciphers he was working on.'
+    sources:
+      - 'Wikipedia, Claude Shannon'
+  - type: influenced_by
+    target: john-von-neumann
+    confidence: traditional
+    note: 'Is said to have taken the word entropy on his advice, since nobody knows what entropy really is.'
+    sources:
+      - 'Myron Tribus and Edward McIrvine, Energy and Information, Scientific American (1971)'

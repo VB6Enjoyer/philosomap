@@ -6,6 +6,7 @@ born: { year: 1948 }
 origin:
   { place: New York City, modern_country: United States, coordinates: { lat: 40.71, lon: -73.83 } }
 eras: [contemporary]
+schools: [artificial-intelligence, transhumanist]
 fields: [philosophy-of-mind, natural-philosophy]
 wikidata: Q298341
 summary: >-
@@ -28,3 +29,15 @@ relations:
     note: "Takes Turing's test as the mark of a machine with a mind, and has bet that one will pass it by 2029."
     sources:
       - 'Wikipedia, Ray Kurzweil'
+  - type: studied_under
+    target: marvin-minsky
+    confidence: documented
+    note: 'Wrote to him as a schoolboy, was asked to visit, and went to MIT to study with him.'
+    sources:
+      - 'Wikipedia, Ray Kurzweil'
+  - type: influenced_by
+    target: vernor-vinge
+    confidence: scholarly
+    note: 'Took over the word singularity, and gave it a date.'
+    sources:
+      - 'Ray Kurzweil, The Singularity Is Near (2005)'

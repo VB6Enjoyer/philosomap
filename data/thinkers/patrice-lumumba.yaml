@@ -1,0 +1,43 @@
+id: patrice-lumumba
+name: 'Patrice Lumumba'
+kind: statesman
+tier: 2
+born: { year: 1925 }
+died: { year: 1961 }
+origin:
+  {
+    place: 'Katakokombe',
+    modern_country: 'Democratic Republic of the Congo',
+    coordinates: { lat: -3.4, lon: 24.42 },
+  }
+eras: [contemporary]
+schools: [pan-african, third-worldist]
+fields: [politics]
+wikidata: Q161672
+summary: >-
+  A postal clerk who wrote poems and had read his way out of the class set for him. On 30 June
+  1960 the king of the Belgians praised the work of his forebears; Lumumba, who was not on the
+  programme, stood up and told what it had been like: the mockery, the blows morning, noon and
+  night. He was prime minister for ten weeks. In January 1961 he was handed to his enemies and
+  shot in Katanga, with Belgian officers looking on. The CIA too had planned to kill him.
+works:
+  - { title: 'Independence Day Speech', date: { year: 1960 } }
+  - { title: 'Congo, My Country', date: { year: 1961 } }
+image:
+  file: patrice-lumumba.jpg
+  source: https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg
+  license: cc-by-4.0
+  credit: Harry Pot for Anefo)
+relations:
+  - type: collaborated
+    target: nkrumah
+    confidence: documented
+    note: 'Met him at Accra in 1958 and signed with him a secret agreement on a union of their states.'
+    sources:
+      - 'Kwame Nkrumah, Challenge of the Congo (1967)'
+  - type: collaborated
+    target: fanon
+    confidence: documented
+    note: 'Met him at the same conference. Our fault, Fanon wrote of his death, was to believe that the enemy withdraws.'
+    sources:
+      - 'Frantz Fanon, Toward the African Revolution (1964)'

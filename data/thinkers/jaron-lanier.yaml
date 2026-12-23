@@ -1,0 +1,51 @@
+id: jaron-lanier
+name: 'Jaron Lanier'
+kind: writer
+tier: 3
+born: { year: 1960 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy, politics, music]
+wikidata: Q92862
+summary: >-
+  The man with the dreadlocks who made virtual reality into a product and a dream, collects
+  instruments from all over the world, and quarrels with his friends. A person is not a gadget,
+  and the crowd is not a mind. If the giants live from what we tell them, they ought to pay us for
+  it. Better still, delete your accounts.
+works:
+  - { title: 'You Are Not a Gadget', date: { year: 2010 } }
+  - { title: 'Who Owns the Future?', date: { year: 2013 } }
+  - {
+      title: 'Ten Arguments for Deleting Your Social Media Accounts Right Now',
+      date: { year: 2018 },
+    }
+image:
+  file: jaron-lanier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jaron_Lanier_1.jpg
+  license: cc-by-2.0
+  credit: vanz
+relations:
+  - type: critiqued
+    target: ray-kurzweil
+    confidence: documented
+    note: 'Called his kind of faith cybernetic totalism, a religion of engineers.'
+    sources:
+      - 'Wikipedia, Jaron Lanier'
+  - type: influenced_by
+    target: ted-nelson
+    confidence: documented
+    note: 'Would go back to his two-way links, with which small payments could find their way to the author.'
+    sources:
+      - 'Wikipedia, Jaron Lanier'
+  - type: collaborated
+    target: marvin-minsky
+    confidence: scholarly
+    note: 'Was taken in by him as a teenager without a diploma, and argued with him for thirty years.'
+    sources:
+      - 'Jaron Lanier, Dawn of the New Everything (2017)'

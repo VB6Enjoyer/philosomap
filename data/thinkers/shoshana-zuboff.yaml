@@ -1,0 +1,48 @@
+id: shoshana-zuboff
+name: 'Shoshana Zuboff'
+kind: psychologist
+tier: 3
+born: { year: 1951 }
+origin: { place: 'New England', modern_country: 'United States' }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [psychology, economics, politics]
+wikidata: Q15953956
+summary: >-
+  In the 1980s she sat with clerks and paper-mill workers as the screens came in, and saw that a
+  machine which automates also informs, and that bosses liked only the first. Thirty years later
+  she gave a name to the business of Google and Facebook: our experience is taken for free, turned
+  into forecasts of what we will do, and sold. The next step is to make us do it.
+works:
+  - { title: 'In the Age of the Smart Machine', date: { year: 1988 } }
+  - { title: 'The Age of Surveillance Capitalism', date: { year: 2019 } }
+image:
+  file: shoshana-zuboff.jpg
+  source: https://commons.wikimedia.org/wiki/File:Shoshana_Zuboff_at_Alexander_von_Humboldt_Institut.jpg
+  license: cc-by-3.0
+  credit: Alexander von Humboldt Institut for internet and society
+relations:
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: 'Leans on her account of how what is unprecedented gets missed, and of a new form of power that is not yet total.'
+    sources:
+      - 'Shoshana Zuboff, The Age of Surveillance Capitalism (2019)'
+  - type: critiqued
+    target: skinner
+    confidence: documented
+    note: 'Was at Harvard with him, and finds his dream of a science of behaviour come true in Silicon Valley.'
+    sources:
+      - 'Shoshana Zuboff, The Age of Surveillance Capitalism (2019), chapter 12'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Calls surveillance capitalism a vampire, as he did capital, but one that feeds on experience instead of on work.'
+    sources:
+      - 'Shoshana Zuboff, The Age of Surveillance Capitalism (2019)'
+  - type: influenced_by
+    target: karl-polanyi
+    confidence: documented
+    note: 'Adds to his three false goods, land, labour and money, a fourth: behaviour.'
+    sources:
+      - 'Shoshana Zuboff, The Age of Surveillance Capitalism (2019), chapter 3'

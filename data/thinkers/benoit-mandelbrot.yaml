@@ -1,0 +1,51 @@
+id: benoit-mandelbrot
+name: 'Benoit Mandelbrot'
+kind: mathematician
+tier: 2
+born: { year: 1924 }
+died: { year: 2010 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+schools: [complexity-theory]
+fields: [mathematics, economics]
+wikidata: Q101740
+summary: >-
+  Clouds are not spheres, mountains are not cones, and lightning does not travel in a straight
+  line. How long is the coast of Britain? That depends on the ruler, he said, and made a geometry
+  of such things, with a computer at IBM and very good pictures. He had hidden from the Nazis in
+  France as a boy. He also warned bankers that wild days come far more often than their formulas
+  say. They did not listen.
+works:
+  - { title: 'How Long Is the Coast of Britain?', date: { year: 1967 } }
+  - { title: 'The Fractal Geometry of Nature', date: { year: 1982 } }
+  - { title: 'The (Mis)behaviour of Markets', date: { year: 2004 } }
+image:
+  file: benoit-mandelbrot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot_mg_1804-d.jpg
+  license: cc-by-sa-2.0-fr
+  credit: Rama
+relations:
+  - type: collaborated
+    target: john-von-neumann
+    confidence: documented
+    note: 'Was brought to Princeton by him in 1953, as the last one he sponsored there.'
+    sources:
+      - 'Wikipedia, Benoit Mandelbrot'
+  - type: collaborated
+    target: jean-piaget
+    confidence: documented
+    note: 'Worked with him in Geneva in the 1950s, at his centre for the theory of knowledge.'
+    sources:
+      - 'Wikipedia, Benoit Mandelbrot'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: scholarly
+    note: 'Was sent to his Cybernetics, and looked for a like kingdom of his own.'
+    sources:
+      - 'Benoit Mandelbrot, The Fractalist (2012)'
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Named him as one who had already thought of lines that look the same at every scale.'
+    sources:
+      - 'Benoit Mandelbrot, The Fractal Geometry of Nature (1982), chapter 41'

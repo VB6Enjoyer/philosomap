@@ -1,0 +1,44 @@
+id: tim-berners-lee
+name: 'Tim Berners-Lee'
+kind: scientist
+tier: 2
+born: { year: 1955 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [free-culture, interactive-computing]
+fields: [natural-philosophy]
+wikidata: Q80
+summary: >-
+  He wished to find his colleagues' notes at CERN, and proposed a web of pages on any machine,
+  joined by links. Vague, but exciting, wrote his boss on the paper. In 1993 it was given away for
+  nothing, which is why it won. He has been trying ever since to save it from the companies that
+  grew on it and from the states that watch it. This is for everyone, he typed at the Olympic
+  opening of 2012.
+works:
+  - { title: 'Information Management: A Proposal', date: { year: 1989 } }
+  - { title: 'Weaving the Web', date: { year: 1999 } }
+image:
+  file: tim-berners-lee.jpg
+  source: https://commons.wikimedia.org/wiki/File:LS3_4919_(cropped).jpg
+  license: cc-by-2.0
+  credit: Web Summit
+relations:
+  - type: influenced_by
+    target: ted-nelson
+    confidence: documented
+    note: 'Came to hypertext by himself, and named him with Bush and Engelbart as those who had seen it before.'
+    sources:
+      - 'Tim Berners-Lee, Weaving the Web (1999), chapter 1'
+  - type: influenced_by
+    target: douglas-engelbart
+    confidence: documented
+    note: 'Named his oN-Line System of the 1960s, with its links and its mouse, among the forerunners of the Web.'
+    sources:
+      - 'Tim Berners-Lee, Weaving the Web (1999), chapter 1'
+  - type: influenced_by
+    target: vannevar-bush
+    confidence: documented
+    note: 'Puts the memex at the head of the story.'
+    sources:
+      - 'Tim Berners-Lee, Weaving the Web (1999), chapter 1'

@@ -1,0 +1,47 @@
+id: warren-weaver
+name: 'Warren Weaver'
+kind: mathematician
+tier: 4
+born: { year: 1894 }
+died: { year: 1978 }
+origin:
+  { place: 'Reedsburg', modern_country: 'United States', coordinates: { lat: 43.53, lon: -90.0 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [mathematics, natural-philosophy]
+wikidata: Q510591
+summary: >-
+  The mathematician who, at the Rockefeller Foundation, decided for two decades which biology
+  would be paid for, and who gave molecular biology its name in print. He explained Shannon's
+  theory to everybody else, and in a memorandum of 1949 he proposed that computers could translate
+  languages. He also collected Alice in Wonderland in as many languages as he could find.
+works:
+  - {
+      title: 'Recent Contributions to the Mathematical Theory of Communication',
+      date: { year: 1949 },
+    }
+  - { title: 'Science and Complexity', date: { year: 1948 } }
+image:
+  file: warren-weaver.jpg
+  source: https://commons.wikimedia.org/wiki/File:Warren_Weaver.jpg
+  license: public-domain
+  credit: Donald Cooksey; National Archives
+relations:
+  - type: collaborated
+    target: claude-shannon
+    confidence: documented
+    note: 'Wrote the essay for the general reader that shares the covers of The Mathematical Theory of Communication.'
+    sources:
+      - 'Wikipedia, Warren Weaver'
+  - type: influenced_by
+    target: warren-mcculloch
+    confidence: documented
+    note: 'The second of the four proposals of his translation memorandum rests on the nerve nets of McCulloch and Pitts.'
+    sources:
+      - 'Wikipedia, Warren Weaver'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Asked him first whether a computer could translate. Wiener thought that words were too vague for it.'
+    sources:
+      - 'Warren Weaver, Translation (1949)'

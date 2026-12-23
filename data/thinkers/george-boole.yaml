@@ -1,0 +1,46 @@
+id: george-boole
+name: 'George Boole'
+kind: mathematician
+tier: 2
+born: { year: 1815 }
+died: { year: 1864 }
+origin:
+  { place: 'Lincoln', modern_country: 'United Kingdom', coordinates: { lat: 53.25, lon: -0.55 } }
+eras: [nineteenth-century]
+fields: [logic, mathematics, philosophy-of-mind]
+wikidata: Q134661
+summary: >-
+  A shoemaker's son from Lincoln who left school at sixteen, taught himself mathematics, and
+  became a professor in Cork. He turned logic into algebra: let one stand for everything and
+  nought for nothing, and an argument becomes a sum. He thought that he was writing down the laws
+  of thought. He died of a chill, after lecturing in wet clothes.
+key_ideas:
+  - title: 'The algebra of logic'
+    text: 'Classes can be added and multiplied like numbers, but with one new law: a thing taken twice is still itself. From that law follows that nothing both is and is not.'
+works:
+  - { title: 'The Mathematical Analysis of Logic', date: { year: 1847 } }
+  - { title: 'An Investigation of the Laws of Thought', date: { year: 1854 } }
+image:
+  file: george-boole.png
+  source: https://commons.wikimedia.org/wiki/File:Photo_of_George_Boole_standing.png
+  license: public-domain
+  credit: Samuel Prout Newcombe (c1824-1912)
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Did not wish to overthrow him, but to give his logic a mathematical foundation and to carry it further.'
+    sources:
+      - 'Wikipedia, George Boole'
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Came after him to the idea of a calculus of reasoning. When he learned of it he felt, said his wife, as if Leibniz had come and shaken hands with him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "George Boole"'
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: 'Tested his Ethics by his algebra, and found gaps in the proofs.'
+    sources:
+      - 'George Boole, An Investigation of the Laws of Thought (1854), chapter 13'

@@ -1,0 +1,37 @@
+id: konrad-zuse
+name: 'Konrad Zuse'
+kind: scientist
+tier: 3
+born: { year: 1910 }
+died: { year: 1995 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.48, lon: 13.31 } }
+eras: [contemporary]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q60093
+summary: >-
+  The engineer who hated calculating, and began to build machines for it in his parents' flat in
+  Berlin. His Z3 of 1941 was the first working computer that followed a program. Bombs destroyed
+  it. His money came partly from the aircraft industry of the Nazi state, and he never said that
+  this had troubled him. He designed the first high-level language, and in 1969 asked whether the
+  universe itself is being computed.
+works:
+  - { title: 'Plankalkül', date: { year: 1945 } }
+  - { title: 'Rechnender Raum', date: { year: 1969 } }
+image:
+  file: konrad-zuse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Konrad_Zuse_(1992).jpg
+  license: cc-by-sa-3.0
+  credit: Wolfgang Hunscher, Dortmund
+relations:
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Took up two of his dreams, the binary numbers and the calculus of thought.'
+    sources:
+      - 'Konrad Zuse, The Computer – My Life (1984)'
+  - type: collaborated
+    target: turing
+    confidence: traditional
+    note: 'Met him in Göttingen in 1947, by one account, in a sort of examination with the British asking the questions.'
+    sources:
+      - 'Wikipedia, Konrad Zuse'

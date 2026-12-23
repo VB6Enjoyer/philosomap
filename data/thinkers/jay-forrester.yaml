@@ -1,0 +1,28 @@
+id: jay-forrester
+name: 'Jay Forrester'
+kind: scientist
+tier: 3
+born: { year: 1918 }
+died: { year: 2016 }
+origin:
+  { place: 'Anselmo', modern_country: 'United States', coordinates: { lat: 41.62, lon: -99.86 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [natural-philosophy, economics]
+wikidata: Q92763
+summary: >-
+  He helped to invent the magnetic memory of early computers, and then thought that the big
+  problems were elsewhere. He put factories, cities and at last the world into loops of stocks and
+  flows, and found that common sense usually pushes the lever in the wrong direction. On the plane
+  home from a meeting of the Club of Rome he sketched the model that would forecast collapse.
+works:
+  - { title: 'Industrial Dynamics', date: { year: 1961 } }
+  - { title: 'Urban Dynamics', date: { year: 1969 } }
+  - { title: 'World Dynamics', date: { year: 1971 } }
+relations:
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: scholarly
+    note: 'Built his system dynamics out of the servomechanisms of the war, as Wiener had built cybernetics.'
+    sources:
+      - 'Jay W. Forrester, Industrial Dynamics (1961)'

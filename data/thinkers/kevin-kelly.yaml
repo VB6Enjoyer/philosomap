@@ -1,0 +1,36 @@
+id: kevin-kelly
+name: 'Kevin Kelly'
+kind: writer
+tier: 4
+born: { year: 1952 }
+origin: { place: 'Pennsylvania', modern_country: 'United States' }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [politics, metaphysics]
+wikidata: Q2707355
+summary: >-
+  The first executive editor of Wired, who thinks of technology as the seventh kingdom of life. He
+  calls it the technium, and says that it wants what living things want: more kinds, more
+  connections, more freedom. A Christian since a night in Jerusalem, he admires the Amish, who
+  test a gadget on their neighbours before they let it in.
+works:
+  - { title: 'Out of Control', date: { year: 1992 } }
+  - { title: 'What Technology Wants', date: { year: 2010 } }
+image:
+  file: kevin-kelly.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kevin_Kelly_in_2022.jpg
+  license: cc-by-sa-4.0
+  credit: Cmichel67
+relations:
+  - type: collaborated
+    target: stewart-brand
+    confidence: documented
+    note: 'Was hired by him in 1983 to edit the later catalogs and the review.'
+    sources:
+      - 'Wikipedia, Kevin Kelly (editor)'
+  - type: influenced_by
+    target: teilhard-de-chardin
+    confidence: scholarly
+    note: 'Tells, as he did, of a mind that wraps itself round the Earth, this time in cables.'
+    sources:
+      - 'Kevin Kelly, What Technology Wants (2010)'

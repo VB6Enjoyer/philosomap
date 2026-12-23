@@ -1,0 +1,41 @@
+id: vine-deloria
+name: 'Vine Deloria Jr.'
+kind: writer
+tier: 2
+born: { year: 1933 }
+died: { year: 2005 }
+origin:
+  { place: 'Martin', modern_country: 'United States', coordinates: { lat: 43.17, lon: -101.73 } }
+eras: [contemporary]
+schools: [indigenous-thought]
+fields: [philosophy-of-religion, politics, history]
+wikidata: Q250240
+summary: >-
+  Custer died for your sins, said the Sioux theologian to white America in 1969, and added that
+  Indians had been cursed above all other people in history: they had anthropologists. A religion
+  of time asks when God acted, he wrote later, but a religion of place asks where, and only the
+  second can teach one how to live there. Scientists objected, with good reason, when he denied
+  that his ancestors had come from Asia and held that they had known the dinosaurs.
+works:
+  - { title: 'Custer Died for Your Sins', date: { year: 1969 } }
+  - { title: 'God Is Red', date: { year: 1973 } }
+  - { title: 'Red Earth, White Lies', date: { year: 1995 } }
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Told the left that Marxism too was a Western religion with one road for all.'
+    sources:
+      - 'Wikipedia, Vine Deloria Jr.'
+  - type: debated
+    target: jung
+    confidence: documented
+    note: 'Wrote his last book on what Jung had seen among the Pueblos, and what he had missed.'
+    sources:
+      - 'Wikipedia, Vine Deloria Jr.'
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: scholarly
+    note: 'Found in his world of events a neighbour of Sioux thought.'
+    sources:
+      - 'Vine Deloria Jr., The Metaphysics of Modern Existence (1979)'

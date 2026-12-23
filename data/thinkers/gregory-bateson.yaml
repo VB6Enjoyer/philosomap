@@ -7,6 +7,7 @@ died: { year: 1980 }
 origin:
   { place: 'Grantchester', modern_country: 'United Kingdom', coordinates: { lat: 52.18, lon: 0.1 } }
 eras: [contemporary]
+schools: [cybernetics]
 fields: [philosophy-of-mind, philosophy-of-science, psychology]
 wikidata: Q314252
 summary: >-
@@ -33,5 +34,23 @@ relations:
     target: william-blake
     confidence: scholarly
     note: "Quoted him all his life against 'single vision'."
+    sources:
+      - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Learned cybernetics from him at the Macy conferences, and called it the biggest bite out of the fruit of the Tree of Knowledge in two thousand years.'
+    sources:
+      - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'
+  - type: influenced_by
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Met with him at the same conferences, and long kept up the talk.'
+    sources:
+      - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'
+  - type: influenced_by
+    target: ross-ashby
+    confidence: documented
+    note: 'Used his homeostat to think about habits, and about what happens to a society that has no slack left.'
     sources:
       - 'Gregory Bateson, Steps to an Ecology of Mind (1972)'

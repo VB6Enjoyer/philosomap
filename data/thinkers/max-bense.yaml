@@ -1,0 +1,55 @@
+id: max-bense
+name: 'Max Bense'
+kind: philosopher
+tier: 3
+born: { year: 1910 }
+died: { year: 1990 }
+origin: { place: 'Strasbourg', modern_country: 'France', coordinates: { lat: 48.58, lon: 7.75 } }
+eras: [contemporary]
+schools: [semiotic]
+fields: [aesthetics, philosophy-of-language, philosophy-of-science]
+wikidata: Q62373
+summary: >-
+  A physicist who called himself an existential rationalist, and made of Stuttgart a place where
+  poets sat with programmers. Beauty, he thought, could be measured, as order is, with the means
+  of Shannon. In 1965 he opened in his seminar room the first show of computer drawings; when the
+  painters present got angry he called them artificial art, to calm them.
+works:
+  - { title: 'Aesthetica', date: { year: 1954 } }
+  - { title: 'Theorie der Texte', date: { year: 1962 } }
+image:
+  file: max-bense.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_bense.jpg
+  license: cc-by-sa-3.0-de
+  credit: Elisabeth Walther-Bense
+relations:
+  - type: influenced_by
+    target: claude-shannon
+    confidence: scholarly
+    note: 'Took over his entropy to measure how surprising a poem is.'
+    sources:
+      - 'Max Bense, Aesthetica (1965)'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Brought his theory of signs to Germany.'
+    sources:
+      - 'Wikipedia (German), Max Bense'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Was the first in Germany to use his work, the language-games included, in aesthetics.'
+    sources:
+      - 'Wikipedia, Max Bense'
+  - type: critiqued
+    target: adorno
+    confidence: documented
+    note: 'Quarrelled with him over technology: one needs neither to believe in progress nor to refuse it.'
+    sources:
+      - 'Wikipedia, Max Bense'
+  - type: influenced_by
+    target: walter-benjamin
+    confidence: documented
+    note: 'Took from him his sober view of what machines do to art.'
+    sources:
+      - 'Wikipedia, Max Bense'

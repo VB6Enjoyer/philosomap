@@ -1,0 +1,46 @@
+id: j-c-r-licklider
+name: 'J. C. R. Licklider'
+alt_names: ['Joseph Carl Robnett Licklider']
+kind: psychologist
+tier: 3
+born: { year: 1915 }
+died: { year: 1990 }
+origin:
+  { place: 'St. Louis', modern_country: 'United States', coordinates: { lat: 38.63, lon: -90.2 } }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy, psychology]
+wikidata: Q92778
+summary: >-
+  A psychologist of hearing, called Lick by everyone, who timed his own thinking and found that
+  most of it was clerical. People should set the goals, he wrote in 1960, and computers do the
+  routine work, side by side and in real time. With the money of the Pentagon he paid the people
+  who built that world, and addressed his memos about linking their machines to the Intergalactic
+  Computer Network.
+works:
+  - { title: 'Man-Computer Symbiosis', date: { year: 1960 } }
+  - { title: 'The Computer as a Communication Device', date: { year: 1968 } }
+image:
+  file: j-c-r-licklider.jpg
+  source: https://commons.wikimedia.org/wiki/File:J._C._R._Licklider.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Went to his circle in Cambridge every week.'
+    sources:
+      - 'M. Mitchell Waldrop, The Dream Machine (2001)'
+  - type: collaborated
+    target: douglas-engelbart
+    confidence: documented
+    note: 'Paid for his laboratory when hardly anyone else would.'
+    sources:
+      - 'Wikipedia, J. C. R. Licklider'
+  - type: collaborated
+    target: john-mccarthy
+    confidence: scholarly
+    note: 'Pushed with him for computers that many people could use at the same time.'
+    sources:
+      - 'M. Mitchell Waldrop, The Dream Machine (2001)'

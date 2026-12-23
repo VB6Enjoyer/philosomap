@@ -1,0 +1,46 @@
+id: andrey-kolmogorov
+name: 'Andrey Kolmogorov'
+native_name: Андрей Колмогоров
+kind: mathematician
+tier: 2
+born: { year: 1903 }
+died: { year: 1987 }
+origin: { place: 'Tambov', modern_country: 'Russia', coordinates: { lat: 52.72, lon: 41.45 } }
+eras: [contemporary]
+fields: [mathematics, natural-philosophy]
+wikidata: Q153224
+summary: >-
+  He gave probability its axioms in 1933, in sixty pages, and with that put chance among the rest
+  of mathematics. Later he asked when a single row of numbers is random, and answered: when there
+  is no shorter way of describing it than writing it down. In 1936 he was among the students who
+  testified against their teacher Luzin. He gave his last years to a school for gifted children.
+works:
+  - { title: 'Foundations of the Theory of Probability', date: { year: 1933 } }
+  - {
+      title: 'Three Approaches to the Definition of the Concept Quantity of Information',
+      date: { year: 1965 },
+    }
+image:
+  file: andrey-kolmogorov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrej_Nikolajewitsch_Kolmogorov.jpg
+  license: cc-by-sa-2.0-de
+  credit: Konrad Jacobs
+relations:
+  - type: influenced_by
+    target: claude-shannon
+    confidence: documented
+    note: "Told Soviet readers that Shannon's work was mathematics and not engineers' talk, and gave information a second meaning."
+    sources:
+      - 'Andrey Kolmogorov, preface to the Russian edition of Claude Shannon, Works on Information Theory and Cybernetics (1963)'
+  - type: influenced_by
+    target: richard-von-mises
+    confidence: documented
+    note: 'Took from him how the calculus touches the world, and gave a better answer to his question of what chance is.'
+    sources:
+      - 'Andrey Kolmogorov, Foundations of the Theory of Probability (1933), section 2'
+  - type: influenced_by
+    target: hilbert
+    confidence: documented
+    note: 'Did for probability what Hilbert had asked for in his sixth problem.'
+    sources:
+      - 'Andrey Kolmogorov, Foundations of the Theory of Probability (1933)'

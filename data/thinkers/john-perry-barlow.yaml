@@ -1,0 +1,42 @@
+id: john-perry-barlow
+name: 'John Perry Barlow'
+kind: writer
+tier: 3
+born: { year: 1947 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'Sublette County',
+    modern_country: 'United States',
+    coordinates: { lat: 42.76, lon: -109.92 },
+  }
+eras: [contemporary]
+schools: [free-culture, cypherpunk]
+fields: [politics, literature]
+wikidata: Q534428
+summary: >-
+  A cattle rancher from Wyoming who wrote songs for the Grateful Dead and helped a Republican
+  named Cheney into Congress. After an FBI man came to ask him about stolen software he helped to
+  found the Electronic Frontier Foundation. In Davos in 1996 he told the governments of the
+  industrial world, weary giants of flesh and steel, that they had no sovereignty where we gather.
+works:
+  - { title: 'The Economy of Ideas', date: { year: 1994 } }
+  - { title: 'A Declaration of the Independence of Cyberspace', date: { year: 1996 } }
+image:
+  file: john-perry-barlow.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Perry_Barlow_2012.jpg
+  license: cc-by-2.0
+  credit: Mohamed Nanabhay from Qatar; John Perry Barlow
+relations:
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'Quotes his letter on ideas, which like a candle light another and lose nothing, and borrowed his declaration as well.'
+    sources:
+      - 'John Perry Barlow, The Economy of Ideas, Wired (March 1994)'
+  - type: influenced_by
+    target: teilhard-de-chardin
+    confidence: documented
+    note: 'Read him as a student, and thought that the net was his noosphere growing its nerves.'
+    sources:
+      - 'John Perry Barlow, Mother American Night (2018)'

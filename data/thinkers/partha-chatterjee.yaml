@@ -1,0 +1,44 @@
+id: partha-chatterjee
+name: 'Partha Chatterjee'
+kind: sociologist
+tier: 3
+born: { year: 1947 }
+origin: { place: 'Kolkata', modern_country: 'India', coordinates: { lat: 22.57, lon: 88.37 } }
+eras: [contemporary]
+schools: [subaltern-studies, postcolonial-theory]
+fields: [politics, history]
+wikidata: Q2335595
+summary: >-
+  The political scientist of Calcutta who asked: whose imagined community? If the rest of the
+  world may only choose among models that Europe has already made, he wrote, what is left for it
+  to imagine? In most of the world, moreover, people meet the state not as citizens with rights
+  but as populations: squatters who bargain for water and light.
+works:
+  - { title: 'Nationalist Thought and the Colonial World', date: { year: 1986 } }
+  - { title: 'The Nation and Its Fragments', date: { year: 1993 } }
+  - { title: 'The Politics of the Governed', date: { year: 2004 } }
+relations:
+  - type: collaborated
+    target: ranajit-guha
+    confidence: documented
+    note: 'One of the founders of the Subaltern Studies group round him.'
+    sources:
+      - 'Wikipedia, Subaltern Studies'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Told the story of Indian nationalism as a passive revolution, his word for a change from above.'
+    sources:
+      - 'Partha Chatterjee, Nationalist Thought and the Colonial World (1986)'
+  - type: critiqued
+    target: gandhi
+    confidence: documented
+    note: 'Read Hind Swaraj as the one real break with the thought of Europe, which was then used to bring the peasants in behind a state it had condemned.'
+    sources:
+      - 'Partha Chatterjee, Nationalist Thought and the Colonial World (1986), chapter 4'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Used his government of populations to describe the politics of the poor.'
+    sources:
+      - 'Partha Chatterjee, The Politics of the Governed (2004)'

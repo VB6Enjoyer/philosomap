@@ -1,0 +1,37 @@
+id: felwine-sarr
+name: 'Felwine Sarr'
+kind: economist
+tier: 4
+born: { year: 1972 }
+origin:
+  { place: 'Île de Guior', modern_country: 'Senegal', coordinates: { lat: 13.83, lon: -16.7 } }
+eras: [contemporary]
+schools: [african-philosophy]
+fields: [economics, metaphysics, literature]
+wikidata: Q16635979
+summary: >-
+  An economist from an island in the Saloum, who plays the guitar and writes novels, and says that
+  Africa has nobody to catch up with. In 2018, with the art historian Bénédicte Savoy, he told the
+  French president to give back what had been taken in the colonies. The first twenty-six objects
+  went home to Benin three years later.
+works:
+  - { title: 'Afrotopia', date: { year: 2016 } }
+  - { title: 'The Restitution of African Cultural Heritage', date: { year: 2018 } }
+image:
+  file: felwine-sarr.jpg
+  source: https://commons.wikimedia.org/wiki/File:Felwine_Sarr_en_2021.jpg
+  license: cc-by-4.0
+  credit: Francesca Mantovani/Éditions Gallimard
+relations:
+  - type: collaborated
+    target: mbembe
+    confidence: documented
+    note: 'Founded with him the Workshops of Thought in Dakar.'
+    sources:
+      - 'Wikipedia, Felwine Sarr'
+  - type: influenced_by
+    target: fanon
+    confidence: scholarly
+    note: 'Took over his closing call, to leave Europe and try something new.'
+    sources:
+      - 'Felwine Sarr, Afrotopia (2016)'
