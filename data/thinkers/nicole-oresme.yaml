@@ -1,0 +1,46 @@
+id: nicole-oresme
+name: Nicole Oresme
+kind: philosopher
+tier: 3
+born: { year: 1325 }
+died: { year: 1382 }
+origin:
+  { place: 'Fleury-sur-Orne', modern_country: France, coordinates: { lat: 49.15, lon: -0.37 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [economics, natural-philosophy, mathematics]
+wikidata: Q310777
+summary: >-
+  French scholar, bishop of Lisieux and counsellor of Charles V, for whom he put Aristotle into
+  French. His treatise on money told kings that the coinage belongs to those who use it. In
+  physics he drew motion as a figure, two centuries before Galileo, and weighed the case for a
+  turning earth before setting it aside.
+key_ideas:
+  - title: 'Money belongs to the community'
+    text: 'A prince stamps the coin but does not own it, and to debase it for gain is a kind of tyranny.'
+  - title: 'Drawing change'
+    text: 'A quality that varies can be shown as a figure, with its extent along the base and its strength as the height.'
+works:
+  - {
+      title: 'A Treatise on the Origin, Nature, Law and Alterations of Money',
+      date: { year: 1355 },
+    }
+  - { title: 'The Book of the Heavens and the World', date: { year: 1377 } }
+image:
+  file: nicole-oresme.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oresme.jpg
+  license: public-domain
+  credit: Nicole Oresme / Aristotle
+relations:
+  - type: influenced_by
+    target: buridan
+    confidence: scholarly
+    note: "Turned Buridan's account of money, as a commodity valued for its metal, against the French kings' debasements. Rothbard calls Buridan his mentor."
+    sources:
+      - 'Murray N. Rothbard, Economic Thought Before Adam Smith (1995), ch. 3.3'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Ethics and Politics into French for Charles V, with his own glosses.'
+    sources:
+      - 'Wikipedia, Nicole Oresme'

@@ -1,0 +1,34 @@
+id: gershom-carmichael
+name: Gershom Carmichael
+kind: philosopher
+tier: 4
+born: { year: 1672 }
+died: { year: 1729 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [ethics, law, logic]
+wikidata: Q1514998
+summary: >-
+  First professor of moral philosophy at Glasgow, son of a minister driven out of Scotland. He
+  taught natural law from Pufendorf, whom he annotated and corrected, and handed the subject on to
+  Hutcheson and so to Adam Smith's Scotland.
+key_ideas:
+  - title: 'Natural law in the classroom'
+    text: 'Duties and rights are to be reasoned out from human nature, and that is where a course in morals should begin.'
+works:
+  - { title: "Notes on Pufendorf's Duty of Man and Citizen", date: { year: 1718 } }
+relations:
+  - type: influenced_by
+    target: pufendorf
+    confidence: documented
+    note: 'Taught from his De officio and published it with notes and corrections that his pupils prized above the book.'
+    sources:
+      - 'Murray N. Rothbard, Economic Thought Before Adam Smith (1995), ch. 15.1'
+      - 'Wikipedia, Gershom Carmichael'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "Joined Locke's account of the understanding to the older logic in his textbook."
+    sources:
+      - 'Wikipedia, Gershom Carmichael'

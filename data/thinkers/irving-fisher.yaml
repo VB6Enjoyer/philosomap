@@ -1,0 +1,48 @@
+id: irving-fisher
+name: Irving Fisher
+kind: economist
+tier: 3
+born: { year: 1867 }
+died: { year: 1947 }
+origin:
+  {
+    place: 'Saugerties, New York',
+    modern_country: United States,
+    coordinates: { lat: 42.08, lon: -73.95 },
+  }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics, mathematics]
+wikidata: Q312739
+summary: >-
+  American economist who gave the theory of interest and the quantity theory of money the form
+  still taught. Days before the crash of 1929 he said shares stood on a permanently high plateau;
+  ruined, he explained the slump by debts that grow heavier as prices fall. He also led the
+  American Eugenics Society, which wanted the so-called unfit kept from having children.
+key_ideas:
+  - title: 'Impatience and opportunity'
+    text: 'Interest balances our wish to have things now against what we could earn by waiting.'
+  - title: 'Debt deflation'
+    text: 'When everyone sells to pay debts prices fall, so that the debts weigh more the more is paid.'
+works:
+  - { title: 'The Purchasing Power of Money', date: { year: 1911 } }
+  - { title: 'The Theory of Interest', date: { year: 1930 } }
+  - { title: 'The Debt-Deflation Theory of Great Depressions', date: { year: 1933 } }
+image:
+  file: irving-fisher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Irvingfisher.jpg
+  license: public-domain
+  credit: Bain News Service
+relations:
+  - type: studied_under
+    target: william-graham-sumner
+    confidence: documented
+    note: 'Sumner advised his thesis at Yale, together with the physicist Willard Gibbs.'
+    sources:
+      - 'Wikipedia, Irving Fisher'
+  - type: influenced_by
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Dedicated The Theory of Interest to him and to John Rae, who, he said, laid the foundations he tried to build on.'
+    sources:
+      - 'Irving Fisher, The Theory of Interest (1930), dedication'

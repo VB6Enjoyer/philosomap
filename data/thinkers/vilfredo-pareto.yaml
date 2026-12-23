@@ -6,7 +6,7 @@ born: { year: 1848 }
 died: { year: 1923 }
 origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
 eras: [nineteenth-century, contemporary]
-schools: [elite-theory]
+schools: [elite-theory, neoclassical-economics]
 fields: [economics, politics, mathematics]
 wikidata: Q11031
 summary: >-
@@ -52,3 +52,9 @@ relations:
     note: 'Quarrelled over which of them had first found the ruling class; Mosca had.'
     sources:
       - 'Wikipedia, Italian school of elitism'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: 'Succeeded him at Lausanne in 1893 and built his own economics on the equations of general equilibrium.'
+    sources:
+      - 'Wikipedia, Léon Walras'

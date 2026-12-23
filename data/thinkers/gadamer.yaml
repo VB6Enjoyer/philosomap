@@ -1,0 +1,53 @@
+id: gadamer
+name: Hans-Georg Gadamer
+kind: philosopher
+tier: 2
+born: { year: 1900 }
+died: { year: 2002 }
+origin: { place: 'Marburg', modern_country: Germany, coordinates: { lat: 50.8, lon: 8.77 } }
+eras: [contemporary]
+fields: [epistemology, aesthetics, history, philosophy-of-language]
+wikidata: Q76356
+summary: >-
+  German philosopher who asked what happens when we understand a text, a picture or another
+  person. We never begin from nothing, he argued, but from what our own past has led us to expect,
+  and good reading lets the text correct it. He stayed out of the Nazi party but made his career
+  under it, and how far he went along is still disputed.
+key_ideas:
+  - title: 'Fusion of horizons'
+    text: 'To understand something from another age is neither to leave our own nor to swallow the other, but to let the two widen into one.'
+  - title: 'Prejudice as a beginning'
+    text: 'We judge beforehand in order to judge at all. The question is which of those judgments survive the encounter.'
+works:
+  - { title: 'Truth and Method', date: { year: 1960 } }
+  - { title: 'The Beginning of Philosophy', date: { year: 1996 } }
+image:
+  file: gadamer.png
+  source: https://commons.wikimedia.org/wiki/File:Hans_Gadamer.png
+  license: cc-by-sa-3.0
+  credit: Oto Vega Ponce
+relations:
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'Went to Freiburg to study with him in 1923, followed him to Marburg and wrote his habilitation under him.'
+    sources:
+      - 'Wikipedia, Hans-Georg Gadamer'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wrote on him all his life, and found in the give and take of the dialogues the pattern of all understanding.'
+    sources:
+      - 'Wikipedia, Hans-Georg Gadamer'
+  - type: debated
+    target: habermas
+    confidence: documented
+    note: 'Habermas objected that tradition can carry domination as well as sense; Gadamer replied that no critic stands outside tradition.'
+    sources:
+      - 'Wikipedia, Hans-Georg Gadamer'
+  - type: debated
+    target: derrida
+    confidence: documented
+    note: "Met in Paris in 1981, where Derrida doubted the good will to understand on which Gadamer's hermeneutics rests."
+    sources:
+      - 'Wikipedia, Hans-Georg Gadamer'

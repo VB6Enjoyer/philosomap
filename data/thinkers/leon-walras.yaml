@@ -1,0 +1,35 @@
+id: leon-walras
+name: Léon Walras
+kind: economist
+tier: 2
+born: { year: 1834 }
+died: { year: 1910 }
+origin: { place: 'Évreux', modern_country: France, coordinates: { lat: 49.02, lon: 1.15 } }
+eras: [nineteenth-century]
+schools: [neoclassical-economics]
+fields: [economics, mathematics]
+wikidata: Q13509
+summary: >-
+  French economist who, at Lausanne, wrote down the whole economy as one set of equations in which
+  every price depends on every other. He thought pure theory showed how free competition satisfies
+  wants, and yet wanted the state to buy up the land and live on the rent.
+key_ideas:
+  - title: 'General equilibrium'
+    text: 'All markets hang together, so prices must be found for all of them at once.'
+  - title: 'Groping'
+    text: 'Markets feel their way to those prices, raising a price where buyers go short and lowering it where goods are left over.'
+works:
+  - { title: 'Elements of Pure Economics', date: { year: 1874 } }
+  - { title: 'Studies in Social Economics', date: { year: 1896 } }
+image:
+  file: leon-walras.jpg
+  source: https://commons.wikimedia.org/wiki/File:L%C3%A9on_Walras.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: antoine-augustin-cournot
+    confidence: documented
+    note: "His father's old schoolfellow, from whom he learned to treat economics mathematically and whose demand curve he extended to many goods."
+    sources:
+      - 'Wikipedia, Léon Walras'

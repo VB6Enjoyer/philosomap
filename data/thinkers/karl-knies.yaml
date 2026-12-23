@@ -1,0 +1,36 @@
+id: karl-knies
+name: Karl Knies
+kind: economist
+tier: 4
+born: { year: 1821 }
+died: { year: 1898 }
+origin: { place: 'Marburg', modern_country: Germany, coordinates: { lat: 50.8, lon: 8.77 } }
+eras: [nineteenth-century]
+schools: [german-historical-school]
+fields: [economics, history]
+wikidata: Q64265
+summary: >-
+  German economist at Heidelberg for thirty years, and the most theoretical of the older
+  Historical School. His seminar reached further than his books: Böhm-Bawerk and Wieser, John
+  Bates Clark and Richard Ely all passed through it.
+key_ideas:
+  - title: 'No economics for all times'
+    text: 'The laws economists find belong to the age and people they study, as does the self-interest they start from.'
+works:
+  - {
+      title: 'Political Economy from the Standpoint of the Historical Method',
+      date: { year: 1853 },
+    }
+  - { title: 'Money and Credit', date: { year: 1873 } }
+image:
+  file: karl-knies.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Knies_(HeidICON_28694)_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Ed. Schultze Hofphotograph Heidelberg Plöckstrasse 79; HeidICON via Prometheus
+relations:
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: "Objected to the classical trust that each person's self-interest will serve the good of all."
+    sources:
+      - 'Wikipedia, Karl Knies'

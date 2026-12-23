@@ -1,0 +1,40 @@
+id: abba-lerner
+name: Abba Lerner
+kind: economist
+tier: 4
+born: { year: 1903 }
+died: { year: 1982 }
+origin: { place: 'Novoselytsia', modern_country: Ukraine, coordinates: { lat: 48.22, lon: 26.27 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q305781
+summary: >-
+  Born in Bukovina and raised in London's East End, he was a machinist, a Hebrew teacher and a
+  printer before he studied economics. A pupil of Hayek won over by Keynes, he argued that a state
+  which issues its own money should spend and tax by the results alone, never for the sake of a
+  balanced budget.
+key_ideas:
+  - title: 'Functional finance'
+    text: 'Taxes are there to stop people spending too much, not to raise money the state could print.'
+works:
+  - { title: 'The Economics of Control', date: { year: 1944 } }
+  - { title: 'Functional Finance and the Federal Debt', date: { year: 1943 } }
+image:
+  file: abba-lerner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abba_Lerner.jpg
+  license: public-domain
+  credit: Extracted from another file
+relations:
+  - type: studied_under
+    target: hayek
+    confidence: documented
+    note: 'Studied under him at the London School of Economics before going over to Keynes.'
+    sources:
+      - 'Wikipedia, Abba P. Lerner'
+      - 'Murray N. Rothbard, Keynes, the Man (2010 ed.), p. 41'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Six months at Cambridge in 1934–1935 converted him, and he became one of the first to explain the new theory.'
+    sources:
+      - 'Wikipedia, Abba P. Lerner'

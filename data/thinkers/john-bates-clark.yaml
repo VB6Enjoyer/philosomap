@@ -1,0 +1,53 @@
+id: john-bates-clark
+name: John Bates Clark
+kind: economist
+tier: 3
+born: { year: 1847 }
+died: { year: 1938 }
+origin:
+  {
+    place: 'Providence, Rhode Island',
+    modern_country: United States,
+    coordinates: { lat: 41.82, lon: -71.41 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [neoclassical-economics]
+fields: [economics, ethics]
+wikidata: Q704893
+summary: >-
+  The first American theorist with a name in Europe. A Christian critic of competition in his
+  youth, he ended by arguing that a free market pays each worker, and each unit of capital, just
+  what it adds. He saw capital as a lasting fund, not a heap of machines, and spent his last years
+  working for peace.
+key_ideas:
+  - title: 'Marginal product'
+    text: 'Under full competition each factor earns what its last unit adds to the product.'
+  - title: 'Capital as a fund'
+    text: 'Machines wear out and are replaced, while the capital in them lives on like a waterfall whose water is always new.'
+works:
+  - { title: 'The Philosophy of Wealth', date: { year: 1886 } }
+  - { title: 'The Distribution of Wealth', date: { year: 1899 } }
+image:
+  file: john-bates-clark.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Bates_Clark.jpg
+  license: public-domain
+  credit: Unknown author; Gunton's Magazine, Vol. 19, 1900
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "Said it was George's way of reckoning wages, by what labour earns on free land, that set him looking for the law of marginal product."
+    sources:
+      - 'John Bates Clark, The Distribution of Wealth (1899), preface'
+  - type: debated
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Argued with him for years over whether capital is a permanent fund or goods with a period of production.'
+    sources:
+      - 'Eugen von Böhm-Bawerk, "The Positive Theory of Capital and Its Critics", Quarterly Journal of Economics 9 (1895)'
+  - type: studied_under
+    target: karl-knies
+    confidence: documented
+    note: 'Studied under him at Heidelberg between 1872 and 1875.'
+    sources:
+      - 'Wikipedia, John Bates Clark'

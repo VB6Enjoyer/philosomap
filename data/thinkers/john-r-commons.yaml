@@ -1,0 +1,47 @@
+id: john-r-commons
+name: John R. Commons
+kind: economist
+tier: 3
+born: { year: 1862 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Hollansburg, Ohio',
+    modern_country: United States,
+    coordinates: { lat: 39.99, lon: -84.79 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [institutional-economics]
+fields: [economics, law, history]
+wikidata: Q1701606
+summary: >-
+  American economist at Wisconsin who drafted much of the state's labour law, from accident
+  insurance to unemployment pay, and wrote the history of its unions. He made the transaction, and
+  the rules that bind both sides, the unit of economics. His Races and Immigrants in America
+  ranked peoples by race and asked for the door to be narrowed.
+key_ideas:
+  - title: 'The transaction'
+    text: 'What changes hands is not a thing but the right to it, under rules that courts and custom keep working out.'
+works:
+  - { title: 'Races and Immigrants in America', date: { year: 1907 } }
+  - { title: 'Legal Foundations of Capitalism', date: { year: 1924 } }
+  - { title: 'Institutional Economics', date: { year: 1934 } }
+image:
+  file: john-r-commons.jpg
+  source: https://commons.wikimedia.org/wiki/File:JohnCommons.jpg
+  license: public-domain
+  credit: Photo Courtesy of the Department of Labor
+relations:
+  - type: studied_under
+    target: richard-t-ely
+    confidence: documented
+    note: 'His student at Johns Hopkins, who left without a degree and remained his right-hand man.'
+    sources:
+      - 'Murray N. Rothbard, The Progressive Era (2017), p. 338'
+      - 'Wikipedia, John R. Commons'
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: documented
+    note: 'Carried on the institutional economics Veblen had begun, with more faith in the law.'
+    sources:
+      - 'Wikipedia, John R. Commons'
