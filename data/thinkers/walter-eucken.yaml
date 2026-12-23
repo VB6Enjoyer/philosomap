@@ -1,0 +1,37 @@
+id: walter-eucken
+name: Walter Eucken
+kind: economist
+tier: 3
+born: { year: 1891 }
+died: { year: 1950 }
+origin: { place: 'Jena', modern_country: Germany, coordinates: { lat: 50.93, lon: 11.59 } }
+eras: [contemporary]
+schools: [ordoliberal]
+fields: [economics, politics]
+wikidata: Q38654
+summary: >-
+  The founder of the Freiburg School. He argued that every economy mixes two pure types, central
+  direction and exchange, and that competition needs a strong framework of rules. He spoke up in
+  the university senate against Heidegger's policies as rector, and in the war helped to plan an
+  economy for a Germany without Hitler.
+key_ideas:
+  - title: 'Economic orders'
+    text: 'Behind the variety of history stand a few basic forms of order, and policy should set the order rather than meddle in the process.'
+  - title: 'Against private power'
+    text: 'A cartel or a monopoly threatens freedom as a planning office does.'
+works:
+  - { title: 'The Foundations of Economics', date: { year: 1940 } }
+  - { title: 'Principles of Economic Policy', date: { year: 1952 } }
+relations:
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Opposed the policies Heidegger brought in as rector of Freiburg in 1933, and spoke against them in the university senate.'
+    sources:
+      - 'Wikipedia, Walter Eucken'
+  - type: collaborated
+    target: bonhoeffer
+    confidence: documented
+    note: "Drafted, with Adolf Lampe and Constantin von Dietze and at Bonhoeffer's request, the economic part of a secret memorandum on Germany after Hitler."
+    sources:
+      - 'Wikipedia, Walter Eucken'

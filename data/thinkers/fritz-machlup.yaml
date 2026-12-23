@@ -1,0 +1,43 @@
+id: fritz-machlup
+name: Fritz Machlup
+kind: economist
+tier: 4
+born: { year: 1902 }
+died: { year: 1983 }
+origin:
+  { place: 'Wiener Neustadt', modern_country: Austria, coordinates: { lat: 47.82, lon: 16.24 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q78604
+summary: >-
+  A Viennese economist who made cardboard by day and sat in Mises's seminar by night. He left for
+  the United States in 1933 and taught at Johns Hopkins and Princeton. He was among the first to
+  measure how much of an economy consists of producing and spreading knowledge.
+key_ideas:
+  - title: 'The knowledge industry'
+    text: 'Schools, research, publishing and the media can be counted as an industry, and it was growing faster than the rest of the economy.'
+works:
+  - {
+      title: 'The Production and Distribution of Knowledge in the United States',
+      date: { year: 1962 },
+    }
+image:
+  file: fritz-machlup.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fritz_Machlup_(cropped).jpg
+  license: cc-by-sa-3.0-de
+  credit: Magnussen, Friedrich (1914-1987); Kiel municipal archive
+relations:
+  - type: studied_under
+    target: mises
+    confidence: documented
+    note: 'Belonged to the private seminar Mises held in his office, while running a cardboard factory.'
+    sources:
+      - 'F. A. Hayek, The Fortunes of Liberalism, ed. Peter G. Klein (1992), prologue to part 1'
+      - 'Wikipedia, Fritz Machlup'
+  - type: studied_under
+    target: friedrich-von-wieser
+    confidence: documented
+    note: 'Attended his lectures at the University of Vienna.'
+    sources:
+      - 'Wikipedia, Fritz Machlup'

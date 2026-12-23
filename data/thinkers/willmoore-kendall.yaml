@@ -1,0 +1,48 @@
+id: willmoore-kendall
+name: Willmoore Kendall
+kind: philosopher
+tier: 4
+born: { year: 1909 }
+died: { year: 1967 }
+origin: { place: 'Konawa', modern_country: United States, coordinates: { lat: 34.96, lon: -96.75 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q8022183
+summary: >-
+  A quarrelsome political theorist from Oklahoma who taught William F. Buckley at Yale and helped
+  to found National Review. He put the settled will of the community above individual rights, held
+  that a society may silence those who attack its beliefs, and on that ground defended racial
+  segregation in the South.
+key_ideas:
+  - title: 'Majority rule'
+    text: 'The people, deliberating slowly through their representatives, may overrule any claim of abstract right.'
+  - title: 'Closed questions'
+    text: 'No society treats all questions as open, and one that did would fall apart.'
+works:
+  - { title: 'John Locke and the Doctrine of Majority-Rule', date: { year: 1941 } }
+  - { title: 'The Conservative Affirmation', date: { year: 1963 } }
+relations:
+  - type: studied_under
+    target: r-g-collingwood
+    confidence: documented
+    note: 'Was taught by him at Oxford, where he went as a Rhodes scholar in 1932.'
+    sources:
+      - 'Wikipedia, Willmoore Kendall'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: 'Unlike most American conservatives, thought highly of Rousseau and the general will.'
+    sources:
+      - "Strictly Confidential: The Private Volker Fund Memos of Murray N. Rothbard, ed. David Gordon (2010), p. 2 (Gordon's introduction)"
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: "Took Athens's side at the trial: a city may defend its way of life against someone set on overturning it."
+    sources:
+      - 'Strictly Confidential: The Private Volker Fund Memos of Murray N. Rothbard, ed. David Gordon (2010), pp. 40–43'
+  - type: collaborated
+    target: burnham
+    confidence: documented
+    note: 'Fellow editors at National Review from its founding.'
+    sources:
+      - 'Murray N. Rothbard, The Betrayal of the American Right (2007), pp. 160–161'

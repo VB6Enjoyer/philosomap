@@ -1,0 +1,41 @@
+id: oskar-morgenstern
+name: Oskar Morgenstern
+kind: economist
+tier: 3
+born: { year: 1902 }
+died: { year: 1977 }
+origin: { place: 'Görlitz', modern_country: Germany, coordinates: { lat: 51.15, lon: 14.99 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, mathematics]
+wikidata: Q94028
+summary: >-
+  An economist raised in Vienna who doubted that anyone could forecast an economy whose people
+  react to the forecast. At Princeton he found in John von Neumann the mathematician for his
+  puzzle, and together they founded the theory of games.
+key_ideas:
+  - title: 'Holmes and Moriarty'
+    text: 'When each side must guess what the other will guess, perfect foresight is impossible and ordinary equilibrium has no answer.'
+  - title: 'Economic data deserve doubt'
+    text: 'Statistics are published with a precision they do not have.'
+works:
+  - { title: 'Theory of Games and Economic Behavior', date: { year: 1944 } }
+  - { title: 'On the Accuracy of Economic Observations', date: { year: 1950 } }
+image:
+  file: oskar-morgenstern.png
+  source: https://commons.wikimedia.org/wiki/File:Oskar_Morgenstern_(cropped).png
+  license: public-domain
+  credit: Anonymous - University of the Andes, Colombia
+relations:
+  - type: collaborated
+    target: john-von-neumann
+    confidence: documented
+    note: 'Wrote Theory of Games and Economic Behavior (1944) with him at Princeton, the book that founded game theory.'
+    sources:
+      - 'Wikipedia, Oskar Morgenstern'
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: "Became Hayek's associate at the Austrian institute for business cycle research, and took it over when Hayek left for London."
+    sources:
+      - 'F. A. Hayek, The Fortunes of Liberalism, ed. Peter G. Klein (1992), prologue to part 1'

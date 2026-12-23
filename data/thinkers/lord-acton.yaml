@@ -1,0 +1,50 @@
+id: lord-acton
+name: Lord Acton
+alt_names: ['John Dalberg-Acton', 'John Emerich Edward Dalberg-Acton']
+kind: writer
+tier: 2
+born: { year: 1834 }
+died: { year: 1902 }
+origin: { place: 'Naples', modern_country: Italy, coordinates: { lat: 40.85, lon: 14.27 } }
+eras: [nineteenth-century]
+fields: [history, politics, ethics]
+wikidata: Q311778
+summary: >-
+  An English Catholic historian and Liberal who judged the great by the same moral law as everyone
+  else, and wrote that power tends to corrupt and absolute power corrupts absolutely. He planned a
+  history of liberty and never wrote it. In the American Civil War he took the side of the South,
+  slavery and all, as a check on central power.
+key_ideas:
+  - title: 'Power corrupts'
+    text: 'Those who hold power should be judged more strictly than others, not less, for power tends to corrupt.'
+  - title: 'Liberty as the highest end'
+    text: 'Liberty is not a means to a higher political end. It is itself the highest political end.'
+  - title: 'Conscience'
+    text: 'Freedom grew where church and state checked each other and left room for conscience.'
+works:
+  - { title: 'The History of Freedom and Other Essays', date: { year: 1907 } }
+  - { title: 'Lectures on Modern History', date: { year: 1906 } }
+image:
+  file: lord-acton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Picture_of_John_Dalberg-Acton,_1st_Baron_Acton.jpg
+  license: public-domain
+  credit: Allen & Co.; Letters of Lord Acton to Mary Gladstone
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: scholarly
+    note: 'In his youth held Burke to be the greatest teacher of politics. He later judged him more harshly.'
+    sources:
+      - 'Gertrude Himmelfarb, Lord Acton: A Study in Conscience and Politics (1952)'
+  - type: collaborated
+    target: john-henry-newman
+    confidence: documented
+    note: 'Took over the Catholic review The Rambler from him in 1859.'
+    sources:
+      - 'Wikipedia, John Dalberg-Acton, 1st Baron Acton'
+  - type: critiqued
+    target: pius-ix
+    confidence: documented
+    note: 'Travelled to Rome in 1870 to lobby the Vatican Council against declaring the pope infallible, and lost.'
+    sources:
+      - 'Wikipedia, John Dalberg-Acton, 1st Baron Acton'

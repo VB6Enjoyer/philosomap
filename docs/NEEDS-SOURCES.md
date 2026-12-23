@@ -508,7 +508,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Libertarians, Anarchists and Others on Intellectual Property" (C4SIF, 2015). Check the chapters for
   Spencer (_Social Statics_, ch. 11), Smith (_Wealth of Nations_, bk. 5, ch. 1, pt. 3), Mill
   (_Principles_, bk. 5, ch. 10, §4), Friedman (_Capitalism and Freedom_, ch. 8), Rothbard (_Man,
-  Economy, and State_, ch. 10) and Hayek (_The Fatal Conceit_, ch. 2); the year of Proudhon's _Les
+  Economy, and State_, ch. 10); the year of Proudhon's _Les
   Majorats littéraires_ (1862 on the first edition, 1863 in his own later citation); and a text of
   Hoppe's own on IP to replace the 1988 panel remarks. Not recorded yet, for want of a passage:
   Mises, Bentham, Say, Molinari, Condorcet (not on the map), Walter Block, Gary North, Sowell,
@@ -741,8 +741,8 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   biographies. Warren Mosler, Steve Keen, Thomas Friedman and Tom Bell have no relations of their
   own, only incoming ones or concept links. William Bailie has no Wikidata entry or birthplace.
   Many have no portrait; Kotkin's only Commons photo is a crowd shot. Leads: Dahl's debt to
-  Tocqueville; Dutschke's to Lukács and Bloch; Keen's to Minsky; Röpke's place in founding the Mont
-  Pelerin Society with Hayek; Szasz's debt to Mises.
+  Tocqueville; Dutschke's to Lukács and Bloch; Keen's to Minsky; Szasz's debt to Mises (_The Myth
+  of Psychotherapy_, read whole, never names him).
 - **Kahneman, Wilde, Gotthelf and the latest wave**: Browning's debt to Milgram, Cialdini's to
   Milgram, Ariely's to Kahneman and Tversky, Wilde's to Ruskin and Legge's on Mencius are cited from
   their books or a biography without pages, and were not read directly for this map. Milgram's line
@@ -800,3 +800,28 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **David T. Beito** and **Eugen Richter** have no relations yet; see
   `npm run report:missing -- relations`. Leads for Richter: his opposition to Bismarck's social
   insurance and his _Pictures of the Socialistic Future_ (1891), answering Bebel.
+- **Books read from the maintainer's own library** (_The Fatal Conceit_, _Rothbard vs. the Philosophers_,
+  _The Myth of Psychotherapy_): ties cite the page where the passage stands. The books themselves stay
+  out of the repository. How much of _The Fatal Conceit_ is Hayek's and how much his editor W. W.
+  Bartley III's is disputed, so a tie that rests on it alone would gain from an earlier text of Hayek's.
+  Szasz was read in the Spanish edition (Coyoacán), whose page numbers differ from the English, so he is
+  cited by chapter. Strauss's ties to Machiavelli, Weber, Berlin, Lukács and Xenophon rest partly on
+  Rothbard's letters about him; _Natural Right and History_ and _On Tyranny_ were not opened. Marx's and
+  Hegel's debts to Ferguson were not checked against the texts. Lionel and Caroline Robbins have no
+  portrait under a licence we accept. Leads: Philip Wicksteed and Edwin Cannan for Lionel Robbins,
+  J. D. Bernal for Needham, Wilhelm Erb and Julius Wagner-Jauregg for Szasz.
+- **Library batch 1, Austrian memoirs and mutualists** (Mises's _Memoirs_; Hayek's _The Fortunes of
+  Liberalism_; Rothbard's _The Betrayal of the American Right_ and _Strictly Confidential_; the
+  letters of Mises and Rothbard to Ayn Rand; Hoppe's "My Path", his critique of Hayek and his essay
+  on Haller; Carson's _Studies in Mutualist Political Economy_): the books were searched for people
+  and read around those passages, not from cover to cover. _The Fortunes of Liberalism_ is an e-book
+  without printed pages and is cited by chapter. What a memoir says of others is its author's view:
+  Mises on Wieser, Hayek on Mach's hold over Schumpeter and Wittgenstein, and Rothbard on Kolko as
+  Williams's student are marked scholarly or worded as theirs. Ties resting on Wikipedia alone:
+  Eucken to Heidegger and Bonhoeffer, Chodorov to Oppenheimer and Buckley, Rand to Paterson, Koch to
+  Harper, and Kendall to Collingwood and Buckley. Acton's debt to Burke is cited from Himmelfarb
+  without a page. Eucken, Haberler, Chodorov, Paterson, Flynn, Kendall and Williams have no portrait
+  under a licence we accept. Leads: Othmar Spann's part in Hayek's student years; Hans Mayer, Paul
+  Rosenstein-Rodan, Franz Böhm, Irving Fisher, Harry Elmer Barnes (who later denied the Holocaust),
+  Oswald Garrison Villard, Leonard Liggio, R. C. Hoiles and Alfred Marshall, none of them on the
+  map; Haberler's dispute with Raúl Prebisch; and Rothbard's report on a panel about Voegelin.
