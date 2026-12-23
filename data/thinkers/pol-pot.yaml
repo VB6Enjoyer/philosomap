@@ -1,0 +1,46 @@
+id: pol-pot
+name: 'Pol Pot'
+kind: statesman
+tier: 4
+born: { year: 1925 }
+died: { year: 1998 }
+origin: { place: 'Prek Sbauv', modern_country: 'Cambodia', coordinates: { lat: 12.7, lon: 104.9 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q39464
+summary: >-
+  The leader of the Khmer Rouge, who emptied Cambodia's cities, abolished money, schools and
+  religion, and drove the people into labour camps. Between 1975 and 1979 some 1.5 to 2 million
+  died, about a quarter of the country, by execution, hunger and overwork.
+image:
+  file: pol-pot.png
+  source: https://commons.wikimedia.org/wiki/File:Pol_Pot_in_1978.png
+  license: public-domain
+  credit: Editura Politică
+relations:
+  - type: influenced_by
+    target: stalin
+    confidence: documented
+    note: "Learned his Marxism in Paris largely from Stalin's official history of the Soviet party."
+    sources:
+      - 'Wikipedia, Pol Pot'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Read On New Democracy; in 1975 Mao received him and advised him.'
+    sources:
+      - 'Wikipedia, Pol Pot'
+      - 'Wikipedia, Khmer Rouge'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'Read his history of the French Revolution as a student.'
+    sources:
+      - 'Wikipedia, Pol Pot'
+  - type: collaborated
+    target: kim-il-sung
+    confidence: documented
+    note: 'Won his support against Vietnam in 1977.'
+    sources:
+      - 'Wikipedia, Pol Pot'

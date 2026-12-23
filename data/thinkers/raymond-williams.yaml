@@ -1,0 +1,50 @@
+id: raymond-williams
+name: 'Raymond Williams'
+kind: writer
+tier: 4
+born: { year: 1921 }
+died: { year: 1988 }
+origin:
+  { place: 'Pandy', modern_country: 'United Kingdom', coordinates: { lat: 51.89, lon: -2.96 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [literature, politics, history]
+wikidata: Q394628
+summary: >-
+  The railwayman's son from the Welsh border who taught that culture is ordinary: a whole way of
+  life and not a store of great works. His books made cultural studies possible.
+works:
+  - { title: 'Culture and Society', date: { year: 1958 } }
+  - { title: 'The Long Revolution', date: { year: 1961 } }
+  - { title: 'Keywords', date: { year: 1976 } }
+  - { title: 'Marxism and Literature', date: { year: 1977 } }
+image:
+  file: raymond-williams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raymond_Williams_At_Saffron_Walden.jpg
+  license: public-domain
+  credit: GwydionM; I created this work entirely by myself.
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read the Communist Manifesto for the first time in Geneva before the war.'
+    sources:
+      - 'Wikipedia, Raymond Williams'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Made much use of his ideas in Marxism and Literature.'
+    sources:
+      - 'Wikipedia, Raymond Williams'
+  - type: collaborated
+    target: eric-hobsbawm
+    confidence: documented
+    note: 'Wrote a party pamphlet on the Russo-Finnish War with him as a student.'
+    sources:
+      - 'Wikipedia, Raymond Williams'
+  - type: critiqued
+    target: marshall-mcluhan
+    confidence: documented
+    note: 'Rejected his view that technology by itself shapes society.'
+    sources:
+      - 'Wikipedia, Raymond Williams'

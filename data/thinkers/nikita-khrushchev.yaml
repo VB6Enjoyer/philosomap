@@ -1,0 +1,61 @@
+id: nikita-khrushchev
+name: 'Nikita Khrushchev'
+kind: statesman
+tier: 3
+born: { year: 1894 }
+died: { year: 1971 }
+origin: { place: 'Kalinovka', modern_country: 'Russia', coordinates: { lat: 51.9, lon: 34.5 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q35314
+summary: >-
+  The miner's son who took part in Stalin's purges in Moscow and Ukraine, and in 1956 denounced
+  Stalin's crimes to a closed party congress. He freed prisoners and loosened censorship, crushed
+  the Hungarian revolution, and brought the world close to nuclear war over Cuba.
+works:
+  - { title: 'On the Cult of Personality and Its Consequences', date: { year: 1956 } }
+image:
+  file: nikita-khrushchev.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikita_Khrushchev_official_portrait.jpg
+  license: public-domain
+  credit: TASS / distributed by Associated Press
+relations:
+  - type: collaborated
+    target: stalin
+    confidence: documented
+    note: 'Carried out his purges in Moscow and Ukraine in the 1930s.'
+    sources:
+      - 'Wikipedia, Nikita Khrushchev'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Denounced his purges and his cult of personality in the Secret Speech of 1956.'
+    sources:
+      - 'Wikipedia, Nikita Khrushchev'
+  - type: critiqued
+    target: mao-zedong
+    confidence: documented
+    note: 'Fell out with him over de-Stalinisation and peace with the West, and withdrew Soviet experts from China.'
+    sources:
+      - 'Wikipedia, Mao Zedong'
+      - 'Wikipedia, Nikita Khrushchev'
+  - type: collaborated
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Kept him in his post after Stalin, against a letter signed by three hundred scientists.'
+    sources:
+      - 'Wikipedia, Trofim Lysenko'
+  - type: critiqued
+    target: pasternak
+    confidence: documented
+    note: 'Ordered a fierce campaign against him over Doctor Zhivago in 1958.'
+    sources:
+      - 'Wikipedia, Nikita Khrushchev'
+  - type: critiqued
+    target: imre-nagy
+    confidence: documented
+    note: 'Sent the army to end his government in November 1956, and persuaded Tito that it was needed.'
+    sources:
+      - 'Wikipedia, Hungarian Revolution of 1956'
+      - 'Wikipedia, Nikita Khrushchev'

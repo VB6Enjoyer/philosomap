@@ -1,0 +1,30 @@
+id: angela-davis
+name: 'Angela Davis'
+kind: philosopher
+tier: 4
+born: { year: 1944 }
+origin:
+  { place: 'Birmingham', modern_country: 'United States', coordinates: { lat: 33.52, lon: -86.81 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics]
+wikidata: Q160456
+summary: >-
+  The Alabama-born philosopher tried for murder in 1972, because guns she owned were used in a
+  deadly courtroom raid, and acquitted. She calls for the abolition of prisons. Critics hold
+  against her a silence about political prisoners in the Soviet bloc, whose honours she accepted.
+works:
+  - { title: 'Women, Race and Class', date: { year: 1981 } }
+  - { title: 'Are Prisons Obsolete?', date: { year: 2003 } }
+image:
+  file: angela-davis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Angela_Davis_in_2019.jpg
+  license: cc-by-sa-2.0
+  credit: Oregon State University
+relations:
+  - type: studied_under
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Met him at a rally and became his student.'
+    sources:
+      - 'Wikipedia, Angela Davis'

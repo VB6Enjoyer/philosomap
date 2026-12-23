@@ -1,0 +1,48 @@
+id: josip-broz-tito
+name: 'Josip Broz Tito'
+kind: statesman
+tier: 3
+born: { year: 1892 }
+died: { year: 1980 }
+origin: { place: 'Kumrovec', modern_country: 'Croatia', coordinates: { lat: 46.08, lon: 15.68 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, economics]
+wikidata: Q9161
+nobel:
+  nominated: [peace]
+summary: >-
+  The Croatian locksmith who led the Yugoslav Partisans against the Nazis and then ruled
+  Yugoslavia until his death. He broke with Stalin in 1948, tried workers' self-management and
+  helped to found the Non-Aligned Movement. His police sent thousands to the prison island of Goli
+  Otok, and his army carried out mass killings in 1945.
+image:
+  file: josip-broz-tito.jpg
+  source: https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Defied his control and was expelled from the Cominform in 1948.'
+    sources:
+      - 'Wikipedia, Josip Broz Tito'
+  - type: collaborated
+    target: milovan-djilas
+    confidence: documented
+    note: 'Close comrades in the war and in designing self-management, until he had him jailed.'
+    sources:
+      - 'Wikipedia, Josip Broz Tito'
+  - type: collaborated
+    target: georgi-dimitrov
+    confidence: documented
+    note: 'Signed the Bled accord with him in 1947, a step towards a Balkan federation.'
+    sources:
+      - 'Wikipedia, Georgi Dimitrov'
+  - type: collaborated
+    target: nkrumah
+    confidence: documented
+    note: 'Founded the Non-Aligned Movement with him, Nasser, Nehru and Sukarno.'
+    sources:
+      - 'Wikipedia, Josip Broz Tito'

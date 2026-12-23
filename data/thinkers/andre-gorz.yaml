@@ -1,0 +1,43 @@
+id: andre-gorz
+name: 'André Gorz'
+kind: philosopher
+tier: 4
+born: { year: 1923 }
+died: { year: 2007 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, economics, ethics]
+wikidata: Q84352
+summary: >-
+  The Viennese-born journalist who moved from Sartre to political ecology. Machines, he argued,
+  should free people from work, not from income. He and his wife Dorine, to whom he wrote Letter
+  to D, died together by suicide.
+works:
+  - { title: 'Farewell to the Working Class', date: { year: 1980 } }
+  - { title: 'Letter to D', date: { year: 2006 } }
+relations:
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Met him in 1946 and worked with him for years.'
+    sources:
+      - 'Wikipedia, André Gorz'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Drew on his early writings on alienation.'
+    sources:
+      - 'Wikipedia, André Gorz'
+  - type: collaborated
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Friends.'
+    sources:
+      - 'Wikipedia, André Gorz'
+  - type: critiqued
+    target: antonio-negri
+    confidence: documented
+    note: 'Opposed his kind of postmodern Marxism.'
+    sources:
+      - 'Wikipedia, André Gorz'

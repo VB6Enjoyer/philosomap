@@ -1,0 +1,53 @@
+id: regis-debray
+name: 'Régis Debray'
+kind: writer
+tier: 4
+born: { year: 1940 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-religion, history]
+wikidata: Q378116
+summary: >-
+  The philosophy student whose Revolution in the Revolution? gave Guevara's guerrilla war its
+  theory. Captured in Bolivia in 1967, he spent years in prison, later advised President
+  Mitterrand, and turned to studying how ideas are carried by media and religions.
+works:
+  - { title: 'Revolution in the Revolution?', date: { year: 1967 } }
+  - { title: 'Critique of Political Reason', date: { year: 1981 } }
+image:
+  file: regis-debray.jpg
+  source: https://commons.wikimedia.org/wiki/File:R%C3%A9gis_Debray.jpg
+  license: cc-by-4.0
+  credit: Librairie Mollat
+relations:
+  - type: studied_under
+    target: louis-althusser
+    confidence: documented
+    note: 'Studied under him at the École Normale from 1960.'
+    sources:
+      - 'Wikipedia, Régis Debray'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'The Wretched of the Earth turned him to the Third World.'
+    sources:
+      - 'Wikipedia, Régis Debray'
+  - type: collaborated
+    target: fidel-castro
+    confidence: documented
+    note: 'Invited by him to Cuba in 1966, he became close to him.'
+    sources:
+      - 'Wikipedia, Régis Debray'
+  - type: collaborated
+    target: che-guevara
+    confidence: documented
+    note: 'Joined his guerrilla in Bolivia in 1967.'
+    sources:
+      - 'Wikipedia, Régis Debray'
+  - type: collaborated
+    target: salvador-allende
+    confidence: documented
+    note: 'A friend, who interviewed him about his road to socialism.'
+    sources:
+      - 'Wikipedia, Régis Debray'

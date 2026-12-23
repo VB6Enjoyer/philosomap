@@ -1,0 +1,36 @@
+id: lev-vygotsky
+name: 'Lev Vygotsky'
+kind: psychologist
+tier: 3
+born: { year: 1896 }
+died: { year: 1934 }
+origin: { place: 'Vorsha', modern_country: 'Belarus', coordinates: { lat: 54.51, lon: 30.43 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [psychology, philosophy-of-mind, philosophy-of-language]
+wikidata: Q180819
+summary: >-
+  The Belarusian-born psychologist who argued that the mind is made in company: children think
+  with tools and words that others hand them, and learn most just beyond what they can do alone.
+  He died at 37; his work was suppressed for years and reached the West decades later.
+works:
+  - { title: 'The Psychology of Art', date: { year: 1925 } }
+  - { title: 'Thinking and Speech', date: { year: 1934 } }
+image:
+  file: lev-vygotsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lev-Semyonovich-Vygotsky-1896-1934.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Wanted a psychology built with his method, and mocked colleagues who only collected quotations.'
+    sources:
+      - 'Wikipedia, Lev Vygotsky'
+  - type: debated
+    target: jean-piaget
+    confidence: documented
+    note: 'Argued that talking to oneself does not fade away but turns into inner speech. They never met.'
+    sources:
+      - 'Wikipedia, Lev Vygotsky'

@@ -1,0 +1,36 @@
+id: karl-liebknecht
+name: 'Karl Liebknecht'
+kind: statesman
+tier: 4
+born: { year: 1871 }
+died: { year: 1919 }
+origin: { place: 'Leipzig', modern_country: 'Germany', coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, law]
+wikidata: Q75886
+summary: >-
+  The lawyer jailed for writing against militarism, who later stood out in the Reichstag against
+  the First World War. He led the failed Spartacist rising of January 1919 and was murdered with
+  Rosa Luxemburg by Freikorps soldiers.
+works:
+  - { title: 'Militarism and Anti-Militarism', date: { year: 1907 } }
+image:
+  file: karl-liebknecht.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Liebknecht_portrait_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'Founded the Spartacus League and the Communist Party of Germany with her.'
+    sources:
+      - 'Wikipedia, Karl Liebknecht'
+  - type: collaborated
+    target: clara-zetkin
+    confidence: documented
+    note: "Opposed the party's wartime truce together, and founded the Spartacus group."
+    sources:
+      - 'Wikipedia, Clara Zetkin'
+      - 'Wikipedia, Spartacus League'

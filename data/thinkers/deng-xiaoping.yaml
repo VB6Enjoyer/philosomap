@@ -1,0 +1,41 @@
+id: deng-xiaoping
+name: 'Deng Xiaoping'
+native_name: 鄧小平
+kind: statesman
+tier: 3
+born: { year: 1904 }
+died: { year: 1997 }
+origin: { place: 'Xiexing Town', modern_country: 'China', coordinates: { lat: 30.54, lon: 106.64 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, economics]
+wikidata: Q16977
+summary: >-
+  The twice-purged leader who, after Mao, opened China to markets and foreign capital under the
+  party's rule; more people left poverty than ever before. He had run the campaign against
+  "rightists" in 1957, enforced the one-child policy, and ordered the army against the Tiananmen
+  protesters in 1989.
+image:
+  file: deng-xiaoping.jpg
+  source: https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: mao-zedong
+    confidence: documented
+    note: 'Followed him from the 1930s; Mao purged him twice.'
+    sources:
+      - 'Wikipedia, Deng Xiaoping'
+  - type: critiqued
+    target: gang-of-four
+    confidence: documented
+    note: 'Their target and rival in the last years of Mao.'
+    sources:
+      - 'Wikipedia, Deng Xiaoping'
+  - type: debated
+    target: nikita-khrushchev
+    confidence: documented
+    note: 'Led the Chinese delegation in the ideological talks in Moscow in 1963.'
+    sources:
+      - 'Wikipedia, Deng Xiaoping'

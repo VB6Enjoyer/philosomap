@@ -1,0 +1,30 @@
+id: juan-b-justo
+name: 'Juan B. Justo'
+kind: statesman
+tier: 4
+born: { year: 1865 }
+died: { year: 1928 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, economics]
+wikidata: Q6298935
+summary: >-
+  The Buenos Aires surgeon who founded the Socialist Party of Argentina and the newspaper La
+  Vanguardia, and made the first Spanish translation of Capital from the German. His socialism
+  worked through votes, unions and cooperatives.
+works:
+  - { title: 'Theory and Practice of History', date: { year: 1909 } }
+image:
+  file: juan-b-justo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juan_Bautista_Justo_circa_1916.jpg
+  license: public-domain
+  credit: Bain; Library of Congress
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'The first to translate Capital from German into Spanish.'
+    sources:
+      - 'Wikipedia, Juan B. Justo'

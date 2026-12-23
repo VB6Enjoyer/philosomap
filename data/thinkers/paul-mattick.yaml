@@ -1,0 +1,48 @@
+id: paul-mattick
+name: 'Paul Mattick'
+kind: economist
+tier: 4
+born: { year: 1904 }
+died: { year: 1981 }
+origin: { place: 'Słupsk', modern_country: 'Poland', coordinates: { lat: 54.47, lon: 17.03 } }
+eras: [contemporary]
+schools: [marxist, left-communism]
+fields: [economics, politics]
+wikidata: Q61411
+summary: >-
+  The Siemens apprentice, formed by the German revolution of 1918, who as a worker and writer in
+  America kept council communism alive. He held that neither Keynes's public spending nor Lenin's
+  party could cure capitalism of crisis or free the workers.
+works:
+  - { title: 'Marx and Keynes', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Built his work on his theory of crisis.'
+    sources:
+      - 'Wikipedia, Paul Mattick'
+  - type: collaborated
+    target: karl-korsch
+    confidence: documented
+    note: 'An important and sometimes critical correspondent.'
+    sources:
+      - 'Wikipedia, Paul Mattick'
+  - type: collaborated
+    target: pannekoek
+    confidence: documented
+    note: 'Corresponded with him about councils and crisis.'
+    sources:
+      - 'Wikipedia, Paul Mattick'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Argued that his mixed economy delays crises and does not end them.'
+    sources:
+      - 'Wikipedia, Paul Mattick'
+  - type: critiqued
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Wrote a critique of his view that the workers had been absorbed by the system.'
+    sources:
+      - 'Wikipedia, Paul Mattick'

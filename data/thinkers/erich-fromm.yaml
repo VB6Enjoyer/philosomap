@@ -1,0 +1,50 @@
+id: erich-fromm
+name: 'Erich Fromm'
+kind: psychologist
+tier: 3
+born: { year: 1900 }
+died: { year: 1980 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+schools: [frankfurt-school, marxist]
+fields: [psychology, ethics, politics, philosophy-of-religion]
+wikidata: Q57085
+summary: >-
+  The psychoanalyst who asked why people run from freedom into the arms of leaders. He joined Marx
+  to Freud, was criticised from both camps, and told millions of readers that love is an art to be
+  learned and not a stroke of luck.
+works:
+  - { title: 'Escape from Freedom', date: { year: 1941 } }
+  - { title: 'The Sane Society', date: { year: 1955 } }
+  - { title: 'The Art of Loving', date: { year: 1956 } }
+  - { title: 'To Have or to Be?', date: { year: 1976 } }
+image:
+  file: erich-fromm.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erich_Fromm_1974_(cropped)2.jpg
+  license: cc-by-sa-3.0-de
+  credit: Müller-May; Rainer Funk
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Admired him as a maker of the modern age, and rejected his theory of the drives.'
+    sources:
+      - 'Wikipedia, Erich Fromm'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Thought him the greater thinker of the two, and made his early writings known in America.'
+    sources:
+      - 'Wikipedia, Erich Fromm'
+  - type: studied_under
+    target: karl-jaspers
+    confidence: documented
+    note: 'Studied with him at Heidelberg from 1919.'
+    sources:
+      - 'Wikipedia, Erich Fromm'
+  - type: collaborated
+    target: horkheimer
+    confidence: documented
+    note: 'Recruited by him to the Institute for Social Research in 1930.'
+    sources:
+      - 'Wikipedia, Frankfurt School'

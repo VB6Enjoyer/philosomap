@@ -1,0 +1,47 @@
+id: samir-amin
+name: 'Samir Amin'
+kind: economist
+tier: 4
+born: { year: 1931 }
+died: { year: 2018 }
+origin: { place: 'Cairo', modern_country: 'Egypt', coordinates: { lat: 30.04, lon: 31.24 } }
+eras: [contemporary]
+schools: [marxist, dependency-theory, world-systems-theory]
+fields: [economics, politics, history]
+wikidata: Q334134
+summary: >-
+  The Egyptian economist who coined the word Eurocentrism and urged the periphery to delink from
+  the world market. As late as 1981 he praised the Khmer Rouge.
+works:
+  - { title: 'Accumulation on a World Scale', date: { year: 1970 } }
+  - { title: 'Eurocentrism', date: { year: 1988 } }
+image:
+  file: samir-amin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samir_Amin_(cropped).jpg
+  license: cc-by-3.0
+  credit: Rosa-Luxemburg-Stiftung
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Extended his analysis to the whole world and its peripheries.'
+    sources:
+      - 'Wikipedia, Samir Amin'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Moved in Maoist circles after distancing himself from Soviet Marxism.'
+    sources:
+      - 'Wikipedia, Samir Amin'
+  - type: influenced_by
+    target: paul-a-baran
+    confidence: documented
+    note: 'Placed himself in one school with him and Sweezy.'
+    sources:
+      - 'Wikipedia, Samir Amin'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Held, against him, that imperialism belongs to every stage of capitalism.'
+    sources:
+      - 'Wikipedia, Samir Amin'

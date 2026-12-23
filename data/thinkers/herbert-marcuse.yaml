@@ -1,0 +1,63 @@
+id: herbert-marcuse
+name: 'Herbert Marcuse'
+kind: philosopher
+tier: 3
+born: { year: 1898 }
+died: { year: 1979 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [frankfurt-school, marxist]
+fields: [politics, psychology, aesthetics]
+wikidata: Q60030
+summary: >-
+  The Berlin philosopher who became the elder of the student revolts of the 1960s. One-Dimensional
+  Man says that comfort has bought off the opposition; Repressive Tolerance would deny tolerance
+  to movements of the right, a claim that critics call a licence for censorship.
+works:
+  - { title: 'Reason and Revolution', date: { year: 1941 } }
+  - { title: 'Eros and Civilization', date: { year: 1955 } }
+  - { title: 'One-Dimensional Man', date: { year: 1964 } }
+  - { title: 'Repressive Tolerance', date: { year: 1965 } }
+image:
+  file: herbert-marcuse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Herbert_Marcuse_in_Newton,_Massachusetts_1955.jpeg
+  license: cc-by-sa-3.0
+  credit: 'Copyright holder: Marcuse family, represented by Harold Marcuse'
+relations:
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'Wrote a thesis on Hegel with him at Freiburg, and broke with him when he joined the Nazis.'
+    sources:
+      - 'Wikipedia, Herbert Marcuse'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'The subject of his thesis and of Reason and Revolution.'
+    sources:
+      - 'Wikipedia, Herbert Marcuse'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Joined him to Freud in Eros and Civilization.'
+    sources:
+      - 'Wikipedia, Herbert Marcuse'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Argued against him that a civilisation without repression is possible.'
+    sources:
+      - 'Wikipedia, Herbert Marcuse'
+  - type: collaborated
+    target: horkheimer
+    confidence: documented
+    note: 'Recruited by him for the Institute for Social Research.'
+    sources:
+      - 'Wikipedia, Frankfurt School'
+  - type: critiqued
+    target: erich-fromm
+    confidence: documented
+    note: 'Accused him of removing the radical core of Freud and turning to conformity.'
+    sources:
+      - 'Marcuse, Eros and Civilization (1955), epilogue'
+      - 'Wikipedia, Erich Fromm'

@@ -10,17 +10,24 @@ export function formatDate(date: HistoricalDate): string {
 
 /**
  * The thinker's dates as one line: "c. 428 – c. 348 BCE", "4 BCE – 65 CE",
- * "fl. c. 441 BCE", "born 1966". Returns undefined when no date is known.
+ * "fl. c. 441 BCE", "born 1966", or "formed 1991" for a band. Returns undefined
+ * when no date is known.
  */
 export function formatLifespan(
-  thinker: Pick<Thinker, 'born' | 'died' | 'floruit'>,
+  thinker: Pick<Thinker, 'kind' | 'born' | 'died' | 'floruit'>,
 ): string | undefined {
   const { born, died, floruit } = thinker;
+  const words = dateWords(thinker.kind);
   if (born && died) return formatRange(born, died);
-  if (born) return `born ${formatDate(born)}`;
-  if (died) return `died ${formatDate(died)}`;
+  if (born) return `${words.start} ${formatDate(born)}`;
+  if (died) return `${words.end} ${formatDate(died)}`;
   if (floruit) return `fl. ${formatDate(floruit)}`;
   return undefined;
+}
+
+/** What a thinker's first and last dates are called: a band is formed, not born. */
+function dateWords(kind: Thinker['kind']): { start: string; end: string } {
+  return kind === 'band' ? { start: 'formed', end: 'disbanded' } : { start: 'born', end: 'died' };
 }
 
 function formatRange(start: HistoricalDate, end: HistoricalDate): string {

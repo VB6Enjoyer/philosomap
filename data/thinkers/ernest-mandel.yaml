@@ -1,0 +1,42 @@
+id: ernest-mandel
+name: 'Ernest Mandel'
+kind: economist
+tier: 4
+born: { year: 1923 }
+died: { year: 1995 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q165121
+summary: >-
+  The Belgian Trotskyist who escaped from the Nazis twice and survived the camp of Dora. He
+  explained postwar growth as a long wave that would break, and led the Fourth International for
+  decades.
+works:
+  - { title: 'Marxist Economic Theory', date: { year: 1962 } }
+  - { title: 'Late Capitalism', date: { year: 1972 } }
+image:
+  file: ernest-mandel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Debat_tussen_de_econoom_Ernest_Mandel_en_Boe_Thio_ove_linkse_anti-crisisstrategi,_Bestanddeelnr_932-0762_(cropped).jpg
+  license: cc0
+  credit: Hans van Dijk for Anefo
+relations:
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: 'Led the international that he had founded.'
+    sources:
+      - 'Wikipedia, Ernest Mandel'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Set out to bring Capital up to date.'
+    sources:
+      - 'Wikipedia, Ernest Mandel'
+  - type: collaborated
+    target: che-guevara
+    confidence: documented
+    note: 'Worked with him in Cuba on economic planning.'
+    sources:
+      - 'Wikipedia, Ernest Mandel'

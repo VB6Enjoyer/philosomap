@@ -161,6 +161,14 @@ describe('buildThinkerSuggestion', () => {
     expect(built.ok).toBe(false);
   });
 
+  it('words impossible dates of a band for a band', () => {
+    const band = { ...THINKER, kind: 'band' as const, born: '1978', died: '1975' };
+    expect(buildThinkerSuggestion(band, '')).toEqual({
+      ok: false,
+      error: 'The band disbands before it is formed.',
+    });
+  });
+
   it('refuses a malformed Wikidata ID', () => {
     expect(buildThinkerSuggestion({ ...THINKER, wikidata: 'melissus' }, '').ok).toBe(false);
   });

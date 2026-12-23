@@ -1,0 +1,59 @@
+id: immanuel-wallerstein
+name: 'Immanuel Wallerstein'
+kind: sociologist
+tier: 3
+born: { year: 1930 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [world-systems-theory]
+fields: [economics, history, politics]
+wikidata: Q494287
+summary: >-
+  The New Yorker who, coming from the study of Africa, stopped comparing nations and studied one
+  capitalist world economy since the sixteenth century, in which a core lives off a periphery. He
+  did not expect it to last.
+works:
+  - { title: 'The Modern World-System', date: { year: 1974 } }
+  - { title: 'Race, Nation, Class', date: { year: 1988 } }
+image:
+  file: immanuel-wallerstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Immanuel_Wallerstein.2008.jpg
+  license: cc-by-sa-3.0
+  credit: Alexei Kouprianov
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Kept his stress on capital and labour, and dropped his fixed stages.'
+    sources:
+      - 'Wikipedia, Immanuel Wallerstein'
+  - type: influenced_by
+    target: ilya-prigogine
+    confidence: documented
+    note: 'Used his science of unstable systems to think about the end of capitalism.'
+    sources:
+      - 'Wikipedia, Immanuel Wallerstein'
+  - type: collaborated
+    target: samir-amin
+    confidence: documented
+    note: 'Wrote books with him, Frank and Giovanni Arrighi.'
+    sources:
+      - 'Wikipedia, Samir Amin'
+  - type: collaborated
+    target: andre-gunder-frank
+    confidence: documented
+    note: 'Wrote Transforming the Revolution with him, Amin and Arrighi.'
+    sources:
+      - 'Wikipedia, Samir Amin'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'Named him with Braudel and Prigogine as the three who most changed his thinking.'
+    sources:
+      - 'Wikipedia, Immanuel Wallerstein'

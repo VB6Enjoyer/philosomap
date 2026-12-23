@@ -1,0 +1,48 @@
+id: paul-lafargue
+name: 'Paul Lafargue'
+kind: writer
+tier: 4
+born: { year: 1842 }
+died: { year: 1911 }
+origin:
+  { place: 'Santiago de Cuba', modern_country: 'Cuba', coordinates: { lat: 20.02, lon: -75.83 } }
+eras: [nineteenth-century]
+schools: [marxist]
+fields: [politics, ethics, economics, literature]
+wikidata: Q317152
+summary: >-
+  The Cuban-born doctor who married Marx's daughter Laura and carried Marxism to France and Spain.
+  The Right to Be Lazy mocks the workers' own love of work. He and Laura died together by suicide
+  at the age they had fixed beforehand.
+works:
+  - { title: 'The Right to Be Lazy', date: { year: 1883 } }
+image:
+  file: paul-lafargue.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Lafargue_1869.jpg
+  license: public-domain
+  credit: German Fehrenbach
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'His first guide to socialism, before he met Marx.'
+    sources:
+      - 'Wikipedia, Paul Lafargue'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'His son-in-law, who joined his cause.'
+    sources:
+      - 'Wikipedia, Paul Lafargue'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: 'Spread Marxism in Spain largely under his direction.'
+    sources:
+      - 'Wikipedia, Paul Lafargue'
+  - type: critiqued
+    target: bakunin
+    confidence: documented
+    note: 'Fought his followers in the Spanish section of the International.'
+    sources:
+      - 'Wikipedia, Paul Lafargue'

@@ -1,0 +1,68 @@
+id: georgi-plekhanov
+name: 'Georgi Plekhanov'
+kind: philosopher
+tier: 3
+born: { year: 1856 }
+died: { year: 1918 }
+origin: { place: 'Gudalovka', modern_country: 'Russia', coordinates: { lat: 52.65, lon: 39.82 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-science, history, aesthetics]
+wikidata: Q182905
+summary: >-
+  The former populist who brought Marxism to Russia and trained a generation in it, Lenin
+  included. He expected a long capitalist stage before socialism, and warned that the Bolshevik
+  seizure of power would be a disaster.
+works:
+  - { title: 'Socialism and the Political Struggle', date: { year: 1883 } }
+  - { title: 'Our Differences', date: { year: 1885 } }
+  - { title: 'The Development of the Monist View of History', date: { year: 1895 } }
+image:
+  file: georgi-plekhanov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georgi_Valentinovich_Plekhanov,_ca._1917.jpg
+  license: public-domain
+  credit: Karl Bulla
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Translated and published him in Russian, and applied his theory to Russia.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'His polemic against Tkachev helped to turn him away from populism.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: influenced_by
+    target: chernyshevsky
+    confidence: documented
+    note: 'Met radical ideas in his writings, and defended them in his speech at the Kazan Cathedral in 1876.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Held to his ideas in his populist years, before he became a Marxist.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'Founded the newspaper Iskra with him in 1900.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Denounced him, and warned that taking power in October 1917 would bring disaster.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+  - type: critiqued
+    target: eduard-bernstein
+    confidence: documented
+    note: 'Attacked his revisionism, and pressed Kautsky to do the same.'
+    sources:
+      - 'Wikipedia, Georgi Plekhanov'
+      - 'Wikipedia, Karl Kautsky'

@@ -169,7 +169,13 @@ export function buildThinkerSuggestion(
     return { ok: false, error: `Year: ${(error as Error).message}.` };
   }
   if (born && died && died.year < born.year) {
-    return { ok: false, error: 'The year of death comes before the year of birth.' };
+    return {
+      ok: false,
+      error:
+        draft.kind === 'band'
+          ? 'The band disbands before it is formed.'
+          : 'The year of death comes before the year of birth.',
+    };
   }
 
   const relations: RelationFields[] = [];

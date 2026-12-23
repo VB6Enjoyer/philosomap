@@ -1,0 +1,65 @@
+id: eduard-bernstein
+name: 'Eduard Bernstein'
+kind: philosopher
+tier: 3
+born: { year: 1850 }
+died: { year: 1932 }
+origin: { place: 'Schöneberg', modern_country: 'Germany', coordinates: { lat: 52.48, lon: 13.35 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, economics, ethics]
+wikidata: Q75786
+summary: >-
+  The exile who, after years beside Engels in London, told his party that capitalism was not about
+  to collapse. Socialism, he argued, would come through reform, democracy and ethics; his
+  opponents named this revisionism.
+works:
+  - { title: 'The Preconditions of Socialism', date: { year: 1899 } }
+image:
+  file: eduard-bernstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eduard_Bernstein_(portrait).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Anti-Dühring converted him to Marxism; they became close friends and lifelong correspondents.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'The Civil War in France was one of the two books that shaped him most when young.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Rejected his expectation of collapse and his dialectic, after watching capitalism grow stable.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: influenced_by
+    target: eugen-duhring
+    confidence: documented
+    note: "Spread his ideas among the socialists, until he read Engels's reply."
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Called for a return to his critical philosophy in place of dialectical materialism.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: influenced_by
+    target: august-bebel
+    confidence: documented
+    note: 'Turned to socialism when Bebel was accused of treason for opposing war.'
+    sources:
+      - 'Wikipedia, Eduard Bernstein'
+  - type: debated
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'She answered him with Social Reform or Revolution? in the debate that split the movement.'
+    sources:
+      - 'Wikipedia, Rosa Luxemburg'

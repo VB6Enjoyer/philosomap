@@ -1,0 +1,51 @@
+id: antonio-negri
+name: 'Antonio Negri'
+kind: philosopher
+tier: 4
+born: { year: 1933 }
+died: { year: 2023 }
+origin: { place: 'Padua', modern_country: 'Italy', coordinates: { lat: 45.41, lon: 11.87 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, metaphysics]
+wikidata: Q310341
+summary: >-
+  The Paduan professor of workers' autonomy who, with Michael Hardt, described a global Empire and
+  the multitude that might undo it. Arrested in 1979 as the supposed brain of the Red Brigades, he
+  was cleared of that but convicted over other crimes, and served years in prison after an exile
+  in France.
+works:
+  - { title: 'The Savage Anomaly', date: { year: 1981 } }
+  - { title: 'Empire', date: { year: 2000 } }
+  - { title: 'Multitude', date: { year: 2004 } }
+image:
+  file: antonio-negri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antonio_Negri_(cropped).jpg
+  license: cc-by-2.0
+  credit: Rosa Luxemburg-Stiftung
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Joined him to Foucault to explain labour after the factory.'
+    sources:
+      - 'Wikipedia, Antonio Negri'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'The other half of that synthesis.'
+    sources:
+      - 'Wikipedia, Antonio Negri'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Wrote The Savage Anomaly on him in prison, and drew his idea of the multitude from him.'
+    sources:
+      - 'Wikipedia, Antonio Negri'
+  - type: collaborated
+    target: felix-guattari
+    confidence: documented
+    note: 'Wrote Communists Like Us with him; Guattari had helped him to flee to France.'
+    sources:
+      - 'Wikipedia, Antonio Negri'
+      - 'Wikipedia, Félix Guattari'

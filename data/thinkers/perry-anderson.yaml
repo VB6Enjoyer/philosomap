@@ -1,0 +1,41 @@
+id: perry-anderson
+name: 'Perry Anderson'
+kind: writer
+tier: 4
+born: { year: 1938 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics]
+wikidata: Q456392
+summary: >-
+  The editor who opened New Left Review to the Marxism of the Continent, and a historian of
+  empires and states. He asked why Marxism in the West had gone from parties into universities.
+works:
+  - { title: 'Lineages of the Absolutist State', date: { year: 1974 } }
+  - { title: 'Considerations on Western Marxism', date: { year: 1976 } }
+image:
+  file: perry-anderson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Perry_Anderson_at_Fronteiras_do_Pensamento_Porto_Alegre_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Works within his theory of history.'
+    sources:
+      - 'Wikipedia, Perry Anderson'
+  - type: critiqued
+    target: gramsci
+    confidence: documented
+    note: 'Examined the slips and tensions in his idea of hegemony.'
+    sources:
+      - 'Anderson, The Antinomies of Antonio Gramsci (1976)'
+  - type: critiqued
+    target: e-p-thompson
+    confidence: documented
+    note: 'Replied to him at length in Arguments within English Marxism.'
+    sources:
+      - 'Wikipedia, Perry Anderson'
