@@ -1,0 +1,34 @@
+id: kenneth-boulding
+name: 'Kenneth E. Boulding'
+kind: economist
+tier: 3
+born: { year: 1910 }
+died: { year: 1993 }
+origin:
+  { place: 'Liverpool', modern_country: 'United Kingdom', coordinates: { lat: 53.41, lon: -2.99 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [economics, ethics, literature]
+wikidata: Q505520
+summary: >-
+  A Quaker from Liverpool who thought that economics is only one corner of a science of society.
+  He put the economy of the cowboy, who throws things over his shoulder, against that of the
+  spaceman, who has to live with his own rubbish, and he wrote verses about his colleagues. He
+  helped to found both peace research and general systems theory.
+works:
+  - { title: 'The Image', date: { year: 1956 } }
+  - { title: 'General Systems Theory: The Skeleton of Science', date: { year: 1956 } }
+  - { title: 'The Economics of the Coming Spaceship Earth', date: { year: 1966 } }
+relations:
+  - type: studied_under
+    target: frank-knight
+    confidence: documented
+    note: 'Took his courses in Chicago in the 1930s.'
+    sources:
+      - 'Wikipedia, Kenneth E. Boulding'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Keynes printed his first article when he was 22. His textbook, he said, followed Irving Fisher and the Keynes of the Treatise on Money.'
+    sources:
+      - 'Wikipedia, Kenneth E. Boulding'

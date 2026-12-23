@@ -6,6 +6,7 @@ tier: 3
 born: { year: 1994 }
 origin: { place: Kolomna, modern_country: Russia, coordinates: { lat: 55.08, lon: 38.78 } }
 eras: [contemporary]
+schools: [cypherpunk]
 fields: [economics, politics]
 wikidata: Q16197959
 summary: >-
@@ -33,3 +34,15 @@ relations:
     note: "Welcomes network states as experiments, but doubts Srinivasan's reading of history and asks who would look after those left outside."
     sources:
       - 'Vitalik Buterin, "What do I think about network states?" (13 July 2022)'
+  - type: influenced_by
+    target: satoshi-nakamoto
+    confidence: documented
+    note: 'Began as a writer on his Bitcoin, and then asked what else a chain of blocks could hold.'
+    sources:
+      - 'Vitalik Buterin, Ethereum White Paper (2014)'
+  - type: influenced_by
+    target: nick-szabo
+    confidence: documented
+    note: 'Took from him the smart contract.'
+    sources:
+      - 'Vitalik Buterin, Ethereum White Paper (2014)'

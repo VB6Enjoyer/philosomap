@@ -1,0 +1,41 @@
+id: walter-j-ong
+name: 'Walter J. Ong'
+kind: theologian
+tier: 3
+born: { year: 1912 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Kansas City',
+    modern_country: 'United States',
+    coordinates: { lat: 39.05, lon: -94.58 },
+  }
+eras: [contemporary]
+schools: [media-theory]
+fields: [literature, philosophy-of-language, politics]
+wikidata: Q722347
+summary: >-
+  A Jesuit from Missouri who showed that writing is a machine that has changed our minds. People who
+  have never seen a written word do not look things up; they remember by rhythm, by saying and by
+  quarrelling. With radio and television we live in a second orality that knows how to read.
+works:
+  - { title: 'Ramus, Method, and the Decay of Dialogue', date: { year: 1958 } }
+  - { title: 'The Presence of the Word', date: { year: 1967 } }
+  - { title: 'Orality and Literacy', date: { year: 1982 } }
+relations:
+  - type: studied_under
+    target: marshall-mcluhan
+    confidence: documented
+    note:
+      'Wrote his thesis on Hopkins under him in Saint Louis; McLuhan pointed him to Ramus, and later
+      learned from the result.'
+    sources:
+      - 'Wikipedia, Walter J. Ong'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note:
+      'Read his attack on writing as the moment when an oral world meets a written one, set down in
+      writing.'
+    sources:
+      - 'Walter J. Ong, Orality and Literacy (1982)'

@@ -1,0 +1,47 @@
+id: seymour-papert
+name: 'Seymour Papert'
+kind: mathematician
+tier: 3
+born: { year: 1928 }
+died: { year: 2016 }
+origin:
+  { place: 'Pretoria', modern_country: 'South Africa', coordinates: { lat: -25.75, lon: 28.19 } }
+eras: [contemporary]
+schools: [artificial-intelligence, interactive-computing]
+fields: [mathematics, psychology]
+wikidata: Q335027
+summary: >-
+  A South African who fought apartheid as a student, worked with Piaget in Geneva, and gave
+  children a turtle that draws. In Logo the child teaches the computer, not the other way round,
+  and mistakes are not wrong but bugs. With Minsky he also wrote the book that is blamed, more
+  than it deserves, for freezing the study of neural networks.
+key_ideas:
+  - title: 'Constructionism'
+    text: 'People learn best when they are making something that others can see: a sand castle, a poem or a program.'
+works:
+  - { title: 'Perceptrons', date: { year: 1969 } }
+  - { title: 'Mindstorms', date: { year: 1980 } }
+image:
+  file: seymour-papert.png
+  source: https://commons.wikimedia.org/wiki/File:Seymour_Papert.png
+  license: cc-by-sa-2.0
+  credit: Rodrigo Mesquita
+relations:
+  - type: studied_under
+    target: jean-piaget
+    confidence: documented
+    note: 'Worked with him from 1958 to 1963. Nobody understands my ideas as well as Papert, said Piaget.'
+    sources:
+      - 'Wikipedia, Seymour Papert'
+  - type: collaborated
+    target: marvin-minsky
+    confidence: documented
+    note: 'Ran the laboratory at MIT with him, and wrote Perceptrons with him.'
+    sources:
+      - 'Wikipedia, Seymour Papert'
+  - type: collaborated
+    target: sherry-turkle
+    confidence: documented
+    note: 'Wrote with her, while they were married, in defence of those who program as one cooks and not as one plans.'
+    sources:
+      - 'Wikipedia, Seymour Papert'

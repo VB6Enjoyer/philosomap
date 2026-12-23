@@ -1,0 +1,31 @@
+id: nick-szabo
+name: 'Nick Szabo'
+kind: writer
+tier: 3
+born: { year: 1964 }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [natural-philosophy, law, economics]
+wikidata: Q15410426
+summary: >-
+  The programmer with a law degree who thought about what a vending machine really is: a contract
+  that carries itself out. From this he drew the smart contract. In 1998 he sketched bit gold,
+  money made from solved puzzles, that would be costly to make as gold is, and would need no one
+  to trust. People still think that he is Satoshi. He says no.
+works:
+  - { title: 'Smart Contracts', date: { year: 1994 } }
+  - { title: 'Shelling Out: The Origins of Money', date: { year: 2002 } }
+  - { title: 'Bit Gold', date: { year: 2005 } }
+relations:
+  - type: influenced_by
+    target: carl-menger
+    confidence: scholarly
+    note: 'Took his question of how money could begin without a king, and looked for the answer among shells and beads.'
+    sources:
+      - 'Nick Szabo, Shelling Out: The Origins of Money (2002)'
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: 'Shares his trust in customs that nobody designed, and his distrust of central banks.'
+    sources:
+      - 'Nick Szabo, Shelling Out: The Origins of Money (2002)'

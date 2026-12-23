@@ -1,0 +1,38 @@
+id: michel-callon
+name: 'Michel Callon'
+kind: sociologist
+tier: 3
+born: { year: 1945 }
+died: { year: 2025 }
+origin:
+  {
+    place: '7th arrondissement of Lyon',
+    modern_country: 'France',
+    coordinates: { lat: 45.73, lon: 4.84 },
+  }
+eras: [contemporary]
+schools: [actor-network-theory]
+fields: [politics, philosophy-of-science, economics]
+wikidata: Q1381779
+summary: >-
+  An engineer who told of three biologists, some fishermen and the scallops of Saint-Brieuc in one
+  language, asking of each whether it would play the part it had been given. The scallops would
+  not. Later he turned to economists: they do not describe the market, he says, they help to build
+  it.
+works:
+  - { title: 'Some Elements of a Sociology of Translation', date: { year: 1986 } }
+  - { title: 'The Laws of the Markets', date: { year: 1998 } }
+  - { title: 'Acting in an Uncertain World', date: { year: 2001 } }
+relations:
+  - type: collaborated
+    target: bruno-latour
+    confidence: documented
+    note: 'Made actor-network theory with him in the same corridor of the Paris school of mines.'
+    sources:
+      - 'Wikipedia, Michel Callon'
+  - type: influenced_by
+    target: michel-serres
+    confidence: documented
+    note: 'Took from him the word translation, for the way in which one speaks for another by changing them.'
+    sources:
+      - 'Michel Callon, Struggles and Negotiations to Define What Is Problematic and What Is Not (1980)'

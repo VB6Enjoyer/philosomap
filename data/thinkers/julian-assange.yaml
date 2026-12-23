@@ -1,0 +1,45 @@
+id: julian-assange
+name: 'Julian Assange'
+kind: writer
+tier: 3
+born: { year: 1971 }
+origin:
+  { place: 'Townsville', modern_country: 'Australia', coordinates: { lat: -19.26, lon: 146.82 } }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [politics, natural-philosophy]
+wikidata: Q360
+summary: >-
+  A hacker from Queensland who grew up in more than thirty towns, and who held that an unjust
+  state is a conspiracy that lives by its secrets: make it leak and it will grow stupid. WikiLeaks
+  showed a helicopter crew laughing as they shot people in Baghdad; it also put out cables with
+  the names of informants in them. He spent seven years in an embassy and five in prison, and was
+  freed in 2024 after pleading guilty to one charge. Sweden dropped its inquiry into rape
+  allegations, which he denied.
+works:
+  - { title: 'Conspiracy as Governance', date: { year: 2006 } }
+  - { title: 'Cypherpunks', date: { year: 2012 } }
+image:
+  file: julian-assange.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Kacy Bao
+relations:
+  - type: influenced_by
+    target: timothy-may
+    confidence: scholarly
+    note: 'Joined the cypherpunk list that May had helped to found, and took from it privacy for the weak and transparency for the powerful.'
+    sources:
+      - 'Wikipedia, Julian Assange'
+  - type: influenced_by
+    target: orwell
+    confidence: scholarly
+    note: 'Sees the future that Orwell feared built by Google in friendly colours.'
+    sources:
+      - 'Julian Assange, The Banality of Don’t Be Evil, The New York Times (1 June 2013)'
+  - type: collaborated
+    target: zizek
+    confidence: documented
+    note: 'Spoke with him before two thousand people in London in 2011.'
+    sources:
+      - 'Democracy Now!, Julian Assange in Conversation with Slavoj Žižek (5 July 2011)'

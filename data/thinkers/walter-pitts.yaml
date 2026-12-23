@@ -1,0 +1,46 @@
+id: walter-pitts
+name: 'Walter Pitts'
+kind: mathematician
+tier: 3
+born: { year: 1923 }
+died: { year: 1969 }
+origin:
+  { place: 'Detroit', modern_country: 'United States', coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+schools: [cybernetics, artificial-intelligence]
+fields: [logic, natural-philosophy]
+wikidata: Q705010
+summary: >-
+  A boy from a rough street in Detroit who, hiding from bullies in a library at twelve, read
+  Principia Mathematica in three days and wrote to Russell about its mistakes. He ran away at
+  fifteen, slept where he could near the University of Chicago, and at nineteen wrote with
+  McCulloch the first theory of the brain as a computer. When Wiener broke with his friends
+  without explaining why, he burned his thesis and slowly drank himself to death.
+works:
+  - { title: 'A Logical Calculus of the Ideas Immanent in Nervous Activity', date: { year: 1943 } }
+  - { title: 'What the Frog’s Eye Tells the Frog’s Brain', date: { year: 1959 } }
+relations:
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Corrected him by letter at twelve, was invited to Cambridge, and attended his lectures in Chicago in 1938.'
+    sources:
+      - 'Wikipedia, Walter Pitts'
+  - type: studied_under
+    target: carnap
+    confidence: documented
+    note: "Walked into his office with Carnap's own book, marked with corrections, and left without giving a name. Carnap searched for him for months."
+    sources:
+      - 'Wikipedia, Walter Pitts'
+  - type: studied_under
+    target: norbert-wiener
+    confidence: documented
+    note: 'Did his doctorate with him at MIT, or would have done, had Wiener not cut him off in 1952.'
+    sources:
+      - 'Wikipedia, Walter Pitts'
+  - type: collaborated
+    target: maturana
+    confidence: documented
+    note: 'One of the four who showed that the eye of a frog does not send a picture to the brain, but news of moving specks and of shadows.'
+    sources:
+      - 'Wikipedia, Walter Pitts'

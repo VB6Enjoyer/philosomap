@@ -1,0 +1,53 @@
+id: alan-kay
+name: 'Alan Kay'
+kind: scientist
+tier: 3
+born: { year: 1940 }
+origin:
+  {
+    place: 'Springfield',
+    modern_country: 'United States',
+    coordinates: { lat: 42.11, lon: -72.55 },
+  }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy]
+wikidata: Q92742
+summary: >-
+  The best way to predict the future is to invent it, he is supposed to have said, and he drew it:
+  the Dynabook, a computer for children as light as a notebook, in 1972. At Xerox PARC his group
+  made Smalltalk, overlapping windows and the idea that a program is a society of small objects
+  that send each other messages. He thinks that the real computer revolution has not happened yet.
+works:
+  - { title: 'A Personal Computer for Children of All Ages', date: { year: 1972 } }
+  - { title: 'The Early History of Smalltalk', date: { year: 1993 } }
+image:
+  file: alan-kay.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alan_Kay_(3097597186)_(cropped).jpg
+  license: cc-by-2.0
+  credit: Marcin Wichary from San Francisco, U.S.A.; Alan Kay
+relations:
+  - type: influenced_by
+    target: seymour-papert
+    confidence: documented
+    note: 'Watched children program in Logo in 1968, and saw what a computer is for.'
+    sources:
+      - 'Wikipedia, Alan Kay'
+  - type: influenced_by
+    target: jean-piaget
+    confidence: documented
+    note: 'Came to him through Papert, and designed the screen for the ways in which children think.'
+    sources:
+      - 'Wikipedia, Alan Kay'
+  - type: influenced_by
+    target: marshall-mcluhan
+    confidence: documented
+    note: 'Read him for months, and understood that the computer is a medium, not a tool.'
+    sources:
+      - 'Alan Kay, User Interface: A Personal View (1989)'
+  - type: influenced_by
+    target: douglas-engelbart
+    confidence: documented
+    note: 'Was in the hall for the great demonstration of 1968.'
+    sources:
+      - 'Wikipedia, Alan Kay'

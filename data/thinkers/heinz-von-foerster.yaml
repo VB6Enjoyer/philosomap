@@ -1,0 +1,56 @@
+id: heinz-von-foerster
+name: 'Heinz von Foerster'
+kind: scientist
+tier: 3
+born: { year: 1911 }
+died: { year: 2002 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [cybernetics, radical-constructivist]
+fields: [natural-philosophy, epistemology]
+wikidata: Q78688
+summary: >-
+  A Viennese physicist and amateur magician who turned cybernetics on the cyberneticians. If the
+  observer is a system too, then a theory of observing has to include whoever is doing it. For
+  almost twenty years his Biological Computer Laboratory in Illinois was a home for everyone who
+  did not fit elsewhere. He also calculated, as a joke with a point, that the human population
+  would become infinite on Friday 13 November 2026.
+key_ideas:
+  - title: 'Second-order cybernetics'
+    text: 'The cybernetics of observing systems instead of observed ones. Objectivity is the illusion that observations could be made without an observer.'
+  - title: 'The ethical imperative'
+    text: 'Act always so as to increase the number of choices.'
+works:
+  - { title: 'Doomsday: Friday, 13 November, A.D. 2026', date: { year: 1960 } }
+  - { title: 'Observing Systems', date: { year: 1981 } }
+  - { title: 'Understanding Understanding', date: { year: 2003 } }
+image:
+  file: heinz-von-foerster.jpg
+  source: https://commons.wikimedia.org/wiki/File:HvF_01.jpg
+  license: cc-by-sa-4.0
+  credit: U of I publicity department
+relations:
+  - type: collaborated
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Reached America with a theory of memory and hardly any English. McCulloch heard of it and brought him into the Macy conferences.'
+    sources:
+      - 'Wikipedia, Heinz von Foerster'
+  - type: collaborated
+    target: margaret-mead
+    confidence: documented
+    note: 'Edited the Macy proceedings with her. He took the idea of a cybernetics of cybernetics from the title of a speech of hers.'
+    sources:
+      - 'Wikipedia, Heinz von Foerster'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'A relation of his family. As a boy he knew the Tractatus almost by heart.'
+    sources:
+      - 'Heinz von Foerster and Bernhard Poerksen, Understanding Systems (2002)'
+  - type: collaborated
+    target: maturana
+    confidence: documented
+    note: 'Had him at his laboratory, where Maturana wrote Biology of Cognition in 1970.'
+    sources:
+      - 'Humberto Maturana, Biology of Cognition (BCL Report 9.0, 1970)'

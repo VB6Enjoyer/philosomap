@@ -7,7 +7,7 @@ born: { year: 1889 }
 died: { year: 1976 }
 origin: { place: Meßkirch, modern_country: Germany, coordinates: { lat: 47.99, lon: 9.11 } }
 eras: [contemporary]
-schools: [phenomenologist]
+schools: [phenomenologist, philosophy-of-technology]
 fields: [metaphysics, aesthetics, philosophy-of-language]
 wikidata: Q48301
 nobel:
@@ -111,3 +111,15 @@ relations:
     note: "Said that his analysis of history in Being and Time grew out of taking up Dilthey's work."
     sources:
       - 'Martin Heidegger, Being and Time (1927)'
+  - type: influenced_by
+    target: jakob-von-uexkull
+    confidence: documented
+    note: 'Praised him in his lectures of 1929 and 1930, and drew the line that he had not: the animal is poor in world.'
+    sources:
+      - 'Martin Heidegger, The Fundamental Concepts of Metaphysics (1929–30)'
+  - type: critiqued
+    target: norbert-wiener
+    confidence: documented
+    note: 'Told an interviewer who was to take the place of philosophy: cybernetics.'
+    sources:
+      - 'Martin Heidegger, Only a God Can Save Us, Der Spiegel (1966, published 1976)'

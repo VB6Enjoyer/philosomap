@@ -7,6 +7,7 @@ born: { year: 1903 }
 died: { year: 1957 }
 origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
 eras: [contemporary]
+schools: [cybernetics]
 fields: [mathematics, logic, economics]
 wikidata: Q17455
 summary: >-
@@ -37,3 +38,15 @@ relations:
     note: 'Knew his paper on computable numbers and pressed it on the engineers with whom he worked.'
     sources:
       - 'Andrew Hodges, Alan Turing: The Enigma (1983)'
+  - type: influenced_by
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Drew the parts of his computer of 1945 as the ideal neurons of McCulloch and Pitts.'
+    sources:
+      - 'John von Neumann, First Draft of a Report on the EDVAC (1945)'
+  - type: collaborated
+    target: norbert-wiener
+    confidence: documented
+    note: 'Planned with him the meetings that became cybernetics. After Hiroshima the one went on with weapons and the other refused.'
+    sources:
+      - 'Wikipedia, Norbert Wiener'

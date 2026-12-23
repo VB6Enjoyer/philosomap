@@ -1,0 +1,35 @@
+id: judea-pearl
+name: 'Judea Pearl'
+kind: scientist
+tier: 3
+born: { year: 1936 }
+origin: { place: 'Tel Aviv', modern_country: 'Israel', coordinates: { lat: 32.08, lon: 34.78 } }
+eras: [contemporary]
+schools: [artificial-intelligence]
+fields: [natural-philosophy, philosophy-of-science, mathematics]
+wikidata: Q92824
+summary: >-
+  He first taught machines to live with doubt, by networks of probabilities, and then said that
+  this was not enough. Data are profoundly dumb: they can tell that the barometer falls before the
+  storm, but not that turning its needle will not bring rain. His calculus of doing puts cause
+  back into science. After his son Daniel, a reporter, was murdered in Pakistan in 2002, he
+  founded a foundation for dialogue.
+key_ideas:
+  - title: 'The ladder of causation'
+    text: 'Seeing, doing and imagining are three steps. No amount of the first will give you the second, or of the second the third.'
+works:
+  - { title: 'Probabilistic Reasoning in Intelligent Systems', date: { year: 1988 } }
+  - { title: 'Causality', date: { year: 2000 } }
+  - { title: 'The Book of Why', date: { year: 2018 } }
+image:
+  file: judea-pearl.jpg
+  source: https://commons.wikimedia.org/wiki/File:Judea_Pearl_at_NIPS_2013_(11781981594)_(cropped).jpg
+  license: cc-by-2.0
+  credit: Better Than Bacon; Judea Pearl at NIPS 2013
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: 'Took up his other definition of a cause, the one with an if in it: had the first not been, the second never had existed.'
+    sources:
+      - 'Judea Pearl and Dana Mackenzie, The Book of Why (2018), chapter 8'

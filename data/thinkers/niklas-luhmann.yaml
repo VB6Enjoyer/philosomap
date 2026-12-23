@@ -6,6 +6,7 @@ born: { year: 1927 }
 died: { year: 1998 }
 origin: { place: 'Lüneburg', modern_country: 'Germany', coordinates: { lat: 53.25, lon: 10.41 } }
 eras: [contemporary]
+schools: [cybernetics, systems-theory]
 fields: [politics, law, epistemology]
 wikidata: Q57238
 summary: >-
@@ -50,3 +51,27 @@ relations:
     note: 'Kept his rule that science should not preach.'
     sources:
       - 'Wikipedia, Niklas Luhmann'
+  - type: influenced_by
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Took from him the observer who cannot see how he sees.'
+    sources:
+      - 'Niklas Luhmann, Social Systems (1984)'
+  - type: influenced_by
+    target: ludwig-von-bertalanffy
+    confidence: documented
+    note: 'Counted his open systems as the first turn of systems theory, and that of Maturana as the second.'
+    sources:
+      - 'Niklas Luhmann, Social Systems (1984)'
+  - type: influenced_by
+    target: gotthard-gunther
+    confidence: documented
+    note: 'Used his logic of many places for a society with no centre.'
+    sources:
+      - 'Niklas Luhmann, Social Systems (1984)'
+  - type: influenced_by
+    target: claude-shannon
+    confidence: scholarly
+    note: 'Turned his selection among possible messages into a theory of what communication is.'
+    sources:
+      - 'Niklas Luhmann, Social Systems (1984)'

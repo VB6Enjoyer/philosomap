@@ -1,0 +1,43 @@
+id: ted-nelson
+name: 'Ted Nelson'
+kind: writer
+tier: 3
+born: { year: 1937 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+schools: [interactive-computing]
+fields: [natural-philosophy, literature, politics]
+wikidata: Q62852
+summary: >-
+  The son of an actress and a film director, who coined the word hypertext in the 1960s and has
+  been angry about the web ever since. In his Xanadu, begun in 1960 and still not finished, every
+  link would run both ways, every quotation would stay tied to its source, and every author would
+  be paid a little. You can and must understand computers now, says the cover of his manifesto.
+works:
+  - { title: 'Computer Lib/Dream Machines', date: { year: 1974 } }
+  - { title: 'Literary Machines', date: { year: 1981 } }
+image:
+  file: ted-nelson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ted_Nelson_cropped.jpg
+  license: cc-by-sa-3.0
+  credit: Dgies
+relations:
+  - type: influenced_by
+    target: vannevar-bush
+    confidence: documented
+    note: 'Reprinted As We May Think whole in his book. The memex was the dream; he wanted it for everybody.'
+    sources:
+      - 'Theodor H. Nelson, Literary Machines (1981)'
+  - type: collaborated
+    target: douglas-engelbart
+    confidence: documented
+    note: 'Was his friend for decades, and spoke at his memorial in anger and grief of how he had been ignored.'
+    sources:
+      - 'Ted Nelson, eulogy for Douglas Engelbart (Computer History Museum, December 2013)'
+  - type: critiqued
+    target: tim-berners-lee
+    confidence: documented
+    note: 'Holds that the web took his idea and left out what mattered: its links break and go only one way.'
+    sources:
+      - 'Wikipedia, Ted Nelson'

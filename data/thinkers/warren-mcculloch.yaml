@@ -1,0 +1,45 @@
+id: warren-mcculloch
+name: 'Warren McCulloch'
+kind: scientist
+tier: 3
+born: { year: 1898 }
+died: { year: 1969 }
+origin:
+  { place: 'Orange', modern_country: 'United States', coordinates: { lat: 40.77, lon: -74.24 } }
+eras: [contemporary]
+schools: [cybernetics, artificial-intelligence]
+fields: [natural-philosophy, psychology, logic]
+wikidata: Q962174
+summary: >-
+  The bearded neurologist who asked as a student, what is a number, that a man may know it, and a
+  man, that he may know a number? With a runaway boy whom he took into his house he answered part
+  of it in 1943: a net of nerve cells, each of which fires or does not, can compute whatever logic
+  can state. He chaired the Macy conferences where cybernetics was argued out.
+works:
+  - { title: 'A Logical Calculus of the Ideas Immanent in Nervous Activity', date: { year: 1943 } }
+  - { title: 'Embodiments of Mind', date: { year: 1965 } }
+relations:
+  - type: collaborated
+    target: walter-pitts
+    confidence: documented
+    note: 'Gave him a room and a family, and wrote with him the paper that treats neurons as logic.'
+    sources:
+      - 'Wikipedia, Warren Sturgis McCulloch'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: "Said that Turing's paper on computable numbers set them on the right road."
+    sources:
+      - 'John von Neumann, The General and Logical Theory of Automata (1951), discussion'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Pitts and he found in Leibniz the idea of a machine that would settle disputes by calculating.'
+    sources:
+      - 'Warren McCulloch, What Is a Number, That a Man May Know It? (1960)'
+  - type: influenced_by
+    target: peirce
+    confidence: scholarly
+    note: 'Took from him the logic of relations and of the guess.'
+    sources:
+      - 'Warren McCulloch, Embodiments of Mind (1965)'

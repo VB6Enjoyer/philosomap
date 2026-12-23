@@ -1,0 +1,39 @@
+id: gordon-pask
+name: 'Gordon Pask'
+kind: psychologist
+tier: 4
+born: { year: 1928 }
+died: { year: 1996 }
+origin:
+  { place: 'Derby', modern_country: 'United Kingdom', coordinates: { lat: 52.92, lon: -1.48 } }
+eras: [contemporary]
+schools: [cybernetics, radical-constructivist]
+fields: [natural-philosophy, psychology, visual-arts]
+wikidata: Q370461
+summary: >-
+  A small man in a cape who built machines that got bored. Musicolour, a light show of the 1950s,
+  stopped answering a band that repeated itself. He held that to know something is to be able to
+  teach it, and so that learning is a conversation, between people or inside one head. He designed
+  the cybernetic side of the Fun Palace, a building that would have changed with its users.
+works:
+  - { title: 'An Approach to Cybernetics', date: { year: 1961 } }
+  - { title: 'Conversation Theory', date: { year: 1976 } }
+relations:
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: documented
+    note: 'Was won for the subject when Wiener came to lecture at Cambridge.'
+    sources:
+      - 'Wikipedia, Gordon Pask'
+  - type: collaborated
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Met him at a congress where the two had, without knowing it, handed in nearly the same paper.'
+    sources:
+      - 'Wikipedia, Gordon Pask'
+  - type: collaborated
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Showed him a device that grew its own ear out of threads of metal. It does take habits, wrote McCulloch, as Peirce had proposed.'
+    sources:
+      - 'Wikipedia, Gordon Pask'

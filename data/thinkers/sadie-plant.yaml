@@ -1,0 +1,50 @@
+id: sadie-plant
+name: 'Sadie Plant'
+kind: philosopher
+tier: 3
+born: { year: 1964 }
+origin:
+  { place: 'Birmingham', modern_country: 'United Kingdom', coordinates: { lat: 52.48, lon: -1.9 } }
+eras: [contemporary]
+schools: [media-theory, cybernetics]
+fields: [politics, metaphysics]
+wikidata: Q7397938
+summary: >-
+  Her Zeros + Ones begins with Ada Lovelace and the loom. Women have always been the operators of
+  machines, she wrote in 1997, weavers, typists, switchboard girls, and the net, which has no
+  centre and no single voice, is woven in their way. At Warwick she founded the strange cybernetic
+  research unit that Nick Land took over when she left the university.
+works:
+  - { title: 'The Most Radical Gesture', date: { year: 1992 } }
+  - { title: 'Zeros + Ones', date: { year: 1997 } }
+  - { title: 'Writing on Drugs', date: { year: 1999 } }
+image:
+  file: sadie-plant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sadie-plant-kunstverein-muc-2024.jpg
+  license: cc-by-4.0
+  credit: Kaethe17
+relations:
+  - type: influenced_by
+    target: ada-lovelace
+    confidence: documented
+    note: 'Reads the history of computing backwards from her notes on the engine.'
+    sources:
+      - 'Wikipedia, Sadie Plant'
+  - type: collaborated
+    target: nick-land
+    confidence: documented
+    note: 'Founded the Cybernetic Culture Research Unit with him.'
+    sources:
+      - 'Wikipedia, Sadie Plant'
+  - type: influenced_by
+    target: guy-debord
+    confidence: documented
+    note: 'Wrote her first book on the Situationists, and asked what was left of them after postmodernism.'
+    sources:
+      - 'Sadie Plant, The Most Radical Gesture: The Situationist International in a Postmodern Age (1992)'
+  - type: influenced_by
+    target: luce-irigaray
+    confidence: documented
+    note: 'Quotes her on women as the zero of a male order, and lets the zero answer back.'
+    sources:
+      - 'Sadie Plant, Zeros + Ones (1997)'

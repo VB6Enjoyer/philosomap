@@ -1,0 +1,51 @@
+id: vilem-flusser
+name: 'Vilém Flusser'
+kind: philosopher
+tier: 3
+born: { year: 1920 }
+died: { year: 1991 }
+origin:
+  { place: 'Prague', modern_country: 'Czech Republic', coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+schools: [media-theory]
+fields: [politics, metaphysics, aesthetics]
+wikidata: Q215623
+summary: >-
+  A Jew from Prague whose family was murdered, who lived in São Paulo for thirty years, sold
+  transistors, and philosophised in four languages, translating himself from one to the next.
+  Lines of writing had made history, he said; now technical images end it. The camera is a toy
+  that plays with whoever holds it, unless they learn to play against it.
+works:
+  - { title: 'Língua e realidade', date: { year: 1963 } }
+  - { title: 'Towards a Philosophy of Photography', date: { year: 1983 } }
+  - { title: 'Into the Universe of Technical Images', date: { year: 1985 } }
+image:
+  file: vilem-flusser.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vilem_Flusser_1940.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'His early essays argue with him about whether language is the house of being.'
+    sources:
+      - 'Wikipedia, Vilém Flusser'
+  - type: influenced_by
+    target: martin-buber
+    confidence: documented
+    note: 'Heard him in Prague as a boy, and held that a net of dialogue could answer the bundles of the mass media.'
+    sources:
+      - 'Vilém Flusser, Bodenlos (1992)'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Described gestures, smoking a pipe or shaving, in his way: as if nobody had ever seen them.'
+    sources:
+      - 'Vilém Flusser, Gestures (1991)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: scholarly
+    note: 'Called the Tractatus one of the books that formed him.'
+    sources:
+      - 'Vilém Flusser, Bodenlos (1992)'

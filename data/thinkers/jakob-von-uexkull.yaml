@@ -1,0 +1,49 @@
+id: jakob-von-uexkull
+name: 'Jakob von Uexküll'
+kind: scientist
+tier: 3
+born: { year: 1864 }
+died: { year: 1944 }
+origin: { place: 'Keblas', modern_country: 'Estonia', coordinates: { lat: 58.61, lon: 24.0 } }
+eras: [nineteenth-century, contemporary]
+schools: [semiotic]
+fields: [natural-philosophy, philosophy-of-mind, philosophy-of-language]
+wikidata: Q511513
+nobel:
+  nominated: [medicine]
+summary: >-
+  A Baltic baron who asked what the world is like for a tick. It is blind and deaf; there are the
+  smell of butter acid, warmth and skin, and nothing else, and it can wait for years. Each
+  creature lives in its own Umwelt as in a soap bubble. His politics were grim: a book of 1920
+  wished for a state organised like a body. He sat with Heidegger and Schmitt on a Nazi law
+  committee in 1934, though he called the persecution of Jews barbarism in a private letter.
+key_ideas:
+  - title: 'Umwelt'
+    text: 'The world as an animal can notice it and act on it. There are as many as there are kinds of animals, and none of them is the real one.'
+works:
+  - { title: 'Umwelt und Innenwelt der Tiere', date: { year: 1909 } }
+  - { title: 'A Foray into the Worlds of Animals and Humans', date: { year: 1934 } }
+image:
+  file: jakob-von-uexkull.jpg
+  source: https://commons.wikimedia.org/wiki/File:Uex_photo_full.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Took his thesis that we make space and time ourselves, and gave to each animal its own.'
+    sources:
+      - 'Wikipedia, Jakob Johann von Uexküll'
+  - type: collaborated
+    target: houston-stewart-chamberlain
+    confidence: documented
+    note: 'Was his friend, and edited a book from his papers.'
+    sources:
+      - 'Anne Harrington, Reenchanted Science: Holism in German Culture from Wilhelm II to Hitler (1996)'
+  - type: critiqued
+    target: darwin
+    confidence: scholarly
+    note: 'Refused his blind selection: living things are made after a plan.'
+    sources:
+      - 'Jakob von Uexküll, Theoretical Biology (1920)'

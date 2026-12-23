@@ -1,0 +1,54 @@
+id: sherry-turkle
+name: 'Sherry Turkle'
+kind: sociologist
+tier: 3
+born: { year: 1948 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [psychology, politics]
+wikidata: Q52919
+summary: >-
+  She listened to French intellectuals talk about Lacan, and then to children talk about
+  computers: is it alive, does it cheat? The computer was a second self, and life on the screen a
+  place to try others. Then the tone changes. We expect more from technology and less from each
+  other, she found in 2011, and we are forgetting how to be alone.
+works:
+  - { title: 'Psychoanalytic Politics', date: { year: 1978 } }
+  - { title: 'The Second Self', date: { year: 1984 } }
+  - { title: 'Alone Together', date: { year: 2011 } }
+image:
+  file: sherry-turkle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sherry_Turkle.jpg
+  license: cc-by-sa-2.0
+  credit: jeanbaptisteparis
+relations:
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Wrote her first book on how he made Freud a French revolution.'
+    sources:
+      - 'Wikipedia, Sherry Turkle'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Asks of a gadget what he asked of a dream: what does it let us think about ourselves?'
+    sources:
+      - 'Wikipedia, Sherry Turkle'
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: 'Set the three chairs of his cabin at the head of her book on conversation.'
+    sources:
+      - 'Wikipedia, Sherry Turkle'
+  - type: influenced_by
+    target: joseph-weizenbaum
+    confidence: documented
+    note: 'Taught a course with him at MIT, and saw his ELIZA confided in by people who knew better.'
+    sources:
+      - 'Sherry Turkle, Alone Together (2011)'

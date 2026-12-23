@@ -1,0 +1,55 @@
+id: friedrich-kittler
+name: 'Friedrich Kittler'
+kind: philosopher
+tier: 3
+born: { year: 1943 }
+died: { year: 2011 }
+origin: { place: 'Rochlitz', modern_country: 'Germany', coordinates: { lat: 51.05, lon: 12.8 } }
+eras: [contemporary]
+schools: [media-theory]
+fields: [politics, literature, metaphysics]
+wikidata: Q69187
+summary: >-
+  Media determine our situation, says the first sentence of his best-known book. The German
+  professor of literature soldered his own synthesiser, taught his students to program, and wrote
+  the history of writing without its authors: what counts is who may store, send and process what.
+  War, for him, is the father of most of it; the entertainment industry misuses army equipment.
+works:
+  - { title: 'Discourse Networks 1800/1900', date: { year: 1985 } }
+  - { title: 'Gramophone, Film, Typewriter', date: { year: 1986 } }
+image:
+  file: friedrich-kittler.png
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Kittler_(2009).png
+  license: cc-by-3.0
+  credit: ariadne filme
+relations:
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Turned his archive into hardware, and complained that it stops just before the media begin.'
+    sources:
+      - 'Wikipedia, Friedrich Kittler'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Gave the real to the gramophone, the imaginary to film and the symbolic to the typewriter.'
+    sources:
+      - 'Wikipedia, Friedrich Kittler'
+  - type: critiqued
+    target: marshall-mcluhan
+    confidence: documented
+    note: 'Learned from him and turned him round: media do not extend our bodies, we adapt to them.'
+    sources:
+      - 'Wikipedia, Friedrich Kittler'
+  - type: influenced_by
+    target: claude-shannon
+    confidence: documented
+    note: 'Put his diagram of sender, channel and noise in the place of the old art of interpretation.'
+    sources:
+      - 'Wikipedia, Friedrich Kittler'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Took his question about technology to its end in electronics, and grew old with him and the Greeks.'
+    sources:
+      - 'Wikipedia, Friedrich Kittler'

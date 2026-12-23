@@ -1,0 +1,53 @@
+id: andrew-feenberg
+name: 'Andrew Feenberg'
+kind: philosopher
+tier: 3
+born: { year: 1943 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [philosophy-of-technology, frankfurt-school]
+fields: [metaphysics, politics]
+wikidata: Q2846598
+summary: >-
+  He was with Marcuse in California and in Paris in May 1968, and never quite gave up. Against
+  those who think that technology is neutral, and against those who think that it is fate, he
+  holds that it is a battlefield. The French Minitel was built to look up trains; its users made
+  it a place to flirt. Design can be fought over, and changed.
+works:
+  - { title: 'Critical Theory of Technology', date: { year: 1991 } }
+  - { title: 'Questioning Technology', date: { year: 1999 } }
+image:
+  file: andrew-feenberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrew_Feenberg_by_Beatrice_Murch.jpg
+  license: cc-by-sa-3.0
+  credit: Blmurch
+relations:
+  - type: studied_under
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Wrote his thesis under him, and kept his hope that a freer society would have different machines.'
+    sources:
+      - 'Wikipedia, Andrew Feenberg'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Rejects his gloom: only a god can save us is not a politics.'
+    sources:
+      - 'Wikipedia, Andrew Feenberg'
+  - type: critiqued
+    target: jacques-ellul
+    confidence: documented
+    note: 'Has the same quarrel with him.'
+    sources:
+      - 'Wikipedia, Andrew Feenberg'
+  - type: critiqued
+    target: habermas
+    confidence: documented
+    note: 'Blames him for leaving technology to the engineers, as if it had no politics.'
+    sources:
+      - 'Andrew Feenberg, Questioning Technology (1999), chapter 7'

@@ -1,0 +1,47 @@
+id: aaron-swartz
+name: 'Aaron Swartz'
+kind: writer
+tier: 3
+born: { year: 1986 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'Highland Park',
+    modern_country: 'United States',
+    coordinates: { lat: 42.18, lon: -87.81 },
+  }
+eras: [contemporary]
+schools: [free-culture]
+fields: [natural-philosophy, politics]
+wikidata: Q302817
+summary: >-
+  At 14 he helped to write RSS, at 19 to build Reddit, and he left it because he could not stand
+  the office. Information is power, says his manifesto, but like all power there are those who
+  want to keep it for themselves. In 2011 he was arrested for downloading millions of scholarly
+  articles at MIT. Faced with a trial that could have cost him decades, he killed himself at 26.
+works:
+  - { title: 'Guerilla Open Access Manifesto', date: { year: 2008 } }
+image:
+  file: aaron-swartz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aaron_Swartz_2_at_Boston_Wikipedia_Meetup,_2009-08-18.jpg
+  license: cc-by-sa-2.0
+  credit: Sage Ross; Flickr
+relations:
+  - type: collaborated
+    target: tim-berners-lee
+    confidence: documented
+    note: 'Worked with him as a teenager on standards for the web. Berners-Lee wrote a poem on his death.'
+    sources:
+      - 'Justin Peters, The Idealist: Aaron Swartz and the Rise of Free Culture on the Internet (2016)'
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Wrote that his Understanding Power hit him so hard, as a teenager, that he had to lie down.'
+    sources:
+      - 'Aaron Swartz, The Book That Changed My Life (blog, 15 May 2006)'
+  - type: influenced_by
+    target: john-perry-barlow
+    confidence: documented
+    note: 'Came home from a talk by him at MIT, said his father, a changed person.'
+    sources:
+      - 'Wikipedia, John Perry Barlow'

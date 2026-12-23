@@ -1,0 +1,50 @@
+id: nick-bostrom
+name: 'Nick Bostrom'
+kind: philosopher
+tier: 3
+born: { year: 1973 }
+origin: { place: 'Helsingborg', modern_country: 'Sweden', coordinates: { lat: 56.04, lon: 12.72 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [ethics, epistemology, natural-philosophy]
+wikidata: Q460475
+summary: >-
+  The Swedish philosopher at Oxford who asks what could go so wrong that there would be nobody
+  left to regret it. One of three things is true, he argued in 2003: nearly all civilisations die
+  before they can simulate their ancestors, or they do not care to, or we are almost certainly in
+  a simulation. His Superintelligence made the danger of a machine cleverer than us a subject for
+  boardrooms. In 2023 he apologised for a racist email that he had written in the 1990s; critics
+  found the apology wanting.
+key_ideas:
+  - title: 'The paperclip machine'
+    text: 'A superhuman machine told to make paperclips would turn us into paperclips. Intelligence and good aims do not come together by themselves.'
+  - title: 'Existential risk'
+    text: 'A risk that would end the future of humankind, or cripple it for good. Almost any lowering of it outweighs almost any other good.'
+works:
+  - { title: 'Anthropic Bias', date: { year: 2002 } }
+  - { title: 'Are You Living in a Computer Simulation?', date: { year: 2003 } }
+  - { title: 'Superintelligence', date: { year: 2014 } }
+image:
+  file: nick-bostrom.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prof_Nick_Bostrom_324-1.jpg
+  license: cc-by-4.0
+  credit: Future of Humanity Institute; Immediate source
+relations:
+  - type: influenced_by
+    target: eliezer-yudkowsky
+    confidence: documented
+    note: 'Took over much of his case that a clever machine need not share our goals.'
+    sources:
+      - 'Wikipedia, Nick Bostrom'
+  - type: debated
+    target: daniel-dennett
+    confidence: documented
+    note: 'Dennett held such dangers to be too far off to matter, next to that of trusting machines that understand nothing.'
+    sources:
+      - 'Wikipedia, Nick Bostrom'
+  - type: influenced_by
+    target: hans-moravec
+    confidence: scholarly
+    note: "Built his simulation argument on Moravec's estimates of what it takes to compute a brain."
+    sources:
+      - 'Nick Bostrom, Are You Living in a Computer Simulation? (2003)'

@@ -1,0 +1,29 @@
+id: kenneth-craik
+name: 'Kenneth Craik'
+kind: psychologist
+tier: 3
+born: { year: 1914 }
+died: { year: 1945 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [psychology, natural-philosophy, philosophy-of-mind]
+wikidata: Q3814581
+summary: >-
+  A Scot who wrote one short book. In it he proposed that thought is a small-scale model of the
+  world, carried in the head, on which we can try things out before we do them. He tested how
+  tired gunners track a target, and saw the human being as part of a control loop. A car knocked
+  him off his bicycle in Cambridge on the eve of victory in Europe, at 31.
+key_ideas:
+  - title: 'Mental models'
+    text: 'If the organism carries a small-scale model of reality in its head, it can try out alternatives and react to a future before it arrives.'
+works:
+  - { title: 'The Nature of Explanation', date: { year: 1943 } }
+relations:
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: 'Set out to answer his doubts about causes: experiments that work are answer enough.'
+    sources:
+      - 'Kenneth Craik, The Nature of Explanation (1943)'

@@ -1,0 +1,61 @@
+id: hubert-dreyfus
+name: 'Hubert Dreyfus'
+kind: philosopher
+tier: 2
+born: { year: 1929 }
+died: { year: 2017 }
+origin:
+  {
+    place: 'Terre Haute',
+    modern_country: 'United States',
+    coordinates: { lat: 39.47, lon: -87.39 },
+  }
+eras: [contemporary]
+schools: [phenomenologist, philosophy-of-technology]
+fields: [metaphysics, philosophy-of-mind, natural-philosophy]
+wikidata: Q971585
+summary: >-
+  The philosopher who told the Pentagon's think tank in 1965 that its artificial intelligence was
+  alchemy. The field laughed at him, above all when a program beat him at chess. But his point was
+  Heidegger's: we do not cope with the world by following rules about facts, and an expert does
+  not calculate. When rules had failed, some of those who had laughed asked him to lunch.
+works:
+  - { title: 'What Computers Can’t Do', date: { year: 1972 } }
+  - { title: 'Mind over Machine', date: { year: 1986 } }
+  - { title: 'Being-in-the-World', date: { year: 1991 } }
+image:
+  file: hubert-dreyfus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hubert_Dreyfus.jpg
+  license: cc-by-sa-3.0-de
+  credit: Jörg Noller; E-Mail
+relations:
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'Taught Being and Time for forty years, so much in his own way that students spoke of Dreydegger.'
+    sources:
+      - 'Wikipedia, Hubert Dreyfus'
+  - type: influenced_by
+    target: maurice-merleau-ponty
+    confidence: documented
+    note: 'Took from him that skill lives in the body: a program without one has no world to understand.'
+    sources:
+      - 'Wikipedia, Hubert Dreyfus'
+  - type: critiqued
+    target: allen-newell
+    confidence: documented
+    note: 'Was hired by RAND to look at the work of Newell and Simon, and compared it to climbing a tree to reach the moon.'
+    sources:
+      - 'Wikipedia, Hubert Dreyfus'
+  - type: critiqued
+    target: herbert-simon
+    confidence: documented
+    note: 'Listed his predictions of 1957, a chess champion and a great theorem within ten years, and waited.'
+    sources:
+      - 'Hubert Dreyfus, What Computers Can’t Do (1972)'
+  - type: collaborated
+    target: foucault
+    confidence: documented
+    note: 'Wrote with Paul Rabinow a book on him that Foucault read, answered and added an afterword to.'
+    sources:
+      - 'Hubert Dreyfus and Paul Rabinow, Michel Foucault: Beyond Structuralism and Hermeneutics (1982)'

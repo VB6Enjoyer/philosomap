@@ -1,0 +1,52 @@
+id: darcy-ribeiro
+name: 'Darcy Ribeiro'
+kind: sociologist
+tier: 2
+born: { year: 1922 }
+died: { year: 1997 }
+origin:
+  { place: 'Montes Claros', modern_country: 'Brazil', coordinates: { lat: -16.73, lon: -43.86 } }
+eras: [contemporary]
+schools: [latin-american-cultural-theory]
+fields: [history, politics]
+wikidata: Q1165735
+summary: >-
+  I failed in everything I tried in life, he said; I tried to teach Brazilian children to read,
+  and to save the Indians, and to make a serious university. But I would hate to be in the place
+  of those who beat me. He had lived ten years among the Indians, founded the University of
+  Brasília and was a minister when the soldiers came in 1964. In exile he explained why the
+  Americas are three: witness peoples, new peoples and transplanted ones.
+works:
+  - { title: 'O processo civilizatório', date: { year: 1968 } }
+  - { title: 'As Américas e a civilização', date: { year: 1969 } }
+  - { title: 'O povo brasileiro', date: { year: 1995 } }
+image:
+  file: darcy-ribeiro.png
+  source: https://commons.wikimedia.org/wiki/File:Discurso_de_Darcy_Ribeiro_na_aprova%C3%A7%C3%A3o_da_Lei_de_Diretrizes_e_Bases_da_educa%C3%A7%C3%A3o_em_1996.png
+  license: cc-by-3.0
+  credit: Senado Federal / Agência Senado
+relations:
+  - type: influenced_by
+    target: leslie-white
+    confidence: documented
+    note: 'Took up his ladder of civilisations and energies, and gave the peoples on the lower steps a say in it.'
+    sources:
+      - 'Wikipedia, Darcy Ribeiro'
+  - type: collaborated
+    target: salvador-allende
+    confidence: documented
+    note: 'Was called to Chile by him as an adviser.'
+    sources:
+      - 'Wikipedia, Darcy Ribeiro'
+  - type: influenced_by
+    target: freyre
+    confidence: scholarly
+    note: 'Admired and corrected him: Brazil is a miracle of mixture, but it was made by grinding people.'
+    sources:
+      - 'Darcy Ribeiro, O povo brasileiro (1995)'
+  - type: collaborated
+    target: manuel-sadosky
+    confidence: documented
+    note: 'Met him in exile at the university of Montevideo, where they both planned reforms.'
+    sources:
+      - 'Wikipedia, Darcy Ribeiro'

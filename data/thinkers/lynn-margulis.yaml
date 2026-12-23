@@ -1,0 +1,42 @@
+id: lynn-margulis
+name: 'Lynn Margulis'
+kind: scientist
+tier: 2
+born: { year: 1938 }
+died: { year: 2011 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q234583
+summary: >-
+  Fifteen journals or so turned down the paper of 1967 in which she said that the cells of every
+  animal and plant are partnerships of bacteria that once swallowed each other and could not
+  digest it. She was right, and it is in every textbook. Life did not take over the globe by
+  combat, she wrote, but by networking. In later years she also defended ideas that were not
+  right, among them doubts that HIV causes AIDS.
+key_ideas:
+  - title: 'Symbiogenesis'
+    text: 'New kinds of being arise when old ones move in together for good. The powerhouse in each of our cells was once a bacterium.'
+works:
+  - { title: 'On the Origin of Mitosing Cells', date: { year: 1967 } }
+  - { title: 'Symbiosis in Cell Evolution', date: { year: 1981 } }
+  - { title: 'Microcosmos', date: { year: 1986 } }
+image:
+  file: lynn-margulis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lynn_Margulis.jpg
+  license: cc-by-sa-2.5
+  credit: Jpedreira; Self-published work by Jpedreira
+relations:
+  - type: critiqued
+    target: richard-dawkins
+    confidence: documented
+    note: 'Told him that the unit that evolves is a community and not a selfish gene. He had called hers one of the great achievements of biology, and Gaia an error.'
+    sources:
+      - 'Wikipedia, Lynn Margulis'
+  - type: critiqued
+    target: darwin
+    confidence: scholarly
+    note: 'Held that his heirs had explained how nature throws things out, and not where new ones come from.'
+    sources:
+      - 'Lynn Margulis and Dorion Sagan, Acquiring Genomes (2002)'

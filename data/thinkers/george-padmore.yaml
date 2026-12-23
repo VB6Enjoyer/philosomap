@@ -1,0 +1,48 @@
+id: george-padmore
+name: 'George Padmore'
+kind: writer
+tier: 3
+born: { year: 1903 }
+died: { year: 1959 }
+origin:
+  {
+    place: 'Arouca',
+    modern_country: 'Trinidad and Tobago',
+    coordinates: { lat: 10.63, lon: -61.33 },
+  }
+eras: [contemporary]
+schools: [pan-african]
+fields: [politics, history]
+wikidata: Q737469
+summary: >-
+  Born Malcolm Nurse in Trinidad, he ran the work of the Communist International among Black
+  workers from Moscow and Hamburg, and broke with it in 1934 when it went easy on the British and
+  French empires. In a London kitchen he taught the men who would rule half of Africa. Neither the
+  capitalists nor the Communists, he told them, will free you for your own sake.
+works:
+  - { title: 'How Britain Rules Africa', date: { year: 1936 } }
+  - { title: 'Pan-Africanism or Communism?', date: { year: 1956 } }
+image:
+  file: george-padmore.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Padmore,_circa_1937.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: c-l-r-james
+    confidence: documented
+    note: 'Had bathed with him in the river as a boy, and worked with him in London for the freedom of Africa.'
+    sources:
+      - 'Wikipedia, George Padmore'
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: 'Prepared with him the Pan-African Congress of Manchester in 1945, where Africans took the lead.'
+    sources:
+      - 'Wikipedia, George Padmore'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Left the movement of which he had been the highest Black official when it put Soviet foreign policy before the colonies.'
+    sources:
+      - 'Wikipedia, George Padmore'

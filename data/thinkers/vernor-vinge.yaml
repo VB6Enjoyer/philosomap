@@ -1,0 +1,33 @@
+id: vernor-vinge
+name: 'Vernor Vinge'
+kind: writer
+tier: 3
+born: { year: 1944 }
+died: { year: 2024 }
+origin:
+  { place: 'Waukesha', modern_country: 'United States', coordinates: { lat: 43.01, lon: -88.23 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [literature, mathematics, natural-philosophy]
+wikidata: Q312405
+summary: >-
+  A teacher of mathematics who wrote novels, True Names of 1981 among the first that take place
+  inside a computer network. In 1993 he told a meeting at NASA that within thirty years we would
+  have the means to make intelligence greater than our own, and that shortly after that the human
+  era would end. He called it the singularity, because the storyteller cannot see past it.
+works:
+  - { title: 'True Names', date: { year: 1981 } }
+  - { title: 'The Coming Technological Singularity', date: { year: 1993 } }
+  - { title: 'A Fire Upon the Deep', date: { year: 1992 } }
+image:
+  file: vernor-vinge.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vernor_Vinge_small.jpg
+  license: cc-by-sa-3.0
+  credit: Raul654, Maarten1980, Zanaq
+relations:
+  - type: influenced_by
+    target: john-von-neumann
+    confidence: documented
+    note: 'Took the word from a remark of his about an essential singularity in the history of the race.'
+    sources:
+      - 'Vernor Vinge, The Coming Technological Singularity (1993)'

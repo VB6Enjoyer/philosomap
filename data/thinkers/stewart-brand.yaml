@@ -1,0 +1,51 @@
+id: stewart-brand
+name: 'Stewart Brand'
+kind: writer
+tier: 3
+born: { year: 1938 }
+origin:
+  { place: 'Rockford', modern_country: 'United States', coordinates: { lat: 42.27, lon: -89.09 } }
+eras: [contemporary]
+schools: [systems-theory, interactive-computing]
+fields: [natural-philosophy, politics, visual-arts]
+wikidata: Q971994
+summary: >-
+  We are as gods and might as well get good at it: so began the Whole Earth Catalog of 1968, a
+  shop window of tools for people who wanted to build their own lives. He had sold badges that
+  asked why we had not yet seen a photograph of the whole Earth. He carried the counterculture
+  over to the computer, founded one of the first online communities, and now builds a clock that
+  is to run for ten thousand years.
+works:
+  - { title: 'Whole Earth Catalog', date: { year: 1968 } }
+  - { title: 'How Buildings Learn', date: { year: 1994 } }
+  - { title: 'Whole Earth Discipline', date: { year: 2009 } }
+image:
+  file: stewart-brand.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stewart_Brand_-Sausalito,_California,_USA_-at_home-14Dec2010.jpg
+  license: cc-by-sa-2.0
+  credit: cellanr; Stewart Brand Uploaded by Snowmanradio
+relations:
+  - type: influenced_by
+    target: buckminster-fuller
+    confidence: documented
+    note: 'Began the first catalog with him: his insights, it says, are what started it.'
+    sources:
+      - 'Wikipedia, Stewart Brand'
+  - type: influenced_by
+    target: gregory-bateson
+    confidence: documented
+    note: 'Published his conversations with him and his late essays, and made him the sage of the magazine.'
+    sources:
+      - 'Stewart Brand, II Cybernetic Frontiers (1974)'
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: scholarly
+    note: 'Learned from The Human Use of Human Beings to see one whole system everywhere.'
+    sources:
+      - 'Fred Turner, From Counterculture to Cyberculture (2006)'
+  - type: collaborated
+    target: douglas-engelbart
+    confidence: documented
+    note: 'Held the camera at his great demonstration of 1968.'
+    sources:
+      - 'Wikipedia, Stewart Brand'

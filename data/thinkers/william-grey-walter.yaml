@@ -1,0 +1,39 @@
+id: william-grey-walter
+name: 'W. Grey Walter'
+alt_names: ['William Grey Walter']
+kind: scientist
+tier: 4
+born: { year: 1910 }
+died: { year: 1977 }
+origin:
+  {
+    place: 'Kansas City',
+    modern_country: 'United States',
+    coordinates: { lat: 39.05, lon: -94.58 },
+  }
+eras: [contemporary]
+schools: [cybernetics, artificial-intelligence]
+fields: [natural-philosophy]
+wikidata: Q1359845
+summary: >-
+  A physiologist in Bristol who read brain waves and built tortoises. Elmer and Elsie, on three
+  wheels, with two valves for a brain, went looking for the light, avoided stools and found their
+  hutch when they were hungry. Before a mirror they danced as if they knew themselves. He wished to
+  show how little is needed for behaviour that looks alive.
+works:
+  - { title: 'The Living Brain', date: { year: 1953 } }
+  - { title: 'An Imitation of Life', date: { year: 1950 } }
+relations:
+  - type: influenced_by
+    target: kenneth-craik
+    confidence: documented
+    note: 'Traced the tortoises to a talk with him in the war, about how a gun finds its target.'
+    sources:
+      - 'W. Grey Walter, The Living Brain (1953), chapter 5'
+  - type: influenced_by
+    target: ivan-pavlov
+    confidence: documented
+    note: 'Was much influenced by him; one tortoise learned to come to a whistle as a dog comes to a
+      bell.'
+    sources:
+      - 'Wikipedia, William Grey Walter'

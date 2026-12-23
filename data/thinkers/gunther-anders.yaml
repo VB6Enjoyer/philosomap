@@ -1,0 +1,64 @@
+id: gunther-anders
+name: 'Günther Anders'
+alt_names: ['Günther Stern']
+kind: philosopher
+tier: 2
+born: { year: 1902 }
+died: { year: 1992 }
+origin: { place: 'Wrocław', modern_country: 'Poland', coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [ethics, metaphysics, literature]
+wikidata: Q60884
+summary: >-
+  He called himself other, anders, when an editor told him that there were too many Sterns. Our
+  trouble, he held, is that we can make more than we can imagine: nobody can picture a hundred
+  thousand dead, though anybody can press the button. We are ashamed before our own machines,
+  because we were born and not made. He exchanged letters with Claude Eatherly, one of the airmen of
+  Hiroshima, and he went on warning until he died.
+key_ideas:
+  - title: 'The Promethean gap'
+    text:
+      'Between what we can produce and what we can feel or picture there is a gulf, and it widens.
+      The task is to stretch the imagination.'
+works:
+  - { title: 'Die Antiquiertheit des Menschen', date: { year: 1956 } }
+  - { title: 'Burning Conscience', date: { year: 1961 } }
+  - { title: 'Wir Eichmannsöhne', date: { year: 1964 } }
+image:
+  file: gunther-anders.jpg
+  source: https://commons.wikimedia.org/wiki/File:G%C3%BCnther_Stern.jpg
+  license: public-domain
+  credit: Unknown author; American Memory
+relations:
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Took his doctorate under him in 1924.'
+    sources:
+      - 'Wikipedia (German), Günther Anders'
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'Went to his seminars, and later wrote that his concreteness was a sham.'
+    sources:
+      - 'Wikipedia, Günther Anders'
+  - type: collaborated
+    target: arendt
+    confidence: documented
+    note: 'Met her in that seminar; they were married from 1929 to 1937 and wrote together on Rilke.'
+    sources:
+      - 'Wikipedia, Günther Anders'
+  - type: collaborated
+    target: walter-benjamin
+    confidence: documented
+    note: 'His cousin, and like him in exile in Paris.'
+    sources:
+      - 'Wikipedia, Günther Anders'
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Moved his alienation from the factory to the living room, where we work unpaid at being
+      consumers.'
+    sources:
+      - 'Günther Anders, Die Antiquiertheit des Menschen (1956)'

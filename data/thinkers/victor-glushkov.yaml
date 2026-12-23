@@ -1,0 +1,37 @@
+id: victor-glushkov
+name: 'Victor Glushkov'
+alt_names: ['Viktor Glushkov']
+native_name: Виктор Глушков
+kind: scientist
+tier: 3
+born: { year: 1923 }
+died: { year: 1982 }
+origin:
+  { place: 'Rostov-on-Don', modern_country: 'Russia', coordinates: { lat: 47.22, lon: 39.71 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [natural-philosophy, mathematics, politics]
+wikidata: Q93031
+summary: >-
+  The mathematician in Kyiv who wished to run the Soviet Union by network. His plan of 1962, later
+  called OGAS, would have joined thousands of computing centres to replace the paper of the
+  planners, and in time even money. The ministries did not wish to be seen that clearly, and it was
+  cut down until nothing was left.
+works:
+  - { title: 'Synthesis of Digital Automata', date: { year: 1962 } }
+  - { title: 'Introduction to Cybernetics', date: { year: 1964 } }
+relations:
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: scholarly
+    note:
+      'Built an institute of cybernetics on a science that Soviet papers had called a pseudoscience
+      ten years before.'
+    sources:
+      - 'Benjamin Peters, How Not to Network a Nation (2016)'
+  - type: influenced_by
+    target: hilbert
+    confidence: documented
+    note: "Made his name as a young man with a general solution around Hilbert's fifth problem."
+    sources:
+      - 'Wikipedia, Victor Glushkov'

@@ -1,0 +1,48 @@
+id: ross-ashby
+name: 'W. Ross Ashby'
+alt_names: ['William Ross Ashby']
+kind: scientist
+tier: 3
+born: { year: 1903 }
+died: { year: 1972 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [cybernetics, systems-theory]
+fields: [natural-philosophy, psychology]
+wikidata: Q711172
+summary: >-
+  An English psychiatrist who left twenty-five volumes of a private journal, the first of them
+  kept secret from everyone, on one question: how a brain can be a machine and still adapt. His
+  homeostat, four boxes made partly from war-surplus bomb gear, found its balance again whatever
+  one did to it. His Introduction to Cybernetics taught the subject to a generation.
+key_ideas:
+  - title: 'Requisite variety'
+    text: 'Only variety can master variety: a controller needs at least as many answers as the world has ways of upsetting it.'
+works:
+  - { title: 'Design for a Brain', date: { year: 1952 } }
+  - { title: 'An Introduction to Cybernetics', date: { year: 1956 } }
+image:
+  file: ross-ashby.jpg
+  source: https://commons.wikimedia.org/wiki/File:W._Ross_Ashby_(1948).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: norbert-wiener
+    confidence: scholarly
+    note: 'Took over the name of his science and wrote its textbook. Wiener called the homeostat one of the great philosophical contributions of the day.'
+    sources:
+      - 'Wikipedia, W. Ross Ashby'
+  - type: collaborated
+    target: turing
+    confidence: documented
+    note: 'Turing wrote to him in 1946 that he need not build his machine, since the ACE computer could imitate it.'
+    sources:
+      - 'Wikipedia, W. Ross Ashby'
+  - type: influenced_by
+    target: walter-bradford-cannon
+    confidence: scholarly
+    note: 'Made homeostasis, a word for blood and heat, into the law of the brain.'
+    sources:
+      - 'W. Ross Ashby, Design for a Brain (1952)'

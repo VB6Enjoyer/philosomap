@@ -1,0 +1,42 @@
+id: andre-leroi-gourhan
+name: 'André Leroi-Gourhan'
+kind: sociologist
+tier: 3
+born: { year: 1911 }
+died: { year: 1986 }
+origin:
+  {
+    place: '11th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.86, lon: 2.38 },
+  }
+eras: [contemporary]
+fields: [history]
+wikidata: Q381678
+summary: >-
+  The French prehistorian who thought with his hands: he learned to knap flint, and dug with a
+  dentist's care. We did not become human by the brain, he held, but by the feet. Once we stood
+  up, the hand was free for the tool and the face for the word. Since then our memory has moved
+  out of our bodies, into tools, books and machines.
+works:
+  - { title: 'L’Homme et la matière', date: { year: 1943 } }
+  - { title: 'Le Geste et la parole', date: { year: 1964 } }
+  - { title: 'Les Religions de la préhistoire', date: { year: 1964 } }
+image:
+  file: andre-leroi-gourhan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Altxerri._Leroi-Gourhan,_Barandiaran_ta_abar_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Jesus Elosegi Irazusta
+relations:
+  - type: studied_under
+    target: marcel-mauss
+    confidence: documented
+    note: 'Wrote his doctorate under him, and followed his advice to study techniques as facts of social life.'
+    sources:
+      - 'Wikipedia, André Leroi-Gourhan'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: 'Kept his Homo faber and his pressure of life, and put flint and bones under them.'
+    sources:
+      - 'André Leroi-Gourhan, Milieu et techniques (1945)'

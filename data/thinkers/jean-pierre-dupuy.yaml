@@ -1,0 +1,43 @@
+id: jean-pierre-dupuy
+name: 'Jean-Pierre Dupuy'
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [complexity-theory]
+fields: [metaphysics, ethics, economics]
+wikidata: Q3091395
+summary: >-
+  A Polytechnique engineer who tells other engineers that the catastrophe is certain. It is the
+  only way to avoid it: we do not act on what we know, because we do not believe it. He began with
+  Illich, who worked out how fast a car really goes if one counts the hours spent earning it.
+works:
+  - { title: 'L’Enfer des choses', date: { year: 1979 } }
+  - { title: 'The Mechanization of the Mind', date: { year: 1994 } }
+  - { title: 'Pour un catastrophisme éclairé', date: { year: 2002 } }
+relations:
+  - type: collaborated
+    target: ivan-illich
+    confidence: documented
+    note: 'Did the sums on cars and speed for Energy and Equity.'
+    sources:
+      - 'Wikipedia, Jean-Pierre Dupuy'
+  - type: influenced_by
+    target: rene-girard
+    confidence: documented
+    note: 'Brought his theory of envy into economics: we want things because others want them.'
+    sources:
+      - 'Wikipedia, Jean-Pierre Dupuy'
+  - type: influenced_by
+    target: gunther-anders
+    confidence: documented
+    note: 'Reads his Noah, who puts on mourning for the dead of tomorrow, as a lesson in how to prevent a flood.'
+    sources:
+      - 'Jean-Pierre Dupuy, A Short Treatise on the Metaphysics of Tsunamis (2005)'
+  - type: influenced_by
+    target: hans-jonas
+    confidence: documented
+    note: 'Started from his rule that in great dangers the worse forecast should be heard first.'
+    sources:
+      - 'Jean-Pierre Dupuy, Pour un catastrophisme éclairé (2002)'

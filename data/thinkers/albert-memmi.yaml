@@ -1,0 +1,48 @@
+id: albert-memmi
+name: 'Albert Memmi'
+kind: writer
+tier: 2
+born: { year: 1920 }
+died: { year: 2020 }
+origin: { place: 'Tunis', modern_country: 'Tunisia', coordinates: { lat: 36.8, lon: 10.18 } }
+eras: [contemporary]
+schools: [postcolonial-theory]
+fields: [politics, literature]
+wikidata: Q733225
+summary: >-
+  A Jew of the Tunis ghetto whose mother spoke Arabic, whose school spoke French and who was at
+  home in neither. In 1957 he drew two portraits that belong together, of the coloniser who
+  refuses to be one and cannot, and of the colonised who can only choose between copying and
+  revolt. Fifty years on he wrote as harshly of what the freed countries had made of it. He was a
+  Zionist, and called it the liberation of his own people.
+key_ideas:
+  - title: 'The colonial pair'
+    text: 'Coloniser and colonised make each other. Racism is not an accident of the relation but its summary.'
+works:
+  - { title: 'The Pillar of Salt', date: { year: 1953 } }
+  - { title: 'The Colonizer and the Colonized', date: { year: 1957 } }
+  - { title: 'Decolonization and the Decolonized', date: { year: 2004 } }
+image:
+  file: albert-memmi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Albert_Memmi_par_Claude_Truong-Ngoc_d%C3%A9cembre_1982.jpg
+  license: cc-by-sa-4.0
+  credit: Photo Claude TRUONG-NGOC
+relations:
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Sartre wrote the preface to his portraits, and remarked that Memmi saw a situation where he himself saw a system.'
+    sources:
+      - 'Wikipedia, Albert Memmi'
+  - type: collaborated
+    target: camus
+    confidence: documented
+    note: 'Camus wrote the preface to his first novel. In the coloniser of good will who cannot refuse, many have seen Camus.'
+    sources:
+      - 'Wikipedia, Albert Memmi'
+  - type: critiqued
+    target: fanon
+    confidence: documented
+    note: 'Called his an impossible life: a man from Martinique who tried to become an Algerian, and then all of Africa.'
+    sources:
+      - 'Albert Memmi, The Impossible Life of Frantz Fanon (1971)'

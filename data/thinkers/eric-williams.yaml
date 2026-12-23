@@ -1,0 +1,46 @@
+id: eric-williams
+name: 'Eric Williams'
+kind: statesman
+tier: 2
+born: { year: 1911 }
+died: { year: 1981 }
+origin:
+  {
+    place: 'Port of Spain',
+    modern_country: 'Trinidad and Tobago',
+    coordinates: { lat: 10.67, lon: -61.52 },
+  }
+eras: [contemporary]
+schools: [antillean]
+fields: [history, economics, politics]
+wikidata: Q1338879
+summary: >-
+  Slavery was not born of racism, wrote the young Trinidadian in his Oxford thesis; rather, racism
+  was the consequence of slavery. Its profits helped to pay for the factories of Britain, and when
+  it no longer paid, the British found that it was wrong. The argument has been fought over for
+  eighty years. He then taught history to crowds in a square in Port of Spain, and led his country
+  to independence and for twenty-five years.
+key_ideas:
+  - title: 'The Williams thesis'
+    text: 'The slave trade fed British industry, and it was ended when free trade needed it no longer, more than when consciences could bear it no longer.'
+works:
+  - { title: 'Capitalism and Slavery', date: { year: 1944 } }
+  - { title: 'From Columbus to Castro', date: { year: 1970 } }
+image:
+  file: eric-williams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eric_Williams_(cropped).jpg
+  license: cc0
+  credit: Joop van Bilsen for Anefo
+relations:
+  - type: studied_under
+    target: c-l-r-james
+    confidence: documented
+    note: "Had him as a teacher at Queen's Royal College, and the thought of his thesis from him. As prime minister he later put him under house arrest."
+    sources:
+      - 'Wikipedia, Eric Williams'
+  - type: critiqued
+    target: thomas-carlyle
+    confidence: documented
+    note: 'Handled him more roughly than any other of the British historians who had written on the West Indies.'
+    sources:
+      - 'Wikipedia, Eric Williams'

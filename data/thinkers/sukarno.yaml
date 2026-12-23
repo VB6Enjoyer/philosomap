@@ -1,0 +1,48 @@
+id: sukarno
+name: 'Sukarno'
+kind: statesman
+tier: 2
+born: { year: 1901 }
+died: { year: 1970 }
+origin: { place: 'Surabaya', modern_country: 'Indonesia', coordinates: { lat: -7.25, lon: 112.74 } }
+eras: [contemporary]
+schools: [third-worldist]
+fields: [politics]
+wikidata: Q76127
+summary: >-
+  An engineer who filled stadiums, and who believed that he could hold nationalism, Islam and
+  Marxism in one hand. In 1945 he gave Indonesia five principles and its independence. Ten years
+  later he called half of humankind to Bandung: the first conference of coloured peoples in the
+  history of the world. He then made himself president for life. In 1965 the army took power,
+  killed at least half a million people accused of communism, and let him die under guard.
+key_ideas:
+  - title: 'Marhaen'
+    text: 'A peasant of that name owned his field, his plough and his hut, and was poor all the same. Sukarno made him the hero of a socialism for people who are not workers.'
+works:
+  - { title: 'Nationalism, Islam and Marxism', date: { year: 1926 } }
+  - { title: 'Indonesia Accuses!', date: { year: 1930 } }
+  - { title: 'The Birth of Pancasila', date: { year: 1945 } }
+image:
+  file: sukarno.jpg
+  source: https://commons.wikimedia.org/wiki/File:Presiden_Sukarno.jpg
+  license: public-domain
+  credit: Onbekend /Anonymous; KITLV 2691
+relations:
+  - type: influenced_by
+    target: karl-kautsky
+    confidence: documented
+    note: 'Learned his Marxism in part from him.'
+    sources:
+      - 'Bernhard Dahm, Sukarno and the Struggle for Indonesian Independence (1969)'
+  - type: influenced_by
+    target: ernest-renan
+    confidence: documented
+    note: 'Cited him, in the speech that gave the state its five principles: a nation is the wish to be together.'
+    sources:
+      - 'Sukarno, The Birth of Pancasila (1 June 1945)'
+  - type: collaborated
+    target: zhou-enlai
+    confidence: documented
+    note: 'Was his host at Bandung in 1955.'
+    sources:
+      - 'Richard Wright, The Color Curtain (1956)'

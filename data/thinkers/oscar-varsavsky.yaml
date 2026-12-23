@@ -1,0 +1,53 @@
+id: oscar-varsavsky
+name: 'Oscar Varsavsky'
+kind: mathematician
+tier: 3
+born: { year: 1920 }
+died: { year: 1976 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [placted]
+fields: [mathematics, politics, philosophy-of-science]
+wikidata: Q6054003
+summary: >-
+  The Argentine mathematician who told his colleagues that their science was a branch office. A
+  scientist who writes for foreign journals, on questions set by foreign funds, he called
+  cientificista, however honest and however far to the left. He proposed to compute whole styles
+  of society, to see which of them a poor country could really afford. The pamphlet was read all
+  over Latin America.
+works:
+  - { title: 'Ciencia, política y cientificismo', date: { year: 1969 } }
+  - { title: 'Proyectos nacionales', date: { year: 1971 } }
+  - { title: 'Estilos tecnológicos', date: { year: 1974 } }
+relations:
+  - type: collaborated
+    target: manuel-sadosky
+    confidence: documented
+    note: 'Built with him the science faculty of Buenos Aires in its golden years, and then attacked what they had built.'
+    sources:
+      - 'Wikipedia (Spanish), Oscar Varsavsky'
+  - type: collaborated
+    target: rolando-garcia
+    confidence: documented
+    note: 'Served on the council of the faculty when he was its dean.'
+    sources:
+      - 'Wikipedia (Spanish), Oscar Varsavsky'
+  - type: critiqued
+    target: gregorio-klimovsky
+    confidence: documented
+    note: 'Argued with him in print about whether science has an ideology.'
+    sources:
+      - 'Ciencia e ideología: Aportes polémicos (1975)'
+  - type: influenced_by
+    target: kuhn
+    confidence: documented
+    note: 'Used his paradigms to ask who pays for a normal science.'
+    sources:
+      - 'Wikipedia (Spanish), Oscar Varsavsky'
+  - type: collaborated
+    target: jorge-sabato
+    confidence: documented
+    note: 'Wrote with him in the same volumes on a science for Latin America, as its other pole: Sabato wished to join the triangle, Varsavsky to change who drew it.'
+    sources:
+      - 'Wikipedia (Spanish), Jorge Sabato'

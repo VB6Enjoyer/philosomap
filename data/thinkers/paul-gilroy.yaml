@@ -1,0 +1,61 @@
+id: paul-gilroy
+name: 'Paul Gilroy'
+kind: sociologist
+tier: 3
+born: { year: 1956 }
+origin:
+  {
+    place: 'Bethnal Green',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.53, lon: -0.07 },
+  }
+eras: [contemporary]
+schools: [cultural-studies, postcolonial-theory]
+fields: [politics, history, music]
+wikidata: Q329624
+summary: >-
+  There ain't no Black in the Union Jack, said the title of the London student, and the left had
+  not noticed it either. In the Black Atlantic he let the ship take the place of the nation:
+  slaves, sailors, books and records went back and forth over it, and made something that is
+  neither African nor European, but modern through and through. He is against race, for everyone,
+  and is sick with worry about the melancholy of an England that cannot mourn its empire.
+works:
+  - { title: 'There Ain’t No Black in the Union Jack', date: { year: 1987 } }
+  - { title: 'The Black Atlantic', date: { year: 1993 } }
+  - { title: 'After Empire', date: { year: 2004 } }
+image:
+  file: paul-gilroy.jpg
+  source: https://commons.wikimedia.org/wiki/File:PaulGilroy2.jpg
+  license: cc-by-sa-4.0
+  credit: Mjgw at English Wikipedia
+relations:
+  - type: studied_under
+    target: stuart-hall
+    confidence: documented
+    note: 'Took his doctorate with him in Birmingham.'
+    sources:
+      - 'Wikipedia, Paul Gilroy'
+  - type: influenced_by
+    target: du-bois
+    confidence: documented
+    note: 'Put his double consciousness at the heart of the Black Atlantic.'
+    sources:
+      - 'Paul Gilroy, The Black Atlantic (1993), chapter 4'
+  - type: critiqued
+    target: marcus-garvey
+    confidence: documented
+    note: "Quoted Garvey's own boast, that his men had been the first fascists, and asked his heirs to think about it."
+    sources:
+      - 'Paul Gilroy, Against Race (2000), chapter 6'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'Ends with his hope of a new human being, on whom colour is no longer written.'
+    sources:
+      - 'Paul Gilroy, Against Race (2000)'
+  - type: critiqued
+    target: molefi-asante
+    confidence: documented
+    note: 'Doubts his Africa: a home that was never left cannot teach those who live by having crossed over.'
+    sources:
+      - 'Paul Gilroy, The Black Atlantic (1993), chapter 6'

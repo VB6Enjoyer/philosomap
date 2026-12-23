@@ -6,6 +6,7 @@ born: { year: 1911 }
 died: { year: 1980 }
 origin: { place: 'Edmonton', modern_country: 'Canada', coordinates: { lat: 53.53, lon: -113.5 } }
 eras: [contemporary]
+schools: [media-theory]
 fields: [aesthetics, literature, politics]
 wikidata: Q193871
 summary: >-
@@ -49,3 +50,27 @@ relations:
     note: 'His global village echoes the noosphere, though he distrusted its optimism.'
     sources:
       - 'Wikipedia, Marshall McLuhan'
+  - type: influenced_by
+    target: harold-innis
+    confidence: documented
+    note: 'Called his own Gutenberg Galaxy a footnote to the work of Innis.'
+    sources:
+      - 'Wikipedia, Harold Innis'
+  - type: influenced_by
+    target: sigfried-giedion
+    confidence: scholarly
+    note: 'Said that Giedion was one of the great influences of his life, for showing that a bathtub can be read like a poem.'
+    sources:
+      - 'Marshall McLuhan and Gerald Stearn, McLuhan: Hot and Cool (1967)'
+  - type: collaborated
+    target: walter-j-ong
+    confidence: documented
+    note: 'Took much of The Gutenberg Galaxy from the book on Ramus that he had suggested to him.'
+    sources:
+      - 'Marshall McLuhan, The Gutenberg Galaxy (1962)'
+  - type: influenced_by
+    target: lewis-mumford
+    confidence: scholarly
+    note: 'Learned from his Technics and Civilization, and was in the end called a false prophet by him.'
+    sources:
+      - 'Lewis Mumford, The Pentagon of Power (1970)'

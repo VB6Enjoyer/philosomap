@@ -1,0 +1,44 @@
+id: paul-watzlawick
+name: 'Paul Watzlawick'
+kind: psychologist
+tier: 3
+born: { year: 1921 }
+died: { year: 2007 }
+origin: { place: 'Villach', modern_country: 'Austria', coordinates: { lat: 46.62, lon: 13.83 } }
+eras: [contemporary]
+schools: [radical-constructivist]
+fields: [psychology, epistemology, rhetoric]
+wikidata: Q93781
+summary: >-
+  An Austrian therapist in Palo Alto who found that the solution is often the problem. One cannot
+  not communicate, he wrote, since silence is a message too. His Situation Is Hopeless, but Not
+  Serious, a guide to making yourself unhappy, sold in the millions; its hero hates his neighbour
+  before he has even asked him for a hammer.
+works:
+  - { title: 'Pragmatics of Human Communication', date: { year: 1967 } }
+  - { title: 'How Real Is Real?', date: { year: 1976 } }
+  - { title: 'The Situation Is Hopeless, But Not Serious', date: { year: 1983 } }
+image:
+  file: paul-watzlawick.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Watzlawick_am_ISC-Symposium_1988_HSGH_022-000762_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: gregory-bateson
+    confidence: documented
+    note: "Worked where Bateson's group had worked, and built his theory of communication on the double bind."
+    sources:
+      - 'Wikipedia, Paul Watzlawick'
+  - type: influenced_by
+    target: heinz-von-foerster
+    confidence: documented
+    note: 'Printed his essay on constructing a reality first in The Invented Reality.'
+    sources:
+      - 'Paul Watzlawick (ed.), The Invented Reality (1981)'
+  - type: influenced_by
+    target: ernst-von-glasersfeld
+    confidence: documented
+    note: 'Printed his introduction to radical constructivism in the same book.'
+    sources:
+      - 'Paul Watzlawick (ed.), The Invented Reality (1981)'

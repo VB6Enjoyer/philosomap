@@ -1,0 +1,46 @@
+id: rolando-garcia
+name: 'Rolando García'
+alt_names: ['Rolando García Boutigue']
+kind: scientist
+tier: 3
+born: { year: 1919 }
+died: { year: 2012 }
+origin: { place: 'Azul', modern_country: 'Argentina', coordinates: { lat: -36.78, lon: -59.85 } }
+eras: [contemporary]
+schools: [placted, complexity-theory]
+fields: [philosophy-of-science, natural-philosophy, epistemology]
+wikidata: Q6111216
+summary: >-
+  How do you dare commit this outrage? I am still the dean of this house, he said to the officer
+  on 29 July 1966, when police drove students and teachers out of the science faculty of Buenos
+  Aires. They beat him on the head; he said it again, and was beaten again. The meteorologist
+  became Piaget's last partner, and worked in Mexico on droughts and hunger as systems that no
+  single science can see.
+works:
+  - { title: 'Psychogenesis and the History of Science', date: { year: 1983 } }
+  - { title: 'Nature Pleads Not Guilty', date: { year: 1981 } }
+  - { title: 'Sistemas complejos', date: { year: 2006 } }
+image:
+  file: rolando-garcia.jpg
+  source: https://commons.wikimedia.org/wiki/File:RolandoGarcia.jpg
+  license: cc-by-3.0
+  credit: Archivo CePro-EXACTAS
+relations:
+  - type: collaborated
+    target: jean-piaget
+    confidence: documented
+    note: 'Wrote with him his last books, on how ideas grow in children and in the history of science.'
+    sources:
+      - 'Wikipedia (Spanish), Rolando García'
+  - type: studied_under
+    target: carnap
+    confidence: scholarly
+    note: 'Heard him and Reichenbach in the United States, and left their logical empiricism for Piaget.'
+    sources:
+      - 'Rolando García, El conocimiento en construcción (2000)'
+  - type: collaborated
+    target: manuel-sadosky
+    confidence: documented
+    note: 'Dean and vice-dean, they were beaten together on the Night of the Long Batons.'
+    sources:
+      - 'Wikipedia (Spanish), Rolando García'

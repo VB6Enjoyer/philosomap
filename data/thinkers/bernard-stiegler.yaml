@@ -1,0 +1,57 @@
+id: bernard-stiegler
+name: 'Bernard Stiegler'
+kind: philosopher
+tier: 3
+born: { year: 1952 }
+died: { year: 2020 }
+origin:
+  { place: 'Villebon-sur-Yvette', modern_country: 'France', coordinates: { lat: 48.7, lon: 2.23 } }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [metaphysics, politics]
+wikidata: Q822727
+summary: >-
+  He ran a jazz bar in Toulouse, fell into debt and robbed banks. In five years of prison he read
+  philosophy, and Derrida took him on. The human being, he held, was forgotten by Epimetheus when
+  the gifts were given out, and exists only with its artificial memory. That memory is now owned
+  by industries that eat attention. Every technique is a poison and a cure.
+works:
+  - { title: 'Technics and Time, 1: The Fault of Epimetheus', date: { year: 1994 } }
+  - { title: 'Acting Out', date: { year: 2003 } }
+  - { title: 'Automatic Society', date: { year: 2015 } }
+image:
+  file: bernard-stiegler.jpg
+  source: https://commons.wikimedia.org/wiki/File:2016_HTNM_Bernard_Stiegler_(30301265471)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Berkeley Center for New Media
+relations:
+  - type: studied_under
+    target: derrida
+    confidence: documented
+    note: 'Did his doctorate under him, and filmed conversations on television with him.'
+    sources:
+      - 'Wikipedia, Bernard Stiegler'
+  - type: influenced_by
+    target: gilbert-simondon
+    confidence: documented
+    note: 'Brought him back to readers, and widened his individuation to groups and to techniques.'
+    sources:
+      - 'Wikipedia, Bernard Stiegler'
+  - type: influenced_by
+    target: andre-leroi-gourhan
+    confidence: documented
+    note: 'Built the first volume of Technics and Time on his prehistory: the tool invents the human.'
+    sources:
+      - 'Wikipedia, Bernard Stiegler'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Held that he had seen how we are thrown into a past we have not lived, and had forgotten that it reaches us through things.'
+    sources:
+      - 'Bernard Stiegler, Technics and Time, 1 (1994)'
+  - type: influenced_by
+    target: husserl
+    confidence: scholarly
+    note: 'Added to his two kinds of memory a third, that of the record and the film.'
+    sources:
+      - 'Bernard Stiegler, Technics and Time, 2 (1996)'

@@ -1,0 +1,34 @@
+id: donella-meadows
+name: 'Donella Meadows'
+kind: scientist
+tier: 3
+born: { year: 1941 }
+died: { year: 2001 }
+origin:
+  { place: 'Elgin', modern_country: 'United States', coordinates: { lat: 42.04, lon: -88.28 } }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [natural-philosophy, ethics]
+wikidata: Q271226
+summary: >-
+  The first name on The Limits to Growth, the little book of 1972 that sold in the millions. If
+  population and industry go on growing as they do, it computed, the world will run into its
+  limits within a hundred years; and it could still choose otherwise. Economists were furious. She
+  later ran a farm in New Hampshire, and left a list of twelve places at which to push a system.
+  The last and strongest is the power to change one's mind.
+works:
+  - { title: 'The Limits to Growth', date: { year: 1972 } }
+  - { title: 'Thinking in Systems', date: { year: 2008 } }
+relations:
+  - type: studied_under
+    target: jay-forrester
+    confidence: documented
+    note: 'Worked in his group at MIT, and built World3 on his model of the world.'
+    sources:
+      - 'Wikipedia, Donella Meadows'
+  - type: influenced_by
+    target: malthus
+    confidence: scholarly
+    note: 'Put his old question, of mouths and fields, to a computer; her critics said that she had repeated his mistake.'
+    sources:
+      - 'Donella H. Meadows and others, The Limits to Growth (1972)'

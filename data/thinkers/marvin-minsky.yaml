@@ -1,0 +1,59 @@
+id: marvin-minsky
+name: 'Marvin Minsky'
+kind: scientist
+tier: 2
+born: { year: 1927 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [artificial-intelligence]
+fields: [natural-philosophy, philosophy-of-mind, psychology]
+wikidata: Q204815
+summary: >-
+  One of the four who called the meeting at Dartmouth in 1956 that gave artificial intelligence
+  its name, and for decades its sharpest tongue at MIT. The mind, he held, is a society of small
+  agents, none of which is clever. Brains are machines made of meat. He took money from Jeffrey
+  Epstein for research, and one of Epstein's victims named him in her testimony, which his widow
+  denied.
+key_ideas:
+  - title: 'The society of mind'
+    text: 'There is no trick to intelligence, and no one inside who has it. It comes from many kinds of small processes put together in a special way.'
+works:
+  - { title: 'Steps Toward Artificial Intelligence', date: { year: 1961 } }
+  - { title: 'Perceptrons', date: { year: 1969 } }
+  - { title: 'The Society of Mind', date: { year: 1986 } }
+image:
+  file: marvin-minsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg
+  license: cc-by-3.0
+  credit: Sethwoodworth at English Wikipedia
+relations:
+  - type: collaborated
+    target: claude-shannon
+    confidence: documented
+    note: 'Called the Dartmouth summer with him, McCarthy and Rochester. With Shannon he also built a box whose only act was to switch itself off.'
+    sources:
+      - 'Wikipedia, Marvin Minsky'
+  - type: influenced_by
+    target: warren-mcculloch
+    confidence: documented
+    note: 'Built one of the first machines of artificial neurons as a student, from their paper of 1943.'
+    sources:
+      - 'Jeremy Bernstein, A.I., The New Yorker (14 December 1981)'
+  - type: debated
+    target: hubert-dreyfus
+    confidence: documented
+    note: 'They were enemies for forty years. Dreyfus called his field alchemy.'
+    sources:
+      - 'Pamela McCorduck, Machines Who Think (1979)'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'Thought him one of the great theorists of a mind made of parts that quarrel.'
+    sources:
+      - 'Marvin Minsky, The Society of Mind (1986)'

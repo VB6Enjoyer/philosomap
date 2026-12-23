@@ -1,0 +1,45 @@
+id: eliezer-yudkowsky
+name: 'Eliezer Yudkowsky'
+kind: writer
+tier: 3
+born: { year: 1979 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [natural-philosophy, epistemology, ethics]
+wikidata: Q704195
+summary: >-
+  He did not go to high school or college. On blogs, and in a long novel about a Harry Potter who
+  believes in experiments, he taught thousands of young programmers to think about how they think.
+  At first he wished to hurry the machine that would surpass us; then he became sure that, as
+  things are, it will kill everyone. In 2023 he wrote that states should be ready to destroy a
+  rogue data centre from the air.
+works:
+  - { title: 'Creating Friendly AI', date: { year: 2001 } }
+  - { title: 'Rationality: From AI to Zombies', date: { year: 2015 } }
+  - { title: 'If Anyone Builds It, Everyone Dies', date: { year: 2025 } }
+image:
+  file: eliezer-yudkowsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eliezer_Yudkowsky,_Stanford_2006_(square_crop).jpg
+  license: cc-by-sa-2.0
+  credit: '"null0"'
+relations:
+  - type: influenced_by
+    target: vernor-vinge
+    confidence: documented
+    note: 'Read him at sixteen and decided what he would do with his life.'
+    sources:
+      - 'Eliezer Yudkowsky, My Childhood Role Model, LessWrong (2008)'
+  - type: influenced_by
+    target: daniel-kahneman
+    confidence: scholarly
+    note: 'Made his list of biases into a course of training.'
+    sources:
+      - 'Eliezer Yudkowsky, Rationality: From AI to Zombies (2015)'
+  - type: critiqued
+    target: ray-kurzweil
+    confidence: scholarly
+    note: 'Holds that nothing guarantees that the singularity will be a good one.'
+    sources:
+      - 'Eliezer Yudkowsky, Artificial Intelligence as a Positive and Negative Factor in Global Risk (2008)'

@@ -1,0 +1,50 @@
+id: geoffrey-hinton
+name: 'Geoffrey Hinton'
+kind: scientist
+tier: 2
+born: { year: 1947 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [artificial-intelligence]
+fields: [natural-philosophy, psychology]
+wikidata: Q92894
+nobel:
+  won:
+    - { prize: physics, year: 2024 }
+summary: >-
+  He held for forty years, against nearly everyone, that a machine should learn as a brain does,
+  by changing the strengths of its connections. In 2012 his students' network beat every rival at
+  naming pictures, and the world came round. He left Google in 2023 so that he could say freely
+  that the thing might get out of hand. He shared the Nobel Prize in Physics in 2024.
+works:
+  - { title: 'Learning Representations by Back-propagating Errors', date: { year: 1986 } }
+  - { title: 'A Fast Learning Algorithm for Deep Belief Nets', date: { year: 2006 } }
+  - {
+      title: 'ImageNet Classification with Deep Convolutional Neural Networks',
+      date: { year: 2012 },
+    }
+image:
+  file: geoffrey-hinton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg
+  license: cc-by-sa-4.0
+  credit: Cmichel67
+relations:
+  - type: critiqued
+    target: marvin-minsky
+    confidence: scholarly
+    note: 'Spent his early years undoing the verdict of Perceptrons that such networks led nowhere.'
+    sources:
+      - 'Cade Metz, Genius Makers (2021)'
+  - type: debated
+    target: chomsky
+    confidence: documented
+    note: 'Says that networks which learn language from examples show his theory of an inborn grammar to be wrong. Chomsky says that they show nothing about language.'
+    sources:
+      - 'Geoffrey Hinton, Will Digital Intelligence Replace Biological Intelligence? (Romanes Lecture, Oxford, 2024)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: scholarly
+    note: 'Read philosophy at Cambridge for a while, and says that it gave him antibodies against it.'
+    sources:
+      - 'Joshua Rothman, Why the Godfather of A.I. Fears What He’s Built, The New Yorker (13 November 2023)'

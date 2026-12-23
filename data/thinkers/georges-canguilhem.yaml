@@ -1,0 +1,52 @@
+id: georges-canguilhem
+name: 'Georges Canguilhem'
+kind: philosopher
+tier: 2
+born: { year: 1904 }
+died: { year: 1995 }
+origin: { place: 'Castelnaudary', modern_country: 'France', coordinates: { lat: 43.32, lon: 1.95 } }
+eras: [contemporary]
+schools: [french-epistemology]
+fields: [philosophy-of-science, natural-philosophy, history]
+wikidata: Q433741
+summary: >-
+  He took a degree in medicine in order to do philosophy, and joined the Resistance under another
+  name. In his thesis of 1943 he argued that disease is not simply more or less of something
+  healthy: health is the power to set new norms, and to be ill is to be left with only one.
+  Foucault, Althusser, Bourdieu and half of French thought passed through his hands, not without
+  fear.
+key_ideas:
+  - title: 'The normal'
+    text:
+      'A norm is not an average. A living being is healthy if it can fall ill and recover, and can
+      make rules for a new situation.'
+works:
+  - { title: 'The Normal and the Pathological', date: { year: 1943 } }
+  - { title: 'Knowledge of Life', date: { year: 1952 } }
+  - { title: 'Ideology and Rationality', date: { year: 1977 } }
+relations:
+  - type: studied_under
+    target: alain
+    confidence: documented
+    note: 'Was his pupil at school, and his follower in pacifism until Hitler made him drop it.'
+    sources:
+      - 'Wikipedia, Georges Canguilhem'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Began against him and ended with a vitalism of his own.'
+    sources:
+      - 'Wikipedia, Georges Canguilhem'
+  - type: critiqued
+    target: comte
+    confidence: documented
+    note: 'Took apart his belief that the pathological differs from the normal only by degree.'
+    sources:
+      - 'Georges Canguilhem, The Normal and the Pathological (1943)'
+  - type: influenced_by
+    target: jakob-von-uexkull
+    confidence: scholarly
+    note: 'Set the living being that makes its own surroundings against the one that is only pushed
+      about by them.'
+    sources:
+      - 'Georges Canguilhem, Knowledge of Life (1952)'

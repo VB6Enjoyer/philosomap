@@ -1,0 +1,39 @@
+id: octave-mannoni
+name: 'Octave Mannoni'
+kind: psychologist
+tier: 3
+born: { year: 1899 }
+died: { year: 1989 }
+origin:
+  { place: 'Lamotte-Beuvron', modern_country: 'France', coordinates: { lat: 47.6, lon: 2.03 } }
+eras: [contemporary]
+schools: [lacanian]
+fields: [psychology, politics]
+wikidata: Q329287
+summary: >-
+  A colonial teacher who, during and after the great rising of 1947 in Madagascar, tried to
+  analyse master and native together. The one is a Prospero who cannot bear equals, and the other,
+  he said, had been waiting for someone to depend on. The second half made him infamous. He went
+  into analysis with Lacan, and later took back part of the book. I know very well, but all the
+  same: that formula is his too.
+works:
+  - { title: 'Prospero and Caliban: The Psychology of Colonization', date: { year: 1950 } }
+  - { title: 'Clefs pour l’imaginaire', date: { year: 1969 } }
+image:
+  file: octave-mannoni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Omannoni.jpg
+  license: public-domain
+  credit: B.Mannoni
+relations:
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Was analysed by him, and stayed with him through every split.'
+    sources:
+      - 'Wikipedia, Octave Mannoni'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Took from The Tempest the two characters that all later critics of the colony would fight over.'
+    sources:
+      - 'Wikipedia, Octave Mannoni'

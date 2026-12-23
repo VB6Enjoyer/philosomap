@@ -242,21 +242,56 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Espinosa and Martha Nussbaum. Not looked into closely.
 - **Analysts for a second pass**: Edward Glover, James and Alix Strachey, Paula Heimann, Harold
   Searles, Clara Thompson, August Aichhorn, Ernst Kris, Edith Jacobson, Masud Khan, Jean-Bertrand
-  Pontalis, André Green, Octave Mannoni, Serge Leclaire, Franco Basaglia, Arnaldo Rascovsky, David
+  Pontalis, André Green, Serge Leclaire, Franco Basaglia, Arnaldo Rascovsky, David
   Liberman, Emilio Rodrigué, Silvia Bleichmar, León Rozitchner and Germán García. Not looked into
   closely.
 
+- **Cybernetics and technology for a second pass**: Julian Bigelow, Anatoly Kitov, Rodney Brooks, John
+  Holland, Norman Packard, Kevin Warwick, Christopher Langton, Per Bak, Leonard Kleinrock, Whitfield
+  Diffie, David Chaum, Karl Steinbuch, René Thom, Trevor Pinch, Wiebe Bijker, Alexander Galloway,
+  Benjamin Bratton, Abraham Moles, Edsger Dijkstra, Donald Knuth, Friedrich Dessauer, Lawrence K.
+  Frank, Robin Hanson, Amílcar Herrera and Gaston Bachelard. Bachelard would tie Canguilhem, Foucault
+  and Althusser together. Not looked into closely.
+- **Postcolonial thinkers for a second pass**: Leela Gandhi, Fernando Coronil, Edgardo Lander,
+  Catherine Walsh, Rey Chow, Chen Kuan-hsing, Naoki Sakai, Gauri Viswanathan, Sankaran Krishna, Ailton
+  Krenak, Jomo Kenyatta, René Maran, Jamaica Kincaid, Jean Rhys, Nadine Gordimer, George Lamming,
+  Sumit Sarkar, Gyan Prakash, David Scott, Patrick Wolfe, Eduardo Mondlane, Emmanuel Eze, Tsenay
+  Serequeberhan, Sophie Oluwole, Ann Laura Stoler, Lila Abu-Lughod, Richard Hoggart, Benedict
+  Anderson, Ahmad Fardid, Leopoldo Zea and Okot p'Bitek. Anderson, Fardid and Hoggart are named in
+  the entries of others. Not looked into closely.
+
 ## On the map, needing checks
 
-- **The wave of Russian thinkers, feminists and analysts**: every tie that cites an encyclopedia was
-  checked for a mention of the other person in an article. About 175 others cite a book from memory
-  and need its text, among them Khomyakov on Hegel; Belinsky on Khomyakov; Strakhov and Chicherin on
-  Solovyov; Frank on Nicholas of Cusa; Losev on Plotinus; Jakobson on Husserl and Peirce; Lotman on
-  Vernadsky; Astell on Hobbes; Pateman on Hobbes, Locke and Rousseau; Millett on Mill and Freud;
-  Wittig on Marx and Lévi-Strauss; Spivak on Foucault and Deleuze; Rank on Nietzsche and
-  Schopenhauer; Sullivan on Mead, Sapir and Ferenczi; Bion on Plato and Kant; Frankl on Scheler; and
-  Jessica Benjamin on Hegel, Winnicott and Adorno. Some details in the summaries also go beyond the
-  articles read.
+- **The wave of cyberneticians and postcolonial thinkers**: every tie that cites an English
+  encyclopedia article was checked for a mention of the other person in it. About 300 others cite a
+  book from memory and need its text, among them Lovelock on Cannon; Luhmann on Shannon and Günther;
+  Sloterdijk on Uexküll; Toffler on Marx; Hopper on Lovelace; Kolmogorov on von Mises; Mandelbrot on
+  Leibniz; Kauffman on Kant; Bennabi on Fanon and Ibn Khaldun; Alatas on Marx; Mudimbe on Tempels and
+  Sartre; Mbiti on Tempels; Oyěwùmí on Beauvoir and Butler; Wynter on Maturana; Grosfoguel on
+  Mignolo; Castro-Gómez on Dussel; and Deloria on Whitehead. Some details in the summaries also go
+  beyond the articles read.
+- **Marked as traditional in that wave**: Zuse's meeting with Turing in 1947, which rests on one
+  account.
+- **Boaventura de Sousa Santos**: keep the entry to what his centre's commission and the courts have
+  said, and update it if a court rules.
+- **Satoshi Nakamoto** is a pen name: do not add a real name or a birthplace. **Nick Szabo**'s
+  birthplace is not known from a good source.
+  - **No portrait in that wave**: Khatibi, Borgmann, Newell, Rama, Escobar, Djebar, Meadows, Canguilhem,
+    Simondon, Pask, Günther, Finney, Dabashi, Moravec, Amadiume, Forrester, Dupuy, Mbiti, Jorge Sabato,
+    Deutsch, Boulding, Craik, Lewis Gordon, Callon, Postman, Maldonado-Torres, Szabo, Varsavsky, Partha
+    Chatterjee, Guha, Robert Young, Retamar, Giedion, Stuart Hall, Suzanne Césaire, Alatas, Wynter,
+    May, Glushkov, Deloria, Ong, Pitts, Rodney, McCulloch and Grey Walter. Commons has photos of
+    Canguilhem, Djebar, Glushkov, Grey Walter, Ong and Sabato, but whoever uploaded them gives no good
+    proof of the licence; Finney's hides the face, Retamar's is a group, and Rodney's is his grave.
+    Günther Anders's is only 77 pixels wide.- **The wave of Russian thinkers, feminists and analysts**: every tie that cites an encyclopedia was
+    checked for a mention of the other person in an article. About 175 others cite a book from memory
+    and need its text, among them Khomyakov on Hegel; Belinsky on Khomyakov; Strakhov and Chicherin on
+    Solovyov; Frank on Nicholas of Cusa; Losev on Plotinus; Jakobson on Husserl and Peirce; Lotman on
+    Vernadsky; Astell on Hobbes; Pateman on Hobbes, Locke and Rousseau; Millett on Mill and Freud;
+    Wittig on Marx and Lévi-Strauss; Spivak on Foucault and Deleuze; Rank on Nietzsche and
+    Schopenhauer; Sullivan on Mead, Sapir and Ferenczi; Bion on Plato and Kant; Frankl on Scheler; and
+    Jessica Benjamin on Hegel, Winnicott and Adorno. Some details in the summaries also go beyond the
+    articles read.
 - **Marked as contested in that wave**: Ayn Rand's own memory of a course with Nikolai Lossky.
 - **Ties taken out of that wave for want of a source**: Lev Gumilev to Leontiev and Sergei
   Trubetskoy to Plato.
@@ -491,9 +526,8 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   portrait; Walda Heywat has no birthplace. Check: the Nkrumah–Nyerere debate, cited to a _Journal of
   Modern African Studies_ article whose author and year are not recorded; Wiredu's debt to Dewey
   (cited to the IEP); Oruka's critique of Tempels (cited to the introduction of _Sage Philosophy_);
-  Hountondji's thesis on Husserl (cited to _The Struggle for Meaning_). Leads for more: Cheikh Anta
-  Diop, Sophie Oluwole, Mogobe Ramose and ubuntu, John Mbiti, Oyèrónkẹ́ Oyěwùmí, Souleymane Bachir
-  Diagne, Valentin-Yves Mudimbe, Marcus Garvey (Nkrumah's acknowledged inspiration).
+  Hountondji's thesis on Husserl (cited to _The Struggle for Meaning_). Leads for more: Sophie
+  Oluwole, Mogobe Ramose and ubuntu.
 - **West Asia and North Africa wave**: Fakhr al-Din al-Razi, Mulla Sadra, Ibn Taymiyya and
   al-Jabri have no portrait (Commons' image for Fakhr al-Din is calligraphy; Ibn Taymiyya has none);
   Mir Damad's is a modern bust. Al-Afghani's birthplace follows Keddie (Asadabad, Iran), not
@@ -532,7 +566,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Khan's to Shah Wali Allah, Iqbal's to Nietzsche, Qutb's to Maududi, and Arkoun's links to
   Foucault and al-Shafi'i (all scholarly). Leads for more: Abu Bakr, Umar, al-Tabari, al-Muhasibi,
   Ibn Rushd's grandfather, Ibn Qayyim al-Jawziyya, al-Shatibi, Said Nursi, Ali Abdel Raziq, Muhammad
-  Asad, Malek Bennabi, Nasr Abu Zayd and Tariq Ramadan.
+  Asad, Nasr Abu Zayd and Tariq Ramadan.
 - **Jewish wave**: Abraham, Moses and Isaiah rest on scripture; their dates are the floruits the
   narratives imply, and their historicity is unknown. Abraham, Shammai, Judah ha-Nasi, Anan, Saadia,
   Ibn Ezra, Gersonides, Crescas, Isaac Luria, Joseph Karo, the Baal Shem Tov and Soloveitchik have

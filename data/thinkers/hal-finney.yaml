@@ -1,0 +1,34 @@
+id: hal-finney
+name: 'Hal Finney'
+kind: writer
+tier: 3
+born: { year: 1956 }
+died: { year: 2014 }
+origin:
+  { place: 'Coalinga', modern_country: 'United States', coordinates: { lat: 36.14, lon: -120.36 } }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [natural-philosophy, politics]
+wikidata: Q5640761
+summary: >-
+  The quiet programmer behind PGP who ran marathons, answered every newcomer on the cypherpunk list,
+  and received the first bitcoins ever sent. The computer, he wrote in 1992, can be a tool to
+  liberate and protect people rather than to control them. He went on writing code with his eyes
+  when a nerve disease had taken everything else. His body is kept frozen in Arizona.
+works:
+  - { title: 'Reusable Proofs of Work', date: { year: 2004 } }
+  - { title: 'Bitcoin and Me', date: { year: 2013 } }
+relations:
+  - type: collaborated
+    target: satoshi-nakamoto
+    confidence: documented
+    note: 'Ran the program on its first days, found bugs, and took ten coins from him in the first
+      payment.'
+    sources:
+      - 'Wikipedia, Hal Finney (computer scientist)'
+  - type: influenced_by
+    target: nick-szabo
+    confidence: documented
+    note: "His reusable proofs of work were a step towards Szabo's bit gold."
+    sources:
+      - 'Hal Finney, RPOW: Theory (2004)'

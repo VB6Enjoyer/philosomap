@@ -1,0 +1,31 @@
+id: stefan-odobleja
+name: 'Ștefan Odobleja'
+kind: scientist
+tier: 4
+born: { year: 1902 }
+died: { year: 1978 }
+origin:
+  { place: 'Valea Izvorului', modern_country: 'Romania', coordinates: { lat: 44.55, lon: 22.76 } }
+eras: [contemporary]
+schools: [cybernetics]
+fields: [psychology, natural-philosophy]
+wikidata: Q1968871
+summary: >-
+  A Romanian army doctor, born to peasants, who published in Paris in 1938 and 1939 nine hundred
+  pages on the laws that minds, bodies and machines have in common. Among them was the closed
+  circle in which an effect acts back on its cause. Hardly anyone read it. He spent his last years
+  claiming, with some right, that he had come before Wiener.
+works:
+  - { title: 'Psychologie consonantiste', date: { year: 1938 } }
+image:
+  file: stefan-odobleja.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C8%98tefan_Odobleja.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: norbert-wiener
+    confidence: documented
+    note: 'Claimed priority over him after a Romanian translation of Cybernetics reached him. There is no sign that Wiener knew his book.'
+    sources:
+      - 'Ștefan Odobleja, Cybernétique générale (1983)'

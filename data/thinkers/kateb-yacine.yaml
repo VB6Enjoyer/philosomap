@@ -1,0 +1,51 @@
+id: kateb-yacine
+name: 'Kateb Yacine'
+native_name: كاتب ياسين
+kind: writer
+tier: 3
+born: { year: 1929 }
+died: { year: 1989 }
+origin: { place: 'Constantine', modern_country: 'Algeria', coordinates: { lat: 36.37, lon: 6.61 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q379962
+summary: >-
+  At 15 he was arrested in the demonstrations of 8 May 1945 at Sétif, where the army then killed
+  thousands; his mother went mad believing him dead. In prison he found the two things dearest to
+  me, poetry and revolution. His Nedjma is a woman whom four friends love, a star, and Algeria.
+  French, he said, was our spoils of war. Later he gave it up, and played to workers in the Arabic
+  that they spoke.
+works:
+  - { title: 'Nedjma', date: { year: 1956 } }
+  - { title: 'Le Cadavre encerclé', date: { year: 1954 } }
+  - { title: 'Mohamed prends ta valise', date: { year: 1971 } }
+image:
+  file: kateb-yacine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kateb_Yacine_Nedjma_authograph.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ho-chi-minh
+    confidence: documented
+    note: 'Went to Vietnam, and wrote a play about the man in rubber sandals.'
+    sources:
+      - 'Wikipedia, Kateb Yacine'
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Met him in the years of the war, and told of it.'
+    sources:
+      - 'Wikipedia, Kateb Yacine'
+  - type: influenced_by
+    target: faulkner
+    confidence: documented
+    note: "Set him against Camus: the people whom his country has wronged are at least there in Faulkner's books, whatever he thinks of them."
+    sources:
+      - 'Wikipedia (French), Kateb Yacine'
+  - type: critiqued
+    target: camus
+    confidence: documented
+    note: 'Blamed him for describing Algerian landscapes and leaving out the Algerians.'
+    sources:
+      - 'Wikipedia (French), Kateb Yacine'

@@ -1,0 +1,56 @@
+id: v-y-mudimbe
+name: 'V. Y. Mudimbe'
+alt_names: ['Valentin-Yves Mudimbe']
+kind: philosopher
+tier: 2
+born: { year: 1941 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'Likasi',
+    modern_country: 'Democratic Republic of the Congo',
+    coordinates: { lat: -10.98, lon: 26.73 },
+  }
+eras: [contemporary]
+schools: [african-philosophy, postcolonial-theory]
+fields: [metaphysics, history, literature]
+wikidata: Q3056528
+summary: >-
+  The Congolese who had been a Benedictine monk, left when Mobutu offered him power, and taught
+  Greek and anthropology in America. Africa, he wrote, was invented: by travellers, missionaries
+  and anthropologists, who stored it in what he called the colonial library. The Africans who
+  answer them mostly do so from its shelves. He did not say that he had found the way out.
+works:
+  - { title: 'L’Odeur du père', date: { year: 1982 } }
+  - { title: 'The Invention of Africa', date: { year: 1988 } }
+  - { title: 'The Idea of Africa', date: { year: 1994 } }
+image:
+  file: v-y-mudimbe.jpg
+  source: https://commons.wikimedia.org/wiki/File:01_V._Y._Mudimbe_2013_(profile).jpeg
+  license: cc-by-3.0
+  credit: ALICE CES
+relations:
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Asked of Africa what he had asked of madness: in what order of knowledge did it become possible to speak of it?'
+    sources:
+      - 'V. Y. Mudimbe, The Invention of Africa (1988)'
+  - type: critiqued
+    target: tempels
+    confidence: documented
+    note: "Read the friar's Bantu Philosophy as an honest book in the shelf of the conquerors."
+    sources:
+      - 'V. Y. Mudimbe, The Invention of Africa (1988), chapter 5'
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Said that Sartre had made him what he was: a man who distrusts what he is told he is.'
+    sources:
+      - 'V. Y. Mudimbe, Parables and Fables (1991)'
+  - type: influenced_by
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Set him beside Foucault as one of the two who undid the old order of the savage and the civilised.'
+    sources:
+      - 'V. Y. Mudimbe, The Invention of Africa (1988)'

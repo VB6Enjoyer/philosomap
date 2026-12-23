@@ -1,0 +1,44 @@
+id: charles-babbage
+name: 'Charles Babbage'
+kind: mathematician
+tier: 3
+born: { year: 1791 }
+died: { year: 1871 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.48, lon: -0.09 } }
+eras: [early-modern, nineteenth-century]
+fields: [mathematics, natural-philosophy, economics]
+wikidata: Q46633
+summary: >-
+  The bad-tempered genius who wished that these calculations had been executed by steam. His
+  Difference Engine used up the government's money and was never finished; his Analytical Engine,
+  with a store, a mill and punched cards, was on paper a computer a century early. He also
+  explained why factories split up work, and he fought a long war against street musicians.
+works:
+  - { title: 'On the Economy of Machinery and Manufactures', date: { year: 1832 } }
+  - { title: 'The Ninth Bridgewater Treatise', date: { year: 1837 } }
+  - { title: 'Passages from the Life of a Philosopher', date: { year: 1864 } }
+image:
+  file: charles-babbage.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: ada-lovelace
+    confidence: documented
+    note: 'Called her the enchantress of number; her notes on his engine contain the first published program.'
+    sources:
+      - 'Wikipedia, Charles Babbage'
+  - type: influenced_by
+    target: adam-smith
+    confidence: scholarly
+    note: "Added a reason of his own to Smith's praise of the division of labour: it lets the master pay for exactly as much skill as each step needs."
+    sources:
+      - 'Charles Babbage, On the Economy of Machinery and Manufactures (1832), chapter 19'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Used the odds of a machine that breaks its own rule, by design, to answer Hume on miracles.'
+    sources:
+      - 'Wikipedia, Charles Babbage'

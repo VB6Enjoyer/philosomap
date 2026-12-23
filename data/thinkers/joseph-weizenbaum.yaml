@@ -1,0 +1,49 @@
+id: joseph-weizenbaum
+name: 'Joseph Weizenbaum'
+kind: scientist
+tier: 3
+born: { year: 1923 }
+died: { year: 2008 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [philosophy-of-technology]
+fields: [natural-philosophy, ethics]
+wikidata: Q75778
+summary: >-
+  A refugee from Berlin whose program ELIZA, in 1966, turned what you typed into a question, like
+  a therapist. His secretary asked him to leave the room so that she could talk to it alone. It
+  frightened him, and he spent the rest of his life saying that there are things which computers
+  should not be asked to do, even if they can.
+works:
+  - { title: 'ELIZA', date: { year: 1966 } }
+  - { title: 'Computer Power and Human Reason', date: { year: 1976 } }
+image:
+  file: joseph-weizenbaum.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Uszkoreit,_Joseph_Weizenbaum_(238430262)_(cropped).jpg
+  license: cc-by-2.0
+  credit: Andreas Schepers from Darmstadt, Germany
+relations:
+  - type: influenced_by
+    target: carl-rogers
+    confidence: documented
+    note: 'Let ELIZA play a therapist of his kind, since such a one may answer a question with a question.'
+    sources:
+      - 'Wikipedia, Joseph Weizenbaum'
+  - type: influenced_by
+    target: arendt
+    confidence: scholarly
+    note: 'Found in her the officials who calculate instead of judging.'
+    sources:
+      - 'Joseph Weizenbaum, Computer Power and Human Reason (1976)'
+  - type: influenced_by
+    target: lewis-mumford
+    confidence: documented
+    note: 'Thanked him, and quoted him against the machine that swallows its makers.'
+    sources:
+      - 'Joseph Weizenbaum, Computer Power and Human Reason (1976)'
+  - type: critiqued
+    target: john-mccarthy
+    confidence: documented
+    note: 'Asked what judges know that we could not tell a computer, McCarthy had said: nothing. Weizenbaum called the question itself obscene. McCarthy reviewed the book as moralistic and incoherent.'
+    sources:
+      - 'John McCarthy, An Unreasonable Book (1976)'

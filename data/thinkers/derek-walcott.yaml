@@ -1,0 +1,49 @@
+id: derek-walcott
+name: 'Derek Walcott'
+kind: writer
+tier: 2
+born: { year: 1930 }
+died: { year: 2017 }
+origin:
+  { place: 'Castries', modern_country: 'Saint Lucia', coordinates: { lat: 14.01, lon: -60.99 } }
+eras: [contemporary]
+schools: [antillean]
+fields: [literature]
+wikidata: Q132701
+nobel:
+  won:
+    - { prize: literature, year: 1992 }
+summary: >-
+  The poet of Saint Lucia who asked how he could choose between this Africa and the English tongue
+  I love, and did not choose. In Omeros fishermen called Achille and Hector quarrel over a maid
+  named Helen. The sea is history, he wrote; the people of the islands have no ruins and so may
+  name things like Adam. Accusations by students that he had harassed them cost him the chair of
+  poetry at Oxford. Nobel Prize, 1992.
+works:
+  - { title: 'Dream on Monkey Mountain', date: { year: 1967 } }
+  - { title: 'Omeros', date: { year: 1990 } }
+  - { title: 'What the Twilight Says', date: { year: 1998 } }
+image:
+  file: derek-walcott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Derek_Walcott.jpg
+  license: cc-by-sa-3.0
+  credit: Bert Nienhuis
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Gave the fishermen of his island the names and the quarrel of the Iliad, and said that he had never read it to the end.'
+    sources:
+      - 'Wikipedia, Derek Walcott'
+  - type: collaborated
+    target: joseph-brodsky
+    confidence: documented
+    note: 'One of his closest friends in America. The other of that table, Seamus Heaney, made it three poets from the edges of an empire.'
+    sources:
+      - 'Wikipedia, Derek Walcott'
+  - type: debated
+    target: v-s-naipaul
+    confidence: documented
+    note: 'Read out a poem against him before a festival crowd in Jamaica in 2008: I have been bitten, I must avoid infection.'
+    sources:
+      - 'Derek Walcott, The Mongoose (read at the Calabash festival, 2008)'
