@@ -1,0 +1,39 @@
+id: thomas-muntzer
+name: 'Thomas Müntzer'
+alt_names: ['Thomas Munzer']
+kind: theologian
+tier: 4
+born: { year: 1489, circa: true }
+died: { year: 1525 }
+origin:
+  { place: 'Stolberg (Harz)', modern_country: 'Germany', coordinates: { lat: 51.57, lon: 10.95 } }
+eras: [renaissance, early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, politics]
+wikidata: Q153981
+summary: >-
+  German preacher of the radical Reformation who taught that God speaks in the soul directly and
+  that the godly should overthrow godless rulers. He led peasants and townspeople in the war of
+  1525, was defeated at Frankenhausen, tortured and beheaded. Marxists claimed him as an early
+  revolutionary, while others see a theocrat who wanted a kingdom of the elect.
+works:
+  - { title: 'Prague Manifesto', date: { year: 1521 } }
+  - { title: 'Sermon to the Princes', date: { year: 1524 } }
+image:
+  file: thomas-muntzer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Muentzer.jpg
+  license: public-domain
+  credit: Christoph van Sichem
+relations:
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: 'He began as a follower of Luther, who recommended him for his post at Zwickau.'
+    sources:
+      - 'Wikipedia, Thomas Müntzer'
+  - type: critiqued
+    target: martin-luther
+    confidence: documented
+    note: 'He came to attack Luther as a tool of the princes, and Luther urged the princes to crush the revolt.'
+    sources:
+      - 'Wikipedia, Thomas Müntzer'

@@ -1,0 +1,33 @@
+id: johann-most
+name: 'Johann Most'
+kind: writer
+tier: 4
+born: { year: 1846 }
+died: { year: 1906 }
+origin: { place: 'Augsburg', modern_country: 'Germany', coordinates: { lat: 48.37, lon: 10.9 } }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q213632
+summary: >-
+  German bookbinder and Reichstag deputy whom prison and exile turned from socialist into the
+  loudest anarchist in America. His paper Freiheit praised propaganda of the deed, and his
+  handbook of 1885 explains how to make and use bombs. Haymarket prosecutors read from it in
+  court. When his follower Berkman shot a steel boss, Most ridiculed him, and Emma Goldman
+  answered with a horsewhip.
+works:
+  - { title: 'Capital and Labour', date: { year: 1873 } }
+  - { title: 'The Science of Revolutionary Warfare', date: { year: 1885 } }
+  - { title: 'The Beast of Property', date: { year: 1884 } }
+image:
+  file: johann-most.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Most_2.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'He wrote a popular summary of Capital, which Marx and Engels corrected for the second edition.'
+    sources:
+      - 'Wikipedia, Johann Most'

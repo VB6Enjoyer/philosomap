@@ -1,0 +1,37 @@
+id: james-guillaume
+name: 'James Guillaume'
+kind: writer
+tier: 4
+born: { year: 1844 }
+died: { year: 1916 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [politics, history]
+wikidata: Q116617
+summary: >-
+  Swiss teacher and printer who led the Jura Federation, the watchmakers' section that refused
+  Marx's authority in the First International and was expelled with Bakunin in 1872. He wrote its
+  history from the documents, and a sketch of a collectivist society run by federated communes.
+works:
+  - { title: 'Ideas on Social Organization', date: { year: 1876 } }
+  - { title: 'The International: Documents and Memories', date: { year: 1905 } }
+image:
+  file: james-guillaume.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guillaume_james.jpg
+  license: public-domain
+  credit: Unknown author; English wikipedia
+relations:
+  - type: collaborated
+    target: bakunin
+    confidence: documented
+    note: "He was Bakunin's closest ally in Switzerland, and edited most of his collected works."
+    sources:
+      - 'Wikipedia, James Guillaume'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'He was expelled along with Bakunin at The Hague, and later wrote a pamphlet that calls Marx a pan-German.'
+    sources:
+      - 'Wikipedia, James Guillaume'

@@ -1,0 +1,55 @@
+id: grigorii-maksimov
+name: 'Gregori Maximoff'
+alt_names: [Grigorii Maksimov]
+kind: writer
+tier: 4
+born: { year: 1893 }
+died: { year: 1950 }
+origin:
+  {
+    place: 'Smolensk Governorate',
+    modern_country: 'Soviet Union',
+    coordinates: { lat: 54.78, lon: 32.05 },
+  }
+eras: [contemporary]
+schools: [anarchist, anarcho-syndicalist]
+fields: [politics]
+wikidata: Q2657871
+summary: >-
+  Russian agronomist who edited the syndicalist paper Voice of Labour in 1917 and went on hunger
+  strike in a Bolshevik prison until visiting unionists got him expelled. In Chicago he painted
+  walls by day. By night he compiled the evidence of Soviet terror and arranged Bakunin's scattered
+  writings into a system.
+works:
+  - { title: 'The Guillotine at Work', date: { year: 1940 } }
+  - { title: 'The Political Philosophy of Bakunin', date: { year: 1953 } }
+image:
+  file: grigorii-maksimov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Grigorii_Maximoff.jpg
+  license: public-domain
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: "He arranged Bakunin's writings into a single volume of political philosophy."
+    sources:
+      - 'Wikipedia, Grigorii Maksimov'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'Reading Kropotkin made him an anarchist as a student.'
+    sources:
+      - 'Wikipedia, Grigorii Maksimov'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'The Guillotine at Work puts the terror down to Lenin, not only to Stalin.'
+    sources:
+      - G. P. Maximoff, The Guillotine at Work (1940)
+  - type: critiqued
+    target: volin
+    confidence: documented
+    note: "He criticized Volin's synthesis of all anarchist currents as ineffective."
+    sources:
+      - Wikipedia, Volin

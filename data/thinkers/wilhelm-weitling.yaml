@@ -1,0 +1,42 @@
+id: wilhelm-weitling
+name: 'Wilhelm Weitling'
+kind: writer
+tier: 4
+born: { year: 1808 }
+died: { year: 1871 }
+origin: { place: 'Magdeburg', modern_country: 'Germany', coordinates: { lat: 52.13, lon: 11.64 } }
+eras: [nineteenth-century]
+schools: [utopian-socialist]
+fields: [politics, economics, philosophy-of-religion]
+wikidata: Q215808
+summary: >-
+  German tailor and the first German communist of note. He preached revolution as the gospel put
+  into practice, trusting the poorest and the outcast more than trained workers, and was jailed in
+  Zürich for blasphemy. He ended in New York, organizing workers and tinkering with astronomy.
+works:
+  - { title: 'Mankind As It Is and As It Should Be', date: { year: 1838 } }
+  - { title: 'Guarantees of Harmony and Freedom', date: { year: 1842 } }
+image:
+  file: wilhelm-weitling.jpg
+  source: https://commons.wikimedia.org/wiki/File:WilhelmWeitling.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: "His plan for society drew on Fourier's division of work."
+    sources:
+      - 'Wikipedia, Wilhelm Weitling'
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'Owen was among the early socialists he read.'
+    sources:
+      - 'Wikipedia, Wilhelm Weitling'
+  - type: debated
+    target: marx
+    confidence: documented
+    note: 'Marx praised his book in 1844, then broke with him in a stormy meeting in Brussels in 1846.'
+    sources:
+      - 'Wikipedia, Wilhelm Weitling'

@@ -1,0 +1,53 @@
+id: pierre-clastres
+name: 'Pierre Clastres'
+kind: sociologist
+tier: 3
+born: { year: 1934 }
+died: { year: 1977 }
+origin:
+  {
+    place: '14th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.83, lon: 2.33 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, history]
+wikidata: Q463151
+summary: >-
+  French anthropologist who lived among the Guayaki of Paraguay and concluded that peoples without
+  a state do not lack one: they prevent it. Their chiefs must talk and give, and may not command.
+  War between small groups keeps any of them from swallowing the rest. He died in a car crash at
+  forty-three.
+key_ideas:
+  - title: 'Society against the state'
+    text: 'Many societies are organized so that power can never separate from the group and command it.'
+works:
+  - { title: 'Chronicle of the Guayaki Indians', date: { year: 1972 } }
+  - { title: 'Society Against the State', date: { year: 1974 } }
+  - { title: 'Archeology of Violence', date: { year: 1980 } }
+relations:
+  - type: studied_under
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'He was a student of Lévi-Strauss, and later left his laboratory over differences of theory.'
+    sources:
+      - 'Wikipedia, Pierre Clastres'
+  - type: influenced_by
+    target: la-boetie
+    confidence: documented
+    note: 'He wrote an essay for the 1976 edition of the Discourse on Voluntary Servitude.'
+    sources:
+      - 'Wikipedia, Pierre Clastres'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Against Hobbes, he saw the state as opposed to war, and war as a way of keeping the state from forming.'
+    sources:
+      - 'Wikipedia, Pierre Clastres'
+  - type: collaborated
+    target: cornelius-castoriadis
+    confidence: documented
+    note: 'They helped to found the journal Libre in 1977.'
+    sources:
+      - 'Wikipedia, Pierre Clastres'

@@ -1,0 +1,49 @@
+id: camille-pissarro
+name: 'Camille Pissarro'
+kind: artist
+tier: 3
+born: { year: 1830 }
+died: { year: 1903 }
+origin:
+  {
+    place: 'Charlotte Amalie',
+    modern_country: 'United States Virgin Islands',
+    coordinates: { lat: 18.35, lon: -64.95 },
+  }
+eras: [nineteenth-century]
+schools: [anarchist]
+fields: [visual-arts, politics]
+wikidata: Q134741
+summary: >-
+  Danish-French painter born in the Caribbean, the only one to show at all eight Impressionist
+  exhibitions. He painted peasants and markets without prettifying them, and younger painters
+  treated him as a father. He read the anarchist press, helped to fund it, and made an album of
+  bitter drawings on city poverty for his nieces.
+works:
+  - { title: 'The Harvest', date: { year: 1882 } }
+  - { title: 'Social Disgraces', date: { year: 1889 } }
+  - { title: 'Boulevard Montmartre', date: { year: 1897 } }
+image:
+  file: camille-pissarro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pissarro-portrait-c1900.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: gustave-courbet
+    confidence: documented
+    note: "He studied Courbet's work as a young painter."
+    sources:
+      - 'Wikipedia, Camille Pissarro'
+  - type: collaborated
+    target: claude-monet
+    confidence: documented
+    note: 'They worked side by side, sheltered in London together in 1870 and founded the group shows.'
+    sources:
+      - 'Wikipedia, Camille Pissarro'
+  - type: collaborated
+    target: jean-grave
+    confidence: documented
+    note: "He gave prints and money to Grave's paper."
+    sources:
+      - 'Wikipedia (French), Jean Grave'

@@ -1,0 +1,50 @@
+id: daniel-guerin
+name: 'Daniel Guérin'
+kind: writer
+tier: 4
+born: { year: 1904 }
+died: { year: 1988 }
+origin:
+  {
+    place: '17th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.31 },
+  }
+eras: [contemporary]
+schools: [anarchist, marxist]
+fields: [politics, history]
+wikidata: Q465156
+summary: >-
+  French writer who tried to join what Marx and Bakunin had split. He wrote early accounts of Nazism
+  from a trip through Germany, a disputed history of the French Revolution, and the anthology No
+  Gods, No Masters. He campaigned against colonialism and for gay liberation.
+works:
+  - { title: 'Fascism and Big Business', date: { year: 1936 } }
+  - { title: 'Anarchism: From Theory to Practice', date: { year: 1965 } }
+  - { title: 'No Gods, No Masters', date: { year: 1965 } }
+image:
+  file: daniel-guerin.png
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Guerin.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note:
+      "He gave Proudhon's self-management a central place in his history of anarchism, and wrote a
+      book for and against him."
+    sources:
+      - 'Daniel Guérin, Anarchism: From Theory to Practice (1965)'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Bakunin was at the centre of his attempt to combine anarchism with Marxism.'
+    sources:
+      - 'Daniel Guérin, Anarchism: From Theory to Practice (1965)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'He came from Marxism and never gave it up entirely.'
+    sources:
+      - 'Wikipedia, Daniel Guérin'

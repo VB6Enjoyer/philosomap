@@ -1,0 +1,48 @@
+id: anselmo-lorenzo
+name: 'Anselmo Lorenzo'
+kind: writer
+tier: 4
+born: { year: 1841 }
+died: { year: 1914 }
+origin: { place: 'Toledo', modern_country: 'Spain', coordinates: { lat: 39.87, lon: -4.03 } }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-syndicalist]
+fields: [politics]
+wikidata: Q174770
+summary: >-
+  Spanish printer known as the grandfather of Spanish anarchism. He was among the few who met
+  Bakunin's envoy in Madrid in 1868, though none of them knew French or Italian, and he worked for
+  the movement until the CNT was founded and beyond. His memoir is the chief source on the First
+  International in Spain.
+works:
+  - { title: 'The Militant Proletariat', date: { year: 1901 } }
+image:
+  file: anselmo-lorenzo.png
+  source: https://commons.wikimedia.org/wiki/File:Anselmo_lorenzo.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'He came to social questions through translations of Proudhon.'
+    sources:
+      - 'Wikipedia, Anselmo Lorenzo'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: "He joined Bakunin's Alliance and took its side against Marx."
+    sources:
+      - 'Wikipedia, Anselmo Lorenzo'
+  - type: debated
+    target: paul-lafargue
+    confidence: documented
+    note: 'They fought over the Spanish section, which Lafargue tried to win for Marx.'
+    sources:
+      - 'Wikipedia, Anselmo Lorenzo'
+  - type: collaborated
+    target: francisco-ferrer
+    confidence: documented
+    note: "He translated books for Ferrer's Modern School and shared his exile."
+    sources:
+      - 'Wikipedia, Anselmo Lorenzo'

@@ -1,0 +1,45 @@
+id: li-shizeng
+name: 'Li Shizeng'
+native_name: 李石曾
+kind: writer
+tier: 4
+born: { year: 1881 }
+died: { year: 1973 }
+origin:
+  { place: 'Guangyang District', modern_country: 'China', coordinates: { lat: 39.52, lon: 116.7 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, natural-philosophy]
+wikidata: Q511775
+summary: >-
+  Chinese biologist who opened a bean-curd factory near Paris, sent for workers from his home
+  province and taught them at night. With Wu Zhihui he started New Century, the paper that brought
+  anarchism to Chinese readers. The work-study scheme he helped to found sent hundreds of students
+  to France, Zhou Enlai and Deng Xiaoping among them. In later life he was an elder of the
+  Nationalist Party.
+works:
+  - { title: 'The Soybean', date: { year: 1912 } }
+image:
+  file: li-shizeng.jpg
+  source: https://commons.wikimedia.org/wiki/File:1928_Li_Shizeng.jpg
+  license: cc-by-4.0
+  credit: Georges Chevalier
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "He translated Kropotkin's Mutual Aid into Chinese."
+    sources:
+      - 'Wikipedia, Li Shizeng'
+  - type: influenced_by
+    target: elisee-reclus
+    confidence: documented
+    note: 'He learned his anarchism in France from the Reclus family.'
+    sources:
+      - 'Wikipedia, Li Shizeng'
+  - type: influenced_by
+    target: jean-grave
+    confidence: documented
+    note: 'He was impressed by his talks with Grave in Paris.'
+    sources:
+      - 'Wikipedia, Li Shizeng'

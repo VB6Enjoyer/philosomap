@@ -1,0 +1,43 @@
+id: volin
+name: 'Volin'
+alt_names: ['Vsevolod Mikhailovich Eikhenbaum']
+kind: writer
+tier: 4
+born: { year: 1882 }
+died: { year: 1945 }
+origin: { place: 'Voronezh', modern_country: 'Russia', coordinates: { lat: 51.67, lon: 39.21 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, history]
+wikidata: Q715195
+summary: >-
+  Russian poet and teacher, born Vsevolod Eikhenbaum, who took part in the first soviet of 1905
+  and later edited the paper of Makhno's movement. The Unknown Revolution tells the story from the
+  side of those whom the Bolsheviks crushed. He called Stalin's regime red fascism, and wanted all
+  currents of anarchism to live in one federation.
+works:
+  - { title: 'The Unknown Revolution', date: { year: 1947 } }
+image:
+  file: volin.png
+  source: https://commons.wikimedia.org/wiki/File:Photographic_Portrait_of_%22Voline%22_(Vsevolod_Mikhailivich_Eichenbaum).png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: sebastien-faure
+    confidence: documented
+    note: 'They worked out the idea of an anarchist synthesis and wrote the Encyclopedia together.'
+    sources:
+      - 'Wikipedia, Volin'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "He took his anarchism from Kropotkin's circle and visited him in his last years."
+    sources:
+      - 'Wikipedia, Volin'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: "His pamphlet Red Fascism of 1934 is aimed at Stalin's state."
+    sources:
+      - 'Wikipedia, Volin'

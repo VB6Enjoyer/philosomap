@@ -1,0 +1,58 @@
+id: alexander-berkman
+name: 'Alexander Berkman'
+kind: writer
+tier: 3
+born: { year: 1870 }
+died: { year: 1936 }
+origin: { place: 'Vilnius', modern_country: 'Lithuania', coordinates: { lat: 54.69, lon: 25.28 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q195390
+summary: >-
+  Russian-American anarchist who at twenty-one tried to kill the steel manager Henry Clay Frick, and
+  served fourteen years for it. His prison memoir is a classic. Deported to Russia with Emma Goldman
+  in 1919, he arrived hopeful and left after the crushing of Kronstadt. His ABC of anarchism
+  explains the doctrine in the plainest words he could find.
+works:
+  - { title: 'Prison Memoirs of an Anarchist', date: { year: 1912 } }
+  - { title: 'The Bolshevik Myth', date: { year: 1925 } }
+  - { title: 'Now and After: The ABC of Communist Anarchism', date: { year: 1929 } }
+image:
+  file: alexander-berkman.png
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Berkman_2.png
+  license: public-domain
+  credit: George Grantham Bain Collection
+relations:
+  - type: collaborated
+    target: emma-goldman
+    confidence: documented
+    note: 'They were lovers when young and comrades for life, and he edited her Mother Earth.'
+    sources:
+      - 'Wikipedia, Alexander Berkman'
+  - type: influenced_by
+    target: chernyshevsky
+    confidence: documented
+    note:
+      'He modelled himself on Rakhmetov, the revolutionary of What Is to Be Done?, and used the name
+      when he went to shoot Frick.'
+    sources:
+      - 'Wikipedia, Alexander Berkman'
+  - type: influenced_by
+    target: johann-most
+    confidence: documented
+    note: 'He began as a follower of Most and typeset his paper.'
+    sources:
+      - 'Wikipedia, Alexander Berkman'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'He admired Kropotkin above all other anarchists, and his ABC restates his communism.'
+    sources:
+      - 'Wikipedia, Alexander Berkman'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: "The Bolshevik Myth records how he lost his faith in Lenin's revolution."
+    sources:
+      - 'Wikipedia, Alexander Berkman'

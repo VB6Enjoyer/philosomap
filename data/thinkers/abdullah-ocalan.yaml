@@ -1,0 +1,43 @@
+id: abdullah-ocalan
+name: 'Abdullah Öcalan'
+kind: statesman
+tier: 4
+born: { year: 1949, circa: true }
+origin: { place: 'Ömerli', modern_country: 'Turkey', coordinates: { lat: 37.4, lon: 40.96 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q191530
+summary: >-
+  Kurdish leader who founded the PKK in 1978 and led its war against Turkey from 1984, in which
+  about forty thousand people have died and both sides killed civilians. Turkey, the United States
+  and the European Union list the party as terrorist. Held on a prison island since 1999, he gave
+  up Marxism-Leninism and the aim of a separate state for democratic confederalism, a federation
+  of local assemblies with a large place for women. It inspired the self-government of north-east
+  Syria. In 2025 he called on the PKK to disband.
+works:
+  - { title: 'Democratic Confederalism', date: { year: 2011 } }
+  - { title: 'Manifesto for a Democratic Civilization', date: { year: 2015 } }
+image:
+  file: abdullah-ocalan.png
+  source: https://commons.wikimedia.org/wiki/File:Abdullah_%C3%96calan.png
+  license: cc-by-sa-3.0
+  credit: Halil Uysal
+relations:
+  - type: influenced_by
+    target: bookchin
+    confidence: documented
+    note: 'Reading Bookchin in prison gave him his model of federated assemblies, and he called himself his student.'
+    sources:
+      - 'Wikipedia, Abdullah Öcalan'
+  - type: influenced_by
+    target: immanuel-wallerstein
+    confidence: documented
+    note: 'He took from Wallerstein the view of capitalism as a world system.'
+    sources:
+      - 'Wikipedia, Abdullah Öcalan'
+  - type: influenced_by
+    target: arendt
+    confidence: documented
+    note: 'Arendt is among the thinkers he cites for his turn.'
+    sources:
+      - 'Wikipedia, Abdullah Öcalan'

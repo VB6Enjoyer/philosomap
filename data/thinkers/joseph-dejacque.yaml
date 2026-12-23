@@ -1,0 +1,38 @@
+id: joseph-dejacque
+name: 'Joseph Déjacque'
+kind: writer
+tier: 4
+born: { year: 1821 }
+died: { year: 1865 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-communist]
+fields: [politics, literature]
+wikidata: Q2423099
+summary: >-
+  French paperhanger and poet, exiled after the 1848 revolution, who coined the word libertarian
+  in its political sense. He used it against Proudhon, whom he told to be a full anarchist or
+  none, since one cannot free men and keep women in subjection. His paper Le Libertaire came out
+  in New York, along with a utopia set in the year 2858.
+works:
+  - { title: 'On the Human Being, Male and Female', date: { year: 1857 } }
+  - { title: "L'Humanisphère", date: { year: 1858 } }
+relations:
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: "His utopia adapts Fourier's phalanstery and his faith in the passions."
+    sources:
+      - 'Wikipedia, Joseph Déjacque'
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'He took his anarchism from Proudhon.'
+    sources:
+      - 'Wikipedia, Joseph Déjacque'
+  - type: critiqued
+    target: proudhon
+    confidence: documented
+    note: 'His open letter of 1857 attacks Proudhon for wanting women kept at home and wages kept unequal.'
+    sources:
+      - 'Wikipedia, Joseph Déjacque'

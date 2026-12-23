@@ -1,0 +1,37 @@
+id: ivan-illich
+name: 'Ivan Illich'
+kind: philosopher
+tier: 3
+born: { year: 1926 }
+died: { year: 2002 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [politics, ethics, history, philosophy-of-religion]
+wikidata: Q84186
+summary: >-
+  Austrian-born priest who gave up his public duties after a dispute with Rome over his centre in
+  Mexico, and turned to the institutions of the modern age. Past a certain size, he argued,
+  schools make people stupid, medicine makes them sick, and cars waste their time. He wanted tools
+  that people can master for themselves, which he called convivial. He never took the name of
+  anarchist, though anarchists claimed him.
+key_ideas:
+  - title: 'Conviviality'
+    text: 'Free and creative dealings between persons and their surroundings, made possible by tools that anyone can use and nobody must use.'
+  - title: 'Counterproductivity'
+    text: 'Beyond a certain threshold an institution starts to defeat its own purpose.'
+works:
+  - { title: 'Deschooling Society', date: { year: 1971 } }
+  - { title: 'Tools for Conviviality', date: { year: 1973 } }
+  - { title: 'Medical Nemesis', date: { year: 1975 } }
+image:
+  file: ivan-illich.jpg
+  source: https://commons.wikimedia.org/wiki/File:1969_press_photo_of_Ivan_Illich.jpg
+  license: public-domain
+  credit: Associated Press
+relations:
+  - type: influenced_by
+    target: paul-goodman
+    confidence: documented
+    note: 'He wrote that Goodman had radically obliged him to revise his thinking.'
+    sources:
+      - 'Wikipedia, Ivan Illich'

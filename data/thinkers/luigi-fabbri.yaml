@@ -1,0 +1,37 @@
+id: luigi-fabbri
+name: 'Luigi Fabbri'
+kind: writer
+tier: 4
+born: { year: 1877 }
+died: { year: 1935 }
+origin: { place: 'Fabriano', modern_country: 'Italy', coordinates: { lat: 43.34, lon: 12.91 } }
+eras: [contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q2569930
+summary: >-
+  Italian teacher who thought most clearly about where anarchists part from the Bolsheviks: a
+  dictatorship that calls itself temporary, he wrote in 1921, will not wither. A year later he
+  described fascism as a preventive counter-revolution. He refused the oath to Mussolini and died
+  in exile in Montevideo.
+works:
+  - { title: 'Dictatorship and Revolution', date: { year: 1921 } }
+  - { title: 'Life of Malatesta', date: { year: 1936 } }
+image:
+  file: luigi-fabbri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Fabbri.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: malatesta
+    confidence: documented
+    note: "He was Malatesta's friend, disciple and biographer."
+    sources:
+      - 'Wikipedia, Luigi Fabbri'
+  - type: collaborated
+    target: pietro-gori
+    confidence: documented
+    note: 'They founded the review Il Pensiero together in 1903.'
+    sources:
+      - 'Wikipedia, Luigi Fabbri'

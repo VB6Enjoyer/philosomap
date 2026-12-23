@@ -199,9 +199,31 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Postone and Michael Löwy. Nothing speaks against them; they were held back to keep the first batch
   to a size that could be checked. Not looked at yet: Alexander Dubček, Luís Carlos Prestes, Carlos
   Marighella, John Roemer, Christopher Hill, Abram Deborin and Maurice Thorez.
+- **Anarchists for a second pass**: Eugène Varlin, August Spies, Carlo Tresca, Bill Haywood, Joe
+  Hill, Sacco and Vanzetti, Fernando Tarrida del Mármol, Práxedis Guerrero, José Oiticica, Salvadora
+  Medina Onrubia, Simón Radowitzky, Juana Rouco Buela, Christiaan Cornelissen, Wu Zhihui, Liu Shifu,
+  He-Yin Zhen, M. P. T. Acharya, Paul Avrich, Lorenzo Kom'boa Ervin, John Holloway, Victor Yarros,
+  Ravachol and Émile Henry. Most are known for what they did rather than for a documented tie to a
+  thinker on the map. Not looked at yet: Francesc Pi i Margall, Peter Maurin, Victor
+  Serge, Alfredo Bonanno, Errico Arrigoni and Sam Dolgoff.
 
 ## On the map, needing checks
 
+- **The wave of anarchists**: every tie that cites Wikipedia was read against an article, and those
+  that it did not bear out were given another source, reworded or taken out. A few cite a book from
+  memory and need its text: Albert Parsons on Marx, Hennacy on Berkman (_The Book of Ammon_), Colin
+  Ward on Landauer (_Anarchy in Action_), Guérin on Proudhon and Bakunin, and Maximoff on Lenin
+  (_The Guillotine at Work_). Some details in the summaries also go beyond the articles read.
+- **Ties taken out of that wave for want of a source**: Shin Chae-ho, Ricardo Mella and Bart de Ligt
+  to Kropotkin, Proudhon and Domela Nieuwenhuis in turn; B. Traven to Stirner; Makhno to Bakunin;
+  Colin Ward to Herzen; Ezra Heywood to Garrison; Hakim Bey and Stephen Pearl Andrews to Fourier;
+  Federica Montseny to Abad de Santillán. All are likely, and could come back with a source.
+- **Portraits to find for the wave of anarchists**: Albert Libertad, Alex Comfort, Bao Jingyan,
+  Colin Ward, Diego Abad de Santillán, Fredy Perlman, George Woodcock, Gerrard Winstanley, Har
+  Dayal, Joseph Déjacque, Peter Lamborn Wilson, Pierre Clastres and Rodolfo González Pacheco.
+  Commons has a photo of Libertad copied from another site under a licence that the uploader could
+  not give, one of Comfort beside someone else, and one of Har Dayal under terms that the map does
+  not accept. The date and licence of the photo of Gregori Maximoff are to be confirmed.
 - **The wave of Marxists and communists**: every tie that cites Wikipedia was read against the
   article. A few cite a book known only through articles about it, and need the text itself:
   Anderson on Gramsci (_The Antinomies of Antonio Gramsci_), Gorter's _Open Letter to Comrade

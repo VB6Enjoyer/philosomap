@@ -1,0 +1,43 @@
+id: ammon-hennacy
+name: 'Ammon Hennacy'
+kind: writer
+tier: 4
+born: { year: 1893 }
+died: { year: 1970 }
+origin:
+  { place: 'Negley', modern_country: 'United States', coordinates: { lat: 40.79, lon: -80.54 } }
+eras: [contemporary]
+schools: [anarchist, christian-anarchist]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q4747270
+summary: >-
+  American pacifist who became a Christian in solitary confinement, with only a Bible to read, while
+  serving time for resisting the draft of 1917. He refused to pay taxes, worked by the day so that
+  nothing could be withheld, and fasted each year in penance for Hiroshima. He called it the one-man
+  revolution, the only one that is sure to come.
+works:
+  - { title: 'The Book of Ammon', date: { year: 1965 } }
+image:
+  file: ammon-hennacy.png
+  source: https://commons.wikimedia.org/wiki/File:The_Autobiography_of_a_Catholic_Anarchist_-_Ammon_Hennacy.png
+  license: public-domain
+  credit: Author Ammon Hennacy Photographer Rik Anderson
+relations:
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Dorothy Day named Tolstoy, Gandhi and Jesus as his teachers.'
+    sources:
+      - 'Wikipedia, Ammon Hennacy'
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'He followed Gandhi in fasting and civil disobedience.'
+    sources:
+      - 'Wikipedia, Ammon Hennacy'
+  - type: influenced_by
+    target: alexander-berkman
+    confidence: documented
+    note: 'He met Berkman in the Atlanta prison and learned from him how to resist.'
+    sources:
+      - Ammon Hennacy, The Book of Ammon (1965)

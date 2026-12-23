@@ -1,0 +1,37 @@
+id: albert-parsons
+name: 'Albert Parsons'
+kind: writer
+tier: 4
+born: { year: 1848 }
+died: { year: 1887 }
+origin:
+  { place: 'Montgomery', modern_country: 'United States', coordinates: { lat: 32.37, lon: -86.3 } }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-syndicalist]
+fields: [politics]
+wikidata: Q1718715
+summary: >-
+  American printer who went from Confederate boy soldier to defender of the freed slaves in Texas,
+  and then to editor of the anarchist paper The Alarm in Chicago. After a bomb killed police at the
+  Haymarket meeting of 1886 he gave himself up to stand trial with his comrades. No one showed that
+  he had any part in it. He was hanged, and May Day grew out of the memory.
+works:
+  - { title: 'Anarchism: Its Philosophy and Scientific Basis', date: { year: 1887 } }
+image:
+  file: albert-parsons.jpg
+  source: https://commons.wikimedia.org/wiki/File:Albert_Parsons_portrait.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: lucy-parsons
+    confidence: documented
+    note: 'They were husband and wife, and worked side by side in the Chicago movement.'
+    sources:
+      - 'Wikipedia, Albert Parsons'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'His book quotes Marx at length on wages and capital, before turning to anarchism.'
+    sources:
+      - 'Albert Parsons, Anarchism: Its Philosophy and Scientific Basis (1887)'

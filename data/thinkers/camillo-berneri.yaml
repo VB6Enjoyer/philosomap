@@ -1,0 +1,55 @@
+id: camillo-berneri
+name: 'Camillo Berneri'
+kind: philosopher
+tier: 4
+born: { year: 1897 }
+died: { year: 1937 }
+origin: { place: 'Lodi', modern_country: 'Italy', coordinates: { lat: 45.32, lon: 9.5 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, philosophy-of-science, psychology]
+wikidata: Q969881
+summary: >-
+  Italian teacher of philosophy who wanted an anarchism that doubts and studies, and was impatient
+  with its dogmas. He went to Spain in 1936 with the first Italian column, and warned that the war
+  would be lost if the revolution were given up. In May 1937 armed men took him from his flat in
+  Barcelona and shot him. The killing is usually blamed on Stalinist agents.
+works:
+  - { title: 'Mussolini: Psychology of a Dictator', date: { year: 1966 } }
+  - { title: 'Between War and Revolution', date: { year: 1937 } }
+image:
+  file: camillo-berneri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Camillo_Berneri.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: malatesta
+    confidence: documented
+    note: 'Malatesta was among the thinkers who formed him.'
+    sources:
+      - 'Wikipedia, Camillo Berneri'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "He wrote on Kropotkin's federalism."
+    sources:
+      - 'Wikipedia, Camillo Berneri'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Bakunin is among his named influences.'
+    sources:
+      - 'Wikipedia, Camillo Berneri'
+  - type: critiqued
+    target: federica-montseny
+    confidence: documented
+    note: 'His open letter of 1937 reproaches her for serving in the government.'
+    sources:
+      - 'Wikipedia, Camillo Berneri'
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: "He studied Mussolini's personality as that of an actor in search of applause."
+    sources:
+      - 'Wikipedia, Camillo Berneri'

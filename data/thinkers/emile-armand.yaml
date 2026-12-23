@@ -1,0 +1,47 @@
+id: emile-armand
+name: 'Émile Armand'
+kind: writer
+tier: 4
+born: { year: 1872 }
+died: { year: 1962 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+schools: [anarchist, individualist-anarchist]
+fields: [politics, ethics]
+wikidata: Q274891
+summary: >-
+  French individualist who edited L'En-Dehors, a paper for those who live outside. He put free
+  agreement between persons, including free love and what he called amorous comradeship, ahead of
+  any future revolution, and expected little from the masses.
+works:
+  - { title: 'The Anarchist Individualist Initiation', date: { year: 1923 } }
+image:
+  file: emile-armand.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emilearmand01.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: 'His individualism rests on Stirner.'
+    sources:
+      - 'Wikipedia, Émile Armand'
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: 'Fourier inspired his writing on free love and communities.'
+    sources:
+      - 'Wikipedia, Émile Armand'
+  - type: influenced_by
+    target: benjamin-tucker
+    confidence: documented
+    note: 'He was in touch with Tucker and spread his ideas in France.'
+    sources:
+      - 'Wikipedia, Émile Armand'
+  - type: collaborated
+    target: sebastien-faure
+    confidence: documented
+    note: "He wrote articles for Faure's Anarchist Encyclopedia."
+    sources:
+      - 'Wikipedia, Sébastien Faure'

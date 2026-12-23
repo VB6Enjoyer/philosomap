@@ -1,0 +1,73 @@
+id: herbert-read
+name: Herbert Read
+kind: philosopher
+tier: 3
+born: { year: 1893 }
+died: { year: 1968 }
+origin:
+  {
+    place: 'Kirkbymoorside',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.27, lon: -0.93 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [aesthetics, politics, literature]
+wikidata: Q460061
+summary: >-
+  English poet and critic who explained modern art to the British and co-founded the Institute of
+  Contemporary Arts. Art, he argued, ought to be the basis of education, since people who make
+  things well do not need to be governed. He had won medals in the First World War and left it a
+  pacifist. His fellow anarchists never quite forgave him for accepting a knighthood.
+works:
+  - { title: 'Poetry and Anarchism', date: { year: 1938 } }
+  - { title: 'The Philosophy of Anarchism', date: { year: 1940 } }
+  - { title: 'Education Through Art', date: { year: 1943 } }
+image:
+  file: herbert-read.jpg
+  source: https://commons.wikimedia.org/wiki/File:W._G._Constable_and_Sir_Herbert_Read_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Doncooke2
+relations:
+  - type: influenced_by
+    target: edward-carpenter
+    confidence: documented
+    note: "Carpenter's pamphlet on non-governmental society made him an anarchist as a young man."
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'Kropotkin was his main political guide, and he edited a selection of his works.'
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: 'He credited Stirner with giving a philosophical ground to the individual.'
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Morris shaped his view of art as part of labour.'
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'He was among the first English critics to use Freud.'
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: influenced_by
+    target: jung
+    confidence: documented
+    note: 'He moved from Freud to Jung, whose collected works he helped to edit.'
+    sources:
+      - 'Wikipedia, Herbert Read'
+  - type: collaborated
+    target: ts-eliot
+    confidence: documented
+    note: "They were friends, and he wrote often for Eliot's Criterion."
+    sources:
+      - 'Wikipedia, Herbert Read'

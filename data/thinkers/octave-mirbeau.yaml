@@ -1,0 +1,44 @@
+id: octave-mirbeau
+name: 'Octave Mirbeau'
+kind: writer
+tier: 4
+born: { year: 1848 }
+died: { year: 1917 }
+origin: { place: 'Trévières', modern_country: 'France', coordinates: { lat: 49.31, lon: -0.9 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist]
+fields: [literature, politics]
+wikidata: Q23441
+summary: >-
+  French novelist who turned disgust into satire: at the army, the church, the family and the
+  well-off. The Torture Garden and The Diary of a Chambermaid scandalized his readers. He called
+  on voters to strike, defended Dreyfus, and as a critic fought for painters whom the Salon
+  despised.
+works:
+  - { title: 'The Strike of the Electors', date: { year: 1888 } }
+  - { title: 'The Torture Garden', date: { year: 1899 } }
+  - { title: 'The Diary of a Chambermaid', date: { year: 1900 } }
+image:
+  file: octave-mirbeau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Octave_Mirbeau_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'His novel Abbé Jules was written under the influence of Dostoevsky.'
+    sources:
+      - 'Wikipedia, Octave Mirbeau'
+  - type: collaborated
+    target: claude-monet
+    confidence: documented
+    note: 'He championed Monet in the press and became a close friend.'
+    sources:
+      - 'Wikipedia, Octave Mirbeau'
+  - type: collaborated
+    target: auguste-rodin
+    confidence: documented
+    note: 'He defended Rodin and was his friend.'
+    sources:
+      - 'Wikipedia, Octave Mirbeau'

@@ -1,0 +1,49 @@
+id: luigi-galleani
+name: 'Luigi Galleani'
+kind: writer
+tier: 4
+born: { year: 1861 }
+died: { year: 1931 }
+origin: { place: 'Vercelli', modern_country: 'Italy', coordinates: { lat: 45.33, lon: 8.42 } }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics]
+wikidata: Q529189
+summary: >-
+  Italian orator who preached insurrection to immigrant workers in the United States through his
+  paper Cronaca Sovversiva, which also sold a bomb manual. After his deportation in 1919 his
+  followers carried out a wave of bombings, and are blamed for the Wall Street blast that killed
+  dozens. Sacco and Vanzetti were readers of his. He opposed unions and any other lasting
+  organization.
+works:
+  - { title: 'The End of Anarchism?', date: { year: 1925 } }
+image:
+  file: luigi-galleani.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Gallean2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'He took his communism from Kropotkin.'
+    sources:
+      - 'Wikipedia, Luigi Galleani'
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: 'He joined to it an individual autonomy learned from Stirner.'
+    sources:
+      - 'Wikipedia, Luigi Galleani'
+  - type: collaborated
+    target: elisee-reclus
+    confidence: documented
+    note: 'He helped Reclus with the volume of his geography on Central America.'
+    sources:
+      - 'Wikipedia, Luigi Galleani'
+  - type: critiqued
+    target: francesco-saverio-merlino
+    confidence: documented
+    note: 'The End of Anarchism? answers Merlino, who had declared the movement finished.'
+    sources:
+      - 'Wikipedia, Luigi Galleani'

@@ -1,0 +1,49 @@
+id: carlo-cafiero
+name: 'Carlo Cafiero'
+kind: writer
+tier: 4
+born: { year: 1846 }
+died: { year: 1892 }
+origin: { place: 'Barletta', modern_country: 'Italy', coordinates: { lat: 41.32, lon: 16.28 } }
+eras: [nineteenth-century]
+schools: [anarchist, anarcho-communist]
+fields: [politics, economics]
+wikidata: Q563138
+summary: >-
+  Italian heir who spent a fortune on the revolution. Sent by Marx and Engels to win Italy for
+  them, he went over to Bakunin instead. He joined an armed band that burned tax records in the
+  mountains near Benevento, wrote a compendium of Marx's Capital in prison, and argued early that
+  anarchists must also be communists. He died in an asylum.
+works:
+  - { title: 'Compendium of Capital', date: { year: 1879 } }
+  - { title: 'Anarchy and Communism', date: { year: 1880 } }
+image:
+  file: carlo-cafiero.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carlo_Cafiero.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Bakunin converted him in 1872, and he paid for the villa meant to shelter him.'
+    sources:
+      - 'Wikipedia, Carlo Cafiero'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "His compendium of Capital won Marx's praise."
+    sources:
+      - 'Wikipedia, Carlo Cafiero'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: "He was Engels's correspondent and agent in Italy before breaking with him."
+    sources:
+      - 'Wikipedia, Carlo Cafiero'
+  - type: collaborated
+    target: malatesta
+    confidence: documented
+    note: 'They were close friends and led the Benevento rising of 1877 together.'
+    sources:
+      - 'Wikipedia, Carlo Cafiero'

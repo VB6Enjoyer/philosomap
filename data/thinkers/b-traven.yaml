@@ -1,0 +1,38 @@
+id: b-traven
+name: 'B. Traven'
+alt_names: ['Ret Marut']
+kind: writer
+tier: 4
+born: { year: 1882, circa: true }
+died: { year: 1969 }
+origin:
+  {
+    place: 'uncertain; often given as Schwiebus (now Świebodzin)',
+    modern_country: 'Poland',
+    coordinates: { lat: 52.25, lon: 15.53 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [literature, politics]
+wikidata: Q55072099
+summary: >-
+  Novelist who hid behind a pen name so well that his identity is still argued over. He was almost
+  surely Ret Marut, a German actor who published an anarchist paper and escaped execution after the
+  Munich council republic fell. From Mexico he wrote of sailors without papers, gold seekers and the
+  Indigenous workers of the mahogany camps.
+works:
+  - { title: 'The Death Ship', date: { year: 1926 } }
+  - { title: 'The Treasure of the Sierra Madre', date: { year: 1927 } }
+  - { title: 'The Rebellion of the Hanged', date: { year: 1936 } }
+image:
+  file: b-traven.jpg
+  source: https://commons.wikimedia.org/wiki/File:B._Traven_aka_Red_Marut_arrest_photo_in_London_1923_(front).jpg
+  license: public-domain
+  credit: British Authorities (London, 1923)
+relations:
+  - type: collaborated
+    target: gustav-landauer
+    confidence: documented
+    note: 'As Ret Marut he stood with Landauer, Mühsam and Toller for the councils in Munich.'
+    sources:
+      - Wikipedia, Erich Mühsam
