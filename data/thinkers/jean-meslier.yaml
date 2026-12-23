@@ -1,0 +1,41 @@
+id: jean-meslier
+name: 'Jean Meslier'
+kind: philosopher
+tier: 3
+born: { year: 1664 }
+died: { year: 1729 }
+origin: { place: 'Mazerny', modern_country: 'France', coordinates: { lat: 49.61, lon: 4.61 } }
+eras: [early-modern]
+schools: [french-materialist]
+fields: [philosophy-of-religion, politics, metaphysics]
+wikidata: Q380492
+summary: >-
+  The village priest of Étrépigny who said mass for forty years and left three copies of a
+  manuscript to say that he had believed none of it. God, he wrote, is an invention that keeps the
+  poor kneeling before the rich, and the earth should be held in common.
+works:
+  - { title: 'Testament', date: { year: 1729 } }
+image:
+  file: jean-meslier.jpg
+  source: https://commons.wikimedia.org/wiki/File:J._Meslier_(gravure_1802).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: "Argued line by line against his theology and Fénelon's proofs of God."
+    sources:
+      - 'Wikipedia (French), Jean Meslier'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Used his ideas of eternal truth and matter, and left out the God.'
+    sources:
+      - 'Wikipedia (French), Jean Meslier'
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: 'One of the few moderns on his shelf, and much quoted.'
+    sources:
+      - 'Wikipedia (French), Jean Meslier'

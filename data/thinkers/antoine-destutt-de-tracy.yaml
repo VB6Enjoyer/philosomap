@@ -1,0 +1,46 @@
+id: antoine-destutt-de-tracy
+name: 'Antoine Destutt de Tracy'
+kind: philosopher
+tier: 3
+born: { year: 1754 }
+died: { year: 1836 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue, french-liberal-school]
+fields: [epistemology, politics, economics, philosophy-of-mind]
+wikidata: Q351691
+summary: >-
+  The count who used his months in a prison of the Terror to analyse thought, and named the new
+  science of ideas ideology. Napoleon turned the word into an insult. His economics, society as an
+  unbroken series of exchanges, was published in America by Jefferson.
+key_ideas:
+  - title: 'Society is exchange'
+    text: 'Society is purely and only a continual series of exchanges, and exchange is a transaction in which both parties always gain.'
+works:
+  - { title: 'Elements of Ideology', date: { year: 1801 } }
+  - { title: "Commentary and Review of Montesquieu's Spirit of Laws", date: { year: 1811 } }
+  - { title: 'A Treatise on Political Economy', date: { year: 1817 } }
+image:
+  file: antoine-destutt-de-tracy.png
+  source: https://commons.wikimedia.org/wiki/File:Antoine-Louis-Claude_Destutt_de_Tracy.png
+  license: public-domain
+  credit: Charles Toussaint Labadye
+relations:
+  - type: influenced_by
+    target: condillac
+    confidence: documented
+    note: 'Read him in prison and pushed his view of the mind to its limit.'
+    sources:
+      - 'Wikipedia, Antoine Destutt de Tracy'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Read him in prison along with Condillac.'
+    sources:
+      - 'Wikipedia, Antoine Destutt de Tracy'
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'His Commentary argues with every book of The Spirit of the Laws, and for representative government.'
+    sources:
+      - 'Wikipedia, Antoine Destutt de Tracy'

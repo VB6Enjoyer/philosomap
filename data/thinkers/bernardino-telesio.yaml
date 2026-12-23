@@ -1,0 +1,32 @@
+id: bernardino-telesio
+name: 'Bernardino Telesio'
+kind: philosopher
+tier: 3
+born: { year: 1509 }
+died: { year: 1588 }
+origin: { place: 'Cosenza', modern_country: 'Italy', coordinates: { lat: 39.3, lon: 16.25 } }
+eras: [renaissance]
+schools: [renaissance-naturalist]
+fields: [natural-philosophy, epistemology, metaphysics]
+wikidata: Q457986
+summary: >-
+  The gentleman of Cosenza who asked philosophers to stop reasoning about nature and start feeling
+  it. In place of matter and form he put two forces, heat and cold, at war over the earth, and
+  gave sensation to everything.
+key_ideas:
+  - title: 'By their own principles'
+    text: 'Nature is to be read from what the senses show, not from what reason thinks ought to be there.'
+works:
+  - { title: 'On the Nature of Things According to Their Own Principles', date: { year: 1565 } }
+image:
+  file: bernardino-telesio.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernardino_Telesio.jpg
+  license: public-domain
+  credit: Raffaello Sanzio Morghen (1758–1833)
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Rejected his physics as invented by reason against the evidence of the senses.'
+    sources:
+      - 'Wikipedia, Bernardino Telesio'

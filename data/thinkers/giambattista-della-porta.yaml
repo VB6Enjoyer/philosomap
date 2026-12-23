@@ -1,0 +1,30 @@
+id: giambattista-della-porta
+name: 'Giambattista della Porta'
+kind: scientist
+tier: 4
+born: { year: 1535 }
+died: { year: 1615 }
+origin: { place: 'Vico Equense', modern_country: 'Italy', coordinates: { lat: 40.67, lon: 14.43 } }
+eras: [renaissance]
+schools: [renaissance-naturalist]
+fields: [natural-philosophy, literature]
+wikidata: Q334154
+summary: >-
+  The Neapolitan nobleman whose Natural Magic sold across Europe its recipes for lenses, invisible
+  ink, perfumes and grafting. He met with friends in an Academy of Secrets until the pope closed
+  it, and wrote comedies.
+works:
+  - { title: 'Natural Magic', date: { year: 1558 } }
+  - { title: 'De humana physiognomonia', date: { year: 1586 } }
+image:
+  file: giambattista-della-porta.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Giovanni_Battista_della_Porta_Portretten_van_beroemde_Italianen_in_ovalen_(serietitel),_RP-P-1909-4734_(cropped).jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: collaborated
+    target: paolo-sarpi
+    confidence: documented
+    note: 'Exchanged experiments with him from about 1580.'
+    sources:
+      - 'Wikipedia, Giambattista della Porta'

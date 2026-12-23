@@ -1,0 +1,40 @@
+id: antoine-lavoisier
+name: 'Antoine Lavoisier'
+kind: scientist
+tier: 3
+born: { year: 1743 }
+died: { year: 1794 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [natural-philosophy, economics]
+wikidata: Q39607
+summary: >-
+  The tax collector who weighed everything. He showed that burning and breathing take up oxygen,
+  did away with phlogiston, and drew up with friends the names by which chemistry still calls
+  things. The Revolution guillotined him with the other tax farmers.
+works:
+  - { title: 'Elements of Chemistry', date: { year: 1789 } }
+image:
+  file: antoine-lavoisier.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped).jpg
+  license: public-domain
+  credit: Jacques-Louis David
+relations:
+  - type: influenced_by
+    target: condillac
+    confidence: documented
+    note: 'His preface quotes him: a science is a well-made language, so names must be put in order.'
+    sources:
+      - 'Wikipedia, Antoine Lavoisier'
+  - type: debated
+    target: joseph-priestley
+    confidence: documented
+    note: 'Heard from him about the new air and drew the opposite conclusion.'
+    sources:
+      - 'Wikipedia, Antoine Lavoisier'
+  - type: collaborated
+    target: pierre-simon-laplace
+    confidence: documented
+    note: 'Measured the heat of breathing with him in an ice calorimeter.'
+    sources:
+      - 'Wikipedia, Pierre-Simon Laplace'

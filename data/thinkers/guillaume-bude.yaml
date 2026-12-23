@@ -1,0 +1,36 @@
+id: guillaume-bude
+name: 'Guillaume Budé'
+kind: writer
+tier: 3
+born: { year: 1467 }
+died: { year: 1540 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [law, literature, economics]
+wikidata: Q353668
+summary: >-
+  The French jurist who read Roman law as history and worked out from ancient authors what every
+  Roman coin was worth. He persuaded Francis I to pay for royal professors of Greek and Hebrew,
+  the seed of the Collège de France.
+works:
+  - { title: 'Annotations on the Pandects', date: { year: 1508 } }
+  - { title: 'De asse', date: { year: 1515 } }
+image:
+  file: guillaume-bude.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guillaume_Bud%C3%A9_by_Jean_Clouet.jpg
+  license: public-domain
+  credit: Jean Clouet
+relations:
+  - type: collaborated
+    target: erasmus
+    confidence: documented
+    note: 'Friendly rivals who exchanged long letters; Erasmus called him the marvel of France.'
+    sources:
+      - 'Wikipedia, Guillaume Budé'
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: 'Corresponded with him, and his letter of praise was printed with Utopia.'
+    sources:
+      - 'Wikipedia, Guillaume Budé'

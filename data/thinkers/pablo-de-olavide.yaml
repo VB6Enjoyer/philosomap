@@ -1,0 +1,42 @@
+id: pablo-de-olavide
+name: 'Pablo de Olavide'
+kind: writer
+tier: 4
+born: { year: 1725 }
+died: { year: 1803 }
+origin: { place: 'Lima', modern_country: 'Peru', coordinates: { lat: -12.06, lon: -77.04 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [politics, economics, literature]
+wikidata: Q3109567
+summary: >-
+  The lawyer from Lima who settled Germans in the empty hills of Andalusia, without convents, and
+  reformed the university of Seville. The Inquisition made an example of him for reading Voltaire.
+  He fled to France, was jailed there by the Terror, and came home to write a pious bestseller.
+works:
+  - { title: 'Plan de estudios para la Universidad de Sevilla', date: { year: 1768 } }
+  - { title: 'El Evangelio en triunfo', date: { year: 1797 } }
+image:
+  file: pablo-de-olavide.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pablo_Olavide.jpg
+  license: public-domain
+  credit: Grabado de Juan Moreno Tejada (1739–1805), por dibujo de Luis Paret y Alcázar (1746–1799).
+relations:
+  - type: collaborated
+    target: campomanes
+    confidence: documented
+    note: 'Carried out his plans for the new towns of the Sierra Morena.'
+    sources:
+      - 'Wikipedia, Pablo de Olavide'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: 'Visited him at Ferney, put his plays on in Spanish, and was tried partly for it.'
+    sources:
+      - 'Wikipedia, Pablo de Olavide'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Had him on his shelves, and in the charges against him.'
+    sources:
+      - 'Wikipedia, Pablo de Olavide'

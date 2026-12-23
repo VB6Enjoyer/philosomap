@@ -1,0 +1,54 @@
+id: gregorio-mayans
+name: 'Gregorio Mayans y Siscar'
+kind: writer
+tier: 4
+born: { year: 1699 }
+died: { year: 1781 }
+origin: { place: 'Oliva', modern_country: 'Spain', coordinates: { lat: 38.92, lon: -0.12 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [history, rhetoric, law]
+wikidata: Q3116338
+summary: >-
+  The Valencian scholar who worked by the sources and made enemies by it. He wrote the first life
+  of Cervantes, brought the Spanish humanists back into print, and exposed forged chronicles until
+  his own papers were seized.
+works:
+  - { title: 'Orígenes de la lengua española', date: { year: 1737 } }
+  - { title: 'Vida de Miguel de Cervantes Saavedra', date: { year: 1737 } }
+image:
+  file: gregorio-mayans.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gregorio_Mayans.jpg
+  license: public-domain
+  credit: Louis-Michel van Loo
+relations:
+  - type: influenced_by
+    target: juan-luis-vives
+    confidence: documented
+    note: 'Spent his last years on an edition of all his works.'
+    sources:
+      - 'Wikipedia, Gregorio Mayans'
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Wrote his first biography.'
+    sources:
+      - 'Wikipedia, Gregorio Mayans'
+  - type: influenced_by
+    target: antonio-de-nebrija
+    confidence: documented
+    note: 'Reprinted him as part of a lost golden age of Spanish learning.'
+    sources:
+      - 'Wikipedia, Gregorio Mayans'
+  - type: influenced_by
+    target: juan-de-valdes
+    confidence: documented
+    note: 'Published the Dialogue on Language for the first time.'
+    sources:
+      - 'Wikipedia, Gregorio Mayans'
+  - type: critiqued
+    target: benito-feijoo
+    confidence: documented
+    note: 'Wrote to him for a time and then broke with him as superficial.'
+    sources:
+      - 'Wikipedia, Gregorio Mayans'

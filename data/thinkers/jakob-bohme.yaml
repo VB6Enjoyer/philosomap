@@ -1,0 +1,38 @@
+id: jakob-bohme
+name: 'Jakob Böhme'
+alt_names: ['Jacob Boehme']
+kind: philosopher
+tier: 3
+born: { year: 1575 }
+died: { year: 1624 }
+origin:
+  {
+    place: 'Alt Seidenberg (Stary Zawidów), near Görlitz',
+    modern_country: 'Poland',
+    coordinates: { lat: 51.03, lon: 15.05 },
+  }
+eras: [early-modern]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q77017
+summary: >-
+  The shoemaker of Görlitz who saw the world's being in a glint of light on a pewter dish. God, he
+  wrote, begins as a groundless will that needs a No in order to know itself as a Yes, and so evil
+  has its root in the depth of things.
+key_ideas:
+  - title: 'Yes and No'
+    text: 'All things consist in Yes and No. Without the No, the Yes would have nothing to know itself by.'
+works:
+  - { title: 'Aurora', date: { year: 1612 } }
+  - { title: 'Mysterium Magnum', date: { year: 1623 } }
+image:
+  file: jakob-bohme.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Jakob_B%C3%B6hme,_RP-P-OB-2353.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: paracelsus
+    confidence: documented
+    note: 'Took his language of salt, sulphur and mercury, and his living nature, from him.'
+    sources:
+      - 'Wikipedia, Jakob Böhme'

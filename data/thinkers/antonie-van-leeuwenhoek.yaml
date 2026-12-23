@@ -1,0 +1,28 @@
+id: antonie-van-leeuwenhoek
+name: 'Antonie van Leeuwenhoek'
+kind: scientist
+tier: 4
+born: { year: 1632 }
+died: { year: 1723 }
+origin: { place: 'Delft', modern_country: 'Netherlands', coordinates: { lat: 52.01, lon: 4.36 } }
+eras: [early-modern]
+fields: [natural-philosophy]
+wikidata: Q43522
+summary: >-
+  The Delft draper with no Latin who ground lenses for a hobby and saw what no one had seen:
+  bacteria from his own teeth, sperm, red blood cells, a whole zoo in a drop of lake water. He
+  wrote it all in letters to London for fifty years.
+works:
+  - { title: 'Letters to the Royal Society', date: { year: 1673 } }
+image:
+  file: antonie-van-leeuwenhoek.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Antonie_van_Leeuwenhoek,_RP-P-1903-A-23563.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: robert-hooke
+    confidence: scholarly
+    note: 'Micrographia probably set him looking, and Hooke later confirmed his little animals before the Royal Society.'
+    sources:
+      - 'Wikipedia, Antonie van Leeuwenhoek'

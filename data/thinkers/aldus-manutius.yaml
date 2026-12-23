@@ -1,0 +1,40 @@
+id: aldus-manutius
+name: 'Aldus Manutius'
+kind: entrepreneur
+tier: 4
+born: { year: 1449 }
+died: { year: 1515 }
+origin: { place: 'Bassiano', modern_country: 'Italy', coordinates: { lat: 41.55, lon: 13.03 } }
+eras: [renaissance]
+fields: [literature]
+wikidata: Q213220
+summary: >-
+  The Venetian printer who made the Greek classics cheap enough to own. His Aldine Press gave
+  Aristotle, Plato and Sophocles to readers in their own language, in small volumes that fit a
+  saddlebag, and gave printers italic type and the modern semicolon.
+works:
+  - { title: 'Aristotle, first printed edition in Greek (publisher)', date: { year: 1495 } }
+image:
+  file: aldus-manutius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aldus_Manutius_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Augustin de Saint-Aubin
+relations:
+  - type: collaborated
+    target: erasmus
+    confidence: documented
+    note: 'Printed the great edition of the Adages while Erasmus lived and worked in his house.'
+    sources:
+      - 'Wikipedia, Aldus Manutius'
+  - type: collaborated
+    target: pico-della-mirandola
+    confidence: documented
+    note: "Old friends and fellow students; he tutored Pico's nephews."
+    sources:
+      - 'Wikipedia, Aldus Manutius'
+  - type: collaborated
+    target: pietro-bembo
+    confidence: documented
+    note: 'Bembo edited Petrarch for his press.'
+    sources:
+      - 'Wikipedia, Aldus Manutius'

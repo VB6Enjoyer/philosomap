@@ -1,0 +1,50 @@
+id: pietro-verri
+name: 'Pietro Verri'
+kind: economist
+tier: 3
+born: { year: 1728 }
+died: { year: 1797 }
+origin: { place: 'Milan', modern_country: 'Italy', coordinates: { lat: 45.47, lon: 9.19 } }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [economics, ethics, politics]
+wikidata: Q550318
+summary: >-
+  The Milanese count who gathered young friends into an Academy of Fists and gave them a journal
+  named after coffee. He explained price by the number of sellers and buyers, wrote against
+  torture, and saw pleasure as nothing but the end of pain.
+works:
+  - { title: 'Il Caffè', date: { year: 1764 } }
+  - { title: 'Meditations on Political Economy', date: { year: 1771 } }
+  - { title: 'Discourse on the Nature of Pleasure and Pain', date: { year: 1773 } }
+  - { title: 'Observations on Torture', date: { year: 1804 } }
+image:
+  file: pietro-verri.png
+  source: https://commons.wikimedia.org/wiki/File:Pietro_Verri_crop.png
+  license: public-domain
+  credit: Nansfeld
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'One of the authors on whom he formed himself.'
+    sources:
+      - 'Wikipedia, Pietro Verri'
+  - type: influenced_by
+    target: helvetius
+    confidence: documented
+    note: 'Shared his view of pleasure and pain as the springs of action.'
+    sources:
+      - 'Wikipedia, Pietro Verri'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Learned from his essays on money and trade.'
+    sources:
+      - 'Wikipedia, Pietro Verri'
+  - type: influenced_by
+    target: condillac
+    confidence: documented
+    note: 'Accepted that all our knowledge comes by way of sensation.'
+    sources:
+      - 'Wikipedia (Italian), Pietro Verri'

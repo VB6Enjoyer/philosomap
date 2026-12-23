@@ -1,0 +1,55 @@
+id: baron-dholbach
+name: "Baron d'Holbach"
+kind: philosopher
+tier: 3
+born: { year: 1723 }
+died: { year: 1789 }
+origin: { place: 'Edesheim', modern_country: 'Germany', coordinates: { lat: 49.26, lon: 8.13 } }
+eras: [early-modern]
+schools: [french-materialist, encyclopedist]
+fields: [metaphysics, ethics, philosophy-of-religion, politics]
+wikidata: Q7104
+summary: >-
+  The German-born baron with the best table in Paris, where Hume, Franklin and Diderot met twice a
+  week. Under dead men's names he published the boldest atheism of the age: there is only matter
+  in motion under fixed laws, and religion makes people neither good nor happy.
+works:
+  - { title: 'Christianity Unveiled', date: { year: 1761 } }
+  - { title: 'The System of Nature', date: { year: 1770 } }
+  - { title: 'Common Sense', date: { year: 1772 } }
+image:
+  file: baron-dholbach.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Heinrich_Dietrich_Baron_d%27Holbach_Roslin.jpg
+  license: public-domain
+  credit: Alexander Roslin
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Starts from his account of matter and of property.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Paul-Henri Thiry (Baron) d''Holbach"'
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Translated his Human Nature and shared his view of man as a part of nature.'
+    sources:
+      - "Wikipedia, Baron d'Holbach"
+  - type: collaborated
+    target: hume
+    confidence: documented
+    note: 'Friends in Paris; he told a doubting Hume that he was dining with fifteen atheists.'
+    sources:
+      - "Wikipedia, Baron d'Holbach"
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: 'Read him as the first great enemy of religious fear, and oversaw a new French version.'
+    sources:
+      - "Baron d'Holbach, The System of Nature (1770)"
+  - type: collaborated
+    target: jacques-andre-naigeon
+    confidence: documented
+    note: 'Naigeon revised his books and smuggled them to the printers in Amsterdam.'
+    sources:
+      - 'Wikipedia, Jacques-André Naigeon'

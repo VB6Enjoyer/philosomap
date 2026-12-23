@@ -1,0 +1,41 @@
+id: rodolphus-agricola
+name: 'Rodolphus Agricola'
+kind: writer
+tier: 3
+born: { year: 1444 }
+died: { year: 1485 }
+origin: { place: 'Baflo', modern_country: 'Netherlands', coordinates: { lat: 53.37, lon: 6.52 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [logic, rhetoric]
+wikidata: Q365557
+summary: >-
+  The Frisian who brought Italian humanism over the Alps. His On Dialectical Invention moves logic
+  out of the schoolroom and into speech: the art of finding what to say about a question, and of
+  saying it so that others are persuaded.
+works:
+  - { title: 'On Dialectical Invention', date: { year: 1479 } }
+image:
+  file: rodolphus-agricola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rudolf_Agricola_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Johann Jakob Haid
+relations:
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Built his theory of the topics, the places where arguments are found, on him.'
+    sources:
+      - 'Wikipedia, Rodolphus Agricola'
+  - type: influenced_by
+    target: lorenzo-valla
+    confidence: scholarly
+    note: 'Continued his attempt to rebuild logic out of the way good Latin authors argue.'
+    sources:
+      - 'Wikipedia, Rodolphus Agricola'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Preferred the Topics to the Analytics.'
+    sources:
+      - 'Wikipedia, Rodolphus Agricola'

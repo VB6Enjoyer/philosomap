@@ -1,0 +1,69 @@
+id: johann-gottfried-herder
+name: 'Johann Gottfried Herder'
+kind: philosopher
+tier: 2
+born: { year: 1744 }
+died: { year: 1803 }
+origin: { place: 'Morąg', modern_country: 'Poland', coordinates: { lat: 53.92, lon: 19.93 } }
+eras: [early-modern]
+fields: [history, philosophy-of-language, aesthetics, politics]
+wikidata: Q155547
+summary: >-
+  The Lutheran pastor who taught Europe that peoples differ, and should. We think in a language,
+  he held, and each language holds a way of feeling the world, so no age or nation can be graded
+  by the measure of another. He gathered folk songs and despised empires.
+key_ideas:
+  - title: 'Each in its own terms'
+    text: 'Every nation has the centre of its happiness within itself, as every ball has its centre of gravity.'
+  - title: 'Language and thought'
+    text: 'We do not think first and then speak. What we can think is bounded by the language we have.'
+works:
+  - { title: 'Treatise on the Origin of Language', date: { year: 1772 } }
+  - {
+      title: 'This Too a Philosophy of History for the Formation of Humanity',
+      date: { year: 1774 },
+    }
+  - { title: 'Ideas for the Philosophy of the History of Humanity', date: { year: 1784 } }
+image:
+  file: johann-gottfried-herder.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Gottfried_Herder_2.jpg
+  license: public-domain
+  credit: Anton Graff
+relations:
+  - type: studied_under
+    target: kant
+    confidence: documented
+    note: 'Heard his lectures at Königsberg in the 1760s and revered them.'
+    sources:
+      - 'Wikipedia, Johann Gottfried Herder'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Attacked the critical philosophy in his last years for forgetting that reason lives in language.'
+    sources:
+      - 'Johann Gottfried Herder, Metakritik zur Kritik der reinen Vernunft (1799)'
+  - type: influenced_by
+    target: johann-georg-hamann
+    confidence: documented
+    note: "His protégé, who learned English from him over Hamlet. Scholars differ on how much of his theory of language is Hamann's."
+    sources:
+      - 'Wikipedia, Johann Gottfried Herder'
+      - 'Stanford Encyclopedia of Philosophy, "Johann Gottfried von Herder"'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'His dialogues entitled God defend a living Spinozism.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Johann Gottfried von Herder"'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Made his living forces the key to nature and history.'
+    sources:
+      - 'Wikipedia, Johann Gottfried Herder'
+  - type: influenced_by
+    target: montesquieu
+    confidence: scholarly
+    note: 'Admired his sense for differing nations, and found three forms of government far too few.'
+    sources:
+      - 'Johann Gottfried Herder, Journal of My Voyage in the Year 1769'

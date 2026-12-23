@@ -1,0 +1,54 @@
+id: francesco-patrizi
+name: 'Francesco Patrizi'
+kind: philosopher
+tier: 3
+born: { year: 1529 }
+died: { year: 1597 }
+origin: { place: 'Cres', modern_country: 'Croatia', coordinates: { lat: 44.96, lon: 14.41 } }
+eras: [renaissance]
+schools: [renaissance-naturalist, renaissance-platonist]
+fields: [metaphysics, natural-philosophy, aesthetics]
+wikidata: Q435300
+summary: >-
+  The Dalmatian who held the first chair of Platonic philosophy at Ferrara and asked the pope to
+  throw Aristotle out of the schools. His universe is infinite space filled with light, and light
+  is the first thing that flows from God.
+works:
+  - { title: 'Discussiones peripateticae', date: { year: 1581 } }
+  - { title: 'Nova de universis philosophia', date: { year: 1591 } }
+image:
+  file: francesco-patrizi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frane_Petric.jpg
+  license: public-domain
+  credit: Original uploader was Werther W at it.wikipedia
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wished to have him taught in every Catholic school in place of Aristotle.'
+    sources:
+      - 'Wikipedia, Franciscus Patricius'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Compared every line of him with his sources in order to call him a plagiarist and an enemy of religion.'
+    sources:
+      - 'Wikipedia, Franciscus Patricius'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Carried on his case that Plato agrees with Christianity.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Francesco Patrizi"'
+  - type: influenced_by
+    target: proclus
+    confidence: documented
+    note: 'Translated his Elements of Theology and Elements of Physics.'
+    sources:
+      - 'Wikipedia, Franciscus Patricius'
+  - type: collaborated
+    target: bernardino-telesio
+    confidence: documented
+    note: "Friends who exchanged searching letters about each other's systems."
+    sources:
+      - 'Wikipedia, Franciscus Patricius'

@@ -1,0 +1,30 @@
+id: hermann-samuel-reimarus
+name: 'Hermann Samuel Reimarus'
+kind: philosopher
+tier: 3
+born: { year: 1694 }
+died: { year: 1768 }
+origin: { place: 'Hamburg', modern_country: 'Germany', coordinates: { lat: 53.55, lon: 10.0 } }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [philosophy-of-religion, history, logic]
+wikidata: Q706888
+summary: >-
+  The respected Hamburg schoolmaster who kept a manuscript in his drawer. It says that Jesus was a
+  Jewish messiah who failed, and that his disciples stole the body. Lessing published parts of it
+  after his death, and the search for the historical Jesus began.
+works:
+  - { title: 'The Principal Truths of Natural Religion', date: { year: 1754 } }
+  - { title: 'Apology or Defence of the Rational Worshippers of God', date: { year: 1774 } }
+image:
+  file: hermann-samuel-reimarus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hermann_Samuel_Reimarus.jpg
+  license: public-domain
+  credit: Gerloff Hiddinga
+relations:
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: "Built his natural religion on Wolff's philosophy."
+    sources:
+      - 'Wikipedia, Hermann Samuel Reimarus'

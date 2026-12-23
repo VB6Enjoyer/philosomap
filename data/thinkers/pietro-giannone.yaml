@@ -1,0 +1,30 @@
+id: pietro-giannone
+name: 'Pietro Giannone'
+kind: writer
+tier: 3
+born: { year: 1676 }
+died: { year: 1748 }
+origin: { place: 'Ischitella', modern_country: 'Italy', coordinates: { lat: 41.9, lon: 15.9 } }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [history, law, politics]
+wikidata: Q1379553
+summary: >-
+  The Neapolitan lawyer who wrote the history of his kingdom as the story of how the Church had
+  encroached on it. Excommunicated, he fled from Vienna to Geneva, was lured across the border by
+  a trick, and spent his last twelve years in the prisons of Savoy.
+works:
+  - { title: 'Civil History of the Kingdom of Naples', date: { year: 1723 } }
+  - { title: 'Il Triregno' }
+image:
+  file: pietro-giannone.jpg
+  source: https://commons.wikimedia.org/wiki/File:PietroGiannone.jpg
+  license: public-domain
+  credit: Jeremias Jakob Sedelmayr (1706-1761), engraver
+relations:
+  - type: influenced_by
+    target: paolo-sarpi
+    confidence: documented
+    note: 'Continued his history of clerical power, and copied a good many of its pages.'
+    sources:
+      - 'Wikipedia (Italian), Pietro Giannone'

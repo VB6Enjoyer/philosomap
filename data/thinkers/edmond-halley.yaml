@@ -1,0 +1,29 @@
+id: edmond-halley
+name: 'Edmond Halley'
+kind: scientist
+tier: 4
+born: { year: 1656 }
+died: { year: 1742 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.54, lon: -0.08 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics]
+wikidata: Q47434
+summary: >-
+  The astronomer who said that the comets of 1531, 1607 and 1682 were a single one and would be
+  back in 1758. He mapped the southern stars from St Helena, and drew up from the town of Breslau
+  the first sound table of life expectancy.
+works:
+  - { title: 'Synopsis of the Astronomy of Comets', date: { year: 1705 } }
+image:
+  file: edmond-halley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edmund_Halley.jpg
+  license: public-domain
+  credit: Thomas Murray
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: "Used his law of gravity to work out the comet's return."
+    sources:
+      - 'Wikipedia, Edmond Halley'

@@ -1,0 +1,50 @@
+id: sebastian-castellio
+name: 'Sebastian Castellio'
+kind: theologian
+tier: 3
+born: { year: 1515 }
+died: { year: 1564 }
+origin:
+  {
+    place: 'Saint-Martin-du-Frêne',
+    modern_country: 'France',
+    coordinates: { lat: 46.14, lon: 5.55 },
+  }
+eras: [renaissance]
+fields: [philosophy-of-religion, ethics, politics]
+wikidata: Q919119
+summary: >-
+  The French schoolmaster who broke with Calvin and, after Servetus was burned, wrote the first
+  great plea for religious toleration of the Reformation: to kill a man is not to defend a
+  doctrine, it is to kill a man. He died poor in Basel before he could be tried.
+key_ideas:
+  - title: 'Heretics'
+    text: 'We call heretics those who disagree with us. That is all I have been able to find out.'
+works:
+  - { title: 'Concerning Heretics', date: { year: 1554 } }
+  - { title: "Against Calvin's Booklet", date: { year: 1612 } }
+  - { title: 'On the Art of Doubting', date: { year: 1563 } }
+image:
+  file: sebastian-castellio.jpg
+  source: https://commons.wikimedia.org/wiki/File:SebastianCastellio.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: john-calvin
+    confidence: documented
+    note: 'Attacked his defence of the burning of Servetus.'
+    sources:
+      - 'Wikipedia, Sebastian Castellio'
+  - type: collaborated
+    target: michael-servetus
+    confidence: scholarly
+    note: 'Rejected his theology, and argued that he should have been answered with reasons, not fire.'
+    sources:
+      - 'Wikipedia, Sebastian Castellio'
+  - type: influenced_by
+    target: erasmus
+    confidence: scholarly
+    note: 'Collected passages from him, among others, in the anthology Concerning Heretics.'
+    sources:
+      - 'Sebastian Castellio, De haereticis, an sint persequendi (1554)'

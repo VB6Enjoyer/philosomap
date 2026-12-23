@@ -1,0 +1,56 @@
+id: johann-georg-hamann
+name: 'Johann Georg Hamann'
+kind: philosopher
+tier: 3
+born: { year: 1730 }
+died: { year: 1788 }
+origin:
+  {
+    place: 'Königsberg (Kaliningrad)',
+    modern_country: 'Russia',
+    coordinates: { lat: 54.71, lon: 20.51 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-language, philosophy-of-religion, epistemology]
+wikidata: Q76499
+summary: >-
+  The customs clerk of Königsberg who, broke and alone in London, read the Bible and heard it
+  speak to him. Against his friend Kant he insisted that reason is never pure, since it is
+  language, handed down and full of images. He wrote in riddles on purpose.
+key_ideas:
+  - title: 'Reason is language'
+    text: 'Without words there is no reason. Where, then, is the pure reason that owes nothing to tradition or use?'
+works:
+  - { title: 'Socratic Memorabilia', date: { year: 1759 } }
+  - { title: 'Aesthetica in nuce', date: { year: 1762 } }
+  - { title: 'Metacritique of the Purism of Reason', date: { year: 1784 } }
+image:
+  file: johann-georg-hamann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Georg_Hamann_(1730%E2%80%931788).jpg
+  license: public-domain
+  credit: 'Paul Ortwin Rave, Das Geistige Deutschland im Bildnis: Das Jahrhundert Goethes, Berlin 1949'
+relations:
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Wrote the first critique of the Critique: reason cannot be purified of language and tradition.'
+    sources:
+      - 'Wikipedia, Johann Georg Hamann'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Used his doubt as an ally: if we must believe in order to eat an egg, why not in higher things?'
+    sources:
+      - 'Wikipedia, Johann Georg Hamann'
+  - type: influenced_by
+    target: martin-luther
+    confidence: documented
+    note: "Took from him scripture as God's word come down to our level."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Johann Georg Hamann"'
+  - type: critiqued
+    target: moses-mendelssohn
+    confidence: documented
+    note: 'Answered his Jerusalem in Golgotha and Sheblimini.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Johann Georg Hamann"'

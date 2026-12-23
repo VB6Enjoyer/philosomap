@@ -1,0 +1,31 @@
+id: flavio-biondo
+name: 'Flavio Biondo'
+kind: writer
+tier: 4
+born: { year: 1392 }
+died: { year: 1463 }
+origin: { place: 'Forlì', modern_country: 'Italy', coordinates: { lat: 44.22, lon: 12.04 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [history]
+wikidata: Q434834
+summary: >-
+  The papal secretary who measured and mapped the ruins of Rome and has been called one of the
+  first archaeologists. His Decades gave a thousand years between the fall of Rome and his own day
+  a history of their own.
+works:
+  - { title: 'Rome Restored' }
+  - { title: 'Italy Illuminated' }
+  - { title: 'Decades of History from the Decline of the Roman Empire' }
+image:
+  file: flavio-biondo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Flavio_Biondi.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: leonardo-bruni
+    confidence: documented
+    note: 'Argued with him over whether the ancient Romans in the street had spoken the Latin of the books.'
+    sources:
+      - 'Flavio Biondo, De verbis Romanae locutionis (1435)'

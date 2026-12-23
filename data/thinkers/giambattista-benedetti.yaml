@@ -1,0 +1,36 @@
+id: giambattista-benedetti
+name: 'Giambattista Benedetti'
+kind: mathematician
+tier: 4
+born: { year: 1530 }
+died: { year: 1590 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy, music]
+wikidata: Q451647
+summary: >-
+  The Venetian who argued, against Aristotle and before Galileo, that bodies of the same material
+  fall at the same speed whatever their size. He also explained harmony by vibrations that keep time
+  with each other.
+works:
+  - { title: 'Resolutio', date: { year: 1553 } }
+  - { title: 'Diversarum speculationum', date: { year: 1585 } }
+relations:
+  - type: studied_under
+    target: niccolo-tartaglia
+    confidence: documented
+    note: 'Learned the first books of Euclid from him, and no more, as he took care to say.'
+    sources:
+      - 'Giambattista Benedetti, Resolutio omnium Euclidis problematum (1553)'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Denied his law that the heavier of two bodies falls faster in proportion to its weight.'
+    sources:
+      - 'Wikipedia, Giambattista Benedetti'
+  - type: influenced_by
+    target: archimedes
+    confidence: scholarly
+    note: 'Explains falling bodies by the weight of the medium they push aside.'
+    sources:
+      - Giambattista Benedetti, Demonstratio proportionum motuum localium (1554)

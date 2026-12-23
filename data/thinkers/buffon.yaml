@@ -1,0 +1,42 @@
+id: buffon
+name: 'Georges-Louis Leclerc, Comte de Buffon'
+alt_names: ['Comte de Buffon']
+kind: scientist
+tier: 3
+born: { year: 1707 }
+died: { year: 1788 }
+origin: { place: 'Montbard', modern_country: 'France', coordinates: { lat: 47.62, lon: 4.34 } }
+eras: [early-modern]
+fields: [natural-philosophy]
+wikidata: Q229264
+summary: >-
+  The keeper of the king's garden who wrote thirty-six volumes on everything in nature, in lace
+  cuffs it was said, and in the best prose of his day. He cooled iron balls to reckon the age of
+  the earth, and told the Americans that their animals were small and feeble.
+works:
+  - { title: 'Histoire naturelle', date: { year: 1749 } }
+  - { title: 'The Epochs of Nature', date: { year: 1778 } }
+image:
+  file: buffon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hubert_Drouais_-_Portrait_of_Buffon.jpg
+  license: public-domain
+  credit: François-Hubert Drouais; Musée Buffon à Montbard
+relations:
+  - type: critiqued
+    target: carl-linnaeus
+    confidence: documented
+    note: 'Dismissed his neat classes as names we lay over nature, which moves by shades.'
+    sources:
+      - 'Wikipedia, Georges-Louis Leclerc, Comte de Buffon'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Translated his Fluxions and looked for a force like gravity in living bodies.'
+    sources:
+      - 'Wikipedia, Georges-Louis Leclerc, Comte de Buffon'
+  - type: collaborated
+    target: pierre-louis-maupertuis
+    confidence: scholarly
+    note: 'Liked his theory of organic particles, which is close to his own.'
+    sources:
+      - 'Wikipedia, Pierre Louis Maupertuis'

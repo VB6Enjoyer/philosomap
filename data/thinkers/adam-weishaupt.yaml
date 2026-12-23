@@ -1,0 +1,43 @@
+id: adam-weishaupt
+name: 'Adam Weishaupt'
+kind: philosopher
+tier: 4
+born: { year: 1748 }
+died: { year: 1830 }
+origin: { place: 'Ingolstadt', modern_country: 'Germany', coordinates: { lat: 48.76, lon: 11.43 } }
+eras: [early-modern, nineteenth-century]
+schools: [german-enlightenment]
+fields: [ethics, politics]
+wikidata: Q159481
+summary: >-
+  The law professor of Ingolstadt who in 1776 founded a secret order to free people from priests
+  and princes by making them better. Its members spied on one another and quarrelled over ranks,
+  and Bavaria banned it within ten years. It has lived on, with all its powers imagined, in the
+  world of conspiracy tales.
+works:
+  - { title: 'Ueber die Schrecken des Todes', date: { year: 1786 } }
+  - { title: 'Zweifel über die Kantischen Begriffe von Zeit und Raum', date: { year: 1788 } }
+image:
+  file: adam-weishaupt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Adam_Weishaupt.jpg
+  license: public-domain
+  credit: Friedrich Rossmassler
+relations:
+  - type: influenced_by
+    target: christian-wolff
+    confidence: scholarly
+    note: 'Raised on his philosophy by his godfather Ickstatt.'
+    sources:
+      - 'Wikipedia, Adam Weishaupt'
+  - type: collaborated
+    target: adolph-freiherr-knigge
+    confidence: documented
+    note: 'Knigge gave the Illuminati their rituals and most of their members, then left in anger.'
+    sources:
+      - 'Wikipedia, Adam Weishaupt'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Wrote several books against his theory of space, time and knowledge.'
+    sources:
+      - 'Wikipedia, Adam Weishaupt'

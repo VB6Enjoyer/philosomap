@@ -1,0 +1,48 @@
+id: jacques-lefevre-detaples
+name: "Jacques Lefèvre d'Étaples"
+kind: theologian
+tier: 3
+born: { year: 1455, circa: true }
+died: { year: 1536, circa: true }
+origin: { place: 'Étaples', modern_country: 'France', coordinates: { lat: 50.52, lon: 1.64 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q356513
+summary: >-
+  The gentle scholar of Paris who edited Aristotle without the scholastic glosses, printed the
+  mystics and Nicholas of Cusa, and put the New Testament into French. His notes on Paul speak of
+  salvation by grace five years before Luther's theses.
+works:
+  - { title: 'Commentary on the Epistles of Paul', date: { year: 1512 } }
+  - { title: 'French New Testament', date: { year: 1523 } }
+image:
+  file: jacques-lefevre-detaples.jpg
+  source: https://commons.wikimedia.org/wiki/File:FaberStapulensis.jpg
+  license: public-domain
+  credit: Jean de Laon 1518-1599
+relations:
+  - type: studied_under
+    target: john-argyropoulos
+    confidence: documented
+    note: 'Heard his lectures in Italy.'
+    sources:
+      - "Wikipedia, Jacques Lefèvre d'Étaples"
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Gave Paris a cleaner Aristotle, with paraphrases for students.'
+    sources:
+      - "Wikipedia, Jacques Lefèvre d'Étaples"
+  - type: influenced_by
+    target: nicholas-of-cusa
+    confidence: documented
+    note: 'Edited his collected works in 1514.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Cusanus, Nicolaus [Nicolas of Cusa]"'
+  - type: debated
+    target: erasmus
+    confidence: documented
+    note: 'Quarrelled over a verse of Hebrews, two translators on the same ground.'
+    sources:
+      - "Wikipedia, Jacques Lefèvre d'Étaples"

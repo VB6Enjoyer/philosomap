@@ -1,0 +1,35 @@
+id: william-gilbert
+name: 'William Gilbert'
+kind: scientist
+tier: 3
+born: { year: 1544 }
+died: { year: 1603 }
+origin:
+  { place: 'Colchester', modern_country: 'United Kingdom', coordinates: { lat: 51.89, lon: 0.9 } }
+eras: [renaissance]
+fields: [natural-philosophy]
+wikidata: Q192706
+summary: >-
+  The London physician who tested what sailors said about the compass, garlic included, and
+  concluded that the earth itself is a great magnet. On the Magnet, built on experiments that
+  anyone could repeat, also coined the root of the word electricity.
+works:
+  - { title: 'On the Magnet', date: { year: 1600 } }
+image:
+  file: william-gilbert.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Gilbert.jpg
+  license: public-domain
+  credit: Granger
+relations:
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'Defended the daily turning of the earth, and gave it a magnetic cause.'
+    sources:
+      - 'Wikipedia, William Gilbert (physicist)'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Had no patience with the philosophy of the schools about nature.'
+    sources:
+      - 'Wikipedia, William Gilbert (physicist)'

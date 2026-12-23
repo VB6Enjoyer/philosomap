@@ -1,0 +1,47 @@
+id: pierre-jean-georges-cabanis
+name: 'Pierre Jean Georges Cabanis'
+kind: scientist
+tier: 3
+born: { year: 1757 }
+died: { year: 1808 }
+origin: { place: 'Cosnac', modern_country: 'France', coordinates: { lat: 45.13, lon: 1.59 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue]
+fields: [philosophy-of-mind, natural-philosophy, ethics]
+wikidata: Q705666
+summary: >-
+  The physician who said that the brain digests impressions much as the stomach digests food. He
+  tended Mirabeau on his deathbed and, it was whispered, gave Condorcet his poison. Age, sex,
+  climate and illness, he showed, shape what we think.
+works:
+  - { title: 'On the Relations between the Physical and the Moral in Man', date: { year: 1802 } }
+image:
+  file: pierre-jean-georges-cabanis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre-Jean-George_Cabanis_by_Blondel_(19_c.,_priv._coll).jpg
+  license: public-domain
+  credit: Merry-Joseph Blondel
+relations:
+  - type: influenced_by
+    target: condillac
+    confidence: documented
+    note: 'Started from his analysis of sensation, and corrected it: much that moves us comes from inside the body.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Étienne Bonnot de Condillac"'
+  - type: influenced_by
+    target: la-mettrie
+    confidence: scholarly
+    note: 'The French writer who most directly went before him in explaining mind by the body.'
+    sources:
+      - 'Wikipedia, Julien Offray de La Mettrie'
+  - type: collaborated
+    target: antoine-destutt-de-tracy
+    confidence: documented
+    note: 'His close friend and partner among the ideologues.'
+    sources:
+      - 'Wikipedia, Pierre Jean Georges Cabanis'
+  - type: collaborated
+    target: condorcet
+    confidence: documented
+    note: 'His friend and brother-in-law, to whom, it is said, he gave poison to carry.'
+    sources:
+      - 'Wikipedia, Marquis de Condorcet'

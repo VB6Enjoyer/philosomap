@@ -6,6 +6,7 @@ born: { year: 1729 }
 died: { year: 1781 }
 origin: { place: 'Kamenz', modern_country: 'Germany', coordinates: { lat: 51.27, lon: 14.1 } }
 eras: [early-modern]
+schools: [german-enlightenment]
 fields: [aesthetics, literature, philosophy-of-religion]
 wikidata: Q34628
 summary: >-
@@ -40,3 +41,21 @@ relations:
     note: 'Jacobi reported that he confessed to Spinozism shortly before he died, which set off the pantheism quarrel; Mendelssohn denied it.'
     sources:
       - 'Wikipedia, Pantheism controversy'
+  - type: influenced_by
+    target: juan-huarte-de-san-juan
+    confidence: documented
+    note: "Translated The Examination of Men's Wits into German in 1752."
+    sources:
+      - 'Wikipedia, Juan Huarte de San Juan'
+  - type: collaborated
+    target: hermann-samuel-reimarus
+    confidence: documented
+    note: 'Published parts of his secret attack on revelation after his death as Fragments by an Unnamed Writer.'
+    sources:
+      - 'Wikipedia, Hermann Samuel Reimarus'
+  - type: critiqued
+    target: johann-christoph-gottsched
+    confidence: documented
+    note: 'Declared that the German theatre would have been better off if Gottsched had never meddled with it.'
+    sources:
+      - 'Gotthold Ephraim Lessing, Briefe, die neueste Literatur betreffend, no. 17 (1759)'

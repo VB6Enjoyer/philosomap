@@ -1,0 +1,45 @@
+id: christine-de-pizan
+name: 'Christine de Pizan'
+kind: writer
+tier: 3
+born: { year: 1364 }
+died: { year: 1430 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [medieval]
+fields: [ethics, politics, literature]
+wikidata: Q234816
+summary: >-
+  The widow who lived by her pen at the French court. In The Book of the City of Ladies, Reason,
+  Rectitude and Justice help her to build a city out of the lives of great women, as a wall
+  against the insults of learned men.
+key_ideas:
+  - title: 'The City of Ladies'
+    text: 'If men had not written the books, the books would say something else. Send girls to school and see.'
+works:
+  - { title: 'The Book of the City of Ladies', date: { year: 1405 } }
+  - { title: 'The Book of the Body Politic', date: { year: 1407 } }
+  - { title: 'The Tale of Joan of Arc', date: { year: 1429 } }
+image:
+  file: christine-de-pizan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christine_de_Pisan_-_cathedra.jpg
+  license: public-domain
+  credit: photography The British Library Board, Harley 4431, f.259v
+relations:
+  - type: influenced_by
+    target: giovanni-boccaccio
+    confidence: documented
+    note: 'Took many of her ladies from his Famous Women, and improved their morals.'
+    sources:
+      - 'Wikipedia, Christine de Pizan'
+  - type: influenced_by
+    target: augustine
+    confidence: scholarly
+    note: 'Builds a city of ladies in answer to his City of God, and cites him in her advice to princesses.'
+    sources:
+      - 'Wikipedia, Christine de Pizan'
+  - type: influenced_by
+    target: dante
+    confidence: scholarly
+    note: 'Her Path of Long Study follows him through the heavens under a guide.'
+    sources:
+      - 'Christine de Pizan, Le Livre du chemin de long estude (1403)'

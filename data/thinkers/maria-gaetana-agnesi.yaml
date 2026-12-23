@@ -1,0 +1,36 @@
+id: maria-gaetana-agnesi
+name: 'Maria Gaetana Agnesi'
+kind: mathematician
+tier: 4
+born: { year: 1718 }
+died: { year: 1799 }
+origin: { place: 'Milan', modern_country: 'Italy', coordinates: { lat: 45.47, lon: 9.19 } }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [mathematics, philosophy-of-religion]
+wikidata: Q200392
+summary: >-
+  The Milanese who defended a hundred and ninety theses as a girl to amuse her father's guests,
+  and wrote a textbook of the calculus for her brothers. After he died she gave up mathematics and
+  spent her last decades nursing the poor. A mistranslation named her curve a witch.
+works:
+  - { title: 'Propositiones philosophicae', date: { year: 1738 } }
+  - { title: 'Instituzioni analitiche', date: { year: 1748 } }
+image:
+  file: maria-gaetana-agnesi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maria_Gaetana_Agnesi.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: leonhard-euler
+    confidence: scholarly
+    note: 'Her book was thought the best introduction to his works.'
+    sources:
+      - 'Wikipedia, Maria Gaetana Agnesi'
+  - type: influenced_by
+    target: pierre-de-fermat
+    confidence: documented
+    note: 'Took up a curve that he had studied, now called the witch of Agnesi.'
+    sources:
+      - 'Wikipedia, Maria Gaetana Agnesi'

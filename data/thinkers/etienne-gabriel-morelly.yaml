@@ -1,0 +1,25 @@
+id: etienne-gabriel-morelly
+name: 'Étienne-Gabriel Morelly'
+kind: philosopher
+tier: 4
+born: { year: 1717, circa: true }
+origin:
+  { place: 'Vitry-le-François', modern_country: 'France', coordinates: { lat: 48.72, lon: 4.58 } }
+eras: [early-modern]
+schools: [utopian-socialist]
+fields: [politics, ethics]
+wikidata: Q289139
+summary: >-
+  A teacher and minor official about whom almost nothing is known. The Code of Nature traces every
+  vice to private property and drafts laws for a society without it, work and marriage regulated for
+  all. For a long time it was thought to be by Diderot.
+works:
+  - { title: 'Naufrage des îles flottantes', date: { year: 1753 } }
+  - { title: 'Code of Nature', date: { year: 1755 } }
+relations:
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'Wrote a critique of The Spirit of the Laws.'
+    sources:
+      - 'Wikipedia, Étienne-Gabriel Morelly'

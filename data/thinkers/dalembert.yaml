@@ -1,0 +1,48 @@
+id: dalembert
+name: "Jean le Rond d'Alembert"
+kind: mathematician
+tier: 3
+born: { year: 1717 }
+died: { year: 1783 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [mathematics, epistemology, natural-philosophy, music]
+wikidata: Q153232
+summary: >-
+  The foundling left on the steps of Saint-Jean-le-Rond who became the first mathematician of
+  France. His Preliminary Discourse to the Encyclopédie draws the tree of all knowledge with its
+  roots in the senses. He left the work when it grew dangerous and Diderot finished it alone.
+works:
+  - { title: 'Traité de dynamique', date: { year: 1743 } }
+  - { title: 'Preliminary Discourse to the Encyclopédie', date: { year: 1751 } }
+image:
+  file: dalembert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_Le_Rond_d%27Alembert,_by_French_school.jpg
+  license: public-domain
+  credit: After Maurice Quentin de La Tour; Bonhams, London, 4 Dez 2013, lot 48
+relations:
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: 'Borrowed his tree of the sciences for the Encyclopédie.'
+    sources:
+      - "Jean le Rond d'Alembert, Preliminary Discourse to the Encyclopédie (1751)"
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Credited him with making metaphysics into the experimental science of the soul.'
+    sources:
+      - "Jean le Rond d'Alembert, Preliminary Discourse to the Encyclopédie (1751)"
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Carried his mechanics on by calculus and took him as the model of sound method.'
+    sources:
+      - "Jean le Rond d'Alembert, Preliminary Discourse to the Encyclopédie (1751)"
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'Allies who planned the campaign of the philosophes by letter; the article on Geneva was their joint idea.'
+    sources:
+      - "Wikipedia, Jean Le Rond d'Alembert"

@@ -1,0 +1,45 @@
+id: petrus-ramus
+name: 'Petrus Ramus'
+kind: philosopher
+tier: 3
+born: { year: 1515 }
+died: { year: 1572 }
+origin: { place: 'Cuts', modern_country: 'France', coordinates: { lat: 49.53, lon: 3.1 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [logic, rhetoric, mathematics]
+wikidata: Q376124
+summary: >-
+  The charcoal burner's grandson who made his name by attacking Aristotle and was forbidden to
+  teach philosophy for it. His method, which divides every subject in two and in two again on a
+  neat chart, swept the Protestant schools. He was murdered in the St Bartholomew's Day massacre.
+key_ideas:
+  - title: 'Method'
+    text: 'Begin with the general definition, divide it, and divide again until each part is plain. Any art can be laid out on one page.'
+works:
+  - { title: 'Aristotelicae animadversiones', date: { year: 1543 } }
+  - { title: 'Dialectique', date: { year: 1555 } }
+image:
+  file: petrus-ramus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Pierre_de_La_Ram%C3%A9e_Petrus_Ramus_math._pro_reg._(titel_op_object)_Serie_portretten_van_vijftiende-_en_zestiende-eeuwse_geleerden_(serietitel),_RP-P-1910-4265_(cropped).jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Called his logic confused and set out to replace it.'
+    sources:
+      - 'Wikipedia, Petrus Ramus'
+  - type: influenced_by
+    target: rodolphus-agricola
+    confidence: documented
+    note: 'Took his logic of invention and judgment from him.'
+    sources:
+      - 'Wikipedia, Petrus Ramus'
+  - type: critiqued
+    target: cicero
+    confidence: documented
+    note: "Faulted his rhetoric, and Quintilian's, in the same impatient spirit."
+    sources:
+      - 'Wikipedia, Petrus Ramus'

@@ -1,0 +1,36 @@
+id: andrea-cesalpino
+name: 'Andrea Cesalpino'
+kind: scientist
+tier: 4
+born: { year: 1519, circa: true }
+died: { year: 1603, circa: true }
+origin: { place: 'Arezzo', modern_country: 'Italy', coordinates: { lat: 43.46, lon: 11.88 } }
+eras: [renaissance]
+schools: [renaissance-aristotelian]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q346523
+summary: >-
+  The botanist and papal physician who was the first to sort plants by their seeds and fruit
+  rather than by the alphabet or by their use. He also spoke of a circulation of the blood, though
+  he did not prove it.
+works:
+  - { title: 'Peripatetic Questions', date: { year: 1571 } }
+  - { title: 'De plantis', date: { year: 1583 } }
+image:
+  file: andrea-cesalpino.jpg
+  source: https://commons.wikimedia.org/wiki/File:Andrea_Cesalpino.jpg
+  license: public-domain
+  credit: Battista Ricci
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Took him as his guide to living things and what is essential to them.'
+    sources:
+      - 'Wikipedia, Andrea Cesalpino'
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'His Aristotle has an Averroist cast, with one mind running through all.'
+    sources:
+      - 'Wikipedia, Andrea Cesalpino'

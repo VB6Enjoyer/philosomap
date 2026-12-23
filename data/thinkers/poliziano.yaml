@@ -1,0 +1,50 @@
+id: poliziano
+name: 'Poliziano'
+alt_names: ['Angelo Poliziano', 'Politian']
+kind: writer
+tier: 3
+born: { year: 1454 }
+died: { year: 1494 }
+origin: { place: 'Montepulciano', modern_country: 'Italy', coordinates: { lat: 43.1, lon: 11.78 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, rhetoric]
+wikidata: Q250414
+summary: >-
+  The finest scholar and poet of Lorenzo de' Medici's circle. He edited ancient texts by tracing
+  how their manuscripts descend from one another, wrote Italian verses that Botticelli may have
+  painted from, and told imitators of Cicero to express themselves instead.
+works:
+  - { title: 'Miscellanea', date: { year: 1489 } }
+  - { title: 'Stanze per la giostra' }
+  - { title: 'Orpheus' }
+image:
+  file: poliziano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Angelo_Poliziano_-_Angel_Appearing_to_Zacharias_(detail).jpg
+  license: public-domain
+  credit: Domenico Ghirlandaio
+relations:
+  - type: studied_under
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Learned the rudiments of philosophy from him.'
+    sources:
+      - 'Wikipedia, Poliziano'
+  - type: studied_under
+    target: john-argyropoulos
+    confidence: documented
+    note: 'Among his pupils in Florence.'
+    sources:
+      - 'Wikipedia, John Argyropoulos'
+  - type: collaborated
+    target: lorenzo-de-medici
+    confidence: documented
+    note: 'Lived in his house, taught his children and shielded him when the Pazzi struck.'
+    sources:
+      - 'Wikipedia, Poliziano'
+  - type: collaborated
+    target: pico-della-mirandola
+    confidence: documented
+    note: "Close friends in Lorenzo's circle. Tests found that both probably died of arsenic."
+    sources:
+      - 'Wikipedia, Poliziano'

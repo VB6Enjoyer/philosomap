@@ -1,0 +1,58 @@
+id: henry-more
+name: 'Henry More'
+kind: philosopher
+tier: 3
+born: { year: 1614 }
+died: { year: 1687 }
+origin:
+  { place: 'Grantham', modern_country: 'United Kingdom', coordinates: { lat: 52.92, lon: -0.64 } }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [metaphysics, philosophy-of-religion, ethics]
+wikidata: Q528802
+summary: >-
+  The poet and philosopher of Christ's College who refused every promotion. Spirit, he argued, is
+  extended just as matter is, only that it can be passed through and cannot be cut. He collected
+  ghost stories as evidence.
+works:
+  - { title: 'An Antidote against Atheism', date: { year: 1653 } }
+  - { title: 'The Immortality of the Soul', date: { year: 1659 } }
+  - { title: 'Enchiridion metaphysicum', date: { year: 1671 } }
+image:
+  file: henry-more.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Henry_More,_RP-P-OB-46.333.jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: 'Steeped in Neoplatonism from his student days; his Spirit of Nature flows outward from a
+      single centre as things do in Plotinus.'
+    sources:
+      - Stanford Encyclopedia of Philosophy, "Henry More"
+      - Stanford Encyclopedia of Philosophy, "Cambridge Platonists"
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Exchanged letters with him in 1648–1649, and was the first to teach him in England.'
+    sources:
+      - 'Wikipedia, Henry More'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Turned against him for leaving no place where spirit could be.'
+    sources:
+      - 'Wikipedia, Henry More'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Wrote The Immortality of the Soul against his claim that nothing exists but body.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Henry More"'
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: 'Confuted him in two short books as an atheist.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Henry More"'

@@ -1,0 +1,35 @@
+id: moderata-fonte
+name: 'Moderata Fonte'
+kind: writer
+tier: 4
+born: { year: 1555 }
+died: { year: 1592 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [renaissance]
+fields: [ethics, literature]
+wikidata: Q457070
+summary: >-
+  The Venetian Modesta Pozzo, whose Worth of Women seats seven friends in a garden with no men
+  about, to ask why women who cost nobody anything should have to pay a dowry to be ruled. She
+  finished it the day before she died in childbirth.
+works:
+  - { title: 'Tredici canti del Floridoro', date: { year: 1581 } }
+  - { title: 'The Worth of Women', date: { year: 1600 } }
+image:
+  file: moderata-fonte.png
+  source: https://commons.wikimedia.org/wiki/File:Moderata_Fonte.png
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: giovanni-boccaccio
+    confidence: documented
+    note: 'Frames her dialogue as a garden gathering in the manner of the Decameron.'
+    sources:
+      - 'Wikipedia, Moderata Fonte'
+  - type: influenced_by
+    target: ludovico-ariosto
+    confidence: scholarly
+    note: 'Her romance Floridoro is chivalric verse in his line, with a warrior princess at its centre.'
+    sources:
+      - 'Moderata Fonte, Tredici canti del Floridoro (1581)'

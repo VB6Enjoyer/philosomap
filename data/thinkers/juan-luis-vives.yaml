@@ -1,0 +1,61 @@
+id: juan-luis-vives
+name: 'Juan Luis Vives'
+alt_names: ['Joannes Ludovicus Vives']
+kind: philosopher
+tier: 3
+born: { year: 1492 }
+died: { year: 1540 }
+origin: { place: 'Valencia', modern_country: 'Spain', coordinates: { lat: 39.47, lon: -0.38 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [philosophy-of-mind, ethics, rhetoric]
+wikidata: Q316357
+summary: >
+  The Valencian humanist who never went home after the Inquisition put his father to death for
+  keeping the Jewish faith. He mocked the logic-choppers of Paris, asked cities to organise relief
+  for the poor, wrote on the schooling of women, and studied the soul by asking what it does rather
+  than what it is.
+key_ideas:
+  - title: 'The soul by its works'
+    text: 'What the soul is does not matter to us. What it is like, and what it does, matters very much.'
+works:
+  - { title: 'Against the Pseudo-Dialecticians', date: { year: 1519 } }
+  - { title: 'On the Relief of the Poor', date: { year: 1526 } }
+  - { title: 'De disciplinis', date: { year: 1531 } }
+  - { title: 'De anima et vita', date: { year: 1538 } }
+image:
+  file: juan-luis-vives.jpg
+  source: https://commons.wikimedia.org/wiki/File:LuisVives.jpg
+  license: public-domain
+  credit: Unknown artist
+relations:
+  - type: collaborated
+    target: erasmus
+    confidence: documented
+    note: "At his request Vives wrote a huge commentary on Augustine's City of God."
+    sources:
+      - 'Wikipedia, Juan Luis Vives'
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: "Close friends; he stayed in More's house in Chelsea."
+    sources:
+      - 'Wikipedia, Juan Luis Vives'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Spent years editing and explaining The City of God.'
+    sources:
+      - 'Wikipedia, Juan Luis Vives'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Respected him, and would not bow to him or to his scholastic heirs.'
+    sources:
+      - 'Wikipedia, Juan Luis Vives'
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: 'Took his account of the emotions and the body from ancient medicine.'
+    sources:
+      - 'Wikipedia, Juan Luis Vives'

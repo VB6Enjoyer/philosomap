@@ -1,0 +1,44 @@
+id: olympe-de-gouges
+name: 'Olympe de Gouges'
+kind: writer
+tier: 3
+born: { year: 1748 }
+died: { year: 1793 }
+origin: { place: 'Montauban', modern_country: 'France', coordinates: { lat: 44.02, lon: 1.35 } }
+eras: [early-modern]
+fields: [politics, literature, ethics]
+wikidata: Q206972
+summary: >-
+  The butcher's daughter from Montauban who wrote plays against slavery and took the Revolution at
+  its word. Woman has the right to mount the scaffold, says her Declaration, so she must have the
+  right to mount the platform. She was guillotined in 1793 for a poster.
+key_ideas:
+  - title: 'Rights of woman'
+    text: 'Woman is born free and remains equal to man in her rights.'
+works:
+  - { title: 'Zamore et Mirza', date: { year: 1784 } }
+  - { title: 'Declaration of the Rights of Woman and of the Female Citizen', date: { year: 1791 } }
+image:
+  file: olympe-de-gouges.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marie-Olympe-de-Gouges.jpg
+  license: public-domain
+  credit: Alexander Kucharsky; Collection particulière
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Wrote a Social Contract of her own, between a husband and wife who are equals.'
+    sources:
+      - 'Wikipedia, Olympe de Gouges'
+  - type: critiqued
+    target: robespierre
+    confidence: documented
+    note: 'Challenged him in open letters and posters to answer for the killings.'
+    sources:
+      - 'Wikipedia, Olympe de Gouges'
+  - type: collaborated
+    target: condorcet
+    confidence: scholarly
+    note: 'Moved in the same circles for the rights of women and of slaves.'
+    sources:
+      - 'Wikipedia, Olympe de Gouges'

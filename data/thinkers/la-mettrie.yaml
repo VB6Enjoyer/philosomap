@@ -1,0 +1,53 @@
+id: la-mettrie
+name: 'Julien Offray de La Mettrie'
+kind: philosopher
+tier: 3
+born: { year: 1709 }
+died: { year: 1751 }
+origin: { place: 'Saint-Malo', modern_country: 'France', coordinates: { lat: 48.65, lon: -2.03 } }
+eras: [early-modern]
+schools: [french-materialist]
+fields: [philosophy-of-mind, ethics, metaphysics]
+wikidata: Q7068
+summary: >
+  The army surgeon who noticed during a fever that his thoughts depended on his blood. Man a Machine
+  says so, cheerfully, and he had to flee even from Holland. He died at Frederick's court after a
+  pâté, and few on either side mourned him.
+key_ideas:
+  - title: 'Man a machine'
+    text: 'The human body is a machine that winds its own springs. The soul is an empty word for the
+      part of us that thinks.'
+works:
+  - { title: 'Natural History of the Soul', date: { year: 1745 } }
+  - { title: 'Man a Machine', date: { year: 1747 } }
+  - { title: 'Discourse on Happiness', date: { year: 1748 } }
+image:
+  file: la-mettrie.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Julien_Offray_de_La_Mettrie.jpg
+  license: public-domain
+  credit: Georg Friedrich Schmidt; Gallerix
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Took his animal machine and applied it to man.'
+    sources:
+      - 'Wikipedia, Julien Offray de La Mettrie'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Dropped the separate soul, and guessed that Descartes had only added it for the priests.'
+    sources:
+      - 'Wikipedia, Julien Offray de La Mettrie'
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Wrote a System of Epicurus and shared his calm about pleasure and death.'
+    sources:
+      - "Julien Offray de La Mettrie, Système d'Épicure (1750)"
+  - type: influenced_by
+    target: pierre-louis-maupertuis
+    confidence: documented
+    note: 'A fellow Breton from Saint-Malo, who found him his refuge in Berlin.'
+    sources:
+      - 'Wikipedia, Julien Offray de La Mettrie'

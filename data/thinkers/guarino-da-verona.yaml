@@ -1,0 +1,36 @@
+id: guarino-da-verona
+name: 'Guarino da Verona'
+kind: writer
+tier: 4
+born: { year: 1374 }
+died: { year: 1460 }
+origin: { place: 'Verona', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 10.99 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, rhetoric]
+wikidata: Q539577
+summary: >-
+  The schoolmaster of Ferrara, who sailed to Constantinople to learn Greek and came home with a
+  chest of manuscripts. His course in Latin and Greek became the pattern for humanist schools,
+  though he told Isotta Nogarola to stop behaving like a woman when she asked to be taken
+  seriously.
+works:
+  - { title: 'Regulae grammaticales' }
+image:
+  file: guarino-da-verona.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guarino_da_Verona_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: manuel-chrysoloras
+    confidence: documented
+    note: 'Spent five years with him in Constantinople, and later abridged his Greek grammar.'
+    sources:
+      - 'Wikipedia, Guarino da Verona'
+  - type: influenced_by
+    target: gemistus-pletho
+    confidence: scholarly
+    note: 'Reported to have been much influenced by him.'
+    sources:
+      - 'Wikipedia, Guarino da Verona'

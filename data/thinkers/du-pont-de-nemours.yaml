@@ -1,0 +1,35 @@
+id: du-pont-de-nemours
+name: 'Pierre Samuel du Pont de Nemours'
+kind: economist
+tier: 4
+born: { year: 1739 }
+died: { year: 1817 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern, nineteenth-century]
+schools: [physiocrat]
+fields: [economics, politics]
+wikidata: Q573712
+summary: >-
+  The watchmaker's son who gave physiocracy its name and edited its journals. He worked with
+  Turgot, helped to end the War of American Independence, missed the guillotine by days, and
+  emigrated to Delaware, where his son built a gunpowder mill.
+works:
+  - { title: 'Physiocratie', date: { year: 1768 } }
+image:
+  file: du-pont-de-nemours.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre_Samuel_du_Pont_de_Nemours_(1739-1817).jpg
+  license: public-domain
+  credit: Rembrandt Peale; Hagley Museum and Library, Wilmington
+relations:
+  - type: influenced_by
+    target: quesnay
+    confidence: documented
+    note: 'Taught by him as a young man, he edited his writings as Physiocracy.'
+    sources:
+      - 'Wikipedia, Pierre Samuel du Pont de Nemours'
+  - type: collaborated
+    target: turgot
+    confidence: documented
+    note: 'His close friend and secretary in office, and the editor of his works.'
+    sources:
+      - 'Wikipedia, Pierre Samuel du Pont de Nemours'

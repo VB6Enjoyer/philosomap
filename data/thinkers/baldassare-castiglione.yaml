@@ -1,0 +1,50 @@
+id: baldassare-castiglione
+name: 'Baldassare Castiglione'
+kind: writer
+tier: 3
+born: { year: 1478 }
+died: { year: 1529 }
+origin: { place: 'Casatico', modern_country: 'Italy', coordinates: { lat: 45.14, lon: 10.55 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [ethics, politics, aesthetics]
+wikidata: Q211133
+summary: >-
+  The diplomat whose Book of the Courtier sits the ladies and gentlemen of Urbino down for four
+  evenings to describe the perfect courtier. Their answer, a grace that hides its own effort,
+  taught manners to Europe.
+key_ideas:
+  - title: 'Sprezzatura'
+    text: 'Do difficult things so that they look easy. The best art hides that it is art.'
+works:
+  - { title: 'The Book of the Courtier', date: { year: 1528 } }
+image:
+  file: baldassare-castiglione.jpg
+  source: https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg
+  license: public-domain
+  credit: Raphael
+relations:
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Took his plan, and much else, from On the Orator.'
+    sources:
+      - 'Wikipedia, Baldassare Castiglione'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: "The closing speech on love rests on Ficino's commentary on Plato's Symposium."
+    sources:
+      - 'Wikipedia, Baldassare Castiglione'
+  - type: collaborated
+    target: pietro-bembo
+    confidence: documented
+    note: 'Gave Bembo the last speech in the Courtier.'
+    sources:
+      - 'Wikipedia, Baldassare Castiglione'
+  - type: collaborated
+    target: raphael
+    confidence: documented
+    note: 'Friends in Urbino and Rome; Raphael sought his advice and painted him.'
+    sources:
+      - 'Wikipedia, Baldassare Castiglione'

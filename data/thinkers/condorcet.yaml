@@ -1,0 +1,60 @@
+id: condorcet
+name: 'Marquis de Condorcet'
+kind: mathematician
+tier: 3
+born: { year: 1743 }
+died: { year: 1794 }
+origin: { place: 'Ribemont', modern_country: 'France', coordinates: { lat: 49.8, lon: 3.46 } }
+eras: [early-modern]
+schools: [encyclopedist]
+fields: [politics, mathematics, ethics]
+wikidata: Q201477
+summary: >-
+  The marquis who believed that reason would go on improving human beings without end, and wrote
+  it down while hiding from the guillotine. He wanted votes for women, freedom for slaves and free
+  schools, and showed that a majority can prefer A to B, B to C, and C to A.
+key_ideas:
+  - title: 'The voting paradox'
+    text: 'Each voter may be consistent and yet the majority go round in a circle.'
+  - title: 'Progress without end'
+    text: 'Nature has set no limit to the improvement of our powers.'
+works:
+  - {
+      title: 'Essay on the Application of Analysis to the Probability of Majority Decisions',
+      date: { year: 1785 },
+    }
+  - { title: 'On the Admission of Women to the Rights of Citizenship', date: { year: 1790 } }
+  - {
+      title: 'Sketch for a Historical Picture of the Progress of the Human Mind',
+      date: { year: 1795 },
+    }
+image:
+  file: condorcet.png
+  source: https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG
+  license: public-domain
+  credit: Unidentified painter / Formerly attributed to Jean-Baptiste Greuze
+relations:
+  - type: influenced_by
+    target: turgot
+    confidence: documented
+    note: 'Served under him, wrote his life, and developed his idea of progress.'
+    sources:
+      - 'Wikipedia, Marquis de Condorcet'
+  - type: influenced_by
+    target: voltaire
+    confidence: documented
+    note: 'His friend, biographer and editor.'
+    sources:
+      - 'Wikipedia, Marquis de Condorcet'
+  - type: studied_under
+    target: dalembert
+    confidence: documented
+    note: 'His pupil in mathematics and his heir in the Academy.'
+    sources:
+      - 'Wikipedia, Marquis de Condorcet'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Edited a republican journal with him in 1791.'
+    sources:
+      - 'Wikipedia, Marquis de Condorcet'

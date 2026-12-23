@@ -1,0 +1,65 @@
+id: marin-mersenne
+name: 'Marin Mersenne'
+kind: philosopher
+tier: 3
+born: { year: 1588 }
+died: { year: 1648 }
+origin: { place: 'Oizé', modern_country: 'France', coordinates: { lat: 47.81, lon: 0.1 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, music, philosophy-of-religion]
+wikidata: Q188663
+summary: >-
+  The friar whose cell in Paris was the mailbox of European science. He passed problems and
+  quarrels between Descartes, Hobbes, Fermat, Galileo and Pascal, found the laws of vibrating
+  strings, and answered the sceptics by saying that we know enough to act and to measure.
+works:
+  - { title: 'La vérité des sciences', date: { year: 1625 } }
+  - { title: 'Harmonie universelle', date: { year: 1636 } }
+image:
+  file: marin-mersenne.jpg
+  source: https://commons.wikimedia.org/wiki/File:MarinMersenneDuflos.jpg
+  license: public-domain
+  credit: Claude Duflos
+relations:
+  - type: collaborated
+    target: descartes
+    confidence: documented
+    note: 'His friend and agent, who gathered the objections to the Meditations.'
+    sources:
+      - 'Wikipedia, Marin Mersenne'
+  - type: collaborated
+    target: gassendi
+    confidence: documented
+    note: 'Close friends and allies against magic and dogma.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Marin Mersenne"'
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'Translated and defended his mechanics in France.'
+    sources:
+      - 'Wikipedia, Marin Mersenne'
+  - type: critiqued
+    target: robert-fludd
+    confidence: documented
+    note: 'Led the fight against his world soul and Rosicrucian magic.'
+    sources:
+      - 'Wikipedia, Marin Mersenne'
+  - type: critiqued
+    target: lucilio-vanini
+    confidence: documented
+    note: 'Attacked him among the atheists and libertines of the day.'
+    sources:
+      - 'Wikipedia, Lucilio Vanini'
+  - type: critiqued
+    target: pierre-charron
+    confidence: documented
+    note: 'Judged that his wisdom had too little faith in it.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Marin Mersenne"'
+  - type: influenced_by
+    target: giambattista-benedetti
+    confidence: documented
+    note: 'Adopted his theory that consonance comes from vibrations that coincide.'
+    sources:
+      - 'Wikipedia, Giambattista Benedetti'

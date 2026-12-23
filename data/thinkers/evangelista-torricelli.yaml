@@ -1,0 +1,27 @@
+id: evangelista-torricelli
+name: 'Evangelista Torricelli'
+kind: mathematician
+tier: 3
+born: { year: 1608 }
+died: { year: 1647 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [early-modern]
+fields: [mathematics, natural-philosophy]
+wikidata: Q102490
+summary: >-
+  Galileo's last secretary and his successor in Florence. He stood a tube of mercury upside down
+  in a dish and wrote that we live at the bottom of an ocean of air.
+works:
+  - { title: 'Opera geometrica', date: { year: 1644 } }
+image:
+  file: evangelista-torricelli.jpg
+  source: https://commons.wikimedia.org/wiki/File:Evangelista_Torricelli_by_Lorenzo_Lippi_(circa_1647,_Galleria_Silvano_Lodi_%26_Due).jpg
+  license: public-domain
+  credit: Lorenzo Lippi
+relations:
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'Lived with him for his last three months, and worked out his science of motion further.'
+    sources:
+      - 'Wikipedia, Evangelista Torricelli'

@@ -1,0 +1,48 @@
+id: lorenzo-de-medici
+name: "Lorenzo de' Medici"
+alt_names: ['Lorenzo the Magnificent']
+kind: statesman
+tier: 3
+born: { year: 1449 }
+died: { year: 1492 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.25 } }
+eras: [renaissance]
+fields: [politics, literature]
+wikidata: Q177854
+summary: >-
+  The banker's heir who ruled Florence without a title, kept Italy's peace by balancing its
+  powers, and wrote poems and carnival songs. He paid for the circle of Ficino, Poliziano and
+  Pico, and took the young Michelangelo into his house, while the family bank declined.
+works:
+  - { title: "Comento de' miei sonetti" }
+  - { title: 'Canti carnascialeschi' }
+image:
+  file: lorenzo-de-medici.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bottega_di_Agnolo_di_Cosimo,_detto_il_Bronzino_(Firenze_1503-1572)_-_Ritratto_di_Lorenzo_il_Magnifico_-_865_-_Uffizi_Gallery_(cropped).jpg
+  license: public-domain
+  credit: Workshop of Bronzino
+relations:
+  - type: influenced_by
+    target: cosimo-de-medici
+    confidence: documented
+    note: 'His grandson, raised to continue his patronage and his way of ruling.'
+    sources:
+      - "Wikipedia, Lorenzo de' Medici"
+  - type: studied_under
+    target: cristoforo-landino
+    confidence: documented
+    note: 'Tutored by him as a boy.'
+    sources:
+      - 'Wikipedia, Cristoforo Landino'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: 'Supported his translations of Plato and took part in his circle.'
+    sources:
+      - "Wikipedia, Lorenzo de' Medici"
+  - type: collaborated
+    target: sandro-botticelli
+    confidence: documented
+    note: 'Botticelli was among the artists of his court.'
+    sources:
+      - "Wikipedia, Lorenzo de' Medici"

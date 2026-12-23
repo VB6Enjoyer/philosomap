@@ -1,0 +1,58 @@
+id: heinrich-cornelius-agrippa
+name: 'Heinrich Cornelius Agrippa'
+alt_names: ['Agrippa von Nettesheim']
+kind: philosopher
+tier: 3
+born: { year: 1486 }
+died: { year: 1535 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [renaissance]
+fields: [metaphysics, epistemology, ethics]
+wikidata: Q76568
+summary: >-
+  The wandering German who wrote the great handbook of Renaissance magic, and then a book that
+  calls all the arts and sciences vain, magic included. He defended a peasant woman accused of
+  witchcraft, and argued that women are nobler than men.
+works:
+  - {
+      title: 'Declamation on the Nobility and Pre-eminence of the Female Sex',
+      date: { year: 1529 },
+    }
+  - { title: 'On the Vanity of the Arts and Sciences', date: { year: 1530 } }
+  - { title: 'Three Books of Occult Philosophy', date: { year: 1533 } }
+image:
+  file: heinrich-cornelius-agrippa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Agrippa_von_Nettesheim.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: johannes-trithemius
+    confidence: documented
+    note: 'Studied with him, dedicated his first draft to him, and was told to keep such things secret.'
+    sources:
+      - 'Wikipedia, Heinrich Cornelius Agrippa'
+  - type: influenced_by
+    target: marsilio-ficino
+    confidence: documented
+    note: "Drew his natural magic from Ficino's works."
+    sources:
+      - 'Wikipedia, Heinrich Cornelius Agrippa'
+  - type: influenced_by
+    target: pico-della-mirandola
+    confidence: documented
+    note: 'Followed him into the Kabbalah.'
+    sources:
+      - 'Wikipedia, Heinrich Cornelius Agrippa'
+  - type: influenced_by
+    target: johann-reuchlin
+    confidence: documented
+    note: "Lectured on Reuchlin's De verbo mirifico as a young man at Dole."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Heinrich Cornelius Agrippa von Nettesheim"'
+  - type: influenced_by
+    target: erasmus
+    confidence: documented
+    note: 'Took The Praise of Folly as the model for his own attack on learning.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Heinrich Cornelius Agrippa von Nettesheim"'

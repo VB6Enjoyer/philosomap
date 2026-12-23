@@ -1,0 +1,30 @@
+id: robert-hooke
+name: 'Robert Hooke'
+kind: scientist
+tier: 3
+born: { year: 1635 }
+died: { year: 1703 }
+origin:
+  { place: 'Freshwater', modern_country: 'United Kingdom', coordinates: { lat: 50.68, lon: -1.52 } }
+eras: [early-modern]
+fields: [natural-philosophy]
+wikidata: Q46830
+summary: >-
+  The Royal Society's curator of experiments, who gave the cell its name and showed Londoners a flea
+  the size of a cat. He found the law of the spring, helped to rebuild the city after the Fire, and
+  died embittered by Newton. No certain portrait of him survives.
+works:
+  - { title: 'Micrographia', date: { year: 1665 } }
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Taught Boyle the Principles of Philosophy and explained much of nature by its method.'
+    sources:
+      - 'Wikipedia, Robert Hooke'
+  - type: critiqued
+    target: christiaan-huygens
+    confidence: documented
+    note: 'Claimed that he, not Huygens, had first put a spring in a watch.'
+    sources:
+      - 'Wikipedia, Robert Hooke'

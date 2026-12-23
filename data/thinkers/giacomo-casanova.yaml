@@ -1,0 +1,38 @@
+id: giacomo-casanova
+name: 'Giacomo Casanova'
+kind: writer
+tier: 4
+born: { year: 1725 }
+died: { year: 1798 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [early-modern]
+fields: [literature, history]
+wikidata: Q83321
+summary: >
+  The actors' son from Venice who was a priest, violinist, spy, lottery director and the only man to
+  escape from the Leads. As a lonely librarian in Bohemia he wrote down the whole century as he had
+  met it. The memoirs also tell, without remorse, of girls of eleven to thirteen who were sold to
+  him for sex.
+works:
+  - { title: 'Story of My Flight', date: { year: 1787 } }
+  - { title: 'Icosameron', date: { year: 1788 } }
+  - { title: 'Histoire de ma vie', date: { year: 1822 } }
+image:
+  file: giacomo-casanova.jpg
+  source: https://commons.wikimedia.org/wiki/File:Casanova_ritratto.jpg
+  license: public-domain
+  credit: Francesco Giuseppe Casanova
+relations:
+  - type: debated
+    target: voltaire
+    confidence: documented
+    note: 'Argued with him for days in 1760 about Ariosto, whom he knew by heart, and about
+      superstition.'
+    sources:
+      - 'Wikipedia, Giacomo Casanova'
+  - type: influenced_by
+    target: ludovico-ariosto
+    confidence: documented
+    note: 'Read the Furioso several times a year, and recited it to Voltaire in tears.'
+    sources:
+      - 'Giacomo Casanova, Histoire de ma vie'

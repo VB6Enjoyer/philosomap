@@ -1,0 +1,42 @@
+id: joseph-justus-scaliger
+name: 'Joseph Justus Scaliger'
+kind: writer
+tier: 4
+born: { year: 1540 }
+died: { year: 1609 }
+origin: { place: 'Agen', modern_country: 'France', coordinates: { lat: 44.2, lon: 0.62 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [history, literature]
+wikidata: Q315163
+summary: >-
+  The son of Julius Caesar Scaliger and the most learned man of his age. He tied the calendars of
+  Greece, Rome, Babylon, Egypt and the Jews to a single scale, and so founded the scientific
+  dating of ancient history.
+works:
+  - { title: 'De emendatione temporum', date: { year: 1583 } }
+  - { title: 'Thesaurus temporum', date: { year: 1606 } }
+image:
+  file: joseph-justus-scaliger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Scaliger.jpg
+  license: public-domain
+  credit: Paulus Merula
+relations:
+  - type: studied_under
+    target: julius-caesar-scaliger
+    confidence: documented
+    note: 'Taught by his father, who had him write out Latin verses every day.'
+    sources:
+      - 'Wikipedia, Joseph Justus Scaliger'
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'Used his astronomy, among others, to fix ancient dates.'
+    sources:
+      - 'Wikipedia, Joseph Justus Scaliger'
+  - type: critiqued
+    target: christopher-clavius
+    confidence: documented
+    note: 'Fought over the Gregorian calendar and over his claim to have squared the circle.'
+    sources:
+      - 'Wikipedia, Joseph Justus Scaliger'

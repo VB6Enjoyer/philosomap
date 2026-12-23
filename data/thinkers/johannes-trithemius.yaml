@@ -1,0 +1,30 @@
+id: johannes-trithemius
+name: 'Johannes Trithemius'
+kind: writer
+tier: 4
+born: { year: 1462 }
+died: { year: 1516 }
+origin: { place: 'Trittenheim', modern_country: 'Germany', coordinates: { lat: 49.83, lon: 6.9 } }
+eras: [renaissance]
+fields: [history, natural-philosophy]
+wikidata: Q60178
+summary: >-
+  The abbot of Sponheim who built a library of two thousand books, compiled the first bibliography
+  of its kind, and passed for a magician. His Steganographia, which seems to be about spirits that
+  carry messages, turned out to be a book of ciphers.
+works:
+  - { title: 'Steganographia', date: { year: 1499 } }
+  - { title: 'Polygraphia', date: { year: 1518 } }
+image:
+  file: johannes-trithemius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Trithemiusmoredetail.jpg
+  license: public-domain
+  credit: CSvBibra
+relations:
+  - type: collaborated
+    target: johann-reuchlin
+    confidence: scholarly
+    note: 'Friends; Reuchlin was among the scholars who came to see his library and praised his
+      learning.'
+    sources:
+      - 'Wikipedia (German), Johannes Trithemius'

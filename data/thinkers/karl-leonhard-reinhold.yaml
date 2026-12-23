@@ -1,0 +1,45 @@
+id: karl-leonhard-reinhold
+name: 'Karl Leonhard Reinhold'
+kind: philosopher
+tier: 3
+born: { year: 1757 }
+died: { year: 1823 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [early-modern, nineteenth-century]
+schools: [german-enlightenment]
+fields: [epistemology, metaphysics]
+wikidata: Q112258
+summary: >-
+  The runaway monk of Vienna whose letters in a literary magazine made Kant famous. He thought
+  that Kant had the results but lacked the premises, and tried to derive everything from one fact,
+  that consciousness represents.
+works:
+  - { title: 'Letters on the Kantian Philosophy', date: { year: 1786 } }
+  - {
+      title: 'Essay on a New Theory of the Human Capacity for Representation',
+      date: { year: 1789 },
+    }
+image:
+  file: karl-leonhard-reinhold.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Leonhard_Reinhold.jpg
+  license: public-domain
+  credit: Jimaingram at English Wikipedia
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Made him known to the wide public, with Kant's public thanks."
+    sources:
+      - 'Wikipedia, Karl Leonhard Reinhold'
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: 'Went over to his system in 1797.'
+    sources:
+      - 'Wikipedia, Karl Leonhard Reinhold'
+  - type: influenced_by
+    target: friedrich-heinrich-jacobi
+    confidence: documented
+    note: "Drawn after Fichte to Jacobi's side."
+    sources:
+      - 'Wikipedia, Karl Leonhard Reinhold'

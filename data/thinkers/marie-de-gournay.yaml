@@ -1,0 +1,36 @@
+id: marie-de-gournay
+name: 'Marie de Gournay'
+kind: writer
+tier: 3
+born: { year: 1565 }
+died: { year: 1645 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [renaissance, early-modern]
+schools: [renaissance-humanist]
+fields: [ethics, philosophy-of-mind, literature]
+wikidata: Q469087
+summary: >-
+  Montaigne's adopted daughter in letters, who edited his Essays for forty years and lived, single
+  and mocked, by her pen. The Equality of Men and Women grants no superiority to either sex: the
+  human animal is neither male nor female, and only schooling separates them.
+works:
+  - { title: 'Equality of Men and Women', date: { year: 1622 } }
+  - { title: "The Ladies' Complaint", date: { year: 1626 } }
+image:
+  file: marie-de-gournay.png
+  source: https://commons.wikimedia.org/wiki/File:Portrait_Marie_de_Gournay.png
+  license: public-domain
+  credit: Jean Matheus
+relations:
+  - type: influenced_by
+    target: montaigne
+    confidence: documented
+    note: "Read the Essays at eighteen, became his 'fille d'alliance', and brought out the 1595 edition after his death."
+    sources:
+      - 'Wikipedia, Marie de Gournay'
+  - type: collaborated
+    target: justus-lipsius
+    confidence: documented
+    note: 'Wrote to him as a young woman; he presented her to learned Europe.'
+    sources:
+      - 'Wikipedia, Marie de Gournay'

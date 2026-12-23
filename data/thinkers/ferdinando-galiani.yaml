@@ -1,0 +1,45 @@
+id: ferdinando-galiani
+name: 'Ferdinando Galiani'
+kind: economist
+tier: 3
+born: { year: 1728 }
+died: { year: 1787 }
+origin: { place: 'Chieti', modern_country: 'Italy', coordinates: { lat: 42.35, lon: 14.17 } }
+eras: [early-modern]
+schools: [italian-enlightenment, encyclopedist]
+fields: [economics]
+wikidata: Q979496
+summary: >-
+  The tiny, hunchbacked abbé from Naples who was the wittiest man in Paris. On Money, written at
+  twenty-two, explains value by usefulness and scarcity, and why water is cheap and diamonds dear.
+  His dialogues on grain tell the physiocrats that no rule suits every country.
+key_ideas:
+  - title: 'Utility and scarcity'
+    text: 'A thing is worth what it is to us, in proportion to how little of it there is.'
+works:
+  - { title: 'On Money', date: { year: 1751 } }
+  - { title: 'Dialogues on the Grain Trade', date: { year: 1770 } }
+image:
+  file: ferdinando-galiani.png
+  source: https://commons.wikimedia.org/wiki/File:Ferdinando_Galiani.png
+  license: public-domain
+  credit: Jacob Gillberg / Robert Lefèvre; Bildarchiv Austria
+relations:
+  - type: critiqued
+    target: quesnay
+    confidence: documented
+    note: 'Mocked the certainty with which his school prescribed free trade in grain.'
+    sources:
+      - 'Wikipedia, Ferdinando Galiani'
+  - type: influenced_by
+    target: vico
+    confidence: scholarly
+    note: 'Learned from the Naples of Vico to see that institutions fit a time and place.'
+    sources:
+      - 'Franco Venturi, Italy and the Enlightenment (London: Longman, 1972)'
+  - type: collaborated
+    target: diderot
+    confidence: documented
+    note: 'Diderot corrected and published the Dialogues and took their side.'
+    sources:
+      - "Denis Diderot, Apologie de l'abbé Galiani (1770)"

@@ -1,0 +1,45 @@
+id: helvetius
+name: 'Claude Adrien Helvétius'
+kind: philosopher
+tier: 3
+born: { year: 1715 }
+died: { year: 1771 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.87, lon: 2.34 } }
+eras: [early-modern]
+schools: [french-materialist, encyclopedist]
+fields: [ethics, philosophy-of-mind, politics]
+wikidata: Q190302
+summary: >-
+  The rich tax farmer whose book On the Mind was condemned by the pope, the Sorbonne and the
+  parlement, and so was read by everyone. People are moved by pleasure and pain, are born equal in
+  mind, and are what education and laws make of them.
+key_ideas:
+  - title: 'Education can do everything'
+    text: 'The inequality of minds comes from nothing but the different chances and schooling that each has had.'
+works:
+  - { title: 'On the Mind', date: { year: 1758 } }
+  - { title: 'A Treatise on Man', date: { year: 1772 } }
+image:
+  file: helvetius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Claude_Adrien_Helvetius,_Collection_des_Grands_Hommes,_G.4189(3).jpg
+  license: cc0
+  credit: Alix, Pierre Michel (Paris, en 1762 - Paris, 27–12–1817), graveur
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Drew from his blank slate that every difference between minds is made, not born.'
+    sources:
+      - 'Wikipedia, Claude Adrien Helvétius'
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'Denied that climate shapes the character of nations.'
+    sources:
+      - 'Wikipedia, Claude Adrien Helvétius'
+  - type: influenced_by
+    target: condillac
+    confidence: scholarly
+    note: 'Built his ethics on the same view that all thought is transformed sensation.'
+    sources:
+      - 'Wikipedia (French), Claude-Adrien Helvétius'

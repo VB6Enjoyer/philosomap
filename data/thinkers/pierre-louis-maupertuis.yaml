@@ -1,0 +1,42 @@
+id: pierre-louis-maupertuis
+name: 'Pierre-Louis Moreau de Maupertuis'
+kind: scientist
+tier: 3
+born: { year: 1698 }
+died: { year: 1759 }
+origin: { place: 'Saint-Malo', modern_country: 'France', coordinates: { lat: 48.65, lon: -2.03 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, epistemology]
+wikidata: Q164374
+summary: >-
+  The Breton who went to Lapland to measure the earth, found it flattened as Newton had said, and
+  came home a hero. As head of Frederick's academy he announced that nature always acts with the
+  least possible effort, and was laughed out of Berlin by Voltaire.
+works:
+  - { title: 'Discours sur les différentes figures des astres', date: { year: 1732 } }
+  - { title: 'Vénus physique', date: { year: 1745 } }
+  - { title: 'Essai de cosmologie', date: { year: 1750 } }
+image:
+  file: pierre-louis-maupertuis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre-Louis_Moreau_de_Maupertuis_(Levrac-Tourni%C3%A8res).jpg
+  license: public-domain
+  credit: Robert Tournières
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'The first in the French Academy to argue for his gravity in print.'
+    sources:
+      - 'Wikipedia, Pierre Louis Maupertuis'
+  - type: influenced_by
+    target: leibniz
+    confidence: scholarly
+    note: 'Gave living particles desire and memory, close to his monads, and fought over whether least action was his.'
+    sources:
+      - 'Wikipedia, Pierre Louis Maupertuis'
+  - type: collaborated
+    target: emilie-du-chatelet
+    confidence: documented
+    note: 'Taught her mathematics.'
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'

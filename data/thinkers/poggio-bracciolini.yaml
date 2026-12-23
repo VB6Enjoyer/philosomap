@@ -1,0 +1,54 @@
+id: poggio-bracciolini
+name: 'Poggio Bracciolini'
+kind: writer
+tier: 3
+born: { year: 1380 }
+died: { year: 1459 }
+origin:
+  {
+    place: 'Terranuova Bracciolini',
+    modern_country: 'Italy',
+    coordinates: { lat: 43.55, lon: 11.59 },
+  }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, history, rhetoric]
+wikidata: Q318254
+summary: >-
+  Papal secretary and the great book hunter of the Renaissance. In monastery libraries he turned
+  up Lucretius, Quintilian and lost speeches of Cicero, copied them in the clear hand that became
+  our roman type, and found time for a scandalous book of jokes.
+works:
+  - { title: 'Facetiae' }
+  - { title: 'On Avarice' }
+  - { title: 'History of Florence' }
+image:
+  file: poggio-bracciolini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gianfrancesco_Poggio_Bracciolini_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Antonio Luciani (Italian printmaker; fl. 1700–1738)
+relations:
+  - type: influenced_by
+    target: lucretius
+    confidence: documented
+    note: 'Found On the Nature of Things in a German library, the copy from which it came back to Europe.'
+    sources:
+      - 'Wikipedia, Poggio Bracciolini'
+  - type: influenced_by
+    target: coluccio-salutati
+    confidence: documented
+    note: 'Salutati was among his Florentine friends and correspondents, and an early patron.'
+    sources:
+      - 'Wikipedia, Poggio Bracciolini'
+  - type: collaborated
+    target: leonardo-bruni
+    confidence: documented
+    note: 'Lifelong friend and correspondent in the same Florentine circle.'
+    sources:
+      - 'Wikipedia, Poggio Bracciolini'
+  - type: critiqued
+    target: lorenzo-valla
+    confidence: documented
+    note: "Attacked Valla's book on Latin style in 1452, which opened a long exchange of insults."
+    sources:
+      - 'Wikipedia, Poggio Bracciolini'

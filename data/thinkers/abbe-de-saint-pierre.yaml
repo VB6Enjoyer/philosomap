@@ -1,0 +1,31 @@
+id: abbe-de-saint-pierre
+name: 'Abbé de Saint-Pierre'
+alt_names: ['Charles-Irénée Castel de Saint-Pierre']
+kind: philosopher
+tier: 3
+born: { year: 1658 }
+died: { year: 1743 }
+origin:
+  { place: 'Saint-Pierre-Église', modern_country: 'France', coordinates: { lat: 49.67, lon: -1.4 } }
+eras: [early-modern]
+fields: [politics, ethics]
+wikidata: Q1064976
+summary: >-
+  The tireless projector who proposed a league of European states with a common court and army to
+  end war, and also better roads, simpler spelling and a graduated tax. The Academy expelled him
+  for speaking ill of the dead Louis XIV.
+works:
+  - { title: 'Project for Making Peace Perpetual in Europe', date: { year: 1713 } }
+  - { title: 'Discours sur la polysynodie', date: { year: 1718 } }
+image:
+  file: abbe-de-saint-pierre.png
+  source: https://commons.wikimedia.org/wiki/File:Charles-Ir%C3%A9n%C3%A9e_Castel_de_Saint-Pierre_-_Versailles_MV_2941.png
+  license: public-domain
+  credit: François de Troy
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: scholarly
+    note: 'Accepted that states without a common power stay in the state of war, and proposed to give them one.'
+    sources:
+      - 'Abbé de Saint-Pierre, Projet pour rendre la paix perpétuelle en Europe (1713)'

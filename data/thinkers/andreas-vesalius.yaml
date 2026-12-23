@@ -1,0 +1,28 @@
+id: andreas-vesalius
+name: 'Andreas Vesalius'
+kind: scientist
+tier: 3
+born: { year: 1514 }
+died: { year: 1564 }
+origin: { place: 'Brussels', modern_country: 'Belgium', coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [renaissance]
+fields: [natural-philosophy]
+wikidata: Q170267
+summary: >-
+  The anatomist from Brussels who came down from the professor's chair and did the cutting
+  himself. On the Fabric of the Human Body corrected Galen in some two hundred places and showed
+  the dead, in splendid woodcuts, posing in the hills near Padua.
+works:
+  - { title: 'On the Fabric of the Human Body', date: { year: 1543 } }
+image:
+  file: andreas-vesalius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_portrait.jpg
+  license: public-domain
+  credit: Attributed to Jan van Calcar
+relations:
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: 'Found that he had never dissected a human being, and that doctors had been learning the anatomy of apes.'
+    sources:
+      - 'Wikipedia, Andreas Vesalius'

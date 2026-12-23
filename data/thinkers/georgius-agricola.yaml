@@ -1,0 +1,31 @@
+id: georgius-agricola
+name: 'Georgius Agricola'
+alt_names: ['Georg Bauer']
+kind: scientist
+tier: 4
+born: { year: 1494 }
+died: { year: 1555 }
+origin: { place: 'Glauchau', modern_country: 'Germany', coordinates: { lat: 50.82, lon: 12.54 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [natural-philosophy]
+wikidata: Q76579
+summary: >-
+  The town physician of Saxony's silver mines who listened to miners rather than alchemists. On
+  the Nature of Metals, a manual with nearly three hundred woodcuts, served for two centuries;
+  Herbert and Lou Henry Hoover put it into English.
+works:
+  - { title: 'Bermannus', date: { year: 1530 } }
+  - { title: 'De re metallica', date: { year: 1556 } }
+image:
+  file: georgius-agricola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georgius_Agricola.jpg
+  license: public-domain
+  credit: '{{creator:|Year = }}'
+relations:
+  - type: collaborated
+    target: erasmus
+    confidence: documented
+    note: 'Praised his first book on mining, which appeared with a letter from him.'
+    sources:
+      - 'Wikipedia, Georgius Agricola'

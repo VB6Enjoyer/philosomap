@@ -1,0 +1,58 @@
+id: robert-boyle
+name: 'Robert Boyle'
+kind: scientist
+tier: 3
+born: { year: 1627 }
+died: { year: 1691 }
+origin:
+  { place: 'Lismore Castle', modern_country: 'Ireland', coordinates: { lat: 52.14, lon: -7.93 } }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-religion]
+wikidata: Q43393
+summary: >-
+  The Anglo-Irish earl's son who took chemistry away from the alchemists' secrets and into the
+  open, with every failed trial reported. All matter, he held, is one stuff in particles of
+  different shape and motion. He left money for sermons to prove Christianity against unbelievers.
+key_ideas:
+  - title: 'Corpuscles'
+    text: 'One common matter, in particles that differ in size, shape and motion, is enough to explain the qualities of things.'
+works:
+  - { title: 'The Spring of the Air', date: { year: 1660 } }
+  - { title: 'The Sceptical Chymist', date: { year: 1661 } }
+  - { title: 'The Origin of Forms and Qualities', date: { year: 1666 } }
+image:
+  file: robert-boyle.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Shannon_Portrait_of_the_Hon_Robert_Boyle.jpg
+  license: public-domain
+  credit: Johann Kerseboom
+relations:
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: "Carried out the programme of the New Organon, though he would call himself nobody's follower."
+    sources:
+      - 'Wikipedia, Robert Boyle'
+  - type: influenced_by
+    target: gassendi
+    confidence: documented
+    note: 'Learned from his revival of atoms.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Pierre Gassendi"'
+  - type: collaborated
+    target: robert-hooke
+    confidence: documented
+    note: 'Hooke built the air pump and ran the experiments with him.'
+    sources:
+      - 'Wikipedia, Robert Hooke'
+  - type: debated
+    target: spinoza
+    confidence: documented
+    note: 'Argued through their friend Oldenburg about nitre and about what an experiment can show.'
+    sources:
+      - 'Spinoza, Correspondence, letters 6 and 13 (1662–1663)'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: "Faulted him for shutting God's purposes out of the study of nature."
+    sources:
+      - 'Wikipedia, Robert Boyle'

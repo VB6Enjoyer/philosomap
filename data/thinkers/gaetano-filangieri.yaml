@@ -1,0 +1,52 @@
+id: gaetano-filangieri
+name: 'Gaetano Filangieri'
+kind: philosopher
+tier: 3
+born: { year: 1753 }
+died: { year: 1788 }
+origin:
+  {
+    place: 'San Sebastiano al Vesuvio',
+    modern_country: 'Italy',
+    coordinates: { lat: 40.84, lon: 14.37 },
+  }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [law, politics, economics]
+wikidata: Q979054
+summary: >-
+  The young prince who left the court of Naples for the countryside to write a science of
+  legislation: equal laws, public schools, free trade, broken-up estates. Franklin wrote to ask
+  for the next volume, and Goethe never forgot him. He died at thirty-four.
+works:
+  - { title: 'The Science of Legislation', date: { year: 1780 } }
+image:
+  file: gaetano-filangieri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pittore_napoletano_del_XVIII_secolo_-_Ritratto_di_Gaetano_Filangieri.jpg
+  license: public-domain
+  credit: pittore napoletano del XVIII secolo; Filangieri Civic Museum
+relations:
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Admired him and changed the question, from what laws are to what they ought to be.'
+    sources:
+      - 'Wikipedia, Gaetano Filangieri, 5th Prince of Satriano'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Exchanged letters with him on penal law and on moving to Pennsylvania.'
+    sources:
+      - 'Wikipedia, Gaetano Filangieri, 5th Prince of Satriano'
+  - type: influenced_by
+    target: antonio-genovesi
+    confidence: documented
+    note: "Followed him, and Verri, on farming as the base of a nation's wealth."
+    sources:
+      - 'Wikipedia (Italian), Gaetano Filangieri'
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: "Heir of his Naples. He showed Goethe Vico's book with reverence."
+    sources:
+      - 'Johann Wolfgang von Goethe, Italian Journey, 5 March 1787'

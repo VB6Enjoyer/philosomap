@@ -1,0 +1,29 @@
+id: georg-joachim-rheticus
+name: 'Georg Joachim Rheticus'
+kind: mathematician
+tier: 4
+born: { year: 1514 }
+died: { year: 1574 }
+origin: { place: 'Feldkirch', modern_country: 'Austria', coordinates: { lat: 47.24, lon: 9.6 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy]
+wikidata: Q93588
+summary: >-
+  The young Wittenberg professor who rode to the Baltic to find out whether the rumours about
+  Copernicus were true, stayed two years, and talked the old man into printing. He later computed
+  the finest trigonometric tables of the age.
+works:
+  - { title: 'Narratio prima', date: { year: 1540 } }
+relations:
+  - type: studied_under
+    target: copernicus
+    confidence: documented
+    note: 'His only pupil, who gave the world its first printed account of the new system.'
+    sources:
+      - 'Wikipedia, Georg Joachim Rheticus'
+  - type: collaborated
+    target: philip-melanchthon
+    confidence: documented
+    note: 'Appointed by him to the chair at Wittenberg.'
+    sources:
+      - 'Wikipedia, Georg Joachim Rheticus'

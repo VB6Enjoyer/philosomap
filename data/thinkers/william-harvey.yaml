@@ -1,0 +1,36 @@
+id: william-harvey
+name: 'William Harvey'
+kind: scientist
+tier: 3
+born: { year: 1578 }
+died: { year: 1657 }
+origin:
+  { place: 'Folkestone', modern_country: 'United Kingdom', coordinates: { lat: 51.08, lon: 1.18 } }
+eras: [early-modern]
+fields: [natural-philosophy]
+wikidata: Q93128
+summary: >-
+  The physician to Charles I who counted how much blood the heart throws out in half an hour and
+  saw that it has to go round. His book of 1628 overturned Galen with a ligature, some snakes and
+  arithmetic.
+works:
+  - { title: 'On the Motion of the Heart and Blood', date: { year: 1628 } }
+  - { title: 'On the Generation of Animals', date: { year: 1651 } }
+image:
+  file: william-harvey.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Harvey_2.jpg
+  license: public-domain
+  credit: After Daniël Mijtens
+relations:
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: 'Showed that blood is not made in the liver and used up, but circulates.'
+    sources:
+      - 'Wikipedia, William Harvey'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Followed him in method, and in giving the heart the first place in the body.'
+    sources:
+      - 'Wikipedia, William Harvey'

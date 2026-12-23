@@ -1,0 +1,40 @@
+id: giovanni-della-casa
+name: 'Giovanni della Casa'
+kind: writer
+tier: 4
+born: { year: 1503 }
+died: { year: 1556 }
+origin: { place: 'Mugello', modern_country: 'Italy', coordinates: { lat: 43.95, lon: 11.38 } }
+eras: [renaissance]
+fields: [ethics, literature]
+wikidata: Q650906
+summary: >-
+  The archbishop whose little Galateo tells the reader not to clean his teeth with his napkin or
+  recount his dreams, and gave Italian its word for good manners. As papal nuncio in Venice he
+  also drew up one of the first lists of banned books.
+works:
+  - { title: 'Galateo', date: { year: 1558 } }
+image:
+  file: giovanni-della-casa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Altoviti,_or_della_Casa_(State_3)_cropped.jpg
+  license: public-domain
+  credit: Wenceslaus Hollar
+relations:
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: 'Wrote sonnets in his line, but broke up his smooth music with a harder, weightier verse.'
+    sources:
+      - 'Wikipedia, Giovanni della Casa'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Spent a year reading and translating him, and wrote his own treatise on duties.'
+    sources:
+      - 'Wikipedia, Giovanni della Casa'
+  - type: collaborated
+    target: pietro-bembo
+    confidence: documented
+    note: "Friends in the Church and in letters; he wrote Bembo's life."
+    sources:
+      - 'Wikipedia, Giovanni della Casa'

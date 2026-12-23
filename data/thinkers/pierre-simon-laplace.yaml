@@ -1,0 +1,51 @@
+id: pierre-simon-laplace
+name: 'Pierre-Simon Laplace'
+kind: mathematician
+tier: 3
+born: { year: 1749 }
+died: { year: 1827 }
+origin:
+  { place: 'Beaumont-en-Auge', modern_country: 'France', coordinates: { lat: 49.28, lon: 0.11 } }
+eras: [early-modern, nineteenth-century]
+fields: [mathematics, natural-philosophy, philosophy-of-science]
+wikidata: Q44481
+summary: >-
+  The Norman farmer's son who proved that the solar system keeps itself in order and guessed that
+  it had condensed from a cloud. An intellect that knew every force and position, he wrote, would
+  see past and future alike. Probability is for the rest of us.
+key_ideas:
+  - title: "Laplace's demon"
+    text: 'For a mind that knew all forces and all positions, nothing would be uncertain, and the future, like the past, would be present to its eyes.'
+works:
+  - { title: 'Traité de mécanique céleste', date: { year: 1799 } }
+  - { title: 'Philosophical Essay on Probabilities', date: { year: 1814 } }
+image:
+  file: pierre-simon-laplace.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre-Simon,_marquis_de_Laplace_(1745-1827)_-_Gu%C3%A9rin.jpg
+  license: public-domain
+  credit: Jean-Baptiste Paulin Guérin
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: "Finished his work: what Newton left to God's repairs turns out to correct itself."
+    sources:
+      - 'Wikipedia, Pierre-Simon Laplace'
+  - type: collaborated
+    target: dalembert
+    confidence: documented
+    note: 'Impressed him with a letter on mechanics and was given a post within days.'
+    sources:
+      - 'Wikipedia, Pierre-Simon Laplace'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Quoted him against a God who must wind up his watch, and built on his principle of sufficient reason.'
+    sources:
+      - 'Wikipedia, Pierre-Simon Laplace'
+  - type: influenced_by
+    target: leonhard-euler
+    confidence: documented
+    note: "'Read Euler, read Euler, he is the master of us all.'"
+    sources:
+      - 'Wikipedia, Leonhard Euler'

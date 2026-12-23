@@ -1,0 +1,35 @@
+id: christopher-clavius
+name: 'Christopher Clavius'
+kind: mathematician
+tier: 4
+born: { year: 1538 }
+died: { year: 1612 }
+origin: { place: 'Bamberg', modern_country: 'Germany', coordinates: { lat: 49.89, lon: 10.89 } }
+eras: [renaissance]
+fields: [mathematics]
+wikidata: Q76728
+summary: >-
+  The Jesuit who worked out the Gregorian calendar and whose Euclid taught mathematics to
+  Descartes's generation. He held to an earth at the centre to the end, but told astronomers after
+  seeing Galileo's discoveries to think again.
+works:
+  - { title: 'Euclidis elementorum', date: { year: 1574 } }
+  - { title: 'In sphaeram commentarius', date: { year: 1570 } }
+image:
+  file: christopher-clavius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_astronoom_Christoph_Clavius,_RP-P-OB-38.439_(cropped).jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'His edition, full of notes and new proofs, was the textbook of the Jesuit colleges.'
+    sources:
+      - 'Wikipedia, Christopher Clavius'
+  - type: critiqued
+    target: copernicus
+    confidence: documented
+    note: 'Used his tables and rejected his moving earth.'
+    sources:
+      - 'Wikipedia, Christopher Clavius'

@@ -1,0 +1,57 @@
+id: john-amos-comenius
+name: 'John Amos Comenius'
+alt_names: ['Jan Amos Komenský']
+kind: philosopher
+tier: 3
+born: { year: 1592 }
+died: { year: 1670 }
+origin:
+  {
+    place: 'Uherský Brod',
+    modern_country: 'Czech Republic',
+    coordinates: { lat: 49.03, lon: 17.65 },
+  }
+eras: [early-modern]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q12735
+summary: >-
+  The last bishop of the Czech Brethren, driven from country to country by the Thirty Years' War.
+  He wanted everything taught to everyone, girls and poor children included, from things before
+  words, and made the first picture book for schools.
+key_ideas:
+  - title: 'All things to all people'
+    text: 'Teach everyone everything, thoroughly and with pleasure, first through the senses, then through words.'
+works:
+  - { title: 'The Labyrinth of the World and the Paradise of the Heart', date: { year: 1623 } }
+  - { title: 'Didactica magna', date: { year: 1657 } }
+  - { title: 'Orbis pictus', date: { year: 1658 } }
+image:
+  file: john-amos-comenius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jan_Amos_Comenius_(Komensky)_(1592-1670)._Tsjechisch_humanist_en_pedagoog._Als_voorganger_van_de_Moravische_of_Boheemse_Broedergemeente_verdreven_en_sedert_1656_gevestigd_te_Amsterdam_Rijksmuseum_SK-A-2161.jpeg
+  license: public-domain
+  credit: Jürgen Ovens
+relations:
+  - type: influenced_by
+    target: jan-hus
+    confidence: documented
+    note: "Led the church that grew from Hus's movement, and watched it scattered."
+    sources:
+      - 'Wikipedia, John Amos Comenius'
+  - type: influenced_by
+    target: tommaso-campanella
+    confidence: documented
+    note: 'Read him with excitement on nature as a book to be learned from.'
+    sources:
+      - 'Jan Amos Comenius, Physicae synopsis, preface (1633)'
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: 'Took from him the hope of a common reform of all knowledge.'
+    sources:
+      - 'Jan Amos Comenius, Physicae synopsis, preface (1633)'
+  - type: influenced_by
+    target: juan-luis-vives
+    confidence: documented
+    note: 'Counted him among those who had set him on the way to reform schools.'
+    sources:
+      - 'Jan Amos Comenius, Physicae synopsis, preface (1633)'

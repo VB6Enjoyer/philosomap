@@ -1,0 +1,43 @@
+id: volney
+name: 'Volney'
+alt_names: ['Constantin-François de Chassebœuf, comte de Volney']
+kind: writer
+tier: 3
+born: { year: 1757 }
+died: { year: 1820 }
+origin: { place: 'Craon', modern_country: 'France', coordinates: { lat: 47.85, lon: -0.95 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue]
+fields: [history, politics, philosophy-of-religion]
+wikidata: Q466093
+summary: >
+  The traveller through Egypt and Syria who set a book among the ruins of Palmyra, which he had
+  never seen, to ask why empires fall. His answer, greed, ignorance and priests, was read aloud by
+  radicals from London to Virginia, and Frankenstein's creature learned history from it.
+works:
+  - { title: 'Travels through Syria and Egypt', date: { year: 1787 } }
+  - { title: 'The Ruins', date: { year: 1791 } }
+image:
+  file: volney.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Constantin-Fran%C3%A7ois_de_Chasseb%C5%93uf,_comte_de_Volney_(1757-1820),_%C3%A9rudit_et_philosophe,_S373(2).jpg
+  license: cc0
+  credit: David d'Angers, Pierre-Jean (Angers, 12–03–1788 - Paris, 05–01–1856), sculpteur
+relations:
+  - type: influenced_by
+    target: baron-dholbach
+    confidence: documented
+    note: "Formed at his table and Madame Helvétius's."
+    sources:
+      - 'Wikipedia, Constantin François Chassebœuf, comte de Volney'
+  - type: collaborated
+    target: pierre-jean-georges-cabanis
+    confidence: documented
+    note: 'Friends since medical school.'
+    sources:
+      - 'Wikipedia, Constantin François Chassebœuf, comte de Volney'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: "Met him at Madame Helvétius's house."
+    sources:
+      - 'Wikipedia, Constantin François Chassebœuf, comte de Volney'

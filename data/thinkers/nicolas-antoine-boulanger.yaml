@@ -1,0 +1,31 @@
+id: nicolas-antoine-boulanger
+name: 'Nicolas Antoine Boulanger'
+kind: philosopher
+tier: 4
+born: { year: 1722 }
+died: { year: 1759 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+schools: [french-materialist, encyclopedist]
+fields: [history, philosophy-of-religion]
+wikidata: Q1986444
+summary: >-
+  The road engineer who found shells while he cut through hills, and guessed that religion began
+  in the terror left by great floods. He died young, and d'Holbach borrowed his name for books
+  that were bolder still.
+works:
+  - { title: "Recherches sur l'origine du despotisme oriental", date: { year: 1761 } }
+  - { title: "L'Antiquité dévoilée par ses usages", date: { year: 1766 } }
+relations:
+  - type: collaborated
+    target: baron-dholbach
+    confidence: documented
+    note: "Moved in the same circle. D'Holbach edited his papers and hid behind his name."
+    sources:
+      - 'Wikipedia, Nicolas Antoine Boulanger'
+  - type: critiqued
+    target: montesquieu
+    confidence: scholarly
+    note: 'Traced eastern despotism to theocracy instead of climate.'
+    sources:
+      - "Nicolas Antoine Boulanger, Recherches sur l'origine du despotisme oriental (1761)"

@@ -1,0 +1,39 @@
+id: juan-huarte-de-san-juan
+name: 'Juan Huarte de San Juan'
+kind: philosopher
+tier: 3
+born: { year: 1529 }
+died: { year: 1588 }
+origin:
+  {
+    place: 'Saint-Jean-Pied-de-Port',
+    modern_country: 'France',
+    coordinates: { lat: 43.16, lon: -1.24 },
+  }
+eras: [renaissance]
+fields: [philosophy-of-mind, psychology]
+wikidata: Q3091925
+summary: >-
+  The Navarrese physician who asked why one mind is good at law and another at verse, and answered
+  from the body's heat, dryness and moisture. The state, he thought, should test young people and
+  send each to the study that fits. The Inquisition cut the book, and Europe translated it.
+works:
+  - { title: "The Examination of Men's Wits", date: { year: 1575 } }
+image:
+  file: juan-huarte-de-san-juan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Huarte_de_San_Juan._Pamplona_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Lozano Manzanedo
+relations:
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: "Explains talent by the balance of the brain, as Galen's medicine taught."
+    sources:
+      - 'Wikipedia, Juan Huarte de San Juan'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Leans on his natural philosophy, and corrects him where experience disagrees.'
+    sources:
+      - 'Wikipedia (Spanish), Juan Huarte de San Juan'

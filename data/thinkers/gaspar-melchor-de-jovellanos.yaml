@@ -1,0 +1,56 @@
+id: gaspar-melchor-de-jovellanos
+name: 'Gaspar Melchor de Jovellanos'
+kind: philosopher
+tier: 3
+born: { year: 1744 }
+died: { year: 1811 }
+origin: { place: 'Gijón', modern_country: 'Spain', coordinates: { lat: 43.53, lon: -5.68 } }
+eras: [early-modern, nineteenth-century]
+schools: [spanish-enlightenment]
+fields: [economics, politics, law, ethics]
+wikidata: Q282498
+summary: >-
+  The Asturian magistrate in whom the Spanish Enlightenment found its conscience. His report on
+  agrarian law asks the state to clear away its own obstacles, entail and privilege first, and let
+  self-interest farm. A minister for nine months, he was a prisoner for seven years, and refused
+  to serve the French.
+works:
+  - { title: 'El delincuente honrado', date: { year: 1774 } }
+  - { title: 'Informe sobre la ley agraria', date: { year: 1795 } }
+  - { title: 'Memoria sobre educación pública', date: { year: 1802 } }
+image:
+  file: gaspar-melchor-de-jovellanos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gaspar_Melchor_de_Jovellanos_by_Goya_(1798).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Read The Wealth of Nations again and again, and wrote that Smith proved everything admirably.'
+    sources:
+      - 'Wikipedia, Gaspar Melchor de Jovellanos'
+  - type: collaborated
+    target: campomanes
+    confidence: documented
+    note: 'Entered public life through his circle in Madrid.'
+    sources:
+      - 'Wikipedia (Spanish), Gaspar Melchor de Jovellanos'
+  - type: collaborated
+    target: pablo-de-olavide
+    confidence: documented
+    note: 'Found his way to the theatre and to economics in his salon in Seville.'
+    sources:
+      - 'Wikipedia (Spanish), Gaspar Melchor de Jovellanos'
+  - type: collaborated
+    target: francisco-goya
+    confidence: documented
+    note: 'Friends; Goya painted him in 1798, his head on his hand, tired of office.'
+    sources:
+      - 'Wikipedia (Spanish), Gaspar Melchor de Jovellanos'
+  - type: influenced_by
+    target: beccaria
+    confidence: documented
+    note: 'His play about an honest offender puts the case for milder and wiser laws.'
+    sources:
+      - 'Gaspar Melchor de Jovellanos, El delincuente honrado (1774)'

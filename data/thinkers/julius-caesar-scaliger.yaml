@@ -1,0 +1,42 @@
+id: julius-caesar-scaliger
+name: 'Julius Caesar Scaliger'
+kind: writer
+tier: 4
+born: { year: 1484 }
+died: { year: 1558 }
+origin:
+  { place: 'Riva del Garda', modern_country: 'Italy', coordinates: { lat: 45.88, lon: 10.85 } }
+eras: [renaissance]
+fields: [literature, aesthetics, natural-philosophy]
+wikidata: Q441066
+summary: >-
+  The Italian soldier turned physician at Agen who quarrelled with everyone: with Erasmus over
+  Cicero, with Cardano over nature. His Poetics taught several generations what the rules of
+  tragedy were supposed to be.
+works:
+  - { title: 'Exotericae exercitationes', date: { year: 1557 } }
+  - { title: 'Poetics', date: { year: 1561 } }
+image:
+  file: julius-caesar-scaliger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julius_Caesar_Scaliger_-_Imagines_philologorum.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: erasmus
+    confidence: documented
+    note: "Two orations defend Cicero's imitators against him and call him a parasite."
+    sources:
+      - 'Wikipedia, Julius Caesar Scaliger'
+  - type: critiqued
+    target: gerolamo-cardano
+    confidence: documented
+    note: 'Wrote hundreds of pages against On Subtlety, and later believed that they had killed him.'
+    sources:
+      - 'Wikipedia, Julius Caesar Scaliger'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Named him 'our emperor' in poetry and philosophy alike."
+    sources:
+      - 'Wikipedia, Julius Caesar Scaliger'

@@ -1,0 +1,58 @@
+id: leonardo-bruni
+name: 'Leonardo Bruni'
+kind: writer
+tier: 3
+born: { year: 1370 }
+died: { year: 1444 }
+origin: { place: 'Arezzo', modern_country: 'Italy', coordinates: { lat: 43.46, lon: 11.88 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [history, politics, rhetoric]
+wikidata: Q314488
+summary: >-
+  Chancellor and historian of Florence, who praised its free constitution and split the past into
+  ancient, middle and modern times. His readable Latin versions of Aristotle's Ethics and Politics
+  replaced the scholastic ones on many desks.
+key_ideas:
+  - title: 'Civic humanism'
+    text: 'A free city needs citizens who read the ancients and also serve. The scholar in public office is worth more than the monk in his cell.'
+works:
+  - { title: 'History of the Florentine People' }
+  - { title: 'Panegyric to the City of Florence' }
+  - { title: 'Life of Dante', date: { year: 1436 } }
+image:
+  file: leonardo-bruni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walker_Art_Gallery,_Leonard_Bruni.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: coluccio-salutati
+    confidence: documented
+    note: 'His pupil, and later his successor as chancellor of Florence.'
+    sources:
+      - 'Wikipedia, Leonardo Bruni'
+  - type: studied_under
+    target: manuel-chrysoloras
+    confidence: documented
+    note: 'Learned Greek from him in Florence and never forgot the chance: nobody had taught it there for centuries.'
+    sources:
+      - 'Wikipedia, Manuel Chrysoloras'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Politics and the Nicomachean Ethics into humanist Latin.'
+    sources:
+      - 'Wikipedia, Leonardo Bruni'
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: 'Took from him the idea of a dark age after Rome, and wrote his life.'
+    sources:
+      - 'Wikipedia, Leonardo Bruni'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Wrote a new life of him, the Cicero Novus, as a model of learning joined to public duty.'
+    sources:
+      - 'Wikipedia, Leonardo Bruni'

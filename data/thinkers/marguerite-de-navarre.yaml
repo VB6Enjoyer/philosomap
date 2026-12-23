@@ -1,0 +1,36 @@
+id: marguerite-de-navarre
+name: 'Marguerite de Navarre'
+alt_names: ['Margaret of Navarre']
+kind: writer
+tier: 3
+born: { year: 1492 }
+died: { year: 1549 }
+origin: { place: 'Angoulême', modern_country: 'France', coordinates: { lat: 45.65, lon: 0.16 } }
+eras: [renaissance]
+fields: [literature, philosophy-of-religion]
+wikidata: Q190058
+summary: >-
+  The king's sister and queen of Navarre who protected reformers and free spirits from the
+  Sorbonne. Her Heptameron has ten stranded travellers tell true stories of love and violence, and
+  then argue about them as equals, women and men.
+works:
+  - { title: 'The Mirror of the Sinful Soul', date: { year: 1531 } }
+  - { title: 'Heptameron', date: { year: 1558 } }
+image:
+  file: marguerite-de-navarre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_Clouet_(Attributed)_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Jean Clouet
+relations:
+  - type: influenced_by
+    target: giovanni-boccaccio
+    confidence: documented
+    note: 'Planned a French Decameron, with the difference that every tale should be true.'
+    sources:
+      - 'Marguerite de Navarre, Heptameron, Prologue (1558)'
+  - type: influenced_by
+    target: jacques-lefevre-detaples
+    confidence: documented
+    note: 'Learned from the reforming circle at Meaux and gave him refuge at Nérac.'
+    sources:
+      - "Wikipedia, Jacques Lefèvre d'Étaples"

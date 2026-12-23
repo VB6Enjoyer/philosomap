@@ -1,0 +1,36 @@
+id: etienne-dolet
+name: 'Étienne Dolet'
+kind: writer
+tier: 4
+born: { year: 1509 }
+died: { year: 1546 }
+origin: { place: 'Orléans', modern_country: 'France', coordinates: { lat: 47.9, lon: 1.9 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [literature, philosophy-of-language]
+wikidata: Q1248100
+summary: >-
+  The Lyon printer and passionate Ciceronian who wrote the first French rules for good
+  translation. Condemned for printing banned books and for three words added to a dialogue of
+  Plato, he was strangled and burned in Paris on his thirty-seventh birthday.
+works:
+  - { title: 'Dialogue on the Imitation of Cicero', date: { year: 1535 } }
+  - { title: 'How to Translate Well from One Language into Another', date: { year: 1540 } }
+image:
+  file: etienne-dolet.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%89tienne_Dolet.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'His master in writing and often in thought.'
+    sources:
+      - 'Wikipedia, Étienne Dolet'
+  - type: critiqued
+    target: erasmus
+    confidence: documented
+    note: "Defended Cicero's imitators against his satire of them."
+    sources:
+      - 'Wikipedia, Étienne Dolet'

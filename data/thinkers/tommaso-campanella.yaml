@@ -1,0 +1,55 @@
+id: tommaso-campanella
+name: 'Tommaso Campanella'
+kind: philosopher
+tier: 3
+born: { year: 1568 }
+died: { year: 1639 }
+origin: { place: 'Stilo', modern_country: 'Italy', coordinates: { lat: 38.48, lon: 16.47 } }
+eras: [early-modern]
+schools: [renaissance-naturalist]
+fields: [politics, metaphysics, natural-philosophy]
+wikidata: Q191850
+summary: >-
+  The Dominican from Calabria who plotted to replace Spanish rule with a republic of all goods in
+  common. He feigned madness under torture, spent twenty-seven years in the prisons of Naples, and
+  wrote The City of the Sun there, where priests who are scientists govern by the stars.
+works:
+  - { title: 'Philosophia sensibus demonstrata', date: { year: 1591 } }
+  - { title: 'The City of the Sun', date: { year: 1602 } }
+  - { title: 'Apology for Galileo', date: { year: 1622 } }
+image:
+  file: tommaso-campanella.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cozza_Tommaso_Campanella.jpg
+  license: public-domain
+  credit: Francesco Cozza
+relations:
+  - type: influenced_by
+    target: bernardino-telesio
+    confidence: documented
+    note: 'Defended him in his first book, and kept to the view that everything in nature feels.'
+    sources:
+      - 'Wikipedia, Tommaso Campanella'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Fought his authority all his life.'
+    sources:
+      - 'Wikipedia, Tommaso Campanella'
+  - type: collaborated
+    target: galileo
+    confidence: documented
+    note: 'Wrote a defence of his freedom to philosophise from inside a cell.'
+    sources:
+      - 'Wikipedia, Tommaso Campanella'
+  - type: critiqued
+    target: machiavelli
+    confidence: documented
+    note: 'Accused him of cutting politics loose from religion, and learned a good deal from him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Tommaso Campanella"'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'The community of goods in his city comes from the Republic.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Tommaso Campanella"'

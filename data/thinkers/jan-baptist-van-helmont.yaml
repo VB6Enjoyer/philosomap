@@ -1,0 +1,29 @@
+id: jan-baptist-van-helmont
+name: 'Jan Baptist van Helmont'
+kind: scientist
+tier: 3
+born: { year: 1580 }
+died: { year: 1644 }
+origin: { place: 'Brussels', modern_country: 'Belgium', coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q294169
+summary: >
+  The Brussels physician who gave us the word gas. He weighed a willow for five years to prove that
+  trees are made of water, and was pursued for years by the Church courts for defending a salve that
+  healed a wound by being put on the weapon.
+works:
+  - { title: 'Ortus medicinae', date: { year: 1648 } }
+relations:
+  - type: influenced_by
+    target: paracelsus
+    confidence: documented
+    note: 'His follower in chemical medicine, and a severe critic of his mistakes.'
+    sources:
+      - 'Wikipedia, Jan Baptist van Helmont'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Threw out the four elements and kept water and air.'
+    sources:
+      - 'Wikipedia, Jan Baptist van Helmont'

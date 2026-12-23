@@ -1,0 +1,36 @@
+id: gerardus-mercator
+name: 'Gerardus Mercator'
+alt_names: ['Gerard de Kremer']
+kind: mathematician
+tier: 4
+born: { year: 1512 }
+died: { year: 1594 }
+origin: { place: 'Rupelmonde', modern_country: 'Belgium', coordinates: { lat: 51.13, lon: 4.29 } }
+eras: [renaissance]
+fields: [mathematics, natural-philosophy, history]
+wikidata: Q6353
+summary: >
+  The Flemish map-maker whose projection of 1569 lets a sailor draw a steady course as a straight
+  line, at the price of a swollen Greenland. He was jailed for months on a charge of heresy, and
+  gave the book of maps its name, atlas.
+works:
+  - { title: 'World map', date: { year: 1569 } }
+  - { title: 'Atlas', date: { year: 1595 } }
+image:
+  file: gerardus-mercator.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gerard_Mercator_(Cremer)._Line_engraving_by_N._de_Larmessin,_Wellcome_V0003979.jpg
+  license: public-domain
+  credit: Nicolas de Larmessin
+relations:
+  - type: collaborated
+    target: john-dee
+    confidence: documented
+    note: 'Constant companions at Louvain, and correspondents for decades after.'
+    sources:
+      - 'Wikipedia, Gerardus Mercator'
+  - type: collaborated
+    target: philip-melanchthon
+    confidence: documented
+    note: 'Friend and correspondent across the divide of faith.'
+    sources:
+      - 'Wikipedia, Gerardus Mercator'

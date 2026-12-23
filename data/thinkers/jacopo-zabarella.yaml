@@ -1,0 +1,40 @@
+id: jacopo-zabarella
+name: 'Jacopo Zabarella'
+alt_names: ['Giacomo Zabarella']
+kind: philosopher
+tier: 3
+born: { year: 1533 }
+died: { year: 1589 }
+origin: { place: 'Padua', modern_country: 'Italy', coordinates: { lat: 45.41, lon: 11.87 } }
+eras: [renaissance]
+schools: [renaissance-aristotelian]
+fields: [logic, epistemology, natural-philosophy]
+wikidata: Q627941
+summary: >-
+  The Paduan professor who gave Renaissance Aristotelianism its clearest logic. Science moves from
+  the effect back to its cause and then, once the cause is properly understood, forward again to
+  the effect.
+key_ideas:
+  - title: 'Regressus'
+    text: 'From effect to cause, then a pause for thought, then from cause back to effect.'
+works:
+  - { title: 'Opera logica', date: { year: 1578 } }
+  - { title: 'De rebus naturalibus', date: { year: 1590 } }
+image:
+  file: jacopo-zabarella.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_Jacopo_Zabarella,_RP-P-1909-5623_(cropped).jpg
+  license: cc0
+  credit: Rijksmuseum
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Set out to recover what he truly meant, reading him in Greek.'
+    sources:
+      - 'Wikipedia, Jacopo Zabarella'
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Used his commentaries together with those of the Greeks.'
+    sources:
+      - 'Wikipedia, Jacopo Zabarella'

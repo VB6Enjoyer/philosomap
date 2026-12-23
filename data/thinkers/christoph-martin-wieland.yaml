@@ -1,0 +1,43 @@
+id: christoph-martin-wieland
+name: 'Christoph Martin Wieland'
+kind: writer
+tier: 4
+born: { year: 1733 }
+died: { year: 1813 }
+origin: { place: 'Oberholzheim', modern_country: 'Germany', coordinates: { lat: 48.26, lon: 9.92 } }
+eras: [early-modern, nineteenth-century]
+schools: [german-enlightenment]
+fields: [literature, politics]
+wikidata: Q154010
+summary: >-
+  The graceful Swabian who began as a pietist and ended as a smiling sceptic. Agathon follows a
+  young Greek through every philosophy in turn and has been called the first German novel of
+  formation. He first put Shakespeare into German.
+works:
+  - { title: 'Geschichte des Agathon', date: { year: 1766 } }
+  - { title: 'Der goldne Spiegel', date: { year: 1772 } }
+  - { title: 'Oberon', date: { year: 1780 } }
+image:
+  file: christoph-martin-wieland.jpg
+  source: https://commons.wikimedia.org/wiki/File:Weimar_Anna_Amalia_Bibliothek@C.M._Wieland.JPG
+  license: public-domain
+  credit: Ferdinand Jagemann; Schloss Weimar
+relations:
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Translated twenty-two of his plays, the first broad selection in German.'
+    sources:
+      - 'Wikipedia, Christoph Martin Wieland'
+  - type: influenced_by
+    target: shaftesbury
+    confidence: documented
+    note: 'Took from him his ideal of the man of taste, in whom the good and the beautiful are one.'
+    sources:
+      - 'Wikipedia (German), Christoph Martin Wieland'
+  - type: collaborated
+    target: karl-leonhard-reinhold
+    confidence: documented
+    note: 'His son-in-law and partner on Der Teutsche Merkur.'
+    sources:
+      - 'Wikipedia, Karl Leonhard Reinhold'

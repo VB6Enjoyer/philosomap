@@ -1,0 +1,43 @@
+id: christiaan-huygens
+name: 'Christiaan Huygens'
+kind: scientist
+tier: 3
+born: { year: 1629 }
+died: { year: 1695 }
+origin:
+  { place: 'The Hague', modern_country: 'Netherlands', coordinates: { lat: 52.08, lon: 4.31 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics]
+wikidata: Q39599
+summary: >-
+  The Dutch gentleman who built the pendulum clock, saw that Saturn has a ring, wrote the first
+  printed book on probability and explained light as a wave. In his last book he imagined the
+  inhabitants of other planets, with hands and geometry like ours.
+works:
+  - { title: 'Horologium Oscillatorium', date: { year: 1673 } }
+  - { title: 'Treatise on Light', date: { year: 1690 } }
+  - { title: 'Cosmotheoros', date: { year: 1698 } }
+image:
+  file: christiaan-huygens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Christiaan-huygens4.jpg
+  license: public-domain
+  credit: Bernard Vaillant
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: "Met him as a boy at his father's house, admired him, then corrected nearly all his laws of motion."
+    sources:
+      - 'Wikipedia, Christiaan Huygens'
+  - type: influenced_by
+    target: pierre-de-fermat
+    confidence: documented
+    note: 'Studied his work, and began his book on chance from his problem with Pascal.'
+    sources:
+      - 'Wikipedia, Christiaan Huygens'
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: 'Respected his mathematics, and called attraction across empty space absurd.'
+    sources:
+      - 'Christiaan Huygens, letter to Leibniz (18 November 1690)'

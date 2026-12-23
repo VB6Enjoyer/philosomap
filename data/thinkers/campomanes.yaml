@@ -1,0 +1,37 @@
+id: campomanes
+name: 'Pedro Rodríguez de Campomanes'
+alt_names: ['Count of Campomanes']
+kind: economist
+tier: 3
+born: { year: 1723 }
+died: { year: 1802 }
+origin: { place: 'Sorriba', modern_country: 'Spain', coordinates: { lat: 43.28, lon: -6.45 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [economics, politics, law]
+wikidata: Q636533
+summary: >-
+  The minister of Charles III who wanted Spaniards to work, trade and learn crafts. He freed the
+  grain trade, founded economic societies in every province, wrote against Church lands, and drew up
+  the case that drove the Jesuits out.
+works:
+  - { title: 'Tratado de la regalía de amortización', date: { year: 1765 } }
+  - { title: 'Discurso sobre el fomento de la industria popular', date: { year: 1774 } }
+image:
+  file: campomanes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Count_of_Campomanes.jpg
+  license: public-domain
+  credit: Francisco Bayeu / After Anton Raphael Mengs; Real Academia de la Historia
+relations:
+  - type: influenced_by
+    target: benito-feijoo
+    confidence: documented
+    note: 'Edited his works and wrote his life.'
+    sources:
+      - 'Wikipedia (Spanish), Benito Jerónimo Feijoo'
+  - type: influenced_by
+    target: hume
+    confidence: scholarly
+    note: 'Owned the Treatise of Human Nature when few Spaniards had read it.'
+    sources:
+      - 'Wikipedia (Spanish), Pedro Rodríguez de Campomanes'

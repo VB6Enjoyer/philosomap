@@ -1,0 +1,41 @@
+id: laura-bassi
+name: 'Laura Bassi'
+kind: scientist
+tier: 4
+born: { year: 1711 }
+died: { year: 1778 }
+origin: { place: 'Bologna', modern_country: 'Italy', coordinates: { lat: 44.49, lon: 11.34 } }
+eras: [early-modern]
+schools: [italian-enlightenment]
+fields: [natural-philosophy]
+wikidata: Q541652
+summary: >-
+  The Bolognese prodigy who received a doctorate in the town hall before a crowd and became the
+  first woman paid to teach at a university. Since she might not lecture freely in the halls, she
+  taught Newtonian physics at home for thirty years, with eight children in the house.
+works:
+  - { title: 'De aeris compressione', date: { year: 1745 } }
+image:
+  file: laura-bassi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Laura_Bassi_-_Carlo_Vandi.jpg
+  license: public-domain
+  credit: Carlo Vandi (Bologna c.1700 - d.1768)
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Among the first to teach his physics in Italy.'
+    sources:
+      - 'Wikipedia, Laura Bassi'
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'He asked for her help to enter the academy of Bologna, since there was no Bassi in London.'
+    sources:
+      - 'Wikipedia, Laura Bassi'
+  - type: collaborated
+    target: francesco-algarotti
+    confidence: documented
+    note: 'His friend in Bologna, who wrote verses for her degree.'
+    sources:
+      - 'Wikipedia, Francesco Algarotti'

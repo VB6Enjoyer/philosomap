@@ -1,0 +1,47 @@
+id: johann-christoph-gottsched
+name: 'Johann Christoph Gottsched'
+kind: writer
+tier: 4
+born: { year: 1700 }
+died: { year: 1766 }
+origin:
+  {
+    place: 'Juditten, near Königsberg (Kaliningrad)',
+    modern_country: 'Russia',
+    coordinates: { lat: 54.72, lon: 20.42 },
+  }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [aesthetics, literature]
+wikidata: Q76442
+summary: >-
+  The Leipzig professor who wanted to clean up German literature. He banished the clown from the
+  stage, set up French rules for tragedy, and fixed the German language in a grammar. The next
+  generation made its name by laughing at him, while his wife Luise did much of the work.
+works:
+  - { title: 'Versuch einer critischen Dichtkunst', date: { year: 1730 } }
+  - { title: 'Der sterbende Cato', date: { year: 1732 } }
+image:
+  file: johann-christoph-gottsched.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Christoph_Gottsched.jpg
+  license: public-domain
+  credit: Leonhard Schorer
+relations:
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: "Deduced the rules of poetry from Wolff's philosophy, and wrote its most used textbook."
+    sources:
+      - 'Wikipedia, Johann Christoph Gottsched'
+  - type: influenced_by
+    target: nicolas-boileau-despreaux
+    confidence: documented
+    note: "Judged poetry from Boileau's point of view."
+    sources:
+      - 'Wikipedia, Johann Christoph Gottsched'
+  - type: collaborated
+    target: johann-sebastian-bach
+    confidence: documented
+    note: 'Wrote the words of two of his secular cantatas, among them the mourning ode of 1727.'
+    sources:
+      - 'Wikipedia, Johann Christoph Gottsched'

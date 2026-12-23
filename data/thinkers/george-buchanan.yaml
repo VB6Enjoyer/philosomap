@@ -1,0 +1,43 @@
+id: george-buchanan
+name: 'George Buchanan'
+kind: writer
+tier: 3
+born: { year: 1506 }
+died: { year: 1582 }
+origin:
+  { place: 'Killearn', modern_country: 'United Kingdom', coordinates: { lat: 56.04, lon: -4.37 } }
+eras: [renaissance]
+schools: [renaissance-humanist]
+fields: [politics, literature, history]
+wikidata: Q715169
+summary: >-
+  The Scottish poet who taught Montaigne, was tried by the Portuguese Inquisition and ended as the
+  stern tutor of the future James I. His dialogue on kingship says that kings are made by the
+  people under law, and that a tyrant may be resisted and killed.
+works:
+  - { title: 'On the Law of Kingship among the Scots', date: { year: 1579 } }
+  - { title: 'History of Scotland', date: { year: 1582 } }
+image:
+  file: george-buchanan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anonymous_-_George_Buchanan_(Se%C3%B2ras_Bochanan),_1506_-_1582._Historian,_poet_and_reformer_-_PG_2678_-_National_Galleries_of_Scotland.jpg
+  license: public-domain
+  credit: Attributed to Arnold Bronckorst; National Galleries Scotland
+relations:
+  - type: influenced_by
+    target: erasmus
+    confidence: scholarly
+    note: 'Began, like him, as a mocking critic of friars and only late left the old Church.'
+    sources:
+      - 'Wikipedia, George Buchanan'
+  - type: collaborated
+    target: julius-caesar-scaliger
+    confidence: documented
+    note: 'Lasting friends from his years at Bordeaux.'
+    sources:
+      - 'Wikipedia, George Buchanan'
+  - type: influenced_by
+    target: cicero
+    confidence: scholarly
+    note: "Puts Cicero's arguments on tyrants and natural society into Scottish politics."
+    sources:
+      - 'George Buchanan, De iure regni apud Scotos (1579)'

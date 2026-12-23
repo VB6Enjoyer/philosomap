@@ -1,0 +1,31 @@
+id: john-argyropoulos
+name: 'John Argyropoulos'
+kind: philosopher
+tier: 4
+born: { year: 1415, circa: true }
+died: { year: 1487, circa: true }
+origin:
+  {
+    place: 'Constantinople (Istanbul)',
+    modern_country: 'Turkey',
+    coordinates: { lat: 41.01, lon: 28.96 },
+  }
+eras: [medieval, renaissance]
+fields: [metaphysics, natural-philosophy]
+wikidata: Q26648
+summary: >-
+  The Byzantine scholar who left Constantinople and lectured on Greek philosophy in Florence and
+  Rome. His Latin Aristotle was widely used, and half the next generation of humanists passed
+  through his classroom.
+image:
+  file: john-argyropoulos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johannes_Argyropoulos_(1866).jpg
+  license: public-domain
+  credit: Marinos Papadopoulos Vretos (1828-1871)
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Ethics, Physics, Metaphysics, On the Soul and more.'
+    sources:
+      - 'Wikipedia, John Argyropoulos'

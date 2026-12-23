@@ -1,0 +1,52 @@
+id: emilie-du-chatelet
+name: 'Émilie du Châtelet'
+kind: scientist
+tier: 3
+born: { year: 1706 }
+died: { year: 1749 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [natural-philosophy, metaphysics, mathematics, ethics]
+wikidata: Q7286
+summary: >-
+  The marquise who learned mathematics from the best men in France and passed them. Her
+  Foundations of Physics gave Newton's science the metaphysical ground of Leibniz, and her
+  translation of the Principia, finished days before she died after childbirth, is still the
+  French one.
+key_ideas:
+  - title: 'Reasons in physics'
+    text: 'Observation without principles builds on sand. Every fact must have a sufficient reason.'
+works:
+  - { title: 'Foundations of Physics', date: { year: 1740 } }
+  - { title: 'Discourse on Happiness', date: { year: 1779 } }
+  - { title: "Newton's Principia (translation and commentary)", date: { year: 1759 } }
+image:
+  file: emilie-du-chatelet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Le_Tonnelier_de_Breteuil,_Emilie.jpg
+  license: public-domain
+  credit: Marianne Loir
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Translated the Principia and added a commentary of her own.'
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Took from him the principle of sufficient reason and living force.'
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'
+  - type: influenced_by
+    target: christian-wolff
+    confidence: documented
+    note: "Knew Leibniz's philosophy largely through him."
+    sources:
+      - 'Wikipedia, Émilie du Châtelet'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Rejected his suggestion that matter might be made to think.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Émilie du Châtelet"'

@@ -1,0 +1,41 @@
+id: nicolas-steno
+name: 'Nicolas Steno'
+alt_names: ['Niels Steensen', 'Niels Stensen']
+kind: scientist
+tier: 3
+born: { year: 1638 }
+died: { year: 1686 }
+origin: { place: 'Copenhagen', modern_country: 'Denmark', coordinates: { lat: 55.68, lon: 12.57 } }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q151722
+summary: >-
+  The Danish anatomist who cut open a shark's head and realised that the 'tongue stones' of Malta
+  were teeth. The earth, he concluded, lies in layers, the oldest at the bottom. He became a
+  Catholic bishop, lived in poverty and gave up science.
+works:
+  - { title: 'Dissertation on a Solid Naturally Contained within a Solid', date: { year: 1669 } }
+image:
+  file: nicolas-steno.png
+  source: https://commons.wikimedia.org/wiki/File:Niels_stensen.png
+  license: public-domain
+  credit: J. P. Trap 1868, derivative work by nagualdesign
+relations:
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Dissected brains and hearts and found that they do not work as he had said.'
+    sources:
+      - 'Wikipedia, Niels Steensen'
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: "Friends in Leiden; after his conversion he published a letter urging the 'reformer of the new philosophy' to turn back."
+    sources:
+      - 'Wikipedia, Niels Steensen'
+  - type: collaborated
+    target: marcello-malpighi
+    confidence: documented
+    note: 'Met him in Rome and admired his work.'
+    sources:
+      - 'Wikipedia, Niels Steensen'

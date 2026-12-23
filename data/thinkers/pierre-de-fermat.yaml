@@ -1,0 +1,41 @@
+id: pierre-de-fermat
+name: 'Pierre de Fermat'
+kind: mathematician
+tier: 3
+born: { year: 1607 }
+died: { year: 1665 }
+origin:
+  { place: 'Beaumont-de-Lomagne', modern_country: 'France', coordinates: { lat: 43.88, lon: 0.99 } }
+eras: [early-modern]
+fields: [mathematics]
+wikidata: Q75655
+summary: >-
+  The Toulouse judge who did mathematics for pleasure and left others to find his proofs. He
+  founded number theory, came close to calculus, showed that light takes the quickest path, and
+  wrote in a margin the theorem that took until 1994 to prove.
+works:
+  - { title: 'Ad locos planos et solidos isagoge', date: { year: 1636 } }
+image:
+  file: pierre-de-fermat.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre_de_Fermat3.jpg
+  license: public-domain
+  credit: Rolland Lefebvre; Musée d'art et d'histoire de Narbonne
+relations:
+  - type: influenced_by
+    target: francois-viete
+    confidence: documented
+    note: "Learned his algebra in Bordeaux from Viète's followers."
+    sources:
+      - 'Wikipedia, Pierre de Fermat'
+  - type: debated
+    target: descartes
+    confidence: documented
+    note: 'Fell out with him over tangents and over the law of refraction.'
+    sources:
+      - 'Wikipedia, Pierre de Fermat'
+  - type: collaborated
+    target: marin-mersenne
+    confidence: documented
+    note: 'Sent his discoveries to Paris through him.'
+    sources:
+      - 'Wikipedia, Pierre de Fermat'
