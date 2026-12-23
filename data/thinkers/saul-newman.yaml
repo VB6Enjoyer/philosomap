@@ -1,0 +1,49 @@
+id: saul-newman
+name: Saul Newman
+kind: philosopher
+tier: 4
+born: { year: 1972 }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, ethics]
+wikidata: Q690477
+summary: >-
+  British political theorist at Goldsmiths who works out a postanarchism, one that has been
+  through Foucault, Lacan and Derrida. The older one trusted in a good human nature waiting under
+  the state. He goes back to Stirner to do without it, and starts from revolt here and now.
+key_ideas:
+  - title: 'Against essences'
+    text: 'If power also makes the people who resist it, there is no pure humanity to appeal to.'
+  - title: 'Insurrection of the self'
+    text: 'Refusing to be governed is a way of living, and need not wait for a plan of the future.'
+works:
+  - { title: 'From Bakunin to Lacan', date: { year: 2001 } }
+  - { title: 'The Politics of Postanarchism', date: { year: 2010 } }
+  - { title: 'Postanarchism', date: { year: 2016 } }
+relations:
+  - type: influenced_by
+    target: stirner
+    confidence: documented
+    note: 'Reads him as the first critic of the human essence that later anarchists relied on.'
+    sources:
+      - "D'Amato, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 142"
+      - 'Annotated bibliography, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 437'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: "Sets his account of power beside Stirner's revolt of the self."
+    sources:
+      - "D'Amato, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 142"
+      - 'Annotated bibliography, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 437'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Used him to look for a place to resist from that is outside power and yet is no human nature.'
+    sources:
+      - 'Saul Newman, From Bakunin to Lacan (2001)'
+  - type: critiqued
+    target: kropotkin
+    confidence: documented
+    note: 'Holds that his natural sociability is one more essence that politics should do without.'
+    sources:
+      - 'Saul Newman, From Bakunin to Lacan (2001)'

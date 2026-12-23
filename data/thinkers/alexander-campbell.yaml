@@ -1,0 +1,42 @@
+id: alexander-campbell
+name: Alexander Campbell
+kind: religious-leader
+tier: 3
+born: { year: 1788 }
+died: { year: 1866 }
+origin:
+  { place: 'Broughshane', modern_country: United Kingdom, coordinates: { lat: 54.89, lon: -6.2 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, politics]
+wikidata: Q3847855
+summary: >-
+  Irish-born preacher who, with his father Thomas, led a movement in the American West to drop
+  creeds and restore the church of the New Testament. The Disciples of Christ and the Churches of
+  Christ both come from it. He spoke against war, but he also argued that the Bible allows
+  slavery.
+key_ideas:
+  - title: 'Back to the first church'
+    text: 'What the New Testament neither commands nor shows should not divide Christians.'
+  - title: 'An address on war'
+    text: 'Nations settle by slaughter what a court could settle, and Christians have no part in it.'
+works:
+  - { title: 'The Christian System', date: { year: 1835 } }
+  - { title: 'Address on War', date: { year: 1848 } }
+image:
+  file: alexander-campbell.png
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Campbell_1788.png
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: debated
+    target: robert-owen
+    confidence: documented
+    note: 'Debated him for eight days in Cincinnati in 1829 on whether all religion is founded on ignorance.'
+    sources:
+      - 'Wikipedia, Alexander Campbell (minister); Debate on the Evidences of Christianity (1829)'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Took from him the rule that churches should require no more than the New Testament plainly does.'
+    sources:
+      - 'Wikipedia, Alexander Campbell (minister)'

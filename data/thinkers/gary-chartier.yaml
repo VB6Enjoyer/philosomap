@@ -1,0 +1,53 @@
+id: gary-chartier
+name: Gary Chartier
+kind: philosopher
+tier: 4
+born: { year: 1966 }
+origin:
+  {
+    place: 'Glendale, California',
+    modern_country: United States,
+    coordinates: { lat: 34.15, lon: -118.26 },
+  }
+eras: [contemporary]
+schools: [anarchist, left-libertarian, individualist-anarchist]
+fields: [law, politics, ethics]
+wikidata: Q5524832
+summary: >-
+  American legal scholar and theologian who defends markets without a state and without
+  capitalism, by which he means rule by bosses and privileged owners. He starts from natural law
+  and borrows his economics from the individualist anarchists. With Chad Van Schoelandt he edited
+  the Routledge handbook of anarchist thought.
+key_ideas:
+  - title: 'Property as a tool'
+    text: 'Rules of ownership are just when they serve many goods at once, such as peace, freedom and responsibility. No one thing grounds them.'
+  - title: 'Markets, not capitalism'
+    text: 'Free exchange would undo much of the wealth and hierarchy that people now blame on it.'
+works:
+  - { title: 'Economic Justice and Natural Law', date: { year: 2009 } }
+  - { title: 'The Conscience of an Anarchist', date: { year: 2011 } }
+  - { title: 'Anarchy and Legal Order', date: { year: 2013 } }
+image:
+  file: gary-chartier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gary_Chartier_by_Gage_Skidmore.jpg
+  license: cc-by-sa-3.0
+  credit: Gage Skidmore
+relations:
+  - type: influenced_by
+    target: kevin-carson
+    confidence: documented
+    note: 'His work showed Chartier how to be of the left and against the state at once.'
+    sources:
+      - 'Wikipedia, Gary Chartier'
+  - type: influenced_by
+    target: john-finnis
+    confidence: documented
+    note: 'Builds on his list of basic goods and his account of what is reasonable, and draws an anarchism from it that Finnis would not accept.'
+    sources:
+      - 'Gary Chartier, Anarchy and Legal Order (2013)'
+  - type: collaborated
+    target: roderick-long
+    confidence: documented
+    note: 'Long wrote the survey of the anarchist landscape for his handbook.'
+    sources:
+      - 'Roderick T. Long, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), pp. 28–38'

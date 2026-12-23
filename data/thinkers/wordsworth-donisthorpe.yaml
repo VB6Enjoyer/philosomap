@@ -1,0 +1,44 @@
+id: wordsworth-donisthorpe
+name: Wordsworth Donisthorpe
+kind: writer
+tier: 4
+born: { year: 1847 }
+died: { year: 1914 }
+origin: { place: 'Leeds', modern_country: United Kingdom, coordinates: { lat: 53.8, lon: -1.55 } }
+eras: [nineteenth-century]
+schools: [individualist-anarchist]
+fields: [politics, law, economics]
+wikidata: Q1584954
+summary: >-
+  English barrister who filmed ten frames of Trafalgar Square in 1890, some years before the
+  Lumières, and played chess. In politics he was an individualist who edited Jus for the Liberty
+  and Property Defence League until it found him too thorough, and then wrote for Tucker's Liberty
+  from London.
+key_ideas:
+  - title: 'Labour capitalisation'
+    text: 'Workers should share the risks and profits of a firm in place of drawing wages.'
+  - title: 'Where to draw the line'
+    text: 'No principle says exactly how far law should go. Experience has steadily been pushing it back.'
+works:
+  - { title: 'Principles of Plutology', date: { year: 1876 } }
+  - { title: 'Individualism: A System of Politics', date: { year: 1889 } }
+  - { title: 'Law in a Free State', date: { year: 1895 } }
+image:
+  file: wordsworth-donisthorpe.png
+  source: https://commons.wikimedia.org/wiki/File:Wordsworth_Donisthorpe_(2).png
+  license: public-domain
+  credit: Неизвестный фотограф конца XIX века.
+relations:
+  - type: collaborated
+    target: benjamin-tucker
+    confidence: documented
+    note: 'Wrote for Liberty from London. Tucker counted him, with Molinari and Herbert, among those who were anarchists or nearly.'
+    sources:
+      - 'Wendy McElroy, The Culture of Individualist Anarchism in Late Nineteenth-Century America, Journal of Libertarian Studies 5:3 (1981), p. 294'
+      - 'Roderick T. Long, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), pp. 31, 35'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: scholarly
+    note: 'Began from his individualism and asked how far it could be carried in law.'
+    sources:
+      - 'Wordsworth Donisthorpe, Individualism: A System of Politics (1889)'

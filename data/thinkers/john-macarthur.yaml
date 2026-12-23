@@ -1,0 +1,46 @@
+id: john-macarthur
+name: John MacArthur
+kind: religious-leader
+tier: 4
+born: { year: 1939 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'Los Angeles, California',
+    modern_country: United States,
+    coordinates: { lat: 34.05, lon: -118.24 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-religion]
+wikidata: Q3240738
+summary: >-
+  American pastor who preached through the New Testament verse by verse for more than forty years
+  at one church in California, and reached many more by radio. He taught that faith without
+  obedience is no faith, and that Paul forbids Christians to rebel, and he concluded that the
+  American Revolution had broken that rule.
+key_ideas:
+  - title: 'Lordship salvation'
+    text: 'Nobody can take Jesus as saviour and leave out obeying him.'
+  - title: 'Submit to every ruler'
+    text: 'He read Romans 13 as leaving no right of revolution, even against a bad government.'
+works:
+  - { title: 'The Gospel According to Jesus', date: { year: 1988 } }
+  - { title: 'The MacArthur Study Bible', date: { year: 1997 } }
+image:
+  file: john-macarthur.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_F._MacArthur_1.JPG
+  license: cc-by-3.0
+  credit: IslandsEnd
+relations:
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Reads Romans 13 as a ban on all rebellion, the American one included.'
+    sources:
+      - 'Romans 13 (Libertarian Christian Institute), pdf p. 27'
+  - type: influenced_by
+    target: john-calvin
+    confidence: documented
+    note: 'Defended his doctrine of election from the pulpit, though he baptised only believers.'
+    sources:
+      - 'Wikipedia, John F. MacArthur'

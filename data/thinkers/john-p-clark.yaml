@@ -1,0 +1,61 @@
+id: john-p-clark
+name: John P. Clark
+alt_names: ['Max Cafard']
+kind: philosopher
+tier: 4
+born: { year: 1945 }
+origin:
+  {
+    place: 'New Orleans, Louisiana',
+    modern_country: United States,
+    coordinates: { lat: 29.95, lon: -90.07 },
+  }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics, ethics]
+wikidata: Q90253425
+summary: >-
+  American philosopher from New Orleans who began with studies of Godwin and Stirner. He was for
+  years an ally of Murray Bookchin and then his critic, and translated Élisée Reclus. He looks for
+  anarchy in communities that already exist, down to the ones that formed after Hurricane Katrina.
+key_ideas:
+  - title: 'The impossible community'
+    text: 'A free society grows from small groups that already live by mutual care, and has to be imagined before it seems possible.'
+  - title: 'Dialectical social ecology'
+    text: 'Persons and communities make one another, so there is no gulf between personal and social freedom.'
+works:
+  - { title: "Max Stirner's Egoism", date: { year: 1976 } }
+  - { title: 'The Philosophical Anarchism of William Godwin', date: { year: 1977 } }
+  - { title: 'The Impossible Community', date: { year: 2013 } }
+image:
+  file: john-p-clark.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anarchist_John_P._Clark.jpg
+  license: cc-by-2.0
+  credit: Bart Everson
+relations:
+  - type: critiqued
+    target: stirner
+    confidence: documented
+    note: "His first book finds that Stirner's ego is an abstraction as empty as the ones he attacked."
+    sources:
+      - "D'Amato, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 146"
+      - 'Wikipedia, John P. Clark'
+  - type: critiqued
+    target: bookchin
+    confidence: documented
+    note: 'Broke with him in the nineties, and calls the unbridgeable chasm he drew between social and lifestyle anarchism undialectical.'
+    sources:
+      - 'Roderick T. Long, in The Routledge Handbook of Anarchy and Anarchist Thought, ed. Gary Chartier and Chad Van Schoelandt (2021), p. 35'
+      - 'Wikipedia, John P. Clark'
+  - type: influenced_by
+    target: elisee-reclus
+    confidence: documented
+    note: 'Translated him, and takes from him the notion that humanity is nature becoming aware of itself.'
+    sources:
+      - 'Wikipedia, John P. Clark'
+  - type: influenced_by
+    target: godwin
+    confidence: documented
+    note: 'Wrote an early study of his philosophical anarchism.'
+    sources:
+      - 'Wikipedia, John P. Clark'

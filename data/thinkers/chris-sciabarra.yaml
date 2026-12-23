@@ -1,0 +1,57 @@
+id: chris-sciabarra
+name: Chris Matthew Sciabarra
+kind: philosopher
+tier: 4
+born: { year: 1960 }
+origin:
+  {
+    place: 'Brooklyn, New York',
+    modern_country: United States,
+    coordinates: { lat: 40.65, lon: -73.95 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q5107373
+summary: >-
+  American political theorist who wrote on Hayek, Rand and Rothbard with the tools of dialectics,
+  the art of keeping context, which he learned from a Marxist teacher. A libertarian who looks
+  only at laws, and not at culture and character, will not understand how freedom is lost.
+key_ideas:
+  - title: 'Dialectical libertarianism'
+    text: 'See each issue from many sides and as part of a changing whole, and never tear freedom from what supports it.'
+  - title: 'Rand the Russian'
+    text: 'Her habit of refusing every pair of false alternatives comes from the thought of her Petrograd youth.'
+works:
+  - { title: 'Marx, Hayek, and Utopia', date: { year: 1995 } }
+  - { title: 'Ayn Rand: The Russian Radical', date: { year: 1995 } }
+  - { title: 'Total Freedom', date: { year: 2000 } }
+image:
+  file: chris-sciabarra.jpg
+  source: https://commons.wikimedia.org/wiki/File:ChrisSciabarraConeyIsland.jpg
+  license: cc-by-sa-4.0
+  credit: Photographer; Chris Matthew Sciabarra
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Sees him as a dialectical thinker who agrees with Marx that society cannot be redesigned from outside.'
+    sources:
+      - 'Chris Matthew Sciabarra, Marx, Hayek, and Utopia (1995)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Takes his method of tracing relations and leaves his communism.'
+    sources:
+      - 'Chris Matthew Sciabarra, Marx, Hayek, and Utopia (1995)'
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Traces her way of thinking to the Russian philosophy of her student years.'
+    sources:
+      - 'Chris Matthew Sciabarra, Ayn Rand: The Russian Radical (1995)'
+  - type: critiqued
+    target: rothbard
+    confidence: documented
+    note: 'Says that in setting market and state wholly against each other he lost sight of how they are tangled.'
+    sources:
+      - 'Chris Matthew Sciabarra, Total Freedom (2000)'

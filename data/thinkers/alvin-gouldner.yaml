@@ -1,0 +1,55 @@
+id: alvin-gouldner
+name: Alvin Gouldner
+kind: sociologist
+tier: 3
+born: { year: 1920 }
+died: { year: 1980 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q449283
+summary: >-
+  American sociologist who studied a strike in a gypsum mine before turning on his own profession,
+  which he said took the welfare state's view of the world for science. In his last books he
+  argued that intellectuals and technicians were becoming a new class, better than the old one and
+  just as selfish.
+key_ideas:
+  - title: 'A flawed universal class'
+    text: 'The educated own a culture that pays them, and speak for everybody while they serve themselves.'
+  - title: 'Reflexive sociology'
+    text: 'Whoever studies society should ask what their own position leads them to miss.'
+works:
+  - { title: 'Patterns of Industrial Bureaucracy', date: { year: 1954 } }
+  - { title: 'The Coming Crisis of Western Sociology', date: { year: 1970 } }
+  - { title: 'The Future of Intellectuals and the Rise of the New Class', date: { year: 1979 } }
+relations:
+  - type: studied_under
+    target: robert-k-merton
+    confidence: documented
+    note: 'Was trained by him at Columbia.'
+    sources:
+      - 'Wikipedia, Alvin Ward Gouldner'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Called himself a Marxist outlaw, who applied Marx's questions to Marxism."
+    sources:
+      - 'Alvin Gouldner, The Two Marxisms (1980)'
+  - type: critiqued
+    target: talcott-parsons
+    confidence: documented
+    note: 'Took him apart in The Coming Crisis of Western Sociology as the thinker of a contented society.'
+    sources:
+      - 'Wikipedia, Alvin Ward Gouldner'
+  - type: influenced_by
+    target: bakunin
+    confidence: scholarly
+    note: 'Granted that he had been the first to see the new class coming.'
+    sources:
+      - 'Alvin Gouldner, The Future of Intellectuals and the Rise of the New Class (1979)'
+      - 'Karl Marx, Glosas marginales sobre la obra de Bakunin (Spanish edition), pdf p. 154'
