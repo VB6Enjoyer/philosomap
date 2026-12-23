@@ -1,0 +1,51 @@
+id: richard-epstein
+name: Richard Epstein
+kind: philosopher
+tier: 3
+born: { year: 1943 }
+origin:
+  {
+    place: 'Brooklyn, New York',
+    modern_country: United States,
+    coordinates: { lat: 40.65, lon: -73.95 },
+  }
+eras: [contemporary]
+fields: [law, economics, politics]
+wikidata: Q7323685
+summary: >-
+  American legal scholar at Chicago and New York University. Takings argued that much of the
+  regulatory state seizes property without paying for it, which the Fifth Amendment forbids. He
+  defends strong patents as well as strong title to land. In 2020 he forecast very few American
+  deaths from Covid-19 and was badly wrong.
+key_ideas:
+  - title: 'Regulation as taking'
+    text: 'To limit what an owner may do is to take part of the property, and calls for compensation.'
+  - title: 'Simple rules'
+    text: 'A complex world is best governed by a few plain rules: self-ownership, first possession, contract, and redress for harm.'
+works:
+  - { title: 'Takings: Private Property and the Power of Eminent Domain', date: { year: 1985 } }
+  - { title: 'Simple Rules for a Complex World', date: { year: 1995 } }
+image:
+  file: richard-epstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Epsteinatgmu.jpg
+  license: cc-by-sa-3.0
+  credit: Kat Walsh
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Reads the takings clause through his account of property and of what a government is for.'
+    sources:
+      - 'Richard Epstein, Takings (1985), ch. 2'
+  - type: debated
+    target: antonin-scalia
+    confidence: documented
+    note: 'Debated him in 1984 on whether judges should protect economic liberty, which Scalia thought a dangerous invitation.'
+    sources:
+      - 'Wikipedia, Roger Pilon'
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: 'Shares his trust in a few general rules, while leaving the state more room to compel and pay.'
+    sources:
+      - 'Richard Epstein, Simple Rules for a Complex World (1995)'

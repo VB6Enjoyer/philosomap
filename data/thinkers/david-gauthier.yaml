@@ -1,0 +1,42 @@
+id: david-gauthier
+name: David Gauthier
+kind: philosopher
+tier: 3
+born: { year: 1932 }
+died: { year: 2023 }
+origin: { place: 'Toronto', modern_country: Canada, coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, politics]
+wikidata: Q1174527
+summary: >-
+  Canadian philosopher who set out to derive morality from self-interest. In Morals by Agreement
+  he argued, with the tools of game theory, that people out for their own good would still bind
+  themselves to fair terms, because those known to keep faith are offered better bargains.
+key_ideas:
+  - title: 'Constrained maximisation'
+    text: 'Someone disposed to cooperate with other cooperators does better than someone who cheats when it pays.'
+  - title: 'Dividing the gains'
+    text: 'Rational bargainers settle where the largest concession anyone must make is as small as possible.'
+works:
+  - { title: 'The Logic of Leviathan', date: { year: 1969 } }
+  - { title: 'Morals by Agreement', date: { year: 1986 } }
+relations:
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Wrote a book on Leviathan and kept its project: show the self-interested that they have reason to be just.'
+    sources:
+      - 'Wikipedia, David Gauthier'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Used his proviso, that one may not better oneself by worsening others, to fix where bargaining begins.'
+    sources:
+      - 'David Gauthier, Morals by Agreement (1986), ch. 7'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Denied that talents are a common stock to be shared out behind a veil: bargainers know who they are.'
+    sources:
+      - 'David Gauthier, Morals by Agreement (1986), ch. 8'

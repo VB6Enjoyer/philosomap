@@ -1,0 +1,55 @@
+id: henry-veatch
+name: Henry Babcock Veatch
+kind: philosopher
+tier: 3
+born: { year: 1911 }
+died: { year: 1999 }
+origin:
+  {
+    place: 'Evansville, Indiana',
+    modern_country: United States,
+    coordinates: { lat: 37.97, lon: -87.56 },
+  }
+eras: [contemporary]
+fields: [ethics, logic, metaphysics]
+wikidata: Q5717655
+summary: >-
+  American philosopher who defended Aristotle and Aquinas through the decades when the English-
+  speaking profession had little time for either. Rational Man offered Aristotle's ethics to
+  general readers as an answer to existentialism, and his later work drew natural rights from
+  human nature.
+key_ideas:
+  - title: 'Living well as a skill'
+    text: 'A good human life is something to be done with intelligence, and can be done well or badly like any other work.'
+  - title: 'An ontology of morals'
+    text: 'What is good for a being depends on what it is, so ethics cannot do without an account of nature.'
+works:
+  - { title: 'Rational Man', date: { year: 1962 } }
+  - { title: 'Two Logics', date: { year: 1969 } }
+  - { title: 'For an Ontology of Morals', date: { year: 1971 } }
+  - { title: 'Human Rights: Fact or Fancy?', date: { year: 1985 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Offered his ethics as a guide to living for modern readers, not as a museum piece.'
+    sources:
+      - 'Wikipedia, Henry Babcock Veatch'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Was an authority on him and drew his realism and his natural law from the same source.'
+    sources:
+      - 'Wikipedia, Henry Babcock Veatch'
+  - type: critiqued
+    target: moore
+    confidence: documented
+    note: 'Turned back the charge that ethics commits a fallacy when it draws what is good from what a thing is.'
+    sources:
+      - 'Henry B. Veatch, For an Ontology of Morals (1971)'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Opposed the transcendental turn, which makes the world answer to our concepts and leaves ethics hanging on the will.'
+    sources:
+      - 'Wikipedia, Henry Babcock Veatch'

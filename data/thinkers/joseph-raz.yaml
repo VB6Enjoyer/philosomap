@@ -1,0 +1,62 @@
+id: joseph-raz
+name: Joseph Raz
+kind: philosopher
+tier: 3
+born: { year: 1939 }
+died: { year: 2022 }
+origin: { place: 'Haifa', modern_country: Israel, coordinates: { lat: 32.79, lon: 34.99 } }
+eras: [contemporary]
+schools: [analytic, legal-positivist]
+fields: [law, ethics, politics]
+wikidata: Q1380371
+summary: >-
+  Israeli philosopher of law at Oxford, Hart's pupil and the most rigorous of the later legal
+  positivists. Law claims authority, he argued, so it must be possible to know what it says
+  without reopening the moral questions it was meant to settle. In politics he held that a liberal
+  state may favour good ways of life.
+key_ideas:
+  - title: 'Authority as service'
+    text: 'Someone has authority over us when we do better at what we ought to do by following them than by judging each case.'
+  - title: 'Exclusionary reasons'
+    text: 'A rule or promise is a reason to act and also a reason not to act on certain other reasons.'
+  - title: 'Autonomy needs good options'
+    text: 'Choosing between bad lives is not freedom worth the name, so the state may help the good ones to exist.'
+works:
+  - { title: 'The Authority of Law', date: { year: 1979 } }
+  - { title: 'The Morality of Freedom', date: { year: 1986 } }
+image:
+  file: joseph-raz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Raz_-_20090224.jpg
+  license: cc-by-sa-3.0
+  credit: LawSociety98.; Own work.
+relations:
+  - type: studied_under
+    target: h-l-a-hart
+    confidence: documented
+    note: 'Came to Oxford at his urging, wrote the thesis under him, and later edited his papers.'
+    sources:
+      - 'Wikipedia, Joseph Raz'
+  - type: critiqued
+    target: dworkin
+    confidence: documented
+    note: 'Held against him that judges may be bound to use morality without that morality being law already.'
+    sources:
+      - 'Joseph Raz, Legal Principles and the Limits of Law (1972)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Denied that a state can or should be neutral between ways of living.'
+    sources:
+      - 'Joseph Raz, The Morality of Freedom (1986), chs. 5–6'
+  - type: critiqued
+    target: lon-fuller
+    confidence: documented
+    note: 'Compared his inner morality to the sharpness of a knife: a virtue of the tool, fit for good and evil uses.'
+    sources:
+      - 'Joseph Raz, The Rule of Law and Its Virtue (1977)'
+  - type: influenced_by
+    target: hans-kelsen
+    confidence: documented
+    note: 'Learned from his account of legal systems and rejected the basic norm.'
+    sources:
+      - 'Joseph Raz, The Concept of a Legal System (1970)'

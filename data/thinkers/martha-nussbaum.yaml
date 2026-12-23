@@ -1,0 +1,84 @@
+id: martha-nussbaum
+name: Martha Nussbaum
+kind: philosopher
+tier: 2
+born: { year: 1947 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [ethics, politics, law, literature]
+wikidata: Q235470
+summary: >-
+  American philosopher and classicist at Chicago. From the Greek tragedians she took the thought
+  that a good life lies open to luck, and from Aristotle the question of what people need in order
+  to flourish. With Amartya Sen she shaped the capabilities approach to justice and development.
+key_ideas:
+  - title: 'The capabilities approach'
+    text: 'Ask what each person is actually able to do and be, and secure to all of them a threshold of the central ones.'
+  - title: 'Emotions as judgements'
+    text: 'Grief or anger holds that something matters and has happened, so an emotion can be reasonable or mistaken.'
+  - title: 'The fragility of goodness'
+    text: 'Love, friendship and politics are part of living well, and all can be destroyed by what we do not control.'
+works:
+  - { title: 'The Fragility of Goodness', date: { year: 1986 } }
+  - { title: 'Upheavals of Thought', date: { year: 2001 } }
+  - { title: 'Frontiers of Justice', date: { year: 2006 } }
+  - { title: 'Creating Capabilities', date: { year: 2011 } }
+image:
+  file: martha-nussbaum.jpg
+  source: https://commons.wikimedia.org/wiki/File:Martha_Nussbaum_wikipedia_10-10.jpg
+  license: cc-by-sa-3.0
+  credit: Robin Holland (website); Photo file provided by Robin Holland
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Found in him a question that Kant and Mill pass over, what a human being needs in order to live well.'
+    sources:
+      - 'Wikipedia, Martha Nussbaum'
+  - type: collaborated
+    target: amartya-sen
+    confidence: documented
+    note: 'Worked with him in Helsinki on the quality of life. Unlike him, she drew up a list of the capabilities that every state must secure.'
+    sources:
+      - 'Martha Nussbaum and Amartya Sen (eds.), The Quality of Life (1993)'
+  - type: critiqued
+    target: judith-butler
+    confidence: documented
+    note: "Charged in The Professor of Parody that Butler's theory offers hungry or beaten women nothing beyond clever gestures."
+    sources:
+      - 'Martha Nussbaum, The Professor of Parody (The New Republic, 1999)'
+  - type: critiqued
+    target: allan-bloom
+    confidence: documented
+    note: 'Reviewed The Closing of the American Mind as bad scholarship in the service of an elite.'
+    sources:
+      - 'Wikipedia, Martha Nussbaum'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Kept much of his liberalism but argued that a contract among equals leaves out the disabled, foreigners and animals.'
+    sources:
+      - 'Martha Nussbaum, Frontiers of Justice (2006)'
+  - type: influenced_by
+    target: seneca
+    confidence: documented
+    note: "Studied his and the other Stoics' account of the passions, and built her own theory of emotion on it."
+    sources:
+      - 'Martha Nussbaum, The Therapy of Desire (1994)'
+  - type: debated
+    target: posner
+    confidence: documented
+    note: 'A colleague at Chicago with whom she argued over whether moral philosophy is of any use to judges.'
+    sources:
+      - 'Wikipedia, Martha Nussbaum'
+  - type: critiqued
+    target: catharine-mackinnon
+    confidence: documented
+    note: 'Accepted her account of how law hides the subjection of women, but thought its best tools were liberal ones.'
+    sources:
+      - 'Wikipedia, Martha Nussbaum'

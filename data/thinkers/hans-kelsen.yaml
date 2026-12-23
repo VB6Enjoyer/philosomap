@@ -1,0 +1,57 @@
+id: hans-kelsen
+name: Hans Kelsen
+kind: philosopher
+tier: 2
+born: { year: 1881 }
+died: { year: 1973 }
+origin: { place: 'Prague', modern_country: Czech Republic, coordinates: { lat: 50.08, lon: 14.42 } }
+eras: [nineteenth-century, contemporary]
+schools: [legal-positivist]
+fields: [law, politics]
+wikidata: Q84165
+summary: >-
+  Austrian jurist who wanted a science of law free of morals, politics and sociology. A rule is
+  valid because a higher rule allows it, up to a basic norm that has to be presupposed. He drafted
+  much of Austria's constitution of 1920 with its constitutional court, and was driven out of
+  Cologne by the Nazis.
+key_ideas:
+  - title: 'The pure theory of law'
+    text: 'Describe the law as it is, as a system of norms, and leave its justice to be judged elsewhere.'
+  - title: 'The basic norm'
+    text: 'Every legal order rests in the end on something that is assumed and cannot itself be enacted.'
+  - title: 'A court to guard the constitution'
+    text: 'If a statute breaks the constitution, judges set apart for the task should strike it down.'
+works:
+  - { title: 'On the Essence and Value of Democracy', date: { year: 1920 } }
+  - { title: 'Pure Theory of Law', date: { year: 1934 } }
+  - { title: 'General Theory of Law and State', date: { year: 1945 } }
+image:
+  file: hans-kelsen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Kelsen_(1881%E2%80%931973)_~1930_%C2%A9_Georg_Fayer_(1892%E2%80%931950)_OeNB_8026867.jpg
+  license: public-domain
+  credit: Georg Fayer
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Modelled the basic norm on his question what must be presupposed for a science to be possible.'
+    sources:
+      - 'Hans Kelsen, Pure Theory of Law (1934)'
+  - type: debated
+    target: carl-schmitt
+    confidence: documented
+    note: 'Disputed who guards the constitution. Schmitt said the president, Kelsen a court. In 1933 the president helped bury it.'
+    sources:
+      - 'Wikipedia, Hans Kelsen'
+  - type: critiqued
+    target: eric-voegelin
+    confidence: documented
+    note: "Wrote a book against his former student's New Science of Politics, and in the end did not publish it."
+    sources:
+      - 'Wikipedia, Hans Kelsen'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Called the withering away of the state a utopia, and communist legal theory a servant of its government.'
+    sources:
+      - 'Hans Kelsen, The Communist Theory of Law (1955)'

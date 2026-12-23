@@ -1,0 +1,39 @@
+id: mancur-olson
+name: Mancur Olson
+kind: economist
+tier: 2
+born: { year: 1932 }
+died: { year: 1998 }
+origin:
+  {
+    place: 'Grand Forks, North Dakota',
+    modern_country: United States,
+    coordinates: { lat: 47.93, lon: -97.03 },
+  }
+eras: [contemporary]
+schools: [public-choice]
+fields: [economics, politics, history]
+wikidata: Q519898
+summary: >-
+  American economist who overturned the idea that people with a common interest will act on it.
+  Each member of a large group gains by letting the others do the work, so small groups with much
+  at stake outdo the public. He used this to explain lobbies, the decline of nations and the birth
+  of states.
+key_ideas:
+  - title: 'The logic of collective action'
+    text: 'A large group will not get what all its members want unless they are paid, or made, to take part.'
+  - title: 'The stationary bandit'
+    text: 'A robber who settles down has reason to tax less than everything and to keep the peace, and so becomes a king.'
+  - title: 'Why nations decline'
+    text: 'The longer a country is stable, the more its lobbies pile up and slow it down.'
+works:
+  - { title: 'The Logic of Collective Action', date: { year: 1965 } }
+  - { title: 'The Rise and Decline of Nations', date: { year: 1982 } }
+  - { title: 'Power and Prosperity', date: { year: 2000 } }
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Turned his logic on him: a rational worker would leave the revolution to others, so class interest does not explain class action.'
+    sources:
+      - 'Mancur Olson, The Logic of Collective Action (1965), ch. 4'
