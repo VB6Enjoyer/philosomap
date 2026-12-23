@@ -1,0 +1,54 @@
+id: auguste-blanqui
+name: 'Auguste Blanqui'
+kind: statesman
+tier: 2
+born: { year: 1805 }
+died: { year: 1881 }
+origin:
+  { place: 'Puget-Théniers', modern_country: 'France', coordinates: { lat: 43.95, lon: 6.89 } }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q309722
+summary: >-
+  The Prisoner: he spent more than thirty years behind bars, under every government that France
+  had in his life. A small band, armed and sworn to silence, would take the state and then teach
+  the people to be free. It never worked, and never put him off. On the day of the Commune he was
+  in a cell again; there he wrote that the stars repeat us for ever.
+key_ideas:
+  - title: 'Seizure by the few'
+    text: 'Do not wait for the crowd. Take the town hall, and the crowd will come.'
+  - title: 'Neither God nor master'
+    text: 'The title of his last newspaper, which the anarchists took up.'
+works:
+  - { title: 'Instructions for an Armed Uprising', date: { year: 1868 } }
+  - { title: 'Eternity by the Stars', date: { year: 1872 } }
+image:
+  file: auguste-blanqui.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louis_Auguste_Blanqui.JPG
+  license: public-domain
+  credit: Eugène Appert
+relations:
+  - type: influenced_by
+    target: philippe-buonarroti
+    confidence: documented
+    note: 'Learned from him how to conspire.'
+    sources:
+      - 'Wikipedia, Louis Auguste Blanqui'
+  - type: influenced_by
+    target: gracchus-babeuf
+    confidence: documented
+    note: 'Carried on the Conspiracy of the Equals by the same means.'
+    sources:
+      - 'Wikipedia, Philippe Buonarroti'
+  - type: critiqued
+    target: louis-blanc
+    confidence: documented
+    note: 'Named him among the traitors of 1848, who had talked while the workers waited.'
+    sources:
+      - 'Auguste Blanqui, Avis au peuple (1851)'
+  - type: critiqued
+    target: proudhon
+    confidence: scholarly
+    note: 'Had no patience with banks of exchange while the enemy held the cannon.'
+    sources:
+      - 'Auguste Blanqui, Critique sociale (1885)'

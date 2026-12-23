@@ -1,0 +1,54 @@
+id: alfred-tarski
+name: 'Alfred Tarski'
+kind: mathematician
+tier: 2
+born: { year: 1901 }
+died: { year: 1983 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [logic, mathematics, philosophy-of-language]
+wikidata: Q207534
+summary: >-
+  The logician who said what truth is, for languages clean enough to bear it: 'snow is white' is
+  true if and only if snow is white. Born Teitelbaum in Warsaw, he was at a congress in America
+  when the war broke out, and most of his family were murdered. At Berkeley he made logic a
+  science with an army of students.
+key_ideas:
+  - title: 'Truth in a language above'
+    text: "No rich language can define its own truth without the liar's paradox. It takes a language one step up."
+works:
+  - { title: 'The Concept of Truth in Formalized Languages', date: { year: 1933 } }
+  - { title: 'Introduction to Logic', date: { year: 1936 } }
+  - { title: 'The Semantic Conception of Truth', date: { year: 1944 } }
+relations:
+  - type: studied_under
+    target: stanislaw-lesniewski
+    confidence: documented
+    note: 'His only doctoral student; they later grew apart.'
+    sources:
+      - 'Wikipedia, Alfred Tarski'
+  - type: studied_under
+    target: jan-lukasiewicz
+    confidence: documented
+    note: 'Learned logic from him in Warsaw, and wrote with him.'
+    sources:
+      - 'Wikipedia, Alfred Tarski'
+  - type: studied_under
+    target: tadeusz-kotarbinski
+    confidence: documented
+    note: 'Dedicated his papers to him as his teacher.'
+    sources:
+      - 'Wikipedia, Alfred Tarski'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Admired his logic of relations.'
+    sources:
+      - 'Wikipedia, Alfred Tarski'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Said that his definition gives an exact form to Aristotle's: to say of what is that it is, is true."
+    sources:
+      - 'Alfred Tarski, The Semantic Conception of Truth (1944)'

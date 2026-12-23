@@ -1,0 +1,62 @@
+id: bernard-williams
+name: 'Bernard Williams'
+kind: philosopher
+tier: 3
+born: { year: 1929 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Westcliff-on-Sea',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.54, lon: 0.69 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, politics, history]
+wikidata: Q345641
+summary: >-
+  The quickest mind of his Oxford year, who spent it showing that moral theory is not serious
+  enough about life. A man who can save his wife, or a stranger, and stops to ask if duty allows
+  it, has had one thought too many. He flew Spitfires and chaired Britain's committee on
+  pornography.
+key_ideas:
+  - title: 'Integrity'
+    text: 'A theory that asks me to drop my deepest commitments whenever the sums say so has no room for a person.'
+  - title: 'Moral luck'
+    text: 'We judge the driver who hit a child otherwise than the one who might have. Morality says that we should not.'
+works:
+  - { title: 'Problems of the Self', date: { year: 1973 } }
+  - { title: 'Moral Luck', date: { year: 1981 } }
+  - { title: 'Ethics and the Limits of Philosophy', date: { year: 1985 } }
+  - { title: 'Truth and Truthfulness', date: { year: 2002 } }
+relations:
+  - type: studied_under
+    target: r-m-hare
+    confidence: documented
+    note: 'His tutor, against whom he sharpened himself.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Bernard Williams"'
+  - type: studied_under
+    target: gilbert-ryle
+    confidence: documented
+    note: 'Another of his Oxford teachers, who said that Williams understood your point before you did.'
+    sources:
+      - 'Wikipedia, Bernard Williams'
+  - type: debated
+    target: smart
+    confidence: documented
+    note: 'They argued for and against utilitarianism in one small book.'
+    sources:
+      - 'Wikipedia, Bernard Williams'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'The purest picture of morality that there is, he said, and one that no one could live.'
+    sources:
+      - 'Wikipedia, Bernard Williams'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Late in life took over his way of asking where our values come from.'
+    sources:
+      - 'Wikipedia, Bernard Williams'

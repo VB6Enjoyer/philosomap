@@ -1,0 +1,44 @@
+id: jacques-bainville
+name: 'Jacques Bainville'
+kind: writer
+tier: 4
+born: { year: 1879 }
+died: { year: 1936 }
+origin: { place: 'Vincennes', modern_country: 'France', coordinates: { lat: 48.85, lon: 2.44 } }
+eras: [contemporary]
+schools: [action-francaise]
+fields: [history, politics]
+wikidata: Q966894
+summary: >-
+  The cool head of the Action Française, a historian without illusions or footnotes. In 1920 he
+  wrote of Versailles that it was too mild for what was harsh in it: it left Germany whole and
+  gave it a reason for revenge. He described the steps to the next war, and they came nearly in
+  his order.
+works:
+  - { title: 'The Political Consequences of the Peace', date: { year: 1920 } }
+  - { title: 'History of France', date: { year: 1924 } }
+  - { title: 'Napoleon', date: { year: 1931 } }
+image:
+  file: jacques-bainville.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jacques_Bainville_-_photo_Fr%C3%A9d%C3%A9ric_Boissonnas_(cropped).jpg
+  license: public-domain
+  credit: Frédéric Boissonnas
+relations:
+  - type: influenced_by
+    target: charles-maurras
+    confidence: documented
+    note: 'Won by him for the king in 1900; the rest of his life went by in his paper.'
+    sources:
+      - 'Wikipedia, Jacques Bainville'
+  - type: influenced_by
+    target: maurice-barres
+    confidence: documented
+    note: 'His first guide.'
+    sources:
+      - 'Wikipedia, Jacques Bainville'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Answered his book on the money of the peace with one on its politics.'
+    sources:
+      - 'Wikipedia, Jacques Bainville'

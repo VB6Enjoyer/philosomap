@@ -1,0 +1,41 @@
+id: patricia-churchland
+name: 'Patricia Churchland'
+kind: philosopher
+tier: 4
+born: { year: 1943 }
+origin: { place: 'Oliver', modern_country: 'Canada', coordinates: { lat: 49.18, lon: -119.55 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, ethics, psychology]
+wikidata: Q242616
+summary: >-
+  The farm girl from British Columbia who, tired of arguing about the mind, went to medical school
+  to look at brains. Philosophers who ignore neuroscience, she says, are like doctors who ignore
+  the heart. Morality began, on her account, with mothers who care for their young.
+works:
+  - { title: 'Neurophilosophy', date: { year: 1986 } }
+  - { title: 'Braintrust', date: { year: 2011 } }
+image:
+  file: patricia-churchland.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patricia_Churchland,_2015_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Vera de Kok
+relations:
+  - type: collaborated
+    target: paul-churchland
+    confidence: documented
+    note: 'Husband and wife, who worked out their view of mind and brain together.'
+    sources:
+      - 'Wikipedia, Patricia Churchland'
+  - type: influenced_by
+    target: quine
+    confidence: documented
+    note: 'Took from him that philosophy has no ground of its own apart from science.'
+    sources:
+      - 'Patricia Churchland, Neurophilosophy (1986)'
+  - type: critiqued
+    target: chalmers
+    confidence: documented
+    note: 'Called his hard problem a hornswoggle: we do not know yet what will be hard.'
+    sources:
+      - 'Patricia Churchland, The Hornswoggle Problem (1996)'

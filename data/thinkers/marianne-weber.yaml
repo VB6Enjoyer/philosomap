@@ -1,0 +1,49 @@
+id: marianne-weber
+name: 'Marianne Weber'
+kind: sociologist
+tier: 4
+born: { year: 1870 }
+died: { year: 1954 }
+origin:
+  { place: 'Oerlinghausen', modern_country: 'Germany', coordinates: { lat: 51.97, lon: 8.67 } }
+eras: [nineteenth-century, contemporary]
+fields: [law, ethics, history]
+wikidata: Q66916
+summary: >-
+  The writer and jurist of the German women's movement who is still mostly met as a wife. Her book
+  on marriage and law followed husbands' power from Rome on. In 1919 she was among the first women
+  to speak in a German parliament. After Max's death she put his masterpiece together from piles
+  of paper.
+works:
+  - { title: 'Wife and Mother in the Development of Law', date: { year: 1907 } }
+  - { title: 'Max Weber: A Biography', date: { year: 1926 } }
+image:
+  file: marianne-weber.jpg
+  source: https://commons.wikimedia.org/wiki/File:MarianneWeberInLemgo.jpg
+  license: public-domain
+  credit: Marie David (1874-1905)
+relations:
+  - type: collaborated
+    target: max-weber
+    confidence: documented
+    note: 'His wife, partner in debate, editor and biographer.'
+    sources:
+      - 'Wikipedia, Marianne Weber'
+  - type: critiqued
+    target: georg-simmel
+    confidence: documented
+    note: 'Answered him that women are people first, and not a being closed in on itself.'
+    sources:
+      - 'Wikipedia, Marianne Weber'
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: "Wrote her first book on his socialism and Marx's doctrine."
+    sources:
+      - 'Wikipedia, Marianne Weber'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Built her feminism on his autonomy: marriage may not make one person the means of another.'
+    sources:
+      - 'Wikipedia, Marianne Weber'

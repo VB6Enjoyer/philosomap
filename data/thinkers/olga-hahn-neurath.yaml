@@ -1,0 +1,30 @@
+id: olga-hahn-neurath
+name: 'Olga Hahn-Neurath'
+kind: mathematician
+tier: 4
+born: { year: 1882 }
+died: { year: 1937 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [logic, mathematics]
+wikidata: Q85932
+summary: >-
+  The mathematician and logician who went blind at twenty-two and finished her degree with friends
+  reading aloud to her. One of the few women at the Circle's meetings, she had already improved on
+  Boole's algebra. She smoked cigars and died in exile in The Hague.
+works:
+  - { title: 'On the Coefficients of a Logical Equation', date: { year: 1909 } }
+relations:
+  - type: collaborated
+    target: otto-neurath
+    confidence: documented
+    note: 'Wrote papers on the algebra of logic with him; they married in 1912.'
+    sources:
+      - 'Wikipedia, Olga Hahn-Neurath'
+  - type: collaborated
+    target: hans-hahn
+    confidence: documented
+    note: 'Her brother, who drew her into the Circle.'
+    sources:
+      - 'Wikipedia, Olga Hahn-Neurath'

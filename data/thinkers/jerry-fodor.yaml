@@ -1,0 +1,72 @@
+id: jerry-fodor
+name: 'Jerry Fodor'
+kind: philosopher
+tier: 3
+born: { year: 1935 }
+died: { year: 2017 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, philosophy-of-language, psychology]
+wikidata: Q319186
+summary: >-
+  The funniest writer in the philosophy of mind, and one of the crossest. We think in a language
+  that no one speaks, he argued; it was there before our first word. The mind has walled-off
+  modules for seeing and hearing, and a centre that nobody understands. His aunt and his
+  grandmother appear in the footnotes.
+key_ideas:
+  - title: 'The language of thought'
+    text: 'Whoever can think that John loves Mary can think that Mary loves John. So thoughts have parts, like sentences.'
+  - title: 'Modules'
+    text: 'You know that the two lines are equally long, and still see one as longer.'
+works:
+  - { title: 'The Language of Thought', date: { year: 1975 } }
+  - { title: 'The Modularity of Mind', date: { year: 1983 } }
+  - { title: 'Psychosemantics', date: { year: 1987 } }
+image:
+  file: jerry-fodor.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jerry_Fodor.jpg
+  license: public-domain
+  credit: 'en: Pealco'
+relations:
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'His colleague at MIT, whose inborn grammar he widened to the whole of thought.'
+    sources:
+      - 'Wikipedia, Jerry Fodor'
+  - type: studied_under
+    target: hilary-putnam
+    confidence: documented
+    note: 'Took his doctorate under him at Princeton in 1960.'
+    sources:
+      - 'Wikipedia, Jerry Fodor'
+  - type: influenced_by
+    target: turing
+    confidence: documented
+    note: 'Took from him how something made of matter can follow reasons: by the shape of its symbols.'
+    sources:
+      - "Jerry Fodor, The Mind Doesn't Work That Way (2000)"
+  - type: critiqued
+    target: gilbert-ryle
+    confidence: documented
+    note: 'Answered his behaviourism with causes inside the head.'
+    sources:
+      - 'Jerry Fodor, Psychological Explanation (1968)'
+  - type: debated
+    target: daniel-dennett
+    confidence: documented
+    note: 'Are beliefs really there or only a useful way to talk? They never settled it.'
+    sources:
+      - 'Wikipedia, Jerry Fodor'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Argued late in life, to much scorn from biologists, that natural selection cannot do what it is said to.'
+    sources:
+      - 'Wikipedia, Jerry Fodor'

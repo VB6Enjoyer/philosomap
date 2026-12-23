@@ -1,0 +1,68 @@
+id: john-searle
+name: 'John Searle'
+kind: philosopher
+tier: 3
+born: { year: 1932 }
+died: { year: 2025 }
+origin:
+  { place: 'Denver', modern_country: 'United States', coordinates: { lat: 39.74, lon: -104.98 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-language, philosophy-of-mind]
+wikidata: Q295012
+summary: >-
+  The Denver-born pupil of Austin who shut himself in a room with rules for shuffling Chinese
+  signs, and still understood no Chinese; neither, he said, does a computer. He explained how
+  money is money because we say so. In 2019 Berkeley stripped him of his title after finding that
+  he had broken its rules on sexual harassment.
+key_ideas:
+  - title: 'The Chinese room'
+    text: 'Following a program is a matter of signs. Understanding needs to know what they are about.'
+  - title: 'Status functions'
+    text: 'This paper counts as money among us. Much of society is made of such "counts as".'
+works:
+  - { title: 'Speech Acts', date: { year: 1969 } }
+  - { title: 'Minds, Brains, and Programs', date: { year: 1980 } }
+  - { title: 'The Construction of Social Reality', date: { year: 1995 } }
+image:
+  file: john-searle.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Searle_speaking_at_Google_1.jpg
+  license: cc-by-sa-4.0
+  credit: FranksValli
+relations:
+  - type: studied_under
+    target: j-l-austin
+    confidence: documented
+    note: 'Heard him at Oxford, and made his hints on speech acts into a theory.'
+    sources:
+      - 'Wikipedia, John Searle'
+  - type: studied_under
+    target: p-f-strawson
+    confidence: documented
+    note: 'His other teacher at Oxford.'
+    sources:
+      - 'Wikipedia, John Searle'
+  - type: critiqued
+    target: turing
+    confidence: documented
+    note: 'To pass for a mind is not to have one.'
+    sources:
+      - 'John Searle, Minds, Brains, and Programs (1980)'
+  - type: debated
+    target: derrida
+    confidence: documented
+    note: 'Charged him with misreading Austin; Derrida replied with a book-length joke on his name.'
+    sources:
+      - 'Wikipedia, John Searle'
+  - type: debated
+    target: daniel-dennett
+    confidence: documented
+    note: 'Fought in print for years: Dennett explains consciousness away, he said; he bakes intuitions into stories, said Dennett.'
+    sources:
+      - 'Wikipedia, John Searle'
+  - type: critiqued
+    target: emile-durkheim
+    confidence: documented
+    note: "Told that he had repeated him on social facts, he answered that Durkheim's account was too poor to help."
+    sources:
+      - 'Wikipedia, John Searle'

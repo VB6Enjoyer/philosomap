@@ -1,0 +1,47 @@
+id: bas-van-fraassen
+name: 'Bas van Fraassen'
+kind: philosopher
+tier: 4
+born: { year: 1941 }
+origin: { place: 'Goes', modern_country: 'Netherlands', coordinates: { lat: 51.5, lon: 3.88 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, logic]
+wikidata: Q809744
+summary: >-
+  The Dutch-born climber and convert to Catholicism who asks less of science than most believers
+  in it do. A good theory saves what can be observed. To accept it is not to believe its tale
+  about what cannot. Survival, not truth, he says, is enough to explain why our theories work: the
+  others are dead.
+key_ideas:
+  - title: 'Constructive empiricism'
+    text: 'Science aims at theories that fit all that can be observed. More than that is faith.'
+works:
+  - { title: 'The Scientific Image', date: { year: 1980 } }
+  - { title: 'Laws and Symmetry', date: { year: 1989 } }
+  - { title: 'The Empirical Stance', date: { year: 2002 } }
+relations:
+  - type: critiqued
+    target: smart
+    confidence: documented
+    note: 'Denied that the success of science would be a cosmic coincidence if its theories were not true.'
+    sources:
+      - 'Bas van Fraassen, The Scientific Image (1980)'
+  - type: critiqued
+    target: hilary-putnam
+    confidence: documented
+    note: 'Nor a miracle, as Putnam had it.'
+    sources:
+      - 'Bas van Fraassen, The Scientific Image (1980)'
+  - type: debated
+    target: paul-churchland
+    confidence: documented
+    note: 'Debated with him where the line of the observable runs.'
+    sources:
+      - 'Wikipedia, Bas van Fraassen'
+  - type: critiqued
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'An explanation answers a question, and what counts as an answer depends on who asks.'
+    sources:
+      - 'Bas van Fraassen, The Scientific Image (1980)'

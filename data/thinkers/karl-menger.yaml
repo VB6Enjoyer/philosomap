@@ -1,0 +1,43 @@
+id: karl-menger
+name: 'Karl Menger'
+kind: mathematician
+tier: 4
+born: { year: 1902 }
+died: { year: 1985 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [mathematics, logic, economics, ethics]
+wikidata: Q93690
+summary: >-
+  The son of the economist Carl Menger, and a mathematician of curves and dimension. He sat with
+  the Vienna Circle but ran a colloquium of his own, where Gödel announced results and economists
+  brought their equations. In logic he preached tolerance: let everyone state their rules and see
+  what follows.
+works:
+  - { title: 'Dimension Theory', date: { year: 1928 } }
+  - { title: 'Morality, Decision and Social Organization', date: { year: 1934 } }
+image:
+  file: karl-menger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Menger_1970_Shimer_College_Wiki.jpg
+  license: public-domain
+  credit: Shimer College
+relations:
+  - type: studied_under
+    target: hans-hahn
+    confidence: documented
+    note: 'Took his doctorate under him in 1924.'
+    sources:
+      - 'Wikipedia, Karl Menger'
+  - type: collaborated
+    target: godel
+    confidence: documented
+    note: 'Published his work in the reports of the Mathematical Colloquium, and later brought him to Notre Dame.'
+    sources:
+      - 'Karl Menger, Reminiscences of the Vienna Circle and the Mathematical Colloquium (1994)'
+  - type: critiqued
+    target: wittgenstein
+    confidence: scholarly
+    note: 'Found the talk of the one logic, and of what cannot be said, a dogma.'
+    sources:
+      - 'Karl Menger, Reminiscences of the Vienna Circle and the Mathematical Colloquium (1994)'

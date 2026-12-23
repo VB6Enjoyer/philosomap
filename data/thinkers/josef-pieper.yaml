@@ -1,0 +1,44 @@
+id: josef-pieper
+name: 'Josef Pieper'
+kind: philosopher
+tier: 3
+born: { year: 1904 }
+died: { year: 1997 }
+origin:
+  {
+    place: 'Elte, North Rhine-Westphalia',
+    modern_country: 'Germany',
+    coordinates: { lat: 52.24, lon: 7.52 },
+  }
+eras: [contemporary]
+schools: [scholastic]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q61163
+summary: >-
+  The Westphalian who put Aquinas into German that everyone could read. Culture lives by leisure,
+  he told a ruined country in 1947, and leisure lives by worship; a people that only works and
+  rests to work again has become a proletariat, rich or poor. He wrote small books on large
+  virtues.
+works:
+  - { title: 'Leisure, the Basis of Culture', date: { year: 1948 } }
+  - { title: 'The Four Cardinal Virtues', date: { year: 1965 } }
+  - { title: 'Abuse of Language, Abuse of Power', date: { year: 1970 } }
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'His teacher for life.'
+    sources:
+      - 'Wikipedia, Josef Pieper'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Learned from him what a sophist is, and what a feast is.'
+    sources:
+      - 'Wikipedia, Josef Pieper'
+  - type: critiqued
+    target: max-weber
+    confidence: scholarly
+    note: 'Quoted against himself the saying that one does not work to live but lives to work.'
+    sources:
+      - 'Josef Pieper, Leisure, the Basis of Culture (1948)'

@@ -1,0 +1,57 @@
+id: julio-meinvielle
+name: 'Julio Meinvielle'
+kind: theologian
+tier: 4
+born: { year: 1905 }
+died: { year: 1973 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [argentine-nationalist]
+fields: [philosophy-of-religion, politics, economics]
+wikidata: Q324014
+summary: >-
+  The parish priest who taught two generations of Argentine nationalists to look for a hidden
+  hand. Capitalism and communism, he wrote, are both works of the Jews on the way to rule the
+  world. It is an old lie, born of forgeries, and it did harm: his readers in the Tacuara movement
+  attacked Jews in the streets. He also condemned Nazism, as a pagan thing.
+works:
+  - { title: 'Concepción católica de la política', date: { year: 1932 } }
+  - { title: 'El judío', date: { year: 1936 } }
+  - { title: 'De Lamennais a Maritain', date: { year: 1945 } }
+image:
+  file: julio-meinvielle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julio_Meinvielle.jpg
+  license: public-domain
+  credit: Unknown author; Internet
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Read politics out of him.'
+    sources:
+      - 'Wikipedia (Spanish), Julio Meinvielle'
+  - type: critiqued
+    target: jacques-maritain
+    confidence: documented
+    note: 'Attacked him from his visit of 1936 on: a Christian democracy was for him a Christian apostasy.'
+    sources:
+      - 'Wikipedia, Julio Meinvielle'
+  - type: critiqued
+    target: lamennais
+    confidence: documented
+    note: 'Put him at the head of the line that led to Maritain.'
+    sources:
+      - 'Julio Meinvielle, De Lamennais a Maritain (1945)'
+  - type: influenced_by
+    target: werner-sombart
+    confidence: documented
+    note: 'Cited him for his claim that the Jews had made capitalism.'
+    sources:
+      - 'Wikipedia, Julio Meinvielle'
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Called him a demagogue who would open the door to communism.'
+    sources:
+      - 'Wikipedia, Julio Meinvielle'

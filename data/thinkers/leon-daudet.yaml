@@ -1,0 +1,42 @@
+id: leon-daudet
+name: 'Léon Daudet'
+kind: writer
+tier: 4
+born: { year: 1867 }
+died: { year: 1942 }
+origin:
+  {
+    place: '4th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.86, lon: 2.36 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [action-francaise]
+fields: [literature, politics]
+wikidata: Q92562
+summary: >-
+  Alphonse Daudet's son, a doctor who failed the clinic and took it out on the doctors. He was the
+  fists and the laughter of the Action Française, a great eater, hater and memoirist. He gave
+  Proust his prize and his friendship while he wrote every morning against the Jews. He died in
+  1942, a faithful of Vichy.
+works:
+  - { title: 'Les Morticoles', date: { year: 1894 } }
+  - { title: 'Le stupide XIXe siècle', date: { year: 1922 } }
+image:
+  file: leon-daudet.jpg
+  source: https://commons.wikimedia.org/wiki/File:L%C3%A9on_Daudet_par_Paul_Nadar.jpg
+  license: public-domain
+  credit: Paul Nadar; RMN-Grand Palais.
+relations:
+  - type: collaborated
+    target: charles-maurras
+    confidence: documented
+    note: 'Ran the daily paper with him from its first number in 1908.'
+    sources:
+      - 'Wikipedia, Léon Daudet'
+  - type: collaborated
+    target: proust
+    confidence: documented
+    note: 'An old family friend, who fought for his Goncourt prize in 1919; Proust dedicated a volume to him.'
+    sources:
+      - 'Marcel Proust, The Guermantes Way (1920)'

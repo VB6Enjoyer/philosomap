@@ -1,0 +1,50 @@
+id: nancy-cartwright
+name: 'Nancy Cartwright'
+kind: philosopher
+tier: 4
+born: { year: 1944 }
+origin:
+  { place: 'Pennsylvania', modern_country: 'United States', coordinates: { lat: 41.0, lon: -77.5 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, economics]
+wikidata: Q512979
+summary: >-
+  The philosopher who says that the laws of physics lie. They hold for models in which nothing
+  interferes; the world is dappled, a patchwork of small orders. A banknote let fall in a windy
+  square follows no law that we can write down. She now asks why a policy that worked there should
+  work here.
+works:
+  - { title: 'How the Laws of Physics Lie', date: { year: 1983 } }
+  - { title: 'The Dappled World', date: { year: 1999 } }
+  - { title: 'Evidence-Based Policy', date: { year: 2012 } }
+image:
+  file: nancy-cartwright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nancy_Cartwright_2007.jpg
+  license: cc-by-sa-3.0
+  credit: F.morett at English Wikipedia
+relations:
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Took up his tendencies: causes that press in one direction even when others hide it.'
+    sources:
+      - "Nancy Cartwright, Nature's Capacities and Their Measurement (1989)"
+  - type: influenced_by
+    target: otto-neurath
+    confidence: documented
+    note: 'Wrote a book on him with others, and took from him the falling banknote and the unity that is not a pyramid.'
+    sources:
+      - 'Nancy Cartwright et al., Otto Neurath: Philosophy Between Science and Politics (1996)'
+  - type: influenced_by
+    target: anscombe
+    confidence: documented
+    note: 'Followed her in taking causes to be seen in the single case.'
+    sources:
+      - 'Nancy Cartwright, How the Laws of Physics Lie (1983)'
+  - type: critiqued
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'Laws that are true do not explain, and the laws that explain are not true.'
+    sources:
+      - 'Nancy Cartwright, How the Laws of Physics Lie (1983)'

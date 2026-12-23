@@ -1,0 +1,42 @@
+id: kazimierz-ajdukiewicz
+name: 'Kazimierz Ajdukiewicz'
+kind: philosopher
+tier: 4
+born: { year: 1890 }
+died: { year: 1963 }
+origin: { place: 'Ternopil', modern_country: 'Ukraine', coordinates: { lat: 49.57, lon: 25.6 } }
+eras: [contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [philosophy-of-language, logic, epistemology]
+wikidata: Q325993
+summary: >-
+  The logician who treated grammar as arithmetic: give each word a fraction, multiply, and see if
+  a sentence comes out. In his bold youth he held that a language fixes a picture of the world,
+  and that someone with another language could not even disagree with us.
+works:
+  - { title: 'Language and Meaning', date: { year: 1934 } }
+  - { title: 'Syntactic Connexion', date: { year: 1935 } }
+image:
+  file: kazimierz-ajdukiewicz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prof._Kazimierz_Ajdukiewicz.jpg
+  license: public-domain
+  credit: nn
+relations:
+  - type: studied_under
+    target: kazimierz-twardowski
+    confidence: documented
+    note: 'Studied with him in Lwów, and married his daughter.'
+    sources:
+      - 'Wikipedia, Kazimierz Ajdukiewicz'
+  - type: studied_under
+    target: jan-lukasiewicz
+    confidence: documented
+    note: 'Learned logic from him.'
+    sources:
+      - 'Wikipedia, Kazimierz Ajdukiewicz'
+  - type: influenced_by
+    target: stanislaw-lesniewski
+    confidence: documented
+    note: 'Turned his semantic categories into a calculus of grammar.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Lvov-Warsaw School"'

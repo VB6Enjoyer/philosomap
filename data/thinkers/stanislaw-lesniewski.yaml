@@ -1,0 +1,50 @@
+id: stanislaw-lesniewski
+name: 'Stanisław Leśniewski'
+kind: mathematician
+tier: 4
+born: { year: 1886 }
+died: { year: 1939 }
+origin: { place: 'Serpukhov', modern_country: 'Russia', coordinates: { lat: 54.92, lon: 37.4 } }
+eras: [contemporary]
+schools: [analytic, lwow-warsaw-school]
+fields: [logic, mathematics, philosophy-of-language]
+wikidata: Q528493
+summary: >-
+  The perfectionist of Warsaw who found every system of logic too careless and built three of his
+  own. Russell's paradox had cost him years. He burned to be exact and published little, so his
+  theory of parts and wholes had to be spread by others.
+key_ideas:
+  - title: 'Mereology'
+    text: 'A collection is nothing beyond its members taken together, as a wall is its bricks.'
+works:
+  - { title: 'Foundations of the General Theory of Sets', date: { year: 1916 } }
+image:
+  file: stanislaw-lesniewski.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stanislaw_Lesniewski_(69447640)_(cropped).jpg
+  license: public-domain
+  credit: Unknown author; National Library of Poland
+relations:
+  - type: studied_under
+    target: kazimierz-twardowski
+    confidence: documented
+    note: 'Took his doctorate under him in Lwów.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Stanisław Leśniewski"'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Set out to dissolve his paradox by thinking again about what a collection is.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Stanisław Leśniewski"'
+  - type: influenced_by
+    target: husserl
+    confidence: scholarly
+    note: 'Took from the Logical Investigations the idea of categories of meaning.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Stanisław Leśniewski"'
+  - type: collaborated
+    target: jan-lukasiewicz
+    confidence: documented
+    note: 'Founded the Warsaw school of logic with him, before they fell out.'
+    sources:
+      - 'Wikipedia, Jan Łukasiewicz'

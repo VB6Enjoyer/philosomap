@@ -1,0 +1,48 @@
+id: konstantin-leontiev
+name: 'Konstantin Leontiev'
+kind: philosopher
+tier: 3
+born: { year: 1831 }
+died: { year: 1891 }
+origin: { place: 'Kudinovo', modern_country: 'Russia', coordinates: { lat: 54.61, lon: 35.45 } }
+eras: [nineteenth-century]
+fields: [politics, aesthetics, history, philosophy-of-religion]
+wikidata: Q542090
+summary: >-
+  The army doctor, consul and novelist who judged ages by their beauty. A society blooms when it
+  is most unequal and varied, he held, and rots as it grows alike; Europe was rotting. Russia
+  should be frozen a little so as not to spoil. He took monk's vows and died in 1891, having
+  guessed that socialism would come and be a new serfdom.
+works:
+  - { title: 'Byzantinism and Slavdom', date: { year: 1875 } }
+  - { title: 'The East, Russia and Slavdom', date: { year: 1885 } }
+image:
+  file: konstantin-leontiev.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leont%27ev.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: nikolai-danilevsky
+    confidence: documented
+    note: 'Took over his types of culture, and doubted his Slavs.'
+    sources:
+      - 'Wikipedia, Konstantin Leontiev'
+  - type: critiqued
+    target: dostoevsky
+    confidence: documented
+    note: 'Called his gospel of love for mankind rosy Christianity: he had forgotten the fear of God.'
+    sources:
+      - 'Konstantin Leontiev, Our New Christians (1882)'
+  - type: critiqued
+    target: tolstoy
+    confidence: documented
+    note: 'Admired the novels line by line, and damned the preacher.'
+    sources:
+      - 'Wikipedia, Konstantin Leontiev'
+  - type: collaborated
+    target: solovyov
+    confidence: documented
+    note: 'Loved him, and was hurt to see him go over to progress.'
+    sources:
+      - 'Konstantin Leontiev, letters to Vladimir Solovyov (1890)'

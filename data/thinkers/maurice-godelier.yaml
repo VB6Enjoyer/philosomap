@@ -1,0 +1,43 @@
+id: maurice-godelier
+name: 'Maurice Godelier'
+kind: sociologist
+tier: 4
+born: { year: 1934 }
+origin: { place: 'Cambrai', modern_country: 'France', coordinates: { lat: 50.18, lon: 3.23 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q960473
+summary: >-
+  The philosopher who went to the Baruya of New Guinea to look for Marx's modes of production and
+  found secret flutes, salt money and men who feared women. Kin, not trade, ran that world. He
+  later admitted that no society rests on economics or kinship alone: there are always things that
+  one may neither sell nor give.
+works:
+  - { title: 'Rationality and Irrationality in Economics', date: { year: 1966 } }
+  - { title: 'The Making of Great Men', date: { year: 1982 } }
+  - { title: 'The Enigma of the Gift', date: { year: 1996 } }
+image:
+  file: maurice-godelier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Godelier.jpg
+  license: cc-by-sa-3.0
+  credit: 'Wernerbh at English Wikipedia (Original text: Werner B. H.)'
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Among the first to bring him into French anthropology.'
+    sources:
+      - 'Wikipedia, Maurice Godelier'
+  - type: influenced_by
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'His assistant at the Collège de France, and late in life the author of a critical study of him.'
+    sources:
+      - 'Wikipedia, Maurice Godelier'
+  - type: influenced_by
+    target: marcel-mauss
+    confidence: documented
+    note: 'Went back to his gifts and added what is kept.'
+    sources:
+      - 'Maurice Godelier, The Enigma of the Gift (1996)'

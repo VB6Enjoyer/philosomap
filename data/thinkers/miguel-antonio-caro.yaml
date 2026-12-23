@@ -1,0 +1,36 @@
+id: miguel-antonio-caro
+name: 'Miguel Antonio Caro'
+kind: statesman
+tier: 3
+born: { year: 1842 }
+died: { year: 1909 }
+origin: { place: 'Bogotá', modern_country: 'Colombia', coordinates: { lat: 4.61, lon: -74.08 } }
+eras: [nineteenth-century]
+fields: [law, politics, philosophy-of-language, literature]
+wikidata: Q887903
+summary: >-
+  The Bogotá Latinist who never left his high plain and governed a country with the sea at both
+  ends. He put Virgil into Spanish verse and wrote with Rufino Cuervo a grammar of Latin. The
+  Constitution of 1886, central and Catholic, was largely his work and lasted for more than a
+  century.
+works:
+  - { title: 'Estudio sobre el utilitarismo', date: { year: 1869 } }
+  - { title: 'Tratado del participio', date: { year: 1870 } }
+image:
+  file: miguel-antonio-caro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miguel_Antonio_Caro_1.jpg
+  license: public-domain
+  credit: Marco A. Salas.; Ministerio del Interior, Bogotá
+relations:
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: 'Wrote a book against him, whose works were then lessons in the schools of Colombia.'
+    sources:
+      - 'Miguel Antonio Caro, Estudio sobre el utilitarismo (1869)'
+  - type: influenced_by
+    target: jaime-balmes
+    confidence: scholarly
+    note: 'Of his Catholic good sense, with Donoso and the French behind it.'
+    sources:
+      - 'Miguel Antonio Caro, Estudio sobre el utilitarismo (1869)'

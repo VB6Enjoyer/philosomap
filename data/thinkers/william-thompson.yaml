@@ -1,0 +1,57 @@
+id: william-thompson
+name: 'William Thompson'
+kind: economist
+tier: 3
+born: { year: 1775 }
+died: { year: 1833 }
+origin: { place: 'Cork', modern_country: 'Ireland', coordinates: { lat: 51.9, lon: -8.47 } }
+eras: [nineteenth-century]
+schools: [ricardian-socialist]
+fields: [economics, ethics, politics]
+wikidata: Q1340247
+summary: >-
+  The Cork landlord who confessed that he had lived on other men's work, and tried to stop. He
+  took Bentham's greatest happiness at its word: nothing serves it like equal shares. With Anna
+  Wheeler he wrote the boldest plea of the age for women, against James Mill, who held that men
+  could vote on their behalf. He left his land to the cooperatives; his family had the will
+  broken.
+works:
+  - { title: 'An Inquiry into the Principles of the Distribution of Wealth', date: { year: 1824 } }
+  - { title: 'Appeal of One Half the Human Race', date: { year: 1825 } }
+  - { title: 'Labor Rewarded', date: { year: 1827 } }
+image:
+  file: william-thompson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chinnery_Thompson.jpg
+  license: public-domain
+  credit: George Chinnery
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: 'Stayed in his house for months, and drew socialism from his arithmetic.'
+    sources:
+      - 'Wikipedia, William Thompson (philosopher)'
+  - type: influenced_by
+    target: godwin
+    confidence: documented
+    note: 'Took over his hopes and not his trust in reason alone.'
+    sources:
+      - 'Wikipedia, William Thompson (philosopher)'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Answered him with birth control and shared wealth.'
+    sources:
+      - 'Wikipedia, William Thompson (philosopher)'
+  - type: debated
+    target: robert-owen
+    confidence: documented
+    note: 'Allies and rivals: communities, said Thompson, must be built by workers and not by rich patrons.'
+    sources:
+      - 'Wikipedia, William Thompson (philosopher)'
+  - type: critiqued
+    target: hodgskin
+    confidence: documented
+    note: 'Against his Labour Defended: competition would eat its own children.'
+    sources:
+      - 'William Thompson, Labor Rewarded (1827)'

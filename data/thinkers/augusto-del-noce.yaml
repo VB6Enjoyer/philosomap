@@ -1,0 +1,53 @@
+id: augusto-del-noce
+name: 'Augusto Del Noce'
+kind: philosopher
+tier: 3
+born: { year: 1910 }
+died: { year: 1989 }
+origin: { place: 'Pistoia', modern_country: 'Italy', coordinates: { lat: 43.93, lon: 10.92 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, politics, history]
+wikidata: Q1069850
+summary: >-
+  The Turin philosopher who took atheism seriously as the end of a road that began with Descartes.
+  Marxism, he held, would win and lose at once: it would dissolve all values, and leave not
+  brotherhood but the rich man's world without God. He wrote so in the 1960s.
+works:
+  - { title: "Il problema dell'ateismo", date: { year: 1964 } }
+  - { title: 'Il suicidio della rivoluzione', date: { year: 1978 } }
+image:
+  file: augusto-del-noce.jpg
+  source: https://commons.wikimedia.org/wiki/File:Augusto_Del_Noce.jpg
+  license: public-domain
+  credit: Unknown author The original uploader was Caulfield at Italian Wikipedia.
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'The most consistent of atheists, and therefore the one to answer.'
+    sources:
+      - 'Wikipedia, Augusto Del Noce'
+  - type: critiqued
+    target: gramsci
+    confidence: documented
+    note: 'Read him as a pupil of Gentile, whose revolution commits suicide.'
+    sources:
+      - 'Augusto Del Noce, Il suicidio della rivoluzione (1978)'
+  - type: influenced_by
+    target: jacques-maritain
+    confidence: documented
+    note: 'One of his first readers in Italy, and through him an anti-Fascist.'
+    sources:
+      - 'Wikipedia, Augusto Del Noce'
+  - type: influenced_by
+    target: malebranche
+    confidence: documented
+    note: 'Traced from Descartes through him to Vico a modern road that keeps God.'
+    sources:
+      - 'Wikipedia, Augusto Del Noce'
+  - type: influenced_by
+    target: pascal
+    confidence: scholarly
+    note: 'The other Descartes: reason that knows its wager.'
+    sources:
+      - "Augusto Del Noce, Il problema dell'ateismo (1964)"

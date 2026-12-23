@@ -1,0 +1,44 @@
+id: gareth-evans
+name: 'Gareth Evans'
+kind: philosopher
+tier: 4
+born: { year: 1946 }
+died: { year: 1980 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-language, philosophy-of-mind]
+wikidata: Q2720529
+summary: >-
+  The Oxford philosopher who died of cancer at thirty-four with his book unfinished. To think
+  about a thing, he argued, one must know which thing it is; a name passed along from mouth to
+  mouth is not enough. 'Madagascar' once meant a piece of the mainland.
+works:
+  - { title: 'The Causal Theory of Names', date: { year: 1973 } }
+  - { title: 'The Varieties of Reference', date: { year: 1982 } }
+relations:
+  - type: studied_under
+    target: p-f-strawson
+    confidence: documented
+    note: 'His tutor, whom he joined and followed at Oxford.'
+    sources:
+      - 'Wikipedia, Gareth Evans (philosopher)'
+  - type: influenced_by
+    target: michael-dummett
+    confidence: documented
+    note: 'The other great influence on him.'
+    sources:
+      - 'Wikipedia, Gareth Evans (philosopher)'
+  - type: critiqued
+    target: saul-kripke
+    confidence: documented
+    note: 'A chain of speakers cannot be the whole story: names can shift from one thing to another without anyone meaning it.'
+    sources:
+      - 'Wikipedia, Gareth Evans (philosopher)'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Took up his principle that we must know what we are thinking about.'
+    sources:
+      - 'Gareth Evans, The Varieties of Reference (1982)'

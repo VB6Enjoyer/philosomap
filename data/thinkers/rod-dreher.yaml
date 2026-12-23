@@ -1,0 +1,48 @@
+id: rod-dreher
+name: 'Rod Dreher'
+kind: writer
+tier: 4
+born: { year: 1967 }
+origin:
+  {
+    place: 'Baton Rouge',
+    modern_country: 'United States',
+    coordinates: { lat: 30.45, lon: -91.18 },
+  }
+eras: [contemporary]
+schools: [postliberal]
+fields: [politics, philosophy-of-religion]
+wikidata: Q3438076
+summary: >-
+  The Louisiana journalist who went from Methodist to Catholic to Orthodox in public. The culture
+  is lost, he told American Christians in 2017: do as Saint Benedict did when Rome fell, and build
+  small places where the faith can outlive the flood. He then moved to Budapest and praised Viktor
+  Orbán, whose government paid the institute he worked for.
+works:
+  - { title: 'Crunchy Cons', date: { year: 2006 } }
+  - { title: 'The Benedict Option', date: { year: 2017 } }
+  - { title: 'Live Not by Lies', date: { year: 2020 } }
+image:
+  file: rod-dreher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rod_Dreher_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Elekes Andor
+relations:
+  - type: influenced_by
+    target: alasdair-macintyre
+    confidence: documented
+    note: 'Took his title from the last page of After Virtue; MacIntyre did not care for the use of it.'
+    sources:
+      - 'Wikipedia, Rod Dreher'
+  - type: influenced_by
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Took the title of the next one from his last essay in Russia.'
+    sources:
+      - 'Rod Dreher, Live Not by Lies (2020)'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Read himself out of an illness with the Comedy.'
+    sources:
+      - 'Rod Dreher, How Dante Can Save Your Life (2015)'

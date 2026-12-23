@@ -1,0 +1,40 @@
+id: leslie-white
+name: 'Leslie White'
+kind: sociologist
+tier: 4
+born: { year: 1900 }
+died: { year: 1975 }
+origin:
+  { place: 'Salida', modern_country: 'United States', coordinates: { lat: 38.53, lon: -106.0 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q382021
+summary: >-
+  The Michigan professor whose lectures the Church tried to stop. He had come from the school of
+  Boas and turned on it: culture does advance, he said, and the measure is how much energy each
+  person has at command. He wrote for a socialist paper under another name.
+key_ideas:
+  - title: 'Energy and culture'
+    text: 'From muscle to coal to the atom: tell me the energy and I will tell you the society.'
+works:
+  - { title: 'The Science of Culture', date: { year: 1949 } }
+  - { title: 'The Evolution of Culture', date: { year: 1959 } }
+relations:
+  - type: influenced_by
+    target: lewis-h-morgan
+    confidence: documented
+    note: 'Edited his journals, and gave him back his place.'
+    sources:
+      - 'Wikipedia, Leslie White'
+  - type: critiqued
+    target: franz-boas
+    confidence: documented
+    note: 'Said that he had gathered facts for a lifetime and seen no wood.'
+    sources:
+      - 'Wikipedia, Leslie White'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Turned to him after a visit to Russia in 1929, and hid it from his employers.'
+    sources:
+      - 'Wikipedia, Leslie White'

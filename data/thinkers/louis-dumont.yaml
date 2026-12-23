@@ -1,0 +1,31 @@
+id: louis-dumont
+name: 'Louis Dumont'
+kind: sociologist
+tier: 3
+born: { year: 1911 }
+died: { year: 1998 }
+origin: { place: 'Thessaloniki', modern_country: 'Greece', coordinates: { lat: 40.64, lon: 22.94 } }
+eras: [contemporary]
+fields: [politics, history, philosophy-of-religion]
+wikidata: Q299863
+summary: >-
+  The museum hand who learned Sanskrit as a prisoner of war. In India he found a society that puts
+  rank first and the person second, with purity at the top and the king below the priest. Turned
+  back on Europe, the lesson was that our free and equal individual is the odd one out.
+works:
+  - { title: 'Homo Hierarchicus', date: { year: 1966 } }
+  - { title: 'From Mandeville to Marx', date: { year: 1977 } }
+  - { title: 'Essays on Individualism', date: { year: 1983 } }
+relations:
+  - type: studied_under
+    target: marcel-mauss
+    confidence: documented
+    note: 'His pupil in Paris before the war.'
+    sources:
+      - 'Wikipedia (French), Louis Dumont'
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Read his America beside India: the one all equality, the other all rank.'
+    sources:
+      - 'Louis Dumont, Homo Hierarchicus (1966)'

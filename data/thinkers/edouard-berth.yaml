@@ -1,0 +1,47 @@
+id: edouard-berth
+name: 'Édouard Berth'
+kind: writer
+tier: 4
+born: { year: 1875 }
+died: { year: 1939 }
+origin: { place: 'Jeumont', modern_country: 'France', coordinates: { lat: 50.29, lon: 4.1 } }
+eras: [contemporary]
+schools: [revolutionary-syndicalist]
+fields: [politics, ethics]
+wikidata: Q3579740
+summary: >-
+  Sorel's most faithful pupil, a hospital clerk who hated the clerks' civilization. He joined
+  royalists in 1911 in a club named after Proudhon, to fight democracy from both sides at once. He
+  welcomed Lenin, was let down, and came back to the unions.
+works:
+  - { title: 'Les méfaits des intellectuels', date: { year: 1914 } }
+image:
+  file: edouard-berth.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%89douard_Berth_(1875-1939),_%C3%A9crivain_fran%C3%A7ais.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: georges-sorel
+    confidence: documented
+    note: 'The disciple closest to him.'
+    sources:
+      - 'Wikipedia (French), Édouard Berth'
+  - type: influenced_by
+    target: proudhon
+    confidence: documented
+    note: 'Founded a circle in his name.'
+    sources:
+      - 'Wikipedia, Cercle Proudhon'
+  - type: collaborated
+    target: charles-maurras
+    confidence: documented
+    note: 'His followers sat with Berth in the Cercle Proudhon; Maurras himself was wary of it.'
+    sources:
+      - 'Wikipedia, Cercle Proudhon'
+  - type: influenced_by
+    target: bergson
+    confidence: scholarly
+    note: 'Set life and will against the intellect in his manner.'
+    sources:
+      - 'Édouard Berth, Les méfaits des intellectuels (1914)'

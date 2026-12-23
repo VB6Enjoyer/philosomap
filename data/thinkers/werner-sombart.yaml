@@ -1,0 +1,44 @@
+id: werner-sombart
+name: 'Werner Sombart'
+kind: sociologist
+tier: 3
+born: { year: 1863 }
+died: { year: 1941 }
+origin: { place: 'Ermsleben', modern_country: 'Germany', coordinates: { lat: 51.73, lon: 11.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, history]
+wikidata: Q58031
+summary: >-
+  The professor who began as the Marxist whom Engels praised and ended by offering Hitler a German
+  socialism. In between he wrote a vast history of capitalism and gave the word its career. His
+  book on Jews and the economy turned real history into talk of a Jewish character fitted for
+  trade, and served those who hated them.
+works:
+  - { title: 'Why Is There No Socialism in the United States?', date: { year: 1906 } }
+  - { title: 'The Jews and Modern Capitalism', date: { year: 1911 } }
+  - { title: 'Modern Capitalism', date: { year: 1916 } }
+  - { title: 'Merchants and Heroes', date: { year: 1915 } }
+image:
+  file: werner-sombart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nicola_Perscheid_-_Werner_Sombart_vor_1930.jpg
+  license: public-domain
+  credit: Nicola Perscheid
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Said that all that is good in his work is owed to him, before he turned against him.'
+    sources:
+      - 'Wikipedia, Werner Sombart'
+  - type: collaborated
+    target: max-weber
+    confidence: documented
+    note: 'Friends who edited a journal together and disagreed on what made capitalism: Calvinists, said Weber.'
+    sources:
+      - 'Wikipedia, Werner Sombart'
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'His wartime book sets German heroes against English shopkeepers in his tone.'
+    sources:
+      - 'Werner Sombart, Händler und Helden (1915)'

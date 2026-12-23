@@ -1,0 +1,65 @@
+id: robert-k-merton
+name: 'Robert King Merton'
+kind: sociologist
+tier: 3
+born: { year: 1910 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-science, history, politics]
+wikidata: Q312843
+summary: >-
+  The son of poor Jewish immigrants in Philadelphia, born Meyer Schkolnick, who first took the
+  name Merton as a boy magician. He gave everyday speech the role model, the self-fulfilling
+  prophecy and unintended consequences. Build theories of the middle size, he advised. Scientists,
+  he found, live by rules, and quarrel over who was first.
+key_ideas:
+  - title: 'Manifest and latent functions'
+    text: 'A rain dance brings no rain. It brings the village together.'
+  - title: 'The Matthew effect'
+    text: 'To the famous scientist who has shall more credit be given.'
+works:
+  - { title: 'Social Structure and Anomie', date: { year: 1938 } }
+  - { title: 'Social Theory and Social Structure', date: { year: 1949 } }
+  - { title: 'On the Shoulders of Giants', date: { year: 1965 } }
+image:
+  file: robert-k-merton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg
+  license: cc0
+  credit: Eric Koch for Anefo; Nationaal Archief
+relations:
+  - type: studied_under
+    target: talcott-parsons
+    confidence: documented
+    note: 'Learned theory from him, and then asked for less of it.'
+    sources:
+      - 'Wikipedia, Robert K. Merton'
+  - type: studied_under
+    target: pitirim-sorokin
+    confidence: documented
+    note: 'Came to Harvard as his assistant.'
+    sources:
+      - 'Wikipedia, Robert K. Merton'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Reworked his anomie: tell everyone to get rich, close the way to most, and some will steal.'
+    sources:
+      - 'Wikipedia, Robert K. Merton'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Asked of English science what he had asked of capitalism: did the Puritans help?'
+    sources:
+      - 'Wikipedia, Robert K. Merton'
+  - type: influenced_by
+    target: w-i-thomas
+    confidence: documented
+    note: 'Made his theorem famous, and drew the self-fulfilling prophecy from it.'
+    sources:
+      - 'Robert K. Merton, The Self-Fulfilling Prophecy (1948)'

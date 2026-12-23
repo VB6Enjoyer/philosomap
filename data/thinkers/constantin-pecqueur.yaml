@@ -1,0 +1,48 @@
+id: constantin-pecqueur
+name: 'Constantin Pecqueur'
+kind: economist
+tier: 4
+born: { year: 1801 }
+died: { year: 1887 }
+origin: { place: 'Arleux', modern_country: 'France', coordinates: { lat: 50.28, lon: 3.11 } }
+eras: [nineteenth-century]
+schools: [utopian-socialist]
+fields: [economics, politics]
+wikidata: Q1031841
+summary: >-
+  The quiet economist who had seen the steam engine coming. It gathers people and tools under one
+  roof, he wrote, and will end by making the tools common. He asked for public banks, bargaining
+  in common and peace among nations, and was forgotten while others used him.
+works:
+  - { title: "Des intérêts du commerce, de l'industrie et de l'agriculture", date: { year: 1839 } }
+  - { title: "Théorie nouvelle d'économie sociale et politique", date: { year: 1842 } }
+image:
+  file: constantin-pecqueur.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jaures-Histoire_Socialiste-VIII-p477.jpg
+  license: public-domain
+  credit: Jean Jaurès (sous la direction de); Internet Archive University of Toronto
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Began as a member of the Saint-Simonian school.'
+    sources:
+      - 'Wikipedia, Constantin Pecqueur'
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: 'Moved on to his movement, and left it in 1836 with a critique of the system.'
+    sources:
+      - 'Wikipedia, Constantin Pecqueur'
+  - type: critiqued
+    target: proudhon
+    confidence: documented
+    note: "Wrote against him when he mocked the workers' commission of 1848."
+    sources:
+      - 'Wikipedia, Constantin Pecqueur'
+  - type: collaborated
+    target: louis-blanc
+    confidence: documented
+    note: 'Worked with him on that commission in the Luxembourg Palace.'
+    sources:
+      - 'Wikipedia, Constantin Pecqueur'

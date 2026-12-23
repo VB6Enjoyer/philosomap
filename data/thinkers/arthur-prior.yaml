@@ -1,0 +1,62 @@
+id: arthur-prior
+name: 'Arthur Prior'
+kind: philosopher
+tier: 4
+born: { year: 1914 }
+died: { year: 1969 }
+origin:
+  { place: 'Masterton', modern_country: 'New Zealand', coordinates: { lat: -40.97, lon: 175.65 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, ethics, philosophy-of-religion]
+wikidata: Q250020
+summary: >-
+  The New Zealander, son of a Methodist missionary doctor, who gave logic a past and a future. 'It
+  will be' and 'it was' behave like 'it must be' and 'it may be', he saw in 1953, and tense logic
+  was born. Computer scientists now live by it.
+works:
+  - { title: 'Logic and the Basis of Ethics', date: { year: 1949 } }
+  - { title: 'Time and Modality', date: { year: 1957 } }
+  - { title: 'Past, Present and Future', date: { year: 1967 } }
+image:
+  file: arthur-prior.png
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Prior_in_Wakefield_1959_from_son_Martin_Prior.png
+  license: cc-by-sa-4.0
+  credit: Martin Prior, son of Arthur Prior and copyright holder for this image.
+relations:
+  - type: influenced_by
+    target: jan-lukasiewicz
+    confidence: documented
+    note: 'Learned his notation and his thoughts on an open future.'
+    sources:
+      - 'Wikipedia, Arthur Prior'
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: "Set out from the old puzzle of tomorrow's sea battle."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Arthur Prior"'
+  - type: influenced_by
+    target: karl-barth
+    confidence: documented
+    note: 'Began as a Calvinist theologian with him in hand, and ended doubting.'
+    sources:
+      - 'Wikipedia, Arthur Prior'
+  - type: collaborated
+    target: saul-kripke
+    confidence: documented
+    note: 'Got letters from him on the logic of time when Kripke was still at school.'
+    sources:
+      - 'Wikipedia, Arthur Prior'
+  - type: debated
+    target: smart
+    confidence: documented
+    note: 'Friends for life who disagreed about whether time really passes.'
+    sources:
+      - 'Wikipedia, Arthur Prior'
+  - type: critiqued
+    target: quine
+    confidence: scholarly
+    note: 'Defended necessity and tense as good logic when he would have neither.'
+    sources:
+      - 'Wikipedia, Arthur Prior'

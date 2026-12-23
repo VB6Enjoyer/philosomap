@@ -1,0 +1,41 @@
+id: tom-mann
+name: 'Tom Mann'
+kind: statesman
+tier: 4
+born: { year: 1856 }
+died: { year: 1941 }
+origin:
+  {
+    place: 'London Borough of Lewisham',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.45, lon: -0.02 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [revolutionary-syndicalist]
+fields: [politics]
+wikidata: Q1852204
+summary: >-
+  The engineer who won the eight-hour cause and the dock strike of 1889 and never stopped
+  travelling: Australia, South Africa, France, Moscow. He learned syndicalism from the French and
+  brought it to Liverpool in 1911. He went to jail for asking soldiers not to shoot at strikers.
+works:
+  - { title: 'What a Compulsory Eight-Hour Working Day Means to the Workers', date: { year: 1886 } }
+  - { title: "Tom Mann's Memoirs", date: { year: 1923 } }
+image:
+  file: tom-mann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mann,_Thomas,_1856-1941,_head_and_shoulders,_(4),_an_English_socialist_LCCN99614172_Trim.jpg
+  license: public-domain
+  credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read the Manifesto in 1886, and called himself a communist for good.'
+    sources:
+      - 'Wikipedia, Tom Mann'
+  - type: collaborated
+    target: henry-hyndman
+    confidence: documented
+    note: 'Fellow members of the Social Democratic Federation, who argued over what unions are for.'
+    sources:
+      - 'Wikipedia, Social Democratic Federation'

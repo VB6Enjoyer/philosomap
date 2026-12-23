@@ -1,0 +1,41 @@
+id: lewis-h-morgan
+name: 'Lewis H. Morgan'
+kind: sociologist
+tier: 3
+born: { year: 1818 }
+died: { year: 1881 }
+origin:
+  { place: 'Aurora', modern_country: 'United States', coordinates: { lat: 42.75, lon: -76.7 } }
+eras: [nineteenth-century]
+fields: [history, law, politics]
+wikidata: Q313458
+summary: >-
+  The railway lawyer from Rochester who helped the Seneca to defend their land, was adopted by
+  them as Tayadaowuhkuh, and noticed that they counted their kin by rules unlike ours. He
+  collected such rules from the whole world. From savagery through barbarism to civilization, he
+  wrote, and property had come late and would not last for ever.
+key_ideas:
+  - title: 'Kinship systems'
+    text: 'Where I say cousin others say brother. The words are a map of a society.'
+works:
+  - { title: 'League of the Iroquois', date: { year: 1851 } }
+  - { title: 'Systems of Consanguinity and Affinity', date: { year: 1871 } }
+  - { title: 'Ancient Society', date: { year: 1877 } }
+image:
+  file: lewis-h-morgan.png
+  source: https://commons.wikimedia.org/wiki/File:PSM_V72_D574_Lewis_Henry_Morgan.png
+  license: public-domain
+  credit: Unknown author; Popular Science Monthly Volume 72
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Visited him in 1871, and put the family on a line of descent.'
+    sources:
+      - 'Wikipedia, Lewis H. Morgan'
+  - type: critiqued
+    target: henry-maine
+    confidence: scholarly
+    note: 'Against his patriarchs at the dawn of law, he set the clan that counts through the mother.'
+    sources:
+      - 'Lewis H. Morgan, Ancient Society (1877)'

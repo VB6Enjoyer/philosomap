@@ -1,0 +1,44 @@
+id: j-l-austin
+name: 'John Langshaw Austin'
+kind: philosopher
+tier: 3
+born: { year: 1911 }
+died: { year: 1960 }
+origin:
+  { place: 'Lancaster', modern_country: 'United Kingdom', coordinates: { lat: 54.05, lon: -2.8 } }
+eras: [contemporary]
+schools: [analytic, ordinary-language]
+fields: [philosophy-of-language, epistemology]
+wikidata: Q272615
+summary: >-
+  The Oxford perfectionist who gathered his colleagues on Saturday mornings to study the
+  difference between a mistake and an accident. We do things with words, he showed: to say 'I
+  promise' is to promise. In the war he had led the intelligence work for the D-Day beaches. He
+  published little; most of what we have was put together after his early death.
+key_ideas:
+  - title: 'Performatives'
+    text: 'Some sentences do not describe. "I name this ship" is the naming.'
+  - title: 'Speech acts'
+    text: 'In saying something we also warn, order or ask, and by saying it we may frighten or persuade.'
+works:
+  - { title: 'Sense and Sensibilia', date: { year: 1962 } }
+  - { title: 'How to Do Things with Words', date: { year: 1962 } }
+relations:
+  - type: critiqued
+    target: a-j-ayer
+    confidence: documented
+    note: 'Took apart his theory that we see only sense data, line by line and with relish.'
+    sources:
+      - 'J. L. Austin, Sense and Sensibilia (1962)'
+  - type: influenced_by
+    target: moore
+    confidence: documented
+    note: 'Shared his trust in what we would all plainly say.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "John Langshaw Austin"'
+  - type: collaborated
+    target: isaiah-berlin
+    confidence: documented
+    note: "Held with him the first meetings of what became Oxford philosophy, in Berlin's rooms."
+    sources:
+      - 'Wikipedia, J. L. Austin'

@@ -1,0 +1,72 @@
+id: otto-neurath
+name: 'Otto Neurath'
+kind: philosopher
+tier: 3
+born: { year: 1882 }
+died: { year: 1945 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, economics, politics]
+wikidata: Q78570
+summary: >-
+  The red-bearded giant who did three jobs at once: organizer of the Vienna Circle, planner of a
+  socialist economy without money, and inventor of the picture language Isotype. He fled Vienna in
+  1934 and the Netherlands in 1940, by lifeboat. He signed his letters with an elephant.
+key_ideas:
+  - title: 'The boat'
+    text: 'We are like sailors who must rebuild their ship on the open sea, never able to start afresh in dry dock.'
+  - title: 'Economy in kind'
+    text: 'Plan in goods, homes and hours, he argued, without a common unit such as money.'
+works:
+  - { title: 'Through War Economy to Economy in Kind', date: { year: 1919 } }
+  - { title: 'Empirical Sociology', date: { year: 1931 } }
+  - { title: 'International Picture Language', date: { year: 1936 } }
+image:
+  file: otto-neurath.jpg
+  source: https://commons.wikimedia.org/wiki/File:Otto_Neurath.jpg
+  license: public-domain
+  credit: 'Heinrich Hoffman, (1919) Ein Jahr bayrische Revolution im Bilde Munich: Photobericht Hoffmann, copy in the Schwadron Collection of the National Library of Israel; Otto Neurath Collection'
+relations:
+  - type: collaborated
+    target: carnap
+    confidence: documented
+    note: "Wrote the Circle's manifesto of 1929 with him and Hans Hahn, and edited the Encyclopedia of Unified Science with him."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Took from him the wish for one science without metaphysics.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Otto Neurath"'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Called himself a Marxist, and read Marxism as social science.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Otto Neurath"'
+  - type: critiqued
+    target: oswald-spengler
+    confidence: documented
+    note: 'Wrote Anti-Spengler in prison, to save the young from him.'
+    sources:
+      - 'Wikipedia, Otto Neurath'
+  - type: debated
+    target: karl-kautsky
+    confidence: documented
+    note: 'Argued with him over whether socialism needs money; Kautsky said that it does.'
+    sources:
+      - 'Wikipedia, Otto Neurath'
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: 'Answered his logic of discovery with The Pseudorationalism of Falsification.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Otto Neurath"'
+  - type: influenced_by
+    target: james-george-frazer
+    confidence: documented
+    note: 'Followed him in seeing magic as a cousin of technology.'
+    sources:
+      - 'Wikipedia, Otto Neurath'

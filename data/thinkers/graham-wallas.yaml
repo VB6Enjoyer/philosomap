@@ -1,0 +1,34 @@
+id: graham-wallas
+name: 'Graham Wallas'
+kind: sociologist
+tier: 4
+born: { year: 1858 }
+died: { year: 1932 }
+origin:
+  { place: 'Sunderland', modern_country: 'United Kingdom', coordinates: { lat: 54.9, lon: -1.38 } }
+eras: [nineteenth-century, contemporary]
+schools: [fabian]
+fields: [politics, psychology]
+wikidata: Q2551919
+summary: >-
+  The Fabian who asked what a voter really has in his head, and found habits, names and posters.
+  Politics had been written, he said, as if men reasoned. He also saw that the great society of
+  trains and telegraphs had outgrown the minds that must live in it, and he described how a new
+  idea comes: work, rest, flash, check.
+works:
+  - { title: 'Human Nature in Politics', date: { year: 1908 } }
+  - { title: 'The Great Society', date: { year: 1914 } }
+  - { title: 'The Art of Thought', date: { year: 1926 } }
+relations:
+  - type: collaborated
+    target: sidney-webb
+    confidence: documented
+    note: 'Founded the London School of Economics with the Webbs and Shaw; left the Fabians over tariffs in 1904.'
+    sources:
+      - 'Wikipedia, Graham Wallas'
+  - type: critiqued
+    target: bentham
+    confidence: documented
+    note: 'Blamed the thinkers of his line for making man a calculating machine.'
+    sources:
+      - 'Graham Wallas, Human Nature in Politics (1908)'

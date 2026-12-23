@@ -1,0 +1,61 @@
+id: louis-de-bonald
+name: 'Louis de Bonald'
+kind: philosopher
+tier: 2
+born: { year: 1754 }
+died: { year: 1840 }
+origin: { place: 'Monna Castle', modern_country: 'France', coordinates: { lat: 44.11, lon: 3.14 } }
+eras: [early-modern, nineteenth-century]
+schools: [counter-revolutionary]
+fields: [politics, philosophy-of-language, philosophy-of-religion]
+wikidata: Q316674
+summary: >-
+  The mayor of Millau who went into exile and came back with a system. Man did not make society;
+  society made man, and gave him even his words, which came from God. So there are no rights of
+  man, only duties, and three persons everywhere: cause, means and effect; king, minister and
+  subject; father, mother and child. He had divorce abolished in 1816.
+key_ideas:
+  - title: 'Language before thought'
+    text: 'We think our words before we speak our thoughts; and nobody invents words alone.'
+  - title: 'Society makes man'
+    text: 'The individual is for society, not society for the individual.'
+works:
+  - { title: 'Theory of Political and Religious Power', date: { year: 1796 } }
+  - { title: 'On Divorce', date: { year: 1801 } }
+  - { title: 'Primitive Legislation', date: { year: 1802 } }
+image:
+  file: louis-de-bonald.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louis_de_Bonald_(Louis_Hersent).jpg
+  license: public-domain
+  credit: Louis Hersent
+relations:
+  - type: collaborated
+    target: joseph-de-maistre
+    confidence: documented
+    note: 'Never met him, and wrote to him for years. I have thought nothing that you have not written, said Maistre.'
+    sources:
+      - 'Wikipedia, Louis de Bonald'
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Turned The Social Contract upside down.'
+    sources:
+      - 'Wikipedia, Louis de Bonald'
+  - type: influenced_by
+    target: bossuet
+    confidence: documented
+    note: 'Built on his Politics and his history.'
+    sources:
+      - 'Wikipedia, Louis de Bonald'
+  - type: influenced_by
+    target: malebranche
+    confidence: documented
+    note: 'One of his philosophers: we see truth because it is given to us.'
+    sources:
+      - 'Wikipedia, Louis de Bonald'
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'Took his divided powers for the anarchy of a house with three masters.'
+    sources:
+      - 'Louis de Bonald, Théorie du pouvoir politique et religieux (1796)'

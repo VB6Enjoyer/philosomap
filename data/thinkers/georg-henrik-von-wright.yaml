@@ -1,0 +1,43 @@
+id: georg-henrik-von-wright
+name: 'Georg Henrik von Wright'
+kind: philosopher
+tier: 4
+born: { year: 1916 }
+died: { year: 2003 }
+origin: { place: 'Helsinki', modern_country: 'Finland', coordinates: { lat: 60.17, lon: 24.94 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, ethics, philosophy-of-science]
+wikidata: Q350183
+summary: >-
+  The Finn, Swedish by tongue, who took over Wittgenstein's chair at thirty-two and gave it back
+  three years later. He worked out a logic of what is allowed and what is forbidden. In old age he
+  wrote dark and popular essays on where progress was taking us.
+works:
+  - { title: 'Deontic Logic', date: { year: 1951 } }
+  - { title: 'The Varieties of Goodness', date: { year: 1963 } }
+  - { title: 'Explanation and Understanding', date: { year: 1971 } }
+image:
+  file: georg-henrik-von-wright.jpg
+  source: https://commons.wikimedia.org/wiki/File:GHvonWright.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: wittgenstein
+    confidence: documented
+    note: 'The student whom he said he had not spoiled; became one of his three heirs and editors.'
+    sources:
+      - 'Wikipedia, Georg Henrik von Wright'
+  - type: collaborated
+    target: anscombe
+    confidence: documented
+    note: "Edited Wittgenstein's papers with her."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Georg Henrik von Wright"'
+  - type: influenced_by
+    target: oswald-spengler
+    confidence: documented
+    note: 'Returned to him in his late essays on our civilization.'
+    sources:
+      - 'Wikipedia, Georg Henrik von Wright'

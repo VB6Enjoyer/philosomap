@@ -1,0 +1,65 @@
+id: max-scheler
+name: 'Max Scheler'
+kind: philosopher
+tier: 3
+born: { year: 1874 }
+died: { year: 1928 }
+origin: { place: 'Munich', modern_country: 'Germany', coordinates: { lat: 48.14, lon: 11.57 } }
+eras: [contemporary]
+schools: [phenomenologist]
+fields: [ethics, philosophy-of-mind, politics]
+wikidata: Q76521
+summary: >-
+  The most brilliant talker among the phenomenologists. The heart has its reasons, he took from
+  Pascal: we feel what is noble or base as surely as we see red. He cheered for war in 1914,
+  preached for the Church, left it, and lost posts over love affairs. He warned of the Nazis
+  before he died at fifty-three.
+key_ideas:
+  - title: 'An order of values'
+    text: 'The pleasant, the vital, the spiritual and the holy: we know which stands higher before we argue.'
+works:
+  - { title: 'Ressentiment', date: { year: 1912 } }
+  - { title: 'Formalism in Ethics and Non-Formal Ethics of Values', date: { year: 1916 } }
+  - { title: 'The Human Place in the Cosmos', date: { year: 1928 } }
+image:
+  file: max-scheler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Scheler.jpg
+  license: public-domain
+  credit: Unknown author; De katholieke encyclopaedie, 1933-1939
+relations:
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Took up phenomenology as a way of seeing, and not as a doctrine.'
+    sources:
+      - 'Wikipedia, Max Scheler'
+  - type: studied_under
+    target: wilhelm-dilthey
+    confidence: documented
+    note: 'Heard him in Berlin.'
+    sources:
+      - 'Wikipedia, Max Scheler'
+  - type: studied_under
+    target: georg-simmel
+    confidence: documented
+    note: 'Heard him there as well.'
+    sources:
+      - 'Wikipedia, Max Scheler'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Duty for its own sake is empty: values have content, and we feel them.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Max Scheler"'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Took over his discovery of resentment, and denied that Christian love springs from it.'
+    sources:
+      - 'Max Scheler, Ressentiment (1912)'
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: 'Took from him the order of the heart.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Max Scheler"'

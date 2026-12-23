@@ -1,0 +1,55 @@
+id: othmar-spann
+name: 'Othmar Spann'
+kind: sociologist
+tier: 4
+born: { year: 1878 }
+died: { year: 1950 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.17, lon: 16.33 } }
+eras: [contemporary]
+schools: [conservative-revolution]
+fields: [economics, politics]
+wikidata: Q79151
+summary: >-
+  The Viennese professor who told packed halls that society is a whole and the single person only
+  a limb of it. He wanted no parties and no market but a state of estates. He carried a party card
+  of the Nazis and hoped to be their thinker; they found him too fond of spirit and not enough of
+  blood, and jailed him in 1938.
+works:
+  - { title: 'The True State', date: { year: 1921 } }
+  - { title: 'Theory of Categories', date: { year: 1924 } }
+image:
+  file: othmar-spann.png
+  source: https://commons.wikimedia.org/wiki/File:Othmar_Spann.png
+  license: public-domain
+  credit: Meyers Blitz Lexikon
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Pointed to his republic of ranks as a model.'
+    sources:
+      - 'Wikipedia (German), Othmar Spann'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Took from him that the whole comes before the part.'
+    sources:
+      - 'Wikipedia, Othmar Spann'
+  - type: influenced_by
+    target: hegel
+    confidence: scholarly
+    note: 'One of the German idealists behind his doctrine.'
+    sources:
+      - 'Wikipedia (German), Othmar Spann'
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Blamed him and Ricardo for an economics of lonely individuals.'
+    sources:
+      - 'Othmar Spann, Types of Economic Theory (1911)'
+  - type: influenced_by
+    target: adam-muller
+    confidence: documented
+    note: 'Dug him up as the forefather of his own doctrine of the whole.'
+    sources:
+      - 'Othmar Spann, Die Haupttheorien der Volkswirtschaftslehre (1911)'

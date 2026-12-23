@@ -1,0 +1,45 @@
+id: alonzo-church
+name: 'Alonzo Church'
+kind: mathematician
+tier: 3
+born: { year: 1903 }
+died: { year: 1995 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, mathematics]
+wikidata: Q92741
+summary: >-
+  The Princeton logician who proved in 1936, months before Turing, that no method can settle every
+  question of logic. His lambda calculus, made for that purpose, now lives inside most programming
+  languages. He spoke in finished paragraphs and wiped the board with great care.
+key_ideas:
+  - title: "Church's thesis"
+    text: 'Whatever can be worked out step by step can be worked out by a function of this one kind.'
+works:
+  - { title: 'An Unsolvable Problem of Elementary Number Theory', date: { year: 1936 } }
+  - { title: 'Introduction to Mathematical Logic', date: { year: 1956 } }
+relations:
+  - type: critiqued
+    target: hilbert
+    confidence: documented
+    note: 'Showed that his decision problem has no solution.'
+    sources:
+      - 'Wikipedia, Alonzo Church'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: "Built his logic of sense on Frege's."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alonzo Church"'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Recast his theory of types.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alonzo Church"'

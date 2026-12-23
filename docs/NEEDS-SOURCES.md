@@ -141,7 +141,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Muhammad Yunus**, **Anita Roddick**, **Josiah Wedgwood**, **Ernest Solvay**, **Kazuo Inamori** and **Kōnosuke Matsushita**: entrepreneurs who wrote or argued for ideas of their own. Each needs a sourced tie to someone on the map.
 - **Marcos Galperin**, **John D. Rockefeller** and **Erik Voorhees**: no written contribution or sourced tie found yet.
 
-- **Corneliu Zelea Codreanu**, **Charles Maurras**, **Georg von Schönerer**, **Adolf Stoecker**, **Julius Langbehn**, **Ludwig Klages**, **Rudolf Hess**, **Otmar von Verschuer**, **Colin Jordan**, **Revilo Oliver** and **Ezra Pound**: names from the history of Nazism and its neighbours, not yet looked up. Maurras and Klages wrote the most and have the best chance of firm ties.
+- **Georg von Schönerer**, **Adolf Stoecker**, **Julius Langbehn**, **Ludwig Klages**, **Rudolf Hess**, **Otmar von Verschuer**, **Colin Jordan**, **Revilo Oliver** and **Ezra Pound**: names from the history of Nazism and its neighbours, not yet looked up. Klages wrote the most and has the best chance of firm ties.
 
 - **Nobel laureates looked up and left out for want of a tie**: **Svetlana Alexievich** (her Nobel
   lecture quotes Adorno and Dostoevsky and thanks Ales Adamovich, her teacher, who is not on the map),
@@ -193,13 +193,12 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Crumb, Ken Loach to Trotsky, Le Corbusier to Ruskin, Steve Ditko to Aristotle, Will Eisner to
   George Herriman, Keiji Nakazawa to Osamu Tezuka, and Jean Cocteau to André Breton. Several are
   likely, and could come back with a source.
-- **Marxists and communists for a second pass**: James Connolly, Daniel De Leon, Joseph Dietzgen,
-  Yevgeni Preobrazhensky, Evald Ilyenkov, Liu Shaoqi, Samora Machel, Julio Antonio Mella, Luis
-  Emilio Recabarren, Nahuel Moreno, Marta Harnecker, Mario Tronti, Tony Cliff, Jon Elster, Moishe
+- **Marxists and communists for a second pass**: Joseph Dietzgen,
+  Yevgeni Preobrazhensky, Evald Ilyenkov, Liu Shaoqi, Samora Machel, Julio Antonio Mella, Nahuel Moreno, Marta Harnecker, Mario Tronti, Tony Cliff, Jon Elster, Moishe
   Postone and Michael Löwy. Nothing speaks against them; they were held back to keep the first batch
   to a size that could be checked. Not looked at yet: Alexander Dubček, Luís Carlos Prestes, Carlos
   Marighella, John Roemer, Christopher Hill, Abram Deborin and Maurice Thorez.
-- **Anarchists for a second pass**: Eugène Varlin, August Spies, Carlo Tresca, Bill Haywood, Joe
+- **Anarchists for a second pass**: Eugène Varlin, August Spies, Carlo Tresca, Joe
   Hill, Sacco and Vanzetti, Fernando Tarrida del Mármol, Práxedis Guerrero, José Oiticica, Salvadora
   Medina Onrubia, Simón Radowitzky, Juana Rouco Buela, Christiaan Cornelissen, Wu Zhihui, Liu Shifu,
   He-Yin Zhen, M. P. T. Acharya, Paul Avrich, Lorenzo Kom'boa Ervin, John Holloway, Victor Yarros,
@@ -213,9 +212,69 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Bonnet, Burlamaqui, Beaumarchais, Necker, Marat and Sophie de Grouchy; Edward Gibbon; Alessandro
   Verri, Maria Theresa and Joseph II; Forner, Cabarrús and Meléndez Valdés. Nothing speaks against
   them; they were held back to keep the batch to a size that could be checked.
+- **Analytic philosophers for a second pass**: Béla Juhos, Eino Kaila, Leonard Nelson, Stuart
+  Hampshire, G. J. Warnock, John Wisdom, Richard Montague, David Kaplan, Robert Stalnaker, Tyler
+  Burge, Crispin Wright, Peter Hacker, Susan Haack, Eugenio Bulygin and Carlos Alchourrón. Nothing
+  speaks against them; they were held back to keep the batch to a size that could be checked.
+- **Sociologists, anthropologists and linguists for a second pass**: Adolphe Quetelet, Fustel de Coulanges, Heinrich Rickert, Edward Shils, Ernesto Quesada, Meyer Fortes, Marcel
+  Griaule, Georges Balandier and Eduardo Viveiros de Castro; Ferdinand de Saussure, Roman Jakobson
+  and Leonard Bloomfield, who belong in a batch on linguistics; and Hans-Georg Gadamer, in one on
+  hermeneutics.
+- **Early socialists and syndicalists for a second pass**: Saint-Amand Bazard, Albert Laponneraye,
+  Édouard Vaillant, Paul Brousse, Jean Allemane, William Ogilvie, John Gray (the Ricardian
+  socialist), Robert Blatchford, Jim Larkin, Ramsay MacDonald, Clement Attlee, Anthony Crosland,
+  Émile Vandervelde, Léon Blum, Giacomo Matteotti, Georges Valois, Sergio Panunzio, Alceste De
+  Ambris, Alicia Moreau de Justo and José Victorino Lastarria. Not looked into closely.
+- **Reactionaries and traditionalists for a second pass**: Pierre-Simon Ballanche, Albert de Mun,
+  Henry Edward Manning, Henri Massis, Pierre Boutang, Eugeni d'Ors, Francisco Elías de Tejada,
+  Francisco Franco, Nikolay Karamzin, Mikhail Katkov, Lev Tikhomirov, Rodolfo Irazusta, Ernesto
+  Palacio, Carlos Ibarguren, Carlos Sacheri, Wendell Berry, Christopher Lasch and Germain Grisez.
+  The last three would tie Deneen and Finnis to the men they name as their guides.
 
 ## On the map, needing checks
 
+- **The wave of early socialists, syndicalists and Catholic traditionalists**: every tie that
+  cites an encyclopedia was checked for a mention of the other person in an article. About 190
+  others cite a book instead, half of them for a claim that no article read confirms, and need its
+  text, among them Hayek on Taparelli, Belloc and Enfantin; Bossuet on Hobbes; Maistre on Bossuet;
+  Taine on Spinoza and Burke; Alamán on Burke; Caro on Balmes; Solovyov, Leontiev and Berdyaev on
+  each other; Scruton on Kant, Hegel and Eliot; Deneen on Locke and Mill; and Vermeule on Dworkin
+  and Aquinas. Whether Spengler knew Danilevsky is marked as contested.
+- **Ties taken out or left out of that wave for want of a source**: Shaw to Hyndman, Justo to
+  Jaurès, Griffuelhes to Guesde, Drumont to Barruel, Corradini to Marx, Rivarol to Burke, Bernanos
+  to Bloy, Keir Hardie to Jaurès, Tom Mann to Pouget, Recabarren to Justo, Castellani to Marechal
+  and Lugones to Julio Irazusta.
+- **Portraits left out of that wave**: A. R. Orage, Arthur Penty, Beatrice Webb, Charles Hall,
+  Christopher Dawson, Eric Voegelin, G. D. H. Cole, Graham Wallas, John Finnis, John Francis Bray,
+  Jordán Bruno Genta, Josef Pieper, Mircea Eliade, Nicolás Gómez Dávila, Patrick Deneen, Plinio
+  Corrêa de Oliveira, Richard Weaver, Théodore Dézamy and Thomas Molnar have none that is free.
+  The Commons pictures filed under Patrick Deneen show an American skier of the same name, and
+  those of Dawson, Genta, Eliade and Gómez Dávila carry licences that their uploaders could not
+  give. The London School of Economics has photographs of Beatrice Webb and Graham Wallas with no
+  known restrictions, which is not a licence that the image script accepts.
+- **The wave of analytic philosophy, sociology and anthropology**: every tie that cites an
+  encyclopedia was checked for a mention of the other person in an article. Many others cite a
+  book from memory and need its text, among them Cooley on Emerson, Goethe and William James, Karl
+  Polanyi on Robert Owen and Malthus, Sorokin on Spengler, Pierre Clastres on Mauss, Lowie and
+  Godelier, Leach on Pareto, Frazier and Du Bois (Platt), Lowie on Mach (his memoir), Karl Menger
+  on Gödel and Wittgenstein (_Reminiscences_), and Rawls and Malcolm (Pogge). Some details in the
+  summaries also go beyond the articles read.
+- **Ties taken out of that wave for want of a source**: Sombart to Hitler, whose rule he welcomed
+  in _Deutscher Sozialismus_ (1934); Fodor to Descartes; Dumont to Evans-Pritchard; Midgley to
+  Aristotle; Charles Stevenson to Hume; Evans-Pritchard to Collingwood; Othmar Spann to Fichte.
+- **Portraits to find for that wave**: A. J. Ayer, Alfred Tarski, Alonzo Church, Arnold van
+  Gennep, Bas van Fraassen, Bernard Williams, Clarence Irving Lewis, C. Wright Mills, Carl Gustav
+  Hempel, Charles L. Stevenson, Charles W. Morris, Clifford Geertz, Daniel Bell, Donald Davidson,
+  Edmund Leach, Eric Wolf, Ernest Nagel, Felix Kaufmann, Friedrich Waismann, Gaetano Mosca, Gareth
+  Evans, Gilbert Ryle, Gino Germani, Gustav Bergmann, H. L. A. Hart, Hans Hahn, Herbert Blumer,
+  Herbert Feigl, Imre Lakatos, John Langshaw Austin, John Ferguson McLennan, Judith Jarvis
+  Thomson, Julian Steward, Kurt Grelling, Leslie White, Louis Dumont, Marvin Harris, Mary Douglas,
+  Max Gluckman, Norman Malcolm, Olga Hahn-Neurath, P. F. Strawson, Paul Churchland, Paul Grice,
+  Peter Geach, Peter L. Berger, Peter Winch, Philipp Frank, Philippa Foot, Raymond Firth, Robert
+  Lowie, Rose Rand, Stephen Toulmin, Susan Stebbing, Thomas Luckmann, Victor Kraft and Victor
+  Turner. Commons has none under a free licence that could be believed; several there (Ayer, Hart,
+  Hahn, Geertz, Lowie) carry a licence given by someone who did not take the picture, and those of
+  Lakatos, Tarski, Firth and Peter Berger have terms that the data does not accept.
 - **The wave of the Renaissance and the Enlightenment**: every tie that cites an encyclopedia was
   read against an article. Some cite a book from memory and need its text: Comenius on Campanella,
   Vives and Bacon (preface to _Physicae synopsis_), Boulanger on Montesquieu, Sieyès on Adam Smith
@@ -659,7 +718,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 - **Robert Sampson**'s tie to Jane Jacobs is one remark in the paper cited, read only in a search extract; _Great American City_ may give a firmer one.
 - **The Nazi wave**: keep the crimes and the refutations in every entry, and hold living people to what courts, universities and the press have established. Many ties rest on Wikipedia, and most of the books cited were not opened. Weakest: Hitler's reading (Le Bon, Grant, Fischer, Fritsch and Schopenhauer are scholarly; Nietzsche is contested), Bernays on Goebbels's shelf (his own memoir), Hirschfeld on Gobineau, Chamberlain and Günther (from what is known of _Racism_, not a passage), Drumont and Renan, Mosley and Keynes, and Spencer's sources, which come from one political scientist's list. **Stefan Molyneux** has no sourced debt to a Nazi or neo-Nazi writer; he is tied to Rand and to David Gordon, and to the concept of scientific racism, which researchers say he promotes. Whether Hitler read Lanz's _Ostara_ is unproved. Fritz Lenz and Norberto Ceresole have no portraits. Leads: Friedrich Ratzel and Halford Mackinder for Haushofer; Carleton Putnam for Duke; Samuel Francis for Taylor; Roger Garaudy, Robert Faurisson and Ernst Nolte for Ceresole.
 - **Entrepreneurs and the wave around them**: many of the ties rest on the person's own statements in the press or on Wikipedia; a biography would be firmer. Weakest: Ford and Emerson (one study), Olivetti and Maritain and Weil (one article), Karp and Adorno and Habermas (one interview with his supervisor), Owen and Godwin, and Cosimo and Pletho, which is Ficino's story. Zuckerberg has only business ties: Ibn Khaldun, Kuhn and Pinker were picks of his 2015 book club, which is not influence. Yarvin's birthplace is unknown and O'Neill has no usable portrait.
-- **Kaczynski, Evola, Crowley and the wave around them**: Savitri Devi's tie to Renan, Crowley's to Nietzsche and the Buddha, Evola's to Stirner, Jones's to Stalin and Asahara's to the Buddha are marked scholarly; each needs a passage. Much of LaRouche rests on Wikipedia's account of his views. Keep the harm done in every summary. Savitri Devi and Asahara have no portraits. Leads: Desmond Morris and Martin Seligman for Kaczynski; Dale Carnegie, L. Ron Hubbard and Robert Heinlein for Manson; Father Divine for Jones; Otto Weininger for Evola; Alfred Rosenberg for Savitri Devi; Jean Raspail and Enoch Powell for Renaud Camus; Félix Guattari.
+- **Kaczynski, Evola, Crowley and the wave around them**: Savitri Devi's tie to Renan, Crowley's to Nietzsche and the Buddha, Evola's to Stirner, Jones's to Stalin and Asahara's to the Buddha are marked scholarly; each needs a passage. Much of LaRouche rests on Wikipedia's account of his views. Keep the harm done in every summary. Savitri Devi and Asahara have no portraits. Leads: Desmond Morris and Martin Seligman for Kaczynski; Dale Carnegie, L. Ron Hubbard and Robert Heinlein for Manson; Father Divine for Jones; Otto Weininger for Evola; Alfred Rosenberg for Savitri Devi; Enoch Powell for Renaud Camus; Félix Guattari.
 - **Ostrom, Coase, Craig and the wave around them**: Benson's ties to Rothbard and David Friedman, Stringham's to Rothbard and Leeson's to Mises rest on lists of influences in Wikipedia; each needs a passage. Tipito Enojado's rest on an announced line-up; an interview naming his influences would be better, and his real name is left out on purpose. Craig's debate with Oppy is known from write-ups, not the recording. Benson, Coase, Knight, Vincent Ostrom, Koons, Schmidtz, Hasnas, Candela, Paniagua, Megger, Wiśniewski, Thunder, Grobocopatel and Tipito Enojado have no portraits. Leads: Powell's teachers at George Mason; Pigou, whom Coase and Demsetz both answer; Alchian, Demsetz's co-author; Peter Singer and Pogge on world poverty.
 - **James Bessen and Michael J. Meurer** are tied only to each other, apart from Kevin Drum's reply to
   Bessen. Meurer has no birth year or

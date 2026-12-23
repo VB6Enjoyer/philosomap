@@ -1,0 +1,49 @@
+id: daniel-de-leon
+name: 'Daniel De Leon'
+kind: philosopher
+tier: 4
+born: { year: 1852 }
+died: { year: 1914 }
+origin: { place: 'Willemstad', modern_country: 'Curaçao', coordinates: { lat: 12.11, lon: -68.94 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist, revolutionary-syndicalist]
+fields: [politics, law]
+wikidata: Q931775
+summary: >-
+  The lecturer in law from Curaçao who gave up Columbia University for the Socialist Labor Party
+  and ruled it like a pope. Vote to take the state, he taught, and on that day let the industrial
+  unions take the factories and lock the politicians out. The wandering Wobblies expelled him in
+  1908 for talking of votes at all.
+works:
+  - { title: 'Reform or Revolution', date: { year: 1896 } }
+  - { title: 'Socialist Reconstruction of Society', date: { year: 1905 } }
+image:
+  file: daniel-de-leon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel-DeLeon-1902.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Campaigned for him in New York in 1886.'
+    sources:
+      - 'Wikipedia, Daniel De Leon'
+  - type: influenced_by
+    target: edward-bellamy
+    confidence: scholarly
+    note: 'Passed through his Nationalist movement.'
+    sources:
+      - 'Wikipedia, Daniel De Leon'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Translated him, and claimed to be his one faithful reader in America.'
+    sources:
+      - 'Wikipedia, Daniel De Leon'
+  - type: collaborated
+    target: eugene-debs
+    confidence: documented
+    note: 'Founded the Industrial Workers of the World in 1905 at the same congress; their two parties never merged.'
+    sources:
+      - 'Wikipedia, Industrial Workers of the World'

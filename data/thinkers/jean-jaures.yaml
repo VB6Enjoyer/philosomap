@@ -1,0 +1,55 @@
+id: jean-jaures
+name: 'Jean Jaurès'
+kind: statesman
+tier: 2
+born: { year: 1859 }
+died: { year: 1914 }
+origin: { place: 'Castres', modern_country: 'France', coordinates: { lat: 43.61, lon: 2.24 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, history, metaphysics]
+wikidata: Q12688
+summary: >-
+  The philosophy teacher with a peasant's shoulders and the greatest voice in France, who wanted
+  to win socialism without losing the Republic. He defended Dreyfus when others on the left called
+  it a quarrel among the rich. In July 1914 he was trying to hold back the war when a nationalist
+  shot him through the window of a café.
+works:
+  - { title: 'The Origins of German Socialism', date: { year: 1892 } }
+  - { title: 'Socialist History of the French Revolution', date: { year: 1901 } }
+  - { title: 'The New Army', date: { year: 1911 } }
+image:
+  file: jean-jaures.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s,_1904,_par_Nadar.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Read history with him and with Michelet both: the economy moves, and ideals move too.'
+    sources:
+      - 'Jean Jaurès, Histoire socialiste de la Révolution française (1901)'
+  - type: debated
+    target: paul-lafargue
+    confidence: documented
+    note: 'Debated him in 1895 before the students of Paris: ideas are more than a mirror of the stomach.'
+    sources:
+      - "Jean Jaurès and Paul Lafargue, Idéalisme et matérialisme dans la conception de l'histoire (1895)"
+  - type: debated
+    target: jules-guesde
+    confidence: documented
+    note: 'Fought him over Dreyfus and over ministers, and gave way to him to make one party in 1905.'
+    sources:
+      - 'Wikipedia, Jean Jaurès'
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: 'Traced German socialism in his Latin thesis to Luther, Kant, Fichte and Hegel.'
+    sources:
+      - 'Jean Jaurès, De primis socialismi germanici lineamentis (1891)'
+  - type: collaborated
+    target: emile-durkheim
+    confidence: documented
+    note: 'Classmates at the École normale; both came to be of the left, one by politics and one by sociology.'
+    sources:
+      - 'Wikipedia, Émile Durkheim'

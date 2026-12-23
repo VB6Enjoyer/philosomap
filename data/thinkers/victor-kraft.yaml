@@ -1,0 +1,31 @@
+id: victor-kraft
+name: 'Victor Kraft'
+kind: philosopher
+tier: 4
+born: { year: 1880 }
+died: { year: 1975 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [epistemology, ethics, philosophy-of-science]
+wikidata: Q85908
+summary: >-
+  The member of the Vienna Circle who stayed. Dismissed in 1938 because his wife was Jewish, he
+  returned after the war, wrote the Circle's history, and gathered students around him. Unlike his
+  friends he thought that something reasoned can be said about values.
+works:
+  - { title: 'Foundations of a Scientific Analysis of Value', date: { year: 1937 } }
+  - { title: 'The Vienna Circle', date: { year: 1950 } }
+relations:
+  - type: collaborated
+    target: moritz-schlick
+    confidence: documented
+    note: 'Took part in his Circle from the start, and became its chronicler.'
+    sources:
+      - 'Wikipedia, Victor Kraft'
+  - type: collaborated
+    target: popper
+    confidence: documented
+    note: 'Talked through the problem of knowledge with him in the early 1930s.'
+    sources:
+      - 'Karl Popper, Unended Quest (1974)'

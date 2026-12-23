@@ -1,0 +1,50 @@
+id: henry-hyndman
+name: 'Henry Hyndman'
+kind: statesman
+tier: 4
+born: { year: 1842 }
+died: { year: 1921 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, economics]
+wikidata: Q548271
+summary: >-
+  The cricketer and stockbroker who read Capital on the way to America, and founded the first
+  Marxist party in Britain in a top hat. Marx never forgave a book that used his chapters and did
+  not print his name. Morris and Eleanor Marx walked out of Hyndman's party; they had had enough
+  of the leader and of his flag-waving, and he wrote ill of the Jews besides.
+works:
+  - { title: 'England for All', date: { year: 1881 } }
+  - { title: 'The Historical Basis of Socialism in England', date: { year: 1883 } }
+image:
+  file: henry-hyndman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Mayers_Hyndman_by_Sydney_Prior_Hall.jpg
+  license: public-domain
+  credit: Sydney Prior Hall
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Learned from him, visited him, and quarrelled with him over the unnamed debt.'
+    sources:
+      - 'Wikipedia, Henry Hyndman'
+  - type: critiqued
+    target: engels
+    confidence: documented
+    note: 'Shut out by him; Engels would have nothing to do with the man.'
+    sources:
+      - 'Wikipedia, Henry Hyndman'
+  - type: influenced_by
+    target: giuseppe-mazzini
+    confidence: documented
+    note: 'Met him in his youth, and admired him all his life.'
+    sources:
+      - 'Wikipedia, Henry Hyndman'
+  - type: collaborated
+    target: william-morris
+    confidence: documented
+    note: 'Together in the Federation until the split of 1884.'
+    sources:
+      - 'Wikipedia, Henry Hyndman'

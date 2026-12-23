@@ -1,0 +1,49 @@
+id: ernest-nagel
+name: 'Ernest Nagel'
+kind: philosopher
+tier: 4
+born: { year: 1901 }
+died: { year: 1985 }
+origin:
+  {
+    place: 'Nové Mesto nad Váhom',
+    modern_country: 'Slovakia',
+    coordinates: { lat: 48.78, lon: 17.83 },
+  }
+eras: [contemporary]
+schools: [analytic, pragmatist]
+fields: [philosophy-of-science, logic, mathematics]
+wikidata: Q553870
+summary: >-
+  The immigrant from what is now Slovakia who taught Columbia what a scientific explanation is. He
+  had no patience with mysteries of wholeness: if one science can be reduced to another, show me
+  the bridge. His little book on Gödel's proof has led thousands to it.
+works:
+  - { title: 'An Introduction to Logic and Scientific Method', date: { year: 1934 } }
+  - { title: "Gödel's Proof", date: { year: 1958 } }
+  - { title: 'The Structure of Science', date: { year: 1961 } }
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: 'One of his teachers at Columbia, whose naturalism he kept.'
+    sources:
+      - 'Wikipedia, Ernest Nagel'
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: 'Explained his theorem to the general reader, with James R. Newman.'
+    sources:
+      - 'Wikipedia, Ernest Nagel'
+  - type: influenced_by
+    target: carnap
+    confidence: scholarly
+    note: 'Reported on him and the new philosophy from Vienna, Prague and Warsaw in 1935.'
+    sources:
+      - 'Ernest Nagel, Impressions and Appraisals of Analytic Philosophy in Europe (1936)'
+  - type: collaborated
+    target: sidney-hook
+    confidence: documented
+    note: 'Fellow students of Morris Cohen and Dewey, and friends in the anti-Stalinist left.'
+    sources:
+      - 'Sidney Hook, Out of Step (1987)'

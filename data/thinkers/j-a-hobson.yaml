@@ -1,0 +1,43 @@
+id: j-a-hobson
+name: 'J. A. Hobson'
+kind: economist
+tier: 3
+born: { year: 1858 }
+died: { year: 1940 }
+origin:
+  { place: 'Derby', modern_country: 'United Kingdom', coordinates: { lat: 52.92, lon: -1.48 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, politics]
+wikidata: Q962155
+summary: >-
+  The heretic of English economics, who lost his lectureship for saying that people can save too
+  much. The rich cannot spend their income nor the poor buy the goods, so capital goes looking for
+  colonies. Lenin built on it; Keynes made amends to him. His pages on the Boer War also blamed
+  Jewish financiers in words that disgrace him.
+key_ideas:
+  - title: 'Underconsumption'
+    text: 'Too much saved, too little spent, and the shops are full while the workers are idle.'
+  - title: 'The taproot of empire'
+    text: 'Home markets starved by low pay send capital out in search of others.'
+works:
+  - { title: 'The Physiology of Industry', date: { year: 1889 } }
+  - { title: 'Imperialism: A Study', date: { year: 1902 } }
+  - { title: 'John Ruskin, Social Reformer', date: { year: 1898 } }
+image:
+  file: j-a-hobson.jpg
+  source: https://commons.wikimedia.org/wiki/File:J._A._Hobson.jpg
+  license: public-domain
+  credit: Elliott & Fry
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Learned from him to count wealth in life and not in money.'
+    sources:
+      - 'J. A. Hobson, John Ruskin, Social Reformer (1898)'
+  - type: critiqued
+    target: jean-baptiste-say
+    confidence: documented
+    note: 'Denied his law: supply does not always find its demand.'
+    sources:
+      - 'Wikipedia, J. A. Hobson'

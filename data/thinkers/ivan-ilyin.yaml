@@ -1,0 +1,58 @@
+id: ivan-ilyin
+name: 'Ivan Ilyin'
+kind: philosopher
+tier: 3
+born: { year: 1883 }
+died: { year: 1954 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+fields: [politics, law, philosophy-of-religion]
+wikidata: Q1282198
+summary: >-
+  The Hegel scholar whom Lenin put on a ship out of Russia in 1922. He held against Tolstoy that
+  evil may be met with the sword. In Berlin he welcomed Mussolini, and in 1933 found excuses for
+  Hitler, until the Nazis took his chair away. He wished for a Russia led by a firm hand under
+  law. Vladimir Putin quotes him; how well he reads him is disputed.
+works:
+  - {
+      title: 'The Philosophy of Hegel as a Doctrine of the Concreteness of God and Humanity',
+      date: { year: 1918 },
+    }
+  - { title: 'On Resistance to Evil by Force', date: { year: 1925 } }
+  - { title: 'Our Tasks', date: { year: 1956 } }
+image:
+  file: ivan-ilyin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Iljin02.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Read him as a seer and not as a logician.'
+    sources:
+      - 'Wikipedia, Ivan Ilyin'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Heard him in Germany, and learned to look before he reasoned.'
+    sources:
+      - 'Wikipedia, Ivan Ilyin'
+  - type: critiqued
+    target: tolstoy
+    confidence: documented
+    note: 'Turning the other cheek to a murderer, he said, hands him the child.'
+    sources:
+      - 'Ivan Ilyin, On Resistance to Evil by Force (1925)'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Arrested six times by his police, then exiled.'
+    sources:
+      - 'Wikipedia, Ivan Ilyin'
+  - type: influenced_by
+    target: mussolini
+    confidence: documented
+    note: 'Took Fascism for a healthy answer to the Reds, faults and all.'
+    sources:
+      - 'Wikipedia, Ivan Ilyin'

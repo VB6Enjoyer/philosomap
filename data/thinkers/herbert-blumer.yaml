@@ -1,0 +1,43 @@
+id: herbert-blumer
+name: 'Herbert Blumer'
+kind: sociologist
+tier: 4
+born: { year: 1900 }
+died: { year: 1987 }
+origin:
+  { place: 'St. Louis', modern_country: 'United States', coordinates: { lat: 38.63, lon: -90.2 } }
+eras: [contemporary]
+schools: [chicago-school-of-sociology]
+fields: [psychology]
+wikidata: Q729554
+summary: >-
+  The professional football player who gave Mead's ideas their name, symbolic interactionism. We
+  act on what things mean to us; the meanings come out of dealing with each other, and we keep
+  reworking them. Counting variables, he told his colleagues, will never catch that.
+works:
+  - { title: 'Symbolic Interactionism', date: { year: 1969 } }
+relations:
+  - type: studied_under
+    target: george-herbert-mead
+    confidence: documented
+    note: 'Took over his class in Chicago when he fell ill, and his legacy.'
+    sources:
+      - 'Wikipedia, Herbert Blumer'
+  - type: studied_under
+    target: robert-e-park
+    confidence: documented
+    note: 'Another of his teachers there.'
+    sources:
+      - 'Wikipedia, Herbert Blumer'
+  - type: studied_under
+    target: w-i-thomas
+    confidence: scholarly
+    note: 'Named among those who influenced him most.'
+    sources:
+      - 'Wikipedia, Herbert Blumer'
+  - type: critiqued
+    target: talcott-parsons
+    confidence: scholarly
+    note: 'People make their social world, he said, and are not run by it.'
+    sources:
+      - 'Herbert Blumer, Symbolic Interactionism (1969)'

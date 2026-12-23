@@ -1,0 +1,42 @@
+id: kurt-grelling
+name: 'Kurt Grelling'
+kind: philosopher
+tier: 4
+born: { year: 1886 }
+died: { year: 1942 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [logic, mathematics]
+wikidata: Q87284
+summary: >-
+  The logician of the Berlin circle who asked if the word 'heterological' describes itself.
+  Interned in France, he was offered a post in New York; the papers came too late. He and his wife
+  were murdered at Auschwitz in 1942.
+works:
+  - { title: 'Remarks on the Paradoxes of Russell and Burali-Forti', date: { year: 1908 } }
+relations:
+  - type: studied_under
+    target: hilbert
+    confidence: documented
+    note: 'Took his doctorate under him at Göttingen in 1910.'
+    sources:
+      - 'Wikipedia, Kurt Grelling'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Translated four of his books into German.'
+    sources:
+      - 'Wikipedia, Kurt Grelling'
+  - type: collaborated
+    target: hans-reichenbach
+    confidence: documented
+    note: 'Belonged to his Berlin group.'
+    sources:
+      - 'Wikipedia, Berlin Circle'
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: 'Defended the incompleteness theorem in print against those who took it for a mere paradox.'
+    sources:
+      - 'Wikipedia, Kurt Grelling'

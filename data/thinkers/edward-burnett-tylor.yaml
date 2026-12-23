@@ -1,0 +1,42 @@
+id: edward-burnett-tylor
+name: 'Edward Burnett Tylor'
+kind: sociologist
+tier: 3
+born: { year: 1832 }
+died: { year: 1917 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.47, lon: -0.09 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, philosophy-of-religion]
+wikidata: Q141037
+summary: >-
+  The Quaker's son sent to warmer lands for his lungs, who rode through Mexico and came back an
+  anthropologist; there was no such job until Oxford made one for him. Culture, he said, is
+  everything that we learn from others. Religion began when people wondered where the dreamer
+  goes. He ranked peoples on one ladder, with Victorians at the top.
+key_ideas:
+  - title: 'Culture'
+    text: 'That complex whole of knowledge, belief, art, morals, law and custom which one acquires as a member of society.'
+  - title: 'Survivals'
+    text: 'We say "bless you" after a sneeze, and no longer know which demon we are chasing away.'
+works:
+  - { title: 'Researches into the Early History of Mankind', date: { year: 1865 } }
+  - { title: 'Primitive Culture', date: { year: 1871 } }
+image:
+  file: edward-burnett-tylor.png
+  source: https://commons.wikimedia.org/wiki/File:Edward_Burnett_Tylor.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Wrote the story of culture as a growth from simple to complex in the air of his Origin, though he had begun before reading him.'
+    sources:
+      - 'Wikipedia, Edward Burnett Tylor'
+  - type: influenced_by
+    target: comte
+    confidence: scholarly
+    note: "His stages from many spirits to one God to science recall Comte's."
+    sources:
+      - 'Edward Burnett Tylor, Primitive Culture (1871)'

@@ -1,0 +1,39 @@
+id: alfred-kroeber
+name: 'Alfred L. Kroeber'
+kind: sociologist
+tier: 3
+born: { year: 1876 }
+died: { year: 1960 }
+origin:
+  { place: 'Hoboken', modern_country: 'United States', coordinates: { lat: 40.74, lon: -74.03 } }
+eras: [contemporary]
+schools: [boasian]
+fields: [history, literature]
+wikidata: Q311538
+summary: >-
+  The first man to take a doctorate in anthropology at Columbia, and the builder of the subject in
+  California. Culture, he held, has a life above its bearers: hemlines rise and fall by
+  themselves. He befriended Ishi, the last of the Yahi, who lived in his museum; when Ishi died,
+  his brain was sent to a collection against his wishes. Ursula K. Le Guin was his daughter.
+works:
+  - { title: 'The Superorganic', date: { year: 1917 } }
+  - { title: 'Handbook of the Indians of California', date: { year: 1925 } }
+  - { title: 'Configurations of Culture Growth', date: { year: 1944 } }
+image:
+  file: alfred-kroeber.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfred_L._Kroeber.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'His first doctoral student at Columbia.'
+    sources:
+      - 'Wikipedia, Alfred L. Kroeber'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Reviewed Totem and Taboo in 1920 as a guess in the shape of history, and again, more gently, twenty years on.'
+    sources:
+      - 'A. L. Kroeber, Totem and Taboo: An Ethnologic Psychoanalysis (1920)'

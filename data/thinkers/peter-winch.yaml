@@ -1,0 +1,52 @@
+id: peter-winch
+name: 'Peter Winch'
+kind: philosopher
+tier: 4
+born: { year: 1926 }
+died: { year: 1997 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, ethics, politics]
+wikidata: Q954770
+summary: >-
+  The philosopher who told social scientists that they were doing philosophy without knowing it.
+  To see what people do is to grasp the rules they follow, and no counting will give you that. Do
+  the Zande make a mistake when they consult an oracle? Only, he said, if they were trying to do
+  what we do.
+works:
+  - { title: 'The Idea of a Social Science', date: { year: 1958 } }
+  - { title: 'Understanding a Primitive Society', date: { year: 1964 } }
+  - { title: 'Simone Weil: "The Just Balance"', date: { year: 1989 } }
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Carried his rules and forms of life over to the study of society.'
+    sources:
+      - 'Wikipedia, Peter Winch'
+  - type: critiqued
+    target: max-weber
+    confidence: documented
+    note: 'Agreed that action has meaning, and denied that statistics could check it.'
+    sources:
+      - 'Peter Winch, The Idea of a Social Science (1958)'
+  - type: critiqued
+    target: e-e-evans-pritchard
+    confidence: documented
+    note: 'Admired his book on the Zande and rejected its last step, that science shows witches do not exist.'
+    sources:
+      - 'Peter Winch, Understanding a Primitive Society (1964)'
+  - type: influenced_by
+    target: r-g-collingwood
+    confidence: scholarly
+    note: 'Shared his view that to explain an act is to rethink its reasons.'
+    sources:
+      - 'Peter Winch, The Idea of a Social Science (1958)'
+  - type: influenced_by
+    target: simone-weil
+    confidence: documented
+    note: 'Wrote a book on her.'
+    sources:
+      - 'Peter Winch, Simone Weil: "The Just Balance" (1989)'

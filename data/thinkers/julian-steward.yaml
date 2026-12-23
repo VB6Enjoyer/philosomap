@@ -1,0 +1,43 @@
+id: julian-steward
+name: 'Julian Steward'
+kind: sociologist
+tier: 4
+born: { year: 1902 }
+died: { year: 1972 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q1343537
+summary: >-
+  The rancher's friend from the deserts of the Great Basin who asked how a people lives off its
+  land. The seed gatherers of Nevada are scattered since the seeds are. Peoples who solve like
+  problems grow alike in some ways: there is not one line of evolution but many.
+key_ideas:
+  - title: 'Cultural ecology'
+    text: 'Look first at how people get their food, with what tools, and who must work with whom.'
+works:
+  - { title: 'Theory of Culture Change', date: { year: 1955 } }
+relations:
+  - type: studied_under
+    target: alfred-kroeber
+    confidence: documented
+    note: 'His teacher at Berkeley, who left nature out.'
+    sources:
+      - 'Wikipedia, Julian Steward'
+  - type: studied_under
+    target: robert-lowie
+    confidence: documented
+    note: 'His other teacher there.'
+    sources:
+      - 'Wikipedia, Julian Steward'
+  - type: critiqued
+    target: leslie-white
+    confidence: documented
+    note: 'Would not have his single ladder for all mankind.'
+    sources:
+      - 'Wikipedia, Julian Steward'

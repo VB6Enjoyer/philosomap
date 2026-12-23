@@ -1,0 +1,44 @@
+id: c-d-broad
+name: 'C. D. Broad'
+kind: philosopher
+tier: 4
+born: { year: 1887 }
+died: { year: 1971 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.54, lon: -0.25 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, ethics, philosophy-of-mind]
+wikidata: Q1022453
+summary: >-
+  The tidy Cambridge professor who never defended a view if he could list seventeen. His lectures
+  were read out twice, jokes three times. He took ghosts seriously enough to preside over the
+  Society for Psychical Research.
+works:
+  - { title: 'Scientific Thought', date: { year: 1923 } }
+  - { title: 'The Mind and Its Place in Nature', date: { year: 1925 } }
+  - { title: 'Five Types of Ethical Theory', date: { year: 1930 } }
+image:
+  file: c-d-broad.png
+  source: https://commons.wikimedia.org/wiki/File:C._D._Broad_philosopher.png
+  license: public-domain
+  credit: Paul Arthur Schilpp.
+relations:
+  - type: studied_under
+    target: russell
+    confidence: documented
+    note: 'One of the teachers who formed him at Trinity.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Charlie Dunbar Broad"'
+  - type: studied_under
+    target: moore
+    confidence: documented
+    note: 'The other; he later took over his chair in all but name.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Charlie Dunbar Broad"'
+  - type: influenced_by
+    target: sidgwick
+    confidence: documented
+    note: 'Brought him back from oblivion as the best writer on ethics that there is.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Charlie Dunbar Broad"'

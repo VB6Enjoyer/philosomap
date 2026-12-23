@@ -1,0 +1,42 @@
+id: michael-dummett
+name: 'Michael Dummett'
+kind: philosopher
+tier: 3
+born: { year: 1925 }
+died: { year: 2011 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-language, logic, metaphysics]
+wikidata: Q342646
+summary: >-
+  The Oxford philosopher who put Frege at the head of modern thought and then wrote, in the
+  preface, how sick it made him to learn that Frege had hated Jews. Whoever says that every
+  sentence is true or false, known or not, owes us an argument, he held. He gave years to fighting
+  racism, and wrote the history of tarot cards.
+key_ideas:
+  - title: 'Anti-realism'
+    text: 'To grasp a sentence is to know what would show it. If nothing could, it is not clear that it is either true or false.'
+works:
+  - { title: 'Truth', date: { year: 1959 } }
+  - { title: 'Frege: Philosophy of Language', date: { year: 1973 } }
+  - { title: 'The Logical Basis of Metaphysics', date: { year: 1991 } }
+image:
+  file: michael-dummett.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michael_Dummett_September_2004.jpg
+  license: cc-by-sa-4.0
+  credit: Klaus Reisinger, Robert.S.Kissel at en.wikipedia
+relations:
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: 'Spent much of his life explaining him.'
+    sources:
+      - 'Michael Dummett, Frege: Philosophy of Language (1973)'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Drew from meaning as use the thought that truth cannot outrun all possible evidence.'
+    sources:
+      - 'Michael Dummett, Truth and Other Enigmas (1978)'

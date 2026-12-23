@@ -1,0 +1,63 @@
+id: robert-e-park
+name: 'Robert Ezra Park'
+kind: sociologist
+tier: 3
+born: { year: 1864 }
+died: { year: 1944 }
+origin:
+  {
+    place: 'Harveyville',
+    modern_country: 'United States',
+    coordinates: { lat: 38.79, lon: -95.96 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [chicago-school-of-sociology]
+fields: [politics, psychology]
+wikidata: Q919081
+summary: >-
+  The newspaperman who told students to go and get the seats of their pants dirty in real
+  research. After ten years as a reporter and seven with Booker T. Washington in Tuskegee, he made
+  the city of Chicago a laboratory, and sent his students to its gangs, ghettos and dance halls.
+key_ideas:
+  - title: 'The marginal man'
+    text: 'Who lives between two peoples and belongs wholly to neither sees both more clearly.'
+works:
+  - { title: 'Introduction to the Science of Sociology', date: { year: 1921 } }
+  - { title: 'The City', date: { year: 1925 } }
+  - { title: 'Race and Culture', date: { year: 1950 } }
+image:
+  file: robert-e-park.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_E._Park.jpg
+  license: public-domain
+  credit: Unknown author; Чикагский университет ()
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: 'His teacher at Michigan, with whom he planned a newspaper of ideas that never came out.'
+    sources:
+      - 'Wikipedia, Robert E. Park'
+  - type: studied_under
+    target: georg-simmel
+    confidence: documented
+    note: 'Took in Berlin the only course in sociology of his life with him.'
+    sources:
+      - 'Wikipedia, Robert E. Park'
+  - type: collaborated
+    target: booker-t-washington
+    confidence: documented
+    note: 'Wrote and travelled for him for seven years, and said that he had learned more from him than from any professor.'
+    sources:
+      - 'Wikipedia, Robert E. Park'
+  - type: collaborated
+    target: w-i-thomas
+    confidence: documented
+    note: 'Brought to Chicago by him in 1914.'
+    sources:
+      - 'Wikipedia, Robert E. Park'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Studied under him at Harvard, and kept his essay on our blindness to what moves other people.'
+    sources:
+      - 'Wikipedia, Robert E. Park'

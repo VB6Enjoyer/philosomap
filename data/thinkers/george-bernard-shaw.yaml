@@ -6,6 +6,7 @@ born: { year: 1856 }
 died: { year: 1950 }
 origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
 eras: [nineteenth-century, contemporary]
+schools: [fabian]
 fields: [literature, politics]
 wikidata: Q19185
 nobel:
@@ -89,3 +90,15 @@ relations:
     sources:
       - 'Shaw, Major Barbara (1907), preface'
       - 'Wikipedia, Samuel Butler (novelist)'
+  - type: influenced_by
+    target: sidney-webb
+    confidence: documented
+    note: 'Called finding him the wisest thing that he ever did.'
+    sources:
+      - 'Wikipedia, Sidney Webb, 1st Baron Passfield'
+  - type: critiqued
+    target: w-h-mallock
+    confidence: documented
+    note: 'Replied that talent is common, and that monopoly and birth collect its rent.'
+    sources:
+      - 'George Bernard Shaw, Socialism and Superior Brains (1909)'

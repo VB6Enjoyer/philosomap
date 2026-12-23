@@ -1,0 +1,45 @@
+id: charles-w-morris
+name: 'Charles W. Morris'
+kind: philosopher
+tier: 4
+born: { year: 1901 }
+died: { year: 1979 }
+origin:
+  { place: 'Denver', modern_country: 'United States', coordinates: { lat: 39.74, lon: -104.98 } }
+eras: [contemporary]
+schools: [analytic, pragmatist, logical-empiricist]
+fields: [philosophy-of-language, ethics]
+wikidata: Q357041
+summary: >-
+  The Chicago philosopher who parted the study of signs in three: how they fit together, what they
+  stand for, and what people do with them. He helped the men of Vienna and Prague to safety in
+  America. Later he mapped human ideals from the Buddha to Muhammad with a questionnaire.
+works:
+  - { title: 'Foundations of the Theory of Signs', date: { year: 1938 } }
+  - { title: 'Signs, Language and Behavior', date: { year: 1946 } }
+  - { title: 'Paths of Life', date: { year: 1942 } }
+relations:
+  - type: studied_under
+    target: george-herbert-mead
+    confidence: documented
+    note: "Took his doctorate under him, and edited Mind, Self, and Society from students' notes."
+    sources:
+      - 'Wikipedia, Charles W. Morris'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: 'Built on his theory of signs.'
+    sources:
+      - 'Wikipedia, Charles W. Morris'
+  - type: collaborated
+    target: carnap
+    confidence: documented
+    note: 'Met him in Prague in 1934, brought him to Chicago, and edited the Encyclopedia of Unified Science with him.'
+    sources:
+      - 'Wikipedia, Charles W. Morris'
+  - type: collaborated
+    target: otto-neurath
+    confidence: documented
+    note: 'The third editor of that encyclopedia.'
+    sources:
+      - 'Wikipedia, Charles W. Morris'

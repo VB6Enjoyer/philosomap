@@ -1,0 +1,55 @@
+id: adam-muller
+name: 'Adam Müller'
+kind: economist
+tier: 3
+born: { year: 1779 }
+died: { year: 1829 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [nineteenth-century]
+schools: [counter-revolutionary]
+fields: [economics, politics, aesthetics]
+wikidata: Q63176
+summary: >-
+  The Berliner who gave the Romantics an economics. A state is not a company to insure goods; it
+  is a living union of the dead, the living and the unborn. Money is trust, land is no commodity,
+  and Adam Smith is an Englishman who took his island for the world. He turned Catholic, and
+  served Metternich.
+works:
+  - { title: 'The Elements of Statecraft', date: { year: 1809 } }
+  - { title: 'Versuche einer neuen Theorie des Geldes', date: { year: 1816 } }
+image:
+  file: adam-muller.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adam_Heinrich_M%C3%BCller.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: burke
+    confidence: documented
+    note: 'Held him for the greatest statesman of all times.'
+    sources:
+      - 'Adam Müller, Die Elemente der Staatskunst (1809)'
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Accused him of seeing only single men and things for sale.'
+    sources:
+      - 'Wikipedia, Adam Müller'
+  - type: collaborated
+    target: friedrich-gentz
+    confidence: documented
+    note: 'Close friends for thirty years, though the elder believed in much less.'
+    sources:
+      - 'Wikipedia, Adam Müller'
+  - type: influenced_by
+    target: novalis
+    confidence: scholarly
+    note: "Took up his poet's state, held together by faith and love."
+    sources:
+      - 'Adam Müller, Die Elemente der Staatskunst (1809)'
+  - type: critiqued
+    target: fichte
+    confidence: documented
+    note: 'Attacked his closed commercial state in one of his first writings.'
+    sources:
+      - 'Adam Müller, "Über einen philosophischen Entwurf von Herrn Fichte", Neue Berlinische Monatsschrift (1801)'

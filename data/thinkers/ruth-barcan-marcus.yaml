@@ -1,0 +1,54 @@
+id: ruth-barcan-marcus
+name: 'Ruth Barcan Marcus'
+kind: philosopher
+tier: 3
+born: { year: 1921 }
+died: { year: 2012 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.84, lon: -73.89 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, metaphysics, ethics]
+wikidata: Q437943
+summary: >-
+  The logician from the Bronx who put 'necessarily' and 'every' into one system in 1946, when
+  Quine thought it could not decently be done. Names, she said, are mere tags. Yale, which had
+  given her a doctorate, gave her one of its great chairs in 1973.
+key_ideas:
+  - title: 'Names as tags'
+    text: 'To name a thing is to put a tag on it, and a tag says nothing.'
+works:
+  - {
+      title: 'A Functional Calculus of First Order Based on Strict Implication',
+      date: { year: 1946 },
+    }
+  - { title: 'Modalities and Intensional Languages', date: { year: 1961 } }
+  - { title: 'Moral Dilemmas and Consistency', date: { year: 1980 } }
+image:
+  file: ruth-barcan-marcus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ruth_Barcan_Marcus.jpg
+  license: cc-by-3.0
+  credit: Michael Marsland / Yale University; Send to me by author
+relations:
+  - type: debated
+    target: quine
+    confidence: documented
+    note: 'Defended modal logic against him in a famous session in Boston in 1962.'
+    sources:
+      - 'Ruth Barcan Marcus, Modalities: Philosophical Essays (1993)'
+  - type: influenced_by
+    target: c-i-lewis
+    confidence: documented
+    note: 'Added quantifiers to his systems of strict implication.'
+    sources:
+      - 'Wikipedia, Ruth Barcan Marcus'
+  - type: influenced_by
+    target: russell
+    confidence: scholarly
+    note: 'Her tags without content are kin to his logically proper names.'
+    sources:
+      - 'Ruth Barcan Marcus, Modalities: Philosophical Essays (1993)'

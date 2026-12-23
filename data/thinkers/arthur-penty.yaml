@@ -1,0 +1,45 @@
+id: arthur-penty
+name: 'Arthur Penty'
+kind: writer
+tier: 4
+born: { year: 1875 }
+died: { year: 1937 }
+origin: { place: 'York', modern_country: 'United Kingdom', coordinates: { lat: 53.95, lon: -1.08 } }
+eras: [nineteenth-century, contemporary]
+schools: [guild-socialist, distributist]
+fields: [politics, economics, visual-arts]
+wikidata: Q4799961
+summary: >-
+  The architect who saw his trade killed by contracts and wanted the guilds back, with their fair
+  price and good work. He sold the idea to Orage, saw others turn it into committees for running
+  factories, and went over to Belloc and Chesterton. He was the first to write in a title the
+  words post-industrial.
+works:
+  - { title: 'The Restoration of the Gild System', date: { year: 1906 } }
+  - { title: 'Old Worlds for New', date: { year: 1917 } }
+  - { title: 'Post-Industrialism', date: { year: 1922 } }
+relations:
+  - type: influenced_by
+    target: ruskin
+    confidence: documented
+    note: 'Took from him the hatred of shoddy work.'
+    sources:
+      - 'Wikipedia, Arthur Penty'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Took from him the craftsman as the measure of a society.'
+    sources:
+      - 'Wikipedia, Arthur Penty'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Machines and big works are the illness, and he would keep them.'
+    sources:
+      - "Arthur Penty, A Guildsman's Interpretation of History (1920)"
+  - type: collaborated
+    target: chesterton
+    confidence: documented
+    note: 'Fellow distributists.'
+    sources:
+      - 'Wikipedia, Distributism'

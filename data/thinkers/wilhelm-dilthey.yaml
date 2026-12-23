@@ -1,0 +1,57 @@
+id: wilhelm-dilthey
+name: 'Wilhelm Dilthey'
+kind: philosopher
+tier: 2
+born: { year: 1833 }
+died: { year: 1911 }
+origin: { place: 'Biebrich', modern_country: 'Germany', coordinates: { lat: 50.05, lon: 8.24 } }
+eras: [nineteenth-century]
+fields: [history, epistemology, psychology, aesthetics]
+wikidata: Q60080
+summary: >-
+  The Berlin professor who fought for the humanities. Nature we explain, he said, the life of the
+  mind we understand, because we live it ourselves. He called his great project a critique of
+  historical reason, left most of it in drafts, and became known as the man of the half volumes.
+key_ideas:
+  - title: 'Understanding'
+    text: 'We read a deed or a poem as the outward face of a life, and go back from the one to the other.'
+works:
+  - { title: 'Introduction to the Human Sciences', date: { year: 1883 } }
+  - { title: 'The Rise of Hermeneutics', date: { year: 1900 } }
+  - { title: 'The Formation of the Historical World in the Human Sciences', date: { year: 1910 } }
+image:
+  file: wilhelm-dilthey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_Dilthey.jpg
+  license: public-domain
+  credit: R. Dührkoop
+relations:
+  - type: influenced_by
+    target: schleiermacher
+    confidence: documented
+    note: 'Wrote his life, and made his art of interpretation the method of all the humanities.'
+    sources:
+      - 'Wikipedia, Wilhelm Dilthey'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wished to do for history what he had done for nature.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilhelm Dilthey"'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Brought his early writings back to light, and made his objective spirit earthly.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilhelm Dilthey"'
+  - type: critiqued
+    target: comte
+    confidence: documented
+    note: 'Refused to have the study of man modelled on physics.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilhelm Dilthey"'
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Wrote against him that England had cut the human world down to fit.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Wilhelm Dilthey"'

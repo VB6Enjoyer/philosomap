@@ -1,0 +1,65 @@
+id: anthony-giddens
+name: 'Anthony Giddens, Baron Giddens'
+kind: sociologist
+tier: 3
+born: { year: 1938 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q220008
+summary: >-
+  The Londoner from Edmonton who explained Marx, Durkheim and Weber to two generations of
+  students, and then the world to Tony Blair. We make the rules as we follow them, as speakers
+  make their language. Modern life he likened to riding a juggernaut. His Third Way between market
+  and state was praised in office and mocked by the left.
+key_ideas:
+  - title: 'Structuration'
+    text: 'Language lets us speak, and lives only because we speak it. So with every rule.'
+works:
+  - { title: 'Capitalism and Modern Social Theory', date: { year: 1971 } }
+  - { title: 'The Constitution of Society', date: { year: 1984 } }
+  - { title: 'The Consequences of Modernity', date: { year: 1990 } }
+  - { title: 'The Third Way', date: { year: 1998 } }
+image:
+  file: anthony-giddens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anthony_Giddens_at_the_Progressive_Governance_Converence,_Budapest,_Hungary,_2004_October.jpg
+  license: cc-by-sa-3.0
+  credit: Szusi
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Took much from him and gave up his march of history.'
+    sources:
+      - 'Anthony Giddens, A Contemporary Critique of Historical Materialism (1981)'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Began by reading him afresh beside Marx and Weber.'
+    sources:
+      - 'Anthony Giddens, Capitalism and Modern Social Theory (1971)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'The third of his founders.'
+    sources:
+      - 'Anthony Giddens, Capitalism and Modern Social Theory (1971)'
+  - type: critiqued
+    target: talcott-parsons
+    confidence: documented
+    note: 'Rejected his view of people as carriers of values.'
+    sources:
+      - 'Wikipedia, Anthony Giddens'
+  - type: influenced_by
+    target: erving-goffman
+    confidence: documented
+    note: 'Built his account of everyday trust on him.'
+    sources:
+      - 'Anthony Giddens, The Constitution of Society (1984)'
+  - type: influenced_by
+    target: harold-garfinkel
+    confidence: scholarly
+    note: 'Took from him that people know a great deal about what they do.'
+    sources:
+      - 'Anthony Giddens, New Rules of Sociological Method (1976)'

@@ -1,0 +1,40 @@
+id: paul-churchland
+name: 'Paul Churchland'
+kind: philosopher
+tier: 4
+born: { year: 1942 }
+origin: { place: 'Vancouver', modern_country: 'Canada', coordinates: { lat: 49.26, lon: -123.11 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, philosophy-of-science]
+wikidata: Q712681
+summary: >-
+  The Canadian who holds that beliefs and wishes may go the way of witches and phlogiston. Our
+  everyday talk about the mind is a theory, he says, an old and stagnant one, and brain science
+  may replace it. He would like to come home and say that his dopamine is low.
+key_ideas:
+  - title: 'Eliminative materialism'
+    text: 'Perhaps there are no beliefs, just as there turned out to be no vital spirits.'
+works:
+  - { title: 'Scientific Realism and the Plasticity of Mind', date: { year: 1979 } }
+  - { title: 'Eliminative Materialism and the Propositional Attitudes', date: { year: 1981 } }
+  - { title: 'Matter and Consciousness', date: { year: 1984 } }
+relations:
+  - type: studied_under
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Took his doctorate in Pittsburgh under him.'
+    sources:
+      - 'Wikipedia, Paul Churchland'
+  - type: influenced_by
+    target: feyerabend
+    confidence: documented
+    note: 'Took further his thought that what we observe depends on the theory we hold.'
+    sources:
+      - 'Paul Churchland, Scientific Realism and the Plasticity of Mind (1979)'
+  - type: influenced_by
+    target: quine
+    confidence: scholarly
+    note: 'Shares his view that no part of our web of belief is safe from science.'
+    sources:
+      - 'Wikipedia, Paul Churchland'

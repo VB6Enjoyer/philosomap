@@ -1,0 +1,49 @@
+id: lester-frank-ward
+name: 'Lester Frank Ward'
+kind: sociologist
+tier: 4
+born: { year: 1841 }
+died: { year: 1913 }
+origin:
+  { place: 'Joliet', modern_country: 'United States', coordinates: { lat: 41.53, lon: -88.08 } }
+eras: [nineteenth-century]
+fields: [politics, psychology]
+wikidata: Q679184
+summary: >-
+  The government botanist, self-taught and once a soldier wounded at Chancellorsville, who became
+  the first president of American sociologists. Nature wastes, he told the followers of Spencer;
+  mind plans. Schools for all would do more than any struggle, and women, he wrote, came first in
+  the order of life.
+works:
+  - { title: 'Dynamic Sociology', date: { year: 1883 } }
+  - { title: 'Pure Sociology', date: { year: 1903 } }
+image:
+  file: lester-frank-ward.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lester_frank_ward.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: 'Turned his evolution against his conclusion that the state should keep out.'
+    sources:
+      - 'Wikipedia, Lester Frank Ward'
+  - type: critiqued
+    target: william-graham-sumner
+    confidence: documented
+    note: 'Fought his laissez-faire from the other corner of the new discipline.'
+    sources:
+      - 'Wikipedia, Lester Frank Ward'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Shared his hope of guiding society by science.'
+    sources:
+      - 'Wikipedia, Lester Frank Ward'
+  - type: influenced_by
+    target: ludwig-gumplowicz
+    confidence: scholarly
+    note: 'Met him in Graz in 1903, and took over the struggle of races as the start of the state.'
+    sources:
+      - 'Lester F. Ward, Pure Sociology (1903)'

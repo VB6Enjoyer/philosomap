@@ -1,0 +1,37 @@
+id: francisco-bilbao
+name: 'Francisco Bilbao'
+kind: philosopher
+tier: 4
+born: { year: 1823 }
+died: { year: 1865 }
+origin: { place: 'Santiago', modern_country: 'Chile', coordinates: { lat: -33.44, lon: -70.65 } }
+eras: [nineteenth-century]
+fields: [politics, philosophy-of-religion]
+wikidata: Q3081816
+summary: >-
+  The young Chilean who at twenty-one said that his country's past was Spain and the Middle Ages,
+  and was fined for blasphemy; a crowd paid and carried him off on its shoulders. In Paris he sat
+  with Lamennais. He founded a Society of Equality in Santiago, and in 1856 spoke of a Latin
+  America that must unite against the empire to the north.
+works:
+  - { title: 'Sociabilidad chilena', date: { year: 1844 } }
+  - { title: 'La América en peligro', date: { year: 1862 } }
+  - { title: 'El evangelio americano', date: { year: 1864 } }
+image:
+  file: francisco-bilbao.png
+  source: https://commons.wikimedia.org/wiki/File:Francisco_Bilbao.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: lamennais
+    confidence: documented
+    note: 'His disciple and friend in Paris, who wrote to him as to a son.'
+    sources:
+      - 'Wikipedia, Francisco Bilbao'
+  - type: studied_under
+    target: andres-bello
+    confidence: documented
+    note: 'One of his teachers in Santiago.'
+    sources:
+      - 'Wikipedia, Francisco Bilbao'

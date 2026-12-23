@@ -1,0 +1,58 @@
+id: robert-michels
+name: 'Robert Michels'
+kind: sociologist
+tier: 3
+born: { year: 1876 }
+died: { year: 1936 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+schools: [elite-theory]
+fields: [politics]
+wikidata: Q57314
+summary: >-
+  The socialist who looked hard at his own party and found an oligarchy. Whoever says organization,
+  he wrote, says rule by the few, even among those who fight it. The conclusion that he drew was
+  grim: he took a chair from Mussolini and joined the Fascist party in 1924.
+key_ideas:
+  - title: 'The iron law of oligarchy'
+    text: 'Every large organization ends in the hands of those who run it.'
+works:
+  - { title: 'Political Parties', date: { year: 1911 } }
+image:
+  file: robert-michels.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Michels_1898.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: max-weber
+    confidence: documented
+    note:
+      'His protégé, whom German universities would not have because he was a socialist; they parted
+      over the war.'
+    sources:
+      - 'Wikipedia, Robert Michels'
+  - type: influenced_by
+    target: gaetano-mosca
+    confidence: documented
+    note: 'Found in Turin the theory that fitted his disillusion.'
+    sources:
+      - 'Wikipedia, Italian school of elitism'
+  - type: influenced_by
+    target: vilfredo-pareto
+    confidence: documented
+    note: 'Studied his writings on elites in Italy.'
+    sources:
+      - 'Wikipedia, Robert Michels'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'The masses will not rule after the revolution either.'
+    sources:
+      - 'Wikipedia, Robert Michels'
+  - type: influenced_by
+    target: mussolini
+    confidence: documented
+    note: 'Saw in him the leader who does without a machine, and served his regime.'
+    sources:
+      - 'Wikipedia, Robert Michels'

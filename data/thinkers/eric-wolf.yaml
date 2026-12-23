@@ -1,0 +1,45 @@
+id: eric-wolf
+name: 'Eric Wolf'
+kind: sociologist
+tier: 4
+born: { year: 1923 }
+died: { year: 1999 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics, economics]
+wikidata: Q89562
+summary: >-
+  The Viennese boy who fled, fought in the American mountain troops, and spent his life with
+  peasants. The peoples whom Europe called without history had a hand in it all along: they
+  trapped the furs, grew the sugar and were sold as slaves. In 1970 he made public that
+  anthropologists were working for the army in Thailand.
+works:
+  - { title: 'Sons of the Shaking Earth', date: { year: 1959 } }
+  - { title: 'Peasant Wars of the Twentieth Century', date: { year: 1969 } }
+  - { title: 'Europe and the People Without History', date: { year: 1982 } }
+relations:
+  - type: studied_under
+    target: julian-steward
+    confidence: documented
+    note: 'Worked on his great study of Puerto Rico.'
+    sources:
+      - 'Wikipedia, Eric Wolf'
+  - type: studied_under
+    target: ruth-benedict
+    confidence: documented
+    note: 'Studied under her at Columbia.'
+    sources:
+      - 'Wikipedia, Eric Wolf'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Used his modes of production to tie the world's peoples into one story."
+    sources:
+      - 'Wikipedia, Eric Wolf'
+  - type: influenced_by
+    target: norbert-elias
+    confidence: documented
+    note: 'Heard him lecture behind the wire of a British camp for enemy aliens in 1940.'
+    sources:
+      - 'Wikipedia, Eric Wolf'

@@ -1,0 +1,54 @@
+id: vilfredo-pareto
+name: 'Vilfredo Pareto'
+kind: sociologist
+tier: 2
+born: { year: 1848 }
+died: { year: 1923 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+schools: [elite-theory]
+fields: [economics, politics, mathematics]
+wikidata: Q11031
+summary: >-
+  The marquis and railway engineer who turned to economics as an angry liberal, and to sociology
+  when he had stopped believing that people listen to reason. We act from feeling and make up the
+  grounds afterwards. Elites come and go: history is a graveyard of aristocracies. He lived his
+  last years in Switzerland with a great many Angora cats.
+key_ideas:
+  - title: 'Pareto efficiency'
+    text: 'A state of affairs in which no one can be made better off unless someone else is made worse off.'
+  - title: 'Circulation of elites'
+    text: 'A ruling class lasts as long as it lets in new blood or is ready to use force.'
+works:
+  - { title: 'Manual of Political Economy', date: { year: 1906 } }
+  - { title: 'The Mind and Society', date: { year: 1916 } }
+image:
+  file: vilfredo-pareto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vilfredo_Pareto_1870s2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: molinari
+    confidence: documented
+    note: 'Friend and ally from his years as a campaigner for free trade.'
+    sources:
+      - 'Wikipedia, Vilfredo Pareto'
+  - type: influenced_by
+    target: machiavelli
+    confidence: scholarly
+    note: 'Took over his lions and foxes: some rule by force, others by cunning.'
+    sources:
+      - 'Vilfredo Pareto, The Mind and Society (1916)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Granted him the struggle of classes, and denied that it would ever end.'
+    sources:
+      - 'Vilfredo Pareto, Les Systèmes socialistes (1902)'
+  - type: debated
+    target: gaetano-mosca
+    confidence: documented
+    note: 'Quarrelled over which of them had first found the ruling class; Mosca had.'
+    sources:
+      - 'Wikipedia, Italian school of elitism'

@@ -1,0 +1,67 @@
+id: donald-davidson
+name: 'Donald Davidson'
+kind: philosopher
+tier: 3
+born: { year: 1917 }
+died: { year: 2003 }
+origin:
+  {
+    place: 'Springfield',
+    modern_country: 'United States',
+    coordinates: { lat: 42.11, lon: -72.55 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-language, philosophy-of-mind, metaphysics]
+wikidata: Q311772
+summary: >-
+  The philosopher who wrote no book, only essays that lock together like one. Reasons are causes,
+  he argued, though no strict law joins them. To understand strangers at all we must take them to
+  be mostly right by our lights. He directed Aristophanes' Birds at Harvard with music by his
+  friend Leonard Bernstein.
+key_ideas:
+  - title: 'Anomalous monism'
+    text: 'Each thought is some physical event, but there are no laws that tie thoughts to brains.'
+  - title: 'Charity'
+    text: 'If your translation makes people say absurd things all day, suspect the translation.'
+works:
+  - { title: 'Actions, Reasons, and Causes', date: { year: 1963 } }
+  - { title: 'Mental Events', date: { year: 1970 } }
+  - { title: 'Inquiries into Truth and Interpretation', date: { year: 1984 } }
+relations:
+  - type: studied_under
+    target: quine
+    confidence: documented
+    note: 'Took his logic course at Harvard; friends for life.'
+    sources:
+      - 'Wikipedia, Donald Davidson (philosopher)'
+  - type: critiqued
+    target: quine
+    confidence: documented
+    note: 'Cut away a third dogma that Quine had kept: a scheme here, raw experience there.'
+    sources:
+      - 'Wikipedia, Donald Davidson (philosopher)'
+  - type: influenced_by
+    target: alfred-tarski
+    confidence: documented
+    note: 'Turned his definition of truth round into a theory of meaning.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Donald Davidson"'
+  - type: critiqued
+    target: kuhn
+    confidence: documented
+    note: 'We could not even tell that another scheme of ideas was unlike ours unless we could mostly translate it.'
+    sources:
+      - 'Donald Davidson, On the Very Idea of a Conceptual Scheme (1974)'
+  - type: critiqued
+    target: benjamin-lee-whorf
+    confidence: documented
+    note: 'He says that Hopi cannot be fitted to English, and then tells us in English what the Hopi think.'
+    sources:
+      - 'Donald Davidson, On the Very Idea of a Conceptual Scheme (1974)'
+  - type: influenced_by
+    target: anscombe
+    confidence: scholarly
+    note: 'Praised her Intention as the best thing on action since Aristotle, and yet made reasons causes.'
+    sources:
+      - 'Donald Davidson, Essays on Actions and Events (1980)'

@@ -1,0 +1,61 @@
+id: roderick-chisholm
+name: 'Roderick Chisholm'
+kind: philosopher
+tier: 4
+born: { year: 1916 }
+died: { year: 1999 }
+origin:
+  {
+    place: 'North Attleborough',
+    modern_country: 'United States',
+    coordinates: { lat: 41.98, lon: -71.33 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, metaphysics, ethics]
+wikidata: Q877276
+summary: >-
+  The mild professor of Brown University who began each question by asking what we already know.
+  When you act freely, he said, you do what we used to leave to God: you start something, and
+  nothing makes you. The verb 'to chisholm' means to patch a definition after each new
+  counterexample.
+works:
+  - { title: 'Perceiving', date: { year: 1957 } }
+  - { title: 'Theory of Knowledge', date: { year: 1966 } }
+  - { title: 'Person and Object', date: { year: 1976 } }
+image:
+  file: roderick-chisholm.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roderick_Chisholm_Pembroke_Record.jpg
+  license: public-domain
+  credit: Unknown author; Pembroke Record Vol. XXXV, No. 43
+relations:
+  - type: studied_under
+    target: c-i-lewis
+    confidence: documented
+    note: 'Studied at Harvard with him.'
+    sources:
+      - 'Wikipedia, Roderick Chisholm'
+  - type: influenced_by
+    target: franz-brentano
+    confidence: documented
+    note: 'Brought him into English and made intentionality a live question again.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Roderick Chisholm"'
+  - type: influenced_by
+    target: alexius-meinong
+    confidence: documented
+    note: 'Read him with Brentano, led there by Russell and Moore.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Roderick Chisholm"'
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: 'Shared his view that persons, and not events, are the causes of what they do.'
+    sources:
+      - 'Wikipedia, Roderick Chisholm'
+  - type: influenced_by
+    target: moore
+    confidence: scholarly
+    note: 'Trusted as he did that we know the plain things before any theory.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Roderick Chisholm"'

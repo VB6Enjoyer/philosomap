@@ -1,0 +1,54 @@
+id: wilhelm-liebknecht
+name: 'Wilhelm Liebknecht'
+kind: statesman
+tier: 4
+born: { year: 1826 }
+died: { year: 1900 }
+origin: { place: 'Giessen', modern_country: 'Germany', coordinates: { lat: 50.58, lon: 8.67 } }
+eras: [nineteenth-century]
+schools: [marxist]
+fields: [politics]
+wikidata: Q20127
+summary: >-
+  The Soldier of the Revolution, who fought in Baden in 1849, spent thirteen years of exile near
+  the Marx family, and came home to found a party with Bebel. The two refused money for the war of
+  1870 and went to prison for treason. He taught the party to be Marxist, not always to Marx's
+  taste. Karl was his son.
+works:
+  - { title: 'Karl Marx: Biographical Memoirs', date: { year: 1896 } }
+image:
+  file: wilhelm-liebknecht.jpg
+  source: https://commons.wikimedia.org/wiki/File:WilhelmLiebknecht.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: marx
+    confidence: documented
+    note: 'Sat through his private lessons in London, and was scolded for it later.'
+    sources:
+      - 'Wikipedia, Wilhelm Liebknecht'
+  - type: collaborated
+    target: engels
+    confidence: documented
+    note: 'A friend by letter for forty years.'
+    sources:
+      - 'Wikipedia, Wilhelm Liebknecht'
+  - type: collaborated
+    target: august-bebel
+    confidence: documented
+    note: 'Converted him, and shared a party and a prison cell with him.'
+    sources:
+      - 'Wikipedia, Wilhelm Liebknecht'
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Read him as a student in Berlin.'
+    sources:
+      - 'Wikipedia, Wilhelm Liebknecht'
+  - type: influenced_by
+    target: feuerbach
+    confidence: documented
+    note: 'Read him as a student in Berlin, and lost his faith.'
+    sources:
+      - 'Wikipedia, Wilhelm Liebknecht'

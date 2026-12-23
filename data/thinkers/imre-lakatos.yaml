@@ -1,0 +1,56 @@
+id: imre-lakatos
+name: 'Imre Lakatos'
+kind: philosopher
+tier: 3
+born: { year: 1922 }
+died: { year: 1974 }
+origin: { place: 'Debrecen', modern_country: 'Hungary', coordinates: { lat: 47.53, lon: 21.64 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, mathematics]
+wikidata: Q296249
+summary: >-
+  The Hungarian who as a young Stalinist led a cell that pressed a Jewish girl in hiding to kill
+  herself, and later sat three years in a Communist camp. In London he became the wittiest voice
+  in the philosophy of science. Do not judge a theory, he said, but a whole programme: does it
+  predict new things, or only explain away old ones?
+key_ideas:
+  - title: 'Research programmes'
+    text: 'Around a hard core that no one touches lies a belt of assumptions that may be bent. Watch if the bending leads to new facts.'
+works:
+  - {
+      title: 'Falsification and the Methodology of Scientific Research Programmes',
+      date: { year: 1970 },
+    }
+  - { title: 'Proofs and Refutations', date: { year: 1976 } }
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Called his meeting with his thought the turning point that got him out of Marxism.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Imre Lakatos"'
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: 'No single refutation kills a theory; Popper came to think of him as a traitor.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Imre Lakatos"'
+  - type: debated
+    target: kuhn
+    confidence: documented
+    note: 'Tried to save reason from him, for whom, he said, scientific change was a matter for mob psychology.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Imre Lakatos"'
+  - type: debated
+    target: feyerabend
+    confidence: documented
+    note: 'Friends who planned a book together, for and against method; Lakatos died before writing his half.'
+    sources:
+      - 'Wikipedia, Imre Lakatos'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'His play in which pupils prove and refute has something of the dialectic.'
+    sources:
+      - 'Wikipedia, Imre Lakatos'

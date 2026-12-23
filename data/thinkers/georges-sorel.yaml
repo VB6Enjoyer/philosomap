@@ -6,7 +6,7 @@ born: { year: 1847 }
 died: { year: 1922 }
 origin: { place: 'Cherbourg', modern_country: 'France', coordinates: { lat: 49.63, lon: -1.6 } }
 eras: [nineteenth-century, contemporary]
-schools: [anarcho-syndicalist]
+schools: [anarcho-syndicalist, revolutionary-syndicalist]
 fields: [politics, philosophy-of-science, ethics]
 wikidata: Q313666
 summary: >-
@@ -67,5 +67,23 @@ relations:
     target: benedetto-croce
     confidence: documented
     note: 'They corresponded for decades, and Croce introduced his work to Italy.'
+    sources:
+      - 'Wikipedia, Georges Sorel'
+  - type: collaborated
+    target: hubert-lagardelle
+    confidence: documented
+    note: 'Wrote for his review, where the Reflections on Violence first came out in French.'
+    sources:
+      - 'Wikipedia, Hubert Lagardelle'
+  - type: critiqued
+    target: jean-jaures
+    confidence: documented
+    note: "Saw in him the politician who sells the workers' heroism for seats."
+    sources:
+      - 'Georges Sorel, Reflections on Violence (1908)'
+  - type: collaborated
+    target: charles-maurras
+    confidence: scholarly
+    note: 'Drew near his movement around 1910, and drew away again; the war ended it.'
     sources:
       - 'Wikipedia, Georges Sorel'

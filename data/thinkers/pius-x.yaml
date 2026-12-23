@@ -1,0 +1,36 @@
+id: pius-x
+name: 'Pope Pius X'
+kind: religious-leader
+tier: 3
+born: { year: 1835 }
+died: { year: 1914 }
+origin: { place: 'Riese Pio X', modern_country: 'Italy', coordinates: { lat: 45.73, lon: 11.92 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-religion, politics]
+wikidata: Q43739
+summary: >-
+  The postman's son from the Veneto who as pope gave children early communion and Catholics back
+  their plainchant. He also condemned Modernism in 1907 as the meeting of all heresies, made every
+  priest swear against it, and let informers keep lists. In 1910 he told the democrats of Le
+  Sillon that the friends of the people are traditionalists.
+works:
+  - { title: 'Pascendi Dominici gregis', date: { year: 1907 } }
+  - { title: 'Notre charge apostolique', date: { year: 1910 } }
+image:
+  file: pius-x.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pius_X,_by_Ernest_Walter_Histed_(retouched).jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Ordered his principles taught in every seminary.'
+    sources:
+      - 'Pius X, Doctoris Angelici (1914)'
+  - type: influenced_by
+    target: pius-ix
+    confidence: scholarly
+    note: "Went back to his Syllabus after Leo's gentler years."
+    sources:
+      - 'Pius X, Pascendi Dominici gregis (1907)'

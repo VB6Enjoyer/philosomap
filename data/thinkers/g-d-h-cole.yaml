@@ -1,0 +1,55 @@
+id: g-d-h-cole
+name: 'G. D. H. Cole'
+kind: philosopher
+tier: 3
+born: { year: 1889 }
+died: { year: 1959 }
+origin:
+  { place: 'Cambridge', modern_country: 'United Kingdom', coordinates: { lat: 52.21, lon: 0.12 } }
+eras: [contemporary]
+schools: [guild-socialist]
+fields: [politics, economics, history]
+wikidata: Q3044933
+summary: >-
+  The Oxford don who wanted socialism without the state on top. Let those who work in a trade run
+  it as a guild, and let men be represented for each thing that they do, since nobody can stand
+  for the whole of another. He wrote more than a hundred books, some thirty of them detective
+  stories with his wife Margaret, and taught a generation of Labour politicians.
+key_ideas:
+  - title: 'Functional democracy'
+    text: 'One vote for a man in general stands for nothing in particular. Let him vote as miner, as neighbour, as eater of bread.'
+works:
+  - { title: 'Self-Government in Industry', date: { year: 1917 } }
+  - { title: 'Guild Socialism Restated', date: { year: 1920 } }
+  - { title: 'A History of Socialist Thought', date: { year: 1953 } }
+relations:
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: 'Became a socialist through News from Nowhere: work should be a pleasure.'
+    sources:
+      - 'Wikipedia, G. D. H. Cole'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Translated The Social Contract, and looked for the general will in the workshop.'
+    sources:
+      - 'Jean-Jacques Rousseau, The Social Contract and Discourses, translated by G. D. H. Cole (1913)'
+  - type: critiqued
+    target: sidney-webb
+    confidence: documented
+    note: 'Fought the Fabian faith in officials from inside the Fabian Society.'
+    sources:
+      - 'Wikipedia, G. D. H. Cole'
+  - type: influenced_by
+    target: robert-owen
+    confidence: documented
+    note: 'Wrote his life, and drew hope from the cooperators.'
+    sources:
+      - 'G. D. H. Cole, The Life of Robert Owen (1925)'
+  - type: collaborated
+    target: a-r-orage
+    confidence: documented
+    note: 'Wrote on guilds for his paper, The New Age.'
+    sources:
+      - 'Wikipedia, The New Age'

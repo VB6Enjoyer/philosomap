@@ -1,0 +1,52 @@
+id: paul-claudel
+name: 'Paul Claudel'
+kind: writer
+tier: 3
+born: { year: 1868 }
+died: { year: 1955 }
+origin:
+  { place: 'Villeneuve-sur-Fère', modern_country: 'France', coordinates: { lat: 49.18, lon: 3.48 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, philosophy-of-religion]
+wikidata: Q295830
+nobel:
+  nominated: [literature]
+summary: >-
+  Eighteen and without faith, he stood by a pillar of Notre-Dame at Christmas 1886; the choir
+  sang, and he believed. He became an ambassador, and a poet in long breaths of verse. He wrote an
+  ode to Pétain and later one to de Gaulle. His sister Camille, the sculptor, sat for thirty years
+  in an asylum, where he had put her.
+works:
+  - { title: 'Break of Noon', date: { year: 1906 } }
+  - { title: 'Five Great Odes', date: { year: 1910 } }
+  - { title: 'The Satin Slipper', date: { year: 1929 } }
+image:
+  file: paul-claudel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Claudel_01.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: arthur-rimbaud
+    confidence: documented
+    note: 'Read the Illuminations in 1886 and felt the prison of matter crack.'
+    sources:
+      - 'Wikipedia, Paul Claudel'
+  - type: studied_under
+    target: stephane-mallarme
+    confidence: documented
+    note: 'Went to his Tuesdays, and called him his teacher.'
+    sources:
+      - 'Wikipedia, Paul Claudel'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Read both his Summas in China.'
+    sources:
+      - 'Paul Claudel, Mémoires improvisés (1954)'
+  - type: collaborated
+    target: andre-gide
+    confidence: documented
+    note: 'Wrote to him for years, tried to convert him, and gave him up.'
+    sources:
+      - 'Wikipedia, Paul Claudel'

@@ -1,0 +1,52 @@
+id: edward-sapir
+name: 'Edward Sapir'
+kind: sociologist
+tier: 3
+born: { year: 1884 }
+died: { year: 1939 }
+origin: { place: 'Lębork', modern_country: 'Poland', coordinates: { lat: 54.55, lon: 17.75 } }
+eras: [contemporary]
+schools: [boasian]
+fields: [philosophy-of-language, psychology, literature]
+wikidata: Q191095
+summary: >-
+  The cantor's son who, Boas's students agreed, was the one genius among them. He heard sounds
+  that others missed in dozens of Indian languages, and wrote verse at night. We do not live in
+  one world with different labels on it, he said. Yale made him welcome and its club did not,
+  since he was a Jew.
+key_ideas:
+  - title: 'Language and world'
+    text: 'The real world is to a large extent built up on the language habits of the group.'
+works:
+  - { title: 'Language', date: { year: 1921 } }
+  - { title: 'The Status of Linguistics as a Science', date: { year: 1929 } }
+image:
+  file: edward-sapir.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edward_Sapir.jpg
+  license: public-domain
+  credit: unnkown
+relations:
+  - type: studied_under
+    target: franz-boas
+    confidence: documented
+    note: 'Left Germanic studies for him, and took up the languages of America.'
+    sources:
+      - 'Wikipedia, Edward Sapir'
+  - type: influenced_by
+    target: johann-gottfried-herder
+    confidence: documented
+    note: "Wrote his master's thesis on his essay on the origin of language."
+    sources:
+      - 'Wikipedia, Edward Sapir'
+  - type: influenced_by
+    target: benedetto-croce
+    confidence: documented
+    note: 'Named him in the preface of Language as one of the few who had seen what language is for art.'
+    sources:
+      - 'Edward Sapir, Language (1921)'
+  - type: collaborated
+    target: ruth-benedict
+    confidence: documented
+    note: 'Friends who sent each other their poems.'
+    sources:
+      - 'Wikipedia, Edward Sapir'

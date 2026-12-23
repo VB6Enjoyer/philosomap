@@ -1,0 +1,41 @@
+id: philippe-buonarroti
+name: 'Philippe Buonarroti'
+kind: statesman
+tier: 4
+born: { year: 1761 }
+died: { year: 1837 }
+origin: { place: 'Pisa', modern_country: 'Italy', coordinates: { lat: 43.72, lon: 10.4 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, history]
+wikidata: Q471346
+summary: >-
+  The Tuscan nobleman, kin to Michelangelo, who conspired with Babeuf, was jailed for it, and
+  lived long enough to tell the tale. His book of 1828 taught a new generation how a secret few
+  might seize power for the equality of all. He conspired to the end, giving music lessons for
+  bread.
+works:
+  - { title: "History of Babeuf's Conspiracy for Equality", date: { year: 1828 } }
+image:
+  file: philippe-buonarroti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Filippo_Buonarotti_-_Jeanron.jpg
+  license: public-domain
+  credit: Philippe-Auguste Jeanron; Réunion des musées nationaux.
+relations:
+  - type: collaborated
+    target: gracchus-babeuf
+    confidence: documented
+    note: 'Arrested with him in 1796, and his historian.'
+    sources:
+      - 'Wikipedia, Philippe Buonarroti'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'His lifelong master; he was thrown out of Tuscany for revolutionary leanings.'
+    sources:
+      - "Philippe Buonarroti, Conspiration pour l'égalité dite de Babeuf (1828)"
+  - type: influenced_by
+    target: robespierre
+    confidence: documented
+    note: 'Defended his memory when hardly anyone else would.'
+    sources:
+      - "Philippe Buonarroti, Conspiration pour l'égalité dite de Babeuf (1828)"

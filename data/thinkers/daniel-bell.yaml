@@ -1,0 +1,52 @@
+id: daniel-bell
+name: 'Daniel Bell'
+kind: sociologist
+tier: 3
+born: { year: 1919 }
+died: { year: 2011 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.72, lon: -73.99 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q316330
+summary: >-
+  The boy from the Lower East Side who joined the young socialists at thirteen and later described
+  himself as a socialist in economics, a liberal in politics and a conservative in culture. The
+  great creeds were worn out, he wrote in 1960. He foresaw an economy of knowledge, and a capitalism
+  that eats the thrift it was built on.
+key_ideas:
+  - title: 'Post-industrial society'
+    text: 'First we worked on nature, then on machines, and now on one another and on information.'
+works:
+  - { title: 'The End of Ideology', date: { year: 1960 } }
+  - { title: 'The Coming of Post-Industrial Society', date: { year: 1973 } }
+  - { title: 'The Cultural Contradictions of Capitalism', date: { year: 1976 } }
+relations:
+  - type: collaborated
+    target: irving-kristol
+    confidence: documented
+    note: 'College friends who founded The Public Interest together; Bell left when it turned right.'
+    sources:
+      - 'Wikipedia, Daniel Bell'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Took up his ascetic capitalist, and asked what happens when he starts to buy on credit.'
+    sources:
+      - 'Daniel Bell, The Cultural Contradictions of Capitalism (1976)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Class and property no longer explain an economy that runs on knowledge.'
+    sources:
+      - 'Daniel Bell, The Coming of Post-Industrial Society (1973)'
+  - type: critiqued
+    target: c-wright-mills
+    confidence: documented
+    note: 'Reviewed The Power Elite as a book that never says what the powerful decided.'
+    sources:
+      - 'Daniel Bell, The Power Elite Reconsidered (1958)'

@@ -1,0 +1,43 @@
+id: edgar-zilsel
+name: 'Edgar Zilsel'
+kind: philosopher
+tier: 4
+born: { year: 1891 }
+died: { year: 1944 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, history, politics]
+wikidata: Q85508
+summary: >-
+  The schoolteacher on the Circle's left edge who asked how science was born. His answer: when
+  capitalism broke the wall between scholars, who reasoned but despised work, and craftsmen, who
+  worked and measured but were not heard. Driven from Austria, he killed himself in California in
+  1944.
+works:
+  - { title: 'The Religion of Genius', date: { year: 1918 } }
+  - { title: 'The Social Origins of Modern Science', date: { year: 1942 } }
+image:
+  file: edgar-zilsel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zilsel_fact.5829184.jpg
+  license: cc0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Looked for the roots of modern science in the rise of early capitalism.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: collaborated
+    target: otto-neurath
+    confidence: scholarly
+    note: 'Shared his work for adult education in red Vienna.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: critiqued
+    target: otto-weininger
+    confidence: scholarly
+    note: 'His book on the cult of genius has him and his readers in view.'
+    sources:
+      - 'Edgar Zilsel, Die Geniereligion (1918)'

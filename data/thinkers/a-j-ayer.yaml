@@ -1,0 +1,61 @@
+id: a-j-ayer
+name: 'A. J. Ayer'
+kind: philosopher
+tier: 3
+born: { year: 1910 }
+died: { year: 1989 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [epistemology, philosophy-of-language, ethics, philosophy-of-religion]
+wikidata: Q243757
+summary: >-
+  The Oxford prodigy who came home from Vienna at twenty-three and told Britain that most of
+  philosophy, theology and morals was neither true nor false but nonsense. Asked later what was
+  wrong with it, he said that nearly all of it was false. He dressed well, spied in the war and
+  liked football.
+key_ideas:
+  - title: 'Emotivism'
+    text: 'To call stealing wrong states no fact; it is like saying "stealing" in a tone of horror.'
+works:
+  - { title: 'Language, Truth and Logic', date: { year: 1936 } }
+  - { title: 'The Foundations of Empirical Knowledge', date: { year: 1940 } }
+  - { title: 'The Problem of Knowledge', date: { year: 1956 } }
+relations:
+  - type: studied_under
+    target: gilbert-ryle
+    confidence: documented
+    note: 'His tutor, who sent him to Vienna instead of Cambridge.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred Jules Ayer"'
+  - type: influenced_by
+    target: moritz-schlick
+    confidence: documented
+    note: 'Sat in the Circle in the winter of 1932, and carried its gospel to England.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred Jules Ayer"'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Said that his own views were the outcome of Hume and Berkeley.'
+    sources:
+      - 'Wikipedia, A. J. Ayer'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Modelled himself on him, down to the public causes.'
+    sources:
+      - 'Wikipedia, A. J. Ayer'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: "Used him as a specimen of a man misled by the word 'nothing'."
+    sources:
+      - 'Wikipedia, A. J. Ayer'
+  - type: influenced_by
+    target: carnap
+    confidence: scholarly
+    note: "The attack on metaphysics in his first book is close to Carnap's."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred Jules Ayer"'

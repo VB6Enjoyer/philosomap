@@ -1,0 +1,35 @@
+id: filippo-turati
+name: 'Filippo Turati'
+kind: statesman
+tier: 3
+born: { year: 1857 }
+died: { year: 1932 }
+origin: { place: 'Canzo', modern_country: 'Italy', coordinates: { lat: 45.85, lon: 9.27 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, law]
+wikidata: Q733392
+summary: >-
+  The lawyer-poet of Milan who, with Anna Kuliscioff, made the Italian socialist party and tried
+  to keep it patient. Violence will bring the violence of others, he told the congress of 1921,
+  and we shall lose everything. They cheered his enemies. In 1926 he fled over the sea to Corsica
+  in a motorboat, and died in Paris.
+works:
+  - { title: 'Le vie maestre del socialismo', date: { year: 1921 } }
+image:
+  file: filippo-turati.jpg
+  source: https://commons.wikimedia.org/wiki/File:Filippo_Turati_1920.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Wrote to him for advice, and followed it more than Lenin liked.'
+    sources:
+      - 'Friedrich Engels, The Future Italian Revolution and the Socialist Party (1894)'
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: 'Saw his pupil Matteotti murdered by his men, and led the parliament that walked out.'
+    sources:
+      - 'Wikipedia, Filippo Turati'

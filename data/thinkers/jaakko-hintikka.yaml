@@ -1,0 +1,48 @@
+id: jaakko-hintikka
+name: 'Jaakko Hintikka'
+kind: philosopher
+tier: 4
+born: { year: 1929 }
+died: { year: 2015 }
+origin: { place: 'Vantaa', modern_country: 'Finland', coordinates: { lat: 60.29, lon: 25.04 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, epistemology, philosophy-of-language]
+wikidata: Q288756
+summary: >-
+  The Finn who gave knowledge and belief a logic of their own: to know is to rule out ways that
+  the world might be. He thought of inquiry as a game of questions put to nature. He wrote so much
+  that he had his own bibliography published as a book.
+works:
+  - { title: 'Knowledge and Belief', date: { year: 1962 } }
+  - { title: 'The Principles of Mathematics Revisited', date: { year: 1996 } }
+image:
+  file: jaakko-hintikka.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jaakko_Hintikka.jpg
+  license: cc-by-sa-3.0
+  credit: ziel
+relations:
+  - type: studied_under
+    target: georg-henrik-von-wright
+    confidence: documented
+    note: 'His pupil in Helsinki.'
+    sources:
+      - 'Wikipedia, Jaakko Hintikka'
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'Made his language games into games in earnest, with winners and losers.'
+    sources:
+      - 'Wikipedia, Jaakko Hintikka'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: "Read his intuition as the logician's step of taking an arbitrary example."
+    sources:
+      - 'Jaakko Hintikka, Knowledge and the Known (1974)'
+  - type: influenced_by
+    target: peirce
+    confidence: scholarly
+    note: 'Carried on his view of logic as an exchange between two players.'
+    sources:
+      - 'Wikipedia, Jaakko Hintikka'

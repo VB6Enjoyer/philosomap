@@ -1,0 +1,67 @@
+id: hans-reichenbach
+name: 'Hans Reichenbach'
+kind: philosopher
+tier: 3
+born: { year: 1891 }
+died: { year: 1953 }
+origin: { place: 'Hamburg', modern_country: 'Germany', coordinates: { lat: 53.55, lon: 10.0 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [philosophy-of-science, logic, epistemology]
+wikidata: Q170147
+summary: >-
+  The head of the Berlin circle that ran parallel to Vienna's. He sat in Einstein's first course
+  on relativity and spent his life on space, time and chance. Dismissed in 1933, he went by way of
+  Istanbul to California. There is a sharp line, he taught, between how a theory is found and how
+  it is justified.
+key_ideas:
+  - title: 'Discovery and justification'
+    text: 'How a scientist came on an idea belongs to psychology. Whether it holds is the affair of logic.'
+  - title: 'Induction as a bet'
+    text: 'We cannot prove that nature is regular. But if any method works, this one will.'
+works:
+  - { title: 'The Philosophy of Space and Time', date: { year: 1928 } }
+  - { title: 'Experience and Prediction', date: { year: 1938 } }
+  - { title: 'The Rise of Scientific Philosophy', date: { year: 1951 } }
+image:
+  file: hans-reichenbach.jpg
+  source: https://commons.wikimedia.org/wiki/File:H_Reichenbach.jpg
+  license: public-domain
+  credit: Vienna museum foto.; Vienna museum.
+relations:
+  - type: studied_under
+    target: einstein
+    confidence: documented
+    note: 'One of the few who attended his first seminar on relativity in Berlin; Einstein later got him his post there.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Hans Reichenbach"'
+  - type: studied_under
+    target: hilbert
+    confidence: documented
+    note: 'Heard him at Göttingen.'
+    sources:
+      - 'Wikipedia, Hans Reichenbach'
+  - type: studied_under
+    target: ernst-cassirer
+    confidence: documented
+    note: 'One of his teachers in Berlin.'
+    sources:
+      - 'Wikipedia, Hans Reichenbach'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Relativity breaks the claim that space and time are fixed forms of the mind; what is prior can change.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Hans Reichenbach"'
+  - type: collaborated
+    target: carnap
+    confidence: documented
+    note: 'Edited the journal Erkenntnis with him from 1930.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Hans Reichenbach"'
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: 'Rejected his book: science does need induction, since it bets.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Hans Reichenbach"'

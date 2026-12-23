@@ -1,0 +1,43 @@
+id: hans-hahn
+name: 'Hans Hahn'
+kind: mathematician
+tier: 4
+born: { year: 1879 }
+died: { year: 1934 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [analytic, logical-empiricist]
+fields: [mathematics, logic, philosophy-of-science]
+wikidata: Q84552
+summary: >-
+  The Vienna mathematician who had wanted a circle like this since 1907, and got Schlick his chair
+  to make it happen. Logic, he taught, says nothing about the world; it is how we agree to talk
+  about it. He also looked into séances, with an open mind.
+works:
+  - { title: "Superfluous Entities (Occam's Razor)", date: { year: 1930 } }
+  - { title: 'Logic, Mathematics and Knowledge of Nature', date: { year: 1933 } }
+relations:
+  - type: collaborated
+    target: otto-neurath
+    confidence: documented
+    note: 'Friend from student days, co-author of the manifesto of 1929, and his brother-in-law.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: collaborated
+    target: moritz-schlick
+    confidence: documented
+    note: 'Worked for his call to Vienna in 1922, from which the Circle grew.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: "Led the Circle's reading of Principia Mathematica."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: scholarly
+    note: 'Hoped to carry on his empiricism with the new logic.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Vienna Circle"'

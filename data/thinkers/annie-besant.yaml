@@ -1,0 +1,48 @@
+id: annie-besant
+name: 'Annie Besant'
+kind: religious-leader
+tier: 3
+born: { year: 1847 }
+died: { year: 1933 }
+origin:
+  { place: 'Clapham', modern_country: 'United Kingdom', coordinates: { lat: 51.46, lon: -0.13 } }
+eras: [nineteenth-century, contemporary]
+schools: [fabian]
+fields: [politics, philosophy-of-religion]
+wikidata: Q464318
+nobel:
+  nominated: [peace]
+summary: >-
+  A clergyman's wife who lost her faith, her children by order of a court, and never her nerve.
+  She sold birth control, led the match girls in their strike of 1888, wrote for the Fabians, and
+  then read Blavatsky, gave up socialism and sailed to India. There she led the Theosophists,
+  presented the boy Krishnamurti as the coming World Teacher, and was chosen president of the
+  Indian National Congress.
+works:
+  - { title: 'My Path to Atheism', date: { year: 1877 } }
+  - { title: 'Ancient Wisdom', date: { year: 1897 } }
+  - { title: 'An Autobiography', date: { year: 1893 } }
+image:
+  file: annie-besant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Annie_Besant,_LoC.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: george-bernard-shaw
+    confidence: documented
+    note: 'Close friends in the Fabian years; he brought her into the society.'
+    sources:
+      - 'Wikipedia, Annie Besant'
+  - type: influenced_by
+    target: helena-blavatsky
+    confidence: documented
+    note: 'Reviewed The Secret Doctrine in 1889, went to see the author, and was converted.'
+    sources:
+      - 'Wikipedia, Annie Besant'
+  - type: influenced_by
+    target: malthus
+    confidence: documented
+    note: 'Stood trial with Charles Bradlaugh for a book on how to have fewer children.'
+    sources:
+      - 'Wikipedia, Annie Besant'

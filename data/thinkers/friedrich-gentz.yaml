@@ -1,0 +1,40 @@
+id: friedrich-gentz
+name: 'Friedrich Gentz'
+kind: writer
+tier: 4
+born: { year: 1764 }
+died: { year: 1832 }
+origin: { place: 'Wrocław', modern_country: 'Poland', coordinates: { lat: 51.11, lon: 17.03 } }
+eras: [early-modern, nineteenth-century]
+schools: [counter-revolutionary]
+fields: [politics]
+wikidata: Q77476
+summary: >-
+  The pen of Europe: Kant's pupil, who read Burke, put him into German, and spent his life
+  fighting the Revolution for pay from half its enemies. He kept the minutes at the Congress of
+  Vienna and wrote the decrees that gagged the German universities. In his sixties he lost his
+  heart to a young dancer, Fanny Elssler.
+works:
+  - {
+      title: 'The Origin and Principles of the American Revolution, Compared with the French',
+      date: { year: 1800 },
+    }
+  - { title: 'Fragments upon the Balance of Power in Europe', date: { year: 1806 } }
+image:
+  file: friedrich-gentz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Frederick,_Baron_von_Gentz_(1764-1832)_-_RCIN_400975_-_Royal_Collection.jpg
+  license: public-domain
+  credit: Thomas Lawrence; Royal Collection
+relations:
+  - type: studied_under
+    target: kant
+    confidence: documented
+    note: 'Heard him at Königsberg, and was sharpened by him for life.'
+    sources:
+      - 'Wikipedia, Friedrich von Gentz'
+  - type: influenced_by
+    target: burke
+    confidence: documented
+    note: 'Translated the Reflections in 1793, and was a changed man.'
+    sources:
+      - 'Wikipedia, Friedrich von Gentz'

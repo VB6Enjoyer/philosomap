@@ -1,0 +1,47 @@
+id: maurice-halbwachs
+name: 'Maurice Halbwachs'
+kind: sociologist
+tier: 3
+born: { year: 1877 }
+died: { year: 1945 }
+origin: { place: 'Reims', modern_country: 'France', coordinates: { lat: 49.27, lon: 4.03 } }
+eras: [contemporary]
+schools: [durkheimian]
+fields: [history, psychology]
+wikidata: Q326000
+summary: >-
+  The sociologist who asked how we remember, and answered: with others. Family, church and class
+  hold the frame in which our past makes sense; leave the group and the memory fades. When he
+  protested at the murder of his wife's parents the Gestapo arrested him. He died in Buchenwald,
+  in the arms of his former student Jorge Semprún.
+key_ideas:
+  - title: 'Collective memory'
+    text: 'No one remembers alone. The past is rebuilt each time from what the group needs now.'
+works:
+  - { title: 'The Causes of Suicide', date: { year: 1930 } }
+  - { title: 'The Social Frameworks of Memory', date: { year: 1925 } }
+  - { title: 'The Collective Memory', date: { year: 1950 } }
+image:
+  file: maurice-halbwachs.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Maurice_Halbwachs.jpg
+  license: cc0
+  credit: Medihal
+relations:
+  - type: studied_under
+    target: bergson
+    confidence: documented
+    note: 'His teacher at school, and the philosopher of memory whom he later turned upside down.'
+    sources:
+      - 'Wikipedia, Maurice Halbwachs'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Left Bergson for him, and carried on his study of suicide with better figures.'
+    sources:
+      - 'Wikipedia, Maurice Halbwachs'
+  - type: collaborated
+    target: marcel-mauss
+    confidence: documented
+    note: 'Worked with him on the journal of the school.'
+    sources:
+      - 'Wikipedia, Maurice Halbwachs'

@@ -1,0 +1,45 @@
+id: luigi-taparelli
+name: 'Luigi Taparelli'
+kind: theologian
+tier: 3
+born: { year: 1793 }
+died: { year: 1862 }
+origin: { place: 'Turin', modern_country: 'Italy', coordinates: { lat: 45.08, lon: 7.68 } }
+eras: [nineteenth-century]
+schools: [scholastic, social-catholic]
+fields: [law, politics, ethics, philosophy-of-religion]
+wikidata: Q1876266
+summary: >-
+  The Jesuit who first wrote the words social justice. He meant that all men are equal as men and
+  unequal as persons, each with his own office, and that greater bodies must leave to lesser ones
+  what is theirs. When he was rector in Rome he brought Aquinas back into the lessons, and Leo
+  XIII drew on him.
+key_ideas:
+  - title: 'Social justice'
+    text: 'What men owe each other as members of one body.'
+works:
+  - { title: 'Saggio teoretico di dritto naturale', date: { year: 1840 } }
+image:
+  file: luigi-taparelli.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Taparelli_d%27Azeglio.tif
+  license: public-domain
+  credit: Anonymous; Archivum Romanum Societatis Jesu
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Became certain in 1825 that philosophy must go back to him.'
+    sources:
+      - 'Wikipedia, Luigi Taparelli'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'Traced the errors of the age to his I think.'
+    sources:
+      - 'Wikipedia, Luigi Taparelli'
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Families and not free atoms made the state.'
+    sources:
+      - 'Luigi Taparelli, Saggio teoretico di dritto naturale (1840–1843)'

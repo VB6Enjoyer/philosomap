@@ -6,6 +6,7 @@ born: { year: 1858 }
 died: { year: 1942 }
 origin: { place: Minden, modern_country: Germany, coordinates: { lat: 52.29, lon: 8.92 } }
 eras: [nineteenth-century, contemporary]
+schools: [boasian]
 fields: [natural-philosophy, philosophy-of-science, politics]
 wikidata: Q76857
 summary: >-
@@ -60,3 +61,15 @@ relations:
     note: 'The idea of cultures in the plural, each to be understood from inside, came to him from the tradition that Herder began.'
     sources:
       - 'Wikipedia, Johann Gottfried Herder'
+  - type: influenced_by
+    target: adolf-bastian
+    confidence: documented
+    note: 'Worked at his museum in Berlin before he left for America.'
+    sources:
+      - 'Wikipedia, Adolf Bastian'
+  - type: critiqued
+    target: edward-burnett-tylor
+    confidence: documented
+    note: 'Rejected the single ladder: first show how each custom got where it is.'
+    sources:
+      - 'Franz Boas, The Limitations of the Comparative Method of Anthropology (1896)'

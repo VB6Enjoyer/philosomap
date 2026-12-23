@@ -1,0 +1,37 @@
+id: leo-frobenius
+name: 'Leo Frobenius'
+kind: sociologist
+tier: 4
+born: { year: 1873 }
+died: { year: 1938 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [contemporary]
+fields: [history, visual-arts, literature]
+wikidata: Q60570
+summary: >-
+  The self-taught explorer without a school certificate who made twelve journeys to Africa, and
+  told a Europe that called it dark that it had been civilized to the marrow of the bone. He was
+  also a dreamer who found Atlantis in Nigeria, dealt high-handedly with those whose art he took,
+  and believed that cultures have souls.
+works:
+  - { title: 'And Africa Spoke', date: { year: 1912 } }
+  - { title: 'Paideuma', date: { year: 1921 } }
+  - { title: 'Kulturgeschichte Afrikas', date: { year: 1933 } }
+image:
+  file: leo-frobenius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leo_Frobenius.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection
+relations:
+  - type: collaborated
+    target: oswald-spengler
+    confidence: documented
+    note: 'Friends for a time, with one idea between them: that a culture is a living thing.'
+    sources:
+      - 'Wikipedia (German), Leo Frobenius'
+  - type: collaborated
+    target: ezra-pound
+    confidence: documented
+    note: 'Wrote letters to him for years, and put his paideuma into his own prose.'
+    sources:
+      - 'Wikipedia, Leo Frobenius'

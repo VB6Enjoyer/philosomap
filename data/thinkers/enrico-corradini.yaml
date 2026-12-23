@@ -1,0 +1,41 @@
+id: enrico-corradini
+name: 'Enrico Corradini'
+kind: writer
+tier: 4
+born: { year: 1865 }
+died: { year: 1931 }
+origin:
+  {
+    place: 'Montelupo Fiorentino',
+    modern_country: 'Italy',
+    coordinates: { lat: 43.73, lon: 11.02 },
+  }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q2660567
+summary: >-
+  The Tuscan who carried the class war over to the map. There are proletarian nations as there are
+  proletarian classes, he said, and Italy, poor and full of children, must fight the rich ones. It
+  gave workers a reason to die in Libya. In 1923 his Nationalists went over to the Fascists in a
+  body.
+works:
+  - { title: 'La patria lontana', date: { year: 1910 } }
+  - { title: 'Il nazionalismo italiano', date: { year: 1914 } }
+image:
+  file: enrico-corradini.png
+  source: https://commons.wikimedia.org/wiki/File:Enrico_Corradini.png
+  license: public-domain
+  credit: Appendice volante del "Chi è?" (by Angelo Fortunato Formìggini)
+relations:
+  - type: collaborated
+    target: mussolini
+    confidence: documented
+    note: 'Merged his party into his, and became a senator and a minister.'
+    sources:
+      - 'Wikipedia, Enrico Corradini'
+  - type: collaborated
+    target: vilfredo-pareto
+    confidence: documented
+    note: 'Printed him in his paper Il Regno.'
+    sources:
+      - 'Wikipedia, Enrico Corradini'

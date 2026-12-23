@@ -1,0 +1,36 @@
+id: paul-grice
+name: 'Paul Grice'
+kind: philosopher
+tier: 3
+born: { year: 1913 }
+died: { year: 1988 }
+origin:
+  { place: 'Birmingham', modern_country: 'United Kingdom', coordinates: { lat: 52.48, lon: -1.9 } }
+eras: [contemporary]
+schools: [analytic, ordinary-language]
+fields: [philosophy-of-language, ethics, philosophy-of-mind]
+wikidata: Q311776
+summary: >-
+  The Oxford cricketer who explained how we mean more than we say. If I write that a student has
+  lovely handwriting, you know what I think of the student. We trust each other to be brief,
+  truthful and to the point, and say much by seeming not to be.
+key_ideas:
+  - title: 'Implicature'
+    text: 'What is hinted at is no part of what is said, and can be taken back without contradiction.'
+works:
+  - { title: 'Meaning', date: { year: 1957 } }
+  - { title: 'Logic and Conversation', date: { year: 1975 } }
+  - { title: 'Studies in the Way of Words', date: { year: 1989 } }
+relations:
+  - type: collaborated
+    target: j-l-austin
+    confidence: documented
+    note: 'One of his Saturday group, and in the end a critic of leaning on usage.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Paul Grice"'
+  - type: critiqued
+    target: quine
+    confidence: documented
+    note: 'Wrote In Defense of a Dogma against him, with Strawson.'
+    sources:
+      - 'Wikipedia, P. F. Strawson'

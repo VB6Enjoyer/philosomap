@@ -1,0 +1,31 @@
+id: antoine-de-rivarol
+name: 'Antoine de Rivarol'
+kind: writer
+tier: 4
+born: { year: 1753 }
+died: { year: 1801 }
+origin:
+  { place: 'Bagnols-sur-Cèze', modern_country: 'France', coordinates: { lat: 44.16, lon: 4.62 } }
+eras: [early-modern]
+schools: [counter-revolutionary]
+fields: [politics, literature, philosophy-of-language]
+wikidata: Q203952
+summary: >-
+  The innkeeper's son who called himself a count and was the best talker in Paris. What is not
+  clear is not French, he wrote. He turned his wit on the Revolution from its first month, telling
+  the king that he was perishing through softness, and carried it into exile.
+works:
+  - { title: 'On the Universality of the French Language', date: { year: 1784 } }
+  - { title: 'Petit dictionnaire des grands hommes de la Révolution', date: { year: 1790 } }
+image:
+  file: antoine-de-rivarol.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rivarol_Antoine1.jpg
+  license: public-domain
+  credit: Unknown author (French art)
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: scholarly
+    note: 'Held that philosophers had shaken the religion that keeps the crowd in check.'
+    sources:
+      - 'Antoine de Rivarol, De la philosophie moderne (1797)'

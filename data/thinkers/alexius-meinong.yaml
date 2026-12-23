@@ -1,0 +1,38 @@
+id: alexius-meinong
+name: 'Alexius Meinong'
+kind: philosopher
+tier: 3
+born: { year: 1853 }
+died: { year: 1920 }
+origin: { place: 'Lviv', modern_country: 'Ukraine', coordinates: { lat: 49.84, lon: 24.03 } }
+eras: [nineteenth-century, contemporary]
+fields: [metaphysics, philosophy-of-mind, epistemology]
+wikidata: Q78600
+summary: >-
+  The half-blind professor of Graz who gave a home to things that do not exist. We can think of a
+  golden mountain and say truly that it is golden; so there must be something for the thought to
+  be about. He founded a laboratory of psychology as well.
+key_ideas:
+  - title: 'Objects beyond being'
+    text: 'Whether a thing exists is one question; what it is like is another. The round square is round, square and nowhere.'
+works:
+  - { title: 'On Assumptions', date: { year: 1902 } }
+  - { title: 'The Theory of Objects', date: { year: 1904 } }
+image:
+  file: alexius-meinong.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexius_Meinong_1900.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: franz-brentano
+    confidence: documented
+    note: 'His pupil in Vienna, and later at odds with him.'
+    sources:
+      - 'Wikipedia, Alexius Meinong'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Began with two studies of him.'
+    sources:
+      - 'Wikipedia, Alexius Meinong'

@@ -1,0 +1,50 @@
+id: adrian-vermeule
+name: 'Adrian Vermeule'
+kind: philosopher
+tier: 3
+born: { year: 1968 }
+origin:
+  { place: 'Cambridge', modern_country: 'United States', coordinates: { lat: 42.38, lon: -71.11 } }
+eras: [contemporary]
+schools: [postliberal]
+fields: [law, politics]
+wikidata: Q4685407
+summary: >-
+  The Harvard lawyer who became a Catholic in 2016 and told conservatives to drop originalism,
+  which had served its turn. Let judges read the constitution for the common good, and let the
+  state be strong, and command. His enemies hear Carl Schmitt in it; he says that he is only
+  repeating what lawyers taught before 1900.
+works:
+  - { title: 'The Executive Unbound', date: { year: 2010 } }
+  - { title: "Law's Abnegation", date: { year: 2016 } }
+  - { title: 'Common Good Constitutionalism', date: { year: 2022 } }
+image:
+  file: adrian-vermeule.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adrian_Vermeule_2018_Chorley_Lecture.jpg
+  license: cc-by-3.0
+  credit: LSE Law
+relations:
+  - type: influenced_by
+    target: carl-schmitt
+    confidence: documented
+    note: 'Used him in The Executive Unbound to explain why no parliament can bind a president.'
+    sources:
+      - 'Eric Posner and Adrian Vermeule, The Executive Unbound (2010)'
+  - type: influenced_by
+    target: dworkin
+    confidence: documented
+    note: 'Took over his law of principles and changed the principles.'
+    sources:
+      - 'Adrian Vermeule, Common Good Constitutionalism (2022)'
+  - type: influenced_by
+    target: john-henry-newman
+    confidence: documented
+    note: 'Gave him, he has said, the logic of his conversion.'
+    sources:
+      - 'Wikipedia, Adrian Vermeule'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'His definition of law: an order of reason for the common good.'
+    sources:
+      - 'Adrian Vermeule, Common Good Constitutionalism (2022)'

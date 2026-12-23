@@ -1,0 +1,53 @@
+id: michael-polanyi
+name: 'Michael Polanyi'
+kind: philosopher
+tier: 3
+born: { year: 1891 }
+died: { year: 1976 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology, economics, politics]
+wikidata: Q163087
+nobel:
+  nominated: [physics, chemistry]
+summary: >-
+  The chemist who nearly won a Nobel Prize, and whose son did. Karl's younger brother, he drew the
+  opposite lesson from the century. We know more than we can tell, he said: a skill, a face, a
+  hunch. That is why no ministry can direct science, any more than an economy.
+key_ideas:
+  - title: 'Tacit knowledge'
+    text: 'No one can say how they keep a bicycle upright, though everyone who rides one knows.'
+works:
+  - { title: 'The Contempt of Freedom', date: { year: 1940 } }
+  - { title: 'Personal Knowledge', date: { year: 1958 } }
+  - { title: 'The Tacit Dimension', date: { year: 1966 } }
+image:
+  file: michael-polanyi.png
+  source: https://commons.wikimedia.org/wiki/File:Michael_Polanyi.png
+  license: public-domain
+  credit: Original author is unknown, found in Manchester archives
+relations:
+  - type: debated
+    target: karl-polanyi
+    confidence: documented
+    note: 'Brothers who loved each other and argued for decades over Russia, plan and market.'
+    sources:
+      - 'Wikipedia, Karl Polanyi'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Took from him that belief comes before knowing.'
+    sources:
+      - 'Michael Polanyi, Personal Knowledge (1958)'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Encouraged by him as a young man, and used his path to relativity to show that discovery follows no method.'
+    sources:
+      - 'Wikipedia, Michael Polanyi'
+  - type: debated
+    target: turing
+    confidence: documented
+    note: 'Friends in Manchester who disagreed on whether a mind could be put into rules.'
+    sources:
+      - 'Wikipedia, Michael Polanyi'

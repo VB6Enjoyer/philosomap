@@ -1,0 +1,56 @@
+id: ramiro-de-maeztu
+name: 'Ramiro de Maeztu'
+kind: writer
+tier: 3
+born: { year: 1874 }
+died: { year: 1936 }
+origin:
+  { place: 'Vitoria-Gasteiz', modern_country: 'Spain', coordinates: { lat: 42.85, lon: -2.67 } }
+eras: [contemporary]
+schools: [spanish-traditionalist]
+fields: [politics, economics, history]
+wikidata: Q1340223
+summary: >-
+  Half English, half Cuban by fortune, a friend of Nietzsche's books and then of the Fabians, he
+  came home a believer in guilds, authority and God. Hispanidad, a word that he did not coin but
+  made famous, meant that Spain had taught that every man can be saved. He was shot without trial
+  in 1936 at the start of the Civil War. He had by then written well of Hitler.
+works:
+  - { title: 'Authority, Liberty and Function in the Light of the War', date: { year: 1916 } }
+  - { title: 'Defensa de la Hispanidad', date: { year: 1934 } }
+image:
+  file: ramiro-de-maeztu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ramiro_de_Maeztu,_de_Indalecio_Ojanguren_(Azpeitia,_1934).jpg
+  license: cc-by-sa-3.0
+  credit: Indalecio Ojanguren
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'His reading as a young man.'
+    sources:
+      - 'Wikipedia, Ramiro de Maeztu'
+  - type: influenced_by
+    target: arthur-penty
+    confidence: documented
+    note: 'Learned about guilds from him in London.'
+    sources:
+      - 'Wikipedia, Ramiro de Maeztu'
+  - type: collaborated
+    target: a-r-orage
+    confidence: documented
+    note: 'Wrote for him at The New Age.'
+    sources:
+      - 'Ramiro de Maeztu, Authority, Liberty and Function in the Light of the War (1916)'
+  - type: collaborated
+    target: ortega-y-gasset
+    confidence: documented
+    note: 'Friends when young: the Meditations on Quixote are dedicated to him.'
+    sources:
+      - 'Wikipedia, Ramiro de Maeztu'
+  - type: influenced_by
+    target: menendez-pelayo
+    confidence: scholarly
+    note: 'Went back to his Spain, the hammer of heretics, in his last ten years.'
+    sources:
+      - 'Ramiro de Maeztu, Defensa de la Hispanidad (1934)'

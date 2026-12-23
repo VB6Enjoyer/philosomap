@@ -1,0 +1,61 @@
+id: alfred-north-whitehead
+name: 'Alfred North Whitehead'
+kind: philosopher
+tier: 2
+born: { year: 1861 }
+died: { year: 1947 }
+origin:
+  { place: 'Ramsgate', modern_country: 'United Kingdom', coordinates: { lat: 51.34, lon: 1.4 } }
+eras: [nineteenth-century, contemporary]
+schools: [analytic]
+fields: [metaphysics, logic, mathematics, philosophy-of-science]
+wikidata: Q183372
+summary: >-
+  The mathematician who took ten years with Russell to prove arithmetic from logic, and in his
+  sixties sailed to Harvard to build a metaphysics. The world, he came to hold, is made of
+  happenings and not of things. All of European philosophy, he said, is footnotes to Plato.
+key_ideas:
+  - title: 'Process'
+    text: 'The real units of the world are events that take up the past, become, and pass away.'
+  - title: 'Misplaced concreteness'
+    text: 'It is an old error to take our abstractions for the things themselves.'
+works:
+  - { title: 'Principia Mathematica', date: { year: 1910 } }
+  - { title: 'Science and the Modern World', date: { year: 1925 } }
+  - { title: 'Process and Reality', date: { year: 1929 } }
+image:
+  file: alfred-north-whitehead.jpg
+  source: https://commons.wikimedia.org/wiki/File:ANWhitehead.jpg
+  license: public-domain
+  credit: unknown
+relations:
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: 'Wrote Principia Mathematica with his former student; the war and philosophy later drew them apart.'
+    sources:
+      - 'Wikipedia, Alfred North Whitehead'
+  - type: influenced_by
+    target: william-james
+    confidence: documented
+    note: 'Acknowledged his debt to him in the preface to Process and Reality.'
+    sources:
+      - 'Wikipedia, Alfred North Whitehead'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: 'Named beside James in the same preface.'
+    sources:
+      - 'Wikipedia, Alfred North Whitehead'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Thanked him too, and wished to clear his thought of the charge of being against reason.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Alfred North Whitehead"'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wanted to give the footnote that he thought was still missing.'
+    sources:
+      - 'Alfred North Whitehead, Process and Reality (1929)'

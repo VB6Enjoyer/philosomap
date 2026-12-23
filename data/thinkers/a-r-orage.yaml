@@ -1,0 +1,57 @@
+id: a-r-orage
+name: 'A. R. Orage'
+kind: writer
+tier: 3
+born: { year: 1873 }
+died: { year: 1934 }
+origin:
+  { place: 'Dacre', modern_country: 'United Kingdom', coordinates: { lat: 54.04, lon: -1.71 } }
+eras: [nineteenth-century, contemporary]
+schools: [guild-socialist]
+fields: [politics, literature, economics, philosophy-of-religion]
+wikidata: Q3611302
+summary: >-
+  The schoolmaster from Leeds whose paper, The New Age, had no money and every talent: it was
+  known as the No Wage. He passed through Plato, theosophy, Nietzsche, the guilds and social
+  credit, looking for one thing under all of them. In 1922 he sold the paper and went to France to
+  dig trenches for Gurdjieff.
+works:
+  - { title: 'Friedrich Nietzsche: The Dionysian Spirit of the Age', date: { year: 1906 } }
+  - { title: 'National Guilds', date: { year: 1914 } }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Started a Plato group in Leeds.'
+    sources:
+      - 'Wikipedia, Alfred Richard Orage'
+  - type: influenced_by
+    target: nietzsche
+    confidence: documented
+    note: 'Wrote two of the first books on him in English.'
+    sources:
+      - 'Wikipedia, Alfred Richard Orage'
+  - type: influenced_by
+    target: georges-sorel
+    confidence: documented
+    note: 'Took from him the call for bolder unions and the general strike.'
+    sources:
+      - 'Wikipedia, Alfred Richard Orage'
+  - type: collaborated
+    target: arthur-penty
+    confidence: documented
+    note: 'Founded the Leeds Arts Club with him, and took the guilds from him.'
+    sources:
+      - 'Wikipedia, Alfred Richard Orage'
+  - type: studied_under
+    target: george-gurdjieff
+    confidence: documented
+    note: 'Left everything to be his pupil, and became his envoy in New York.'
+    sources:
+      - 'Wikipedia, Alfred Richard Orage'
+  - type: collaborated
+    target: ezra-pound
+    confidence: documented
+    note: "Paid him for years as a critic, and gave him Major Douglas's theory of money."
+    sources:
+      - 'Ezra Pound, Selected Prose (1973)'

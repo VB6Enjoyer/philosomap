@@ -1,0 +1,42 @@
+id: frederic-le-play
+name: 'Frédéric Le Play'
+kind: sociologist
+tier: 3
+born: { year: 1806 }
+died: { year: 1882 }
+origin:
+  {
+    place: 'La Rivière-Saint-Sauveur',
+    modern_country: 'France',
+    coordinates: { lat: 49.41, lon: 0.27 },
+  }
+eras: [nineteenth-century]
+schools: [social-catholic]
+fields: [economics, politics]
+wikidata: Q452627
+summary: >-
+  The mining engineer who went and looked. He sat with workers' families from the Urals to England
+  and wrote down what they earned, ate and owed. The stem family that keeps one heir on the land
+  seemed to him the soundest, and the Code of Napoleon, which cuts farms into pieces, a machine
+  for ruining them.
+works:
+  - { title: 'European Workers', date: { year: 1855 } }
+  - { title: 'Social Reform in France', date: { year: 1864 } }
+image:
+  file: frederic-le-play.jpg
+  source: https://commons.wikimedia.org/wiki/File:Frederic_Le_Play.jpg
+  license: public-domain
+  credit: Unknown author; Annales
+relations:
+  - type: influenced_by
+    target: louis-de-bonald
+    confidence: scholarly
+    note: 'Agreed with him on inheritance and the farm family, by way of figures and not of dogma.'
+    sources:
+      - 'Wikipedia, Pierre Guillaume Frédéric le Play'
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Argued as a student with a friend of that school, and went off to see for himself.'
+    sources:
+      - 'Wikipedia, Pierre Guillaume Frédéric le Play'

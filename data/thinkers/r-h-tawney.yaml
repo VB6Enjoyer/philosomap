@@ -1,0 +1,44 @@
+id: r-h-tawney
+name: 'R. H. Tawney'
+kind: writer
+tier: 3
+born: { year: 1880 }
+died: { year: 1962 }
+origin: { place: 'Kolkata', modern_country: 'India', coordinates: { lat: 22.57, lon: 88.37 } }
+eras: [contemporary]
+schools: [fabian]
+fields: [history, economics, ethics, politics]
+wikidata: Q2589871
+summary: >-
+  The Christian socialist who read Greek before going over the top at the Somme as a sergeant, and
+  lay there shot through a day and a half. An acquisitive society, he wrote, rewards owning and
+  forgets doing. His study of Puritans and money remains the most readable answer to Weber. He
+  taught workers in the evening, and refused a peerage.
+works:
+  - { title: 'The Acquisitive Society', date: { year: 1920 } }
+  - { title: 'Religion and the Rise of Capitalism', date: { year: 1926 } }
+  - { title: 'Equality', date: { year: 1931 } }
+image:
+  file: r-h-tawney.jpg
+  source: https://commons.wikimedia.org/wiki/File:R._H._Tawney.jpg
+  license: public-domain
+  credit: Flickr Commons
+relations:
+  - type: debated
+    target: max-weber
+    confidence: documented
+    note: 'Took up his thesis and turned it halfway round: the traders shaped the creed too.'
+    sources:
+      - 'Wikipedia, R. H. Tawney'
+  - type: collaborated
+    target: beatrice-webb
+    confidence: documented
+    note: 'She called him the saint of socialism.'
+    sources:
+      - 'Wikipedia, R. H. Tawney'
+  - type: influenced_by
+    target: ruskin
+    confidence: scholarly
+    note: 'Of his line: an industry is a service, or it is a parasite.'
+    sources:
+      - 'R. H. Tawney, The Acquisitive Society (1920)'

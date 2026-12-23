@@ -1,0 +1,45 @@
+id: e-franklin-frazier
+name: 'E. Franklin Frazier'
+kind: sociologist
+tier: 3
+born: { year: 1894 }
+died: { year: 1962 }
+origin:
+  { place: 'Baltimore', modern_country: 'United States', coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+schools: [chicago-school-of-sociology]
+fields: [history, politics]
+wikidata: Q1273492
+summary: >-
+  The sociologist who had to leave Atlanta in a hurry, armed, after he wrote that race prejudice
+  is a form of madness. Slavery, not blood, had shaped the Black family in America, he argued, and
+  work and rights would mend it. Then he angered his own friends by laughing at the make-believe
+  of the Black middle class.
+works:
+  - { title: 'The Pathology of Race Prejudice', date: { year: 1927 } }
+  - { title: 'The Negro Family in the United States', date: { year: 1939 } }
+  - { title: 'Black Bourgeoisie', date: { year: 1957 } }
+image:
+  file: e-franklin-frazier.jpg
+  source: https://commons.wikimedia.org/wiki/File:E._Franklin_Frazier_(1894-1962)_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: robert-e-park
+    confidence: documented
+    note: 'Took his doctorate in Chicago under him, and kept his method more than his patience.'
+    sources:
+      - 'Anthony M. Platt, E. Franklin Frazier Reconsidered (1991)'
+  - type: collaborated
+    target: du-bois
+    confidence: documented
+    note: 'Admired him, argued with him, and stood by him when he was tried in 1951.'
+    sources:
+      - 'Anthony M. Platt, E. Franklin Frazier Reconsidered (1991)'
+  - type: critiqued
+    target: booker-t-washington
+    confidence: scholarly
+    note: 'Saw in the gospel of Black business a myth.'
+    sources:
+      - 'E. Franklin Frazier, Black Bourgeoisie (1957)'

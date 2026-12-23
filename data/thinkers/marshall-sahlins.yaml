@@ -1,0 +1,59 @@
+id: marshall-sahlins
+name: 'Marshall Sahlins'
+kind: sociologist
+tier: 3
+born: { year: 1930 }
+died: { year: 2021 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics, history, politics]
+wikidata: Q345300
+summary: >-
+  The wit of Chicago who asked who is rich, and answered: hunters. They work a few hours, want
+  little, and sleep a good deal. He began as an evolutionist, turned to culture in the Paris of
+  1968, and argued for years over whether Hawaiians took Captain Cook for a god. He helped to
+  invent the teach-in against the Vietnam war.
+key_ideas:
+  - title: 'The original affluent society'
+    text: 'There are two roads to plenty: to produce much, or to want little.'
+works:
+  - { title: 'Stone Age Economics', date: { year: 1972 } }
+  - { title: 'Culture and Practical Reason', date: { year: 1976 } }
+  - { title: 'Islands of History', date: { year: 1985 } }
+image:
+  file: marshall-sahlins.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marshall_David_Sahlins.jpg
+  license: cc-by-3.0
+  credit: Elkziz
+relations:
+  - type: studied_under
+    target: leslie-white
+    confidence: documented
+    note: 'His teacher in Michigan, whose materialism he left.'
+    sources:
+      - 'Wikipedia, Marshall Sahlins'
+  - type: influenced_by
+    target: karl-polanyi
+    confidence: documented
+    note: 'Took from him that economies are parts of societies.'
+    sources:
+      - 'Wikipedia, Marshall Sahlins'
+  - type: influenced_by
+    target: claude-levi-strauss
+    confidence: documented
+    note: 'Two years near him in Paris turned him from tools to meanings.'
+    sources:
+      - 'Wikipedia, Marshall Sahlins'
+  - type: influenced_by
+    target: marcel-mauss
+    confidence: documented
+    note: 'Read The Gift as a social contract for peoples without a state.'
+    sources:
+      - 'Marshall Sahlins, Stone Age Economics (1972)'
+  - type: critiqued
+    target: milton-friedman
+    confidence: scholarly
+    note: 'Rejected the economics of endless wants that his city was famous for.'
+    sources:
+      - 'Marshall Sahlins, Stone Age Economics (1972)'

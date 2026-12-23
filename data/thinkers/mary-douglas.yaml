@@ -1,0 +1,48 @@
+id: mary-douglas
+name: 'Mary Douglas'
+kind: sociologist
+tier: 3
+born: { year: 1921 }
+died: { year: 2007 }
+origin: { place: 'Sanremo', modern_country: 'Italy', coordinates: { lat: 43.82, lon: 7.78 } }
+eras: [contemporary]
+schools: [british-social-anthropology]
+fields: [philosophy-of-religion, economics, politics]
+wikidata: Q231349
+summary: >-
+  The convent-school girl who asked what dirt is. Shoes are not dirty, but on the table they are:
+  dirt is matter out of place. So she read the forbidden foods of Leviticus as a map of a
+  well-ordered world. The dangers that a society fears, she added in the age of nuclear power,
+  tell you how it is built.
+key_ideas:
+  - title: 'Matter out of place'
+    text: 'Where there is dirt there is a system. The pig is unclean since it fits no box.'
+works:
+  - { title: 'Purity and Danger', date: { year: 1966 } }
+  - { title: 'Natural Symbols', date: { year: 1970 } }
+  - { title: 'Risk and Culture', date: { year: 1982 } }
+relations:
+  - type: studied_under
+    target: e-e-evans-pritchard
+    confidence: documented
+    note: 'Her supervisor at Oxford, on whom she wrote a book.'
+    sources:
+      - 'Wikipedia, Mary Douglas'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'His most faithful daughter in Britain: how we think follows how we live together.'
+    sources:
+      - 'Wikipedia, Mary Douglas'
+  - type: influenced_by
+    target: marcel-mauss
+    confidence: documented
+    note: 'Wrote the foreword that made The Gift a classic in English: there are no free gifts.'
+    sources:
+      - 'Mary Douglas, foreword to Marcel Mauss, The Gift (1990)'
+  - type: critiqued
+    target: james-george-frazer
+    confidence: documented
+    note: 'Blamed him for teaching that other peoples are lost in fear and magic.'
+    sources:
+      - 'Mary Douglas, Purity and Danger (1966)'

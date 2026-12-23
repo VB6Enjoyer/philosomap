@@ -1,0 +1,43 @@
+id: marcel-lefebvre
+name: 'Marcel Lefebvre'
+kind: religious-leader
+tier: 4
+born: { year: 1905 }
+died: { year: 1991 }
+origin: { place: 'Tourcoing', modern_country: 'France', coordinates: { lat: 50.72, lon: 3.16 } }
+eras: [contemporary]
+schools: [counter-revolutionary]
+fields: [philosophy-of-religion, politics]
+wikidata: Q312675
+summary: >-
+  The missionary archbishop of Dakar who said no to the Council: no to the new Mass, to freedom of
+  religion, and to talks with other faiths. He founded the Society of Saint Pius X in 1970, and in
+  1988 he consecrated four bishops against the pope's order and was excommunicated with them. He
+  had kind words for Pétain, Franco and Salazar.
+works:
+  - { title: 'An Open Letter to Confused Catholics', date: { year: 1985 } }
+  - { title: 'They Have Uncrowned Him', date: { year: 1987 } }
+image:
+  file: marcel-lefebvre.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcel_Lefebvre_1981b.jpg
+  license: cc-by-sa-3.0-nl
+  credit: Antonisse, Marcel / Anefo
+relations:
+  - type: influenced_by
+    target: pius-x
+    confidence: documented
+    note: 'Named his society after him, for his war on Modernism.'
+    sources:
+      - 'Wikipedia, Marcel Lefebvre'
+  - type: critiqued
+    target: john-paul-ii
+    confidence: documented
+    note: 'Defied him in 1988, and called his meeting of religions at Assisi a scandal.'
+    sources:
+      - 'Wikipedia, Marcel Lefebvre'
+  - type: influenced_by
+    target: pius-ix
+    confidence: scholarly
+    note: 'Read the Council by the light of his Syllabus, and found it wanting.'
+    sources:
+      - 'Marcel Lefebvre, They Have Uncrowned Him (1987)'

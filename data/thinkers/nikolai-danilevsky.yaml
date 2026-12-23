@@ -1,0 +1,42 @@
+id: nikolai-danilevsky
+name: 'Nikolay Danilevsky'
+kind: writer
+tier: 3
+born: { year: 1822 }
+died: { year: 1885 }
+origin: { place: 'Oryol', modern_country: 'Russia', coordinates: { lat: 52.97, lon: 36.07 } }
+eras: [nineteenth-century]
+fields: [history, politics, natural-philosophy]
+wikidata: Q120664
+summary: >-
+  The naturalist who classed civilizations as he had classed fishes. There is no single mankind
+  marching forward: there are types, which grow, flower once and die, and Europe is past its
+  flower. Russia should therefore not imitate it, but unite the Slavs around Constantinople. He
+  spent his last years on twelve hundred pages against Darwin, whose science has outlived them.
+works:
+  - { title: 'Russia and Europe', date: { year: 1869 } }
+  - { title: 'Darwinism: A Critical Study', date: { year: 1885 } }
+image:
+  file: nikolai-danilevsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolay_Danilevski.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: 'A member of the Petrashevsky Circle, which spread his teaching; arrested for it in 1849.'
+    sources:
+      - 'Wikipedia, Petrashevsky Circle'
+  - type: collaborated
+    target: dostoevsky
+    confidence: documented
+    note: 'Arrested with him; Dostoevsky called his book the future desk book of every Russian.'
+    sources:
+      - 'Wikipedia, Nikolay Danilevsky'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Fought chance in nature in the name of purpose.'
+    sources:
+      - 'Wikipedia, Nikolay Danilevsky'

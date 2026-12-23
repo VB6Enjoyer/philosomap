@@ -1,0 +1,74 @@
+id: talcott-parsons
+name: 'Talcott Parsons'
+kind: sociologist
+tier: 2
+born: { year: 1902 }
+died: { year: 1979 }
+origin:
+  {
+    place: 'Colorado Springs',
+    modern_country: 'United States',
+    coordinates: { lat: 38.86, lon: -104.79 },
+  }
+eras: [contemporary]
+fields: [politics, economics, psychology]
+wikidata: Q203913
+summary: >-
+  The preacher's son who gave sociology a grand theory, and a style that Wright Mills had to
+  translate into English. A society holds together, he said, because its members have taken in
+  shared values; each part does its work for the whole. For twenty years he was the discipline.
+  Then everyone wrote against him.
+key_ideas:
+  - title: 'The problem of order'
+    text: 'If all chase their own ends, why is there not war of all against all? Because we want what we have been brought up to want.'
+works:
+  - { title: 'The Structure of Social Action', date: { year: 1937 } }
+  - { title: 'The Social System', date: { year: 1951 } }
+image:
+  file: talcott-parsons.jpg
+  source: https://commons.wikimedia.org/wiki/File:Talcott_Parsons_(Harvard_College_yearbook,_1954).jpg
+  license: public-domain
+  credit: Unknown author; Harvard College 1954 yearbook
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Translated his Protestant Ethic in 1930, and brought him to America.'
+    sources:
+      - 'Wikipedia, Talcott Parsons'
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Took from him that shared belief makes order possible.'
+    sources:
+      - 'Talcott Parsons, The Structure of Social Action (1937)'
+  - type: influenced_by
+    target: vilfredo-pareto
+    confidence: documented
+    note: 'Took from him the idea of a system in balance.'
+    sources:
+      - 'Talcott Parsons, The Structure of Social Action (1937)'
+  - type: studied_under
+    target: bronislaw-malinowski
+    confidence: documented
+    note: 'Heard him in London in 1924.'
+    sources:
+      - 'Wikipedia, Talcott Parsons'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Trained as an analyst, and read into him how society gets inside us.'
+    sources:
+      - 'Wikipedia, Talcott Parsons'
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: documented
+    note: "Learned from him not to take a theory's abstractions for the world."
+    sources:
+      - 'Wikipedia, Talcott Parsons'
+  - type: critiqued
+    target: herbert-spencer
+    confidence: documented
+    note: 'Opened his first book by asking: who now reads Spencer? Later he became an evolutionist himself.'
+    sources:
+      - 'Talcott Parsons, The Structure of Social Action (1937)'

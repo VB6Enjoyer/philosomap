@@ -1,0 +1,35 @@
+id: giuseppe-peano
+name: 'Giuseppe Peano'
+kind: mathematician
+tier: 3
+born: { year: 1858 }
+died: { year: 1932 }
+origin: { place: 'Spinetta', modern_country: 'Italy', coordinates: { lat: 44.38, lon: 7.55 } }
+eras: [nineteenth-century, contemporary]
+fields: [mathematics, logic]
+wikidata: Q191029
+summary: >-
+  The professor of Turin who wrote down in a few lines what it takes to be a number, and gave
+  logic many of the signs that it still uses. His students rebelled when he taught them calculus
+  in symbols. Later he invented a Latin without grammar for all nations, and wrote in it.
+works:
+  - { title: 'The Principles of Arithmetic', date: { year: 1889 } }
+  - { title: 'Formulario mathematico', date: { year: 1895 } }
+image:
+  file: giuseppe-peano.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giuseppe_Peano.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: frege
+    confidence: documented
+    note: "Reviewed him and traded letters over whose notation was better for logic; Frege's went deeper, Peano's was readable."
+    sources:
+      - 'Gottlob Frege, Philosophical and Mathematical Correspondence'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Took up his dream of a universal language, once in symbols and once in simplified Latin.'
+    sources:
+      - 'Giuseppe Peano, Formulaire de mathématiques (1895)'

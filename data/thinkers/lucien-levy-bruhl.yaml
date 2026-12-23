@@ -1,0 +1,46 @@
+id: lucien-levy-bruhl
+name: 'Lucien Lévy-Bruhl'
+kind: philosopher
+tier: 3
+born: { year: 1857 }
+died: { year: 1939 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, philosophy-of-mind, ethics]
+wikidata: Q324932
+summary: >-
+  The philosopher who wrote on the 'primitive mind' from an armchair in Paris. For the Bororo, he
+  read, they are men and red parrots at once: a logic of taking part, and not of either-or. The
+  title gave offence and the critics were many. In his last notebooks he took it back: that mind
+  is in all of us.
+key_ideas:
+  - title: 'Participation'
+    text: 'Name, shadow and footprint are not signs of me. They are me.'
+works:
+  - { title: 'How Natives Think', date: { year: 1910 } }
+  - { title: 'Primitive Mentality', date: { year: 1922 } }
+  - { title: 'Notebooks on Primitive Mentality', date: { year: 1949 } }
+image:
+  file: lucien-levy-bruhl.jpg
+  source: https://commons.wikimedia.org/wiki/File:1923_Lucien_L%C3%A9vy-Bruhl.jpg
+  license: cc-by-sa-4.0
+  credit: Georges Chevalier
+relations:
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Used his collective representations; Durkheim answered that he had cut mankind in two.'
+    sources:
+      - 'Émile Durkheim, The Elementary Forms of Religious Life (1912)'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Wrote a book on him before he turned to anthropology.'
+    sources:
+      - 'Wikipedia (French), Lucien Lévy-Bruhl'
+  - type: critiqued
+    target: edward-burnett-tylor
+    confidence: documented
+    note: 'Against him and Frazer: other peoples are not bad philosophers who reach wrong answers to our questions.'
+    sources:
+      - 'Lucien Lévy-Bruhl, How Natives Think (1910)'

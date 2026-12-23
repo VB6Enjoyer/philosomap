@@ -1,0 +1,38 @@
+id: norman-malcolm
+name: 'Norman Malcolm'
+kind: philosopher
+tier: 4
+born: { year: 1911 }
+died: { year: 1990 }
+origin:
+  { place: 'Selden', modern_country: 'United States', coordinates: { lat: 39.54, lon: -100.57 } }
+eras: [contemporary]
+schools: [analytic, ordinary-language]
+fields: [epistemology, philosophy-of-mind]
+wikidata: Q1364813
+summary: >-
+  The Nebraskan who brought Wittgenstein to America, first in his teaching and then in person as a
+  guest in Ithaca. His short memoir of his friend is still the best way in. He argued that
+  dreaming is not something that we experience in our sleep.
+works:
+  - { title: 'Dreaming', date: { year: 1959 } }
+  - { title: 'Ludwig Wittgenstein: A Memoir', date: { year: 1958 } }
+relations:
+  - type: studied_under
+    target: wittgenstein
+    confidence: documented
+    note: 'Friends from 1938, for all the quarrels.'
+    sources:
+      - 'Norman Malcolm, Ludwig Wittgenstein: A Memoir (1958)'
+  - type: studied_under
+    target: moore
+    confidence: documented
+    note: 'Went to Cambridge to work with him, and defended his trust in common sense as a trust in ordinary words.'
+    sources:
+      - 'Norman Malcolm, Moore and Ordinary Language (1942)'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'If dreams are not experiences, his doubt whether he is dreaming falls away.'
+    sources:
+      - 'Norman Malcolm, Dreaming (1959)'

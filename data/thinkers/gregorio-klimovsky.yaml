@@ -1,0 +1,50 @@
+id: gregorio-klimovsky
+name: 'Gregorio Klimovsky'
+kind: philosopher
+tier: 4
+born: { year: 1922 }
+died: { year: 2009 }
+origin:
+  { place: 'Buenos Aires', modern_country: 'Argentina', coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, mathematics, logic]
+wikidata: Q5885452
+summary: >-
+  The Buenos Aires mathematician who taught Argentina what a hypothesis is. When the army beat
+  professors out of the university in 1966 he resigned, and taught set theory and Popper in
+  private groups. In 1984, with democracy back, he joined the commission that listed the
+  disappeared.
+works:
+  - { title: 'Las desventuras del conocimiento científico', date: { year: 1994 } }
+  - { title: 'La inexplicable sociedad', date: { year: 1998 } }
+image:
+  file: gregorio-klimovsky.png
+  source: https://commons.wikimedia.org/wiki/File:Gregorio_Klimovsky.png
+  license: cc-by-sa-4.0
+  credit: Usuario Argentino
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'The philosopher of science who shaped him most.'
+    sources:
+      - 'Wikipedia (Spanish), Gregorio Klimovsky'
+  - type: influenced_by
+    target: russell
+    confidence: documented
+    note: 'Came to philosophy by reading him, and admired him all his life.'
+    sources:
+      - 'Wikipedia (Spanish), Gregorio Klimovsky'
+  - type: collaborated
+    target: bunge
+    confidence: documented
+    note: 'Friends from youth; Bunge led him to Popper.'
+    sources:
+      - 'Wikipedia (Spanish), Gregorio Klimovsky'
+  - type: collaborated
+    target: ernesto-sabato
+    confidence: documented
+    note: 'Served on the commission on the disappeared that Sabato presided over.'
+    sources:
+      - 'Wikipedia (Spanish), Gregorio Klimovsky'

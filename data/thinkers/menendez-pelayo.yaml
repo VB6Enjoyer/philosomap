@@ -1,0 +1,39 @@
+id: menendez-pelayo
+name: 'Marcelino Menéndez Pelayo'
+kind: philosopher
+tier: 3
+born: { year: 1856 }
+died: { year: 1912 }
+origin: { place: 'Santander', modern_country: 'Spain', coordinates: { lat: 43.47, lon: -3.8 } }
+eras: [nineteenth-century, contemporary]
+schools: [spanish-traditionalist]
+fields: [history, literature, aesthetics]
+wikidata: Q716799
+nobel:
+  nominated: [literature]
+summary: >-
+  A professor at twenty-one, he read everything and forgot nothing. His history of Spain's
+  heretics set out to damn them and saved them from oblivion. Spain, hammer of heretics, light of
+  Trent, sword of Rome: that is our greatness, he wrote; we have no other. He later spoke more
+  gently of some of them.
+works:
+  - { title: 'Historia de los heterodoxos españoles', date: { year: 1880 } }
+  - { title: 'Historia de las ideas estéticas en España', date: { year: 1883 } }
+image:
+  file: menendez-pelayo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcelino_Men%C3%A9ndez_Pelayo,_por_Kaulak.jpg
+  license: public-domain
+  credit: Kaulak
+relations:
+  - type: influenced_by
+    target: jaime-balmes
+    confidence: scholarly
+    note: 'Counted him the first Spanish thinker of the century, before the arrival of the Germans.'
+    sources:
+      - 'Marcelino Menéndez Pelayo, Dos palabras sobre el centenario de Balmes (1910)'
+  - type: influenced_by
+    target: juan-luis-vives
+    confidence: documented
+    note: 'Set him up as the head of a Spanish school of his own.'
+    sources:
+      - 'Marcelino Menéndez Pelayo, La ciencia española (1876)'
