@@ -1,0 +1,41 @@
+id: william-whewell
+name: William Whewell
+kind: philosopher
+tier: 3
+born: { year: 1794 }
+died: { year: 1866 }
+origin:
+  { place: 'Lancaster', modern_country: United Kingdom, coordinates: { lat: 54.05, lon: -2.8 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-science, natural-philosophy, ethics]
+wikidata: Q333922
+summary: >-
+  Master of Trinity College, Cambridge, who wrote on tides, crystals, architecture and morals, and
+  gave English the word scientist. He based his philosophy of science on a history of all the
+  sciences, and held against Mill that discovery needs an idea supplied by the mind.
+key_ideas:
+  - title: 'Facts need an idea to tie them'
+    text: 'Kepler did not find the ellipse lying in the data; he brought the idea to it.'
+  - title: 'Consilience'
+    text: 'A theory is most to be trusted when it turns out to explain a kind of fact it was not made for.'
+works:
+  - { title: 'History of the Inductive Sciences', date: { year: 1837 } }
+  - { title: 'The Philosophy of the Inductive Sciences', date: { year: 1840 } }
+image:
+  file: william-whewell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_W._Whewell;_stipple_engraving_Wellcome_L0014766.jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: "Tried to renew Bacon's plan for a method of discovery, after a survey of all the sciences."
+    sources:
+      - 'Wikipedia, William Whewell'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Held with Kant that the mind supplies the ideas that make facts into knowledge, but thought these unfold through history.'
+    sources:
+      - 'Wikipedia, William Whewell'

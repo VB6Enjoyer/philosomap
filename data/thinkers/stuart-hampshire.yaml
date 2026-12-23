@@ -1,0 +1,34 @@
+id: stuart-hampshire
+name: Stuart Hampshire
+kind: philosopher
+tier: 4
+born: { year: 1914 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'Healing, Lincolnshire',
+    modern_country: United Kingdom,
+    coordinates: { lat: 53.58, lon: -0.16 },
+  }
+eras: [contemporary]
+fields: [ethics, philosophy-of-mind, politics]
+wikidata: Q2486254
+summary: >-
+  Oxford philosopher and wartime intelligence officer, who questioned Nazi prisoners and came away
+  convinced that evil is real. He wrote the study that brought Spinoza back to English readers and
+  a theory of the mind centred on intention and action. Late in life he held that conflict is the
+  normal state of a soul and a city.
+key_ideas:
+  - title: 'Justice is hearing the other side'
+    text: 'People will never agree about the good, but they can agree on fair procedures for settling a quarrel.'
+works:
+  - { title: 'Spinoza', date: { year: 1951 } }
+  - { title: 'Thought and Action', date: { year: 1959 } }
+  - { title: 'Justice Is Conflict', date: { year: 1999 } }
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Wrote a study of him in 1951 and returned to him all his life.'
+    sources:
+      - 'Wikipedia, Stuart Hampshire'

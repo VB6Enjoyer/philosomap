@@ -1,0 +1,40 @@
+id: michael-sandel
+name: Michael Sandel
+kind: philosopher
+tier: 3
+born: { year: 1953 }
+origin:
+  { place: 'Minneapolis', modern_country: United States, coordinates: { lat: 44.98, lon: -93.27 } }
+eras: [contemporary]
+schools: [communitarian]
+fields: [politics, ethics]
+wikidata: Q381044
+summary: >-
+  Harvard philosopher known for his public course on justice and for his criticism of Rawls. He
+  argues that politics cannot stay neutral about the good life, that some things should not be for
+  sale, and that the belief that winners deserve their success breeds contempt for the rest.
+key_ideas:
+  - title: 'The unencumbered self'
+    text: 'Rawls imagines people who choose their ends from nowhere, but we are partly made by families, places and histories that we did not choose.'
+works:
+  - { title: 'Liberalism and the Limits of Justice', date: { year: 1982 } }
+  - { title: "What Money Can't Buy", date: { year: 2012 } }
+  - { title: 'The Tyranny of Merit', date: { year: 2020 } }
+image:
+  file: michael-sandel.jpg
+  source: https://commons.wikimedia.org/wiki/File:2023-08-07_Michael_Sandel_no_Fronteiras_do_Pensamento_2023_em_S%C3%A3o_Paulo_(53103759044)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Argued in his first book that Rawls needs a self with no attachments, which nobody is.'
+    sources:
+      - 'Wikipedia, Michael Sandel'
+  - type: studied_under
+    target: charles-taylor
+    confidence: documented
+    note: 'Wrote his doctorate at Oxford under him.'
+    sources:
+      - 'Wikipedia, Michael Sandel'

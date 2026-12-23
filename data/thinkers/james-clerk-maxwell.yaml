@@ -1,0 +1,37 @@
+id: james-clerk-maxwell
+name: James Clerk Maxwell
+kind: scientist
+tier: 2
+born: { year: 1831 }
+died: { year: 1879 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, mathematics]
+wikidata: Q9095
+summary: >-
+  Scottish physicist who put Faraday's lines of force into equations and found in them that light
+  is an electromagnetic wave. He also treated a gas as a crowd of molecules whose speeds follow a
+  law of chance. Kuhn uses his theory as an example of a scientific revolution that only a small
+  profession noticed.
+key_ideas:
+  - title: 'One field for electricity, magnetism and light'
+    text: 'A few equations describe electric and magnetic forces as states of the space between bodies, and waves in that field travel at the speed of light.'
+  - title: 'Laws of the crowd'
+    text: 'Nobody can follow each molecule, yet the way speeds are spread among millions of them is regular.'
+works:
+  - { title: 'A Dynamical Theory of the Electromagnetic Field', date: { year: 1865 } }
+  - { title: 'A Treatise on Electricity and Magnetism', date: { year: 1873 } }
+image:
+  file: james-clerk-maxwell.jpg
+  source: https://commons.wikimedia.org/wiki/File:James-Clerk-Maxwell-1831-1879.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: michael-faraday
+    confidence: documented
+    note: "Set out to give Faraday's lines of force a mathematical form, and ended with the equations of the electromagnetic field."
+    sources:
+      - 'Wikipedia, James Clerk Maxwell'
+      - 'Wikipedia, Michael Faraday'

@@ -1,0 +1,37 @@
+id: michael-walzer
+name: Michael Walzer
+kind: philosopher
+tier: 3
+born: { year: 1935 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [communitarian]
+fields: [politics, ethics]
+wikidata: Q445511
+summary: >-
+  American political theorist and long an editor of the magazine Dissent. His book on just and
+  unjust wars, written after Vietnam, is the usual starting point on the subject. He holds that
+  criticism works best from inside a community, in terms that its members already share.
+key_ideas:
+  - title: 'Spheres of justice'
+    text: 'Different goods have their own rules of sharing: money should not buy office or love, and success in one sphere should give no command over the others.'
+works:
+  - { title: 'Just and Unjust Wars', date: { year: 1977 } }
+  - { title: 'Spheres of Justice', date: { year: 1983 } }
+image:
+  file: michael-walzer.jpg
+  source: https://commons.wikimedia.org/wiki/File:MichaelWalzer-USNA-Lecture.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: debated
+    target: nozick
+    confidence: documented
+    note: 'Taught a course at Harvard in 1971 as a debate with him, out of which came a book by each.'
+    sources:
+      - 'Wikipedia, Michael Walzer'

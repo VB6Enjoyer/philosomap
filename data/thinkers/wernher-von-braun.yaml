@@ -1,0 +1,37 @@
+id: wernher-von-braun
+name: Wernher von Braun
+kind: scientist
+tier: 3
+born: { year: 1912 }
+died: { year: 1977 }
+origin:
+  {
+    place: 'Wirsitz (now Wyrzysk)',
+    modern_country: Poland,
+    coordinates: { lat: 53.15, lon: 17.27 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q57384
+summary: >-
+  Engineer who built the V-2 rocket for Hitler and the Saturn V that took people to the Moon for
+  the United States. He was a member of the Nazi party and an officer of the SS, and his rockets
+  were made by concentration camp prisoners, thousands of whom died of it. He said later that he
+  had been helpless; historians dispute how much he saw and did.
+key_ideas:
+  - title: 'The Mars project'
+    text: 'A fleet of ships put together in Earth orbit could carry a crew of seventy to Mars and back with the technology at hand.'
+works:
+  - { title: 'The Mars Project', date: { year: 1952 } }
+image:
+  file: wernher-von-braun.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wernher_von_Braun.jpg
+  license: public-domain
+  credit: NASA/MSFC
+relations:
+  - type: influenced_by
+    target: robert-goddard
+    confidence: documented
+    note: 'Used plans that Goddard had published while he built the first German rockets.'
+    sources:
+      - 'Wikipedia, Wernher von Braun'

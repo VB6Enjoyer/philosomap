@@ -1,0 +1,55 @@
+id: lord-kelvin
+name: Lord Kelvin
+alt_names: ['William Thomson']
+kind: scientist
+tier: 3
+born: { year: 1824 }
+died: { year: 1907 }
+origin: { place: 'Belfast', modern_country: United Kingdom, coordinates: { lat: 54.6, lon: -5.93 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q122701
+summary: >-
+  William Thomson, professor in Glasgow for more than half a century, who gave temperature an
+  absolute scale and helped to state the first two laws of thermodynamics. From the cooling of the
+  Earth he calculated an age far too short for Darwin's slow selection; the heat of radioactivity,
+  then unknown, was among the reasons he was wrong.
+key_ideas:
+  - title: 'Absolute temperature'
+    text: 'A scale that starts at the greatest possible cold depends on no particular substance, such as mercury or air.'
+  - title: 'Energy runs down'
+    text: 'No energy is lost, but it spreads out until it can no longer do any work.'
+works:
+  - { title: 'On an Absolute Thermometric Scale', date: { year: 1848 } }
+  - { title: 'On the Secular Cooling of the Earth', date: { year: 1862 } }
+image:
+  file: lord-kelvin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_William_Thomson,_Baron_Kelvin_by_T._%26_R._Annan_%26_Sons.jpg
+  license: public-domain
+  credit: T. & R. Annan & Sons; restored by Adam Cuerden [ 1 ]
+relations:
+  - type: influenced_by
+    target: sadi-carnot
+    confidence: documented
+    note: "Built his absolute scale of temperature on Carnot's theory of the heat engine."
+    sources:
+      - 'Wikipedia, Lord Kelvin'
+  - type: influenced_by
+    target: michael-faraday
+    confidence: documented
+    note: "Gave in 1845 the first mathematical treatment of Faraday's idea that electric force works through the medium between bodies."
+    sources:
+      - 'Wikipedia, Lord Kelvin'
+  - type: collaborated
+    target: james-prescott-joule
+    confidence: documented
+    note: "Persuaded slowly by Joule's experiments, he worked with him by letter on the cooling of gases, an effect that carries both names."
+    sources:
+      - 'Wikipedia, Lord Kelvin'
+      - 'Wikipedia, James Prescott Joule'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Calculated from its cooling an age of the Earth too short for natural selection to have done its work.'
+    sources:
+      - 'Wikipedia, Lord Kelvin'

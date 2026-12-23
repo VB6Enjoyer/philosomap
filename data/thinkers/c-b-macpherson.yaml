@@ -1,0 +1,41 @@
+id: c-b-macpherson
+name: C. B. Macpherson
+alt_names: ['Crawford Brough Macpherson']
+kind: writer
+tier: 3
+born: { year: 1911 }
+died: { year: 1987 }
+origin: { place: 'Toronto', modern_country: Canada, coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q711342
+summary: >-
+  Canadian political theorist and socialist, who studied under Laski in London and taught at
+  Toronto. He read Hobbes and Locke as thinkers of a market society that treats each person as the
+  owner of themselves, and asked what a democracy without that assumption would be.
+key_ideas:
+  - title: 'Possessive individualism'
+    text: 'Seventeenth-century theory took the individual to be the proprietor of his own person and capacities, owing nothing to society for them.'
+works:
+  - { title: 'The Political Theory of Possessive Individualism', date: { year: 1962 } }
+  - { title: 'The Life and Times of Liberal Democracy', date: { year: 1977 } }
+relations:
+  - type: studied_under
+    target: harold-laski
+    confidence: documented
+    note: "Took his master's degree under him at the London School of Economics."
+    sources:
+      - 'Wikipedia, C. B. Macpherson'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Read him as the defender of unlimited private accumulation.'
+    sources:
+      - 'C. B. Macpherson, The Political Theory of Possessive Individualism (1962)'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Read his natural man as a picture of people in a market society.'
+    sources:
+      - 'C. B. Macpherson, The Political Theory of Possessive Individualism (1962)'
+      - 'John Gray, Liberalismo (Spanish edition of Liberalism), pdf p. 16'

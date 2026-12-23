@@ -1,0 +1,32 @@
+id: daniel-gilbert
+name: Daniel Gilbert
+kind: psychologist
+tier: 4
+born: { year: 1957 }
+origin: { place: 'Ithaca', modern_country: United States, coordinates: { lat: 42.44, lon: -76.5 } }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q449564
+summary: >-
+  American psychologist who studies how badly people foresee what will make them happy. He also
+  took up a question on which Descartes and Spinoza differed, whether we first understand a
+  statement and then judge it, and found experiments on the side of Spinoza.
+key_ideas:
+  - title: 'Believing comes first'
+    text: 'To understand a statement is at first to believe it, and rejecting it takes a second effort that a tired mind may not make.'
+  - title: 'Affective forecasting'
+    text: 'We overrate how long any success or loss will affect us.'
+works:
+  - { title: 'Stumbling on Happiness', date: { year: 2006 } }
+image:
+  file: daniel-gilbert.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Todd_Gilbert.jpg
+  license: cc-by-sa-4.0
+  credit: Daniel Gilbert
+relations:
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Traced to Spinoza the theory that understanding a statement begins with believing it.'
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 80'

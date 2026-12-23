@@ -1,0 +1,37 @@
+id: paul-slovic
+name: Paul Slovic
+kind: psychologist
+tier: 4
+born: { year: 1938 }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q2062481
+summary: >-
+  American psychologist who studies how people judge danger. He found that they fear what is
+  dreaded and unfamiliar more than what kills most, and defends the public against the experts: it
+  weighs things that counting the dead leaves out.
+key_ideas:
+  - title: 'The affect heuristic'
+    text: 'We judge the risks and benefits of a thing by whether we like it, so what we like seems both useful and safe.'
+  - title: 'Risk is not only a number'
+    text: 'Defining what counts as a risk is itself a use of power.'
+works:
+  - { title: 'The Perception of Risk', date: { year: 2000 } }
+image:
+  file: paul-slovic.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul300dpi.jpg
+  license: cc-by-sa-3.0
+  credit: Paul Slovic
+relations:
+  - type: influenced_by
+    target: antonio-damasio
+    confidence: documented
+    note: "Related his affect heuristic to Damasio's finding that people without feelings decide badly."
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 137'
+  - type: debated
+    target: cass-sunstein
+    confidence: documented
+    note: "Slovic trusts the public's richer sense of danger, Sunstein the experts as a wall against panic."
+    sources:
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf pp. 139–141'

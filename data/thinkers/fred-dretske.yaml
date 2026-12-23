@@ -1,0 +1,34 @@
+id: fred-dretske
+name: Fred Dretske
+kind: philosopher
+tier: 3
+born: { year: 1932 }
+died: { year: 2013 }
+origin:
+  { place: 'Waukegan', modern_country: United States, coordinates: { lat: 42.36, lon: -87.84 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [epistemology, philosophy-of-mind]
+wikidata: Q1452279
+summary: >-
+  American philosopher who had meant to be an engineer and explained knowledge, belief and meaning
+  by the flow of information. He argued that one can know that the animals in the pen are zebras
+  without knowing that they are not painted mules.
+key_ideas:
+  - title: 'Knowledge as information'
+    text: 'To know something is to have a belief caused by a signal that carries that information.'
+works:
+  - { title: 'Knowledge and the Flow of Information', date: { year: 1981 } }
+  - { title: 'Explaining Behavior', date: { year: 1988 } }
+image:
+  file: fred-dretske.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fred_Dretske.jpg
+  license: cc-by-sa-3.0
+  credit: Fred I. Dretske
+relations:
+  - type: collaborated
+    target: armstrong
+    confidence: documented
+    note: 'Known with him as a leading defender of the view that laws of nature are relations between universals.'
+    sources:
+      - 'Wikipedia, Fred Dretske'

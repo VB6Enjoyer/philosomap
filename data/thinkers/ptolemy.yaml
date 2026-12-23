@@ -1,0 +1,37 @@
+id: ptolemy
+name: Ptolemy
+alt_names: ['Claudius Ptolemy']
+kind: scientist
+tier: 2
+born: { year: 100 }
+died: { year: 170 }
+origin: { place: 'Alexandria', modern_country: Egypt, coordinates: { lat: 31.2, lon: 29.92 } }
+eras: [roman-imperial]
+fields: [natural-philosophy, mathematics]
+wikidata: Q34943
+summary: >-
+  Astronomer, geographer and astrologer in Alexandria whose Almagest set the Earth at the centre
+  and predicted the positions of the planets with circles moving upon circles. It ruled astronomy
+  for some fourteen centuries. Kuhn counts it among the classics that define what a whole field
+  works on.
+key_ideas:
+  - title: 'Saving the appearances'
+    text: 'Combinations of uniform circular motions can reproduce the irregular paths of the planets as seen from a resting Earth.'
+  - title: 'Mathematics before metaphysics'
+    text: 'Of the theoretical sciences only mathematics gives sure knowledge; theology and physics remain guesswork.'
+works:
+  - { title: 'Almagest', date: { year: 150 } }
+  - { title: 'Geography', date: { year: 150 } }
+  - { title: 'Tetrabiblos', date: { year: 150 } }
+image:
+  file: ptolemy.png
+  source: https://commons.wikimedia.org/wiki/File:PSM_V78_D326_Ptolemy.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Divides the theoretical sciences as Aristotle does and shares his resting Earth, but ranks mathematics above physics and theology.'
+    sources:
+      - 'Wikipedia, Ptolemy'

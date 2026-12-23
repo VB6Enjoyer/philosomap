@@ -1,0 +1,43 @@
+id: ronald-fisher
+name: Ronald Fisher
+kind: scientist
+tier: 2
+born: { year: 1890 }
+died: { year: 1962 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [mathematics, natural-philosophy, philosophy-of-science]
+wikidata: Q216723
+summary: >-
+  English statistician and geneticist who gave experimenters many of their everyday tools, among
+  them the randomised trial, and joined Mendel's genetics to Darwin's selection. He promoted
+  eugenics and insisted on inborn differences between races, views that other scientists rejected
+  and that institutions have since disowned. He also disputed, wrongly, that smoking causes lung
+  cancer.
+key_ideas:
+  - title: 'Randomise'
+    text: 'Leaving to chance which plot or patient gets the treatment is what lets a difference count as evidence.'
+  - title: 'Selection works on genes'
+    text: 'Many Mendelian factors of small effect give the smooth variation that natural selection needs.'
+works:
+  - { title: 'Statistical Methods for Research Workers', date: { year: 1925 } }
+  - { title: 'The Genetical Theory of Natural Selection', date: { year: 1930 } }
+  - { title: 'The Design of Experiments', date: { year: 1935 } }
+image:
+  file: ronald-fisher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Youngronaldfisher2.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Showed by mathematics that selection acting on many small Mendelian differences can do what Darwin claimed.'
+    sources:
+      - 'Wikipedia, Ronald Fisher'
+  - type: influenced_by
+    target: gregor-mendel
+    confidence: documented
+    note: "Made Mendel's units the basis of a theory of evolution, though he found the friar's published counts too good to be true."
+    sources:
+      - 'Wikipedia, Ronald Fisher'

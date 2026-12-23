@@ -1,0 +1,38 @@
+id: harry-binswanger
+name: Harry Binswanger
+kind: philosopher
+tier: 4
+born: { year: 1944 }
+origin:
+  {
+    place: 'Richmond, Virginia',
+    modern_country: United States,
+    coordinates: { lat: 37.54, lon: -77.44 },
+  }
+eras: [contemporary]
+schools: [objectivist]
+fields: [epistemology, metaphysics]
+wikidata: Q1553634
+summary: >-
+  American philosopher, an associate of Ayn Rand, who compiled the lexicon of her ideas. His
+  thesis explained purpose in plants and animals by the good that past actions of the same kind
+  have done to survival.
+key_ideas:
+  - title: 'Purpose without a mind'
+    text: 'Even a plant acts for goals, because its actions exist owing to what they do for its life.'
+works:
+  - { title: 'The Ayn Rand Lexicon', date: { year: 1986 } }
+  - { title: 'How We Know', date: { year: 2014 } }
+image:
+  file: harry-binswanger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harry_Binswanger.jpg
+  license: cc-by-sa-4.0
+  credit: Photographer affiliated with the Ayn Rand Institute; Ayn Rand Institute
+relations:
+  - type: influenced_by
+    target: ayn-rand
+    confidence: documented
+    note: 'Explains the purposes of living things so as to support her ethics.'
+    sources:
+      - 'Allan Gotthelf and James Lennox (eds.), Metaethics, Egoism, and Virtue, pdf p. 25'
+      - 'Wikipedia, Harry Binswanger'

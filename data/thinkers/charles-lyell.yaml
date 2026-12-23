@@ -1,0 +1,38 @@
+id: charles-lyell
+name: Charles Lyell
+kind: scientist
+tier: 3
+born: { year: 1797 }
+died: { year: 1875 }
+origin:
+  {
+    place: 'Kinnordy House, Angus',
+    modern_country: United Kingdom,
+    coordinates: { lat: 56.69, lon: -3.01 },
+  }
+eras: [nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q5333
+summary: >-
+  Scottish geologist and lawyer who argued that rain, rivers, volcanoes and earthquakes, given
+  enough time, shaped the whole surface of the Earth. The young Darwin read him on the Beagle. A
+  friend of Darwin, he arranged the joint publication with Wallace but took years to accept
+  evolution himself.
+key_ideas:
+  - title: 'The present is the key to the past'
+    text: 'The causes at work now, at the strength they have now, are enough to explain the rocks.'
+works:
+  - { title: 'Principles of Geology', date: { year: 1830 } }
+  - { title: 'Geological Evidences of the Antiquity of Man', date: { year: 1863 } }
+image:
+  file: charles-lyell.jpg
+  source: https://commons.wikimedia.org/wiki/File:PSM_V01_D242_and_V20_D610_Charles_Lyell.jpg
+  license: public-domain
+  credit: Unknown author; Popular Science Monthly Volume 1
+relations:
+  - type: critiqued
+    target: jean-baptiste-lamarck
+    confidence: documented
+    note: 'Set out his theory of evolution at length in order to refute it, and so made it known to English readers.'
+    sources:
+      - 'Wikipedia, Charles Lyell'

@@ -1,0 +1,32 @@
+id: philip-tetlock
+name: Philip Tetlock
+kind: psychologist
+tier: 3
+born: { year: 1954 }
+origin: { place: 'Toronto', modern_country: Canada, coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q2086480
+summary: >-
+  Psychologist who for twenty years asked experts to put numbers on their political forecasts and
+  then checked them. On average they did little better than chance, and the famous did worse. He
+  later found ordinary people who forecast well, by updating often and keeping score.
+key_ideas:
+  - title: 'Foxes and hedgehogs'
+    text: 'Those who know one big thing explain everything by it and predict badly; those who know many small things and doubt themselves do better.'
+works:
+  - { title: 'Expert Political Judgment', date: { year: 2005 } }
+  - { title: 'Superforecasting', date: { year: 2015 } }
+image:
+  file: philip-tetlock.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philip_Tetlock_at_World_Economic_Forum.jpg
+  license: cc-by-3.0
+  credit: World Economic Forum
+relations:
+  - type: influenced_by
+    target: isaiah-berlin
+    confidence: documented
+    note: "Sorted his experts by Berlin's contrast of the hedgehog, who knows one big thing, and the fox, who knows many."
+    sources:
+      - 'Wikipedia, Philip E. Tetlock'
+      - 'Daniel Kahneman, Thinking, Fast and Slow, pdf p. 214'

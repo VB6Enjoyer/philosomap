@@ -1,0 +1,43 @@
+id: norman-finkelstein
+name: Norman Finkelstein
+kind: writer
+tier: 4
+born: { year: 1953 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q160163
+summary: >-
+  American political scientist, son of survivors of the Warsaw ghetto and the camps, who writes on
+  Israel and the Palestinians. He exposed errors in a bestseller that denied Palestinian history,
+  and charged Jewish organisations with exploiting the Holocaust, a book that many historians
+  called unfair and others defended. DePaul University refused him tenure in 2007.
+key_ideas:
+  - title: 'The Holocaust industry'
+    text: 'He separates the Nazi genocide itself from the use later made of its memory to shield Israel from criticism and to collect money.'
+works:
+  - { title: 'Image and Reality of the Israel-Palestine Conflict', date: { year: 1995 } }
+  - { title: 'The Holocaust Industry', date: { year: 2000 } }
+image:
+  file: norman-finkelstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Norman_finkelstein_suffolk.jpg
+  license: cc-by-sa-3.0
+  credit: Miguel de Icaza; Flickr
+relations:
+  - type: influenced_by
+    target: chomsky
+    confidence: documented
+    note: 'Says that reading him taught him to give moral passion intellectual rigour.'
+    sources:
+      - 'Wikipedia, Norman Finkelstein'
+  - type: critiqued
+    target: elie-wiesel
+    confidence: documented
+    note: 'Accused him of making money and politics out of the memory of the genocide.'
+    sources:
+      - 'Norman Finkelstein, The Holocaust Industry (2000)'
