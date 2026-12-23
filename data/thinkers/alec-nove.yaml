@@ -1,0 +1,38 @@
+id: alec-nove
+name: Alec Nove
+alt_names: ['Alexander Nove']
+kind: economist
+tier: 4
+born: { year: 1915 }
+died: { year: 1994 }
+origin:
+  { place: 'Saint Petersburg', modern_country: Russia, coordinates: { lat: 59.94, lon: 30.31 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q1995982
+summary: >-
+  Economist at Glasgow, born in Petrograd to a Menshevik family that had to leave. He explained
+  patiently how Soviet planning really worked, and why it turned out nails too big or too small.
+  He remained a socialist, of a kind that keeps markets for most things because no plan can know
+  enough.
+key_ideas:
+  - title: 'Feasible socialism'
+    text: 'A socialism worth having has to work within the lifetime of a child already conceived, with people as they are.'
+  - title: 'Millions of prices'
+    text: 'Even a perfect computer could not decide in detail what a country of 250 million should make.'
+works:
+  - { title: 'An Economic History of the USSR', date: { year: 1969 } }
+  - { title: 'The Economics of Feasible Socialism', date: { year: 1983 } }
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Argued that he never faced the question of how a socialist economy would decide what to make.'
+    sources:
+      - 'Alec Nove, The Economics of Feasible Socialism (1983), part 1'
+  - type: debated
+    target: ernest-mandel
+    confidence: documented
+    note: 'Defended markets under socialism against him in the New Left Review.'
+    sources:
+      - 'Alec Nove, "Markets and Socialism", New Left Review 161 (1987)'

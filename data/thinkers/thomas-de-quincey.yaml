@@ -1,0 +1,44 @@
+id: thomas-de-quincey
+name: Thomas De Quincey
+kind: writer
+tier: 3
+born: { year: 1785 }
+died: { year: 1859 }
+origin:
+  { place: 'Manchester', modern_country: United Kingdom, coordinates: { lat: 53.48, lon: -2.24 } }
+eras: [nineteenth-century]
+fields: [literature, economics]
+wikidata: Q317160
+summary: >-
+  English essayist who told the public about his opium habit in dazzling prose, and gave addiction
+  its first great book. He came out of a long stupor, he said, on reading Ricardo, in whom he
+  found the first real thinker on economics. He spent two books defending him. He also wrote with
+  hatred about the Chinese and in favour of the opium wars.
+key_ideas:
+  - title: 'The pleasures and pains of opium'
+    text: 'The drug opens up memory and dreams, and then sends the bill.'
+  - title: 'The literature of power'
+    text: 'Some books teach us things. Others move us, and only those last.'
+works:
+  - { title: 'Confessions of an English Opium-Eater', date: { year: 1821 } }
+  - { title: 'Dialogues of Three Templars on Political Economy', date: { year: 1824 } }
+  - { title: 'The Logic of Political Economy', date: { year: 1844 } }
+image:
+  file: thomas-de-quincey.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Watson_Gordon_(1788-1864)_-_Thomas_de_Quincey_(1785%E2%80%931859),_Author_and_Essayist_-_PG_553_-_National_Galleries_of_Scotland.jpg
+  license: public-domain
+  credit: John Watson Gordon; Art UK
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Said that reading Ricardo woke him from an opium stupor, and wrote two books in his defence.'
+    sources:
+      - 'Thomas De Quincey, Confessions of an English Opium-Eater (1821)'
+      - 'Karl Marx, Teorías sobre la plusvalía (Spanish edition of Theories of Surplus Value), vol. 3, ch. XX'
+  - type: collaborated
+    target: william-wordsworth
+    confidence: documented
+    note: 'Moved to the Lakes to be near him, and rented Dove Cottage after him. They fell out later.'
+    sources:
+      - 'Wikipedia, Thomas De Quincey'

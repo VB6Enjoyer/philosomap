@@ -1,0 +1,36 @@
+id: friedrich-albert-lange
+name: Friedrich Albert Lange
+kind: philosopher
+tier: 3
+born: { year: 1828 }
+died: { year: 1875 }
+origin: { place: 'Solingen', modern_country: Germany, coordinates: { lat: 51.17, lon: 7.08 } }
+eras: [nineteenth-century]
+schools: [neo-kantian]
+fields: [epistemology, history, politics]
+wikidata: Q61674
+summary: >-
+  German philosopher, teacher and editor who took part in the early workers' movement. His history
+  of materialism granted that it is the right method for science and denied that it is the truth
+  about the world, since our senses shape whatever we find. The young Nietzsche read him with
+  delight.
+key_ideas:
+  - title: 'Materialism as a method'
+    text: 'Explain everything by matter and motion, and remember that matter too is something our minds have put together.'
+  - title: 'The standpoint of the ideal'
+    text: 'Religion and metaphysics are poetry that people need. They should not be mistaken for knowledge.'
+works:
+  - { title: 'Die Arbeiterfrage', date: { year: 1865 } }
+  - { title: 'Geschichte des Materialismus', date: { year: 1866 } }
+image:
+  file: friedrich-albert-lange.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Albert_Lange.jpg
+  license: public-domain
+  credit: 春秋社; Japanese Book 『唯物論史』
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Turned his critique against the materialists: matter too is something our minds put together.'
+    sources:
+      - 'Friedrich Albert Lange, Geschichte des Materialismus (1866)'

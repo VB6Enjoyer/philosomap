@@ -1,0 +1,45 @@
+id: boris-souvarine
+name: Boris Souvarine
+kind: writer
+tier: 4
+born: { year: 1895 }
+died: { year: 1984 }
+origin: { place: 'Kyiv', modern_country: Ukraine, coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q893785
+summary: >-
+  Born in Kiev and trained as a jeweller in Paris, he helped found the French Communist Party and
+  was expelled in 1924 for defending Trotsky. He soon broke with Trotsky as well. His life of
+  Stalin, published in 1935 when many intellectuals still admired the Soviet Union, described the
+  purges and the camps from Soviet papers.
+key_ideas:
+  - title: 'The knouto-Soviet state'
+    text: "Stalin's Russia was neither socialism nor a workers' state gone wrong, but a new kind of rule by a party caste."
+works:
+  - { title: 'Staline: Aperçu historique du bolchévisme', date: { year: 1935 } }
+image:
+  file: boris-souvarine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Boris_Souvarine_(s.d.)_(14369834947).jpg
+  license: public-domain
+  credit: The Kathryn and Shelby Cullom Davis Library; Portrait of Boris Souvarine [s.d.]
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Wrote the first full life of him, out of the Soviet press itself.'
+    sources:
+      - 'Boris Souvarine, Staline (1935)'
+      - 'Wikipedia, Boris Souvarine'
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: 'Defended him in Moscow in 1924 and was expelled for it. Within a few years they had broken.'
+    sources:
+      - 'Wikipedia, Boris Souvarine'
+  - type: collaborated
+    target: simone-weil
+    confidence: documented
+    note: 'Printed her essays in his review La Critique sociale and remained her friend.'
+    sources:
+      - 'Simone Weil, "Réflexions sur la guerre", La Critique sociale 10 (1933)'

@@ -1,0 +1,49 @@
+id: sismondi
+name: Jean Charles Léonard de Sismondi
+alt_names: ['Simonde de Sismondi']
+kind: economist
+tier: 3
+born: { year: 1773 }
+died: { year: 1842 }
+origin: { place: 'Geneva', modern_country: Switzerland, coordinates: { lat: 46.2, lon: 6.14 } }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics, history, politics]
+wikidata: Q124073
+summary: >-
+  Genevan historian of the Italian republics who began as a follower of Adam Smith and changed his
+  mind after seeing the slumps that followed Napoleon's wars. Machines and free competition, he
+  wrote, were producing goods that badly paid workers could not buy. He asked the state to slow
+  things down and share them out.
+key_ideas:
+  - title: 'Too much for too few to buy'
+    text: 'Each producer cuts wages to sell cheaper, and together they ruin the customers they all depend on.'
+  - title: 'Wealth for whom?'
+    text: 'Economists count goods and forget people. Riches are worth having only for the well-being they spread.'
+works:
+  - { title: 'Histoire des républiques italiennes du Moyen Âge', date: { year: 1807 } }
+  - { title: "Nouveaux principes d'économie politique", date: { year: 1819 } }
+image:
+  file: sismondi.png
+  source: https://commons.wikimedia.org/wiki/File:Jean_Charles_Simonde_de_Sismondi_(1773-1842).png
+  license: public-domain
+  credit: Amélie Munier-Romilly
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Began as his disciple and always claimed his method, while giving up his trust in free competition.'
+    sources:
+      - "Jean Charles Léonard de Sismondi, Nouveaux principes d'économie politique (1819), foreword"
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Argued with him in print and then in person at Geneva: economies do not right themselves without great suffering on the way.'
+    sources:
+      - "Jean Charles Léonard de Sismondi, Nouveaux principes d'économie politique, 2nd ed. (1827)"
+  - type: critiqued
+    target: jean-baptiste-say
+    confidence: documented
+    note: 'Denied his law that goods always open a market for other goods, and pointed at the full warehouses.'
+    sources:
+      - "Jean Charles Léonard de Sismondi, Nouveaux principes d'économie politique (1819)"

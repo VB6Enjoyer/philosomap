@@ -1,0 +1,47 @@
+id: pavel-axelrod
+name: Pavel Axelrod
+kind: statesman
+tier: 4
+born: { year: 1850 }
+died: { year: 1928 }
+origin: { place: 'Pochep', modern_country: Russia, coordinates: { lat: 52.93, lon: 33.45 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q347350
+summary: >-
+  Son of a poor Jewish innkeeper, he began as a follower of Bakunin and helped Plekhanov found the
+  first Russian Marxist group in 1883, living in exile by making kefir. As a Menshevik he wanted a
+  workers' party run by the workers themselves, and called for a congress of labour to create one.
+key_ideas:
+  - title: 'The workers must run it themselves'
+    text: 'A party in which intellectuals command workers will make a revolution for the middle class, whatever it calls itself.'
+works:
+  - {
+      title: 'On the Present Tasks and Tactics of the Russian Social Democrats',
+      date: { year: 1898 },
+    }
+image:
+  file: pavel-axelrod.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pavel_Axelrod.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: georgi-plekhanov
+    confidence: documented
+    note: 'Founded the Emancipation of Labour group with him and Zasulich in Geneva in 1883.'
+    sources:
+      - 'Wikipedia, Pavel Axelrod'
+  - type: influenced_by
+    target: bakunin
+    confidence: documented
+    note: 'Went among the peasants as his follower before turning to Marx.'
+    sources:
+      - 'Wikipedia, Pavel Axelrod'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Warned that a party of professionals would put intellectuals in command of workers.'
+    sources:
+      - 'Wikipedia, Pavel Axelrod'

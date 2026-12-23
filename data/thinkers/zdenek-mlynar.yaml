@@ -1,0 +1,37 @@
+id: zdenek-mlynar
+name: Zdeněk Mlynář
+kind: statesman
+tier: 4
+born: { year: 1930 }
+died: { year: 1997 }
+origin:
+  { place: 'Vysoké Mýto', modern_country: Czech Republic, coordinates: { lat: 49.95, lon: 16.16 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, law]
+wikidata: Q169020
+summary: >-
+  Czech Communist and lawyer who shared a hall of residence with Gorbachev in Moscow in the 1950s,
+  and helped to write the programme of the Prague Spring. He was with Dubček when the captured
+  leaders were made to sign in the Kremlin. He later signed Charter 77 and went into exile.
+key_ideas:
+  - title: 'Socialism with checks'
+    text: 'The party should compete for its leading role, with courts, press and interest groups able to say no.'
+works:
+  - { title: 'Nightfrost in Prague', date: { year: 1978 } }
+  - { title: 'Conversations with Gorbachev, with Mikhail Gorbachev', date: { year: 1994 } }
+relations:
+  - type: collaborated
+    target: gorbachev
+    confidence: documented
+    note: 'Shared a hall of residence with him at Moscow University. Forty years later they published their conversations.'
+    sources:
+      - 'Archie Brown, The Rise and Fall of Communism (2009), pdf p. 235'
+      - 'Stephen Kotkin, Armageddon Averted, pdf p. 198'
+  - type: collaborated
+    target: alexander-dubcek
+    confidence: documented
+    note: 'Wrote part of the programme of 1968, and was with him in the Kremlin.'
+    sources:
+      - 'Archie Brown, The Rise and Fall of Communism (2009), pdf p. 386'
+      - 'Zdeněk Mlynář, Nightfrost in Prague (1978)'
