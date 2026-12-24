@@ -53,7 +53,6 @@ Ties taken from these books carry no page numbers.
 - Stephan Kinsella, _You Can't Own Ideas_ (16)
 - Juan Ramón Rallo, _Anti-Marx_ (15)
 - Anthony de Jasay, _El estado_ (14)
-- Douglas Rasmussen and Douglas Den Uyl, _Liberty and Nature_ (11)
 
 ### Politics and history
 

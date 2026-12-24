@@ -1,0 +1,42 @@
+id: will-kymlicka
+name: Will Kymlicka
+kind: philosopher
+tier: 2
+born: { year: 1962 }
+origin:
+  { place: 'London, Ontario', modern_country: Canada, coordinates: { lat: 42.98, lon: -81.25 } }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q523005
+summary: >-
+  Canadian philosopher who argued that a liberal state may, and often must, grant rights to
+  minority peoples, because we choose our lives from within a culture. Governments in many
+  countries have listened to him. With Sue Donaldson he later argued that pets are owed
+  citizenship and wild animals their own territories.
+key_ideas:
+  - title: 'Rights for groups that protect individuals'
+    text: 'A national minority may guard its language and land from the majority, but may not use its powers to hold its own members down.'
+  - title: 'A political theory of animals'
+    text: 'Animals who live with us are fellow members of society, those in the wild are peoples of their own.'
+works:
+  - { title: 'Liberalism, Community and Culture', date: { year: 1989 } }
+  - { title: 'Multicultural Citizenship', date: { year: 1995 } }
+  - { title: 'Zoopolis', date: { year: 2011 } }
+image:
+  file: will-kymlicka.jpg
+  source: https://commons.wikimedia.org/wiki/File:Will_kymlicka.JPG
+  license: cc-by-sa-3.0
+  credit: SJL at English Wikipedia
+relations:
+  - type: studied_under
+    target: ga-cohen
+    confidence: documented
+    note: 'Wrote his doctoral thesis at Oxford under him.'
+    sources:
+      - 'Wikipedia, Will Kymlicka'
+  - type: influenced_by
+    target: rawls
+    confidence: documented
+    note: "Starts from Rawls's list of goods and adds one: a culture of one's own to choose within."
+    sources:
+      - 'Will Kymlicka, Liberalism, Community and Culture (1989), chs. 8–9'

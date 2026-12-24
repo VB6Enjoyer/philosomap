@@ -1,0 +1,36 @@
+id: julian-huxley
+name: Julian Huxley
+kind: scientist
+tier: 2
+born: { year: 1887 }
+died: { year: 1975 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [natural-philosophy, ethics, politics]
+wikidata: Q243419
+summary: >-
+  English biologist, grandson of Darwin's defender and brother of the novelist Aldous. He watched
+  the courtship of grebes, named the modern synthesis of Darwin and genetics, and became the first
+  head of UNESCO. He attacked Nazi race science yet led the British eugenics movement, wanting the
+  poor to have fewer children, a view that has not aged well.
+key_ideas:
+  - title: 'The modern synthesis'
+    text: "Darwin's selection and Mendel's genes are one theory, not two."
+  - title: 'Humanity as evolution aware of itself'
+    text: 'In us evolution has begun to pass on ideas and not only genes. Huxley called this belief transhumanism.'
+works:
+  - { title: 'Evolution: The Modern Synthesis', date: { year: 1942 } }
+  - { title: 'Religion Without Revelation', date: { year: 1927 } }
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Joined Darwin's selection to the study of genes in the book that gave the modern synthesis its name."
+    sources:
+      - 'Julian Huxley, Evolution: The Modern Synthesis (1942)'
+  - type: influenced_by
+    target: thomas-huxley
+    confidence: documented
+    note: "Grew up as grandson of Darwin's defender, lectured on him half a century later, and like him looked for an ethics fit for an evolving world."
+    sources:
+      - 'T. H. Huxley and Julian Huxley, Evolution and Ethics, 1893–1943 (1947)'

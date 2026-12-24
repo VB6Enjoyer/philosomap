@@ -1,0 +1,35 @@
+id: donald-t-campbell
+name: Donald T. Campbell
+kind: psychologist
+tier: 3
+born: { year: 1916 }
+died: { year: 1996 }
+origin:
+  {
+    place: 'Grass Lake, Michigan',
+    modern_country: United States,
+    coordinates: { lat: 42.25, lon: -84.21 },
+  }
+eras: [contemporary]
+fields: [psychology, epistemology, philosophy-of-science]
+wikidata: Q729038
+summary: >-
+  American psychologist who taught social scientists how easily they fool themselves, and how to
+  test reforms like experiments. He held that all knowledge, from the amoeba's to the physicist's,
+  grows by blind trial and the keeping of what works, and coined the name evolutionary
+  epistemology.
+key_ideas:
+  - title: 'Blind variation and selective retention'
+    text: 'Nothing truly new is known in advance. Guesses are made in the dark and the world weeds them out.'
+  - title: "Campbell's law"
+    text: 'The more a number is used to decide what happens to people, the more people will bend the number and the thing it measures.'
+works:
+  - { title: 'Experimental and Quasi-Experimental Designs for Research', date: { year: 1963 } }
+  - { title: 'Evolutionary Epistemology', date: { year: 1974 } }
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Set out his theory of knowledge as an evolution of guesses in the volume of essays on him.'
+    sources:
+      - 'Donald T. Campbell, "Evolutionary Epistemology", in The Philosophy of Karl Popper, ed. P. A. Schilpp (1974)'

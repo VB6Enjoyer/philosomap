@@ -1,0 +1,40 @@
+id: george-warde-norman
+name: George Warde Norman
+kind: economist
+tier: 4
+born: { year: 1793 }
+died: { year: 1882 }
+origin:
+  {
+    place: 'Bromley Common',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.38, lon: 0.03 },
+  }
+eras: [nineteenth-century]
+fields: [economics]
+wikidata: Q16063165
+summary: >-
+  English timber merchant and for half a century a director of the Bank of England. He was among
+  the first to argue that banknotes should rise and fall exactly as gold would, the rule that
+  Parliament made law in 1844.
+key_ideas:
+  - title: 'Notes that behave like gold'
+    text: 'When gold leaves the country the bank should let its notes shrink by the same amount, or prices and credit will run out of control.'
+works:
+  - {
+      title: 'Remarks upon Some Prevalent Errors with Respect to Currency and Banking',
+      date: { year: 1833 },
+    }
+image:
+  file: george-warde-norman.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Warde_Norman_Wilkin.jpg
+  license: public-domain
+  credit: Francis William Wilkin; Art UK
+relations:
+  - type: collaborated
+    target: lord-overstone
+    confidence: documented
+    note: 'Fought beside him for the rule that banknotes must move as gold would.'
+    sources:
+      - 'Karl Marx, El capital, book III, vol. 7 (Siglo XXI edition), pdf p. 192'
+      - "D. P. O'Brien (ed.), The Correspondence of Lord Overstone (1971)"

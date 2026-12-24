@@ -1,0 +1,34 @@
+id: john-m-cooper
+name: John M. Cooper
+kind: philosopher
+tier: 4
+born: { year: 1939 }
+died: { year: 2022 }
+origin:
+  {
+    place: 'Memphis, Tennessee',
+    modern_country: United States,
+    coordinates: { lat: 35.15, lon: -90.05 },
+  }
+eras: [contemporary]
+fields: [ethics, history]
+wikidata: Q16664965
+summary: >-
+  American scholar of Greek philosophy at Princeton who edited the standard English Plato. He
+  showed that friendship is at the heart of Aristotle's picture of a good life, and that for the
+  ancients philosophy was not a subject to study but a way to live.
+key_ideas:
+  - title: 'Friends as mirrors'
+    text: 'We see others better than ourselves. A friend of like character lets us know what we are.'
+  - title: 'Philosophy as a way of life'
+    text: 'From Socrates to Plotinus, to reason well was meant to be enough to live well, with no help from rites or exercises.'
+works:
+  - { title: 'Reason and Human Good in Aristotle', date: { year: 1975 } }
+  - { title: 'Pursuits of Wisdom', date: { year: 2012 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Made his name with a book on how he joins reason, virtue and the good life.'
+    sources:
+      - 'John M. Cooper, Reason and Human Good in Aristotle (1975)'

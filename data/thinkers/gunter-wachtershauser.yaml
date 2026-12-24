@@ -1,0 +1,30 @@
+id: gunter-wachtershauser
+name: Günter Wächtershäuser
+kind: scientist
+tier: 4
+born: { year: 1938 }
+origin: { place: 'Gießen', modern_country: Germany, coordinates: { lat: 50.58, lon: 8.68 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q65585
+summary: >-
+  German chemist who makes his living as a patent lawyer in Munich. Urged on by his friend Karl
+  Popper, he proposed that life began not in a warm soup but on iron and sulphur minerals by hot
+  vents, as a chemistry that fed itself before there were genes or cells.
+key_ideas:
+  - title: 'Metabolism first'
+    text: "Life started as a cycle of reactions on a mineral surface that drew energy from making fool's gold. Genes came later."
+works:
+  - { title: 'Before Enzymes and Templates: Theory of Surface Metabolism', date: { year: 1988 } }
+image:
+  file: gunter-wachtershauser.jpg
+  source: https://commons.wikimedia.org/wiki/File:Drwachteshauser1-signed.jpg
+  license: cc-by-sa-4.0
+  credit: Markbellis
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: "Worked out his theory of the origin of life with Popper's encouragement and by his method: bold guesses, open to be proved false."
+    sources:
+      - 'Wikipedia, Günter Wächtershäuser'
