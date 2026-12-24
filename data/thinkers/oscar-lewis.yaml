@@ -1,0 +1,39 @@
+id: oscar-lewis
+name: Oscar Lewis
+kind: sociologist
+tier: 3
+born: { year: 1914 }
+died: { year: 1970 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, psychology, literature]
+wikidata: Q1381703
+summary: >-
+  American anthropologist who let a Mexican family tell its own life into a tape recorder. The
+  Children of Sánchez reads like a novel and caused a scandal in Mexico. He also returned to a
+  village that Robert Redfield had painted as harmonious and found suspicion, violence and envy
+  there.
+key_ideas:
+  - title: 'The culture of poverty'
+    text: 'Long poverty breeds habits and expectations that children take over. Critics replied that this blames the poor for what is done to them.'
+works:
+  - { title: 'Life in a Mexican Village', date: { year: 1951 } }
+  - { title: 'The Children of Sánchez', date: { year: 1961 } }
+  - { title: 'La Vida', date: { year: 1966 } }
+image:
+  file: oscar-lewis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oscar_Lewis,_author,_cropped.jpg
+  license: public-domain
+  credit: Gotfryd, Bernard, photographer; Oscar Lewis, author
+relations:
+  - type: studied_under
+    target: ruth-benedict
+    confidence: documented
+    note: 'Turned to anthropology at Columbia after a talk with her.'
+    sources:
+      - 'Wikipedia, Oscar Lewis'

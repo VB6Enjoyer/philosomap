@@ -1,0 +1,39 @@
+id: alexander-oparin
+name: Alexander Oparin
+kind: scientist
+tier: 2
+born: { year: 1894 }
+died: { year: 1980 }
+origin: { place: 'Uglich', modern_country: Russia, coordinates: { lat: 57.53, lon: 38.33 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q44483
+summary: >-
+  Soviet biochemist who gave the origin of life back to science: on an early Earth without oxygen,
+  simple gases formed ever larger molecules, and these gathered into droplets on which selection
+  could begin. J. B. S. Haldane reached a similar view on his own. As head of biology at the
+  Academy he backed Lysenko.
+key_ideas:
+  - title: 'Chemical evolution'
+    text: 'Life did not begin at one stroke but through a long growth of complexity in the primeval sea.'
+works:
+  - { title: 'The Origin of Life', date: { year: 1924 } }
+image:
+  file: alexander-oparin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oparin.jpg
+  license: cc-by-4.0
+  credit: Unknown author; Russian Academy of Sciences
+relations:
+  - type: collaborated
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Protected him as head of the biology section of the Academy, until three hundred scientists asked for both to go.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [152, 161]'
+      - 'Wikipedia, Alexander Oparin'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Carried natural selection back to the droplets that came before life.'
+    sources:
+      - 'Alexander Oparin, The Origin of Life (1924)'

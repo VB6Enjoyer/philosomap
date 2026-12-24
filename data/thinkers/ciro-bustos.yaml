@@ -1,0 +1,40 @@
+id: ciro-bustos
+name: Ciro Bustos
+kind: writer
+tier: 4
+born: { year: 1932 }
+died: { year: 2017 }
+origin: { place: 'Mendoza', modern_country: Argentina, coordinates: { lat: -32.89, lon: -68.84 } }
+eras: [contemporary]
+fields: [politics, visual-arts]
+wikidata: Q4100126
+summary: >-
+  Argentine painter recruited by Che Guevara for Masetti's guerrilla in Salta and later called to
+  Bolivia. He was captured with Régis Debray in 1967 and drew portraits of the guerrillas for his
+  interrogators, for which he was long called the man who betrayed Che. From exile in Sweden he
+  answered in a book that Debray had talked first.
+key_ideas:
+  - title: 'An answer after forty years'
+    text: 'The story of who gave Guevara away was fixed early, and it spared the more famous prisoner.'
+works:
+  - { title: 'El Che quiere verte', date: { year: 2007 } }
+relations:
+  - type: collaborated
+    target: che-guevara
+    confidence: documented
+    note: 'Was recruited by him in Havana in 1962 for a guerrilla in Argentina, and called to Bolivia in 1967.'
+    sources:
+      - 'Juan B. Yofre, Fue Cuba (2014), pdf pp. [315, 322, 451]'
+  - type: collaborated
+    target: jorge-masetti
+    confidence: documented
+    note: 'Joined his group for Salta after long talks in a safe house in Havana.'
+    sources:
+      - 'Juan B. Yofre, Fue Cuba (2014), pdf pp. [315, 322, 323]'
+  - type: critiqued
+    target: regis-debray
+    confidence: documented
+    note: 'Was arrested with him in Muyupampa in 1967, and wrote that Debray, not he, had first confirmed that Guevara was there.'
+    sources:
+      - 'Juan B. Yofre, Fue Cuba (2014), pdf p. 451'
+      - 'Ciro Bustos, El Che quiere verte (2007)'

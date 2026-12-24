@@ -1,0 +1,42 @@
+id: w-r-inge
+name: William Ralph Inge
+alt_names: ['Dean Inge', 'W. R. Inge']
+kind: theologian
+tier: 3
+born: { year: 1860 }
+died: { year: 1954 }
+origin: { place: 'Crayke', modern_country: United Kingdom, coordinates: { lat: 54.13, lon: -1.14 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-religion, metaphysics, politics]
+wikidata: Q5823132
+summary: >-
+  Dean of St Paul's in London, scholar of Plotinus and of Christian mysticism, and a newspaper
+  columnist known as the Gloomy Dean. In 1920 he told Oxford that belief in progress was a
+  superstition. He also campaigned for eugenics, which has weighed on his name since.
+key_ideas:
+  - title: 'Progress is a superstition'
+    text: 'There is no law by which mankind improves; the belief is recent, unproved, and was made into a working faith by the nineteenth century.'
+  - title: 'Plotinus for Christians'
+    text: 'The experience of the mystics, rather than miracles or authority, is the firm ground of religion.'
+works:
+  - { title: 'Christian Mysticism', date: { year: 1899 } }
+  - { title: 'The Philosophy of Plotinus', date: { year: 1918 } }
+  - { title: 'The Idea of Progress', date: { year: 1920 } }
+image:
+  file: w-r-inge.jpg
+  source: https://commons.wikimedia.org/wiki/File:Deaninge.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: 'Devoted his Gifford Lectures to him and called himself a disciple.'
+    sources:
+      - 'W. R. Inge, The Philosophy of Plotinus (1918)'
+  - type: critiqued
+    target: hilaire-belloc
+    confidence: documented
+    note: "Defended the dignity of British Jews against Belloc's book on them."
+    sources:
+      - 'Wikipedia, William Ralph Inge'

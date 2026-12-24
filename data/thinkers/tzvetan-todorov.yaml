@@ -1,0 +1,58 @@
+id: tzvetan-todorov
+name: Tzvetan Todorov
+kind: philosopher
+tier: 2
+born: { year: 1939 }
+died: { year: 2017 }
+origin: { place: 'Sofia', modern_country: Bulgaria, coordinates: { lat: 42.7, lon: 23.32 } }
+eras: [contemporary]
+fields: [literature, ethics, history, politics]
+wikidata: Q313852
+summary: >-
+  Bulgarian-born critic who came to Paris in 1963 and made the Russian Formalists known there.
+  After years of describing how stories are built, he turned to moral questions: how the
+  conquerors saw the people of America, how prisoners behaved in the camps, and how memory of evil
+  can be misused.
+key_ideas:
+  - title: 'The fantastic'
+    text: 'A story is fantastic as long as the reader cannot decide between a natural and a supernatural explanation.'
+  - title: 'Ordinary virtues'
+    text: 'In the camps, dignity and care for another person counted for more than heroism.'
+  - title: 'Meeting the other'
+    text: 'Cortés understood the Aztecs better than they understood him, and used that understanding to destroy them.'
+works:
+  - { title: 'The Fantastic', date: { year: 1970 } }
+  - { title: 'The Conquest of America', date: { year: 1982 } }
+  - { title: 'Facing the Extreme', date: { year: 1991 } }
+image:
+  file: tzvetan-todorov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tzvetan_Todorov_no_Fronteiras_do_Pensamento_Porto_Alegre_2012_(7938086378).jpg
+  license: cc-by-sa-2.0
+  credit: Fronteiras do Pensamento
+relations:
+  - type: studied_under
+    target: roland-barthes
+    confidence: documented
+    note: 'Wrote his Paris thesis under his direction in 1966.'
+    sources:
+      - 'Wikipedia, Tzvetan Todorov'
+  - type: influenced_by
+    target: mikhail-bakhtin
+    confidence: documented
+    note: 'Wrote the first full book on his dialogical principle in French, and took from it his own turn to the voice of the other.'
+    sources:
+      - 'Tzvetan Todorov, Mikhail Bakhtin: The Dialogical Principle (1981)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Read him as a guide to a frail, wholly human happiness.'
+    sources:
+      - 'Tzvetan Todorov, Frail Happiness (1985)'
+      - 'Wikipedia, Tzvetan Todorov'
+  - type: influenced_by
+    target: primo-levi
+    confidence: documented
+    note: "Built his study of morality in the camps on Levi's testimony, and argued with his picture of a war of all against all."
+    sources:
+      - 'Tzvetan Todorov, Facing the Extreme (1991)'
+      - 'Wikipedia, Tzvetan Todorov'

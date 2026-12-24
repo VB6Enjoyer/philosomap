@@ -1,0 +1,45 @@
+id: francois-furet
+name: François Furet
+kind: writer
+tier: 2
+born: { year: 1927 }
+died: { year: 1997 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q318667
+summary: >-
+  French historian and one-time Communist who broke the hold of the Marxist reading of the French
+  Revolution. Going back to Tocqueville and Cochin, he saw in it a struggle over who could speak
+  in the name of the people, and the seed of the Terror in its language from the start. His last
+  book told the story of the communist illusion.
+key_ideas:
+  - title: 'The Revolution is over'
+    text: 'Historians should stop fighting its battles and ask what it was: less the victory of a class than a new idea of politics.'
+  - title: 'The passing of an illusion'
+    text: 'Communism drew its charm from the French Revolution, from hatred of the bourgeois and from its struggle with fascism, and ended leaving nothing behind.'
+works:
+  - { title: 'Interpreting the French Revolution', date: { year: 1978 } }
+  - { title: 'The Passing of an Illusion', date: { year: 1995 } }
+relations:
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Returned to his argument that the Revolution finished the work of the kings.'
+    sources:
+      - 'François Furet, Interpreting the French Revolution (1978)'
+      - 'Wikipedia, François Furet'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Collected his scattered pages on the Revolution to show that they do not hold together.'
+    sources:
+      - 'François Furet, Marx and the French Revolution (1986)'
+      - 'Wikipedia, François Furet'
+  - type: debated
+    target: ernst-nolte
+    confidence: documented
+    note: 'Exchanged letters with him on fascism and communism: Furet granted the link between the two, not that one was a mere answer to the other.'
+    sources:
+      - 'François Furet and Ernst Nolte, Fascism and Communism (1998)'
+      - 'Wikipedia, François Furet'

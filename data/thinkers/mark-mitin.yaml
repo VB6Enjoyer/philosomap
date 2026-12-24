@@ -1,0 +1,38 @@
+id: mark-mitin
+name: Mark Mitin
+kind: philosopher
+tier: 4
+born: { year: 1901 }
+died: { year: 1987 }
+origin: { place: 'Zhytomyr', modern_country: Ukraine, coordinates: { lat: 50.25, lon: 28.66 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [philosophy-of-science, politics, metaphysics]
+wikidata: Q4296631
+summary: >-
+  Official philosopher of the Stalin years, who brought down the school of Abram Deborin in 1930
+  and defined philosophy as the service of the party line. In 1939 he presided over the debate
+  that isolated Vavilov. He edited the leading journal for years, and was accused of passing off
+  the work of arrested colleagues as his own.
+key_ideas:
+  - title: 'Philosophy has a party'
+    text: 'There is no neutral thought: whoever does not follow the leadership helps the enemy.'
+relations:
+  - type: critiqued
+    target: nikolai-vavilov
+    confidence: documented
+    note: 'Presided over the debate of 1939 and closed it with an attack on him.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [87, 89]'
+  - type: critiqued
+    target: abram-deborin
+    confidence: documented
+    note: 'Brought down his school as Menshevising idealism in 1930, and took over philosophy.'
+    sources:
+      - 'Wikipedia, Mark Borisovich Mitin'
+  - type: influenced_by
+    target: stalin
+    confidence: documented
+    note: 'Wrote that he was guided by one idea only, how best to understand each word and thought of Stalin.'
+    sources:
+      - 'Mark Mitin, Fighting Questions of Materialist Dialectics (1936)'

@@ -1,0 +1,33 @@
+id: nikolay-timofeev-ressovsky
+name: Nikolay Timofeev-Ressovsky
+kind: scientist
+tier: 3
+born: { year: 1900 }
+died: { year: 1981 }
+origin: { place: 'Moscow', modern_country: Russia, coordinates: { lat: 55.76, lon: 37.62 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q55073317
+summary: >-
+  Russian geneticist who worked near Berlin from 1925 to 1945 and refused to go home when ordered
+  back in 1937. With Max Delbrück he measured the size of a gene by X-rays, work that Schrödinger
+  built on in What Is Life?. His son died in a Nazi camp. The Soviets then sent him to the Gulag,
+  where he nearly starved, and later to a secret laboratory.
+key_ideas:
+  - title: 'Hitting the gene'
+    text: 'If one hit of radiation makes one mutation, the target can be measured, and the gene turns out to be a molecule.'
+works:
+  - { title: 'On the Nature of Gene Mutation and Gene Structure', date: { year: 1935 } }
+relations:
+  - type: studied_under
+    target: sergei-chetverikov
+    confidence: documented
+    note: 'Belonged to his seminar on evolution in Moscow.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf p. 32'
+  - type: studied_under
+    target: nikolai-koltsov
+    confidence: documented
+    note: 'Worked in his institute, which sent him to Berlin, and was later warned by him not to return.'
+    sources:
+      - 'Wikipedia, Nikolay Timofeev-Ressovsky'

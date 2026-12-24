@@ -1,0 +1,31 @@
+id: polybius
+name: Polybius
+kind: writer
+tier: 2
+born: { year: -200, circa: true }
+died: { year: -118, circa: true }
+origin: { place: 'Megalopolis', modern_country: Greece, coordinates: { lat: 37.4, lon: 22.14 } }
+eras: [hellenistic]
+fields: [history, politics]
+wikidata: Q131169
+summary: >-
+  Greek statesman sent to Rome as a hostage, who became the friend of Scipio Aemilianus and
+  watched Carthage burn. He asked how the Romans had subdued nearly the whole known world in
+  little more than fifty years, and found the answer in their constitution. His pages on mixed
+  government were read by Machiavelli, Montesquieu and the American Founders.
+key_ideas:
+  - title: 'The cycle of constitutions'
+    text: 'Kingship decays into tyranny, aristocracy into oligarchy, democracy into mob rule, and then the round begins again.'
+  - title: 'Mixed government'
+    text: 'Rome lasted because consuls, senate and people each held a share of power and could check the others.'
+  - title: 'Useful history'
+    text: 'Only someone who has known politics and war can explain them; history is there to teach those who act.'
+works:
+  - { title: 'The Histories', date: { year: -140 } }
+relations:
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: "Would not admit Plato's republic to the comparison of real constitutions, any more than one would let an untrained athlete, or a statue, into the games."
+    sources:
+      - 'Polybius, Histories, 6.47'

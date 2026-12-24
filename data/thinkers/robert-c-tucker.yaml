@@ -1,0 +1,46 @@
+id: robert-c-tucker
+name: Robert C. Tucker
+kind: writer
+tier: 3
+born: { year: 1918 }
+died: { year: 2010 }
+origin:
+  {
+    place: 'Kansas City, Missouri',
+    modern_country: United States,
+    coordinates: { lat: 39.1, lon: -94.58 },
+  }
+eras: [contemporary]
+fields: [politics, history, psychology]
+wikidata: Q1856146
+summary: >-
+  American scholar at Princeton who had been kept in Moscow for years because Stalin would not let
+  his Russian wife leave. Using Karen Horney's psychology, he explained Stalin by his need to be
+  the hero he imagined himself to be. He also edited the reader through which generations of
+  students met Marx.
+key_ideas:
+  - title: 'Stalin as Lenin the Second'
+    text: 'The young man built an ideal picture of himself, and whoever failed to confirm it had to be an enemy.'
+works:
+  - { title: 'Philosophy and Myth in Karl Marx', date: { year: 1961 } }
+  - { title: 'Stalin as Revolutionary', date: { year: 1973 } }
+  - { title: 'Stalin in Power', date: { year: 1990 } }
+relations:
+  - type: influenced_by
+    target: karen-horney
+    confidence: documented
+    note: "Found in her account of the neurotic's ideal self the key to Stalin."
+    sources:
+      - 'Wikipedia, Robert C. Tucker'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Explained his terror by the need to be a second Lenin and to punish all who doubted it.'
+    sources:
+      - 'Robert C. Tucker, Stalin in Power (1990)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Read his system as a myth of the divided self, which claimed to be science.'
+    sources:
+      - 'Robert C. Tucker, Philosophy and Myth in Karl Marx (1961)'

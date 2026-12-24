@@ -1,0 +1,38 @@
+id: olga-lepeshinskaya
+name: Olga Lepeshinskaya
+kind: scientist
+tier: 4
+born: { year: 1871 }
+died: { year: 1963 }
+origin: { place: 'Perm', modern_country: Russia, coordinates: { lat: 58.01, lon: 56.23 } }
+eras: [contemporary]
+fields: [natural-philosophy]
+wikidata: Q443455
+summary: >-
+  Old Bolshevik and friend of Lenin in exile who announced that living cells arise from shapeless
+  living matter, such as egg yolk. The claim, against everything known since Virchow, won a Stalin
+  Prize in 1950 and became compulsory in Soviet schools. Nobody could repeat her experiments, and
+  it was dropped within a few years.
+key_ideas:
+  - title: 'Cells from living matter'
+    text: 'She claimed that cells form anew from substance without any structure. Later work showed only faulty preparations.'
+works:
+  - { title: 'The Origin of Cells from Living Matter', date: { year: 1945 } }
+image:
+  file: olga-lepeshinskaya.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lepeshinskaya_OB.jpg
+  license: public-domain
+  credit: Unknown author; Альбом по истории ВКП(б) 1926.
+relations:
+  - type: collaborated
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Had his support for her claim that cells arise from matter without cells.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [127, 128, 158]'
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'Shared Siberian exile and Swiss emigration with him, and drew on it all her life.'
+    sources:
+      - 'Wikipedia, Olga Lepeshinskaya (biologist)'

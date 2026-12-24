@@ -1,0 +1,33 @@
+id: nikolay-dubinin
+name: Nikolay Dubinin
+kind: scientist
+tier: 3
+born: { year: 1907 }
+died: { year: 1998 }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q4169160
+summary: >-
+  Soviet geneticist brought up in part as a homeless child, who showed that a gene can be divided.
+  Barred from his field after 1948, he studied birds, then led the return of genetics and founded
+  its new institute. Colleagues fell out with him over his ambition and his insistence that genes
+  explain little about human beings.
+key_ideas:
+  - title: 'The gene is divisible'
+    text: 'A gene is not a point without parts: different mutations can strike different parts of it.'
+works:
+  - { title: 'Perpetual Motion', date: { year: 1973 } }
+relations:
+  - type: studied_under
+    target: sergei-chetverikov
+    confidence: documented
+    note: 'Was one of the students of his Moscow school.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf p. 32'
+      - 'Wikipedia, Nikolay Dubinin'
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Was attacked by him in 1948 and lost his laboratory; later he led the return of genetics.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [76, 150, 152]'

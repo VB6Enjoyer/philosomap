@@ -1,0 +1,32 @@
+id: nikolay-semyonov
+name: Nikolay Semyonov
+alt_names: ['Nikolai Semenov']
+kind: scientist
+tier: 3
+born: { year: 1896 }
+died: { year: 1986 }
+origin: { place: 'Saratov', modern_country: Russia, coordinates: { lat: 51.53, lon: 46.03 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q48990
+summary: >-
+  Soviet chemist who explained explosions and flames as chain reactions that branch, and shared
+  the Nobel Prize for it in 1956 with Cyril Hinshelwood. After Khrushchev fell he published one of
+  the first open accounts of what Lysenko's false science had cost the country.
+key_ideas:
+  - title: 'Branching chains'
+    text: 'One reaction sets off several more, so that a slow process turns into an explosion past a critical point.'
+works:
+  - { title: 'Chain Reactions', date: { year: 1934 } }
+image:
+  file: nikolay-semyonov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nikolay_Semyonov_Nobel.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Published in 1965 an analysis of how his false science had come to rule.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf p. [268]'

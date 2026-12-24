@@ -1,0 +1,41 @@
+id: david-rousset
+name: David Rousset
+kind: writer
+tier: 3
+born: { year: 1912 }
+died: { year: 1997 }
+origin: { place: 'Roanne', modern_country: France, coordinates: { lat: 46.04, lon: 4.07 } }
+eras: [contemporary]
+fields: [politics, ethics, history]
+wikidata: Q555147
+summary: >-
+  French Trotskyist and survivor of Buchenwald and Neuengamme who described the camp as a world
+  with its own laws. In 1949 he called on former deportees to look into the Soviet camps too.
+  Communist papers called him a forger, and he won his case against them.
+key_ideas:
+  - title: 'The concentrationary universe'
+    text: 'The camp is not a prison grown large but another planet, where normal people do not know that everything is possible.'
+  - title: 'Survivors owe a duty'
+    text: 'Those who know what a camp is are the ones who must ask where camps still exist.'
+works:
+  - { title: "L'Univers concentrationnaire", date: { year: 1946 } }
+  - { title: 'Les Jours de notre mort', date: { year: 1947 } }
+relations:
+  - type: collaborated
+    target: sartre
+    confidence: documented
+    note: 'Founded with him the Revolutionary Democratic Rally, a short-lived left between the two blocs.'
+    sources:
+      - 'Wikipedia, David Rousset'
+  - type: collaborated
+    target: camus
+    confidence: documented
+    note: 'Worked with him in the Revolutionary Democratic Rally.'
+    sources:
+      - 'Wikipedia, David Rousset'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Asked those who had survived the Nazi camps to bear witness against his.'
+    sources:
+      - 'El libro negro del comunismo (Spanish edition of Le Livre noir du communisme, 1997), pdf p. 33'

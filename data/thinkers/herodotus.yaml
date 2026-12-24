@@ -1,0 +1,42 @@
+id: herodotus
+name: Herodotus
+kind: writer
+tier: 1
+born: { year: -484, circa: true }
+died: { year: -425, circa: true }
+origin:
+  {
+    place: 'Halicarnassus (now Bodrum)',
+    modern_country: Turkey,
+    coordinates: { lat: 37.03, lon: 27.43 },
+  }
+eras: [classical-greek]
+fields: [history, politics, ethics]
+wikidata: Q26825
+summary: >-
+  Greek traveller who set out to record why Greeks and Persians fought each other, and on the way
+  described the customs of every people he could reach or hear about. He called his work an
+  inquiry, historia, and gave history its name. Readers since antiquity have argued over how much
+  of what he tells he believed himself.
+key_ideas:
+  - title: 'History as inquiry'
+    text: 'Go and ask, set the versions side by side, say which seems likelier, and so keep great deeds from being forgotten.'
+  - title: 'Custom is king'
+    text: 'Every people, given the choice, would pick its own customs as the best; only a madman mocks those of others.'
+  - title: 'Great fortune does not last'
+    text: 'Cities and men that were great become small. The gods, he makes Solon say, are jealous and fond of upsetting things.'
+works:
+  - { title: 'Histories', date: { year: -430 } }
+image:
+  file: herodotus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg
+  license: cc0
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: scholarly
+    note: 'Took from Homer the great war between Greeks and Asia as a subject, the speeches and the winding way of telling it, while asking for proof where the poet had asked the Muse.'
+    sources:
+      - 'Herodotus, Histories, 2.112-120'
+      - 'Wikipedia, Herodotus'

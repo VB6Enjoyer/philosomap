@@ -1,0 +1,44 @@
+id: john-fiske
+name: John Fiske
+kind: philosopher
+tier: 3
+born: { year: 1842 }
+died: { year: 1901 }
+origin:
+  {
+    place: 'Hartford, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.76, lon: -72.67 },
+  }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, history, philosophy-of-science]
+wikidata: Q3140992
+summary: >-
+  American lecturer who brought Darwin and Spencer to a wide public and assured it that evolution
+  was simply God's way of doing things. He then turned to popular histories of the United States.
+  His belief that the English-speaking peoples were destined to spread over the world fed the
+  imperialism of the 1890s.
+key_ideas:
+  - title: 'Evolution as divine method'
+    text: 'The long rise from simple life to human conscience is not a threat to faith but its confirmation.'
+works:
+  - { title: 'Outlines of Cosmic Philosophy', date: { year: 1874 } }
+  - { title: 'The Critical Period of American History', date: { year: 1888 } }
+image:
+  file: john-fiske.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Fiske.jpg
+  license: public-domain
+  credit: User Primetime on en.wikipedia
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "Built his cosmic philosophy on Spencer's and spread it in the United States."
+    sources:
+      - 'Wikipedia, John Fiske (philosopher)'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Defended his theory in lectures at Harvard and made it a proof of divine purpose.'
+    sources:
+      - 'John Fiske, Outlines of Cosmic Philosophy (1874)'

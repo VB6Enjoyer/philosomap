@@ -1,0 +1,35 @@
+id: annie-kriegel
+name: Annie Kriegel
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 1995 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q455633
+summary: >-
+  French historian who fought in the Communist resistance as a teenager and served the party until
+  the Hungarian rising of 1956. She then became the first to study French communism from its
+  archives, like an ethnologist describing a tribe she had left. She founded the journal
+  Communisme with Stéphane Courtois.
+key_ideas:
+  - title: 'The party as a counter-society'
+    text: 'French communists lived in a world of their own, with its rites, ranks and morals, set inside the nation yet looking to Moscow.'
+  - title: 'Show trials as public hygiene'
+    text: 'The great trials worked as a preventive measure: they taught whole populations what must not even be thought.'
+works:
+  - { title: 'Aux origines du communisme français', date: { year: 1964 } }
+  - { title: 'Les Communistes français', date: { year: 1968 } }
+image:
+  file: annie-kriegel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Annie_Besse_1947.jpg
+  license: public-domain
+  credit: Union des femmes françaises
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Broke with the party after 1956 and explained the trials he staged as a way of teaching by fear.'
+    sources:
+      - 'El libro negro del comunismo (Spanish edition of Le Livre noir du communisme, 1997), pdf p. 224'

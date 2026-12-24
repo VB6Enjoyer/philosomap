@@ -1,0 +1,36 @@
+id: charles-perrault
+name: Charles Perrault
+kind: writer
+tier: 2
+born: { year: 1628 }
+died: { year: 1703 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [literature, aesthetics, history]
+wikidata: Q128460
+summary: >-
+  Official of Louis XIV who set down Cinderella, Little Red Riding Hood and Sleeping Beauty in
+  their classic form. In his own time he was better known for starting the quarrel of the ancients
+  and the moderns, when he told the French Academy that the age of Louis could stand beside that
+  of Augustus.
+key_ideas:
+  - title: 'The moderns are the true ancients'
+    text: 'Mankind is like one man who keeps learning: the oldest age of the world is the present one.'
+  - title: 'Old wives have something to teach'
+    text: 'Tales told to children by nurses and grandmothers carry a sound moral and deserve to be written down.'
+works:
+  - { title: 'The Age of Louis the Great', date: { year: 1687 } }
+  - { title: 'Parallel of the Ancients and the Moderns', date: { year: 1688 } }
+  - { title: 'Histories or Tales of Past Times', date: { year: 1697 } }
+image:
+  file: charles-perrault.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_Perrault_par_Charles_Le_Brun_(d%C3%A9tail).jpg
+  license: public-domain
+  credit: Charles Le Brun
+relations:
+  - type: collaborated
+    target: fontenelle
+    confidence: documented
+    note: 'Fought on the same side of the quarrel of the ancients and the moderns, against Boileau.'
+    sources:
+      - 'Robert Nisbet, Historia de la idea de progreso (Spanish edition of History of the Idea of Progress, 1980), pdf pp. [211, 212]'

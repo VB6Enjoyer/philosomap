@@ -1,0 +1,48 @@
+id: osip-mandelstam
+name: Osip Mandelstam
+kind: writer
+tier: 1
+born: { year: 1891 }
+died: { year: 1938 }
+origin: { place: 'Warsaw', modern_country: Poland, coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [contemporary]
+fields: [literature, aesthetics]
+wikidata: Q189950
+summary: >-
+  Russian poet of the Acmeist group, who defined it as homesickness for world culture. In 1933 he
+  recited to friends a poem on Stalin, with his cockroach whiskers and fat fingers. It cost him
+  exile and then a camp near Vladivostok, where he died. His widow Nadezhda kept his last poems
+  alive by learning them by heart.
+key_ideas:
+  - title: 'Homesickness for world culture'
+    text: 'Poetry turns up the soil of time so that its deepest layers, Homer or Dante, come to the surface.'
+  - title: 'The poem as architecture'
+    text: 'Words are stones: the poet builds with them against emptiness.'
+works:
+  - { title: 'Stone', date: { year: 1913 } }
+  - { title: 'Tristia', date: { year: 1922 } }
+  - { title: 'Voronezh Notebooks', date: { year: 1937 } }
+image:
+  file: osip-mandelstam.jpg
+  source: https://commons.wikimedia.org/wiki/File:Osip_Mandelstam_Russian_writer.jpg
+  license: public-domain
+  credit: Photographer unknown, uploader Koperczak 18:30, 4 April 2009 (UTC)
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Recited an epigram on the Kremlin mountaineer whose every killing is a treat, and paid for it with exile and death.'
+    sources:
+      - 'Wikipedia, Osip Mandelstam'
+  - type: collaborated
+    target: anna-akhmatova
+    confidence: documented
+    note: 'Formed with her and Gumilev the Acmeist group in Saint Petersburg, and stayed her friend to the end.'
+    sources:
+      - 'Wikipedia, Osip Mandelstam'
+  - type: influenced_by
+    target: dante
+    confidence: documented
+    note: 'Learned Italian to read him, carried him in his pocket in case of arrest, and wrote a Conversation about him.'
+    sources:
+      - 'Osip Mandelstam, Conversation about Dante (1933)'

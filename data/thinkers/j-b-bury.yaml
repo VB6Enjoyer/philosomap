@@ -1,0 +1,43 @@
+id: j-b-bury
+name: J. B. Bury
+alt_names: ['John Bagnell Bury']
+kind: writer
+tier: 2
+born: { year: 1861 }
+died: { year: 1927 }
+origin:
+  { place: 'County Monaghan', modern_country: Ireland, coordinates: { lat: 54.25, lon: -6.97 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, politics]
+wikidata: Q502912
+summary: >-
+  Irish historian of the later Roman Empire who declared that history is a science, no less and no
+  more. His short history of freedom of thought is a plea against every censor. His book on the
+  idea of progress set the terms of the subject for half a century: he held that the ancients had
+  no such idea.
+key_ideas:
+  - title: 'Progress as a modern idea'
+    text: 'It means that civilisation has moved, is moving and will move in a desirable direction, and it could arise only once Providence and the authority of the ancients had lost their hold.'
+  - title: 'Freedom to think aloud'
+    text: 'A mind is not free unless it may say what it thinks, and that right was won late and is still not safe.'
+works:
+  - { title: 'A History of Freedom of Thought', date: { year: 1913 } }
+  - { title: 'The Idea of Progress', date: { year: 1920 } }
+image:
+  file: j-b-bury.png
+  source: https://commons.wikimedia.org/wiki/File:JBagnellBury.png
+  license: public-domain
+  credit: Gibbon, Edward, 1737-1794
+relations:
+  - type: influenced_by
+    target: edward-gibbon
+    confidence: documented
+    note: 'Edited the Decline and Fall in seven volumes and followed the later empire where Gibbon had sneered at it.'
+    sources:
+      - 'Edward Gibbon, The Decline and Fall of the Roman Empire, ed. J. B. Bury (1896-1900)'
+  - type: critiqued
+    target: augustine
+    confidence: documented
+    note: 'Held that a history closed by the Last Judgement leaves no room for progress.'
+    sources:
+      - 'J. B. Bury, The Idea of Progress (1920)'

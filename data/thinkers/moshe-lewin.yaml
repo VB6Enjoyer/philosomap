@@ -1,0 +1,37 @@
+id: moshe-lewin
+name: Moshe Lewin
+kind: writer
+tier: 3
+born: { year: 1921 }
+died: { year: 2010 }
+origin: { place: 'Vilnius', modern_country: Lithuania, coordinates: { lat: 54.69, lon: 25.28 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q1949264
+summary: >-
+  Historian born in Vilnius who had worked on a Soviet collective farm and served in the Red Army
+  before he studied that country from abroad. He showed how the peasants were driven into
+  collectives, and recovered the last struggle of the sick Lenin against Stalin. He asked
+  historians to look at society and not only at leaders.
+key_ideas:
+  - title: "Lenin's last struggle"
+    text: 'In his final months Lenin saw the danger in the machine he had built and tried, too late, to remove Stalin.'
+  - title: 'Quicksand society'
+    text: 'Millions uprooted at once made a country without firm ground, and that suited a despot.'
+works:
+  - { title: 'Russian Peasants and Soviet Power', date: { year: 1966 } }
+  - { title: "Lenin's Last Struggle", date: { year: 1967 } }
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Described how he forced the peasants into collectives without a plan, and how Lenin wished to remove him.'
+    sources:
+      - "Moshe Lewin, Lenin's Last Struggle (1967)"
+      - 'Moshe Lewin, Russian Peasants and Soviet Power (1966)'
+  - type: influenced_by
+    target: bukharin
+    confidence: documented
+    note: 'Recovered his ideas as a real road that Soviet history did not take.'
+    sources:
+      - 'Wikipedia, Moshe Lewin'

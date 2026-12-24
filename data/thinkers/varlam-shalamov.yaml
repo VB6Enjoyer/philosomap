@@ -1,0 +1,46 @@
+id: varlam-shalamov
+name: Varlam Shalamov
+kind: writer
+tier: 2
+born: { year: 1907 }
+died: { year: 1982 }
+origin: { place: 'Vologda', modern_country: Russia, coordinates: { lat: 59.22, lon: 39.88 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q220816
+summary: >-
+  Russian writer who spent some seventeen years in the camps, most of them in the gold mines of
+  Kolyma. His stories, bare and exact, refuse any comfort: in his view the camp teaches nothing
+  and improves no one. He could not publish them at home, and died poor in a home for the infirm.
+key_ideas:
+  - title: 'The camp is a negative school'
+    text: 'Not an hour there does a person good, neither prisoner nor guard; hunger and cold strip away friendship, love and faith within weeks.'
+  - title: 'Prose of the document'
+    text: 'After such a century, invented stories are an insult. Only the plain account of one who was there will do.'
+works:
+  - { title: 'Kolyma Tales', date: { year: 1978 } }
+image:
+  file: varlam-shalamov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Varlam_Shalamov-NKVD_crooped.jpg
+  license: public-domain
+  credit: NKVD
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: "Was sent to the camps first for spreading Lenin's warning against him, and told what Kolyma was."
+    sources:
+      - 'Varlam Shalamov, Kolyma Tales (1978)'
+      - 'Wikipedia, Varlam Shalamov'
+  - type: influenced_by
+    target: pasternak
+    confidence: documented
+    note: 'Wrote to him from Siberia and loved his poetry all his life.'
+    sources:
+      - 'Wikipedia, Varlam Shalamov'
+  - type: influenced_by
+    target: andrei-bely
+    confidence: documented
+    note: 'Counted Bely and Remizov, not Tolstoy, as his teachers in prose.'
+    sources:
+      - 'Wikipedia, Varlam Shalamov'
