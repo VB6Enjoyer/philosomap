@@ -1,0 +1,32 @@
+id: zvi-griliches
+name: Zvi Griliches
+kind: economist
+tier: 3
+born: { year: 1930 }
+died: { year: 1999 }
+origin: { place: 'Kaunas', modern_country: Lithuania, coordinates: { lat: 54.9, lon: 23.9 } }
+eras: [contemporary]
+fields: [economics, mathematics]
+wikidata: Q231365
+summary: >-
+  Lithuanian-born economist who survived Dachau, taught himself enough in Israel to enter
+  university and became one of the founders of the economics of technical change. His thesis on
+  hybrid corn found that farmers took up a new seed first where it paid best.
+key_ideas:
+  - title: 'Invention obeys profit'
+    text: 'New techniques spread along a curve whose start, slope and ceiling depend on how much there is to be gained.'
+  - title: 'Paying back research'
+    text: 'The public money spent on hybrid corn had earned society a return of several hundred per cent a year.'
+works:
+  - {
+      title: 'Hybrid Corn: An Exploration in the Economics of Technological Change',
+      date: { year: 1957 },
+    }
+  - { title: 'R&D and Productivity', date: { year: 1998 } }
+relations:
+  - type: studied_under
+    target: theodore-schultz
+    confidence: documented
+    note: "Wrote his thesis on hybrid corn at Chicago in Schultz's circle."
+    sources:
+      - 'Wikipedia, Zvi Griliches'

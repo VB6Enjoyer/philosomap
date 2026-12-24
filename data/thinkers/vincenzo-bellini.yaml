@@ -1,0 +1,33 @@
+id: vincenzo-bellini
+name: Vincenzo Bellini
+kind: musician
+tier: 3
+born: { year: 1801 }
+died: { year: 1835 }
+origin: { place: 'Catania', modern_country: Italy, coordinates: { lat: 37.5, lon: 15.09 } }
+eras: [nineteenth-century]
+fields: [music]
+wikidata: Q170209
+summary: >-
+  Sicilian composer of ten operas, dead at thirty-three. Working slowly and close to the words of
+  his librettist Romani, he spun long, bare melodies that seem never to come to rest. Chopin,
+  Wagner and Verdi all admired them.
+key_ideas:
+  - title: 'Weep, shudder, die'
+    text: 'Opera, he wrote, must make people weep, feel terror and die through singing.'
+works:
+  - { title: 'La sonnambula', date: { year: 1831 } }
+  - { title: 'Norma', date: { year: 1831 } }
+  - { title: 'I puritani', date: { year: 1835 } }
+image:
+  file: vincenzo-bellini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucchini-Bellini.jpg
+  license: public-domain
+  credit: Pietro Luchini; GBOpera
+relations:
+  - type: influenced_by
+    target: gioachino-rossini
+    confidence: documented
+    note: 'Heard his operas as a student in Naples, where the teachers held up the older masters against them.'
+    sources:
+      - 'Wikipedia, Vincenzo Bellini'

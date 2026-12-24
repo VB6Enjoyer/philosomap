@@ -1,0 +1,52 @@
+id: julio-cesar-strassera
+name: Julio César Strassera
+kind: writer
+tier: 3
+born: { year: 1933 }
+died: { year: 2015 }
+origin:
+  {
+    place: 'Comodoro Rivadavia',
+    modern_country: Argentina,
+    coordinates: { lat: -45.86, lon: -67.48 },
+  }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q3393437
+summary: >-
+  Argentine prosecutor who in 1985 brought the military juntas to trial before a civilian court,
+  using seven hundred cases gathered by a commission on the disappeared. He had been a prosecutor
+  under the dictatorship too, and had then turned down pleas for prisoners, as his critics
+  recalled. His speech ended with two words that he said belonged to the whole people: never
+  again.
+key_ideas:
+  - title: 'Sadism is not a strategy of war'
+    text: "Kidnapping, torture and killing in secret were crimes by the soldiers' own laws, whatever war they said they were fighting."
+works:
+  - { title: 'Acusación en el Juicio a las Juntas', date: { year: 1985 } }
+image:
+  file: julio-cesar-strassera.jpg
+  source: https://commons.wikimedia.org/wiki/File:Strassera.jpg
+  license: cc-by-sa-2.0
+  credit: Prensa Raúl Alfonsín
+relations:
+  - type: critiqued
+    target: jorge-rafael-videla
+    confidence: documented
+    note: 'Prosecuted him and won a life sentence.'
+    sources:
+      - 'Wikipedia, Julio César Strassera'
+      - 'Wikipedia, Trial of the Juntas'
+  - type: critiqued
+    target: emilio-eduardo-massera
+    confidence: documented
+    note: 'Asked for and won a life sentence against him in the trial of the juntas.'
+    sources:
+      - 'Wikipedia, Julio César Strassera'
+      - 'Wikipedia, Trial of the Juntas'
+  - type: critiqued
+    target: leopoldo-galtieri
+    confidence: documented
+    note: 'Prosecuted him too, but the court acquitted him of the crimes against prisoners.'
+    sources:
+      - 'Wikipedia, Trial of the Juntas'

@@ -1,0 +1,61 @@
+id: edgar-quinet
+name: Edgar Quinet
+kind: writer
+tier: 3
+born: { year: 1803 }
+died: { year: 1875 }
+origin: { place: 'Bourg-en-Bresse', modern_country: France, coordinates: { lat: 46.21, lon: 5.23 } }
+eras: [nineteenth-century]
+fields: [history, philosophy-of-religion, literature]
+wikidata: Q551735
+summary: >-
+  French historian and republican who made Herder known in France and lectured beside his friend
+  Michelet against the Jesuits until the government closed his course. Exiled by Napoleon III, he
+  asked why the Revolution had ended in tyranny, and answered that France had changed its laws and
+  left its old faith and habits of obedience in place.
+key_ideas:
+  - title: 'No political freedom without religious change'
+    text: 'Nations that stayed Catholic made revolutions and fell back under masters.'
+  - title: 'The Terror was the old regime'
+    text: 'The Jacobins returned to the methods of Richelieu and Louis XIV and saved nothing by it.'
+works:
+  - { title: 'Ahasvérus', date: { year: 1833 } }
+  - { title: 'La Révolution', date: { year: 1865 } }
+image:
+  file: edgar-quinet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edgar_Quinet_vers_1860.jpg
+  license: public-domain
+  credit: Hermet
+relations:
+  - type: critiqued
+    target: napoleon
+    confidence: documented
+    note: 'Began with a poem in his praise and ended by showing how his legend had prepared France for a second despot.'
+    sources:
+      - 'Edgar Quinet, Napoléon (1836)'
+      - 'Edgar Quinet, Histoire de la campagne de 1815 (1862)'
+  - type: influenced_by
+    target: johann-gottfried-herder
+    confidence: documented
+    note: 'Learnt German to translate his Ideas for a Philosophy of History, and took from him the thought that peoples grow with their land and faith.'
+    sources:
+      - 'Wikipedia, Edgar Quinet'
+  - type: collaborated
+    target: jules-michelet
+    confidence: documented
+    note: 'Friends for fifty years, they lectured side by side against the Jesuits in 1843 and published the lectures together.'
+    sources:
+      - 'Jules Michelet and Edgar Quinet, Des Jésuites (1843)'
+      - 'Wikipedia, Edgar Quinet'
+  - type: collaborated
+    target: victor-cousin
+    confidence: documented
+    note: 'Cousin praised his Herder and found him his first post; they later fell out.'
+    sources:
+      - 'Wikipedia, Edgar Quinet'
+  - type: influenced_by
+    target: emerson
+    confidence: documented
+    note: 'Came to know and love his writings in 1838, one of the first in France to do so.'
+    sources:
+      - 'Wikipedia, Edgar Quinet'

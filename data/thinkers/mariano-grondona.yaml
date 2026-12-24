@@ -1,0 +1,53 @@
+id: mariano-grondona
+name: Mariano Grondona
+kind: writer
+tier: 3
+born: { year: 1932 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [politics, law, ethics]
+wikidata: Q3291375
+summary: >-
+  Argentine lawyer and columnist who defended the coups of 1966 and 1976 as answers to disorder
+  and later said on television that he had been wrong. From the eighties he lectured and wrote in
+  favour of liberal democracy, holding that countries grow rich or stay poor by the values they
+  live by.
+key_ideas:
+  - title: 'Values that favour development'
+    text: 'Trust in the individual, respect for the heretic, a just reward for effort and a long view of time mark the societies that grow.'
+  - title: 'Dictatorship as a Hobbesian contract'
+    text: 'In 1986 he still explained the coup of 1976 as people choosing one master over a war of all.'
+works:
+  - { title: 'Los pensadores de la libertad', date: { year: 1986 } }
+  - { title: 'Las condiciones culturales del desarrollo económico', date: { year: 1999 } }
+image:
+  file: mariano-grondona.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mariano_Grondona_1964.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: juan-carlos-ongania
+    confidence: documented
+    note: 'Defended his coup in advance and served in his government, before he was disappointed by it.'
+    sources:
+      - 'Wikipedia, Mariano Grondona'
+  - type: influenced_by
+    target: hobbes
+    confidence: scholarly
+    note: 'Explained the coups of his country with Hobbes: order before liberty, one master sooner than a war of all.'
+    sources:
+      - 'Nicolás Márquez, La otra parte de la verdad (2004), pdf p. 65'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Took from him the idea that values come before growth.'
+    sources:
+      - 'Mariano Grondona, Las condiciones culturales del desarrollo económico (1999)'
+  - type: collaborated
+    target: bernardo-neustadt
+    confidence: documented
+    note: 'Shared New Times with him for years before they split.'
+    sources:
+      - 'Wikipedia, Bernardo Neustadt'

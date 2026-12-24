@@ -1,0 +1,40 @@
+id: henry-wheaton
+name: Henry Wheaton
+kind: writer
+tier: 4
+born: { year: 1785 }
+died: { year: 1848 }
+origin:
+  { place: 'Providence', modern_country: United States, coordinates: { lat: 41.82, lon: -71.41 } }
+eras: [nineteenth-century]
+fields: [law, history]
+wikidata: Q879316
+summary: >-
+  American lawyer who reported the decisions of the Supreme Court under Marshall and then spent
+  twenty years as a diplomat in Denmark and Prussia. His Elements of International Law became the
+  manual of the subject far beyond America. A Chinese translation of 1864 brought it to the Qing
+  court.
+key_ideas:
+  - title: 'Custom among nations'
+    text: 'The law of nations is what reason infers from the nature of their society, corrected by what they in fact agree and do.'
+works:
+  - { title: 'Elements of International Law', date: { year: 1836 } }
+  - { title: 'History of the Law of Nations', date: { year: 1845 } }
+image:
+  file: henry-wheaton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Wheaton.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: joseph-story
+    confidence: documented
+    note: 'Story wrote notes for his reports of the Supreme Court and asked that his part should not be named.'
+    sources:
+      - 'Wikipedia, Henry Wheaton'
+  - type: influenced_by
+    target: grotius
+    confidence: documented
+    note: 'Begins his Elements by weighing what Grotius meant by the law of nations.'
+    sources:
+      - 'Henry Wheaton, Elements of International Law (1836), part I'

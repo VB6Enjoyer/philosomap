@@ -1,0 +1,48 @@
+id: rudiger-dornbusch
+name: Rudiger Dornbusch
+alt_names: ['Rudi Dornbusch']
+kind: economist
+tier: 2
+born: { year: 1942 }
+died: { year: 2002 }
+origin: { place: 'Krefeld', modern_country: Germany, coordinates: { lat: 51.34, lon: 6.59 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q653517
+summary: >-
+  German-born economist at MIT who showed in 1976 why exchange rates swing much more than prices
+  do. The textbook he wrote with Stanley Fischer taught macroeconomics to a generation, and half
+  the finance ministers of Latin America had sat in his class. He warned Mexico in 1994 that its
+  peso was too dear, months before it broke.
+key_ideas:
+  - title: 'Overshooting'
+    text: 'Goods prices move slowly and money markets at once, so a change in money throws the exchange rate past its resting place before it comes back.'
+  - title: 'Macroeconomic populism'
+    text: 'Governments that spend past every limit first bring a boom, then shortages and inflation, and end by hurting those they meant to help.'
+works:
+  - { title: 'Expectations and Exchange Rate Dynamics', date: { year: 1976 } }
+  - { title: 'Macroeconomics (with Stanley Fischer)', date: { year: 1978 } }
+  - {
+      title: 'The Macroeconomics of Populism in Latin America (with Sebastian Edwards)',
+      date: { year: 1991 },
+    }
+image:
+  file: rudiger-dornbusch.jpg
+  source: https://commons.wikimedia.org/wiki/File:27._Internationales_Management_Symposium_1997-R%C3%BCdiger_Dornbusch-HSGH_022-000754-04.jpg
+  license: cc-by-sa-4.0
+  credit: Regina Kühne
+relations:
+  - type: studied_under
+    target: robert-mundell
+    confidence: documented
+    note: "Took his doctorate at Chicago, where he learned Mundell's economics of open economies, on which overshooting builds."
+    sources:
+      - 'Rudiger Dornbusch, "Expectations and Exchange Rate Dynamics" (1976)'
+      - 'Wikipedia, Rudi Dornbusch'
+  - type: collaborated
+    target: stanley-fischer
+    confidence: documented
+    note: 'Wrote with him the textbook on macroeconomics that ran to a dozen editions.'
+    sources:
+      - 'Wikipedia, Rudi Dornbusch'
+      - 'Wikipedia, Stanley Fischer'

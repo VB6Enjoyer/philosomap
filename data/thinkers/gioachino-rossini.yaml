@@ -1,0 +1,40 @@
+id: gioachino-rossini
+name: Gioachino Rossini
+kind: musician
+tier: 2
+born: { year: 1792 }
+died: { year: 1868 }
+origin: { place: 'Pesaro', modern_country: Italy, coordinates: { lat: 43.91, lon: 12.91 } }
+eras: [nineteenth-century]
+fields: [music]
+wikidata: Q9726
+summary: >-
+  Italian composer who wrote thirty-nine operas in under twenty years and then, at thirty-seven
+  and at the height of his fame, wrote no more. His comic scenes are built to run like clockwork,
+  and his slow crescendos drove audiences wild. William Tell opened the way for French grand
+  opera.
+key_ideas:
+  - title: 'Melody and rhythm first'
+    text: 'Delight, he said, must be the basis and aim of music: simple melody and clear rhythm.'
+works:
+  - { title: 'Il barbiere di Siviglia', date: { year: 1816 } }
+  - { title: 'La Cenerentola', date: { year: 1817 } }
+  - { title: 'Guillaume Tell', date: { year: 1829 } }
+image:
+  file: gioachino-rossini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Composer_Rossini_G_1865_by_Carjat.jpg
+  license: public-domain
+  credit: Étienne Carjat
+relations:
+  - type: influenced_by
+    target: mozart
+    confidence: documented
+    note: 'Found his scores in the library of the priest who taught him, at a time when few Italians knew them, and brought to its height the comic opera that Mozart had left.'
+    sources:
+      - 'Wikipedia, Gioachino Rossini'
+  - type: influenced_by
+    target: joseph-haydn
+    confidence: documented
+    note: 'Learned from his scores as a boy, and conducted The Seasons in Bologna at nineteen.'
+    sources:
+      - 'Wikipedia, Gioachino Rossini'

@@ -1,0 +1,55 @@
+id: carlos-cossio
+name: Carlos Cossio
+kind: philosopher
+tier: 3
+born: { year: 1903 }
+died: { year: 1987 }
+origin:
+  {
+    place: 'San Miguel de Tucumán',
+    modern_country: Argentina,
+    coordinates: { lat: -26.82, lon: -65.22 },
+  }
+eras: [contemporary]
+fields: [law, philosophy-of-language, metaphysics]
+wikidata: Q8263853
+summary: >-
+  Argentine philosopher of law from Tucumán who taught at La Plata and gathered a school around
+  what he called the egological theory. Where Kelsen saw rules, he saw people acting toward each
+  other, and rules as the way we think about it. The government that had overthrown Perón took his
+  chair away in 1956 for his supposed Peronism, and he got it back only in 1973.
+key_ideas:
+  - title: 'Law is conduct'
+    text: 'The object of the jurist is human freedom in its dealings with others. The norm is the concept through which the jurist thinks of it.'
+  - title: 'What is not forbidden is allowed'
+    text: 'This is no gift of the lawmaker. It follows from what freedom is.'
+works:
+  - {
+      title: 'La teoría egológica del derecho y el concepto jurídico de libertad',
+      date: { year: 1944 },
+    }
+  - { title: 'El derecho en el derecho judicial', date: { year: 1945 } }
+image:
+  file: carlos-cossio.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carlos_Cossio.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: hans-kelsen
+    confidence: documented
+    note: 'Argued with him before a full hall in Buenos Aires in 1949: for Kelsen the law is a norm, for Cossio it is conduct seen through a norm.'
+    sources:
+      - 'Hans Kelsen and Carlos Cossio, Problemas escogidos de la teoría pura del derecho (1952)'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Took from him the method with which he looks at the judge at work.'
+    sources:
+      - 'Carlos Cossio, La teoría egológica del derecho y el concepto jurídico de libertad (1944)'
+  - type: influenced_by
+    target: heidegger
+    confidence: scholarly
+    note: 'Built his idea of law as human freedom in its dealings with others partly on Being and Time.'
+    sources:
+      - 'Carlos Cossio, La teoría egológica del derecho y el concepto jurídico de libertad (1944)'

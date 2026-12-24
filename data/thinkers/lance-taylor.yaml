@@ -1,0 +1,36 @@
+id: lance-taylor
+name: Lance Taylor
+kind: economist
+tier: 3
+born: { year: 1940 }
+died: { year: 2022 }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q18738888
+summary: >-
+  American economist, first of MIT and then of the New School, who built working models of whole
+  poor economies to show that the usual medicine of the International Monetary Fund could make
+  them sicker. He took the Latin American structuralists seriously and put their ideas into
+  equations.
+key_ideas:
+  - title: 'Structure before prices'
+    text: 'How an economy answers depends on who gets the income and what each class does with it.'
+  - title: 'Contractionary devaluation'
+    text: 'A cheaper currency moves income from wages to profits, spending falls, and the economy may shrink.'
+works:
+  - { title: 'Structuralist Macroeconomics', date: { year: 1983 } }
+  - { title: 'Reconstructing Macroeconomics', date: { year: 2004 } }
+relations:
+  - type: collaborated
+    target: edmar-bacha
+    confidence: documented
+    note: 'Built with him the first growth model of Belindia, where rising inequality feeds growth that few enjoy.'
+    sources:
+      - 'Lance Taylor and Edmar Bacha, "The Unequalizing Spiral: A First Growth Model for Belindia", Quarterly Journal of Economics (1976)'
+      - 'Domingo Cavallo with Juan Carlos de Pablo, Pasión por crear (2001), pdf p. 82'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Held that demand sets output and that saving follows investment.'
+    sources:
+      - 'Lance Taylor, Reconstructing Macroeconomics (2004)'

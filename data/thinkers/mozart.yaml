@@ -1,0 +1,45 @@
+id: mozart
+name: Wolfgang Amadeus Mozart
+kind: musician
+tier: 1
+born: { year: 1756 }
+died: { year: 1791 }
+origin: { place: 'Salzburg', modern_country: Austria, coordinates: { lat: 47.8, lon: 13.05 } }
+eras: [early-modern]
+fields: [music]
+wikidata: Q254
+summary: >-
+  Austrian composer who toured Europe as a child prodigy, quit the service of the archbishop of
+  Salzburg and tried to live in Vienna by his own work. He wrote masterpieces in every kind of
+  music of his day. In his operas servants outwit counts, and several characters say different
+  things at once and are all understood. He became a Freemason, and The Magic Flute is full of the
+  lodge's hopes for a brotherhood of reason.
+key_ideas:
+  - title: 'Drama through music'
+    text: 'In opera the poetry must be the obedient daughter of the music, which alone can show what each person feels.'
+  - title: 'Pleasing the ear always'
+    text: 'Even in the worst terror music must stay music and never offend the ear.'
+works:
+  - { title: 'Le nozze di Figaro', date: { year: 1786 } }
+  - { title: 'Don Giovanni', date: { year: 1787 } }
+  - { title: 'Die Zauberflöte', date: { year: 1791 } }
+  - { title: 'Requiem', date: { year: 1791 } }
+image:
+  file: mozart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg
+  license: public-domain
+  credit: Barbara Krafft
+relations:
+  - type: influenced_by
+    target: joseph-haydn
+    confidence: documented
+    note: 'Dedicated six quartets to him, the fruit, he wrote, of long and laborious study.'
+    sources:
+      - 'Mozart, dedication of the String Quartets, Op. 10 (1785)'
+      - 'Wikipedia, Wolfgang Amadeus Mozart'
+  - type: influenced_by
+    target: johann-sebastian-bach
+    confidence: documented
+    note: "Copied out and arranged his fugues at the baron van Swieten's house, and his own late music thickened with counterpoint."
+    sources:
+      - 'Wikipedia, Wolfgang Amadeus Mozart'

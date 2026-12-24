@@ -1,0 +1,43 @@
+id: juan-jose-llach
+name: Juan José Llach
+kind: economist
+tier: 4
+born: { year: 1944 }
+died: { year: 2025 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q6455952
+summary: >-
+  Argentine economist and sociologist who planned economic policy beside Cavallo and was briefly
+  minister of Education in 1999. He dug the forgotten Pinedo Plan of 1940 out of the archives and
+  read it as the road that Argentina did not take. He kept asking why poor children get the
+  poorest schools.
+key_ideas:
+  - title: 'The road not taken in 1940'
+    text: "Pinedo's plan would have grown industry for export and with Brazil, instead of behind walls for a small market."
+works:
+  - {
+      title: 'El Plan Pinedo de 1940, su significado histórico y los orígenes de la economía política del peronismo',
+      date: { year: 1984 },
+    }
+  - { title: 'El desafío de la equidad educativa', date: { year: 2006 } }
+image:
+  file: juan-jose-llach.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juan_Llach.jpg
+  license: public-domain
+  credit: Senado de la Nación Argentina
+relations:
+  - type: influenced_by
+    target: federico-pinedo
+    confidence: documented
+    note: 'Rediscovered his plan of 1940 and held it up as the road not taken.'
+    sources:
+      - 'Juan José Llach, El Plan Pinedo de 1940 (1984)'
+  - type: collaborated
+    target: fernando-de-la-rua
+    confidence: documented
+    note: 'His first minister of Education.'
+    sources:
+      - 'Wikipedia (Spanish), Juan José Llach'

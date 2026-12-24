@@ -12,7 +12,6 @@ waiting for their batch are not listed.
 ## Scans with no text we could reach
 
 - Noam Chomsky, _Por razones de estado_ (94), _La responsabilidad de los intelectuales_ (54) and _El triángulo fatal_ (45)
-- Juan Bautista Alberdi, _Obras completas_, volumes V (100), IV (99), VI (31) and VIII (29)
 
 ## Read only in part
 
@@ -20,12 +19,8 @@ Ties taken from these books carry no page numbers.
 
 - Robert Dahl, _La democracia y sus críticos_ (35)
 - Noam Chomsky, _Ilusiones necesarias_ (28), _La aldea global_, with Heinz Dieterich (25), _Terrorismo occidental_, with Andre Vltchek (23), and _La (des)educación_ (13)
-- Juan Bautista Alberdi, _Obras completas_, volume VII (25)
 - Lewis Mumford, _El mito de la máquina_, volume II (23)
-- Domingo Cavallo, _Pasión por crear_ (16)
 - James Burnham, _Los maquiavelistas_ (14)
-- Juan Domingo Perón, _Los vendepatria_ (13)
-- Nicolás Márquez, _La otra parte de la verdad_ (13)
 - Thomas Szasz, _El mito de la enfermedad mental_ (24) and _Ideología y enfermedad mental_ (11)
 - Robert Nozick, _La naturaleza de la racionalidad_ (21)
 - Facundo Manes, _Usar el cerebro_ (16)

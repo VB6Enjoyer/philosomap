@@ -1,0 +1,61 @@
+id: bernardo-de-monteagudo
+name: Bernardo de Monteagudo
+kind: writer
+tier: 3
+born: { year: 1789 }
+died: { year: 1825 }
+origin:
+  {
+    place: 'San Miguel de Tucumán',
+    modern_country: Argentina,
+    coordinates: { lat: -26.82, lon: -65.22 },
+  }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q934097
+summary: >-
+  Lawyer and journalist of the revolution in Upper Peru, Buenos Aires, Chile and Peru, at the side
+  first of San Martín and then of Bolívar. He began as a Jacobin and came to prefer a crown to
+  disorder. As minister in Lima he hunted down Spaniards without mercy. He was murdered there at
+  thirty-five.
+key_ideas:
+  - title: 'From democrat to monarchist'
+    text: 'He wrote that he had embraced democracy with fanaticism, and that he had since recovered from that fever of the mind.'
+  - title: 'A federation of all the Americas'
+    text: 'The new states needed a permanent congress to defend their independence together.'
+works:
+  - { title: 'Mártir o libre', date: { year: 1812 } }
+  - {
+      title: 'Ensayo sobre la necesidad de una federación general entre los estados hispano-americanos',
+      date: { year: 1825 },
+    }
+image:
+  file: bernardo-de-monteagudo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retrato_de_Bernardo_de_Monteagudo_-_V_S_Noro%C3%B1a_-_1876.jpg
+  license: public-domain
+  credit: Cuadro de V. S. Noroña realizado en 1876, foto de Estratón J. Lizondo
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Was once such a believer in democracy that the Social Contract seemed to him to lean towards despotism.'
+    sources:
+      - 'Bernardo de Monteagudo, Memoria sobre los principios políticos que seguí en la administración del Perú (1823)'
+  - type: collaborated
+    target: san-martin
+    confidence: documented
+    note: 'Served him as judge advocate in Chile and as minister in Peru.'
+    sources:
+      - 'Wikipedia, Bernardo de Monteagudo'
+  - type: collaborated
+    target: bolivar
+    confidence: documented
+    note: 'Joined him after the fall in Lima and argued for the congress of Panama.'
+    sources:
+      - 'Wikipedia, Bernardo de Monteagudo'
+  - type: collaborated
+    target: bernardino-rivadavia
+    confidence: documented
+    note: 'Backed him in 1812 when Rivadavia, as minister, uncovered a plot of Spaniards against the new government.'
+    sources:
+      - 'Wikipedia, Bernardo de Monteagudo'
