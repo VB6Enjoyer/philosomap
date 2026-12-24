@@ -1,0 +1,31 @@
+id: ammianus-marcellinus
+name: 'Ammianus Marcellinus'
+kind: writer
+tier: 3
+born: { year: 330, circa: true }
+died: { year: 391, circa: true }
+origin: { place: 'Antioch', modern_country: 'Turkey', coordinates: { lat: 36.2, lon: 36.16 } }
+eras: [late-antiquity]
+fields: [history, politics]
+wikidata: Q172198
+summary: >-
+  Greek soldier who wrote, in Latin, the last great history of the ancient world. He had served in the wars against the Persians and admired the emperor Julian, but was fair to Christians and pagans, and blamed both.
+key_ideas:
+  - title: 'The rule of law and its loss'
+    text: 'He watched the treason trials of the fourth century and shows how fear and informers eat away at a state.'
+works:
+  - { title: 'Res gestae', date: { year: 390, circa: true } }
+relations:
+  - type: influenced_by
+    target: tacitus
+    confidence: documented
+    note: 'Began his history where Tacitus stopped.'
+    sources:
+      - 'Wikipedia, Ammianus Marcellinus'
+  - type: influenced_by
+    target: julian-the-apostate
+    confidence: documented
+    note: 'Served in his army and portrays him as a hero, though he blames him for courting popularity.'
+    sources:
+      - 'Wikipedia, Ammianus Marcellinus'
+      - 'Wikipedia, Julian (emperor)'

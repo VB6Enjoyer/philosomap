@@ -1,0 +1,48 @@
+id: orson-scott-card
+name: 'Orson Scott Card'
+kind: writer
+tier: 3
+born: { year: 1951 }
+origin:
+  {
+    place: 'Richland, Washington',
+    modern_country: 'United States',
+    coordinates: { lat: 46.29, lon: -119.28 },
+  }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q217110
+summary: >-
+  American science fiction writer and a Mormon. In Ender's Game a gifted child is tricked into wiping out another species, and in the sequel he speaks for the dead he killed. His campaigning against gay marriage led many readers to boycott him.
+key_ideas:
+  - title: 'Knowing is loving'
+    text: 'In the moment I truly understand my enemy well enough to defeat him, says Ender, I also love him.'
+  - title: 'Ramen and varelse'
+    text: 'Whether a stranger counts as a person depends less on what it is than on our power to understand it.'
+works:
+  - { title: "Ender's Game", date: { year: 1985 } }
+  - { title: 'Speaker for the Dead', date: { year: 1986 } }
+image:
+  file: orson-scott-card.jpg
+  source: https://commons.wikimedia.org/wiki/File:Orson_Scott_Card_at_BYU_Symposium_20080216_closeup.jpg
+  license: cc-by-3.0
+  credit: Nihonjoe
+relations:
+  - type: influenced_by
+    target: isaac-asimov
+    confidence: documented
+    note: 'Named him as a conscious influence.'
+    sources:
+      - 'Wikipedia, Orson Scott Card'
+  - type: influenced_by
+    target: cs-lewis
+    confidence: documented
+    note: 'Counts his Christian fiction among the books that shaped him.'
+    sources:
+      - 'Wikipedia, Orson Scott Card'
+  - type: influenced_by
+    target: robert-a-heinlein
+    confidence: documented
+    note: 'Names him as a source of inspiration.'
+    sources:
+      - 'Wikipedia, Orson Scott Card'

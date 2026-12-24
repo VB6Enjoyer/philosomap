@@ -1,0 +1,47 @@
+id: einhard
+name: 'Einhard'
+kind: writer
+tier: 3
+born: { year: 775, circa: true }
+died: { year: 840 }
+origin: { place: 'Seligenstadt', modern_country: 'Germany', coordinates: { lat: 50.04, lon: 8.98 } }
+eras: [medieval]
+fields: [history]
+wikidata: Q154526
+summary: >-
+  Frankish scholar at the courts of Charlemagne and Louis the Pious, who wrote the first life of a ruler since antiquity, on the model of Suetonius. We owe him the picture of the king who swam, loved his daughters and kept wax tablets under his pillow to practise writing.
+key_ideas:
+  - title: 'A life worth telling'
+    text: 'A great man of our own time deserves the care that the ancients gave to the Caesars.'
+works:
+  - { title: 'Life of Charles the Great', date: { year: 830, circa: true } }
+image:
+  file: einhard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Einhard.jpg
+  license: public-domain
+  credit: Unknown illuminator
+relations:
+  - type: collaborated
+    target: charlemagne
+    confidence: documented
+    note: 'Served him at court, oversaw his buildings and wrote his life.'
+    sources:
+      - 'Wikipedia, Einhard'
+  - type: collaborated
+    target: alcuin
+    confidence: documented
+    note: 'Joined the school that he led at the palace.'
+    sources:
+      - 'Wikipedia, Einhard'
+  - type: collaborated
+    target: louis-the-pious
+    confidence: documented
+    note: "Stayed on in the service of Charlemagne's son."
+    sources:
+      - 'Wikipedia, Einhard'
+  - type: influenced_by
+    target: suetonius
+    confidence: documented
+    note: "Modelled his life of Charlemagne on Suetonius's lives of the Caesars."
+    sources:
+      - 'Wikipedia, Einhard'

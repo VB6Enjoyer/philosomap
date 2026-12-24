@@ -1,0 +1,29 @@
+id: etienne-baluze
+name: 'Étienne Baluze'
+kind: writer
+tier: 4
+born: { year: 1630 }
+died: { year: 1718 }
+origin: { place: 'Tulle', modern_country: 'France', coordinates: { lat: 45.27, lon: 1.77 } }
+eras: [early-modern]
+fields: [history, law]
+wikidata: Q289351
+summary: >-
+  French scholar who ran the library of the minister Colbert and published the laws of the Frankish kings from the manuscripts. He fell into disgrace under Louis XIV for printing papers that supported a noble family's claims.
+key_ideas:
+  - title: 'Go back to the manuscript'
+    text: 'The laws of the first kings must be printed as they stand in the oldest copies.'
+works:
+  - { title: 'Capitularia regum Francorum', date: { year: 1677 } }
+image:
+  file: etienne-baluze.png
+  source: https://commons.wikimedia.org/wiki/File:%C3%89tienne_Baluze_par_Thomassin.png
+  license: public-domain
+  credit: Hyacinthe Rigaud / Henri Simon Thomassin
+relations:
+  - type: collaborated
+    target: jean-baptiste-colbert
+    confidence: documented
+    note: 'Was in charge of his great library.'
+    sources:
+      - 'Wikipedia, Étienne Baluze'

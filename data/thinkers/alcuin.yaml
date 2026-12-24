@@ -1,0 +1,31 @@
+id: alcuin
+name: 'Alcuin of York'
+kind: theologian
+tier: 3
+born: { year: 735, circa: true }
+died: { year: 804 }
+origin: { place: 'York', modern_country: 'United Kingdom', coordinates: { lat: 53.96, lon: -1.08 } }
+eras: [medieval]
+fields: [philosophy-of-religion, rhetoric, logic]
+wikidata: Q154332
+summary: >-
+  English scholar from the school of York whom Charlemagne made head of his palace school. He reformed teaching, the liturgy and the text of the Bible, and dared tell the king that faith is a matter of will and cannot be forced.
+key_ideas:
+  - title: 'A new Athens'
+    text: 'If many followed your purpose, he wrote to the king, a finer Athens would rise in Francia, taught by Christ.'
+works:
+  - { title: 'De virtutibus et vitiis' }
+  - { title: 'De rhetorica et virtutibus' }
+relations:
+  - type: collaborated
+    target: charlemagne
+    confidence: documented
+    note: 'Led the palace school at his invitation, and advised him on church and learning.'
+    sources:
+      - 'Wikipedia, Alcuin'
+  - type: influenced_by
+    target: bede
+    confidence: documented
+    note: "Came from the school of York, whose archbishop had been Bede's disciple."
+    sources:
+      - 'Wikipedia, Alcuin'

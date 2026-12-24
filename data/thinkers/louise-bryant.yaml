@@ -1,0 +1,42 @@
+id: louise-bryant
+name: 'Louise Bryant'
+kind: writer
+tier: 4
+born: { year: 1885 }
+died: { year: 1936 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: 'United States',
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+fields: [politics, literature]
+wikidata: Q267629
+summary: >-
+  American journalist and feminist who went to Petrograd with her husband John Reed in 1917 and wrote one of the first sympathetic books on the Bolsheviks. She defended the revolution before the United States Senate and interviewed Lenin, Trotsky and Mussolini.
+key_ideas:
+  - title: 'Witness from the street'
+    text: 'She reported the revolution through the women, soldiers and cooks she met.'
+works:
+  - { title: 'Six Red Months in Russia', date: { year: 1918 } }
+  - { title: 'Mirrors of Moscow', date: { year: 1923 } }
+relations:
+  - type: collaborated
+    target: john-reed
+    confidence: documented
+    note: 'Married him and went with him to Petrograd in 1917, where both reported the revolution.'
+    sources:
+      - 'Wikipedia, Louise Bryant'
+  - type: collaborated
+    target: emma-goldman
+    confidence: documented
+    note: 'Moved with Reed in the circle of Greenwich Village radicals to which Goldman belonged.'
+    sources:
+      - 'Wikipedia, Louise Bryant'
+  - type: collaborated
+    target: lenin
+    confidence: documented
+    note: 'Interviewed him in Petrograd, and wrote about him for American newspapers.'
+    sources:
+      - 'Wikipedia, Louise Bryant'

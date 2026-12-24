@@ -1,0 +1,38 @@
+id: marcus-terentius-varro
+name: 'Marcus Terentius Varro'
+kind: writer
+tier: 3
+born: { year: -116 }
+died: { year: -27 }
+origin: { place: 'Rieti', modern_country: 'Italy', coordinates: { lat: 42.4, lon: 12.86 } }
+eras: [hellenistic, roman-imperial]
+fields: [history, literature, philosophy-of-language]
+wikidata: Q206119
+summary: >-
+  Called the most learned of the Romans, he wrote hundreds of books on nearly everything. He fought for Pompey, was pardoned by Caesar, who asked him to plan a public library, and was then proscribed by Mark Antony. A work on farming and part of one on the Latin language survive.
+key_ideas:
+  - title: 'Three kinds of theology'
+    text: 'The gods of the poets, of the philosophers and of the city are three different things; the state needs the last, whatever the wise believe.'
+  - title: 'Creatures too small to see'
+    text: 'Marshes breed tiny animals that enter the body by the mouth and nose and cause disease.'
+works:
+  - { title: 'De re rustica', date: { year: -37 } }
+  - { title: 'De lingua Latina', date: { year: -43, circa: true } }
+image:
+  file: marcus-terentius-varro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marco_Terenzio_Varrone.jpg
+  license: public-domain
+  credit: Andre Thevet
+relations:
+  - type: collaborated
+    target: cicero
+    confidence: documented
+    note: 'Was made a speaker in one of his dialogues.'
+    sources:
+      - 'Cicero, Academica, book 1'
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'Fought against him for Pompey, was pardoned and was put in charge of the public library at Rome.'
+    sources:
+      - 'Wikipedia, Marcus Terentius Varro'

@@ -1,0 +1,37 @@
+id: henry-viii
+name: 'Henry VIII'
+kind: statesman
+tier: 1
+born: { year: 1491 }
+died: { year: 1547 }
+origin:
+  { place: 'Greenwich', modern_country: 'United Kingdom', coordinates: { lat: 51.48, lon: 0.0 } }
+eras: [renaissance]
+fields: [politics, philosophy-of-religion, law]
+wikidata: Q38370
+summary: >-
+  King of England who broke with Rome to end his first marriage and made himself head of the church. He closed the monasteries and sold their lands, and sent two of his six wives, Thomas More and many others to the block. He had earlier been named Defender of the Faith for a book against Luther.
+key_ideas:
+  - title: 'Supremacy'
+    text: 'The realm of England is an empire, and its king answers to no power on earth, not even in matters of the church.'
+works:
+  - { title: 'Defence of the Seven Sacraments', date: { year: 1521 } }
+  - { title: 'Act of Supremacy', date: { year: 1534 } }
+image:
+  file: henry-viii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Hans Holbein the Younger
+relations:
+  - type: collaborated
+    target: thomas-more
+    confidence: documented
+    note: 'Made him Lord Chancellor, and had him beheaded when he would not accept the break with Rome.'
+    sources:
+      - 'Wikipedia, Henry VIII'
+  - type: critiqued
+    target: martin-luther
+    confidence: documented
+    note: 'Wrote a defence of the seven sacraments against him, for which the pope named him Defender of the Faith.'
+    sources:
+      - 'Wikipedia, Henry VIII'

@@ -1,0 +1,44 @@
+id: theodore-beza
+name: 'Theodore Beza'
+alt_names: ['Théodore de Bèze']
+kind: theologian
+tier: 2
+born: { year: 1519 }
+died: { year: 1605 }
+origin: { place: 'Vézelay', modern_country: 'France', coordinates: { lat: 47.46, lon: 3.74 } }
+eras: [renaissance]
+schools: [reformation]
+fields: [philosophy-of-religion, politics]
+wikidata: Q314981
+summary: >-
+  French reformer who followed Calvin as head of the church of Geneva. He defended the burning of Servetus, hardened the doctrine of predestination, and, after the massacre of Saint Bartholomew, argued that lesser magistrates may resist a tyrant.
+key_ideas:
+  - title: 'The right of the magistrates'
+    text: 'Rulers are made for the people, so those who hold lower offices may take up arms against a king turned tyrant.'
+works:
+  - { title: 'De haereticis a civili magistratu puniendis', date: { year: 1554 } }
+  - { title: 'Du droit des magistrats', date: { year: 1574 } }
+image:
+  file: theodore-beza.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodore-de-Beze-2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: john-calvin
+    confidence: documented
+    note: 'Was his disciple, taught in his academy and followed him as leader of Geneva.'
+    sources:
+      - 'Wikipedia, Theodore Beza'
+  - type: critiqued
+    target: michael-servetus
+    confidence: documented
+    note: 'Defended his execution in a book of 1554.'
+    sources:
+      - 'Wikipedia, Theodore Beza'
+  - type: critiqued
+    target: sebastian-castellio
+    confidence: documented
+    note: 'Attacked him, over his Latin and French Bibles among other things.'
+    sources:
+      - 'Wikipedia, Theodore Beza'

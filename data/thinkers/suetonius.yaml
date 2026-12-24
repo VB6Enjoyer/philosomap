@@ -1,0 +1,35 @@
+id: suetonius
+name: 'Suetonius'
+kind: writer
+tier: 2
+born: { year: 69, circa: true }
+died: { year: 122, circa: true }
+eras: [roman-imperial]
+fields: [history]
+wikidata: Q10133
+summary: >-
+  Roman scholar and secretary to the emperor Hadrian, who wrote the lives of Julius Caesar and the first eleven emperors. He arranges them by topic, from public acts to private vices, and repeats gossip and documents alike.
+key_ideas:
+  - title: 'The emperor seen close by'
+    text: 'Habits, jokes, illnesses and lusts tell as much of a ruler as his wars.'
+works:
+  - { title: 'The Twelve Caesars', date: { year: 121 } }
+image:
+  file: suetonius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Suetonius_etching_(cropped).jpg
+  license: public-domain
+  credit: Achille Réveil
+relations:
+  - type: collaborated
+    target: hadrian
+    confidence: documented
+    note: 'Ran his correspondence as secretary until he was dismissed.'
+    sources:
+      - 'Wikipedia, Suetonius'
+      - 'Wikipedia, Hadrian'
+  - type: critiqued
+    target: nero
+    confidence: documented
+    note: 'Reports that many Romans thought he had started the great fire to clear land for his palace.'
+    sources:
+      - 'Wikipedia, Nero'

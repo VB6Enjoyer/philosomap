@@ -1,0 +1,43 @@
+id: quintilian
+name: 'Quintilian'
+kind: writer
+tier: 2
+born: { year: 35, circa: true }
+died: { year: 100, circa: true }
+origin: { place: 'Calahorra', modern_country: 'Spain', coordinates: { lat: 42.3, lon: -1.96 } }
+eras: [roman-imperial]
+fields: [rhetoric, ethics]
+wikidata: Q193769
+summary: >-
+  Teacher of rhetoric from Roman Spain, the first in Rome to be paid by the state. After twenty years of teaching he wrote down how to form a speaker from the cradle on, in a book that shaped the schools of the Renaissance.
+key_ideas:
+  - title: 'A good man skilled in speaking'
+    text: 'No one can be a perfect orator who is not first a good person.'
+  - title: 'Against beating'
+    text: 'Blows shame a child and teach nothing; a teacher should win pupils with play, praise and rivalry.'
+works:
+  - { title: 'Institutio Oratoria', date: { year: 95, circa: true } }
+image:
+  file: quintilian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marcus_Fabius_Quintilianus_(par_Jehandier_Desrochers)_(cropped).jpg
+  license: public-domain
+  credit: Étienne-Jehandier Desrochers
+relations:
+  - type: influenced_by
+    target: demosthenes
+    confidence: documented
+    note: 'Held up his speeches as the very standard of oratory.'
+    sources:
+      - 'Wikipedia, Demosthenes'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Held Cicero up as the model against the clipped fashion of his own time.'
+    sources:
+      - 'Wikipedia, Quintilian'
+  - type: critiqued
+    target: seneca
+    confidence: documented
+    note: "Criticised Seneca's style, which the young were copying."
+    sources:
+      - 'Wikipedia, Quintilian'

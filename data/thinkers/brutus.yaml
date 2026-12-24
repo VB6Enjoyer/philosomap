@@ -1,0 +1,48 @@
+id: brutus
+name: 'Marcus Junius Brutus'
+kind: statesman
+tier: 2
+born: { year: -85, circa: true }
+died: { year: -42 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+schools: [academy]
+fields: [politics, ethics]
+wikidata: Q172248
+summary: >-
+  Roman senator and friend of philosophers who, though Caesar had spared and favoured him, led the plot to kill him. He lost the war that followed and took his own life at Philippi. Dante put him in the lowest pit of hell, and others made him the hero of freedom.
+key_ideas:
+  - title: 'Tyrannicide'
+    text: 'Duty to the free state stands above gratitude and friendship.'
+works:
+  - { title: 'On Virtue' }
+image:
+  file: brutus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_Brutus_Massimo.jpg
+  license: public-domain
+  credit: Marie-Lan Nguyen (2006)
+relations:
+  - type: critiqued
+    target: julius-caesar
+    confidence: documented
+    note: 'Led the plot to kill him, though Caesar had pardoned and promoted him.'
+    sources:
+      - 'Wikipedia, Marcus Junius Brutus'
+  - type: collaborated
+    target: cicero
+    confidence: documented
+    note: 'Was his correspondent, and like him wrote in praise of Cato.'
+    sources:
+      - 'Wikipedia, Marcus Junius Brutus'
+  - type: influenced_by
+    target: cato-the-younger
+    confidence: documented
+    note: 'Was his nephew, married his daughter Porcia and took up his cause.'
+    sources:
+      - 'Wikipedia, Marcus Junius Brutus'
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Followed the Academy, and took from it the duty to bring down tyrants.'
+    sources:
+      - 'Wikipedia, Marcus Junius Brutus'

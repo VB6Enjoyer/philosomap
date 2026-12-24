@@ -1,0 +1,40 @@
+id: john-wallis
+name: 'John Wallis'
+kind: mathematician
+tier: 2
+born: { year: 1616 }
+died: { year: 1703 }
+origin:
+  { place: 'Ashford', modern_country: 'United Kingdom', coordinates: { lat: 51.15, lon: 0.87 } }
+eras: [early-modern]
+fields: [mathematics, logic, philosophy-of-religion]
+wikidata: Q208359
+summary: >-
+  English mathematician who broke codes for Parliament, taught geometry at Oxford for over fifty years and helped found the Royal Society. He gave us the sign for infinity. For a quarter of a century he took apart, one by one, Hobbes's claims to have squared the circle.
+key_ideas:
+  - title: 'Arithmetic of the infinite'
+    text: 'Areas under curves can be found by adding up endless rows of numbers.'
+  - title: 'The sign ∞'
+    text: 'He used it for a quantity larger than any that can be given.'
+works:
+  - { title: 'Arithmetica Infinitorum', date: { year: 1656 } }
+  - { title: 'Mechanica', date: { year: 1670 } }
+image:
+  file: john-wallis.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Wallis_by_Sir_Godfrey_Kneller,_Bt.jpg
+  license: public-domain
+  credit: After Godfrey Kneller
+relations:
+  - type: debated
+    target: hobbes
+    confidence: documented
+    note: 'Fought Hobbes for nearly a quarter of a century over his claims to have squared the circle.'
+    sources:
+      - 'Thomas Hobbes, Leviatán (Spanish edition of Leviathan, Fondo de Cultura Económica), pdf p. 15'
+      - 'Wikipedia, Thomas Hobbes'
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Made the geometry of Descartes easier to follow in his book on conic sections.'
+    sources:
+      - 'Wikipedia, John Wallis'

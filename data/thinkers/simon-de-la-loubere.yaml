@@ -1,0 +1,34 @@
+id: simon-de-la-loubere
+name: 'Simon de la Loubère'
+kind: writer
+tier: 4
+born: { year: 1642 }
+died: { year: 1729 }
+eras: [early-modern]
+fields: [history, mathematics]
+wikidata: Q2402554
+summary: >-
+  French envoy of Louis XIV to Siam in 1687, who came back with one of the best early accounts of the country, its laws and its monks. He also brought home a simple method for building magic squares.
+key_ideas:
+  - title: 'The magic square'
+    text: 'Start in the middle of the top row and keep moving up and to the right, wrapping around, and all rows add up alike.'
+works:
+  - { title: 'Du royaume de Siam', date: { year: 1691 } }
+image:
+  file: simon-de-la-loubere.png
+  source: https://commons.wikimedia.org/wiki/File:Simon_de_La_Loubere_Portrait.png
+  license: public-domain
+  credit: Unknown author; Silpa-Mag
+relations:
+  - type: collaborated
+    target: louis-xiv
+    confidence: documented
+    note: "Went as his envoy to Siam, and wrote his book on the king's orders."
+    sources:
+      - 'Wikipedia, Simon de la Loubère'
+  - type: collaborated
+    target: leibniz
+    confidence: documented
+    note: 'Was his friend, and wrote to him on philosophy and mathematics.'
+    sources:
+      - 'Wikipedia, Simon de la Loubère'

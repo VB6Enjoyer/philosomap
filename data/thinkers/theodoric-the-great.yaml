@@ -1,0 +1,29 @@
+id: theodoric-the-great
+name: 'Theodoric the Great'
+kind: statesman
+tier: 2
+born: { year: 454 }
+died: { year: 526 }
+origin: { place: 'Pannonia', modern_country: 'Austria', coordinates: { lat: 47.8, lon: 16.8 } }
+eras: [late-antiquity]
+fields: [politics, law]
+wikidata: Q105105
+summary: >-
+  King of the Ostrogoths who grew up as a hostage in Constantinople and ruled Italy for over thirty years. An Arian among Catholics, he kept Roman law and offices and let each people live by its own rules. Near the end he had Boethius put to death.
+key_ideas:
+  - title: 'Religion cannot be commanded'
+    text: 'No one, he wrote to the Jews of Genoa, can be forced to believe against his will.'
+works:
+  - { title: 'Edictum Theodorici' }
+image:
+  file: theodoric-the-great.png
+  source: https://commons.wikimedia.org/wiki/File:Teodorico_re_dei_Goti_(493-526).png
+  license: cc-by-3.0
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: boethius
+    confidence: documented
+    note: 'Raised him to the highest office and then had him put to death for treason.'
+    sources:
+      - 'Wikipedia, Theodoric the Great'

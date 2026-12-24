@@ -1,0 +1,31 @@
+id: pliny-the-elder
+name: 'Pliny the Elder'
+kind: writer
+tier: 2
+born: { year: 23, circa: true }
+died: { year: 79 }
+origin: { place: 'Como', modern_country: 'Italy', coordinates: { lat: 45.81, lon: 9.08 } }
+eras: [roman-imperial]
+fields: [natural-philosophy, history]
+wikidata: Q82778
+summary: >-
+  Roman officer and official who read and took notes at every spare hour, and packed what was known of nature, art and medicine into the largest single work left to us from Rome. He died when he sailed towards the eruption of Vesuvius with the fleet under his command.
+key_ideas:
+  - title: 'Nature, that is, life'
+    text: 'The whole of nature is worth describing, down to the humblest insect and herb.'
+  - title: 'No book so bad'
+    text: 'He used to say that no book is so bad that some part of it is not of use.'
+works:
+  - { title: 'Natural History', date: { year: 77, circa: true } }
+image:
+  file: pliny-the-elder.jpg
+  source: https://commons.wikimedia.org/wiki/File:Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marcus-terentius-varro
+    confidence: documented
+    note: 'Used him as a source, and took his nine books on the branches of learning as a model for an encyclopedia.'
+    sources:
+      - 'Wikipedia, Marcus Terentius Varro'

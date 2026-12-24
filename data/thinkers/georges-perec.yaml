@@ -1,0 +1,29 @@
+id: georges-perec
+name: 'Georges Perec'
+kind: writer
+tier: 2
+born: { year: 1936 }
+died: { year: 1982 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q157303
+summary: >-
+  French writer of Polish Jewish parents, whose father died in the war and whose mother was murdered at Auschwitz. In the Oulipo group he wrote under strict rules, among them a whole novel without the letter e. His first novel shows a young couple owned by the things they long to own.
+key_ideas:
+  - title: 'Constraint frees'
+    text: 'A rule chosen beforehand, however absurd, pushes the writer where he would never have gone.'
+  - title: 'The infra-ordinary'
+    text: 'Newspapers tell us of the train that crashes; someone should question the bricks, the glass and the spoon.'
+works:
+  - { title: 'Things: A Story of the Sixties', date: { year: 1965 } }
+  - { title: 'A Void', date: { year: 1969 } }
+  - { title: 'W, or the Memory of Childhood', date: { year: 1975 } }
+  - { title: "Life: A User's Manual", date: { year: 1978 } }
+relations:
+  - type: collaborated
+    target: raymond-queneau
+    confidence: documented
+    note: "Joined him in the Oulipo in 1967, and dedicated Life: A User's Manual to him."
+    sources:
+      - 'Wikipedia, Georges Perec'

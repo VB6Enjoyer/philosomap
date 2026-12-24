@@ -1,0 +1,50 @@
+id: robert-b-pippin
+name: 'Robert B. Pippin'
+kind: philosopher
+tier: 2
+born: { year: 1948 }
+origin:
+  {
+    place: 'Portsmouth, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 36.84, lon: -76.3 },
+  }
+eras: [contemporary]
+fields: [metaphysics, ethics, aesthetics]
+wikidata: Q972804
+summary: >-
+  American philosopher at Chicago who gave Hegel back to English-speaking readers by dropping the cosmic spirit and keeping the argument: reason gives itself its own norms. He also writes on Hollywood Westerns, film noir and Hitchcock as philosophy.
+key_ideas:
+  - title: 'Hegel without metaphysics'
+    text: "Hegel carries through Kant's idea that we are bound only by what we can take ourselves to be bound by."
+  - title: 'Film as thought'
+    text: 'A film such as Vertigo can work through how hard it is to know another person.'
+works:
+  - { title: "Hegel's Idealism", date: { year: 1989 } }
+  - { title: 'After the Beautiful', date: { year: 2013 } }
+  - { title: 'The Philosophical Hitchcock', date: { year: 2017 } }
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "Reads him as the thinker who finishes Kant's work, without a cosmic spirit."
+    sources:
+      - 'Wikipedia, Robert B. Pippin'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Wrote his first book on Kant's theory of form."
+    sources:
+      - 'Wikipedia, Robert B. Pippin'
+  - type: collaborated
+    target: john-mcdowell
+    confidence: documented
+    note: 'Names him as an ally, and argues with him over Hegel.'
+    sources:
+      - 'Wikipedia, Robert B. Pippin'
+  - type: collaborated
+    target: robert-brandom
+    confidence: documented
+    note: 'Names him as an ally in the return to Hegel.'
+    sources:
+      - 'Wikipedia, Robert B. Pippin'

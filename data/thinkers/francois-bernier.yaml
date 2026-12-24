@@ -1,0 +1,28 @@
+id: francois-bernier
+name: 'François Bernier'
+kind: writer
+tier: 3
+born: { year: 1620 }
+died: { year: 1688 }
+origin: { place: 'Joué-Étiau', modern_country: 'France', coordinates: { lat: 47.28, lon: -0.63 } }
+eras: [early-modern]
+fields: [history, epistemology, natural-philosophy]
+wikidata: Q375438
+summary: >-
+  French doctor and pupil of Gassendi who spent some twelve years in India, partly as physician at the court of the Mughals. His letters taught Europe that despotism in the East comes from the lack of private property in land. He also printed the first essay to sort all mankind into races.
+key_ideas:
+  - title: 'No property, no plenty'
+    text: 'Where the king owns all the land, no one repairs a ditch, and the country falls into ruin.'
+  - title: 'Mankind by races'
+    text: 'He divided people by their looks into four or five kinds, an idea later put to terrible use.'
+works:
+  - { title: 'Travels in the Mogul Empire', date: { year: 1670 } }
+  - { title: 'Abrégé de la philosophie de Gassendi', date: { year: 1674 } }
+  - { title: 'Nouvelle division de la terre', date: { year: 1684 } }
+relations:
+  - type: studied_under
+    target: gassendi
+    confidence: documented
+    note: 'Was his friend, and spread his philosophy in a French summary.'
+    sources:
+      - 'Wikipedia, François Bernier'

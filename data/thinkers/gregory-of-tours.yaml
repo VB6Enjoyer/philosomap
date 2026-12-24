@@ -1,0 +1,26 @@
+id: gregory-of-tours
+name: 'Gregory of Tours'
+kind: religious-leader
+tier: 2
+born: { year: 538, circa: true }
+died: { year: 594 }
+origin:
+  { place: 'Clermont-Ferrand', modern_country: 'France', coordinates: { lat: 45.78, lon: 3.08 } }
+eras: [medieval]
+fields: [history, philosophy-of-religion]
+wikidata: Q67841
+summary: >-
+  Bishop of Tours whose history is the main source for the Frankish kings, with their feuds, murders and sudden repentances. He begged pardon for his rough Latin, and begged those who came after him not to change a word.
+key_ideas:
+  - title: 'Saints and kings side by side'
+    text: 'He sets down good and evil as they happened, mixed together, since God is at work in both.'
+works:
+  - { title: 'History of the Franks', date: { year: 594 } }
+relations:
+  - type: influenced_by
+    target: clovis-i
+    confidence: documented
+    note: 'Is the main source for his conversion and for his killings.'
+    sources:
+      - 'Wikipedia, Gregory of Tours'
+      - 'Montesquieu, El espíritu de las leyes, vol. I (Spanish edition of The Spirit of the Laws, 1906), pdf p. 435'

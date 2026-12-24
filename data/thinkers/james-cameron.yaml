@@ -1,0 +1,31 @@
+id: james-cameron
+name: 'James Cameron'
+kind: artist
+tier: 2
+born: { year: 1954 }
+origin: { place: 'Kapuskasing', modern_country: 'Canada', coordinates: { lat: 49.42, lon: -82.43 } }
+eras: [contemporary]
+fields: [visual-arts]
+wikidata: Q42574
+summary: >-
+  Canadian director of some of the most watched films ever made, and an explorer who went alone to the bottom of the Mariana Trench. His stories set machines, companies and empires against ordinary people, and push film technology forward each time.
+key_ideas:
+  - title: 'Machines against their makers'
+    text: 'From The Terminator to Avatar, a power that trusts its technology meets what it cannot control.'
+works:
+  - { title: 'The Terminator', date: { year: 1984 } }
+  - { title: 'Aliens', date: { year: 1986 } }
+  - { title: 'Titanic', date: { year: 1997 } }
+  - { title: 'Avatar', date: { year: 2009 } }
+image:
+  file: james-cameron.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg
+  license: cc-by-4.0
+  credit: Kevin Paul
+relations:
+  - type: influenced_by
+    target: ridley-scott
+    confidence: documented
+    note: 'Wrote and directed Aliens as a sequel to his film.'
+    sources:
+      - 'Wikipedia, James Cameron'

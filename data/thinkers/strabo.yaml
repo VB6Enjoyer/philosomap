@@ -1,0 +1,43 @@
+id: strabo
+name: 'Strabo'
+kind: writer
+tier: 2
+born: { year: -64, circa: true }
+died: { year: 24, circa: true }
+origin: { place: 'Amasya', modern_country: 'Turkey', coordinates: { lat: 40.65, lon: 35.83 } }
+eras: [roman-imperial]
+fields: [history, natural-philosophy]
+wikidata: Q45936
+summary: >-
+  Greek geographer from Pontus who travelled from Armenia to Italy and up the Nile, and described the whole world known under Augustus in seventeen books. He thought geography a branch of philosophy and useful above all to those who govern.
+key_ideas:
+  - title: 'Geography serves rulers'
+    text: 'Those who command should know the lands, their peoples and their customs.'
+  - title: 'Lands that rise and sink'
+    text: 'Sea shells far inland show that the bed of the sea has been lifted up.'
+works:
+  - { title: 'Geographica', date: { year: 23, circa: true } }
+image:
+  file: strabo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Strabo.jpg
+  license: public-domain
+  credit: André Thévet
+relations:
+  - type: critiqued
+    target: eratosthenes
+    confidence: documented
+    note: 'Cites him, and argues that describing lands is of more use than measuring them by the stars.'
+    sources:
+      - 'Wikipedia, Strabo'
+  - type: influenced_by
+    target: posidonius
+    confidence: documented
+    note: 'Studied under his grandson, and shows his influence throughout the Geography.'
+    sources:
+      - 'Wikipedia, Strabo'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Admired his poetry.'
+    sources:
+      - 'Wikipedia, Strabo'

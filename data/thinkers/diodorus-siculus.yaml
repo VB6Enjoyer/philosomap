@@ -1,0 +1,35 @@
+id: diodorus-siculus
+name: 'Diodorus Siculus'
+alt_names: ['Diodorus of Sicily']
+kind: writer
+tier: 3
+floruit: { year: -45, circa: true }
+origin: { place: 'Agira', modern_country: 'Italy', coordinates: { lat: 37.66, lon: 14.52 } }
+eras: [hellenistic, roman-imperial]
+fields: [history]
+wikidata: Q171241
+summary: >-
+  Greek historian from Sicily who spent thirty years on a single history of the known world, from the myths of Egypt and Greece to the time of Julius Caesar. He mostly copied and shortened earlier authors, many of them now lost, which makes his book precious.
+key_ideas:
+  - title: 'One history for all'
+    text: 'All peoples are kin and share one story, so a history should bring them together in one book.'
+works:
+  - { title: 'Bibliotheca historica', date: { year: -30, circa: true } }
+image:
+  file: diodorus-siculus.png
+  source: https://commons.wikimedia.org/wiki/File:Diodoro_Siculo.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: influenced_by
+    target: polybius
+    confidence: documented
+    note: 'Drew on his history for the later books of the Library.'
+    sources:
+      - 'Wikipedia, Diodorus Siculus'
+  - type: influenced_by
+    target: posidonius
+    confidence: documented
+    note: 'Names him among the authors he worked from.'
+    sources:
+      - 'Wikipedia, Diodorus Siculus'

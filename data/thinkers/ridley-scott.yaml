@@ -1,0 +1,42 @@
+id: ridley-scott
+name: 'Ridley Scott'
+kind: artist
+tier: 2
+born: { year: 1937 }
+origin:
+  {
+    place: 'South Shields',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.99, lon: -1.43 },
+  }
+eras: [contemporary]
+fields: [visual-arts]
+wikidata: Q56005
+summary: >-
+  English film director with a painter's eye, whose crowded, rainy city in Blade Runner has shaped how the future is imagined. His films range from horror in space to Roman arenas, and to two women in a car who would rather drive on than be caught.
+key_ideas:
+  - title: 'A world before a plot'
+    text: 'Build the place down to its dirt and its neon, and the story will be believed.'
+works:
+  - { title: 'Alien', date: { year: 1979 } }
+  - { title: 'Blade Runner', date: { year: 1982 } }
+  - { title: 'Thelma & Louise', date: { year: 1991 } }
+  - { title: 'Gladiator', date: { year: 2000 } }
+image:
+  file: ridley-scott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025.jpg
+  license: cc-by-4.0
+  credit: Raph_PH
+relations:
+  - type: influenced_by
+    target: philip-k-dick
+    confidence: documented
+    note: 'Made Blade Runner from his novel about androids.'
+    sources:
+      - 'Wikipedia, Ridley Scott'
+  - type: influenced_by
+    target: stanley-kubrick
+    confidence: documented
+    note: 'Said that 2001 showed him what he could do.'
+    sources:
+      - 'Wikipedia, Ridley Scott'

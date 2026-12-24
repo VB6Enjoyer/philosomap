@@ -1,0 +1,32 @@
+id: isidore-of-seville
+name: 'Isidore of Seville'
+kind: religious-leader
+tier: 2
+born: { year: 560, circa: true }
+died: { year: 636 }
+origin: { place: 'Cartagena', modern_country: 'Spain', coordinates: { lat: 37.6, lon: -0.99 } }
+eras: [medieval]
+fields: [philosophy-of-religion, philosophy-of-language, law]
+wikidata: Q166876
+summary: >-
+  Bishop of Seville who tried to save the learning of the ancient world for a Spain ruled by the Visigoths. His encyclopedia, which explains things by the supposed origins of their names, was found in nearly every medieval library.
+key_ideas:
+  - title: 'The name shows the thing'
+    text: 'When you see where a word comes from, you grasp more quickly what it means.'
+  - title: 'A king who rules rightly'
+    text: 'Kings take their name from ruling rightly; the one who does wrong loses the name.'
+works:
+  - { title: 'Etymologiae', date: { year: 625, circa: true } }
+  - { title: 'History of the Goths, Vandals and Suebi' }
+image:
+  file: isidore-of-seville.jpg
+  source: https://commons.wikimedia.org/wiki/File:Isidor_von_Sevilla.jpeg
+  license: public-domain
+  credit: Bartolomé Esteban Murillo
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Built on his teaching about the place of the Jews in a Christian society.'
+    sources:
+      - 'Wikipedia, Isidore of Seville'

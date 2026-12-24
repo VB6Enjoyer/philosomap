@@ -1,0 +1,31 @@
+id: gilbert-burnet
+name: 'Gilbert Burnet'
+kind: theologian
+tier: 3
+born: { year: 1643 }
+died: { year: 1715 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -3.2 } }
+eras: [early-modern]
+fields: [history, philosophy-of-religion, politics]
+wikidata: Q2250014
+summary: >-
+  Scottish bishop of Salisbury, adviser of William of Orange and chaplain of the Revolution of 1688. He told the story of the English Reformation from documents and that of his own times from memory, with strong Whig opinions that made Swift furious.
+key_ideas:
+  - title: 'A church with room'
+    text: 'Doubtful points should be left open, so that Protestants can live in one church.'
+works:
+  - { title: 'The History of the Reformation of the Church of England', date: { year: 1679 } }
+  - { title: 'History of His Own Time', date: { year: 1724 } }
+image:
+  file: gilbert-burnet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gilbert_Burnet_by_John_Riley.jpg
+  license: public-domain
+  credit: After John Riley
+relations:
+  - type: collaborated
+    target: charles-ii-of-england
+    confidence: documented
+    note: 'Was favoured at his court for a time, and left a shrewd portrait of him as a cynic with good manners.'
+    sources:
+      - 'Wikipedia, Gilbert Burnet'

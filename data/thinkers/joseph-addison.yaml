@@ -1,0 +1,45 @@
+id: joseph-addison
+name: 'Joseph Addison'
+kind: writer
+tier: 2
+born: { year: 1672 }
+died: { year: 1719 }
+origin:
+  { place: 'Milston', modern_country: 'United Kingdom', coordinates: { lat: 51.19, lon: -1.77 } }
+eras: [early-modern]
+fields: [literature, politics, aesthetics]
+wikidata: Q206384
+summary: >-
+  English essayist and politician who, with Richard Steele, wrote The Spectator and taught polite society how to read, talk and think at the coffee table. His tragedy on the younger Cato, who dies for liberty, was loved by George Washington and quoted by American rebels.
+key_ideas:
+  - title: 'Philosophy at the tea table'
+    text: 'He wished to bring philosophy out of closets and libraries to dwell in clubs and coffee houses.'
+  - title: 'The pleasures of the imagination'
+    text: 'What is great, new or beautiful gives a delight that needs no learning.'
+works:
+  - { title: 'The Spectator', date: { year: 1711 } }
+  - { title: 'Cato, a Tragedy', date: { year: 1713 } }
+image:
+  file: joseph-addison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Addison_by_Sir_Godfrey_Kneller,_Bt.jpg
+  license: public-domain
+  credit: After Godfrey Kneller
+relations:
+  - type: influenced_by
+    target: cato-the-younger
+    confidence: documented
+    note: 'Put his last days on the stage in Cato, a tragedy of liberty.'
+    sources:
+      - 'Wikipedia, Joseph Addison'
+  - type: collaborated
+    target: alexander-pope
+    confidence: documented
+    note: 'Had the prologue to his Cato from him.'
+    sources:
+      - 'Wikipedia, Joseph Addison'
+  - type: collaborated
+    target: jonathan-swift
+    confidence: documented
+    note: 'Met him in Ireland.'
+    sources:
+      - 'Wikipedia, Joseph Addison'

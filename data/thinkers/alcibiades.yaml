@@ -1,0 +1,33 @@
+id: alcibiades
+name: 'Alcibiades'
+kind: statesman
+tier: 2
+born: { year: -450, circa: true }
+died: { year: -404 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [politics]
+wikidata: Q187982
+summary: >-
+  Brilliant and reckless Athenian, raised in the house of Pericles and loved by Socrates. He talked Athens into the disastrous attack on Sicily, went over to Sparta and then to the Persians, came home as a hero and died in exile by the hand of assassins.
+key_ideas:
+  - title: 'Ambition without a city'
+    text: 'A gifted man who puts his own glory above every loyalty can ruin the people that adores him.'
+image:
+  file: alcibiades.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bust_Alcibiades_Musei_Capitolini_MC1160.jpg
+  license: public-domain
+  credit: Unknown artist; Marie-Lan Nguyen (2006)
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Was his pupil, and is said to have been saved by him at Potidaea.'
+    sources:
+      - 'Wikipedia, Alcibiades'
+  - type: collaborated
+    target: pericles
+    confidence: documented
+    note: 'Had him as guardian after his father fell in battle.'
+    sources:
+      - 'Wikipedia, Alcibiades'

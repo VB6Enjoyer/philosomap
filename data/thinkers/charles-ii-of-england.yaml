@@ -1,0 +1,30 @@
+id: charles-ii-of-england
+name: 'Charles II of England'
+kind: statesman
+tier: 3
+born: { year: 1630 }
+died: { year: 1685 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [politics, natural-philosophy]
+wikidata: Q122553
+summary: >-
+  King who came back from exile in 1660 and restored the English monarchy, theatres and court life after the Puritans. He had been taught mathematics by Hobbes in Paris, gave him a pension and forbade him to print on politics. He chartered the Royal Society and took secret money from Louis XIV.
+key_ideas:
+  - title: 'Easy government'
+    text: 'He wished to rule without being troubled, and never to go on his travels again.'
+works:
+  - { title: 'Declaration of Breda', date: { year: 1660 } }
+image:
+  file: charles-ii-of-england.jpg
+  source: https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg
+  license: public-domain
+  credit: John Michael Wright
+relations:
+  - type: collaborated
+    target: edward-hyde-clarendon
+    confidence: documented
+    note: 'Had him as Lord Chancellor until 1667.'
+    sources:
+      - 'Wikipedia, Edward Hyde, 1st Earl of Clarendon'

@@ -1,0 +1,37 @@
+id: edward-hyde-clarendon
+name: 'Edward Hyde, Earl of Clarendon'
+kind: statesman
+tier: 3
+born: { year: 1609 }
+died: { year: 1674 }
+origin:
+  { place: 'Dinton', modern_country: 'United Kingdom', coordinates: { lat: 51.08, lon: -2.0 } }
+eras: [early-modern]
+fields: [history, politics, law]
+wikidata: Q335173
+summary: >-
+  English lawyer who tried to make peace between king and Parliament, chose the king, and led the government of Charles II until he was made to answer for its failures. In exile he wrote the great royalist history of the rebellion and a book against his old friend Hobbes.
+key_ideas:
+  - title: 'A king under the law'
+    text: "Monarchy is safest when it keeps to known laws; Hobbes's sovereign has no friends and no foundations."
+works:
+  - { title: 'A Brief View and Survey of Leviathan', date: { year: 1676 } }
+  - { title: 'The History of the Rebellion', date: { year: 1702 } }
+image:
+  file: edward-hyde-clarendon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Lely_(1618-1680)_(after)_-_Sir_Edward_Hyde_(1609%E2%80%931674),_1st_Earl_of_Clarendon_-_1257076_-_National_Trust.jpg
+  license: public-domain
+  credit: After Peter Lely; Art UK
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Wrote a critique of Leviathan during his exile in France.'
+    sources:
+      - 'Wikipedia, Edward Hyde, 1st Earl of Clarendon'
+  - type: collaborated
+    target: john-selden
+    confidence: documented
+    note: 'Counted him among the excellent friends who had formed him.'
+    sources:
+      - 'Wikipedia, Edward Hyde, 1st Earl of Clarendon'

@@ -1,0 +1,38 @@
+id: cassiodorus
+name: 'Cassiodorus'
+kind: statesman
+tier: 3
+born: { year: 485, circa: true }
+died: { year: 585, circa: true }
+origin: { place: 'Squillace', modern_country: 'Italy', coordinates: { lat: 38.78, lon: 16.51 } }
+eras: [late-antiquity]
+fields: [history, philosophy-of-religion, rhetoric]
+wikidata: Q192365
+summary: >-
+  Roman statesman who wrote the letters of Theodoric, king of the Goths, and of those who came after him. In old age he founded the monastery of Vivarium in Calabria, where monks copied Christian and pagan books alike.
+key_ideas:
+  - title: 'Copying as service'
+    text: 'To copy a book well is a way to preach with the hand and to fight the devil with pen and ink.'
+  - title: 'Civility under the Goths'
+    text: 'Romans and Goths should live under law, the ones at peace and the others under arms.'
+works:
+  - { title: 'Variae', date: { year: 538, circa: true } }
+  - { title: 'Institutiones' }
+image:
+  file: cassiodorus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gesta_Theodorici_-_Flavius_Magnus_Aurelius_Cassiodorus_(c_485_-_c_580).jpg
+  license: public-domain
+  credit: Fulda workshop
+relations:
+  - type: collaborated
+    target: theodoric-the-great
+    confidence: documented
+    note: 'Served at his court and wrote state letters for him.'
+    sources:
+      - 'Wikipedia, Cassiodorus'
+  - type: collaborated
+    target: boethius
+    confidence: scholarly
+    note: 'Took over his office at court when Boethius was arrested.'
+    sources:
+      - 'Wikipedia, Cassiodorus'

@@ -1,0 +1,28 @@
+id: louis-the-pious
+name: 'Louis the Pious'
+kind: statesman
+tier: 3
+born: { year: 778 }
+died: { year: 840 }
+eras: [medieval]
+fields: [politics, philosophy-of-religion]
+wikidata: Q43974
+summary: >-
+  Son and only heir of Charlemagne, a devout reformer of monasteries who tried to keep the empire whole. His sons rose against him, and in 833 bishops made him do public penance and took his crown for a year. After his death the empire was split in three.
+key_ideas:
+  - title: 'One empire, one heir'
+    text: "The realm of Christians should not be cut up out of love for one's children."
+works:
+  - { title: 'Ordinatio Imperii', date: { year: 817 } }
+image:
+  file: louis-the-pious.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ludwik_I_Pobo%C5%BCny.jpg
+  license: public-domain
+  credit: Unknown illuminator
+relations:
+  - type: influenced_by
+    target: charlemagne
+    confidence: documented
+    note: 'Inherited his empire and tried to turn it into a Christian whole.'
+    sources:
+      - 'Wikipedia, Louis the Pious'

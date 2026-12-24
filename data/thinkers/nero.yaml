@@ -1,0 +1,27 @@
+id: nero
+name: 'Nero'
+kind: statesman
+tier: 2
+born: { year: 37 }
+died: { year: 68 }
+origin: { place: 'Anzio', modern_country: 'Italy', coordinates: { lat: 41.45, lon: 12.63 } }
+eras: [roman-imperial]
+fields: [politics, music]
+wikidata: Q1413
+summary: >-
+  Emperor at sixteen, taught by Seneca, whose first years were praised as the best Rome had known. He then had his mother killed, forced Seneca to die, sang on the stage and blamed the Christians for the great fire. Historians hostile to him wrote nearly all we know.
+key_ideas:
+  - title: 'The artist on the throne'
+    text: 'He wanted applause more than obedience, and used his power to be sure of it.'
+image:
+  file: nero.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nero_Palatino_Inv618.jpg
+  license: public-domain
+  credit: Jastrow
+relations:
+  - type: studied_under
+    target: seneca
+    confidence: documented
+    note: 'Had him as tutor and adviser, and later forced him to die.'
+    sources:
+      - 'Wikipedia, Nero'

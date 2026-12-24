@@ -1,0 +1,40 @@
+id: bede
+name: 'Bede'
+alt_names: ['The Venerable Bede']
+kind: theologian
+tier: 2
+born: { year: 672, circa: true }
+died: { year: 735 }
+origin:
+  { place: 'Jarrow', modern_country: 'United Kingdom', coordinates: { lat: 54.98, lon: -1.48 } }
+eras: [medieval]
+fields: [history, philosophy-of-religion, mathematics]
+wikidata: Q154938
+summary: >-
+  Monk of Jarrow who hardly left his monastery and became the most learned man of his age. He wrote the history of how the English became Christian, named his sources, and spread the custom of counting years from the birth of Christ.
+key_ideas:
+  - title: 'Good stories teach'
+    text: 'If history tells good things of good men, the careful hearer is moved to follow them.'
+  - title: 'The reckoning of time'
+    text: 'The date of Easter must follow from sun and moon by a rule that all can share.'
+works:
+  - { title: 'The Reckoning of Time', date: { year: 725 } }
+  - { title: 'Ecclesiastical History of the English People', date: { year: 731, circa: true } }
+image:
+  file: bede.jpg
+  source: https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg
+  license: public-domain
+  credit: Unknown illuminator
+relations:
+  - type: critiqued
+    target: isidore-of-seville
+    confidence: documented
+    note: 'Worked out the age of the world for himself, and would not take the figure of Isidore.'
+    sources:
+      - 'Wikipedia, Bede'
+  - type: influenced_by
+    target: pliny-the-elder
+    confidence: documented
+    note: 'Knew his Natural History and used it.'
+    sources:
+      - 'Wikipedia, Bede'
