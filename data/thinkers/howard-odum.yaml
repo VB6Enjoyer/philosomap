@@ -1,0 +1,38 @@
+id: howard-odum
+name: Howard T. Odum
+alt_names: ['H. T. Odum']
+kind: scientist
+tier: 3
+born: { year: 1924 }
+died: { year: 2002 }
+origin:
+  {
+    place: 'Chapel Hill, North Carolina',
+    modern_country: United States,
+    coordinates: { lat: 35.91, lon: -79.06 },
+  }
+eras: [contemporary]
+schools: [systems-theory]
+fields: [natural-philosophy, economics]
+wikidata: Q979486
+summary: >-
+  American ecologist who drew lakes, farms and cities alike as circuits through which energy
+  flows. He proposed that designs which take in and use most power win out, and wanted that made a
+  law of thermodynamics. Later he measured the worth of goods by all the sunlight that went into
+  them.
+key_ideas:
+  - title: 'Maximum power'
+    text: 'Systems that draw in more energy, and use it to draw in still more, outlast the others.'
+  - title: 'Energy as a common currency'
+    text: 'A forest and a factory can be compared if everything in them is traced back to the energy it took.'
+works:
+  - { title: 'Environment, Power, and Society', date: { year: 1971 } }
+  - { title: 'Environmental Accounting', date: { year: 1996 } }
+relations:
+  - type: influenced_by
+    target: alfred-lotka
+    confidence: documented
+    note: 'Took from him the principle that systems which draw in most energy win out, and carried it from living things to cities.'
+    sources:
+      - 'Howard T. Odum, Environment, Power, and Society (1971)'
+      - 'Wikipedia, Howard T. Odum'

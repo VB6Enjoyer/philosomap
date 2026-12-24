@@ -1,0 +1,26 @@
+id: william-newmarch
+name: William Newmarch
+kind: economist
+tier: 4
+born: { year: 1820 }
+died: { year: 1882 }
+origin: { place: 'Thirsk', modern_country: United Kingdom, coordinates: { lat: 54.23, lon: -1.34 } }
+eras: [nineteenth-century]
+fields: [economics, history]
+wikidata: Q6006594
+summary: >-
+  English banker and statistician who left school early and taught himself. He finished the great
+  History of Prices with Thomas Tooke, and drew up tables of trade and prices for The Economist
+  that were among the first index numbers.
+key_ideas:
+  - title: 'Counting before arguing'
+    text: 'What moves prices should be settled by long series of figures and not by a formula about the amount of money.'
+works:
+  - { title: 'A History of Prices, vols. 5–6', date: { year: 1857 } }
+relations:
+  - type: collaborated
+    target: thomas-tooke
+    confidence: documented
+    note: 'Wrote with him the last two volumes of the History of Prices, and did most of the work.'
+    sources:
+      - 'Wikipedia, William Newmarch'

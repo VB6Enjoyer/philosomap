@@ -1,0 +1,33 @@
+id: jose-rizal
+name: José Rizal
+kind: writer
+tier: 2
+born: { year: 1861 }
+died: { year: 1896 }
+origin: { place: 'Calamba', modern_country: Philippines, coordinates: { lat: 14.21, lon: 121.17 } }
+eras: [nineteenth-century]
+fields: [literature, politics, history]
+wikidata: Q1500
+summary: >-
+  Filipino eye doctor, novelist and poet, the national hero of the Philippines. His two novels,
+  written in Spanish in Europe, showed how friars and officials ruled the islands, and were banned
+  there. He asked for equal rights and schools and not for revolt; when one broke out Spain had
+  him shot all the same, and his death won over the rest.
+key_ideas:
+  - title: 'Freedom must be deserved'
+    text: 'A people that learns and respects itself cannot be kept down. What use is independence, he asked, if the slaves of today become the tyrants of tomorrow?'
+works:
+  - { title: 'Noli Me Tángere', date: { year: 1887 } }
+  - { title: 'El filibusterismo', date: { year: 1891 } }
+image:
+  file: jose-rizal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg
+  license: public-domain
+  credit: unknown author
+relations:
+  - type: influenced_by
+    target: schiller
+    confidence: documented
+    note: 'Translated his Wilhelm Tell into Tagalog, a play of a people that rises against foreign bailiffs.'
+    sources:
+      - 'José Rizal, Guillermo Tell (Tagalog translation of Schiller, 1886)'

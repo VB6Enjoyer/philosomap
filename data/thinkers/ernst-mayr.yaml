@@ -1,0 +1,35 @@
+id: ernst-mayr
+name: Ernst Mayr
+kind: scientist
+tier: 2
+born: { year: 1904 }
+died: { year: 2005 }
+origin: { place: 'Kempten', modern_country: Germany, coordinates: { lat: 47.73, lon: 10.32 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q5354
+summary: >-
+  German-born ornithologist who collected birds in New Guinea and worked at Harvard until past his
+  hundredth birthday. He helped to join Darwin with genetics, showed how new species arise when a
+  group is cut off from the rest, and insisted that biology is a science of its own that physics
+  cannot swallow.
+key_ideas:
+  - title: 'What a species is'
+    text: 'A species is a group whose members breed with one another and not with others. It is a community, not a type.'
+  - title: 'Biology stands on its own'
+    text: 'Living things carry a history in their genes. Laws of physics hold for them and yet do not explain them.'
+works:
+  - { title: 'Systematics and the Origin of Species', date: { year: 1942 } }
+  - { title: 'The Growth of Biological Thought', date: { year: 1982 } }
+image:
+  file: ernst-mayr.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Mayr_PLoS.jpg
+  license: cc-by-2.5
+  credit: University of Konstanz
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Spent his life completing and defending him: what he lacked, an account of how one species becomes two, Mayr supplied.'
+    sources:
+      - 'Ernst Mayr, One Long Argument: Charles Darwin and the Genesis of Modern Evolutionary Thought (1991)'

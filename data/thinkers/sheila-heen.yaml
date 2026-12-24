@@ -1,0 +1,33 @@
+id: sheila-heen
+name: Sheila Heen
+kind: writer
+tier: 4
+floruit: { year: 1999 }
+origin:
+  {
+    place: 'Des Moines, Iowa',
+    modern_country: United States,
+    coordinates: { lat: 41.59, lon: -93.62 },
+  }
+eras: [contemporary]
+fields: [psychology, ethics]
+wikidata: Q68562757
+summary: >-
+  American teacher of negotiation at Harvard Law School. With Douglas Stone and Bruce Patton she
+  took apart the talks that people dread, with a boss, a parent or an ex, and later asked how to
+  take criticism, which is harder than giving it.
+key_ideas:
+  - title: 'Three talks in one'
+    text: 'Under every hard talk run three: what happened, what we feel, and what it says about who we are.'
+  - title: 'The receiver is in charge'
+    text: 'Feedback does nothing until the person who gets it decides what to let in.'
+works:
+  - { title: 'Difficult Conversations', date: { year: 1999 } }
+  - { title: 'Thanks for the Feedback', date: { year: 2014 } }
+relations:
+  - type: collaborated
+    target: bruce-patton
+    confidence: documented
+    note: 'Wrote with him and Douglas Stone the book on hard talks.'
+    sources:
+      - 'Douglas Stone, Bruce Patton and Sheila Heen, Negociación: una orientación para enfrentar las conversaciones difíciles (Spanish edition, 2002)'

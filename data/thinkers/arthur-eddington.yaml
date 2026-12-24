@@ -1,0 +1,37 @@
+id: arthur-eddington
+name: Arthur Eddington
+alt_names: ['Sir Arthur Stanley Eddington']
+kind: scientist
+tier: 2
+born: { year: 1882 }
+died: { year: 1944 }
+origin: { place: 'Kendal', modern_country: United Kingdom, coordinates: { lat: 54.33, lon: -2.75 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q215022
+summary: >-
+  English astronomer and Quaker who sailed to an African island to photograph the eclipse of 1919,
+  which bore out Einstein's theory of gravity and made Einstein famous. He worked out what keeps
+  the stars burning, named the arrow of time, and wrote for the public about how little of the
+  world physics describes.
+key_ideas:
+  - title: 'The arrow of time'
+    text: 'Of all the laws of physics only the growth of entropy tells the past from the future.'
+  - title: 'Two tables'
+    text: 'The table I write on is solid; the table of physics is mostly empty space. Physics gives the shadow of the world, not the whole of it.'
+works:
+  - { title: 'The Mathematical Theory of Relativity', date: { year: 1923 } }
+  - { title: 'The Nature of the Physical World', date: { year: 1928 } }
+image:
+  file: arthur-eddington.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Stanley_Eddington.jpg
+  license: public-domain
+  credit: George Grantham Bain Collection, Library of Congress Prints and Photographs Division Washington, D.C.
+relations:
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Brought his theory of gravity to English readers during the war with Germany, and led one of the parties that tested it at the eclipse of 1919.'
+    sources:
+      - 'Arthur Eddington, The Mathematical Theory of Relativity (1923)'
+      - 'Wikipedia, Arthur Eddington'
