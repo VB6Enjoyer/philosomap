@@ -1,0 +1,46 @@
+id: hermann-von-helmholtz
+name: Hermann von Helmholtz
+kind: scientist
+tier: 2
+born: { year: 1821 }
+died: { year: 1894 }
+origin: { place: 'Potsdam', modern_country: Germany, coordinates: { lat: 52.4, lon: 13.06 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, psychology, philosophy-of-science]
+wikidata: Q60024
+summary: >-
+  German physician and physicist who gave the conservation of energy its general form, measured
+  the speed of a nerve signal, and explained how we see colours and hear tones. In philosophy he
+  asked how much of what we perceive comes from the world and how much from us.
+key_ideas:
+  - title: 'Unconscious inference'
+    text: 'Perception is guesswork without our noticing. From rough signals of the senses the mind concludes, by habit, what must be out there.'
+  - title: 'Conservation of energy'
+    text: 'Energy changes its form but its sum stays the same, in machines and in living bodies alike. No special force of life is needed.'
+works:
+  - { title: 'On the Conservation of Force', date: { year: 1847 } }
+  - { title: 'Treatise on Physiological Optics', date: { year: 1867 } }
+image:
+  file: hermann-von-helmholtz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: studied_under
+    target: johannes-muller
+    confidence: documented
+    note: 'One of the group of students in Berlin whom Müller trained, and who then drove his life force out of physiology.'
+    sources:
+      - 'Wikipedia, Johannes Peter Müller'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Tried to trace Kant\\'s idea, that the mind gives form to what it perceives, in the physiology of the senses."
+    sources:
+      - 'Wikipedia, Hermann von Helmholtz'
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: 'Took ideas from his philosophy, which his father had taught him to know, into his work on the senses.'
+    sources:
+      - 'Wikipedia, Hermann von Helmholtz'

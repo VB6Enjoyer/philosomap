@@ -1,0 +1,32 @@
+id: johannes-von-kries
+name: Johannes von Kries
+kind: scientist
+tier: 4
+born: { year: 1853 }
+died: { year: 1928 }
+origin: { place: 'Rogóźno', modern_country: Poland, coordinates: { lat: 53.53, lon: 18.93 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, natural-philosophy, philosophy-of-science]
+wikidata: Q85929
+summary: >-
+  German physiologist at Freiburg who showed that the eye has one set of cells for daylight and
+  another for the dark. He also wrote on chance: his analysis of what makes an outcome likely gave
+  Max Weber a tool for judging causes in history.
+key_ideas:
+  - title: 'Objective possibility'
+    text: 'To ask whether something caused an event, ask whether the event would have been likely without it.'
+works:
+  - { title: 'The Principles of Probability', date: { year: 1886 } }
+  - { title: 'General Sensory Physiology', date: { year: 1923 } }
+image:
+  file: johannes-von-kries.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johannes_von_Kries_(1853%E2%80%931928).jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: hermann-von-helmholtz
+    confidence: documented
+    note: 'Continued his study of sight, and has been called his greatest German disciple.'
+    sources:
+      - 'Wikipedia, Johannes von Kries'

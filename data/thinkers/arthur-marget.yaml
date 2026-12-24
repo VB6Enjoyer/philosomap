@@ -1,0 +1,31 @@
+id: arthur-marget
+name: Arthur W. Marget
+kind: economist
+tier: 4
+born: { year: 1899 }
+died: { year: 1962 }
+origin:
+  {
+    place: 'Chelsea, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.39, lon: -71.03 },
+  }
+eras: [contemporary]
+fields: [economics]
+summary: >-
+  American economist at Minnesota and the Federal Reserve. In two thick volumes he defended the
+  older theory of money and prices against Keynes, page by page. Hayek told students to begin
+  there.
+key_ideas:
+  - title: 'What Keynes left out'
+    text: 'Money does not only move output as a whole. It changes prices one after another, and it is that order that matters.'
+works:
+  - { title: 'The Theory of Prices', date: { year: 1938 } }
+relations:
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Wrote The Theory of Prices as a long examination of what Keynes had done with the older theory of money.'
+    sources:
+      - 'Arthur W. Marget, The Theory of Prices (1938–42)'
+      - 'F. A. Hayek, Denationalisation of Money (3rd ed., 1990), pdf p. 80'

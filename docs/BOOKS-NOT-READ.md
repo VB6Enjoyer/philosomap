@@ -42,8 +42,6 @@ Ties taken from these books carry no page numbers.
 
 ### Economics and liberty
 
-- Ludwig von Mises: _The Theory of Money and Credit_ (40), _Socialism_ (32), _Money, Method, and the Market Process_ (25), _La acción humana_ (20), _Theory and History_ (15), _The Ultimate Foundation of Economic Science_ (11), _Planning for Freedom_ (11)
-- F. A. Hayek: _Collectivist Economic Planning_ (28), _The Counter-Revolution of Science_ (21; its essays were read in the Collected Works volume _Studies on the Abuse and Decline of Reason_), _Individualism and Economic Order_ (15), _Profits, Interest, and Investment_ (14), _The Sensory Order_ (12), _Monetary Theory and the Trade Cycle_ (11; read in _Prices and Production and Other Works_), _The Pure Theory of Capital_ (11), _Denationalisation of Money_ (11), _Law, Legislation and Liberty_ (10)
 - Murray Rothbard: _Toward a Strategy for Libertarian Social Change_ (28), _Conceived in Liberty_, volumes I to IV (24; volume V was read), _The Ethics of Liberty_ (21; the Spanish edition was read), _A New History of Leviathan_, with Ronald Radosh (17), _El hombre, la economía y el estado_, volume II (12; the English edition was read), _The Review of Austrian Economics_ (11), _The Case Against the Fed_ (11; the Spanish edition was read)
 - Israel Kirzner, _Competition and Entrepreneurship_ (28)
 - _The Costs of War_ (30), _The Critics of Keynesian Economics_ (28), _Man, Economy, and Liberty: Essays in Honor of Murray N. Rothbard_ (26), _Capitalism and the Historians_ (12)

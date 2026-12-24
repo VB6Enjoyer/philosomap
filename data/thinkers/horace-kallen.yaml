@@ -1,0 +1,39 @@
+id: horace-kallen
+name: Horace Kallen
+kind: philosopher
+tier: 4
+born: { year: 1882 }
+died: { year: 1974 }
+origin: { place: 'Bierutów', modern_country: Poland, coordinates: { lat: 51.13, lon: 17.55 } }
+eras: [contemporary]
+schools: [pragmatist]
+fields: [politics, philosophy-of-religion]
+wikidata: Q1358306
+summary: >-
+  American philosopher, pupil of William James and one of the founders of the New School. Against
+  the melting pot he praised an America where each people keeps its own voice, like instruments in
+  an orchestra.
+key_ideas:
+  - title: 'Cultural pluralism'
+    text: 'Democracy is the right to be different, not the duty to become alike. A nation can be a union of many cultures.'
+works:
+  - { title: 'Democracy versus the Melting-Pot', date: { year: 1915 } }
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: documented
+    note: 'Wrote his doctorate at Harvard under him, and edited his last, unfinished book.'
+    sources:
+      - 'Wikipedia, Horace Kallen'
+  - type: studied_under
+    target: george-santayana
+    confidence: documented
+    note: 'Studied philosophy under him at Harvard and served as his assistant.'
+    sources:
+      - 'Wikipedia, Horace Kallen'
+  - type: collaborated
+    target: immanuel-velikovsky
+    confidence: documented
+    note: 'A friend from 1939 on, who advised him informally on his writings.'
+    sources:
+      - 'Wikipedia, Horace Kallen'

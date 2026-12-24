@@ -1,0 +1,43 @@
+id: eduard-heimann
+name: Eduard Heimann
+kind: economist
+tier: 4
+born: { year: 1889 }
+died: { year: 1967 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.41 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q1288657
+summary: >-
+  German economist and Christian socialist, close to Paul Tillich, who lost his chair in Hamburg
+  in 1933 and taught at the New School in New York. He wanted a socialism with prices: publicly
+  owned industries that sell to each other and compete.
+key_ideas:
+  - title: 'Social policy changes capitalism from within'
+    text: 'Laws that protect workers are won against capital, yet capitalism needs them to survive. Each one plants a piece of another order inside it.'
+works:
+  - { title: 'Social Theory of Capitalism', date: { year: 1929 } }
+image:
+  file: eduard-heimann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eduard_Heimann.jpg
+  license: cc-by-sa-3.0
+  credit: Ursprünglich Foto aus Familie Heilmann. Dann Übereignung an dessen Schüler Heinz-Dietrich Ortlieb. Dann Geschenk an Dr. Eckart Krause, Universität Hamburg, Arbeitsstelle für Universitätsgeschichte
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: 'Followed his argument that rational economic action is impossible without money accounts.'
+    sources:
+      - 'Ludwig von Mises, Socialism, pdf p. 517'
+  - type: collaborated
+    target: paul-tillich
+    confidence: documented
+    note: 'Edited a journal of religious socialism with him from 1930, and joined him again in New York.'
+    sources:
+      - 'Wikipedia, Eduard Heimann'
+  - type: collaborated
+    target: reinhold-niebuhr
+    confidence: documented
+    note: 'Both belonged to the Fellowship of Socialist Christians in New York.'
+    sources:
+      - 'Wikipedia, Eduard Heimann'

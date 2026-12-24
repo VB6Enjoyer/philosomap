@@ -1,0 +1,45 @@
+id: kurt-koffka
+name: Kurt Koffka
+kind: psychologist
+tier: 4
+born: { year: 1886 }
+died: { year: 1941 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.41 } }
+eras: [contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology]
+wikidata: Q61323
+summary: >-
+  German psychologist, the third founder of the Gestalt school, who brought its ideas to American
+  readers and settled at Smith College in 1927. He applied them to how children learn to see and
+  think.
+key_ideas:
+  - title: 'The world as it appears'
+    text: 'People act in the world they perceive, which may differ from the one a physicist would describe.'
+works:
+  - { title: 'Principles of Gestalt Psychology', date: { year: 1935 } }
+image:
+  file: kurt-koffka.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kurt_Koffka.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: carl-stumpf
+    confidence: documented
+    note: 'Wrote his thesis on rhythm under him.'
+    sources:
+      - 'Wikipedia, Carl Stumpf'
+      - 'Wikipedia, Kurt Koffka'
+  - type: collaborated
+    target: max-wertheimer
+    confidence: documented
+    note: 'Was one of the two people on whom Wertheimer tested the lights that seem to move, and founded the Gestalt school with him.'
+    sources:
+      - 'Wikipedia, Wolfgang Köhler'
+  - type: collaborated
+    target: wolfgang-kohler
+    confidence: documented
+    note: 'Worked together in Frankfurt and founded the Gestalt school with Wertheimer.'
+    sources:
+      - 'Wikipedia, Wolfgang Köhler'

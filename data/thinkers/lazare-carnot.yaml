@@ -1,0 +1,39 @@
+id: lazare-carnot
+name: Lazare Carnot
+kind: statesman
+tier: 3
+born: { year: 1753 }
+died: { year: 1823 }
+origin: { place: 'Nolay', modern_country: France, coordinates: { lat: 46.95, lon: 4.63 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, mathematics, natural-philosophy]
+wikidata: Q310767
+summary: >-
+  French engineer, mathematician and member of the Committee of Public Safety, called the
+  organizer of victory for raising the armies of the Republic. He voted for the death of the king
+  and signed the Committee's orders in the year of the Terror, then helped to bring down
+  Robespierre. He voted against making Napoleon emperor.
+key_ideas:
+  - title: 'Machines waste through shocks'
+    text: 'Work is lost whenever parts meet suddenly. A machine is best when every motion changes smoothly, a thought his son Sadi carried over to heat.'
+works:
+  - { title: 'Essay on Machines in General', date: { year: 1783 } }
+  - { title: 'Reflections on the Metaphysics of the Infinitesimal Calculus', date: { year: 1797 } }
+image:
+  file: lazare-carnot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lazare-Carnot-par-Boilly.jpg
+  license: public-domain
+  credit: Louis-Léopold Boilly
+relations:
+  - type: studied_under
+    target: gaspard-monge
+    confidence: documented
+    note: 'Was his pupil, and later founded with him the École polytechnique.'
+    sources:
+      - 'F. A. Hayek, The Counter-Revolution of Science (1952), pdf p. 111'
+  - type: collaborated
+    target: saint-simon
+    confidence: documented
+    note: 'Admired and protected him, and in 1815 found him a post as a librarian.'
+    sources:
+      - 'F. A. Hayek, The Counter-Revolution of Science (1952), pdf pp. 126, 223'

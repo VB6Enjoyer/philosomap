@@ -1,0 +1,47 @@
+id: wolfgang-kohler
+name: Wolfgang Köhler
+alt_names: ['Wolfgang Koehler']
+kind: psychologist
+tier: 3
+born: { year: 1887 }
+died: { year: 1967 }
+origin: { place: 'Tallinn', modern_country: Estonia, coordinates: { lat: 59.44, lon: 24.75 } }
+eras: [contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q213672
+summary: >-
+  German psychologist who watched chimpanzees on Tenerife pile up boxes to reach a banana. In
+  April 1933 he published in a Berlin newspaper a protest against the dismissal of Jewish
+  professors, and two years later he left for America.
+key_ideas:
+  - title: 'Insight'
+    text: 'A chimpanzee may give up, sit still, and then do the right thing at once. Problems can be solved by seeing how things fit, not only by trying at random.'
+works:
+  - { title: 'The Mentality of Apes', date: { year: 1917 } }
+  - { title: 'Gestalt Psychology', date: { year: 1929 } }
+image:
+  file: wolfgang-kohler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wolfgang_K%C3%B6hler.jpg
+  license: cc-by-sa-2.5
+  credit: Historical Library, Swartmore College /The National Academies Press
+relations:
+  - type: studied_under
+    target: carl-stumpf
+    confidence: documented
+    note: 'Wrote his thesis on sound under him, and later took over his institute in Berlin.'
+    sources:
+      - 'Wikipedia, Carl Stumpf'
+      - 'Wikipedia, Wolfgang Köhler'
+  - type: studied_under
+    target: max-planck
+    confidence: documented
+    note: 'Heard his physics in Berlin, and kept looking for the link between physics and the mind.'
+    sources:
+      - 'Wikipedia, Wolfgang Köhler'
+  - type: collaborated
+    target: max-wertheimer
+    confidence: documented
+    note: 'Was one of the two people on whom Wertheimer tested the lights that seem to move, and founded the Gestalt school with him.'
+    sources:
+      - 'Wikipedia, Wolfgang Köhler'

@@ -1,0 +1,43 @@
+id: emil-lederer
+name: Emil Lederer
+kind: economist
+tier: 4
+born: { year: 1882 }
+died: { year: 1939 }
+origin: { place: 'Plzeň', modern_country: Czech Republic, coordinates: { lat: 49.75, lon: 13.38 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q85738
+summary: >-
+  Economist and sociologist at Heidelberg and Berlin who studied the new class of office workers.
+  Driven out by the Nazis in 1933, he helped to found the University in Exile in New York. His
+  last book saw in fascism a society broken down into a mass.
+key_ideas:
+  - title: 'The state of the masses'
+    text: 'Dictators do not lead a class. They dissolve every group in which people could think together, and rule the crowd that is left.'
+works:
+  - { title: 'State of the Masses', date: { year: 1940 } }
+image:
+  file: emil-lederer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emil_Lederer_(1882-1939).jpg
+  license: public-domain
+  credit: neznámí
+relations:
+  - type: studied_under
+    target: bohm-bawerk
+    confidence: documented
+    note: 'Among his teachers at the University of Vienna.'
+    sources:
+      - 'Wikipedia, Emil Lederer'
+  - type: studied_under
+    target: friedrich-von-wieser
+    confidence: documented
+    note: 'Among his teachers at the University of Vienna.'
+    sources:
+      - 'Wikipedia, Emil Lederer'
+  - type: collaborated
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Fellow students in Vienna, and in 1919 members together of the commission on socialization.'
+    sources:
+      - 'Wikipedia, Emil Lederer'

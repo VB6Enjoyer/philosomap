@@ -1,0 +1,37 @@
+id: richard-semon
+name: Richard Semon
+kind: scientist
+tier: 4
+born: { year: 1859 }
+died: { year: 1918 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.41 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, psychology]
+wikidata: Q69820
+summary: >-
+  German zoologist who thought that heredity and memory are one and the same thing. His idea that
+  what a body acquires is passed on to its children proved wrong, but his word for the trace of a
+  memory, the engram, is still in use.
+key_ideas:
+  - title: 'The engram'
+    text: 'Each experience leaves a lasting mark in living matter. A part of the old situation is enough to wake the whole.'
+works:
+  - { title: 'The Mneme', date: { year: 1904 } }
+image:
+  file: richard-semon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Semon_(cropped).jpg
+  license: public-domain
+  credit: anonymous/unknown
+relations:
+  - type: studied_under
+    target: ernst-haeckel
+    confidence: documented
+    note: 'Studied zoology under him in Jena and came back to work with him.'
+    sources:
+      - 'Wikipedia, Richard Semon'
+  - type: influenced_by
+    target: jean-baptiste-lamarck
+    confidence: scholarly
+    note: 'Held, like him, that what a body acquires in its life can pass to its children.'
+    sources:
+      - 'Wikipedia, Richard Semon'

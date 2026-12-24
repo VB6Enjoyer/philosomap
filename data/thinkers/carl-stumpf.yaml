@@ -1,0 +1,31 @@
+id: carl-stumpf
+name: Carl Stumpf
+kind: psychologist
+tier: 3
+born: { year: 1848 }
+died: { year: 1936 }
+origin: { place: 'Wiesentheid', modern_country: Germany, coordinates: { lat: 49.79, lon: 10.34 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, philosophy-of-mind, music]
+wikidata: Q57497
+summary: >-
+  German philosopher and psychologist, pupil of Brentano, who studied how we hear tones and
+  collected recordings of music from the whole world. In Berlin he trained the founders of Gestalt
+  psychology, and Husserl dedicated his first great book to him.
+key_ideas:
+  - title: 'Tones that fuse'
+    text: 'Some pairs of tones melt together and are heard almost as one. That, he held, is what makes a consonance.'
+works:
+  - { title: 'Tone Psychology', date: { year: 1883 } }
+image:
+  file: carl-stumpf.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carlstumpf.jpg
+  license: public-domain
+  credit: Julius Cornelius Schaarwächter
+relations:
+  - type: studied_under
+    target: franz-brentano
+    confidence: documented
+    note: 'Met him as a student in Würzburg, and learned from him to think in a strict and empirical way.'
+    sources:
+      - 'Wikipedia, Carl Stumpf'
