@@ -1,0 +1,36 @@
+id: richard-florida
+name: Richard Florida
+kind: sociologist
+tier: 4
+born: { year: 1957 }
+origin:
+  {
+    place: 'Newark, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.74, lon: -74.17 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q375612
+summary: >-
+  American urban scholar at Toronto whose book on the creative class set mayors around the world
+  competing for artists and engineers. He later wrote that the same clusters of talent were
+  driving out everyone else.
+key_ideas:
+  - title: 'The creative class'
+    text: 'Cities grow when they draw people who live by ideas, and these prefer places that are tolerant and lively.'
+works:
+  - { title: 'The Rise of the Creative Class', date: { year: 2002 } }
+  - { title: 'The New Urban Crisis', date: { year: 2017 } }
+image:
+  file: richard-florida.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Florida_-_2006_Out_%26_Equal.jpg
+  license: cc-by-2.0
+  credit: Jere Keys
+relations:
+  - type: influenced_by
+    target: jane-jacobs
+    confidence: documented
+    note: 'Calls her the thinker who first saw that creative people make cities grow.'
+    sources:
+      - 'Richard Florida, The Rise of the Creative Class (2002)'

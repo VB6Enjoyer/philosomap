@@ -1,0 +1,50 @@
+id: matt-ridley
+name: Matt Ridley
+kind: writer
+tier: 3
+born: { year: 1958 }
+origin:
+  {
+    place: 'Northumberland',
+    modern_country: United Kingdom,
+    coordinates: { lat: 55.17, lon: -2.0 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, economics, politics]
+wikidata: Q961972
+summary: >-
+  British writer on evolution and trade. He holds that prosperity began when people started to
+  exchange, and that it can go on. He was chairman of the bank Northern Rock when it failed in
+  2007, the first run on a British bank in over a century. Most climate scientists reject his view
+  that warming will be mild.
+key_ideas:
+  - title: 'When ideas have sex'
+    text: 'Culture grows as life does, by mixing. No one person knows how to make a computer mouse, and yet it gets made.'
+works:
+  - { title: 'The Red Queen', date: { year: 1993 } }
+  - { title: 'The Origins of Virtue', date: { year: 1996 } }
+  - { title: 'The Rational Optimist', date: { year: 2010 } }
+image:
+  file: matt-ridley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Official_portrait_of_Viscount_Ridley_crop_2.jpg
+  license: cc-by-3.0
+  credit: Chris McAndrew; Gallery
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: "Sees in Smith's exchange what sex is in evolution: ideas meet, mate and have offspring."
+    sources:
+      - 'Matt Ridley, The Rational Optimist (2010)'
+  - type: influenced_by
+    target: richard-dawkins
+    confidence: scholarly
+    note: 'A friend who wrote a chapter for the book in his honour, on the gene as a unit that acts for itself.'
+    sources:
+      - 'Wikipedia, Matt Ridley'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Won the Hayek Prize in 2011, and argues with him that order grows from below.'
+    sources:
+      - 'Wikipedia, Matt Ridley'

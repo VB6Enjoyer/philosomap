@@ -1,0 +1,39 @@
+id: robert-trivers
+name: Robert Trivers
+kind: scientist
+tier: 3
+born: { year: 1943 }
+died: { year: 2026 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: United States,
+    coordinates: { lat: 38.91, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q918334
+summary: >-
+  American biologist who in a few papers of the early seventies explained friendship, parental
+  care, quarrels within the family and self-deception by natural selection.
+key_ideas:
+  - title: 'Reciprocal altruism'
+    text: 'Help given to strangers pays if it is likely to be returned. Gratitude, guilt and anger keep the account.'
+  - title: 'Self-deception'
+    text: 'We hide the truth from ourselves the better to hide it from others.'
+works:
+  - { title: 'The Evolution of Reciprocal Altruism', date: { year: 1971 } }
+  - { title: 'Social Evolution', date: { year: 1985 } }
+  - { title: 'The Folly of Fools', date: { year: 2011 } }
+image:
+  file: robert-trivers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Trivers_speaking_at_University_of_California,_Santa_Cruz_(1978)_(cropped).jpg
+  license: public-domain
+  credit: Lois Nelson
+relations:
+  - type: influenced_by
+    target: w-d-hamilton
+    confidence: documented
+    note: 'Went on from kindness among relatives to kindness among strangers who meet again.'
+    sources:
+      - 'Álvaro Fischer, De naturaleza liberal, pdf pp. 48–49'

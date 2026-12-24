@@ -1,0 +1,43 @@
+id: margaret-thatcher
+name: Margaret Thatcher
+kind: statesman
+tier: 2
+born: { year: 1925 }
+died: { year: 2013 }
+origin:
+  { place: 'Grantham', modern_country: United Kingdom, coordinates: { lat: 52.91, lon: -0.64 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q7416
+summary: >-
+  British prime minister from 1979 to 1990, who read Hayek as a student and governed against the
+  consensus that her own party had shared. She sold state industries and council houses, broke the
+  power of the unions and fought for the Falklands. Inflation fell, while unemployment and
+  inequality rose. Even her admirers were troubled by her loyalty to Pinochet.
+key_ideas:
+  - title: 'No such thing as society'
+    text: 'There are men, women and families, and no government can do anything except through people, who must look after themselves first and then their neighbours.'
+  - title: 'Popular capitalism'
+    text: 'A nation of owners of houses and shares will not vote for socialism.'
+works:
+  - { title: 'The Downing Street Years', date: { year: 1993 } }
+  - { title: 'Statecraft', date: { year: 2002 } }
+image:
+  file: margaret-thatcher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_(1983).jpg
+  license: cc0
+  credit: Rob Bogaerts
+relations:
+  - type: collaborated
+    target: augusto-pinochet
+    confidence: documented
+    note: 'Asked for his release when he was arrested in London in 1998, in thanks for his help in the war over the Falklands or Malvinas.'
+    sources:
+      - 'Wikipedia, Augusto Pinochet'
+      - 'Wikipedia, Margaret Thatcher'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Read The Road to Serfdom as a student and called him one of the great thinkers of the century.'
+    sources:
+      - 'Wikipedia, Margaret Thatcher'

@@ -1,0 +1,37 @@
+id: john-mearsheimer
+name: John Mearsheimer
+kind: writer
+tier: 3
+born: { year: 1947 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q461830
+summary: >-
+  American scholar of international politics at Chicago who holds that fear alone drives great
+  powers to seek all the power that they can get. He opposed the war in Iraq. He blames NATO's
+  growth for the war in Ukraine, a view that Moscow likes and many of his colleagues reject.
+key_ideas:
+  - title: 'Offensive realism'
+    text: "No state can be sure what another intends, and no one stands above them to help. The safest course is to be the strongest in one's own part of the world."
+works:
+  - { title: 'The Tragedy of Great Power Politics', date: { year: 2001 } }
+  - { title: 'The Israel Lobby and U.S. Foreign Policy, with Stephen Walt', date: { year: 2007 } }
+  - { title: 'The Great Delusion', date: { year: 2018 } }
+image:
+  file: john-mearsheimer.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Mearsheimer.jpg
+  license: cc-by-sa-3.0
+  credit: John Mearsheimer
+relations:
+  - type: influenced_by
+    target: hans-morgenthau
+    confidence: scholarly
+    note: 'Shares his realism but puts its cause in the anarchy among states and not in the lust for power.'
+    sources:
+      - 'Wikipedia, John Mearsheimer'

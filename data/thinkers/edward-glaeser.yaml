@@ -1,0 +1,43 @@
+id: edward-glaeser
+name: Edward Glaeser
+kind: economist
+tier: 3
+born: { year: 1967 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q1292350
+summary: >-
+  American economist at Harvard who made cities a lively subject in economics again. He shows that
+  dense places make people more productive, and blames building rules for the price of a home in
+  the richest of them.
+key_ideas:
+  - title: 'Triumph of the city'
+    text: 'Closeness makes ideas travel. To forbid tall buildings is to shut the poor out of the places where they would earn the most.'
+works:
+  - { title: 'Triumph of the City', date: { year: 2011 } }
+image:
+  file: edward-glaeser.jpg
+  source: https://commons.wikimedia.org/wiki/File:ASSA_2026_-_Edward_Glaeser_01_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Xuthoria
+relations:
+  - type: influenced_by
+    target: jane-jacobs
+    confidence: documented
+    note: 'Shares her love of mixed and crowded cities, and thinks that by saving old low buildings she made them dear.'
+    sources:
+      - 'William Fischel, Zoning Rules!, pdf pp. 20–23'
+      - "Randal O'Toole, American Nightmare, pdf pp. 122–123"
+      - 'Wikipedia, Edward Glaeser'
+  - type: critiqued
+    target: richard-florida
+    confidence: documented
+    note: 'Reviewed his creative class: it is schooling that makes a city grow, and not bohemians.'
+    sources:
+      - 'Edward Glaeser, review of Richard Florida, The Rise of the Creative Class, Regional Science and Urban Economics 35 (2005)'

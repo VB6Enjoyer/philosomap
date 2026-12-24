@@ -1,0 +1,33 @@
+id: wallace-oates
+name: Wallace E. Oates
+kind: economist
+tier: 4
+born: { year: 1937 }
+died: { year: 2015 }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q1705270
+summary: >-
+  American economist of federalism and the environment. He showed that home prices follow good
+  schools and low taxes, the first test of Tiebout's idea, and asked which tasks belong to which
+  level of government.
+key_ideas:
+  - title: 'The decentralisation theorem'
+    text: 'If a service costs no more when it is supplied locally, each district should choose its own, since tastes differ.'
+works:
+  - { title: 'Fiscal Federalism', date: { year: 1972 } }
+  - { title: 'The Theory of Environmental Policy, with William Baumol', date: { year: 1975 } }
+relations:
+  - type: influenced_by
+    target: charles-tiebout
+    confidence: documented
+    note: "Tested Tiebout's idea in 1969: house prices show what people pay for the services of their town."
+    sources:
+      - 'William Fischel, Zoning Rules!, pdf pp. 11, 164'
+      - 'Wikipedia, Wallace E. Oates'
+  - type: collaborated
+    target: william-baumol
+    confidence: documented
+    note: 'Wrote with him the standard book on the economics of environmental policy.'
+    sources:
+      - 'Wikipedia, Wallace E. Oates'

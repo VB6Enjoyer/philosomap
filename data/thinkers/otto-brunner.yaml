@@ -1,0 +1,31 @@
+id: otto-brunner
+name: Otto Brunner
+kind: writer
+tier: 4
+born: { year: 1898 }
+died: { year: 1982 }
+origin: { place: 'Mödling', modern_country: Austria, coordinates: { lat: 48.09, lon: 16.28 } }
+eras: [contemporary]
+fields: [history, law]
+wikidata: Q112539
+summary: >-
+  Austrian medievalist who argued that modern words such as state and society distort the Middle
+  Ages, when lordship, land and lawful feud made one order. He tied the thesis to the Nazi idea of
+  the people and joined the party, and lost his chair in Vienna after the war. He then taught in
+  Hamburg.
+key_ideas:
+  - title: 'Concepts have a history'
+    text: 'To read medieval sources one must first unlearn the vocabulary of the nineteenth century.'
+works:
+  - { title: 'Land und Herrschaft', date: { year: 1939 } }
+  - {
+      title: 'Geschichtliche Grundbegriffe, with Werner Conze and Reinhart Koselleck',
+      date: { year: 1972 },
+    }
+relations:
+  - type: influenced_by
+    target: carl-schmitt
+    confidence: scholarly
+    note: "His book on land and lordship leans on Schmitt's concrete order."
+    sources:
+      - 'Wikipedia, Otto Brunner'

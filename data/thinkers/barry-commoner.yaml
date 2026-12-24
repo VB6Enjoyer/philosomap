@@ -1,0 +1,38 @@
+id: barry-commoner
+name: Barry Commoner
+kind: scientist
+tier: 3
+born: { year: 1917 }
+died: { year: 2012 }
+origin:
+  {
+    place: 'Brooklyn, New York',
+    modern_country: United States,
+    coordinates: { lat: 40.68, lon: -73.94 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, politics, ethics]
+wikidata: Q2306796
+summary: >-
+  American biologist and socialist, one of the founders of the environmental movement. He
+  collected the milk teeth of children to show that they held the strontium of nuclear tests. He
+  blamed pollution on the way things are produced, and quarrelled with Ehrlich, who blamed the
+  number of people.
+key_ideas:
+  - title: 'The four laws of ecology'
+    text: 'Everything is connected to everything else, everything must go somewhere, nature knows best, and there is no such thing as a free lunch.'
+works:
+  - { title: 'Science and Survival', date: { year: 1966 } }
+  - { title: 'The Closing Circle', date: { year: 1971 } }
+image:
+  file: barry-commoner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barry_Commoner,_politician-environmentalist_author.jpg
+  license: public-domain
+  credit: Gotfryd, Bernard, photographer
+relations:
+  - type: debated
+    target: ehrlich
+    confidence: documented
+    note: 'Quarrelled for years: Commoner blamed the way that things are made, and Ehrlich the number of people.'
+    sources:
+      - 'Wikipedia, Barry Commoner'

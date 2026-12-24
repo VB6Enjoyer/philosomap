@@ -1,0 +1,33 @@
+id: jesus-mosterin
+name: Jesús Mosterín
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+died: { year: 2017 }
+origin: { place: 'Bilbao', modern_country: Spain, coordinates: { lat: 43.26, lon: -2.93 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [logic, philosophy-of-science, ethics]
+wikidata: Q1398048
+summary: >-
+  Spanish philosopher of logic and science who translated the works of Gödel. He wanted a view of
+  the world on the scale of the universe, and campaigned against bullfighting and for the rights
+  of animals.
+key_ideas:
+  - title: 'Rational beliefs'
+    text: 'To be rational is to seek the best fit of beliefs to evidence and of means to well-chosen ends, and to do it on purpose.'
+works:
+  - { title: 'Racionalidad y acción humana', date: { year: 1978 } }
+  - { title: 'La naturaleza humana', date: { year: 2006 } }
+image:
+  file: jesus-mosterin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jes%C3%BAs_Moster%C3%ADn_(October_2008).jpg
+  license: public-domain
+  credit: Jelens
+relations:
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: "Found that Popper's line between science and metaphysics does not hold for the speculative physics of today."
+    sources:
+      - 'Wikipedia, Jesús Mosterín'

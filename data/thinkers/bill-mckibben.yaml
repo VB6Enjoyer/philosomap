@@ -1,0 +1,37 @@
+id: bill-mckibben
+name: Bill McKibben
+kind: writer
+tier: 3
+born: { year: 1960 }
+origin:
+  {
+    place: 'Palo Alto, California',
+    modern_country: United States,
+    coordinates: { lat: 37.44, lon: -122.14 },
+  }
+eras: [contemporary]
+fields: [ethics, politics, natural-philosophy]
+wikidata: Q503815
+summary: >-
+  American writer who published in 1989 the first book on global warming for a wide public, and
+  who later founded the movement 350.org. A Methodist, he presses churches, universities and
+  pension funds to sell their shares in coal and oil.
+key_ideas:
+  - title: 'The end of nature'
+    text: 'Once people have changed the weather itself, there is no place left on earth that is only nature.'
+works:
+  - { title: 'The End of Nature', date: { year: 1989 } }
+  - { title: 'Deep Economy', date: { year: 2007 } }
+  - { title: 'Eaarth', date: { year: 2010 } }
+image:
+  file: bill-mckibben.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bill_McKibben,_2016_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: Gage Skidmore from Peoria, AZ, United States of America; Bernie Sanders & Bill McKibben
+relations:
+  - type: influenced_by
+    target: james-hansen
+    confidence: documented
+    note: "His campaign 350.org takes its number from Hansen's safe limit for carbon in the air."
+    sources:
+      - 'Wikipedia, Bill McKibben'
