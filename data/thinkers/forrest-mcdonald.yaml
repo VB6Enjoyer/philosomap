@@ -1,0 +1,42 @@
+id: forrest-mcdonald
+name: Forrest McDonald
+kind: writer
+tier: 3
+born: { year: 1927 }
+died: { year: 2016 }
+origin:
+  {
+    place: 'Orange, Texas',
+    modern_country: United States,
+    coordinates: { lat: 30.09, lon: -93.74 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q5470488
+summary: >-
+  American conservative historian who checked Charles Beard's theory against the property of every
+  member of the convention and declared it dead. He admired Hamilton, distrusted Jefferson and
+  wrote about the many quarrelling traditions from which the founders took their ideas.
+key_ideas:
+  - title: 'Beard does not add up'
+    text: 'The men who made the Constitution and those who fought it owned much the same things.'
+  - title: 'Many sources'
+    text: 'The founders used Locke, republican Rome, English law and Scottish economists together, and these do not fit neatly.'
+works:
+  - { title: 'We the People: The Economic Origins of the Constitution', date: { year: 1958 } }
+  - { title: 'E Pluribus Unum', date: { year: 1965 } }
+  - { title: 'Novus Ordo Seclorum', date: { year: 1985 } }
+relations:
+  - type: critiqued
+    target: charles-beard
+    confidence: documented
+    note: 'Tested his thesis against the property of each delegate and rejected it.'
+    sources:
+      - 'Forrest McDonald, We the People (1958)'
+      - 'Wikipedia, Forrest McDonald'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Called himself an unreconstructed Hamiltonian and wrote his life.'
+    sources:
+      - 'Wikipedia, Forrest McDonald'

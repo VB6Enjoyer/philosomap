@@ -1,0 +1,35 @@
+id: john-jewkes
+name: John Jewkes
+kind: economist
+tier: 3
+born: { year: 1902 }
+died: { year: 1988 }
+origin:
+  {
+    place: 'Barrow-in-Furness',
+    modern_country: United Kingdom,
+    coordinates: { lat: 54.11, lon: -3.23 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q3181831
+summary: >-
+  English economist who planned aircraft production during the war and came out of it an enemy of
+  planning. With two colleagues he then traced the origin of some sixty modern inventions, from
+  the ballpoint pen to the jet engine. More than half had come from single inventors or small
+  firms and not from great laboratories.
+key_ideas:
+  - title: 'Ordeal by planning'
+    text: 'Planners who must control prices end by controlling people, and they make worse mistakes than the market because they make them for everyone at once.'
+  - title: 'The lone inventor is not dead'
+    text: 'Big budgets improve known things. New things often come from outsiders whom no committee would have chosen.'
+works:
+  - { title: 'Ordeal by Planning', date: { year: 1948 } }
+  - { title: 'The Sources of Invention', date: { year: 1958 } }
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Belonged to his Mont Pelerin Society from the start and presided over it in the 1960s.'
+    sources:
+      - 'Wikipedia, John Jewkes (economist)'

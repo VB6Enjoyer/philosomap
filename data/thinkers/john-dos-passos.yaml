@@ -1,0 +1,39 @@
+id: john-dos-passos
+name: John Dos Passos
+alt_names: ['John Roderigo Dos Passos']
+kind: writer
+tier: 2
+born: { year: 1896 }
+died: { year: 1970 }
+origin:
+  { place: 'Chicago', modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [literature, politics, history]
+wikidata: Q312407
+summary: >-
+  American novelist who cut newspaper headlines, songs, short lives of famous people and the
+  stories of a dozen characters into one picture of his country, the trilogy U.S.A. He was a man
+  of the left until the Spanish Civil War, when his friend José Robles was killed, apparently by
+  the Soviet side, and Hemingway told him to keep quiet. He ended among the conservatives.
+key_ideas:
+  - title: 'A country as the hero'
+    text: 'No single character can hold a modern nation, so the novel must be a chorus.'
+  - title: 'Two nations'
+    text: 'The strangers in power have taken over the words of the founders and turned them inside out.'
+works:
+  - { title: 'Manhattan Transfer', date: { year: 1925 } }
+  - { title: 'U.S.A.', date: { year: 1938 } }
+  - { title: 'Midcentury', date: { year: 1961 } }
+relations:
+  - type: collaborated
+    target: hemingway
+    confidence: documented
+    note: 'Were friends from the First World War until the murder of José Robles in Spain parted them.'
+    sources:
+      - 'Wikipedia, John Dos Passos'
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: documented
+    note: 'Gave him one of the short lives in The Big Money and wrote of business in his spirit.'
+    sources:
+      - 'John Dos Passos, The Big Money (1936)'

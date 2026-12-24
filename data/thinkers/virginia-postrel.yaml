@@ -1,0 +1,47 @@
+id: virginia-postrel
+name: Virginia Postrel
+kind: writer
+tier: 3
+born: { year: 1960 }
+origin:
+  {
+    place: 'Asheville, North Carolina',
+    modern_country: United States,
+    coordinates: { lat: 35.6, lon: -82.55 },
+  }
+eras: [contemporary]
+fields: [economics, politics, aesthetics]
+wikidata: Q7934461
+summary: >-
+  American writer who edited Reason magazine through the 1990s. She sorts people into those who
+  want the future planned or stopped, and those who trust trial and error, whatever their party.
+  Since then she has written on why looks, glamour and cloth matter more than serious people
+  admit.
+key_ideas:
+  - title: 'Dynamists and stasists'
+    text: 'The important quarrel is not left against right. It is between those who welcome open-ended change and those who want to control it.'
+  - title: 'The value of looks'
+    text: 'Style is worth money because people take pleasure and meaning from it, and not because they are fooled.'
+works:
+  - { title: 'The Future and Its Enemies', date: { year: 1998 } }
+  - { title: 'The Substance of Style', date: { year: 2003 } }
+  - { title: 'The Fabric of Civilization', date: { year: 2020 } }
+image:
+  file: virginia-postrel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Virginia_Postrel_author_photo_by_Sonya_Isenberg.jpg
+  license: cc0
+  credit: Vpostrel
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Built her defence of open-ended change on his idea of knowledge that nobody holds as a whole.'
+    sources:
+      - 'Virginia Postrel, The Future and Its Enemies (1998)'
+      - 'Wikipedia, Virginia Postrel'
+  - type: influenced_by
+    target: jane-jacobs
+    confidence: documented
+    note: 'Took from her the example of streets and cities that work because nobody designed them whole.'
+    sources:
+      - 'Wikipedia, Virginia Postrel'

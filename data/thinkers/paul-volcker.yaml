@@ -1,0 +1,41 @@
+id: paul-volcker
+name: Paul Volcker
+alt_names: ['Paul Adolph Volcker']
+kind: economist
+tier: 2
+born: { year: 1927 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'Cape May, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 38.94, lon: -74.91 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q349785
+summary: >-
+  American central banker who raised interest rates to twenty per cent to end the inflation of the
+  1970s. Farmers drove tractors to the Federal Reserve in protest and unemployment passed ten per
+  cent, but prices calmed down and stayed calm for a generation. After the crash of 2008 he
+  proposed the rule that keeps banks from gambling with money that the state insures.
+key_ideas:
+  - title: 'Break the habit of inflation'
+    text: 'People must believe that the central bank will not give way, and only a painful policy can convince them.'
+  - title: 'The Volcker Rule'
+    text: 'A bank that is protected by the public should not trade for its own profit.'
+works:
+  - { title: 'Changing Fortunes', date: { year: 1992 } }
+  - { title: 'Keeping At It', date: { year: 2018 } }
+image:
+  file: paul-volcker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paulvolcker.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: "Used targets for the money supply for three years as a tool to break inflation, but never believed in Friedman's fixed rule."
+    sources:
+      - 'Paul Volcker, Keeping At It (2018)'

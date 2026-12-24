@@ -1,0 +1,39 @@
+id: henry-adams
+name: Henry Adams
+kind: writer
+tier: 2
+born: { year: 1838 }
+died: { year: 1918 }
+origin: { place: 'Boston', modern_country: United States, coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, literature, politics]
+wikidata: Q458390
+summary: >-
+  American historian, grandson and great-grandson of presidents, who watched power from the house
+  across the square and never held any. His nine volumes on Jefferson and Madison show men with
+  principles doing the opposite of them once in office. In his Education, one of the great
+  American autobiographies, he tells his life as a series of failures to understand the modern
+  world. His letters are full of a hatred of Jews that shocked even friends.
+key_ideas:
+  - title: 'The Virgin and the dynamo'
+    text: 'One force built the cathedrals of the Middle Ages, another drives the machines of 1900, and nobody can say where the second will take us.'
+  - title: 'History runs down'
+    text: 'He tried to apply the physics of energy to history and expected it to speed up and then decay.'
+  - title: 'Office changes the man'
+    text: 'Jefferson preached a small government and bought half a continent.'
+works:
+  - { title: 'History of the United States of America (1801–1817)', date: { year: 1889 } }
+  - { title: 'Mont Saint Michel and Chartres', date: { year: 1904 } }
+  - { title: 'The Education of Henry Adams', date: { year: 1907 } }
+image:
+  file: henry-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Adams.jpg
+  license: public-domain
+  credit: William Notman
+relations:
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Showed him as a president who did in office what he had condemned out of it.'
+    sources:
+      - 'Henry Adams, History of the United States of America (1889–1891)'

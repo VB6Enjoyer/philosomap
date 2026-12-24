@@ -1,0 +1,35 @@
+id: otis-dudley-duncan
+name: Otis Dudley Duncan
+kind: sociologist
+tier: 3
+born: { year: 1921 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'Nocona, Texas',
+    modern_country: United States,
+    coordinates: { lat: 33.79, lon: -97.73 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-science, mathematics]
+wikidata: Q7108777
+summary: >-
+  American sociologist who, with Peter Blau, measured how far a father's work decides the work of
+  his son in the United States. The diagrams of arrows with numbers that he took over from
+  genetics became the common language of sociology. He later grew critical of what his colleagues
+  did with them and accused them of 'statisticism'.
+key_ideas:
+  - title: 'Path analysis'
+    text: "The road from a father's job to a son's can be split into steps, such as schooling, and each step given a weight."
+  - title: 'Statisticism'
+    text: 'A computer that fits equations to data does not do the thinking for you.'
+works:
+  - { title: 'The American Occupational Structure', date: { year: 1967 } }
+  - { title: 'Notes on Social Measurement', date: { year: 1984 } }
+relations:
+  - type: collaborated
+    target: hubert-blalock
+    confidence: documented
+    note: 'Were leaders of the same movement; Blalock printed his examples of path analysis in a reader of 1971.'
+    sources:
+      - 'Hubert M. Blalock (ed.), Causal Models in the Social Sciences (1971)'

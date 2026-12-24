@@ -1,0 +1,42 @@
+id: richard-timberlake
+name: Richard H. Timberlake
+alt_names: ['Richard Henry Timberlake Jr.']
+kind: economist
+tier: 4
+born: { year: 1922 }
+died: { year: 2020 }
+origin:
+  {
+    place: 'Steubenville, Ohio',
+    modern_country: United States,
+    coordinates: { lat: 40.36, lon: -80.63 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q7329488
+summary: >-
+  American economist who flew bombers over Germany before he studied under Milton Friedman, and
+  who wrote the history of American central banking from the documents. Congress and the courts,
+  he concluded, had given the government powers over money that the Constitution did not. He
+  argued with followers of Rothbard over whether gold or the Federal Reserve caused the crash.
+key_ideas:
+  - title: 'Central banks were not planned'
+    text: "The institutions grew step by step out of the Treasury's dealings and of emergencies."
+  - title: 'Private money works'
+    text: 'In the panics of the nineteenth century the clearing houses of the banks issued money of their own, and it helped.'
+works:
+  - { title: 'Monetary Policy in the United States', date: { year: 1993 } }
+  - { title: 'Constitutional Money', date: { year: 2013 } }
+relations:
+  - type: studied_under
+    target: milton-friedman
+    confidence: documented
+    note: 'Studied under him at Chicago.'
+    sources:
+      - 'Wikipedia, Richard Timberlake'
+  - type: critiqued
+    target: rothbard
+    confidence: documented
+    note: 'Argued that the Depression came from a doctrine about bank credit that made the Federal Reserve stand by, not from too much money in the 1920s.'
+    sources:
+      - 'Richard H. Timberlake, "Money in the 1920s and 1930s", The Freeman (1999)'

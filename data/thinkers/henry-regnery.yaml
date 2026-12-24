@@ -1,0 +1,45 @@
+id: henry-regnery
+name: Henry Regnery
+kind: entrepreneur
+tier: 3
+born: { year: 1912 }
+died: { year: 1996 }
+origin:
+  {
+    place: 'Hinsdale, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 41.8, lon: -87.94 },
+  }
+eras: [contemporary]
+schools: [traditional-conservative]
+fields: [politics, history, literature]
+wikidata: Q5727475
+summary: >-
+  American publisher who gave conservatives their books when no big house would print them.
+  Buckley's first attack on Yale and Russell Kirk's The Conservative Mind came out under his name.
+  He also printed critics of the Allied treatment of Germany and of American entry into the war,
+  some of them far to the right.
+key_ideas:
+  - title: 'Books that lose money'
+    text: 'A publisher owes something to books that ought to exist, whether they sell or not.'
+works:
+  - { title: 'Memoirs of a Dissident Publisher', date: { year: 1979 } }
+relations:
+  - type: collaborated
+    target: russell-kirk
+    confidence: documented
+    note: 'Published The Conservative Mind in 1953 and gave it its title.'
+    sources:
+      - 'Wikipedia, Henry Regnery'
+  - type: collaborated
+    target: william-f-buckley
+    confidence: documented
+    note: 'Published his attack on Yale in 1951.'
+    sources:
+      - 'Wikipedia, Henry Regnery'
+  - type: collaborated
+    target: felix-morley
+    confidence: documented
+    note: 'Worked with him on Human Events from its first years.'
+    sources:
+      - 'Wikipedia, Henry Regnery'

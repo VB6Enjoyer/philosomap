@@ -1,0 +1,38 @@
+id: william-gouge
+name: William M. Gouge
+kind: economist
+tier: 3
+born: { year: 1796 }
+died: { year: 1863 }
+origin:
+  { place: 'Philadelphia', modern_country: United States, coordinates: { lat: 39.95, lon: -75.17 } }
+eras: [nineteenth-century]
+fields: [economics]
+wikidata: Q18911770
+summary: >-
+  Editor from Philadelphia whose history of American paper money became the handbook of the
+  Jacksonians in their war against the banks. He later worked at the Treasury, where he helped to
+  plan a system that kept the government's gold out of the banks altogether.
+key_ideas:
+  - title: 'Paper money and paper rights'
+    text: 'Banks with a charter to issue notes enjoy a privilege. They make booms, then panics, and those who work for wages pay.'
+  - title: 'Separate bank and state'
+    text: 'The government should hold and pay its own coin, and give no bank its deposits.'
+works:
+  - {
+      title: 'A Short History of Paper Money and Banking in the United States',
+      date: { year: 1833 },
+    }
+relations:
+  - type: collaborated
+    target: condy-raguet
+    confidence: documented
+    note: 'Proposed with him a Treasury that keeps its own coin and uses no banks.'
+    sources:
+      - 'Wikipedia, William M. Gouge'
+  - type: collaborated
+    target: andrew-jackson
+    confidence: documented
+    note: 'Gave his party its history and its arguments on banks, and worked in the Treasury.'
+    sources:
+      - 'Wikipedia, William M. Gouge'

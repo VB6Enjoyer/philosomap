@@ -1,0 +1,44 @@
+id: elbridge-gerry
+name: Elbridge Gerry
+kind: statesman
+tier: 3
+born: { year: 1744 }
+died: { year: 1814 }
+origin:
+  {
+    place: 'Marblehead, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.5, lon: -70.86 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q219797
+summary: >-
+  Merchant from Massachusetts who signed the Declaration of Independence and then refused to sign
+  the Constitution, because it had no bill of rights. He served in the first Congress anyway and
+  helped to pass one. As governor he approved a map of voting districts bent so oddly to suit his
+  party that a newspaper compared one to a salamander, and the word gerrymander has kept his name
+  alive.
+key_ideas:
+  - title: 'Rights first'
+    text: 'A government with vague powers and no list of rights will soon find excuses.'
+  - title: 'Afraid of both ends'
+    text: 'He feared an army and an aristocracy as much as he feared the crowd.'
+image:
+  file: elbridge-gerry.jpg
+  source: https://commons.wikimedia.org/wiki/File:05_Elbridge_Gerry_3x4.jpg
+  license: public-domain
+  credit: James Bogle
+relations:
+  - type: collaborated
+    target: john-adams
+    confidence: documented
+    note: 'Was his ally in Congress and went to France for him in 1797.'
+    sources:
+      - 'Wikipedia, Elbridge Gerry'
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: 'Entered politics under his wing and wrote to him often.'
+    sources:
+      - 'Wikipedia, Elbridge Gerry'

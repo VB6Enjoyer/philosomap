@@ -1,0 +1,42 @@
+id: william-henry-chamberlin
+name: William Henry Chamberlin
+kind: writer
+tier: 3
+born: { year: 1897 }
+died: { year: 1969 }
+origin:
+  {
+    place: 'Brooklyn, New York',
+    modern_country: United States,
+    coordinates: { lat: 40.68, lon: -73.94 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q4845842
+summary: >-
+  American journalist who went to Moscow in 1922 full of hope and came home twelve years later an
+  enemy of the Soviet state, having seen the villages emptied by the famine. His history of the
+  Russian Revolution was a standard work for decades. He later held that America had won the war
+  only to hand half of Europe to Stalin.
+key_ideas:
+  - title: 'A man-made famine'
+    text: 'The hunger of 1932 and 1933 was used by the government to break the peasants.'
+  - title: 'Collectivism is one thing'
+    text: 'Communism and fascism, enemies in name, rule by the same means.'
+works:
+  - { title: "Russia's Iron Age", date: { year: 1934 } }
+  - { title: 'The Russian Revolution, 1917–1921', date: { year: 1935 } }
+  - { title: "America's Second Crusade", date: { year: 1950 } }
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Reported the famine his policy had made, after years of sympathy for the Soviet experiment.'
+    sources:
+      - 'Wikipedia, William Henry Chamberlin'
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Judged his wartime diplomacy a crusade that delivered Eastern Europe to Stalin.'
+    sources:
+      - "William Henry Chamberlin, America's Second Crusade (1950)"

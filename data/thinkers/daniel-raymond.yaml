@@ -1,0 +1,43 @@
+id: daniel-raymond
+name: Daniel Raymond
+kind: economist
+tier: 4
+born: { year: 1786 }
+died: { year: 1849 }
+origin:
+  { place: 'Connecticut', modern_country: United States, coordinates: { lat: 41.6, lon: -72.7 } }
+eras: [nineteenth-century]
+fields: [economics]
+wikidata: Q5218548
+summary: >-
+  Baltimore lawyer with too few clients who used the spare time to write the first systematic book
+  on economics by an American. Against Adam Smith he held that a nation is more than the sum of
+  its people, and that its wealth is its capacity to produce. He defended tariffs and attacked
+  paper money and slavery.
+key_ideas:
+  - title: 'National wealth is a capacity'
+    text: 'What makes a nation rich is not the goods it owns but how much work it can do and how well.'
+  - title: 'Paper adds nothing'
+    text: 'Bank notes only raise prices. Banks should hold coin for all the notes they issue.'
+works:
+  - { title: 'Thoughts on Political Economy', date: { year: 1820 } }
+relations:
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Objected that a nation is more than the sum of its people, and that bank notes do not add to its capital.'
+    sources:
+      - 'Murray N. Rothbard, The Panic of 1819 (2nd ed., 2007), p. 187'
+      - 'Wikipedia, Daniel Raymond'
+  - type: critiqued
+    target: alexander-hamilton
+    confidence: documented
+    note: "Admired him, but not his belief that bank notes increase a country's capital."
+    sources:
+      - 'Murray N. Rothbard, The Panic of 1819 (2nd ed., 2007), p. 187'
+  - type: influenced_by
+    target: hume
+    confidence: documented
+    note: 'Quoted him: more money in a country only means money worth less.'
+    sources:
+      - 'Murray N. Rothbard, The Panic of 1819 (2nd ed., 2007), p. 187'

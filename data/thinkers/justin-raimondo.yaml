@@ -1,0 +1,45 @@
+id: justin-raimondo
+name: Justin Raimondo
+kind: writer
+tier: 3
+born: { year: 1951 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'White Plains, New York',
+    modern_country: United States,
+    coordinates: { lat: 41.03, lon: -73.76 },
+  }
+eras: [contemporary]
+schools: [paleoconservative]
+fields: [history, politics]
+wikidata: Q149557
+summary: >-
+  American libertarian and gay activist who campaigned for Pat Buchanan and saw no contradiction
+  in it. He founded the site Antiwar.com, wrote against every American war for twenty years, and
+  published the first life of Murray Rothbard, his friend and teacher.
+key_ideas:
+  - title: 'Reclaiming the American right'
+    text: 'Before the Cold War the right had been against empire. Those who made it warlike came to it from the left.'
+works:
+  - { title: 'Reclaiming the American Right', date: { year: 1993 } }
+  - { title: 'An Enemy of the State: The Life of Murray N. Rothbard', date: { year: 2000 } }
+image:
+  file: justin-raimondo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Justin_Raimondo.jpg
+  license: public-domain
+  credit: Robert Bruce Livingston at en.wikipedia.org
+relations:
+  - type: influenced_by
+    target: rothbard
+    confidence: documented
+    note: 'Was his friend and wrote the first book about his life.'
+    sources:
+      - 'Murray N. Rothbard, The Irrepressible Rothbard (2000), p. 101'
+      - 'Wikipedia, Justin Raimondo'
+  - type: collaborated
+    target: pat-buchanan
+    confidence: documented
+    note: 'Campaigned for him, and Buchanan wrote the preface to his book on the lost American right.'
+    sources:
+      - 'Wikipedia, Justin Raimondo'

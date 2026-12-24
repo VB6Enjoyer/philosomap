@@ -1,0 +1,40 @@
+id: thomas-nixon-carver
+name: Thomas Nixon Carver
+kind: economist
+tier: 4
+born: { year: 1865 }
+died: { year: 1961 }
+origin:
+  {
+    place: 'Kirkville, Iowa',
+    modern_country: United States,
+    coordinates: { lat: 41.14, lon: -92.5 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [economics]
+wikidata: Q5604251
+summary: >-
+  American economist from an Iowa farm who taught at Harvard for thirty years and wrote about how
+  income is divided and about life in the country. In the 1920s he announced that workers who
+  bought shares were making a quiet revolution of their own. He wanted immigration limited so that
+  wages would rise.
+key_ideas:
+  - title: 'A revolution by savings'
+    text: 'When workers own shares the war between capital and labour is over.'
+  - title: 'Waiting costs something'
+    text: 'Interest is paid because saving hurts, at the margin.'
+works:
+  - { title: 'The Distribution of Wealth', date: { year: 1904 } }
+  - { title: 'The Present Economic Revolution in the United States', date: { year: 1925 } }
+image:
+  file: thomas-nixon-carver.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Nixon_Carver,_1935.jpg
+  license: cc-by-4.0
+  credit: Los Angeles Times
+relations:
+  - type: influenced_by
+    target: john-bates-clark
+    confidence: documented
+    note: "Built his account of wages and interest on Clark's idea of the last unit of labour and capital."
+    sources:
+      - 'T. N. Carver, The Distribution of Wealth (1904)'

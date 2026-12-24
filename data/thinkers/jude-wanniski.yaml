@@ -1,0 +1,40 @@
+id: jude-wanniski
+name: Jude Wanniski
+kind: writer
+tier: 3
+born: { year: 1936 }
+died: { year: 2005 }
+origin:
+  {
+    place: 'Pottsville, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 40.69, lon: -76.2 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q710988
+summary: >-
+  American journalist who was there when Arthur Laffer drew his curve on a napkin, and who sold it
+  to the Republican Party. He gave 'supply-side economics' its name. He told the party to be a
+  second Santa Claus: if the Democrats give out spending, the Republicans should give out tax cuts
+  and never again play the miser.
+key_ideas:
+  - title: 'The two Santa Clauses'
+    text: 'A party that only preaches thrift loses. It should compete in presents.'
+  - title: 'The people know'
+    text: 'Voters as a whole are wiser than any expert, and the job of a politician is to find out what they want.'
+works:
+  - { title: 'The Way the World Works', date: { year: 1978 } }
+relations:
+  - type: collaborated
+    target: arthur-laffer
+    confidence: documented
+    note: 'Made his curve famous and carried it to the leaders of the Republican Party.'
+    sources:
+      - 'Wikipedia, Jude Wanniski'
+  - type: influenced_by
+    target: robert-mundell
+    confidence: documented
+    note: 'Took from him the mix of tax cuts and a currency tied to gold.'
+    sources:
+      - 'Jude Wanniski, "The Mundell-Laffer Hypothesis", The Public Interest 39 (1975)'

@@ -1,0 +1,38 @@
+id: oliver-ellsworth
+name: Oliver Ellsworth
+kind: statesman
+tier: 4
+born: { year: 1745 }
+died: { year: 1807 }
+origin:
+  {
+    place: 'Windsor, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.85, lon: -72.64 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q515858
+summary: >-
+  Connecticut lawyer who defended the equal vote of states at the convention of 1787 and wrote the
+  law that built the federal courts in 1789. He was the third chief justice of the United States.
+key_ideas:
+  - title: 'Partly national, partly federal'
+    text: 'The people are represented in one house and the states in the other.'
+  - title: 'One set of courts for federal law'
+    text: 'State courts may judge most cases, but the last word on federal law belongs to federal judges.'
+works:
+  - { title: 'Letters from a Landholder', date: { year: 1787 } }
+image:
+  file: oliver-ellsworth.jpg
+  source: https://commons.wikimedia.org/wiki/File:OliverEllsworth.jpg
+  license: public-domain
+  credit: U.S. Senate
+relations:
+  - type: collaborated
+    target: roger-sherman
+    confidence: documented
+    note: 'Seconded him in the demand for an equal vote of the states.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty, vol. 5: The New Republic (2019), p. 160'
+      - 'Wikipedia, Oliver Ellsworth'

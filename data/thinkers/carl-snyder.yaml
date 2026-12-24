@@ -1,0 +1,35 @@
+id: carl-snyder
+name: Carl Snyder
+kind: economist
+tier: 4
+born: { year: 1869 }
+died: { year: 1946 }
+origin:
+  {
+    place: 'Cedar Falls, Iowa',
+    modern_country: United States,
+    coordinates: { lat: 42.53, lon: -92.45 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [economics]
+wikidata: Q5040826
+summary: >-
+  American science journalist who taught himself statistics and ran the research work of the New
+  York Federal Reserve under Benjamin Strong. He measured trade and prices, and wanted credit to
+  grow by a fixed share each year. Late in life he wrote a long defence of capitalism as the maker
+  of modern wealth.
+key_ideas:
+  - title: 'A steady four per cent'
+    text: 'Trade grows at a stable rate over the decades, so credit should be made to grow at the same rate.'
+  - title: 'Capital does it'
+    text: 'Wages rose with the machines that savers paid for. Trade unions and laws had little to do with it.'
+works:
+  - { title: 'Capitalism the Creator', date: { year: 1940 } }
+relations:
+  - type: collaborated
+    target: benjamin-strong
+    confidence: documented
+    note: 'Ran the statistics of the New York bank under him; they quarrelled and respected each other.'
+    sources:
+      - 'Murray N. Rothbard, A History of Money and Banking in the United States (2002), p. 420'
+      - 'Wikipedia, Carl Snyder'
