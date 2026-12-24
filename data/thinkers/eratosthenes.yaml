@@ -1,0 +1,33 @@
+id: eratosthenes
+name: 'Eratosthenes'
+kind: scientist
+tier: 2
+born: { year: -276, circa: true }
+died: { year: -194, circa: true }
+origin: { place: 'Cyrene', modern_country: 'Libya', coordinates: { lat: 32.82, lon: 21.86 } }
+eras: [hellenistic]
+schools: [alexandrian-school]
+fields: [natural-philosophy, mathematics, history]
+wikidata: Q43182
+summary: >-
+  Greek scholar who headed the library of Alexandria and measured the size of the earth by comparing shadows in two cities. He gave geography its name, drew a grid over the known world, found a method to sift out prime numbers and tried to put Greek history on fixed dates.
+key_ideas:
+  - title: 'The measure of the earth'
+    text: 'The difference in the angle of the noon sun at two places a known distance apart gives the size of the whole globe.'
+  - title: 'The sieve'
+    text: 'Strike out the multiples of each number in turn, and only the primes remain.'
+works:
+  - { title: 'On the Measurement of the Earth' }
+  - { title: 'Geographica' }
+image:
+  file: eratosthenes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eratosthenes.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: traditional
+    note: 'Learned Stoicism from him at Athens, according to Strabo, if only for a short time.'
+    sources:
+      - 'Wikipedia, Eratosthenes'

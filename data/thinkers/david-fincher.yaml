@@ -1,0 +1,45 @@
+id: david-fincher
+name: 'David Fincher'
+kind: artist
+tier: 2
+born: { year: 1962 }
+origin:
+  { place: 'Denver', modern_country: 'United States', coordinates: { lat: 39.74, lon: -104.99 } }
+eras: [contemporary]
+fields: [visual-arts]
+wikidata: Q184903
+summary: >-
+  American director of cold, exact films about obsession. Fight Club, from the novel by Chuck Palahniuk, failed at the box office and became a cult, read as satire of male violence by some and as a call to it by others.
+key_ideas:
+  - title: 'Control shows the loss of control'
+    text: 'A camera that never shakes makes the collapse of the people it watches all the more frightening.'
+works:
+  - { title: 'Seven', date: { year: 1995 } }
+  - { title: 'Fight Club', date: { year: 1999 } }
+  - { title: 'Zodiac', date: { year: 2007 } }
+  - { title: 'The Social Network', date: { year: 2010 } }
+image:
+  file: david-fincher.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Fincher_(2012)_3.jpg
+  license: cc-by-2.0
+  credit: Elen Nivrae from Paris, France
+relations:
+  - type: collaborated
+    target: chuck-palahniuk
+    confidence: documented
+    note: 'Filmed his novel Fight Club in 1999.'
+    sources:
+      - 'Slavoj Žižek, Jorge Alemán and César Rendueles, Arte, ideología y capitalismo (Círculo de Bellas Artes, 2008), pdf p. 65'
+      - 'Wikipedia, Chuck Palahniuk'
+  - type: influenced_by
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Lists him among his main influences.'
+    sources:
+      - 'Wikipedia, David Fincher'
+  - type: influenced_by
+    target: stanley-kubrick
+    confidence: documented
+    note: 'Lists him among his main influences.'
+    sources:
+      - 'Wikipedia, David Fincher'

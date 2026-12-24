@@ -1,0 +1,35 @@
+id: justinian-i
+name: 'Justinian I'
+alt_names: ['Justinian the Great']
+kind: statesman
+tier: 1
+born: { year: 482 }
+died: { year: 565 }
+origin:
+  { place: 'Tauresium', modern_country: 'North Macedonia', coordinates: { lat: 41.99, lon: 21.43 } }
+eras: [late-antiquity]
+fields: [law, politics, philosophy-of-religion]
+wikidata: Q41866
+summary: >-
+  Eastern Roman emperor who won back Italy and North Africa for a time, built Hagia Sophia and had a thousand years of Roman law sorted into one body, on which the civil law of Europe was later built. He would not allow faiths other than that of his church, and his decree of 529 is traditionally held to have ended the school of Athens.
+key_ideas:
+  - title: 'One body of law'
+    text: 'Clear away what is out of date and contradictory, and let one code, one digest and one textbook hold the whole law.'
+  - title: 'Arms and laws'
+    text: 'The majesty of an emperor should be adorned with arms and armed with laws.'
+works:
+  - { title: 'Codex Justinianus', date: { year: 529 } }
+  - { title: 'Digest', date: { year: 533 } }
+  - { title: 'Institutes', date: { year: 533 } }
+image:
+  file: justinian-i.jpg
+  source: https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg
+  license: cc-by-sa-4.0
+  credit: Petar Milošević
+relations:
+  - type: influenced_by
+    target: ulpian
+    confidence: documented
+    note: 'Had the Digest compiled. About a third of its text comes from Ulpian.'
+    sources:
+      - 'Wikipedia, Ulpian'

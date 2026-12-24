@@ -1,0 +1,41 @@
+id: walter-hill
+name: 'Walter Hill'
+kind: artist
+tier: 4
+born: { year: 1942 }
+origin:
+  {
+    place: 'Long Beach, California',
+    modern_country: 'United States',
+    coordinates: { lat: 33.77, lon: -118.19 },
+  }
+eras: [contemporary]
+fields: [visual-arts]
+wikidata: Q350422
+summary: >-
+  American director and writer of lean action films, who says that all his films are Westerns at heart. The Warriors moves the retreat of Xenophon's Greeks to the subway of New York, with a street gang fighting its way home to Coney Island.
+key_ideas:
+  - title: 'Character is what people do'
+    text: 'Leave out the back story; under pressure, actions say who someone is.'
+works:
+  - { title: 'The Warriors', date: { year: 1979 } }
+  - { title: '48 Hrs.', date: { year: 1982 } }
+image:
+  file: walter-hill.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Hill_1137_(cropped).jpg
+  license: cc-by-sa-3.0
+  credit: Harald Bischoff
+relations:
+  - type: influenced_by
+    target: xenophon
+    confidence: documented
+    note: "Filmed a novel that moves Xenophon's march of the Ten Thousand to the gangs of New York."
+    sources:
+      - 'Slavoj Žižek, Jorge Alemán and César Rendueles, Arte, ideología y capitalismo (Círculo de Bellas Artes, 2008), pdf p. 63'
+      - 'Wikipedia, The Warriors (film)'
+  - type: collaborated
+    target: ridley-scott
+    confidence: scholarly
+    note: 'Produced his Alien.'
+    sources:
+      - 'Wikipedia, Walter Hill (director)'

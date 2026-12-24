@@ -1,0 +1,36 @@
+id: seth-ward
+name: 'Seth Ward'
+kind: scientist
+tier: 4
+born: { year: 1617 }
+died: { year: 1689 }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-religion, mathematics]
+wikidata: Q326763
+summary: >-
+  English astronomer at Oxford and later bishop of Exeter and Salisbury. He defended the universities against those who called them useless, and attacked the philosophy of Hobbes as a danger to religion.
+key_ideas:
+  - title: 'The universities defended'
+    text: 'Oxford already teaches the new science; its critics do not know what goes on there.'
+works:
+  - { title: 'Vindiciae academiarum', date: { year: 1654 } }
+  - { title: 'In Thomae Hobbii philosophiam exercitatio epistolica', date: { year: 1656 } }
+image:
+  file: seth-ward.jpg
+  source: https://commons.wikimedia.org/wiki/File:Seth_Ward_by_John_Greenhill.jpg
+  license: public-domain
+  credit: John Greenhill
+relations:
+  - type: debated
+    target: hobbes
+    confidence: documented
+    note: 'Disputed with him for years, offended like his fellow professor Wallis by what Leviathan said of the universities.'
+    sources:
+      - 'Thomas Hobbes, Leviatán (Spanish edition of Leviathan, Fondo de Cultura Económica), pdf p. 15'
+      - 'Wikipedia, Seth Ward (bishop of Salisbury)'
+  - type: collaborated
+    target: john-wallis
+    confidence: documented
+    note: 'Taught beside him at Oxford and joined him against Hobbes.'
+    sources:
+      - 'Wikipedia, Seth Ward (bishop of Salisbury)'

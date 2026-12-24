@@ -1,0 +1,42 @@
+id: louis-xiv
+name: 'Louis XIV'
+kind: statesman
+tier: 1
+born: { year: 1638 }
+died: { year: 1715 }
+origin:
+  {
+    place: 'Saint-Germain-en-Laye',
+    modern_country: 'France',
+    coordinates: { lat: 48.9, lon: 2.09 },
+  }
+eras: [early-modern]
+fields: [politics, visual-arts]
+wikidata: Q7742
+summary: >-
+  King of France for seventy-two years, the model of the absolute ruler. He drew the nobles to Versailles, paid for Molière, Racine and Lully, and wore out his kingdom with wars. In 1685 he took away the rights of the Protestants, and some two hundred thousand fled.
+key_ideas:
+  - title: 'The king governs himself'
+    text: 'After Mazarin he took no chief minister: orders came from the king, and glory went to him.'
+  - title: 'One faith'
+    text: 'A single law and a single religion make a strong kingdom, he believed, at whatever price.'
+works:
+  - { title: 'Edict of Fontainebleau', date: { year: 1685 } }
+image:
+  file: louis-xiv.jpg
+  source: https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg
+  license: public-domain
+  credit: Hyacinthe Rigaud
+relations:
+  - type: collaborated
+    target: jean-baptiste-colbert
+    confidence: documented
+    note: 'Put the finances, trade and navy of the kingdom in his hands.'
+    sources:
+      - 'Wikipedia, Louis XIV'
+  - type: collaborated
+    target: jean-racine
+    confidence: documented
+    note: 'Was his patron.'
+    sources:
+      - 'Wikipedia, Louis XIV'

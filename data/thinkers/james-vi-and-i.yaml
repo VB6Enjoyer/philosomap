@@ -1,0 +1,39 @@
+id: james-vi-and-i
+name: 'James VI and I'
+alt_names: ['James I of England']
+kind: statesman
+tier: 2
+born: { year: 1566 }
+died: { year: 1625 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -3.2 } }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q79972
+summary: >-
+  King of Scotland and then also of England, who wanted to join the two into one state and was refused. A scholar on the throne, he wrote on the divine right of kings, against tobacco and on how to detect witches, and called for the English Bible that bears his name.
+key_ideas:
+  - title: 'The divine right of kings'
+    text: "Kings are God's lieutenants on earth and were there before parliaments and laws; they answer to him alone."
+works:
+  - { title: 'Daemonologie', date: { year: 1597 } }
+  - { title: 'The True Law of Free Monarchies', date: { year: 1598 } }
+  - { title: 'Basilikon Doron', date: { year: 1599 } }
+image:
+  file: james-vi-and-i.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_de_Critz_-_James_VI_and_I,_1566_-_1625._King_of_Scotland_1567_-_1625._King_of_England_and_Ireland_1603_-_1625_-_PG_561_-_National_Galleries_of_Scotland.jpg
+  license: public-domain
+  credit: John de Critz; National Galleries Scotland
+relations:
+  - type: studied_under
+    target: george-buchanan
+    confidence: documented
+    note: 'Was taught by him as a boy, with regular beatings.'
+    sources:
+      - 'Wikipedia, James VI and I'
+  - type: critiqued
+    target: george-buchanan
+    confidence: documented
+    note: 'Denounced the writings of his former tutor, who had said that kings may be resisted.'
+    sources:
+      - 'Wikipedia, James VI and I'

@@ -1,0 +1,50 @@
+id: pliny-the-younger
+name: 'Pliny the Younger'
+kind: writer
+tier: 3
+born: { year: 61 }
+died: { year: 113, circa: true }
+origin: { place: 'Como', modern_country: 'Italy', coordinates: { lat: 45.81, lon: 9.08 } }
+eras: [roman-imperial]
+fields: [literature, law, politics]
+wikidata: Q168707
+summary: >-
+  Roman lawyer and official, nephew and adopted son of the elder Pliny, who published his own letters as literature. They tell of the eruption of Vesuvius, and of how, as governor in Asia Minor, he asked the emperor what to do with the Christians.
+key_ideas:
+  - title: 'The good emperor'
+    text: 'Praise of a just ruler can teach later ones what is expected of them.'
+works:
+  - { title: 'Panegyricus Traiani', date: { year: 100 } }
+  - { title: 'Epistulae' }
+relations:
+  - type: studied_under
+    target: quintilian
+    confidence: documented
+    note: 'Was taught rhetoric by him at Rome.'
+    sources:
+      - 'Wikipedia, Quintilian'
+      - 'Wikipedia, Pliny the Younger'
+  - type: studied_under
+    target: pliny-the-elder
+    confidence: documented
+    note: 'Was his nephew, was adopted in his will and told the story of his death under Vesuvius.'
+    sources:
+      - 'Wikipedia, Pliny the Younger'
+  - type: collaborated
+    target: tacitus
+    confidence: documented
+    note: 'Was his friend, and wrote him the two letters on the eruption of Vesuvius.'
+    sources:
+      - 'Wikipedia, Pliny the Younger'
+  - type: collaborated
+    target: trajan
+    confidence: documented
+    note: 'Served him as a magistrate and asked him in letters how to treat the Christians.'
+    sources:
+      - 'Wikipedia, Pliny the Younger'
+  - type: collaborated
+    target: suetonius
+    confidence: documented
+    note: 'Helped him buy a small estate and spoke for him to the emperor.'
+    sources:
+      - 'Wikipedia, Suetonius'

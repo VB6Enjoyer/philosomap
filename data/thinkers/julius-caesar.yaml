@@ -1,0 +1,45 @@
+id: julius-caesar
+name: 'Julius Caesar'
+alt_names: ['Gaius Julius Caesar']
+kind: statesman
+tier: 1
+born: { year: -100 }
+died: { year: -44 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic, roman-imperial]
+fields: [politics, history, rhetoric]
+wikidata: Q1048
+summary: >-
+  Roman general and politician who conquered Gaul, at a cost that ancient writers put at a million dead, crossed the Rubicon against his own state and made himself dictator for life. Senators stabbed him to death to save the republic, and hastened its end. His own account of his wars is a model of plain prose.
+key_ideas:
+  - title: 'Clemency as policy'
+    text: 'Pardon the defeated, and arm yourself with mercy and generosity.'
+  - title: 'The story told by the winner'
+    text: 'He speaks of himself in the third person and lets the facts, as he chooses them, plead his cause.'
+works:
+  - { title: 'Commentaries on the Gallic War', date: { year: -50, circa: true } }
+  - { title: 'Commentaries on the Civil War', date: { year: -46, circa: true } }
+image:
+  file: julius-caesar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg
+  license: public-domain
+  credit: Ángel M. Felicísimo
+relations:
+  - type: critiqued
+    target: sulla
+    confidence: documented
+    note: "Refused as a young man to divorce his wife on the dictator's order."
+    sources:
+      - 'Wikipedia, Julius Caesar'
+  - type: influenced_by
+    target: sulla
+    confidence: scholarly
+    note: 'Followed his example of marching on Rome to take power.'
+    sources:
+      - 'Wikipedia, Sulla'
+  - type: critiqued
+    target: cato-the-younger
+    confidence: documented
+    note: "Answered Cicero's praise of the dead Cato with a pamphlet against him."
+    sources:
+      - 'Wikipedia, Cato the Younger'

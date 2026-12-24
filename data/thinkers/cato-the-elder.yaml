@@ -1,0 +1,43 @@
+id: cato-the-elder
+name: 'Cato the Elder'
+alt_names: ['Marcus Porcius Cato', 'Cato the Censor']
+kind: statesman
+tier: 2
+born: { year: -234 }
+died: { year: -149 }
+origin: { place: 'Tusculum', modern_country: 'Italy', coordinates: { lat: 41.8, lon: 12.71 } }
+eras: [hellenistic]
+fields: [politics, history, ethics]
+wikidata: Q180081
+summary: >-
+  Roman farmer, soldier and censor who fought luxury and Greek fashions, and yet learned Greek himself. He wrote the first history of Rome in Latin and a hard-headed book on farming that advises selling off old slaves. He ended his speeches by asking for the destruction of Carthage.
+key_ideas:
+  - title: 'The old ways'
+    text: 'Rome became great by thrift, hard work and discipline, and foreign polish will undo it.'
+works:
+  - { title: 'De agri cultura', date: { year: -160, circa: true } }
+  - { title: 'Origines' }
+image:
+  file: cato-the-elder.jpg
+  source: https://commons.wikimedia.org/wiki/File:Patrizio_Torlonia.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: hannibal
+    confidence: documented
+    note: 'Fought in the war against him as a young man.'
+    sources:
+      - 'Wikipedia, Cato the Elder'
+  - type: critiqued
+    target: carneades
+    confidence: documented
+    note: 'Urged the senate to send him home, since he found his ideas dangerous.'
+    sources:
+      - 'Wikipedia, Cato the Elder'
+  - type: collaborated
+    target: polybius
+    confidence: documented
+    note: 'Helped to win the release of the Greek hostages, Polybius among them.'
+    sources:
+      - 'Wikipedia, Cato the Elder'

@@ -1,0 +1,38 @@
+id: arrian
+name: 'Arrian'
+kind: writer
+tier: 3
+born: { year: 86, circa: true }
+died: { year: 160, circa: true }
+origin: { place: 'Nicomedia', modern_country: 'Turkey', coordinates: { lat: 40.77, lon: 29.92 } }
+eras: [roman-imperial]
+schools: [stoic]
+fields: [history, ethics]
+wikidata: Q31845
+summary: >-
+  Greek from Bithynia who rose to be consul and governor under Hadrian. As a young man he wrote down the lessons of his teacher Epictetus, without which we would hardly know him. Later he wrote the most trusted account of the campaigns of Alexander.
+key_ideas:
+  - title: 'Sources weighed'
+    text: 'Where two men who were there agree, he takes them as true; where they differ, he chooses and says so.'
+works:
+  - { title: 'Discourses of Epictetus', date: { year: 108, circa: true } }
+  - { title: 'The Anabasis of Alexander' }
+relations:
+  - type: studied_under
+    target: epictetus
+    confidence: documented
+    note: 'Attended his lectures at Nicopolis and wrote them down. Nearly all we know of Epictetus comes through him.'
+    sources:
+      - 'Wikipedia, Arrian'
+  - type: influenced_by
+    target: xenophon
+    confidence: documented
+    note: 'Called himself the second Xenophon.'
+    sources:
+      - 'Wikipedia, Arrian'
+  - type: influenced_by
+    target: alexander-the-great
+    confidence: documented
+    note: 'Wrote the best surviving account of his campaigns.'
+    sources:
+      - 'Wikipedia, Arrian'

@@ -1,0 +1,39 @@
+id: hadrian
+name: 'Hadrian'
+kind: statesman
+tier: 2
+born: { year: 76 }
+died: { year: 138 }
+origin: { place: 'Italica', modern_country: 'Spain', coordinates: { lat: 37.44, lon: -6.04 } }
+eras: [roman-imperial]
+fields: [politics, law, visual-arts]
+wikidata: Q1427
+summary: >-
+  Emperor who gave up conquest, walled the frontiers and spent half his reign travelling through his lands. A lover of Greek culture, he had the praetor's law put into final form and rebuilt the Pantheon. His war against the Jewish revolt of Bar Kokhba laid Judaea waste.
+key_ideas:
+  - title: 'Limits to empire'
+    text: 'Better to hold and order what can be defended than to grasp for more.'
+image:
+  file: hadrian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg
+  license: public-domain
+  credit: Marie-Lan Nguyen
+relations:
+  - type: collaborated
+    target: arrian
+    confidence: documented
+    note: 'Was his friend, made him a senator and gave him the command of Cappadocia.'
+    sources:
+      - 'Wikipedia, Arrian'
+  - type: influenced_by
+    target: epictetus
+    confidence: scholarly
+    note: 'Is said to have heard his lectures at Nicopolis before he became emperor.'
+    sources:
+      - 'Wikipedia, Hadrian'
+  - type: collaborated
+    target: trajan
+    confidence: documented
+    note: 'Was his ward and followed him as emperor.'
+    sources:
+      - 'Wikipedia, Hadrian'

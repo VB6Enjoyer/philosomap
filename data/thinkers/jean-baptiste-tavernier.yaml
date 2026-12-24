@@ -1,0 +1,29 @@
+id: jean-baptiste-tavernier
+name: 'Jean-Baptiste Tavernier'
+kind: writer
+tier: 4
+born: { year: 1605 }
+died: { year: 1689 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [history, economics]
+wikidata: Q145030
+summary: >-
+  French gem merchant who made six journeys to Persia and India and sold Louis XIV the great blue diamond from which the Hope Diamond was cut. His travel book describes mines, roads, coins and courts with a trader's eye.
+key_ideas:
+  - title: 'What a merchant sees'
+    text: 'Prices, weights and tolls tell as much of a kingdom as its palaces.'
+works:
+  - { title: 'Les Six Voyages', date: { year: 1676 } }
+image:
+  file: jean-baptiste-tavernier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Tavernier.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: louis-xiv
+    confidence: documented
+    note: 'Sold him the great blue diamond in 1668, and was made a noble.'
+    sources:
+      - 'Wikipedia, Jean-Baptiste Tavernier'

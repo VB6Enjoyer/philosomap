@@ -1,0 +1,48 @@
+id: julian-the-apostate
+name: 'Julian the Apostate'
+kind: statesman
+tier: 2
+born: { year: 331, circa: true }
+died: { year: 363 }
+origin:
+  { place: 'Constantinople', modern_country: 'Turkey', coordinates: { lat: 41.01, lon: 28.98 } }
+eras: [late-antiquity]
+schools: [neoplatonist]
+fields: [philosophy-of-religion, politics, ethics]
+wikidata: Q33941
+summary: >-
+  The last pagan emperor, brought up a Christian and won over to the old gods by Neoplatonist teachers. In less than two years he tried to give paganism priests and charities like those of the church, and forbade Christians to teach the classics. He was killed in Persia.
+key_ideas:
+  - title: 'Against the Galileans'
+    text: 'Christians, he wrote, left both the Greeks and the Jews and kept the worst of each.'
+  - title: 'Tolerance as a weapon'
+    text: 'Leave all sects free, and they will tear one another apart.'
+works:
+  - { title: 'Against the Galileans', date: { year: 362, circa: true } }
+  - { title: 'The Caesars', date: { year: 362 } }
+  - { title: 'Misopogon', date: { year: 363 } }
+image:
+  file: julian-the-apostate.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Julian_the_Apostate,_Sirmium.jpg
+  license: cc-by-sa-4.0
+  credit: ANS
+relations:
+  - type: critiqued
+    target: constantine-the-great
+    confidence: documented
+    note: 'Mocked his uncle in The Caesars as a lover of pleasure who turned to Christ to be washed of his crimes.'
+    sources:
+      - 'Montesquieu, El espíritu de las leyes, vol. II (Spanish edition of The Spirit of the Laws, 1906), pdf p. 167'
+      - 'Wikipedia, Julian (emperor)'
+  - type: influenced_by
+    target: iamblichus
+    confidence: documented
+    note: 'Learned his Neoplatonism from teachers who followed Iamblichus.'
+    sources:
+      - 'Wikipedia, Julian (emperor)'
+  - type: influenced_by
+    target: marcus-aurelius
+    confidence: documented
+    note: 'Looked up to him as an ideal ruler.'
+    sources:
+      - 'Wikipedia, Julian (emperor)'

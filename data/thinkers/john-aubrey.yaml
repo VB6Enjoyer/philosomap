@@ -1,0 +1,35 @@
+id: john-aubrey
+name: 'John Aubrey'
+kind: writer
+tier: 3
+born: { year: 1626 }
+died: { year: 1697 }
+origin:
+  {
+    place: 'Kington St Michael',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.5, lon: -2.14 },
+  }
+eras: [early-modern]
+fields: [history, literature]
+wikidata: Q356317
+summary: >-
+  English antiquary who saw that the stones of Avebury were an ancient temple and collected folklore when no one else did. His short lives of his contemporaries, full of gossip and told as if over a drink, include a long and loving one of his friend Hobbes.
+key_ideas:
+  - title: 'Save the small things'
+    text: 'The minute facts of a life, which grave historians leave out, will one day be what people want to know.'
+works:
+  - { title: 'Brief Lives' }
+  - { title: 'Monumenta Britannica' }
+image:
+  file: john-aubrey.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Aubrey.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: hobbes
+    confidence: documented
+    note: 'Met him as a schoolboy in the house of a teacher they had both had, and later wrote his life in Brief Lives.'
+    sources:
+      - 'Wikipedia, John Aubrey'

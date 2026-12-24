@@ -26,14 +26,8 @@ Ties taken from these books carry no page numbers.
 
 - Murray Rothbard, _Conceived in Liberty_, volumes I to IV (24; volume V was read)
 
-### Politics and history
-
-- Montesquieu, _El espíritu de las leyes_, volumes II (42) and I (39)
-- Thomas Hobbes, _Leviatán_ (28)
-
 ### Philosophy, mind, science and culture
 
-- Slavoj Žižek, _Arte, ideología y capitalismo_ (12)
 - Max Stirner, _Escritos menores_ (11)
 
 ### Probably not needed

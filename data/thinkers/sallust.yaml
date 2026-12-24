@@ -1,0 +1,38 @@
+id: sallust
+name: 'Sallust'
+kind: writer
+tier: 2
+born: { year: -86, circa: true }
+died: { year: -35, circa: true }
+origin: { place: "L'Aquila", modern_country: 'Italy', coordinates: { lat: 42.35, lon: 13.39 } }
+eras: [hellenistic, roman-imperial]
+fields: [history, politics]
+wikidata: Q7170
+summary: >-
+  Roman politician of Caesar's party who, after a scandal over his governorship in Africa, retired to write history. In a short, rough style he told how Rome, once Carthage was gone, lost its virtue to greed and ambition.
+key_ideas:
+  - title: 'Fear of the enemy'
+    text: 'Rome kept its discipline while it feared Carthage; when that fear was gone, luxury and faction ruined it.'
+  - title: 'Greed and ambition'
+    text: 'First the lust for power grew, then the lust for money, and from these came every evil.'
+works:
+  - { title: 'The Conspiracy of Catiline', date: { year: -41, circa: true } }
+  - { title: 'The Jugurthine War', date: { year: -41, circa: true } }
+image:
+  file: sallust.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salluste_(cropped).jpg
+  license: public-domain
+  credit: Philippe Trière d'après «Maréchal»
+relations:
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'Was his supporter, served him in the civil war and governed Africa for him.'
+    sources:
+      - 'Wikipedia, Sallust'
+  - type: influenced_by
+    target: thucydides
+    confidence: documented
+    note: 'Took from him his terse style and his dark view of what civil strife does to people.'
+    sources:
+      - 'Wikipedia, Sallust'

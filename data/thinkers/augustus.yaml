@@ -1,0 +1,68 @@
+id: augustus
+name: 'Augustus'
+alt_names: ['Octavian']
+kind: statesman
+tier: 1
+born: { year: -63 }
+died: { year: 14 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [roman-imperial]
+fields: [politics, law]
+wikidata: Q1405
+summary: >-
+  The first Roman emperor, adopted heir of Caesar, who won the civil wars and then ruled for forty years under the forms of the old republic. He gave Rome peace, and laws meant to push its people into marriage and children. He banished his own daughter under them.
+key_ideas:
+  - title: 'Power under old names'
+    text: 'Let the offices, the senate and the votes remain, and hold all that matters in one hand.'
+  - title: 'Laws for morals'
+    text: 'Rewards for parents and penalties for the unmarried should fill the state again with citizens.'
+works:
+  - { title: 'Res Gestae Divi Augusti', date: { year: 14 } }
+image:
+  file: augustus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta_(inv._2290).jpg
+  license: cc-by-sa-4.0
+  credit: Joel Bellviure
+relations:
+  - type: collaborated
+    target: virgil
+    confidence: documented
+    note: 'Was his patron. The Aeneid promises Rome an empire without end.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: collaborated
+    target: horace
+    confidence: documented
+    note: 'Was praised by him in an ode for the conquest of the Alps.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: critiqued
+    target: ovid
+    confidence: documented
+    note: 'Banished him to the Black Sea and had his books banned.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: collaborated
+    target: livy
+    confidence: documented
+    note: 'Was praised in his history of Rome, which was still written with some independence.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: collaborated
+    target: cicero
+    confidence: documented
+    note: 'Was helped by his speeches against Antony, and then agreed to put him on the list of those to be killed.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'Was his great-nephew and adopted heir, and took power in his name.'
+    sources:
+      - 'Wikipedia, Augustus'
+  - type: collaborated
+    target: tiberius
+    confidence: documented
+    note: 'Made him his heir, after two adopted grandsons were dead.'
+    sources:
+      - 'Wikipedia, Tiberius'

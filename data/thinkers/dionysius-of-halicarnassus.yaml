@@ -1,0 +1,33 @@
+id: dionysius-of-halicarnassus
+name: 'Dionysius of Halicarnassus'
+kind: writer
+tier: 3
+born: { year: -60, circa: true }
+died: { year: -7, circa: true }
+origin:
+  { place: 'Halicarnassus', modern_country: 'Turkey', coordinates: { lat: 37.04, lon: 27.42 } }
+eras: [roman-imperial]
+fields: [history, rhetoric]
+wikidata: Q26204
+summary: >-
+  Greek teacher of rhetoric who settled in Rome under Augustus and spent over twenty years on a history of the city from its myths to the first war with Carthage. He wanted to show Greek readers that the Romans were Greeks by origin and deserved to rule.
+key_ideas:
+  - title: 'Rome as a Greek city'
+    text: 'The founders of Rome came from Greece, so that obeying Rome is no surrender to barbarians.'
+  - title: 'Imitation of the best'
+    text: 'A writer learns by studying and rivalling the great Attic models, not by copying one of them.'
+works:
+  - { title: 'Roman Antiquities', date: { year: -7, circa: true } }
+  - { title: 'On the Arrangement of Words' }
+image:
+  file: dionysius-of-halicarnassus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dionigi_di_Alicarnasso.jpg
+  license: public-domain
+  credit: Rados (inc.)
+relations:
+  - type: critiqued
+    target: thucydides
+    confidence: documented
+    note: 'Examined his way of writing in an essay and in a letter to a friend.'
+    sources:
+      - 'Wikipedia, Dionysius of Halicarnassus'

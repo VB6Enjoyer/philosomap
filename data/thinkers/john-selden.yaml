@@ -1,0 +1,36 @@
+id: john-selden
+name: 'John Selden'
+kind: writer
+tier: 2
+born: { year: 1584 }
+died: { year: 1654 }
+origin:
+  { place: 'Salvington', modern_country: 'United Kingdom', coordinates: { lat: 50.83, lon: -0.4 } }
+eras: [early-modern]
+schools: [modern-natural-law]
+fields: [law, history, politics]
+wikidata: Q735697
+summary: >-
+  English lawyer and scholar of astonishing learning, in Hebrew law above all, whom Milton called the chief of learned men in the land. As a member of Parliament he went to prison for its rights. Against Grotius he argued that a nation can own the sea.
+key_ideas:
+  - title: 'The closed sea'
+    text: 'Waters can be held and ruled like land, as law and long usage show.'
+  - title: 'Agreements must be kept'
+    text: "Without the duty to keep one's contract, backed by God, there is no obligation at all."
+works:
+  - { title: 'Titles of Honour', date: { year: 1614 } }
+  - { title: 'The History of Tithes', date: { year: 1618 } }
+  - { title: 'Mare Clausum', date: { year: 1635 } }
+  - { title: 'De Jure Naturali et Gentium', date: { year: 1640 } }
+image:
+  file: john-selden.jpg
+  source: https://commons.wikimedia.org/wiki/File:John-Selden-David-Wilkins-Joannis-Seldeni-jurisconsulti-Opera_omnia_MG_0668.tif
+  license: public-domain
+  credit: George Vertue / Peter Lely; Peace Palace Library
+relations:
+  - type: critiqued
+    target: grotius
+    confidence: documented
+    note: "Answered The Free Sea with The Closed Sea, which defends England's claim to its waters."
+    sources:
+      - 'Wikipedia, John Selden'

@@ -1,0 +1,31 @@
+id: juvenal
+name: 'Juvenal'
+kind: writer
+tier: 3
+born: { year: 55, circa: true }
+died: { year: 128, circa: true }
+origin: { place: 'Aquino', modern_country: 'Italy', coordinates: { lat: 41.49, lon: 13.7 } }
+eras: [roman-imperial]
+fields: [literature, ethics]
+wikidata: Q193800
+summary: >-
+  Roman satirist who said that it was hard not to write satire in such a city. His sixteen angry poems go after the rich, foreigners, women and the vain wishes of everyone. Bread and circuses, and the question of who will guard the guardians, come from him.
+key_ideas:
+  - title: 'Bread and circuses'
+    text: 'A people that once gave out commands and legions now wishes for only two things, food and games.'
+  - title: 'A sound mind in a sound body'
+    text: 'That is the one thing worth praying for; the rest harms those who get it.'
+works:
+  - { title: 'Satires', date: { year: 127, circa: true } }
+image:
+  file: juvenal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juvenal_portrait.jpg
+  license: public-domain
+  credit: S. H. Gimber
+relations:
+  - type: influenced_by
+    target: horace
+    confidence: documented
+    note: 'Writes in the tradition of Roman satire that runs from Lucilius through Horace.'
+    sources:
+      - 'Wikipedia, Juvenal'

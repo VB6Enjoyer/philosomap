@@ -1,0 +1,30 @@
+id: elizabeth-i
+name: 'Elizabeth I'
+kind: statesman
+tier: 1
+born: { year: 1533 }
+died: { year: 1603 }
+origin:
+  { place: 'Greenwich', modern_country: 'United Kingdom', coordinates: { lat: 51.48, lon: 0.0 } }
+eras: [renaissance]
+fields: [politics, philosophy-of-religion]
+wikidata: Q7207
+summary: >-
+  Queen of England for forty-four years, well taught in the classics by Roger Ascham. She settled a Protestant church with room for doubt, avoided marriage as a tool and a trap, had her cousin Mary of Scotland beheaded and saw off the Armada. In Ireland her wars brought famine.
+key_ideas:
+  - title: 'No windows into souls'
+    text: "Outward conformity is enough for the peace of the realm; what people think is their own affair. The phrase is Francis Bacon's, of her policy."
+works:
+  - { title: 'Tilbury speech', date: { year: 1588 } }
+image:
+  file: elizabeth-i.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elizabeth1England.jpg
+  license: public-domain
+  credit: Attributed to William Segar / Attributed to George Gower / Formerly attributed to Nicholas Hilliard
+relations:
+  - type: studied_under
+    target: roger-ascham
+    confidence: documented
+    note: 'Had him as a teacher, who thought that learning should be a pleasure.'
+    sources:
+      - 'Wikipedia, Elizabeth I'

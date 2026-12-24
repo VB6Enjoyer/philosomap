@@ -1,0 +1,38 @@
+id: john-bramhall
+name: 'John Bramhall'
+kind: theologian
+tier: 3
+born: { year: 1594 }
+died: { year: 1663 }
+origin:
+  { place: 'Pontefract', modern_country: 'United Kingdom', coordinates: { lat: 53.69, lon: -1.31 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, metaphysics, politics]
+wikidata: Q429749
+summary: >-
+  Anglican bishop of Derry and later archbishop of Armagh. In exile in Paris he argued with Hobbes about free will before the Marquess of Newcastle; the papers were printed without leave and grew into a quarrel of books that lasted for years.
+key_ideas:
+  - title: 'True liberty'
+    text: 'If all our acts are fixed beforehand, praise, blame, law and prayer lose their sense.'
+works:
+  - { title: 'A Defence of True Liberty', date: { year: 1655 } }
+  - { title: 'The Catching of Leviathan', date: { year: 1658 } }
+image:
+  file: john-bramhall.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abp_John_Bramhall.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: hobbes
+    confidence: documented
+    note: 'Argued with Hobbes in Paris about liberty and necessity. The two answered each other in print from 1654.'
+    sources:
+      - 'Wikipedia, John Bramhall'
+      - 'Wikipedia, Thomas Hobbes'
+  - type: collaborated
+    target: william-cavendish
+    confidence: documented
+    note: 'Fled abroad with him in July 1644, after the defeat at Marston Moor.'
+    sources:
+      - 'Wikipedia, John Bramhall'

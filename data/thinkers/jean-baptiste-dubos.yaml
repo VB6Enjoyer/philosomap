@@ -1,0 +1,42 @@
+id: jean-baptiste-dubos
+name: 'Jean-Baptiste Dubos'
+alt_names: ['Abbé Du Bos']
+kind: writer
+tier: 3
+born: { year: 1670 }
+died: { year: 1742 }
+origin: { place: 'Beauvais', modern_country: 'France', coordinates: { lat: 49.43, lon: 2.08 } }
+eras: [early-modern]
+fields: [aesthetics, history, politics]
+wikidata: Q432585
+summary: >-
+  French churchman, diplomat and secretary of the French Academy. In aesthetics he put feeling above rules and said that the public judges better than the critics. In history he argued that the Franks came into Gaul as allies of Rome, not as conquerors, so that the nobility had no right of conquest.
+key_ideas:
+  - title: 'Art as an escape from boredom'
+    text: 'People seek paintings and tragedies because they need to be moved, and art moves them without the pain that real passions leave.'
+  - title: 'No conquest of Gaul'
+    text: 'The Frankish kings took over the powers of the emperors, and the nobles later stole them from king and people.'
+works:
+  - { title: 'Critical Reflections on Poetry and Painting', date: { year: 1719 } }
+  - {
+      title: "Histoire critique de l'établissement de la monarchie française",
+      date: { year: 1734 },
+    }
+image:
+  file: jean-baptiste-dubos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Du_bos.jpg
+  license: public-domain
+  credit: Charles-Étienne Gaucher; Archive.org
+relations:
+  - type: collaborated
+    target: locke
+    confidence: documented
+    note: 'Became his close friend on his travels.'
+    sources:
+      - 'Wikipedia, Jean-Baptiste Dubos'
+  - type: collaborated
+    target: bayle
+    confidence: documented
+    note: 'Knew him from his travels as an envoy.'
+    sources:
+      - 'Wikipedia, Jean-Baptiste Dubos'

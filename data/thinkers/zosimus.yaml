@@ -1,0 +1,28 @@
+id: zosimus
+name: 'Zosimus'
+kind: writer
+tier: 4
+floruit: { year: 500, circa: true }
+eras: [late-antiquity]
+fields: [history]
+wikidata: Q226858
+summary: >-
+  Greek official in Constantinople and one of the last pagan historians. He set out to do for the fall of Rome what Polybius had done for its rise, and laid the blame on Constantine and the emperors who left the old gods.
+key_ideas:
+  - title: 'The gods and the fall'
+    text: 'While Rome kept its ancient rites it grew; when it dropped them it began to fall.'
+works:
+  - { title: 'New History', date: { year: 500, circa: true } }
+relations:
+  - type: critiqued
+    target: constantine-the-great
+    confidence: documented
+    note: 'Blamed him for leaving the old gods, and with it for the fall of Rome.'
+    sources:
+      - 'Wikipedia, Zosimus (historian)'
+  - type: influenced_by
+    target: polybius
+    confidence: documented
+    note: 'Tells how Rome lost its empire, as Polybius had told how it won it.'
+    sources:
+      - 'Wikipedia, Zosimus (historian)'

@@ -1,0 +1,38 @@
+id: eusebius
+name: 'Eusebius of Caesarea'
+kind: theologian
+tier: 2
+born: { year: 260, circa: true }
+died: { year: 339 }
+origin:
+  { place: 'Caesarea Maritima', modern_country: 'Israel', coordinates: { lat: 32.5, lon: 34.89 } }
+eras: [late-antiquity]
+fields: [history, philosophy-of-religion]
+wikidata: Q142999
+summary: >-
+  Bishop of Caesarea and the first historian of the church, who copied into his books letters and documents that are lost elsewhere. He saw in the conversion of Constantine the fulfilment of God's plan, and gave the Christian empire its first theory.
+key_ideas:
+  - title: 'One God, one emperor'
+    text: 'As there is one ruler in heaven, so there should be one on earth, who copies the rule of the Word.'
+works:
+  - { title: 'Ecclesiastical History', date: { year: 324, circa: true } }
+  - { title: 'Chronicle' }
+  - { title: 'Life of Constantine', date: { year: 337, circa: true } }
+image:
+  file: eusebius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eusebius_of_Caesarea_Rabbula_Gospels_Icon.jpg
+  license: public-domain
+  credit: Unknown, the art is from the 6th Century AD
+relations:
+  - type: influenced_by
+    target: origen
+    confidence: documented
+    note: "Was formed at Caesarea, in the school that kept Origen's library."
+    sources:
+      - 'Wikipedia, Eusebius'
+  - type: collaborated
+    target: constantine-the-great
+    confidence: documented
+    note: "Wrote the emperor's Life after his death."
+    sources:
+      - 'Wikipedia, Eusebius'

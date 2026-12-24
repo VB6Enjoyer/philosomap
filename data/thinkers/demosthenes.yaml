@@ -1,0 +1,45 @@
+id: demosthenes
+name: 'Demosthenes'
+kind: statesman
+tier: 2
+born: { year: -384 }
+died: { year: -322 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [rhetoric, politics]
+wikidata: Q117253
+summary: >-
+  The most admired orator of Athens, who trained himself out of a weak voice and wrote speeches for the courts. For years he warned his fellow citizens that Philip of Macedon meant to end their freedom. After the defeat he stayed in opposition, and took poison when the Macedonians came for him.
+key_ideas:
+  - title: 'Freedom needs effort'
+    text: 'A free city that leaves its defence to hired men and its money to festivals has already begun to lose its freedom.'
+  - title: 'Tyrants and republics'
+    text: 'A free people and a despot next door can have no lasting peace, for each is a threat to the other.'
+works:
+  - { title: 'Philippics', date: { year: -351 } }
+  - { title: 'On the False Embassy', date: { year: -343 } }
+  - { title: 'On the Crown', date: { year: -330 } }
+image:
+  file: demosthenes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Demosthenes_orator_Louvre.jpg
+  license: cc-by-sa-2.5
+  credit: Copy of Polyeuktos; Eric Gaba (Sting), July 2005
+relations:
+  - type: studied_under
+    target: isocrates
+    confidence: contested
+    note: "Is named by some scholars as his student. Others say he only had copies of the teacher's rules."
+    sources:
+      - 'Wikipedia, Demosthenes'
+  - type: critiqued
+    target: philip-ii-of-macedon
+    confidence: documented
+    note: "Spent his career warning the Athenians against Philip's growing power, in the speeches called Philippics."
+    sources:
+      - 'Wikipedia, Demosthenes'
+  - type: critiqued
+    target: alexander-the-great
+    confidence: documented
+    note: "Took a leading part in the revolt of Athens after Philip's death, and helped plan another."
+    sources:
+      - 'Wikipedia, Demosthenes'

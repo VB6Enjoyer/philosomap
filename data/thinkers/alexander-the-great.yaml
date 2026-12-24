@@ -1,0 +1,42 @@
+id: alexander-the-great
+name: 'Alexander the Great'
+alt_names: ['Alexander III of Macedon']
+kind: statesman
+tier: 1
+born: { year: -356 }
+died: { year: -323 }
+origin: { place: 'Pella', modern_country: 'Greece', coordinates: { lat: 40.76, lon: 22.52 } }
+eras: [classical-greek, hellenistic]
+fields: [politics]
+wikidata: Q8409
+summary: >-
+  King of Macedon who, before he died at thirty-two, had conquered the Persian empire as far as India. A pupil of Aristotle, he founded cities that spread Greek speech and learning over the East. He also razed Thebes and Tyre, sold their people into slavery and killed a friend in a drunken rage.
+key_ideas:
+  - title: 'One people out of two'
+    text: 'He took Persian dress and Persian wives, and wanted Macedonians and Persians to rule together.'
+  - title: 'Cities as anchors'
+    text: 'Colonies along the roads hold an empire together better than garrisons.'
+image:
+  file: alexander-the-great.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: cyrus-the-great
+    confidence: documented
+    note: "Admired him from Xenophon's book, and had the guards of his robbed tomb put to death."
+    sources:
+      - 'Wikipedia, Alexander the Great'
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'Had him as a tutor until he was sixteen, and learned from him to love Homer.'
+    sources:
+      - 'Wikipedia, Alexander the Great'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: "Carried with him on campaign the Iliad with Aristotle's notes."
+    sources:
+      - 'Wikipedia, Alexander the Great'

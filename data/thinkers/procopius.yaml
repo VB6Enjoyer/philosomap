@@ -1,0 +1,33 @@
+id: procopius
+name: 'Procopius of Caesarea'
+kind: writer
+tier: 2
+born: { year: 500, circa: true }
+died: { year: 565, circa: true }
+origin:
+  { place: 'Caesarea Maritima', modern_country: 'Israel', coordinates: { lat: 32.5, lon: 34.89 } }
+eras: [late-antiquity]
+fields: [history, politics]
+wikidata: Q186153
+summary: >-
+  The chief historian of the age of Justinian, who followed the general Belisarius in his wars. He praised the emperor in public and wrote a secret book, found only centuries later, in which Justinian and Theodora appear as demons in human form.
+key_ideas:
+  - title: 'The two faces of power'
+    text: 'The public history and the secret one tell the same reign; what the first cannot say shows how the second came to be written.'
+works:
+  - { title: 'History of the Wars', date: { year: 551, circa: true } }
+  - { title: 'Secret History', date: { year: 550, circa: true } }
+  - { title: 'On Buildings' }
+relations:
+  - type: critiqued
+    target: justinian-i
+    confidence: documented
+    note: 'Praised his buildings in one book, and filled the Secret History with scandal about him.'
+    sources:
+      - 'Wikipedia, Procopius'
+  - type: influenced_by
+    target: thucydides
+    confidence: documented
+    note: 'Wrote his history of the wars on the model of Thucydides.'
+    sources:
+      - 'Wikipedia, Procopius'

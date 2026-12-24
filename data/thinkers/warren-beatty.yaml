@@ -1,0 +1,35 @@
+id: warren-beatty
+name: 'Warren Beatty'
+kind: artist
+tier: 3
+born: { year: 1937 }
+origin:
+  {
+    place: 'Richmond, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.54, lon: -77.44 },
+  }
+eras: [contemporary]
+fields: [visual-arts, politics]
+wikidata: Q95030
+summary: >-
+  American actor, director and Democrat who used his fame to make a three-hour Hollywood film about the Communist John Reed, in the first year of Ronald Reagan, and won an Oscar for directing it.
+key_ideas:
+  - title: 'Politics through a love story'
+    text: 'A mass audience will sit through a revolution if two people in it love each other.'
+works:
+  - { title: 'Bonnie and Clyde', date: { year: 1967 } }
+  - { title: 'Reds', date: { year: 1981 } }
+  - { title: 'Bulworth', date: { year: 1998 } }
+image:
+  file: warren-beatty.jpg
+  source: https://commons.wikimedia.org/wiki/File:Warren_Beatty.jpg
+  license: cc-by-sa-2.0
+  credit: Kingkongphoto
+relations:
+  - type: influenced_by
+    target: john-reed
+    confidence: documented
+    note: 'Wrote, directed and acted the life of Reed in Reds.'
+    sources:
+      - 'Wikipedia, Warren Beatty'

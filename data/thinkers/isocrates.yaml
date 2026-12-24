@@ -1,0 +1,45 @@
+id: isocrates
+name: 'Isocrates'
+kind: writer
+tier: 2
+born: { year: -436 }
+died: { year: -338 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [rhetoric, politics]
+wikidata: Q221182
+summary: >-
+  Athenian teacher of rhetoric who ran the most successful school of his day, and a rival of Plato over what education is for. He held that to speak well is to think well, and urged the Greeks to stop fighting one another and turn together against Persia.
+key_ideas:
+  - title: 'Speech makes us human'
+    text: 'The power to persuade one another let people leave the life of beasts, found cities and make laws.'
+  - title: 'Sound opinion over exact science'
+    text: 'In human affairs no certain knowledge exists, so education should train good judgement.'
+works:
+  - { title: 'Against the Sophists', date: { year: -390, circa: true } }
+  - { title: 'Panegyricus', date: { year: -380, circa: true } }
+  - { title: 'Antidosis', date: { year: -353, circa: true } }
+image:
+  file: isocrates.jpg
+  source: https://commons.wikimedia.org/wiki/File:Isocrates_pushkin.jpg
+  license: cc-by-sa-3.0
+  credit: shakko
+relations:
+  - type: studied_under
+    target: gorgias
+    confidence: traditional
+    note: 'Is said to have studied with him, though the reports may reflect later opinion.'
+    sources:
+      - 'Wikipedia, Isocrates'
+  - type: debated
+    target: plato
+    confidence: scholarly
+    note: 'Ran a rival school at Athens and meant by philosophy the training of citizens in speech and judgement, not the study of abstract things.'
+    sources:
+      - 'Wikipedia, Isocrates'
+  - type: influenced_by
+    target: philip-ii-of-macedon
+    confidence: documented
+    note: 'Called on Philip to unite the Greeks and lead them against Persia.'
+    sources:
+      - 'Wikipedia, Isocrates'
