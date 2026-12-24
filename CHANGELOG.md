@@ -199,6 +199,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Arranging the network map takes about a third of the time when building the site, and thinkers sit in new places on it (`src/data/layout.ts`).
+- Bell Hooks's name is capitalized (`data/thinkers/bell-hooks.yaml`). The small letters she chose for it are kept as an alternative name.
 - Alvin Plantinga's entry gives the year of his death, 2026 (`data/thinkers/alvin-plantinga.yaml`).
 - A Menu button beside the search shows and hides the map tools on every screen (`src/Controls.tsx`, `src/menu.ts`, `src/styles.css`), so the toolbar need not cover the map. Below 1024 pixels wide the tools start hidden. On phones the menu, with the page links, opens as a sheet over the top of the map with larger buttons, and closes when you pick something, tap Close or press Escape; on wider screens it stays open until you hide it.
 
