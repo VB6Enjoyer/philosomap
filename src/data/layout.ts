@@ -20,6 +20,11 @@ import type { GraphEdge, Position, Thinker } from './schema.ts';
 const LAYOUT_ITERATIONS = 500;
 /** Higher than ForceAtlas2's default so labels of neighbouring thinkers do not collide. */
 const SCALING_RATIO = 12;
+/**
+ * How roughly ForceAtlas2 treats far-off crowds as one node; only large maps use it.
+ * Twice the default halves the time and places thinkers about as well.
+ */
+const BARNES_HUT_THETA = 1;
 /** Starting x spreads thinkers by date so the layout begins roughly chronological. */
 const YEARS_PER_UNIT = 10;
 /** Starting y comes from the ID, so it is deterministic but not correlated with anything. */
@@ -43,17 +48,14 @@ const MAX_OVERLAP_PASSES = 5000;
  */
 const SEPARATION_SLACK = 1.001;
 /**
- * How far a node may move before its listed neighbours are looked up again, as a
- * share of the most room any pair needs. Only speed depends on it: a smaller share
- * means shorter lists, made more often.
+ * The map is enlarged this much before nodes are pushed apart. A crowded middle can
+ * only be pushed clear by shoving everyone round it, over thousands of passes; given
+ * room from the start, linked thinkers also stay closer. Too much leaves the map wider
+ * than a phone can show, which a dataset test guards against.
  */
-const LISTED_REACH_SHARE = 0.25;
-
-/**
- * Squared distances this many times the squared room needed are out of reach whatever
- * the rounding, which spares most pairs the slow, exact Math.hypot.
- */
-const CLEARLY_APART = 1.000001;
+const SPREAD_BEFORE_PUSHING = 1.3;
+/** Pushes overlapping nodes further than needed, since their neighbours soon push back. */
+const PUSH_STRENGTH = 1.5;
 
 type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
 
@@ -108,8 +110,8 @@ export function computeLayout(
 /**
  * Pushes apart nodes that would overlap on screen, given each node's drawn radius,
  * at the zoom where the map first draws both of them (see spacingFactor). Each
- * overlapping pair moves apart along the line between them, half the missing
- * distance each, until no pair overlaps. Deterministic: pairs are visited in ID order.
+ * overlapping pair moves apart along the line between them, each as far as the other,
+ * until no pair overlaps. Deterministic: pairs are visited in ID order.
  *
  * Room is measured at a fixed `unitsPerPixel`, not against the map's size as it
  * grows: measured that way, a map dense to its edges needs more room the further
@@ -121,61 +123,41 @@ function removeOverlaps(
   unitsPerPixel: number,
 ): Record<string, Position> {
   const ids = Object.keys(positions).sort();
-  const nodes: NodeArrays = {
-    x: Float64Array.from(ids, (id) => positions[id]!.x),
-    y: Float64Array.from(ids, (id) => positions[id]!.y),
-    tier: ids.map((id) => tiers.get(id) ?? 0),
-  };
-  const { x, y, tier } = nodes;
+  const x = Float64Array.from(ids, (id) => positions[id]!.x * SPREAD_BEFORE_PUSHING);
+  const y = Float64Array.from(ids, (id) => positions[id]!.y * SPREAD_BEFORE_PUSHING);
+  const tier = ids.map((id) => tiers.get(id) ?? 0);
   const roomByTiers = roomNeededByTiers(tier, unitsPerPixel);
+  const mostRoomByTier = roomByTiers.map((room) => Math.max(...room));
 
-  // Hardly any of the pairs are close enough to touch, so each pass visits only those
-  // listed as near. A node that strays too far for its listings to be trusted is looked
-  // up again at once, so every push is the one that comparing all pairs would make. This
-  // loop runs for thousands of passes and is most of the time a build takes, so it
-  // allocates nothing.
-  const reach = LISTED_REACH_SHARE * Math.max(0, ...roomByTiers.flat());
-  let neighbours = listNeighbours(nodes, roomByTiers, reach);
-  let relistedCount = 0;
+  // This loop runs for thousands of passes and is most of the time a build takes, so it
+  // compares each node only with those in the grid cells round it. A node pushed into
+  // reach meanwhile is met in the next pass: the last one, where nothing moves, misses none.
+  const grid = new NodeGrid(x, y, Math.min(...mostRoomByTier.filter((room) => room > 0)));
+  const near: number[] = [];
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
-    // Looking a node up again never drops a pair, so the lists are made afresh now and then.
-    if (relistedCount > ids.length) {
-      neighbours = listNeighbours(nodes, roomByTiers, reach);
-      relistedCount = 0;
-    }
     let moved = false;
     for (let first = 0; first < ids.length; first++) {
       const roomByTier = roomByTiers[tier[first]!]!;
-      const near = neighbours.lists[first]!;
-      for (let nearIndex = 0; nearIndex < near.length; nearIndex++) {
-        const second = near[nearIndex]!;
+      grid.listLaterNodes(first, mostRoomByTier[tier[first]!]!, near);
+      for (const second of near) {
         const needed = roomByTier[tier[second]!]!;
         const dx = x[second]! - x[first]!;
         if (dx >= needed || -dx >= needed) continue;
         const dy = y[second]! - y[first]!;
         if (dy >= needed || -dy >= needed) continue;
-        if (dx * dx + dy * dy > needed * needed * CLEARLY_APART) continue;
-        const distance = Math.hypot(dx, dy);
+        const distance = Math.sqrt(dx * dx + dy * dy);
         if (distance >= needed) continue;
         // Nodes on the very same spot are separated along x.
         const unitX = distance > 0 ? dx / distance : 1;
         const unitY = distance > 0 ? dy / distance : 0;
-        const push = (needed * SEPARATION_SLACK - distance) / 2;
+        const push = ((needed * SEPARATION_SLACK - distance) / 2) * PUSH_STRENGTH;
         x[first]! -= unitX * push;
         y[first]! -= unitY * push;
         x[second]! += unitX * push;
         y[second]! += unitY * push;
+        grid.update(first);
+        grid.update(second);
         moved = true;
-        if (hasStrayed(second, nodes, neighbours, reach)) {
-          relistNode(second, nodes, neighbours, roomByTiers, reach);
-          relistedCount++;
-        }
-        if (hasStrayed(first, nodes, neighbours, reach)) {
-          relistNode(first, nodes, neighbours, roomByTiers, reach);
-          relistedCount++;
-          // The list being visited may have gained nodes before this one, whose turn has passed.
-          nearIndex = near.indexOf(second);
-        }
       }
     }
     if (!moved) break;
@@ -183,82 +165,83 @@ function removeOverlaps(
   return Object.fromEntries(ids.map((id, index) => [id, { x: x[index]!, y: y[index]! }]));
 }
 
-/** The nodes' places and tiers, by index: flat arrays, since they are read billions of times. */
-interface NodeArrays {
-  x: Float64Array;
-  y: Float64Array;
-  tier: readonly number[];
-}
-
-interface Neighbours {
-  /** For each node, the later nodes that could come to overlap it, in order. */
-  lists: number[][];
-  /** Where each node was when it was last looked up. */
-  listedX: Float64Array;
-  listedY: Float64Array;
-}
-
-/**
- * Lists the pairs that could overlap before either node moves further than `reach`
- * from where it is now: those no further apart than the room they need plus the
- * distance both could cover towards each other.
- */
-function listNeighbours(
-  { x, y, tier }: NodeArrays,
-  roomByTiers: readonly (readonly number[])[],
-  reach: number,
-): Neighbours {
-  const lists = tier.map((firstTier, first) => {
-    const roomByTier = roomByTiers[firstTier]!;
-    const near: number[] = [];
-    for (let second = first + 1; second < tier.length; second++) {
-      const limit = roomByTier[tier[second]!]! + 2 * reach;
-      if (Math.abs(x[second]! - x[first]!) < limit && Math.abs(y[second]! - y[first]!) < limit) {
-        near.push(second);
-      }
-    }
-    return near;
-  });
-  return { lists, listedX: x.slice(), listedY: y.slice() };
-}
-
-/**
- * Looks up again, from where it is now, which nodes could come to overlap one node,
- * and adds the pairs not listed yet, keeping each list in order.
- */
-function relistNode(
-  node: number,
-  { x, y, tier }: NodeArrays,
-  { lists, listedX, listedY }: Neighbours,
-  roomByTiers: readonly (readonly number[])[],
-  reach: number,
-): void {
-  const roomByTier = roomByTiers[tier[node]!]!;
-  listedX[node] = x[node]!;
-  listedY[node] = y[node]!;
-  for (let other = 0; other < tier.length; other++) {
-    if (other === node) continue;
-    const limit = roomByTier[tier[other]!]! + 2 * reach;
-    if (Math.abs(listedX[other]! - listedX[node]!) >= limit) continue;
-    if (Math.abs(listedY[other]! - listedY[node]!) >= limit) continue;
-    insertInOrder(lists[Math.min(node, other)]!, Math.max(node, other));
-  }
-}
-
-/** Adds a number to an ascending list, unless it is there already. */
+/** Adds a number to an ascending list. */
 function insertInOrder(list: number[], value: number): void {
   let place = list.length;
-  while (place > 0 && list[place - 1]! > value) place--;
-  if (list[place - 1] !== value) list.splice(place, 0, value);
+  list.push(value);
+  while (place > 0 && list[place - 1]! > value) {
+    list[place] = list[place - 1]!;
+    place--;
+  }
+  list[place] = value;
 }
 
-function hasStrayed(
-  node: number,
-  { x, y }: NodeArrays,
-  { listedX, listedY }: Neighbours,
-  reach: number,
-): boolean {
-  return Math.abs(x[node]! - listedX[node]!) > reach || Math.abs(y[node]! - listedY[node]!) > reach;
+/** A prime far above the rows a map has. Cells sharing a key cost time only: callers check distances. */
+const CELL_KEY_STRIDE = 8191;
+
+/** Nodes sorted into square cells, to find those near a node without trying them all. */
+class NodeGrid {
+  private readonly x: Float64Array;
+  private readonly y: Float64Array;
+  private readonly cellSize: number;
+  private readonly cells = new Map<number, number[]>();
+  /** The key of the cell each node is in. */
+  private readonly keys: number[] = [];
+
+  /** `x` and `y` are read again on every update, so the caller may change them in place. */
+  constructor(x: Float64Array, y: Float64Array, cellSize: number) {
+    this.x = x;
+    this.y = y;
+    this.cellSize = cellSize;
+    x.forEach((nodeX, node) => {
+      const key = this.keyAt(this.cellAlong(nodeX), this.cellAlong(y[node]!));
+      this.keys.push(key);
+      this.addToCell(key, node);
+    });
+  }
+
+  /** Moves a node to the cell it is in now. */
+  update(node: number): void {
+    const key = this.keyAt(this.cellAlong(this.x[node]!), this.cellAlong(this.y[node]!));
+    const oldKey = this.keys[node]!;
+    if (key === oldKey) return;
+    const oldCell = this.cells.get(oldKey)!;
+    oldCell.splice(oldCell.indexOf(node), 1);
+    this.keys[node] = key;
+    this.addToCell(key, node);
+  }
+
+  /**
+   * Fills `found` with the nodes after `node` in every cell within `distance` of it, in
+   * order: taken cell by cell, pushes would all lean one way and drag linked nodes apart.
+   */
+  listLaterNodes(node: number, distance: number, found: number[]): void {
+    found.length = 0;
+    const lastColumn = this.cellAlong(this.x[node]! + distance);
+    const lastRow = this.cellAlong(this.y[node]! + distance);
+    for (let column = this.cellAlong(this.x[node]! - distance); column <= lastColumn; column++) {
+      for (let row = this.cellAlong(this.y[node]! - distance); row <= lastRow; row++) {
+        const cell = this.cells.get(this.keyAt(column, row));
+        if (!cell) continue;
+        for (const other of cell) if (other > node) insertInOrder(found, other);
+      }
+    }
+  }
+
+  private cellAlong(coordinate: number): number {
+    return Math.floor(coordinate / this.cellSize);
+  }
+
+  /** Kept to a small integer, which Map looks up fastest. */
+  private keyAt(column: number, row: number): number {
+    return (column * CELL_KEY_STRIDE + row) | 0;
+  }
+
+  private addToCell(key: number, node: number): void {
+    const cell = this.cells.get(key);
+    if (cell) cell.push(node);
+    else this.cells.set(key, [node]);
+  }
 }
 
 /** The distance two nodes must keep, in layout units, looked up as `[one tier][the other]`. */
@@ -394,7 +377,11 @@ function layOutGroup(graph: Graph, ids: string[]): Record<string, Position> {
   if (group.size > 0) {
     forceAtlas2.assign(group, {
       iterations: LAYOUT_ITERATIONS,
-      settings: { ...forceAtlas2.inferSettings(group), scalingRatio: SCALING_RATIO },
+      settings: {
+        ...forceAtlas2.inferSettings(group),
+        scalingRatio: SCALING_RATIO,
+        barnesHutTheta: BARNES_HUT_THETA,
+      },
     });
   }
   const positions: Record<string, Position> = {};
