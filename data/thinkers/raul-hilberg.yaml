@@ -1,0 +1,35 @@
+id: raul-hilberg
+name: Raul Hilberg
+kind: writer
+tier: 2
+born: { year: 1926 }
+died: { year: 2007 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q213553
+summary: >-
+  Austrian-born American scholar who founded the study of the Holocaust. From the files of
+  railways, ministries and offices he showed that the murder of the Jews needed almost the whole
+  of German administration. Publishers turned his book down for years. His harsh words on the
+  Jewish councils caused lasting dispute.
+key_ideas:
+  - title: 'A machinery of destruction'
+    text: 'Definition, seizure, concentration and killing followed one another as steps of paperwork, each small enough for an ordinary clerk.'
+works:
+  - { title: 'The Destruction of the European Jews', date: { year: 1961 } }
+  - { title: 'Perpetrators, Victims, Bystanders', date: { year: 1992 } }
+relations:
+  - type: studied_under
+    target: franz-neumann
+    confidence: documented
+    note: 'Wrote his thesis under Neumann, who warned him that the subject would be the end of his career.'
+    sources:
+      - 'Wikipedia, Raul Hilberg'
+  - type: critiqued
+    target: daniel-goldhagen
+    confidence: documented
+    note: 'Held that hatred of Jews cannot explain the Holocaust by itself, since it was fiercer in eastern Europe, and that scholars had wiped Goldhagen off the map.'
+    sources:
+      - 'Wikipedia, Raul Hilberg'
+      - 'Wikipedia, Daniel Goldhagen'

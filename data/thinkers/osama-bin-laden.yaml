@@ -1,0 +1,38 @@
+id: osama-bin-laden
+name: Osama bin Laden
+kind: statesman
+tier: 3
+born: { year: 1957 }
+died: { year: 2011 }
+origin: { place: 'Riyadh', modern_country: Saudi Arabia, coordinates: { lat: 24.71, lon: 46.68 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q1317
+summary: >-
+  Saudi millionaire's son who founded al-Qaeda and ordered the attacks of 11 September 2001, which
+  killed almost three thousand people. He declared American civilians to be targets like soldiers,
+  against the teaching of most Muslim scholars. American commandos killed him in Pakistan.
+key_ideas:
+  - title: 'War on the far enemy'
+    text: 'To bring down the rulers of Muslim countries one must first strike the power that keeps them in place.'
+works:
+  - { title: 'Declaration of war against the United States', date: { year: 1996 } }
+image:
+  file: osama-bin-laden.jpg
+  source: https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg
+  license: cc-by-sa-3.0
+  credit: Hamid Mir; Canada Free Press (archive)
+relations:
+  - type: studied_under
+    target: abdullah-azzam
+    confidence: documented
+    note: 'Studied under Azzam in Jeddah and followed him to Pakistan to support the war in Afghanistan.'
+    sources:
+      - 'Wikipedia, Osama bin Laden'
+      - 'Wikipedia, Abdullah Yusuf Azzam'
+  - type: influenced_by
+    target: qutb
+    confidence: documented
+    note: 'Read Qutb at university.'
+    sources:
+      - 'Wikipedia, Osama bin Laden'

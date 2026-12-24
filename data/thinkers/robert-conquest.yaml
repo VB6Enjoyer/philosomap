@@ -1,0 +1,66 @@
+id: robert-conquest
+name: Robert Conquest
+kind: writer
+tier: 3
+born: { year: 1917 }
+died: { year: 2015 }
+origin:
+  {
+    place: 'Great Malvern',
+    modern_country: United Kingdom,
+    coordinates: { lat: 52.11, lon: -2.33 },
+  }
+eras: [contemporary]
+fields: [history, politics, literature]
+wikidata: Q379628
+summary: >-
+  British historian and poet, briefly a communist in his youth, whose book on Stalin's purges set
+  out their scale when much of the Western left still played it down. He then wrote the history of
+  the famine in Ukraine. His death tolls were disputed, and he worked for a time in a Foreign
+  Office unit for propaganda against communism.
+key_ideas:
+  - title: 'The terror was the system'
+    text: 'The purges were not an excess: hostages, confessions and denunciation were how Stalin ruled.'
+  - title: 'Those who looked away'
+    text: 'Intellectuals who praised the Soviet Union had the evidence at hand and chose not to see it.'
+works:
+  - { title: 'The Great Terror', date: { year: 1968 } }
+  - { title: 'The Harvest of Sorrow', date: { year: 1986 } }
+  - { title: 'Stalin: Breaker of Nations', date: { year: 1991 } }
+image:
+  file: robert-conquest.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Conquest_(cropped).jpg
+  license: cc0
+  credit: Rob C. Croes (ANEFO); Wikimedia Commons
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Set out the scale of the purges and the man-made famine, against those who still doubted them.'
+    sources:
+      - 'Wikipedia, Robert Conquest'
+      - 'Simon Sebag Montefiore, Llamadme Stalin (Spanish edition of Young Stalin)'
+  - type: critiqued
+    target: beatrice-webb
+    confidence: documented
+    note: 'Names the Webbs among the Western writers who were duped by Stalin or made excuses for him.'
+    sources:
+      - 'Wikipedia, Robert Conquest'
+  - type: critiqued
+    target: george-bernard-shaw
+    confidence: documented
+    note: 'Names Shaw among the Western writers who were duped by Stalin or made excuses for him.'
+    sources:
+      - 'Wikipedia, Robert Conquest'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Names Sartre among the Western writers who were duped by Stalin or made excuses for him.'
+    sources:
+      - 'Wikipedia, Robert Conquest'
+  - type: critiqued
+    target: eric-hobsbawm
+    confidence: documented
+    note: 'Attacked his history of the century as blind to communism; Hobsbawm praised The Great Terror all the same.'
+    sources:
+      - 'Wikipedia, Robert Conquest'

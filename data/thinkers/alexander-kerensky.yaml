@@ -1,0 +1,37 @@
+id: alexander-kerensky
+name: Alexander Kerensky
+kind: statesman
+tier: 3
+born: { year: 1881 }
+died: { year: 1970 }
+origin:
+  {
+    place: 'Simbirsk (now Ulyanovsk)',
+    modern_country: Russia,
+    coordinates: { lat: 54.32, lon: 48.4 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [politics]
+wikidata: Q48211
+summary: >-
+  Russian lawyer who headed the Provisional Government between the two revolutions of 1917. He
+  kept Russia in the war, fell out with his own commander, Kornilov, and was overthrown by the
+  Bolsheviks. His father had been Lenin's headmaster. He lived in exile for more than fifty years.
+key_ideas:
+  - title: 'Freedom before the peace'
+    text: 'Russia should become a republic by an elected assembly, and stand by its allies until then.'
+works:
+  - { title: 'The Catastrophe', date: { year: 1927 } }
+  - { title: "Russia and History's Turning Point", date: { year: 1965 } }
+image:
+  file: alexander-kerensky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexandre_Fiodorovitch_Kerenski,_1881-1970_(cropped).jpg
+  license: public-domain
+  credit: Wide World Photos
+relations:
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Overthrown by Lenin, whose family his own had known in Simbirsk, he spent his exile denouncing the coup.'
+    sources:
+      - 'Wikipedia, Alexander Kerensky'

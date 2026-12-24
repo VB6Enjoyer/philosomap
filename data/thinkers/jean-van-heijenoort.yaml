@@ -1,0 +1,47 @@
+id: jean-van-heijenoort
+name: Jean van Heijenoort
+kind: mathematician
+tier: 3
+born: { year: 1912 }
+died: { year: 1986 }
+origin: { place: 'Creil', modern_country: France, coordinates: { lat: 49.26, lon: 2.48 } }
+eras: [contemporary]
+fields: [logic, mathematics, history]
+wikidata: Q449711
+summary: >-
+  Trotsky's secretary and bodyguard for seven years, from Turkey to Mexico, and later one of the
+  leading historians of mathematical logic. His anthology From Frege to Gödel made the founding
+  papers of modern logic available in English. He gave up politics in the 1940s, having lost his
+  belief in the mission of the proletariat.
+key_ideas:
+  - title: 'Logic as calculus and logic as language'
+    text: 'Boole treats logic as a calculation that can be reinterpreted at will; Frege treats it as a universal language outside which one cannot step.'
+works:
+  - { title: 'From Frege to Gödel', date: { year: 1967 } }
+  - { title: 'With Trotsky in Exile', date: { year: 1978 } }
+relations:
+  - type: collaborated
+    target: trotsky
+    confidence: documented
+    note: 'Came to Prinkipo in October 1932 and was his chief assistant for seven years.'
+    sources:
+      - 'Robert Service, Trotsky: una biografía (Spanish edition), pdf pp. 456, 495'
+      - 'Wikipedia, Jean van Heijenoort'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: 'Made Frege the starting point of modern logic in the title and the order of his anthology.'
+    sources:
+      - 'Wikipedia, Jean van Heijenoort'
+  - type: influenced_by
+    target: godel
+    confidence: documented
+    note: 'Closed his anthology with Gödel, and later helped to edit his Collected Works.'
+    sources:
+      - 'Wikipedia, Jean van Heijenoort'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Argued in 1948 that a century had refuted Marx on the proletariat as the revolutionary class.'
+    sources:
+      - 'Wikipedia, Jean van Heijenoort'

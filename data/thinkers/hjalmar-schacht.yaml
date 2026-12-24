@@ -1,0 +1,38 @@
+id: hjalmar-schacht
+name: Hjalmar Schacht
+kind: economist
+tier: 3
+born: { year: 1877 }
+died: { year: 1970 }
+origin:
+  {
+    place: 'Tinglev (then Germany)',
+    modern_country: Denmark,
+    coordinates: { lat: 54.93, lon: 9.26 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q151691
+summary: >-
+  Banker who helped to end the great inflation of 1923 as currency commissioner. He urged
+  Hindenburg to make Hitler chancellor, and as his minister of economics paid for rearmament with
+  disguised credit. He fell out with Göring over the cost, ended the war in a concentration camp
+  and was acquitted at Nuremberg.
+key_ideas:
+  - title: 'Hidden credit'
+    text: 'Bills drawn on a company that existed only on paper paid for weapons without showing the debt.'
+works:
+  - { title: 'My First Seventy-Six Years', date: { year: 1953 } }
+image:
+  file: hjalmar-schacht.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hjalmar_Schacht.jpg
+  license: public-domain
+  credit: Bain News Service, publisher
+relations:
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Urged Hindenburg to appoint him, and as minister paid for his rearmament until they fell out over its cost.'
+    sources:
+      - 'Wikipedia, Hjalmar Schacht'
+      - 'Germà Bel, Against the Mainstream: Nazi Privatization in 1930s Germany (2006), pdf pp. 10, 17'

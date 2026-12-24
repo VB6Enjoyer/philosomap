@@ -1,0 +1,44 @@
+id: chaim-weizmann
+name: Chaim Weizmann
+kind: statesman
+tier: 3
+born: { year: 1874 }
+died: { year: 1952 }
+origin: { place: 'Motal', modern_country: Belarus, coordinates: { lat: 52.31, lon: 25.61 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, natural-philosophy]
+wikidata: Q172183
+summary: >-
+  Russian-born chemist in Manchester who won over British statesmen to a Jewish home in Palestine,
+  obtained the Balfour Declaration and became Israel's first president. He trusted in diplomacy
+  and slow building more than in arms.
+key_ideas:
+  - title: 'Synthetic Zionism'
+    text: 'Diplomacy and work on the land must go together; a charter without settlers is only paper.'
+works:
+  - { title: 'Trial and Error', date: { year: 1949 } }
+image:
+  file: chaim-weizmann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_President_Chaim_Weizmann_(retouched).jpg
+  license: cc-by-sa-3.0
+  credit: Hugo Mendelson
+relations:
+  - type: influenced_by
+    target: ahad-haam
+    confidence: documented
+    note: "Went to London to discuss spiritual and cultural Zionism with Ahad Ha'am, and stayed at his house."
+    sources:
+      - 'Wikipedia, Chaim Weizmann'
+  - type: collaborated
+    target: arthur-balfour
+    confidence: documented
+    note: 'Knew Balfour from 1906 and won from him the declaration of 1917.'
+    sources:
+      - 'Ralph Schoenman, La historia oculta del sionismo (Spanish edition of The Hidden History of Zionism), pdf pp. 26–27'
+      - 'Wikipedia, Arthur Balfour'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Toured America with Einstein in 1921 to raise money for the Hebrew University.'
+    sources:
+      - 'Wikipedia, Chaim Weizmann'

@@ -1,0 +1,43 @@
+id: philip-zimbardo
+name: Philip Zimbardo
+kind: psychologist
+tier: 2
+born: { year: 1933 }
+died: { year: 2024 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [psychology, ethics]
+wikidata: Q296042
+summary: >-
+  American social psychologist who in 1971 locked up students as guards and prisoners in a cellar
+  at Stanford and stopped after six days, when the guards had turned cruel. He drew from it that
+  situations make people do evil. Later research found that guards had been coached, and the
+  experiment is now widely criticised.
+key_ideas:
+  - title: 'The power of the situation'
+    text: 'Good people do bad things when role, uniform and setting allow it.'
+works:
+  - { title: 'The Lucifer Effect', date: { year: 2007 } }
+image:
+  file: philip-zimbardo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Professor_Zimbardo_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Celina Strzelecka
+relations:
+  - type: influenced_by
+    target: stanley-milgram
+    confidence: documented
+    note: 'At school together in the Bronx, they later both studied how a setting makes ordinary people do harm.'
+    sources:
+      - 'Wikipedia, Philip Zimbardo'
+  - type: influenced_by
+    target: leon-festinger
+    confidence: documented
+    note: "Wrote his thesis on dissonance after meeting Festinger's work at Yale."
+    sources:
+      - 'Wikipedia, Philip Zimbardo'

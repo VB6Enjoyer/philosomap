@@ -1,0 +1,44 @@
+id: germa-bel
+name: Germà Bel
+kind: economist
+tier: 4
+born: { year: 1963 }
+origin:
+  { place: "Les Cases d'Alcanar", modern_country: Spain, coordinates: { lat: 40.55, lon: 0.53 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q8963921
+summary: >-
+  Catalan economist at the University of Barcelona who works on transport and public services, and
+  has sat in the Spanish and the Catalan parliaments. A paper of his shows that Nazi Germany sold
+  banks, railways, steelworks and shipyards to private owners when no other Western state did, for
+  money and for support, while it tightened its control of the economy.
+key_ideas:
+  - title: 'Privatisation without freedom'
+    text: 'Selling state firms and commanding private ones went together: ownership says little about who decides.'
+works:
+  - { title: 'Against the Mainstream: Nazi Privatization in 1930s Germany', date: { year: 2010 } }
+image:
+  file: germa-bel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Germ%C3%A1_Bel_2014_(cropped).jpg
+  license: cc-by-3.0
+  credit: Institut d'Estudis Catalans (youtube)
+relations:
+  - type: influenced_by
+    target: franz-neumann
+    confidence: documented
+    note: "Takes from Neumann's study of the regime why the state gave up its share in the steel trust."
+    sources:
+      - 'Germà Bel, Against the Mainstream: Nazi Privatization in 1930s Germany (2006), pdf pp. 3, 5, 13'
+  - type: influenced_by
+    target: gunter-reimann
+    confidence: documented
+    note: 'Uses The Vampire Economy as a witness, though he ranks it as an essay and not as academic work.'
+    sources:
+      - 'Germà Bel, Against the Mainstream: Nazi Privatization in 1930s Germany (2006), pdf pp. 3, 7'
+  - type: critiqued
+    target: hjalmar-schacht
+    confidence: documented
+    note: "Traces to Schacht's ministry and the paper close to it the drive to sell off the banks."
+    sources:
+      - 'Germà Bel, Against the Mainstream: Nazi Privatization in 1930s Germany (2006), pdf pp. 6, 10, 17'

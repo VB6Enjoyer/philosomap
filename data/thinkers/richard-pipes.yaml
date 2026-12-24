@@ -1,0 +1,42 @@
+id: richard-pipes
+name: Richard Pipes
+kind: writer
+tier: 3
+born: { year: 1923 }
+died: { year: 2018 }
+origin: { place: 'Cieszyn', modern_country: Poland, coordinates: { lat: 49.75, lon: 18.63 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q449064
+summary: >-
+  Polish-born American historian of Russia at Harvard, whose family fled the Nazis in 1939. He
+  argued that the Bolsheviks took power by a coup, and that the tsars had already ruled Russia as
+  private property. He advised Ronald Reagan on the Soviet Union.
+key_ideas:
+  - title: 'The patrimonial state'
+    text: 'Where the ruler owns the land and the people on it, no independent class can grow up to limit him.'
+  - title: 'Property and freedom'
+    text: 'Liberty depends on secure private property, as the different fates of England and Russia show.'
+works:
+  - { title: 'Russia under the Old Regime', date: { year: 1974 } }
+  - { title: 'The Russian Revolution', date: { year: 1990 } }
+  - { title: 'Property and Freedom', date: { year: 1999 } }
+image:
+  file: richard-pipes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Pipes_2004.JPG
+  license: cc-by-2.5
+  credit: Mariusz Kubik; Self-photographed
+relations:
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Saw in October 1917 a coup by a small group, and in Lenin the true author of the terror.'
+    sources:
+      - 'Wikipedia, Richard Pipes'
+      - 'Fernando Díaz Villanueva, Historia criminal del comunismo, pdf p. 207'
+  - type: collaborated
+    target: ronald-reagan
+    confidence: documented
+    note: 'Advised him on the Soviet Union in the White House in 1981 and 1982.'
+    sources:
+      - 'Wikipedia, Richard Pipes'

@@ -1,0 +1,52 @@
+id: john-reed
+name: John Reed
+kind: writer
+tier: 3
+born: { year: 1887 }
+died: { year: 1920 }
+origin:
+  {
+    place: 'Portland, Oregon',
+    modern_country: United States,
+    coordinates: { lat: 45.52, lon: -122.68 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics, history, literature]
+wikidata: Q310800
+summary: >-
+  American journalist and poet who rode with Pancho Villa in Mexico and saw the Bolsheviks take
+  power in Petrograd. His account of those days became the best-known report of the revolution. He
+  helped to found a communist party in the United States, died of typhus in Moscow at thirty-two
+  and was buried by the Kremlin wall.
+key_ideas:
+  - title: 'History as it happens'
+    text: 'The reporter takes sides, says so, and sets down speeches, posters and street scenes as exactly as possible.'
+works:
+  - { title: 'Insurgent Mexico', date: { year: 1914 } }
+  - { title: 'Ten Days That Shook the World', date: { year: 1919 } }
+image:
+  file: john-reed.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johnreed1.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: max-eastman
+    confidence: documented
+    note: 'Wrote more than fifty pieces for The Masses, which Eastman edited.'
+    sources:
+      - 'Wikipedia, John Reed (journalist)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Met Lenin in Petrograd and helped to found an American communist party on his model. Lenin recommended his book to the workers of the world.'
+    sources:
+      - 'Wikipedia, John Reed (journalist)'
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: "Knew Trotsky during the revolution and gives him a leading part in his book; Service corrects him on the colour of Trotsky's eyes."
+    sources:
+      - 'Robert Service, Trotsky: una biografía (Spanish edition), pdf p. 39'
+      - 'Wikipedia, John Reed (journalist)'

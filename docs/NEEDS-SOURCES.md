@@ -29,16 +29,6 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   staff member of the Foundation for Economic Education; _Religion and Capitalism: Allies, Not
   Enemies_ (1970). Leads: his writing on Albert Jay Nock and the Nockian Society; Leonard Read, not
   on the map.
-- **Emma Rodero Antón** (Wikidata Q107345814), communication scholar at Pompeu Fabra University who
-  studies the voice and spoken persuasion. No lead to a thinker on the map yet.
-- **Fernando Díaz Villanueva** (born 1973, Madrid; Wikidata Q23035028), journalist and historian,
-  host of _La ContraHistoria_. Leads: the liberal authors he names as his own influences.
-- **Ferran Gallego** (born 1953, Barcelona; Wikidata Q8961451), historian of fascism at the
-  Autonomous University of Barcelona. Leads: his readings of Arendt or Lukács, both on the map;
-  fascist thinkers he studies, none on the map.
-- **Germà Bel** (born 1963, Las Casas de Alcanar; Wikidata Q8963921), economist; "Against the
-  Mainstream: Nazi Privatization in 1930s Germany", _Economic History Review_ (2010). Leads: the
-  authors that paper builds on or answers, perhaps Reimann.
 - **Günter Reimann** (1904–2005, Angermünde; Wikidata Q108894), economist and journalist, once of
   the German Communist Party; _The Vampire Economy_ (1939), on business under the Nazis. Leads: who
   cites it (Mises? Bel?), and his years in the Communist Party.
@@ -99,10 +89,6 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   University at Stark, PhD Ohio State (2010), fellow of the Mises Institute. No documented tie to a
   thinker on the map; his advisor is not named in the sources found. Leads: his dissertation; his
   Quarterly Journal of Austrian Economics papers and whom they build on.
-- **Pedro Brieger** (born 1955, Buenos Aires; Wikidata Q7159489), Argentine sociologist and
-  journalist on the Middle East, professor at the University of Buenos Aires; _¿Qué es Al Qaeda?_.
-  No documented tie to a thinker on the map. Leads: his teachers at UBA; interviews with or writing
-  on figures already mapped.
 
 - **Tomás Bulat** (1964–2015, Buenos Aires; Wikidata Q18924446), economist and journalist: his
   books on everyday economics (_Economía descubierta_, 2013) cite no one on the map.
@@ -849,3 +835,10 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   - Ties resting on Wikipedia, or on works not opened, need a page: Teller and Heisenberg; Teller and Pauling; Mill and Whewell; Kahneman's joint works with Klein, Slovic and Thaler; Loewenstein and Ariely; Damasio on Descartes, Spinoza and William James; Viner on Smith; Fisher on Darwin and Mendel; Wallace's reading; Bruner on Vygotsky and Piaget; Hanson on Wittgenstein and Peirce; Meehl on Popper and Lakatos; BonJour on Quine, Armstrong and Goldman.
   - Adrián Paenza is left out until a source ties him to someone on the map. Also met and left out: Lotka, Pattee, Salthe, Hubble, Mayer, Diener, Dawes, Latané, Baumeister, Ellen Langer, Vlastos, Eduardo Grüner, Christine Swanton and John C. H. Wu.
   - No portrait was found under a licence we accept for about twenty of the new people, among them Fleck, Hanson, Asch, Meehl, Mischel, Taleb, Alston, BonJour, Sosa, Stanovich, Robert Rosen and Viner. A picture on Commons of Bronowski was not used, since the licence claim there does not look right.
+- **Library batch 10, history, fiction and poetry** (Service's _Trotsky_, Anderson and Hill's _The Not So Wild, Wild West_, Thoreau's _Walden_, Flynn's _Country Squire in the White House_, Schoenman's _The Hidden History of Zionism_, Fergusson's _When Money Dies_, Brieger's _El conflicto palestino-israelí_, Díaz Villanueva's _Historia criminal del comunismo_, _Shattered Liberation_, papers on Nazi Germany by Bel, Gallego and others, _Mein Kampf_ and Rosenberg's _Myth_, read as evidence and not as authorities, Couture's _P.T._, Rojas's _El amanecer_, stories by Blaisten and Laiseca, and two histories of Concordia by Luis María Medina)
+  - What could be read only in part is in [`BOOKS-NOT-READ.md`](BOOKS-NOT-READ.md).
+  - Saint-Exupéry's stay at the San Carlos palace in Concordia rests on Medina's _Apuntes para la historia de Concordia_, pdf p. 36, which says only "on some occasion".
+  - Ties resting on Wikipedia, or on works not opened, need a page: most ties of the Israeli and Palestinian leaders, of Conquest, Kershaw, Nolte and Hilberg, of Piglia, Fogwill and Aira, of Waley, and of Franz Neumann. Hook's story about Brecht is marked contested.
+  - Blas Jaime has no Wikidata ID on record: the page found describes the Chaná language, not the man. The birthplaces of Adam Fergusson, Gellately, Viegas Barros, Ellickson and Libecap were not found.
+  - Left out until a source ties them to someone on the map: Stinnes, Stresemann, Helfferich, Götz Aly, Andrea Pető, Atina Grossmann, Marion Kaplan, Lawrence Langer, Judith Lewis Herman, Fred McChesney, John Phillip Reid, Frank G. Slaughter, Joel Couture, Damián P. Garat and Luis María Medina. Ibn al-Khattab was a commander and not a thinker, though his memoirs were read. Victor Serge, Benny Morris and Zygmunt Bauman turn up often and deserve a look.
+  - No portrait on Wikidata under a licence we accept: Shahak, Azzam, Adam Fergusson, Franz Neumann, Reimann, Hilberg, Nolte, Tim Mason, Gellately, Tec, Ellickson, Libecap, Viegas Barros, Blas Jaime and Emma Rodero. Pictures of Cannon, Hugh Johnson, Aira and Toyama were not used because their licence claims do not look right, nor those of van Heijenoort and Ferran Gallego, which show several people.

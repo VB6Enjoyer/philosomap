@@ -1,0 +1,39 @@
+id: guillermo-del-toro
+name: Guillermo del Toro
+kind: artist
+tier: 2
+born: { year: 1964 }
+origin: { place: 'Guadalajara', modern_country: Mexico, coordinates: { lat: 20.67, lon: -103.35 } }
+eras: [contemporary]
+fields: [visual-arts, aesthetics]
+wikidata: Q219124
+summary: >-
+  Mexican film director for whom monsters are the innocent and the men who hunt them the danger.
+  He set fairy tales in Franco's Spain and in Cold War America, and won the Oscar for The Shape of
+  Water. With Hideo Kojima he planned a horror game that was cancelled after its famous trailer.
+key_ideas:
+  - title: 'Patron saint of monsters'
+    text: 'The creature stands for whatever a tidy and cruel society casts out.'
+works:
+  - { title: "Pan's Labyrinth", date: { year: 2006 } }
+  - { title: 'The Shape of Water', date: { year: 2017 } }
+  - { title: 'Frankenstein', date: { year: 2025 } }
+image:
+  file: guillermo-del-toro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_(cropped).jpg
+  license: cc-by-4.0
+  credit: Gabriel Brooks
+relations:
+  - type: collaborated
+    target: hideo-kojima
+    confidence: documented
+    note: 'Planned the game Silent Hills with him and signed its trailer, P.T.; the publisher cancelled it.'
+    sources:
+      - 'Joel Couture, P.T.: A Video Game Ghost Story, pdf pp. 9, 14'
+      - 'Wikipedia, Guillermo del Toro'
+  - type: influenced_by
+    target: alfred-hitchcock
+    confidence: documented
+    note: 'Says that a director makes one film all his life, as Hitchcock did.'
+    sources:
+      - 'Wikipedia, Guillermo del Toro'
