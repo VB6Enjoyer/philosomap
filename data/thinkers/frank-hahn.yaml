@@ -1,0 +1,34 @@
+id: frank-hahn
+name: Frank Hahn
+kind: economist
+tier: 3
+born: { year: 1925 }
+died: { year: 2013 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.4 } }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics]
+wikidata: Q1368238
+summary: >-
+  British economist, born in Berlin, who with Arrow wrote the standard treatise on general
+  equilibrium. He valued the theory because it shows how much must be true before a free market
+  can be called efficient, and he fought Thatcher's monetarism.
+key_ideas:
+  - title: 'What the invisible hand needs'
+    text: 'A careful proof that markets can work is also a list of the reasons why real ones may not.'
+works:
+  - { title: 'General Competitive Analysis, with Kenneth Arrow', date: { year: 1971 } }
+relations:
+  - type: collaborated
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Wrote with Arrow the standard treatise on general equilibrium.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 457–459'
+      - 'Peter Boettke, Viviendo la economía (Spanish edition of Living Economics), pdf pp. 95, 207'
+  - type: influenced_by
+    target: adam-smith
+    confidence: scholarly
+    note: "Counts the invisible hand as Smith's great question, and general equilibrium as the exact answer to when it works."
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 54'

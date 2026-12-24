@@ -1,0 +1,42 @@
+id: pierangelo-garegnani
+name: Pierangelo Garegnani
+kind: economist
+tier: 4
+born: { year: 1930 }
+died: { year: 2011 }
+origin: { place: 'Milan', modern_country: Italy, coordinates: { lat: 45.46, lon: 9.19 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1746797
+summary: >-
+  Italian economist, a pupil of Sraffa and the keeper of his papers. He argued that the usual
+  theory of capital reasons in a circle, and wanted to join the classical view of distribution to
+  Keynes's view of demand in the long run.
+key_ideas:
+  - title: 'Capital cannot be measured first'
+    text: 'A quantity of capital has a value only when prices and profits are known, so it cannot explain them.'
+works:
+  - {
+      title: 'Heterogeneous Capital, the Production Function and the Theory of Distribution',
+      date: { year: 1970 },
+    }
+relations:
+  - type: studied_under
+    target: piero-sraffa
+    confidence: documented
+    note: "Sraffa's pupil at Trinity College and later his literary executor."
+    sources:
+      - 'Wikipedia, Pierangelo Garegnani'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 543'
+  - type: studied_under
+    target: maurice-dobb
+    confidence: documented
+    note: 'His other teacher at Trinity.'
+    sources:
+      - 'Wikipedia, Pierangelo Garegnani'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Reads Sraffa as the way back to Ricardo's and Smith's theory of the surplus."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 603–606'

@@ -1,0 +1,42 @@
+id: harry-markowitz
+name: Harry Markowitz
+kind: economist
+tier: 3
+born: { year: 1927 }
+died: { year: 2023 }
+origin:
+  { place: 'Chicago', modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics, mathematics]
+wikidata: Q272508
+nobel:
+  won:
+    - { prize: economics, year: 1990 }
+summary: >-
+  American economist whose doctoral thesis made a science out of not putting all one's eggs in one
+  basket. Milton Friedman teased him at the examination that it was not economics. It won him the
+  Nobel prize in 1990.
+key_ideas:
+  - title: 'Portfolio choice'
+    text: 'What matters is not how risky a share is by itself, but how it moves with the others that one holds.'
+works:
+  - { title: 'Portfolio Selection', date: { year: 1952 } }
+image:
+  file: harry-markowitz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harry_Markowitz_1945_yearbook_photo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: milton-friedman
+    confidence: documented
+    note: 'Wrote his thesis at Chicago, where Friedman teased him that it was not economics.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf pp. 640–641'
+      - 'Wikipedia, Harry Markowitz'
+  - type: studied_under
+    target: tjalling-koopmans
+    confidence: documented
+    note: 'Studied with Koopmans at Chicago.'
+    sources:
+      - 'Wikipedia, Harry Markowitz'

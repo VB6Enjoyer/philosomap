@@ -1,0 +1,33 @@
+id: mark-blaug
+name: Mark Blaug
+kind: economist
+tier: 3
+born: { year: 1927 }
+died: { year: 2011 }
+origin: { place: 'The Hague', modern_country: Netherlands, coordinates: { lat: 52.08, lon: 4.31 } }
+eras: [contemporary]
+fields: [economics, history, philosophy-of-science]
+wikidata: Q2156757
+summary: >-
+  Dutch-born British economist who wrote the most used textbook on the history of economic theory.
+  He judged past and present economists by whether their theories risk being refuted by facts, and
+  found that most of them preached Popper and practised something else.
+key_ideas:
+  - title: 'Look back without anger'
+    text: "Old theories should be tested with today's tools: what is wrong in them teaches as much as what is right."
+works:
+  - { title: 'Economic Theory in Retrospect', date: { year: 1962 } }
+  - { title: 'The Methodology of Economics', date: { year: 1980 } }
+relations:
+  - type: studied_under
+    target: george-stigler
+    confidence: documented
+    note: "Wrote his doctoral thesis at Columbia under Stigler's supervision."
+    sources:
+      - 'Wikipedia, Mark Blaug'
+  - type: critiqued
+    target: ricardo
+    confidence: documented
+    note: 'Began as an admirer and ended by blaming Ricardo for the turn of economics toward abstract reasoning.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 150'

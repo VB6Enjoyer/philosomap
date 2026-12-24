@@ -1,0 +1,46 @@
+id: gerard-debreu
+name: Gérard Debreu
+kind: economist
+tier: 3
+born: { year: 1921 }
+died: { year: 2004 }
+origin: { place: 'Calais', modern_country: France, coordinates: { lat: 50.95, lon: 1.86 } }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics, mathematics]
+wikidata: Q210960
+nobel:
+  won:
+    - { prize: economics, year: 1983 }
+summary: >-
+  French-born economist and mathematician, trained in the spirit of Bourbaki, who taught at
+  Berkeley. With Kenneth Arrow he proved that prices exist which clear all markets at once, and
+  stated in a hundred pages exactly what must be assumed for it.
+key_ideas:
+  - title: 'Existence of equilibrium'
+    text: 'If wants and techniques are suitably smooth, some set of prices makes supply meet demand everywhere. The proof says nothing about how to reach it.'
+works:
+  - {
+      title: 'Existence of an Equilibrium for a Competitive Economy, with Kenneth Arrow',
+      date: { year: 1954 },
+    }
+  - { title: 'Theory of Value', date: { year: 1959 } }
+image:
+  file: gerard-debreu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Debreu,_G%C3%A9rard_(1921-2004).jpeg
+  license: cc-by-sa-2.0-de
+  credit: Konrad Jacobs, Erlangen, Copyright is with MFO
+relations:
+  - type: collaborated
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Proved together in 1954 that a set of prices balancing every market can exist.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 457–459'
+      - 'Wikipedia, Gérard Debreu'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: "Gave Walras's equations the proof they had lacked."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 457–459'

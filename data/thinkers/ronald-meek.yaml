@@ -1,0 +1,48 @@
+id: ronald-meek
+name: Ronald L. Meek
+kind: economist
+tier: 4
+born: { year: 1917 }
+died: { year: 1978 }
+origin:
+  { place: 'Wellington', modern_country: New Zealand, coordinates: { lat: -41.29, lon: 174.78 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, history]
+wikidata: Q7365040
+summary: >-
+  New Zealand-born economist at Glasgow and Leicester who wrote on Marx, Smith and the
+  physiocrats. He defended the labour theory of value, and later admitted that Sraffa's system
+  could do its work.
+key_ideas:
+  - title: 'Four stages'
+    text: 'Smith and Turgot saw history as a passage from hunting to herding, farming and trade, a way of thinking that Marx inherited.'
+works:
+  - { title: 'Studies in the Labour Theory of Value', date: { year: 1956 } }
+  - { title: 'Social Science and the Ignoble Savage', date: { year: 1976 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Defended the labour theory of value, and later tried to join it to Sraffa.'
+    sources:
+      - 'Wikipedia, Ronald L. Meek'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 360–361'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: "Edited Smith's lectures, and studied how Smith and the French divided history into four stages."
+    sources:
+      - 'Wikipedia, Ronald L. Meek'
+  - type: studied_under
+    target: piero-sraffa
+    confidence: documented
+    note: 'Came from New Zealand to Cambridge in 1946 for a doctorate under Sraffa and Dobb.'
+    sources:
+      - 'Wikipedia, Ronald L. Meek'
+  - type: studied_under
+    target: maurice-dobb
+    confidence: documented
+    note: 'The other teacher of his Cambridge doctorate.'
+    sources:
+      - 'Wikipedia, Ronald L. Meek'

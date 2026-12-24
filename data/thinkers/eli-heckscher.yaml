@@ -1,0 +1,31 @@
+id: eli-heckscher
+name: Eli Heckscher
+kind: economist
+tier: 3
+born: { year: 1879 }
+died: { year: 1952 }
+origin: { place: 'Stockholm', modern_country: Sweden, coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, history]
+wikidata: Q365824
+summary: >-
+  Swedish economic historian who explained trade by what each country has in plenty, an idea that
+  his pupil Ohlin worked out. His great study of mercantilism describes it as the attempt to build
+  a state by means of the economy.
+key_ideas:
+  - title: 'Trade follows plenty'
+    text: 'A country exports the goods that use much of what it has much of, be it land, labour or capital.'
+works:
+  - { title: 'Mercantilism', date: { year: 1931 } }
+image:
+  file: eli-heckscher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eli_Heckscher.jpg
+  license: public-domain
+  credit: Slarre
+relations:
+  - type: critiqued
+    target: thomas-mun
+    confidence: scholarly
+    note: 'Reads the mercantilists as a system of national power that took money for wealth.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 68–70'

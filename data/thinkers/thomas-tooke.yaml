@@ -1,0 +1,39 @@
+id: thomas-tooke
+name: Thomas Tooke
+kind: economist
+tier: 4
+born: { year: 1774 }
+died: { year: 1858 }
+origin: { place: 'Kronstadt', modern_country: Russia, coordinates: { lat: 59.99, lon: 29.77 } }
+eras: [nineteenth-century]
+schools: [classical-economics]
+fields: [economics, history]
+wikidata: Q320600
+summary: >-
+  English merchant in the Russian trade, a founder of the Political Economy Club, who spent
+  decades writing a history of prices. It led him to turn the quantity theory round: prices move
+  first, and money follows.
+key_ideas:
+  - title: 'Money follows prices'
+    text: 'Banknotes payable in gold go out when trade asks for them and come back when it does not. They cannot by themselves raise prices.'
+works:
+  - { title: 'A History of Prices', date: { year: 1838 } }
+  - { title: 'An Inquiry into the Currency Principle', date: { year: 1844 } }
+image:
+  file: thomas-tooke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Tooke.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: ricardo
+    confidence: documented
+    note: 'Friends and fellow founders of the Political Economy Club.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 270'
+  - type: debated
+    target: lord-overstone
+    confidence: documented
+    note: "Led the Banking School against Overstone's Currency School over the Bank Act of 1844."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 270, 290'

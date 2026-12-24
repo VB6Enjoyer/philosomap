@@ -1,0 +1,41 @@
+id: harry-frankfurt
+name: Harry Frankfurt
+kind: philosopher
+tier: 3
+born: { year: 1929 }
+died: { year: 2023 }
+origin:
+  {
+    place: 'Langhorne, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 40.17, lon: -74.92 },
+  }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, ethics, metaphysics]
+wikidata: Q740969
+summary: >-
+  American philosopher of the will, of love and of nonsense. He argued that we are free when we
+  want the desires that move us, that we can be responsible even if we could not have done
+  otherwise, and that the bullshitter is a greater enemy of truth than the liar.
+key_ideas:
+  - title: 'Second-order desires'
+    text: 'A person not only wants things but wants to want some of them. An addict who hates the craving is moved by a will that is not their own.'
+  - title: 'Enough, not equal'
+    text: 'What matters is that each person has enough, not that all have the same.'
+works:
+  - { title: 'Freedom of the Will and the Concept of a Person', date: { year: 1971 } }
+  - { title: 'On Bullshit', date: { year: 1986 } }
+  - { title: 'The Reasons of Love', date: { year: 2004 } }
+image:
+  file: harry-frankfurt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harry_Frankfurt_at_2017_ACLS_Annual_Meeting.jpg
+  license: cc-by-3.0
+  credit: American Council of Learned Societies (ACLS)
+relations:
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: "First made his name with a book on Descartes's defence of reason."
+    sources:
+      - 'Wikipedia, Harry Frankfurt'

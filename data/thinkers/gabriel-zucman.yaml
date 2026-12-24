@@ -1,0 +1,38 @@
+id: gabriel-zucman
+name: Gabriel Zucman
+kind: economist
+tier: 3
+born: { year: 1986 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q15811211
+summary: >-
+  French economist, a pupil of Piketty, who measures the wealth hidden in tax havens from gaps in
+  the world's accounts. He has proposed a minimum tax on the wealth of billionaires, which was
+  argued over at the G20 and in the French parliament.
+key_ideas:
+  - title: 'Follow the missing wealth'
+    text: 'More securities are recorded as owed than as owned. The difference is money kept offshore.'
+works:
+  - { title: 'The Hidden Wealth of Nations', date: { year: 2015 } }
+  - { title: 'The Triumph of Injustice, with Emmanuel Saez', date: { year: 2019 } }
+image:
+  file: gabriel-zucman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabriel_Zucman.jpg
+  license: cc-by-sa-4.0
+  credit: Superpanton
+relations:
+  - type: studied_under
+    target: piketty
+    confidence: documented
+    note: 'Wrote his thesis under Piketty.'
+    sources:
+      - 'Wikipedia, Gabriel Zucman'
+      - 'Thomas Piketty, El capital en el siglo XXI (Spanish edition of Capital in the Twenty-First Century), pdf p. 7'
+  - type: collaborated
+    target: emmanuel-saez
+    confidence: documented
+    note: 'Wrote together on the fortunes and the taxes of the rich in the United States.'
+    sources:
+      - 'Wikipedia, Emmanuel Saez'

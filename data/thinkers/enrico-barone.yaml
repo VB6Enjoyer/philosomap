@@ -1,0 +1,38 @@
+id: enrico-barone
+name: Enrico Barone
+kind: economist
+tier: 4
+born: { year: 1859 }
+died: { year: 1924 }
+origin: { place: 'Naples', modern_country: Italy, coordinates: { lat: 40.85, lon: 14.27 } }
+eras: [nineteenth-century, contemporary]
+schools: [neoclassical-economics]
+fields: [economics, mathematics]
+wikidata: Q1826958
+summary: >-
+  Italian officer and military historian who left the army for mathematical economics. His paper
+  of 1908 shows that a ministry running all production would have to solve the same equations that
+  a market solves, and says that it could not do so on paper.
+key_ideas:
+  - title: 'The ministry of production'
+    text: 'A planner who wants the best result must bring back prices, wages and interest under other names.'
+works:
+  - { title: 'Il Ministro della Produzione nello Stato Collettivista', date: { year: 1908 } }
+image:
+  file: enrico-barone.jpg
+  source: https://commons.wikimedia.org/wiki/File:Enrico_Barone.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: vilfredo-pareto
+    confidence: documented
+    note: "Worked out Pareto's hint of how a ministry of production would have to calculate."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 421–422, 445'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: "Brought marginal productivity to Walras's equations."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 445'

@@ -1,0 +1,34 @@
+id: trygve-haavelmo
+name: Trygve Haavelmo
+kind: economist
+tier: 4
+born: { year: 1911 }
+died: { year: 1999 }
+origin: { place: 'Skedsmo', modern_country: Norway, coordinates: { lat: 59.98, lon: 11.04 } }
+eras: [contemporary]
+fields: [economics, mathematics]
+wikidata: Q208124
+nobel:
+  won:
+    - { prize: economics, year: 1989 }
+summary: >-
+  Norwegian economist, Frisch's assistant, who while stranded in America by the war gave
+  econometrics its foundation in probability. Data on a whole economy, he showed, cannot be read
+  as if one thing at a time were being changed.
+key_ideas:
+  - title: 'Theory as a bet on chances'
+    text: 'An economic theory can be tested only if it says how likely each possible set of figures is.'
+works:
+  - { title: 'The Probability Approach in Econometrics', date: { year: 1944 } }
+image:
+  file: trygve-haavelmo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Trygve_Haavelmo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: ragnar-frisch
+    confidence: documented
+    note: "Frisch's student and assistant in Oslo."
+    sources:
+      - 'Wikipedia, Trygve Haavelmo'

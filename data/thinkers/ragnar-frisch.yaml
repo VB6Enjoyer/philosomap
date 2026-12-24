@@ -1,0 +1,43 @@
+id: ragnar-frisch
+name: Ragnar Frisch
+kind: economist
+tier: 3
+born: { year: 1895 }
+died: { year: 1973 }
+origin: { place: 'Oslo', modern_country: Norway, coordinates: { lat: 59.91, lon: 10.75 } }
+eras: [contemporary]
+fields: [economics, mathematics]
+wikidata: Q187988
+nobel:
+  won:
+    - { prize: economics, year: 1969 }
+summary: >-
+  Norwegian economist, trained as a goldsmith, who gave econometrics its name and shared the first
+  Nobel prize in economics. He helped to found the Econometric Society, and planned Norway's
+  economy after the war.
+key_ideas:
+  - title: 'Shocks and swings'
+    text: 'A rocking horse hit at random still swings in its own rhythm. An economy too turns irregular blows into cycles.'
+works:
+  - {
+      title: 'Propagation Problems and Impulse Problems in Dynamic Economics',
+      date: { year: 1933 },
+    }
+image:
+  file: ragnar-frisch.jpg
+  source: https://commons.wikimedia.org/wiki/File:Uio_frisch_2006_0025.jpg
+  license: public-domain
+  credit: Borgens Atelier
+relations:
+  - type: collaborated
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Founded the Econometric Society with Schumpeter and Irving Fisher.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 548, 643'
+  - type: collaborated
+    target: irving-fisher
+    confidence: documented
+    note: 'Planned with him the society that gave econometrics its name.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 548, 643'

@@ -1,0 +1,36 @@
+id: walter-bagehot
+name: Walter Bagehot
+kind: writer
+tier: 2
+born: { year: 1826 }
+died: { year: 1877 }
+origin:
+  { place: 'Langport', modern_country: United Kingdom, coordinates: { lat: 51.04, lon: -2.83 } }
+eras: [nineteenth-century]
+fields: [economics, politics, literature]
+wikidata: Q369022
+summary: >-
+  English journalist and banker who edited The Economist and wrote with ease about money, politics
+  and poets. He taught readers to look past the dignified parts of the constitution to the cabinet
+  that really governs, and told the Bank of England how to act in a panic.
+key_ideas:
+  - title: "Bagehot's rule"
+    text: 'In a crisis the central bank should lend freely, on good security, and at a high rate.'
+  - title: 'Dignified and efficient'
+    text: "The crown wins the people's reverence; the cabinet does the work behind it."
+works:
+  - { title: 'The English Constitution', date: { year: 1867 } }
+  - { title: 'Physics and Politics', date: { year: 1872 } }
+  - { title: 'Lombard Street', date: { year: 1873 } }
+image:
+  file: walter-bagehot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Walter_Bagehot_NPG_cropped.jpg
+  license: public-domain
+  credit: Norman Hirst (1862–1956), after Unknown artist
+relations:
+  - type: influenced_by
+    target: henry-thornton
+    confidence: scholarly
+    note: "His rule for a central bank in a panic was Thornton's before him."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 270'

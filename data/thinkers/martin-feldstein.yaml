@@ -1,0 +1,39 @@
+id: martin-feldstein
+name: Martin Feldstein
+kind: economist
+tier: 3
+born: { year: 1939 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1904913
+summary: >-
+  American economist at Harvard who ran the National Bureau of Economic Research for three decades
+  and advised Ronald Reagan, whose deficits he criticised in public. He studied how taxes and
+  pensions change saving, and foretold trouble for the euro.
+key_ideas:
+  - title: 'Pensions and saving'
+    text: 'A state pension that promises income without a fund behind it leads families to save less.'
+works:
+  - {
+      title: 'Social Security, Induced Retirement, and Aggregate Capital Accumulation',
+      date: { year: 1974 },
+    }
+image:
+  file: martin-feldstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Martin_Feldstein_in_1982.jpg
+  license: public-domain
+  credit: White House Television Office via Ronald Reagan Presidential Library
+relations:
+  - type: critiqued
+    target: piketty
+    confidence: documented
+    note: 'Says his figures mistake changes in tax rules for changes in inequality.'
+    sources:
+      - 'Jean-Philippe Delsol, Nicolas Lecaussin and Emmanuel Martin (eds.), Anti-Piketty, pdf pp. 4, 73'

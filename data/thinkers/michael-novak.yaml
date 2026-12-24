@@ -1,0 +1,38 @@
+id: michael-novak
+name: Michael Novak
+kind: philosopher
+tier: 3
+born: { year: 1933 }
+died: { year: 2017 }
+origin:
+  {
+    place: 'Johnstown, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 40.33, lon: -78.92 },
+  }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [philosophy-of-religion, politics, economics, ethics]
+wikidata: Q3177150
+summary: >-
+  American Catholic thinker who moved from the left of the 1960s to a theology of business. He
+  held that democratic capitalism rests on three systems at once, a market, a free state and a
+  moral culture, and that each needs the others.
+key_ideas:
+  - title: 'Democratic capitalism'
+    text: 'Enterprise is a form of creation, and it needs habits that a market cannot supply by itself.'
+works:
+  - { title: 'The Spirit of Democratic Capitalism', date: { year: 1982 } }
+  - { title: 'The Catholic Ethic and the Spirit of Capitalism', date: { year: 1993 } }
+image:
+  file: michael-novak.jpg
+  source: https://commons.wikimedia.org/wiki/File:MichaelNovak_(cropped).jpg
+  license: public-domain
+  credit: State Dept. Photo
+relations:
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: "Answered Weber's Protestant ethic with a Catholic one."
+    sources:
+      - 'Michael Novak, The Catholic Ethic and the Spirit of Capitalism (1993)'

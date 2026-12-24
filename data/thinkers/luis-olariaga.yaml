@@ -1,0 +1,50 @@
+id: luis-olariaga
+name: Luis Olariaga
+alt_names: ['Luis Olariaga Pujana']
+kind: economist
+tier: 4
+born: { year: 1885 }
+died: { year: 1976 }
+origin: { place: 'Vitoria', modern_country: Spain, coordinates: { lat: 42.85, lon: -2.67 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q12262696
+summary: >-
+  Spanish economist who studied in London and Berlin, taught in Madrid, and advised on banking
+  policy. In 1936 he translated Hayek's book on money and the trade cycle, with a preface that
+  called its young author one of the sharpest minds in economics.
+key_ideas:
+  - title: 'Banks create money'
+    text: 'A bank that lends more than it was given makes money out of nothing, and this is more dangerous than bad use of its deposits.'
+works:
+  - { title: 'El dinero', date: { year: 1946 } }
+image:
+  file: luis-olariaga.jpg
+  source: https://commons.wikimedia.org/wiki/File:1928-03-14,_La_Voz,_Luis_Olariaga,_Sancha_(cropped).jpg
+  license: public-domain
+  credit: Francisco Sancha
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Translated Hayek's book on the trade cycle in 1936, and called him one of the sharpest minds in economics."
+    sources:
+      - 'Jesús Huerta de Soto, Dinero, crédito bancario y ciclos económicos, pdf pp. 165, 168'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Among the first to make Keynes known in Spain, he later criticised him.'
+    sources:
+      - 'Spanish Wikipedia, Luis Olariaga'
+  - type: collaborated
+    target: ortega-y-gasset
+    confidence: documented
+    note: 'Met Ortega in London and wrote for his newspaper, El Sol.'
+    sources:
+      - 'Spanish Wikipedia, Luis Olariaga'
+  - type: collaborated
+    target: ramiro-de-maeztu
+    confidence: documented
+    note: 'Met Maeztu and Ortega as a bank clerk in London, and studied law on their advice.'
+    sources:
+      - 'Spanish Wikipedia, Luis Olariaga'

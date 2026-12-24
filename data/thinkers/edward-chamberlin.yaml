@@ -1,0 +1,31 @@
+id: edward-chamberlin
+name: Edward Chamberlin
+kind: economist
+tier: 3
+born: { year: 1899 }
+died: { year: 1967 }
+origin:
+  {
+    place: 'La Conner, Washington',
+    modern_country: United States,
+    coordinates: { lat: 48.39, lon: -122.5 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1292495
+summary: >-
+  American economist at Harvard whose book of 1933 described markets between monopoly and perfect
+  competition, in the same months as Joan Robinson's. He spent the rest of his life explaining
+  that the two were not the same.
+key_ideas:
+  - title: 'Monopolistic competition'
+    text: 'A brand is a small monopoly surrounded by near substitutes. Firms compete with design and advertising as well as price.'
+works:
+  - { title: 'The Theory of Monopolistic Competition', date: { year: 1933 } }
+relations:
+  - type: debated
+    target: joan-robinson
+    confidence: documented
+    note: 'Published in the same year as her book, and spent his life insisting that his theory was not hers.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 499–500'

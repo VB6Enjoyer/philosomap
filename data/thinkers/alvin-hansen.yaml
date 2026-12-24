@@ -1,0 +1,37 @@
+id: alvin-hansen
+name: Alvin Hansen
+kind: economist
+tier: 3
+born: { year: 1887 }
+died: { year: 1975 }
+origin:
+  {
+    place: 'Viborg, South Dakota',
+    modern_country: United States,
+    coordinates: { lat: 43.17, lon: -97.08 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q449105
+summary: >-
+  American economist at Harvard who first reviewed the General Theory coldly and then did more
+  than anybody to teach it to Americans. In his seminar a generation of Washington economists
+  learned to steer demand with the budget.
+key_ideas:
+  - title: 'Secular stagnation'
+    text: 'A grown-up economy with few births and no frontier may never invest all that it saves, unless the state spends.'
+works:
+  - { title: 'Fiscal Policy and Business Cycles', date: { year: 1941 } }
+  - { title: 'A Guide to Keynes', date: { year: 1953 } }
+image:
+  file: alvin-hansen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Prof._Alvin_W._Hansen_of_Harvard_U._before_Senate_Unemployment_%26_Relief_Comm._Hearings_LCCN2016878028_(cropped).jpg
+  license: public-domain
+  credit: Harris & Ewing, photographer
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'First attacked the General Theory and then became its chief spokesman in America.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf pp. 464, 507'

@@ -1,0 +1,41 @@
+id: dennis-robertson
+name: Dennis Robertson
+kind: economist
+tier: 3
+born: { year: 1890 }
+died: { year: 1963 }
+origin:
+  { place: 'Lowestoft', modern_country: United Kingdom, coordinates: { lat: 52.48, lon: 1.75 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q971227
+summary: >-
+  English economist at Cambridge, playful enough to put lines from Alice in Wonderland at the head
+  of his chapters. He worked closely with Keynes on saving and investment in the 1920s, then could
+  not follow him into the General Theory, and the break hurt both.
+key_ideas:
+  - title: 'Saving is not investing'
+    text: 'People may try to save more than business wants to invest. What happens then takes time, and depends on the banks.'
+works:
+  - { title: 'A Study of Industrial Fluctuation', date: { year: 1915 } }
+  - { title: 'Banking Policy and the Price Level', date: { year: 1926 } }
+relations:
+  - type: studied_under
+    target: keynes
+    confidence: documented
+    note: 'Studied with Keynes and worked with him on money and saving in the 1920s, before they parted over the General Theory.'
+    sources:
+      - 'Wikipedia, Dennis Robertson (economist)'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 514'
+  - type: influenced_by
+    target: alfred-marshall
+    confidence: documented
+    note: "Held on to Marshall's representative firm when others had given it up."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 480'
+  - type: debated
+    target: piero-sraffa
+    confidence: documented
+    note: 'Defended the representative firm in the debate of 1930, and got a sarcastic answer.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 480'

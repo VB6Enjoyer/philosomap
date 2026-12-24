@@ -1,0 +1,33 @@
+id: axel-leijonhufvud
+name: Axel Leijonhufvud
+kind: economist
+tier: 3
+born: { year: 1933 }
+died: { year: 2022 }
+origin: { place: 'Stockholm', modern_country: Sweden, coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q2182806
+summary: >-
+  Swedish economist who taught in Los Angeles and Trento. He separated what Keynes wrote from what
+  the textbooks made of him, and saw in it a theory of how a market economy can lose its
+  coordination. He also wrote a comic ethnography of the tribe of the Econ.
+key_ideas:
+  - title: 'The corridor'
+    text: 'Within limits an economy finds its own way back. A shock that throws it outside them can make things worse on its own.'
+works:
+  - { title: 'On Keynesian Economics and the Economics of Keynes', date: { year: 1968 } }
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Tried to free Keynes from the textbook Keynesians.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 629'
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 591'
+  - type: influenced_by
+    target: knut-wicksell
+    confidence: documented
+    note: "Traced what is best in Keynes to Wicksell's gap between two rates of interest."
+    sources:
+      - 'Roger Garrison, Tiempo y dinero (Spanish edition of Time and Money), pdf p. 15'

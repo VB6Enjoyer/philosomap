@@ -1,0 +1,32 @@
+id: condy-raguet
+name: Condy Raguet
+kind: economist
+tier: 4
+born: { year: 1784 }
+died: { year: 1842 }
+origin:
+  { place: 'Philadelphia', modern_country: United States, coordinates: { lat: 39.95, lon: -75.17 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q5159423
+summary: >-
+  American merchant, state senator and diplomat who began as a protectionist and became a champion
+  of free trade. After the panic of 1819 he traced the slump to notes issued by banks beyond their
+  coin, and described to Ricardo how nobody dared ask a bank to redeem them.
+key_ideas:
+  - title: 'Banks make the cycle'
+    text: 'Easy notes breed debt and speculation, and when coin runs short the whole country pays for it.'
+works:
+  - { title: 'A Treatise on Currency and Banking', date: { year: 1839 } }
+image:
+  file: condy-raguet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Condy_raguet.jpg
+  license: public-domain
+  credit: attributed to William Henry Fairfax (1804 - 1837)
+relations:
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Wrote to Ricardo in 1821 that a banker's debtors are too many for anyone to dare ask for gold."
+    sources:
+      - 'Jesús Huerta de Soto, Dinero, crédito bancario y ciclos económicos, pdf pp. 55–56'

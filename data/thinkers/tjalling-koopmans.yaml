@@ -1,0 +1,36 @@
+id: tjalling-koopmans
+name: Tjalling Koopmans
+kind: economist
+tier: 3
+born: { year: 1910 }
+died: { year: 1985 }
+origin:
+  { place: "'s-Graveland", modern_country: Netherlands, coordinates: { lat: 52.25, lon: 5.12 } }
+eras: [contemporary]
+fields: [economics, mathematics]
+wikidata: Q110968
+nobel:
+  won:
+    - { prize: economics, year: 1975 }
+summary: >-
+  Dutch-American economist, first a physicist, who worked out how to route ships in wartime with
+  the fewest empty voyages. The method became the theory of the best use of resources, for which
+  he shared the Nobel prize with Leonid Kantorovich.
+key_ideas:
+  - title: 'Measurement needs theory'
+    text: 'Figures gathered without a theory to say what they mean cannot tell cause from coincidence.'
+works:
+  - { title: 'Measurement Without Theory', date: { year: 1947 } }
+  - { title: 'Activity Analysis of Production and Allocation', date: { year: 1951 } }
+image:
+  file: tjalling-koopmans.jpg
+  source: https://commons.wikimedia.org/wiki/File:TjallingKoopmans1967.jpg
+  license: cc0
+  credit: Eric Koch for Anefo; GaHetNa (Nationaal Archief NL)
+relations:
+  - type: collaborated
+    target: trygve-haavelmo
+    confidence: documented
+    note: "Built the methods of the Cowles Commission on Haavelmo's view of data as draws from chance."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 644'

@@ -1,0 +1,42 @@
+id: ladislaus-bortkiewicz
+name: Ladislaus von Bortkiewicz
+kind: economist
+tier: 4
+born: { year: 1868 }
+died: { year: 1931 }
+origin:
+  { place: 'Saint Petersburg', modern_country: Russia, coordinates: { lat: 59.94, lon: 30.31 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, mathematics]
+wikidata: Q836646
+summary: >-
+  Russian-born statistician who taught in Berlin. He is remembered for counting the Prussian
+  soldiers killed by horse kicks, whose number follows the law of rare events, and for finding and
+  mending the hole in Marx's step from values to prices.
+key_ideas:
+  - title: 'The transformation problem'
+    text: 'Marx turned the values of products into prices but left the inputs at their values. Both must be converted at once.'
+works:
+  - { title: 'The Law of Small Numbers', date: { year: 1898 } }
+  - {
+      title: "On the Correction of Marx's Fundamental Theoretical Construction",
+      date: { year: 1907 },
+    }
+image:
+  file: ladislaus-bortkiewicz.png
+  source: https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Bortkiewicz.png
+  license: public-domain
+  credit: Unknown author; Ladislaus von Bortkiewicz
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Corrected the sums by which Marx passed from values to prices.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 356'
+  - type: studied_under
+    target: georg-friedrich-knapp
+    confidence: documented
+    note: 'Knapp was one of the advisers of his doctoral thesis.'
+    sources:
+      - 'Wikipedia, Ladislaus Bortkiewicz'
