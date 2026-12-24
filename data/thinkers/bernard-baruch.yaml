@@ -1,0 +1,59 @@
+id: bernard-baruch
+name: Bernard Baruch
+kind: statesman
+tier: 3
+born: { year: 1870 }
+died: { year: 1965 }
+origin:
+  {
+    place: 'Camden, South Carolina',
+    modern_country: United States,
+    coordinates: { lat: 34.25, lon: -80.61 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q181662
+summary: >-
+  Wall Street speculator who ran the War Industries Board in the First World War, deciding who got
+  materials and at what price. He thought peacetime industry could use some of the same direction,
+  and advised presidents for decades from a park bench.
+key_ideas:
+  - title: 'Industry under one command'
+    text: 'In war, supplies must be shared out by priority, not by price alone.'
+  - title: 'The Baruch Plan'
+    text: 'In 1946 he proposed that an international authority control atomic energy; the Soviet Union refused.'
+works:
+  - { title: 'Baruch: My Own Story', date: { year: 1957 } }
+image:
+  file: bernard-baruch.jpg
+  source: https://commons.wikimedia.org/wiki/File:BARUCH,_BERNARD_2.jpg
+  license: public-domain
+  credit: Harris & Ewing, photographer
+relations:
+  - type: collaborated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Ran the War Industries Board for him.'
+    sources:
+      - 'Wikipedia, Bernard Baruch'
+      - 'A New History of Leviathan, ed. Ronald Radosh and Murray N. Rothbard (1972), pdf p. 85'
+      - 'The Costs of War, ed. John V. Denson (2nd ed., 1999), pdf p. 264'
+  - type: collaborated
+    target: herbert-hoover
+    confidence: documented
+    note: 'Worked side by side in the war economy, Baruch on materials and Hoover on food.'
+    sources:
+      - 'A New History of Leviathan, ed. Ronald Radosh and Murray N. Rothbard (1972), pdf p. 86'
+      - 'The Costs of War, ed. John V. Denson (2nd ed., 1999), pdf p. 264'
+  - type: collaborated
+    target: winston-churchill
+    confidence: documented
+    note: 'Were personal friends; Churchill stayed at his house in New York.'
+    sources:
+      - 'Wikipedia, Bernard Baruch'
+  - type: collaborated
+    target: eleanor-roosevelt
+    confidence: documented
+    note: "Paid for much of her model settlement for miners' families at Arthurdale."
+    sources:
+      - 'Wikipedia, Bernard Baruch'

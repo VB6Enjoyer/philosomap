@@ -1,0 +1,62 @@
+id: brian-barry
+name: Brian Barry
+kind: philosopher
+tier: 3
+born: { year: 1936 }
+died: { year: 2009 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q911833
+summary: >-
+  English political philosopher who took Rawls apart with care and then defended a version of his
+  own: rules are just if nobody could reasonably reject them. Against multiculturalism he argued
+  for the same laws and the same rights for all.
+key_ideas:
+  - title: 'Justice as impartiality'
+    text: 'People who disagree about how to live can still agree on rules that none of them has good reason to refuse.'
+  - title: 'Against special exemptions'
+    text: 'Equal treatment means one law for everybody, not one for every culture.'
+works:
+  - { title: 'Political Argument', date: { year: 1965 } }
+  - { title: 'The Liberal Theory of Justice', date: { year: 1973 } }
+  - { title: 'Justice as Impartiality', date: { year: 1995 } }
+  - { title: 'Culture and Equality', date: { year: 2001 } }
+relations:
+  - type: studied_under
+    target: h-l-a-hart
+    confidence: documented
+    note: 'Wrote his doctorate under Hart at Oxford.'
+    sources:
+      - 'Wikipedia, Brian Barry'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: "Gave a whole book, The Liberal Theory of Justice, to the faults of Rawls's theory."
+    sources:
+      - 'Brian Barry, The Liberal Theory of Justice (1973)'
+      - 'Anthony de Jasay, El Estado (Spanish edition of The State), pdf p. 26'
+  - type: influenced_by
+    target: rawls
+    confidence: documented
+    note: "His own account of justice as impartiality keeps Rawls's aim and changes the argument for it."
+    sources:
+      - 'Brian Barry, Justice as Impartiality (1995)'
+  - type: critiqued
+    target: nozick
+    confidence: documented
+    note: 'Reviewed Anarchy, State, and Utopia with open scorn in 1975.'
+    sources:
+      - 'Brian Barry, review of Anarchy, State, and Utopia, Political Theory 3 (1975)'
+  - type: critiqued
+    target: will-kymlicka
+    confidence: documented
+    note: 'Argued in Culture and Equality against special rights for cultural groups.'
+    sources:
+      - 'Brian Barry, Culture and Equality (2001)'
+  - type: critiqued
+    target: james-buchanan
+    confidence: scholarly
+    note: 'Was a lasting critic of the public-choice school.'
+    sources:
+      - 'Wikipedia, Brian Barry'

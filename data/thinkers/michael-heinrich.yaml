@@ -1,0 +1,38 @@
+id: michael-heinrich
+name: Michael Heinrich
+kind: philosopher
+tier: 4
+born: { year: 1957 }
+origin: { place: 'Heidelberg', modern_country: Germany, coordinates: { lat: 49.41, lon: 8.69 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics]
+wikidata: Q122514
+summary: >-
+  German scholar of Marx's manuscripts. He reads Capital as a critique of the whole way economists
+  think, not as a better labour theory of price, and rejects the picture of a closed Marxist world
+  view handed down since Kautsky. He is also writing a long biography of Marx.
+key_ideas:
+  - title: 'A monetary theory of value'
+    text: 'Value cannot be worked out before exchange: without money, there is no way to say what labour counts for.'
+works:
+  - { title: 'The Science of Value', date: { year: 1991 } }
+  - { title: "An Introduction to the Three Volumes of Karl Marx's Capital", date: { year: 2004 } }
+image:
+  file: michael-heinrich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michael_Heinrich_2014_in_Zagreb.jpg
+  license: cc-by-3.0
+  credit: SkriptaTV
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Edits, explains and criticises Marx's economic manuscripts, and is writing his life."
+    sources:
+      - 'Wikipedia, Michael Heinrich'
+  - type: critiqued
+    target: karl-kautsky
+    confidence: documented
+    note: "Blames him above all for turning Marx's criticism into a closed world view."
+    sources:
+      - 'Wikipedia, Michael Heinrich'

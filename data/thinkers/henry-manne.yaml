@@ -1,0 +1,41 @@
+id: henry-manne
+name: Henry Manne
+alt_names: ['Henry G. Manne']
+kind: writer
+tier: 3
+born: { year: 1928 }
+died: { year: 2015 }
+origin:
+  {
+    place: 'New Orleans, Louisiana',
+    modern_country: United States,
+    coordinates: { lat: 29.95, lon: -90.07 },
+  }
+eras: [contemporary]
+fields: [law, economics]
+wikidata: Q1586657
+summary: >-
+  American lawyer and a founder of law and economics, who sent hundreds of judges back to school
+  to learn price theory. He held that the threat of a takeover keeps managers honest, and he
+  scandalised his profession by defending insider trading.
+key_ideas:
+  - title: 'The market for corporate control'
+    text: 'Badly run firms have cheap shares, which invites somebody to buy them up and dismiss the managers.'
+  - title: 'In defence of insider trading'
+    text: 'Letting insiders trade moves prices toward the truth and rewards those who create value.'
+works:
+  - { title: 'Mergers and the Market for Corporate Control', date: { year: 1965 } }
+  - { title: 'Insider Trading and the Stock Market', date: { year: 1966 } }
+relations:
+  - type: debated
+    target: adolf-berle
+    confidence: documented
+    note: 'Clashed in 1962 over whether companies owe duties to society or only to their owners.'
+    sources:
+      - 'Henry G. Manne, "The Higher Criticism of the Modern Corporation", and Adolf A. Berle, "Modern Functions of the Corporate System", Columbia Law Review 62 (1962)'
+  - type: influenced_by
+    target: armen-alchian
+    confidence: scholarly
+    note: "Built on Alchian's work on property rights in the firm and published him."
+    sources:
+      - 'Israel M. Kirzner, Competition and Entrepreneurship (1973), pdf p. 32'

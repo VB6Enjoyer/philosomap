@@ -1,0 +1,42 @@
+id: john-roemer
+name: John Roemer
+alt_names: ['John E. Roemer']
+kind: economist
+tier: 3
+born: { year: 1945 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: United States,
+    coordinates: { lat: 38.91, lon: -77.04 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, politics, ethics]
+wikidata: Q947582
+summary: >-
+  American economist who restated Marx with the tools of modern price theory. His models show
+  exploitation arising from unequal ownership alone, even where nobody hires anybody, which makes
+  property rather than the wage the heart of the matter.
+key_ideas:
+  - title: 'Exploitation without the wage'
+    text: 'If people start with unequal property, trade and credit are enough for some to live off the labour of others.'
+  - title: 'Equality of opportunity'
+    text: 'Society should make up for bad circumstances, but not for lack of effort.'
+works:
+  - { title: 'A General Theory of Exploitation and Class', date: { year: 1982 } }
+  - { title: 'Equality of Opportunity', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Rebuilt Marx's theory of exploitation without the labour theory of value."
+    sources:
+      - 'John Roemer, A General Theory of Exploitation and Class (1982)'
+      - 'Juan Ramón Rallo, Anti-Marx (2022), pdf p. 832'
+  - type: influenced_by
+    target: ga-cohen
+    confidence: documented
+    note: "Met Cohen while writing his main book; Cohen's work on Marx and self-ownership shaped his own."
+    sources:
+      - 'Wikipedia, John Roemer'

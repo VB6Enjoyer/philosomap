@@ -1,0 +1,46 @@
+id: arthur-okun
+name: Arthur Okun
+alt_names: ['Arthur M. Okun']
+kind: economist
+tier: 3
+born: { year: 1928 }
+died: { year: 1980 }
+origin:
+  {
+    place: 'Jersey City, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.73, lon: -74.08 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q279721
+summary: >-
+  American economist who advised President Johnson. He measured how much output is lost when
+  people are out of work, and described the choice between equality and efficiency as carrying
+  water in a leaky bucket.
+key_ideas:
+  - title: "Okun's law"
+    text: 'When unemployment rises, output falls by a larger and fairly regular share.'
+  - title: 'The leaky bucket'
+    text: 'Moving money from rich to poor loses some of it on the way; how big a leak to accept is a moral question.'
+works:
+  - { title: 'Equality and Efficiency: The Big Tradeoff', date: { year: 1975 } }
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: scholarly
+    note: 'Belonged to the Keynesian advisers who tried to steer demand in the 1960s.'
+    sources:
+      - 'Wikipedia, Arthur Okun'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Thought Rawls gave equality too much: some leaks from the bucket are too large to accept.'
+    sources:
+      - 'Arthur Okun, Equality and Efficiency: The Big Tradeoff (1975)'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'Thought Friedman gave efficiency too much: some leaks are worth accepting.'
+    sources:
+      - 'Arthur Okun, Equality and Efficiency: The Big Tradeoff (1975)'

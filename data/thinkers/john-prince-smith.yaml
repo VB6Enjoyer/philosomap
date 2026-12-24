@@ -1,0 +1,32 @@
+id: john-prince-smith
+name: John Prince-Smith
+alt_names: ['John Prince Smith']
+kind: writer
+tier: 3
+born: { year: 1809 }
+died: { year: 1874 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q315012
+summary: >-
+  English-born teacher who became the leader of the German free traders. He founded their
+  association in Berlin, held that free trade was the surest road to peace, and was so set on
+  leaving everything to the market that he had little to say to workers.
+key_ideas:
+  - title: 'Peace through free trade'
+    text: "Nations that live by each other's goods have every reason not to fight."
+works:
+  - { title: 'On the Hostility to Trade', date: { year: 1843 } }
+image:
+  file: john-prince-smith.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Prince-Smith_1862_(IZ_39-149_H_Scherenberg).JPG
+  license: public-domain
+  credit: Hermann Scherenberg
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: scholarly
+    note: 'Carried the English case for free trade to Prussia.'
+    sources:
+      - 'Wikipedia, John Prince-Smith'

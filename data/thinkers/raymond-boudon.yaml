@@ -1,0 +1,48 @@
+id: raymond-boudon
+name: Raymond Boudon
+kind: sociologist
+tier: 3
+born: { year: 1934 }
+died: { year: 2013 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-science]
+wikidata: Q914428
+summary: >-
+  French sociologist who explained society from the choices of the people in it. Many small and
+  sensible decisions can add up to something nobody wanted. He showed how schooling could spread
+  while the chances of rising stayed much the same, without any need for Bourdieu's hidden
+  domination.
+key_ideas:
+  - title: 'Perverse effects'
+    text: 'When everybody studies longer to get ahead, each diploma is worth less and the order of the queue hardly moves.'
+  - title: 'Good reasons'
+    text: 'People usually have reasons for what they believe, even when they are wrong; look for these before speaking of hidden forces.'
+works:
+  - { title: 'Education, Opportunity, and Social Inequality', date: { year: 1973 } }
+  - { title: 'The Unintended Consequences of Social Action', date: { year: 1977 } }
+image:
+  file: raymond-boudon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raymond_Boudon.jpg
+  license: cc-by-sa-2.0
+  credit: MEDEF; Raymond Boudon
+relations:
+  - type: critiqued
+    target: pierre-bourdieu
+    confidence: documented
+    note: "Explained unequal schooling by families' reasonable choices, against Bourdieu's inherited culture."
+    sources:
+      - 'Raymond Boudon, Education, Opportunity, and Social Inequality (1974)'
+      - 'Wikipedia, Raymond Boudon'
+  - type: influenced_by
+    target: max-weber
+    confidence: scholarly
+    note: 'Claimed Weber as the founder of the sociology that starts from the person.'
+    sources:
+      - 'Wikipedia, Raymond Boudon'
+  - type: influenced_by
+    target: tocqueville
+    confidence: documented
+    note: 'Wrote a book on Tocqueville as a model for sociology.'
+    sources:
+      - 'Raymond Boudon, Tocqueville for Today (2006)'

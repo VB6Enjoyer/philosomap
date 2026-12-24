@@ -1,0 +1,60 @@
+id: paul-cantor
+name: Paul Cantor
+alt_names: ['Paul A. Cantor']
+kind: writer
+tier: 4
+born: { year: 1945 }
+died: { year: 2022 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [literature, economics]
+summary: >-
+  American scholar of Shakespeare who as a schoolboy attended Mises's seminar in New York. He read
+  novels with the economics he had learned there: Thomas Mann's story of the German inflation, he
+  showed, is about a world in which nothing keeps its worth.
+key_ideas:
+  - title: 'Inflation and unreality'
+    text: 'When money loses its meaning so do age, rank and truth, and literature notices before economists do.'
+  - title: 'Television as art'
+    text: 'Popular culture grows out of trial, error and audience demand, and can be as rich as the culture of the schools.'
+works:
+  - { title: "Shakespeare's Rome", date: { year: 1976 } }
+  - { title: 'Gilligan Unbound', date: { year: 2001 } }
+  - { title: 'Literature and the Economics of Liberty', date: { year: 2009 } }
+relations:
+  - type: studied_under
+    target: mises
+    confidence: documented
+    note: 'Attended his New York seminar as a schoolboy.'
+    sources:
+      - 'Wikipedia, Paul A. Cantor'
+  - type: influenced_by
+    target: thomas-mann
+    confidence: documented
+    note: "Reads Mann's story Disorder and Early Sorrow as a picture of what inflation does to a family's sense of what is real."
+    sources:
+      - 'Cantor, "Hyperinflation and Hyperreality", in The Review of Austrian Economics (vols. 1-10, 1987-1997), pdf p. 1816'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: "Made his name with studies of Shakespeare's Roman plays."
+    sources:
+      - "Paul A. Cantor, Shakespeare's Rome (1976)"
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: 'Holds that such thinkers mistook the unreality of an age of paper money for the human condition.'
+    sources:
+      - 'Cantor, "Hyperinflation and Hyperreality", in The Review of Austrian Economics (vols. 1-10, 1987-1997), pdf p. 1839'
+  - type: critiqued
+    target: derrida
+    confidence: documented
+    note: 'Holds that such thinkers mistook the unreality of an age of paper money for the human condition.'
+    sources:
+      - 'Cantor, "Hyperinflation and Hyperreality", in The Review of Austrian Economics (vols. 1-10, 1987-1997), pdf p. 1839'

@@ -1,0 +1,39 @@
+id: james-weinstein
+name: James Weinstein
+kind: writer
+tier: 4
+born: { year: 1926 }
+died: { year: 2005 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q6145279
+summary: >-
+  American socialist historian and editor who founded In These Times. He argued that the reforms
+  of the Progressive Era were not won against big business: the leaders of the largest firms
+  helped to design them, to steady the market and keep radicals out.
+key_ideas:
+  - title: 'Corporate liberalism'
+    text: 'The regulations of 1900 to 1918 served the biggest companies, whose leaders shaped them.'
+works:
+  - { title: 'The Decline of Socialism in America', date: { year: 1967 } }
+  - { title: 'The Corporate Ideal in the Liberal State', date: { year: 1968 } }
+relations:
+  - type: collaborated
+    target: martin-sklar
+    confidence: documented
+    note: 'Worked together on the journal Studies on the Left and shared the idea of corporate liberalism.'
+    sources:
+      - 'A New History of Leviathan, ed. Ronald Radosh and Murray N. Rothbard (1972), pdf p. 4'
+      - 'John B. Judis, "Martin J. Sklar and the Search for a Usable Past", The New Republic (2014)'
+  - type: critiqued
+    target: arthur-schlesinger-jr
+    confidence: scholarly
+    note: 'His history overturns the picture of liberal reform as a victory over big business.'
+    sources:
+      - 'A New History of Leviathan, ed. Ronald Radosh and Murray N. Rothbard (1972), pdf p. 6'

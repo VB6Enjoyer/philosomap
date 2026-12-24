@@ -1,0 +1,50 @@
+id: louis-hacker
+name: Louis Hacker
+alt_names: ['Louis M. Hacker']
+kind: economist
+tier: 4
+born: { year: 1899 }
+died: { year: 1987 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q23662211
+summary: >-
+  American economic historian at Columbia University who began near Marx and ended as a defender
+  of business. He told the American story as a triumph of capitalism, and complained that his
+  fellow historians judged businessmen by morals alone and never asked what they had built.
+key_ideas:
+  - title: 'The bias of historians'
+    text: 'American historians took sides with Jefferson against Hamilton, and so never saw what industry had done.'
+works:
+  - { title: 'The Triumph of American Capitalism', date: { year: 1940 } }
+relations:
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: 'Wrote the chapter on American historians for the book that Hayek edited.'
+    sources:
+      - 'Capitalism and the Historians, ed. F. A. Hayek (1954), pdf p. 12'
+  - type: critiqued
+    target: charles-beard
+    confidence: documented
+    note: 'Says that Beard condemned the nineteenth century for its morals and missed what it had achieved.'
+    sources:
+      - 'Capitalism and the Historians, ed. F. A. Hayek (1954), pdf p. 78'
+  - type: critiqued
+    target: e-h-carr
+    confidence: documented
+    note: 'Names Carr with Beard among those who insist on the moral failure of the nineteenth century.'
+    sources:
+      - 'Capitalism and the Historians, ed. F. A. Hayek (1954), pdf p. 78'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: scholarly
+    note: "Took Hamilton's side in the long American quarrel over central power and industry."
+    sources:
+      - 'Wikipedia, Louis M. Hacker'
