@@ -1,0 +1,32 @@
+id: vauban
+name: 'Sébastien Le Prestre de Vauban'
+kind: economist
+tier: 2
+born: { year: 1633 }
+died: { year: 1707 }
+origin:
+  { place: 'Saint-Léger-Vauban', modern_country: 'France', coordinates: { lat: 47.38, lon: 4.05 } }
+eras: [early-modern]
+fields: [economics, politics, mathematics]
+wikidata: Q192839
+summary: >-
+  French marshal who built or rebuilt some three hundred fortresses for Louis XIV and led dozens of sieges. On his journeys he counted people, fields and beggars. In old age he had a book printed that asked for one tax on all incomes, nobles and clergy included, and it was banned a few weeks before his death.
+key_ideas:
+  - title: 'The royal tithe'
+    text: 'All subjects should pay in proportion to what they have, without exemption.'
+  - title: 'Burn more powder, spill less blood'
+    text: 'A siege is a matter of geometry and patience.'
+works:
+  - { title: 'Project for a Royal Tithe', date: { year: 1707 } }
+image:
+  file: vauban.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vauban.jpg
+  license: public-domain
+  credit: Hyacinthe Rigaud
+relations:
+  - type: collaborated
+    target: louis-xiv
+    confidence: documented
+    note: "Served him for half a century, until his book on taxes displeased the king's ministers."
+    sources:
+      - 'Wikipedia, Sébastien Le Prestre, Marquis of Vauban'

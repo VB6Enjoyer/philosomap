@@ -1,0 +1,34 @@
+id: francis-drake
+name: 'Francis Drake'
+kind: statesman
+tier: 2
+born: { year: 1540, circa: true }
+died: { year: 1596 }
+origin:
+  { place: 'Tavistock', modern_country: 'United Kingdom', coordinates: { lat: 50.55, lon: -4.14 } }
+eras: [renaissance]
+fields: [politics]
+wikidata: Q36517
+summary: >-
+  English sea captain, the second to sail round the world, a hero in England and a pirate in Spain. He began on slaving voyages with John Hawkins, plundered the Spanish towns of America, burned a fleet at Cádiz and was second in command against the Armada.
+key_ideas:
+  - title: 'The finishing yields the glory'
+    text: 'To begin a great matter is nothing; it must be carried to the end.'
+image:
+  file: francis-drake.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gheeraerts_Francis_Drake_1591.jpg
+  license: public-domain
+  credit: Marcus Gheeraerts the Younger
+relations:
+  - type: critiqued
+    target: philip-ii-of-spain
+    confidence: documented
+    note: 'Attacked his ships and ports in America, and was second in command against his Armada in 1588.'
+    sources:
+      - 'Wikipedia, Francis Drake'
+  - type: collaborated
+    target: elizabeth-i
+    confidence: documented
+    note: 'She had him knighted on the deck of the Golden Hind in 1581.'
+    sources:
+      - 'Wikipedia, Francis Drake'

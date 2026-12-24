@@ -1,0 +1,37 @@
+id: francois-arago
+name: 'François Arago'
+kind: scientist
+tier: 2
+born: { year: 1786 }
+died: { year: 1853 }
+origin: { place: 'Estagel', modern_country: 'France', coordinates: { lat: 42.77, lon: 2.7 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, politics]
+wikidata: Q154353
+summary: >-
+  French physicist and astronomer, director of the Paris Observatory, who defended the wave theory of light and explained the heavens to crowds. As minister of the navy in the republic of 1848 he signed the decree that abolished slavery in the French colonies.
+key_ideas:
+  - title: 'Science for all'
+    text: 'His public lectures on astronomy drew workers and duchesses alike.'
+  - title: 'Organised observation'
+    text: 'The sky is too large for one astronomer; observatories must share the work.'
+works:
+  - { title: 'Popular Astronomy', date: { year: 1854 } }
+image:
+  file: francois-arago.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Arago_par_Ary_Scheffer.jpg
+  license: public-domain
+  credit: Ary Scheffer
+relations:
+  - type: collaborated
+    target: augustin-jean-fresnel
+    confidence: documented
+    note: "Defended Fresnel's wave theory of light in the Academy and worked with him on polarised light."
+    sources:
+      - 'Wikipedia, François Arago'
+  - type: collaborated
+    target: alexander-von-humboldt
+    confidence: documented
+    note: 'Friends for more than forty years.'
+    sources:
+      - 'Wikipedia, François Arago'

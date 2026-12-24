@@ -1,0 +1,36 @@
+id: georg-herwegh
+name: 'Georg Herwegh'
+kind: writer
+tier: 3
+born: { year: 1817 }
+died: { year: 1875 }
+origin: { place: 'Stuttgart', modern_country: 'Germany', coordinates: { lat: 48.78, lon: 9.18 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q57945
+summary: >-
+  German poet of revolution, whose Poems of One Alive sold in tens of thousands although they were banned. In 1848 he led a legion of German workers from Paris into Baden, where it was beaten within days. He later wrote the hymn of Lassalle's workers' association.
+key_ideas:
+  - title: 'All wheels stand still'
+    text: "In his workers' hymn he tells the worker that every wheel stops when his strong arm wills it."
+works:
+  - { title: 'Poems of One Alive', date: { year: 1841 } }
+  - { title: 'Twenty-One Sheets from Switzerland', date: { year: 1843 } }
+image:
+  file: georg-herwegh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Herwegh,_Georg.jpg
+  license: public-domain
+  credit: Carl Arnold Gonzenbach
+relations:
+  - type: collaborated
+    target: ferdinand-lassalle
+    confidence: documented
+    note: "Wrote songs for Lassalle's workers' association."
+    sources:
+      - 'Wikipedia, Georg Herwegh'
+  - type: collaborated
+    target: marx
+    confidence: documented
+    note: 'Wrote for the Rheinische Zeitung when Marx edited it, and wrote to him about his quarrel with the Free of Berlin.'
+    sources:
+      - 'Wikipedia (German), Georg Herwegh'

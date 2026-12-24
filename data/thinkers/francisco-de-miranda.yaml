@@ -1,0 +1,41 @@
+id: francisco-de-miranda
+name: 'Francisco de Miranda'
+kind: statesman
+tier: 1
+born: { year: 1750 }
+died: { year: 1816 }
+origin: { place: 'Caracas', modern_country: 'Venezuela', coordinates: { lat: 10.48, lon: -66.9 } }
+eras: [early-modern]
+fields: [politics, history]
+wikidata: Q311447
+summary: >-
+  Venezuelan who fought in the American war of independence, commanded an army of the French Revolution and sought help for his own continent from Catherine the Great, Pitt and Jefferson. He led the first republic of Venezuela in 1811, and when it fell his own officers, Bolívar among them, handed him to the Spaniards. He died in a prison of Cádiz.
+key_ideas:
+  - title: 'Colombia'
+    text: 'He gave that name to one free state that would run from the Mississippi to Cape Horn.'
+works:
+  - { title: 'Colombeia' }
+image:
+  file: francisco-de-miranda.jpg
+  source: https://commons.wikimedia.org/wiki/File:Francisco_de_Miranda_by_Tovar_y_Tovar.jpg
+  license: public-domain
+  credit: Martin Tovar y Tovar
+relations:
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Discussed with him plans to free Spanish America.'
+    sources:
+      - 'Wikipedia, Francisco de Miranda'
+  - type: collaborated
+    target: jacques-pierre-brissot
+    confidence: documented
+    note: 'Was a friend of Brissot and the Girondins in Paris.'
+    sources:
+      - 'Wikipedia, Francisco de Miranda'
+  - type: collaborated
+    target: catherine-the-great
+    confidence: documented
+    note: 'Was welcomed at her court and protected by her from the Spanish ambassadors.'
+    sources:
+      - 'Wikipedia, Francisco de Miranda'

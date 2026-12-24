@@ -1,0 +1,60 @@
+id: horace-greeley
+name: 'Horace Greeley'
+kind: writer
+tier: 2
+born: { year: 1811 }
+died: { year: 1872 }
+origin:
+  {
+    place: 'Amherst, New Hampshire',
+    modern_country: 'United States',
+    coordinates: { lat: 42.86, lon: -71.63 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q436790
+summary: >-
+  American founder and editor of the New-York Tribune, the most widely read voice against slavery. He gave space to Fourier's plans, to women's rights, to temperance and to Karl Marx. He ran for president against Grant in 1872, lost badly and died before the votes were counted.
+key_ideas:
+  - title: 'Free soil'
+    text: 'Land in the West should go to those who will farm it, and to no slaveholder.'
+  - title: 'A paper with a conscience'
+    text: 'Cheap news could also educate.'
+works:
+  - { title: 'The American Conflict', date: { year: 1864 } }
+image:
+  file: horace-greeley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Horace_Greeley_restored.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: charles-fourier
+    confidence: documented
+    note: "Promoted Fourier's plans in the Tribune and took part in two settlements built on them, which both failed."
+    sources:
+      - 'Wikipedia, Horace Greeley'
+  - type: collaborated
+    target: albert-brisbane
+    confidence: documented
+    note: 'Gave him a column in the Tribune to explain Fourier.'
+    sources:
+      - 'Wikipedia, Albert Brisbane'
+  - type: debated
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Asked him in an open letter of 1862 to free the slaves. Lincoln answered in public that his first aim was to save the Union.'
+    sources:
+      - 'Wikipedia, Horace Greeley'
+  - type: collaborated
+    target: margaret-fuller
+    confidence: documented
+    note: 'Hired her as critic of the Tribune.'
+    sources:
+      - 'Wikipedia, Horace Greeley'
+  - type: debated
+    target: ulysses-grant
+    confidence: documented
+    note: 'Ran against him for president in 1872 and lost.'
+    sources:
+      - 'Wikipedia, Ulysses S. Grant'

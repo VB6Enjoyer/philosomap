@@ -1,0 +1,56 @@
+id: napoleon-iii
+name: 'Napoleon III'
+kind: statesman
+tier: 1
+born: { year: 1808 }
+died: { year: 1873 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q7721
+summary: >-
+  Nephew of Napoleon, elected president of France in 1848, who made himself master by a coup in 1851 and emperor a year later. He held plebiscites, built railways and the boulevards of Paris, and legalised strikes. He lost his throne and his liberty at Sedan. Marx wrote his most brilliant pamphlet against him.
+key_ideas:
+  - title: 'Caesarism'
+    text: 'One man, confirmed by the votes of all, stands above parties and parliament.'
+  - title: 'The end of poverty'
+    text: 'As a prisoner he had written that idle land should be settled by idle workers.'
+works:
+  - { title: 'Napoleonic Ideas', date: { year: 1839 } }
+  - { title: 'The Extinction of Pauperism', date: { year: 1844 } }
+image:
+  file: napoleon-iii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_002.jpg
+  license: public-domain
+  credit: Alexandre Cabanel
+relations:
+  - type: critiqued
+    target: louis-philippe-i
+    confidence: documented
+    note: 'Tried twice, in 1836 and 1840, to overthrow him and take the throne.'
+    sources:
+      - 'Wikipedia, Napoleon III'
+  - type: influenced_by
+    target: napoleon
+    confidence: documented
+    note: 'Built his career on the name and the ideas of his uncle.'
+    sources:
+      - 'Wikipedia, Napoleon III'
+  - type: collaborated
+    target: michel-chevalier
+    confidence: documented
+    note: 'Chevalier negotiated the free trade treaty of 1860 with Cobden for him.'
+    sources:
+      - 'Wikipedia, Napoleon III'
+  - type: collaborated
+    target: georges-eugene-haussmann
+    confidence: documented
+    note: 'Gave Haussmann the task of rebuilding Paris.'
+    sources:
+      - 'Wikipedia, Napoleon III'
+  - type: collaborated
+    target: abdelkader
+    confidence: documented
+    note: 'Released him from prison in October 1852 and received him in Paris.'
+    sources:
+      - 'Wikipedia, Emir Abdelkader'

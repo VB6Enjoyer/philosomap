@@ -1,0 +1,36 @@
+id: thomas-cooper-economist
+name: 'Thomas Cooper (economist)'
+kind: economist
+tier: 3
+born: { year: 1759 }
+died: { year: 1839 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [economics, politics, law, natural-philosophy]
+wikidata: Q2382927
+summary: >-
+  English radical, chemist and lawyer who followed Priestley to America and was jailed for attacking President Adams. As president of South Carolina College he taught free trade and materialism, and turned from a foe of the slave trade into a defender of slavery and of the right of a state to refuse a tariff.
+key_ideas:
+  - title: 'Free trade or separation'
+    text: 'In 1827 he told South Carolina that it would soon have to calculate the value of the Union.'
+works:
+  - { title: 'Lectures on the Elements of Political Economy', date: { year: 1826 } }
+image:
+  file: thomas-cooper-economist.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Cooper_b1759.jpg
+  license: public-domain
+  credit: Asher Brown Durand, after Charles Cromwell Ingham
+relations:
+  - type: collaborated
+    target: joseph-priestley
+    confidence: documented
+    note: 'Friends in England, both radicals. Cooper went to America with him.'
+    sources:
+      - 'Wikipedia, Thomas Cooper (American politician, born 1759)'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Jefferson had him made the first professor at the University of Virginia, a post which he had to give up before he taught.'
+    sources:
+      - 'Wikipedia, Thomas Cooper (American politician, born 1759)'

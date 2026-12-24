@@ -1,0 +1,29 @@
+id: hernan-cortes
+name: 'Hernán Cortés'
+kind: statesman
+tier: 1
+born: { year: 1485 }
+died: { year: 1547 }
+origin: { place: 'Medellín', modern_country: 'Spain', coordinates: { lat: 38.96, lon: -5.96 } }
+eras: [renaissance]
+fields: [politics, history]
+wikidata: Q7326
+summary: >-
+  Spanish conqueror of Mexico. With a few hundred soldiers, tens of thousands of native allies and the help of smallpox he destroyed the Aztec empire in two years. He massacred people at Cholula, tortured the last emperor and wrote to Charles V letters that are both a report and a defence.
+key_ideas:
+  - title: 'Divide and take'
+    text: 'The peoples whom the Aztecs had made to pay tribute did much of the fighting for him.'
+works:
+  - { title: 'Letters from Mexico', date: { year: 1519 } }
+image:
+  file: hernan-cortes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s,_Toledo.jpg
+  license: public-domain
+  credit: JoJan; Self-photographed
+relations:
+  - type: collaborated
+    target: charles-v
+    confidence: documented
+    note: 'Conquered Mexico in his name and wrote him five long letters to justify it.'
+    sources:
+      - 'Wikipedia, Hernán Cortés'

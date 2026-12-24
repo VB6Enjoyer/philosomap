@@ -1,0 +1,39 @@
+id: jose-blanco-white
+name: 'José María Blanco White'
+kind: writer
+tier: 2
+born: { year: 1775 }
+died: { year: 1841 }
+origin: { place: 'Seville', modern_country: 'Spain', coordinates: { lat: 37.39, lon: -5.99 } }
+eras: [nineteenth-century]
+fields: [politics, philosophy-of-religion, literature]
+wikidata: Q3047406
+summary: >-
+  Priest of Seville who lost his faith in Rome, fled to London in 1810 and edited El Español, which took the side of the Americans against Cádiz. In English he wrote letters on Spain and a sonnet on night that Coleridge admired. He passed from Catholic to Anglican and from Anglican to Unitarian.
+key_ideas:
+  - title: 'Persecution is the great evil'
+    text: 'Any church that claims to be infallible will end by compelling others.'
+  - title: 'Autonomy for America'
+    text: 'Spain should grant the colonies equal government while there was still time.'
+works:
+  - { title: 'El Español', date: { year: 1810 } }
+  - { title: 'Letters from Spain', date: { year: 1822 } }
+  - { title: 'Observations on Heresy and Orthodoxy', date: { year: 1835 } }
+image:
+  file: jose-blanco-white.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Blanco_White_NPG.jpg
+  license: public-domain
+  credit: Joseph Slater
+relations:
+  - type: collaborated
+    target: robert-southey
+    confidence: documented
+    note: 'Had Southey among his friends in England.'
+    sources:
+      - 'Wikipedia (Spanish), José María Blanco White'
+  - type: collaborated
+    target: john-henry-newman
+    confidence: documented
+    note: 'Friends in the common room of Oriel College until their beliefs drove them apart.'
+    sources:
+      - 'Wikipedia, Joseph Blanco White'

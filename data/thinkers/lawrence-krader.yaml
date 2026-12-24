@@ -1,0 +1,37 @@
+id: lawrence-krader
+name: 'Lawrence Krader'
+kind: sociologist
+tier: 4
+born: { year: 1919 }
+died: { year: 1998 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, economics, philosophy-of-language]
+wikidata: Q833250
+summary: >-
+  American anthropologist who taught in Berlin, studied the herding peoples of Central Asia and edited the notebooks on ethnology that Marx filled in his last years. They show Marx reading Morgan, Maine and Lubbock and doubting that every society must follow the path of western Europe.
+key_ideas:
+  - title: 'Marx the ethnologist'
+    text: 'The late notebooks belong with Capital, and not beside it.'
+works:
+  - { title: 'The Ethnological Notebooks of Karl Marx', date: { year: 1972 } }
+  - { title: 'The Asiatic Mode of Production', date: { year: 1975 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Edited Marx's notebooks on ethnology and wrote on his idea of an Asiatic mode of production."
+    sources:
+      - 'Karl Marx and Friedrich Engels, Escritos sobre España, ed. Pedro Ribas (Trotta, 1998), pp. 59, 60'
+  - type: collaborated
+    target: karl-korsch
+    confidence: documented
+    note: 'Came to know Korsch in the years after 1947, when he worked for Wittfogel.'
+    sources:
+      - 'Wikipedia, Lawrence Krader'

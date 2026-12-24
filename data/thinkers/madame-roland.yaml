@@ -1,0 +1,38 @@
+id: madame-roland
+name: 'Madame Roland'
+alt_names: ['Marie-Jeanne Phlipon Roland', 'Manon Roland']
+kind: writer
+tier: 2
+born: { year: 1754 }
+died: { year: 1793 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [politics, literature]
+wikidata: Q236554
+summary: >-
+  Hostess and political mind of the Girondins, who wrote many of the papers that her husband signed as minister of the interior. In prison she wrote her memoirs and her Appeal to Impartial Posterity. She was guillotined at thirty-nine; her husband killed himself when he heard.
+key_ideas:
+  - title: 'Plutarch at eight'
+    text: 'She said that the ancient lives had made her a republican without her knowing it.'
+  - title: 'Liberty and crimes'
+    text: 'The words about crimes committed in the name of liberty are given to her at the foot of the scaffold.'
+works:
+  - { title: 'Appeal to Impartial Posterity', date: { year: 1795 } }
+image:
+  file: madame-roland.jpg
+  source: https://commons.wikimedia.org/wiki/File:Madame_Roland_-_mus%C3%A9e_Lambinet.jpg
+  license: public-domain
+  credit: Unknown, French School
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Read Rousseau with passion and tried to live as his books taught.'
+    sources:
+      - 'Wikipedia, Madame Roland'
+  - type: influenced_by
+    target: plutarch
+    confidence: documented
+    note: 'Was fired from girlhood by the lives of the Greeks and Romans in Plutarch.'
+    sources:
+      - 'Wikipedia, Madame Roland'

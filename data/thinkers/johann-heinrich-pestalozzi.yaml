@@ -1,0 +1,38 @@
+id: johann-heinrich-pestalozzi
+name: 'Johann Heinrich Pestalozzi'
+kind: writer
+tier: 2
+born: { year: 1746 }
+died: { year: 1827 }
+origin: { place: 'Zürich', modern_country: 'Switzerland', coordinates: { lat: 47.37, lon: 8.54 } }
+eras: [early-modern]
+fields: [ethics, psychology, politics]
+wikidata: Q105428
+summary: >-
+  Swiss educator who took in poor and orphaned children and tried to bring them up by love, work and seeing for themselves. Most of his ventures failed for lack of money and order. The school at Yverdon drew visitors from all Europe, and Prussia built its elementary schools on his ideas.
+key_ideas:
+  - title: 'Head, heart and hand'
+    text: 'A child should grow in all three at once.'
+  - title: 'From things to words'
+    text: 'Teaching begins with what the child sees and touches.'
+works:
+  - { title: 'Leonard and Gertrude', date: { year: 1781 } }
+  - { title: 'How Gertrude Teaches Her Children', date: { year: 1801 } }
+image:
+  file: johann-heinrich-pestalozzi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Pestalozzi_(Real_Academia_de_Bellas_Artes_de_San_Fernando,_Madrid).jpg
+  license: public-domain
+  credit: Francisco Javier Ramos
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Named his son after Rousseau and tried to bring him up like Émile, with poor results.'
+    sources:
+      - 'Wikipedia, Johann Heinrich Pestalozzi'
+  - type: collaborated
+    target: fichte
+    confidence: documented
+    note: 'Met Fichte, who saw in his method the way to raise a new German nation.'
+    sources:
+      - 'Wikipedia, Johann Heinrich Pestalozzi'

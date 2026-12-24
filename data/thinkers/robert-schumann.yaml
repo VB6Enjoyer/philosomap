@@ -1,0 +1,45 @@
+id: robert-schumann
+name: 'Robert Schumann'
+kind: musician
+tier: 1
+born: { year: 1810 }
+died: { year: 1856 }
+origin: { place: 'Zwickau', modern_country: 'Germany', coordinates: { lat: 50.72, lon: 12.5 } }
+eras: [nineteenth-century]
+fields: [music, literature]
+wikidata: Q7351
+summary: >-
+  German composer and critic of the Romantic age. He founded a journal in Leipzig to fight for what was new and good, and wrote in it under the names of two halves of himself, the stormy Florestan and the dreamy Eusebius. He married the pianist Clara Wieck against her father's will, and died in an asylum.
+key_ideas:
+  - title: 'Poetry in music'
+    text: 'A short piece should carry a mood or a character, as a poem does.'
+  - title: 'Against the Philistines'
+    text: 'He imagined a league of artists, living and dead, at war with routine.'
+works:
+  - { title: 'Carnaval', date: { year: 1835 } }
+  - { title: 'Dichterliebe', date: { year: 1840 } }
+  - { title: 'Album for the Young', date: { year: 1848 } }
+image:
+  file: robert-schumann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert-schumann.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: jean-paul-richter
+    confidence: documented
+    note: 'Loved his sudden changes of mood. Papillons follows a scene in one of his novels.'
+    sources:
+      - 'Wikipedia, Jean Paul'
+  - type: influenced_by
+    target: beethoven
+    confidence: documented
+    note: 'Turned to symphonies and quartets with Beethoven before his eyes.'
+    sources:
+      - 'Wikipedia, Robert Schumann'
+  - type: influenced_by
+    target: heinrich-heine
+    confidence: documented
+    note: "Set Heine's verses in Dichterliebe."
+    sources:
+      - 'Wikipedia, Robert Schumann'

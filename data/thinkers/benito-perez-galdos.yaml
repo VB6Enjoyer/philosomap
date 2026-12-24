@@ -1,0 +1,45 @@
+id: benito-perez-galdos
+name: 'Benito Pérez Galdós'
+kind: writer
+tier: 1
+born: { year: 1843 }
+died: { year: 1920 }
+origin: { place: 'Las Palmas', modern_country: 'Spain', coordinates: { lat: 28.12, lon: -15.43 } }
+eras: [nineteenth-century]
+fields: [literature, history, politics]
+wikidata: Q189869
+summary: >-
+  The great Spanish novelist of the nineteenth century. Forty-six National Episodes follow the country from Trafalgar to the Restoration, and his novels of Madrid hold a city of clerks, beggars, priests and unhappy wives. A liberal and later a republican, he was kept from the Nobel Prize by the noise of his enemies.
+key_ideas:
+  - title: 'History seen from the street'
+    text: 'Great events pass through the lives of small people, who seldom know what they are living through.'
+  - title: 'Two Spains'
+    text: 'Fanaticism and new ideas fight inside one family.'
+works:
+  - { title: 'Doña Perfecta', date: { year: 1876 } }
+  - { title: 'Fortunata and Jacinta', date: { year: 1887 } }
+  - { title: 'National Episodes', date: { year: 1873 } }
+image:
+  file: benito-perez-galdos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benito_Perez_Galdos_-_Kaulak_(4.3).jpg
+  license: cc-by-4.0
+  credit: Kaulak
+relations:
+  - type: influenced_by
+    target: cervantes
+    confidence: documented
+    note: 'Learned from Cervantes how to be ironical and tender at once.'
+    sources:
+      - 'Wikipedia, Benito Pérez Galdós'
+  - type: influenced_by
+    target: honore-de-balzac
+    confidence: documented
+    note: 'Bought his first Balzac in Paris in 1867, and took from him the plan of bringing characters back from book to book.'
+    sources:
+      - 'Wikipedia, Benito Pérez Galdós'
+  - type: influenced_by
+    target: charles-dickens
+    confidence: documented
+    note: 'Translated The Pickwick Papers.'
+    sources:
+      - 'Wikipedia, Benito Pérez Galdós'

@@ -1,0 +1,39 @@
+id: ernst-moritz-arndt
+name: 'Ernst Moritz Arndt'
+kind: writer
+tier: 2
+born: { year: 1769 }
+died: { year: 1860 }
+origin:
+  { place: 'Groß Schoritz', modern_country: 'Germany', coordinates: { lat: 54.27, lon: 13.37 } }
+eras: [nineteenth-century]
+fields: [politics, literature, history]
+wikidata: Q57351
+summary: >-
+  German poet and historian whose songs and pamphlets called the Germans to rise against Napoleon. He attacked serfdom so effectively that it was soon abolished in Swedish Pomerania. His nationalism fed on hatred of the French and on hostility to Jews, and both were taken up by later nationalists.
+key_ideas:
+  - title: "The German's fatherland"
+    text: 'Germany is wherever the German tongue is heard.'
+  - title: 'Hatred as a duty'
+    text: 'He preached a lasting hatred of the French as the bond of the nation.'
+works:
+  - { title: 'History of Serfdom in Pomerania and Rügen', date: { year: 1803 } }
+  - { title: 'Spirit of the Age', date: { year: 1806 } }
+image:
+  file: ernst-moritz-arndt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Moritz_Arndt.jpg
+  license: public-domain
+  credit: Johann Ferdinand Bender
+relations:
+  - type: critiqued
+    target: napoleon
+    confidence: documented
+    note: 'Attacked Napoleon in Spirit of the Age so fiercely that he had to flee to Sweden.'
+    sources:
+      - 'Wikipedia, Ernst Moritz Arndt'
+  - type: collaborated
+    target: baron-vom-stein
+    confidence: documented
+    note: "Went to St Petersburg in 1812 as Stein's secretary and wrote his pamphlets against the French in his service."
+    sources:
+      - 'Wikipedia, Ernst Moritz Arndt'

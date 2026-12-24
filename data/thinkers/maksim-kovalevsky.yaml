@@ -1,0 +1,33 @@
+id: maksim-kovalevsky
+name: 'Maksim Kovalevsky'
+kind: sociologist
+tier: 3
+born: { year: 1851 }
+died: { year: 1916 }
+origin: { place: 'Kharkiv', modern_country: 'Ukraine', coordinates: { lat: 49.99, lon: 36.23 } }
+eras: [nineteenth-century]
+fields: [history, law, politics]
+wikidata: Q1374145
+summary: >-
+  Russian jurist and sociologist, dismissed from Moscow for his liberal views, who taught across Europe and knew both Marx and Maine. He studied the commune, the family and the customs of the Caucasus and later sat in the Duma.
+key_ideas:
+  - title: 'The communal past'
+    text: 'Common ownership of land broke up by stages almost everywhere, under pressure of population and of conquest.'
+works:
+  - {
+      title: 'Communal Landholding: The Causes, Course and Consequences of Its Disintegration',
+      date: { year: 1879 },
+    }
+  - { title: 'Modern Customs and Ancient Laws of Russia', date: { year: 1891 } }
+image:
+  file: maksim-kovalevsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maxim_Kovalevsky.jpg
+  license: public-domain
+  credit: Фотография ателье Буллы
+relations:
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Was a positivist in the line of Comte.'
+    sources:
+      - 'Wikipedia, Maksim Kovalevsky'

@@ -1,0 +1,31 @@
+id: isaac-de-pinto
+name: 'Isaac de Pinto'
+kind: economist
+tier: 3
+born: { year: 1717 }
+died: { year: 1787 }
+origin: { place: 'Amsterdam', modern_country: 'Netherlands', coordinates: { lat: 52.37, lon: 4.9 } }
+eras: [early-modern]
+fields: [economics, philosophy-of-religion]
+wikidata: Q1673475
+summary: >-
+  Dutch Jewish merchant and financier of Portuguese descent who defended public debt and speculation in it: loans to the state, he argued, enlarge the money at work in a country. He also answered Voltaire's insults against the Jews, and drew a polite half-apology.
+key_ideas:
+  - title: 'Credit creates wealth'
+    text: 'A national debt is not a burden so long as it circulates.'
+works:
+  - { title: 'An Essay on Circulation and Credit', date: { year: 1771 } }
+  - { title: 'Apology for the Jewish Nation', date: { year: 1762 } }
+relations:
+  - type: debated
+    target: voltaire
+    confidence: documented
+    note: 'Defended the Jews against what Voltaire had written of them, and sent him the manuscript of his answer.'
+    sources:
+      - 'Wikipedia, Isaac de Pinto'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Met Hume in Paris and disagreed with him in his treatise on circulation and credit.'
+    sources:
+      - 'Wikipedia, Isaac de Pinto'

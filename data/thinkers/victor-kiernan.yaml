@@ -1,0 +1,43 @@
+id: victor-kiernan
+name: 'Victor Kiernan'
+kind: writer
+tier: 3
+born: { year: 1913 }
+died: { year: 2009 }
+origin:
+  {
+    place: 'Ashton upon Mersey',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.43, lon: -2.33 },
+  }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics, literature]
+wikidata: Q4251027
+summary: >-
+  British Marxist historian, professor in Edinburgh, who wrote on empire, the state and duelling and translated the Urdu poets Iqbal and Faiz. His book on the Spanish revolution of 1854 started from the same events that Marx had followed in the newspapers.
+key_ideas:
+  - title: 'The lords of humankind'
+    text: 'Europeans abroad learned to despise others, and brought the habit home.'
+works:
+  - { title: 'The Revolution of 1854 in Spanish History', date: { year: 1966 } }
+  - { title: 'The Lords of Human Kind', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: scholarly
+    note: 'Wrote the history of the Spanish revolution of 1854, and saw as Marx had that the workers in the end were left to face the army alone.'
+    sources:
+      - 'Karl Marx and Friedrich Engels, Escritos sobre España, ed. Pedro Ribas (Trotta, 1998), p. 37'
+  - type: collaborated
+    target: eric-hobsbawm
+    confidence: documented
+    note: 'Belonged with him to the generation of British Marxist historians, and like him looked beyond England to the whole world.'
+    sources:
+      - 'Wikipedia, Victor Kiernan'
+  - type: influenced_by
+    target: muhammad-iqbal
+    confidence: documented
+    note: "Translated Iqbal's Urdu poems into English."
+    sources:
+      - 'Wikipedia, Victor Kiernan'

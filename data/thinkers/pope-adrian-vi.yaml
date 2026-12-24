@@ -1,0 +1,27 @@
+id: pope-adrian-vi
+name: 'Pope Adrian VI'
+kind: religious-leader
+tier: 2
+born: { year: 1459 }
+died: { year: 1523 }
+origin: { place: 'Utrecht', modern_country: 'Netherlands', coordinates: { lat: 52.09, lon: 5.12 } }
+eras: [renaissance]
+fields: [philosophy-of-religion, politics]
+wikidata: Q57087
+summary: >-
+  Dutch carpenter's son, professor at Louvain and tutor of the future Charles V, who governed Spain for him while the towns of Castile rose. As pope for twenty months he admitted that the evil had begun in the Roman court itself. Rome laughed at him, and there was not another pope from outside Italy until 1978.
+key_ideas:
+  - title: 'The disease began at the head'
+    text: 'Reform must start with the Curia before anyone blames Luther.'
+image:
+  file: pope-adrian-vi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Adrian_VI_(after_Jan_van_Scorel).jpg
+  license: public-domain
+  credit: After Jan van Scorel; Centraal Museum of Utrecht.
+relations:
+  - type: critiqued
+    target: martin-luther
+    confidence: documented
+    note: "Had Luther's teaching condemned at Nuremberg, while admitting the sins of the Curia."
+    sources:
+      - 'Wikipedia, Pope Adrian VI'

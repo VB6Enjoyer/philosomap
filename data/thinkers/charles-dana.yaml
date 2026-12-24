@@ -1,0 +1,41 @@
+id: charles-dana
+name: 'Charles A. Dana'
+kind: writer
+tier: 3
+born: { year: 1819 }
+died: { year: 1897 }
+origin:
+  {
+    place: 'Hinsdale, New Hampshire',
+    modern_country: 'United States',
+    coordinates: { lat: 42.79, lon: -72.49 },
+  }
+eras: [nineteenth-century]
+fields: [politics, literature]
+wikidata: Q2958396
+summary: >-
+  American journalist who lived at the Brook Farm community, reported the revolutions of 1848 and, as managing editor of the New-York Tribune, hired Karl Marx. In the Civil War he was the eyes of the War Department at Grant's headquarters. He later made The Sun the liveliest newspaper of New York.
+key_ideas:
+  - title: 'News is what interests people'
+    text: 'A paper should be short, bright and human.'
+works:
+  - { title: 'The American Cyclopaedia', date: { year: 1858 } }
+  - { title: 'Recollections of the Civil War', date: { year: 1898 } }
+image:
+  file: charles-dana.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Anderson_Dana.jpg
+  license: public-domain
+  credit: Benjamin J. Falk
+relations:
+  - type: collaborated
+    target: horace-greeley
+    confidence: documented
+    note: "Was managing editor of Greeley's Tribune until 1862."
+    sources:
+      - 'Wikipedia, Charles Anderson Dana'
+  - type: collaborated
+    target: ulysses-grant
+    confidence: documented
+    note: "Was the liaison between the War Department and Grant's headquarters."
+    sources:
+      - 'Wikipedia, Charles Anderson Dana'
