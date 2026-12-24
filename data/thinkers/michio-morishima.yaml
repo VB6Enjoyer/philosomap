@@ -1,0 +1,41 @@
+id: michio-morishima
+name: Michio Morishima
+kind: economist
+tier: 3
+born: { year: 1923 }
+died: { year: 2004 }
+origin: { place: 'Osaka', modern_country: Japan, coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [contemporary]
+schools: [neoclassical-economics]
+fields: [economics]
+wikidata: Q1376082
+summary: >-
+  Japanese economist at the London School of Economics who translated Ricardo, Marx and Walras
+  into one mathematical language. He proved under what conditions profit implies exploitation in
+  Marx's sense, and concluded that the labour theory of value should nevertheless be given up.
+key_ideas:
+  - title: 'The fundamental Marxian theorem'
+    text: 'In a simple economy, profits can be positive only if workers put in more labour than their wages contain.'
+works:
+  - { title: "Marx's Economics", date: { year: 1973 } }
+  - { title: 'Why Has Japan "Succeeded"?', date: { year: 1982 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Put Marx's economics into modern mathematical form."
+    sources:
+      - 'Wikipedia, Michio Morishima'
+      - 'Juan Ramón Rallo, Anti-Marx (2022), pdf p. 541'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: 'Read Walras as a theorist of capital and growth and gave a book to him.'
+    sources:
+      - 'Wikipedia, Michio Morishima'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'The third of the classics whose system he restated in mathematics.'
+    sources:
+      - 'Wikipedia, Michio Morishima'

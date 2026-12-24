@@ -22,7 +22,6 @@ Ties taken from these books carry no page numbers.
 - Noam Chomsky, _Ilusiones necesarias_ (28), _La aldea global_, with Heinz Dieterich (25), _Terrorismo occidental_, with Andre Vltchek (23), and _La (des)educación_ (13)
 - Juan Bautista Alberdi, _Obras completas_, volume VII (25)
 - Lewis Mumford, _El mito de la máquina_, volume II (23)
-- Javier Milei, _Libertad, libertad, libertad_ (16)
 - Domingo Cavallo, _Pasión por crear_ (16)
 - James Burnham, _Los maquiavelistas_ (14)
 - Juan Domingo Perón, _Los vendepatria_ (13)
@@ -35,22 +34,13 @@ Ties taken from these books carry no page numbers.
 - Blas Jaime and J. Pedro Viegas Barros, _La lengua chaná_ (21)
 - Christopher Browning, _Ordinary Men_ (18)
 - James Legge, _The She King_ (15), whose text is also badly recognised
-- Günter Reimann, _The Vampire Economy_ (13)
 - Simon Sebag Montefiore, _Llamadme Stalin_ (11)
 
 ## Over 10 MB and not opened
 
 ### Economics and liberty
 
-- Murray Rothbard: _Toward a Strategy for Libertarian Social Change_ (28), _Conceived in Liberty_, volumes I to IV (24; volume V was read), _The Ethics of Liberty_ (21; the Spanish edition was read), _A New History of Leviathan_, with Ronald Radosh (17), _El hombre, la economía y el estado_, volume II (12; the English edition was read), _The Review of Austrian Economics_ (11), _The Case Against the Fed_ (11; the Spanish edition was read)
-- Israel Kirzner, _Competition and Entrepreneurship_ (28)
-- _The Costs of War_ (30), _The Critics of Keynesian Economics_ (28), _Man, Economy, and Liberty: Essays in Honor of Murray N. Rothbard_ (26), _Capitalism and the Historians_ (12)
-- Alan Bergman, _Adopting Liberty: The Stephan Kinsella Story_ (61)
-- Kevin Carson, _Intellectual Property: A Libertarian Critique_ (18)
-- Hans-Hermann Hoppe, _The Free Market Reader_ (17)
-- Stephan Kinsella, _You Can't Own Ideas_ (16)
-- Juan Ramón Rallo, _Anti-Marx_ (15)
-- Anthony de Jasay, _El estado_ (14)
+- Murray Rothbard, _Conceived in Liberty_, volumes I to IV (24; volume V was read)
 
 ### Politics and history
 

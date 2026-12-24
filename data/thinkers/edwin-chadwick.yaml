@@ -1,0 +1,50 @@
+id: edwin-chadwick
+name: Edwin Chadwick
+kind: statesman
+tier: 3
+born: { year: 1800 }
+died: { year: 1890 }
+origin:
+  { place: 'Manchester', modern_country: United Kingdom, coordinates: { lat: 53.48, lon: -2.24 } }
+eras: [nineteenth-century]
+schools: [utilitarian]
+fields: [politics, economics, law]
+wikidata: Q1294480
+summary: >-
+  English reformer who had been Bentham's assistant. He helped to write the harsh Poor Law of
+  1834, under which relief had to be worse than the lowest wage. Then he counted deaths street by
+  street, showed that filth kills, and pressed for sewers and clean water.
+key_ideas:
+  - title: 'Less eligibility'
+    text: 'Relief must leave a person worse off than the poorest worker, so that nobody prefers it to work.'
+  - title: 'Sanitary reform'
+    text: 'Disease follows dirt and bad drains, so clean water and sewers cost less than sickness and orphans.'
+works:
+  - {
+      title: 'Report on the Sanitary Condition of the Labouring Population of Great Britain',
+      date: { year: 1842 },
+    }
+image:
+  file: edwin-chadwick.jpg
+  source: https://commons.wikimedia.org/wiki/File:SirEdwinChadwick.jpg
+  license: public-domain
+  credit: Contemporary photograph
+relations:
+  - type: influenced_by
+    target: bentham
+    confidence: documented
+    note: 'Was his assistant and turned his ideas into laws and offices.'
+    sources:
+      - 'Wikipedia, Edwin Chadwick'
+  - type: collaborated
+    target: nassau-william-senior
+    confidence: documented
+    note: 'Drafted with him the report of 1834 that led to the new Poor Law.'
+    sources:
+      - 'Wikipedia, Edwin Chadwick'
+  - type: collaborated
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Were friends from the circle round Bentham.'
+    sources:
+      - 'Wikipedia, Edwin Chadwick'

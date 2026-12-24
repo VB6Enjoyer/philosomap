@@ -1,0 +1,32 @@
+id: tom-bethell
+name: Tom Bethell
+kind: writer
+tier: 4
+born: { year: 1936 }
+died: { year: 2021 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q2439522
+summary: >-
+  English-born American journalist who wrote a history of private property and its enemies. He
+  also wrote against well-founded science: he denied that HIV causes AIDS, that species evolved
+  and that people are warming the climate, all of which the evidence shows to be true.
+key_ideas:
+  - title: 'Property as the forgotten cause'
+    text: 'Nations grow rich or stay poor according to how secure their people are in what they own.'
+works:
+  - { title: 'The Noblest Triumph: Property and Prosperity through the Ages', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: "Explained the failures of Gorbachev's reforms with Mises's argument on socialism."
+    sources:
+      - 'The Free Market Reader, ed. Llewellyn H. Rockwell (1988), pdf p. 227'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Denied evolution; biologists have answered his arguments.'
+    sources:
+      - 'Wikipedia, Tom Bethell'

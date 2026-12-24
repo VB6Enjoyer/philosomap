@@ -1,0 +1,63 @@
+id: jon-elster
+name: Jon Elster
+kind: philosopher
+tier: 2
+born: { year: 1940 }
+origin: { place: 'Oslo', modern_country: Norway, coordinates: { lat: 59.91, lon: 10.75 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, ethics, economics]
+wikidata: Q468043
+summary: >-
+  Norwegian philosopher of social science who asked what is left of Marx once his claims are
+  restated in terms of what people want, believe and do. He also studied how reason fails:
+  weakness of will, wishful thinking, and wants that shrink to fit what is within reach.
+key_ideas:
+  - title: 'Mechanisms, not laws'
+    text: 'To explain something in society is to show the small causes, person by person, that brought it about.'
+  - title: 'Sour grapes'
+    text: 'People often stop wanting what they cannot have, so satisfied wishes are a poor test of a good society.'
+  - title: 'Binding oneself'
+    text: 'Like Ulysses at the mast, people and nations sometimes limit their own future choices on purpose.'
+works:
+  - { title: 'Ulysses and the Sirens', date: { year: 1979 } }
+  - { title: 'Sour Grapes', date: { year: 1983 } }
+  - { title: 'Making Sense of Marx', date: { year: 1985 } }
+image:
+  file: jon-elster.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jon_Elster_12.2.10_(6100470902).jpg
+  license: cc-by-2.0
+  credit: HarvardEthics
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Tested Marx claim by claim in Making Sense of Marx and kept only what can be explained through people's choices."
+    sources:
+      - 'Wikipedia, Jon Elster'
+      - 'Juan Ramón Rallo, Anti-Marx (2022), pdf p. 35'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Rejected the functional explanations and the labour theory of value.'
+    sources:
+      - 'Jon Elster, Making Sense of Marx (1985)'
+  - type: studied_under
+    target: raymond-aron
+    confidence: documented
+    note: 'Wrote his doctorate on Marx under Aron in Paris.'
+    sources:
+      - 'Wikipedia, Jon Elster'
+  - type: collaborated
+    target: john-roemer
+    confidence: documented
+    note: 'Both belonged to the September Group, which rebuilt Marxism with the tools of analytic philosophy and economics.'
+    sources:
+      - 'Wikipedia, John Roemer'
+      - 'Rothbard, "Karl Marx: Communist as Religious Eschatologist", in The Review of Austrian Economics (vols. 1-10, 1987-1997), pdf p. 1117'
+  - type: collaborated
+    target: ga-cohen
+    confidence: documented
+    note: 'Fellow members of the September Group, though they argued over how history is to be explained.'
+    sources:
+      - 'Wikipedia, John Roemer'

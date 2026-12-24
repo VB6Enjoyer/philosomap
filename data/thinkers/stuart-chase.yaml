@@ -1,0 +1,53 @@
+id: stuart-chase
+name: Stuart Chase
+kind: writer
+tier: 3
+born: { year: 1888 }
+died: { year: 1985 }
+origin:
+  {
+    place: 'Somersworth, New Hampshire',
+    modern_country: United States,
+    coordinates: { lat: 43.26, lon: -70.87 },
+  }
+eras: [contemporary]
+fields: [economics, politics, philosophy-of-language]
+wikidata: Q590563
+summary: >-
+  American writer on economics who looked at industry with an engineer's eye and saw waste
+  everywhere. His book A New Deal appeared in 1932, just before Roosevelt used the phrase. He
+  called for planning, helped to start the consumer movement and warned against words that point
+  to nothing.
+key_ideas:
+  - title: 'The waste of the market'
+    text: 'Fashion, advertising and rivalry use up a large part of what industry could give people.'
+  - title: 'The tyranny of words'
+    text: 'Abstract words such as "the state" or "capital" mislead unless one can say what in the world they refer to.'
+works:
+  - { title: 'The Tragedy of Waste', date: { year: 1925 } }
+  - { title: 'A New Deal', date: { year: 1932 } }
+  - { title: 'The Tyranny of Words', date: { year: 1938 } }
+image:
+  file: stuart-chase.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stuart_Chase_1929.jpg
+  license: public-domain
+  credit: Jewish Daily Forward
+relations:
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "George's land tax was his first reform."
+    sources:
+      - 'Wikipedia, Stuart Chase'
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: documented
+    note: 'Took from Veblen the contrast between making goods and making money.'
+    sources:
+      - 'Wikipedia, Stuart Chase'
+  - type: collaborated
+    target: upton-sinclair
+    confidence: documented
+    note: 'Investigated the meat packers with Sinclair for the Federal Trade Commission.'
+    sources:
+      - 'Wikipedia, Stuart Chase'

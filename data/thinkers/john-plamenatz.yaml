@@ -1,0 +1,42 @@
+id: john-plamenatz
+name: John Plamenatz
+alt_names: ['Jovan Plamenac']
+kind: philosopher
+tier: 4
+born: { year: 1912 }
+died: { year: 1975 }
+origin: { place: 'Cetinje', modern_country: Montenegro, coordinates: { lat: 42.39, lon: 18.92 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q442913
+summary: >-
+  Montenegrin-born political philosopher who spent his life at Oxford, where he followed Isaiah
+  Berlin in the chair of political theory. He read the classics line by line, asking whether their
+  arguments hold, and was a close and patient critic of Marx.
+key_ideas:
+  - title: 'Property is part of production'
+    text: 'Marx says that production shapes property, but relations of production cannot even be described without speaking of property.'
+works:
+  - { title: 'Consent, Freedom and Political Obligation', date: { year: 1938 } }
+  - { title: 'German Marxism and Russian Communism', date: { year: 1954 } }
+  - { title: 'Man and Society', date: { year: 1963 } }
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "Showed that Marx's relations of production cannot be told apart from property, which they were meant to explain."
+    sources:
+      - 'Anthony de Jasay, El Estado (Spanish edition of The State), pdf p. 30'
+      - 'Wikipedia, John Plamenatz'
+  - type: critiqued
+    target: lenin
+    confidence: documented
+    note: 'Held that Russian communism took from Marx what suited a backward country.'
+    sources:
+      - 'John Plamenatz, German Marxism and Russian Communism (1954)'
+  - type: collaborated
+    target: isaiah-berlin
+    confidence: documented
+    note: 'Followed Berlin in the Oxford chair of social and political theory.'
+    sources:
+      - 'Wikipedia, John Plamenatz'

@@ -1,0 +1,52 @@
+id: john-henry-williams
+name: John Henry Williams
+alt_names: ['John H. Williams']
+kind: economist
+tier: 4
+born: { year: 1887 }
+died: { year: 1980 }
+origin:
+  {
+    place: 'Ystradgynlais',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.78, lon: -3.75 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q26769421
+summary: >-
+  Welsh-born American economist who taught at Harvard and advised the Federal Reserve Bank of New
+  York. He preferred an agreement among the few currencies that mattered to the plans of Keynes
+  and White, and later judged that Keynes had drawn too much from too simple a law of spending.
+key_ideas:
+  - title: 'Key currencies'
+    text: 'World money rests on a few leading currencies, so begin by steadying those rather than with a scheme for everyone.'
+works:
+  - { title: 'Argentine International Trade under Inconvertible Paper Money', date: { year: 1920 } }
+  - { title: 'Postwar Monetary Plans', date: { year: 1944 } }
+relations:
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: "Doubted that Keynes's general theory was general, or that its law of spending held."
+    sources:
+      - 'The Critics of Keynesian Economics, ed. Henry Hazlitt (1960), pdf p. 276'
+      - 'The Critics of Keynesian Economics, ed. Henry Hazlitt (1960), pdf p. 284'
+  - type: critiqued
+    target: alvin-hansen
+    confidence: documented
+    note: "Denied that the figures bore out Hansen's use of the law of consumption."
+    sources:
+      - 'The Critics of Keynesian Economics, ed. Henry Hazlitt (1960), pdf p. 294'
+  - type: critiqued
+    target: paul-samuelson
+    confidence: documented
+    note: "Said that Samuelson's findings on saving did not prove what they were meant to prove."
+    sources:
+      - 'The Critics of Keynesian Economics, ed. Henry Hazlitt (1960), pdf p. 294'
+  - type: studied_under
+    target: frank-taussig
+    confidence: documented
+    note: 'Wrote his doctorate on Argentine trade under Taussig at Harvard.'
+    sources:
+      - 'Wikipedia, John Henry Williams (economist)'

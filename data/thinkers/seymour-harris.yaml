@@ -1,0 +1,44 @@
+id: seymour-harris
+name: Seymour Harris
+alt_names: ['Seymour E. Harris']
+kind: economist
+tier: 4
+born: { year: 1897 }
+died: { year: 1974 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q17397747
+summary: >-
+  American economist at Harvard and a tireless promoter of Keynes. The New Economics, the thick
+  collection he edited after Keynes's death, set out how far the new doctrine had spread. He later
+  advised John F. Kennedy.
+key_ideas:
+  - title: 'The new economics'
+    text: 'Governments now have the knowledge to keep demand, and with it employment, at a high level.'
+works:
+  - { title: 'The New Economics', date: { year: 1947 } }
+image:
+  file: seymour-harris.jpg
+  source: https://commons.wikimedia.org/wiki/File:Seymour_Harris_-_Harvard_College_Class_Album_yearbook_1920.jpg
+  license: public-domain
+  credit: Unknown (yearbook staff or photographer)
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: "Edited The New Economics, the great collection on Keynes's influence."
+    sources:
+      - 'Wikipedia, Seymour E. Harris'
+      - 'The Critics of Keynesian Economics, ed. Henry Hazlitt (1960), pdf p. 317'
+  - type: collaborated
+    target: john-f-kennedy
+    confidence: documented
+    note: 'Advised Kennedy on economics.'
+    sources:
+      - 'Wikipedia, Seymour E. Harris'

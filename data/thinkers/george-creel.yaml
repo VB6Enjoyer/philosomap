@@ -1,0 +1,44 @@
+id: george-creel
+name: George Creel
+kind: writer
+tier: 4
+born: { year: 1876 }
+died: { year: 1953 }
+origin:
+  {
+    place: 'Blackburn, Missouri',
+    modern_country: United States,
+    coordinates: { lat: 39.1, lon: -93.48 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q3741378
+summary: >-
+  American journalist who ran the Committee on Public Information in the First World War, the
+  first propaganda office of the United States government. Films, posters and 75,000 volunteer
+  speakers sold the war at home, and many who later made public relations a trade learned it
+  there.
+key_ideas:
+  - title: 'Selling the war'
+    text: 'A democracy at war must win over its own public, with the methods of advertising.'
+works:
+  - { title: 'How We Advertised America', date: { year: 1920 } }
+image:
+  file: george-creel.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Creel_in_1917.jpg
+  license: public-domain
+  credit: Bain; Library of Congress
+relations:
+  - type: collaborated
+    target: woodrow-wilson
+    confidence: documented
+    note: 'Ran the Committee on Public Information for him.'
+    sources:
+      - 'Wikipedia, George Creel'
+      - 'The Costs of War, ed. John V. Denson (2nd ed., 1999), pdf p. 267'
+  - type: debated
+    target: upton-sinclair
+    confidence: documented
+    note: 'Ran against Sinclair for the Democratic nomination in California in 1934.'
+    sources:
+      - 'Wikipedia, George Creel'

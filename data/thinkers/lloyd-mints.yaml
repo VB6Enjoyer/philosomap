@@ -1,0 +1,41 @@
+id: lloyd-mints
+name: Lloyd Mints
+alt_names: ['Lloyd W. Mints']
+kind: economist
+tier: 4
+born: { year: 1888 }
+died: { year: 1989 }
+origin:
+  {
+    place: 'Brookings, South Dakota',
+    modern_country: United States,
+    coordinates: { lat: 44.31, lon: -96.8 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q48465042
+summary: >-
+  American economist of the early Chicago school. He traced and attacked the old belief that banks
+  can never issue too much if they lend only on real goods, blamed the Federal Reserve for letting
+  money shrink after 1929, and taught Milton Friedman monetary theory.
+key_ideas:
+  - title: 'Against the real-bills doctrine'
+    text: 'Lending only on goods in trade does not keep money sound, because the worth of the goods rises with the money.'
+works:
+  - { title: 'A History of Banking Theory', date: { year: 1945 } }
+  - { title: 'Monetary Policy for a Competitive Society', date: { year: 1950 } }
+relations:
+  - type: collaborated
+    target: henry-simons
+    confidence: documented
+    note: 'Both signed the Chicago memorandum of March 1933 for banks with full reserves.'
+    sources:
+      - 'Javier Milei and Diego Giacomini, Libertad, libertad, libertad (2019), pdf p. 430'
+      - 'Wikipedia, Lloyd Mints'
+  - type: collaborated
+    target: frank-knight
+    confidence: documented
+    note: 'Both signed the Chicago memorandum of March 1933 for banks with full reserves.'
+    sources:
+      - 'Javier Milei and Diego Giacomini, Libertad, libertad, libertad (2019), pdf p. 430'
+      - 'Wikipedia, Lloyd Mints'
