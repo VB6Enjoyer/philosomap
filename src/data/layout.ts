@@ -49,6 +49,12 @@ const SEPARATION_SLACK = 1.001;
  */
 const LISTED_REACH_SHARE = 0.25;
 
+/**
+ * Squared distances this many times the squared room needed are out of reach whatever
+ * the rounding, which spares most pairs the slow, exact Math.hypot.
+ */
+const CLEARLY_APART = 1.000001;
+
 type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
 
 interface Box {
@@ -114,73 +120,82 @@ function removeOverlaps(
   tiers: ReadonlyMap<string, number>,
   unitsPerPixel: number,
 ): Record<string, Position> {
-  const nodes = Object.keys(positions)
-    .sort()
-    .map((id) => ({ ...(positions[id] as Position), id, tier: tiers.get(id) ?? 0 }));
-  const roomByTiers = roomNeededByTiers(
-    nodes.map(({ tier }) => tier),
-    unitsPerPixel,
-  );
+  const ids = Object.keys(positions).sort();
+  const nodes: NodeArrays = {
+    x: Float64Array.from(ids, (id) => positions[id]!.x),
+    y: Float64Array.from(ids, (id) => positions[id]!.y),
+    tier: ids.map((id) => tiers.get(id) ?? 0),
+  };
+  const { x, y, tier } = nodes;
+  const roomByTiers = roomNeededByTiers(tier, unitsPerPixel);
 
   // Hardly any of the pairs are close enough to touch, so each pass visits only those
-  // listed as near. Once a node strays too far for the lists to be trusted, the rest of
-  // the pass compares every pair and the next one starts from new lists, so every push
-  // is the one that comparing all pairs would make. This loop runs for over a thousand
-  // passes and is most of the time a build takes, so it allocates nothing.
+  // listed as near. A node that strays too far for its listings to be trusted is looked
+  // up again at once, so every push is the one that comparing all pairs would make. This
+  // loop runs for thousands of passes and is most of the time a build takes, so it
+  // allocates nothing.
   const reach = LISTED_REACH_SHARE * Math.max(0, ...roomByTiers.flat());
-  const everyIndex = nodes.map((_node, index) => index);
   let neighbours = listNeighbours(nodes, roomByTiers, reach);
-  let listsHold = true;
+  let relistedCount = 0;
   for (let pass = 0; pass < MAX_OVERLAP_PASSES; pass++) {
-    if (!listsHold) {
+    // Looking a node up again never drops a pair, so the lists are made afresh now and then.
+    if (relistedCount > ids.length) {
       neighbours = listNeighbours(nodes, roomByTiers, reach);
-      listsHold = true;
+      relistedCount = 0;
     }
     let moved = false;
-    for (let index = 0; index < nodes.length; index++) {
-      const first = nodes[index]!;
-      const roomByTier = roomByTiers[first.tier]!;
-      let near = listsHold ? neighbours.lists[index]! : everyIndex;
-      for (let nearIndex = listsHold ? 0 : index + 1; nearIndex < near.length; nearIndex++) {
-        const secondIndex = near[nearIndex]!;
-        const second = nodes[secondIndex]!;
-        const needed = roomByTier[second.tier]!;
-        const dx = second.x - first.x;
+    for (let first = 0; first < ids.length; first++) {
+      const roomByTier = roomByTiers[tier[first]!]!;
+      const near = neighbours.lists[first]!;
+      for (let nearIndex = 0; nearIndex < near.length; nearIndex++) {
+        const second = near[nearIndex]!;
+        const needed = roomByTier[tier[second]!]!;
+        const dx = x[second]! - x[first]!;
         if (dx >= needed || -dx >= needed) continue;
-        const dy = second.y - first.y;
+        const dy = y[second]! - y[first]!;
         if (dy >= needed || -dy >= needed) continue;
+        if (dx * dx + dy * dy > needed * needed * CLEARLY_APART) continue;
         const distance = Math.hypot(dx, dy);
         if (distance >= needed) continue;
         // Nodes on the very same spot are separated along x.
         const unitX = distance > 0 ? dx / distance : 1;
         const unitY = distance > 0 ? dy / distance : 0;
         const push = (needed * SEPARATION_SLACK - distance) / 2;
-        first.x -= unitX * push;
-        first.y -= unitY * push;
-        second.x += unitX * push;
-        second.y += unitY * push;
+        x[first]! -= unitX * push;
+        y[first]! -= unitY * push;
+        x[second]! += unitX * push;
+        y[second]! += unitY * push;
         moved = true;
-        if (
-          listsHold &&
-          (hasStrayed(first, neighbours.listedAt[index]!, reach) ||
-            hasStrayed(second, neighbours.listedAt[secondIndex]!, reach))
-        ) {
-          listsHold = false;
-          near = everyIndex;
-          nearIndex = secondIndex;
+        if (hasStrayed(second, nodes, neighbours, reach)) {
+          relistNode(second, nodes, neighbours, roomByTiers, reach);
+          relistedCount++;
+        }
+        if (hasStrayed(first, nodes, neighbours, reach)) {
+          relistNode(first, nodes, neighbours, roomByTiers, reach);
+          relistedCount++;
+          // The list being visited may have gained nodes before this one, whose turn has passed.
+          nearIndex = near.indexOf(second);
         }
       }
     }
     if (!moved) break;
   }
-  return Object.fromEntries(nodes.map(({ id, x, y }) => [id, { x, y }]));
+  return Object.fromEntries(ids.map((id, index) => [id, { x: x[index]!, y: y[index]! }]));
+}
+
+/** The nodes' places and tiers, by index: flat arrays, since they are read billions of times. */
+interface NodeArrays {
+  x: Float64Array;
+  y: Float64Array;
+  tier: readonly number[];
 }
 
 interface Neighbours {
   /** For each node, the later nodes that could come to overlap it, in order. */
   lists: number[][];
-  /** Where each node was when the lists were made. */
-  listedAt: Position[];
+  /** Where each node was when it was last looked up. */
+  listedX: Float64Array;
+  listedY: Float64Array;
 }
 
 /**
@@ -189,27 +204,61 @@ interface Neighbours {
  * distance both could cover towards each other.
  */
 function listNeighbours(
-  nodes: readonly (Position & { tier: number })[],
+  { x, y, tier }: NodeArrays,
   roomByTiers: readonly (readonly number[])[],
   reach: number,
 ): Neighbours {
-  const lists = nodes.map((first, index) => {
-    const roomByTier = roomByTiers[first.tier]!;
+  const lists = tier.map((firstTier, first) => {
+    const roomByTier = roomByTiers[firstTier]!;
     const near: number[] = [];
-    for (let otherIndex = index + 1; otherIndex < nodes.length; otherIndex++) {
-      const second = nodes[otherIndex]!;
-      const limit = roomByTier[second.tier]! + 2 * reach;
-      if (Math.abs(second.x - first.x) < limit && Math.abs(second.y - first.y) < limit) {
-        near.push(otherIndex);
+    for (let second = first + 1; second < tier.length; second++) {
+      const limit = roomByTier[tier[second]!]! + 2 * reach;
+      if (Math.abs(x[second]! - x[first]!) < limit && Math.abs(y[second]! - y[first]!) < limit) {
+        near.push(second);
       }
     }
     return near;
   });
-  return { lists, listedAt: nodes.map(({ x, y }) => ({ x, y })) };
+  return { lists, listedX: x.slice(), listedY: y.slice() };
 }
 
-function hasStrayed(node: Position, from: Position, reach: number): boolean {
-  return Math.abs(node.x - from.x) > reach || Math.abs(node.y - from.y) > reach;
+/**
+ * Looks up again, from where it is now, which nodes could come to overlap one node,
+ * and adds the pairs not listed yet, keeping each list in order.
+ */
+function relistNode(
+  node: number,
+  { x, y, tier }: NodeArrays,
+  { lists, listedX, listedY }: Neighbours,
+  roomByTiers: readonly (readonly number[])[],
+  reach: number,
+): void {
+  const roomByTier = roomByTiers[tier[node]!]!;
+  listedX[node] = x[node]!;
+  listedY[node] = y[node]!;
+  for (let other = 0; other < tier.length; other++) {
+    if (other === node) continue;
+    const limit = roomByTier[tier[other]!]! + 2 * reach;
+    if (Math.abs(listedX[other]! - listedX[node]!) >= limit) continue;
+    if (Math.abs(listedY[other]! - listedY[node]!) >= limit) continue;
+    insertInOrder(lists[Math.min(node, other)]!, Math.max(node, other));
+  }
+}
+
+/** Adds a number to an ascending list, unless it is there already. */
+function insertInOrder(list: number[], value: number): void {
+  let place = list.length;
+  while (place > 0 && list[place - 1]! > value) place--;
+  if (list[place - 1] !== value) list.splice(place, 0, value);
+}
+
+function hasStrayed(
+  node: number,
+  { x, y }: NodeArrays,
+  { listedX, listedY }: Neighbours,
+  reach: number,
+): boolean {
+  return Math.abs(x[node]! - listedX[node]!) > reach || Math.abs(y[node]! - listedY[node]!) > reach;
 }
 
 /** The distance two nodes must keep, in layout units, looked up as `[one tier][the other]`. */
