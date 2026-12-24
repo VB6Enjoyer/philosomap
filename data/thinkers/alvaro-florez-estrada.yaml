@@ -1,0 +1,50 @@
+id: alvaro-florez-estrada
+name: Álvaro Flórez Estrada
+kind: economist
+tier: 3
+born: { year: 1766 }
+died: { year: 1853 }
+origin: { place: 'Pola de Somiedo', modern_country: Spain, coordinates: { lat: 43.09, lon: -6.26 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q250969
+summary: >-
+  Spanish liberal who called his province to arms against Napoleon in 1808 and spent much of his
+  life in exile in London, where he wrote the best Spanish treatise on economics of its time,
+  along the lines of Smith and Ricardo. He opposed selling the Church's lands to the rich and
+  wanted them leased for good to the families who worked them.
+key_ideas:
+  - title: "Land is no one's work"
+    text: 'Private ownership is just for what labour makes. Nobody made the land, so it should be leased by the nation to those who till it.'
+works:
+  - {
+      title: 'Examen imparcial de las disensiones de la América con la España',
+      date: { year: 1811 },
+    }
+  - { title: 'Curso de economía política', date: { year: 1828 } }
+  - { title: 'La cuestión social', date: { year: 1839 } }
+image:
+  file: alvaro-florez-estrada.jpg
+  source: https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Fl%C3%B3rez_Estrada.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: napoleon
+    confidence: documented
+    note: 'Wrote for the assembly of Asturias the proclamation that called Spaniards to arms against him in 1808.'
+    sources:
+      - 'Wikipedia, Álvaro Flórez Estrada'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Brought Smith and the English economists into Spain after his years in London.'
+    sources:
+      - 'Wikipedia, Álvaro Flórez Estrada'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: 'Built the Spanish textbook of the age largely on Ricardo and his school.'
+    sources:
+      - 'Álvaro Flórez Estrada, Curso de economía política (1828)'
+      - 'Wikipedia, Álvaro Flórez Estrada'

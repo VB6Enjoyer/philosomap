@@ -1,0 +1,49 @@
+id: alphonse-de-lamartine
+name: Alphonse de Lamartine
+kind: writer
+tier: 2
+born: { year: 1790 }
+died: { year: 1869 }
+origin: { place: 'Mâcon', modern_country: France, coordinates: { lat: 46.31, lon: 4.83 } }
+eras: [nineteenth-century]
+fields: [literature, politics, history]
+wikidata: Q188697
+summary: >-
+  French poet whose Méditations of 1820 opened Romantic verse in France. He turned to politics,
+  wrote a history of the Girondins that helped to bring on the revolution of 1848, and for three
+  months led the government that ended slavery and gave all men the vote. The people then chose
+  another Bonaparte, and he wrote for a living to the end of his days.
+key_ideas:
+  - title: 'Poetry as confession'
+    text: 'He took the lyre from the Muse and strung it, he said, with the fibres of the human heart.'
+  - title: 'The tricolour'
+    text: 'On 25 February 1848 he talked an armed crowd out of putting the red flag in its place.'
+works:
+  - { title: 'Méditations poétiques', date: { year: 1820 } }
+  - { title: 'Voyage en Orient', date: { year: 1835 } }
+  - { title: 'Histoire des Girondins', date: { year: 1847 } }
+image:
+  file: alphonse-de-lamartine.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alphonse_de_Lamartine_1.jpg
+  license: public-domain
+  credit: Adrien Tournachon
+relations:
+  - type: influenced_by
+    target: lord-byron
+    confidence: documented
+    note: 'Addressed his poem Man to him, torn between admiration and horror, and later gave Childe Harold a last canto.'
+    sources:
+      - 'Alphonse de Lamartine, Méditations poétiques (1820)'
+      - "Alphonse de Lamartine, Le Dernier Chant du pèlerinage d'Harold (1825)"
+  - type: critiqued
+    target: francois-guizot
+    confidence: documented
+    note: 'Spoke for the opposition against his ministry, which answered every demand for the vote with nothing.'
+    sources:
+      - 'Wikipedia, Alphonse de Lamartine'
+  - type: influenced_by
+    target: rousseau
+    confidence: scholarly
+    note: "Read him as a boy, and his lake and his confessions both come after Rousseau's."
+    sources:
+      - 'Alphonse de Lamartine, Les Confidences (1849)'

@@ -1,0 +1,48 @@
+id: benjamin-friedman
+name: Benjamin M. Friedman
+kind: economist
+tier: 3
+born: { year: 1944 }
+origin:
+  { place: 'Louisville', modern_country: United States, coordinates: { lat: 38.25, lon: -85.76 } }
+eras: [contemporary]
+fields: [economics, history, ethics]
+wikidata: Q367488
+summary: >-
+  American economist at Harvard, a critic of the deficits of the Reagan years and of rules that
+  tie central banks to the quantity of money. In his later books he looks beyond economics, to
+  what growth does to a society's temper and to the religious ideas in which economics was born.
+key_ideas:
+  - title: 'Growth makes people generous'
+    text: 'When most people see their lives improving, societies become more open, fair and democratic; when they stop, they turn mean.'
+  - title: 'Religion behind economics'
+    text: 'Smith and his friends worked out the market while the churches around them were giving up the idea of a predestined few.'
+works:
+  - { title: 'Day of Reckoning', date: { year: 1988 } }
+  - { title: 'The Moral Consequences of Economic Growth', date: { year: 2005 } }
+  - { title: 'Religion and the Rise of Capitalism', date: { year: 2021 } }
+relations:
+  - type: critiqued
+    target: ronald-reagan
+    confidence: documented
+    note: 'Charged his deficits with living at the expense of the next generation.'
+    sources:
+      - 'Benjamin M. Friedman, Day of Reckoning (1988)'
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'Argued that the link between money and prices was too loose to steer a central bank by.'
+    sources:
+      - 'Benjamin M. Friedman, "Lessons on Monetary Policy from the 1980s", Journal of Economic Perspectives (1988)'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: "Traces Smith's economics back to the religious quarrels of the Scotland in which he grew up."
+    sources:
+      - 'Benjamin M. Friedman, Religion and the Rise of Capitalism (2021)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Takes up his question from the other side: what religion did to economic thought, and not to economic behaviour.'
+    sources:
+      - 'Benjamin M. Friedman, Religion and the Rise of Capitalism (2021)'

@@ -1,0 +1,36 @@
+id: stanley-fischer
+name: Stanley Fischer
+kind: economist
+tier: 2
+born: { year: 1943 }
+died: { year: 2025 }
+origin: { place: 'Lusaka', modern_country: Zambia, coordinates: { lat: -15.42, lon: 28.28 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q447236
+summary: >-
+  Economist born in Northern Rhodesia who taught at MIT, where Bernanke and Draghi wrote their
+  theses under him. He went on to be second in command of the International Monetary Fund during
+  the crises of the nineties, governor of the Bank of Israel and vice chair of the American
+  central bank.
+key_ideas:
+  - title: 'Contracts make money matter'
+    text: 'Because wages are fixed for a time in advance, a central bank can soften a slump even when everyone foresees what it will do.'
+works:
+  - {
+      title: 'Long-Term Contracts, Rational Expectations, and the Optimal Money Supply Rule',
+      date: { year: 1977 },
+    }
+  - { title: 'Macroeconomics (with Rudiger Dornbusch)', date: { year: 1978 } }
+image:
+  file: stanley-fischer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stanley_Fischer_(14152693510).jpg
+  license: public-domain
+  credit: Federalreserve; GF_8x10_060314_2298
+relations:
+  - type: critiqued
+    target: robert-lucas
+    confidence: scholarly
+    note: 'Answered the claim that foreseen money does nothing: wages set for years ahead leave the central bank something to do.'
+    sources:
+      - 'Stanley Fischer, "Long-Term Contracts, Rational Expectations, and the Optimal Money Supply Rule" (1977)'

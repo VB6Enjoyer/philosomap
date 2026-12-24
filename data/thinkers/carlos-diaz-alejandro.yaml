@@ -1,0 +1,35 @@
+id: carlos-diaz-alejandro
+name: Carlos Díaz-Alejandro
+kind: economist
+tier: 3
+born: { year: 1937 }
+died: { year: 1985 }
+origin: { place: 'Havana', modern_country: Cuba, coordinates: { lat: 23.11, lon: -82.37 } }
+eras: [contemporary]
+fields: [economics, history]
+summary: >-
+  Cuban economist at Yale and Columbia who wrote the standard economic history of Argentina and
+  showed that its devaluation of 1959 had hit workers and brought on a slump. His last great paper
+  said in its title what had happened to the Chilean experiment with free banking under a promise
+  of rescue.
+key_ideas:
+  - title: 'Good-bye financial repression, hello financial crash'
+    text: 'Freeing banks that everyone expects the state to save invites reckless lending and ends with the state owning them.'
+  - title: 'Argentina was made poor by policy'
+    text: 'Its decline came from turning against exports when world trade was opening again after the war.'
+works:
+  - { title: 'Essays on the Economic History of the Argentine Republic', date: { year: 1970 } }
+  - { title: 'Good-bye Financial Repression, Hello Financial Crash', date: { year: 1985 } }
+relations:
+  - type: critiqued
+    target: peron
+    confidence: documented
+    note: 'Blamed his turn against exports after the war for the stagnation that followed.'
+    sources:
+      - 'Carlos Díaz Alejandro, Essays on the Economic History of the Argentine Republic (1970)'
+  - type: critiqued
+    target: sergio-de-castro
+    confidence: scholarly
+    note: 'Dissected the crash of the Chilean experiment that he had run.'
+    sources:
+      - 'Carlos Díaz Alejandro, "Good-bye Financial Repression, Hello Financial Crash" (1985)'

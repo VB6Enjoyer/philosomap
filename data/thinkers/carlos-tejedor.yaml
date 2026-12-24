@@ -1,0 +1,51 @@
+id: carlos-tejedor
+name: Carlos Tejedor
+kind: statesman
+tier: 4
+born: { year: 1817 }
+died: { year: 1903 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q2939476
+summary: >-
+  Argentine jurist who plotted against Rosas as a young man, wrote the country's first draft of a
+  penal code and governed Buenos Aires. In 1880 he took up arms to stop the city from being cut
+  off from its province and made the federal capital. He lost, and the question that had divided
+  Argentina since 1810 was closed.
+key_ideas:
+  - title: 'The province first'
+    text: 'Buenos Aires had made the nation and should not be broken up to please it.'
+works:
+  - { title: 'Proyecto de código penal para la República Argentina', date: { year: 1866 } }
+image:
+  file: carlos-tejedor.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carlos_Tejedor.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: alberdi
+    confidence: documented
+    note: "Contributed to Alberdi's weekly La Moda as a young man, and ten years later attacked his offer of peace to Rosas."
+    sources:
+      - 'Juan Bautista Alberdi, Obras completas, vol. I (1886), pdf pp. [22, 38]'
+  - type: critiqued
+    target: juan-manuel-de-rosas
+    confidence: documented
+    note: "Joined Ramón Maza's plot of 1839 against him."
+    sources:
+      - 'Wikipedia, Carlos Tejedor (politician)'
+  - type: collaborated
+    target: dalmacio-velez-sarsfield
+    confidence: documented
+    note: 'Drafted with him the constitution of the State of Buenos Aires.'
+    sources:
+      - 'Wikipedia, Carlos Tejedor (politician)'
+  - type: critiqued
+    target: justo-jose-de-urquiza
+    confidence: documented
+    note: 'Opposed the union that Urquiza offered and was mixed up in a plan to kill him.'
+    sources:
+      - 'Wikipedia, Carlos Tejedor (politician)'

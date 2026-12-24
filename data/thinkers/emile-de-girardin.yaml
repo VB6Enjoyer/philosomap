@@ -1,0 +1,35 @@
+id: emile-de-girardin
+name: Émile de Girardin
+kind: writer
+tier: 4
+born: { year: 1806 }
+died: { year: 1881 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q286644
+summary: >-
+  French newspaper owner who founded La Presse in 1836, sold it at half the usual price and let
+  advertisements pay the rest. Serial novels brought him readers by the thousand. He killed the
+  republican editor Armand Carrel in a duel, and changed his political allies often enough to be
+  called a weathercock.
+key_ideas:
+  - title: 'Advertising pays for the paper'
+    text: 'A cheap paper has many readers, many readers bring advertisers, and advertisers make it cheap.'
+  - title: 'An idea a day'
+    text: 'He was said to promise his readers a new idea every day.'
+works:
+  - { title: 'La Presse', date: { year: 1836 } }
+  - { title: "L'Impôt", date: { year: 1852 } }
+image:
+  file: emile-de-girardin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Girardin,_Emile_de,_Nadar,_Gallica.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: collaborated
+    target: honore-de-balzac
+    confidence: documented
+    note: 'Printed The Old Maid in La Presse in 1836, the first novel to appear by daily parts in a French newspaper.'
+    sources:
+      - 'Honoré de Balzac, La Vieille Fille (La Presse, 1836)'

@@ -1,0 +1,36 @@
+id: anne-krueger
+name: Anne Krueger
+kind: economist
+tier: 2
+born: { year: 1934 }
+origin:
+  { place: 'Endicott', modern_country: United States, coordinates: { lat: 42.1, lon: -76.05 } }
+eras: [contemporary]
+schools: [public-choice]
+fields: [economics, politics]
+wikidata: Q261517
+summary: >-
+  American economist who gave rent-seeking its name after studying import licences in India and
+  Turkey. As chief economist of the World Bank she pressed poor countries to open their trade. At
+  the International Monetary Fund she proposed in 2001 a kind of bankruptcy court for states that
+  cannot pay, which the United States and the lenders refused.
+key_ideas:
+  - title: 'Rent-seeking'
+    text: 'When the state hands out valuable licences, people spend work and money on getting them, and all of that is lost to production.'
+  - title: 'Bankruptcy for nations'
+    text: 'Countries, like companies, need an orderly way to stop paying and settle with all their creditors at once.'
+works:
+  - { title: 'The Political Economy of the Rent-Seeking Society', date: { year: 1974 } }
+  - { title: 'Foreign Trade Regimes and Economic Development', date: { year: 1978 } }
+image:
+  file: anne-krueger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anne_O._Krueger_(2004).jpg
+  license: public-domain
+  credit: International Monetary Fund
+relations:
+  - type: critiqued
+    target: prebisch
+    confidence: scholarly
+    note: 'Told American economists in her presidential address how wrong the profession had been to accept walls against imports as the road to growth.'
+    sources:
+      - 'Anne Krueger, "Trade Policy and Economic Development: How We Learn", American Economic Review (1997)'

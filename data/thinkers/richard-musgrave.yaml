@@ -1,0 +1,37 @@
+id: richard-musgrave
+name: Richard Musgrave
+kind: economist
+tier: 2
+born: { year: 1910 }
+died: { year: 2007 }
+origin:
+  { place: 'Königstein im Taunus', modern_country: Germany, coordinates: { lat: 50.18, lon: 8.47 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q68183
+summary: >-
+  German-born economist who left Germany in 1933 and made public finance a part of modern
+  economics. His textbook divided the work of government into three branches. At eighty-seven he
+  spent a week in Munich arguing with James Buchanan over whether the state is an instrument of
+  community or a danger to be tied down.
+key_ideas:
+  - title: 'Three tasks of the budget'
+    text: 'The state provides what markets fail to provide, corrects the distribution of income and keeps the economy steady, and each task should be judged by itself.'
+  - title: 'Merit goods'
+    text: 'Some things, like schooling, a community may want people to have even beyond what they would choose for themselves.'
+works:
+  - { title: 'The Theory of Public Finance', date: { year: 1959 } }
+  - { title: 'Public Finance and Public Choice (with James Buchanan)', date: { year: 1999 } }
+relations:
+  - type: debated
+    target: james-buchanan
+    confidence: documented
+    note: 'Argued with him for five days in Munich in 1998 about what the state is for.'
+    sources:
+      - 'James Buchanan and Richard Musgrave, Public Finance and Public Choice: Two Contrasting Visions of the State (1999)'
+  - type: influenced_by
+    target: knut-wicksell
+    confidence: documented
+    note: 'Took from him and the continental school the question of how voters could agree on taxes and what they pay for, and had their classic papers put into English.'
+    sources:
+      - 'Richard Musgrave and Alan Peacock (eds.), Classics in the Theory of Public Finance (1958)'

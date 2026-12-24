@@ -1,0 +1,35 @@
+id: joseph-haydn
+name: Joseph Haydn
+kind: musician
+tier: 2
+born: { year: 1732 }
+died: { year: 1809 }
+origin: { place: 'Rohrau', modern_country: Austria, coordinates: { lat: 48.07, lon: 16.86 } }
+eras: [early-modern]
+fields: [music]
+wikidata: Q7349
+summary: >-
+  Austrian composer who spent thirty years as a servant in livery at the court of the Esterházy
+  princes. Cut off from the world there, he said, he had to become original. He gave the symphony
+  and the string quartet their lasting form and the wit to play against it, then won fame and
+  freedom in London in his sixties.
+key_ideas:
+  - title: 'The game of expectation'
+    text: 'A plain form teaches the listener what to expect, and the composer can then surprise with a pause, a wrong key or a loud chord.'
+works:
+  - { title: 'String Quartets, Op. 33', date: { year: 1781 } }
+  - { title: 'London Symphonies', date: { year: 1791 } }
+  - { title: 'The Creation', date: { year: 1798 } }
+image:
+  file: joseph-haydn.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Haydn,_m%C3%A5lning_av_Thomas_Hardy_fr%C3%A5n_1792.jpg
+  license: public-domain
+  credit: Thomas Hardy
+relations:
+  - type: influenced_by
+    target: mozart
+    confidence: documented
+    note: "Told Mozart's father, before God, that his son was the greatest composer known to him."
+    sources:
+      - 'Leopold Mozart, letter of 16 February 1785'
+      - 'Wikipedia, Joseph Haydn'

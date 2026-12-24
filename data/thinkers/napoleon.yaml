@@ -1,0 +1,57 @@
+id: napoleon
+name: Napoleon Bonaparte
+alt_names: ['Napoleon I', 'Napoléon Bonaparte']
+kind: statesman
+tier: 1
+born: { year: 1769 }
+died: { year: 1821 }
+origin: { place: 'Ajaccio', modern_country: France, coordinates: { lat: 41.92, lon: 8.74 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, law]
+wikidata: Q517
+summary: >-
+  Corsican officer who rose with the French Revolution, seized power in 1799, crowned himself
+  emperor in 1804 and fought most of Europe until Waterloo. His Civil Code spread equality before
+  the law, secure property and the authority of husbands across the continent. He restored slavery
+  in the French colonies, silenced the press and left millions dead. Friends and enemies of the
+  new century had to say what they made of him.
+key_ideas:
+  - title: 'Careers open to talent'
+    text: 'Rank should follow merit and service and not birth, as long as all merit served the state.'
+  - title: 'One code for all'
+    text: 'A nation should have a single body of civil law, short and clear enough for a citizen to read.'
+  - title: 'Order bought with liberty'
+    text: 'He kept the social gains of the Revolution and took away its freedoms, with votes of the people to bless the bargain.'
+works:
+  - { title: 'Code civil des Français', date: { year: 1804 } }
+  - { title: 'Le Mémorial de Sainte-Hélène (dictated to Las Cases)', date: { year: 1823 } }
+image:
+  file: napoleon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bonaparte_premier_Consul_G%C3%A9rard_Chantilly.jpg
+  license: public-domain
+  credit: François Gérard; Jebulon (Taken in 2011)
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Told Goethe at Erfurt in 1808 that he had read Werther seven times, and what he thought was wrong with it.'
+    sources:
+      - 'Goethe, Unterredung mit Napoleon (1808 meeting, written 1824)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Admired him as a young officer, turned on him later, and said at his tomb that it might have been better for France if neither of them had lived.'
+    sources:
+      - 'Stanislas de Girardin, Discours et opinions, journal et souvenirs (1828)'
+  - type: influenced_by
+    target: plutarch
+    confidence: scholarly
+    note: 'Grew up on his Lives and measured himself by the ancient captains.'
+    sources:
+      - 'Mémorial de Sainte-Hélène (1823)'
+  - type: critiqued
+    target: antoine-destutt-de-tracy
+    confidence: documented
+    note: 'Turned the word ideology into an insult, and in 1812 blamed the disasters of France on this dark metaphysics.'
+    sources:
+      - 'Napoleon, reply to the Council of State, 20 December 1812'

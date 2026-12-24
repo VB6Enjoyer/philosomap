@@ -1,0 +1,48 @@
+id: carlos-alberto-sacheri
+name: Carlos Alberto Sacheri
+kind: philosopher
+tier: 4
+born: { year: 1933 }
+died: { year: 1974 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+schools: [argentine-nationalist]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q5041704
+summary: >-
+  Argentine Thomist philosopher and father of seven, disciple of Julio Meinvielle and pupil of
+  Charles De Koninck in Quebec. In a book of 1970 he accused the priests of the Third World of
+  leading a clandestine church inside the Church. He was shot in front of his family in December
+  1974 as they came home from Mass. Márquez and most accounts blame the guerrilla, though who gave
+  the order is disputed.
+key_ideas:
+  - title: 'The natural order'
+    text: 'Society rests on family, property, trades and nation, which come before the state and set limits to it.'
+works:
+  - { title: 'La Iglesia clandestina', date: { year: 1970 } }
+  - { title: 'El orden natural', date: { year: 1975 } }
+image:
+  file: carlos-alberto-sacheri.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sacheri.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: julio-meinvielle
+    confidence: documented
+    note: "Formed as a young man in the priest's study circles on Aquinas."
+    sources:
+      - 'Wikipedia (Spanish), Carlos Alberto Sacheri'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: "Built his political thought on Thomas's natural law."
+    sources:
+      - 'Carlos Alberto Sacheri, El orden natural (1975)'
+  - type: studied_under
+    target: charles-de-koninck
+    confidence: documented
+    note: 'Went to Quebec to study under him.'
+    sources:
+      - 'Wikipedia (Spanish), Carlos Alberto Sacheri'

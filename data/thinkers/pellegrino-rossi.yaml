@@ -1,0 +1,61 @@
+id: pellegrino-rossi
+name: Pellegrino Rossi
+kind: writer
+tier: 3
+born: { year: 1787 }
+died: { year: 1848 }
+origin: { place: 'Carrara', modern_country: Italy, coordinates: { lat: 44.08, lon: 10.1 } }
+eras: [nineteenth-century]
+fields: [law, economics, politics]
+wikidata: Q673256
+summary: >-
+  Italian jurist and economist with three careers. In Switzerland he drafted a new federal pact in
+  1832, which the voters refused. In Paris he took Say's chair and taught the first course on the
+  French constitution. In Rome he became minister of Pius IX and tried to turn the Papal States
+  into a constitutional monarchy, until he was stabbed to death on the steps of parliament.
+key_ideas:
+  - title: 'Constitutions are chapter headings'
+    text: 'Each article of a constitution names a subject that the administrative laws must then write out in full.'
+  - title: 'Pure and applied economics'
+    text: 'What is true of wealth in general has to be corrected for time, place and nationality before it can guide a law.'
+works:
+  - { title: 'Traité de droit pénal', date: { year: 1829 } }
+  - { title: "Cours d'économie politique", date: { year: 1840 } }
+  - { title: 'Cours de droit constitutionnel', date: { year: 1866 } }
+image:
+  file: pellegrino-rossi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portret_van_de_jurist_en_politicus_Pellegrino_Rossi_Rossi_(titel_op_object)_Beroemdheden_van_deze_tijd_2_(serietitel),_RP-P-1909-6228.jpg
+  license: cc0
+  credit: Zéphirin Belliard
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Taught political economy along the lines of Smith, Say, Malthus and Ricardo.'
+    sources:
+      - "Pellegrino Rossi, Cours d'économie politique (1840)"
+      - 'Wikipedia, Pellegrino Rossi'
+  - type: influenced_by
+    target: jean-baptiste-say
+    confidence: documented
+    note: 'Took over his chair at the Collège de France in 1833, and part of his doctrine.'
+    sources:
+      - 'Wikipedia, Pellegrino Rossi'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Put Ricardo's theory of rent before French students, with room for exceptions."
+    sources:
+      - 'Wikipedia, Pellegrino Rossi'
+  - type: collaborated
+    target: francois-guizot
+    confidence: documented
+    note: 'Guizot brought him to France, gave him his chairs and sent him as ambassador to Rome.'
+    sources:
+      - 'Wikipedia, Pellegrino Rossi'
+  - type: collaborated
+    target: pius-ix
+    confidence: documented
+    note: 'Served him as chief minister for two months in 1848. The pope fled Rome nine days after Rossi was murdered.'
+    sources:
+      - 'Wikipedia, Pellegrino Rossi'

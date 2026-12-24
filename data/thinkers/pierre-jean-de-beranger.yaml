@@ -1,0 +1,38 @@
+id: pierre-jean-de-beranger
+name: Pierre-Jean de Béranger
+kind: writer
+tier: 4
+born: { year: 1780 }
+died: { year: 1857 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [literature, music, politics]
+wikidata: Q324998
+summary: >-
+  French songwriter who put politics to popular tunes and was sung in every tavern of the country.
+  He mocked priests, nobles and the restored Bourbons, was jailed twice for it, and did much to
+  turn the memory of Napoleon into a legend of the poor.
+key_ideas:
+  - title: 'The people is my muse'
+    text: 'A song travels where no book or newspaper can, and belongs to whoever sings it.'
+works:
+  - { title: "Le Roi d'Yvetot", date: { year: 1813 } }
+  - { title: 'Chansons', date: { year: 1815 } }
+image:
+  file: pierre-jean-de-beranger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre-Jean_de_B%C3%A9ranger_1847.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: napoleon
+    confidence: documented
+    note: "Teased him in The King of Yvetot while he ruled, and then sang of him as the poor man's emperor."
+    sources:
+      - 'Wikipedia, Pierre-Jean de Béranger'
+  - type: collaborated
+    target: lamennais
+    confidence: documented
+    note: 'Counted him among his friends, with Chateaubriand and Michelet.'
+    sources:
+      - 'Wikipedia, Pierre-Jean de Béranger'

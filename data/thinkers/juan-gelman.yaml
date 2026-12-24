@@ -1,0 +1,52 @@
+id: juan-gelman
+name: Juan Gelman
+kind: writer
+tier: 2
+born: { year: 1930 }
+died: { year: 2014 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q519851
+summary: >-
+  Argentine poet, son of Jewish immigrants from Ukraine, who made everyday speech and broken
+  grammar carry grief. A member of the Montoneros, he left them in 1979 in protest at their
+  militarism, and they condemned him to death. The dictatorship murdered his son and his pregnant
+  daughter-in-law. He searched for twenty-three years until he found the granddaughter born in
+  captivity.
+key_ideas:
+  - title: 'Breaking the language'
+    text: 'When the words at hand will not hold what has happened, verbs can be made of nouns and questions put in place of statements.'
+  - title: 'Against forgetting'
+    text: 'Those who want the past left alone, he said, want to leave the present as it is.'
+works:
+  - { title: 'Gotán', date: { year: 1962 } }
+  - { title: 'Carta abierta', date: { year: 1980 } }
+  - { title: 'Dibaxu', date: { year: 1994 } }
+image:
+  file: juan-gelman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Juan_Gelman_-presidenciagovar-_31JUL07.jpg
+  license: cc-by-2.0
+  credit: 'Presidencia de la Nación Argentina'
+relations:
+  - type: collaborated
+    target: rodolfo-walsh
+    confidence: documented
+    note: "Worked with him on the Montoneros' daily, Noticias, and in the organisation."
+    sources:
+      - 'Nicolás Márquez, La otra parte de la verdad (2004), pdf p. 46'
+      - 'Wikipedia, Miguel Bonasso'
+  - type: collaborated
+    target: francisco-urondo
+    confidence: documented
+    note: 'Friends since youth, fellow poets and fellow journalists on Noticias.'
+    sources:
+      - 'Nicolás Márquez, La otra parte de la verdad (2004), pdf p. 46'
+      - 'Wikipedia, Martín Caparrós'
+  - type: critiqued
+    target: mario-firmenich
+    confidence: documented
+    note: 'Broke with his leadership in 1979 and was condemned to death by it.'
+    sources:
+      - 'Juan Gelman and Rodolfo Galimberti, statement in Le Monde (1979)'

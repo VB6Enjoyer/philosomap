@@ -1,0 +1,82 @@
+id: germaine-de-stael
+name: Germaine de Staël
+alt_names: ['Madame de Staël']
+kind: writer
+tier: 2
+born: { year: 1766 }
+died: { year: 1817 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern, nineteenth-century]
+fields: [literature, politics, philosophy-of-religion]
+wikidata: Q123041
+summary: >-
+  French-Swiss writer, daughter of the finance minister Necker, whose drawing rooms in Paris and
+  at Coppet were the meeting place of liberal Europe. Napoleon banished her and had her book on
+  Germany pulped. That book taught the French what Romanticism was, and her history of the
+  Revolution set the terms in which liberals would defend it.
+key_ideas:
+  - title: 'Literature and society'
+    text: 'The writing of a people depends on its religion, its laws and its manners, so each nation and age has its own.'
+  - title: 'North and South'
+    text: 'She set the melancholy, free and Christian poetry of the North against the classical poetry of the South.'
+  - title: 'Liberty is old'
+    text: 'In France, she held, it is freedom that is ancient and despotism that is modern.'
+works:
+  - { title: 'De la littérature', date: { year: 1800 } }
+  - { title: 'Corinne', date: { year: 1807 } }
+  - { title: "De l'Allemagne", date: { year: 1813 } }
+  - { title: 'Considérations sur la Révolution française', date: { year: 1818 } }
+image:
+  file: germaine-de-stael.jpg
+  source: https://commons.wikimedia.org/wiki/File:Marie_El%C3%A9onore_Godefroid_-_Portrait_of_Mme_de_Sta%C3%ABl.jpg
+  license: public-domain
+  credit: After François Gérard / Marie-Éléonore Godefroid
+relations:
+  - type: critiqued
+    target: napoleon
+    confidence: documented
+    note: 'He banished her from Paris and had her book on Germany destroyed. She answered with Ten Years of Exile and with a history that shows a man who took all people for things.'
+    sources:
+      - "Germaine de Staël, Dix années d'exil (1821)"
+      - 'Wikipedia, Germaine de Staël'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Was raised on his ideas, and published her first book, of letters about him, at twenty-two.'
+    sources:
+      - 'Germaine de Staël, Lettres sur Rousseau (1788)'
+      - 'Wikipedia, Germaine de Staël'
+  - type: influenced_by
+    target: montesquieu
+    confidence: scholarly
+    note: 'Applied to literature his way of explaining laws by climate, religion and manners.'
+    sources:
+      - 'Germaine de Staël, De la littérature (1800)'
+  - type: collaborated
+    target: benjamin-constant
+    confidence: documented
+    note: 'Lovers and allies for fifteen years, they worked out together what a free republic would need after the Terror.'
+    sources:
+      - 'Wikipedia, Germaine de Staël'
+      - 'Wikipedia, Benjamin Constant'
+  - type: collaborated
+    target: goethe
+    confidence: documented
+    note: 'Met him at Weimar in 1803 and made him known to the French. He had translated her essay on fictions.'
+    sources:
+      - "Germaine de Staël, De l'Allemagne (1813)"
+      - 'Goethe, Versuch über die Dichtungen, translation from Staël (1796)'
+      - 'Wikipedia, Germaine de Staël'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Her book on Germany gave many French readers their first account of his philosophy.'
+    sources:
+      - "Germaine de Staël, De l'Allemagne (1813), part III"
+  - type: collaborated
+    target: sismondi
+    confidence: documented
+    note: 'He belonged to her circle at Coppet and travelled through Italy with her.'
+    sources:
+      - 'Wikipedia, Jean Charles Léonard de Sismondi'
+      - 'Wikipedia, Germaine de Staël'

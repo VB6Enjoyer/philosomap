@@ -1,0 +1,45 @@
+id: miguel-bonasso
+name: Miguel Bonasso
+kind: writer
+tier: 4
+born: { year: 1940 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [politics, literature, history]
+wikidata: Q11692638
+summary: >-
+  Argentine journalist, press secretary to Cámpora in 1973 and editor of the Montoneros' daily,
+  Noticias. He broke with the guerrilla's leaders in 1980 and, in Mexico, wrote a novel from the
+  testimony of a prisoner who had escaped the navy. He later sat in Congress, first as an ally and
+  then as a critic of the Kirchners.
+key_ideas:
+  - title: 'Memory with its shadows'
+    text: 'The story of the camps has to include what captivity did to those who gave way.'
+works:
+  - { title: 'Recuerdo de la muerte', date: { year: 1984 } }
+  - { title: 'El presidente que no fue', date: { year: 1997 } }
+image:
+  file: miguel-bonasso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miguel_Bonasso.jpg
+  license: public-domain
+  credit: H. Cámara de Diputados de la Nación
+relations:
+  - type: collaborated
+    target: hector-campora
+    confidence: documented
+    note: 'Was his press secretary, and wrote his life under the title The President Who Was Not.'
+    sources:
+      - 'Miguel Bonasso, El presidente que no fue (1997)'
+  - type: critiqued
+    target: mario-firmenich
+    confidence: documented
+    note: 'Quarrelled with his leadership inside the Montoneros and broke with it.'
+    sources:
+      - 'Wikipedia, Miguel Bonasso'
+  - type: collaborated
+    target: rodolfo-walsh
+    confidence: documented
+    note: "Worked with him and Gelman on the organisation's press."
+    sources:
+      - 'Wikipedia, Miguel Bonasso'

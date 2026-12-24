@@ -1,0 +1,60 @@
+id: ben-bernanke
+name: Ben Bernanke
+kind: economist
+tier: 2
+born: { year: 1953 }
+origin:
+  {
+    place: 'Augusta, Georgia',
+    modern_country: United States,
+    coordinates: { lat: 33.47, lon: -81.97 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q201795
+nobel:
+  won:
+    - { prize: economics, year: 2022 }
+summary: >-
+  American economist who showed that the failure of banks, and not only the shrinking of money,
+  had turned the slump of 1929 into the Great Depression. As head of the Federal Reserve from 2006
+  to 2014 he had to act on it: he lent to failing institutions and bought bonds on a scale never
+  seen. Critics to his right expected high inflation, and critics to his left said that he had
+  saved the banks and not the debtors.
+key_ideas:
+  - title: 'Banks matter in a slump'
+    text: 'When banks fail, what they know about their borrowers is lost, and sound firms cannot find credit for years.'
+  - title: 'Quantitative easing'
+    text: 'When interest rates are already at zero, a central bank can still lower long rates by buying bonds with new money.'
+works:
+  - {
+      title: 'Nonmonetary Effects of the Financial Crisis in the Propagation of the Great Depression',
+      date: { year: 1983 },
+    }
+  - { title: 'Essays on the Great Depression', date: { year: 2000 } }
+  - { title: 'The Courage to Act', date: { year: 2015 } }
+image:
+  file: ben-bernanke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ben_Bernanke_official_portrait.jpg
+  license: public-domain
+  credit: United States Federal Reserve
+relations:
+  - type: studied_under
+    target: stanley-fischer
+    confidence: documented
+    note: "Wrote his thesis at MIT under Fischer, who had lent him Friedman and Schwartz's history to see whether it would bore him."
+    sources:
+      - 'Wikipedia, Ben Bernanke'
+      - 'Wikipedia, Stanley Fischer'
+  - type: influenced_by
+    target: milton-friedman
+    confidence: documented
+    note: 'Told him on his ninetieth birthday that he had been right about the Great Depression: the Federal Reserve had done it, and would not do it again.'
+    sources:
+      - 'Ben Bernanke, remarks at the conference to honor Milton Friedman (8 November 2002)'
+  - type: influenced_by
+    target: irving-fisher
+    confidence: documented
+    note: 'Went back to his neglected theory that debts grow heavier as prices fall.'
+    sources:
+      - 'Ben Bernanke, "Nonmonetary Effects of the Financial Crisis in the Propagation of the Great Depression", American Economic Review (1983)'

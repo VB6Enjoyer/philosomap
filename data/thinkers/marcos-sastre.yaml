@@ -1,0 +1,40 @@
+id: marcos-sastre
+name: Marcos Sastre
+kind: writer
+tier: 4
+born: { year: 1808 }
+died: { year: 1887 }
+origin: { place: 'Montevideo', modern_country: Uruguay, coordinates: { lat: -34.9, lon: -56.19 } }
+eras: [nineteenth-century]
+schools: [generation-of-37]
+fields: [literature, history]
+wikidata: Q6757930
+summary: >-
+  Uruguayan-born bookseller whose shop in Buenos Aires became, in 1837, the Literary Salon where
+  Echeverría, Alberdi and Gutiérrez first read their ideas aloud. When Rosas closed it he turned
+  to teaching, wrote a reading primer used for generations, and described the islands of the
+  Paraná delta as a small paradise.
+key_ideas:
+  - title: 'A national literature'
+    text: 'A young country should stop copying Spain and think about its own land, language and needs.'
+works:
+  - { title: 'El Tempe argentino', date: { year: 1858 } }
+  - { title: 'Anagnosia', date: { year: 1849 } }
+image:
+  file: marcos-sastre.jpg
+  source: https://commons.wikimedia.org/wiki/File:MarcosSastre.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: echeverria
+    confidence: scholarly
+    note: 'His bookshop was the first home of the group that Echeverría led.'
+    sources:
+      - 'Juan Bautista Alberdi, Obras completas, vol. I (1886), pdf p. 328'
+  - type: collaborated
+    target: juan-maria-gutierrez
+    confidence: documented
+    note: 'Opened the Literary Salon together with him and Alberdi, each with a speech.'
+    sources:
+      - 'Juan Bautista Alberdi, Obras completas, vol. I (1886), pdf p. 328'
