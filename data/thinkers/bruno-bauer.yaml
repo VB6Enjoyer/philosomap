@@ -1,0 +1,43 @@
+id: bruno-bauer
+name: Bruno Bauer
+kind: theologian
+tier: 3
+born: { year: 1809 }
+died: { year: 1882 }
+origin: { place: 'Eisenberg', modern_country: Germany, coordinates: { lat: 50.97, lon: 11.9 } }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [philosophy-of-religion, politics]
+wikidata: Q76878
+summary: >-
+  German theologian and Young Hegelian who went from defending the Gospels to denying that Jesus
+  had lived. Prussia took away his right to teach, and the affair ended Marx's own hope of a
+  university post. Marx answered his essay on the Jews in On the Jewish Question and mocked him in
+  The Holy Family. Bauer became a conservative and one of the early writers of modern
+  antisemitism.
+key_ideas:
+  - title: 'The Gospels as literature'
+    text: 'The Gospel stories are the free invention of their first author, not the memory of a community.'
+  - title: 'Self-consciousness'
+    text: 'History is the work of the human mind freeing itself from powers it has made and then bowed to.'
+works:
+  - { title: 'Kritik der evangelischen Geschichte der Synoptiker', date: { year: 1841 } }
+  - { title: 'Die Judenfrage', date: { year: 1843 } }
+image:
+  file: bruno-bauer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bruno_Bauer.jpg
+  license: public-domain
+  credit: unknown, must be dead for more than 70 years
+relations:
+  - type: critiqued
+    target: david-friedrich-strauss
+    confidence: documented
+    note: 'First defended the Gospels against him; later went beyond him and called them the invention of a single writer.'
+    sources:
+      - 'Wikipedia, Bruno Bauer'
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: 'Studied with him in Berlin.'
+    sources:
+      - 'Wikipedia, Bruno Bauer'

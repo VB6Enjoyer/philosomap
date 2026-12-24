@@ -1,0 +1,35 @@
+id: charles-gide
+name: Charles Gide
+kind: economist
+tier: 3
+born: { year: 1847 }
+died: { year: 1932 }
+origin: { place: 'Uzès', modern_country: France, coordinates: { lat: 44.01, lon: 4.42 } }
+eras: [nineteenth-century, contemporary]
+fields: [economics, politics]
+wikidata: Q1064547
+summary: >-
+  French economist and Protestant who put cooperation in the place of competition and led the
+  movement of consumers' cooperatives. He founded a journal to give a home to views that the
+  liberal economists of Paris kept out. The history of economic doctrines he wrote with Charles
+  Rist was read for generations, by Mises too. The novelist André Gide was his nephew.
+key_ideas:
+  - title: 'Consumers first'
+    text: 'Shops owned by their customers can take over wholesale trade, then factories, then farms, and make profit unnecessary.'
+  - title: 'Solidarity'
+    text: 'People owe each other help, because each of them lives on the work of all the rest.'
+works:
+  - { title: "Principes d'économie politique", date: { year: 1883 } }
+  - { title: 'Histoire des doctrines économiques', date: { year: 1909 } }
+image:
+  file: charles-gide.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gide,_Charles.jpg
+  license: public-domain
+  credit: J. Grand
+relations:
+  - type: collaborated
+    target: charles-rist
+    confidence: documented
+    note: 'Wrote the History of Economic Doctrines with him.'
+    sources:
+      - 'Charles Gide and Charles Rist, Histoire des doctrines économiques (1909)'

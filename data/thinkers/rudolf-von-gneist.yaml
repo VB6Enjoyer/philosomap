@@ -1,0 +1,33 @@
+id: rudolf-von-gneist
+name: Rudolf von Gneist
+kind: philosopher
+tier: 3
+born: { year: 1816 }
+died: { year: 1895 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.41 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q63035
+summary: >-
+  Prussian jurist and member of parliament who studied how the English gentry ran their counties,
+  and wanted something of the kind for Prussia. He helped to create administrative courts where
+  citizens could take officials to law. Max Weber was among his students.
+key_ideas:
+  - title: 'Self-government'
+    text: 'Local offices held without pay by citizens teach a people more about freedom than speeches in a parliament.'
+  - title: 'Courts for the administration'
+    text: 'Disputes with officials need judges who know public affairs but do not take orders from the ministers.'
+works:
+  - { title: 'Der Rechtsstaat', date: { year: 1872 } }
+image:
+  file: rudolf-von-gneist.png
+  source: https://commons.wikimedia.org/wiki/File:Rudolf_von_Gneist_(11772)_(cropped).png
+  license: public-domain
+  credit: Loescher & Petsch, photographers active 1870-1895, Max Petsch died 1888, death date of Loescher unknown; Image taken from online at
+relations:
+  - type: studied_under
+    target: friedrich-carl-von-savigny
+    confidence: documented
+    note: 'Studied Roman law with him in Berlin.'
+    sources:
+      - 'Wikipedia, Rudolf von Gneist'

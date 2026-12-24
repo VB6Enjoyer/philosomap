@@ -1,0 +1,39 @@
+id: friedrich-lutz
+name: Friedrich Lutz
+kind: economist
+tier: 4
+born: { year: 1901 }
+died: { year: 1975 }
+origin:
+  {
+    place: 'Saarburg (now Sarrebourg)',
+    modern_country: France,
+    coordinates: { lat: 48.73, lon: 7.05 },
+  }
+eras: [contemporary]
+schools: [ordoliberal]
+fields: [economics]
+wikidata: Q13522647
+summary: >-
+  German economist, a student of Walter Eucken, who married the English economist Vera Smith and
+  left Germany with her rather than live under the Nazis. He taught at Princeton and Zurich, wrote
+  on interest and money, and was president of the Mont Pelerin Society.
+key_ideas:
+  - title: 'Interest over time'
+    text: 'The rate for a long loan is a kind of average of the short rates that people expect.'
+works:
+  - { title: 'Das Grundproblem der Geldverfassung', date: { year: 1936 } }
+  - { title: 'Zinstheorie', date: { year: 1956 } }
+relations:
+  - type: studied_under
+    target: walter-eucken
+    confidence: documented
+    note: 'Was his student and assistant in Freiburg.'
+    sources:
+      - 'German Wikipedia, Friedrich August Lutz'
+  - type: collaborated
+    target: vera-lutz
+    confidence: documented
+    note: 'Was married to her and wrote with her on investment.'
+    sources:
+      - 'Friedrich and Vera Lutz, The Theory of Investment of the Firm (1951)'

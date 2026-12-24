@@ -1,0 +1,46 @@
+id: arnold-ruge
+name: Arnold Ruge
+kind: philosopher
+tier: 3
+born: { year: 1802 }
+died: { year: 1880 }
+origin:
+  { place: 'Bergen auf Rügen', modern_country: Germany, coordinates: { lat: 54.42, lon: 13.43 } }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [politics]
+wikidata: Q61558
+summary: >-
+  German philosopher and editor whose yearbooks were the meeting place of the Young Hegelians
+  until the censors closed them. In Paris he and Marx brought out a single double issue of the
+  Deutsch-Französische Jahrbücher and then quarrelled about communism. He spent his last thirty
+  years in exile in Brighton, and ended as a supporter of Bismarck.
+key_ideas:
+  - title: 'Criticism must act'
+    text: 'Philosophy that has seen through religion and the state has to become a political party.'
+works:
+  - { title: 'Deutsch-Französische Jahrbücher', date: { year: 1844 } }
+image:
+  file: arnold-ruge.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arnold_Ruge_Schriftsteller.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Turned his philosophy into political criticism in the yearbooks of the Young Hegelians.'
+    sources:
+      - 'Wikipedia, Arnold Ruge'
+  - type: collaborated
+    target: marx
+    confidence: documented
+    note: 'Edited the Deutsch-Französische Jahrbücher with him in Paris in 1844.'
+    sources:
+      - 'Wikipedia, Arnold Ruge'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Had little patience with his socialism and soon parted from him.'
+    sources:
+      - 'Wikipedia, Arnold Ruge'

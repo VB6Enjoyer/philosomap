@@ -1,0 +1,38 @@
+id: hans-neisser
+name: Hans Neisser
+kind: economist
+tier: 4
+born: { year: 1895 }
+died: { year: 1975 }
+origin:
+  {
+    place: 'Breslau (now Wrocław)',
+    modern_country: Poland,
+    coordinates: { lat: 51.11, lon: 17.04 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1581473
+summary: >-
+  German economist of the Kiel group around Adolph Lowe, driven out by the Nazis in 1933, who
+  later taught at the New School in New York. Hayek reviewed his book on the exchange value of
+  money with respect, and he in turn doubted Hayek's theory of the slump.
+key_ideas:
+  - title: 'Velocity explained'
+    text: 'The equation of exchange is only a frame. One has to ask why money moves faster or slower.'
+works:
+  - { title: 'Der Tauschwert des Geldes', date: { year: 1928 } }
+  - { title: 'Some International Aspects of the Business Cycle', date: { year: 1936 } }
+relations:
+  - type: collaborated
+    target: adolph-lowe
+    confidence: documented
+    note: 'Worked with him on business cycles at Kiel and later at the New School in New York.'
+    sources:
+      - 'German Wikipedia, Hans Neisser'
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'Doubted that new credit must distort production in the way Hayek described.'
+    sources:
+      - 'Hans Neisser, "Monetary Expansion and the Structure of Production", Social Research 1 (1934)'

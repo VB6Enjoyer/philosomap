@@ -1,0 +1,43 @@
+id: robert-southey
+name: Robert Southey
+kind: writer
+tier: 3
+born: { year: 1774 }
+died: { year: 1843 }
+origin:
+  { place: 'Bristol', modern_country: United Kingdom, coordinates: { lat: 51.45, lon: -2.59 } }
+eras: [nineteenth-century]
+fields: [literature, history, politics]
+wikidata: Q216838
+summary: >-
+  English poet who planned a commune on the banks of the Susquehanna with Coleridge in his youth,
+  and ended as a Tory and poet laureate. Byron never let him forget it. He attacked the factory
+  system on behalf of the poor, which drew a famous reply from Macaulay, and he printed the first
+  version of Goldilocks, with an old woman in place of the girl.
+key_ideas:
+  - title: 'Against the manufacturing system'
+    text: 'Factories have broken the bonds between rich and poor, and a government worthy of the name has to repair them.'
+works:
+  - { title: 'Life of Nelson', date: { year: 1813 } }
+  - {
+      title: 'Sir Thomas More: or, Colloquies on the Progress and Prospects of Society',
+      date: { year: 1829 },
+    }
+image:
+  file: robert-southey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Southey.jpg
+  license: public-domain
+  credit: John James Masquerier
+relations:
+  - type: critiqued
+    target: saint-simon
+    confidence: documented
+    note: 'Wrote a hostile and well-informed article on the doctrine in the Quarterly Review of 1831.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), p. 237'
+  - type: collaborated
+    target: coleridge
+    confidence: documented
+    note: 'Planned an ideal commune in America with him when both were young.'
+    sources:
+      - 'Wikipedia, Robert Southey'

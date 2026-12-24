@@ -1,0 +1,35 @@
+id: roscoe-pound
+name: Roscoe Pound
+kind: philosopher
+tier: 2
+born: { year: 1870 }
+died: { year: 1964 }
+origin: { place: 'Lincoln', modern_country: United States, coordinates: { lat: 40.81, lon: -96.7 } }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q1149723
+summary: >-
+  American jurist, trained first as a botanist, who was dean of Harvard Law School for twenty
+  years. He asked lawyers to look at what the law does in society rather than at the logic of its
+  rules. In old age he defended fixed principles against the legal realists and the growing power
+  of agencies.
+key_ideas:
+  - title: 'Social engineering'
+    text: 'Law balances the claims people make on one another so that as many as possible are met with the least friction and waste.'
+  - title: 'Law in books, law in action'
+    text: 'What the statute says and what courts and police do can be far apart, and a science of law must study both.'
+works:
+  - { title: 'An Introduction to the Philosophy of Law', date: { year: 1922 } }
+  - { title: 'The Development of Constitutional Guarantees of Liberty', date: { year: 1957 } }
+image:
+  file: roscoe-pound.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roscoe_Pound_ca_1916.jpg
+  license: public-domain
+  credit: American Review of Reviews
+relations:
+  - type: influenced_by
+    target: rudolf-von-jhering
+    confidence: documented
+    note: 'Took from him the idea that law serves interests and must be judged by its results, not by the beauty of its concepts.'
+    sources:
+      - 'Roscoe Pound, "Mechanical Jurisprudence", Columbia Law Review 8 (1908)'

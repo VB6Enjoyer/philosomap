@@ -1,0 +1,37 @@
+id: george-sand
+name: George Sand
+alt_names: ['Amantine Aurore Lucile Dupin']
+kind: writer
+tier: 2
+born: { year: 1804 }
+died: { year: 1876 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q3816
+summary: >-
+  French novelist, born Aurore Dupin, who wore men's clothes when it suited her, smoked in public
+  and earned her living by writing some seventy novels. She pleaded for women trapped in marriage,
+  for peasants and for workers, and worked for the Republic of 1848. The Saint-Simonians offered
+  her the throne of their female messiah; she declined.
+key_ideas:
+  - title: 'Marriage as bondage'
+    text: 'A marriage in which the wife has no rights, no money and no way out degrades both people in it.'
+  - title: 'The novel for the people'
+    text: 'Fiction can make well-fed readers see the dignity of farm labourers and craftsmen.'
+works:
+  - { title: 'Indiana', date: { year: 1832 } }
+  - { title: 'Consuelo', date: { year: 1843 } }
+  - { title: 'La Mare au diable', date: { year: 1846 } }
+image:
+  file: george-sand.png
+  source: https://commons.wikimedia.org/wiki/File:George_Sand.PNG
+  license: public-domain
+  credit: Auguste Charpentier
+relations:
+  - type: collaborated
+    target: gustave-flaubert
+    confidence: documented
+    note: 'Kept up a long friendship by letter with him, although they agreed on almost nothing.'
+    sources:
+      - 'George Sand and Gustave Flaubert, Correspondance (1863–1876)'

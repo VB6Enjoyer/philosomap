@@ -1,0 +1,39 @@
+id: bettina-bien-greaves
+name: Bettina Bien Greaves
+kind: writer
+tier: 4
+born: { year: 1917 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: United States,
+    coordinates: { lat: 38.91, lon: -77.04 },
+  }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+summary: >-
+  American who worked for the Foundation for Economic Education for nearly half a century and
+  never missed Mises's seminar if she could help it. She compiled the bibliography of his
+  writings, translated several of them and edited collections of his essays. After her husband
+  Percy's death she finished his book on Pearl Harbor.
+key_ideas:
+  - title: 'Keeping a teacher in print'
+    text: 'Notes, lists and translations made by a pupil can carry a body of thought to readers who never met its author.'
+works:
+  - { title: 'Mises: An Annotated Bibliography', date: { year: 1993 } }
+relations:
+  - type: studied_under
+    target: mises
+    confidence: documented
+    note: 'Attended his graduate seminar in New York, took down his lectures in shorthand, listed his writings and edited his essays.'
+    sources:
+      - 'Bettina Bien Greaves, preface to Ludwig von Mises, Economic Freedom and Interventionism (1990)'
+      - 'Ludwig von Mises, The Free Market and Its Enemies (2004), acknowledgments'
+  - type: collaborated
+    target: percy-greaves
+    confidence: documented
+    note: 'Was married to him and finished his book on Pearl Harbor.'
+    sources:
+      - 'Wikipedia, Percy L. Greaves Jr.'

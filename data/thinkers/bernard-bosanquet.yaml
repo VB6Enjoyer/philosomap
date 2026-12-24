@@ -1,0 +1,46 @@
+id: bernard-bosanquet
+name: Bernard Bosanquet
+kind: philosopher
+tier: 3
+born: { year: 1848 }
+died: { year: 1923 }
+origin:
+  {
+    place: 'Rock Hall, near Alnwick',
+    modern_country: United Kingdom,
+    coordinates: { lat: 55.48, lon: -1.68 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [metaphysics, politics, aesthetics]
+wikidata: Q822329
+summary: >-
+  English idealist philosopher who left his Oxford post to work for London charities. In the
+  footsteps of Rousseau, Hegel and T. H. Green he held that a person's real will is found in the
+  institutions of the community. Hobhouse blamed this kind of theory for the worship of the state
+  that led to the First World War.
+key_ideas:
+  - title: 'The real will'
+    text: 'What people want at a given moment is often confused. The laws and customs of a good society express what they would want if they thought it through.'
+  - title: 'Character before relief'
+    text: 'Charity should strengthen people so that they can stand on their own feet, which is why he distrusted handouts by the state.'
+works:
+  - { title: 'The Philosophical Theory of the State', date: { year: 1899 } }
+  - { title: 'The Principle of Individuality and Value', date: { year: 1912 } }
+image:
+  file: bernard-bosanquet.jpg
+  source: https://commons.wikimedia.org/wiki/File:BernardBosanquetPhilosopher.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "Took from him the thought that the state is the shape of its members' real will."
+    sources:
+      - 'Wikipedia, Bernard Bosanquet (philosopher)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Read the general will as the will that people would have if they thought their own wishes through.'
+    sources:
+      - 'Bernard Bosanquet, The Philosophical Theory of the State (1899)'

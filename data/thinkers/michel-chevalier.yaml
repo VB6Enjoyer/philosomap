@@ -1,0 +1,42 @@
+id: michel-chevalier
+name: Michel Chevalier
+kind: economist
+tier: 3
+born: { year: 1806 }
+died: { year: 1879 }
+origin: { place: 'Limoges', modern_country: France, coordinates: { lat: 45.83, lon: 1.26 } }
+eras: [nineteenth-century]
+schools: [saint-simonian, french-liberal-school]
+fields: [economics, politics]
+wikidata: Q1930688
+summary: >-
+  French engineer who edited the Saint-Simonian newspaper, went to prison with Enfantin, and ended
+  as an economist and adviser to Napoleon III. With Richard Cobden he negotiated the treaty of
+  1860 that opened trade between France and Britain. He looked forward to railways and canals that
+  would bind the peoples of the Mediterranean together.
+key_ideas:
+  - title: 'Peace by railway'
+    text: 'Lines of transport and credit do more to unite nations than treaties between their kings.'
+  - title: 'Free trade for France'
+    text: 'Cheaper goods and foreign competition would force French industry to modernise.'
+works:
+  - { title: "Lettres sur l'Amérique du Nord", date: { year: 1836 } }
+  - { title: "Cours d'économie politique", date: { year: 1842 } }
+image:
+  file: michel-chevalier.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michel_Chevalier_1860s.jpg
+  license: public-domain
+  credit: Unknown author; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Edited the newspaper of the school and went to prison for it.'
+    sources:
+      - 'Wikipedia, Michel Chevalier'
+  - type: collaborated
+    target: richard-cobden
+    confidence: documented
+    note: 'Negotiated the treaty of 1860 with him, which opened trade between France and Britain.'
+    sources:
+      - 'Wikipedia, Michel Chevalier'

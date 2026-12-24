@@ -1,0 +1,61 @@
+id: hannah-more
+name: Hannah More
+kind: writer
+tier: 3
+born: { year: 1745 }
+died: { year: 1833 }
+origin:
+  {
+    place: 'Fishponds, Bristol',
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.48, lon: -2.53 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q25880
+summary: >-
+  English playwright, friend of Garrick and Samuel Johnson, who turned from the theatre to
+  religion and joined Wilberforce's circle. She wrote poems against the slave trade and opened
+  schools for the poor in Somerset, where children learned to read but not to write. Her cheap
+  tracts, sold by the million, told workers to be content and answered Thomas Paine in the
+  language of the village.
+key_ideas:
+  - title: 'Schooling for women'
+    text: 'Girls should be educated to think and to be useful, not trained to catch a husband.'
+  - title: 'Reform of manners'
+    text: 'A nation is improved from the hearth upwards, by habits and faith rather than by revolutions.'
+works:
+  - { title: 'Slavery, a Poem', date: { year: 1788 } }
+  - { title: 'Village Politics', date: { year: 1792 } }
+  - { title: 'Strictures on the Modern System of Female Education', date: { year: 1799 } }
+image:
+  file: hannah-more.jpg
+  source: https://commons.wikimedia.org/wiki/File:HannahMore.jpg
+  license: public-domain
+  credit: Henry William Pickersgill
+relations:
+  - type: collaborated
+    target: william-wilberforce
+    confidence: documented
+    note: 'Worked with him against the slave trade, and opened her schools in Somerset at his prompting.'
+    sources:
+      - 'F. A. Hayek, The Trend of Economic Thinking, ed. W. W. Bartley III and Stephen Kresge (1991), pp. 303–306'
+      - 'Wikipedia, Hannah More'
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Wrote cheap tracts for the poor as a retort to Rights of Man.'
+    sources:
+      - 'Wikipedia, Hannah More'
+  - type: critiqued
+    target: wollstonecraft
+    confidence: documented
+    note: 'Refused to read her Vindication of the Rights of Woman: women, she thought, are not fit for power.'
+    sources:
+      - 'Wikipedia, Hannah More'
+  - type: collaborated
+    target: samuel-johnson
+    confidence: documented
+    note: 'Was a favourite of his circle in London as a young playwright.'
+    sources:
+      - 'Wikipedia, Hannah More'

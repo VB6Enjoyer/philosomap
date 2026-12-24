@@ -1,0 +1,38 @@
+id: william-paley
+name: William Paley
+kind: theologian
+tier: 2
+born: { year: 1743 }
+died: { year: 1805 }
+origin:
+  { place: 'Peterborough', modern_country: United Kingdom, coordinates: { lat: 52.57, lon: -0.24 } }
+eras: [early-modern]
+schools: [utilitarian]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q433739
+summary: >-
+  English clergyman whose clear textbooks were set for generations of Cambridge students, Darwin
+  among them. A watch found on a heath proves a watchmaker, he argued, and the eye proves one far
+  greater. His ethics joined usefulness to the will of God, and he spoke against the slave trade.
+key_ideas:
+  - title: 'The watchmaker'
+    text: 'Parts that fit together for a purpose do not come together by chance, so living bodies show that they were designed.'
+  - title: "Usefulness as God's will"
+    text: 'God wants his creatures to be happy, so what serves general happiness in the long run is what he commands.'
+  - title: 'Separate powers'
+    text: 'Laws must be made by people who do not know whom they will hit, and applied by others who did not make them.'
+works:
+  - { title: 'The Principles of Moral and Political Philosophy', date: { year: 1785 } }
+  - { title: 'Natural Theology', date: { year: 1802 } }
+image:
+  file: william-paley.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Paley_by_George_Romney.jpg
+  license: public-domain
+  credit: George Romney
+relations:
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Restated the argument from design in nature a generation after Hume had attacked it.'
+    sources:
+      - 'Wikipedia, William Paley'

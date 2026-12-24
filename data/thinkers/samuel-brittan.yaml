@@ -1,0 +1,36 @@
+id: samuel-brittan
+name: Samuel Brittan
+kind: writer
+tier: 3
+born: { year: 1933 }
+died: { year: 2020 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q5586735
+summary: >-
+  British journalist who wrote the leading economic column of the Financial Times for nearly fifty
+  years. A student of Peter Bauer and Milton Friedman at Cambridge, he defended free markets for
+  the sake of personal freedom, not of riches, and wanted a basic income to go with them. He
+  showed how elections push governments into promises that cannot be kept.
+key_ideas:
+  - title: 'Capitalism as permission'
+    text: 'Markets are worth defending because they let people live as they like, whatever their betters think of it.'
+  - title: 'Excessive expectations'
+    text: 'Parties outbid each other for votes without a budget that limits them, and this can break a democracy.'
+works:
+  - { title: 'Capitalism and the Permissive Society', date: { year: 1973 } }
+  - { title: 'The Economic Consequences of Democracy', date: { year: 1977 } }
+relations:
+  - type: studied_under
+    target: milton-friedman
+    confidence: documented
+    note: 'Was taught by him during his stay at Cambridge.'
+    sources:
+      - 'Wikipedia, Samuel Brittan'
+  - type: studied_under
+    target: peter-bauer
+    confidence: documented
+    note: 'Was taught by him in his first year at Cambridge.'
+    sources:
+      - 'Wikipedia, Samuel Brittan'

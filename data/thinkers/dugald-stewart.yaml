@@ -1,0 +1,42 @@
+id: dugald-stewart
+name: Dugald Stewart
+kind: philosopher
+tier: 3
+born: { year: 1753 }
+died: { year: 1828 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [early-modern, nineteenth-century]
+schools: [scottish-enlightenment]
+fields: [epistemology, philosophy-of-mind, economics]
+wikidata: Q218254
+summary: >-
+  Scottish philosopher whose lectures in Edinburgh carried the common sense of Thomas Reid and the
+  economics of Adam Smith to a generation of future ministers and reviewers. He wrote the first
+  life of Smith. James Mill and Francis Horner were among his listeners.
+key_ideas:
+  - title: 'Conjectural history'
+    text: 'Where no records exist, we can still ask how an institution must have grown out of human nature and circumstances.'
+  - title: 'Common sense'
+    text: 'Some beliefs, such as that the world exists and that we are the same person as yesterday, are the ground of reasoning, not its result.'
+works:
+  - { title: 'Elements of the Philosophy of the Human Mind', date: { year: 1792 } }
+  - { title: 'Account of the Life and Writings of Adam Smith', date: { year: 1794 } }
+image:
+  file: dugald-stewart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Raeburn_(1756-1823)_-_Professor_Dugald_Stewart_(1753%E2%80%931828),_Philosopher_-_PG_821_-_National_Galleries_of_Scotland.jpg
+  license: public-domain
+  credit: Henry Raeburn; Art UK
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Taught his economics in Edinburgh and wrote the first account of his life.'
+    sources:
+      - 'Wikipedia, Dugald Stewart'
+  - type: studied_under
+    target: thomas-reid
+    confidence: documented
+    note: 'Went to Glasgow to hear him and kept his philosophy of common sense alive.'
+    sources:
+      - 'Wikipedia, Dugald Stewart'

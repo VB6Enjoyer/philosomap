@@ -1,0 +1,32 @@
+id: john-clapham
+name: John Clapham
+alt_names: ['J. H. Clapham']
+kind: writer
+tier: 3
+born: { year: 1873 }
+died: { year: 1946 }
+origin:
+  { place: 'Salford', modern_country: United Kingdom, coordinates: { lat: 53.48, lon: -2.29 } }
+eras: [contemporary]
+fields: [history, economics]
+wikidata: Q466933
+summary: >-
+  English historian, the first professor of economic history at Cambridge, who counted wages and
+  prices and found that the industrial revolution had not made workers poorer. He told economists
+  that their boxes labelled increasing and diminishing returns were empty. In his history of the
+  Bank of England he thanked Hayek for help with the literature.
+key_ideas:
+  - title: 'How large? How long? How often?'
+    text: 'Statements about the economic past need numbers, and typical cases are not enough.'
+  - title: 'Empty boxes'
+    text: 'A theory that sorts industries by their returns is of no use if nobody can say which industry belongs in which box.'
+works:
+  - { title: 'An Economic History of Modern Britain', date: { year: 1926 } }
+  - { title: 'The Bank of England: A History', date: { year: 1944 } }
+relations:
+  - type: collaborated
+    target: hayek
+    confidence: documented
+    note: 'Thanked him in the preface to his history of the Bank of England for his knowledge of the old literature.'
+    sources:
+      - 'F. A. Hayek, The Trend of Economic Thinking, ed. W. W. Bartley III and Stephen Kresge (1991), p. 6'

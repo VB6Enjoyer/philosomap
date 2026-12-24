@@ -1,0 +1,43 @@
+id: josiah-tucker
+name: Josiah Tucker
+kind: economist
+tier: 3
+born: { year: 1713 }
+died: { year: 1799 }
+origin:
+  { place: 'Laugharne', modern_country: United Kingdom, coordinates: { lat: 51.77, lon: -4.46 } }
+eras: [early-modern]
+fields: [economics, politics]
+wikidata: Q3186047
+summary: >-
+  Welsh clergyman, dean of Gloucester, who wrote for free trade before Adam Smith and thought that
+  colonies and wars for commerce cost more than they bring in. He told the British to let the
+  American colonies go, not out of love for the colonists but because keeping them did not pay. He
+  argued with Hume over whether rich countries must sink as poor ones rise.
+key_ideas:
+  - title: 'Self-love given a direction'
+    text: 'Self-interest is the great mover of human beings. It need not be weakened, only turned by laws towards what also serves the public.'
+  - title: 'No fear of rich neighbours'
+    text: 'A trading nation gains when its customers grow richer, and it keeps its lead through skill and capital.'
+works:
+  - { title: 'A Brief Essay on Trade', date: { year: 1749 } }
+  - { title: 'Four Tracts on Political and Commercial Subjects', date: { year: 1774 } }
+  - { title: 'A Treatise Concerning Civil Government', date: { year: 1781 } }
+image:
+  file: josiah-tucker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Josiah_Tucker,_Dean_of_Gloucester_02259.jpg
+  license: public-domain
+  credit: Thomas Pennant
+relations:
+  - type: critiqued
+    target: burke
+    confidence: documented
+    note: 'Argued with him over how Britain should deal with its American colonies.'
+    sources:
+      - 'Wikipedia, Josiah Tucker'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Attacked his theory of government by consent in a treatise of 1781.'
+    sources:
+      - 'Wikipedia, Josiah Tucker'

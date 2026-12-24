@@ -1,0 +1,33 @@
+id: hans-mayer
+name: Hans Mayer
+kind: economist
+tier: 3
+born: { year: 1879 }
+died: { year: 1955 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+summary: >-
+  Austrian economist, the favourite pupil of Friedrich von Wieser, who followed him in the chair
+  in Vienna and spent much of his energy on a feud with Othmar Spann. He argued that theories of
+  price with everything settled at one moment miss how people really choose, one want after
+  another. In 1938 he had the Jewish members of the Economic Society thrown out.
+key_ideas:
+  - title: 'Prices come about in time'
+    text: 'An explanation of prices must follow the steps by which they are formed, not only describe the balance at the end.'
+works:
+  - { title: 'Der Erkenntniswert der funktionellen Preistheorien', date: { year: 1932 } }
+relations:
+  - type: studied_under
+    target: friedrich-von-wieser
+    confidence: documented
+    note: 'Was his favourite pupil and followed him in the chair in Vienna.'
+    sources:
+      - 'Hansjörg Klausinger, Academic Anti-Semitism and the Austrian School: Vienna, 1918–1945, Atlantic Economic Journal 42 (2014)'
+  - type: critiqued
+    target: othmar-spann
+    confidence: documented
+    note: 'Fought a long feud with him in the faculty.'
+    sources:
+      - 'Hansjörg Klausinger, Academic Anti-Semitism and the Austrian School: Vienna, 1918–1945, Atlantic Economic Journal 42 (2014)'
