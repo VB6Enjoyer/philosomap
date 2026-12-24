@@ -1,0 +1,37 @@
+id: lucas-engelhardt
+name: Lucas Engelhardt
+kind: economist
+tier: 4
+floruit: { year: 2023 }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, mathematics]
+summary: >-
+  American economist of the Austrian school who took the promise of planning by computer at its
+  word and did the sum. The five hundred fastest machines of 2013 together, he reckoned, would
+  need some ten quintillion years to share out eighty thousand goods among six billion people.
+key_ideas:
+  - title: 'The computation problem'
+    text: 'Even if planners knew every wish and every recipe, the number of steps needed to work out the best plan grows so fast that no machine can catch up.'
+works:
+  - { title: "Central Planning's Computation Problem", date: { year: 2013 } }
+  - { title: 'Revisiting the Computation Problem', date: { year: 2023 } }
+relations:
+  - type: collaborated
+    target: paul-cwik
+    confidence: documented
+    note: 'Answered together the critics of his sum, with better algorithms and faster machines, and came out at the same place.'
+    sources:
+      - 'Paul F. Cwik and Lucas M. Engelhardt, "Revisiting the Computation Problem", Quarterly Journal of Austrian Economics 26 (2023), p. 325'
+  - type: critiqued
+    target: paul-cockshott
+    confidence: scholarly
+    note: 'Holds that the short time he and Cottrell promise for a national plan comes from leaving out most of what must be decided.'
+    sources:
+      - 'Paul F. Cwik and Lucas M. Engelhardt, "Revisiting the Computation Problem", Quarterly Journal of Austrian Economics 26 (2023), pp. 325–326'
+  - type: critiqued
+    target: oskar-lange
+    confidence: documented
+    note: 'Tested his faith in computers and found the machine far too slow.'
+    sources:
+      - 'Paul F. Cwik and Lucas M. Engelhardt, "Revisiting the Computation Problem", Quarterly Journal of Austrian Economics 26 (2023), pp. 328, 330'

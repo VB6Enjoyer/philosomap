@@ -1,0 +1,37 @@
+id: robert-fulton
+name: Robert Fulton
+kind: scientist
+tier: 4
+born: { year: 1765 }
+died: { year: 1815 }
+origin:
+  {
+    place: 'Little Britain, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 39.78, lon: -76.1 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [natural-philosophy]
+wikidata: Q192496
+summary: >-
+  American painter turned engineer. He built a submarine for Napoleon, mines for the British and,
+  in 1807, the first steamboat to pay its way, on the Hudson. The boat ran under a monopoly of the
+  river granted to his partner Livingston, which others fought until the Supreme Court broke it.
+key_ideas:
+  - title: 'Put known parts together'
+    text: 'Steam engines, paddle wheels and hulls existed already. What he added was the right proportions and a paying route.'
+works:
+  - { title: 'A Treatise on the Improvement of Canal Navigation', date: { year: 1796 } }
+  - { title: 'Clermont', date: { year: 1807 } }
+image:
+  file: robert-fulton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Fulton_-_Circle_of_Thomas_Sully.jpg
+  license: public-domain
+  credit: Circle of Thomas Sully (American, 1783-1872); Christie's
+relations:
+  - type: influenced_by
+    target: james-watt
+    confidence: documented
+    note: "Put an engine from Watt's firm into his steamboat."
+    sources:
+      - 'Wikipedia, North River Steamboat'

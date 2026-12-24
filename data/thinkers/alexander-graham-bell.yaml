@@ -1,0 +1,36 @@
+id: alexander-graham-bell
+name: Alexander Graham Bell
+kind: scientist
+tier: 3
+born: { year: 1847 }
+died: { year: 1922 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, philosophy-of-language]
+wikidata: Q34286
+summary: >-
+  Scottish-born inventor, son and grandson of teachers of speech, with a deaf mother and a deaf
+  wife. Work on teaching the deaf to speak led him to the telephone, patented in 1876 on the very
+  day that Elisha Gray filed for his own. He fought sign language in schools and warned against
+  marriages between deaf people, which many of them have not forgiven.
+key_ideas:
+  - title: 'Speech by wire'
+    text: 'Let the current rise and fall as the air does when we speak, and the voice will come out at the other end.'
+  - title: 'Speech before signs'
+    text: 'He wanted deaf children taught to speak and read lips. The policy shut sign language out of many schools for generations.'
+works:
+  - { title: 'Telephone', date: { year: 1876 } }
+  - { title: 'Memoir upon the Formation of a Deaf Variety of the Human Race', date: { year: 1883 } }
+image:
+  file: alexander-graham-bell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_by_Harris_%26_Ewing.jpg
+  license: public-domain
+  credit: Harris & Ewing; Kentucky Digital Library
+relations:
+  - type: influenced_by
+    target: joseph-henry
+    confidence: documented
+    note: 'Showed him an early apparatus in 1875 and was told that he had the germ of a great invention.'
+    sources:
+      - 'Wikipedia, Alexander Graham Bell'

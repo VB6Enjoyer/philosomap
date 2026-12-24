@@ -1,0 +1,49 @@
+id: paul-cockshott
+name: Paul Cockshott
+alt_names: ['William Paul Cockshott']
+kind: scientist
+tier: 4
+born: { year: 1952 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, mathematics, politics]
+wikidata: Q4227535
+summary: >-
+  Scottish computer scientist and Marxist who holds that computers have answered Mises and Hayek.
+  With the economist Allin Cottrell he designed a planned economy in which goods are priced by the
+  hours of labour in them, workers are paid in certificates that cannot circulate, and citizens
+  drawn by lot decide the great questions.
+key_ideas:
+  - title: 'Planning by computer'
+    text: 'A plan in full detail for a whole country can be worked out in minutes by machine, so the old argument that the sums are too many has lapsed.'
+  - title: 'Labour tokens'
+    text: 'People are paid for hours worked, less taxes, and the tokens are cancelled when spent, so nobody can live by lending or owning.'
+works:
+  - { title: 'Towards a New Socialism', date: { year: 1993 } }
+  - { title: 'Classical Econophysics', date: { year: 2009 } }
+image:
+  file: paul-cockshott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_cockshott_new_book.jpg
+  license: cc-by-sa-4.0
+  credit: Jean Michel Marat
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Takes from his notes on the future society the certificates for hours worked, which buy goods and are then cancelled.'
+    sources:
+      - 'Wikipedia, Paul Cockshott'
+  - type: critiqued
+    target: mises
+    confidence: documented
+    note: 'Answers that a computer can plan in labour hours, so that no market in machines is needed.'
+    sources:
+      - 'Paul Cockshott and Allin Cottrell, "Calculation, Complexity and Planning: The Socialist Calculation Debate Once Again", Review of Political Economy 5 (1993)'
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'Says that networks can gather in minutes the knowledge that he thought only prices could carry.'
+    sources:
+      - 'Allin Cottrell and Paul Cockshott, "Information and Economics: A Critique of Hayek", Research in Political Economy 16 (1997)'

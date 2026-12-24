@@ -1,0 +1,50 @@
+id: nikola-tesla
+name: Nikola Tesla
+alt_names: ['Никола Тесла']
+kind: scientist
+tier: 3
+born: { year: 1856 }
+died: { year: 1943 }
+origin: { place: 'Smiljan', modern_country: Croatia, coordinates: { lat: 44.57, lon: 15.32 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy]
+wikidata: Q9036
+summary: >-
+  Serbian-American engineer whose motor and patents helped alternating current to win the market
+  for electricity. He sold the rights to Westinghouse, spent the money on ever larger experiments
+  and died in debt in a New York hotel. His dream of sending power through the air without wires
+  never worked, but it has made him a hero of tales about suppressed inventions.
+key_ideas:
+  - title: 'Rotating field'
+    text: 'Currents out of step with each other make a magnetic field turn, and the field turns the motor with nothing rubbing against anything.'
+  - title: 'Power without wires'
+    text: 'He believed that the earth itself could carry electricity to everyone. His tower was left unfinished.'
+works:
+  - { title: 'A New System of Alternate Current Motors and Transformers', date: { year: 1888 } }
+  - { title: 'My Inventions', date: { year: 1919 } }
+image:
+  file: nikola-tesla.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg
+  license: public-domain
+  credit: Napoleon Sarony
+relations:
+  - type: critiqued
+    target: thomas-edison
+    confidence: documented
+    note: 'Worked for him for some months, then backed alternating current while Edison campaigned against it as a killer.'
+    sources:
+      - 'Wikipedia, Nikola Tesla'
+      - 'Wikipedia, Thomas Edison'
+  - type: critiqued
+    target: guglielmo-marconi
+    confidence: documented
+    note: "Thought that Marconi's system was a copy of his own. In 1943 the American Supreme Court struck down a patent of Marconi's in favour of earlier ones, Tesla's among them."
+    sources:
+      - 'Wikipedia, Nikola Tesla'
+      - 'Mark A. Lemley, "The Myth of the Sole Inventor", Michigan Law Review 110 (2012), p. 727'
+  - type: collaborated
+    target: vivekananda
+    confidence: documented
+    note: "Met him at a party of Sarah Bernhardt's in 1896 and said that he could show by mathematics that matter is energy. He never did."
+    sources:
+      - 'Wikipedia, Nikola Tesla'

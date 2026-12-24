@@ -1,0 +1,26 @@
+id: wei-dai
+name: Wei Dai
+kind: scientist
+tier: 4
+floruit: { year: 1998 }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [mathematics, economics]
+wikidata: Q50839547
+summary: >-
+  Computer engineer and one of the cypherpunks, who in 1998 sketched b-money, a currency kept by
+  the bookkeeping of its own users and issued to those who solve computing puzzles. He never built
+  it. Ten years later it was the first reference in the paper that launched bitcoin. He keeps out
+  of sight.
+key_ideas:
+  - title: 'Everyone keeps the books'
+    text: 'If each user holds a copy of who owns what and announces every payment, no bank is needed.'
+works:
+  - { title: 'b-money', date: { year: 1998 } }
+relations:
+  - type: influenced_by
+    target: timothy-may
+    confidence: documented
+    note: "Opened his proposal by saying that he was fascinated by May's crypto-anarchy, a community where violence is impossible because nobody can be found."
+    sources:
+      - 'Wei Dai, "b-money" (1998)'

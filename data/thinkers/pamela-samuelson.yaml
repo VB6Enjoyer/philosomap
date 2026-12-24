@@ -1,0 +1,36 @@
+id: pamela-samuelson
+name: Pamela Samuelson
+kind: philosopher
+tier: 4
+born: { year: 1948 }
+eras: [contemporary]
+fields: [law]
+wikidata: Q7129255
+summary: >-
+  American legal scholar at Berkeley who has watched copyright meet the computer since the 1980s.
+  She argues that it should protect what a programmer writes and not what the program does, and
+  she warned early that digital locks backed by law would take from the public what fair use had
+  left it.
+key_ideas:
+  - title: 'Expression, not function'
+    text: 'Copyright covers the words on the page. How a machine works is for patents, or for everybody.'
+  - title: 'Digital locks'
+    text: 'If breaking a lock is a crime even to do something lawful, the maker of the lock writes the law.'
+works:
+  - {
+      title: 'CONTU Revisited: The Case against Copyright Protection for Computer Programs in Machine-Readable Form',
+      date: { year: 1984 },
+    }
+  - { title: 'The Copyright Grab', date: { year: 1996 } }
+image:
+  file: pamela-samuelson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pamela_Samuelson,_2005.jpg
+  license: cc-by-2.0
+  credit: "Credit: James Duncan Davidson/O'Reilly Media, Inc."
+relations:
+  - type: influenced_by
+    target: stephen-breyer
+    confidence: documented
+    note: 'Went back forty years later to his doubts about copyright for software and found that they still hold.'
+    sources:
+      - 'Pamela Samuelson, "The Uneasy Case for Software Copyrights Revisited", George Washington Law Review 79 (2011)'

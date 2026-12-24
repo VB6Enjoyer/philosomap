@@ -1,0 +1,34 @@
+id: alan-watson
+name: Alan Watson
+alt_names: ['W. Alan J. Watson']
+kind: philosopher
+tier: 4
+born: { year: 1933 }
+died: { year: 2018 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [contemporary]
+fields: [law, history]
+wikidata: Q4708004
+summary: >-
+  Scottish historian of Roman law who annoyed sociologists by claiming that law hardly mirrors the
+  society it serves. Most of it is borrowed, he found, often from places that had nothing in
+  common with the borrower, and lawyers keep it going out of habit.
+key_ideas:
+  - title: 'Legal transplants'
+    text: 'Rules travel. Roman rules on contracts ruled peasants and merchants who had never heard of Rome, so a law need not grow out of the life of its people.'
+works:
+  - { title: 'Legal Transplants', date: { year: 1974 } }
+  - { title: 'The Evolution of Law', date: { year: 1985 } }
+image:
+  file: alan-watson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alan_watson_scholar.jpg
+  license: public-domain
+  credit: Soloviev1
+relations:
+  - type: critiqued
+    target: montesquieu
+    confidence: documented
+    note: 'Montesquieu thought it the merest chance if the laws of one nation suited another. Watson found such borrowing everywhere.'
+    sources:
+      - 'Alan Watson, Legal Transplants (1974)'

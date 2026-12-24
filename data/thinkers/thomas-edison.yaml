@@ -1,0 +1,38 @@
+id: thomas-edison
+name: Thomas Edison
+alt_names: ['Thomas Alva Edison']
+kind: scientist
+tier: 3
+born: { year: 1847 }
+died: { year: 1931 }
+origin:
+  { place: 'Milan, Ohio', modern_country: United States, coordinates: { lat: 41.3, lon: -82.61 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, economics]
+wikidata: Q8743
+summary: >-
+  American inventor who turned invention into an industry. In his laboratories hired hands tried
+  one thing after another until something worked: the phonograph, a lamp that lasted, a power
+  station to feed it, moving pictures. He held 1,093 American patents and was seldom out of court
+  over them. Few of his inventions began with him, and his campaign against alternating current
+  went as far as public electrocutions of animals.
+key_ideas:
+  - title: 'The invention factory'
+    text: 'A team with tools, chemicals and patience will find more than a genius waiting for an idea.'
+  - title: 'Sell the system'
+    text: 'A lamp is worth nothing without the wires, meters and dynamos behind it, so he built them all.'
+works:
+  - { title: 'Phonograph', date: { year: 1877 } }
+  - { title: 'Pearl Street Station', date: { year: 1882 } }
+image:
+  file: thomas-edison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg
+  license: public-domain
+  credit: Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke
+relations:
+  - type: influenced_by
+    target: paine
+    confidence: documented
+    note: "Found his books on his parents' shelf as a boy, and defended his religion of nature and reason for the rest of his life."
+    sources:
+      - 'Wikipedia, Thomas Edison'
