@@ -1,0 +1,44 @@
+id: wilhelm-wundt
+name: Wilhelm Wundt
+kind: psychologist
+tier: 2
+born: { year: 1832 }
+died: { year: 1920 }
+origin: { place: 'Mannheim', modern_country: Germany, coordinates: { lat: 49.49, lon: 8.47 } }
+eras: [nineteenth-century, contemporary]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q75814
+summary: >-
+  German physician and philosopher who opened the first laboratory of psychology in Leipzig in
+  1879. Students came from all over the world and took the new science home. For language, myth
+  and custom he thought experiments useless, and wrote ten volumes on the psychology of peoples.
+key_ideas:
+  - title: 'The mind can be measured'
+    text: 'Let a trained observer report on a light or a sound under fixed conditions, and conscious experience can be studied as strictly as a falling stone.'
+works:
+  - { title: 'Principles of Physiological Psychology', date: { year: 1874 } }
+  - { title: 'Psychology of Peoples', date: { year: 1900 } }
+image:
+  file: wilhelm-wundt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wilhelm_Wundt.jpg
+  license: public-domain
+  credit: Unknown author; Weltrundschau zu Reclams Universum 1902
+relations:
+  - type: collaborated
+    target: hermann-von-helmholtz
+    confidence: documented
+    note: 'Was his assistant in Heidelberg from 1858 and taught the laboratory course.'
+    sources:
+      - 'Wikipedia, Wilhelm Wundt'
+  - type: influenced_by
+    target: hermann-von-helmholtz
+    confidence: documented
+    note: "Built his psychology on Helmholtz\\'s physiology of the senses."
+    sources:
+      - 'Wikipedia, Hermann von Helmholtz'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: "Leibniz\\'s idea that perceiving is an activity of the mind shaped his own theory of attention. He put a sentence of Leibniz on the title page of his first book."
+    sources:
+      - 'Wikipedia, Wilhelm Wundt'

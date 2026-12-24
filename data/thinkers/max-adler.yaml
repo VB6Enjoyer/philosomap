@@ -1,0 +1,45 @@
+id: max-adler
+name: Max Adler
+kind: philosopher
+tier: 4
+born: { year: 1873 }
+died: { year: 1937 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [austro-marxism, neo-kantian]
+fields: [politics, epistemology]
+wikidata: Q93397
+summary: >-
+  Austrian lawyer, teacher and socialist deputy who joined Marx to Kant. For him Marxism is a
+  science of society, not a doctrine about matter, and human thought is social from the start. He
+  stood on the left of the Austrian socialist party.
+key_ideas:
+  - title: 'The social a priori'
+    text: 'Each mind already contains the others: to claim that something is true is to claim it for everyone. Society is possible because thinking has that form.'
+works:
+  - { title: 'Kant and Marxism', date: { year: 1925 } }
+  - { title: 'The Marxist Conception of the State', date: { year: 1922 } }
+image:
+  file: max-adler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Adler_(1873%E2%80%931937)_~1930_OeNB_10250227_A.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Read Marx through Kant: thinking has a social form before any experience.'
+    sources:
+      - 'Wikipedia, Max Adler (Marxist)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Defended Marxism as a science of society that does not depend on materialism.'
+    sources:
+      - 'Wikipedia, Max Adler (Marxist)'
+  - type: debated
+    target: hans-kelsen
+    confidence: documented
+    note: 'Worked out his theory of the state in disputes with him about democracy and class rule.'
+    sources:
+      - 'Wikipedia, Max Adler (Marxist)'

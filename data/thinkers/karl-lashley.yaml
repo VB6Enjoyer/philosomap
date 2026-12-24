@@ -1,0 +1,38 @@
+id: karl-lashley
+name: Karl Lashley
+kind: psychologist
+tier: 4
+born: { year: 1890 }
+died: { year: 1958 }
+origin:
+  {
+    place: 'Davis, West Virginia',
+    modern_country: United States,
+    coordinates: { lat: 39.13, lon: -79.47 },
+  }
+eras: [contemporary]
+schools: [behaviorist]
+fields: [psychology, natural-philosophy]
+wikidata: Q603678
+summary: >-
+  American psychologist who spent decades looking for the place where a memory is kept in the
+  brain of a rat, and did not find it. He began as a follower of Watson and ended by doubting that
+  chains of reflexes explain speech or skill. His letters show crude racist views.
+key_ideas:
+  - title: 'Memory is not in one spot'
+    text: 'However he cut the cortex, what counted was how much was gone, not which part.'
+works:
+  - { title: 'Brain Mechanisms and Intelligence', date: { year: 1929 } }
+  - { title: 'The Problem of Serial Order in Behavior', date: { year: 1951 } }
+image:
+  file: karl-lashley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_lashley.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: john-b-watson
+    confidence: documented
+    note: 'Studied psychology with him at Johns Hopkins, and tested with him how animals learn a maze.'
+    sources:
+      - 'Wikipedia, Karl Lashley'

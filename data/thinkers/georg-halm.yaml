@@ -1,0 +1,42 @@
+id: georg-halm
+name: Georg Halm
+alt_names: ['Georg Nikolaus Halm', 'George N. Halm']
+kind: economist
+tier: 4
+born: { year: 1901 }
+died: { year: 1984 }
+origin: { place: 'Munich', modern_country: Germany, coordinates: { lat: 48.14, lon: 11.58 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1029977
+summary: >-
+  German economist at Würzburg who left for the United States in 1936 and taught at Tufts. Hayek
+  chose his essay to sum up the German debate on whether a socialist state can calculate. His
+  answer was that without a market for capital there is no real rate of interest.
+key_ideas:
+  - title: 'Interest needs a market'
+    text: 'A planning office may write down a rate of interest, but only the bids of rival firms show which uses of capital matter most.'
+works:
+  - {
+      title: 'Further Considerations on the Possibility of Adequate Calculation in a Socialist Community',
+      date: { year: 1935 },
+    }
+relations:
+  - type: critiqued
+    target: gustav-cassel
+    confidence: documented
+    note: 'His price equations cannot replace a market. Cassel himself is partly to blame for the idea that a socialist state could use them.'
+    sources:
+      - 'Collectivist Economic Planning, ed. F. A. Hayek (1935), pdf p. 189'
+  - type: critiqued
+    target: eduard-heimann
+    confidence: documented
+    note: 'Finds him more penetrating than other socialists, yet Heimann only hints at how state trusts could compete.'
+    sources:
+      - 'Collectivist Economic Planning, ed. F. A. Hayek (1935), pdf pp. 185, 195'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Builds on his argument that nationalized firms can calculate only because a market still surrounds them.'
+    sources:
+      - 'Collectivist Economic Planning, ed. F. A. Hayek (1935), pdf p. 195'

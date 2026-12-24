@@ -7,6 +7,7 @@ born: { year: 1890 }
 died: { year: 1947 }
 origin: { place: Mogilno, modern_country: Poland, coordinates: { lat: 52.66, lon: 17.95 } }
 eras: [contemporary]
+schools: [gestalt-psychologist]
 fields: [psychology]
 wikidata: Q77106
 summary: >-
@@ -31,3 +32,10 @@ image:
   source: https://commons.wikimedia.org/wiki/File:Kurt_Lewin_(The_Cedar_Rapids_Gazette,_1937).jpg
   license: public-domain
   credit: Unknown author
+relations:
+  - type: studied_under
+    target: carl-stumpf
+    confidence: documented
+    note: 'Trained at his institute in Berlin.'
+    sources:
+      - 'Wikipedia, Carl Stumpf'

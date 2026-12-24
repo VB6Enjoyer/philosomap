@@ -1,0 +1,44 @@
+id: george-henry-lewes
+name: George Henry Lewes
+kind: philosopher
+tier: 4
+born: { year: 1817 }
+died: { year: 1878 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [psychology, philosophy-of-mind, literature]
+wikidata: Q1275943
+summary: >-
+  English critic, actor and philosopher who spread Comte in Britain, wrote a life of Goethe, and
+  lived with George Eliot, whom he urged to write novels. In his last work he tried to put the
+  mind on the footing of biology.
+key_ideas:
+  - title: 'Emergence'
+    text: 'Some effects can be computed by adding up their causes. Others cannot, and are something new. He gave these the name emergent.'
+works:
+  - { title: 'The Biographical History of Philosophy', date: { year: 1845 } }
+  - { title: 'Problems of Life and Mind', date: { year: 1874 } }
+image:
+  file: george-henry-lewes.jpg
+  source: https://commons.wikimedia.org/wiki/File:PSM_V09_D668_George_Henry_Lewes.jpg
+  license: public-domain
+  credit: Unknown author; Popular Science Monthly Volume 9
+relations:
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'Gave up metaphysics under his influence, and explained his philosophy to English readers.'
+    sources:
+      - 'Wikipedia, George Henry Lewes'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'The System of Logic helped to turn him from metaphysics to science.'
+    sources:
+      - 'Wikipedia, George Henry Lewes'
+  - type: collaborated
+    target: george-eliot
+    confidence: documented
+    note: 'Lived with her from 1854 until his death. Each read and encouraged the work of the other.'
+    sources:
+      - 'Wikipedia, George Henry Lewes'

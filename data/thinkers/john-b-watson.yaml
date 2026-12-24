@@ -1,0 +1,46 @@
+id: john-b-watson
+name: John B. Watson
+alt_names: ['John Broadus Watson']
+kind: psychologist
+tier: 3
+born: { year: 1878 }
+died: { year: 1958 }
+origin:
+  {
+    place: 'Travelers Rest, South Carolina',
+    modern_country: United States,
+    coordinates: { lat: 34.97, lon: -82.44 },
+  }
+eras: [contemporary]
+schools: [behaviorist]
+fields: [psychology]
+wikidata: Q217477
+summary: >-
+  American psychologist who founded behaviorism in 1913. With Rosalie Rayner he taught an infant,
+  known as Little Albert, to fear a white rat, an experiment that would be forbidden today.
+  Dismissed over an affair with Rayner, he made a second career in advertising. His cold advice on
+  raising children he later regretted.
+key_ideas:
+  - title: 'Psychology without a mind'
+    text: 'Thoughts and feelings cannot be observed, so science must leave them out and predict what people do from what happens to them.'
+works:
+  - { title: 'Psychology as the Behaviorist Views It', date: { year: 1913 } }
+  - { title: 'Behaviorism', date: { year: 1924 } }
+image:
+  file: john-b-watson.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Broadus_Watson.JPG
+  license: public-domain
+  credit: Unknown author, before 1921
+relations:
+  - type: studied_under
+    target: dewey
+    confidence: documented
+    note: 'Began in philosophy under him in Chicago before he turned to animals.'
+    sources:
+      - 'Wikipedia, John B. Watson'
+  - type: influenced_by
+    target: ivan-pavlov
+    confidence: documented
+    note: 'Took up a simple version of his conditioned reflex.'
+    sources:
+      - 'Wikipedia, John B. Watson'

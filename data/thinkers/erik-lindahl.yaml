@@ -1,0 +1,39 @@
+id: erik-lindahl
+name: Erik Lindahl
+kind: economist
+tier: 3
+born: { year: 1891 }
+died: { year: 1960 }
+origin: { place: 'Stockholm', modern_country: Sweden, coordinates: { lat: 59.33, lon: 18.07 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q742722
+summary: >-
+  Swedish economist, pupil of Wicksell's ideas, who asked how a free people could agree on paying
+  for goods that all share. He also taught economists to follow an economy step by step through
+  time, by what people expect.
+key_ideas:
+  - title: 'Lindahl taxes'
+    text: 'Each citizen would pay for a public good according to what it is worth to them. At the right shares all would want the same amount.'
+works:
+  - { title: 'Just Taxation: A Positive Solution', date: { year: 1919 } }
+  - { title: 'Studies in the Theory of Money and Capital', date: { year: 1939 } }
+image:
+  file: erik-lindahl.jpg
+  source: https://commons.wikimedia.org/wiki/File:Erik_Lindahl.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: knut-wicksell
+    confidence: documented
+    note: "Worked out Wicksell\\'s theory of capital and prices, and drew his theory of taxation from him as well."
+    sources:
+      - 'F. A. Hayek, The Pure Theory of Capital (1941), pdf p. 77'
+      - 'Wikipedia, Erik Lindahl'
+  - type: influenced_by
+    target: leon-walras
+    confidence: documented
+    note: 'Took ideas from him for a theory of capital in which all prices hang together.'
+    sources:
+      - 'F. A. Hayek, The Pure Theory of Capital (1941), pdf p. 77'

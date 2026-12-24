@@ -1,0 +1,34 @@
+id: donald-hebb
+name: Donald O. Hebb
+alt_names: ['Donald Olding Hebb']
+kind: psychologist
+tier: 3
+born: { year: 1904 }
+died: { year: 1985 }
+origin:
+  {
+    place: 'Chester, Nova Scotia',
+    modern_country: Canada,
+    coordinates: { lat: 44.54, lon: -64.24 },
+  }
+eras: [contemporary]
+fields: [psychology, natural-philosophy]
+wikidata: Q683246
+summary: >-
+  Canadian psychologist at McGill who joined psychology to the study of the brain. His rule for
+  how nerve cells learn became a starting point for artificial neural networks. His work on people
+  cut off from all sensation was paid for by the Canadian military, and others later drew on it
+  for interrogation.
+key_ideas:
+  - title: 'Cells that work together'
+    text: 'When one cell keeps helping to fire another, the link between them grows stronger. Groups of cells joined in this way carry our ideas.'
+works:
+  - { title: 'The Organization of Behavior', date: { year: 1949 } }
+relations:
+  - type: studied_under
+    target: karl-lashley
+    confidence: documented
+    note: 'Wrote his doctorate at Harvard under him, and joined him again at the primate laboratory in Florida.'
+    sources:
+      - 'Wikipedia, Donald O. Hebb'
+      - 'Wikipedia, Karl Lashley'

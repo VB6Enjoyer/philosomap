@@ -6,6 +6,7 @@ born: { year: 1904 }
 died: { year: 2007 }
 origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
 eras: [contemporary]
+schools: [gestalt-psychologist]
 fields: [aesthetics, psychology]
 wikidata: Q213642
 summary: >-
@@ -28,3 +29,9 @@ relations:
     note: 'Studied at the Berlin institute of Gestalt psychology, where he was among his teachers.'
     sources:
       - 'Wikipedia, Rudolf Arnheim'
+  - type: studied_under
+    target: max-wertheimer
+    confidence: documented
+    note: 'Wrote his doctorate under him in Berlin.'
+    sources:
+      - 'Wikipedia, Max Wertheimer'

@@ -1,0 +1,33 @@
+id: anton-menger
+name: Anton Menger
+kind: philosopher
+tier: 4
+born: { year: 1841 }
+died: { year: 1906 }
+origin: { place: 'Maniowy', modern_country: Poland, coordinates: { lat: 49.46, lon: 20.27 } }
+eras: [nineteenth-century, contemporary]
+fields: [law, politics]
+wikidata: Q428255
+summary: >-
+  Austrian jurist, brother of the economist Carl Menger, and a socialist who had no patience with
+  Marx. He read the socialists as a lawyer and asked what rights they in fact claimed. He also
+  attacked the draft of the German civil code for forgetting the poor.
+key_ideas:
+  - title: 'Three basic rights'
+    text: "Behind all socialist plans stand three claims: to the whole product of one's labour, to the means of life, and to work."
+works:
+  - { title: 'The Right to the Whole Produce of Labour', date: { year: 1886 } }
+  - { title: 'The Civil Law and the Propertyless Classes', date: { year: 1890 } }
+image:
+  file: anton-menger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anton_Menger.jpg
+  license: public-domain
+  credit: Josef Löwy (1834-1902), K. und K. Hof-Photograph, Kunst- und Verlagsanstalt, Wien
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "Held that Marx\\'s theory of exploitation was taken without thanks from older English socialists."
+    sources:
+      - 'Wikipedia, Anton Menger'
+      - 'Anton Menger, The Right to the Whole Produce of Labour (1886)'

@@ -1,0 +1,34 @@
+id: max-wertheimer
+name: Max Wertheimer
+kind: psychologist
+tier: 3
+born: { year: 1880 }
+died: { year: 1943 }
+origin: { place: 'Prague', modern_country: Czech Republic, coordinates: { lat: 50.08, lon: 14.44 } }
+eras: [contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology]
+wikidata: Q213674
+summary: >-
+  Prague-born psychologist who founded the Gestalt school. In 1912 he showed that two lamps lit in
+  turn are seen as one light that moves, though nothing moves. He left Germany in 1933 and taught
+  at the New School in New York.
+key_ideas:
+  - title: 'The whole comes first'
+    text: 'We hear a tune, not a sum of notes. The parts are what they are because of the whole they belong to.'
+works:
+  - { title: 'Experimental Studies on the Seeing of Motion', date: { year: 1912 } }
+  - { title: 'Productive Thinking', date: { year: 1945 } }
+image:
+  file: max-wertheimer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_Werheimer_(1880-1943).jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: carl-stumpf
+    confidence: documented
+    note: 'Studied psychology with him in Berlin.'
+    sources:
+      - 'Wikipedia, Carl Stumpf'
+      - 'Wikipedia, Max Wertheimer'
