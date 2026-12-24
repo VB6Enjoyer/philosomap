@@ -1,0 +1,47 @@
+id: max-nordau
+name: Max Nordau
+kind: writer
+tier: 3
+born: { year: 1849 }
+died: { year: 1923 }
+origin: { place: 'Budapest', modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, aesthetics, psychology]
+wikidata: Q472270
+summary: >-
+  Physician and critic from Budapest who founded the Zionist Organization with Herzl. His earlier
+  fame came from Degeneration, which treats Wagner, Zola, Ibsen and other modern artists as cases
+  for the clinic. The Nazis later turned the word against Jewish and modern art.
+key_ideas:
+  - title: 'Degeneration'
+    text: 'The art of the end of the century shows the symptoms of exhausted nerves.'
+  - title: 'Muscular Judaism'
+    text: 'Jews should train their bodies again and be ready to defend themselves.'
+works:
+  - { title: 'The Conventional Lies of Our Civilization', date: { year: 1883 } }
+  - { title: 'Degeneration', date: { year: 1892 } }
+image:
+  file: max-nordau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Max_Nordau.jpg
+  license: public-domain
+  credit: not stated; The Critic
+relations:
+  - type: collaborated
+    target: herzl
+    confidence: documented
+    note: 'Founded the Zionist Organization with him and gave the great speeches at its congresses.'
+    sources:
+      - 'Wikipedia, Max Nordau'
+      - 'Ralph Schoenman, La historia oculta del sionismo (Spanish edition of The Hidden History of Zionism), pdf p. 27'
+  - type: critiqued
+    target: wagner
+    confidence: documented
+    note: 'Counts the cult of Wagner among the symptoms of a sick culture.'
+    sources:
+      - 'Wikipedia, Max Nordau'
+  - type: critiqued
+    target: emile-zola
+    confidence: documented
+    note: 'Treats Zola as a neurotic and an enemy of society.'
+    sources:
+      - 'Wikipedia, Max Nordau'

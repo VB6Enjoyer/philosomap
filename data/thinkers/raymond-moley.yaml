@@ -1,0 +1,52 @@
+id: raymond-moley
+name: Raymond Moley
+kind: writer
+tier: 3
+born: { year: 1886 }
+died: { year: 1975 }
+origin:
+  { place: 'Berea, Ohio', modern_country: United States, coordinates: { lat: 41.37, lon: -81.85 } }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q3421049
+summary: >-
+  Columbia professor who gathered the 'Brain Trust', the group of academics that advised Franklin
+  Roosevelt in the campaign of 1932, and wrote speeches for him. He soon thought the New Deal
+  hostile to business, broke with Roosevelt and became one of its best-known critics in the press.
+key_ideas:
+  - title: 'Partnership with business'
+    text: 'Recovery needed the cooperation of large firms under public guidance, and not a war against bigness.'
+works:
+  - { title: 'After Seven Years', date: { year: 1939 } }
+image:
+  file: raymond-moley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raymond_Moley,_1933.jpg
+  license: cc-by-4.0
+  credit: Los Angeles Times
+relations:
+  - type: collaborated
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: "Gathered the group of professors that wrote Roosevelt's programme and speeches in 1932."
+    sources:
+      - 'John T. Flynn, El hacendado en la Casa Blanca (Spanish edition of Country Squire in the White House), pdf pp. 42–43, 53'
+      - 'Wikipedia, Raymond Moley'
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Turned against him after 1933 and wrote one of the first long attacks on the New Deal.'
+    sources:
+      - 'Wikipedia, Raymond Moley'
+  - type: collaborated
+    target: rexford-tugwell
+    confidence: documented
+    note: 'Brought Tugwell, a colleague at Columbia, into the group.'
+    sources:
+      - 'John T. Flynn, El hacendado en la Casa Blanca (Spanish edition of Country Squire in the White House), pdf p. 53'
+      - 'Wikipedia, Raymond Moley'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: 'Followed Henry George on the taxation of land.'
+    sources:
+      - 'Wikipedia, Raymond Moley'

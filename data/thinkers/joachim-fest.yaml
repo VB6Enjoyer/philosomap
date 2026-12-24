@@ -1,0 +1,38 @@
+id: joachim-fest
+name: Joachim Fest
+kind: writer
+tier: 3
+born: { year: 1926 }
+died: { year: 2006 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.4 } }
+eras: [contemporary]
+fields: [history]
+wikidata: Q57372
+summary: >-
+  German journalist and historian from a Catholic family that refused to bend to the Nazis. His
+  life of Hitler was the first large one by a German after the war. As an editor of the
+  Frankfurter Allgemeine he printed the essay by Nolte that set off the historians' dispute.
+key_ideas:
+  - title: 'The great fear'
+    text: "Hitler rose on the middle classes' dread of Bolshevism and of the modern world."
+works:
+  - { title: 'Hitler', date: { year: 1973 } }
+  - { title: "Plotting Hitler's Death", date: { year: 1994 } }
+image:
+  file: joachim-fest.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joachim_Fest_002_headcrop.jpg
+  license: cc-by-2.0
+  credit: Blaues Sofa from Berlin, Deutschland; cropped by Beyond My Ken 22:32, 22 May 2015 (UTC)
+relations:
+  - type: collaborated
+    target: ernst-nolte
+    confidence: documented
+    note: 'Printed the essay of 1986 in the Frankfurter Allgemeine and defended his right to ask the question.'
+    sources:
+      - 'Wikipedia, Ernst Nolte'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Wrote a life of Hitler that explains him by the great fear of the German middle classes.'
+    sources:
+      - 'Wikipedia, Joachim Fest'

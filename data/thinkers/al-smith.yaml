@@ -1,0 +1,38 @@
+id: al-smith
+name: Al Smith
+kind: statesman
+tier: 3
+born: { year: 1873 }
+died: { year: 1944 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q430714
+summary: >-
+  Four times governor of New York, raised on the Lower East Side, and in 1928 the first Catholic
+  to run for president for a large party. He reformed the state's government and its labour laws.
+  His former ally Roosevelt beat him in 1932, and he then fought the New Deal in the American
+  Liberty League.
+key_ideas:
+  - title: 'Clean and useful government'
+    text: 'A state should protect workers and build parks and schools, and account for every dollar.'
+works:
+  - { title: 'Up to Now', date: { year: 1929 } }
+image:
+  file: al-smith.png
+  source: https://commons.wikimedia.org/wiki/File:AlfredSmith.png
+  license: public-domain
+  credit: Harris & Ewing
+relations:
+  - type: critiqued
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: "Once his ally, he attacked the New Deal for turning class against class, and backed Roosevelt's Republican opponents."
+    sources:
+      - 'John T. Flynn, El hacendado en la Casa Blanca (Spanish edition of Country Squire in the White House), pdf p. 35'
+      - 'Wikipedia, Al Smith'

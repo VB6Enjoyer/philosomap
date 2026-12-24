@@ -1,0 +1,39 @@
+id: hugh-s-johnson
+name: Hugh S. Johnson
+kind: statesman
+tier: 4
+born: { year: 1882 }
+died: { year: 1942 }
+origin:
+  {
+    place: 'Fort Scott, Kansas',
+    modern_country: United States,
+    coordinates: { lat: 37.84, lon: -94.71 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q1389102
+summary: >-
+  General who ran the National Recovery Administration, which had whole industries fix wages,
+  prices and output in codes under the sign of a blue eagle. He handed out a tract in praise of
+  Mussolini's corporate state. Roosevelt removed him in 1934, and the Supreme Court struck the
+  codes down a year later.
+key_ideas:
+  - title: 'Codes instead of competition'
+    text: 'Each industry should agree on its own rules, with the government as a partner, to stop the fall of wages and prices.'
+works:
+  - { title: 'The Blue Eagle from Egg to Earth', date: { year: 1935 } }
+relations:
+  - type: collaborated
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: 'Wrote speeches for him in the campaign and ran his recovery administration.'
+    sources:
+      - 'John T. Flynn, El hacendado en la Casa Blanca (Spanish edition of Country Squire in the White House), pdf pp. 53, 62'
+      - 'Wikipedia, Hugh S. Johnson'
+  - type: influenced_by
+    target: mussolini
+    confidence: documented
+    note: "Gave a tract on the Italian corporate state to members of Roosevelt's cabinet."
+    sources:
+      - 'Wikipedia, Hugh S. Johnson'

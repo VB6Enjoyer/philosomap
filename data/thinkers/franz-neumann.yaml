@@ -1,0 +1,58 @@
+id: franz-neumann
+name: Franz Neumann
+kind: sociologist
+tier: 3
+born: { year: 1900 }
+died: { year: 1954 }
+origin:
+  {
+    place: 'Kattowitz (now Katowice)',
+    modern_country: Poland,
+    coordinates: { lat: 50.26, lon: 19.02 },
+  }
+eras: [contemporary]
+schools: [marxist, frankfurt-school]
+fields: [politics, law, economics]
+wikidata: Q63195
+summary: >-
+  Labour lawyer and Marxist theorist who fled Germany in 1933 and joined the Frankfurt School in
+  New York. His Behemoth was for years the best account of the Nazi regime, which he saw as four
+  competing powers, party, army, bureaucracy and industry, without a state in the proper sense.
+key_ideas:
+  - title: 'The non-state'
+    text: 'National Socialism had no constitution above its rival powers. They struck bargains with one another, and only terror held them together.'
+works:
+  - { title: 'Behemoth', date: { year: 1942 } }
+  - { title: 'The Democratic and the Authoritarian State', date: { year: 1957 } }
+relations:
+  - type: studied_under
+    target: harold-laski
+    confidence: documented
+    note: 'Took a second doctorate in London under Laski.'
+    sources:
+      - 'Wikipedia, Franz Neumann (political scientist)'
+  - type: studied_under
+    target: karl-mannheim
+    confidence: documented
+    note: 'Studied with Mannheim too in his London exile.'
+    sources:
+      - 'Wikipedia, Franz Neumann (political scientist)'
+  - type: collaborated
+    target: herbert-marcuse
+    confidence: documented
+    note: 'Worked with Marcuse on reports about Nazi Germany for American intelligence during the war.'
+    sources:
+      - 'Wikipedia, Franz Neumann (political scientist)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Described his regime as a non-state in which four powers struck bargains, held together by terror.'
+    sources:
+      - 'Wikipedia, Franz Neumann (political scientist)'
+      - 'Germà Bel, Against the Mainstream: Nazi Privatization in 1930s Germany (2006), pdf p. 3'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Explains the Nazi economy with Marx: a capitalism of monopolies under command.'
+    sources:
+      - 'Wikipedia, Franz Neumann (political scientist)'

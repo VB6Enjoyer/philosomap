@@ -1,0 +1,39 @@
+id: emma-rodero
+name: Emma Rodero
+kind: writer
+tier: 4
+floruit: { year: 2000 }
+eras: [contemporary]
+fields: [rhetoric, psychology, politics]
+wikidata: Q107345814
+summary: >-
+  Spanish communication scholar at Pompeu Fabra University who studies the voice, the radio and
+  how speech persuades. An early paper takes apart the techniques of Nazi propaganda, from endless
+  repetition to the staging of crowds, with quotations from Hitler and Goebbels.
+key_ideas:
+  - title: 'Repetition before reasons'
+    text: 'Propaganda does not argue. It repeats few and simple ideas, tied to feelings that people already have.'
+works:
+  - {
+      title: 'Concepto y técnicas de la propaganda y su aplicación al nazismo',
+      date: { year: 2000 },
+    }
+relations:
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Reads Mein Kampf as a manual of propaganda and shows technique by technique how it was applied.'
+    sources:
+      - 'Emma Rodero, Concepto y técnicas de la propaganda y su aplicación al nazismo, pdf pp. 1–4'
+  - type: critiqued
+    target: goebbels
+    confidence: documented
+    note: 'Examines his use of repetition and of plain falsehood.'
+    sources:
+      - 'Emma Rodero, Concepto y técnicas de la propaganda y su aplicación al nazismo, pdf pp. 3–4'
+  - type: influenced_by
+    target: gustave-le-bon
+    confidence: documented
+    note: "Explains the effect of mass meetings with Le Bon's psychology of crowds."
+    sources:
+      - 'Emma Rodero, Concepto y técnicas de la propaganda y su aplicación al nazismo, pdf p. 3'

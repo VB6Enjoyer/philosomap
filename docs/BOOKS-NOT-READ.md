@@ -31,6 +31,12 @@ Ties taken from these books carry no page numbers.
 - Robert Nozick, _La naturaleza de la racionalidad_ (21)
 - Facundo Manes, _Usar el cerebro_ (16)
 - Zhores Medvedev, _The Rise and Fall of T. D. Lysenko_ (13)
+- Eric Hobsbawm, _Historia del siglo XX_ (36)
+- Blas Jaime and J. Pedro Viegas Barros, _La lengua chaná_ (21)
+- Christopher Browning, _Ordinary Men_ (18)
+- James Legge, _The She King_ (15), whose text is also badly recognised
+- Günter Reimann, _The Vampire Economy_ (13)
+- Simon Sebag Montefiore, _Llamadme Stalin_ (11)
 
 ## Over 10 MB and not opened
 
@@ -54,18 +60,12 @@ Ties taken from these books carry no page numbers.
 - Juan B. Yofre, _Fue Cuba_ (121)
 - _El libro negro del comunismo_ (60)
 - Montesquieu, _El espíritu de las leyes_, volumes II (42) and I (39)
-- Eric Hobsbawm, _Historia del siglo XX_ (36)
 - Helmut Schoeck, _La envidia y la sociedad_ (31)
 - Thomas Hobbes, _Leviatán_ (28)
-- Christopher Browning, _Ordinary Men_ (18)
-- Günter Reimann, _The Vampire Economy_ (13)
 - Robert Nisbet, _Historia de la idea de progreso_ (12)
-- Simon Sebag Montefiore, _Llamadme Stalin_ (11)
 
 ### Philosophy, mind, science and culture
 
-- Blas Jaime and José Pedro Viegas Barros, _La lengua chaná_ (21)
-- James Legge, _The She King_ (15)
 - Slavoj Žižek, _Arte, ideología y capitalismo_ (12)
 - Max Stirner, _Escritos menores_ (11)
 

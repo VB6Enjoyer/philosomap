@@ -1,0 +1,38 @@
+id: robert-moses
+name: Robert Moses
+kind: statesman
+tier: 2
+born: { year: 1888 }
+died: { year: 1981 }
+origin:
+  {
+    place: 'New Haven, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.31, lon: -72.92 },
+  }
+eras: [contemporary]
+fields: [politics, visual-arts, economics]
+wikidata: Q1111386
+summary: >-
+  Official who, without ever winning an election, built the parks, bridges, expressways and
+  housing towers of modern New York. He held up to twelve posts at once and drew his power from
+  the bridge tolls. His roads tore up living neighbourhoods and drove out many thousands of mostly
+  poor people. Jane Jacobs helped to stop him in Lower Manhattan.
+key_ideas:
+  - title: 'Power through authorities'
+    text: 'A public body with its own income and its own bonds answers to no voter.'
+  - title: 'The city for the car'
+    text: 'Traffic must flow, and what stands in the way is a slum to be cleared.'
+image:
+  file: robert-moses.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg
+  license: public-domain
+  credit: C.M. Stieglitz, World Telegram staff photographer
+relations:
+  - type: collaborated
+    target: al-smith
+    confidence: documented
+    note: "Smith's assistant and park builder, who learned from him how the state is run."
+    sources:
+      - 'Wikipedia, Robert Moses'
+      - 'Wikipedia, Al Smith'

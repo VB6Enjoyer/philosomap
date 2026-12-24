@@ -1,0 +1,37 @@
+id: cesar-aira
+name: César Aira
+kind: writer
+tier: 3
+born: { year: 1949 }
+origin:
+  {
+    place: 'Coronel Pringles',
+    modern_country: Argentina,
+    coordinates: { lat: -37.98, lon: -61.35 },
+  }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q166590
+summary: >-
+  Argentine author of more than a hundred short novels, in which a realistic opening slides within
+  pages into dream, science fiction or fairy tale. He does not go back to correct what he wrote
+  the day before, but has to invent a way out of it.
+key_ideas:
+  - title: 'The flight forward'
+    text: 'A mistake is not to be mended. It has to be justified by what comes next.'
+works:
+  - { title: 'Ema, la cautiva', date: { year: 1981 } }
+  - { title: 'An Episode in the Life of a Landscape Painter', date: { year: 2000 } }
+relations:
+  - type: influenced_by
+    target: alberto-laiseca
+    confidence: documented
+    note: 'Praised Los sorias years before it found a publisher.'
+    sources:
+      - 'Spanish Wikipedia, Alberto Laiseca'
+  - type: influenced_by
+    target: kafka
+    confidence: documented
+    note: 'Translated The Metamorphosis into Spanish.'
+    sources:
+      - 'Spanish Wikipedia, César Aira'
