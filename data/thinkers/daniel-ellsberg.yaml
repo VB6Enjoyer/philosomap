@@ -1,0 +1,57 @@
+id: daniel-ellsberg
+name: Daniel Ellsberg
+kind: economist
+tier: 2
+born: { year: 1931 }
+died: { year: 2023 }
+origin:
+  { place: 'Chicago', modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [economics, politics, ethics]
+wikidata: Q431085
+summary: >-
+  American analyst at the RAND Corporation who in 1971 gave the press the Pentagon Papers, the
+  secret history of how four presidents had led the country into Vietnam. Charged with offences
+  that could have meant 115 years in prison, he went free when the government's own misconduct
+  came out. As a young theorist he had also shown, in the paradox that bears his name, that people
+  avoid unknown odds.
+key_ideas:
+  - title: 'Ellsberg paradox'
+    text: 'People prefer a bet with known odds to one whose odds are unknown, which the standard theory of expected utility does not allow.'
+  - title: 'Duty to disclose'
+    text: 'An official who sees the public being lied to about a war owes loyalty to the constitution before his superiors.'
+works:
+  - { title: 'Risk, Ambiguity, and the Savage Axioms', date: { year: 1961 } }
+  - { title: 'Papers on the War', date: { year: 1972 } }
+  - { title: 'Secrets', date: { year: 2002 } }
+  - { title: 'The Doomsday Machine', date: { year: 2017 } }
+image:
+  file: daniel-ellsberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_at_1972_press_conference_(cropped_3).jpg
+  license: public-domain
+  credit: 'Bernard Gotfryd'
+relations:
+  - type: collaborated
+    target: j-william-fulbright
+    confidence: documented
+    note: 'First took the Pentagon Papers to the senator, who would not make them public.'
+    sources:
+      - 'Wikipedia, Daniel Ellsberg'
+  - type: critiqued
+    target: richard-nixon
+    confidence: documented
+    note: "Leaked the Pentagon Papers in 1971. Nixon's government tried to stop their printing and put him on trial."
+    sources:
+      - 'Wikipedia, Daniel Ellsberg'
+  - type: collaborated
+    target: julian-assange
+    confidence: documented
+    note: 'Criticised the arrest of the founder of WikiLeaks, and feared for him as he had once feared for himself.'
+    sources:
+      - 'Wikipedia, Daniel Ellsberg'
+  - type: critiqued
+    target: leonard-savage
+    confidence: documented
+    note: "His paradox shows careful people breaking Savage's sure-thing principle when the odds are unknown, and not wishing to take it back."
+    sources:
+      - 'Robert Nozick, La naturaleza de la racionalidad (Spanish edition of The Nature of Rationality), pdf p. 85'

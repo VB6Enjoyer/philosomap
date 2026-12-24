@@ -1,0 +1,39 @@
+id: lawrence-henderson
+name: Lawrence J. Henderson
+kind: scientist
+tier: 3
+born: { year: 1878 }
+died: { year: 1942 }
+origin:
+  {
+    place: 'Lynn, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.47, lon: -70.95 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q705550
+summary: >-
+  American biochemist who explained how the blood keeps its acidity steady. In The Fitness of the
+  Environment he turned Darwin around: not only are living things fitted to the world, but water,
+  carbon and their properties are uncommonly fit for life. At Harvard he led a famous circle that
+  read Pareto.
+key_ideas:
+  - title: 'Fitness of the environment'
+    text: 'The properties of water and carbon dioxide make the world, before any life, the best home for it.'
+works:
+  - { title: 'The Fitness of the Environment', date: { year: 1913 } }
+  - { title: 'The Order of Nature', date: { year: 1917 } }
+  - { title: "Pareto's General Sociology", date: { year: 1935 } }
+image:
+  file: lawrence-henderson.png
+  source: https://commons.wikimedia.org/wiki/File:Lawrence_Joseph_Henderson_(1878%E2%80%931942).png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: vilfredo-pareto
+    confidence: documented
+    note: "Described social systems with the help of Pareto's sociology, and stretched the idea further than he had."
+    sources:
+      - 'Wikipedia, Lawrence Joseph Henderson'

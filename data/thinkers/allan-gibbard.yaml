@@ -1,0 +1,40 @@
+id: allan-gibbard
+name: Allan Gibbard
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+origin:
+  {
+    place: 'Providence, Rhode Island',
+    modern_country: United States,
+    coordinates: { lat: 41.82, lon: -71.41 },
+  }
+eras: [contemporary]
+fields: [ethics, logic, politics]
+wikidata: Q4730627
+summary: >-
+  American philosopher who proved that every voting method with more than two outcomes and no
+  dictator can be manipulated by insincere votes. In ethics he holds that to call an act rational
+  is to express acceptance of norms that allow it, not to state a fact.
+key_ideas:
+  - title: 'Voting can always be gamed'
+    text: 'No sensible method makes honest voting the best strategy in every case.'
+  - title: 'Norm-expressivism'
+    text: 'Moral judgment voices a state of mind that evolved to help people live together.'
+works:
+  - { title: 'Manipulation of Voting Schemes', date: { year: 1973 } }
+  - { title: 'Wise Choices, Apt Feelings', date: { year: 1990 } }
+  - { title: 'Thinking How to Live', date: { year: 2003 } }
+relations:
+  - type: studied_under
+    target: rawls
+    confidence: documented
+    note: 'Wrote his doctorate at Harvard under Rawls.'
+    sources:
+      - 'Wikipedia, Allan Gibbard'
+  - type: influenced_by
+    target: michael-dummett
+    confidence: documented
+    note: 'Proved in 1973 the conjecture of Dummett and Farquharson that every voting rule invites tactics.'
+    sources:
+      - 'Wikipedia, Allan Gibbard'

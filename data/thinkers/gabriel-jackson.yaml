@@ -1,0 +1,36 @@
+id: gabriel-jackson
+name: Gabriel Jackson
+kind: writer
+tier: 4
+born: { year: 1921 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'Mount Vernon, New York',
+    modern_country: United States,
+    coordinates: { lat: 40.91, lon: -73.84 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q3751007
+summary: >-
+  American historian of modern Spain, blacklisted for a time in the 1950s, who wrote one of the
+  standard liberal histories of the Republic and the civil war. He later settled in Barcelona and
+  wrote a life of Juan Negrín.
+key_ideas:
+  - title: 'The Republic on its own terms'
+    text: 'The Republic deserves to be judged as a democratic reform that was attacked, not as a prelude to communism.'
+works:
+  - { title: 'The Spanish Republic and the Civil War, 1931-1939', date: { year: 1965 } }
+image:
+  file: gabriel-jackson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gabrieljackson.jpg
+  license: cc-by-sa-3.0
+  credit: Delatorre
+relations:
+  - type: influenced_by
+    target: juan-negrin
+    confidence: documented
+    note: 'Wrote his life and defended him as a statesman who had been slandered from all sides.'
+    sources:
+      - 'Wikipedia, Juan Negrín'

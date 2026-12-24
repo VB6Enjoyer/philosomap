@@ -1,0 +1,54 @@
+id: george-shultz
+name: George Shultz
+kind: statesman
+tier: 3
+born: { year: 1920 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q313411
+summary: >-
+  American economist who headed four government departments and is best known as Reagan's
+  secretary of state. He coaxed the president into serious talks with Gorbachev, and supported the
+  war of the Contras in Nicaragua while opposing the sale of arms to Iran that paid for it.
+key_ideas:
+  - title: 'Strength and diplomacy'
+    text: 'Force and negotiation have to work together; talk without the shadow of power gets nothing.'
+works:
+  - { title: 'Turmoil and Triumph', date: { year: 1993 } }
+image:
+  file: george-shultz.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Pratt_Shultz.jpg
+  license: public-domain
+  credit: U.S. Department of State
+relations:
+  - type: collaborated
+    target: ronald-reagan
+    confidence: documented
+    note: 'Was his secretary of state and drew him into talks with Moscow.'
+    sources:
+      - 'Wikipedia, George Shultz'
+  - type: influenced_by
+    target: milton-friedman
+    confidence: documented
+    note: 'Was strengthened by him in Chicago in the belief that markets work.'
+    sources:
+      - 'Wikipedia, George Shultz'
+  - type: influenced_by
+    target: george-stigler
+    confidence: documented
+    note: 'Learned from him in Chicago to look with doubt on regulation.'
+    sources:
+      - 'Wikipedia, George Shultz'
+  - type: critiqued
+    target: daniel-ortega
+    confidence: documented
+    note: 'Refused to negotiate with his government unless the shadow of power fell across the table.'
+    sources:
+      - 'Wikipedia, George Shultz'

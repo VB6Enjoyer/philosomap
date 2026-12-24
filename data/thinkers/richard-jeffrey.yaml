@@ -1,0 +1,33 @@
+id: richard-jeffrey
+name: Richard Jeffrey
+kind: philosopher
+tier: 3
+born: { year: 1926 }
+died: { year: 2002 }
+origin: { place: 'Boston', modern_country: United States, coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+fields: [logic, epistemology]
+wikidata: Q7326846
+summary: >-
+  American philosopher and logician, a student of Carnap and Hempel. He held that nothing we learn
+  is ever quite certain and gave the rule for updating beliefs on uncertain evidence. His Logic of
+  Decision treats acts as one more kind of proposition.
+key_ideas:
+  - title: 'Radical probabilism'
+    text: 'Probability goes all the way down; no layer of certain facts is needed beneath it.'
+works:
+  - { title: 'The Logic of Decision', date: { year: 1965 } }
+  - { title: 'Subjective Probability', date: { year: 2004 } }
+relations:
+  - type: studied_under
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'Wrote his doctorate at Princeton under Hempel.'
+    sources:
+      - 'Wikipedia, Richard Jeffrey'
+  - type: influenced_by
+    target: carnap
+    confidence: documented
+    note: 'Studied with Carnap and later finished editing his studies in inductive logic.'
+    sources:
+      - 'Wikipedia, Richard Jeffrey'

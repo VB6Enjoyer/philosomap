@@ -1,0 +1,49 @@
+id: john-of-salisbury
+name: John of Salisbury
+kind: philosopher
+tier: 2
+born: { year: 1118, circa: true }
+died: { year: 1180 }
+origin:
+  { place: 'Salisbury', modern_country: United Kingdom, coordinates: { lat: 51.07, lon: -1.79 } }
+eras: [medieval]
+fields: [politics, ethics, logic]
+wikidata: Q264028
+summary: >-
+  English churchman, a pupil of Abelard in Paris and secretary to Thomas Becket, whose murder he
+  witnessed in Canterbury. His Policraticus is the first great work on politics of the Middle
+  Ages. It compares the state with a body and parts the prince, who obeys the law, from the
+  tyrant, whom it may be right to kill.
+key_ideas:
+  - title: 'Prince and tyrant'
+    text: 'The prince rules by law and holds himself its servant. The tyrant sets it aside, and so becomes an enemy of all.'
+  - title: 'The body politic'
+    text: 'The prince is the head, the clergy the soul, the peasants the feet, and health lies in each caring for the others.'
+works:
+  - { title: 'Policraticus', date: { year: 1159 } }
+  - { title: 'Metalogicon', date: { year: 1159 } }
+relations:
+  - type: studied_under
+    target: abelard
+    confidence: documented
+    note: 'Heard him teach logic in Paris in 1136.'
+    sources:
+      - 'Wikipedia, John of Salisbury'
+  - type: collaborated
+    target: thomas-becket
+    confidence: documented
+    note: 'Met him in Canterbury and served him as secretary when he became archbishop.'
+    sources:
+      - 'Wikipedia, John of Salisbury'
+  - type: collaborated
+    target: bernard-of-clairvaux
+    confidence: documented
+    note: 'Is thought to have been recommended by Bernard to the archbishop of Canterbury.'
+    sources:
+      - 'Wikipedia, John of Salisbury'
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Admired him without limit and formed his style on him.'
+    sources:
+      - 'Wikipedia, John of Salisbury'

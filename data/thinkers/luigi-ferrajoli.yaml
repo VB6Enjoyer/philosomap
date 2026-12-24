@@ -1,0 +1,34 @@
+id: luigi-ferrajoli
+name: Luigi Ferrajoli
+kind: philosopher
+tier: 2
+born: { year: 1940 }
+origin: { place: 'Florence', modern_country: Italy, coordinates: { lat: 43.77, lon: 11.26 } }
+eras: [contemporary]
+schools: [legal-positivist]
+fields: [law, politics]
+wikidata: Q3839623
+summary: >-
+  Italian jurist, once a judge, and a pupil of Bobbio. His theory of guarantees starts from
+  criminal law, where punishment is only right within strict limits, and extends to the whole
+  constitution. It has had great influence on lawyers and courts in Latin America.
+key_ideas:
+  - title: 'Garantismo'
+    text: 'Rights are only as real as the guarantees behind them, and every power, public or private, needs its limit.'
+  - title: 'The sphere of the undecidable'
+    text: 'Fundamental rights mark what no majority may decide, and what none may leave undecided.'
+works:
+  - { title: 'Law and Reason', date: { year: 1989 } }
+  - { title: 'Principia Iuris', date: { year: 2007 } }
+image:
+  file: luigi-ferrajoli.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Ferrajoli.jpg
+  license: cc-by-sa-3.0
+  credit: Warko
+relations:
+  - type: influenced_by
+    target: norberto-bobbio
+    confidence: documented
+    note: 'Is counted as his disciple in the theory of law.'
+    sources:
+      - 'Wikipedia, Luigi Ferrajoli'

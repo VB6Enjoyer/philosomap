@@ -1,0 +1,44 @@
+id: lucio-colletti
+name: Lucio Colletti
+kind: philosopher
+tier: 3
+born: { year: 1924 }
+died: { year: 2001 }
+origin: { place: 'Rome', modern_country: Italy, coordinates: { lat: 41.9, lon: 12.5 } }
+eras: [contemporary]
+fields: [politics, logic]
+wikidata: Q541458
+summary: >-
+  Italian philosopher, the best-known pupil of Della Volpe. He tried to free Marx from Hegel, then
+  decided that dialectical contradiction had no place in science and that Marx could not be saved
+  from it. He left Marxism and ended as a deputy of Berlusconi's party.
+key_ideas:
+  - title: 'Real opposition is not contradiction'
+    text: 'Things can clash, but only statements can contradict each other. A science of society cannot rest on contradictions in reality.'
+works:
+  - { title: 'From Rousseau to Lenin', date: { year: 1969 } }
+  - { title: 'Marxism and Hegel', date: { year: 1969 } }
+image:
+  file: lucio-colletti.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lucio_Colletti.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: galvano-della-volpe
+    confidence: documented
+    note: 'Was one of his pupils.'
+    sources:
+      - 'Wikipedia, Galvano Della Volpe'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'First defended him against Hegel, then decided that the dialectic could not be cut out of him.'
+    sources:
+      - 'Wikipedia, Lucio Colletti'
+  - type: influenced_by
+    target: benedetto-croce
+    confidence: documented
+    note: "Wrote his thesis on Croce's logic."
+    sources:
+      - 'Wikipedia, Lucio Colletti'

@@ -1,0 +1,56 @@
+id: harry-truman
+name: Harry S. Truman
+kind: statesman
+tier: 2
+born: { year: 1884 }
+died: { year: 1972 }
+origin:
+  {
+    place: 'Lamar, Missouri',
+    modern_country: United States,
+    coordinates: { lat: 37.5, lon: -94.28 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q11613
+summary: >-
+  President of the United States from 1945 to 1953. He ordered the atomic bombing of Hiroshima and
+  Nagasaki, rebuilt western Europe with the Marshall Plan, founded NATO and went to war in Korea.
+  His promise to help free peoples resist subjugation set the course of the Cold War.
+key_ideas:
+  - title: 'Truman Doctrine'
+    text: 'The United States must support peoples resisting armed minorities or outside pressure, wherever they are.'
+works:
+  - { title: 'Truman Doctrine speech', date: { year: 1947 } }
+  - { title: 'Memoirs', date: { year: 1955 } }
+image:
+  file: harry-truman.jpg
+  source: https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg
+  license: public-domain
+  credit: 'National Archives and Records Administration'
+relations:
+  - type: collaborated
+    target: dean-acheson
+    confidence: documented
+    note: 'Leaned on him as secretary of state in building the alliances of the Cold War.'
+    sources:
+      - 'Wikipedia, Harry S. Truman'
+  - type: collaborated
+    target: henry-stimson
+    confidence: documented
+    note: 'Was told of the atomic bomb by Stimson, his secretary of war, in April 1945.'
+    sources:
+      - 'Wikipedia, Harry S. Truman'
+  - type: critiqued
+    target: henry-a-wallace
+    confidence: documented
+    note: "Took the vice-presidency in Wallace's place in 1944, and ran against him in 1948."
+    sources:
+      - 'Wikipedia, Harry S. Truman'
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Dealt with him at Potsdam and then built a policy to contain him.'
+    sources:
+      - 'Wikipedia, Harry S. Truman'
+      - 'Noam Chomsky and Heinz Dieterich, La aldea global, pdf p. 23'

@@ -1,0 +1,46 @@
+id: leo-szilard
+name: Leo Szilard
+kind: scientist
+tier: 2
+born: { year: 1898 }
+died: { year: 1964 }
+origin: { place: 'Budapest', modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics, ethics]
+wikidata: Q153238
+summary: >-
+  Hungarian-born physicist who thought of the nuclear chain reaction while crossing a London
+  street in 1933. He wrote the letter that Einstein signed to warn Roosevelt of a German bomb,
+  then tried in 1945 to stop the use of the American one on cities. He gave his last years to arms
+  control and biology.
+key_ideas:
+  - title: 'Information costs entropy'
+    text: "Maxwell's demon can beat the second law only if its measurements are free, and they are not."
+  - title: 'Demonstrate, do not drop'
+    text: 'He petitioned that Japan be warned and given a chance to surrender before the bomb was used.'
+works:
+  - { title: 'The Voice of the Dolphins', date: { year: 1961 } }
+image:
+  file: leo-szilard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leo_Szilard.jpg
+  license: public-domain
+  credit: U.S. Department of Energy
+relations:
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Wrote the letter of 1939 to Roosevelt that Einstein signed, and earlier patented a refrigerator with him.'
+    sources:
+      - 'Wikipedia, Leo Szilard'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Read The World Set Free, which had foretold atomic bombs, a year before he thought of the chain reaction.'
+    sources:
+      - 'Wikipedia, Leo Szilard'
+  - type: collaborated
+    target: enrico-fermi
+    confidence: documented
+    note: 'Worked with him on the chain reaction, and was there when it was first achieved in Chicago.'
+    sources:
+      - 'Wikipedia, Leo Szilard'

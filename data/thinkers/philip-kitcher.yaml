@@ -1,0 +1,47 @@
+id: philip-kitcher
+name: Philip Kitcher
+kind: philosopher
+tier: 2
+born: { year: 1947 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [philosophy-of-science, ethics, mathematics]
+wikidata: Q1935210
+summary: >-
+  British philosopher of science, a pupil of Hempel and Kuhn, now a pragmatist in the line of
+  Dewey. He took creationism and sociobiology apart, asked how science should be organised so that
+  errors cancel out, and argues that a democracy should have a say in what science studies.
+key_ideas:
+  - title: 'Well-ordered science'
+    text: 'Research should aim at the questions that informed citizens would choose together.'
+  - title: 'Ethics as a social technology'
+    text: 'Morality is an unfinished human project that began as a cure for the failures of altruism.'
+works:
+  - { title: 'Abusing Science', date: { year: 1982 } }
+  - { title: 'Vaulting Ambition', date: { year: 1985 } }
+  - { title: 'The Advancement of Science', date: { year: 1993 } }
+  - { title: 'The Ethical Project', date: { year: 2011 } }
+image:
+  file: philip-kitcher.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philip_kitcher.jpg
+  license: cc-by-sa-3.0
+  credit: 'RealityApologist'
+relations:
+  - type: studied_under
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'Worked closely with Hempel at Princeton.'
+    sources:
+      - 'Wikipedia, Philip Kitcher'
+  - type: studied_under
+    target: kuhn
+    confidence: documented
+    note: 'Worked closely with Kuhn at Princeton.'
+    sources:
+      - 'Wikipedia, Philip Kitcher'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: "Has turned in his later work to Dewey's pragmatism."
+    sources:
+      - 'Wikipedia, Philip Kitcher'

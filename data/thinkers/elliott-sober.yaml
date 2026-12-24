@@ -1,0 +1,36 @@
+id: elliott-sober
+name: Elliott Sober
+kind: philosopher
+tier: 2
+born: { year: 1948 }
+origin:
+  { place: 'Baltimore', modern_country: United States, coordinates: { lat: 39.29, lon: -76.61 } }
+eras: [contemporary]
+fields: [philosophy-of-science, epistemology, ethics]
+wikidata: Q329031
+summary: >-
+  American philosopher of biology. The Nature of Selection asked what natural selection explains
+  and at which level it works. He has defended group selection, taken apart the appeal to
+  simplicity in science, and examined the logic of the arguments for design.
+key_ideas:
+  - title: 'Selection of and selection for'
+    text: 'Many traits spread along for the ride; only some are the reason for the spreading.'
+  - title: 'Simplicity has no blanket warrant'
+    text: 'Parsimony counts as evidence only against a background of facts about the case.'
+works:
+  - { title: 'The Nature of Selection', date: { year: 1984 } }
+  - { title: 'Reconstructing the Past', date: { year: 1988 } }
+  - { title: 'Unto Others', date: { year: 1998 } }
+relations:
+  - type: studied_under
+    target: hilary-putnam
+    confidence: documented
+    note: 'Wrote his doctorate at Harvard under Putnam.'
+    sources:
+      - 'Wikipedia, Elliott Sober'
+  - type: influenced_by
+    target: richard-lewontin
+    confidence: documented
+    note: "Learned the biology he writes on in Lewontin's laboratory."
+    sources:
+      - 'Wikipedia, Elliott Sober'

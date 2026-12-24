@@ -1,0 +1,39 @@
+id: robert-lowell
+name: Robert Lowell
+kind: writer
+tier: 2
+born: { year: 1917 }
+died: { year: 1977 }
+origin: { place: 'Boston', modern_country: United States, coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q981448
+summary: >-
+  American poet from an old Boston family. He went to prison rather than fight in the Second World
+  War, and in Life Studies broke with formal verse to write about his parents, his marriage and
+  his madness. In 1965 he publicly refused an invitation to Johnson's White House over the war.
+key_ideas:
+  - title: 'Confession in verse'
+    text: "The poem may speak plainly of the poet's own illness and family, without a mask."
+works:
+  - { title: "Lord Weary's Castle", date: { year: 1946 } }
+  - { title: 'Life Studies', date: { year: 1959 } }
+  - { title: 'For the Union Dead', date: { year: 1964 } }
+image:
+  file: robert-lowell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert-lowell-by-elsa-dorfman.jpg
+  license: cc-by-sa-3.0
+  credit: Elsa Dorfman
+relations:
+  - type: collaborated
+    target: dwight-macdonald
+    confidence: documented
+    note: 'Were both in the front line of writers at the march on the Pentagon.'
+    sources:
+      - 'Noam Chomsky, La responsabilidad de los intelectuales (Spanish edition of American Power and the New Mandarins), pdf p. 165'
+  - type: influenced_by
+    target: jonathan-edwards
+    confidence: documented
+    note: 'Wrote several poems out of the sermons and the life of the Puritan preacher.'
+    sources:
+      - 'Wikipedia, Robert Lowell'

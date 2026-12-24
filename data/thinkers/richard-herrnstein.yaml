@@ -1,0 +1,35 @@
+id: richard-herrnstein
+name: Richard Herrnstein
+kind: psychologist
+tier: 3
+born: { year: 1930 }
+died: { year: 1994 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q1689788
+summary: >-
+  American psychologist who found the matching law, by which animals divide their efforts in
+  proportion to the rewards. From 1971 he argued that a fair society sorts itself by inherited
+  intelligence, and with Charles Murray made that claim in The Bell Curve. Most specialists reject
+  its inferences about race and genes.
+key_ideas:
+  - title: 'Matching law'
+    text: 'Animals share their behaviour among options in proportion to the reward each has given.'
+  - title: 'Hereditary meritocracy'
+    text: 'If ability is inherited and success follows ability, class will come to rest on inborn differences. Critics answer that each step is unproved.'
+works:
+  - { title: 'IQ in the Meritocracy', date: { year: 1973 } }
+  - { title: 'The Bell Curve', date: { year: 1994 } }
+relations:
+  - type: studied_under
+    target: skinner
+    confidence: documented
+    note: "Was known as Skinner's star pupil at Harvard and worked with him in the pigeon laboratory."
+    sources:
+      - 'Wikipedia, Richard Herrnstein'

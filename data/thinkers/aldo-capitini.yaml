@@ -1,0 +1,41 @@
+id: aldo-capitini
+name: Aldo Capitini
+kind: philosopher
+tier: 3
+born: { year: 1899 }
+died: { year: 1968 }
+origin: { place: 'Perugia', modern_country: Italy, coordinates: { lat: 43.11, lon: 12.39 } }
+eras: [contemporary]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q517837
+summary: >-
+  Italian philosopher of non-violence, called the Italian Gandhi. He lost his post at Pisa for
+  refusing the fascist card, was imprisoned twice, and in 1961 led the first peace march from
+  Perugia to Assisi. He left the Catholic church but not religion, and dreamed of a democracy in
+  which power belongs to all.
+key_ideas:
+  - title: 'Omnicracy'
+    text: 'Power should belong to everyone, in open assemblies, without parties standing in between.'
+  - title: 'Co-presence'
+    text: 'The dead and the weak also take part in making what is good, so none may be written off.'
+works:
+  - { title: 'Elements of a Religious Experience', date: { year: 1937 } }
+  - { title: 'The Techniques of Nonviolence', date: { year: 1967 } }
+image:
+  file: aldo-capitini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aldo_Capitini_with_books.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: "Brought Gandhi's non-violence to Italy, and is called the Italian Gandhi."
+    sources:
+      - 'Wikipedia, Aldo Capitini'
+  - type: influenced_by
+    target: giuseppe-mazzini
+    confidence: documented
+    note: 'Counted Mazzini among his teachers of religious life, with Jesus, the Buddha, Francis and Gandhi.'
+    sources:
+      - 'Wikipedia, Aldo Capitini'

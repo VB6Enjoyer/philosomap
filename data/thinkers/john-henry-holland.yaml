@@ -1,0 +1,33 @@
+id: john-henry-holland
+name: John Henry Holland
+kind: scientist
+tier: 3
+born: { year: 1929 }
+died: { year: 2015 }
+origin:
+  {
+    place: 'Fort Wayne, Indiana',
+    modern_country: United States,
+    coordinates: { lat: 41.08, lon: -85.14 },
+  }
+eras: [contemporary]
+fields: [mathematics, psychology, philosophy-of-science]
+wikidata: Q92646
+summary: >-
+  American computer scientist who bred programs as nature breeds species, by copying, crossing and
+  mutating them. His genetic algorithms search for solutions no one designed, and his later work
+  asked how complex order grows out of simple parts.
+key_ideas:
+  - title: 'Genetic algorithms'
+    text: 'Let trial solutions compete and cross, and good building blocks will spread by themselves.'
+works:
+  - { title: 'Adaptation in Natural and Artificial Systems', date: { year: 1975 } }
+  - { title: 'Hidden Order', date: { year: 1995 } }
+  - { title: 'Emergence', date: { year: 1998 } }
+relations:
+  - type: collaborated
+    target: paul-thagard
+    confidence: documented
+    note: 'Wrote Induction with him, Keith Holyoak and Richard Nisbett.'
+    sources:
+      - 'Robert Nozick, La naturaleza de la racionalidad (Spanish edition of The Nature of Rationality), pdf p. 254'

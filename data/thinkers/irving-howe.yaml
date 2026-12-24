@@ -1,0 +1,65 @@
+id: irving-howe
+name: Irving Howe
+kind: writer
+tier: 3
+born: { year: 1920 }
+died: { year: 1993 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [literature, politics, history]
+wikidata: Q728615
+summary: >-
+  American critic from the Yiddish-speaking Bronx, a Trotskyist in his youth, who founded the
+  magazine Dissent and kept a democratic socialism alive through the Cold War. He quarrelled with
+  the New Left over its contempt for liberal freedoms. World of Our Fathers is his history of the
+  Jewish immigrants of New York.
+key_ideas:
+  - title: 'Steady work'
+    text: 'Socialism is a long moral effort inside democracy, not a leap out of it.'
+  - title: 'Politics and the novel'
+    text: 'In a good political novel the ideas are lived by characters and tested by them.'
+works:
+  - { title: 'Politics and the Novel', date: { year: 1957 } }
+  - { title: 'World of Our Fathers', date: { year: 1976 } }
+  - { title: 'A Margin of Hope', date: { year: 1982 } }
+image:
+  file: irving-howe.png
+  source: https://commons.wikimedia.org/wiki/File:Irving_Howe_(1968).png
+  license: public-domain
+  credit: 'Unknown author; Michiganensian'
+relations:
+  - type: influenced_by
+    target: trotsky
+    confidence: documented
+    note: 'Was a Trotskyist in his youth and later wrote a short life of the hero of his childhood.'
+    sources:
+      - 'Wikipedia, Irving Howe'
+  - type: influenced_by
+    target: max-shachtman
+    confidence: documented
+    note: "Edited the paper of Shachtman's Workers Party in his twenties."
+    sources:
+      - 'Wikipedia, Irving Howe'
+  - type: collaborated
+    target: daniel-bell
+    confidence: documented
+    note: 'Argued with him in the alcoves of City College, where they graduated in 1940.'
+    sources:
+      - 'Wikipedia, Irving Howe'
+  - type: influenced_by
+    target: faulkner
+    confidence: documented
+    note: 'Wrote a critical study of him.'
+    sources:
+      - 'Wikipedia, Irving Howe'
+  - type: influenced_by
+    target: isaac-bashevis-singer
+    confidence: documented
+    note: 'Brought him to American readers by having his first story translated for Partisan Review.'
+    sources:
+      - 'Wikipedia, Irving Howe'

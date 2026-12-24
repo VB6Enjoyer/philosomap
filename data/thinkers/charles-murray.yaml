@@ -1,0 +1,36 @@
+id: charles-murray
+name: Charles Murray
+kind: writer
+tier: 3
+born: { year: 1943 }
+origin:
+  { place: 'Newton, Iowa', modern_country: United States, coordinates: { lat: 41.7, lon: -93.05 } }
+eras: [contemporary]
+fields: [politics, psychology]
+wikidata: Q1065595
+summary: >-
+  American political scientist and libertarian who argued in Losing Ground that welfare programmes
+  had made poverty worse. The Bell Curve, written with Richard Herrnstein, tied social class to
+  inherited intelligence and suggested genetic differences between races, a claim that geneticists
+  and psychologists have widely rejected.
+key_ideas:
+  - title: 'Welfare as a trap'
+    text: 'Aid that rewards not working or not marrying enlarges the poverty it was meant to cure.'
+  - title: 'Cognitive elite'
+    text: 'A new upper class is chosen by test scores, lives apart and marries within itself.'
+works:
+  - { title: 'Losing Ground', date: { year: 1984 } }
+  - { title: 'The Bell Curve', date: { year: 1994 } }
+  - { title: 'Coming Apart', date: { year: 2012 } }
+image:
+  file: charles-murray.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Murray_Speaking_at_FreedomFest.jpeg
+  license: cc-by-sa-2.0
+  credit: Gage Skidmore
+relations:
+  - type: collaborated
+    target: richard-herrnstein
+    confidence: documented
+    note: 'Wrote The Bell Curve with him; it came out in 1994 after Herrnstein had died.'
+    sources:
+      - 'Wikipedia, Richard Herrnstein'

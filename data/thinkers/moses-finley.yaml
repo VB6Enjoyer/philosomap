@@ -1,0 +1,42 @@
+id: moses-finley
+name: Moses Finley
+kind: writer
+tier: 2
+born: { year: 1912 }
+died: { year: 1986 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [history, economics, politics]
+wikidata: Q553825
+summary: >-
+  American-born classical scholar, dismissed from Rutgers in 1952 after pleading the Fifth
+  Amendment before a Senate committee, who made his career in Cambridge and became British. He
+  argued that the ancients did not think in terms of markets, that slavery was central to Greece
+  and Rome, and that Athens has something to teach modern democrats.
+key_ideas:
+  - title: 'The ancient economy'
+    text: 'Status and honour, more than profit, ruled what ancient people did with wealth, so modern economics misreads them.'
+  - title: 'Democracy ancient and modern'
+    text: 'Apathy is no virtue. Athens shows that ordinary people can take real decisions.'
+works:
+  - { title: 'The World of Odysseus', date: { year: 1954 } }
+  - { title: 'The Ancient Economy', date: { year: 1973 } }
+  - { title: 'Democracy Ancient and Modern', date: { year: 1973 } }
+relations:
+  - type: influenced_by
+    target: karl-polanyi
+    confidence: documented
+    note: 'Followed Polanyi in holding that the concepts of modern economics do not fit the ancient economy.'
+    sources:
+      - 'Wikipedia, Moses Finley'
+  - type: influenced_by
+    target: marcel-mauss
+    confidence: documented
+    note: "Read the gifts in Homer with the help of Mauss's essay."
+    sources:
+      - 'Wikipedia, Moses Finley'

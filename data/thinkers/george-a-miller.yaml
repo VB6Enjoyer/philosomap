@@ -1,0 +1,44 @@
+id: george-a-miller
+name: George A. Miller
+kind: psychologist
+tier: 2
+born: { year: 1920 }
+died: { year: 2012 }
+origin:
+  {
+    place: 'Charleston, West Virginia',
+    modern_country: United States,
+    coordinates: { lat: 38.35, lon: -81.63 },
+  }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q670658
+summary: >-
+  American psychologist who helped overthrow behaviourism by treating the mind as something that
+  handles information. He showed that short-term memory holds about seven items, worked with
+  Chomsky on the formal study of grammar, and built the dictionary database WordNet.
+key_ideas:
+  - title: 'The magical number seven'
+    text: 'We can hold only about seven chunks in mind at once, but we can make each chunk larger.'
+works:
+  - { title: 'The Magical Number Seven, Plus or Minus Two', date: { year: 1956 } }
+  - { title: 'Plans and the Structure of Behavior', date: { year: 1960 } }
+relations:
+  - type: collaborated
+    target: chomsky
+    confidence: documented
+    note: 'Wrote with him on language and the mind after they met at Harvard, and helped found cognitive science with him.'
+    sources:
+      - 'Wikipedia, George Armitage Miller'
+  - type: collaborated
+    target: jerome-bruner
+    confidence: documented
+    note: 'Founded the Center for Cognitive Studies at Harvard with him in 1960.'
+    sources:
+      - 'Wikipedia, George Armitage Miller'
+  - type: influenced_by
+    target: claude-shannon
+    confidence: documented
+    note: "Took Shannon's theory of information as a measure for speech and memory."
+    sources:
+      - 'Wikipedia, George Armitage Miller'

@@ -1,0 +1,43 @@
+id: john-wilkins
+name: John Wilkins
+kind: philosopher
+tier: 3
+born: { year: 1614 }
+died: { year: 1672 }
+origin: { place: 'Fawsley', modern_country: United Kingdom, coordinates: { lat: 52.2, lon: -1.17 } }
+eras: [early-modern]
+fields: [natural-philosophy, philosophy-of-language, philosophy-of-religion]
+wikidata: Q381039
+summary: >-
+  English bishop, one of the founders of the Royal Society, who gathered its future members around
+  him at Oxford. As a young man he wrote that the moon is a world and that people would one day
+  fly there. Late in life he designed a universal language in which each word would show the
+  nature of the thing it names.
+key_ideas:
+  - title: 'A real character'
+    text: 'A language built on a table of all things would let every nation read the same signs and see its errors.'
+works:
+  - { title: 'The Discovery of a World in the Moone', date: { year: 1638 } }
+  - { title: 'Mercury, or the Secret and Swift Messenger', date: { year: 1641 } }
+  - {
+      title: 'An Essay towards a Real Character and a Philosophical Language',
+      date: { year: 1668 },
+    }
+image:
+  file: john-wilkins.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bp_John_Wilkins.jpg
+  license: public-domain
+  credit: Attributed to John Greenhill
+relations:
+  - type: collaborated
+    target: robert-hooke
+    confidence: documented
+    note: 'Drew him into the same circle at Oxford.'
+    sources:
+      - 'Wikipedia, John Wilkins'
+  - type: collaborated
+    target: robert-boyle
+    confidence: documented
+    note: 'Had him in the circle of experimenters he gathered at Oxford.'
+    sources:
+      - 'Wikipedia, John Wilkins'

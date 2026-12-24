@@ -1,0 +1,41 @@
+id: nicola-abbagnano
+name: Nicola Abbagnano
+kind: philosopher
+tier: 2
+born: { year: 1901 }
+died: { year: 1990 }
+origin: { place: 'Salerno', modern_country: Italy, coordinates: { lat: 40.68, lon: 14.77 } }
+eras: [contemporary]
+schools: [existentialist]
+fields: [metaphysics, epistemology, history]
+wikidata: Q315251
+summary: >-
+  Italian philosopher who gave existentialism a hopeful turn: life is made of possibilities, and
+  none is guaranteed or doomed. After the war he led, with Bobbio and others, a new Enlightenment
+  close to science and to Dewey. Students of many countries know him by his history of philosophy
+  and his dictionary.
+key_ideas:
+  - title: 'Positive existentialism'
+    text: 'Existence is possibility. To choose well is to pick the possibility that will still be open once chosen.'
+works:
+  - { title: 'The Structure of Existence', date: { year: 1939 } }
+  - { title: 'History of Philosophy', date: { year: 1946 } }
+  - { title: 'Dictionary of Philosophy', date: { year: 1961 } }
+image:
+  file: nicola-abbagnano.png
+  source: https://commons.wikimedia.org/wiki/File:Nicola_Abbagnano_(1901-1990).png
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: "Took up Dewey's pragmatism in the years after the war."
+    sources:
+      - 'Wikipedia, Nicola Abbagnano'
+  - type: collaborated
+    target: norberto-bobbio
+    confidence: documented
+    note: 'Edited the Rivista di filosofia with him from 1952.'
+    sources:
+      - 'Wikipedia, Nicola Abbagnano'
