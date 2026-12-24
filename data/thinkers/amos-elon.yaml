@@ -1,0 +1,33 @@
+id: amos-elon
+name: Amos Elon
+kind: writer
+tier: 4
+born: { year: 1926 }
+died: { year: 2009 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q329124
+summary: >-
+  Israeli journalist and author, born in Vienna. The Israelis: Founders and Sons drew a frank
+  portrait of the pioneers and their children, and The Pity of It All told the story of the Jews
+  of Germany before Hitler. An early opponent of the occupation, he ended his life in Italy.
+key_ideas:
+  - title: 'Founders and sons'
+    text: 'The pioneers dreamed so hard of a new society that they hardly saw the Arabs living there.'
+works:
+  - { title: 'The Israelis: Founders and Sons', date: { year: 1971 } }
+  - { title: 'Herzl', date: { year: 1975 } }
+  - { title: 'The Pity of It All', date: { year: 2002 } }
+image:
+  file: amos-elon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Amos_Elon_(997009327561605171)_(cropped).jpg
+  license: cc-by-4.0
+  credit: Boris Carmi
+relations:
+  - type: influenced_by
+    target: herzl
+    confidence: documented
+    note: 'Wrote a biography of the founder of political Zionism.'
+    sources:
+      - 'Wikipedia, Amos Elon'

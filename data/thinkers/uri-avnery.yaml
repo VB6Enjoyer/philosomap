@@ -1,0 +1,38 @@
+id: uri-avnery
+name: Uri Avnery
+kind: writer
+tier: 3
+born: { year: 1923 }
+died: { year: 2018 }
+origin: { place: 'Beckum', modern_country: Germany, coordinates: { lat: 51.76, lon: 8.04 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q325679
+summary: >-
+  Israeli journalist who joined the Irgun as a boy, fought in the war of 1948 and then became the
+  best-known voice for a Palestinian state beside Israel. He edited an outspoken weekly, sat in
+  parliament, met Arafat in besieged Beirut in 1982, and founded the peace group Gush Shalom.
+key_ideas:
+  - title: 'Two states, two peoples'
+    text: 'Peace has to be made with the Palestinians themselves, and with those who lead them, not over their heads.'
+works:
+  - { title: 'Israel Without Zionists', date: { year: 1968 } }
+  - { title: 'My Friend, the Enemy', date: { year: 1986 } }
+image:
+  file: uri-avnery.jpg
+  source: https://commons.wikimedia.org/wiki/File:UriAvnery.jpg
+  license: public-domain
+  credit: 'Uri Avnery'
+relations:
+  - type: collaborated
+    target: yasser-arafat
+    confidence: documented
+    note: 'Crossed the lines in besieged Beirut in July 1982 to become the first Israeli to meet him.'
+    sources:
+      - 'Wikipedia, Uri Avnery'
+  - type: critiqued
+    target: david-ben-gurion
+    confidence: documented
+    note: 'Attacked him week after week in a magazine that Ben-Gurion refused to call by its name.'
+    sources:
+      - 'Wikipedia, Uri Avnery'

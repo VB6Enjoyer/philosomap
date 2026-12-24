@@ -1,0 +1,26 @@
+id: eric-lenneberg
+name: Eric Lenneberg
+kind: scientist
+tier: 3
+born: { year: 1921 }
+died: { year: 1975 }
+origin: { place: 'Düsseldorf', modern_country: Germany, coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-language]
+wikidata: Q3320392
+summary: >-
+  German-born linguist and neurologist, a refugee from the Nazis, who gave the case that language
+  grows out of human biology. He proposed that there is a critical age, ending around puberty,
+  after which a first language can no longer be learned in full.
+key_ideas:
+  - title: 'Critical period'
+    text: 'Children learn to speak on a schedule set by the maturing brain, and the window closes.'
+works:
+  - { title: 'Biological Foundations of Language', date: { year: 1967 } }
+relations:
+  - type: critiqued
+    target: benjamin-lee-whorf
+    confidence: documented
+    note: "Argued early on against the claim that a people's language shapes what it can think."
+    sources:
+      - 'Wikipedia, Eric Lenneberg'

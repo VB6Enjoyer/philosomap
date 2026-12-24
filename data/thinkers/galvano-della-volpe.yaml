@@ -1,0 +1,49 @@
+id: galvano-della-volpe
+name: Galvano Della Volpe
+kind: philosopher
+tier: 3
+born: { year: 1895 }
+died: { year: 1968 }
+origin: { place: 'Imola', modern_country: Italy, coordinates: { lat: 44.35, lon: 11.71 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [logic, politics, aesthetics]
+wikidata: Q786572
+summary: >-
+  Italian philosopher who came to Marxism late, from Hume and Rousseau rather than from Hegel. He
+  wanted Marx read as a scientist who moved from the concrete to the abstract and back, like
+  Galileo. His school broke with the Hegelian Marxism of Italy.
+key_ideas:
+  - title: 'Determinate abstraction'
+    text: 'Science starts from a specific historical object, forms its concept and returns to test it. Hegel gave only general abstractions.'
+  - title: 'Two kinds of liberty'
+    text: 'Beside the civil liberty of Locke stands an equal liberty of Rousseau: the right of each to have personal merits recognised.'
+works:
+  - { title: 'Rousseau and Marx', date: { year: 1957 } }
+  - { title: 'Logic as a Positive Science', date: { year: 1950 } }
+  - { title: 'Critique of Taste', date: { year: 1960 } }
+relations:
+  - type: influenced_by
+    target: gentile
+    confidence: documented
+    note: "Began as an idealist in Gentile's line and by the 1940s had turned sharply against it."
+    sources:
+      - 'Wikipedia, Galvano Della Volpe'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: "Set Rousseau's equal freedom beside the civil liberty of Locke and Kant, and asked how both could be kept."
+    sources:
+      - 'Wikipedia, Galvano Della Volpe'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Offered a scientific reading of Marx as the alternative to the Marxism that the party had drawn from Gramsci.'
+    sources:
+      - 'Wikipedia, Galvano Della Volpe'
+  - type: critiqued
+    target: benedetto-croce
+    confidence: documented
+    note: "Opposed to Croce's aesthetics the work and the social process that go into making art."
+    sources:
+      - 'Wikipedia, Galvano Della Volpe'

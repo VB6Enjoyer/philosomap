@@ -1,0 +1,52 @@
+id: robert-mcnamara
+name: Robert McNamara
+kind: statesman
+tier: 2
+born: { year: 1916 }
+died: { year: 2009 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: United States,
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+fields: [politics, economics]
+wikidata: Q191999
+summary: >-
+  American manager who rose from statistics to the head of Ford, and then ran the Pentagon for
+  Kennedy and Johnson. He applied the methods of the firm to war and became the face of the
+  escalation in Vietnam. He then led the World Bank for thirteen years, and in old age wrote that
+  he and his colleagues had been terribly wrong about the war.
+key_ideas:
+  - title: 'Management as the gate of change'
+    text: 'Free societies need more and better management at the top, he argued, since decisions left unmade are also decisions.'
+  - title: 'Lessons of Vietnam'
+    text: 'Empathise with the enemy: Washington took a war of national unity for a move in the Cold War.'
+works:
+  - { title: 'The Essence of Security', date: { year: 1968 } }
+  - { title: 'In Retrospect: The Tragedy and Lessons of Vietnam', date: { year: 1995 } }
+image:
+  file: robert-mcnamara.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait.jpg
+  license: public-domain
+  credit: DoD photo by Oscar Porter, U.S. Army.
+relations:
+  - type: collaborated
+    target: john-f-kennedy
+    confidence: documented
+    note: 'Left the presidency of Ford to run the Pentagon for him, and advised a blockade in the Cuban missile crisis.'
+    sources:
+      - 'Wikipedia, Robert McNamara'
+  - type: critiqued
+    target: salvador-allende
+    confidence: documented
+    note: "Met him in Santiago in 1972 as head of the World Bank, disapproved of his nationalisations and ended the bank's loans to Chile."
+    sources:
+      - 'Wikipedia, Robert McNamara'
+  - type: collaborated
+    target: lyndon-johnson
+    confidence: documented
+    note: 'Ran the Pentagon for him through the escalation in Vietnam, until 1968.'
+    sources:
+      - 'Wikipedia, Robert McNamara'

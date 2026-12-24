@@ -1,0 +1,45 @@
+id: norman-mailer
+name: Norman Mailer
+kind: writer
+tier: 2
+born: { year: 1923 }
+died: { year: 2007 }
+origin:
+  {
+    place: 'Long Branch, New Jersey',
+    modern_country: United States,
+    coordinates: { lat: 40.3, lon: -73.99 },
+  }
+eras: [contemporary]
+fields: [literature, politics]
+wikidata: Q180962
+summary: >-
+  American novelist and journalist who made himself the hero of his own reporting. The Naked and
+  the Dead drew on his war in the Philippines, and The Armies of the Night on the march against
+  the Pentagon in 1967. He was also notorious: he stabbed his second wife in 1960, and feminists
+  took his essays on women apart.
+key_ideas:
+  - title: 'History as a novel'
+    text: 'A reporter who puts himself in the story, with his vanity and fear, can tell more truth than one who hides.'
+works:
+  - { title: 'The Naked and the Dead', date: { year: 1948 } }
+  - { title: 'The Armies of the Night', date: { year: 1968 } }
+  - { title: "The Executioner's Song", date: { year: 1979 } }
+image:
+  file: norman-mailer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Norman_Mailer,_Berlin_2002.jpg
+  license: cc-by-sa-4.0
+  credit: Oliver Mark
+relations:
+  - type: influenced_by
+    target: henry-adams
+    confidence: documented
+    note: 'Told his own story in the third person after the model of The Education of Henry Adams.'
+    sources:
+      - 'Wikipedia, Norman Mailer'
+  - type: collaborated
+    target: robert-lowell
+    confidence: documented
+    note: 'Drew his portrait in The Armies of the Night, the book of the march on the Pentagon.'
+    sources:
+      - 'Wikipedia, Norman Mailer'

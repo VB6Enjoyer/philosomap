@@ -1,0 +1,45 @@
+id: benjamin-spock
+name: Benjamin Spock
+alt_names: ['Dr. Spock']
+kind: scientist
+tier: 2
+born: { year: 1903 }
+died: { year: 1998 }
+origin:
+  {
+    place: 'New Haven, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.31, lon: -72.92 },
+  }
+eras: [contemporary]
+fields: [psychology, politics]
+wikidata: Q310694
+summary: >-
+  American children's doctor whose handbook, sold by the tens of millions, told parents to trust
+  themselves and to show their babies affection. In the 1960s he turned against nuclear tests and
+  the Vietnam War. He was convicted in 1968 of helping young men resist the draft, a verdict
+  overturned on appeal.
+key_ideas:
+  - title: 'Trust yourself'
+    text: 'Parents know more than they think they do; warmth and common sense serve a child better than strict timetables.'
+works:
+  - { title: 'The Common Sense Book of Baby and Child Care', date: { year: 1946 } }
+  - { title: 'Decent and Indecent', date: { year: 1970 } }
+image:
+  file: benjamin-spock.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_McLane_Spock_(1976)_02.jpg
+  license: cc0
+  credit: Bert Verhoeff for Anefo; Nationaal Archief
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: "Tried to bring Freud's ideas to ordinary parents: children need not be broken in, but grow by following what is in them."
+    sources:
+      - 'Wikipedia, Benjamin Spock'
+  - type: collaborated
+    target: martin-luther-king
+    confidence: documented
+    note: "Was pressed in 1967 to stand as King's running mate on a peace ticket."
+    sources:
+      - 'Wikipedia, Benjamin Spock'

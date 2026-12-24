@@ -1,0 +1,34 @@
+id: gabriel-almond
+name: Gabriel Almond
+kind: sociologist
+tier: 3
+born: { year: 1911 }
+died: { year: 2002 }
+origin:
+  {
+    place: 'Rock Island, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 41.51, lon: -90.58 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q729543
+summary: >-
+  American political scientist who set out to compare the politics of all countries by asking what
+  functions every system must perform. The Civic Culture, written with Sidney Verba from surveys
+  in five nations, asked which habits of citizens keep a democracy steady.
+key_ideas:
+  - title: 'Civic culture'
+    text: 'Stable democracy mixes active citizens with others who trust and leave things alone.'
+  - title: 'The attentive public'
+    text: 'Few people follow foreign affairs; policy is debated between leaders and this small public.'
+works:
+  - { title: 'The American People and Foreign Policy', date: { year: 1950 } }
+  - { title: 'The Civic Culture', date: { year: 1963 } }
+relations:
+  - type: influenced_by
+    target: harold-lasswell
+    confidence: documented
+    note: 'Applied to politics the psychological methods he had met with Lasswell.'
+    sources:
+      - 'Wikipedia, Gabriel Almond'

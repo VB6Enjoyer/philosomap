@@ -1,0 +1,40 @@
+id: cesare-pavese
+name: Cesare Pavese
+kind: writer
+tier: 2
+born: { year: 1908 }
+died: { year: 1950 }
+origin:
+  { place: 'Santo Stefano Belbo', modern_country: Italy, coordinates: { lat: 44.71, lon: 8.23 } }
+eras: [contemporary]
+fields: [literature]
+wikidata: Q2022
+summary: >-
+  Italian poet, novelist and translator of Melville and other Americans, whose books opened a
+  window in fascist Italy. An editor at Einaudi, he set his stories between the hills of his
+  childhood and the loneliness of Turin. He killed himself in 1950, at the height of his fame.
+key_ideas:
+  - title: 'Myth and childhood'
+    text: 'What we first saw as children becomes a private myth, and later life only recognises it again.'
+works:
+  - { title: 'Hard Labor', date: { year: 1936 } }
+  - { title: 'Dialogues with Leucò', date: { year: 1947 } }
+  - { title: 'The Moon and the Bonfires', date: { year: 1950 } }
+image:
+  file: cesare-pavese.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cesare_Pavese_cropped.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: leone-ginzburg
+    confidence: documented
+    note: 'Was his classmate, and is said to have been guided by him at university.'
+    sources:
+      - 'Wikipedia, Leone Ginzburg'
+  - type: influenced_by
+    target: walt-whitman
+    confidence: documented
+    note: "Wrote his thesis on Whitman's poetry."
+    sources:
+      - 'Wikipedia, Cesare Pavese'

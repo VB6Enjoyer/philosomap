@@ -1,0 +1,45 @@
+id: isaac-levi
+name: Isaac Levi
+kind: philosopher
+tier: 3
+born: { year: 1930 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [epistemology, logic, philosophy-of-science]
+wikidata: Q6076692
+summary: >-
+  American pragmatist philosopher, a student of Ernest Nagel at Columbia. He treated knowledge as
+  a resource for inquiry: what we fully believe is the standard we judge by, and the live question
+  is when to change it. He allowed for probabilities and values that are not precise.
+key_ideas:
+  - title: 'Changing belief, not proving it'
+    text: 'What we already hold needs no justification; what needs one is giving it up or adding to it.'
+works:
+  - { title: 'Gambling with Truth', date: { year: 1967 } }
+  - { title: 'The Enterprise of Knowledge', date: { year: 1980 } }
+  - { title: 'Hard Choices', date: { year: 1986 } }
+relations:
+  - type: studied_under
+    target: ernest-nagel
+    confidence: documented
+    note: 'Studied under Nagel at Columbia.'
+    sources:
+      - 'Wikipedia, Isaac Levi'
+  - type: influenced_by
+    target: peirce
+    confidence: documented
+    note: "Worked in Peirce's line: inquiry begins from real doubt."
+    sources:
+      - 'Wikipedia, Isaac Levi'
+  - type: influenced_by
+    target: dewey
+    confidence: documented
+    note: 'Counted himself in the pragmatist tradition of Dewey.'
+    sources:
+      - 'Wikipedia, Isaac Levi'

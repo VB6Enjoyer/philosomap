@@ -1,0 +1,30 @@
+id: alf-ross
+name: Alf Ross
+kind: philosopher
+tier: 2
+born: { year: 1899 }
+died: { year: 1979 }
+origin: { place: 'Copenhagen', modern_country: Denmark, coordinates: { lat: 55.68, lon: 12.57 } }
+eras: [contemporary]
+fields: [law, ethics, philosophy-of-language]
+wikidata: Q942703
+summary: >-
+  Danish jurist, the best-known of the Scandinavian legal realists. A pupil of Kelsen who turned
+  against him, he said that a law is valid when judges feel bound by it and act on it, and that
+  words such as right and duty stand for nothing in the world.
+key_ideas:
+  - title: 'Tû-tû'
+    text: 'Legal terms like ownership are only handy links between facts and consequences, as empty as the magic word of an island tribe.'
+  - title: 'Validity as prediction'
+    text: 'To say that a rule is law in Denmark is to forecast how Danish judges will decide.'
+works:
+  - { title: 'Towards a Realistic Jurisprudence', date: { year: 1946 } }
+  - { title: 'On Law and Justice', date: { year: 1953 } }
+  - { title: 'Directives and Norms', date: { year: 1968 } }
+relations:
+  - type: studied_under
+    target: hans-kelsen
+    confidence: documented
+    note: 'Met him in Austria in the 1920s and became his friend.'
+    sources:
+      - 'Wikipedia, Alf Ross'

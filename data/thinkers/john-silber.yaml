@@ -1,0 +1,56 @@
+id: john-silber
+name: John Silber
+kind: philosopher
+tier: 4
+born: { year: 1926 }
+died: { year: 2012 }
+origin:
+  { place: 'San Antonio', modern_country: United States, coordinates: { lat: 29.42, lon: -98.49 } }
+eras: [contemporary]
+fields: [ethics, politics]
+wikidata: Q6257847
+summary: >-
+  American philosopher and Kant scholar who ruled Boston University for a quarter of a century. He
+  turned it into a rich research university and fought the faculty, the unions and the student
+  left with relish. He lost the race for governor of Massachusetts by a little in 1990.
+key_ideas:
+  - title: 'Straight shooting'
+    text: 'Universities have a duty to teach standards of right and wrong, not to treat all views alike.'
+works:
+  - { title: 'Straight Shooting', date: { year: 1989 } }
+image:
+  file: john-silber.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Silber_(6789866467).jpg
+  license: cc-by-2.0
+  credit: City of Boston Archives from West Roxbury, United States
+relations:
+  - type: debated
+    target: chomsky
+    confidence: documented
+    note: 'Faced him on Boston television over El Salvador and Nicaragua, calling him a liar as Chomsky recited the record.'
+    sources:
+      - 'Noam Chomsky, La (des)educación (Spanish edition of Chomsky on MisEducation), pdf pp. 105–106'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Began as a scholar of Kant's ethics, known at Yale as a rabid Kantian."
+    sources:
+      - 'Wikipedia, John Silber'
+  - type: collaborated
+    target: elie-wiesel
+    confidence: documented
+    note: 'Brought him to teach at Boston University.'
+    sources:
+      - 'Wikipedia, John Silber'
+  - type: collaborated
+    target: saul-bellow
+    confidence: documented
+    note: 'Recruited him for the faculty of Boston University.'
+    sources:
+      - 'Wikipedia, John Silber'
+  - type: critiqued
+    target: le-corbusier
+    confidence: documented
+    note: 'Counts him among the celebrated architects who served their own genius and forgot the people inside.'
+    sources:
+      - 'Wikipedia, John Silber'

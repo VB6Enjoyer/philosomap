@@ -1,0 +1,36 @@
+id: peter-laslett
+name: Peter Laslett
+kind: writer
+tier: 3
+born: { year: 1915 }
+died: { year: 2001 }
+origin:
+  { place: 'Bedford', modern_country: United Kingdom, coordinates: { lat: 52.14, lon: -0.46 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q1132552
+summary: >-
+  English historian who changed two fields. He showed that Locke wrote most of the Two Treatises
+  before the revolution of 1688 they were thought to defend. Then he counted parish registers and
+  found that the large family household of old England was largely a legend.
+key_ideas:
+  - title: 'Locke before the revolution'
+    text: 'The Two Treatises were a call for a revolution to come, not the excuse for one already made.'
+  - title: 'The world we have lost'
+    text: 'The English mostly married late and lived in small households long before the factories.'
+works:
+  - { title: "Locke's Two Treatises of Government", date: { year: 1960 } }
+  - { title: 'The World We Have Lost', date: { year: 1965 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "Found much of Locke's library and showed that the Two Treatises were written before the revolution of 1688."
+    sources:
+      - 'Wikipedia, Peter Laslett'
+  - type: influenced_by
+    target: filmer
+    confidence: documented
+    note: "Edited Filmer's Patriarcha."
+    sources:
+      - 'Wikipedia, Peter Laslett'

@@ -1,0 +1,41 @@
+id: giuseppe-ferrari
+name: Giuseppe Ferrari
+kind: philosopher
+tier: 3
+born: { year: 1812 }
+died: { year: 1876 }
+origin: { place: 'Milan', modern_country: Italy, coordinates: { lat: 45.46, lon: 9.19 } }
+eras: [nineteenth-century]
+fields: [history, politics, metaphysics]
+wikidata: Q514122
+summary: >-
+  Italian philosopher and historian who edited the works of Vico and then taught and wrote for
+  twenty years in France. A friend of Proudhon and a federalist, he attacked the plan to unite
+  Italy under one crown. He tried to find the law by which generations and revolutions follow each
+  other.
+key_ideas:
+  - title: 'The irony of thought'
+    text: 'Reason runs into contradictions wherever it tries to reach first principles, so it should start from facts and life.'
+  - title: 'Italy of a hundred revolutions'
+    text: 'The history of the Italian cities is thousands of revolts, and the freedom that came of them.'
+works:
+  - { title: 'Philosophy of Revolution', date: { year: 1851 } }
+  - { title: 'History of the Revolutions of Italy', date: { year: 1858 } }
+image:
+  file: giuseppe-ferrari.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giuseppe_Ferrari.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: gian-domenico-romagnosi
+    confidence: documented
+    note: 'Was his follower, and wrote his first essay on him.'
+    sources:
+      - 'Wikipedia, Giuseppe Ferrari (philosopher)'
+  - type: influenced_by
+    target: vico
+    confidence: documented
+    note: "Edited Vico's complete works and wrote a book on what he meant for Italy."
+    sources:
+      - 'Wikipedia, Giuseppe Ferrari (philosopher)'

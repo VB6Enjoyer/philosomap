@@ -1,0 +1,43 @@
+id: charles-renouvier
+name: Charles Renouvier
+kind: philosopher
+tier: 2
+born: { year: 1815 }
+died: { year: 1903 }
+origin: { place: 'Montpellier', modern_country: France, coordinates: { lat: 43.61, lon: 3.88 } }
+eras: [nineteenth-century]
+schools: [neo-kantian]
+fields: [epistemology, ethics, metaphysics]
+wikidata: Q220856
+summary: >-
+  French philosopher who never held a post and rebuilt Kant without the thing in itself. He made
+  freedom the first truth, which we choose to believe, and helped the young William James out of
+  despair. He wrote a republican catechism in 1848 and invented the word uchronia for history as
+  it might have been.
+key_ideas:
+  - title: 'Free will chosen freely'
+    text: 'No proof can show that we are free. To affirm it is itself the first act of freedom.'
+  - title: 'Uchronia'
+    text: 'History could have gone otherwise, and to imagine the other road frees us from the worship of what happened.'
+works:
+  - { title: 'Essays of General Criticism', date: { year: 1854 } }
+  - { title: 'Uchronia', date: { year: 1876 } }
+  - { title: 'Personalism', date: { year: 1903 } }
+image:
+  file: charles-renouvier.png
+  source: https://commons.wikimedia.org/wiki/File:Charles_Renouvier.png
+  license: public-domain
+  credit: Photographie Centrale, Avignon, photographer; Houghton Library
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Built his system on Kant's, though he changed much in it."
+    sources:
+      - 'Wikipedia, Charles Bernard Renouvier'
+  - type: influenced_by
+    target: leibniz
+    confidence: documented
+    note: 'Comes close to Leibniz in his views on religion.'
+    sources:
+      - 'Wikipedia, Charles Bernard Renouvier'

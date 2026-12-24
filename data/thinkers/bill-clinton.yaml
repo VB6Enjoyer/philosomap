@@ -1,0 +1,49 @@
+id: bill-clinton
+name: Bill Clinton
+kind: statesman
+tier: 2
+born: { year: 1946 }
+origin:
+  {
+    place: 'Hope, Arkansas',
+    modern_country: United States,
+    coordinates: { lat: 33.67, lon: -93.59 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q1124
+summary: >-
+  President of the United States from 1993 to 2001. He pulled the Democrats to the centre,
+  balanced the budget, signed the trade treaty with Mexico and Canada and cut welfare. He bombed
+  Serbia over Kosovo without a UN mandate. The House impeached him for lying under oath about an
+  affair, and the Senate acquitted him.
+key_ideas:
+  - title: 'Third way'
+    text: 'Joins free trade and sound budgets with help for work and education, and drops both big government and laissez-faire.'
+works:
+  - { title: 'Between Hope and History', date: { year: 1996 } }
+  - { title: 'My Life', date: { year: 2004 } }
+image:
+  file: bill-clinton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg
+  license: public-domain
+  credit: 'Bob McNeely, The White House'
+relations:
+  - type: influenced_by
+    target: john-f-kennedy
+    confidence: documented
+    note: 'Met him in the White House as a schoolboy, one of the two moments that he says turned him to public life.'
+    sources:
+      - 'Wikipedia, Bill Clinton'
+  - type: collaborated
+    target: j-william-fulbright
+    confidence: documented
+    note: "Worked in the senator's office as a student."
+    sources:
+      - 'Wikipedia, Bill Clinton'
+  - type: collaborated
+    target: yitzhak-rabin
+    confidence: documented
+    note: 'Mediated his accord with Arafat, signed on the White House lawn in 1993.'
+    sources:
+      - 'Wikipedia, Bill Clinton'

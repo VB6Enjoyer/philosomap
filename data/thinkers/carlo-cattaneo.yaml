@@ -1,0 +1,44 @@
+id: carlo-cattaneo
+name: Carlo Cattaneo
+kind: philosopher
+tier: 2
+born: { year: 1801 }
+died: { year: 1869 }
+origin: { place: 'Milan', modern_country: Italy, coordinates: { lat: 45.46, lon: 9.19 } }
+eras: [nineteenth-century]
+fields: [politics, economics, history, epistemology]
+wikidata: Q1042024
+summary: >-
+  Lombard writer who led the war council of Milan during the five days of revolt against the
+  Austrians in 1848, and then lived in Swiss exile. He edited a journal of useful knowledge, Il
+  Politecnico, and wanted Italy to be a federation of free cities and regions. Bobbio, who revived
+  his fame, called his work a militant philosophy.
+key_ideas:
+  - title: 'Federalism is freedom'
+    text: 'Liberty needs many centres of self-rule; a united state run from one capital will be a new master.'
+  - title: 'Philosophy as a militia'
+    text: 'Ideas prove themselves in the reform of roads, schools, prisons and farms. He called his method experimental, against the system builders.'
+works:
+  - { title: 'Il Politecnico', date: { year: 1839 } }
+  - {
+      title: 'The City Considered as an Ideal Principle of Italian Histories',
+      date: { year: 1858 },
+    }
+image:
+  file: carlo-cattaneo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Matania_Edoardo_-_Ritratto_giovanile_di_Carlo_Cattaneo_-_xilografia_-_1887.jpg
+  license: public-domain
+  credit: Edoardo Matania (1847-1929)
+relations:
+  - type: studied_under
+    target: gian-domenico-romagnosi
+    confidence: documented
+    note: 'Was drawn to his stress on practical solutions and on work across the sciences.'
+    sources:
+      - 'Wikipedia, Carlo Cattaneo'
+  - type: collaborated
+    target: giuseppe-garibaldi
+    confidence: documented
+    note: 'Went to Naples in 1860 at his call, but would not accept the union with Piedmont.'
+    sources:
+      - 'Wikipedia, Carlo Cattaneo'

@@ -1,0 +1,36 @@
+id: guido-calogero
+name: Guido Calogero
+kind: philosopher
+tier: 3
+born: { year: 1904 }
+died: { year: 1986 }
+origin: { place: 'Rome', modern_country: Italy, coordinates: { lat: 41.9, lon: 12.5 } }
+eras: [contemporary]
+fields: [ethics, politics, logic]
+wikidata: Q3754034
+summary: >-
+  Italian philosopher, a scholar of Greek logic, who with Aldo Capitini wrote the manifesto of
+  liberal socialism in 1940 and was jailed by the fascists. He made dialogue the one principle
+  that no argument can overturn, since whoever disputes it is already in dialogue.
+key_ideas:
+  - title: 'Liberal socialism'
+    text: 'Liberty and justice are one ideal: to will freedom is to will it equally for others.'
+  - title: 'Philosophy of dialogue'
+    text: 'The duty to listen and to understand comes before every doctrine and binds believers and unbelievers alike.'
+works:
+  - { title: 'The School of Man', date: { year: 1939 } }
+  - { title: 'Defence of Liberal Socialism', date: { year: 1945 } }
+  - { title: 'Logo and Dialogue', date: { year: 1950 } }
+relations:
+  - type: influenced_by
+    target: gentile
+    confidence: documented
+    note: "Turned to philosophy through Gentile's teaching, and stayed on friendly terms with him even as an anti-fascist."
+    sources:
+      - 'Wikipedia (Italian), Guido Calogero'
+  - type: collaborated
+    target: aldo-capitini
+    confidence: documented
+    note: 'Wrote with him the manifesto of liberal socialism in 1940.'
+    sources:
+      - 'Wikipedia, Aldo Capitini'

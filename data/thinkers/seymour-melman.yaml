@@ -1,0 +1,34 @@
+id: seymour-melman
+name: Seymour Melman
+kind: economist
+tier: 3
+born: { year: 1917 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q7459210
+summary: >-
+  American industrial engineer who argued for fifty years that the arms budget was ruining
+  civilian industry. He described the Pentagon as the largest managerial firm in the world, and
+  drew up plans for turning military factories to peaceful work.
+key_ideas:
+  - title: 'Pentagon capitalism'
+    text: 'A state management runs the arms industry without the discipline of cost, and drains the talent and capital other trades need.'
+  - title: 'Economic conversion'
+    text: 'Arms plants can be planned back into civilian production, with their workers taking part.'
+works:
+  - { title: 'Pentagon Capitalism', date: { year: 1970 } }
+  - { title: 'The Permanent War Economy', date: { year: 1974 } }
+relations:
+  - type: collaborated
+    target: john-kenneth-galbraith
+    confidence: documented
+    note: 'Worked with him for disarmament and the conversion of arms plants.'
+    sources:
+      - 'Wikipedia, Seymour Melman'

@@ -1,0 +1,35 @@
+id: enrico-fermi
+name: Enrico Fermi
+kind: scientist
+tier: 2
+born: { year: 1901 }
+died: { year: 1954 }
+origin: { place: 'Rome', modern_country: Italy, coordinates: { lat: 41.9, lon: 12.5 } }
+eras: [contemporary]
+fields: [natural-philosophy, mathematics]
+wikidata: Q8753
+nobel:
+  won:
+    - { prize: physics, year: 1938 }
+summary: >-
+  Italian physicist, great both in theory and at the bench. He left Mussolini's Italy when the
+  racial laws threatened his wife, taking his Nobel Prize to New York. In 1942 he built the first
+  nuclear reactor under a stand of a Chicago stadium. He helped make the atomic bomb and opposed
+  the hydrogen bomb.
+key_ideas:
+  - title: 'Where is everybody?'
+    text: 'If life is common in so old a galaxy, someone should have come to us by now. Their absence calls for an explanation.'
+works:
+  - { title: 'Thermodynamics', date: { year: 1937 } }
+image:
+  file: enrico-fermi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg
+  license: public-domain
+  credit: Department of Energy-Office of Public Affairs, restored by Yann
+relations:
+  - type: critiqued
+    target: edward-teller
+    confidence: scholarly
+    note: 'Led the division at Los Alamos in which Teller worked on the hydrogen bomb, and opposed building it in 1949.'
+    sources:
+      - 'Wikipedia, Enrico Fermi'

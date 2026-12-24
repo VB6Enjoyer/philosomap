@@ -1,0 +1,39 @@
+id: harold-urey
+name: Harold Urey
+kind: scientist
+tier: 2
+born: { year: 1893 }
+died: { year: 1981 }
+origin:
+  {
+    place: 'Walkerton, Indiana',
+    modern_country: United States,
+    coordinates: { lat: 41.47, lon: -86.48 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q179777
+nobel:
+  won:
+    - { prize: chemistry, year: 1934 }
+summary: >-
+  American chemist who discovered heavy hydrogen and won the Nobel Prize for it. He led the work
+  on separating uranium for the bomb, and then campaigned against its use and against secrecy. His
+  ideas on the early atmosphere led his student Stanley Miller to make amino acids in a flask.
+key_ideas:
+  - title: 'Origins in a flask'
+    text: 'The first seas and air of the earth could have brewed the matter of life, and it can be tried in a laboratory.'
+works:
+  - { title: 'The Planets', date: { year: 1952 } }
+image:
+  file: harold-urey.jpg
+  source: https://commons.wikimedia.org/wiki/File:Harold_Urey,_1934.jpg
+  license: public-domain
+  credit: 'Unknown author; U.S. Department of Energy'
+relations:
+  - type: studied_under
+    target: bohr
+    confidence: documented
+    note: 'Spent a year at his institute in Copenhagen.'
+    sources:
+      - 'Wikipedia, Harold Urey'

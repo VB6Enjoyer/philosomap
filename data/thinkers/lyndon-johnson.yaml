@@ -1,0 +1,44 @@
+id: lyndon-johnson
+name: Lyndon B. Johnson
+alt_names: ['LBJ', 'Lyndon Johnson']
+kind: statesman
+tier: 2
+born: { year: 1908 }
+died: { year: 1973 }
+origin:
+  {
+    place: 'Stonewall, Texas',
+    modern_country: United States,
+    coordinates: { lat: 30.24, lon: -98.62 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q9640
+summary: >-
+  President of the United States from 1963 to 1969. He pushed through the Civil Rights Act, the
+  Voting Rights Act, Medicare and the War on Poverty, the widest set of reforms since the New
+  Deal. He also sent half a million soldiers to Vietnam, and the war broke his presidency.
+key_ideas:
+  - title: 'The Great Society'
+    text: 'A rich country can and should end poverty and racial injustice by federal programmes and laws.'
+works:
+  - { title: 'Civil Rights Act', date: { year: 1964 } }
+  - { title: 'The Vantage Point', date: { year: 1971 } }
+image:
+  file: lyndon-johnson.jpg
+  source: https://commons.wikimedia.org/wiki/File:37_Lyndon_Johnson_3x4.jpg
+  license: public-domain
+  credit: Arnold Newman
+relations:
+  - type: influenced_by
+    target: franklin-d-roosevelt
+    confidence: documented
+    note: "Became a lifelong supporter of Roosevelt's New Deal as a young aide in Congress."
+    sources:
+      - 'Wikipedia, Lyndon B. Johnson'
+  - type: collaborated
+    target: john-f-kennedy
+    confidence: documented
+    note: 'Was his vice-president, took over at his murder and carried through the laws he had proposed.'
+    sources:
+      - 'Wikipedia, Lyndon B. Johnson'

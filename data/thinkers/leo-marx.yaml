@@ -1,0 +1,44 @@
+id: leo-marx
+name: Leo Marx
+kind: writer
+tier: 3
+born: { year: 1919 }
+died: { year: 2022 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [literature, history]
+wikidata: Q6524037
+summary: >-
+  American historian of culture, one of the makers of American studies. In The Machine in the
+  Garden he followed one scene through American writing: the train whistle that breaks in on the
+  quiet of the woods.
+key_ideas:
+  - title: 'The machine in the garden'
+    text: 'Americans wanted both the pastoral landscape and the industry that destroys it, and their best books live from that conflict.'
+works:
+  - { title: 'The Machine in the Garden', date: { year: 1964 } }
+  - { title: 'The Pilot and the Passenger', date: { year: 1988 } }
+relations:
+  - type: influenced_by
+    target: thoreau
+    confidence: documented
+    note: 'Reads the train whistle at Walden as the machine breaking into the garden.'
+    sources:
+      - 'Leo Marx, The Machine in the Garden (1964)'
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'Finds in Jefferson the American dream of a middle landscape between city and wild.'
+    sources:
+      - 'Leo Marx, The Machine in the Garden (1964)'
+  - type: influenced_by
+    target: herman-melville
+    confidence: documented
+    note: 'Follows the clash of machine and nature through Moby-Dick.'
+    sources:
+      - 'Leo Marx, The Machine in the Garden (1964)'

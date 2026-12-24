@@ -1,0 +1,37 @@
+id: leonard-savage
+name: Leonard Savage
+alt_names: ['Leonard Jimmie Savage', 'L. J. Savage']
+kind: mathematician
+tier: 2
+born: { year: 1917 }
+died: { year: 1971 }
+origin:
+  { place: 'Detroit', modern_country: United States, coordinates: { lat: 42.33, lon: -83.05 } }
+eras: [contemporary]
+fields: [mathematics, economics, logic]
+wikidata: Q374341
+summary: >-
+  American statistician who put probability on a personal footing. In The Foundations of
+  Statistics he showed that anyone whose choices are coherent acts as if they had degrees of
+  belief and a scale of utility. With Milton Friedman he used utility to explain why the same
+  people buy insurance and lottery tickets.
+key_ideas:
+  - title: 'Personal probability'
+    text: 'Probability measures how confident a person is, and coherent preference is enough to reveal it.'
+  - title: 'Sure-thing principle'
+    text: 'If you would choose the same whether or not an event happens, not knowing about it should not change your choice.'
+works:
+  - { title: 'The Foundations of Statistics', date: { year: 1954 } }
+relations:
+  - type: collaborated
+    target: milton-friedman
+    confidence: documented
+    note: 'Wrote with him on the measurement of utility. Friedman called him a genius without hesitation.'
+    sources:
+      - 'Wikipedia, Leonard Jimmie Savage'
+  - type: collaborated
+    target: john-von-neumann
+    confidence: documented
+    note: 'Was his statistical assistant in the war.'
+    sources:
+      - 'Wikipedia, Leonard Jimmie Savage'

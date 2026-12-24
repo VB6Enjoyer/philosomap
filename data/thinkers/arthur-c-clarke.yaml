@@ -1,0 +1,61 @@
+id: arthur-c-clarke
+name: Arthur C. Clarke
+kind: writer
+tier: 2
+born: { year: 1917 }
+died: { year: 2008 }
+origin:
+  { place: 'Minehead', modern_country: United Kingdom, coordinates: { lat: 51.2, lon: -3.48 } }
+eras: [contemporary]
+fields: [literature, natural-philosophy]
+wikidata: Q47087
+summary: >-
+  English writer of science fiction who proposed in 1945 that satellites could relay signals
+  around the earth. With Stanley Kubrick he made 2001: A Space Odyssey. His books look on space
+  travel as the next step in evolution, with older minds perhaps waiting for us. He lived in Sri
+  Lanka from 1956.
+key_ideas:
+  - title: "Clarke's third law"
+    text: 'Any sufficiently advanced technology is indistinguishable from magic.'
+  - title: "Childhood's end"
+    text: 'The human race may be a larval stage of something that will no longer need bodies.'
+works:
+  - { title: "Childhood's End", date: { year: 1953 } }
+  - { title: 'Profiles of the Future', date: { year: 1962 } }
+  - { title: '2001: A Space Odyssey', date: { year: 1968 } }
+image:
+  file: arthur-c-clarke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_C._Clarke_1965.jpg
+  license: cc-by-2.0
+  credit: ITU Pictures
+relations:
+  - type: collaborated
+    target: stanley-kubrick
+    confidence: documented
+    note: 'Wrote 2001: A Space Odyssey with him.'
+    sources:
+      - 'Wikipedia, Arthur C. Clarke'
+  - type: influenced_by
+    target: olaf-stapledon
+    confidence: documented
+    note: 'Read Last and First Men in 1930, one of three books and magazines he traced his calling to.'
+    sources:
+      - 'Wikipedia, Arthur C. Clarke'
+  - type: influenced_by
+    target: h-g-wells
+    confidence: documented
+    note: 'Named Wells, with Verne and Burroughs, as an influence.'
+    sources:
+      - 'Wikipedia, Arthur C. Clarke'
+  - type: debated
+    target: cs-lewis
+    confidence: documented
+    note: 'Argued with him by letter and in an Oxford pub on whether space flight was a blessing or a curse.'
+    sources:
+      - 'Wikipedia, Arthur C. Clarke'
+  - type: collaborated
+    target: isaac-asimov
+    confidence: documented
+    note: 'Agreed with him in a taxi that each would call the other the best: the Clarke-Asimov treaty.'
+    sources:
+      - 'Wikipedia, Arthur C. Clarke'

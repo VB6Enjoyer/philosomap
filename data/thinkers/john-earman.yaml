@@ -1,0 +1,38 @@
+id: john-earman
+name: John Earman
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: United States,
+    coordinates: { lat: 38.91, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-science, metaphysics]
+wikidata: Q864260
+summary: >-
+  American philosopher of physics who has written on determinism, on the nature of space and time
+  and on what general relativity says of both. Bayes or Bust? is a friendly but severe examination
+  of the Bayesian account of science.
+key_ideas:
+  - title: 'The hole argument'
+    text: 'If spacetime points are things in themselves, general relativity becomes indeterministic, which is a reason to doubt that they are.'
+works:
+  - { title: 'A Primer on Determinism', date: { year: 1986 } }
+  - { title: 'World Enough and Space-Time', date: { year: 1989 } }
+  - { title: 'Bayes or Bust?', date: { year: 1992 } }
+relations:
+  - type: studied_under
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'Wrote his doctorate at Princeton under Hempel and Paul Benacerraf.'
+    sources:
+      - 'Wikipedia, John Earman'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Revived his hole argument with John Norton as a problem for those who take space-time as a thing.'
+    sources:
+      - 'Wikipedia, John Earman'

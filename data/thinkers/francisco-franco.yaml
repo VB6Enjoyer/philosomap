@@ -1,0 +1,48 @@
+id: francisco-franco
+name: Francisco Franco
+kind: statesman
+tier: 2
+born: { year: 1892 }
+died: { year: 1975 }
+origin: { place: 'Ferrol', modern_country: Spain, coordinates: { lat: 43.48, lon: -8.23 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q29179
+summary: >-
+  Spanish general who rose against the Republic in 1936, won the civil war with the help of Hitler
+  and Mussolini, and ruled as dictator until he died. His side shot well over a hundred thousand
+  people during the war and tens of thousands after it, and filled prisons and camps. He joined
+  Falangists, monarchists and the church in one regime under his own command.
+key_ideas:
+  - title: 'National Catholicism'
+    text: 'Spain, the church and the army are one body, and whoever stands outside it is an enemy of the nation. The creed served to justify mass repression.'
+image:
+  file: francisco-franco.jpg
+  source: https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GRAL._FRANCISCO_FRANCO_BAHAMONDE_(adjusted_levels).jpg
+  license: cc0
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: jose-antonio-primo-de-rivera
+    confidence: documented
+    note: "Presented himself as the heir of the Falange's executed founder, and folded the movement into his own party."
+    sources:
+      - 'Wikipedia, Francisco Franco'
+  - type: collaborated
+    target: hitler
+    confidence: documented
+    note: 'Won the civil war with his aircraft and troops, and met him at Hendaye in 1940, though Spain never entered the war.'
+    sources:
+      - 'Wikipedia, Francisco Franco'
+  - type: collaborated
+    target: mussolini
+    confidence: documented
+    note: 'Received tens of thousands of Italian soldiers from him in the civil war, and shared many of his ideas.'
+    sources:
+      - 'Wikipedia, Francisco Franco'
+  - type: critiqued
+    target: manuel-azana
+    confidence: documented
+    note: 'Rose in arms against the Republic Azaña presided over.'
+    sources:
+      - 'Wikipedia, Francisco Franco'

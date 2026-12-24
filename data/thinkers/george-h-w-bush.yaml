@@ -1,0 +1,42 @@
+id: george-h-w-bush
+name: George H. W. Bush
+kind: statesman
+tier: 3
+born: { year: 1924 }
+died: { year: 2018 }
+origin:
+  {
+    place: 'Milton, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.25, lon: -71.07 },
+  }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q23505
+summary: >-
+  President of the United States when the Cold War ended. A former head of the CIA, he handled the
+  fall of the Soviet bloc with caution, invaded Panama in 1989 and led a wide coalition that drove
+  Iraq out of Kuwait in 1991.
+key_ideas:
+  - title: 'New world order'
+    text: 'With the Soviet Union on side, the great powers could at last enforce international law together. Critics asked who would enforce it on them.'
+works:
+  - { title: 'A World Transformed', date: { year: 1998 } }
+image:
+  file: george-h-w-bush.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg
+  license: public-domain
+  credit: David Valdez
+relations:
+  - type: collaborated
+    target: ronald-reagan
+    confidence: documented
+    note: 'Was his vice-president for eight years.'
+    sources:
+      - 'Wikipedia, George H. W. Bush'
+  - type: collaborated
+    target: gorbachev
+    confidence: documented
+    note: 'Worked with him to end the Cold War without a shot in Europe.'
+    sources:
+      - 'Wikipedia, George H. W. Bush'

@@ -1,0 +1,40 @@
+id: seymour-hersh
+name: Seymour Hersh
+kind: writer
+tier: 3
+born: { year: 1937 }
+origin:
+  { place: 'Chicago', modern_country: United States, coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q435792
+summary: >-
+  American reporter who revealed the massacre at My Lai and its cover-up in 1969, and later the
+  domestic spying of the CIA and the torture at Abu Ghraib. Several of his reports since the
+  2010s, on Syria and on the death of Osama bin Laden among others, rest on unnamed sources and
+  have been widely disputed.
+key_ideas:
+  - title: 'Ask who gave the order'
+    text: 'A crime of war rarely ends with the soldiers who pulled the trigger; the reporter must follow it up the chain of command.'
+works:
+  - { title: 'My Lai 4', date: { year: 1970 } }
+  - { title: 'The Price of Power', date: { year: 1983 } }
+  - { title: 'Chain of Command', date: { year: 2004 } }
+image:
+  file: seymour-hersh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Seymour_Hersh_(3413572451)_(cropped).jpg
+  license: cc-by-sa-2.0
+  credit: 'Giorgio Montersino'
+relations:
+  - type: critiqued
+    target: kissinger
+    confidence: documented
+    note: 'The Price of Power charges Kissinger with lies, wiretaps and secret bombing in the Nixon years.'
+    sources:
+      - 'Wikipedia, Seymour Hersh'
+  - type: critiqued
+    target: john-f-kennedy
+    confidence: documented
+    note: "The Dark Side of Camelot attacks the president's career, and was itself heavily criticised for its sources."
+    sources:
+      - 'Wikipedia, Seymour Hersh'

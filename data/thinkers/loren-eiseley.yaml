@@ -1,0 +1,39 @@
+id: loren-eiseley
+name: Loren Eiseley
+kind: scientist
+tier: 3
+born: { year: 1907 }
+died: { year: 1977 }
+origin:
+  {
+    place: 'Lincoln, Nebraska',
+    modern_country: United States,
+    coordinates: { lat: 40.81, lon: -96.68 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, literature, history]
+wikidata: Q2634723
+summary: >-
+  American anthropologist who wrote about evolution as a poet. His essays move from a skull in a
+  prairie wall or a flower by the road to the loneliness of the human animal in time. He also
+  wrote a history of the men who came before Darwin.
+key_ideas:
+  - title: 'The immense journey'
+    text: 'Our bodies carry the whole past of life, and to know it should bring wonder and not only facts.'
+works:
+  - { title: 'The Immense Journey', date: { year: 1957 } }
+  - { title: "Darwin's Century", date: { year: 1958 } }
+  - { title: 'The Unexpected Universe', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Told in Darwin's Century how the idea of evolution was put together."
+    sources:
+      - 'Wikipedia, Loren Eiseley'
+  - type: influenced_by
+    target: francis-bacon
+    confidence: documented
+    note: 'Wrote a book on Bacon as the man who saw through time.'
+    sources:
+      - 'Wikipedia, Loren Eiseley'
