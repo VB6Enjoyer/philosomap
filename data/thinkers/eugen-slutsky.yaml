@@ -1,0 +1,35 @@
+id: eugen-slutsky
+name: Eugen Slutsky
+kind: mathematician
+tier: 4
+born: { year: 1880 }
+died: { year: 1948 }
+eras: [contemporary]
+fields: [mathematics, economics]
+wikidata: Q709432
+summary: >-
+  Ukrainian and Soviet mathematician whose paper of 1915, printed in an Italian journal, split the
+  effect of a price change into two parts. Hicks and Allen found the same result later and gave
+  him the credit. He also showed that adding up random shocks can produce what look like business
+  cycles.
+key_ideas:
+  - title: 'Income and substitution'
+    text: 'When a good gets dearer, people switch to others and are also a little poorer. The two effects must be told apart.'
+works:
+  - { title: 'On the Theory of the Budget of the Consumer', date: { year: 1915 } }
+  - {
+      title: 'The Summation of Random Causes as the Source of Cyclic Processes',
+      date: { year: 1927 },
+    }
+image:
+  file: eugen-slutsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BB%D1%83%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD.jpg
+  license: public-domain
+  credit: н.
+relations:
+  - type: influenced_by
+    target: vilfredo-pareto
+    confidence: scholarly
+    note: "Started from Pareto's curves when he split the effect of a price in two."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 447'

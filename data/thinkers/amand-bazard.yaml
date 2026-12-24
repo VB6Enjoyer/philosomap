@@ -1,0 +1,49 @@
+id: amand-bazard
+name: Saint-Amand Bazard
+kind: writer
+tier: 3
+born: { year: 1791 }
+died: { year: 1832 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [saint-simonian]
+fields: [economics, politics]
+wikidata: Q2983629
+summary: >-
+  French conspirator who helped to found the secret Charbonnerie against the restored Bourbons,
+  and then became one of the two 'fathers' of the Saint-Simonian school. Most of the lectures that
+  turned Saint-Simon's hints into a doctrine were his. He broke with Enfantin over the place of
+  women and marriage and died a few months later.
+key_ideas:
+  - title: 'An end to inheritance'
+    text: 'Property that passes by birth is the last privilege. The state should inherit the tools of production and lend them to those who can use them best.'
+  - title: 'Critical and organic ages'
+    text: 'History alternates between ages that share a belief and build, and ages that doubt and take apart.'
+works:
+  - { title: 'Doctrine de Saint-Simon: Exposition', date: { year: 1829 } }
+image:
+  file: amand-bazard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Scheffer,_Henry_-_Portrait_de_Saint-Amand_Bazard_-_D_89.235_-_Mus%C3%A9e_de_la_Vie_romantique.jpg
+  license: public-domain
+  credit: Hendrik Scheffer; Paris Musées
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Became one of the two heads of the school after his death and gave the lectures that turned hints into a system.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), pp. 204, 215–232'
+  - type: collaborated
+    target: prosper-enfantin
+    confidence: documented
+    note: 'Led the school with him as one of its two fathers.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), pp. 215–232'
+      - 'Wikipedia, Amand Bazard'
+  - type: critiqued
+    target: prosper-enfantin
+    confidence: documented
+    note: 'Broke with him in 1831 over marriage and the place of women.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), p. 232'
+      - 'Wikipedia, Amand Bazard'

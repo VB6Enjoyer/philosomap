@@ -1,0 +1,41 @@
+id: gabriel-calzada
+name: Gabriel Calzada
+kind: economist
+tier: 4
+born: { year: 1972 }
+origin:
+  {
+    place: 'Las Palmas de Gran Canaria',
+    modern_country: Spain,
+    coordinates: { lat: 28.12, lon: -15.43 },
+  }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q16298052
+summary: >-
+  Spanish economist of the Austrian school, a pupil of Huerta de Soto, who was rector of the
+  Francisco Marroquín University in Guatemala. A study that he directed in 2009 claimed that each
+  subsidised job in green energy cost Spain more than two elsewhere. It was cited and disputed in
+  the United States Congress.
+key_ideas:
+  - title: 'The jobs that are not seen'
+    text: 'A subsidy creates visible posts. Its cost is the work that the same money would have paid for elsewhere.'
+works:
+  - {
+      title: 'Study of the effects on employment of public aid to renewable energy sources',
+      date: { year: 2009 },
+    }
+relations:
+  - type: studied_under
+    target: huerta-de-soto
+    confidence: documented
+    note: 'Wrote his doctoral thesis under him.'
+    sources:
+      - 'Spanish Wikipedia, Gabriel Calzada'
+  - type: collaborated
+    target: rallo
+    confidence: documented
+    note: 'Rallo was one of the authors of the study on green jobs that Calzada presented to the United States Congress.'
+    sources:
+      - 'Procesos de Mercado, vol. VI, no. 2 (2009), pdf p. 351'

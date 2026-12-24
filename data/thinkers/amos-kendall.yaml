@@ -1,0 +1,39 @@
+id: amos-kendall
+name: Amos Kendall
+kind: statesman
+tier: 3
+born: { year: 1789 }
+died: { year: 1869 }
+origin:
+  {
+    place: 'Dunstable, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.67, lon: -71.48 },
+  }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q474264
+summary: >-
+  Newspaper editor from Kentucky who became the pen of Andrew Jackson and drafted the veto message
+  that brought down the Second Bank of the United States. As postmaster general he let Southern
+  post offices hold back abolitionist papers. Later he managed Morse's telegraph business and
+  helped to found the college for the deaf that is now Gallaudet University.
+key_ideas:
+  - title: 'No partners of the state'
+    text: 'A bank favoured by law gives the rich a power that no one elected them to hold.'
+  - title: 'Value is in the eye of the buyer'
+    text: 'In the panic of 1819 he answered plans for price setting by saying that a thing is worth what someone will give.'
+works:
+  - { title: 'Autobiography', date: { year: 1872 } }
+image:
+  file: amos-kendall.jpg
+  source: https://commons.wikimedia.org/wiki/File:Amos_kendall_by_mathew_brady.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady
+relations:
+  - type: collaborated
+    target: andrew-jackson
+    confidence: documented
+    note: 'Drafted the message with which Jackson vetoed the Bank in 1832, and many of his other papers.'
+    sources:
+      - 'Wikipedia, Amos Kendall'

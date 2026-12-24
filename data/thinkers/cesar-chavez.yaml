@@ -1,0 +1,46 @@
+id: cesar-chavez
+name: Cesar Chavez
+alt_names: ['César Estrada Chávez']
+kind: statesman
+tier: 3
+born: { year: 1927 }
+died: { year: 1993 }
+origin:
+  {
+    place: 'Yuma, Arizona',
+    modern_country: United States,
+    coordinates: { lat: 32.69, lon: -114.63 },
+  }
+eras: [contemporary]
+fields: [politics, ethics]
+wikidata: Q355425
+summary: >-
+  American farm worker who with Dolores Huerta built a union among the poorest labourers of
+  California. He used what he had learnt from Gandhi and from Catholic teaching: marches, fasts
+  and a boycott of grapes that millions joined. The growers signed in 1970. In later years he
+  purged his staff and the union shrank to a fraction of its size. In 2026 Huerta and other women,
+  some of whom had been minors, were reported to have accused him of sexual abuse; the union
+  cancelled its tributes and places named after him began to be renamed.
+key_ideas:
+  - title: 'The boycott'
+    text: 'People who pick the food can win if people who buy it refuse to eat it.'
+  - title: 'Fasting'
+    text: "To suffer in public for a cause disarms violence, above all among one's own side."
+image:
+  file: cesar-chavez.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cesar_chavez_crop2.jpg
+  license: cc-by-3.0
+  credit: Joel Levine, derivative work by Work permit
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'Learnt from him the fast, the march and the boycott.'
+    sources:
+      - 'Wikipedia, Cesar Chavez'
+  - type: influenced_by
+    target: martin-luther-king
+    confidence: documented
+    note: "Kept his portrait in his office with Gandhi's, and followed both in keeping his protests nonviolent."
+    sources:
+      - 'Wikipedia, Cesar Chavez'

@@ -1,0 +1,36 @@
+id: henry-barnard
+name: Henry Barnard
+kind: writer
+tier: 4
+born: { year: 1811 }
+died: { year: 1900 }
+origin:
+  {
+    place: 'Hartford, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.76, lon: -72.69 },
+  }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q2919697
+summary: >-
+  American school reformer who did in Connecticut and Rhode Island what Horace Mann did in
+  Massachusetts, and became the first head of the federal office of education. For decades he paid
+  from his own pocket for a journal that told Americans how other countries ran their schools.
+key_ideas:
+  - title: 'Good enough for the best'
+    text: 'Public schools should be so good that the rich send their children there, and cheap enough for the poorest.'
+works:
+  - { title: 'The American Journal of Education', date: { year: 1855 } }
+image:
+  file: henry-barnard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Barnard_American_educator.jpg
+  license: public-domain
+  credit: Swampyank at en.wikipedia
+relations:
+  - type: collaborated
+    target: horace-mann
+    confidence: documented
+    note: 'Led the movement for common schools in Connecticut while Mann led it in Massachusetts.'
+    sources:
+      - 'Murray N. Rothbard, Education: Free and Compulsory (1999), p. 49'

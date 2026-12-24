@@ -1,0 +1,30 @@
+id: charles-tiebout
+name: Charles Tiebout
+kind: economist
+tier: 4
+born: { year: 1924 }
+died: { year: 1968 }
+origin:
+  {
+    place: 'Norwalk, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.12, lon: -73.41 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q1066256
+summary: >-
+  American economist and geographer who died at forty-three. One short article of 1956 answered
+  Samuelson, who had shown that nobody will reveal what they would pay for a public good.
+key_ideas:
+  - title: 'Voting with your feet'
+    text: 'Where there are many towns, families choose the one whose taxes and services suit them, and the choice reveals what they want.'
+works:
+  - { title: 'A Pure Theory of Local Expenditures', date: { year: 1956 } }
+relations:
+  - type: critiqued
+    target: paul-samuelson
+    confidence: documented
+    note: "Answered Samuelson's proof that no market reveals what people want from public goods: at the level of towns they vote with their feet."
+    sources:
+      - 'Charles Tiebout, "A Pure Theory of Local Expenditures", Journal of Political Economy (1956)'

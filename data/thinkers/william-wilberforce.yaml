@@ -1,0 +1,43 @@
+id: william-wilberforce
+name: William Wilberforce
+kind: statesman
+tier: 2
+born: { year: 1759 }
+died: { year: 1833 }
+origin: { place: 'Hull', modern_country: United Kingdom, coordinates: { lat: 53.74, lon: -0.33 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics, ethics]
+wikidata: Q207672
+summary: >-
+  English member of parliament who, after an evangelical conversion, brought in bill after bill
+  against the slave trade until it was abolished in 1807. News that slavery itself would end
+  reached him three days before he died. He was the centre of the Clapham Sect with his cousin
+  Henry Thornton, and at home he supported harsh laws against radicals and unions of workers.
+key_ideas:
+  - title: 'Abolition'
+    text: 'A trade that lives by kidnapping and chains cannot be made decent by rules. It has to end.'
+  - title: 'Religion that shows'
+    text: 'Faith is a lie if it changes nothing in how the rich and powerful live.'
+works:
+  - {
+      title: 'A Practical View of the Prevailing Religious System of Professed Christians',
+      date: { year: 1797 },
+    }
+image:
+  file: william-wilberforce.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_wilberforce.jpg
+  license: public-domain
+  credit: Anton Hickel
+relations:
+  - type: collaborated
+    target: henry-thornton
+    confidence: documented
+    note: 'Shared a house at Clapham with his cousin, and with it the campaign against the slave trade.'
+    sources:
+      - 'F. A. Hayek, The Trend of Economic Thinking, ed. W. W. Bartley III and Stephen Kresge (1991), pp. 303–306'
+  - type: collaborated
+    target: william-pitt-the-younger
+    confidence: documented
+    note: 'Was his friend from Cambridge, and took up the slave trade in Parliament with his support.'
+    sources:
+      - 'Wikipedia, William Wilberforce'

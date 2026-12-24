@@ -1,0 +1,39 @@
+id: luis-pazos
+name: Luis Pazos
+kind: economist
+tier: 4
+born: { year: 1947 }
+origin: { place: 'Veracruz', modern_country: Mexico, coordinates: { lat: 19.17, lon: -96.13 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q6700980
+summary: >-
+  Mexican lawyer and economist whose short and simple books against socialism and inflation have
+  sold widely since the seventies. He was a member of Congress for the National Action Party and
+  held posts under Presidents Fox and Calderón.
+key_ideas:
+  - title: 'Poverty is the problem, not inequality'
+    text: 'A poor person gains nothing when another becomes less rich. What helps is investment, which taxes on wealth discourage.'
+works:
+  - { title: 'Ciencia y teoría económica', date: { year: 1976 } }
+  - { title: 'El gobierno y la inflación', date: { year: 1980 } }
+  - { title: 'Desigualdad y distribución de la riqueza', date: { year: 2016 } }
+relations:
+  - type: influenced_by
+    target: gabriel-zaid
+    confidence: documented
+    note: 'Cites Zaid on how a growing state feeds itself and not the poor.'
+    sources:
+      - 'Luis Pazos, Desigualdad y distribución de la riqueza, pdf p. 23'
+  - type: critiqued
+    target: piketty
+    confidence: documented
+    note: 'Answers that inequality is not poverty, and that taxes on wealth stop the investment that raises wages.'
+    sources:
+      - 'Luis Pazos, Desigualdad y distribución de la riqueza, pdf pp. 21–22'
+  - type: influenced_by
+    target: axel-kaiser
+    confidence: documented
+    note: 'Cites him on the tyranny of equality.'
+    sources:
+      - 'Luis Pazos, Desigualdad y distribución de la riqueza, pdf p. 32'

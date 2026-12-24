@@ -1,0 +1,44 @@
+id: t-w-hutchison
+name: T. W. Hutchison
+alt_names: ['Terence Wilmot Hutchison']
+kind: economist
+tier: 3
+born: { year: 1912 }
+died: { year: 2007 }
+origin:
+  { place: 'Bournemouth', modern_country: United Kingdom, coordinates: { lat: 50.72, lon: -1.88 } }
+eras: [contemporary]
+fields: [economics, philosophy-of-science, history]
+wikidata: Q3518323
+summary: >-
+  English economist who brought Popper's test to his subject in 1938: a statement in economics is
+  empty unless some fact could prove it wrong. He aimed at Mises and at Robbins, who thought that
+  its basic truths need no testing. Frank Knight answered him angrily. He spent the rest of his
+  long life on the history of economic thought.
+key_ideas:
+  - title: 'Say something that could be false'
+    text: 'Theories that hold whatever happens tell us nothing about what will happen.'
+  - title: 'No perfect foresight'
+    text: 'Models in which everyone knows the future leave out the very thing that makes economic life difficult.'
+works:
+  - { title: 'The Significance and Basic Postulates of Economic Theory', date: { year: 1938 } }
+  - { title: 'Before Adam Smith', date: { year: 1988 } }
+image:
+  file: t-w-hutchison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Terence_Wilmot_Hutchinson_in_1951.jpg
+  license: public-domain
+  credit: Elliott & Fry
+relations:
+  - type: influenced_by
+    target: popper
+    confidence: documented
+    note: 'Brought his test of falsification into economics in 1938.'
+    sources:
+      - 'T. W. Hutchison, The Significance and Basic Postulates of Economic Theory (1938)'
+  - type: critiqued
+    target: mises
+    confidence: documented
+    note: "Treated his science of action without experience as a dead end, and found Mises's argument on calculation hinted at in Engels."
+    sources:
+      - 'Hans-Hermann Hoppe, "On the Ethics of Argumentation" (2016), p. 2'
+      - 'T. W. Hutchison, The Politics and Philosophy of Economics (1981)'

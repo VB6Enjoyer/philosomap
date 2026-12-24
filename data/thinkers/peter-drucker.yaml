@@ -1,0 +1,57 @@
+id: peter-drucker
+name: Peter Drucker
+alt_names: ['Peter F. Drucker']
+kind: writer
+tier: 2
+born: { year: 1909 }
+died: { year: 2005 }
+origin: { place: 'Vienna', modern_country: Austria, coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q84238
+summary: >-
+  Austrian-born American writer who left Germany when Hitler came to power and explained fascism
+  as the refuge of masses who had lost faith in both capitalism and Marxism. In the United States
+  he went on to study how large organisations work from within, and became the most widely read
+  author on management.
+key_ideas:
+  - title: 'The end of economic man'
+    text: 'Fascism won where people no longer believed that an economic system, free or socialist, could make them equal and free.'
+  - title: 'The knowledge worker'
+    text: 'When workers own what they need, namely what they know, they can no longer be commanded, only given goals.'
+  - title: 'The purpose of a business'
+    text: 'It is not profit but to create a customer; profit is the test of whether it does.'
+works:
+  - { title: 'The End of Economic Man', date: { year: 1939 } }
+  - { title: 'Concept of the Corporation', date: { year: 1946 } }
+  - { title: 'The Practice of Management', date: { year: 1954 } }
+image:
+  file: peter-drucker.jpg
+  source: https://commons.wikimedia.org/wiki/File:Drucker5789.jpg
+  license: cc-by-sa-2.0
+  credit: Jeff McNeill
+relations:
+  - type: influenced_by
+    target: kierkegaard
+    confidence: documented
+    note: 'Found in him the answer to a society that promises only collective salvation.'
+    sources:
+      - 'Peter F. Drucker, "The Unfashionable Kierkegaard", Sewanee Review 57 (1949)'
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: "Knew him from childhood as a friend of the family and took innovation as the entrepreneur's task from him."
+    sources:
+      - 'Peter F. Drucker, Innovation and Entrepreneurship (1985)'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Heard him in Cambridge and concluded that Keynes cared for the behaviour of commodities, he himself for that of people.'
+    sources:
+      - 'Wikipedia, Peter Drucker'
+  - type: influenced_by
+    target: friedrich-julius-stahl
+    confidence: documented
+    note: 'Made the conservative Jewish-born jurist the hero of his first book, which the Nazis burned.'
+    sources:
+      - 'Peter F. Drucker, Friedrich Julius Stahl: Konservative Staatslehre und geschichtliche Entwicklung (1933)'

@@ -1,0 +1,61 @@
+id: hector-berlioz
+name: Hector Berlioz
+kind: musician
+tier: 2
+born: { year: 1803 }
+died: { year: 1869 }
+origin:
+  { place: 'La Côte-Saint-André', modern_country: France, coordinates: { lat: 45.39, lon: 5.26 } }
+eras: [nineteenth-century]
+fields: [music]
+wikidata: Q1151
+summary: >-
+  French composer who gave up medicine for music and wrote for orchestras of a size nobody had
+  heard before. His Fantastic Symphony tells the story of an artist's obsession, with one melody
+  that keeps coming back. He lived mostly from newspaper reviews, and for a while listened to the
+  Saint-Simonians, who wanted a music for the industrial age.
+key_ideas:
+  - title: 'Music that tells a story'
+    text: 'An orchestra alone can follow the feelings of a character from scene to scene.'
+  - title: 'The orchestra as an instrument'
+    text: 'Every instrument has a colour of its own, and a composer should think in these colours from the start.'
+works:
+  - { title: 'Symphonie fantastique', date: { year: 1830 } }
+  - { title: "Grand traité d'instrumentation et d'orchestration modernes", date: { year: 1844 } }
+  - { title: 'Les Troyens', date: { year: 1858 } }
+image:
+  file: hector-berlioz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Berlioz_Petit_BNF_Gallica-crop.jpg
+  license: public-domain
+  credit: Pierre Petit
+relations:
+  - type: collaborated
+    target: franz-liszt
+    confidence: documented
+    note: 'Began a long friendship with him at the first performance of the Symphonie fantastique, which Liszt then set for piano.'
+    sources:
+      - 'Wikipedia, Hector Berlioz'
+  - type: influenced_by
+    target: beethoven
+    confidence: documented
+    note: 'Heard the Third, Fifth and Seventh Symphonies in 1828 and found out what an orchestra can say.'
+    sources:
+      - 'Wikipedia, Hector Berlioz'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'Fell in love with his plays, and with the actress who played Ophelia, and set several of them to music.'
+    sources:
+      - 'Wikipedia, Hector Berlioz'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Read Faust in Nerval's translation and wrote The Damnation of Faust."
+    sources:
+      - 'Wikipedia, Hector Berlioz'
+  - type: influenced_by
+    target: saint-simon
+    confidence: scholarly
+    note: 'Set the industrial faith of the school to music in his Song of the Railways, as Hayek notes.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), p. 237'

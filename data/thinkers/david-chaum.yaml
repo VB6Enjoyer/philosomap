@@ -1,0 +1,32 @@
+id: david-chaum
+name: David Chaum
+kind: scientist
+tier: 3
+born: { year: 1955 }
+eras: [contemporary]
+fields: [mathematics, politics]
+wikidata: Q1173973
+summary: >-
+  American cryptographer who asked, before most people had seen a computer network, how to stop it
+  from watching its users. His answers were mail that cannot be traced and digital money that a
+  bank can check without knowing who spent it. His company DigiCash tried to sell that money in
+  the 1990s and failed, but its ideas fed the cypherpunks and later bitcoin.
+key_ideas:
+  - title: 'Blind signature'
+    text: 'A bank can sign a coin without seeing its number, as through carbon paper in a sealed envelope, so it can never tell who spent it.'
+  - title: 'Mix networks'
+    text: 'Messages pass through relays that shuffle them, and an onlooker cannot match senders with receivers.'
+works:
+  - {
+      title: 'Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms',
+      date: { year: 1981 },
+    }
+  - {
+      title: 'Security without Identification: Transaction Systems to Make Big Brother Obsolete',
+      date: { year: 1985 },
+    }
+image:
+  file: david-chaum.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chaum.jpg
+  license: cc-by-2.5
+  credit: Primepq at English Wikipedia

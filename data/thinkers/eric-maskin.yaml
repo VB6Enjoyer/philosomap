@@ -1,0 +1,47 @@
+id: eric-maskin
+name: Eric Maskin
+alt_names: ['Eric S. Maskin']
+kind: economist
+tier: 3
+born: { year: 1950 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, mathematics, politics]
+wikidata: Q233051
+summary: >-
+  American economist who works backwards from the result wanted to the rules that would bring it
+  about: auctions, votes or contracts in which people serve the common aim while following their
+  own. He shared the Nobel prize of 2007 for it. He also argues that in software, where each step
+  builds on the last, patents hold invention back.
+key_ideas:
+  - title: 'Which goals can be reached by rules'
+    text: 'A goal can be built into a game only if it passes a test: when an outcome is chosen, and nobody comes to like it less, it must stay chosen.'
+  - title: 'Copying can help'
+    text: 'Where every invention is a step to the next, a firm that is copied gains later from what its imitators find.'
+works:
+  - { title: 'Nash Equilibrium and Welfare Optimality', date: { year: 1977 } }
+  - { title: 'Sequential Innovation, Patents, and Imitation', date: { year: 2000 } }
+image:
+  file: eric-maskin.jpg
+  source: https://commons.wikimedia.org/wiki/File:05N3441_emaskin.jpg
+  license: cc-by-sa-3.0
+  credit: Nomo michael hoefner
+relations:
+  - type: studied_under
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Wrote his doctoral thesis at Harvard with him.'
+    sources:
+      - 'Wikipedia, Eric Maskin'
+  - type: collaborated
+    target: bessen
+    confidence: documented
+    note: 'Showed with him, by a model and by the history of software, that where inventions build on each other patents can slow them down.'
+    sources:
+      - 'Wikipedia, Eric Maskin'
+      - 'Ronald J. Mann, "Do Patents Facilitate Financing in the Software Industry?", Texas Law Review 83 (2005), p. 964'

@@ -1,0 +1,32 @@
+id: guglielmo-marconi
+name: Guglielmo Marconi
+kind: scientist
+tier: 3
+born: { year: 1874 }
+died: { year: 1937 }
+origin: { place: 'Bologna', modern_country: Italy, coordinates: { lat: 44.49, lon: 11.34 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, politics]
+wikidata: Q36488
+summary: >-
+  Italian inventor who made wireless telegraphy into a business, putting together pieces found by
+  Hertz, Lodge and others and sending them ever further, across the Atlantic by his own account in
+  1901. He joined the Fascists in 1923 and became a senator and president of Mussolini's academy,
+  where papers that came to light in 2002 show that he kept Jews out.
+key_ideas:
+  - title: 'Distance is a matter of trying'
+    text: 'Theory said that radio waves would run off into space. He kept raising the aerial and the power and found that they went round the curve of the earth.'
+works:
+  - { title: 'Wireless telegraph patent', date: { year: 1896 } }
+image:
+  file: guglielmo-marconi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg
+  license: public-domain
+  credit: Pach Brothers
+relations:
+  - type: collaborated
+    target: mussolini
+    confidence: documented
+    note: 'Presided over his Royal Academy, sat on the Fascist Grand Council and defended the invasion of Ethiopia.'
+    sources:
+      - 'Wikipedia, Guglielmo Marconi'

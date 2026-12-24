@@ -1,0 +1,42 @@
+id: samuel-morse
+name: Samuel Morse
+alt_names: ['Samuel F. B. Morse', 'Samuel Finley Breese Morse']
+kind: scientist
+tier: 4
+born: { year: 1791 }
+died: { year: 1872 }
+origin:
+  {
+    place: 'Charlestown, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.38, lon: -71.06 },
+  }
+eras: [nineteenth-century]
+fields: [natural-philosophy, visual-arts, politics]
+wikidata: Q75698
+summary: >-
+  American portrait painter who took up the telegraph in middle age, with help from men who knew
+  more science than he did, and gave his name to its code. He also ran for mayor of New York
+  against Catholic immigrants, whom he took for agents of a foreign plot, and wrote in defence of
+  slavery as an institution approved by God.
+key_ideas:
+  - title: 'Dots and dashes'
+    text: 'One wire is enough if the message is carried by the length of the signals.'
+  - title: 'Nativism'
+    text: 'He saw in Catholic immigration a plan of European monarchs to undermine a free republic. No such plan existed.'
+works:
+  - { title: 'Foreign Conspiracy Against the Liberties of the United States', date: { year: 1835 } }
+  - { title: 'An Argument on the Ethical Position of Slavery', date: { year: 1863 } }
+image:
+  file: samuel-morse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Samuel_Morse_portrait.jpg
+  license: public-domain
+  credit: Mathew Benjamin Brady
+relations:
+  - type: influenced_by
+    target: joseph-henry
+    confidence: documented
+    note: "His telegraph worked over long distances only after a friend of Henry's showed him what Henry had found out about coils and batteries."
+    sources:
+      - 'Mark A. Lemley, "The Myth of the Sole Inventor", Michigan Law Review 110 (2012), p. 719'
+      - 'Wikipedia, Samuel Morse'

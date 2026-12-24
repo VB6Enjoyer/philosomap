@@ -1,0 +1,34 @@
+id: john-millar
+name: John Millar
+kind: philosopher
+tier: 3
+born: { year: 1735 }
+died: { year: 1801 }
+origin: { place: 'Shotts', modern_country: United Kingdom, coordinates: { lat: 55.82, lon: -3.8 } }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [law, history, politics]
+wikidata: Q711508
+summary: >-
+  Scottish law professor in Glasgow, a pupil and friend of Adam Smith, whose lectures drew
+  students from as far away as Russia. He explained the power of fathers, chiefs, masters and
+  husbands by the way a people makes its living. He opposed slavery and wanted Parliament
+  reformed.
+key_ideas:
+  - title: 'Ranks and livelihoods'
+    text: 'As people go from hunting to herding, farming and trade, authority inside the family and the state changes with them.'
+works:
+  - { title: 'The Origin of the Distinction of Ranks', date: { year: 1771 } }
+  - { title: 'An Historical View of the English Government', date: { year: 1787 } }
+image:
+  file: john-millar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miniature_of_Prof_John_Millar,_1796,_SNPG.JPG
+  license: cc-by-sa-4.0
+  credit: Stephencdickson
+relations:
+  - type: studied_under
+    target: adam-smith
+    confidence: documented
+    note: 'Was his pupil in Glasgow and carried on his lectures on law and government.'
+    sources:
+      - 'Wikipedia, John Millar (philosopher)'

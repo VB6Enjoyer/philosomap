@@ -1,0 +1,53 @@
+id: julien-benda
+name: Julien Benda
+kind: philosopher
+tier: 2
+born: { year: 1867 }
+died: { year: 1956 }
+origin: { place: 'Paris', modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [politics, ethics, literature]
+wikidata: Q155270
+summary: >-
+  French essayist and defender of Dreyfus who accused the intellectuals of his time of treason.
+  Their office had been to stand for truth and justice above all parties; instead, he wrote in
+  1927, they had put their pens at the service of nation, race and class. He was a lifelong
+  opponent of Bergson's cult of intuition.
+key_ideas:
+  - title: 'The treason of the intellectuals'
+    text: 'Those whose task was to remind the world of universal values now organise its political hatreds.'
+  - title: 'Against intuition'
+    text: 'To put instinct and movement above reason is to give up the only thing that all people share.'
+works:
+  - { title: 'Le Bergsonisme', date: { year: 1912 } }
+  - { title: 'La Trahison des clercs', date: { year: 1927 } }
+image:
+  file: julien-benda.jpg
+  source: https://commons.wikimedia.org/wiki/File:Julien_Benda.jpg
+  license: public-domain
+  credit: Dornac; Invaluable
+relations:
+  - type: critiqued
+    target: bergson
+    confidence: documented
+    note: 'Attacked his philosophy of intuition in book after book.'
+    sources:
+      - 'Julien Benda, Le Bergsonisme, ou une philosophie de la mobilité (1912)'
+  - type: critiqued
+    target: charles-maurras
+    confidence: documented
+    note: 'Named him among the intellectuals who had betrayed their office for the nation.'
+    sources:
+      - 'Julien Benda, La Trahison des clercs (1927)'
+  - type: critiqued
+    target: maurice-barres
+    confidence: documented
+    note: 'Named him among the intellectuals who had betrayed their office for the nation.'
+    sources:
+      - 'Julien Benda, La Trahison des clercs (1927)'
+  - type: collaborated
+    target: charles-peguy
+    confidence: documented
+    note: "Wrote for his Cahiers de la Quinzaine, where the novel L'Ordination appeared."
+    sources:
+      - "Julien Benda, L'Ordination, Cahiers de la Quinzaine (1911–1912)"

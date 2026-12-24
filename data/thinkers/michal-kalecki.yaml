@@ -1,0 +1,52 @@
+id: michal-kalecki
+name: Michał Kalecki
+kind: economist
+tier: 3
+born: { year: 1899 }
+died: { year: 1970 }
+origin: { place: 'Łódź', modern_country: Poland, coordinates: { lat: 51.76, lon: 19.46 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q436745
+summary: >-
+  Polish economist who came to economics through Marx and Rosa Luxemburg and reached the main
+  results of Keynes's General Theory on his own, some of them earlier and in Polish. He also asked
+  why governments that could keep everyone in work would not wish to.
+key_ideas:
+  - title: 'Capitalists earn what they spend'
+    text: 'Workers spend what they earn; profits come from what owners themselves consume and invest.'
+  - title: 'Political limits of full employment'
+    text: 'With no fear of the sack, workers grow bold. Business will therefore press for cuts long before inflation requires them.'
+works:
+  - { title: 'Essays in the Theory of Business Cycles', date: { year: 1933 } }
+  - { title: 'Political Aspects of Full Employment', date: { year: 1943 } }
+image:
+  file: michal-kalecki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michal_Kalecki.jpg
+  license: cc-by-2.5-es
+  credit: Manuel García Jódar
+relations:
+  - type: influenced_by
+    target: rosa-luxemburg
+    confidence: documented
+    note: 'Studied her problem of where the demand for a growing output could come from.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 538–539, 698'
+  - type: influenced_by
+    target: mikhail-tugan-baranovsky
+    confidence: documented
+    note: 'Weighed his claim that capitalism could grow by making machines to make machines.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 538–539, 698'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Reached Keynes's result by another road, from Marx's tables of reproduction."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 538–539'
+  - type: collaborated
+    target: joan-robinson
+    confidence: documented
+    note: 'Friends from his stay in Cambridge, she spent years telling the world that he had been first.'
+    sources:
+      - 'Wikipedia, Michał Kalecki'

@@ -1,0 +1,33 @@
+id: vaclav-benda
+name: Václav Benda
+kind: philosopher
+tier: 3
+born: { year: 1946 }
+died: { year: 1999 }
+origin: { place: 'Prague', modern_country: Czech Republic, coordinates: { lat: 50.09, lon: 14.42 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-religion, mathematics]
+wikidata: Q2427640
+summary: >-
+  Czech mathematician and Catholic dissident who proposed that the opponents of communism stop
+  asking the state for reforms and build their own schools, press, music and economy beside it. He
+  spent four years in prison for defending the persecuted. After 1989 he led the office that
+  investigated the secret police, and he kept to a strict Catholic conservatism. Like many on the
+  Czech right he also defended Pinochet, with reservations.
+key_ideas:
+  - title: 'The parallel polis'
+    text: 'Where the official institutions are dead or false, people can set up their own and live in them. In time the official ones may matter less.'
+works:
+  - { title: 'The Parallel Polis', date: { year: 1978 } }
+image:
+  file: vaclav-benda.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vaclav_Benda_1995_crop_2.jpg
+  license: cc-by-sa-4.0
+  credit: Janmartinek
+relations:
+  - type: collaborated
+    target: vaclav-havel
+    confidence: documented
+    note: "Signed Charter 77 with him and shared his prison in Ostrava. His parallel polis became part of Havel's own thinking."
+    sources:
+      - 'Wikipedia, Václav Benda'

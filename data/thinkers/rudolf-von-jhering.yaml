@@ -1,0 +1,36 @@
+id: rudolf-von-jhering
+name: Rudolf von Jhering
+alt_names: ['Rudolph von Ihering']
+kind: philosopher
+tier: 2
+born: { year: 1818 }
+died: { year: 1892 }
+origin: { place: 'Aurich', modern_country: Germany, coordinates: { lat: 53.47, lon: 7.48 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q62605
+summary: >-
+  German jurist who began among scholars who treated the law as a system of pure concepts, and
+  then made fun of them. Every rule, he said, was made for some purpose and by somebody who had to
+  fight for it. The schools that look for the interests behind the law start from his late work.
+key_ideas:
+  - title: 'Purpose in law'
+    text: 'A rule cannot be understood from its wording alone. It was made to protect some interest, and that interest explains it.'
+  - title: 'The struggle for law'
+    text: 'Rights last only as long as people are ready to defend them. Whoever gives up their own weakens the law for everyone.'
+works:
+  - { title: 'Geist des römischen Rechts', date: { year: 1852 } }
+  - { title: 'Der Kampf ums Recht', date: { year: 1872 } }
+  - { title: 'Der Zweck im Recht', date: { year: 1877 } }
+image:
+  file: rudolf-von-jhering.jpg
+  source: https://commons.wikimedia.org/wiki/File:RudolfvonIhering2.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: critiqued
+    target: friedrich-carl-von-savigny
+    confidence: documented
+    note: 'Broke with the dominant school of Roman law that Savigny had founded: law is made by struggle for a purpose, not grown like a language.'
+    sources:
+      - 'Wikipedia, Rudolf von Jhering'

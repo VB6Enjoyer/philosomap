@@ -1,0 +1,64 @@
+id: nicholas-kaldor
+name: Nicholas Kaldor
+kind: economist
+tier: 3
+born: { year: 1908 }
+died: { year: 1986 }
+origin: { place: 'Budapest', modern_country: Hungary, coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q335153
+summary: >-
+  Hungarian-born British economist who began among Hayek's admirers in London and became one of
+  the boldest followers of Keynes. He linked growth to the shares of wages and profits, advised
+  Labour governments on taxes and fought Friedman's monetarism to the end of his life.
+key_ideas:
+  - title: 'Growth sets the shares'
+    text: 'Those who live on profits save more than those who live on wages, so the pace of investment decides how income is divided.'
+  - title: 'Manufacturing as the engine'
+    text: 'Productivity grows fastest where output grows fastest, which gives the leaders a lasting advantage.'
+works:
+  - { title: 'Alternative Theories of Distribution', date: { year: 1956 } }
+  - { title: 'The Scourge of Monetarism', date: { year: 1982 } }
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Started at the London School of Economics as a follower of Hayek, whom he helped to translate.'
+    sources:
+      - 'F. A. Hayek, Monetary Theory and the Trade Cycle (1933), translated by N. Kaldor and H. M. Croome'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 422'
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 429'
+  - type: critiqued
+    target: hayek
+    confidence: documented
+    note: 'Turned against his old teacher and attacked his theory of the cycle in 1942.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 422'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'One of the young economists in London who went over to Keynes in the 1930s.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 429'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 541'
+  - type: debated
+    target: milton-friedman
+    confidence: documented
+    note: 'Fought monetarism from 1970: the money supply follows trade and does not lead it.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 549'
+      - 'Wikipedia, Nicholas Kaldor'
+  - type: collaborated
+    target: joan-robinson
+    confidence: documented
+    note: "Led with her the Cambridge school's answer to the growth theory of Solow."
+    sources:
+      - 'Thomas Piketty, El capital en el siglo XXI (Spanish edition of Capital in the Twenty-First Century), pdf p. 229'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 541'
+  - type: debated
+    target: franco-modigliani
+    confidence: documented
+    note: "Took Pasinetti's side in 1966 against Modigliani and Samuelson over saving and profit."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 542'

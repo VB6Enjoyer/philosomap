@@ -1,0 +1,31 @@
+id: stanley-fish
+name: Stanley Fish
+kind: writer
+tier: 3
+born: { year: 1938 }
+origin:
+  {
+    place: 'Providence, Rhode Island',
+    modern_country: United States,
+    coordinates: { lat: 41.82, lon: -71.41 },
+  }
+eras: [contemporary]
+fields: [literature, law, philosophy-of-language]
+wikidata: Q303680
+summary: >-
+  American critic of Milton who became a public contrarian. He holds that a text means what a
+  community of readers has been trained to find in it, and that appeals to neutral principle, free
+  speech included, always serve somebody's side.
+key_ideas:
+  - title: 'Interpretive communities'
+    text: 'Readers agree not because the page forces them to, but because they share habits of reading.'
+works:
+  - { title: 'Surprised by Sin', date: { year: 1967 } }
+  - { title: 'Is There a Text in This Class?', date: { year: 1980 } }
+relations:
+  - type: influenced_by
+    target: milton
+    confidence: documented
+    note: 'Made his name with a reading of Paradise Lost as a trap for its readers.'
+    sources:
+      - 'Wikipedia, Stanley Fish'

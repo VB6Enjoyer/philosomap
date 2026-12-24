@@ -1,0 +1,41 @@
+id: thomas-cajetan
+name: Thomas Cajetan
+alt_names: ['Tommaso de Vio', 'Tomás de Vio']
+kind: theologian
+tier: 3
+born: { year: 1469 }
+died: { year: 1534 }
+origin: { place: 'Gaeta', modern_country: Italy, coordinates: { lat: 41.21, lon: 13.57 } }
+eras: [renaissance]
+schools: [scholastic]
+fields: [philosophy-of-religion, metaphysics, ethics, economics]
+wikidata: Q435853
+summary: >-
+  Dominican master and cardinal, the best-known commentator on Aquinas, who was sent to Augsburg
+  in 1518 to make Luther recant and failed. In shorter writings on money he defended exchange
+  dealing, and allowed merchants to rise above the rank they were born to.
+key_ideas:
+  - title: 'Analogy of being'
+    text: 'We speak of God and creatures neither in the same sense nor in unrelated senses, but in proportion.'
+works:
+  - { title: 'De nominum analogia', date: { year: 1498 } }
+  - { title: 'De cambiis', date: { year: 1499 } }
+image:
+  file: thomas-cajetan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Thomas_Cajetan_Kupferstich.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Wrote the classic commentary on the Summa.'
+    sources:
+      - 'Wikipedia, Thomas Cajetan'
+      - 'Leonardo Ravier, Historia económica de la empresarialidad (2016), pdf pp. 117–118'
+  - type: debated
+    target: martin-luther
+    confidence: documented
+    note: 'Met Luther at Augsburg in 1518 and failed to make him recant.'
+    sources:
+      - 'Wikipedia, Thomas Cajetan'

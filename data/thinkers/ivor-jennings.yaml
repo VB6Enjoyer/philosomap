@@ -1,0 +1,43 @@
+id: ivor-jennings
+name: Ivor Jennings
+alt_names: ['William Ivor Jennings']
+kind: philosopher
+tier: 3
+born: { year: 1903 }
+died: { year: 1965 }
+origin:
+  { place: 'Bristol', modern_country: United Kingdom, coordinates: { lat: 51.45, lon: -2.59 } }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q6099426
+summary: >-
+  English constitutional lawyer, one of the socialist critics of Dicey at the London School of
+  Economics between the wars. He called the rule of law, as Dicey had stated it, either a truism
+  or the political opinion of a Whig. Later he founded the university in Ceylon and helped to
+  draft constitutions for new states of the Commonwealth.
+key_ideas:
+  - title: 'Against Dicey'
+    text: 'Modern government cannot work without discretion, and officials who provide services are not a danger to liberty merely because they decide case by case.'
+  - title: 'Conventions'
+    text: 'Much of a constitution consists of habits that are obeyed because of the trouble that would follow if they were not.'
+works:
+  - { title: 'The Law and the Constitution', date: { year: 1933 } }
+  - { title: 'Cabinet Government', date: { year: 1936 } }
+image:
+  file: ivor-jennings.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ivor_Jennings_3.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: a-v-dicey
+    confidence: documented
+    note: 'Held against him that discretion and the rule of law can live side by side, and that there is no gulf between ordinary law and administration.'
+    sources:
+      - 'F. A. Hayek, The Constitution of Liberty, ed. Ronald Hamowy (2011), pp. 354–355'
+  - type: collaborated
+    target: harold-laski
+    confidence: documented
+    note: 'Belonged to the group of socialist lawyers around him in London.'
+    sources:
+      - 'F. A. Hayek, The Constitution of Liberty, ed. Ronald Hamowy (2011), p. 354'

@@ -1,0 +1,38 @@
+id: hezekiah-niles
+name: Hezekiah Niles
+kind: writer
+tier: 4
+born: { year: 1777 }
+died: { year: 1839 }
+origin:
+  {
+    place: 'Chester County, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 39.97, lon: -75.75 },
+  }
+eras: [nineteenth-century]
+fields: [economics, politics, history]
+wikidata: Q5750023
+summary: >-
+  Quaker printer from Pennsylvania who ran the most widely read weekly of the early United States
+  from Baltimore. He printed speeches and documents in full, and historians still use it. He
+  argued tirelessly for tariffs to protect American workshops, and for a slow end to slavery with
+  the freed people sent to Africa.
+key_ideas:
+  - title: 'Home industry'
+    text: 'A country that buys its cloth abroad depends on others and leaves its own people without work.'
+works:
+  - { title: "Niles' Weekly Register", date: { year: 1811 } }
+  - { title: 'Principles and Acts of the Revolution in America', date: { year: 1822 } }
+image:
+  file: hezekiah-niles.png
+  source: https://commons.wikimedia.org/wiki/File:Hezekiah_Niles_1827_by_John_Wesley_Jarvis.png
+  license: public-domain
+  credit: John Wesley Jarvis; Maryland Historical Society Museum
+relations:
+  - type: collaborated
+    target: henry-clay
+    confidence: documented
+    note: 'Supported his American System of tariffs and roads in the most widely read weekly of the time.'
+    sources:
+      - "Norval Neil Luxon, Niles' Weekly Register: News Magazine of the Nineteenth Century (1947)"

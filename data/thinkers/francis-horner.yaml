@@ -1,0 +1,40 @@
+id: francis-horner
+name: Francis Horner
+kind: statesman
+tier: 3
+born: { year: 1778 }
+died: { year: 1817 }
+origin:
+  { place: 'Edinburgh', modern_country: United Kingdom, coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q5481323
+summary: >-
+  Scottish lawyer and member of parliament, one of the founders of the Edinburgh Review. His
+  article on Henry Thornton's Paper Credit made the book known, and in 1810 he chaired the
+  committee on the high price of gold and wrote its report with Thornton and Huskisson. He died of
+  a lung disease at thirty-eight.
+key_ideas:
+  - title: 'Bullion Report'
+    text: 'Gold was not dear; the notes had lost value because too many were printed. The Bank should pay in gold again.'
+works:
+  - { title: "Review of Thornton's Paper Credit", date: { year: 1802 } }
+  - { title: 'Report on the High Price of Gold Bullion', date: { year: 1810 } }
+image:
+  file: francis-horner.jpg
+  source: https://commons.wikimedia.org/wiki/File:FrancisHorner.jpg
+  license: public-domain
+  credit: Henry Raeburn
+relations:
+  - type: influenced_by
+    target: henry-thornton
+    confidence: documented
+    note: 'Made his Paper Credit known in a long review, and wrote the Bullion Report with him.'
+    sources:
+      - 'F. A. Hayek, The Trend of Economic Thinking, ed. W. W. Bartley III and Stephen Kresge (1991), pp. 191, 203'
+  - type: studied_under
+    target: dugald-stewart
+    confidence: documented
+    note: 'Was among his listeners in Edinburgh.'
+    sources:
+      - 'Wikipedia, Dugald Stewart'

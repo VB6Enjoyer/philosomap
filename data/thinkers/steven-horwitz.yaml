@@ -1,0 +1,62 @@
+id: steven-horwitz
+name: Steven Horwitz
+kind: economist
+tier: 4
+born: { year: 1964 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'Detroit, Michigan',
+    modern_country: United States,
+    coordinates: { lat: 42.33, lon: -83.05 },
+  }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, politics]
+wikidata: Q4163688
+summary: >-
+  American economist of the Austrian school who worked on money, the business cycle and the
+  family. He defended free banking with fractional reserves, and argued that markets have made
+  even poor households rich in things the rich once lacked.
+key_ideas:
+  - title: "Hayek's modern family"
+    text: 'As the market took over work once done at home, the family lost its old jobs and became a bond of love and the place where children learn the rules of social life.'
+works:
+  - { title: 'Microfoundations and Macroeconomics', date: { year: 2000 } }
+  - { title: "Hayek's Modern Family", date: { year: 2015 } }
+image:
+  file: steven-horwitz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Steve_Horwitz.JPG
+  license: cc-by-sa-3.0
+  credit: Sghorwitz
+relations:
+  - type: studied_under
+    target: don-lavoie
+    confidence: documented
+    note: 'Lavoie chaired the committee for his thesis.'
+    sources:
+      - 'Wikipedia, Steven Horwitz'
+  - type: studied_under
+    target: george-selgin
+    confidence: documented
+    note: 'Studied with Selgin at George Mason.'
+    sources:
+      - 'Wikipedia, Steven Horwitz'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: "Took his theory of money and of the family from Hayek's two orders, the intimate and the extended."
+    sources:
+      - 'Wikipedia, Steven Horwitz'
+  - type: collaborated
+    target: peter-boettke
+    confidence: documented
+    note: 'Classmates at George Mason and friends, they wrote together on the limits of economic expertise.'
+    sources:
+      - 'Peter Boettke, Viviendo la economía (Spanish edition of Living Economics), pdf pp. 20, 384'
+  - type: critiqued
+    target: piketty
+    confidence: scholarly
+    note: 'Holds that what the poor can buy matters more than the gap between shares.'
+    sources:
+      - 'Jean-Philippe Delsol, Nicolas Lecaussin and Emmanuel Martin (eds.), Anti-Piketty, pdf p. 33'

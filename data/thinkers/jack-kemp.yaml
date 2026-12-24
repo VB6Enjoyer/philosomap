@@ -1,0 +1,33 @@
+id: jack-kemp
+name: Jack Kemp
+kind: statesman
+tier: 4
+born: { year: 1935 }
+died: { year: 2009 }
+origin:
+  { place: 'Los Angeles', modern_country: United States, coordinates: { lat: 34.05, lon: -118.24 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q357676
+summary: >-
+  Quarterback who won two championships with Buffalo and went on to Congress, where he turned the
+  ideas of the supply-siders into the tax cuts of 1981. He wanted his party to win over the poor
+  and black Americans, with tax-free zones in run-down districts and public housing sold to its
+  tenants.
+key_ideas:
+  - title: 'Cut the rates'
+    text: 'Lower tax rates give people a reason to work and invest, and the growth does more for the poor than any programme.'
+works:
+  - { title: 'An American Renaissance', date: { year: 1979 } }
+image:
+  file: jack-kemp.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jack_Kemp_official_portrait.jpg
+  license: public-domain
+  credit: Department of Housing and Urban Development
+relations:
+  - type: influenced_by
+    target: jude-wanniski
+    confidence: documented
+    note: 'Was won for tax cuts by him in one long day of questions in 1976.'
+    sources:
+      - 'Wikipedia, Jack Kemp'

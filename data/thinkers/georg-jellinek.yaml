@@ -1,0 +1,34 @@
+id: georg-jellinek
+name: Georg Jellinek
+kind: writer
+tier: 3
+born: { year: 1851 }
+died: { year: 1911 }
+origin: { place: 'Leipzig', modern_country: Germany, coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [nineteenth-century]
+fields: [law, politics]
+wikidata: Q61954
+summary: >-
+  Austrian-German jurist who taught at Heidelberg, a friend of Max Weber. He gave the general
+  theory of the state its classic form, and traced the rights of man to the religious freedom of
+  the American colonies and not to Rousseau.
+key_ideas:
+  - title: 'Three elements of the state'
+    text: 'There is a state where a people, a territory and a ruling power come together.'
+  - title: 'The normative power of facts'
+    text: 'What is done for long enough comes to be felt as what ought to be done.'
+works:
+  - { title: 'Die Erklärung der Menschen- und Bürgerrechte', date: { year: 1895 } }
+  - { title: 'Allgemeine Staatslehre', date: { year: 1900 } }
+image:
+  file: georg-jellinek.jpg
+  source: https://commons.wikimedia.org/wiki/File:Georg_Jellinek.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Held that the French declaration of rights came from the American bills of rights and not from Rousseau.'
+    sources:
+      - 'Wikipedia, Georg Jellinek'

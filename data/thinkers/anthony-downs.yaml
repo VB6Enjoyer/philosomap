@@ -1,0 +1,41 @@
+id: anthony-downs
+name: Anthony Downs
+kind: economist
+tier: 3
+born: { year: 1930 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'Evanston, Illinois',
+    modern_country: United States,
+    coordinates: { lat: 42.05, lon: -87.69 },
+  }
+eras: [contemporary]
+schools: [public-choice]
+fields: [politics, economics]
+wikidata: Q573170
+summary: >-
+  American economist whose doctoral thesis applied the logic of the shopper and the shopkeeper to
+  elections. He spent the rest of his life on housing and traffic, at the Brookings Institution.
+key_ideas:
+  - title: 'Rational ignorance'
+    text: 'One vote hardly ever decides, so it seldom pays a citizen to learn much about politics.'
+  - title: 'Parties move to the middle'
+    text: 'With voters spread along one line, two parties that seek office will end up near its centre.'
+works:
+  - { title: 'An Economic Theory of Democracy', date: { year: 1957 } }
+  - { title: 'Inside Bureaucracy', date: { year: 1967 } }
+  - { title: 'Stuck in Traffic', date: { year: 1992 } }
+relations:
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Took from Schumpeter the picture of parties that compete for votes as firms do for customers.'
+    sources:
+      - 'Wikipedia, Anthony Downs'
+  - type: influenced_by
+    target: kenneth-arrow
+    confidence: documented
+    note: 'Arrow taught at Stanford when he wrote the thesis that became An Economic Theory of Democracy.'
+    sources:
+      - 'Wikipedia, Anthony Downs'

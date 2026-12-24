@@ -1,0 +1,43 @@
+id: c-h-waddington
+name: C. H. Waddington
+alt_names: ['Conrad Hal Waddington']
+kind: scientist
+tier: 3
+born: { year: 1905 }
+died: { year: 1975 }
+origin:
+  { place: 'Evesham', modern_country: United Kingdom, coordinates: { lat: 52.09, lon: -1.95 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q721128
+summary: >-
+  British biologist who asked how a single egg finds its way to so many kinds of tissue, and
+  coined the word epigenetics for the study of it. He pictured development as a ball rolling down
+  a landscape of branching valleys. In 1941 his popular book The Scientific Attitude looked
+  forward to a planned society run in the spirit of science.
+key_ideas:
+  - title: 'The epigenetic landscape'
+    text: 'A cell rolls down a slope that divides again and again; the further it goes, the harder it is to change its valley.'
+  - title: 'Genetic assimilation'
+    text: 'A trait first called forth by the environment can, after selection, appear without it.'
+works:
+  - { title: 'The Scientific Attitude', date: { year: 1941 } }
+  - { title: 'The Strategy of the Genes', date: { year: 1957 } }
+image:
+  file: c-h-waddington.jpg
+  source: https://commons.wikimedia.org/wiki/File:C.H._Waddington_in_Page_from_a_photograph_album_given_to_C.H._Waddington_by_his_colleagues,_1955_(cropped).jpg
+  license: cc-by-3.0
+  credit: Latyzsewski, Miron
+relations:
+  - type: influenced_by
+    target: alfred-north-whitehead
+    confidence: documented
+    note: "Said that Whitehead's philosophy of process had shaped his way of doing biology."
+    sources:
+      - 'C. H. Waddington, The Evolution of an Evolutionist (1975)'
+  - type: collaborated
+    target: joseph-needham
+    confidence: documented
+    note: 'Worked with him in Cambridge on the chemistry of how embryos form.'
+    sources:
+      - 'C. H. Waddington, J. Needham and others, "Studies on the Nature of the Amphibian Organization Centre", Proceedings of the Royal Society B (1935)'

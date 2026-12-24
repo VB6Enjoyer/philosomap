@@ -1,0 +1,36 @@
+id: arthur-laffer
+name: Arthur Laffer
+kind: economist
+tier: 3
+born: { year: 1940 }
+origin:
+  {
+    place: 'Youngstown, Ohio',
+    modern_country: United States,
+    coordinates: { lat: 41.1, lon: -80.65 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q708520
+summary: >-
+  American economist who is said to have sketched on a napkin the curve that bears his name. It
+  gave Reagan's tax cuts their slogan. Few economists have since found that American rates stood
+  on the side of the curve where a cut pays for itself.
+key_ideas:
+  - title: 'The Laffer curve'
+    text: 'A tax of nothing and a tax of everything both raise no money. Above some rate, a lower tax brings in more.'
+works:
+  - { title: 'The Laffer Curve: Past, Present, and Future', date: { year: 2004 } }
+relations:
+  - type: collaborated
+    target: robert-mundell
+    confidence: documented
+    note: 'With Mundell he led the economists who judged taxes by their effect on supply.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf pp. 627–628'
+  - type: critiqued
+    target: keynes
+    confidence: documented
+    note: 'Objected that Keynesian policy looks only at demand and forgets what taxes do to work and output.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 627'

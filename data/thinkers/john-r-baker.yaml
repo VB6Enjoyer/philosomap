@@ -1,0 +1,31 @@
+id: john-r-baker
+name: John R. Baker
+alt_names: ['John Randal Baker']
+kind: scientist
+tier: 3
+born: { year: 1900 }
+died: { year: 1984 }
+origin:
+  { place: 'Woodbridge', modern_country: United Kingdom, coordinates: { lat: 52.09, lon: 1.32 } }
+eras: [contemporary]
+fields: [natural-philosophy, politics, philosophy-of-science]
+wikidata: Q6220377
+summary: >-
+  English zoologist at Oxford who studied cells and dyes. When British scientists on the left
+  called for science to be planned as in the Soviet Union, he founded a society with Michael
+  Polanyi to defend free research, and he told the public early what Lysenko was doing to Soviet
+  genetics. In old age he wrote a book on race that ranks peoples by their supposed gifts, a view
+  that later research on human variation does not support.
+key_ideas:
+  - title: 'Science cannot be planned'
+    text: 'The best discoveries were made by people following their own questions. Nobody could have ordered them.'
+works:
+  - { title: 'The Scientific Life', date: { year: 1942 } }
+  - { title: 'Science and the Planned State', date: { year: 1945 } }
+relations:
+  - type: collaborated
+    target: michael-polanyi
+    confidence: documented
+    note: 'Founded the Society for Freedom in Science with him in 1940.'
+    sources:
+      - 'Wikipedia, John Baker (biologist)'

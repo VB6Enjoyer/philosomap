@@ -1,0 +1,35 @@
+id: james-burgh
+name: James Burgh
+kind: writer
+tier: 3
+born: { year: 1714 }
+died: { year: 1775 }
+origin:
+  { place: 'Madderty', modern_country: United Kingdom, coordinates: { lat: 56.38, lon: -3.68 } }
+eras: [early-modern]
+fields: [politics, ethics]
+wikidata: Q6130488
+summary: >-
+  Scottish schoolmaster in London whose three volumes on the corruption of Parliament are one long
+  collection of quotations with a radical purpose. He wanted yearly elections, fair districts and
+  a vote for far more people. Americans read him in the years before independence.
+key_ideas:
+  - title: 'Power leaks upward'
+    text: 'Those who govern will always take more unless those who are governed meet, watch and replace them.'
+  - title: 'Associations'
+    text: 'If Parliament will not reform itself, the people should form a national association to make it.'
+works:
+  - { title: 'Political Disquisitions', date: { year: 1774 } }
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Met every other Thursday with him, Price and Priestley at a London coffeehouse.'
+    sources:
+      - 'Wikipedia, James Burgh'
+  - type: collaborated
+    target: richard-price
+    confidence: documented
+    note: "Belonged with him to Franklin's club of honest Whigs."
+    sources:
+      - 'Wikipedia, James Burgh'

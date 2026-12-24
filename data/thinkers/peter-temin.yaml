@@ -1,0 +1,28 @@
+id: peter-temin
+name: Peter Temin
+kind: economist
+tier: 4
+born: { year: 1937 }
+died: { year: 2025 }
+origin:
+  { place: 'Philadelphia', modern_country: United States, coordinates: { lat: 39.95, lon: -75.17 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q7177268
+summary: >-
+  American economic historian at MIT who tested old stories with figures: Andrew Jackson did not
+  cause the panic of 1837, he found, and shortage of money did not by itself bring on the Great
+  Depression. He also argued that the early Roman Empire was one connected market economy.
+key_ideas:
+  - title: 'Rome as a market'
+    text: 'Prices of wheat fell with distance from Rome much as transport costs would predict.'
+works:
+  - { title: 'Did Monetary Forces Cause the Great Depression?', date: { year: 1976 } }
+  - { title: 'The Roman Market Economy', date: { year: 2013 } }
+relations:
+  - type: critiqued
+    target: milton-friedman
+    confidence: documented
+    note: 'Asked whether money caused the Great Depression, and answered that spending fell first.'
+    sources:
+      - 'Peter Temin, Did Monetary Forces Cause the Great Depression? (1976)'

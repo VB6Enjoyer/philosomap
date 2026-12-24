@@ -1,0 +1,57 @@
+id: e-o-wilson
+name: E. O. Wilson
+alt_names: ['Edward O. Wilson']
+kind: scientist
+tier: 2
+born: { year: 1929 }
+died: { year: 2021 }
+origin:
+  {
+    place: 'Birmingham, Alabama',
+    modern_country: United States,
+    coordinates: { lat: 33.52, lon: -86.8 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-mind, ethics]
+wikidata: Q211029
+summary: >-
+  American biologist, the greatest authority of his time on ants, who founded sociobiology and
+  fought for the diversity of living things. His claim that evolution shapes human behaviour too
+  was called racist in the seventies, and protesters poured water on him at a congress. His later
+  support for the race theorist Rushton, found in his letters, has damaged his name.
+key_ideas:
+  - title: 'Sociobiology'
+    text: 'Social behaviour, in ants as in people, has a biological basis that natural selection can explain.'
+  - title: 'Consilience'
+    text: 'The sciences and the humanities look at one world and should in the end fit together.'
+  - title: 'Biophilia'
+    text: 'People have an inborn love of other living things, and suffer where there are none.'
+works:
+  - { title: 'Sociobiology: The New Synthesis', date: { year: 1975 } }
+  - { title: 'On Human Nature', date: { year: 1978 } }
+  - { title: 'Consilience', date: { year: 1998 } }
+image:
+  file: e-o-wilson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edward_O._Wilson,_2003_(cropped).jpg
+  license: cc-by-2.5
+  credit: Jim Harrison; PLoS
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Brought Darwin into the study of societies, from ants to people.'
+    sources:
+      - 'Álvaro Fischer, De naturaleza liberal, pdf pp. 41–42'
+      - 'Wikipedia, E. O. Wilson'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Of communism he said that the theory was good and the species wrong: it suits ants.'
+    sources:
+      - 'Álvaro Fischer, De naturaleza liberal, pdf pp. 41–42'
+  - type: influenced_by
+    target: w-d-hamilton
+    confidence: scholarly
+    note: "Made Hamilton's kin selection a base of Sociobiology, and turned against it in old age."
+    sources:
+      - 'Wikipedia, W. D. Hamilton'

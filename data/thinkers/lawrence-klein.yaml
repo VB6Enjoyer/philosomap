@@ -1,0 +1,55 @@
+id: lawrence-klein
+name: Lawrence Klein
+kind: economist
+tier: 3
+born: { year: 1920 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'Omaha, Nebraska',
+    modern_country: United States,
+    coordinates: { lat: 41.26, lon: -95.93 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q295761
+nobel:
+  won:
+    - { prize: economics, year: 1980 }
+summary: >-
+  American economist, Samuelson's first doctoral student, who turned Keynes's theory into systems
+  of equations that forecast the American economy. A short membership of the Communist Party cost
+  him his post at Michigan in the McCarthy years.
+key_ideas:
+  - title: 'The economy as equations'
+    text: 'Estimate how households, firms and governments react, join the equations, and see what a tax or a war would do.'
+works:
+  - { title: 'The Keynesian Revolution', date: { year: 1947 } }
+  - {
+      title: 'An Econometric Model of the United States, 1929–1952, with Arthur Goldberger',
+      date: { year: 1955 },
+    }
+image:
+  file: lawrence-klein.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lawrence_Robert_Klein.jpg
+  license: cc-by-sa-4.0
+  credit: AshokanMtn
+relations:
+  - type: studied_under
+    target: paul-samuelson
+    confidence: documented
+    note: "Samuelson's first doctoral student."
+    sources:
+      - 'Wikipedia, Lawrence Klein'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Gave the Keynesian revolution its name with his thesis, and put it into equations fitted to data.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf p. 464'
+  - type: collaborated
+    target: tjalling-koopmans
+    confidence: documented
+    note: 'Worked in the same team at the Cowles Commission in the 1940s.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 644'

@@ -1,0 +1,50 @@
+id: friedrich-list
+name: Friedrich List
+kind: economist
+tier: 2
+born: { year: 1789 }
+died: { year: 1846 }
+origin: { place: 'Reutlingen', modern_country: Germany, coordinates: { lat: 48.49, lon: 9.21 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q159917
+summary: >-
+  German economist who worked for a customs union and railways, was jailed for his petitions, and
+  made and lost a fortune in Pennsylvania. Free trade between nations at different stages, he
+  argued against Adam Smith, keeps the weaker ones farmers for ever. Countries from Germany to
+  Japan and Korea have cited him for protecting young industries. He shot himself in 1846, poor
+  and ill.
+key_ideas:
+  - title: 'Infant industries'
+    text: 'A nation that starts late should shield its factories by tariffs until they can compete, and then take the tariffs down.'
+  - title: 'Productive powers'
+    text: 'The power to create wealth, with its skills, laws and institutions, matters more than wealth itself.'
+  - title: 'Kicking away the ladder'
+    text: 'A country that has climbed to the top by protection preaches free trade so that no one can climb up after it.'
+works:
+  - { title: 'Outlines of American Political Economy', date: { year: 1827 } }
+  - { title: 'Das nationale System der politischen Ökonomie', date: { year: 1841 } }
+image:
+  file: friedrich-list.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_List_1845_crop.jpg
+  license: public-domain
+  credit: Josef Kriehuber; Eigenes Foto einer Originallithographie
+relations:
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Turned against his free trade: it suits the nation that is already ahead.'
+    sources:
+      - 'Wikipedia, Friedrich List'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Came across his ideas in Pennsylvania and wrote for the American protectionists.'
+    sources:
+      - 'Wikipedia, Friedrich List'
+  - type: influenced_by
+    target: saint-simon
+    confidence: contested
+    note: 'Moved in Saint-Simonian circles in Paris in 1830; Hayek saw an influence there that nobody had looked into.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), pp. 247–248'

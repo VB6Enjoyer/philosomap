@@ -1,0 +1,37 @@
+id: adolphe-quetelet
+name: Adolphe Quetelet
+kind: scientist
+tier: 2
+born: { year: 1796 }
+died: { year: 1874 }
+origin: { place: 'Ghent', modern_country: Belgium, coordinates: { lat: 51.05, lon: 3.73 } }
+eras: [nineteenth-century]
+fields: [mathematics, psychology, philosophy-of-science]
+wikidata: Q20012
+summary: >-
+  Belgian astronomer who applied the curve that describes errors in measuring the stars to people:
+  their height, their marriages, their crimes. Year after year, he found, a country pays an almost
+  constant toll of murders. His 'average man' started modern social statistics, and Buckle, Marx
+  and Galton all used him. The body mass index goes back to him too.
+key_ideas:
+  - title: 'Social physics'
+    text: 'What looks like free choice in one person turns into regular figures in a million.'
+  - title: 'The average man'
+    text: 'The mean of a population is the type nature aims at, and the individuals scatter around it like shots around a target.'
+works:
+  - {
+      title: "Sur l'homme et le développement de ses facultés, ou Essai de physique sociale",
+      date: { year: 1835 },
+    }
+image:
+  file: adolphe-quetelet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adolphe_Qu%C3%A9telet_by_Joseph-Arnold_Demannez.jpg
+  license: public-domain
+  credit: Joseph-Arnold Demannez
+relations:
+  - type: influenced_by
+    target: saint-simon
+    confidence: contested
+    note: 'His ideas on social physics took shape after Saint-Simonians had lectured in Brussels, a link Hayek calls remarkable but unproved.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), p. 231'

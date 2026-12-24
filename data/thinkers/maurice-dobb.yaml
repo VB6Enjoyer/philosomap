@@ -1,0 +1,41 @@
+id: maurice-dobb
+name: Maurice Dobb
+kind: economist
+tier: 3
+born: { year: 1900 }
+died: { year: 1976 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, history, politics]
+wikidata: Q560942
+summary: >-
+  British economist at Cambridge and lifelong communist, who made Marxist economics respectable
+  enough to be argued with. He helped Sraffa to finish the edition of Ricardo. His book on the
+  origins of capitalism began a famous debate among historians.
+key_ideas:
+  - title: 'How feudalism ended'
+    text: 'It broke down from within, as lords squeezed their peasants too hard, and not because trade dissolved it from outside.'
+works:
+  - { title: 'Studies in the Development of Capitalism', date: { year: 1946 } }
+  - { title: 'Theories of Value and Distribution since Adam Smith', date: { year: 1973 } }
+relations:
+  - type: collaborated
+    target: piero-sraffa
+    confidence: documented
+    note: 'Joined Sraffa to finish the great edition of Ricardo.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 540–541'
+      - 'Jesús Huerta de Soto, Dinero, crédito bancario y ciclos económicos, pdf p. 279'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Kept Marxist economics alive in Cambridge for half a century.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 541'
+  - type: influenced_by
+    target: ricardo
+    confidence: documented
+    note: "Reads the classical economists as theorists of the surplus, in the light of Sraffa's edition."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 26'

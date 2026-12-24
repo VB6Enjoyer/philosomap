@@ -1,0 +1,47 @@
+id: antonio-escohotado
+name: Antonio Escohotado
+kind: philosopher
+tier: 3
+born: { year: 1941 }
+died: { year: 2021 }
+origin: { place: 'Madrid', modern_country: Spain, coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [contemporary]
+fields: [politics, history, ethics, philosophy-of-science]
+wikidata: Q8201210
+summary: >-
+  Spanish philosopher and translator who began on the radical left and in the counterculture. His
+  history of drugs shows prohibition to be recent and harmful. His last great work, on the enemies
+  of trade, traces communism from the early Christian sects to the twentieth century.
+key_ideas:
+  - title: 'A history of drugs'
+    text: 'Societies lived for millennia with every drug and few laws. The ban created the addict, the dealer and the adulterated dose.'
+  - title: 'The enemies of trade'
+    text: 'The dream of abolishing mine and thine is a religious one, and trade has done more for the poor than any of its prophets.'
+works:
+  - { title: 'Realidad y substancia', date: { year: 1985 } }
+  - { title: 'Historia general de las drogas', date: { year: 1989 } }
+  - { title: 'Los enemigos del comercio', date: { year: 2008 } }
+image:
+  file: antonio-escohotado.jpg
+  source: https://commons.wikimedia.org/wiki/File:Antonio_Escohotado.jpg
+  license: cc-by-sa-3.0
+  credit: Igor Gayarre Conde
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'His history of the enemies of commerce sets Marx in a line of men who took trade for theft.'
+    sources:
+      - 'Wikipedia, Antonio Escohotado'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "Wrote his thesis on Hegel's philosophy of religion."
+    sources:
+      - 'Wikipedia, Antonio Escohotado'
+  - type: collaborated
+    target: thomas-szasz
+    confidence: documented
+    note: 'Invited him to the summer courses on drugs and disobedience that broke records of attendance.'
+    sources:
+      - 'Wikipedia, Antonio Escohotado'

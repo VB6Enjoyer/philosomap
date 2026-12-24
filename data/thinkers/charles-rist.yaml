@@ -1,0 +1,33 @@
+id: charles-rist
+name: Charles Rist
+kind: economist
+tier: 3
+born: { year: 1874 }
+died: { year: 1955 }
+origin: { place: 'Prilly', modern_country: Switzerland, coordinates: { lat: 46.53, lon: 6.6 } }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q2960124
+summary: >-
+  French economist, deputy governor of the Bank of France when the franc was saved in 1926, and
+  adviser to Romania, Austria and Turkey. He wrote a history of theories of money that sided with
+  gold and against the tradition of John Law. In the occupied Paris of the war he kept a diary,
+  and one of his sons was killed in the Resistance.
+key_ideas:
+  - title: 'Money is not credit'
+    text: 'Notes and deposits are claims to money. To treat them as money itself is the old error of John Law.'
+works:
+  - { title: 'Histoire des doctrines économiques', date: { year: 1909 } }
+  - { title: 'Histoire des doctrines relatives au crédit et à la monnaie', date: { year: 1938 } }
+image:
+  file: charles-rist.png
+  source: https://commons.wikimedia.org/wiki/File:Charles_Rist_(1874%E2%80%931955).png
+  license: public-domain
+  credit: Underwood & Underwood (no individual credited)
+relations:
+  - type: critiqued
+    target: john-law
+    confidence: documented
+    note: 'Traced to him the error of taking credit for money.'
+    sources:
+      - 'Charles Rist, Histoire des doctrines relatives au crédit et à la monnaie (1938)'

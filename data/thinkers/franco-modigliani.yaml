@@ -1,0 +1,54 @@
+id: franco-modigliani
+name: Franco Modigliani
+kind: economist
+tier: 3
+born: { year: 1918 }
+died: { year: 2003 }
+origin: { place: 'Rome', modern_country: Italy, coordinates: { lat: 41.9, lon: 12.5 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q205850
+nobel:
+  won:
+    - { prize: economics, year: 1985 }
+summary: >-
+  Italian-American economist who fled Mussolini's racial laws and taught at MIT. He explained
+  saving by the span of a life, showed with Merton Miller when it does not matter how a firm
+  raises its money, and read Keynes as an economy in which wages do not fall.
+key_ideas:
+  - title: 'Life-cycle saving'
+    text: "People save in working years to spend when old, so a country's thrift depends on its growth and its ages, not on its wealth."
+works:
+  - { title: 'Liquidity Preference and the Theory of Interest and Money', date: { year: 1944 } }
+image:
+  file: franco-modigliani.jpg
+  source: https://commons.wikimedia.org/wiki/File:Franco_Modigliani.jpg
+  license: cc-by-sa-3.0
+  credit: Umofomia
+relations:
+  - type: influenced_by
+    target: john-hicks
+    confidence: documented
+    note: "His thesis extends Hicks's diagram of Keynes, and puts the blame on wages that will not fall."
+    sources:
+      - 'Wikipedia, Franco Modigliani'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 627–629'
+  - type: studied_under
+    target: abba-lerner
+    confidence: documented
+    note: 'Lerner was one of the two who guided his thesis.'
+    sources:
+      - 'Wikipedia, Franco Modigliani'
+  - type: debated
+    target: milton-friedman
+    confidence: documented
+    note: 'Fought for years over whether budgets or money move the economy.'
+    sources:
+      - 'Wikipedia, Franco Modigliani'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: "Built his work on saving and money within Keynes's theory."
+    sources:
+      - 'Wikipedia, Franco Modigliani'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 628'

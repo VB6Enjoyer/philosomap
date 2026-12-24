@@ -1,0 +1,40 @@
+id: roger-sherman
+name: Roger Sherman
+kind: statesman
+tier: 3
+born: { year: 1721 }
+died: { year: 1793 }
+origin:
+  {
+    place: 'Newton, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.34, lon: -71.21 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q354721
+summary: >-
+  Shoemaker who taught himself mathematics and law, and the only man to sign all four of the great
+  papers of the American founding. At the convention of 1787 he worked out the bargain that gave
+  people one house of Congress and states the other. He also hated paper money, and had written
+  against it as a young shopkeeper.
+key_ideas:
+  - title: 'Two houses, two principles'
+    text: 'Representatives by population, senators by state, so that neither large nor small states can rule alone.'
+  - title: 'Money must be measured'
+    text: 'Notes that lose value are a false measure, and paying a debt with them is fraud.'
+works:
+  - { title: 'A Caveat Against Injustice', date: { year: 1752 } }
+image:
+  file: roger-sherman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Roger_Sherman_1721-1793_by_Ralph_Earl.jpeg
+  license: public-domain
+  credit: Ralph Earl; Yale University Art Gallery
+relations:
+  - type: debated
+    target: james-madison
+    confidence: documented
+    note: 'Won an equal vote of the states in the Senate against him.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty, vol. 5: The New Republic (2019), pp. 149–160'
+      - 'Wikipedia, Roger Sherman'

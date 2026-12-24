@@ -1,0 +1,49 @@
+id: robert-heilbroner
+name: Robert Heilbroner
+kind: economist
+tier: 3
+born: { year: 1919 }
+died: { year: 2005 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics, history]
+wikidata: Q1144214
+summary: >-
+  American economist whose lives of the great economists have introduced millions of students to
+  the subject. A socialist for most of his life, he wrote after 1989 that Mises had been right
+  about central planning, while keeping his doubts about capitalism.
+key_ideas:
+  - title: 'Vision before analysis'
+    text: 'Every economic theory rests on a picture of society that comes before the calculations and guides them.'
+works:
+  - { title: 'The Worldly Philosophers', date: { year: 1953 } }
+  - { title: 'An Inquiry into the Human Prospect', date: { year: 1974 } }
+image:
+  file: robert-heilbroner.jpg
+  source: https://commons.wikimedia.org/wiki/File:1990s_Heilbroner.jpg
+  license: cc-by-sa-4.0
+  credit: The New School Archives
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Defends Marx in The Worldly Philosophers, where Skousen finds him given more room than Say or Bastiat.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf pp. 36, 215–216'
+  - type: influenced_by
+    target: thorstein-veblen
+    confidence: documented
+    note: 'Makes Veblen a hero of his book, and illustrates the robber barons with a story that McCloskey calls hard to credit.'
+    sources:
+      - 'Deirdre McCloskey, Las virtudes burguesas (Spanish edition of The Bourgeois Virtues), pdf p. 661'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'A socialist for nearly all his life, he granted in 1989 that Mises, Hayek and Friedman had been right to insist on the superiority of the market.'
+    sources:
+      - 'Wikipedia, Robert Heilbroner'

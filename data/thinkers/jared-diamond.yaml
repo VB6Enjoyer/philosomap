@@ -1,0 +1,37 @@
+id: jared-diamond
+name: Jared Diamond
+kind: scientist
+tier: 3
+born: { year: 1937 }
+origin:
+  {
+    place: 'Boston, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.36, lon: -71.06 },
+  }
+eras: [contemporary]
+fields: [history, natural-philosophy]
+wikidata: Q205772
+summary: >-
+  American physiologist and geographer who asked why Europeans conquered the Americas and not the
+  other way round. He found the answer in plants, animals and the shape of the continents, and
+  none in the peoples themselves. Anthropologists complain that he leaves out the choices of the
+  conquerors.
+key_ideas:
+  - title: 'Guns, germs and steel'
+    text: 'Lands with grain to sow and herds to tame had cities, writing, armies and epidemics first. The luck was in the geography.'
+works:
+  - { title: 'Guns, Germs, and Steel', date: { year: 1997 } }
+  - { title: 'Collapse', date: { year: 2005 } }
+image:
+  file: jared-diamond.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jared_Diamond_author_academic.jpg
+  license: cc-by-sa-4.0
+  credit: Kenneth Zirkel
+relations:
+  - type: collaborated
+    target: james-a-robinson
+    confidence: documented
+    note: 'Edited with him Natural Experiments of History. Robinson also argues, against Diamond, that institutions matter more than geography.'
+    sources:
+      - 'Wikipedia, Jared Diamond'

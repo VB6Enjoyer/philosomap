@@ -1,0 +1,42 @@
+id: richard-r-nelson
+name: Richard R. Nelson
+kind: economist
+tier: 3
+born: { year: 1930 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q930539
+summary: >-
+  American economist who thought that the textbook firm, which knows all its choices and picks the
+  best, cannot explain how industries change. With Sidney Winter he put in its place firms that
+  follow habits, search nearby when things go badly, and live or die by what they find. With
+  Robert Merges he argued that broad patents on early inventions slow down those who would improve
+  them.
+key_ideas:
+  - title: 'Routines as genes'
+    text: 'What a firm can do is stored in its habits. Markets select among them, and profitable habits spread.'
+  - title: 'Basic research as a common good'
+    text: 'A firm cannot foresee what fundamental knowledge will be good for or who will use it, so markets pay for too little of it.'
+works:
+  - { title: 'The Simple Economics of Basic Scientific Research', date: { year: 1959 } }
+  - { title: 'An Evolutionary Theory of Economic Change', date: { year: 1982 } }
+relations:
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Called his own theory of firms Schumpeterian: competition is about new things, not only prices.'
+    sources:
+      - 'Richard R. Nelson and Sidney G. Winter, An Evolutionary Theory of Economic Change (1982)'
+  - type: influenced_by
+    target: herbert-simon
+    confidence: documented
+    note: 'Took from him the firm that looks for something good enough because it cannot know the best.'
+    sources:
+      - 'Richard R. Nelson and Sidney G. Winter, An Evolutionary Theory of Economic Change (1982)'

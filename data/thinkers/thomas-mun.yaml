@@ -1,0 +1,34 @@
+id: thomas-mun
+name: Thomas Mun
+kind: economist
+tier: 3
+born: { year: 1571 }
+died: { year: 1641 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [economics]
+wikidata: Q505697
+summary: >-
+  London merchant and director of the East India Company, accused of shipping silver out of the
+  kingdom. He answered that coin sent abroad to buy goods for resale comes back with a profit, so
+  what matters is the balance of the country's whole trade.
+key_ideas:
+  - title: 'The balance of trade'
+    text: 'Sell more to strangers each year than we use of theirs. Exchange rates and laws against exporting coin are only effects or hindrances.'
+works:
+  - { title: 'A Discourse of Trade from England unto the East-Indies', date: { year: 1621 } }
+  - { title: "England's Treasure by Forraign Trade", date: { year: 1664 } }
+relations:
+  - type: critiqued
+    target: gerard-de-malynes
+    confidence: documented
+    note: 'Answered Malynes that goods and not bankers move the exchanges, and opposed a fixed rate.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 69'
+      - 'Wikipedia, Thomas Mun'
+  - type: influenced_by
+    target: antonio-serra
+    confidence: contested
+    note: "May have known Serra's book, whose argument his own resembles."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 68'

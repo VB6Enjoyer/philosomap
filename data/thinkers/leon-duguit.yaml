@@ -1,0 +1,35 @@
+id: leon-duguit
+name: Léon Duguit
+kind: philosopher
+tier: 3
+born: { year: 1859 }
+died: { year: 1928 }
+origin: { place: 'Libourne', modern_country: France, coordinates: { lat: 44.92, lon: -0.24 } }
+eras: [nineteenth-century, contemporary]
+fields: [law, politics]
+wikidata: Q1195383
+summary: >-
+  French professor of public law in Bordeaux who did without the sovereignty of the state and the
+  natural rights of the individual alike. People depend on one another, he held after Durkheim,
+  and law grows out of that fact. The state is there to run public services, and it is bound by
+  law like anybody else.
+key_ideas:
+  - title: 'Solidarity as the source of law'
+    text: 'People need each other because they are alike and because they do different work. The rules that keep this going are law, whether or not a state has written them.'
+  - title: 'Property as a function'
+    text: 'An owner holds property not as an absolute right but as a task to be carried out for society.'
+works:
+  - { title: "L'État, le droit objectif et la loi positive", date: { year: 1901 } }
+  - { title: 'Les transformations du droit public', date: { year: 1913 } }
+image:
+  file: leon-duguit.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_de_L%C3%A9on_Duguit.jpg
+  license: cc-by-sa-4.0
+  credit: Auteur inconnu; Archives
+relations:
+  - type: influenced_by
+    target: emile-durkheim
+    confidence: documented
+    note: 'Was his colleague in Bordeaux and built his theory of law on the fact of social solidarity.'
+    sources:
+      - 'Wikipedia, Léon Duguit'

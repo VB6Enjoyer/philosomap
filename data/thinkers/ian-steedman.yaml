@@ -1,0 +1,31 @@
+id: ian-steedman
+name: Ian Steedman
+kind: economist
+tier: 4
+born: { year: 1941 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1655637
+summary: >-
+  British economist who used Sraffa's equations to argue that Marx's prices and profits can be
+  worked out without speaking of labour values at all. Other Marxists have answered him ever
+  since.
+key_ideas:
+  - title: 'Marx without values'
+    text: 'Know the methods of production and the real wage, and the rate of profit follows. Adding up hours of labour is a detour.'
+works:
+  - { title: 'Marx after Sraffa', date: { year: 1977 } }
+relations:
+  - type: influenced_by
+    target: piero-sraffa
+    confidence: documented
+    note: "Used Sraffa's equations to argue that Marx's values are not needed to explain profit."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 360–361, 603'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Holds that prices and profits can be worked out without the labour theory of value.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 360–361'

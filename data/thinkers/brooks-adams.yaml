@@ -1,0 +1,47 @@
+id: brooks-adams
+name: Brooks Adams
+kind: writer
+tier: 3
+born: { year: 1848 }
+died: { year: 1927 }
+origin:
+  {
+    place: 'Quincy, Massachusetts',
+    modern_country: United States,
+    coordinates: { lat: 42.25, lon: -71.0 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [history, economics, politics]
+wikidata: Q929695
+summary: >-
+  American historian, the youngest brother of Henry Adams, who read history as a chain of centres
+  of trade, each rising and then rotting. London was finished, he wrote around 1900, and the seat
+  of empire was moving to America, which had better seize markets and arm itself. Theodore
+  Roosevelt was a friend and reviewed him.
+key_ideas:
+  - title: 'Two kinds of people in turn'
+    text: 'Ages of fear are led by priests and soldiers. As societies concentrate they pass to greed, usurers and peasants without land.'
+  - title: 'The centre moves'
+    text: 'Power follows trade routes and metals from Babylon westward to New York.'
+works:
+  - { title: 'The Law of Civilization and Decay', date: { year: 1895 } }
+  - { title: "America's Economic Supremacy", date: { year: 1900 } }
+  - { title: 'The New Empire', date: { year: 1902 } }
+image:
+  file: brooks-adams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Brooks_Adams,_c._1910.jpg
+  license: public-domain
+  credit: Unknown author; National Park Services
+relations:
+  - type: collaborated
+    target: henry-adams
+    confidence: documented
+    note: 'Argued over the laws of history with his older brother, who read the manuscript of The Law of Civilization and Decay and was changed by it.'
+    sources:
+      - 'Wikipedia, Brooks Adams'
+  - type: collaborated
+    target: theodore-roosevelt
+    confidence: documented
+    note: 'Was a friend who discussed empire with him and whose book Roosevelt reviewed.'
+    sources:
+      - 'Theodore Roosevelt, review of The Law of Civilization and Decay, The Forum (1897)'

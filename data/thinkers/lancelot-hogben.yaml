@@ -1,0 +1,36 @@
+id: lancelot-hogben
+name: Lancelot Hogben
+kind: scientist
+tier: 3
+born: { year: 1895 }
+died: { year: 1975 }
+origin:
+  {
+    place: 'Southsea, Portsmouth',
+    modern_country: United Kingdom,
+    coordinates: { lat: 50.79, lon: -1.09 },
+  }
+eras: [contemporary]
+fields: [natural-philosophy, mathematics, politics]
+wikidata: Q562117
+summary: >-
+  English zoologist, a socialist and a conscientious objector in the First World War, who attacked
+  eugenics for its bad genetics. In hospital he wrote Mathematics for the Million, which sold in
+  hundreds of thousands. At the London School of Economics he called what his colleagues in
+  economics taught medieval rubbish, and Hayek took him as a model of the planning scientist.
+key_ideas:
+  - title: 'Heredity with environment'
+    text: 'Genes and surroundings act together, so it makes no sense to ask what share of intelligence is due to each.'
+  - title: 'Science for citizens'
+    text: 'Mathematics is a language for everyday use, and people who cannot read it are at the mercy of those who can.'
+works:
+  - { title: 'Genetic Principles in Medicine and Social Science', date: { year: 1931 } }
+  - { title: 'Mathematics for the Million', date: { year: 1936 } }
+  - { title: 'Science for the Citizen', date: { year: 1938 } }
+relations:
+  - type: critiqued
+    target: ronald-fisher
+    confidence: documented
+    note: 'Fought his eugenics: nature and upbringing work together and cannot be added up as separate shares.'
+    sources:
+      - 'Wikipedia, Lancelot Hogben'

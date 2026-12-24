@@ -1,0 +1,55 @@
+id: luigi-pasinetti
+name: Luigi Pasinetti
+kind: economist
+tier: 3
+born: { year: 1930 }
+died: { year: 2023 }
+origin: { place: 'Zanica', modern_country: Italy, coordinates: { lat: 45.64, lon: 9.69 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q1374683
+summary: >-
+  Italian economist, the heir of Sraffa and the Cambridge Keynesians, who taught at Cambridge and
+  Milan. He corrected Kaldor's theory of distribution, fought the American economists over the
+  meaning of capital, and described growth as constant change in what people want and make.
+key_ideas:
+  - title: 'The Cambridge equation'
+    text: 'In the long run the rate of profit depends on growth and on the thrift of capitalists. What workers save does not alter it.'
+works:
+  - {
+      title: 'Rate of Profit and Income Distribution in Relation to the Rate of Economic Growth',
+      date: { year: 1962 },
+    }
+  - { title: 'Structural Change and Economic Growth', date: { year: 1981 } }
+image:
+  file: luigi-pasinetti.png
+  source: https://commons.wikimedia.org/wiki/File:Luigi_L._Pasinetti.png
+  license: cc-by-sa-3.0
+  credit: Javier López Bernardo
+relations:
+  - type: influenced_by
+    target: nicholas-kaldor
+    confidence: documented
+    note: "Corrected and extended Kaldor's theory of how saving divides income between wages and profits."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 541–543'
+      - 'Wikipedia, Luigi Pasinetti'
+  - type: influenced_by
+    target: piero-sraffa
+    confidence: documented
+    note: "Drawn to Cambridge by Sraffa's work, he built on it a theory of growth and structure."
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf pp. 543, 603–606'
+  - type: studied_under
+    target: richard-kahn
+    confidence: documented
+    note: 'It was Kahn who called him to Cambridge.'
+    sources:
+      - 'Wikipedia, Luigi Pasinetti'
+  - type: debated
+    target: paul-samuelson
+    confidence: documented
+    note: 'Showed in 1966 that Samuelson and his pupils were wrong to deny that a technique could come back as interest falls.'
+    sources:
+      - 'Wikipedia, Luigi Pasinetti'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 542'

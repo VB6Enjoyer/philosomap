@@ -1,0 +1,25 @@
+id: adam-back
+name: Adam Back
+kind: scientist
+tier: 4
+born: { year: 1970 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [contemporary]
+schools: [cypherpunk]
+fields: [mathematics, economics]
+wikidata: Q348671
+summary: >-
+  British cryptographer and cypherpunk who in 1997 devised hashcash, a stamp paid in computing
+  work, to make spam costly. The same trick lets bitcoin decide who writes the next page of its
+  books, and its anonymous author wrote to him before publishing. He later founded a company that
+  builds on bitcoin. A newspaper inquiry suggested that he is that author; he denies it.
+key_ideas:
+  - title: 'Proof of work'
+    text: 'A puzzle that is hard to solve and easy to check makes a sender pay with effort, with no bank or postmaster in between.'
+works:
+  - { title: 'Hashcash: A Denial of Service Counter-Measure', date: { year: 2002 } }
+image:
+  file: adam-back.webp
+  source: https://commons.wikimedia.org/wiki/File:Portrait_Adam_Back_photographe_Alexandre_Sitter.webp
+  license: cc-by-sa-4.0
+  credit: Alexleso75

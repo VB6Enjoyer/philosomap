@@ -1,0 +1,38 @@
+id: ludwig-erhard
+name: Ludwig Erhard
+kind: statesman
+tier: 3
+born: { year: 1897 }
+died: { year: 1977 }
+origin: { place: 'Fürth', modern_country: Germany, coordinates: { lat: 49.48, lon: 10.99 } }
+eras: [contemporary]
+schools: [ordoliberal]
+fields: [economics, politics]
+wikidata: Q2496
+summary: >-
+  German economist and politician who in 1948 ended rationing and most price controls overnight,
+  along with the reform of the currency, against the wish of the occupying armies. He was minister
+  of the economy through the recovery that followed, and then chancellor from 1963 to 1966.
+key_ideas:
+  - title: 'Prosperity for all'
+    text: 'Competition is the best social policy. It spreads cheap goods to those whom no cartel or ministry would have served.'
+works:
+  - { title: 'Wohlstand für alle', date: { year: 1957 } }
+image:
+  file: ludwig-erhard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F004204-0003,_Ludwig_Erhard_mit_seinem_Buch.jpg
+  license: cc-by-sa-3.0-de
+  credit: Adrian, Doris
+relations:
+  - type: collaborated
+    target: wilhelm-ropke
+    confidence: documented
+    note: 'Röpke advised him and defended his reform of 1948.'
+    sources:
+      - 'Wikipedia, Wilhelm Röpke'
+  - type: studied_under
+    target: oppenheimer
+    confidence: documented
+    note: 'Wrote his thesis under him in the 1920s, and took from him the fight against monopolies.'
+    sources:
+      - 'Wikipedia, Ludwig Erhard'

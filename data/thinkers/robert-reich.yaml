@@ -1,0 +1,39 @@
+id: robert-reich
+name: Robert Reich
+kind: economist
+tier: 3
+born: { year: 1946 }
+origin:
+  {
+    place: 'Scranton, Pennsylvania',
+    modern_country: United States,
+    coordinates: { lat: 41.41, lon: -75.66 },
+  }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q718828
+summary: >-
+  American political economist who served as Bill Clinton's secretary of labour, friends since
+  they sailed to Oxford on the same ship. He argued that a country is as rich as the skills of its
+  people, and later that these are not enough when large companies write the rules. He now
+  explains inequality in short films and drawings.
+key_ideas:
+  - title: 'The work of nations'
+    text: 'Capital and companies cross borders, workers do not, so a nation should invest in them.'
+  - title: 'Markets have makers'
+    text: 'There is no choice between market and government: governments write the rules, and the question is for whom.'
+works:
+  - { title: 'The Work of Nations', date: { year: 1991 } }
+  - { title: 'Saving Capitalism', date: { year: 2015 } }
+image:
+  file: robert-reich.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Reich_Cropped_2026.jpg
+  license: cc-by-sa-4.0
+  credit: Cmichel67
+relations:
+  - type: influenced_by
+    target: john-kenneth-galbraith
+    confidence: documented
+    note: 'Knew him as an older friend and takes from him the idea of powers that balance each other.'
+    sources:
+      - 'Robert Reich, Saving Capitalism (2015)'

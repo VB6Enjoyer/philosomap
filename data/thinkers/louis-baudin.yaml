@@ -1,0 +1,33 @@
+id: louis-baudin
+name: Louis Baudin
+kind: economist
+tier: 4
+born: { year: 1887 }
+died: { year: 1964 }
+origin: { place: 'Brussels', modern_country: Belgium, coordinates: { lat: 50.85, lon: 4.35 } }
+eras: [contemporary]
+fields: [economics, history, law]
+wikidata: Q3261191
+summary: >-
+  French economist and jurist, a severely wounded veteran of the First World War, who called the
+  Inca empire a socialist one and meant it as a warning. He took part in the Lippmann meeting of
+  1938 and afterwards recorded what the new liberalism had agreed on there.
+key_ideas:
+  - title: 'A new liberalism'
+    text: 'The old liberal state was distrusted and kept weak. The new one is strong, writes the rules of the market and still respects the individual.'
+works:
+  - { title: "L'Empire socialiste des Inka", date: { year: 1928 } }
+  - { title: "L'Aube d'un nouveau libéralisme", date: { year: 1953 } }
+relations:
+  - type: collaborated
+    target: louis-rougier
+    confidence: documented
+    note: 'Took part in the meeting that Rougier called in 1938 and wrote down the points on which it agreed.'
+    sources:
+      - 'María Eugenia Romero Sotelo, Los orígenes del neoliberalismo en México, pdf pp. 31–32'
+  - type: influenced_by
+    target: walter-lippmann
+    confidence: documented
+    note: "The meeting on Lippmann's book gave him the programme of his Aube d'un nouveau libéralisme."
+    sources:
+      - 'María Eugenia Romero Sotelo, Los orígenes del neoliberalismo en México, pdf pp. 31–33'

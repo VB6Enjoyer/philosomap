@@ -1,0 +1,48 @@
+id: william-cobbett
+name: William Cobbett
+kind: writer
+tier: 2
+born: { year: 1763 }
+died: { year: 1835 }
+origin: { place: 'Farnham', modern_country: United Kingdom, coordinates: { lat: 51.21, lon: -0.8 } }
+eras: [early-modern, nineteenth-century]
+fields: [economics, politics]
+wikidata: Q2141938
+summary: >-
+  English farmer's son, soldier and journalist whose cheap weekly paper was the voice of country
+  workers for thirty years. He raged against paper money, stockbrokers, the poor law and the great
+  city he called the Wen, and rode through the southern counties to see the villages for himself.
+  He also wrote with hatred about Jews, and mocked the campaign to free the slaves.
+key_ideas:
+  - title: 'Paper against gold'
+    text: 'Paper money and public debt move wealth from those who plough to those who lend.'
+  - title: 'The old cottage'
+    text: 'A labourer once had bread, bacon and beer from his own garden, and a good government is one that gives these back.'
+works:
+  - { title: 'Paper Against Gold', date: { year: 1815 } }
+  - { title: 'Rural Rides', date: { year: 1830 } }
+image:
+  file: william-cobbett.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Cobbett.JPG
+  license: public-domain
+  credit: Possibly George Cooke
+relations:
+  - type: critiqued
+    target: william-wilberforce
+    confidence: documented
+    note: 'Accused him of weeping for slaves abroad while English workers starved.'
+    sources:
+      - 'Wikipedia, William Wilberforce'
+  - type: critiqued
+    target: malthus
+    confidence: documented
+    note: 'Called his doctrine a slander on the poor.'
+    sources:
+      - 'Wikipedia, William Cobbett'
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Slandered him while he lived, then changed his mind and dug up his bones to bring them home to England.'
+    sources:
+      - 'Wikipedia, William Cobbett'
+      - "George Spater, William Cobbett: The Poor Man's Friend (1982)"

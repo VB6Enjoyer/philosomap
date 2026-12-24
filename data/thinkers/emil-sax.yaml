@@ -1,0 +1,30 @@
+id: emil-sax
+name: Emil Sax
+kind: economist
+tier: 4
+born: { year: 1845 }
+died: { year: 1927 }
+origin:
+  { place: 'Javorník', modern_country: Czech Republic, coordinates: { lat: 50.39, lon: 17.0 } }
+eras: [nineteenth-century, contemporary]
+schools: [austrian-school]
+fields: [economics]
+wikidata: Q85337
+summary: >-
+  Austrian economist who wrote the first large theory of transport, on roads, canals and railways,
+  and taught in Prague. He then carried the new theory of marginal value over to the state: a tax,
+  too, must be weighed against the wants it leaves unmet.
+key_ideas:
+  - title: 'Taxes at the margin'
+    text: 'Money spent by the state is worth taking only if it serves wants more urgent than those the taxpayer gives up.'
+works:
+  - { title: 'Die Verkehrsmittel in Volks- und Staatswirtschaft', date: { year: 1878 } }
+  - { title: 'Grundlegung der theoretischen Staatswirtschaft', date: { year: 1887 } }
+relations:
+  - type: influenced_by
+    target: carl-menger
+    confidence: scholarly
+    note: 'Carried his theory of value over to taxes and public spending.'
+    sources:
+      - 'Ludwig von Mises, The Clash of Group Interests and Other Essays (1978), p. 23'
+      - 'F. A. Hayek, "Carl Menger", Economica 1 (1934)'

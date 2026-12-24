@@ -1,0 +1,36 @@
+id: arthur-burns
+name: Arthur F. Burns
+kind: economist
+tier: 3
+born: { year: 1904 }
+died: { year: 1987 }
+origin:
+  {
+    place: 'Stanislau (now Ivano-Frankivsk)',
+    modern_country: Ukraine,
+    coordinates: { lat: 48.92, lon: 24.71 },
+  }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q284230
+summary: >-
+  Austrian-born American economist who measured the business cycle with Wesley Mitchell and taught
+  the young Milton Friedman. As head of the Federal Reserve under Nixon he let money grow in an
+  election year, and the inflation of the 1970s is often laid at his door.
+key_ideas:
+  - title: 'Measure first'
+    text: 'Compare many cycles in many series before giving a theory of any of them.'
+works:
+  - { title: 'Measuring Business Cycles, with Wesley C. Mitchell', date: { year: 1946 } }
+image:
+  file: arthur-burns.jpg
+  source: https://commons.wikimedia.org/wiki/File:ArthurBurns_USArmyPhoto_1955.jpg
+  license: public-domain
+  credit: Oscar Porter, U.S. Army Photograph
+relations:
+  - type: studied_under
+    target: wesley-clair-mitchell
+    confidence: documented
+    note: 'Pupil and then partner of Mitchell in measuring business cycles.'
+    sources:
+      - 'Mark Skousen, La formación de la teoría económica moderna (Spanish edition of The Making of Modern Economics), pdf pp. 353–354'

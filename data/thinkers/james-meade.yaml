@@ -1,0 +1,31 @@
+id: james-meade
+name: James Meade
+kind: economist
+tier: 3
+born: { year: 1907 }
+died: { year: 1995 }
+origin:
+  { place: 'Swanage', modern_country: United Kingdom, coordinates: { lat: 50.61, lon: -1.96 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q235843
+nobel:
+  won:
+    - { prize: economics, year: 1977 }
+summary: >-
+  English economist, one of the young group round Keynes, who built Britain's first national
+  accounts with Richard Stone and shared the Nobel prize with Ohlin. He wanted a society in which
+  property is spread so widely that everybody lives partly from it.
+key_ideas:
+  - title: 'Property-owning democracy'
+    text: 'Taxing income treats the symptom. Spread the ownership of capital, and equality no longer depends on wages alone.'
+works:
+  - { title: 'The Balance of Payments', date: { year: 1951 } }
+  - { title: 'Efficiency, Equality and the Ownership of Property', date: { year: 1964 } }
+relations:
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'One of the young circle in Cambridge who argued through the General Theory with Keynes as it was written.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 519'

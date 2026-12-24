@@ -1,0 +1,33 @@
+id: arthur-young
+name: Arthur Young
+kind: writer
+tier: 3
+born: { year: 1741 }
+died: { year: 1820 }
+origin: { place: 'London', modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern, nineteenth-century]
+fields: [economics, politics]
+wikidata: Q561670
+summary: >-
+  English farmer who failed at farming and became the most famous writer on it. He travelled
+  through France on horseback in the very years when the Revolution broke out and noted prices,
+  crops and the misery of the peasants. At first he welcomed the Revolution; by 1793 he was
+  warning his countrymen against its example.
+key_ideas:
+  - title: 'The magic of property'
+    text: "Give someone the secure possession of a bleak rock and they will turn it into a garden. Give them a nine years' lease of a garden and they will turn it into a desert."
+works:
+  - { title: 'Political Arithmetic', date: { year: 1774 } }
+  - { title: 'Travels in France', date: { year: 1792 } }
+image:
+  file: arthur-young.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Young_(1741-1820).jpg
+  license: public-domain
+  credit: John Russell
+relations:
+  - type: influenced_by
+    target: cantillon
+    confidence: scholarly
+    note: 'Used him in his Political Arithmetic, one of the last writers to do so for a century.'
+    sources:
+      - 'F. A. Hayek, The Trend of Economic Thinking, ed. W. W. Bartley III and Stephen Kresge (1991), p. 256'

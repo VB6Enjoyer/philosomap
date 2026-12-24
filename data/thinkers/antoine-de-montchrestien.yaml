@@ -1,0 +1,34 @@
+id: antoine-de-montchrestien
+name: Antoine de Montchrestien
+kind: economist
+tier: 4
+born: { year: 1575 }
+died: { year: 1621 }
+origin: { place: 'Falaise', modern_country: France, coordinates: { lat: 48.89, lon: -0.2 } }
+eras: [renaissance, early-modern]
+fields: [economics, politics, literature]
+wikidata: Q587273
+summary: >-
+  French playwright, duellist and ironmaster whose treatise of 1615 was the first book with
+  political economy in its title. It asks the king to look after trade as he looks after war, and
+  to protect native work from foreigners. He died in a Huguenot rising.
+key_ideas:
+  - title: "One man's gain"
+    text: 'He repeats the old maxim that nobody loses without another gaining, and concludes that trade with foreigners is a contest.'
+works:
+  - { title: "Traicté de l'œconomie politique", date: { year: 1615 } }
+relations:
+  - type: influenced_by
+    target: bodin
+    confidence: documented
+    note: 'Drew his treatise chiefly from the works of Bodin.'
+    sources:
+      - 'Wikipedia, Antoine de Montchrestien'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 38'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Denied that politics can be kept apart from the business of getting wealth, as Aristotle had wished.'
+    sources:
+      - 'Wikipedia, Antoine de Montchrestien'
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 38'

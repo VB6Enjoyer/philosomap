@@ -1,0 +1,36 @@
+id: reinhart-koselleck
+name: Reinhart Koselleck
+kind: writer
+tier: 3
+born: { year: 1923 }
+died: { year: 2006 }
+origin: { place: 'Görlitz', modern_country: Germany, coordinates: { lat: 51.15, lon: 14.98 } }
+eras: [contemporary]
+fields: [history, politics, philosophy-of-language]
+wikidata: Q61271
+summary: >-
+  German historian who turned the study of political words into a field of its own. Shaped by the
+  war in Russia and by a Soviet camp, he distrusted every philosophy that claims to know where
+  history is going.
+key_ideas:
+  - title: 'Concepts as history'
+    text: 'Between 1750 and 1850 words such as state, revolution and history itself took their modern meaning and began to point to the future.'
+  - title: 'Experience and expectation'
+    text: 'Modern times begin when what people hope for no longer resembles what they have lived.'
+works:
+  - { title: 'Kritik und Krise', date: { year: 1959 } }
+  - { title: 'Vergangene Zukunft', date: { year: 1979 } }
+relations:
+  - type: collaborated
+    target: otto-brunner
+    confidence: documented
+    note: 'Edited with him and Werner Conze the dictionary of basic historical concepts.'
+    sources:
+      - 'Nicola Matteucci, El Estado moderno (Spanish edition of Lo Stato moderno), pdf p. 14'
+      - 'Wikipedia, Reinhart Koselleck'
+  - type: influenced_by
+    target: carl-schmitt
+    confidence: documented
+    note: "His thesis, Critique and Crisis, follows Schmitt's reading of Hobbes closely."
+    sources:
+      - 'Wikipedia, Reinhart Koselleck'

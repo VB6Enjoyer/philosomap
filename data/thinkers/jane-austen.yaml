@@ -1,0 +1,35 @@
+id: jane-austen
+name: Jane Austen
+kind: writer
+tier: 2
+born: { year: 1775 }
+died: { year: 1817 }
+origin:
+  { place: 'Steventon', modern_country: United Kingdom, coordinates: { lat: 51.23, lon: -1.22 } }
+eras: [early-modern, nineteenth-century]
+fields: [literature, ethics]
+wikidata: Q36322
+summary: >-
+  English novelist of courtship among the country gentry, where a marriage is also a contract
+  about income. With irony and close attention she shows people deceiving themselves, and learning
+  to judge others and themselves more justly.
+key_ideas:
+  - title: 'Moral education'
+    text: 'Her heroines do not need new principles. They need to see how vanity and hope have bent their use of the ones they have.'
+works:
+  - { title: 'Sense and Sensibility', date: { year: 1811 } }
+  - { title: 'Pride and Prejudice', date: { year: 1813 } }
+  - { title: 'Emma', date: { year: 1815 } }
+  - { title: 'Persuasion', date: { year: 1817 } }
+image:
+  file: jane-austen.jpg
+  source: https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg
+  license: public-domain
+  credit: Cassandra Austen
+relations:
+  - type: influenced_by
+    target: samuel-johnson
+    confidence: documented
+    note: "Followed Johnson's advice to write of life as it is, in a way that may excite mirth."
+    sources:
+      - 'Wikipedia, Jane Austen'

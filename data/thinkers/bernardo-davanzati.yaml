@@ -1,0 +1,38 @@
+id: bernardo-davanzati
+name: Bernardo Davanzati
+kind: economist
+tier: 4
+born: { year: 1529 }
+died: { year: 1606 }
+origin: { place: 'Florence', modern_country: Italy, coordinates: { lat: 43.77, lon: 11.26 } }
+eras: [renaissance]
+fields: [economics, history]
+wikidata: Q2737973
+summary: >-
+  Florentine merchant and man of letters, admired for a translation of Tacitus as terse as the
+  original. In a lecture on coins he explains value by need and rarity: a rat was sold for a great
+  price in a besieged town, and was cheap at that, since the buyer lived and the seller starved.
+key_ideas:
+  - title: 'All the gold for all the goods'
+    text: 'Everything that people want and make is worth, by common consent, all the metal in circulation, and each thing its share of it.'
+works:
+  - { title: 'Notizia dei cambi', date: { year: 1582 } }
+  - { title: 'Lezione delle monete', date: { year: 1588 } }
+image:
+  file: bernardo-davanzati.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernardo_Davanzati_Allori.jpg
+  license: public-domain
+  credit: Cristofano Allori; Ashmolean Museum site
+relations:
+  - type: influenced_by
+    target: thomas-gresham
+    confidence: scholarly
+    note: 'Followed Gresham in explaining the exchanges by the metal in the coins.'
+    sources:
+      - 'Alessandro Roncaglia, La riqueza de las ideas (Spanish edition of The Wealth of Ideas), pdf p. 67'
+  - type: influenced_by
+    target: azpilcueta
+    confidence: scholarly
+    note: 'Grice-Hutchinson finds him in debt to the Spanish schoolmen on money and exchange.'
+    sources:
+      - 'Marjorie Grice-Hutchinson, The School of Salamanca (1952), pdf p. 62'

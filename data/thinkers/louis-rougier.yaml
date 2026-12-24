@@ -1,0 +1,41 @@
+id: louis-rougier
+name: Louis Rougier
+kind: philosopher
+tier: 3
+born: { year: 1889 }
+died: { year: 1982 }
+origin: { place: 'Lyon', modern_country: France, coordinates: { lat: 45.76, lon: 4.84 } }
+eras: [contemporary]
+fields: [epistemology, logic, politics, philosophy-of-religion]
+wikidata: Q446301
+summary: >-
+  French philosopher, the only one of his country close to the Vienna Circle, who called the
+  meeting of liberals around Walter Lippmann in Paris in 1938. He went to London for Pétain in
+  1940 and defended the Vichy regime after the war. In old age he wrote for the pagan far right of
+  the Nouvelle Droite.
+key_ideas:
+  - title: 'The highway code'
+    text: 'Old liberals would let cars drive as they like, and planners would give each its route. A liberal state writes the rules of the road.'
+works:
+  - { title: 'Les paralogismes du rationalisme', date: { year: 1920 } }
+  - { title: 'Les mystiques économiques', date: { year: 1938 } }
+relations:
+  - type: influenced_by
+    target: walter-lippmann
+    confidence: documented
+    note: "Called the meeting of August 1938 in Paris around Lippmann's The Good Society."
+    sources:
+      - 'María Eugenia Romero Sotelo, Los orígenes del neoliberalismo en México, pdf pp. 30–31'
+      - 'Wikipedia, Louis Rougier'
+  - type: collaborated
+    target: raymond-aron
+    confidence: documented
+    note: 'Aron served as secretary of the Lippmann meeting.'
+    sources:
+      - 'María Eugenia Romero Sotelo, Los orígenes del neoliberalismo en México, pdf p. 31'
+  - type: collaborated
+    target: mises
+    confidence: documented
+    note: 'Both were on the list for the institute that Mises planned to open in Mexico in 1943.'
+    sources:
+      - 'María Eugenia Romero Sotelo, Los orígenes del neoliberalismo en México, pdf pp. 77–78'

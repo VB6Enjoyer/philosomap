@@ -1,0 +1,50 @@
+id: armen-alchian
+name: Armen Alchian
+kind: economist
+tier: 3
+born: { year: 1914 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'Fresno, California',
+    modern_country: United States,
+    coordinates: { lat: 36.74, lon: -119.79 },
+  }
+eras: [contemporary]
+fields: [economics, law]
+wikidata: Q240448
+summary: >-
+  American economist who made his department in Los Angeles a school of its own, built on property
+  rights. He explained why firms exist, why resources stand idle and why profit survives, almost
+  without equations.
+key_ideas:
+  - title: 'Survival instead of maximising'
+    text: 'Firms need not know what they do. The market keeps those that happened to act as if they did.'
+  - title: 'Property rights'
+    text: 'An owner bears the consequences of use, so to change who owns a thing is to change how it is used.'
+works:
+  - { title: 'Uncertainty, Evolution, and Economic Theory', date: { year: 1950 } }
+  - {
+      title: 'Production, Information Costs, and Economic Organization, with Harold Demsetz',
+      date: { year: 1972 },
+    }
+relations:
+  - type: collaborated
+    target: harold-demsetz
+    confidence: documented
+    note: 'Wrote with him on the firm as a team, in 1972, and founded with him the economics of property rights at Los Angeles.'
+    sources:
+      - 'Wikipedia, Armen Alchian'
+      - 'Ricardo Manuel Rojas, Nociones de análisis económico del derecho privado, pdf p. 69'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Shared his view of prices as knowledge and interviewed him at length in 1978.'
+    sources:
+      - 'Wikipedia, Armen Alchian'
+  - type: influenced_by
+    target: mises
+    confidence: documented
+    note: 'Human Action was among the books that marked him.'
+    sources:
+      - 'Wikipedia, Armen Alchian'

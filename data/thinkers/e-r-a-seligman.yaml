@@ -1,0 +1,41 @@
+id: e-r-a-seligman
+name: E. R. A. Seligman
+alt_names: ['Edwin Robert Anderson Seligman']
+kind: economist
+tier: 3
+born: { year: 1861 }
+died: { year: 1939 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: United States,
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [economics, history]
+wikidata: Q2743673
+summary: >-
+  American economist from a banking family who taught at Columbia for nearly half a century and
+  became the leading authority on taxes. He argued for a progressive income tax and lived to see
+  one adopted. His essay on the economic reading of history, which took from Marx what a liberal
+  could use, was read by Charles Beard, and Ambedkar was among his students.
+key_ideas:
+  - title: 'Ability to pay'
+    text: 'Taxes should follow what a person can afford and not what he gets from the state.'
+  - title: 'Economics in history'
+    text: 'Ways of making a living shape politics and law in the long run, which does not commit anyone to socialism.'
+works:
+  - { title: 'The Economic Interpretation of History', date: { year: 1902 } }
+  - { title: 'The Income Tax', date: { year: 1911 } }
+image:
+  file: e-r-a-seligman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edwin_Robert_Anderson_Seligman,_1910.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Took over the economic reading of history while leaving socialism aside.'
+    sources:
+      - 'E. R. A. Seligman, The Economic Interpretation of History (1902)'

@@ -1,0 +1,39 @@
+id: stephen-breyer
+name: Stephen Breyer
+kind: philosopher
+tier: 3
+born: { year: 1938 }
+origin:
+  {
+    place: 'San Francisco',
+    modern_country: United States,
+    coordinates: { lat: 37.77, lon: -122.42 },
+  }
+eras: [contemporary]
+fields: [law, politics]
+wikidata: Q11124
+summary: >-
+  American judge, on the Supreme Court from 1994 to 2022, who read laws by asking what they were
+  for and what would follow from each reading. As a young professor he had doubted that copyright
+  needs to be as long and strong as it is. As a judge he voted, in the minority, against
+  stretching it for works already written.
+key_ideas:
+  - title: 'Purposes and consequences'
+    text: 'A constitution meant to last is a frame for self-government. Judges should ask which reading serves its aims today.'
+  - title: 'The uneasy case for copyright'
+    text: 'Publishers would still pay for many books without it, so each extension needs better reasons than habit.'
+works:
+  - { title: 'The Uneasy Case for Copyright', date: { year: 1970 } }
+  - { title: 'Active Liberty', date: { year: 2005 } }
+image:
+  file: stephen-breyer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stephen_Breyer,_SCOTUS_photo_portrait.jpg
+  license: public-domain
+  credit: 'Collection of the Supreme Court of the United States, Photographer: Steve Petteway'
+relations:
+  - type: debated
+    target: antonin-scalia
+    confidence: documented
+    note: 'Argued with him on the bench and on public platforms over whether a constitution means what its words meant when written.'
+    sources:
+      - 'Stephen Breyer and Antonin Scalia, public conversation on the Constitution, University of Arizona (October 26, 2009)'

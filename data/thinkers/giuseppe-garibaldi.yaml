@@ -1,0 +1,39 @@
+id: giuseppe-garibaldi
+name: Giuseppe Garibaldi
+kind: statesman
+tier: 2
+born: { year: 1807 }
+died: { year: 1882 }
+origin: { place: 'Nice', modern_country: France, coordinates: { lat: 43.7, lon: 7.27 } }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q539
+summary: >-
+  Sailor and guerrilla leader who learned his trade in the wars of southern Brazil and Uruguay and
+  became the hero of Italian unity. In 1860 he took Sicily and Naples with about a thousand
+  volunteers in red shirts, and handed them to a king although he was a republican. Saint-Simonian
+  exiles on board his ship had given him his first ideas of a mission for all peoples.
+key_ideas:
+  - title: 'A soldier for every people'
+    text: 'Whoever fights for the freedom of another country is more than a patriot.'
+works:
+  - { title: 'Memorie', date: { year: 1872 } }
+image:
+  file: giuseppe-garibaldi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giuseppe_Garibaldi_1861.jpg
+  license: public-domain
+  credit: 'In album: Cartes-de-visite portraits of U.S. Army officers, children, and others, p. 15, right.; Library of Congress'
+relations:
+  - type: influenced_by
+    target: giuseppe-mazzini
+    confidence: documented
+    note: 'Joined his Young Italy movement and followed him before he turned to the king.'
+    sources:
+      - 'Wikipedia, Giuseppe Garibaldi'
+  - type: influenced_by
+    target: saint-simon
+    confidence: documented
+    note: 'Met exiled Saint-Simonians on board ship; Hayek counts him among the Italians they influenced.'
+    sources:
+      - 'F. A. Hayek, Studies on the Abuse and Decline of Reason, ed. Bruce Caldwell (2010), p. 250'
+      - 'Wikipedia, Giuseppe Garibaldi'

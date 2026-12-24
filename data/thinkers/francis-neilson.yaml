@@ -1,0 +1,35 @@
+id: francis-neilson
+name: Francis Neilson
+kind: writer
+tier: 4
+born: { year: 1867 }
+died: { year: 1961 }
+origin:
+  { place: 'Birkenhead', modern_country: United Kingdom, coordinates: { lat: 53.39, lon: -3.01 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, politics, economics]
+wikidata: Q15501389
+summary: >-
+  English actor, opera director and Liberal member of parliament who fought for Henry George's
+  land tax. He resigned his seat over the First World War, blamed the secret diplomacy of his own
+  government and moved to America. There he and his wife paid for The Freeman, the weekly that
+  Albert Jay Nock edited.
+key_ideas:
+  - title: 'How diplomats make war'
+    text: 'Alliances and promises kept secret from the people led to 1914, and guilt did not lie on one side only.'
+works:
+  - { title: 'How Diplomats Make War', date: { year: 1915 } }
+relations:
+  - type: collaborated
+    target: nock
+    confidence: documented
+    note: 'Paid with his wife for The Freeman, which Nock edited from 1920 to 1924.'
+    sources:
+      - 'Murray N. Rothbard, The Betrayal of the American Right (Spanish edition), p. 20'
+      - 'Wikipedia, Francis Neilson'
+  - type: influenced_by
+    target: henry-george
+    confidence: documented
+    note: "Campaigned in Britain for George's tax on land values."
+    sources:
+      - 'Wikipedia, Francis Neilson'

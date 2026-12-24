@@ -1,0 +1,37 @@
+id: tomas-bulat
+name: Tomás Bulat
+kind: economist
+tier: 4
+born: { year: 1964 }
+died: { year: 2015 }
+origin:
+  { place: 'Buenos Aires', modern_country: Argentina, coordinates: { lat: -34.6, lon: -58.38 } }
+eras: [contemporary]
+fields: [economics, politics]
+wikidata: Q18924446
+summary: >-
+  Argentine economist and broadcaster who explained inflation, debt and the dollar on television
+  in the words of the street. He died in a road accident. His friends finished the book in which
+  he asked why Argentines do not have the country that they want.
+key_ideas:
+  - title: 'The myth of the rich country'
+    text: 'Argentines think that they were robbed of a wealth that was theirs by right. A rich country is one whose people have learned to produce.'
+  - title: 'Leaders or institutions'
+    text: 'The stronger the leader, the weaker the rules. What one gains, everyone else loses.'
+works:
+  - { title: 'Economía descubierta', date: { year: 2012 } }
+  - { title: 'La economía de tu vida', date: { year: 2014 } }
+  - { title: 'Estamos como somos', date: { year: 2015 } }
+relations:
+  - type: influenced_by
+    target: sarmiento
+    confidence: scholarly
+    note: "Reads the country's taste for strong leaders through Sarmiento's choice between civilisation and barbarism."
+    sources:
+      - 'Tomás Bulat, Estamos como somos, pdf pp. 27, 37'
+  - type: critiqued
+    target: julio-argentino-roca
+    confidence: documented
+    note: 'Takes his speech of 1880 as an early form of the myth that the country is born to greatness.'
+    sources:
+      - 'Tomás Bulat, Estamos como somos, pdf pp. 26–27'

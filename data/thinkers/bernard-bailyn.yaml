@@ -1,0 +1,46 @@
+id: bernard-bailyn
+name: Bernard Bailyn
+kind: writer
+tier: 2
+born: { year: 1922 }
+died: { year: 2020 }
+origin:
+  {
+    place: 'Hartford, Connecticut',
+    modern_country: United States,
+    coordinates: { lat: 41.76, lon: -72.69 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q822286
+summary: >-
+  American historian who read hundreds of pamphlets of the 1760s and 1770s and took them at their
+  word. The colonists were not using big words to hide small interests, he concluded. From English
+  opposition writers such as Trenchard and Gordon they had learnt to see every new tax as a step
+  in a plot against liberty.
+key_ideas:
+  - title: 'Ideas that made a revolution'
+    text: 'A way of seeing power, as something that always grows and must be watched, turned a quarrel over taxes into a war.'
+  - title: 'Atlantic history'
+    text: 'The peoples on both sides of the ocean, and those carried across it by force, share one story.'
+works:
+  - { title: 'The Ideological Origins of the American Revolution', date: { year: 1967 } }
+  - { title: 'Voyagers to the West', date: { year: 1986 } }
+image:
+  file: bernard-bailyn.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernard_Bailyn_June_2012.jpg
+  license: cc-by-3.0
+  credit: Brown University
+relations:
+  - type: influenced_by
+    target: caroline-robbins
+    confidence: documented
+    note: 'Built on her recovery of the English opposition writers.'
+    sources:
+      - 'Bernard Bailyn, The Ideological Origins of the American Revolution (1967)'
+  - type: influenced_by
+    target: john-trenchard
+    confidence: documented
+    note: "Made Cato's Letters, by Trenchard and Gordon, the key to what the colonists read and feared."
+    sources:
+      - 'Bernard Bailyn, The Ideological Origins of the American Revolution (1967)'

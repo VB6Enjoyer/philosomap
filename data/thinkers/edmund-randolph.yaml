@@ -1,0 +1,41 @@
+id: edmund-randolph
+name: Edmund Randolph
+kind: statesman
+tier: 4
+born: { year: 1753 }
+died: { year: 1813 }
+origin:
+  {
+    place: 'Williamsburg, Virginia',
+    modern_country: United States,
+    coordinates: { lat: 37.27, lon: -76.71 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q318703
+summary: >-
+  Governor of Virginia who opened the convention of 1787 with the plan that set its course,
+  refused to sign the result, and then spoke for it in his own state. He was the first attorney
+  general of the United States and later its secretary of state, until he had to resign over a
+  French dispatch that seemed to accuse him.
+key_ideas:
+  - title: 'Consolidate, but carefully'
+    text: 'The Virginia Plan had a national lawmaker, executive and courts. A single executive, he feared, was the seed of monarchy.'
+image:
+  file: edmund-randolph.jpg
+  source: https://commons.wikimedia.org/wiki/File:EdRand.jpg
+  license: public-domain
+  credit: Casimir Gregory Stapko
+relations:
+  - type: collaborated
+    target: james-madison
+    confidence: documented
+    note: "Presented the Virginia Plan, for the most part Madison's work."
+    sources:
+      - 'Wikipedia, Edmund Randolph'
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Was his first attorney general and second secretary of state.'
+    sources:
+      - 'Wikipedia, Edmund Randolph'
