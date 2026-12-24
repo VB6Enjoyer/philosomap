@@ -1,0 +1,35 @@
+id: thomas-young
+name: 'Thomas Young'
+kind: writer
+tier: 4
+born: { year: 1731 }
+died: { year: 1777 }
+origin:
+  {
+    place: 'New Windsor, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 41.47, lon: -74.02 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2855858
+summary: >-
+  Self-taught physician and deist who turned up wherever the Revolution was most radical: Albany, Boston, where he led crowds and spoke at the meeting before the Tea Party, and Philadelphia, where he helped write the constitution of Pennsylvania. He taught the young Ethan Allen and gave Vermont its name.
+key_ideas:
+  - title: 'Power to the plain people'
+    text: 'Government should be simple, close to the voters and open to men without property.'
+relations:
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Worked together among the radicals of Philadelphia for independence and for the new constitution of Pennsylvania.'
+    sources:
+      - 'Wikipedia, Thomas Young (American revolutionary)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1279, 1280, 1375'
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: 'Belonged to the inner circle of the Boston committee of correspondence.'
+    sources:
+      - 'Wikipedia, Thomas Young (American revolutionary)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 970, 1014'

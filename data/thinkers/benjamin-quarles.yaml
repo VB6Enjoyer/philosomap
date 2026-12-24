@@ -1,0 +1,33 @@
+id: benjamin-quarles
+name: 'Benjamin Quarles'
+kind: writer
+tier: 3
+born: { year: 1904 }
+died: { year: 1996 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+fields: [history]
+wikidata: Q4888218
+summary: >-
+  American historian, son of a subway porter, who taught for decades at Morgan State College in Baltimore. He wrote the first full studies of black Americans in the Revolution and the Civil War, and a life of Frederick Douglass.
+key_ideas:
+  - title: 'Loyalty to a principle'
+    text: 'In the Revolution black Americans joined whichever side offered them freedom.'
+works:
+  - { title: 'Frederick Douglass', date: { year: 1948 } }
+  - { title: 'The Negro in the American Revolution', date: { year: 1961 } }
+  - { title: 'Black Abolitionists', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: frederick-douglass
+    confidence: documented
+    note: 'Wrote the first scholarly life of him.'
+    sources:
+      - 'Benjamin Quarles, Frederick Douglass (1948)'
+  - type: influenced_by
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Traced his dealings with black Americans in Lincoln and the Negro.'
+    sources:
+      - 'Wikipedia, Benjamin Quarles'

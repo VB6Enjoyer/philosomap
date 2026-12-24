@@ -1,0 +1,37 @@
+id: jean-barbeyrac
+name: 'Jean Barbeyrac'
+kind: philosopher
+tier: 4
+born: { year: 1674 }
+died: { year: 1744 }
+origin: { place: 'Béziers', modern_country: 'France', coordinates: { lat: 43.34, lon: 3.22 } }
+eras: [early-modern]
+schools: [modern-natural-law]
+fields: [law, ethics]
+wikidata: Q117818
+summary: >-
+  Huguenot jurist who taught at Lausanne and Groningen. His French versions of Pufendorf and Grotius, with long notes of his own, carried modern natural law and Locke's ideas through Europe and to America. He stressed the rights of conscience and of resistance more than Pufendorf had.
+key_ideas:
+  - title: 'The permission of natural law'
+    text: 'Natural law not only commands and forbids; it also gives rights that people may use as they choose.'
+works:
+  - { title: 'Le Droit de la nature et des gens, translated from Pufendorf', date: { year: 1706 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Defended his views on conscience and property in his notes and wrote to him.'
+    sources:
+      - 'Wikipedia, Jean Barbeyrac'
+  - type: influenced_by
+    target: pufendorf
+    confidence: documented
+    note: 'Translated and annotated his two great works on natural law.'
+    sources:
+      - 'Wikipedia, Jean Barbeyrac'
+  - type: influenced_by
+    target: grotius
+    confidence: documented
+    note: 'Made the standard French version of The Rights of War and Peace, with notes.'
+    sources:
+      - 'Wikipedia, Jean Barbeyrac'

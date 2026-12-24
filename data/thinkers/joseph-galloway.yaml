@@ -1,0 +1,33 @@
+id: joseph-galloway
+name: 'Joseph Galloway'
+kind: statesman
+tier: 4
+born: { year: 1731, circa: true }
+died: { year: 1803 }
+origin:
+  {
+    place: 'West River, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 38.84, lon: -76.56 },
+  }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q2739097
+summary: >-
+  Pennsylvania politician, for years the ally of Benjamin Franklin. At the first Continental Congress he proposed an American parliament under a president named by the king, and lost by one vote. He joined the British, helped them run occupied Philadelphia and died in exile in England.
+key_ideas:
+  - title: 'A union with the empire'
+    text: 'A grand council of the colonies should share with Parliament the making of laws for America.'
+works:
+  - {
+      title: 'A Candid Examination of the Mutual Claims of Great Britain and the Colonies',
+      date: { year: 1775 },
+    }
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Ran Pennsylvania politics together for years, until independence parted them.'
+    sources:
+      - 'Wikipedia, Joseph Galloway'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 822, 867'

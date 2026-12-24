@@ -1,0 +1,42 @@
+id: benedict-arnold
+name: 'Benedict Arnold'
+kind: statesman
+tier: 2
+born: { year: 1741 }
+died: { year: 1801 }
+origin:
+  {
+    place: 'Norwich, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.52, lon: -72.08 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q298237
+summary: >-
+  American general whose courage helped win at Saratoga. In debt and angry at being passed over, he offered to sell the fort at West Point to the British. The plot was found out in 1780 and he fled to become a British officer. His name became the American word for a traitor.
+key_ideas:
+  - title: 'The turned coat'
+    text: 'He claimed that he had fought for redress and not for independence or an alliance with France.'
+works:
+  - { title: 'To the Inhabitants of America', date: { year: 1780 } }
+relations:
+  - type: critiqued
+    target: george-washington
+    confidence: documented
+    note: 'Tried to sell him West Point and nearly had him captured there.'
+    sources:
+      - 'Wikipedia, Benedict Arnold'
+  - type: collaborated
+    target: henry-clinton-general
+    confidence: documented
+    note: 'Bargained with him in secret letters for over a year about the price of West Point.'
+    sources:
+      - 'Wikipedia, Benedict Arnold'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1410'
+  - type: debated
+    target: ethan-allen
+    confidence: documented
+    note: "Claimed the command at Ticonderoga in 1775 and marched in at Allen's side."
+    sources:
+      - 'Wikipedia, Ethan Allen'

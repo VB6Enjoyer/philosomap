@@ -1,0 +1,34 @@
+id: robert-roswell-palmer
+name: 'R. R. Palmer'
+kind: writer
+tier: 3
+born: { year: 1909 }
+died: { year: 2002 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q536852
+summary: >-
+  American historian of the French Revolution. He argued that the revolts in America, France, the Low Countries, Geneva, Ireland and Poland were one movement against closed bodies of privileged men. His textbook of modern history has been used by generations of students.
+key_ideas:
+  - title: 'An Atlantic revolution'
+    text: 'Between 1760 and 1800 one democratic movement met the same aristocratic resistance on both sides of the ocean.'
+  - title: 'Counting the exiles'
+    text: 'In proportion to its people, America drove out more émigrés than France did.'
+works:
+  - { title: 'Twelve Who Ruled', date: { year: 1941 } }
+  - { title: 'The Age of the Democratic Revolution', date: { year: 1959 } }
+relations:
+  - type: studied_under
+    target: carl-becker
+    confidence: documented
+    note: 'Wrote his doctorate under him at Cornell.'
+    sources:
+      - 'Wikipedia, Robert Roswell Palmer'
+  - type: critiqued
+    target: burke
+    confidence: scholarly
+    note: 'Set him among the defenders of the old aristocratic bodies against which the revolutions were made.'
+    sources:
+      - 'R. R. Palmer, The Age of the Democratic Revolution, vol. 1 (1959)'

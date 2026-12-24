@@ -1,0 +1,38 @@
+id: ethan-allen
+name: 'Ethan Allen'
+kind: writer
+tier: 3
+born: { year: 1738 }
+died: { year: 1789 }
+origin:
+  {
+    place: 'Litchfield, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.75, lon: -73.19 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q552007
+summary: >-
+  Leader of the Green Mountain Boys, who kept New York landlords and sheriffs out of what became Vermont, and captor of Fort Ticonderoga in 1775. The British held him prisoner for almost three years. He published one of the first deist books by an American, which clergymen denounced and few people bought.
+key_ideas:
+  - title: 'Reason the only oracle'
+    text: 'Reason, and not revelation or priests, is the guide God gave to mankind.'
+works:
+  - { title: 'A Narrative of Colonel Ethan Allen’s Captivity', date: { year: 1779 } }
+  - { title: 'Reason: The Only Oracle of Man', date: { year: 1785 } }
+relations:
+  - type: influenced_by
+    target: thomas-young
+    confidence: documented
+    note: 'Learned deism from him as a young man. They planned the book that Allen finished as Reason: The Only Oracle of Man.'
+    sources:
+      - 'Wikipedia, Thomas Young (American revolutionary)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1279'
+  - type: critiqued
+    target: james-duane
+    confidence: documented
+    note: 'Fought the New York land titles in Vermont of which Duane was a main holder and advocate.'
+    sources:
+      - 'Wikipedia, Ethan Allen'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1105, 1107'

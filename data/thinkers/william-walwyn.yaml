@@ -1,0 +1,36 @@
+id: william-walwyn
+name: 'William Walwyn'
+kind: writer
+tier: 4
+born: { year: 1600, circa: true }
+died: { year: 1681 }
+origin:
+  {
+    place: 'Newland, Worcestershire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.13, lon: -2.29 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion, ethics]
+wikidata: Q8019987
+summary: >-
+  English silk merchant and Leveller, a gentle questioner who read Montaigne and Lucian and argued for full toleration, even of those who deny God. With Lilburne, Overton and Prince he signed the last Agreement of the People from the Tower. In later life he practised medicine.
+key_ideas:
+  - title: 'Toleration without exception'
+    text: 'No one can believe on command, so no belief should be punished.'
+works:
+  - { title: 'The Compassionate Samaritane', date: { year: 1644 } }
+  - { title: 'The Bloody Project', date: { year: 1648 } }
+relations:
+  - type: collaborated
+    target: john-lilburne
+    confidence: documented
+    note: 'Wrote and petitioned with him, and went to the Tower with him in 1649.'
+    sources:
+      - 'Wikipedia, William Walwyn'
+  - type: influenced_by
+    target: montaigne
+    confidence: scholarly
+    note: 'Praised him to his readers and quoted his cannibals to shame Christians.'
+    sources:
+      - "William Walwyn, Walwyn's Just Defence (1649)"

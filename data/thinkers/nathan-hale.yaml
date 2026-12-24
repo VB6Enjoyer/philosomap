@@ -1,0 +1,33 @@
+id: nathan-hale
+name: 'Nathan Hale'
+kind: statesman
+tier: 4
+born: { year: 1755 }
+died: { year: 1776 }
+origin:
+  {
+    place: 'Coventry, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.77, lon: -72.34 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q465574
+summary: >-
+  Connecticut schoolteacher and soldier who volunteered to spy on the British in New York and was hanged at twenty-one. His last words, that he only regretted he had but one life to lose for his country, were reported later and echo a line in Addison's play Cato.
+key_ideas:
+  - title: 'One life to lose'
+    text: 'Serving the public makes any needed task honourable, spying included.'
+relations:
+  - type: influenced_by
+    target: joseph-addison
+    confidence: scholarly
+    note: "His last words as reported echo Addison's tragedy Cato, which officers of the army knew well."
+    sources:
+      - 'Wikipedia, Nathan Hale'
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Went behind the British lines when Washington asked for a volunteer.'
+    sources:
+      - 'Wikipedia, Nathan Hale'

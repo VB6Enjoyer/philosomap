@@ -1,0 +1,41 @@
+id: william-livingston
+name: 'William Livingston'
+kind: statesman
+tier: 3
+born: { year: 1723 }
+died: { year: 1790 }
+origin:
+  {
+    place: 'Albany, New York',
+    modern_country: 'United States',
+    coordinates: { lat: 42.65, lon: -73.75 },
+  }
+eras: [early-modern]
+fields: [politics, law, literature]
+wikidata: Q878535
+summary: >-
+  New York lawyer who edited The Independent Reflector, a weekly modelled on The Independent Whig, and fought the plan for an Anglican college paid for by the public. He was the first governor of the state of New Jersey, signed the Constitution and freed his own two slaves.
+key_ideas:
+  - title: 'A college without a creed'
+    text: 'A school paid for by all should not be put in the hands of one church.'
+works:
+  - { title: 'The Independent Reflector', date: { year: 1753 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Was formed at Yale by Locke and The Independent Whig and not by Calvinism.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 681'
+  - type: influenced_by
+    target: thomas-gordon
+    confidence: documented
+    note: 'Modelled his Independent Reflector on The Independent Whig of Trenchard and Gordon.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 681'
+  - type: influenced_by
+    target: john-trenchard
+    confidence: documented
+    note: 'Took The Independent Whig as the pattern for his own weekly.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 681'

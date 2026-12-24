@@ -1,0 +1,35 @@
+id: herman-husband
+name: 'Herman Husband'
+kind: writer
+tier: 4
+born: { year: 1724 }
+died: { year: 1795 }
+origin:
+  {
+    place: 'Cecil County, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 39.57, lon: -75.95 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q5739859
+summary: >-
+  Quaker farmer and preacher who spoke for the Regulators, the back-country farmers of North Carolina who rose against corrupt officers and fees. He left before their defeat at Alamance and fled with a price on his head. He later joined the Whiskey Rebellion in Pennsylvania and was condemned to death, then pardoned.
+key_ideas:
+  - title: 'Government by small districts'
+    text: 'Large counties let lawyers and officers rob the people, so representation should begin in the neighbourhood.'
+works:
+  - { title: 'An Impartial Relation', date: { year: 1770 } }
+relations:
+  - type: influenced_by
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Reprinted passages from a pamphlet by him in the cause of the Regulators, and kept up a correspondence.'
+    sources:
+      - 'Wikipedia, Herman Husband'
+  - type: critiqued
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Joined the resistance to his whiskey tax, and Hamilton had him brought to Philadelphia as a prisoner.'
+    sources:
+      - 'Wikipedia, Herman Husband'

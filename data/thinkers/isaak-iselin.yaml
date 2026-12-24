@@ -1,0 +1,25 @@
+id: isaak-iselin
+name: 'Isaak Iselin'
+kind: philosopher
+tier: 4
+born: { year: 1728 }
+died: { year: 1782 }
+origin: { place: 'Basel', modern_country: 'Switzerland', coordinates: { lat: 47.56, lon: 7.59 } }
+eras: [early-modern]
+schools: [german-enlightenment]
+fields: [history, politics, economics]
+wikidata: Q124818
+summary: >-
+  Swiss philosopher and town clerk of Basel who wrote one of the first philosophies of history in German, tracing mankind from the senses through imagination to reason. He met Rousseau in Paris and wrote against him. He edited a journal in the spirit of the physiocrats, and helped found the Helvetic Society.
+key_ideas:
+  - title: 'Progress of mankind'
+    text: 'History moves from simplicity through barbarism to a humanity led by reason.'
+works:
+  - { title: 'On the History of Mankind', date: { year: 1764 } }
+relations:
+  - type: critiqued
+    target: rousseau
+    confidence: documented
+    note: 'Answered his praise of the state of nature with a history of mankind as slow progress.'
+    sources:
+      - 'Wikipedia, Isaak Iselin'

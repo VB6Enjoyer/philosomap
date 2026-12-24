@@ -1,0 +1,29 @@
+id: henry-knox
+name: 'Henry Knox'
+kind: statesman
+tier: 3
+born: { year: 1750 }
+died: { year: 1806 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q355680
+summary: >-
+  Boston bookseller who learned gunnery from his own stock and dragged the cannon of Ticonderoga over the snow to Boston. He commanded Washington's artillery and was the first secretary of war. He founded the Society of the Cincinnati for officers and their eldest sons.
+key_ideas:
+  - title: 'The artillery of the Revolution'
+    text: 'Guns, foundries and a trained corps were needed to turn a militia into an army.'
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Was at his side from Boston to Yorktown and then in his cabinet.'
+    sources:
+      - 'Wikipedia, Henry Knox'
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Fellow members of the first cabinet and founders of the Society of the Cincinnati.'
+    sources:
+      - 'Wikipedia, Henry Knox'

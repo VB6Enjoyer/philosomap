@@ -22,10 +22,6 @@ Ties taken from these books carry no page numbers.
 
 ## Over 10 MB and not opened
 
-### Economics and liberty
-
-- Murray Rothbard, _Conceived in Liberty_, volumes I to IV (24; volume V was read)
-
 ### Philosophy, mind, science and culture
 
 - Max Stirner, _Escritos menores_ (11)

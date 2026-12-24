@@ -1,0 +1,26 @@
+id: james-blair
+name: 'James Blair'
+kind: religious-leader
+tier: 4
+born: { year: 1656, circa: true }
+died: { year: 1743 }
+origin:
+  { place: 'Banffshire', modern_country: 'United Kingdom', coordinates: { lat: 57.55, lon: -2.73 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q6129861
+summary: >-
+  Scottish clergyman who was the bishop of London's deputy in Virginia for over fifty years. He founded the College of William and Mary and had a hand in the removal of three governors, Edmund Andros, Francis Nicholson and Alexander Spotswood.
+key_ideas:
+  - title: 'A college for Virginia'
+    text: 'The colony needed its own school to train ministers and gentlemen.'
+works:
+  - { title: 'The Present State of Virginia, and the College', date: { year: 1727 } }
+relations:
+  - type: critiqued
+    target: edmund-andros
+    confidence: documented
+    note: 'His complaints to London cost Andros the government of Virginia.'
+    sources:
+      - 'Wikipedia, James Blair (clergyman)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 140'

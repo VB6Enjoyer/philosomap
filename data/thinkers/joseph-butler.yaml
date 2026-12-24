@@ -1,0 +1,48 @@
+id: joseph-butler
+name: 'Joseph Butler'
+kind: philosopher
+tier: 2
+born: { year: 1692 }
+died: { year: 1752 }
+origin:
+  { place: 'Wantage', modern_country: 'United Kingdom', coordinates: { lat: 51.59, lon: -1.43 } }
+eras: [early-modern]
+fields: [ethics, philosophy-of-religion, philosophy-of-mind]
+wikidata: Q218322
+summary: >-
+  English bishop and moral philosopher. Against Hobbes he showed that people have benevolent passions as real as self-love, and that conscience stands above both. Against the deists he argued that revelation is no harder to believe than the order of nature, which they accept.
+key_ideas:
+  - title: 'Conscience has authority'
+    text: 'Had it strength as it has right, conscience would govern the world.'
+  - title: 'Self-love is not selfishness'
+    text: 'To want food or another’s good is to want that thing and not one’s own happiness.'
+  - title: 'Probability is the guide of life'
+    text: 'Where proof cannot be had, it is reasonable to act on the likelier view.'
+works:
+  - { title: 'Fifteen Sermons Preached at the Rolls Chapel', date: { year: 1726 } }
+  - { title: 'The Analogy of Religion', date: { year: 1736 } }
+relations:
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Refuted his view that all desire comes down to love of oneself or of power.'
+    sources:
+      - 'Wikipedia, Joseph Butler'
+  - type: debated
+    target: samuel-clarke
+    confidence: documented
+    note: "As a student he sent Clarke doubts about his proof of God, and the letters were printed with Clarke's book."
+    sources:
+      - 'Wikipedia, Joseph Butler'
+  - type: collaborated
+    target: thomas-secker
+    confidence: documented
+    note: 'Friends from the dissenting academy at Tewkesbury. Secker helped him to preferment.'
+    sources:
+      - 'Wikipedia, Joseph Butler'
+  - type: critiqued
+    target: matthew-tindal
+    confidence: scholarly
+    note: 'The Analogy answers the deists who hold that natural religion makes revelation needless.'
+    sources:
+      - 'Wikipedia, Joseph Butler'

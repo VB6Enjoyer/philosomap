@@ -1,0 +1,29 @@
+id: henry-ireton
+name: 'Henry Ireton'
+kind: statesman
+tier: 4
+born: { year: 1611 }
+died: { year: 1651 }
+origin:
+  {
+    place: 'Attenborough',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.9, lon: -1.23 },
+  }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q719724
+summary: >-
+  English general, son-in-law of Cromwell and the best political mind among the army's officers. At Putney he answered the Levellers that only those with a fixed interest in the kingdom, land or trade, should vote, since natural right would also undo property. He drew up the case for trying the king and died on campaign in Ireland.
+key_ideas:
+  - title: 'A permanent fixed interest'
+    text: 'A vote by natural right would give the same claim to the goods of others.'
+works:
+  - { title: 'The Heads of the Proposals', date: { year: 1647 } }
+relations:
+  - type: collaborated
+    target: oliver-cromwell
+    confidence: documented
+    note: 'His son-in-law and closest adviser in the army.'
+    sources:
+      - 'Wikipedia, Henry Ireton'

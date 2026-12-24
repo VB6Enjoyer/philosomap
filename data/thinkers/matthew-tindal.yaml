@@ -1,0 +1,30 @@
+id: matthew-tindal
+name: 'Matthew Tindal'
+kind: philosopher
+tier: 3
+born: { year: 1657, circa: true }
+died: { year: 1733 }
+origin:
+  {
+    place: 'Bere Ferrers, Devon',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.45, lon: -4.18 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q1381974
+summary: >-
+  English lawyer and fellow of All Souls whose late book was called the Bible of the deists. If God is just, he argued, the true religion must always have been open to everyone, so the Gospel can only republish the religion of nature.
+key_ideas:
+  - title: 'Natural religion is enough'
+    text: 'Whatever revelation adds to what reason teaches is either needless or superstition.'
+works:
+  - { title: 'The Rights of the Christian Church Asserted', date: { year: 1706 } }
+  - { title: 'Christianity as Old as the Creation', date: { year: 1730 } }
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: "Built his religion of nature on Locke's account of knowledge and reason."
+    sources:
+      - 'Wikipedia, Matthew Tindal'

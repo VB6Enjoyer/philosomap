@@ -1,0 +1,42 @@
+id: landon-carter
+name: 'Landon Carter'
+kind: writer
+tier: 4
+born: { year: 1710 }
+died: { year: 1778 }
+origin:
+  {
+    place: 'Lancaster County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.7, lon: -76.45 },
+  }
+eras: [early-modern]
+fields: [politics, history]
+wikidata: Q6484876
+summary: >-
+  Virginia planter and burgess who wrote pamphlets for the power of the colony's assembly and was one of the first there to protest against the Stamp Act. He owned hundreds of enslaved people. His diary, full of quarrels with his son and his workers, is one of the richest records of plantation life. He disliked Paine's Common Sense.
+key_ideas:
+  - title: 'Only the assembly may tax'
+    text: 'The colony’s inside affairs belong to its own representatives.'
+works:
+  - { title: 'The Rector Detected', date: { year: 1764 } }
+relations:
+  - type: collaborated
+    target: richard-bland
+    confidence: documented
+    note: "Both answered the clergy and the bishop of London in the pamphlet war over ministers' pay."
+    sources:
+      - 'Wikipedia, Landon Carter'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 840'
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'Filled his diary with anger at Common Sense, which he found scandalous and dangerous.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1253, 1268'
+  - type: critiqued
+    target: thomas-sherlock
+    confidence: documented
+    note: 'Wrote a public letter to the bishop in defence of the Virginia assembly.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 840'

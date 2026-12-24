@@ -1,0 +1,47 @@
+id: george-whitefield
+name: 'George Whitefield'
+kind: religious-leader
+tier: 2
+born: { year: 1714 }
+died: { year: 1770 }
+origin:
+  { place: 'Gloucester', modern_country: 'United Kingdom', coordinates: { lat: 51.86, lon: -2.24 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, rhetoric]
+wikidata: Q314399
+summary: >-
+  English preacher whose open-air sermons drew crowds of thousands on both sides of the Atlantic and joined local revivals into one Great Awakening. He made seven tours of America and died on the last. He parted from Wesley over predestination. He also pressed for slavery to be made legal in Georgia, and owned slaves there.
+key_ideas:
+  - title: 'The new birth'
+    text: 'A person must be born again, whatever church they belong to.'
+works:
+  - {
+      title: 'A Short Account of God’s Dealings with the Reverend George Whitefield',
+      date: { year: 1740 },
+    }
+relations:
+  - type: collaborated
+    target: john-wesley
+    confidence: documented
+    note: 'Belonged to the Holy Club at Oxford with him and drew him into preaching in the open air.'
+    sources:
+      - 'Wikipedia, John Wesley'
+  - type: collaborated
+    target: jonathan-edwards
+    confidence: documented
+    note: 'Preached in his church in 1740 and moved him to tears.'
+    sources:
+      - 'Wikipedia, George Whitefield'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Franklin printed his sermons and journals and measured how far his voice carried. They stayed friends without agreeing on religion.'
+    sources:
+      - 'Wikipedia, George Whitefield'
+  - type: collaborated
+    target: gilbert-tennent
+    confidence: documented
+    note: 'Called him a son of thunder and sent him to Boston to carry the revival on.'
+    sources:
+      - 'Wikipedia, Gilbert Tennent'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 659'

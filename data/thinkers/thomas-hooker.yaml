@@ -1,0 +1,42 @@
+id: thomas-hooker
+name: 'Thomas Hooker'
+kind: religious-leader
+tier: 3
+born: { year: 1586 }
+died: { year: 1647 }
+origin:
+  {
+    place: 'Marefield, Leicestershire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.66, lon: -0.89 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [politics, philosophy-of-religion]
+wikidata: Q612192
+summary: >-
+  Puritan minister who left Massachusetts with his congregation and founded Hartford, Connecticut. In a sermon of 1638 he said that the foundation of authority lies in the free consent of the people. The Fundamental Orders that followed are often called one of the first written constitutions.
+key_ideas:
+  - title: 'Consent of the people'
+    text: 'The choice of magistrates belongs to the people, who may also set the bounds of their power.'
+works:
+  - { title: 'A Survey of the Summe of Church-Discipline', date: { year: 1648 } }
+relations:
+  - type: critiqued
+    target: john-winthrop
+    confidence: documented
+    note: 'Wrote to him against leaving judges free to rule without written laws, and left Massachusetts with his flock.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 209'
+  - type: debated
+    target: roger-williams
+    confidence: documented
+    note: 'Was chosen to argue him out of his views before the court that banished him.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 175'
+  - type: critiqued
+    target: anne-hutchinson
+    confidence: documented
+    note: 'Came back from Connecticut to preside at the synod that condemned her opinions.'
+    sources:
+      - 'Wikipedia, John Winthrop'

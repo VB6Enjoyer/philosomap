@@ -1,0 +1,44 @@
+id: viscount-bolingbroke
+name: 'Henry St John, Viscount Bolingbroke'
+kind: statesman
+tier: 2
+born: { year: 1678 }
+died: { year: 1751 }
+origin:
+  {
+    place: 'Lydiard Tregoze, Wiltshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.56, lon: -1.85 },
+  }
+eras: [early-modern]
+fields: [politics, history, philosophy-of-religion]
+wikidata: Q332470
+summary: >-
+  English Tory statesman who made the Peace of Utrecht, fled to the Pretender in 1715 and came back to lead the attack on Walpole in the paper The Craftsman. He called for a patriot king above party. His deist writings, printed after his death, shocked readers who had known only the politician.
+key_ideas:
+  - title: 'The patriot king'
+    text: 'A good prince would break the rule of faction and govern for the whole nation.'
+  - title: 'Philosophy teaching by examples'
+    text: 'History trains public judgement by showing what others have done and suffered.'
+works:
+  - { title: 'Letters on the Study and Use of History', date: { year: 1752 } }
+  - { title: 'The Idea of a Patriot King', date: { year: 1738 } }
+relations:
+  - type: critiqued
+    target: robert-walpole
+    confidence: documented
+    note: 'Attacked his rule by bribes and places for ten years in The Craftsman.'
+    sources:
+      - 'Wikipedia, Henry St John, 1st Viscount Bolingbroke'
+  - type: collaborated
+    target: jonathan-swift
+    confidence: documented
+    note: 'Friends from the Tory ministry of 1710, for which Swift wrote, to the end of their lives.'
+    sources:
+      - 'Wikipedia, Henry St John, 1st Viscount Bolingbroke'
+  - type: collaborated
+    target: alexander-pope
+    confidence: documented
+    note: 'Friends and neighbours. The Essay on Man is addressed to him.'
+    sources:
+      - 'Wikipedia, Henry St John, 1st Viscount Bolingbroke'

@@ -1,0 +1,32 @@
+id: john-wilkes
+name: 'John Wilkes'
+kind: statesman
+tier: 2
+born: { year: 1725 }
+died: { year: 1797 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q333127
+summary: >-
+  English journalist and member of Parliament, a libertine with a gift for insult, who was arrested for an attack on the king's speech in his paper, The North Briton. Middlesex elected him again and again and the Commons threw him out. Crowds and American colonists made Wilkes and Liberty their cry. In 1780 he led troops against the Gordon rioters.
+key_ideas:
+  - title: 'Electors choose their member'
+    text: 'The House of Commons cannot refuse a man whom the voters have lawfully sent.'
+works:
+  - { title: 'The North Briton No. 45', date: { year: 1763 } }
+relations:
+  - type: critiqued
+    target: earl-of-bute
+    confidence: documented
+    note: "Founded The North Briton to ridicule him and hinted at an affair with the king's mother."
+    sources:
+      - 'Wikipedia, John Wilkes'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 844'
+  - type: critiqued
+    target: george-grenville
+    confidence: documented
+    note: "Attacked the king's speech written by his ministry in number 45, and was arrested on its general warrant."
+    sources:
+      - 'Wikipedia, John Wilkes'

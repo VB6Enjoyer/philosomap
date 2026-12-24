@@ -1,0 +1,35 @@
+id: john-laurens
+name: 'John Laurens'
+kind: statesman
+tier: 3
+born: { year: 1754 }
+died: { year: 1782 }
+origin:
+  { place: 'Charleston', modern_country: 'United States', coordinates: { lat: 32.78, lon: -79.93 } }
+eras: [early-modern]
+fields: [politics, ethics]
+wikidata: Q3181906
+summary: >-
+  South Carolina officer, son of Henry Laurens and close friend of Alexander Hamilton on Washington's staff. He pressed for a plan to give enslaved men freedom in return for fighting, which Congress approved and his state twice threw out. He was killed in a skirmish when the war was almost over.
+key_ideas:
+  - title: 'We cannot contend for liberty with a good grace'
+    text: 'Americans who hold others in slavery have no honest claim to freedom until they release them.'
+relations:
+  - type: collaborated
+    target: henry-laurens
+    confidence: documented
+    note: 'Asked his father for his inheritance in enslaved men, to form them into a free battalion.'
+    sources:
+      - 'Wikipedia, John Laurens'
+  - type: collaborated
+    target: alexander-hamilton
+    confidence: documented
+    note: "Close friends on Washington's staff. Hamilton wrote to John Jay in support of his black battalion."
+    sources:
+      - 'Wikipedia, John Laurens'
+  - type: critiqued
+    target: charles-lee
+    confidence: documented
+    note: 'Wounded him in a duel for speaking ill of Washington.'
+    sources:
+      - 'Wikipedia, John Laurens'

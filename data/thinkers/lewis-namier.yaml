@@ -1,0 +1,50 @@
+id: lewis-namier
+name: 'Lewis Namier'
+kind: writer
+tier: 2
+born: { year: 1888 }
+died: { year: 1960 }
+origin:
+  { place: 'Wola Okrzejska', modern_country: 'Poland', coordinates: { lat: 51.75, lon: 22.13 } }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q978376
+summary: >-
+  Polish-born British historian who took the politics of George III apart member by member. He found patronage, family and local interest where others had seen Whig and Tory principles. He was a Zionist and an early enemy of Hitler. His method, collective biography, became known as Namierism.
+key_ideas:
+  - title: 'Interests before principles'
+    text: 'What politicians say about ideas matters less than who they were, and to whom they owed their seats.'
+works:
+  - { title: 'The Structure of Politics at the Accession of George III', date: { year: 1929 } }
+  - { title: 'England in the Age of the American Revolution', date: { year: 1930 } }
+relations:
+  - type: critiqued
+    target: burke
+    confidence: scholarly
+    note: 'Saw his talk of principle and of a plot by the king as cover for a faction out of office.'
+    sources:
+      - 'Lewis Namier, England in the Age of the American Revolution (1930)'
+  - type: collaborated
+    target: arnold-toynbee
+    confidence: documented
+    note: 'Worked with him in the wartime intelligence office. Their friendship broke off in the 1930s.'
+    sources:
+      - 'Wikipedia, Arnold J. Toynbee'
+  - type: influenced_by
+    target: freud
+    confidence: scholarly
+    note: 'Went through analysis and looked for hidden motives in the politicians he studied.'
+    sources:
+      - 'Wikipedia, Lewis Namier'
+  - type: collaborated
+    target: chaim-weizmann
+    confidence: documented
+    note: 'Was his political secretary at the Jewish Agency and a close ally until Namier was baptised.'
+    sources:
+      - 'Wikipedia, Lewis Namier'
+  - type: studied_under
+    target: vilfredo-pareto
+    confidence: documented
+    note: 'Heard his lectures at Lausanne.'
+    sources:
+      - 'Wikipedia, Lewis Namier'

@@ -1,0 +1,43 @@
+id: andrew-eliot
+name: 'Andrew Eliot'
+kind: religious-leader
+tier: 4
+born: { year: 1718 }
+died: { year: 1778 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+summary: >-
+  Minister of the New North Church in Boston and correspondent of Thomas Hollis, who sent him radical books and printed his essays in London. He wrote that Sidney had first taught him just principles of government. He stayed with his flock through the siege of Boston.
+key_ideas:
+  - title: 'Rulers on trial'
+    text: 'Those who govern should be watched and judged by the good they do the public.'
+works:
+  - { title: 'A Sermon Preached Before Francis Bernard', date: { year: 1765 } }
+relations:
+  - type: collaborated
+    target: thomas-hollis
+    confidence: documented
+    note: 'Kept up a long correspondence with him about liberty and the quarrel with Britain.'
+    sources:
+      - 'Wikipedia, Thomas Hollis (1720–1774)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1098'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: 'Said that this martyr to civil liberty first taught him just principles of government.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 687'
+  - type: critiqued
+    target: thomas-secker
+    confidence: documented
+    note: 'Expressed alarm at the plan for a bishop in the colonies.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 680'
+  - type: collaborated
+    target: jonathan-mayhew
+    confidence: documented
+    note: 'Boston ministers of the same liberal and Whig party who shared Hollis as a friend.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1098'

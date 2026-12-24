@@ -1,0 +1,30 @@
+id: oxenbridge-thacher
+name: 'Oxenbridge Thacher'
+kind: writer
+tier: 4
+born: { year: 1719 }
+died: { year: 1765 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [law, politics]
+summary: >-
+  Boston lawyer who stood beside James Otis against the general search warrants of 1761 and wrote one of the first pamphlets against the Sugar Act. John Adams remembered him as one of the first to wake the country. He died while the Stamp Act was still to take effect.
+key_ideas:
+  - title: 'No tax without consent'
+    text: 'To tax those who have no member in Parliament makes them less than British subjects.'
+works:
+  - { title: 'The Sentiments of a British American', date: { year: 1764 } }
+relations:
+  - type: collaborated
+    target: james-otis
+    confidence: documented
+    note: 'Argued with him against the writs of assistance in 1761.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 802, 813'
+  - type: critiqued
+    target: thomas-hutchinson
+    confidence: scholarly
+    note: 'Attacked his grip on many offices and the search warrants he upheld.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 802, 867'

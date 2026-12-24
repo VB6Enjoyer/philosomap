@@ -1,0 +1,48 @@
+id: isaac-backus
+name: 'Isaac Backus'
+kind: religious-leader
+tier: 3
+born: { year: 1724 }
+died: { year: 1806 }
+origin:
+  {
+    place: 'Norwich, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.52, lon: -72.08 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q6076001
+summary: >-
+  Baptist minister in Massachusetts, converted in the Great Awakening, who fought for half a century against taxes for the established Congregational church. He told the leaders of the Revolution that they taxed Baptists without consent just as Parliament taxed them.
+key_ideas:
+  - title: 'No tax for religion'
+    text: 'The state has no right to take money for the support of any church.'
+works:
+  - { title: 'An Appeal to the Public for Religious Liberty', date: { year: 1773 } }
+relations:
+  - type: influenced_by
+    target: george-whitefield
+    confidence: documented
+    note: 'Was converted in the revival that Whitefield and others had started.'
+    sources:
+      - 'Wikipedia, Isaac Backus'
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: 'Leaned on the Letter Concerning Toleration in his case for freedom of religion.'
+    sources:
+      - 'Wikipedia, Isaac Backus'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 667'
+  - type: influenced_by
+    target: roger-williams
+    confidence: documented
+    note: 'Brought back his half-forgotten writings in a history of the New England Baptists.'
+    sources:
+      - 'Wikipedia, Isaac Backus'
+  - type: critiqued
+    target: john-adams
+    confidence: documented
+    note: 'Met Adams and other delegates in 1774 to complain of church taxes. Adams replied that one might as soon change the course of the sun.'
+    sources:
+      - 'Wikipedia, Isaac Backus'

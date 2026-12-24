@@ -1,0 +1,29 @@
+id: john-tillotson
+name: 'John Tillotson'
+kind: religious-leader
+tier: 3
+born: { year: 1630 }
+died: { year: 1694 }
+origin:
+  {
+    place: 'Sowerby, Halifax',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.71, lon: -1.92 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q676049
+summary: >-
+  Archbishop of Canterbury whose plain and reasonable sermons were read for a century as models of prose. He wanted a wide church that dissenters could join and made religion mainly a matter of good conduct. Revival preachers such as Whitefield held him up as a teacher of dead morality.
+key_ideas:
+  - title: 'Reasonable religion'
+    text: 'Christianity asks for nothing that a clear mind would not approve, and its end is a good life.'
+works:
+  - { title: 'The Wisdom of Being Religious', date: { year: 1664 } }
+relations:
+  - type: collaborated
+    target: william-iii-of-england
+    confidence: documented
+    note: 'The king made him archbishop, an office he had not wanted.'
+    sources:
+      - 'Wikipedia, John Tillotson'

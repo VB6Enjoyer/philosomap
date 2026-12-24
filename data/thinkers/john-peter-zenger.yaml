@@ -1,0 +1,31 @@
+id: john-peter-zenger
+name: 'John Peter Zenger'
+kind: writer
+tier: 3
+born: { year: 1697 }
+died: { year: 1746 }
+origin: { place: 'Impflingen', modern_country: 'Germany', coordinates: { lat: 49.16, lon: 8.11 } }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q215838
+summary: >-
+  German-born printer of the New-York Weekly Journal, which attacked Governor Cosby. He was held in jail for most of a year while his wife Anna kept the paper going, and in 1735 a jury acquitted him of seditious libel against the judge's instructions. The case became a landmark for a free press.
+key_ideas:
+  - title: 'A free press against the governor'
+    text: 'The Journal reprinted Cato’s Letters and claimed the right to expose bad rulers.'
+works:
+  - { title: 'A Brief Narrative of the Case and Tryal of John Peter Zenger', date: { year: 1736 } }
+relations:
+  - type: collaborated
+    target: lewis-morris-governor
+    confidence: documented
+    note: 'His paper was set up and paid for by the Morris faction.'
+    sources:
+      - 'Wikipedia, John Peter Zenger'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 645, 646'
+  - type: influenced_by
+    target: john-trenchard
+    confidence: documented
+    note: "His New-York Weekly Journal reprinted Cato's Letters on freedom of speech and on libel."
+    sources:
+      - 'Wikipedia, John Peter Zenger'

@@ -1,0 +1,36 @@
+id: john-burgoyne
+name: 'John Burgoyne'
+kind: writer
+tier: 3
+born: { year: 1722 }
+died: { year: 1792 }
+origin:
+  {
+    place: 'Sutton, Bedfordshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.11, lon: -0.21 },
+  }
+eras: [early-modern]
+fields: [politics, literature]
+wikidata: Q436775
+summary: >-
+  British general, member of Parliament and playwright who marched from Canada in 1777 to cut off New England. His army, slowed by baggage and harassed in the woods, surrendered at Saratoga, which brought France into the war. His comedy The Heiress was a success in several countries.
+key_ideas:
+  - title: 'Cut the rebellion in two'
+    text: 'An army moving down the Hudson would separate New England from the other colonies.'
+works:
+  - { title: 'The Heiress', date: { year: 1786 } }
+relations:
+  - type: debated
+    target: horatio-gates
+    confidence: documented
+    note: 'Surrendered his army to him at Saratoga in October 1777.'
+    sources:
+      - 'Wikipedia, John Burgoyne'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1327'
+  - type: critiqued
+    target: charles-lee
+    confidence: documented
+    note: 'Served with him in Portugal. In 1775 they exchanged letters on the quarrel with America.'
+    sources:
+      - 'Wikipedia, Charles Lee (general)'

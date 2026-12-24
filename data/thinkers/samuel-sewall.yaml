@@ -1,0 +1,35 @@
+id: samuel-sewall
+name: 'Samuel Sewall'
+kind: writer
+tier: 3
+born: { year: 1652 }
+died: { year: 1730 }
+origin:
+  {
+    place: 'Bishopstoke, Hampshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.97, lon: -1.33 },
+  }
+eras: [early-modern]
+fields: [ethics, law, history]
+wikidata: Q635786
+summary: >-
+  Massachusetts judge who sat at the Salem witch trials and was the only one of the judges to repent in public, standing in church while his confession was read. In 1700 he printed the first attack on slavery to appear in New England. His diary covers more than fifty years.
+key_ideas:
+  - title: 'All are heirs of liberty'
+    text: 'All men, as they are the sons of Adam, are coheirs and have equal right unto liberty.'
+works:
+  - { title: 'The Selling of Joseph', date: { year: 1700 } }
+relations:
+  - type: collaborated
+    target: william-stoughton
+    confidence: documented
+    note: 'Sat with him on the court at Salem. Sewall repented in public, and Stoughton never did.'
+    sources:
+      - 'Wikipedia, William Stoughton (judge)'
+  - type: critiqued
+    target: edmund-andros
+    confidence: documented
+    note: 'Joined the protest when the governor made him ask again for land he already owned.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 404'

@@ -1,0 +1,69 @@
+id: increase-mather
+name: 'Increase Mather'
+kind: religious-leader
+tier: 3
+born: { year: 1639 }
+died: { year: 1723 }
+origin:
+  {
+    place: 'Dorchester, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.3, lon: -71.07 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, politics, history]
+wikidata: Q2632251
+summary: >-
+  Puritan minister, president of Harvard and father of Cotton Mather. He went to London to win Massachusetts a new charter in 1691. His book on evil spirits, printed while the Salem trials were going on, helped end them by rejecting ghostly evidence, though he did not condemn the judges.
+key_ideas:
+  - title: 'Better ten witches escape'
+    text: 'It were better that ten suspected witches should escape than that one innocent person should be condemned.'
+works:
+  - { title: 'A Brief History of the War with the Indians', date: { year: 1676 } }
+  - { title: 'Cases of Conscience Concerning Evil Spirits', date: { year: 1693 } }
+relations:
+  - type: critiqued
+    target: metacomet
+    confidence: documented
+    note: "Wrote the first printed history of the war against him, as God's judgement on both sides."
+    sources:
+      - 'Wikipedia, Increase Mather'
+  - type: collaborated
+    target: cotton-mather
+    confidence: documented
+    note: 'Father and son shared the pulpit of the North Church in Boston for almost forty years.'
+    sources:
+      - 'Wikipedia, Increase Mather'
+  - type: critiqued
+    target: edmund-andros
+    confidence: documented
+    note: 'Sailed secretly to London in 1688 to complain of his rule and worked there for a new charter.'
+    sources:
+      - 'Wikipedia, Increase Mather'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 404, 407'
+  - type: collaborated
+    target: william-phips
+    confidence: documented
+    note: 'Chose him as the first governor under the new charter.'
+    sources:
+      - 'Wikipedia, William Phips'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 439'
+  - type: critiqued
+    target: william-stoughton
+    confidence: scholarly
+    note: "Argued in Cases of Conscience that the devil can take an innocent person's shape, which undid the evidence Stoughton relied on."
+    sources:
+      - 'Wikipedia, William Stoughton (judge)'
+  - type: critiqued
+    target: robert-calef
+    confidence: traditional
+    note: 'Is said to have had his book burned in Harvard Yard, and defended his son in an answer by members of their church.'
+    sources:
+      - 'Wikipedia, Robert Calef'
+  - type: critiqued
+    target: benjamin-colman
+    confidence: documented
+    note: 'Wrote against the innovations of the Brattle Street Church.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 521'

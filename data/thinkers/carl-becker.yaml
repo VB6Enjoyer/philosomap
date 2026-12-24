@@ -1,0 +1,45 @@
+id: carl-becker
+name: 'Carl L. Becker'
+kind: writer
+tier: 2
+born: { year: 1873 }
+died: { year: 1945 }
+origin:
+  {
+    place: 'Waterloo, Iowa',
+    modern_country: 'United States',
+    coordinates: { lat: 42.49, lon: -92.34 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q1039506
+summary: >-
+  American historian who asked of the Revolution not only who should rule in America but who should rule at home. He traced the ideas of the Declaration of Independence, and showed how much of the faith of the Middle Ages lived on in the philosophers of the Enlightenment. In a famous address he said that everyone is their own historian.
+key_ideas:
+  - title: 'Who should rule at home'
+    text: 'The quarrel with Britain was also a contest between classes within the colonies.'
+  - title: 'Everyman his own historian'
+    text: 'History is the memory of things said and done, and each age shapes it to its needs.'
+works:
+  - { title: 'The Declaration of Independence', date: { year: 1922 } }
+  - { title: 'The Heavenly City of the Eighteenth-Century Philosophers', date: { year: 1932 } }
+relations:
+  - type: studied_under
+    target: frederick-jackson-turner
+    confidence: documented
+    note: 'Studied under him at Wisconsin.'
+    sources:
+      - 'Wikipedia, Carl L. Becker'
+  - type: collaborated
+    target: charles-beard
+    confidence: documented
+    note: 'Two historians of one school, which looked for class interest behind the talk of principle.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1118, 1119'
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'Wrote the classic study of the ideas in his Declaration of Independence.'
+    sources:
+      - 'Carl L. Becker, The Declaration of Independence (1922)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1572'

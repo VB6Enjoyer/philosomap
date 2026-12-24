@@ -1,0 +1,32 @@
+id: jacobus-arminius
+name: 'Jacobus Arminius'
+kind: theologian
+tier: 2
+born: { year: 1560 }
+died: { year: 1609 }
+origin:
+  { place: 'Oudewater', modern_country: 'Netherlands', coordinates: { lat: 52.02, lon: 4.87 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q313070
+summary: >-
+  Dutch Reformed theologian, professor at Leiden, who came to doubt the strict teaching on predestination that he had been asked to defend. God, he held, chooses those whose faith he foresees, and grace can be resisted. The name Arminian was later given to all who gave the human will a part in salvation.
+key_ideas:
+  - title: 'Grace that can be refused'
+    text: 'God offers grace to all, and each person can accept or resist it.'
+works:
+  - { title: 'Declaration of Sentiments', date: { year: 1608 } }
+relations:
+  - type: studied_under
+    target: theodore-beza
+    confidence: documented
+    note: 'Studied under him in Geneva, and later argued against his teaching on predestination.'
+    sources:
+      - 'Wikipedia, Jacobus Arminius'
+  - type: critiqued
+    target: john-calvin
+    confidence: documented
+    note: "Rejected the doctrine that God had decreed each person's salvation or ruin without regard to faith."
+    sources:
+      - 'Wikipedia, Jacobus Arminius'

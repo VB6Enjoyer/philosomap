@@ -1,0 +1,44 @@
+id: jonathan-boucher
+name: 'Jonathan Boucher'
+kind: religious-leader
+tier: 4
+born: { year: 1738 }
+died: { year: 1804 }
+origin:
+  {
+    place: 'Blencogo, Cumberland',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.83, lon: -3.24 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion, philosophy-of-language]
+wikidata: Q15512197
+summary: >-
+  English clergyman in Maryland, tutor to Washington's stepson, who preached for the king with loaded pistols on the pulpit cushion until he had to leave in 1775. He later printed his sermons as a case against the Revolution, going back to Filmer on the origin of government. He also worked on a dictionary of dialect.
+key_ideas:
+  - title: 'Obedience and not consent'
+    text: 'Government comes from God through the family, and there never was a state of equal and free individuals.'
+works:
+  - {
+      title: 'A View of the Causes and Consequences of the American Revolution',
+      date: { year: 1797 },
+    }
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Taught his stepson and stayed his friend until 1775, when he told him in a letter that he could respect him no longer.'
+    sources:
+      - 'Wikipedia, Jonathan Boucher'
+  - type: influenced_by
+    target: filmer
+    confidence: documented
+    note: 'Went back to his doctrine that government grew from the rule of fathers.'
+    sources:
+      - 'Wikipedia, Jonathan Boucher'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Denied that people are born equal and free and set up government by consent.'
+    sources:
+      - 'Wikipedia, Jonathan Boucher'

@@ -1,0 +1,36 @@
+id: samuel-willard
+name: 'Samuel Willard'
+kind: theologian
+tier: 4
+born: { year: 1640 }
+died: { year: 1707 }
+origin:
+  {
+    place: 'Concord, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.46, lon: -71.35 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion]
+wikidata: Q2221910
+summary: >-
+  Minister of the Old South Church in Boston and acting head of Harvard. He spoke against the evidence used at Salem at the height of the trials. His lectures on the Westminster catechism were the largest book printed in the colonies in their time.
+key_ideas:
+  - title: 'Certainty before a death sentence'
+    text: 'A person may not be condemned for witchcraft on evidence that falls short of what other crimes require.'
+works:
+  - { title: 'A Compleat Body of Divinity', date: { year: 1726 } }
+relations:
+  - type: collaborated
+    target: samuel-sewall
+    confidence: documented
+    note: "His pastor, who read out Sewall's confession of guilt before the congregation in 1697."
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 449'
+  - type: critiqued
+    target: william-stoughton
+    confidence: documented
+    note: 'Opposed the court over which he presided and the evidence it accepted.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 447'

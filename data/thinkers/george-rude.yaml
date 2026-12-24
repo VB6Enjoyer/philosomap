@@ -1,0 +1,39 @@
+id: george-rude
+name: 'George Rudé'
+kind: writer
+tier: 3
+born: { year: 1910 }
+died: { year: 1993 }
+origin: { place: 'Oslo', modern_country: 'Norway', coordinates: { lat: 59.91, lon: 10.75 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, politics]
+wikidata: Q3814503
+summary: >-
+  British Marxist historian, born in Norway, who looked in police files for the faces in the crowd. The rioters of Paris and London, he found, were craftsmen and shopkeepers with aims of their own and not a criminal rabble. As a communist he could not get a university post in Britain, so he taught in Australia and Canada.
+key_ideas:
+  - title: 'Faces in the crowd'
+    text: 'Rioters chose their targets, and had notions of justice older than any party.'
+works:
+  - { title: 'The Crowd in the French Revolution', date: { year: 1959 } }
+  - { title: 'Wilkes and Liberty', date: { year: 1962 } }
+  - { title: 'Captain Swing', date: { year: 1969 } }
+relations:
+  - type: collaborated
+    target: eric-hobsbawm
+    confidence: documented
+    note: "Wrote Captain Swing, on the farm labourers' rising of 1830, with him."
+    sources:
+      - 'Wikipedia, George Rudé'
+  - type: influenced_by
+    target: john-wilkes
+    confidence: documented
+    note: 'Wrote a study of him and of the people who followed him.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 775, 1123'
+  - type: critiqued
+    target: gustave-le-bon
+    confidence: scholarly
+    note: 'Replaced his mindless crowd with real people who had trades, grievances and aims.'
+    sources:
+      - 'George Rudé, The Crowd in the French Revolution (1959)'

@@ -1,0 +1,57 @@
+id: nathanael-greene
+name: 'Nathanael Greene'
+kind: statesman
+tier: 3
+born: { year: 1742 }
+died: { year: 1786 }
+origin:
+  {
+    place: 'Warwick, Rhode Island',
+    modern_country: 'United States',
+    coordinates: { lat: 41.7, lon: -71.42 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q366113
+summary: >-
+  Rhode Island ironmaster, put out of his Quaker meeting, who taught himself war from books and became Washington's most trusted general. In the south he lost nearly every battle and won the campaign, drawing Cornwallis away from his supplies and working with the partisans.
+key_ideas:
+  - title: 'We fight, get beat, rise, and fight again'
+    text: 'An army that stays in the field can win by making each victory too costly for the enemy.'
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Was his most trusted general, whom he chose to save the southern war.'
+    sources:
+      - 'Wikipedia, Nathanael Greene'
+  - type: collaborated
+    target: daniel-morgan
+    confidence: documented
+    note: 'Divided his small army with him before Cowpens, against the rules of war.'
+    sources:
+      - 'Wikipedia, Daniel Morgan'
+  - type: collaborated
+    target: francis-marion
+    confidence: documented
+    note: 'Used his partisans to cut the British posts in South Carolina.'
+    sources:
+      - 'Wikipedia, Francis Marion'
+  - type: collaborated
+    target: henry-knox
+    confidence: documented
+    note: "Friends since the days when Greene bought books on war in Knox's shop."
+    sources:
+      - 'Wikipedia, Nathanael Greene'
+  - type: debated
+    target: charles-cornwallis
+    confidence: documented
+    note: 'Drew him across the Carolinas, lost to him at Guilford Courthouse and left him too weak to stay.'
+    sources:
+      - 'Wikipedia, Nathanael Greene'
+  - type: critiqued
+    target: charles-lee
+    confidence: documented
+    note: 'Was estranged from him, yet admitted that he had been treated unjustly.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1344'

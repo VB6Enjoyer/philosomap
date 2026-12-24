@@ -1,0 +1,34 @@
+id: josiah-quincy-ii
+name: 'Josiah Quincy II'
+kind: statesman
+tier: 4
+born: { year: 1744 }
+died: { year: 1775 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q376529
+summary: >-
+  Boston lawyer and radical writer who with John Adams defended the soldiers of the Boston Massacre. He wrote against the closing of the port, travelled to London to plead with the ministers and died of tuberculosis on the ship home, in sight of land.
+key_ideas:
+  - title: 'Even the hated deserve counsel'
+    text: 'A lawyer’s duty to the accused does not depend on what he thinks of their cause.'
+works:
+  - {
+      title: 'Observations on the Act of Parliament Commonly Called the Boston Port-Bill',
+      date: { year: 1774 },
+    }
+relations:
+  - type: collaborated
+    target: john-adams
+    confidence: documented
+    note: 'Defended Captain Preston and the soldiers of the Boston Massacre together.'
+    sources:
+      - 'Wikipedia, Josiah Quincy II'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: documented
+    note: "Called for American Hampdens and Sidneys, and left his son the works of Sidney, Locke and Cato's Letters."
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1100'

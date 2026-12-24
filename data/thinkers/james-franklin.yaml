@@ -1,0 +1,32 @@
+id: james-franklin
+name: 'James Franklin'
+kind: writer
+tier: 4
+born: { year: 1697 }
+died: { year: 1735 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [politics, literature]
+wikidata: Q6134188
+summary: >-
+  Boston printer and elder brother of Benjamin Franklin, whom he took as apprentice and sometimes beat. His New-England Courant was the first colonial paper to make a business of attacking those in power, starting with the Mathers. The assembly jailed him and forbade him to print without leave.
+key_ideas:
+  - title: 'A paper without licence'
+    text: 'News and mockery of ministers and magistrates may be printed without asking them first.'
+works:
+  - { title: 'The New-England Courant', date: { year: 1721 } }
+relations:
+  - type: critiqued
+    target: increase-mather
+    confidence: documented
+    note: 'His newspaper mocked the Mathers, above all for backing inoculation against smallpox.'
+    sources:
+      - 'Wikipedia, James Franklin (printer)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 643'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Trained his younger brother as a printer. Benjamin wrote the Silence Dogood letters for his paper, and ran away from him.'
+    sources:
+      - 'Wikipedia, James Franklin (printer)'

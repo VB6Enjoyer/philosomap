@@ -1,0 +1,34 @@
+id: george-keith
+name: 'George Keith'
+kind: religious-leader
+tier: 4
+born: { year: 1638, circa: true }
+died: { year: 1716 }
+origin:
+  { place: 'Peterhead', modern_country: 'United Kingdom', coordinates: { lat: 57.51, lon: -1.78 } }
+eras: [early-modern]
+fields: [philosophy-of-religion]
+wikidata: Q16212033
+summary: >-
+  Scottish Quaker preacher who split the Friends of Pennsylvania. He accused them of neglecting the historical Christ and said Quakers should not hold public office. His followers printed one of the first American tracts against slavery. Disowned, he became an Anglican and went back as a missionary to the Quakers.
+key_ideas:
+  - title: 'No magistrates among Friends'
+    text: 'Those who refuse to use force cannot also run a government that hangs and fights.'
+works:
+  - {
+      title: 'An Exhortation and Caution to Friends Concerning Buying or Keeping of Negroes',
+      date: { year: 1693 },
+    }
+relations:
+  - type: critiqued
+    target: george-fox
+    confidence: documented
+    note: 'Broke with the movement Fox had led and held that Friends had lost sight of the outward Christ.'
+    sources:
+      - 'Wikipedia, George Keith (missionary)'
+  - type: collaborated
+    target: robert-barclay
+    confidence: documented
+    note: 'Friends from Aberdeen who travelled and argued for the Quakers together, before Keith left them.'
+    sources:
+      - 'Wikipedia, George Keith (missionary)'

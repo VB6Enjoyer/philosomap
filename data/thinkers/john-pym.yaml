@@ -1,0 +1,35 @@
+id: john-pym
+name: 'John Pym'
+kind: statesman
+tier: 3
+born: { year: 1584 }
+died: { year: 1643 }
+origin:
+  {
+    place: 'Brymore, Somerset',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.17, lon: -3.05 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q337437
+summary: >-
+  Leader of the English Parliament against Charles I and one of the five members the king tried to arrest in the House in 1642. He brought down Strafford and Laud, raised the taxes that paid for war and made the alliance with the Scots. He had managed the Providence Island colony, where opponents of the court met.
+key_ideas:
+  - title: 'Law is the boundary'
+    text: 'Without law, the king’s right becomes tyranny and the people’s liberty becomes licence.'
+works:
+  - { title: 'The Grand Remonstrance', date: { year: 1641 } }
+relations:
+  - type: critiqued
+    target: william-laud
+    confidence: documented
+    note: 'Led the Commons in charging him with treason and sending him to the Tower.'
+    sources:
+      - 'Wikipedia, John Pym'
+  - type: collaborated
+    target: john-hampden
+    confidence: documented
+    note: 'Allies at the head of the Commons. The king came for both in January 1642.'
+    sources:
+      - 'Wikipedia, John Pym'

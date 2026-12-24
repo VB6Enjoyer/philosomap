@@ -1,0 +1,29 @@
+id: dumas-malone
+name: 'Dumas Malone'
+kind: writer
+tier: 4
+born: { year: 1892 }
+died: { year: 1986 }
+origin:
+  {
+    place: 'Coldwater, Mississippi',
+    modern_country: 'United States',
+    coordinates: { lat: 34.69, lon: -89.98 },
+  }
+eras: [contemporary]
+fields: [history]
+wikidata: Q679164
+summary: >-
+  American historian who spent almost forty years on a six-volume life of Thomas Jefferson and finished it when he was nearly blind. He rejected the report that Jefferson had children with Sally Hemings, which later evidence has led most historians to accept.
+key_ideas:
+  - title: 'Jefferson and his time'
+    text: 'A life should follow what its subject knew and faced at each moment.'
+works:
+  - { title: 'Jefferson and His Time', date: { year: 1948 } }
+relations:
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'Spent nearly forty years on his life in six volumes.'
+    sources:
+      - 'Wikipedia, Dumas Malone'

@@ -1,0 +1,39 @@
+id: william-bradford
+name: 'William Bradford'
+kind: statesman
+tier: 3
+born: { year: 1590 }
+died: { year: 1657 }
+origin:
+  { place: 'Austerfield', modern_country: 'United Kingdom', coordinates: { lat: 53.44, lon: -1.0 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [history, politics]
+wikidata: Q1210370
+summary: >-
+  Governor of the Plymouth colony for some thirty years and its historian. He tells how the settlers gave up farming in common in 1623 and gave each family its own plot, after which the harvest grew. He opposed religious freedom for those outside his church.
+key_ideas:
+  - title: 'The failure of the common course'
+    text: 'When each family planted corn for itself, hands that had pleaded weakness went willingly into the field.'
+works:
+  - { title: 'Of Plymouth Plantation', date: { year: 1651 } }
+relations:
+  - type: influenced_by
+    target: john-robinson-pastor
+    confidence: documented
+    note: 'Belonged to his congregation in Leiden and kept his letters and sayings in the history of the colony.'
+    sources:
+      - 'Wikipedia, John Robinson (pastor)'
+  - type: collaborated
+    target: myles-standish
+    confidence: documented
+    note: 'Governor and captain of Plymouth for most of its first decades.'
+    sources:
+      - 'Wikipedia, Myles Standish'
+  - type: critiqued
+    target: thomas-morton-colonist
+    confidence: documented
+    note: 'Called him the lord of misrule of a school of atheism, and had him seized and sent to England.'
+    sources:
+      - 'Wikipedia, Thomas Morton (colonist)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 153, 154'
