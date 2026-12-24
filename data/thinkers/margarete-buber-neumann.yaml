@@ -1,0 +1,51 @@
+id: margarete-buber-neumann
+name: Margarete Buber-Neumann
+kind: writer
+tier: 3
+born: { year: 1901 }
+died: { year: 1989 }
+origin: { place: 'Potsdam', modern_country: Germany, coordinates: { lat: 52.39, lon: 13.06 } }
+eras: [contemporary]
+fields: [politics, history, ethics]
+wikidata: Q77490
+summary: >-
+  German communist whose husband, a party leader, was shot in Moscow. She was sent to a Soviet
+  camp, and in 1940 Stalin's police handed her over to the Gestapo, which kept her in Ravensbrück
+  until 1945. Her memoir set the two systems side by side when few on the left wished to hear it.
+key_ideas:
+  - title: 'Prisoner of two dictators'
+    text: 'Having lived in both, she would not grant that the camps of one side excused those of the other.'
+works:
+  - { title: 'Under Two Dictators', date: { year: 1948 } }
+  - { title: 'Milena', date: { year: 1963 } }
+image:
+  file: margarete-buber-neumann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Margarete_Buber-Neumann.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: stalin
+    confidence: documented
+    note: 'Told how his police sent her to the steppe and then delivered her to the Gestapo.'
+    sources:
+      - 'El libro negro del comunismo (Spanish edition of Le Livre noir du communisme, 1997), pdf pp. [319, 358]'
+      - 'Margarete Buber-Neumann, Under Two Dictators (1948)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: "Spent five years in Ravensbrück and set his camps beside Stalin's."
+    sources:
+      - 'Margarete Buber-Neumann, Under Two Dictators (1948)'
+  - type: collaborated
+    target: arthur-koestler
+    confidence: documented
+    note: 'Wrote her account of both kinds of camp at the urging of this friend and fellow former communist.'
+    sources:
+      - 'Wikipedia, Margarete Buber-Neumann'
+  - type: collaborated
+    target: victor-kravchenko
+    confidence: documented
+    note: 'Came to Paris in 1949 to give evidence at his trial about the Soviet camps.'
+    sources:
+      - 'Victor Kravchenko, I Chose Justice (1950)'

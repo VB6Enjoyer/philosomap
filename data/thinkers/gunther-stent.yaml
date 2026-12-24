@@ -1,0 +1,29 @@
+id: gunther-stent
+name: Gunther Stent
+kind: scientist
+tier: 3
+born: { year: 1924 }
+died: { year: 2008 }
+origin: { place: 'Berlin', modern_country: Germany, coordinates: { lat: 52.52, lon: 13.41 } }
+eras: [contemporary]
+fields: [philosophy-of-science, natural-philosophy, history]
+wikidata: Q822281
+summary: >-
+  Berlin-born molecular biologist at Berkeley who had fled the Nazis as a boy. At the height of
+  the discoveries about genes he announced that the great questions were nearly settled, in
+  science as in art, and that mankind would drift into a comfortable, unambitious golden age.
+key_ideas:
+  - title: 'The end of progress'
+    text: 'Progress feeds on the will to power, and the affluence it brings puts that will to sleep.'
+  - title: 'Premature discovery'
+    text: 'A finding that cannot be linked to accepted knowledge by simple steps is ignored, however well it is proved.'
+works:
+  - { title: 'Molecular Biology of Bacterial Viruses', date: { year: 1963 } }
+  - { title: 'The Coming of the Golden Age', date: { year: 1969 } }
+relations:
+  - type: influenced_by
+    target: nietzsche
+    confidence: scholarly
+    note: 'Took from him the will to power as the spring of progress, which comfort would run dry.'
+    sources:
+      - 'Gunther S. Stent, The Coming of the Golden Age (1969)'

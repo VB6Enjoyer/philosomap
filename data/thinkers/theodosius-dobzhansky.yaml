@@ -1,0 +1,65 @@
+id: theodosius-dobzhansky
+name: Theodosius Dobzhansky
+kind: scientist
+tier: 1
+born: { year: 1900 }
+died: { year: 1975 }
+origin: { place: 'Nemyriv', modern_country: Ukraine, coordinates: { lat: 48.98, lon: 28.84 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science, philosophy-of-religion]
+wikidata: Q246731
+summary: >-
+  Geneticist who left the Soviet Union for Morgan's laboratory in 1927 and never went back. His
+  book of 1937 joined the genetics of fruit flies in bottles to the evolution of species in the
+  wild. A believing Orthodox Christian, he fought racism and creationism alike, and wrote that
+  nothing in biology makes sense except in the light of evolution.
+key_ideas:
+  - title: 'Evolution as changing gene frequencies'
+    text: 'Small inherited differences within a population, sorted by selection and chance, are the raw material of new species.'
+  - title: 'Diversity is not inequality'
+    text: 'People differ in their genes, and equality is a right that does not depend on their being alike.'
+works:
+  - { title: 'Genetics and the Origin of Species', date: { year: 1937 } }
+  - { title: 'Mankind Evolving', date: { year: 1962 } }
+image:
+  file: theodosius-dobzhansky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dobzhansky_no_Brasil_em_1943.jpg
+  license: public-domain
+  credit: Unknown author; Flickr
+relations:
+  - type: collaborated
+    target: thomas-hunt-morgan
+    confidence: documented
+    note: 'Came to New York in 1927 to work in his fly room and moved with him to California.'
+    sources:
+      - 'Wikipedia, Theodosius Dobzhansky'
+  - type: influenced_by
+    target: sergei-chetverikov
+    confidence: scholarly
+    note: 'Brought to America the Russian way of studying the genetics of wild populations.'
+    sources:
+      - 'Wikipedia, Sergei Chetverikov'
+  - type: collaborated
+    target: nikolai-vavilov
+    confidence: documented
+    note: 'Knew him in Leningrad and received him in Pasadena in 1930.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf p. 93'
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Translated his pamphlet into English so that readers could judge it for themselves, and condemned it.'
+    sources:
+      - 'Wikipedia, Theodosius Dobzhansky'
+  - type: influenced_by
+    target: teilhard-de-chardin
+    confidence: documented
+    note: 'Shared his wish to join evolution and faith, and headed the American society named after him.'
+    sources:
+      - 'Wikipedia, Theodosius Dobzhansky'
+  - type: debated
+    target: ashley-montagu
+    confidence: documented
+    note: 'Argued with him for years over whether the word race should be kept.'
+    sources:
+      - 'Wikipedia, Theodosius Dobzhansky'

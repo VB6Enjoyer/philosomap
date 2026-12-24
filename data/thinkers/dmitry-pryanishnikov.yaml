@@ -1,0 +1,35 @@
+id: dmitry-pryanishnikov
+name: Dmitry Pryanishnikov
+kind: scientist
+tier: 4
+born: { year: 1865 }
+died: { year: 1948 }
+origin: { place: 'Kyakhta', modern_country: Russia, coordinates: { lat: 50.35, lon: 106.45 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, economics]
+wikidata: Q687543
+summary: >-
+  Russian founder of agricultural chemistry who worked out how plants take up nitrogen and fought
+  for fertilisers and clover against the fashionable grass rotations of Vasily Williams. Vavilov
+  was his pupil. When Vavilov was arrested he pleaded with Beria for him, and from evacuation put
+  him forward for a Stalin Prize.
+key_ideas:
+  - title: 'Feed the soil'
+    text: 'Harvests rise when what the crop takes out is put back, by minerals and by legumes together.'
+works:
+  - {
+      title: 'Nitrogen in the Life of Plants and in the Agriculture of the USSR',
+      date: { year: 1945 },
+    }
+image:
+  file: dmitry-pryanishnikov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pryanishnikov_DN.jpg
+  license: public-domain
+  credit: Unknown author; Pravda 4 May 1948 jpg
+relations:
+  - type: collaborated
+    target: nikolai-vavilov
+    confidence: documented
+    note: 'Pleaded with Beria for his arrested pupil and got his prison conditions eased.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [97, 100]'

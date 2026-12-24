@@ -1,0 +1,38 @@
+id: isaak-prezent
+name: Isaak Prezent
+kind: philosopher
+tier: 4
+born: { year: 1902 }
+died: { year: 1969 }
+eras: [contemporary]
+schools: [marxist]
+fields: [philosophy-of-science, politics]
+wikidata: Q4376750
+summary: >-
+  Philosopher with a law degree who gave Lysenko the language of dialectical materialism and led
+  the attack on the geneticists as enemies of the people. Before the two men met he had himself
+  defended the harmony of Marxism and genetics. He took over their university chairs in 1948 and
+  was put out of them a few years later.
+key_ideas:
+  - title: 'Science has a class'
+    text: 'A theory of heredity is to be judged by whose side it is on. In practice this meant judging it by who held power.'
+relations:
+  - type: critiqued
+    target: nikolai-koltsov
+    confidence: scholarly
+    note: 'Joined the attack that branded him an enemy of the people.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf p. [103]'
+  - type: collaborated
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Formed with him the creative partnership that turned a dispute about genes into a hunt for enemies.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [33, 44, 70]'
+      - 'Wikipedia, Isaak Izrailevich Prezent'
+  - type: critiqued
+    target: nikolai-vavilov
+    confidence: documented
+    note: "Wrote that the opponents of Lysenko's school did the work of the Trotsky-Bukharin opposition."
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [70, 71]'

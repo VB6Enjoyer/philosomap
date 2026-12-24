@@ -1,0 +1,33 @@
+id: vladimir-efroimson
+name: Vladimir Efroimson
+kind: scientist
+tier: 4
+born: { year: 1908 }
+died: { year: 1989 }
+origin: { place: 'Moscow', modern_country: Russia, coordinates: { lat: 55.76, lon: 37.62 } }
+eras: [contemporary]
+fields: [natural-philosophy, ethics]
+wikidata: Q4533228
+summary: >-
+  Soviet geneticist, twice sent to the camps, who gathered the figures on the harm done by Lysenko
+  and sent them to the authorities. He revived medical genetics with the first Russian textbook.
+  He also argued that selection among human groups had favoured conscience and unselfishness.
+key_ideas:
+  - title: 'The origin of altruism'
+    text: 'A people whose members protect children, the old and one another outlives one that does not, so conscience has roots in evolution.'
+works:
+  - { title: 'Introduction to Medical Genetics', date: { year: 1964 } }
+relations:
+  - type: studied_under
+    target: nikolai-koltsov
+    confidence: documented
+    note: 'Was a student of his in Moscow.'
+    sources:
+      - 'Wikipedia, Vladimir Efroimson'
+  - type: critiqued
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Sent the government a study of the damage he had done, and was arrested in 1949.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [153, 243, 296]'
+      - 'Wikipedia, Vladimir Efroimson'

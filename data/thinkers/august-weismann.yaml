@@ -1,0 +1,40 @@
+id: august-weismann
+name: August Weismann
+kind: scientist
+tier: 2
+born: { year: 1834 }
+died: { year: 1914 }
+origin: { place: 'Frankfurt', modern_country: Germany, coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q76465
+summary: >-
+  German biologist who cut off the tails of mice for generation after generation to show that
+  their young were still born with tails. Inheritance, he argued, runs through the germ cells
+  alone, and nothing the body learns or suffers can get into them. Lysenko's followers made his
+  name a term of abuse.
+key_ideas:
+  - title: 'The continuity of the germ plasm'
+    text: 'The body is a branch that dies; the germ line runs on from parent to child untouched by it.'
+  - title: 'Why sex exists'
+    text: 'By mixing parents, it supplies the variety on which selection can work.'
+works:
+  - { title: 'The Germ-Plasm: A Theory of Heredity', date: { year: 1892 } }
+image:
+  file: august-weismann.jpg
+  source: https://commons.wikimedia.org/wiki/File:August_Weismann.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Defended natural selection as all-sufficient and stripped it of any help from habit.'
+    sources:
+      - 'Wikipedia, August Weismann'
+  - type: critiqued
+    target: jean-baptiste-lamarck
+    confidence: documented
+    note: 'Bred mice without tails for many generations to show that acquired traits are not passed on.'
+    sources:
+      - 'Wikipedia, August Weismann'

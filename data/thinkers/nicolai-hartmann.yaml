@@ -1,0 +1,37 @@
+id: nicolai-hartmann
+name: Nicolai Hartmann
+kind: philosopher
+tier: 2
+born: { year: 1882 }
+died: { year: 1950 }
+origin: { place: 'Riga', modern_country: Latvia, coordinates: { lat: 56.95, lon: 24.11 } }
+eras: [contemporary]
+fields: [metaphysics, ethics, epistemology, aesthetics]
+wikidata: Q76501
+summary: >-
+  German philosopher born in Riga who left Neo-Kantianism to ask again what there is. He pictured
+  the world in layers, matter, life, mind and spirit, each resting on the one below yet ruled by
+  laws of its own. In ethics he developed Scheler's idea that values exist whether anyone feels
+  them or not.
+key_ideas:
+  - title: 'Layers of the real'
+    text: 'Higher layers depend on lower ones for their existence and are free in what they add. The lower are stronger, the higher are richer.'
+  - title: 'A realm of values'
+    text: 'We discover values as we discover the truths of mathematics, and conflicts among them have no neat solution.'
+works:
+  - { title: 'Ethics', date: { year: 1926 } }
+  - { title: 'New Ways of Ontology', date: { year: 1942 } }
+relations:
+  - type: influenced_by
+    target: max-scheler
+    confidence: documented
+    note: 'Developed his ethics of values into a system.'
+    sources:
+      - 'Helmut Schoeck, La envidia y la sociedad (Spanish edition of Der Neid, 2nd ed., 1999), pdf p. 108'
+      - 'Wikipedia, Nicolai Hartmann'
+  - type: studied_under
+    target: hermann-cohen
+    confidence: documented
+    note: 'Studied with him and Natorp in Marburg before he turned against their Neo-Kantianism.'
+    sources:
+      - 'Wikipedia, Nicolai Hartmann'

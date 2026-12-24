@@ -1,0 +1,47 @@
+id: leopold-von-ranke
+name: Leopold von Ranke
+kind: writer
+tier: 1
+born: { year: 1795 }
+died: { year: 1886 }
+origin: { place: 'Wiehe', modern_country: Germany, coordinates: { lat: 51.27, lon: 11.41 } }
+eras: [nineteenth-century]
+fields: [history, politics]
+wikidata: Q77184
+summary: >-
+  German historian who made the archive the workplace of the historian and the seminar his school.
+  He wanted only to show the past as it essentially was, from the papers of those who took part.
+  Behind the documents he looked for the hand of God, and in practice he found above all states
+  and their foreign policy.
+key_ideas:
+  - title: 'As it essentially was'
+    text: 'History is not appointed to judge the past or to instruct the future; it should show what happened, from the sources of the time.'
+  - title: 'Every age is equal before God'
+    text: 'No epoch is a mere step to the next: its worth lies in itself, not in what comes out of it.'
+works:
+  - { title: 'Histories of the Latin and Germanic Nations', date: { year: 1824 } }
+  - { title: 'History of the Popes', date: { year: 1834 } }
+image:
+  file: leopold-von-ranke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jebens,_Adolf_-_Leopold_von_Ranke_(detail)_-_1875.jpg
+  license: public-domain
+  credit: After Julius Schrader / Adolf Jebens
+relations:
+  - type: influenced_by
+    target: thucydides
+    confidence: documented
+    note: 'Wrote his first long study on Thucydides and kept him as the model of a historian.'
+    sources:
+      - 'Wikipedia, Leopold von Ranke'
+  - type: influenced_by
+    target: fichte
+    confidence: scholarly
+    note: 'Read him with care as a student, and took from him the idea that the scholar reveals the divine in the world.'
+    sources:
+      - 'Wikipedia, Leopold von Ranke'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: "Objected that the philosopher's march of reason robs each age and nation of its own worth."
+    sources:
+      - 'Leopold von Ranke, On the Epochs of Modern History (1854)'

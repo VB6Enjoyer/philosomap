@@ -1,0 +1,62 @@
+id: karl-lowith
+name: Karl Löwith
+kind: philosopher
+tier: 2
+born: { year: 1897 }
+died: { year: 1973 }
+origin: { place: 'Munich', modern_country: Germany, coordinates: { lat: 48.14, lon: 11.58 } }
+eras: [contemporary]
+fields: [history, metaphysics, philosophy-of-religion]
+wikidata: Q75790
+summary: >-
+  German philosopher, pupil of Husserl and Heidegger, whom the Nazi laws drove to Italy, Japan and
+  the United States. He argued that modern philosophy of history, Marx's included, is Christian
+  hope of salvation with the God taken out. He was among the first to describe Heidegger's Nazism
+  at length.
+key_ideas:
+  - title: 'Meaning in history'
+    text: 'The Greeks saw events turn in a circle. Only Jews and Christians expected a goal, and progress is that expectation made worldly.'
+  - title: 'From Hegel to Nietzsche'
+    text: 'The century after Hegel tore apart the peace he had made between reason, state and Christianity.'
+works:
+  - { title: 'From Hegel to Nietzsche', date: { year: 1941 } }
+  - { title: 'Meaning in History', date: { year: 1949 } }
+relations:
+  - type: influenced_by
+    target: joachim-of-fiore
+    confidence: documented
+    note: 'Traced modern doctrines of a last and perfect age back to his third kingdom.'
+    sources:
+      - 'Karl Löwith, Meaning in History (1949)'
+      - 'Robert Nisbet, Historia de la idea de progreso (Spanish edition of History of the Idea of Progress, 1980), pdf p. 137'
+  - type: studied_under
+    target: husserl
+    confidence: documented
+    note: 'Studied under him in Freiburg.'
+    sources:
+      - 'Wikipedia, Karl Löwith'
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'Was among his first students and wrote his habilitation under him.'
+    sources:
+      - 'Wikipedia, Karl Löwith'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Reported that in Rome in 1936 Heidegger told him that his Nazism sprang from his philosophy.'
+    sources:
+      - 'Karl Löwith, My Last Meeting with Heidegger in Rome (1940)'
+      - 'Wikipedia, Karl Löwith'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Read The Communist Manifesto as a prophecy, with the proletariat as chosen people.'
+    sources:
+      - 'Karl Löwith, Meaning in History (1949)'
+  - type: influenced_by
+    target: max-weber
+    confidence: documented
+    note: 'Compared him with Marx in a study of 1932 as the two great readers of the modern world.'
+    sources:
+      - 'Karl Löwith, Max Weber and Karl Marx (1932)'

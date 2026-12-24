@@ -1,0 +1,31 @@
+id: otto-of-freising
+name: Otto of Freising
+kind: writer
+tier: 3
+born: { year: 1111, circa: true }
+died: { year: 1158 }
+origin:
+  { place: 'Klosterneuburg', modern_country: Austria, coordinates: { lat: 48.31, lon: 16.33 } }
+eras: [medieval]
+fields: [history, philosophy-of-religion]
+wikidata: Q435942
+summary: >-
+  Bishop, Cistercian and uncle of the emperor Frederick Barbarossa. His chronicle of the two
+  cities carried Augustine's City of God on through the whole history of the world, down to his
+  own day. Nisbet reads him as a medieval witness to the idea that knowledge grows and moves from
+  people to people.
+key_ideas:
+  - title: 'Two cities in one history'
+    text: 'The city of God and the city of this world run mixed together through time, and history is the story of their long entanglement.'
+  - title: 'Learning moves west'
+    text: 'Wisdom passed from Babylon and Egypt to the Greeks, the Romans, and at last to France and Spain.'
+works:
+  - { title: 'Chronicle or History of the Two Cities', date: { year: 1146 } }
+  - { title: 'The Deeds of Frederick Barbarossa', date: { year: 1157 } }
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Took over the two cities and the hand of Providence, and carried the story on to the year 1146.'
+    sources:
+      - 'Robert Nisbet, Historia de la idea de progreso (Spanish edition of History of the Idea of Progress, 1980), pdf pp. [120, 121]'

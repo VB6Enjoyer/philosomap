@@ -1,0 +1,33 @@
+id: sergei-chetverikov
+name: Sergei Chetverikov
+kind: scientist
+tier: 3
+born: { year: 1880 }
+died: { year: 1959 }
+origin: { place: 'Moscow', modern_country: Russia, coordinates: { lat: 55.76, lon: 37.62 } }
+eras: [contemporary]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q4514975
+summary: >-
+  Russian butterfly collector who showed in 1926 how Mendel's laws and Darwin's selection fit
+  together in wild populations. Nature, he said, soaks up mutations like a sponge and keeps them
+  hidden. He was arrested in 1929 and banished from Moscow without a trial, and his school was
+  scattered.
+key_ideas:
+  - title: 'Hidden variation'
+    text: 'A uniform-looking species carries a large store of concealed mutations, which inbreeding brings to light and selection can use.'
+works:
+  - { title: 'On Certain Aspects of the Evolutionary Process', date: { year: 1926 } }
+relations:
+  - type: collaborated
+    target: nikolai-koltsov
+    confidence: documented
+    note: 'Led the genetics section in his institute until his arrest.'
+    sources:
+      - 'Wikipedia, Sergei Chetverikov'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Showed that Mendel's laws supply the hidden variation that Darwin's selection needs."
+    sources:
+      - 'Sergei Chetverikov, On Certain Aspects of the Evolutionary Process from the Standpoint of Modern Genetics (1926)'

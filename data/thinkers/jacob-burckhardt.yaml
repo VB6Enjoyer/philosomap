@@ -1,0 +1,49 @@
+id: jacob-burckhardt
+name: Jacob Burckhardt
+kind: writer
+tier: 1
+born: { year: 1818 }
+died: { year: 1897 }
+origin: { place: 'Basel', modern_country: Switzerland, coordinates: { lat: 47.56, lon: 7.59 } }
+eras: [nineteenth-century]
+fields: [history, visual-arts, politics]
+wikidata: Q59945
+summary: >-
+  Swiss historian of art and culture who gave the Renaissance the shape in which it is still
+  imagined: Italy as the birthplace of the modern individual and of the state as a work of art. He
+  taught in Basel beside the young Nietzsche, distrusted progress and the masses, and foresaw what
+  he called terrible simplifiers.
+key_ideas:
+  - title: 'The Renaissance as a new kind of man'
+    text: 'In medieval Europe people knew themselves only as members of some group; in Italy the veil lifted and they became individuals.'
+  - title: 'Three powers'
+    text: 'State, religion and culture shape history by the way they limit one another, and danger comes when one of them, usually the state, swallows the others.'
+  - title: 'Power is evil in itself'
+    text: 'It is a craving that is never satisfied, whoever holds it.'
+works:
+  - { title: 'The Civilization of the Renaissance in Italy', date: { year: 1860 } }
+  - { title: 'Reflections on History', date: { year: 1905 } }
+image:
+  file: jacob-burckhardt.jpg
+  source: https://commons.wikimedia.org/wiki/File:ETH-BIB-Burckhardt,_Jakob_(1818-1897)-Portrait-Portr_00053.tif
+  license: public-domain
+  credit: Unbekannt
+relations:
+  - type: studied_under
+    target: leopold-von-ranke
+    confidence: documented
+    note: 'Attended his lectures and seminar in Berlin, and later turned from states and treaties to culture.'
+    sources:
+      - 'Wikipedia, Jacob Burckhardt'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'Called him simply the philosopher, and shared his distrust of every tale of progress.'
+    sources:
+      - 'Wikipedia, Jacob Burckhardt'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'Began his lectures on history by refusing any philosophy of history that claims to know the plan of the whole.'
+    sources:
+      - 'Jacob Burckhardt, Reflections on History (1905)'

@@ -1,0 +1,40 @@
+id: clyde-kluckhohn
+name: Clyde Kluckhohn
+kind: sociologist
+tier: 3
+born: { year: 1905 }
+died: { year: 1960 }
+origin:
+  {
+    place: 'Le Mars, Iowa',
+    modern_country: United States,
+    coordinates: { lat: 42.79, lon: -96.17 },
+  }
+eras: [contemporary]
+fields: [politics, ethics, psychology]
+wikidata: Q1103678
+summary: >-
+  American anthropologist at Harvard who came to the Navajo country as a sick youth and studied
+  its people all his life. He showed what witchcraft beliefs do for a society and what they cost
+  it, and compared the basic values by which peoples live.
+key_ideas:
+  - title: 'Every man is in some ways like all others, like some others, like no other'
+    text: 'Biology, culture and private history each explain a part of a person.'
+  - title: 'The price of witchcraft'
+    text: 'Fear of witches lets out anger safely, but it also poisons trust and punishes anyone who gets ahead.'
+works:
+  - { title: 'Navaho Witchcraft', date: { year: 1944 } }
+  - { title: 'Mirror for Man', date: { year: 1949 } }
+relations:
+  - type: collaborated
+    target: talcott-parsons
+    confidence: documented
+    note: 'Set up with him the department of social relations at Harvard and wrote on values for his general theory of action.'
+    sources:
+      - 'Talcott Parsons and Edward Shils (eds.), Toward a General Theory of Action (1951)'
+  - type: collaborated
+    target: alfred-kroeber
+    confidence: documented
+    note: 'Collected with him more than a hundred and fifty definitions of culture.'
+    sources:
+      - 'A. L. Kroeber and Clyde Kluckhohn, Culture: A Critical Review of Concepts and Definitions (1952)'

@@ -1,0 +1,33 @@
+id: vasily-williams
+name: Vasily Williams
+alt_names: ['Vasily Vilyams']
+kind: scientist
+tier: 4
+born: { year: 1863 }
+died: { year: 1939 }
+origin: { place: 'Moscow', modern_country: Russia, coordinates: { lat: 55.76, lon: 37.62 } }
+eras: [nineteenth-century, contemporary]
+fields: [natural-philosophy, economics]
+summary: >-
+  Moscow soil scientist, son of an American engineer, who taught that fertility depends on the
+  crumb structure of the soil and that grass in rotation can restore it anywhere. Backed by the
+  state, the grassland system was imposed on the dry steppe where it did not work. Its opponents
+  were denounced and some were shot.
+key_ideas:
+  - title: 'Grass restores the soil'
+    text: 'Perennial grasses rebuild the structure that ploughing breaks up. True in places, it became a dogma for all of them.'
+works:
+  - { title: 'Pedology', date: { year: 1914 } }
+relations:
+  - type: critiqued
+    target: dmitry-pryanishnikov
+    confidence: documented
+    note: 'Denounced him and the other mineral agrochemists as a hostile school.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [111, 112]'
+  - type: collaborated
+    target: trofim-lysenko
+    confidence: documented
+    note: 'Wrote to the Agricultural Academy in support of his ideas, and was honoured by him as an ally.'
+    sources:
+      - 'Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko (1969), pdf pp. [111, 118]'
