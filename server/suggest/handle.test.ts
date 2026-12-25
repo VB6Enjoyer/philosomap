@@ -16,7 +16,8 @@ const suggestion = {
   thinker: 'plato',
   relation: {
     type: 'critiqued',
-    target: 'anaxagoras',
+    // These tests read the real plato.yaml, so the target is somebody it can never record.
+    target: 'descartes',
     confidence: 'scholarly',
     note: 'Faults his Mind for explaining nothing in the Phaedo.',
     sources: ['Plato, Phaedo 97b–99d'],
@@ -60,7 +61,7 @@ describe('handleSuggestion', () => {
       status: 201,
       body: { ok: true, url: 'https://github.com/example/pull/1' },
     });
-    expect(github.proposals[0]?.branch).toBe('suggestion/relation-plato-critiqued-anaxagoras-k1');
+    expect(github.proposals[0]?.branch).toBe('suggestion/relation-plato-critiqued-descartes-k1');
   });
 
   it('only accepts POST', async () => {

@@ -7,7 +7,8 @@ import { fakeGitHub } from './testing.ts';
 
 const relation = {
   type: 'critiqued' as const,
-  target: 'anaxagoras',
+  // These tests read the real plato.yaml, so the target is somebody it can never record.
+  target: 'descartes',
   confidence: 'scholarly' as const,
   note: 'Faults his Mind for explaining nothing in the Phaedo.',
   sources: ['Plato, Phaedo 97b–99d'],
@@ -57,7 +58,7 @@ describe('proposeSuggestion for a relation', () => {
   it('titles the commit and the pull request in Conventional Commits form', async () => {
     const proposal = await proposeSuggestion(relationSuggestion, context());
 
-    expect(proposal.title).toBe('feat(data): suggest that plato critiqued anaxagoras');
+    expect(proposal.title).toBe('feat(data): suggest that plato critiqued descartes');
     expect(proposal.commitMessage.split('\n')[0]).toBe(proposal.title);
     expect(proposal.labels).toEqual(SUGGESTION_LABELS);
   });
@@ -78,7 +79,7 @@ describe('proposeSuggestion for a relation', () => {
   it('names both thinkers in the pull request, with the reader’s credit', async () => {
     const proposal = await proposeSuggestion({ ...relationSuggestion, credit: 'Ana' }, context());
 
-    expect(proposal.body).toContain('Plato critiqued Anaxagoras (scholarly)');
+    expect(proposal.body).toContain('Plato critiqued René Descartes (scholarly)');
     expect(proposal.body).toContain('**Suggested by:** Ana');
   });
 
@@ -91,7 +92,7 @@ describe('proposeSuggestion for a relation', () => {
   });
 
   it('refuses a relation already waiting for review', async () => {
-    const waiting = ['suggestion/relation-plato-critiqued-anaxagoras-abc'];
+    const waiting = ['suggestion/relation-plato-critiqued-descartes-abc'];
 
     expect(await refusal(proposeSuggestion(relationSuggestion, context(waiting)))).toMatchObject({
       status: 409,
