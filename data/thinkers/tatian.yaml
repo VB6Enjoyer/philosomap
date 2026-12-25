@@ -1,0 +1,26 @@
+id: tatian
+name: 'Tatian'
+kind: theologian
+tier: 3
+born: { year: 120, circa: true }
+died: { year: 180, circa: true }
+origin: { place: 'Assyria', modern_country: 'Iraq', coordinates: { lat: 36.34, lon: 43.13 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, rhetoric]
+wikidata: Q272087
+summary: >-
+  Syrian pupil of Justin who attacked Greek culture as stolen and corrupt, and wove the four gospels into one story, which the Syriac churches read for two centuries.
+key_ideas:
+  - title: 'Barbarian wisdom'
+    text: 'Moses is older than Homer, and the Greeks have invented nothing of their own.'
+works:
+  - { title: 'Address to the Greeks' }
+  - { title: 'Diatessaron' }
+relations:
+  - type: studied_under
+    target: justin-martyr
+    confidence: documented
+    note: 'Was his hearer, and left the church after his death.'
+    sources:
+      - 'Irenaeus, Against Heresies I.28.1'
+      - 'Tatian, Address to the Greeks 18-19'

@@ -1,0 +1,30 @@
+id: papias
+name: 'Papias of Hierapolis'
+kind: religious-leader
+tier: 4
+born: { year: 60, circa: true }
+died: { year: 130, circa: true }
+origin: { place: 'Hierapolis', modern_country: 'Turkey', coordinates: { lat: 37.93, lon: 29.13 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, history]
+wikidata: Q273053
+summary: >-
+  Bishop who asked old men what the apostles had said, trusting a living voice above books. His lost work is the first to say that Mark wrote down the preaching of Peter.
+key_ideas:
+  - title: 'The living voice'
+    text: 'What comes from books does not help so much as what comes from a voice that remains.'
+works:
+  - { title: 'Exposition of the Sayings of the Lord (fragments)' }
+image:
+  file: papias.png
+  source: https://commons.wikimedia.org/wiki/File:Papias.png
+  license: public-domain
+  credit: 'Michel Wolgemut, Wilhelm Pleydenwurff (Text: Hartmann Schedel)'
+relations:
+  - type: studied_under
+    target: john-the-apostle
+    confidence: contested
+    note: 'Irenaeus says that he heard John; Eusebius doubts it.'
+    sources:
+      - 'Irenaeus, Against Heresies V.33.4'
+      - 'Eusebius, Ecclesiastical History III.39'

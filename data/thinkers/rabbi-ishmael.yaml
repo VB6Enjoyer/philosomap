@@ -1,0 +1,32 @@
+id: rabbi-ishmael
+name: 'Rabbi Ishmael'
+alt_names: ['Ishmael ben Elisha']
+kind: religious-leader
+tier: 3
+died: { year: 135, circa: true }
+origin: { place: 'Judea', modern_country: 'Israel', coordinates: { lat: 31.7, lon: 35.0 } }
+eras: [roman-imperial]
+schools: [tannaim]
+fields: [law, logic]
+wikidata: Q1391069
+summary: >-
+  Sage who drew up thirteen rules for reasoning from the text of the law, still read in the daily prayers, and stood against Akiva's finding of meaning in every letter.
+key_ideas:
+  - title: 'The Torah speaks in human language'
+    text: 'A repeated word may be only a way of speaking.'
+works:
+  - { title: 'Thirteen rules (attributed)' }
+relations:
+  - type: debated
+    target: akiva
+    confidence: documented
+    note: 'Held that the Torah speaks in human language, against his finding of laws in every particle.'
+    sources:
+      - 'Sifre Numbers 112'
+      - 'Babylonian Talmud, Sanhedrin 51b'
+  - type: studied_under
+    target: joshua-ben-hananiah
+    confidence: traditional
+    note: 'Was ransomed as a child and brought up by him.'
+    sources:
+      - 'Babylonian Talmud, Gittin 58a'

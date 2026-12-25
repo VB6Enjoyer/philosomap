@@ -1,0 +1,30 @@
+id: carpocrates
+name: 'Carpocrates'
+kind: theologian
+tier: 3
+floruit: { year: 130, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, politics]
+wikidata: Q441448
+summary: >-
+  Gnostic teacher of Alexandria whose followers honoured Jesus beside Pythagoras, Plato and Aristotle. His son Epiphanes wrote that God's justice is sharing with equality, and that the words mine and thine came in with the laws. His enemies charged the school with every vice.
+key_ideas:
+  - title: 'Equality in common'
+    text: 'The sun shines alike on all; private property and marriage broke the common share (a view recorded from his son Epiphanes).'
+works:
+  - { title: 'On Justice (by his son Epiphanes, in Clement)' }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'His school set up a bust of him, and his son took the community of goods and women from the Republic.'
+    sources:
+      - 'Irenaeus, Against Heresies I.25.6'
+      - 'Clement of Alexandria, Stromata III.2'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'His followers honoured his image beside those of Plato, Aristotle and Jesus.'
+    sources:
+      - 'Irenaeus, Against Heresies I.25.6'

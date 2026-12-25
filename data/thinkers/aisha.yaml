@@ -1,0 +1,43 @@
+id: aisha
+name: 'Aisha'
+alt_names: ['Aisha bint Abi Bakr']
+kind: religious-leader
+tier: 2
+born: { year: 613, circa: true }
+died: { year: 678 }
+origin: { place: 'Mecca', modern_country: 'Saudi Arabia', coordinates: { lat: 21.42, lon: 39.83 } }
+eras: [late-antiquity]
+fields: [law, politics, philosophy-of-religion]
+wikidata: Q4730963
+summary: >-
+  Wife of Muhammad and daughter of Abu Bakr, one of the chief sources for his sayings, whom companions came to for rulings. She corrected others when they misreported him, and led an army against Ali at the Battle of the Camel. Her marriage as a child, as most early reports give it, is much debated.
+key_ideas:
+  - title: 'Correcting the reports'
+    text: 'She tests what men say against the Quran and what she saw herself.'
+  - title: 'You have made us like dogs and donkeys'
+    text: 'Her answer to a saying that a woman passing by spoils a prayer.'
+relations:
+  - type: studied_under
+    target: muhammad
+    confidence: documented
+    note: 'His wife, who passed on more than two thousand of his sayings.'
+    sources:
+      - "Aisha's reports in Sahih al-Bukhari"
+  - type: studied_under
+    target: abu-bakr
+    confidence: traditional
+    note: 'His daughter, who knew from him the lore and the family trees of the Arabs.'
+    sources:
+      - 'Al-Tabari, History of the Prophets and Kings, on Aisha'
+  - type: critiqued
+    target: ali-ibn-abi-talib
+    confidence: documented
+    note: 'Marched against him to demand revenge for Uthman, and lost the Battle of the Camel.'
+    sources:
+      - 'Al-Tabari, History of the Prophets and Kings, on the year 36'
+  - type: critiqued
+    target: abu-hurayra
+    confidence: traditional
+    note: 'Corrected several of his reports.'
+    sources:
+      - 'Al-Zarkashi, The Corrections of Aisha'

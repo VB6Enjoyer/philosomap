@@ -1,0 +1,30 @@
+id: muslim-ibn-al-hajjaj
+name: 'Muslim ibn al-Hajjaj'
+kind: theologian
+tier: 3
+born: { year: 821, circa: true }
+died: { year: 875 }
+origin: { place: 'Nishapur', modern_country: 'Iran', coordinates: { lat: 36.21, lon: 58.8 } }
+eras: [medieval]
+fields: [law, philosophy-of-religion]
+wikidata: Q140124
+summary: >-
+  Collector of sayings of Muhammad whose book Sunnis rank next to that of al-Bukhari. Its preface is the first essay on how to judge a report.
+key_ideas:
+  - title: 'Chains are part of religion'
+    text: 'Were it not for the chain of names, anyone could say what he liked.'
+works:
+  - { title: 'Sahih Muslim' }
+relations:
+  - type: studied_under
+    target: al-bukhari
+    confidence: documented
+    note: 'Attached himself to him in Nishapur, and stood by him when others left.'
+    sources:
+      - 'Al-Khatib al-Baghdadi, History of Baghdad, on Muslim'
+  - type: studied_under
+    target: ahmad-ibn-hanbal
+    confidence: documented
+    note: 'Heard traditions from him in Baghdad.'
+    sources:
+      - 'Al-Khatib al-Baghdadi, History of Baghdad, on Muslim'

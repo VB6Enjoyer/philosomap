@@ -1,0 +1,29 @@
+id: fatima
+name: 'Fatima'
+alt_names: ['Fatima al-Zahra']
+kind: religious-leader
+tier: 3
+born: { year: 605, circa: true }
+died: { year: 632 }
+origin: { place: 'Mecca', modern_country: 'Saudi Arabia', coordinates: { lat: 21.42, lon: 39.83 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, politics]
+wikidata: Q180123
+summary: >-
+  Daughter of Muhammad, wife of Ali and mother of Hasan and Husayn, revered by all Muslims and above all by Shi'is. She claimed the oasis of Fadak as her inheritance from Abu Bakr, was refused, and died within months of her father.
+key_ideas:
+  - title: 'Speech of Fadak'
+    text: 'A daughter stands before the ruler and argues her right from the Quran.'
+relations:
+  - type: studied_under
+    target: muhammad
+    confidence: documented
+    note: 'His daughter, whom he called a part of himself.'
+    sources:
+      - 'Sahih al-Bukhari, Merits of the Companions, 3714'
+  - type: critiqued
+    target: abu-bakr
+    confidence: documented
+    note: 'Claimed Fadak as her inheritance, and did not speak to him again after he refused it.'
+    sources:
+      - 'Sahih al-Bukhari, Expeditions, 4240'

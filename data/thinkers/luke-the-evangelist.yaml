@@ -1,0 +1,38 @@
+id: luke-the-evangelist
+name: 'Luke the Evangelist'
+kind: religious-leader
+tier: 3
+floruit: { year: 60, circa: true }
+origin: { place: 'Antioch', modern_country: 'Turkey', coordinates: { lat: 36.2, lon: 36.16 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, history]
+wikidata: Q128538
+summary: >-
+  Physician and companion of Paul to whom tradition gives the third Gospel and the Acts of the Apostles, one work in two volumes on the way from Jerusalem to Rome. Only there are the Good Samaritan and the Prodigal Son found. Many scholars doubt that the writer knew Paul.
+key_ideas:
+  - title: 'Good news to the poor'
+    text: 'The Gospel turns to outcasts, women, Samaritans and the lost.'
+  - title: 'A history in order'
+    text: 'The writer says he has traced everything from eye-witnesses.'
+works:
+  - { title: 'Gospel of Luke (attributed)' }
+  - { title: 'Acts of the Apostles (attributed)' }
+image:
+  file: luke-the-evangelist.jpg
+  source: https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Luc.jpg
+  license: public-domain
+  credit: Jean Bourdichon; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: mark-the-evangelist
+    confidence: scholarly
+    note: 'The third Gospel builds on the second.'
+    sources:
+      - 'Mark Goodacre, The Synoptic Problem (2001)'
+  - type: collaborated
+    target: paul-the-apostle
+    confidence: traditional
+    note: 'Named in the letters as physician and companion, and by tradition the writer of Acts.'
+    sources:
+      - 'Philemon 24'
+      - 'Colossians 4:14'

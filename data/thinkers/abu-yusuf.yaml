@@ -1,0 +1,30 @@
+id: abu-yusuf
+name: 'Abu Yusuf'
+kind: theologian
+tier: 3
+born: { year: 731, circa: true }
+died: { year: 798 }
+origin: { place: 'Kufa', modern_country: 'Iraq', coordinates: { lat: 32.03, lon: 44.4 } }
+eras: [medieval]
+fields: [law, economics, politics]
+wikidata: Q220697
+summary: >-
+  Pupil of Abu Hanifa who became the first chief judge of the caliphate and did most to spread the Hanafi school. He wrote a book on taxes for Harun al-Rashid.
+key_ideas:
+  - title: 'Tax in proportion'
+    text: 'A share of the crop is juster than a fixed sum: do not burden the land beyond what it bears.'
+works:
+  - { title: 'Book of the Land Tax (Kitab al-Kharaj)' }
+relations:
+  - type: studied_under
+    target: abu-hanifa
+    confidence: documented
+    note: 'His first great pupil, whom he supported as a poor student.'
+    sources:
+      - 'Ibn Khallikan, Biographical Dictionary, on Abu Yusuf'
+  - type: influenced_by
+    target: umar
+    confidence: documented
+    note: 'Rests his law of land tax on what he did in Iraq.'
+    sources:
+      - 'Abu Yusuf, Kitab al-Kharaj'

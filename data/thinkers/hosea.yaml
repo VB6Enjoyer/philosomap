@@ -1,0 +1,30 @@
+id: hosea
+name: 'Hosea'
+kind: religious-leader
+tier: 3
+floruit: { year: -740, circa: true }
+origin: { place: 'Samaria', modern_country: 'Palestine', coordinates: { lat: 32.28, lon: 35.19 } }
+eras: [ancient-near-east]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q665541
+summary: >-
+  Prophet of the northern kingdom in its last years, who told of God as a husband betrayed by his wife and unable to stop loving her.
+key_ideas:
+  - title: 'Mercy, not sacrifice'
+    text: 'God asks for steadfast love and knowledge of him rather than burnt offerings.'
+  - title: 'They set up kings, but not by me'
+    text: 'Thrones and idols are made by the same hands.'
+works:
+  - { title: 'Book of Hosea' }
+image:
+  file: hosea.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hosea.jpg
+  license: public-domain
+  credit: 18 century icon painter
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: traditional
+    note: 'Reminds the people of the desert and of the prophet who led them out.'
+    sources:
+      - 'Hosea 12:13'

@@ -1,0 +1,37 @@
+id: daniel
+name: 'Daniel'
+kind: religious-leader
+tier: 3
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east, hellenistic]
+fields: [politics, philosophy-of-religion, history]
+wikidata: Q171724
+summary: >-
+  Exile who reads the dreams of Babylonian kings and is thrown to the lions for praying. The book is set in the sixth century BCE, but since Porphyry critics have seen that its visions were written under Antiochus IV, about 165 BCE. No other book has been so searched for the date of the end.
+key_ideas:
+  - title: 'Four kingdoms'
+    text: 'Empires follow one another, gold, silver, bronze and iron, until a stone cut by no hand breaks them all.'
+  - title: 'The son of man'
+    text: 'One like a human being comes with the clouds to receive the kingdom.'
+  - title: 'Resurrection'
+    text: 'Many who sleep in the dust shall awake.'
+works:
+  - { title: 'Book of Daniel', date: { year: -165, circa: true } }
+image:
+  file: daniel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_026.jpg
+  license: public-domain
+  credit: Michelangelo
+relations:
+  - type: critiqued
+    target: nebuchadnezzar-ii
+    confidence: documented
+    note: 'The proud king is sent to eat grass like an ox until he owns that heaven rules.'
+    sources:
+      - 'Daniel 4:28-37'
+  - type: influenced_by
+    target: jeremiah
+    confidence: documented
+    note: 'Finds in his book the seventy years of ruin and works out what they mean.'
+    sources:
+      - 'Daniel 9:2'

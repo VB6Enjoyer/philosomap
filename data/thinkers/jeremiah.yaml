@@ -1,0 +1,58 @@
+id: jeremiah
+name: 'Jeremiah'
+kind: religious-leader
+tier: 2
+born: { year: -650, circa: true }
+died: { year: -570, circa: true }
+origin: { place: 'Anathoth', modern_country: 'Palestine', coordinates: { lat: 31.81, lon: 35.26 } }
+eras: [ancient-near-east]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q158825
+summary: >-
+  Prophet of the last days of Jerusalem, beaten, jailed and thrown into a cistern for telling its kings to submit to Babylon. His laments are the most personal voice among the prophets, and gave the language the word jeremiad.
+key_ideas:
+  - title: 'A new covenant'
+    text: 'The law will be written in the heart and not on stone.'
+  - title: 'Seek the peace of the city'
+    text: 'Exiles should build, plant and pray for the place where they live.'
+  - title: 'The temple will not save you'
+    text: 'Do not trust in lying words while you rob the stranger, the orphan and the widow.'
+works:
+  - { title: 'Book of Jeremiah' }
+  - { title: 'Lamentations (traditionally attributed)' }
+image:
+  file: jeremiah.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dome_of_Immanuel_in_St_Mark%27s_Basilica-Jeremiah.jpg
+  license: public-domain
+  credit: Unknown artist
+relations:
+  - type: influenced_by
+    target: nebuchadnezzar-ii
+    confidence: documented
+    note: 'Calls him the servant of God, to whom Judah must submit.'
+    sources:
+      - 'Jeremiah 27:6'
+  - type: influenced_by
+    target: hosea
+    confidence: scholarly
+    note: 'Takes over his image of Israel as an unfaithful wife.'
+    sources:
+      - 'Jeremiah 2-3'
+  - type: influenced_by
+    target: micah
+    confidence: documented
+    note: 'The elders save his life by recalling that Micah too had foretold the fall of the city.'
+    sources:
+      - 'Jeremiah 26:17-19'
+  - type: influenced_by
+    target: josiah
+    confidence: documented
+    note: 'Praises him as the king who judged the cause of the poor.'
+    sources:
+      - 'Jeremiah 22:15-16'
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'The new covenant answers the one broken since Sinai.'
+    sources:
+      - 'Jeremiah 31:31-34'

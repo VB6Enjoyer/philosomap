@@ -1,0 +1,27 @@
+id: josiah
+name: 'Josiah'
+kind: statesman
+tier: 3
+born: { year: -648, circa: true }
+died: { year: -609, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east]
+fields: [politics, philosophy-of-religion, law]
+wikidata: Q313228
+summary: >-
+  King of Judah in whose reign a book of the law was found in the temple. He broke up the country shrines and brought all worship to Jerusalem. Most scholars think that book was the core of Deuteronomy, and that much of the Bible's history was first written around him.
+key_ideas:
+  - title: 'Reform by the book'
+    text: 'King and people bind themselves to a written law read out to all.'
+image:
+  file: josiah.png
+  source: https://commons.wikimedia.org/wiki/File:Josias_rex.png
+  license: public-domain
+  credit: Guillaume Rouille; Promptuarii Iconum Insigniorum
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: traditional
+    note: 'Tore his clothes on hearing the law read, and reformed the kingdom by it.'
+    sources:
+      - '2 Kings 22:8-23:25'

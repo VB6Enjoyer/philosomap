@@ -1,0 +1,26 @@
+id: judas-iscariot
+name: 'Judas Iscariot'
+kind: religious-leader
+tier: 3
+died: { year: 30, circa: true }
+origin: { place: 'Judea', modern_country: 'Israel', coordinates: { lat: 31.7, lon: 35.0 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q81018
+summary: >-
+  Disciple who handed Jesus over for thirty pieces of silver, and whose name became the word for a traitor. His story was also used for centuries to slander Jews as a people. A Gnostic gospel, published in 2006, has him act on his master's own wish.
+key_ideas:
+  - title: 'The needed betrayer'
+    text: 'If the death was part of the plan, what was his guilt? The question has never been settled.'
+image:
+  file: judas-iscariot.jpg
+  source: https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Remorso_de_Judas,_1880.jpg
+  license: public-domain
+  credit: José Ferraz de Almeida Júnior
+relations:
+  - type: studied_under
+    target: jesus
+    confidence: documented
+    note: 'One of the twelve, who handed him over.'
+    sources:
+      - 'Mark 14:10-11'

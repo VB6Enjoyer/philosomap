@@ -1,0 +1,33 @@
+id: hammurabi
+name: 'Hammurabi'
+kind: statesman
+tier: 2
+born: { year: -1810, circa: true }
+died: { year: -1750, circa: true }
+origin: { place: 'Babylon', modern_country: 'Iraq', coordinates: { lat: 32.54, lon: 44.42 } }
+eras: [ancient-near-east]
+fields: [law, politics]
+wikidata: Q36359
+summary: >-
+  King of Babylon who united Mesopotamia and set up a black stone with some 280 legal decisions, one of the longest and best kept codes of the ancient world. It threatens equal harm for harm, but by rank: a slave's eye cost less than a noble's.
+key_ideas:
+  - title: 'An eye for an eye'
+    text: 'A man who puts out the eye of a free man loses his own.'
+  - title: 'The king of justice'
+    text: 'The law exists so that the strong may not oppress the weak, and is set up in public for the wronged to have read to them.'
+  - title: 'Prices by law'
+    text: 'Wages, fees, rents and loans are fixed by the king.'
+works:
+  - { title: 'Code of Hammurabi', date: { year: -1755, circa: true } }
+image:
+  file: hammurabi.jpg
+  source: https://commons.wikimedia.org/wiki/File:F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg
+  license: cc-by-3.0
+  credit: Mbzt
+relations:
+  - type: influenced_by
+    target: ur-nammu
+    confidence: scholarly
+    note: "His code stands in the tradition of law collections that Ur-Nammu's opens."
+    sources:
+      - 'Martha T. Roth, Law Collections from Mesopotamia and Asia Minor (1995)'

@@ -1,0 +1,25 @@
+id: philo-of-byblos
+name: 'Philo of Byblos'
+alt_names: ['Herennius Philo']
+kind: writer
+tier: 4
+born: { year: 64, circa: true }
+died: { year: 141, circa: true }
+origin: { place: 'Byblos', modern_country: 'Lebanon', coordinates: { lat: 34.12, lon: 35.65 } }
+eras: [roman-imperial]
+fields: [history, philosophy-of-religion]
+wikidata: Q504771
+summary: >-
+  Greek writer from Phoenicia who published the Phoenician History as a translation of old Sanchuniathon. What survives, in Eusebius, is the chief ancient account of Canaanite religion.
+key_ideas:
+  - title: 'Gods were once men'
+    text: 'Myths are the garbled history of kings and inventors.'
+works:
+  - { title: 'Phoenician History (fragments)' }
+relations:
+  - type: influenced_by
+    target: sanchuniathon
+    confidence: traditional
+    note: 'Published the Phoenician History as a translation of him.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel I.9-10'

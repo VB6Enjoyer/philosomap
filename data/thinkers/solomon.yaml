@@ -1,0 +1,47 @@
+id: solomon
+name: 'Solomon'
+alt_names: ['Sulayman']
+kind: statesman
+tier: 2
+died: { year: -930, circa: true }
+floruit: { year: -950, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east]
+fields: [ethics, politics, literature]
+wikidata: Q37085
+summary: >-
+  Son of David and builder of the first temple in Jerusalem, whose name became a word for wisdom. Tradition gives him Proverbs, Ecclesiastes and the Song of Songs, all of them later or mixed collections. The Bible also blames him for forced labour and foreign gods; in the Quran he commands the winds and the jinn.
+key_ideas:
+  - title: 'A listening heart'
+    text: 'Offered anything, he asks for the power to tell good from bad in judging his people.'
+  - title: 'The fear of the Lord'
+    text: 'Reverence is the beginning of wisdom.'
+works:
+  - { title: 'Proverbs (traditionally attributed)' }
+  - { title: 'Song of Songs (traditionally attributed)' }
+image:
+  file: solomon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nazary_Istomin_Savin._Church_of_the_Deposition_of_the_Virgin%27s_Robe._Prophet_Solomon.jpg
+  license: public-domain
+  credit: Nazary Istomin Savin
+relations:
+  - type: influenced_by
+    target: ahiqar
+    confidence: scholarly
+    note: 'Several sayings in Proverbs, such as the one on not sparing the rod, are also in Ahiqar.'
+    sources:
+      - 'Proverbs 23:13-14'
+      - 'James M. Lindenberger, The Aramaic Proverbs of Ahiqar (1983)'
+  - type: influenced_by
+    target: amenemope
+    confidence: scholarly
+    note: 'Proverbs 22:17 to 23:11 follows the Egyptian book closely, down to the thirty sayings.'
+    sources:
+      - 'Proverbs 22:17-23:11'
+      - 'Adolf Erman, Eine ägyptische Quelle der Sprüche Salomos (1924)'
+  - type: influenced_by
+    target: david
+    confidence: traditional
+    note: 'His son, who built the temple his father had planned.'
+    sources:
+      - '1 Kings 5:3-5'

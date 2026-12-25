@@ -1,0 +1,32 @@
+id: ibn-al-muqaffa
+name: 'Ibn al-Muqaffa'
+kind: writer
+tier: 3
+born: { year: 724, circa: true }
+died: { year: 759, circa: true }
+origin: { place: 'Firuzabad', modern_country: 'Iran', coordinates: { lat: 28.84, lon: 52.57 } }
+eras: [medieval]
+fields: [literature, politics, ethics]
+wikidata: Q1060637
+summary: >-
+  Persian secretary who made Arabic prose. He put the fables of Kalila and Dimna and the lore of Persian kings into Arabic, and advised the caliph to have one law written for the empire. He was put to death before he was forty.
+key_ideas:
+  - title: 'Fables for princes'
+    text: 'Two jackals at the court of the lion show how power works.'
+  - title: 'One code'
+    text: 'Judges in each city contradict each other; the caliph should choose and publish.'
+works:
+  - { title: 'Kalila and Dimna (translation)' }
+  - { title: 'Letter on the Companions' }
+image:
+  file: ibn-al-muqaffa.png
+  source: https://commons.wikimedia.org/wiki/File:Ibn_al-Muqaffa%27_by_Khalil_Gibran.png
+  license: public-domain
+  credit: Kahlil Gibran
+relations:
+  - type: influenced_by
+    target: tansar
+    confidence: documented
+    note: 'Put his letter into Arabic; the Persian text we have was made from that version.'
+    sources:
+      - 'Ibn Isfandiyar, History of Tabaristan'

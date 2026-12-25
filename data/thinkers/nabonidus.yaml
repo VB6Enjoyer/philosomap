@@ -1,0 +1,34 @@
+id: nabonidus
+name: 'Nabonidus'
+kind: statesman
+tier: 3
+floruit: { year: -550, circa: true }
+origin: { place: 'Harran', modern_country: 'Turkey', coordinates: { lat: 36.87, lon: 39.03 } }
+eras: [ancient-near-east]
+fields: [philosophy-of-religion, history]
+wikidata: Q239414
+summary: >-
+  Last king of Babylon, who raised the moon god above Marduk, spent ten years in the Arabian oasis of Tayma, and dug under temples for the inscriptions of earlier kings, for which he is sometimes called the first archaeologist.
+key_ideas:
+  - title: 'Digging for the past'
+    text: 'He dated the kings whose foundation stones he found, and wrote it down.'
+  - title: 'The moon god first'
+    text: 'Sin is praised as the lord of the other gods.'
+image:
+  file: nabonidus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nabonidus.jpg
+  license: cc-by-3.0
+  credit: Jona lendering (Own work)
+relations:
+  - type: influenced_by
+    target: nebuchadnezzar-ii
+    confidence: scholarly
+    note: 'Claimed to be the heir and executor of his wishes.'
+    sources:
+      - 'James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, Nabonidus inscriptions'
+  - type: influenced_by
+    target: sargon-of-akkad
+    confidence: scholarly
+    note: 'Restored a statue of him found in an old temple and made offerings to it.'
+    sources:
+      - 'Royal Chronicle of Nabonidus'

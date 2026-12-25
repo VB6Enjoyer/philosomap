@@ -1,0 +1,49 @@
+id: al-tabari
+name: 'Al-Tabari'
+kind: writer
+tier: 2
+born: { year: 839 }
+died: { year: 923 }
+origin: { place: 'Amol', modern_country: 'Iran', coordinates: { lat: 36.47, lon: 52.35 } }
+eras: [medieval]
+fields: [history, law, philosophy-of-religion]
+wikidata: Q192124
+summary: >-
+  Scholar from the Caspian coast who wrote the two great storehouses of early Islam: a history of the world to 915 and a commentary on the Quran. He sets rival reports side by side and names who told them.
+key_ideas:
+  - title: 'I only pass on what was told'
+    text: 'If the reader finds something here that is not to be believed, it comes from the one who reported it.'
+works:
+  - { title: 'History of the Prophets and Kings' }
+  - { title: 'Tafsir al-Tabari' }
+relations:
+  - type: influenced_by
+    target: ibn-ishaq
+    confidence: documented
+    note: 'Copies long passages of his life of Muhammad, also some that Ibn Hisham cut.'
+    sources:
+      - 'Al-Tabari, History of the Prophets and Kings'
+  - type: influenced_by
+    target: wahb-ibn-munabbih
+    confidence: documented
+    note: 'Tells the stories of the prophets largely after him.'
+    sources:
+      - 'Al-Tabari, History of the Prophets and Kings'
+  - type: influenced_by
+    target: ibn-abbas
+    confidence: documented
+    note: 'Cites explanations under his name on nearly every page.'
+    sources:
+      - 'Al-Tabari, Tafsir'
+  - type: influenced_by
+    target: mujahid-ibn-jabr
+    confidence: documented
+    note: 'Cites him all through, and rejects him where he turns the plain sense into a figure.'
+    sources:
+      - 'Al-Tabari, Tafsir'
+  - type: debated
+    target: ahmad-ibn-hanbal
+    confidence: traditional
+    note: 'Would not count him among the jurists, for which his followers threw stones at his door.'
+    sources:
+      - 'Yaqut, Dictionary of Learned Men, on al-Tabari'

@@ -1,0 +1,29 @@
+id: arius
+name: 'Arius'
+kind: theologian
+tier: 2
+born: { year: 256, circa: true }
+died: { year: 336 }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q106026
+summary: >-
+  Priest of Alexandria who taught that the Son was made by the Father and so was not eternal. The Council of Nicaea condemned him in 325, yet his side held much of the empire for fifty years, and the Goths far longer.
+key_ideas:
+  - title: 'There was when he was not'
+    text: 'The Father alone has no beginning; the Son is the first and highest of creatures.'
+works:
+  - { title: 'Thalia (fragments)' }
+image:
+  file: arius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arius_p%C3%BCsp%C3%B6k.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: origen
+    confidence: contested
+    note: 'Both sides claimed him; the ranking of Father above Son could be read out of his books.'
+    sources:
+      - 'Rowan Williams, Arius: Heresy and Tradition (1987)'

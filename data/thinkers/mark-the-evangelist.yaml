@@ -1,0 +1,42 @@
+id: mark-the-evangelist
+name: 'Mark the Evangelist'
+alt_names: ['John Mark']
+kind: religious-leader
+tier: 3
+floruit: { year: 50, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, history]
+wikidata: Q31966
+summary: >-
+  Companion of Paul and Peter to whom tradition gives the second Gospel, now widely held to be the oldest, written about the year 70. The Coptic church calls him its founder.
+key_ideas:
+  - title: 'The secret Messiah'
+    text: 'Jesus hides who he is, and is understood only at the cross.'
+works:
+  - { title: 'Gospel of Mark (attributed)', date: { year: 70, circa: true } }
+image:
+  file: mark-the-evangelist.jpg
+  source: https://commons.wikimedia.org/wiki/File:Caxias_museumunicipal4.jpg
+  license: cc-by-sa-3.0
+  credit: Ricardo André Frantz (Tetraktys)
+relations:
+  - type: studied_under
+    target: saint-peter
+    confidence: traditional
+    note: 'Papias says that he wrote down what Peter preached.'
+    sources:
+      - 'Eusebius, Ecclesiastical History III.39.15'
+  - type: collaborated
+    target: barnabas
+    confidence: documented
+    note: 'Sailed with him to Cyprus.'
+    sources:
+      - 'Acts 15:39'
+  - type: collaborated
+    target: paul-the-apostle
+    confidence: traditional
+    note: 'Went on the first mission, left it, and was later wanted back.'
+    sources:
+      - 'Acts 13:13'
+      - '2 Timothy 4:11'

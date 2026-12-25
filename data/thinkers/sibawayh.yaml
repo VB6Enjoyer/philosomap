@@ -1,0 +1,24 @@
+id: sibawayh
+name: 'Sibawayh'
+kind: scientist
+tier: 3
+born: { year: 760, circa: true }
+died: { year: 796, circa: true }
+origin: { place: 'Shiraz', modern_country: 'Iran', coordinates: { lat: 29.59, lon: 52.58 } }
+eras: [medieval]
+fields: [philosophy-of-language]
+wikidata: Q983355
+summary: >-
+  Persian who came to Basra to study law, was laughed at for a mistake in Arabic, and wrote the first and greatest grammar of the language, known simply as the Book.
+key_ideas:
+  - title: 'Speech as conduct'
+    text: 'Sentences are judged like deeds: right, good, ugly or impossible.'
+works:
+  - { title: 'Al-Kitab' }
+relations:
+  - type: studied_under
+    target: al-khalil
+    confidence: documented
+    note: 'Quotes him hundreds of times in his grammar.'
+    sources:
+      - 'Sibawayh, Al-Kitab'

@@ -1,0 +1,48 @@
+id: ephrem-the-syrian
+name: 'Ephrem the Syrian'
+kind: theologian
+tier: 3
+born: { year: 306, circa: true }
+died: { year: 373 }
+origin: { place: 'Nisibis', modern_country: 'Turkey', coordinates: { lat: 37.07, lon: 41.22 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, literature]
+wikidata: Q200608
+summary: >-
+  Deacon of Nisibis and Edessa, the greatest poet of the Syriac church, who fought heresy with hymns set to the tunes of his opponents and wrote them for choirs of women.
+key_ideas:
+  - title: 'Theology in symbols'
+    text: 'God puts on the clothing of our words; nature and scripture are two harps that speak of him.'
+works:
+  - { title: 'Hymns on Paradise' }
+  - { title: 'Hymns against Heresies' }
+image:
+  file: ephrem-the-syrian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: critiqued
+    target: bardaisan
+    confidence: documented
+    note: 'Attacked him in hymns set to his own tunes.'
+    sources:
+      - 'Ephrem the Syrian, Hymns against Heresies'
+  - type: critiqued
+    target: arius
+    confidence: documented
+    note: 'Sings against those who pry into how the Son was born.'
+    sources:
+      - 'Ephrem the Syrian, Hymns on Faith'
+  - type: critiqued
+    target: mani
+    confidence: documented
+    note: 'Wrote prose refutations and hymns against him.'
+    sources:
+      - 'Ephrem the Syrian, Prose Refutations'
+  - type: influenced_by
+    target: tatian
+    confidence: documented
+    note: 'Wrote a commentary on his weaving of the four gospels.'
+    sources:
+      - 'Ephrem the Syrian, Commentary on the Diatessaron'

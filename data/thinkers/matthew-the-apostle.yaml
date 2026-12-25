@@ -1,0 +1,43 @@
+id: matthew-the-apostle
+name: 'Matthew'
+alt_names: ['Levi']
+kind: religious-leader
+tier: 3
+floruit: { year: 30 }
+origin: { place: 'Capernaum', modern_country: 'Israel', coordinates: { lat: 32.88, lon: 35.58 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q43600
+summary: >-
+  Tax collector called from his desk to follow Jesus. Tradition gives him the first Gospel, with the Sermon on the Mount; most scholars think it the work of an unknown Jewish Christian of the 80s, who used Mark.
+key_ideas:
+  - title: 'The Sermon on the Mount'
+    text: 'Blessed are the poor in spirit, the meek and the peacemakers; love your enemies.'
+  - title: 'Fulfilling the law'
+    text: 'Not one letter of the law will pass away: it is to be deepened, not dropped.'
+works:
+  - { title: 'Gospel of Matthew (attributed)' }
+image:
+  file: matthew-the-apostle.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_De_apostel_Mattheus_-_L%27apotre_Matthieu_-_Fonds_Generet_-_Koning_Boudewijnstichting_-_Fondation_Roi_Baudouin.jpg
+  license: public-domain
+  credit: Anthony van Dyck
+relations:
+  - type: studied_under
+    target: jesus
+    confidence: documented
+    note: 'Left the tax booth to follow him.'
+    sources:
+      - 'Matthew 9:9'
+  - type: influenced_by
+    target: mark-the-evangelist
+    confidence: scholarly
+    note: 'The first Gospel takes in nearly all of the second.'
+    sources:
+      - 'Mark Goodacre, The Synoptic Problem (2001)'
+  - type: influenced_by
+    target: isaiah
+    confidence: documented
+    note: 'Keeps showing that his words have been fulfilled.'
+    sources:
+      - 'Matthew 1:22-23, 4:14-16 and 12:17-21'
