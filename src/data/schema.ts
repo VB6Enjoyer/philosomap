@@ -190,6 +190,8 @@ export type NobelRecord = z.infer<typeof nobelRecordSchema>;
 export type Field = (typeof FIELDS)[number];
 export type Relation = z.infer<typeof relationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
+/** Who made a portrait, under what terms, and where it comes from. */
+export type PortraitSource = Omit<z.infer<typeof imageSchema>, 'file'>;
 export type School = z.infer<typeof schoolSchema>;
 export type ConceptRole = (typeof CONCEPT_ROLES)[number];
 export type Concept = z.infer<typeof conceptSchema>;
@@ -207,7 +209,10 @@ export interface Dataset {
 }
 
 /** What only the details drawer shows of a thinker: compiled into `details.json`. */
-export type ThinkerText = Pick<Thinker, 'summary' | 'key_ideas' | 'works'>;
+export type ThinkerText = Pick<Thinker, 'summary' | 'key_ideas' | 'works'> & {
+  /** Set for exactly the thinkers with a portrait. */
+  portrait?: PortraitSource;
+};
 /** What only the details drawer shows of a school. */
 export type SchoolText = Pick<School, 'summary'>;
 /** What only the details drawer shows of a relation, or of a thinker's link to a concept. */
@@ -215,8 +220,11 @@ export type RelationText = Pick<Relation, 'note' | 'sources'>;
 /** What only the details drawer shows of a concept. */
 export type ConceptText = Pick<Concept, 'summary'>;
 
-/** A thinker as the map needs them: no relations and no drawer text. */
-export type MapThinker = Omit<Thinker, 'relations' | keyof ThinkerText>;
+/** A thinker as the map needs them: no relations, no drawer text and nothing only our scripts use. */
+export type MapThinker = Omit<Thinker, 'relations' | 'wikidata' | 'image' | keyof ThinkerText> & {
+  /** The portrait's file; its credit is in `ThinkerText`. */
+  image?: Pick<NonNullable<Thinker['image']>, 'file'>;
+};
 export type MapSchool = Omit<School, 'relations' | keyof SchoolText>;
 export type MapConcept = Omit<Concept, 'thinkers' | keyof ConceptText>;
 

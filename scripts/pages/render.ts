@@ -116,9 +116,10 @@ export function renderThinkerPage(site: Site, id: string): string {
             .join('')}</ul>`,
         )
       : '';
-  const portrait = thinker.image
-    ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(thinker.image.credit)}, ${licenseMarkup(thinker.image.license)} (<a href="${escapeMarkup(thinker.image.source)}">source</a>)</figcaption></figure>`
-    : '';
+  const portrait =
+    thinker.image && text.portrait
+      ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(text.portrait.credit)}, ${licenseMarkup(text.portrait.license)} (<a href="${escapeMarkup(text.portrait.source)}">source</a>)</figcaption></figure>`
+      : '';
 
   return layout(site, {
     path: thinkerPagePath(id),

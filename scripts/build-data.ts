@@ -56,10 +56,10 @@ if (checkOnly) {
   console.log(`Data is valid: ${summary}.`);
 } else {
   await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
-  await writeFile(OUTPUT_FILE, `${JSON.stringify(graph, null, 2)}\n`);
+  await writeFile(OUTPUT_FILE, `${JSON.stringify(graph)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, OUTPUT_FILE)}: ${summary}.`);
   const details = compileDetails(dataset);
-  await writeFile(DETAILS_FILE, `${JSON.stringify(details, null, 2)}\n`);
+  await writeFile(DETAILS_FILE, `${JSON.stringify(details)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, DETAILS_FILE)}.`);
   const pageCount = await writePages(
     { graph, details, origin: siteOrigin() },

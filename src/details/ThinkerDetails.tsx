@@ -136,7 +136,7 @@ export function ThinkerDetails({
         </button>
       </p>
 
-      {thinker.image && <PortraitCredit image={thinker.image} />}
+      {text?.portrait && <PortraitCredit portrait={text.portrait} />}
     </article>
   );
 }
