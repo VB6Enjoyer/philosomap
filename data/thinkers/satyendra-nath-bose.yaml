@@ -1,0 +1,45 @@
+id: satyendra-nath-bose
+name: Satyendra Nath Bose
+native_name: সত্যেন্দ্রনাথ
+kind: scientist
+tier: 2
+born: { year: 1894 }
+died: { year: 1974 }
+origin: { place: Kolkata, modern_country: India, coordinates: { lat: 22.57, lon: 88.37 } }
+eras: [contemporary]
+fields: [natural-philosophy, mathematics]
+wikidata: Q45789
+summary: >-
+  Physicist at Dacca who derived Planck's law by counting photons in a new way and sent his paper
+  to Einstein, who translated it into German and carried the idea further. Half the particles of
+  nature are named bosons after him. He wanted science taught in Bengali.
+key_ideas:
+  - title: Particles without identity
+    text: Exchange two photons and nothing has changed.
+works:
+  - { title: "Planck's Law and the Hypothesis of Light Quanta", date: { year: 1924 } }
+relations:
+  - type: studied_under
+    target: jagadish-chandra-bose
+    confidence: documented
+    note: 'He was taught by him at Calcutta.'
+    sources:
+      - 'Wikipedia, Satyendra Nath Bose'
+  - type: studied_under
+    target: prafulla-chandra-ray
+    confidence: documented
+    note: 'He was taught by him at Calcutta.'
+    sources:
+      - 'Wikipedia, Satyendra Nath Bose'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'He sent him four pages on light as a gas of like grains; Einstein put them into German himself.'
+    sources:
+      - 'Wikipedia, Satyendra Nath Bose'
+  - type: influenced_by
+    target: max-planck
+    confidence: documented
+    note: "His paper derives Planck's law without the old theory of light."
+    sources:
+      - 'Wikipedia, Satyendra Nath Bose'

@@ -1,0 +1,33 @@
+id: jean-dreze
+name: Jean Drèze
+kind: economist
+tier: 3
+born: { year: 1959 }
+origin: { place: Leuven, modern_country: Belgium, coordinates: { lat: 50.88, lon: 4.70 } }
+eras: [contemporary]
+fields: [economics, politics, ethics]
+wikidata: Q6170564
+summary: >-
+  Economist born in Belgium and a citizen of India since 2002 who lives simply and does his
+  surveys on foot. With Amartya Sen he showed how famines are prevented. He helped to draft the
+  law that gives each rural household the right to a hundred days of paid work a year.
+key_ideas:
+  - title: Research for action
+    text: Evidence gathered with people who mean to use it.
+works:
+  - { title: Hunger and Public Action, date: { year: 1989 } }
+  - { title: An Uncertain Glory, date: { year: 2013 } }
+  - { title: Sense and Solidarity, date: { year: 2017 } }
+relations:
+  - type: collaborated
+    target: amartya-sen
+    confidence: documented
+    note: 'They wrote Hunger and Public Action and An Uncertain Glory.'
+    sources:
+      - 'Wikipedia, Jean Drèze'
+  - type: influenced_by
+    target: ambedkar
+    confidence: documented
+    note: 'He takes from him that democracy in India is only a top-dressing until people are equal.'
+    sources:
+      - 'Jean Dreze, Sense and Solidarity (2017)'

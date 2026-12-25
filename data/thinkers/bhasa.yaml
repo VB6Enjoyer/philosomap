@@ -1,0 +1,30 @@
+id: bhasa
+name: Bhāsa
+native_name: भासः
+kind: writer
+tier: 4
+born: { year: 200, circa: true }
+died: { year: 300, circa: true }
+eras: [classical-indian]
+fields: [literature]
+wikidata: Q2015247
+summary: >-
+  Early Sanskrit dramatist whom Kālidāsa names as a master. Thirteen plays found in Kerala in 1909
+  were ascribed to him; the attribution is still disputed. One of them ends with the villain of
+  the Mahābhārata dying on stage, repenting, against the rules.
+works:
+  - { title: Svapnavāsavadattā }
+  - { title: Ūrubhaṅga }
+relations:
+  - type: influenced_by
+    target: valmiki
+    confidence: documented
+    note: 'Two of his plays are drawn from the Rāmāyaṇa.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'
+  - type: influenced_by
+    target: vyasa
+    confidence: documented
+    note: 'Six of the plays given to him are drawn from the Mahābhārata.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'

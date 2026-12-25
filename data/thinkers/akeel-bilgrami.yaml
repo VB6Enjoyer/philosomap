@@ -1,0 +1,39 @@
+id: akeel-bilgrami
+name: Akeel Bilgrami
+kind: philosopher
+tier: 3
+born: { year: 1950 }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-mind, philosophy-of-language, politics, ethics]
+wikidata: Q4700566
+summary: >-
+  Philosopher at Columbia, born in Hyderabad, who studied under Davidson. He has written on what a
+  Muslim is, on the limits of liberal answers to religious identity, and on Gandhi as a critic of
+  the disenchanted world.
+key_ideas:
+  - title: Value in the world
+    text: 'Nature became mere resource by a choice, made with power behind it, not by a discovery.'
+works:
+  - { title: Belief and Meaning, date: { year: 1992 } }
+  - { title: Self-Knowledge and Resentment, date: { year: 2006 } }
+  - { title: 'Secularism, Identity, and Enchantment', date: { year: 2014 } }
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'He finds in him a man who saw that nature makes calls on us.'
+    sources:
+      - 'Akeel Bilgrami, Secularism, Identity, and Enchantment (2014)'
+  - type: studied_under
+    target: donald-davidson
+    confidence: documented
+    note: 'He wrote his doctorate with him at Chicago.'
+    sources:
+      - 'Akeel Bilgrami, Belief and Meaning (1992)'
+  - type: collaborated
+    target: edward-said
+    confidence: documented
+    note: 'He wrote the foreword to his last lectures.'
+    sources:
+      - 'Edward Said, Humanism and Democratic Criticism (2004)'

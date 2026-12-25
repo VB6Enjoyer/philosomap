@@ -1,0 +1,36 @@
+id: utpaladeva
+name: Utpaladeva
+kind: philosopher
+tier: 3
+born: { year: 900, circa: true }
+died: { year: 950, circa: true }
+origin: { place: Kashmir, modern_country: India, coordinates: { lat: 34.08, lon: 74.8 } }
+eras: [later-indian]
+schools: [kashmir-shaivism]
+fields: [metaphysics, philosophy-of-mind, epistemology]
+wikidata: Q2484904
+summary: >-
+  Pupil of Somānanda who gave the school its name and arguments. Against the Buddhist logicians he
+  holds that memory and the linking of cognitions are possible only for one lasting, free
+  consciousness. He also wrote hymns of great warmth.
+key_ideas:
+  - title: Recognition
+    text: 'You do not learn that you are God, you recognise it, as a woman recognises the beloved she had only heard described.'
+works:
+  - { title: Īśvarapratyabhijñākārikā }
+  - { title: Śivastotrāvalī }
+relations:
+  - type: studied_under
+    target: somananda
+    confidence: documented
+    note: "He was his pupil, and made of his teacher's vision an argument."
+    sources:
+      - 'Wikipedia, Utpaladeva'
+      - 'Internet Encyclopedia of Philosophy, "Kashmiri Shaiva Philosophy"'
+  - type: critiqued
+    target: dharmakirti
+    confidence: documented
+    note: 'He uses the Buddhist logic to show that there can be no knowing without one lasting knower.'
+    sources:
+      - 'Wikipedia, Utpaladeva'
+      - 'Internet Encyclopedia of Philosophy, "Kashmiri Shaiva Philosophy"'

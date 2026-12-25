@@ -1,0 +1,40 @@
+id: uddyotakara
+name: Uddyotakara
+kind: philosopher
+tier: 4
+born: { year: 550, circa: true }
+died: { year: 610, circa: true }
+eras: [classical-indian]
+schools: [nyaya]
+fields: [logic, epistemology, philosophy-of-language]
+wikidata: Q3547724
+summary: >-
+  Nyāya philosopher who wrote, he says, to clear away the errors of bad logicians, meaning Dignāga
+  and Vasubandhu. Dharmakīrti in turn replied to him, and the quarrel of the two schools ran for
+  five centuries more.
+key_ideas:
+  - title: Contact in six ways
+    text: Perception reaches not only things but the qualities and universals in them.
+works:
+  - { title: Nyāyavārttika }
+relations:
+  - type: critiqued
+    target: dignaga
+    confidence: documented
+    note: 'He opens by saying that he writes to remove the errors of bad logicians, Dignāga first.'
+    sources:
+      - 'Satis Chandra Vidyabhusana, A History of Indian Logic (1921)'
+      - 'Wikipedia, Udyotakara'
+  - type: influenced_by
+    target: vatsyayana-nyaya
+    confidence: documented
+    note: 'He defends his commentary line by line.'
+    sources:
+      - 'Satis Chandra Vidyabhusana, A History of Indian Logic (1921)'
+      - 'Wikipedia, Udyotakara'
+  - type: critiqued
+    target: vasubandhu
+    confidence: documented
+    note: 'He argues against him for a self and for things outside the mind.'
+    sources:
+      - 'Satis Chandra Vidyabhusana, A History of Indian Logic (1921)'

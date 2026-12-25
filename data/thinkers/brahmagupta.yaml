@@ -1,0 +1,35 @@
+id: brahmagupta
+name: Brahmagupta
+native_name: ब्रह्मगुप्तः
+kind: mathematician
+tier: 2
+born: { year: 598 }
+died: { year: 668, circa: true }
+origin: { place: Bhinmal, modern_country: India, coordinates: { lat: 25.0, lon: 72.25 } }
+eras: [later-indian]
+fields: [mathematics, natural-philosophy]
+wikidata: Q202943
+summary: >-
+  Mathematician and astronomer of Bhillamāla who first stated rules for reckoning with zero and
+  negative numbers. He solved indeterminate equations of the second degree, and his books carried
+  Indian astronomy to Baghdad. He attacked Āryabhaṭa at length, also for saying that the earth
+  turns.
+key_ideas:
+  - title: Zero is a number
+    text: 'A debt minus zero is a debt, and zero minus a debt is a fortune.'
+works:
+  - { title: Brāhmasphuṭasiddhānta, date: { year: 628 } }
+  - { title: Khaṇḍakhādyaka, date: { year: 665 } }
+relations:
+  - type: critiqued
+    target: aryabhata
+    confidence: documented
+    note: 'He gave a chapter to his errors: if the earth turns, why do birds find their nests again?'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'
+  - type: critiqued
+    target: varahamihira
+    confidence: scholarly
+    note: 'He blames the older books of astronomy, his among them, for not agreeing with the sky.'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'

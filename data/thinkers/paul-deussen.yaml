@@ -1,0 +1,49 @@
+id: paul-deussen
+name: Paul Deussen
+kind: philosopher
+tier: 3
+born: { year: 1845 }
+died: { year: 1919 }
+origin: { place: Oberdreis, modern_country: Germany, coordinates: { lat: 50.63, lon: 7.66 } }
+eras: [nineteenth-century, contemporary]
+schools: [indology, vedanta]
+fields: [metaphysics, history]
+wikidata: Q26714
+summary: >-
+  German philosopher, schoolfriend of Nietzsche and founder of the Schopenhauer Society, who put
+  India at the start of a general history of philosophy. He translated sixty Upaniṣads.
+  Vivekananda visited him at Kiel.
+key_ideas:
+  - title: 'Parmenides, Plato, Kant and Śaṅkara saw the same'
+    text: The world in space and time is appearance.
+works:
+  - { title: Das System des Vedânta, date: { year: 1883 } }
+  - { title: "Sechzig Upanishad's des Veda", date: { year: 1897 } }
+  - { title: Allgemeine Geschichte der Philosophie, date: { year: 1894 } }
+relations:
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: 'He edited him, founded a society for him, and saw the Vedānta through him.'
+    sources:
+      - 'Wikipedia, Paul Deussen'
+  - type: collaborated
+    target: nietzsche
+    confidence: documented
+    note: 'They were friends from school.'
+    sources:
+      - 'Wikipedia, Paul Deussen'
+      - 'Paul Deussen, Erinnerungen an Friedrich Nietzsche (1901)'
+  - type: influenced_by
+    target: shankara
+    confidence: documented
+    note: "His System of the Vedānta follows Śaṅkara's commentary."
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'
+      - 'Paul Deussen, The System of the Vedanta (1883)'
+  - type: collaborated
+    target: vivekananda
+    confidence: documented
+    note: 'He had him as his guest at Kiel in 1896, and travelled on with him.'
+    sources:
+      - 'Wikipedia, Paul Deussen'

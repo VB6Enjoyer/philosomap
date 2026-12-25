@@ -1,0 +1,47 @@
+id: bhaskara-ii
+name: Bhāskara II
+native_name: श्री भास्कर द्वितीय
+kind: mathematician
+tier: 2
+born: { year: 1114 }
+died: { year: 1185, circa: true }
+origin:
+  {
+    place: Bijjada Bida (Beed or Patan),
+    modern_country: India,
+    coordinates: { lat: 20.3, lon: 75.0 },
+  }
+eras: [later-indian]
+fields: [mathematics, natural-philosophy, literature]
+wikidata: Q213385
+summary: >-
+  Mathematician and astronomer whose Līlāvatī teaches arithmetic in graceful problems about bees,
+  monkeys and pearls. He completed the cyclic method for solving indeterminate equations and used
+  ideas close to the differential in computing the motion of planets.
+key_ideas:
+  - title: The unchanging infinite
+    text: A number divided by zero alters no more than God does when worlds are born or end.
+works:
+  - { title: Līlāvatī, date: { year: 1150 } }
+  - { title: Bījagaṇita }
+  - { title: Siddhāntaśiromaṇi }
+relations:
+  - type: influenced_by
+    target: brahmagupta
+    confidence: documented
+    note: 'He names him the jewel in the circle of mathematicians, and completes his method for equations of the second degree.'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'
+      - 'Wikipedia, Bhāskara II'
+  - type: influenced_by
+    target: aryabhata
+    confidence: documented
+    note: 'His Lilāvatī and Algebra go on from the rules that Āryabhaṭa had put into verse.'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'
+  - type: influenced_by
+    target: pingala
+    confidence: scholarly
+    note: 'He too counts the metres that syllables can make, as Piṅgala had begun to do.'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'

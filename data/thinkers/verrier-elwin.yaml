@@ -1,0 +1,33 @@
+id: verrier-elwin
+name: Verrier Elwin
+kind: sociologist
+tier: 3
+born: { year: 1902 }
+died: { year: 1964 }
+origin: { place: Dover, modern_country: United Kingdom, coordinates: { lat: 51.13, lon: 1.31 } }
+eras: [contemporary]
+schools: [gandhian]
+fields: [history, politics]
+wikidata: Q3556093
+summary: >-
+  English clergyman who joined Gandhi, left the Church and lived for twenty years among the Gonds
+  and Baigas, marrying twice into the tribes. He first wanted them left alone in a kind of
+  national park. Nehru made him adviser for the north-eastern frontier, and he took Indian
+  citizenship.
+works:
+  - { title: The Baiga, date: { year: 1939 } }
+  - { title: The Muria and Their Ghotul, date: { year: 1947 } }
+  - { title: A Philosophy for NEFA, date: { year: 1957 } }
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'He came as a missionary, stayed with him, and left both.'
+    sources:
+      - 'Wikipedia, Verrier Elwin'
+  - type: collaborated
+    target: nehru
+    confidence: documented
+    note: 'He was his adviser for the peoples of the north-east.'
+    sources:
+      - 'Wikipedia, Verrier Elwin'

@@ -1,0 +1,39 @@
+id: georg-buhler
+name: Georg Bühler
+kind: writer
+tier: 4
+born: { year: 1837 }
+died: { year: 1898 }
+origin: { place: Borstel, modern_country: Germany, coordinates: { lat: 52.67, lon: 8.98 } }
+eras: [nineteenth-century]
+schools: [indology]
+fields: [law, history, philosophy-of-language]
+wikidata: Q67706
+summary: >-
+  German scholar in the education service of Bombay who travelled Kashmir and Rajasthan collecting
+  thousands of manuscripts. His translations of the law books are still used, and he laid the base
+  of the study of Indian scripts. He drowned in Lake Constance.
+works:
+  - { title: The Laws of Manu, date: { year: 1886 } }
+  - { title: Indische Paläographie, date: { year: 1896 } }
+relations:
+  - type: collaborated
+    target: max-muller
+    confidence: documented
+    note: 'He wrote for his Sacred Books of the East.'
+    sources:
+      - 'Wikipedia, Georg Bühler'
+  - type: influenced_by
+    target: apastamba
+    confidence: documented
+    note: 'He put his and other old law books into English.'
+    sources:
+      - 'P. V. Kane, History of Dharmasastra, vol. 1 (1930)'
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'
+  - type: influenced_by
+    target: manu
+    confidence: documented
+    note: 'His Manu of 1886 is the one that was long quoted.'
+    sources:
+      - 'P. V. Kane, History of Dharmasastra, vol. 1 (1930)'
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'

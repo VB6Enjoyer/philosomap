@@ -1,0 +1,41 @@
+id: sarojini-naidu
+name: Sarojini Naidu
+native_name: সরোজিনী নায়ডু
+kind: writer
+tier: 3
+born: { year: 1879 }
+died: { year: 1949 }
+origin: { place: Hyderabad, modern_country: India, coordinates: { lat: 17.36, lon: 78.47 } }
+eras: [nineteenth-century, contemporary]
+schools: [first-wave-feminist]
+fields: [literature, politics, ethics]
+wikidata: Q250165
+summary: >-
+  Poet in English, praised by Symons and Gosse, who became an orator of Hindu-Muslim unity and of
+  votes for women. She was the first Indian woman to preside over the Congress. In 1930 she led
+  the raid on the Dharasana salt works, where men walked in rows into the clubs of the police.
+  Gandhi she called Mickey Mouse.
+works:
+  - { title: The Golden Threshold, date: { year: 1905 } }
+  - { title: The Bird of Time, date: { year: 1912 } }
+relations:
+  - type: collaborated
+    target: gandhi
+    confidence: documented
+    note: 'She walked with him to the sea in 1930, and called him Mickey Mouse.'
+    sources:
+      - 'Wikipedia, Sarojini Naidu'
+  - type: studied_under
+    target: gokhale
+    confidence: documented
+    note: 'He told her to consecrate her life to the country.'
+    sources:
+      - 'Sarojini Naidu, Reminiscences of Mr. Gokhale (1915)'
+      - 'Wikipedia, Sarojini Naidu'
+  - type: collaborated
+    target: jinnah
+    confidence: documented
+    note: 'She called him the ambassador of Hindu and Muslim unity, when he was that.'
+    sources:
+      - 'Sarojini Naidu, Mohomed Ali Jinnah: An Ambassador of Unity (1918)'
+      - 'Wikipedia, Muhammad Ali Jinnah'

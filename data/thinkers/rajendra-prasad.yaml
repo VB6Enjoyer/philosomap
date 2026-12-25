@@ -1,0 +1,38 @@
+id: rajendra-prasad
+name: Rajendra Prasad
+native_name: डाक्टर राजेन्द्र प्रसाद
+kind: statesman
+tier: 4
+born: { year: 1884 }
+died: { year: 1963 }
+origin: { place: Ziradei, modern_country: India, coordinates: { lat: 26.24, lon: 84.25 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q197736
+summary: >-
+  Lawyer from Bihar who joined Gandhi at Champaran in 1917, chaired the assembly that wrote the
+  constitution and was India's first president. He and Nehru clashed over the reform of Hindu
+  family law, which he wanted left alone. India Divided argues, before the fact, that partition
+  would solve nothing.
+works:
+  - { title: India Divided, date: { year: 1946 } }
+  - { title: Autobiography }
+relations:
+  - type: studied_under
+    target: gandhi
+    confidence: documented
+    note: 'He met him at Champaran over the indigo peasants, and never left him.'
+    sources:
+      - 'Wikipedia, Rajendra Prasad'
+  - type: collaborated
+    target: ambedkar
+    confidence: documented
+    note: 'He sat in the chair of the assembly in which Ambedkar carried the constitution.'
+    sources:
+      - 'Wikipedia, B. R. Ambedkar'
+  - type: critiqued
+    target: nehru
+    confidence: documented
+    note: 'As president he stood against his reform of Hindu law.'
+    sources:
+      - 'Wikipedia, Rajendra Prasad'
