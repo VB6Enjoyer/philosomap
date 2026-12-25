@@ -1,0 +1,29 @@
+id: aesop
+name: 'Aesop'
+kind: writer
+tier: 2
+floruit: { year: -580, circa: true }
+eras: [presocratic]
+fields: [literature, ethics]
+wikidata: Q43423
+summary: >-
+  Teller of fables, a slave on Samos according to Herodotus. Whether or not such a man lived, the short tales in which animals show how the strong treat the weak have gone under the name of Aesop since the fifth century BCE.
+key_ideas:
+  - title: 'The fable'
+    text: 'A story about animals can tell the powerful what cannot be said to their faces.'
+  - title: 'The strong and the weak'
+    text: 'The wolf always finds a reason to eat the lamb.'
+works:
+  - { title: "Aesop's Fables (collected later)" }
+image:
+  file: aesop.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aesop_pushkin01.jpg
+  license: cc-by-sa-3.0
+  credit: shakko
+relations:
+  - type: collaborated
+    target: croesus
+    confidence: traditional
+    note: 'Guest at his court, who told Solon to speak to kings briefly or pleasantly.'
+    sources:
+      - 'Plutarch, Life of Solon 28'

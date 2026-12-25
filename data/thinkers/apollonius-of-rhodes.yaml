@@ -1,0 +1,35 @@
+id: apollonius-of-rhodes
+name: 'Apollonius of Rhodes'
+kind: writer
+tier: 3
+born: { year: -295, circa: true }
+died: { year: -215, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q192638
+summary: >-
+  Librarian of Alexandria and author of the one epic left from the Hellenistic age, on the voyage of the Argonauts. Its Medea, a girl torn by love, is the first of her kind in epic.
+key_ideas:
+  - title: 'Love in an epic'
+    text: 'The hero is unsure of himself, and the story turns on the heart of a girl.'
+works:
+  - { title: 'Argonautica' }
+image:
+  file: apollonius-of-rhodes.png
+  source: https://commons.wikimedia.org/wiki/File:Apollonius.png
+  license: public-domain
+  credit: This has been described as an illustration from "The Universal Historical Dictionary" by George Crabb (Baldwin, 1825).
+relations:
+  - type: studied_under
+    target: callimachus
+    confidence: traditional
+    note: 'Listed as his pupil.'
+    sources:
+      - 'Suda, "Apollonius"'
+  - type: influenced_by
+    target: homer
+    confidence: scholarly
+    note: 'Wrote an epic in his language and against his kind of hero.'
+    sources:
+      - 'Apollonius of Rhodes, Argonautica'

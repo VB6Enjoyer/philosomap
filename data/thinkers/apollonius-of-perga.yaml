@@ -1,0 +1,43 @@
+id: apollonius-of-perga
+name: 'Apollonius of Perga'
+kind: mathematician
+tier: 2
+born: { year: -240, circa: true }
+died: { year: -190, circa: true }
+origin: { place: 'Perga', modern_country: 'Turkey', coordinates: { lat: 36.96, lon: 30.85 } }
+eras: [hellenistic]
+fields: [mathematics, natural-philosophy]
+wikidata: Q180109
+summary: >-
+  The Great Geometer, whose eight books on the Conics gave the ellipse, the parabola and the hyperbola their names and most of their theory. Apollonius also showed how epicycles could stand in for the loops of the planets. Kepler and Newton needed his curves.
+key_ideas:
+  - title: 'One cone, three curves'
+    text: 'Ellipse, parabola and hyperbola all come from cutting a single cone at different slopes.'
+  - title: 'Epicycles'
+    text: 'A circle carried on a circle gives the same path as an off-centre one.'
+works:
+  - { title: 'Conics' }
+image:
+  file: apollonius-of-perga.jpg
+  source: https://commons.wikimedia.org/wiki/File:Apollonii_Pergei_Opera_1537_detail.jpg
+  license: public-domain
+  credit: Giovanni Battista Memo
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Built on his lost Conics and said that he had left one problem half solved.'
+    sources:
+      - 'Apollonius of Perga, Conics I, preface'
+  - type: critiqued
+    target: conon-of-samos
+    confidence: documented
+    note: 'Says that Nicoteles was right to correct his work on how conics cut each other.'
+    sources:
+      - 'Apollonius of Perga, Conics IV, preface'
+  - type: influenced_by
+    target: menaechmus
+    confidence: scholarly
+    note: 'Completed the study of the curves that he had found.'
+    sources:
+      - 'Eutocius, Commentary on Archimedes, On the Sphere and Cylinder II (letter of Eratosthenes)'

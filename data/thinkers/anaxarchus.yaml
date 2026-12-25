@@ -1,0 +1,50 @@
+id: anaxarchus
+name: 'Anaxarchus'
+kind: philosopher
+tier: 3
+born: { year: -380, circa: true }
+died: { year: -320, circa: true }
+origin: { place: 'Abdera', modern_country: 'Greece', coordinates: { lat: 40.95, lon: 24.98 } }
+eras: [classical-greek]
+schools: [atomist]
+fields: [ethics, epistemology]
+wikidata: Q366031
+summary: >-
+  Follower of Democritus who travelled with Alexander to India, and was called the Happy Man for his calm. When a tyrant had Anaxarchus pounded to death in a mortar, he is said to have cried: pound the sack, you do not pound Anaxarchus.
+key_ideas:
+  - title: 'Stage scenery'
+    text: 'What exists is like a painted set, or what we meet in dreams and madness.'
+  - title: 'Countless worlds'
+    text: 'Alexander is said to have wept on hearing it, since he had not yet mastered one.'
+image:
+  file: anaxarchus.png
+  source: https://commons.wikimedia.org/wiki/File:Anaxarchus_Abderites_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: influenced_by
+    target: metrodorus-of-chios
+    confidence: traditional
+    note: 'His teacher had been the pupil of Metrodorus.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.58'
+  - type: debated
+    target: callisthenes
+    confidence: documented
+    note: 'Argued with him before Alexander on whether a king may be worshipped as a god.'
+    sources:
+      - 'Arrian, Anabasis of Alexander IV.10–11'
+      - 'Plutarch, Life of Alexander 52'
+  - type: influenced_by
+    target: democritus
+    confidence: documented
+    note: 'In the line of his pupils.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.58'
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'Went with him on campaign, flattered him and laughed at his claim to be a god.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.60'
+      - 'Plutarch, Life of Alexander 52'

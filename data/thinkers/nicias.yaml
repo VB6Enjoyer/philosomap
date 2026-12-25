@@ -1,0 +1,33 @@
+id: nicias
+name: 'Nicias'
+kind: statesman
+tier: 3
+born: { year: -470, circa: true }
+died: { year: -413 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [politics]
+wikidata: Q315822
+summary: >-
+  Careful Athenian general who made the peace with Sparta that bears his name, spoke against the expedition to Sicily and was sent to command it. Because of an eclipse Nicias delayed the retreat, and lost the army and his life.
+key_ideas:
+  - title: 'Caution'
+    text: 'A state should not risk what it has for what it does not need.'
+image:
+  file: nicias.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nicias,_p_105_(World%27s_Famous_Orations_Vol_1).jpg
+  license: public-domain
+  credit: William Jennings Bryan, Francis Whiting Halsey
+relations:
+  - type: debated
+    target: alcibiades
+    confidence: documented
+    note: 'Spoke against him and the expedition to Sicily.'
+    sources:
+      - 'Thucydides, History of the Peloponnesian War VI.8–26'
+  - type: debated
+    target: cleon
+    confidence: documented
+    note: 'Gave up his command to him before the assembly, sure that he would fail.'
+    sources:
+      - 'Thucydides, History of the Peloponnesian War IV.27–28'

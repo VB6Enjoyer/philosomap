@@ -1,0 +1,48 @@
+id: timaeus
+name: 'Timaeus of Tauromenium'
+kind: writer
+tier: 4
+born: { year: -350, circa: true }
+died: { year: -260, circa: true }
+origin: { place: 'Tauromenium', modern_country: 'Italy', coordinates: { lat: 37.85, lon: 15.29 } }
+eras: [hellenistic]
+fields: [history]
+wikidata: Q367298
+summary: >-
+  Historian of the Greek West, who spent fifty years in the libraries of Athens and made the Olympiads a common calendar. For his bitter fault-finding Timaeus was called Epitimaeus, the blamer; Polybius gave it back to him in a whole book.
+key_ideas:
+  - title: 'Dates by Olympiad'
+    text: 'Events of all cities can be placed by the four years of the games.'
+works:
+  - { title: 'Histories (fragments)' }
+image:
+  file: timaeus.png
+  source: https://commons.wikimedia.org/wiki/File:Timeo_di_Tauromenio.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: "Called him a show-off who had closed a doctor's shop."
+    sources:
+      - 'Polybius, Histories XII.8'
+  - type: critiqued
+    target: callisthenes
+    confidence: documented
+    note: 'Said that he deserved his death for flattering Alexander.'
+    sources:
+      - 'Polybius, Histories XII.12b'
+  - type: influenced_by
+    target: timoleon
+    confidence: documented
+    note: 'Praises him beyond the greatest gods, says Polybius.'
+    sources:
+      - 'Polybius, Histories XII.23'
+  - type: critiqued
+    target: philistus
+    confidence: documented
+    note: 'Tried to outdo him and attacks him even in the story of his death.'
+    sources:
+      - 'Plutarch, Life of Dion 36'
+      - 'Plutarch, Life of Nicias 1'

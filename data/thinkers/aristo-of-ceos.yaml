@@ -1,0 +1,28 @@
+id: aristo-of-ceos
+name: 'Aristo of Ceos'
+kind: philosopher
+tier: 4
+floruit: { year: -220, circa: true }
+origin: { place: 'Ceos', modern_country: 'Greece', coordinates: { lat: 37.63, lon: 24.34 } }
+eras: [hellenistic]
+schools: [peripatetic]
+fields: [ethics, history]
+wikidata: Q2528551
+summary: >-
+  Peripatetic who probably followed Lyco as head of the Lyceum. Aristo collected the wills of the earlier heads of the school, and drew portraits of characters such as the vain and the ironic.
+key_ideas:
+  - title: 'Portraits of pride'
+    text: 'Vices are best known from small habits of speech and dress.'
+relations:
+  - type: studied_under
+    target: lyco
+    confidence: scholarly
+    note: 'Named among the friends to whom he left the school.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.70 and V.74'
+  - type: influenced_by
+    target: theophrastus
+    confidence: scholarly
+    note: 'Continued his kind of character sketch.'
+    sources:
+      - 'Philodemus, On Vices X'

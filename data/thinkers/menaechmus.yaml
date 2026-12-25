@@ -1,0 +1,29 @@
+id: menaechmus
+name: 'Menaechmus'
+kind: mathematician
+tier: 4
+born: { year: -380, circa: true }
+died: { year: -320, circa: true }
+origin:
+  { place: 'Alopeconnesus', modern_country: 'Turkey', coordinates: { lat: 40.31, lon: 26.22 } }
+eras: [classical-greek]
+fields: [mathematics]
+wikidata: Q451566
+summary: >-
+  Pupil of Eudoxus who found the conic sections while trying to double the cube. Told to give Alexander a short way to geometry, Menaechmus is said to have answered that there is no royal road.
+key_ideas:
+  - title: 'Cutting the cone'
+    text: 'A plane that cuts a cone gives curves that solve the doubling of the cube.'
+relations:
+  - type: studied_under
+    target: eudoxus
+    confidence: documented
+    note: 'Called a hearer of Eudoxus.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
+  - type: collaborated
+    target: plato
+    confidence: documented
+    note: 'Belonged to his circle.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"

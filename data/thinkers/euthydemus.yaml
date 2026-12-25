@@ -1,0 +1,22 @@
+id: euthydemus
+name: 'Euthydemus'
+kind: philosopher
+tier: 4
+floruit: { year: -420, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [classical-greek]
+schools: [sophist]
+fields: [logic, rhetoric]
+wikidata: Q2610597
+summary: >-
+  Sophist who, with his brother Dionysodorus, taught fighting in armour and then fighting with words. Plato's comedy of the two brothers is the earliest collection of fallacies we have.
+key_ideas:
+  - title: 'Win either way'
+    text: 'Whatever the other answers, the question is built so that he is refuted.'
+relations:
+  - type: collaborated
+    target: dionysodorus
+    confidence: documented
+    note: 'Brothers who taught together.'
+    sources:
+      - 'Plato, Euthydemus 271b–273e'

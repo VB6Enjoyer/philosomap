@@ -1,0 +1,31 @@
+id: aeschines
+name: 'Aeschines'
+kind: statesman
+tier: 3
+born: { year: -389, circa: true }
+died: { year: -314, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [rhetoric, politics]
+wikidata: Q317089
+summary: >-
+  Former actor and Athenian orator who worked for peace with Philip of Macedon, and was accused by Demosthenes of being in his pay. After losing their last great contest over a crown Aeschines left for Rhodes.
+key_ideas:
+  - title: 'Private life and public trust'
+    text: 'A man who sells himself will sell the city.'
+works:
+  - { title: 'Against Timarchus' }
+  - { title: 'On the Embassy' }
+  - { title: 'Against Ctesiphon' }
+image:
+  file: aeschines.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bust_Aiskhines_BM_1839_n2.jpg
+  license: cc-by-2.5
+  credit: Unknown artist; Marie-Lan Nguyen (2006)
+relations:
+  - type: collaborated
+    target: philip-ii-of-macedon
+    confidence: contested
+    note: 'Went on the embassies that made peace with him, and was accused of taking his money.'
+    sources:
+      - 'Aeschines, On the Embassy'

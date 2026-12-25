@@ -1,0 +1,36 @@
+id: teles
+name: 'Teles of Megara'
+kind: philosopher
+tier: 4
+floruit: { year: -240, circa: true }
+origin: { place: 'Megara', modern_country: 'Greece', coordinates: { lat: 38.0, lon: 23.34 } }
+eras: [hellenistic]
+schools: [cynic]
+fields: [ethics]
+wikidata: Q2367894
+summary: >-
+  Schoolmaster whose talks on exile, poverty and self-sufficiency are the oldest Cynic sermons that survive. Teles quotes Bion, Crates and Stilpo at every turn.
+key_ideas:
+  - title: 'Trim the sail'
+    text: 'Do not try to change the wind; fit yourself to the circumstances as a sailor does.'
+works:
+  - { title: 'Diatribes (excerpts)' }
+relations:
+  - type: influenced_by
+    target: bion-of-borysthenes
+    confidence: documented
+    note: 'Quotes him again and again.'
+    sources:
+      - 'Teles, Diatribes (in Stobaeus, Anthology)'
+  - type: influenced_by
+    target: crates-of-thebes
+    confidence: documented
+    note: 'Holds him up as the model of a free life without money.'
+    sources:
+      - 'Teles, Diatribes (in Stobaeus, Anthology)'
+  - type: influenced_by
+    target: stilpo
+    confidence: documented
+    note: 'Quotes him on why one should not mourn exile.'
+    sources:
+      - 'Teles, On Exile (in Stobaeus, Anthology III.40.8)'

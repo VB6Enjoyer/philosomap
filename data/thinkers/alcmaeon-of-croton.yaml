@@ -1,0 +1,31 @@
+id: alcmaeon-of-croton
+name: 'Alcmaeon of Croton'
+kind: scientist
+tier: 3
+floruit: { year: -500, circa: true }
+origin: { place: 'Crotone', modern_country: 'Italy', coordinates: { lat: 39.08, lon: 17.12 } }
+eras: [presocratic]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q188332
+summary: >-
+  Physician and thinker of Croton who held that the brain, not the heart, is where the senses come together. Alcmaeon explained health as an even balance of opposite powers and illness as the rule of one alone.
+key_ideas:
+  - title: 'The brain'
+    text: 'Passages lead from the eyes and ears to the brain, which gathers what the senses bring.'
+  - title: 'Health as equal rights'
+    text: 'Wet and dry, hot and cold, bitter and sweet must share power in the body; when one is king there is sickness.'
+works:
+  - { title: 'On Nature (fragments)' }
+image:
+  file: alcmaeon-of-croton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alcmeone_di_Crotone.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: pythagoras
+    confidence: traditional
+    note: 'Counted among his hearers; Aristotle is unsure who took the opposites from whom.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.83'
+      - 'Aristotle, Metaphysics I.5, 986a'

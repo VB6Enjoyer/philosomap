@@ -1,0 +1,29 @@
+id: epicharmus
+name: 'Epicharmus'
+kind: writer
+tier: 4
+born: { year: -540, circa: true }
+died: { year: -450, circa: true }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [presocratic, classical-greek]
+fields: [literature, metaphysics]
+summary: >-
+  The first great comic poet, active in Syracuse. One of his jokes turns on change: the man who borrowed the money is no longer the same man, so owes nothing. Some ancient readers took Epicharmus for a philosopher, and works were forged under his name.
+key_ideas:
+  - title: 'The growing argument'
+    text: 'Add or take a pebble and the number is another; so a man who grows is never the same man.'
+works:
+  - { title: 'Comedies (fragments)' }
+relations:
+  - type: critiqued
+    target: xenophanes
+    confidence: documented
+    note: 'Made a joke against him that Aristotle still quotes.'
+    sources:
+      - 'Aristotle, Metaphysics IV.5, 1010a'
+  - type: studied_under
+    target: pythagoras
+    confidence: traditional
+    note: 'Listed as one of his hearers, on weak evidence.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.78'

@@ -1,0 +1,28 @@
+id: artapanus
+name: 'Artapanus'
+kind: writer
+tier: 4
+floruit: { year: -200, circa: true }
+eras: [hellenistic]
+fields: [history, philosophy-of-religion]
+wikidata: Q706089
+summary: >-
+  Jewish writer in Egypt who made Moses the teacher of Orpheus and the founder of Egyptian religion, philosophy and engineering.
+key_ideas:
+  - title: 'Moses the inventor'
+    text: 'Moses gave the Egyptians ships, weapons, hieroglyphs and philosophy.'
+works:
+  - { title: 'On the Jews (fragments)' }
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'Makes him the inventor of Egyptian culture and the teacher of Orpheus.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel IX.27'
+  - type: critiqued
+    target: manetho
+    confidence: scholarly
+    note: 'Seems to answer his story of a Moses hostile to Egypt.'
+    sources:
+      - 'John J. Collins, Between Athens and Jerusalem (2nd ed., 2000)'

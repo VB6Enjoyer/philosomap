@@ -1,0 +1,24 @@
+id: ephorus
+name: 'Ephorus'
+kind: writer
+tier: 4
+born: { year: -400, circa: true }
+died: { year: -330, circa: true }
+origin: { place: 'Cyme', modern_country: 'Turkey', coordinates: { lat: 38.76, lon: 26.94 } }
+eras: [classical-greek]
+fields: [history]
+wikidata: Q313791
+summary: >-
+  Author of the first general history of the Greeks, in thirty books, from the return of the sons of Heracles to his own time. Much of it lives on in Diodorus.
+key_ideas:
+  - title: 'Leave out the myths'
+    text: 'Exact accounts of very old times are the least to be believed.'
+works:
+  - { title: 'Histories (fragments)' }
+relations:
+  - type: studied_under
+    target: isocrates
+    confidence: traditional
+    note: 'Needed the spur, he said, where Theopompus needed the bridle.'
+    sources:
+      - 'Cicero, On the Orator III.36'

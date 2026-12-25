@@ -29,3 +29,30 @@ relations:
     sources:
       - 'Plutarch, Life of Pericles'
       - 'Wikipedia, Pericles'
+  - type: studied_under
+    target: damon
+    confidence: documented
+    note: 'Learned music from him, and politics under its cover.'
+    sources:
+      - 'Plutarch, Life of Pericles 4'
+      - 'Plato, Alcibiades I 118c'
+  - type: collaborated
+    target: aspasia
+    confidence: documented
+    note: 'Lived with her and, people said, wrote his speeches with her help.'
+    sources:
+      - 'Plutarch, Life of Pericles 24'
+      - 'Plato, Menexenus 235e–236b'
+  - type: collaborated
+    target: ephialtes
+    confidence: documented
+    note: 'Joined him in breaking the power of the Areopagus.'
+    sources:
+      - 'Plutarch, Life of Pericles 7 and 9'
+      - 'Aristotle (attributed), Constitution of the Athenians 25'
+  - type: debated
+    target: cimon
+    confidence: documented
+    note: 'Had him banished, and later proposed his return.'
+    sources:
+      - 'Plutarch, Life of Pericles 9–10'

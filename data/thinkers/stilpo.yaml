@@ -1,0 +1,42 @@
+id: stilpo
+name: 'Stilpo'
+kind: philosopher
+tier: 3
+born: { year: -360, circa: true }
+died: { year: -280, circa: true }
+origin: { place: 'Megara', modern_country: 'Greece', coordinates: { lat: 38.0, lon: 23.34 } }
+eras: [classical-greek, hellenistic]
+schools: [megarian]
+fields: [ethics, logic, metaphysics]
+wikidata: Q381048
+summary: >-
+  Head of the Megarian school in its best days, a speaker who drew pupils away from all the others, among them the founder of Stoicism. When his city was sacked and Stilpo was asked what he had lost, he said nothing: he still had his learning.
+key_ideas:
+  - title: 'Nothing of mine is lost'
+    text: "The wise man's goods are all within him."
+  - title: 'Only the same of the same'
+    text: 'To say that a man is good joins two different things; strictly one can only say that man is man.'
+image:
+  file: stilpo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Stilpo_Nuremberg_Chronicle.jpg
+  license: public-domain
+  credit: Hartmann Schedel, derivative work by Singinglemon
+relations:
+  - type: studied_under
+    target: euclid-of-megara
+    confidence: contested
+    note: 'Some say that he heard Euclid himself, others only his followers, which fits the dates better.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.113'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Did away with the Forms: whoever speaks of man in general speaks of no one.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.119'
+  - type: debated
+    target: theodorus-the-atheist
+    confidence: documented
+    note: 'Asked him whether he was what he said he was, and so made him admit that he was god.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.100'

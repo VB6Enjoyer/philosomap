@@ -1,0 +1,42 @@
+id: eudemus
+name: 'Eudemus of Rhodes'
+kind: philosopher
+tier: 3
+born: { year: -370, circa: true }
+died: { year: -300, circa: true }
+origin: { place: 'Rhodes', modern_country: 'Greece', coordinates: { lat: 36.17, lon: 27.92 } }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [history, mathematics, logic]
+wikidata: Q358482
+summary: >-
+  Pupil and editor of Aristotle, and the first historian of science, who wrote histories of geometry, arithmetic and astronomy. Nearly all we know of the mathematicians before Euclid goes back to Eudemus.
+key_ideas:
+  - title: 'A history of discovery'
+    text: 'Each step in geometry has a finder, and can be told in order.'
+works:
+  - { title: 'History of Geometry (lost)' }
+image:
+  file: eudemus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eudemos_von_Rhodos.jpg
+  license: public-domain
+  credit: Raffaello Sanzio (1509). Original uploader was Jic, new version FranksValli.
+relations:
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'Called the truest of his companions.'
+    sources:
+      - "Simplicius, On Aristotle's Physics 923"
+  - type: debated
+    target: theophrastus
+    confidence: traditional
+    note: 'Rival for the headship, whom Aristotle passed over by praising both the wine of Rhodes and that of Lesbos.'
+    sources:
+      - 'Aulus Gellius, Attic Nights XIII.5'
+  - type: collaborated
+    target: theophrastus
+    confidence: scholarly
+    note: "Worked out Aristotle's logic with him."
+    sources:
+      - "Alexander of Aphrodisias, On Aristotle's Prior Analytics"

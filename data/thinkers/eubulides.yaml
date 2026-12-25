@@ -1,0 +1,30 @@
+id: eubulides
+name: 'Eubulides of Miletus'
+kind: philosopher
+tier: 3
+floruit: { year: -350, circa: true }
+origin: { place: 'Miletus', modern_country: 'Turkey', coordinates: { lat: 37.53, lon: 27.28 } }
+eras: [classical-greek]
+schools: [megarian]
+fields: [logic]
+wikidata: Q461007
+summary: >-
+  Megarian who collected or invented the great paradoxes: the Liar, the Heap, the Bald Man, the Hooded Man, the Horned Man. Logicians are still at work on the first two. Eubulides also wrote a book against Aristotle.
+key_ideas:
+  - title: 'The Liar'
+    text: 'A man says that he is lying. Is it true?'
+  - title: 'The Heap'
+    text: 'One grain is not a heap, nor does one more grain make one; so when is there a heap?'
+relations:
+  - type: studied_under
+    target: euclid-of-megara
+    confidence: contested
+    note: 'Counted in his line; the dates make direct teaching unlikely.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.108'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Kept up a quarrel with him and said much to discredit him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.109'

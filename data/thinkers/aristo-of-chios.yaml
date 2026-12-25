@@ -1,0 +1,43 @@
+id: aristo-of-chios
+name: 'Aristo of Chios'
+kind: philosopher
+tier: 3
+floruit: { year: -260, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics]
+wikidata: Q646951
+summary: >-
+  Pupil of Zeno who broke with him, called the Siren for his charm. Aristo dropped logic and physics, the one as no concern of ours and the other as beyond us, and held that between virtue and vice everything else is wholly indifferent.
+key_ideas:
+  - title: 'Total indifference'
+    text: 'Health is not to be preferred to sickness in itself; the wise will play either part.'
+  - title: 'Cobwebs'
+    text: 'The arguments of dialectic are like the webs of spiders, artful and useless.'
+relations:
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: documented
+    note: 'One of his first pupils.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.37 and VII.160'
+  - type: critiqued
+    target: zeno-of-citium
+    confidence: documented
+    note: 'Broke with him: nothing between virtue and vice is to be preferred.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.160'
+      - 'Cicero, On the Ends of Good and Evil IV.43 and IV.69'
+  - type: studied_under
+    target: polemo
+    confidence: traditional
+    note: 'Went over to him while Zeno was ill.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.162'
+  - type: critiqued
+    target: arcesilaus
+    confidence: documented
+    note: 'Mocked him as Plato in front, Pyrrho behind and Diodorus in the middle.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.33 and VII.162'

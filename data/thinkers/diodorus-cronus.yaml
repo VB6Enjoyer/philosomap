@@ -1,0 +1,30 @@
+id: diodorus-cronus
+name: 'Diodorus Cronus'
+kind: philosopher
+tier: 3
+died: { year: -284, circa: true }
+origin: { place: 'Iasos', modern_country: 'Turkey', coordinates: { lat: 37.28, lon: 27.58 } }
+eras: [classical-greek, hellenistic]
+schools: [megarian]
+fields: [logic, metaphysics]
+wikidata: Q715478
+summary: >-
+  Dialectician who took his nickname, Old Fogey, from his teacher and lived up to it, the story says, by dying of shame when Stilpo beat him in front of King Ptolemy. His Master Argument tried to prove that only what is or will be is possible.
+key_ideas:
+  - title: 'The Master Argument'
+    text: 'What is past cannot be changed, and the impossible does not follow from the possible; so nothing is possible that neither is nor will be true.'
+  - title: 'Conditionals'
+    text: 'If A then B holds only when it never was nor is possible for A to be true and B false.'
+relations:
+  - type: influenced_by
+    target: eubulides
+    confidence: documented
+    note: 'Pupil of a pupil of his.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.111'
+  - type: debated
+    target: stilpo
+    confidence: documented
+    note: 'Could not solve his puzzles at the table of King Ptolemy.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.111'

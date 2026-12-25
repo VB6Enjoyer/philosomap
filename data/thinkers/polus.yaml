@@ -1,0 +1,22 @@
+id: polus
+name: 'Polus'
+kind: philosopher
+tier: 4
+floruit: { year: -420, circa: true }
+origin: { place: 'Acragas', modern_country: 'Italy', coordinates: { lat: 37.31, lon: 13.58 } }
+eras: [classical-greek]
+schools: [sophist]
+fields: [rhetoric, ethics]
+wikidata: Q372798
+summary: >-
+  Pupil of Gorgias and author of a handbook of rhetoric. In Plato's Gorgias, Polus envies the tyrant who can kill whom he likes, until Socrates makes him admit that to do wrong is worse than to suffer it.
+key_ideas:
+  - title: 'The happy tyrant'
+    text: 'Everyone would want the power of the great king, whatever they say.'
+relations:
+  - type: studied_under
+    target: gorgias
+    confidence: documented
+    note: 'Comes with him to Athens and answers for him.'
+    sources:
+      - 'Plato, Gorgias 448a–e'

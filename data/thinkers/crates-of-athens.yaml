@@ -1,0 +1,33 @@
+id: crates-of-athens
+name: 'Crates of Athens'
+kind: philosopher
+tier: 4
+died: { year: -265, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [hellenistic]
+schools: [academy]
+fields: [ethics]
+wikidata: Q712755
+summary: >-
+  Pupil and close friend of Polemo, with whom Crates shared house, studies and tomb, and whom he followed as head of the Academy.
+key_ideas:
+  - title: 'A life in common'
+    text: 'The two men lived as one, a pattern of the Academy as a way of life.'
+image:
+  file: crates-of-athens.jpg
+  source: https://commons.wikimedia.org/wiki/File:Crates_of_Athens_Nuremberg_Chronicle.jpg
+  license: public-domain
+  credit: Hartmann Schedel, derivative work by Singinglemon
+relations:
+  - type: studied_under
+    target: polemo
+    confidence: documented
+    note: 'Pupil and beloved, who took over the Academy from him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.21–23'
+  - type: collaborated
+    target: crantor
+    confidence: documented
+    note: 'Shared one table with him, Polemo and Arcesilaus.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.22'

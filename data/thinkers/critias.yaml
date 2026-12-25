@@ -1,0 +1,43 @@
+id: critias
+name: 'Critias'
+kind: statesman
+tier: 3
+born: { year: -460, circa: true }
+died: { year: -403 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.72 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [politics, literature, philosophy-of-religion]
+wikidata: Q294092
+summary: >-
+  Athenian writer, relative of Plato and companion of Socrates, who led the Thirty Tyrants put in by Sparta. In eight months they killed about fifteen hundred people. A surviving speech from a play, given to Critias or to Euripides, says that a clever man invented the gods to frighten people into obeying.
+key_ideas:
+  - title: 'Gods as police'
+    text: 'Laws stop open crimes; to stop hidden ones someone made up gods who see everything.'
+works:
+  - { title: 'Elegies and plays (fragments)' }
+relations:
+  - type: critiqued
+    target: archilochus
+    confidence: documented
+    note: 'Blames him for telling the world of his slave mother, his poverty and his dropped shield.'
+    sources:
+      - 'Aelian, Historical Miscellany X.13'
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Kept his company for a time to learn politics, says Xenophon, and later forbade him to teach.'
+    sources:
+      - 'Xenophon, Memorabilia I.2.12–38'
+  - type: debated
+    target: theramenes
+    confidence: documented
+    note: 'Had him struck off the list of citizens and put to death.'
+    sources:
+      - 'Xenophon, Hellenica II.3.15–56'
+  - type: influenced_by
+    target: gorgias
+    confidence: traditional
+    note: 'Philostratus says that he fell under his spell when old and Critias was young.'
+    sources:
+      - 'Philostratus, Lives of the Sophists I.9'

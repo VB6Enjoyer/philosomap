@@ -1,0 +1,43 @@
+id: lycurgus-of-athens
+name: 'Lycurgus of Athens'
+kind: statesman
+tier: 4
+born: { year: -390, circa: true }
+died: { year: -324, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [rhetoric, politics, economics]
+wikidata: Q373685
+summary: >-
+  Athenian orator who managed the public money for twelve years and doubled it, rebuilt the theatre of Dionysus in stone, and had the plays of the three great tragedians set down in an official text.
+key_ideas:
+  - title: 'Three guardians'
+    text: 'The law, the jury and the prosecutor together keep a democracy.'
+works:
+  - { title: 'Against Leocrates' }
+relations:
+  - type: studied_under
+    target: plato
+    confidence: traditional
+    note: 'Chamaeleon adds him to the list of his hearers.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.46'
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 841b'
+  - type: influenced_by
+    target: aeschylus
+    confidence: documented
+    note: 'Had a bronze statue of him put up and an official text of his plays kept.'
+    sources:
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 841f'
+  - type: influenced_by
+    target: sophocles
+    confidence: documented
+    note: 'Had a bronze statue of him put up and an official text of his plays kept.'
+    sources:
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 841f'
+  - type: influenced_by
+    target: euripides
+    confidence: documented
+    note: 'Had a bronze statue of him put up and an official text of his plays kept.'
+    sources:
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 841f'

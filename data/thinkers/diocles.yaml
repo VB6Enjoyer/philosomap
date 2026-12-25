@@ -1,0 +1,22 @@
+id: diocles
+name: 'Diocles'
+kind: mathematician
+tier: 4
+floruit: { year: -190, circa: true }
+eras: [hellenistic]
+fields: [mathematics]
+wikidata: Q1226886
+summary: >-
+  Geometer whose book has the oldest proof we possess that a parabolic mirror gathers the sun's rays at one point. It survives only in Arabic.
+key_ideas:
+  - title: 'The burning mirror'
+    text: 'Parallel rays falling on a parabolic mirror all meet at the focus.'
+works:
+  - { title: 'On Burning Mirrors' }
+relations:
+  - type: influenced_by
+    target: archimedes
+    confidence: documented
+    note: 'Solves a problem that he had left open in his work on the sphere.'
+    sources:
+      - 'Eutocius, Commentary on Archimedes, On the Sphere and Cylinder II.4'

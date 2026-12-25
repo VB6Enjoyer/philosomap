@@ -1,0 +1,30 @@
+id: antiphon
+name: 'Antiphon'
+kind: philosopher
+tier: 3
+born: { year: -480, circa: true }
+died: { year: -411 }
+origin: { place: 'Rhamnus', modern_country: 'Greece', coordinates: { lat: 38.22, lon: 24.03 } }
+eras: [classical-greek]
+schools: [sophist]
+fields: [politics, law, rhetoric, mathematics]
+wikidata: Q335560
+summary: >-
+  Athenian speech writer and the mind behind the oligarchic coup of 411 BCE, for which Antiphon was executed. The sophist Antiphon, who wrote On Truth, is probably the same man, but this has been doubted since antiquity.
+key_ideas:
+  - title: 'Nature and law'
+    text: 'Follow the laws before witnesses and nature when alone, for what law binds is mostly at war with nature.'
+  - title: 'No born barbarians'
+    text: 'By nature we are all made alike, Greeks and barbarians.'
+  - title: 'Squaring the circle'
+    text: 'Keep doubling the sides of a figure inside a circle and it will end by filling it.'
+works:
+  - { title: 'On Truth (fragments)' }
+  - { title: 'Tetralogies' }
+relations:
+  - type: debated
+    target: socrates
+    confidence: documented
+    note: 'Told him that he taught nothing but unhappiness, and that he took no fee because it was worth none.'
+    sources:
+      - 'Xenophon, Memorabilia I.6'

@@ -1,0 +1,32 @@
+id: asclepiades-of-bithynia
+name: 'Asclepiades of Bithynia'
+kind: scientist
+tier: 4
+floruit: { year: -100, circa: true }
+origin: { place: 'Prusa', modern_country: 'Turkey', coordinates: { lat: 40.19, lon: 29.06 } }
+eras: [hellenistic]
+fields: [natural-philosophy]
+wikidata: Q261936
+summary: >-
+  The physician who made Greek medicine liked in Rome, with wine, walks, baths and swinging beds in place of purges. The body, Asclepiades taught, is made of particles moving in channels, and illness is a blockage.
+key_ideas:
+  - title: 'Safely, swiftly, pleasantly'
+    text: 'So should the doctor cure.'
+image:
+  file: asclepiades-of-bithynia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_bust_of_Asclepiades_Wellcome_L0007358.jpg
+  license: cc-by-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: hippocrates
+    confidence: documented
+    note: 'Called his treatment a meditation on death.'
+    sources:
+      - 'Galen, On Venesection against Erasistratus 5'
+  - type: influenced_by
+    target: heraclides-ponticus
+    confidence: scholarly
+    note: 'Named with him as a believer in seamless particles.'
+    sources:
+      - 'Sextus Empiricus, Outlines of Pyrrhonism III.32'

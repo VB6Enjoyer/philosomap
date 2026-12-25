@@ -1,0 +1,28 @@
+id: anniceris
+name: 'Anniceris'
+kind: philosopher
+tier: 4
+floruit: { year: -300, circa: true }
+origin: { place: 'Cyrene', modern_country: 'Libya', coordinates: { lat: 32.82, lon: 21.86 } }
+eras: [hellenistic]
+schools: [cyrenaic]
+fields: [ethics]
+wikidata: Q556865
+summary: >-
+  Cyrenaic who softened the school: friendship, gratitude, family and country are worth pain, and a friend is not to be dropped when he stops being useful.
+key_ideas:
+  - title: 'Friends for their own sake'
+    text: 'We keep a friend for good will, for whose sake we will even bear pains.'
+relations:
+  - type: influenced_by
+    target: aristippus
+    confidence: documented
+    note: 'Agreed with his school but left room for friendship, thanks and country.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.96–97'
+  - type: critiqued
+    target: hegesias
+    confidence: scholarly
+    note: 'Defends the friendship and gratitude that he had denied.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.93 and II.96–97'

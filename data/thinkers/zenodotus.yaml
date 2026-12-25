@@ -1,0 +1,21 @@
+id: zenodotus
+name: 'Zenodotus'
+kind: writer
+tier: 4
+floruit: { year: -280, circa: true }
+origin: { place: 'Ephesus', modern_country: 'Turkey', coordinates: { lat: 37.94, lon: 27.34 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q189718
+summary: >-
+  First head of the library of Alexandria, who made the first critical edition of Homer, marking the lines that seemed to him false instead of cutting them out. He may have shelved the books by alphabet.
+key_ideas:
+  - title: 'The obelus'
+    text: 'A stroke in the margin marks doubt and leaves the choice to the reader.'
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Made the first critical edition of the poems.'
+    sources:
+      - 'Suda, "Zenodotus"'

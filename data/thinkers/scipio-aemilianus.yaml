@@ -1,0 +1,52 @@
+id: scipio-aemilianus
+name: 'Scipio Aemilianus'
+kind: statesman
+tier: 3
+born: { year: -185 }
+died: { year: -129 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics]
+wikidata: Q2307
+summary: >-
+  General who destroyed Carthage in 146 BCE, and wept over it, thinking of Rome. Friend of Polybius, Panaetius and Terence, Scipio opposed the reforms of his brother-in-law Tiberius Gracchus. Cicero made him the chief speaker of the Republic.
+key_ideas:
+  - title: 'One day Rome too'
+    text: 'A day will come when holy Troy shall perish, he said in the words of Homer over the ruins.'
+relations:
+  - type: collaborated
+    target: terence
+    confidence: traditional
+    note: 'Said to have helped him with his plays, which the poet does not quite deny.'
+    sources:
+      - 'Terence, The Brothers, prologue; Suetonius, Life of Terence'
+  - type: studied_under
+    target: polybius
+    confidence: documented
+    note: 'Asked him for his friendship as a boy and was trained by him.'
+    sources:
+      - 'Polybius, Histories XXXI.23–30'
+  - type: collaborated
+    target: panaetius
+    confidence: documented
+    note: 'Took him along on his embassy to the East.'
+    sources:
+      - 'Cicero, Academica II.5; On the Republic I.34'
+  - type: critiqued
+    target: tiberius-gracchus
+    confidence: documented
+    note: 'Said at the news of his death, in the words of Homer: so perish all who do such things.'
+    sources:
+      - 'Plutarch, Life of Tiberius Gracchus 21'
+  - type: collaborated
+    target: laelius
+    confidence: documented
+    note: 'Closest of friends.'
+    sources:
+      - 'Cicero, On Friendship'
+  - type: influenced_by
+    target: xenophon
+    confidence: documented
+    note: 'Always had his Cyropaedia at hand.'
+    sources:
+      - 'Cicero, Letters to His Brother Quintus I.1.23'

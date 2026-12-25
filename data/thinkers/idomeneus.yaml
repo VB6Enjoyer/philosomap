@@ -1,0 +1,25 @@
+id: idomeneus
+name: 'Idomeneus of Lampsacus'
+kind: philosopher
+tier: 4
+born: { year: -325, circa: true }
+died: { year: -270, circa: true }
+origin: { place: 'Lampsacus', modern_country: 'Turkey', coordinates: { lat: 40.35, lon: 26.69 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [ethics, history]
+wikidata: Q648287
+summary: >-
+  Court official of Lampsacus who became a friend and supporter of Epicurus. The master's last letter, on dying happy in the midst of pain, is addressed to Idomeneus.
+key_ideas:
+  - title: 'Take from desires'
+    text: 'If you want to make him rich, wrote Epicurus, do not add to his money but take away from his desire.'
+works:
+  - { title: 'On the Socratics (fragments)' }
+relations:
+  - type: studied_under
+    target: epicurus
+    confidence: documented
+    note: 'Received his last letter, on dying happy.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.22 and X.25'

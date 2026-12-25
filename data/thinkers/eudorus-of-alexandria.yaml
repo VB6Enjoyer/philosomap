@@ -1,0 +1,34 @@
+id: eudorus-of-alexandria
+name: 'Eudorus of Alexandria'
+kind: philosopher
+tier: 4
+floruit: { year: -40, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [hellenistic]
+schools: [middle-platonist]
+fields: [metaphysics, ethics]
+wikidata: Q992324
+summary: >-
+  Platonist of Alexandria who went back from the doubts of the Academy to doctrine. Eudorus read into the Pythagoreans a One above all opposites, and gave ethics the aim of becoming like god.
+key_ideas:
+  - title: 'Likeness to god'
+    text: 'The goal is to become like god as far as one can.'
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Wrote that the Pythagoreans placed the One above the pair of opposites.'
+    sources:
+      - "Simplicius, On Aristotle's Physics 181"
+  - type: influenced_by
+    target: plato
+    confidence: scholarly
+    note: 'Reads him as teaching that the aim of life is likeness to god.'
+    sources:
+      - 'Stobaeus, Anthology II.7'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Found fault with his Categories.'
+    sources:
+      - "Simplicius, On Aristotle's Categories 159, 206"

@@ -1,0 +1,30 @@
+id: clearchus
+name: 'Clearchus of Soli'
+kind: philosopher
+tier: 4
+floruit: { year: -310, circa: true }
+origin: { place: 'Soli', modern_country: 'Cyprus', coordinates: { lat: 35.14, lon: 32.81 } }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q736433
+summary: >-
+  Pupil of Aristotle drawn to the wisdom of the East and to the soul's journeys in sleep. A stone found in Afghanistan records that one Clearchus, probably this one, brought the maxims of Delphi there.
+key_ideas:
+  - title: 'Aristotle and the Jew'
+    text: 'He tells how his teacher met a Jew who was Greek in speech and in soul.'
+works:
+  - { title: 'On Sleep (fragments)' }
+relations:
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'Calls himself his pupil.'
+    sources:
+      - 'Josephus, Against Apion I.176'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wrote a praise of him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.2'

@@ -1,0 +1,36 @@
+id: phidias
+name: 'Phidias'
+kind: artist
+tier: 2
+born: { year: -490, circa: true }
+died: { year: -430, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [visual-arts]
+wikidata: Q177302
+summary: >-
+  Athenian sculptor of the ivory and gold Zeus at Olympia and the Athena of the Parthenon, and overseer of the buildings of Pericles. Phidias was accused of stealing gold and of putting his own portrait on the shield of the goddess.
+key_ideas:
+  - title: 'The god in the mind'
+    text: 'Asked for his model of Zeus, he answered with three lines of Homer; for Cicero and Plotinus he worked from an idea and not from any man.'
+works:
+  - { title: 'Zeus at Olympia (lost)' }
+  - { title: 'Athena Parthenos (lost)' }
+image:
+  file: phidias.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg
+  license: cc-by-sa-3.0
+  credit: Yair-haklai
+relations:
+  - type: collaborated
+    target: pericles
+    confidence: documented
+    note: 'Oversaw all his buildings on the Acropolis.'
+    sources:
+      - 'Plutarch, Life of Pericles 13 and 31'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Named three lines of the Iliad as his model for the Zeus of Olympia.'
+    sources:
+      - 'Strabo, Geography VIII.3.30'

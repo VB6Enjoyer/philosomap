@@ -1,0 +1,33 @@
+id: dinostratus
+name: 'Dinostratus'
+kind: mathematician
+tier: 4
+born: { year: -390, circa: true }
+died: { year: -320, circa: true }
+eras: [classical-greek]
+fields: [mathematics]
+wikidata: Q976854
+summary: >-
+  Brother of Menaechmus, who used a curve found by the sophist Hippias to square the circle.
+key_ideas:
+  - title: 'Squaring by a curve'
+    text: 'With the quadratrix one can draw a straight line as long as a circle.'
+relations:
+  - type: influenced_by
+    target: hippias
+    confidence: scholarly
+    note: 'Squared the circle with the curve that he had found.'
+    sources:
+      - 'Pappus, Mathematical Collection IV.30'
+  - type: collaborated
+    target: plato
+    confidence: documented
+    note: "Belonged, with his brother, to the circle of Plato's friends."
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
+  - type: collaborated
+    target: menaechmus
+    confidence: documented
+    note: 'His brother.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"

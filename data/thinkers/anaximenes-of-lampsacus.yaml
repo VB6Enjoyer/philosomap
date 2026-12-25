@@ -1,0 +1,36 @@
+id: anaximenes-of-lampsacus
+name: 'Anaximenes of Lampsacus'
+kind: writer
+tier: 4
+born: { year: -380, circa: true }
+died: { year: -320, circa: true }
+origin: { place: 'Lampsacus', modern_country: 'Turkey', coordinates: { lat: 40.35, lon: 26.7 } }
+eras: [classical-greek, hellenistic]
+fields: [rhetoric, history]
+wikidata: Q221787
+summary: >-
+  Rhetorician and historian, probably the author of the Rhetoric to Alexander that was handed down among the works of Aristotle. Sent to beg for his city, Anaximenes heard Alexander swear to do the opposite of what he asked, so asked him to destroy it.
+key_ideas:
+  - title: 'Kinds of speech'
+    text: 'Speeches exhort or dissuade, praise or blame, accuse or defend, or examine.'
+works:
+  - { title: 'Rhetoric to Alexander (attributed)' }
+relations:
+  - type: debated
+    target: theopompus
+    confidence: documented
+    note: 'Sent out a libel on the Greek cities in his style and under his name.'
+    sources:
+      - 'Pausanias, Description of Greece VI.18.5'
+  - type: studied_under
+    target: diogenes-of-sinope
+    confidence: traditional
+    note: 'A late notice makes him his pupil.'
+    sources:
+      - 'Suda, "Anaximenes"'
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'Saved Lampsacus from him by a trick.'
+    sources:
+      - 'Pausanias, Description of Greece VI.18.2–4'

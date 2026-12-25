@@ -1,0 +1,38 @@
+id: euclid-of-megara
+name: 'Euclid of Megara'
+kind: philosopher
+tier: 3
+born: { year: -435, circa: true }
+died: { year: -365, circa: true }
+origin: { place: 'Megara', modern_country: 'Greece', coordinates: { lat: 38.0, lon: 23.34 } }
+eras: [classical-greek]
+schools: [socratic, megarian]
+fields: [metaphysics, logic, ethics]
+wikidata: Q312682
+summary: >-
+  Follower of Socrates who, the story goes, slipped into Athens at night dressed as a woman when Megarians were banned on pain of death. Euclid joined the teaching of Socrates to that of Parmenides and founded the Megarian school. Not the geometer.
+key_ideas:
+  - title: 'The good is one'
+    text: 'The good is one thing called by many names, wisdom, god or mind; what is opposed to it does not exist.'
+works:
+  - { title: 'Six dialogues (lost)' }
+image:
+  file: euclid-of-megara.png
+  source: https://commons.wikimedia.org/wiki/File:Euclides_Megarensis_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Walked from Megara to hear him, and was there when he died.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.106'
+      - 'Plato, Phaedo 59c'
+      - 'Plato, Theaetetus 142a–143c'
+  - type: influenced_by
+    target: parmenides
+    confidence: documented
+    note: 'Studied his writings and joined his One to the good.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.106'

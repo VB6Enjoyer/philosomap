@@ -1,0 +1,23 @@
+id: eurytus
+name: 'Eurytus'
+kind: philosopher
+tier: 4
+floruit: { year: -400, circa: true }
+origin: { place: 'Tarentum', modern_country: 'Italy', coordinates: { lat: 40.47, lon: 17.23 } }
+eras: [classical-greek]
+schools: [pythagorean]
+fields: [mathematics, metaphysics]
+wikidata: Q1378597
+summary: >-
+  Pupil of Philolaus who assigned a number to each kind of thing, such as man or horse, by laying out pebbles round its outline. Aristotle made fun of the method.
+key_ideas:
+  - title: 'Pebbles'
+    text: 'Each living thing has its number, which can be shown by the pebbles needed to mark its shape.'
+relations:
+  - type: studied_under
+    target: philolaus
+    confidence: traditional
+    note: 'Named beside him as teacher of the last Pythagoreans; Iamblichus makes him his pupil.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.46'
+      - 'Iamblichus, On the Pythagorean Life 139, 148'

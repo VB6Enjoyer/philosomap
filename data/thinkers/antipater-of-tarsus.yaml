@@ -1,0 +1,39 @@
+id: antipater-of-tarsus
+name: 'Antipater of Tarsus'
+kind: philosopher
+tier: 3
+died: { year: -130, circa: true }
+origin: { place: 'Tarsus', modern_country: 'Turkey', coordinates: { lat: 36.92, lon: 34.9 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics, logic]
+wikidata: Q581732
+summary: >-
+  Head of the Stoa who answered Carneades only in writing, and was called the Pen-shouter for it. Antipater taught that honest sellers must tell buyers everything, and praised marriage as a union of the whole of two lives.
+key_ideas:
+  - title: 'Tell the buyer'
+    text: 'A merchant who brings corn to a starving city must say that more ships are on the way.'
+  - title: 'Doing all one can'
+    text: "The end is to do everything in one's power, without fail, to get what accords with nature."
+works:
+  - { title: 'On Marriage (fragments)' }
+relations:
+  - type: studied_under
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Followed him as head of the school.'
+    sources:
+      - 'Cicero, On Divination I.6'
+  - type: debated
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Held against his teacher that a seller must tell the buyer all he knows.'
+    sources:
+      - 'Cicero, On Duties III.51–55'
+  - type: critiqued
+    target: carneades
+    confidence: documented
+    note: 'Never met him face to face and filled books with answers to him.'
+    sources:
+      - 'Plutarch, On Talkativeness 514d'
+      - 'Cicero, Academica II.17'

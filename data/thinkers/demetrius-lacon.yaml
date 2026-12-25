@@ -1,0 +1,35 @@
+id: demetrius-lacon
+name: 'Demetrius Lacon'
+kind: philosopher
+tier: 4
+floruit: { year: -110, circa: true }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [epistemology, literature]
+wikidata: Q1185502
+summary: >-
+  Spartan Epicurean of the generation of Zeno of Sidon, who edited and explained difficult passages of Epicurus. Pieces of his books were found in the villa at Herculaneum.
+key_ideas:
+  - title: 'Time as an accident of accidents'
+    text: 'Time goes with days, motions and feelings, which themselves belong to things.'
+works:
+  - { title: 'On the Aporiai of Polyaenus (fragments)' }
+relations:
+  - type: influenced_by
+    target: polyaenus
+    confidence: documented
+    note: 'Defended his puzzles about geometry.'
+    sources:
+      - 'Demetrius Lacon, On the Aporiai of Polyaenus (Herculaneum papyri)'
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Edited and explained his difficult passages.'
+    sources:
+      - 'Sextus Empiricus, Against the Physicists II.219–227'
+  - type: collaborated
+    target: zeno-of-sidon
+    confidence: scholarly
+    note: 'Fellow pupil in the same generation of the school.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.26'

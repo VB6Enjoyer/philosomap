@@ -1,0 +1,63 @@
+id: colotes
+name: 'Colotes'
+kind: philosopher
+tier: 3
+born: { year: -320, circa: true }
+origin: { place: 'Lampsacus', modern_country: 'Turkey', coordinates: { lat: 40.35, lon: 26.69 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [epistemology, ethics]
+wikidata: Q1234536
+summary: >-
+  Follower of Epicurus who argued that one cannot even live by the doctrines of the other philosophers, from Parmenides to Arcesilaus. Colotes fell on his knees before the master after a lecture, to his embarrassment. Plutarch wrote two replies.
+key_ideas:
+  - title: 'Doctrines one cannot live by'
+    text: 'Whoever denies the senses should walk into walls; life itself refutes them.'
+works:
+  - {
+      title: 'That It Is Impossible Even to Live by the Doctrines of the Other Philosophers (fragments)',
+    }
+relations:
+  - type: studied_under
+    target: epicurus
+    confidence: documented
+    note: 'Heard him at Lampsacus and stayed with him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.25'
+      - 'Plutarch, Against Colotes 1117b–c'
+  - type: critiqued
+    target: parmenides
+    confidence: documented
+    note: 'Said that his One does away with fire, water and cities.'
+    sources:
+      - 'Plutarch, Against Colotes 1113e–1114f'
+  - type: critiqued
+    target: democritus
+    confidence: documented
+    note: 'Charged him with throwing life into confusion.'
+    sources:
+      - 'Plutarch, Against Colotes 1108e–1111f'
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: 'Called his talk quackery and the oracle of Chaerephon a cheap trick.'
+    sources:
+      - 'Plutarch, Against Colotes 1116e–1119c'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Said that by his teaching horses are not horses, nor men men.'
+    sources:
+      - 'Plutarch, Against Colotes 1114f–1116e'
+  - type: critiqued
+    target: stilpo
+    confidence: documented
+    note: 'Said that he took away life by not letting us call a man good.'
+    sources:
+      - 'Plutarch, Against Colotes 1119c–1120b'
+  - type: critiqued
+    target: arcesilaus
+    confidence: documented
+    note: 'Attacked him, his contemporary, for withholding assent.'
+    sources:
+      - 'Plutarch, Against Colotes 1120c–1124b'

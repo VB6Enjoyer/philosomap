@@ -1,0 +1,28 @@
+id: agis-iv
+name: 'Agis IV'
+kind: statesman
+tier: 3
+born: { year: -265, circa: true }
+died: { year: -241 }
+origin: { place: 'Sparta', modern_country: 'Greece', coordinates: { lat: 37.08, lon: 22.43 } }
+eras: [hellenistic]
+fields: [politics, economics]
+wikidata: Q299479
+summary: >-
+  Young king of Sparta who wanted to cancel debts, share out the land again and bring back the laws of Lycurgus, and gave up his own estate first. The rich had Agis strangled, with his mother and grandmother.
+key_ideas:
+  - title: 'Share the land'
+    text: 'A state in which a hundred families own everything cannot stand; go back to equal lots.'
+relations:
+  - type: influenced_by
+    target: lycurgus
+    confidence: documented
+    note: 'Wanted to bring back his equal lots of land.'
+    sources:
+      - 'Plutarch, Life of Agis 6–10'
+  - type: influenced_by
+    target: solon
+    confidence: scholarly
+    note: 'Began, as he had, by cancelling debts.'
+    sources:
+      - 'Plutarch, Life of Agis 10'

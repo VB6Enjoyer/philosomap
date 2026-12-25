@@ -1,0 +1,30 @@
+id: philo-the-dialectician
+name: 'Philo the Dialectician'
+alt_names: ['Philo of Megara']
+kind: philosopher
+tier: 4
+floruit: { year: -300, circa: true }
+origin: { place: 'Megara', modern_country: 'Greece', coordinates: { lat: 38.0, lon: 23.34 } }
+eras: [classical-greek, hellenistic]
+schools: [megarian]
+fields: [logic]
+wikidata: Q1366567
+summary: >-
+  Pupil of Diodorus Cronus who gave another account of the word if: a conditional is false only when it starts with a truth and ends with a falsehood. This is the material conditional of modern logic.
+key_ideas:
+  - title: 'If, by truth values'
+    text: 'If it is day, I am talking: sound on any day on which I do talk.'
+relations:
+  - type: studied_under
+    target: diodorus-cronus
+    confidence: documented
+    note: 'His pupil in dialectic.'
+    sources:
+      - 'Cicero, Academica II.143'
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.16'
+  - type: debated
+    target: diodorus-cronus
+    confidence: documented
+    note: 'Differed from his teacher on when a conditional is true.'
+    sources:
+      - 'Sextus Empiricus, Outlines of Pyrrhonism II.110–111'

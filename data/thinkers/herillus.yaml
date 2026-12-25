@@ -1,0 +1,27 @@
+id: herillus
+name: 'Herillus of Carthage'
+kind: philosopher
+tier: 4
+floruit: { year: -250, circa: true }
+origin: { place: 'Carthage', modern_country: 'Tunisia', coordinates: { lat: 36.85, lon: 10.32 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics, epistemology]
+wikidata: Q248975
+summary: >-
+  Dissident pupil of Zeno, who made knowledge the goal of life and gave ordinary people a lesser aim of their own.
+key_ideas:
+  - title: 'Knowledge as the end'
+    text: 'To live by referring all to a life with knowledge, unshaken by ignorance.'
+image:
+  file: herillus.png
+  source: https://commons.wikimedia.org/wiki/File:Herillus_Carthaginensis_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: documented
+    note: 'One of his pupils, who soon wrote against him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.37 and VII.165–166'

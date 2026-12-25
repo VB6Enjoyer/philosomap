@@ -1,0 +1,23 @@
+id: hermippus
+name: 'Hermippus of Smyrna'
+kind: writer
+tier: 4
+floruit: { year: -210, circa: true }
+origin: { place: 'Smyrna', modern_country: 'Turkey', coordinates: { lat: 38.42, lon: 27.14 } }
+eras: [hellenistic]
+fields: [history, literature]
+wikidata: Q933860
+summary: >-
+  Pupil of Callimachus who wrote lives of lawgivers, sages and philosophers from the shelves of Alexandria, with a taste for strange deaths.
+key_ideas:
+  - title: 'How they died'
+    text: "A philosopher's end is told as a comment on his teaching."
+works:
+  - { title: 'Lives (fragments)' }
+relations:
+  - type: studied_under
+    target: callimachus
+    confidence: documented
+    note: 'Called the Callimachean.'
+    sources:
+      - 'Athenaeus, The Learned Banqueters II, 58f; V, 213f'

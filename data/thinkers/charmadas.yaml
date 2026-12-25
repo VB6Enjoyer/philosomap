@@ -1,0 +1,22 @@
+id: charmadas
+name: 'Charmadas'
+kind: philosopher
+tier: 4
+born: { year: -168, circa: true }
+died: { year: -95, circa: true }
+eras: [hellenistic]
+schools: [academy]
+fields: [rhetoric, epistemology]
+wikidata: Q255275
+summary: >-
+  Pupil of Carneades with a famous memory. Charmadas argued in Athens, against the teachers of speaking, that nobody can be an orator without philosophy.
+key_ideas:
+  - title: 'Rhetoric is no art'
+    text: 'The schools of speaking do not know the souls that they want to move.'
+relations:
+  - type: studied_under
+    target: carneades
+    confidence: documented
+    note: 'Could repeat his words almost as he had said them, says Cicero.'
+    sources:
+      - 'Cicero, Orator 51; On the Orator II.360'

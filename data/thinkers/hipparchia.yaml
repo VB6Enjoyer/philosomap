@@ -1,0 +1,40 @@
+id: hipparchia
+name: 'Hipparchia of Maroneia'
+kind: philosopher
+tier: 3
+born: { year: -350, circa: true }
+died: { year: -280, circa: true }
+origin: { place: 'Maroneia', modern_country: 'Greece', coordinates: { lat: 40.87, lon: 25.51 } }
+eras: [classical-greek, hellenistic]
+schools: [cynic]
+fields: [ethics]
+wikidata: Q235494
+summary: >-
+  Rich young woman who threatened to kill herself unless she could marry the Cynic Crates, then shared his cloak and his life in the streets. When Theodorus asked who had left her weaving, Hipparchia said that she had put the time into her education instead.
+key_ideas:
+  - title: 'The same life for both'
+    text: 'A woman can live as a philosopher, in public and on equal terms.'
+image:
+  file: hipparchia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hipparchia_of_Maroneia_Villa_Farnesina.jpg
+  license: public-domain
+  credit: Unknown author; Villa Farnesina, Museo delle Terme, Rome
+relations:
+  - type: studied_under
+    target: crates-of-thebes
+    confidence: documented
+    note: 'Fell in love with his talk and his life, and married him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.96'
+  - type: collaborated
+    target: crates-of-thebes
+    confidence: documented
+    note: 'Went about and dined out with him, in the same dress.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.96–97'
+  - type: debated
+    target: theodorus-the-atheist
+    confidence: documented
+    note: 'Put to him an argument that he could not answer.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.97–98'

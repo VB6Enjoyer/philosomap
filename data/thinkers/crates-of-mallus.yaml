@@ -1,0 +1,31 @@
+id: crates-of-mallus
+name: 'Crates of Mallus'
+kind: writer
+tier: 3
+floruit: { year: -165, circa: true }
+origin: { place: 'Mallus', modern_country: 'Turkey', coordinates: { lat: 36.76, lon: 35.49 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [literature, philosophy-of-language]
+wikidata: Q503075
+summary: >-
+  Head of the scholars at Pergamon, who read Homer as a teacher of physics and built the first known globe. Sent to Rome about 168 BCE, Crates broke his leg in a drain, stayed and gave the lectures that started grammar there.
+key_ideas:
+  - title: 'Custom over rule'
+    text: 'Language follows usage, against those in Alexandria who trusted regular patterns.'
+  - title: 'The globe'
+    text: 'Four inhabited lands lie on the earth, cut off from one another by the Ocean.'
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Read him as a teacher of the shape of the earth and the heavens.'
+    sources:
+      - 'Strabo, Geography I.2.24–31'
+  - type: debated
+    target: aristarchus-of-samothrace
+    confidence: documented
+    note: 'Defended usage and irregularity in language against his regular patterns.'
+    sources:
+      - 'Varro, On the Latin Language IX.1'
+      - 'Aulus Gellius, Attic Nights II.25'

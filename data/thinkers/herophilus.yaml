@@ -1,0 +1,44 @@
+id: herophilus
+name: 'Herophilus'
+alt_names: ['Herophilos']
+kind: scientist
+tier: 3
+born: { year: -335, circa: true }
+died: { year: -280, circa: true }
+origin: { place: 'Chalcedon', modern_country: 'Turkey', coordinates: { lat: 40.98, lon: 29.03 } }
+eras: [hellenistic]
+fields: [natural-philosophy, philosophy-of-mind]
+wikidata: Q312500
+summary: >-
+  Founder of anatomy, who dissected human bodies in Alexandria, and by some accounts living prisoners as well. Herophilus showed that the nerves run to the brain, told those of feeling from those of motion and timed the pulse with a water clock.
+key_ideas:
+  - title: 'The nerves'
+    text: 'They come from the brain and carry sense and motion, so the brain rules the body.'
+  - title: 'Causes as hypotheses'
+    text: 'Let what appears be said first, even if it is not first.'
+works:
+  - { title: 'Anatomy (fragments)' }
+image:
+  file: herophilus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zaragoza_-_Antigua_Facultad_de_Medicina_-_Medall%C3%B3n_-_Her%C3%B3filo.jpg
+  license: cc-by-sa-3.0-es
+  credit: Ecelan
+relations:
+  - type: studied_under
+    target: praxagoras
+    confidence: documented
+    note: 'His teacher on Kos.'
+    sources:
+      - 'Galen, On the Method of Healing I.3; On Tremor 1'
+  - type: influenced_by
+    target: hippocrates
+    confidence: documented
+    note: 'Explained his hard words and wrote against his Prognostic.'
+    sources:
+      - "Galen, On Hippocrates' Prognostic; Heinrich von Staden, Herophilus (1989)"
+  - type: debated
+    target: diodorus-cronus
+    confidence: documented
+    note: 'Asked by him to set his shoulder, proved by his own argument that it could not have moved.'
+    sources:
+      - 'Sextus Empiricus, Outlines of Pyrrhonism II.245'

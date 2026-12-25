@@ -1,0 +1,28 @@
+id: axiothea
+name: 'Axiothea of Phlius'
+kind: philosopher
+tier: 4
+floruit: { year: -350, circa: true }
+origin: { place: 'Phlius', modern_country: 'Greece', coordinates: { lat: 37.85, lon: 22.65 } }
+eras: [classical-greek]
+schools: [academy]
+fields: [ethics]
+wikidata: Q45013
+summary: >-
+  One of two women named among the pupils of Plato. Axiothea wore men's clothes and, a later writer says, came to Athens after reading the Republic.
+key_ideas:
+  - title: 'Women can be guardians'
+    text: 'She took at its word the claim that nature gives women the same powers.'
+relations:
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: 'One of the two women named among his pupils.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.46'
+  - type: studied_under
+    target: speusippus
+    confidence: documented
+    note: 'Stayed in the Academy when he took it over.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.2'

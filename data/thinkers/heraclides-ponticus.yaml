@@ -1,0 +1,50 @@
+id: heraclides-ponticus
+name: 'Heraclides Ponticus'
+kind: philosopher
+tier: 3
+born: { year: -390, circa: true }
+died: { year: -310, circa: true }
+origin:
+  { place: 'Heraclea Pontica', modern_country: 'Turkey', coordinates: { lat: 41.28, lon: 31.41 } }
+eras: [classical-greek]
+schools: [academy]
+fields: [natural-philosophy, metaphysics, literature]
+wikidata: Q316334
+summary: >-
+  Member of the Academy who just missed becoming its head. Heraclides held that the earth turns on its axis every day, and wrote popular dialogues about marvels, such as a woman brought back from death. Stout and richly dressed, he was nicknamed Pompicus.
+key_ideas:
+  - title: 'The daily turn'
+    text: 'The sky rests and the earth turns once a day.'
+works:
+  - { title: 'On the Woman Who Stopped Breathing (lost)' }
+image:
+  file: heraclides-ponticus.png
+  source: https://commons.wikimedia.org/wiki/File:Heraclides_Ponticus_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Admired his writings and stood in for him at the Academy during a voyage to Sicily.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.86'
+      - 'Suda, "Heraclides"'
+  - type: studied_under
+    target: speusippus
+    confidence: documented
+    note: 'The first whom he joined at Athens.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.86'
+  - type: influenced_by
+    target: aristotle
+    confidence: traditional
+    note: 'Sotion makes him his pupil at the last, though he was a few years the older.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.86'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Attended the lectures of Pythagoreans and spread the tale that Pythagoras called himself the first philosopher.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers I.12 and V.86'

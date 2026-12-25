@@ -1,0 +1,31 @@
+id: lysippos
+name: 'Lysippos'
+kind: artist
+tier: 3
+born: { year: -390, circa: true }
+died: { year: -305, circa: true }
+origin: { place: 'Sicyon', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 22.71 } }
+eras: [classical-greek, hellenistic]
+fields: [visual-arts]
+wikidata: Q192222
+summary: >-
+  Sculptor of Sicyon who changed the proportions of Polykleitos for smaller heads and slimmer bodies, and made figures that ask to be seen from all sides. Alexander would have no other sculptor.
+key_ideas:
+  - title: 'Men as they appear'
+    text: 'Others made men as they are; I make them as they appear.'
+works:
+  - { title: 'Apoxyomenos (known from copies)' }
+relations:
+  - type: influenced_by
+    target: polykleitos
+    confidence: documented
+    note: 'Called his Spear Bearer his teacher, and then changed its proportions.'
+    sources:
+      - 'Cicero, Brutus 296'
+      - 'Pliny the Elder, Natural History XXXIV.65'
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'The only sculptor whom he allowed to portray him.'
+    sources:
+      - 'Plutarch, Life of Alexander 4'

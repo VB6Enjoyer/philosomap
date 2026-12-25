@@ -1,0 +1,39 @@
+id: onesicritus
+name: 'Onesicritus'
+kind: writer
+tier: 4
+born: { year: -360, circa: true }
+died: { year: -290, circa: true }
+origin: { place: 'Astypalaia', modern_country: 'Greece', coordinates: { lat: 36.55, lon: 26.35 } }
+eras: [classical-greek, hellenistic]
+schools: [cynic]
+fields: [history, ethics]
+wikidata: Q447476
+summary: >-
+  Follower of Diogenes who sailed as steersman with Alexander's fleet. Onesicritus was sent to talk with the naked sages of India and found in them Cynics of another country. His history was full of wonders even for its time.
+key_ideas:
+  - title: 'Cynics in India'
+    text: 'Wise men who go naked and need nothing prove that nature teaches everywhere the same.'
+works:
+  - { title: 'How Alexander Was Educated (lost)' }
+relations:
+  - type: studied_under
+    target: diogenes-of-sinope
+    confidence: documented
+    note: 'One of his well-known pupils.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.84'
+      - 'Plutarch, Life of Alexander 65'
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'Went with him to India and steered his ship.'
+    sources:
+      - 'Plutarch, Life of Alexander 65–66'
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.84'
+  - type: influenced_by
+    target: xenophon
+    confidence: documented
+    note: 'Wrote on the education of Alexander after the manner of his Cyropaedia.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.84'

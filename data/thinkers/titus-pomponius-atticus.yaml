@@ -1,0 +1,43 @@
+id: titus-pomponius-atticus
+name: 'Atticus'
+kind: writer
+tier: 3
+born: { year: -110 }
+died: { year: -32 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [history, ethics]
+wikidata: Q311733
+summary: >-
+  Rich Epicurean who kept out of politics, lived in Athens for twenty years and was the friend, publisher and correspondent of Cicero. Atticus helped men of every party in danger, and starved himself when he fell ill for good.
+key_ideas:
+  - title: 'Stay out of the storm'
+    text: 'To be useful to friends on all sides one must hold no office on any.'
+works:
+  - { title: 'Book of Years (lost)' }
+relations:
+  - type: studied_under
+    target: phaedrus-the-epicurean
+    confidence: documented
+    note: 'Loved him and heard him in Athens.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil I.16 and V.3'
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Lived by his teaching and wore his portrait on a ring.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil V.3'
+  - type: collaborated
+    target: brutus
+    confidence: documented
+    note: 'Helped him after the death of Caesar without joining his party.'
+    sources:
+      - 'Cornelius Nepos, Atticus 8–9'
+  - type: collaborated
+    target: marcus-terentius-varro
+    confidence: documented
+    note: 'Friend, whom Varro makes a speaker in his book on farming.'
+    sources:
+      - 'Varro, On Agriculture II'

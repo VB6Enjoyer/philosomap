@@ -1,0 +1,21 @@
+id: seleucus-of-seleucia
+name: 'Seleucus of Seleucia'
+kind: scientist
+tier: 4
+floruit: { year: -150, circa: true }
+origin: { place: 'Seleucia', modern_country: 'Iraq', coordinates: { lat: 33.09, lon: 44.52 } }
+eras: [hellenistic]
+fields: [natural-philosophy]
+wikidata: Q139798
+summary: >-
+  Babylonian astronomer, the only follower of Aristarchus known by name. Where he had offered the motion of the earth as a hypothesis, Seleucus asserted it, and he tied the tides to the moon.
+key_ideas:
+  - title: 'The earth does move'
+    text: 'Aristarchus supposed it, Seleucus declared it, says Plutarch.'
+relations:
+  - type: influenced_by
+    target: aristarchus-of-samos
+    confidence: documented
+    note: 'Declared as true the motion of the earth that he had only supposed.'
+    sources:
+      - 'Plutarch, Platonic Questions 1006c'

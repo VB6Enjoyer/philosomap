@@ -1,0 +1,43 @@
+id: aristobulus
+name: 'Aristobulus of Alexandria'
+kind: philosopher
+tier: 3
+floruit: { year: -160, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [hellenistic]
+fields: [philosophy-of-religion]
+wikidata: Q666230
+summary: >-
+  The first known Jewish philosopher, who explained the hands and the voice of God in the Bible as figures of speech and held that Plato and Pythagoras had learned from Moses.
+key_ideas:
+  - title: 'Figures of God'
+    text: 'The hand of God means his power; scripture speaks of high things under names from the visible world.'
+  - title: 'Greek debts to Moses'
+    text: 'Philosophers took their best thoughts from the law of the Jews.'
+works:
+  - { title: 'Explanations of the Law (fragments)' }
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'Explains his law so that Greeks can respect it.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel VIII.10; XIII.12'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Claims him as a student of the law of Moses.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIII.12'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Claims him as a student of the law of Moses.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIII.12'
+  - type: influenced_by
+    target: aratus
+    confidence: documented
+    note: 'Quotes the opening of his poem, putting God for Zeus.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIII.12'

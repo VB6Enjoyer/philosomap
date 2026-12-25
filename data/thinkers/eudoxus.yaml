@@ -1,0 +1,40 @@
+id: eudoxus
+name: 'Eudoxus of Cnidus'
+kind: mathematician
+tier: 2
+born: { year: -390, circa: true }
+died: { year: -340, circa: true }
+origin: { place: 'Cnidus', modern_country: 'Turkey', coordinates: { lat: 36.69, lon: 27.37 } }
+eras: [classical-greek]
+fields: [mathematics, natural-philosophy, ethics]
+wikidata: Q185150
+summary: >-
+  The greatest mathematician before Archimedes. Eudoxus made a theory of proportion that covers irrational magnitudes, proved areas and volumes by exhaustion, and explained the wandering of the planets by nested turning spheres. In ethics he held that pleasure is the good.
+key_ideas:
+  - title: 'Proportion for all magnitudes'
+    text: 'Two ratios are equal when every pair of multiples compares in the same way; Dedekind built on this idea.'
+  - title: 'Spheres within spheres'
+    text: 'The loops of a planet come from several even rotations about one centre.'
+  - title: 'Pleasure is the good'
+    text: 'All creatures aim at it, and it is never sought for something else.'
+works:
+  - { title: 'Phaenomena (lost)' }
+relations:
+  - type: studied_under
+    target: archytas
+    confidence: documented
+    note: 'Learned geometry from him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.86'
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: 'Walked up from the Piraeus every day to hear him, and later came back with pupils of his own.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.86–87'
+  - type: critiqued
+    target: plato
+    confidence: scholarly
+    note: 'Made pleasure the good and took the Forms as mixed into things.'
+    sources:
+      - 'Aristotle, Nicomachean Ethics X.2; Metaphysics I.9, 991a'

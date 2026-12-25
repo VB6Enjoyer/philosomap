@@ -1,0 +1,23 @@
+id: crito
+name: 'Crito'
+kind: philosopher
+tier: 3
+born: { year: -469, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.95, lon: 23.75 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [ethics]
+wikidata: Q934471
+summary: >-
+  Wealthy friend of Socrates from childhood, who offered to pay for his escape from prison and in the end closed his eyes. Plato named after Crito the dialogue on whether one may break an unjust sentence.
+key_ideas:
+  - title: 'What will people say'
+    text: 'Friends who could have saved Socrates and did not would be disgraced; Socrates answers that only the opinion of the wise counts.'
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Friend from childhood, who cared for him above all.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.121'
+      - 'Plato, Crito'

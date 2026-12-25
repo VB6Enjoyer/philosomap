@@ -1,0 +1,30 @@
+id: isaeus
+name: 'Isaeus'
+kind: writer
+tier: 4
+born: { year: -420, circa: true }
+died: { year: -340, circa: true }
+origin: { place: 'Chalcis', modern_country: 'Greece', coordinates: { lat: 38.46, lon: 23.6 } }
+eras: [classical-greek]
+fields: [rhetoric, law]
+wikidata: Q365097
+summary: >-
+  Speech writer who specialised in inheritance cases, eleven of which survive. His hard arguing taught Demosthenes.
+key_ideas:
+  - title: 'Proof by proof'
+    text: 'A disputed will is won by laying out the family and the law step by step.'
+works:
+  - { title: 'On the Estate of Ciron' }
+relations:
+  - type: studied_under
+    target: isocrates
+    confidence: traditional
+    note: 'Named as his pupil, on slight evidence.'
+    sources:
+      - 'Dionysius of Halicarnassus, On Isaeus 1'
+  - type: influenced_by
+    target: lysias
+    confidence: documented
+    note: 'Took his style as his model.'
+    sources:
+      - 'Dionysius of Halicarnassus, On Isaeus 2'

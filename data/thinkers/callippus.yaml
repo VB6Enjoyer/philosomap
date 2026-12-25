@@ -1,0 +1,28 @@
+id: callippus
+name: 'Callippus'
+kind: scientist
+tier: 4
+born: { year: -370, circa: true }
+died: { year: -300, circa: true }
+origin: { place: 'Cyzicus', modern_country: 'Turkey', coordinates: { lat: 40.39, lon: 27.87 } }
+eras: [classical-greek, hellenistic]
+fields: [natural-philosophy, mathematics]
+wikidata: Q471218
+summary: >-
+  Astronomer who came to Athens, worked with Aristotle, added seven spheres to the system of Eudoxus and corrected the cycle of Meton by one day in seventy-six years.
+key_ideas:
+  - title: 'Unequal seasons'
+    text: 'The four seasons differ in length, so the sun needs more spheres.'
+relations:
+  - type: critiqued
+    target: meton
+    confidence: documented
+    note: 'Took one day out of every four of his cycles.'
+    sources:
+      - 'Geminus, Introduction to the Phenomena VIII.50–60'
+  - type: influenced_by
+    target: eudoxus
+    confidence: documented
+    note: 'Added seven spheres to his system.'
+    sources:
+      - 'Aristotle, Metaphysics XII.8, 1073b'

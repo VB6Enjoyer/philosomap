@@ -1,0 +1,31 @@
+id: nausiphanes
+name: 'Nausiphanes'
+kind: philosopher
+tier: 4
+floruit: { year: -325, circa: true }
+origin: { place: 'Teos', modern_country: 'Turkey', coordinates: { lat: 38.2, lon: 26.84 } }
+eras: [classical-greek, hellenistic]
+schools: [atomist]
+fields: [epistemology, rhetoric]
+wikidata: Q1189157
+summary: >-
+  Atomist, admirer of Pyrrho's temper but not of his doubts, and the teacher whom Epicurus denied and insulted. Nausiphanes held that one who knows nature can also persuade.
+key_ideas:
+  - title: 'Undismayed'
+    text: 'The goal is to be proof against alarm, his word for the cheerfulness of Democritus.'
+works:
+  - { title: 'The Tripod (lost)' }
+relations:
+  - type: influenced_by
+    target: pyrrho
+    confidence: documented
+    note: "Taken with him as a young man: one should have his temper and one's own opinions."
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.64'
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.69'
+  - type: influenced_by
+    target: democritus
+    confidence: documented
+    note: 'Cicero calls him a follower of Democritus.'
+    sources:
+      - 'Cicero, On the Nature of the Gods I.73'

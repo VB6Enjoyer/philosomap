@@ -1,0 +1,29 @@
+id: simmias
+name: 'Simmias of Thebes'
+kind: philosopher
+tier: 4
+floruit: { year: -400, circa: true }
+origin: { place: 'Thebes', modern_country: 'Greece', coordinates: { lat: 38.32, lon: 23.32 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [metaphysics]
+wikidata: Q928470
+summary: >-
+  Theban friend of Socrates who, in the Phaedo, doubts that the soul outlives the body: perhaps it is only the tuning of the body, as music is of a lyre.
+key_ideas:
+  - title: 'The soul as a tuning'
+    text: 'When the lyre is broken its harmony is gone; why not the soul?'
+relations:
+  - type: studied_under
+    target: philolaus
+    confidence: documented
+    note: 'Had heard him at Thebes, Socrates recalls in the Phaedo.'
+    sources:
+      - 'Plato, Phaedo 61d–e'
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'With him on the last day.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.124'
+      - 'Plato, Phaedo 59c'

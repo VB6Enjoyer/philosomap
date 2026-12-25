@@ -1,0 +1,50 @@
+id: bion-of-borysthenes
+name: 'Bion of Borysthenes'
+kind: philosopher
+tier: 3
+born: { year: -325, circa: true }
+died: { year: -250, circa: true }
+origin: { place: 'Olbia', modern_country: 'Ukraine', coordinates: { lat: 46.69, lon: 31.9 } }
+eras: [hellenistic]
+fields: [ethics, rhetoric]
+wikidata: Q359231
+summary: >-
+  Freedman's son from the Black Sea, sold as a slave and left a fortune by his master, a rhetorician. Bion burned the books, went through all the schools of Athens and became a travelling preacher, the first to dress philosophy in bright clothes.
+key_ideas:
+  - title: 'Play your part'
+    text: "Fortune is a playwright who gives one a king's part and another a beggar's; act the one you are given well."
+  - title: 'Boys and frogs'
+    text: 'Boys throw stones at frogs in play, but the frogs die in earnest.'
+works:
+  - { title: 'Diatribes (fragments)' }
+relations:
+  - type: studied_under
+    target: crates-of-thebes
+    confidence: scholarly
+    note: 'Took up the cloak and the staff after hearing him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.51–52'
+  - type: studied_under
+    target: theodorus-the-atheist
+    confidence: documented
+    note: 'Went over to him after the Cynics, for his readiness in argument.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.52'
+  - type: studied_under
+    target: theophrastus
+    confidence: documented
+    note: 'The last of his teachers.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.52'
+  - type: collaborated
+    target: antigonus-ii
+    confidence: documented
+    note: 'Answered his question about his birth with the plain truth, and lived with him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.46–47 and IV.54'
+  - type: debated
+    target: persaeus
+    confidence: documented
+    note: 'Was slandered before Antigonus by him and Philonides, he says.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.47'

@@ -1,0 +1,49 @@
+id: simonides
+name: 'Simonides of Ceos'
+kind: writer
+tier: 3
+born: { year: -556, circa: true }
+died: { year: -468, circa: true }
+origin: { place: 'Ceos', modern_country: 'Greece', coordinates: { lat: 37.63, lon: 24.34 } }
+eras: [presocratic]
+fields: [literature]
+wikidata: Q273003
+summary: >-
+  Lyric poet of the Persian Wars, author of the epitaph for the dead of Thermopylae or credited with it, and the first poet said to have sold his work. Antiquity gave him the invention of the art of memory.
+key_ideas:
+  - title: 'Places and images'
+    text: 'To remember many things, set an image of each in a place you know, and walk through.'
+  - title: 'Speaking pictures'
+    text: 'Painting is silent poetry, and poetry is painting that speaks.'
+works:
+  - { title: 'Fragments and epigrams' }
+image:
+  file: simonides.png
+  source: https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_60r_3.png
+  license: public-domain
+  credit: 'Michel Wolgemut, Wilhelm Pleydenwurff; Text: Hartmann Schedel'
+relations:
+  - type: critiqued
+    target: pittacus
+    confidence: documented
+    note: 'Blames his saying that it is hard to be good: only a god has that gift.'
+    sources:
+      - 'Plato, Protagoras 339a–346e'
+  - type: critiqued
+    target: cleobulus
+    confidence: documented
+    note: 'Calls him a fool for thinking that a tomb would last as long as rivers and the sun.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers I.90'
+  - type: collaborated
+    target: themistocles
+    confidence: documented
+    note: 'Asked him for an unfair favour and was refused: a good poet keeps the tune, a good magistrate the law.'
+    sources:
+      - 'Plutarch, Life of Themistocles 5'
+  - type: influenced_by
+    target: leonidas-i
+    confidence: documented
+    note: 'Sang the dead of Thermopylae and praised their king.'
+    sources:
+      - 'Diodorus Siculus, Library of History XI.11'

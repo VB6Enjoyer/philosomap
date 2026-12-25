@@ -1,0 +1,37 @@
+id: callisthenes
+name: 'Callisthenes'
+kind: writer
+tier: 3
+born: { year: -360, circa: true }
+died: { year: -327, circa: true }
+origin: { place: 'Olynthus', modern_country: 'Greece', coordinates: { lat: 40.29, lon: 23.35 } }
+eras: [classical-greek]
+schools: [peripatetic]
+fields: [history]
+wikidata: Q82793
+summary: >-
+  Relative and pupil of Aristotle who went with Alexander as his historian and wrote the campaign up as the deeds of a new Achilles. Callisthenes refused to bow to the ground before the king, was accused in a plot and died in custody.
+key_ideas:
+  - title: 'Honour gods and men differently'
+    text: 'To bow down before a living man is to give him what belongs to a god.'
+works:
+  - { title: 'Deeds of Alexander (lost)' }
+relations:
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'His relative, whom he sent on with Alexander and warned to mind his tongue.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.4–5'
+  - type: critiqued
+    target: alexander-the-great
+    confidence: documented
+    note: 'Praised his deeds, then refused to bow down before him and died in his custody.'
+    sources:
+      - 'Plutarch, Life of Alexander 52–55'
+  - type: collaborated
+    target: aristotle
+    confidence: documented
+    note: 'Drew up with him the list of victors in the Pythian Games.'
+    sources:
+      - 'Inscription from Delphi, Sylloge Inscriptionum Graecarum (3rd ed.) 275'

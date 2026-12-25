@@ -1,0 +1,24 @@
+id: ctesias
+name: 'Ctesias'
+kind: writer
+tier: 4
+floruit: { year: -400, circa: true }
+origin: { place: 'Cnidus', modern_country: 'Turkey', coordinates: { lat: 36.69, lon: 27.37 } }
+eras: [classical-greek]
+fields: [history]
+wikidata: Q296325
+summary: >-
+  Greek doctor at the Persian court who wrote a history of Persia, out of the royal records as he claimed, and a book on India with unicorns and men with dogs' heads. Ancient readers already found Ctesias hard to believe.
+key_ideas:
+  - title: 'Against Herodotus'
+    text: 'He contradicts the earlier historian on nearly every point and calls him a liar.'
+works:
+  - { title: 'Persica (fragments)' }
+  - { title: 'Indica (fragments)' }
+relations:
+  - type: critiqued
+    target: herodotus
+    confidence: documented
+    note: 'Called him a liar and a teller of tales.'
+    sources:
+      - 'Photius, Library 72'

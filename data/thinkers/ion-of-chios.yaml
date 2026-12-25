@@ -1,0 +1,37 @@
+id: ion-of-chios
+name: 'Ion of Chios'
+kind: writer
+tier: 4
+born: { year: -490, circa: true }
+died: { year: -422, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [classical-greek]
+fields: [literature, metaphysics]
+wikidata: Q162163
+summary: >-
+  Tragic poet who also wrote philosophy, history and some of the first memoirs, with sketches of Cimon, Pericles and Sophocles as Ion had met them at dinner. His Triad made all things threefold.
+key_ideas:
+  - title: 'All things are three'
+    text: 'Nothing is more or less than three; each thing has its excellence in a triad of mind, strength and luck.'
+works:
+  - { title: 'Triad (fragments)' }
+  - { title: 'Visits (fragments)' }
+relations:
+  - type: collaborated
+    target: cimon
+    confidence: documented
+    note: 'Sat at table with him as a young man and praised his easy manners.'
+    sources:
+      - 'Plutarch, Life of Cimon 9'
+  - type: critiqued
+    target: pericles
+    confidence: documented
+    note: 'Found him haughty in company, next to the grace of Cimon.'
+    sources:
+      - 'Plutarch, Life of Pericles 5'
+  - type: collaborated
+    target: sophocles
+    confidence: documented
+    note: 'Tells of an evening with him on Chios during the Samian War.'
+    sources:
+      - 'Athenaeus, The Learned Banqueters XIII, 603e–604d'

@@ -1,0 +1,30 @@
+id: agathon
+name: 'Agathon'
+kind: writer
+tier: 3
+born: { year: -448, circa: true }
+died: { year: -400, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.72 } }
+eras: [classical-greek]
+fields: [literature]
+wikidata: Q380482
+summary: >-
+  Tragic poet, host of the party in Plato's Symposium, who wrote the first tragedy with a wholly invented story and choruses that could go into any play.
+key_ideas:
+  - title: 'Likely unlikely'
+    text: 'It is likely that many unlikely things happen.'
+works:
+  - { title: 'Antheus (lost)' }
+relations:
+  - type: influenced_by
+    target: gorgias
+    confidence: documented
+    note: "Speaks so much like him that Socrates fears the Gorgon's head."
+    sources:
+      - 'Plato, Symposium 198c'
+  - type: influenced_by
+    target: prodicus
+    confidence: documented
+    note: 'Sits among his hearers as a boy.'
+    sources:
+      - 'Plato, Protagoras 315d–e'

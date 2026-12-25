@@ -1,0 +1,26 @@
+id: hippocrates-of-chios
+name: 'Hippocrates of Chios'
+kind: mathematician
+tier: 3
+born: { year: -470, circa: true }
+died: { year: -410, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [classical-greek]
+fields: [mathematics]
+wikidata: Q312629
+summary: >-
+  Merchant who lost his goods, went to law in Athens and stayed as a geometer. Hippocrates found the area of figures bounded by curves, the lunes, and wrote the first Elements of geometry.
+key_ideas:
+  - title: 'Lunes'
+    text: 'A figure with curved sides can have exactly the area of one with straight sides.'
+  - title: 'Reduction'
+    text: 'Doubling the cube comes down to finding two mean proportionals between two lines.'
+works:
+  - { title: 'Elements (lost)' }
+relations:
+  - type: influenced_by
+    target: oenopides
+    confidence: scholarly
+    note: 'Listed after him among the geometers, and perhaps his pupil.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"

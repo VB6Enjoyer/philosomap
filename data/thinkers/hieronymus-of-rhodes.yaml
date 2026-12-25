@@ -1,0 +1,29 @@
+id: hieronymus-of-rhodes
+name: 'Hieronymus of Rhodes'
+kind: philosopher
+tier: 4
+born: { year: -290, circa: true }
+died: { year: -230, circa: true }
+origin: { place: 'Rhodes', modern_country: 'Greece', coordinates: { lat: 36.44, lon: 28.22 } }
+eras: [hellenistic]
+schools: [peripatetic]
+fields: [ethics, history]
+wikidata: Q1036270
+summary: >-
+  Peripatetic who left the school because he held that the highest good is simply freedom from pain. His gossipy notes on philosophers were a quarry for later biographers.
+key_ideas:
+  - title: 'Freedom from pain'
+    text: 'Not to suffer is the end; pleasure is another thing and is not to be sought for itself.'
+relations:
+  - type: critiqued
+    target: phaedo
+    confidence: documented
+    note: 'Attacked him and called him a slave.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.105'
+  - type: critiqued
+    target: epicurus
+    confidence: documented
+    note: 'Denied that pleasure is to be sought for itself; freedom from pain is another thing.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil II.8–9 and V.14'

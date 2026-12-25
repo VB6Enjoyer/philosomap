@@ -1,0 +1,44 @@
+id: dicaearchus
+name: 'Dicaearchus'
+kind: philosopher
+tier: 3
+born: { year: -350, circa: true }
+died: { year: -285, circa: true }
+origin: { place: 'Messana', modern_country: 'Italy', coordinates: { lat: 38.19, lon: 15.55 } }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [history, ethics, politics]
+wikidata: Q352621
+summary: >-
+  Pupil of Aristotle who set the active life above the contemplative one. His Life of Greece told how people passed from gathering to herding and then to farming, and with property to war. Dicaearchus also denied that there is a soul apart from the body.
+key_ideas:
+  - title: 'Three stages of life'
+    text: 'People lived first on what grew by itself, then from herds, then from the plough; strife came with possessions.'
+  - title: 'No separate soul'
+    text: 'What we call soul is the way the living body is put together.'
+works:
+  - { title: 'Life of Greece (fragments)' }
+image:
+  file: dicaearchus.png
+  source: https://commons.wikimedia.org/wiki/File:Dicearco_di_Messina.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'Named among his pupils by Cicero.'
+    sources:
+      - 'Cicero, Tusculan Disputations I.41; Laws III.14'
+  - type: debated
+    target: theophrastus
+    confidence: documented
+    note: 'Set the active life above the life of study that his friend preferred.'
+    sources:
+      - 'Cicero, Letters to Atticus II.16'
+  - type: collaborated
+    target: aristoxenus
+    confidence: documented
+    note: 'Fellow pupil, who shared the view that the soul is no separate thing.'
+    sources:
+      - 'Cicero, Tusculan Disputations I.41'

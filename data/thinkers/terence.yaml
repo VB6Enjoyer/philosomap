@@ -1,0 +1,31 @@
+id: terence
+name: 'Terence'
+kind: writer
+tier: 3
+born: { year: -190, circa: true }
+died: { year: -159, circa: true }
+origin: { place: 'Carthage', modern_country: 'Tunisia', coordinates: { lat: 36.85, lon: 10.32 } }
+eras: [hellenistic]
+fields: [literature, ethics]
+wikidata: Q172048
+summary: >-
+  African brought to Rome as a slave and freed for his talent, whose six comedies after Greek models have an elegant, natural Latin. Enemies whispered that noble friends had written them for him.
+key_ideas:
+  - title: 'Nothing human is foreign'
+    text: 'I am human, and think nothing human foreign to me.'
+works:
+  - { title: 'The Self-Tormentor' }
+  - { title: 'The Brothers' }
+  - { title: 'The Eunuch' }
+image:
+  file: terence.png
+  source: https://commons.wikimedia.org/wiki/File:Terence_cropped.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: menander
+    confidence: documented
+    note: 'Made four of his six plays out of his.'
+    sources:
+      - 'Terence, prologues to The Woman of Andros, The Self-Tormentor, The Eunuch and The Brothers'

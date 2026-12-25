@@ -1,0 +1,34 @@
+id: diocles-of-carystus
+name: 'Diocles of Carystus'
+kind: scientist
+tier: 4
+floruit: { year: -340, circa: true }
+origin: { place: 'Carystus', modern_country: 'Greece', coordinates: { lat: 38.02, lon: 24.42 } }
+eras: [classical-greek, hellenistic]
+fields: [natural-philosophy]
+wikidata: Q1226889
+summary: >-
+  Physician whom the Athenians called a second Hippocrates. Diocles wrote the first book on anatomy, from the dissection of animals, and warned against looking for a cause behind every fact.
+key_ideas:
+  - title: 'Not everything has a proof'
+    text: 'Some things in medicine have to be accepted as starting points from long experience.'
+works:
+  - { title: 'Anatomy (lost)' }
+image:
+  file: diocles-of-carystus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Diocles_Carystius,_engraved_bust._Wellcome_L0023723_(cropped).jpg
+  license: cc-by-4.0
+  credit: Gallery
+relations:
+  - type: influenced_by
+    target: hippocrates
+    confidence: documented
+    note: 'Next to him in time and fame, says Pliny.'
+    sources:
+      - 'Pliny the Elder, Natural History XXVI.10'
+  - type: influenced_by
+    target: aristotle
+    confidence: contested
+    note: 'His language and method are close to those of the Lyceum; how close is disputed.'
+    sources:
+      - 'Werner Jaeger, Diokles von Karystos (1938)'

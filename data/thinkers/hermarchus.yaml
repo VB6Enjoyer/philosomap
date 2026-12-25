@@ -1,0 +1,36 @@
+id: hermarchus
+name: 'Hermarchus'
+kind: philosopher
+tier: 3
+born: { year: -325, circa: true }
+died: { year: -250, circa: true }
+origin: { place: 'Mytilene', modern_country: 'Greece', coordinates: { lat: 39.1, lon: 26.55 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [ethics, law, politics]
+wikidata: Q542808
+summary: >-
+  Epicurus's successor as head of the Garden. Hermarchus explained how the ban on killing grew out of what was useful to early communities, and out of fear of punishment where people did not see the use.
+key_ideas:
+  - title: 'Law from advantage'
+    text: 'Killing was forbidden because life together was safer so, not because of a bond by nature.'
+works:
+  - { title: 'Against Empedocles (fragments)' }
+image:
+  file: hermarchus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bearded_Philosopher_-_Hermarcus_or_Democritus_Palazzo_Massimo_alle_Terme.jpg
+  license: cc-by-sa-2.0
+  credit: Ian Scott
+relations:
+  - type: studied_under
+    target: epicurus
+    confidence: documented
+    note: 'Was left the school in his will.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.15–17 and X.24'
+  - type: critiqued
+    target: empedocles
+    confidence: documented
+    note: 'Wrote twenty-two books against him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.25'

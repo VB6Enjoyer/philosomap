@@ -1,0 +1,31 @@
+id: lucilius
+name: 'Lucilius'
+kind: writer
+tier: 4
+born: { year: -180, circa: true }
+died: { year: -102, circa: true }
+origin:
+  { place: 'Suessa Aurunca', modern_country: 'Italy', coordinates: { lat: 41.24, lon: 13.93 } }
+eras: [hellenistic]
+fields: [literature, politics]
+wikidata: Q298729
+summary: >-
+  Roman knight who made satire what it has been since: personal verse that names and mocks the great and the poet himself.
+key_ideas:
+  - title: 'What virtue is'
+    text: 'To know the price of things, and what is right, useful and honourable for a man.'
+works:
+  - { title: 'Satires (fragments)' }
+relations:
+  - type: critiqued
+    target: ennius
+    confidence: documented
+    note: 'Laughed at some of his verses as too light for their weight.'
+    sources:
+      - 'Horace, Satires I.10.54'
+  - type: collaborated
+    target: scipio-aemilianus
+    confidence: documented
+    note: 'Friend who joked and wrestled with him and Laelius while the cabbage boiled.'
+    sources:
+      - 'Horace, Satires II.1.71–74'

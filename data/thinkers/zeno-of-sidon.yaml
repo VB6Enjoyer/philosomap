@@ -1,0 +1,49 @@
+id: zeno-of-sidon
+name: 'Zeno of Sidon'
+kind: philosopher
+tier: 3
+born: { year: -150, circa: true }
+died: { year: -75, circa: true }
+origin: { place: 'Sidon', modern_country: 'Lebanon', coordinates: { lat: 33.56, lon: 35.37 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [epistemology, mathematics, ethics]
+wikidata: Q189759
+summary: >-
+  Sharp-tongued head of the Garden whom Cicero heard in Athens. Zeno attacked the foundations of Euclid's geometry, pointing out steps that its axioms do not cover, and defended reasoning from the seen to the unseen.
+key_ideas:
+  - title: 'Gaps in geometry'
+    text: 'That two straight lines have no stretch in common is used in Euclid and nowhere proved.'
+  - title: 'Inference from likeness'
+    text: 'From the many cases we know we may judge of those we cannot see.'
+relations:
+  - type: studied_under
+    target: apollodorus-the-epicurean
+    confidence: documented
+    note: 'Took over the Garden after him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.25'
+  - type: critiqued
+    target: euclid
+    confidence: documented
+    note: 'Said that some proofs do not follow even if the first principles are granted.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue and on proposition 1"
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: 'Called him the buffoon of Athens.'
+    sources:
+      - 'Cicero, On the Nature of the Gods I.93'
+  - type: critiqued
+    target: chrysippus
+    confidence: documented
+    note: 'Never called him anything but Chrysippa.'
+    sources:
+      - 'Cicero, On the Nature of the Gods I.93'
+  - type: debated
+    target: carneades
+    confidence: documented
+    note: 'Heard him, though an opponent, and admired him.'
+    sources:
+      - 'Cicero, Academica I.46'

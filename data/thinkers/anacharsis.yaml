@@ -1,0 +1,29 @@
+id: anacharsis
+name: 'Anacharsis'
+kind: philosopher
+tier: 3
+floruit: { year: -590, circa: true }
+eras: [presocratic]
+fields: [ethics, politics]
+wikidata: Q325026
+summary: >-
+  Scythian prince who, the Greeks said, came to Athens in the time of Solon to study its ways, and was killed at home for keeping foreign rites. Later writers, the Cynics above all, made Anacharsis the outsider who sees through Greek customs.
+key_ideas:
+  - title: 'Laws as cobwebs'
+    text: 'Written laws catch the weak and the small, and the rich and powerful break through.'
+  - title: 'The honest market'
+    text: 'The market is a place set apart where people may cheat each other.'
+works:
+  - { title: 'Letters (attributed, later)' }
+image:
+  file: anacharsis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anacharsis.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: solon
+    confidence: traditional
+    note: 'Laughed at the hope of stopping greed with written laws, which are like cobwebs.'
+    sources:
+      - 'Plutarch, Life of Solon 5'

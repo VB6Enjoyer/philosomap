@@ -1,0 +1,29 @@
+id: philemon
+name: 'Philemon'
+kind: writer
+tier: 4
+born: { year: -362, circa: true }
+died: { year: -262, circa: true }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q547681
+summary: >-
+  Rival of Menander in the New Comedy, who beat him often in the contests, though later ages thought the judges wrong. Philemon died near a hundred, by one story of laughing.
+key_ideas:
+  - title: 'Slaves are made of the same flesh'
+    text: 'Nobody was ever born a slave by nature; fortune enslaved the body.'
+works:
+  - { title: 'Comedies (fragments)' }
+image:
+  file: philemon.png
+  source: https://commons.wikimedia.org/wiki/File:Filemone.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: debated
+    target: menander
+    confidence: documented
+    note: 'Beat him often in the contests. Do you not blush when you beat me, asked Menander.'
+    sources:
+      - 'Aulus Gellius, Attic Nights XVII.4'

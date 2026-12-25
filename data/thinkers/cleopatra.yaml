@@ -1,0 +1,33 @@
+id: cleopatra
+name: 'Cleopatra'
+kind: statesman
+tier: 2
+born: { year: -69 }
+died: { year: -30 }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [hellenistic]
+fields: [politics]
+wikidata: Q635
+summary: >-
+  Last queen of independent Egypt, and by Plutarch's account the first of her house to learn Egyptian, among other languages. Cleopatra bound herself first to Caesar and then to Antony to save her kingdom, lost to Octavian at Actium and took her own life. Most of what we read of her was written by the winners.
+key_ideas:
+  - title: 'A kingdom by alliance'
+    text: 'A small power survives by tying the great to itself.'
+image:
+  file: cleopatra.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg
+  license: public-domain
+  credit: Louis le Grand
+relations:
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'Had herself brought to him in a bedroll and was put back on her throne by him.'
+    sources:
+      - 'Plutarch, Life of Caesar 48–49'
+  - type: collaborated
+    target: mark-antony
+    confidence: documented
+    note: 'Lover and ally, with whom she lost the war.'
+    sources:
+      - 'Plutarch, Life of Antony 25–86'
