@@ -1,0 +1,51 @@
+id: william-jones
+name: William Jones
+native_name: وليم جونز
+alt_names: [Sir William Jones]
+kind: writer
+tier: 2
+born: { year: 1746 }
+died: { year: 1794 }
+origin: { place: London, modern_country: United Kingdom, coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+schools: [indology]
+fields: [philosophy-of-language, literature, law]
+wikidata: Q273969
+summary: >-
+  Welsh-descended judge in Calcutta who founded the Asiatic Society in 1784 and learned Sanskrit
+  so as not to depend on his court pandits. His remark on the kinship of languages opened
+  comparative linguistics, and his Śakuntalā enchanted Goethe. The laws of Manu he translated
+  helped to freeze Hindu law.
+key_ideas:
+  - title: A common source
+    text: 'Sanskrit, Greek and Latin sprung from some common source, which, perhaps, no longer exists.'
+works:
+  - { title: Third Anniversary Discourse, date: { year: 1786 } }
+  - { title: Sacontala, date: { year: 1789 } }
+  - { title: Institutes of Hindu Law, date: { year: 1794 } }
+image:
+  file: william-jones.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_William_Jones.jpg
+  license: public-domain
+  credit: James Posselwhite / After Joshua Reynolds
+relations:
+  - type: influenced_by
+    target: kalidasa
+    confidence: documented
+    note: 'His Śakuntalā of 1789 set Europe talking.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 1 (1927)'
+  - type: influenced_by
+    target: manu
+    confidence: documented
+    note: 'He put him into English as the law of the Hindus.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 3'
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 1 (1927)'
+  - type: collaborated
+    target: charles-wilkins
+    confidence: documented
+    note: 'He learned from him, and said that but for him he would never have known Sanskrit.'
+    sources:
+      - 'Wikipedia, Charles Wilkins'

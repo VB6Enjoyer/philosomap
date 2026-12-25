@@ -8,6 +8,7 @@ born: { year: 1869 }
 died: { year: 1948 }
 origin: { place: Porbandar, modern_country: India, coordinates: { lat: 21.64, lon: 69.6 } }
 eras: [contemporary]
+schools: [gandhian]
 fields: [politics, ethics, philosophy-of-religion]
 wikidata: Q1001
 nobel:
@@ -108,3 +109,23 @@ relations:
     note: 'Says that the Sermon on the Mount went straight to his heart.'
     sources:
       - 'M. K. Gandhi, An Autobiography, part I, ch. 20'
+  - type: influenced_by
+    target: vyasa
+    confidence: documented
+    note: 'He called the Gītā his dictionary of conduct, and read its battle as the one within the heart.'
+    sources:
+      - 'Gandhi, The Gita According to Gandhi (1946)'
+      - 'Wikipedia, Vyasa'
+  - type: influenced_by
+    target: narsinh-mehta
+    confidence: documented
+    note: "His favourite hymn was Narsinh's, on who is a true Vaiṣṇava."
+    sources:
+      - 'Wikipedia, Narsinh Mehta'
+  - type: studied_under
+    target: gokhale
+    confidence: documented
+    note: 'He called him his teacher in politics.'
+    sources:
+      - 'Wikipedia, Gopal Krishna Gokhale'
+      - 'Jawaharlal Nehru, The Discovery of India (1946)'

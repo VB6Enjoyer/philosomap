@@ -1,0 +1,37 @@
+id: motilal-nehru
+name: Motilal Nehru
+native_name: मोतीलाल नेहरू
+kind: statesman
+tier: 4
+born: { year: 1861 }
+died: { year: 1931 }
+origin: { place: Agra, modern_country: India, coordinates: { lat: 27.18, lon: 78.02 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics, law]
+wikidata: Q380148
+summary: >-
+  Rich lawyer of Allahabad who gave up his practice and his English suits for Gandhi's movement.
+  With C. R. Das he led the Swaraj Party into the councils to wreck them from inside. The
+  constitution he drafted in 1928 offered dominion status and equal rights for women; Jinnah
+  rejected its terms for Muslims.
+works:
+  - { title: Nehru Report, date: { year: 1928 } }
+image:
+  file: motilal-nehru.jpg
+  source: https://commons.wikimedia.org/wiki/File:MotilalNehru4.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: gandhi
+    confidence: documented
+    note: 'He gave up his practice, his coats and his cellar to follow him.'
+    sources:
+      - 'Wikipedia, Motilal Nehru'
+      - 'Jawaharlal Nehru, The Discovery of India (1946)'
+  - type: collaborated
+    target: chittaranjan-das
+    confidence: documented
+    note: 'They formed a party to fight the councils from within.'
+    sources:
+      - 'Wikipedia, Maulana Azad'

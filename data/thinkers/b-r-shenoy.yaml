@@ -1,0 +1,42 @@
+id: b-r-shenoy
+name: B. R. Shenoy
+alt_names: [Bellikoth Raghunath Shenoy]
+kind: economist
+tier: 3
+born: { year: 1905 }
+died: { year: 1978 }
+origin: { place: Bellikoth, modern_country: India, coordinates: { lat: 12.34, lon: 75.08 } }
+eras: [contemporary]
+schools: [austrian-school]
+fields: [economics, politics]
+wikidata: Q4884007
+summary: >-
+  Economist who studied at the London School of Economics when Hayek lectured there. Alone among
+  twenty-one advisers he signed a dissent from the Second Five-Year Plan in 1955, warning against
+  deficit finance, controls and forced industry. Milton Friedman and Peter Bauer admired him; at
+  home he was treated as a crank for decades.
+key_ideas:
+  - title: Money cannot build what has not been saved
+    text: A plan paid for with new notes ends in inflation and controls.
+works:
+  - { title: A Note of Dissent on the Memorandum of the Panel of Economists, date: { year: 1955 } }
+  - { title: Problems of Indian Economic Development, date: { year: 1958 } }
+relations:
+  - type: studied_under
+    target: hayek
+    confidence: documented
+    note: 'He heard him in London, and wrote on Austrian lines.'
+    sources:
+      - 'Wikipedia, Bellikoth Raghunath Shenoy'
+  - type: critiqued
+    target: mahalanobis
+    confidence: documented
+    note: 'He alone of the panel of economists dissented from his second plan.'
+    sources:
+      - 'B. R. Shenoy, "A Note of Dissent" (1955)'
+  - type: collaborated
+    target: milton-friedman
+    confidence: scholarly
+    note: 'Friedman, who had seen the draft of the same plan, thought him the one man in step.'
+    sources:
+      - 'Milton Friedman, Friedman on India (2000)'

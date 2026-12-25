@@ -8,6 +8,7 @@ born: { year: 1891 }
 died: { year: 1956 }
 origin: { place: Mhow, modern_country: India, coordinates: { lat: 22.55, lon: 75.76 } }
 eras: [contemporary]
+schools: [dalit-thought]
 fields: [politics, law, ethics, economics]
 wikidata: Q231690
 summary: >-
@@ -57,3 +58,35 @@ relations:
     note: 'Studied public finance with him at Columbia; Seligman wrote the foreword to his thesis on British India.'
     sources:
       - 'Wikipedia, Edwin Robert Anderson Seligman'
+  - type: critiqued
+    target: manu
+    confidence: documented
+    note: 'He burned the book in public at Mahad in 1927, as the law of the slavery of the lowest.'
+    sources:
+      - 'B. R. Ambedkar, Annihilation of Caste (1936)'
+      - 'Wikipedia, B. R. Ambedkar'
+  - type: influenced_by
+    target: jyotirao-phule
+    confidence: documented
+    note: 'He named the Buddha, Kabīr and Phule as his three masters.'
+    sources:
+      - 'Wikipedia, Jyotirao Phule'
+  - type: influenced_by
+    target: iyothee-thass
+    confidence: scholarly
+    note: 'He held, half a century after him, that the untouchables had been Buddhists; whether he knew his papers is not shown.'
+    sources:
+      - 'Ambedkar, The Untouchables (1948)'
+      - 'Wikipedia, Iyothee Thass'
+  - type: collaborated
+    target: shahu-of-kolhapur
+    confidence: documented
+    note: 'The Maharaja paid for his newspaper, and named him as the leader whom the untouchables had found.'
+    sources:
+      - 'Wikipedia, Shahu of Kolhapur'
+  - type: critiqued
+    target: savarkar
+    confidence: documented
+    note: 'He finds in him the same two nations as in Jinnah, but one of them to rule over the other.'
+    sources:
+      - 'Ambedkar, Pakistan or the Partition of India (1945)'

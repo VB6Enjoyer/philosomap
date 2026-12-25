@@ -1,0 +1,40 @@
+id: heinrich-zimmer
+name: Heinrich Zimmer
+kind: writer
+tier: 3
+born: { year: 1890 }
+died: { year: 1943 }
+origin: { place: Greifswald, modern_country: Germany, coordinates: { lat: 54.08, lon: 13.38 } }
+eras: [contemporary]
+schools: [indology]
+fields: [aesthetics, philosophy-of-religion, metaphysics]
+wikidata: Q215922
+summary: >-
+  German scholar, son-in-law of Hofmannsthal and friend of Jung, dismissed by the Nazis for his
+  marriage. He taught in New York for one year before pneumonia killed him. Joseph Campbell put
+  his papers together into four books that brought Indian myth to a large public.
+key_ideas:
+  - title: The image as a tool
+    text: A statue is made to be taken inside and then dissolved.
+works:
+  - { title: Kunstform und Yoga, date: { year: 1926 } }
+  - { title: Myths and Symbols in Indian Art and Civilization, date: { year: 1946 } }
+  - { title: Philosophies of India, date: { year: 1951 } }
+image:
+  file: heinrich-zimmer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinrich_Zimmer_1933.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: jung
+    confidence: documented
+    note: 'They were friends, and Jung saw his last German book on Ramana through the press.'
+    sources:
+      - 'Wikipedia, Heinrich Zimmer'
+  - type: influenced_by
+    target: ramana-maharshi
+    confidence: documented
+    note: 'His last book in German is on him.'
+    sources:
+      - 'Heinrich Zimmer, Der Weg zum Selbst (1944)'

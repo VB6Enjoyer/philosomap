@@ -1,0 +1,45 @@
+id: bede-griffiths
+name: Bede Griffiths
+kind: religious-leader
+tier: 4
+born: { year: 1906 }
+died: { year: 1993 }
+origin:
+  {
+    place: Walton-on-Thames,
+    modern_country: United Kingdom,
+    coordinates: { lat: 51.39, lon: -0.41 },
+  }
+eras: [contemporary]
+schools: [vedanta]
+fields: [philosophy-of-religion]
+wikidata: Q813829
+summary: >-
+  English Benedictine, pupil and friend of C. S. Lewis, who went to India in 1955 and led the
+  ashram of Shantivanam in Tamil Nadu from 1968. Mass there was said cross-legged with Sanskrit
+  chants. In his last years he spoke of being overwhelmed by the Mother.
+key_ideas:
+  - title: The other half of my soul
+    text: The West has reason and must go east for intuition.
+works:
+  - { title: The Golden String, date: { year: 1954 } }
+  - { title: The Marriage of East and West, date: { year: 1982 } }
+image:
+  file: bede-griffiths.jpg
+  source: https://commons.wikimedia.org/wiki/File:Father_Bede_Griffiths_in_Aarhus,_Denmark,_June_1984.jpg
+  license: cc-by-2.0
+  credit: Dialogcentret billedarkiv
+relations:
+  - type: studied_under
+    target: cs-lewis
+    confidence: documented
+    note: 'Lewis was his tutor at Oxford, and they came to faith side by side.'
+    sources:
+      - 'Wikipedia, Bede Griffiths'
+  - type: influenced_by
+    target: abhishiktananda
+    confidence: documented
+    note: 'He took over the ashram that he had founded.'
+    sources:
+      - 'Bede Griffiths, The Marriage of East and West (1982)'
+      - 'Wikipedia, Bede Griffiths'

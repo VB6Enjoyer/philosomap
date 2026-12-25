@@ -1,0 +1,35 @@
+id: buddhadatta
+name: Buddhadatta
+kind: theologian
+tier: 4
+born: { year: 420, circa: true }
+died: { year: 490, circa: true }
+origin:
+  {
+    place: Uraiyur (Tiruchirappalli),
+    modern_country: India,
+    coordinates: { lat: 10.83, lon: 78.68 },
+  }
+eras: [classical-indian]
+schools: [theravada]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q12986377
+summary: >-
+  Tamil monk who wrote Pali handbooks of Abhidhamma and monastic law. The tradition has him meet
+  Buddhaghosa at sea, one leaving Ceylon and the other going there, and give him his blessing for
+  the work of commentary.
+works:
+  - { title: Abhidhammāvatāra }
+relations:
+  - type: collaborated
+    target: buddhaghosa
+    confidence: traditional
+    note: 'They are said to have met at sea, one bound for Ceylon and one for home.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 2 (1933)'
+  - type: influenced_by
+    target: buddhaghosa
+    confidence: traditional
+    note: 'He put into short verse what Buddhaghosa had gathered in his commentaries.'
+    sources:
+      - 'Moriz Winternitz, A History of Indian Literature, vol. 2 (1933)'

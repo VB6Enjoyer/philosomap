@@ -1,0 +1,48 @@
+id: ravi-shankar
+name: Ravi Shankar
+native_name: रवि शंकर
+kind: musician
+tier: 3
+born: { year: 1920 }
+died: { year: 2012 }
+origin: { place: Varanasi, modern_country: India, coordinates: { lat: 25.32, lon: 83.01 } }
+eras: [contemporary]
+fields: [music]
+wikidata: Q103774
+summary: >-
+  Sitar player who gave up dancing in his brother's troupe in Paris to live seven years as the
+  pupil of Allauddin Khan. He composed for Satyajit Ray, played with Menuhin and taught George
+  Harrison. He disliked seeing his music taken for a background to drugs.
+works:
+  - { title: 'My Music, My Life', date: { year: 1968 } }
+  - { title: Passages, date: { year: 1990 } }
+image:
+  file: ravi-shankar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ravi_Shankar.jpg
+  license: cc-by-sa-4.0
+  credit: Markgoff2972
+relations:
+  - type: influenced_by
+    target: yogananda
+    confidence: documented
+    note: 'He met him in the thirties, and went back to his book.'
+    sources:
+      - 'Wikipedia, Paramahansa Yogananda'
+  - type: collaborated
+    target: satyajit-ray
+    confidence: documented
+    note: 'He made the music for the films of Apu.'
+    sources:
+      - 'Wikipedia, Ravi Shankar'
+  - type: collaborated
+    target: philip-glass
+    confidence: documented
+    note: 'Glass wrote down his ragas in Paris, and found his own way by it; later they made a record.'
+    sources:
+      - 'Wikipedia, Ravi Shankar'
+  - type: influenced_by
+    target: anandamayi-ma
+    confidence: documented
+    note: 'He turned to her in the dark days.'
+    sources:
+      - 'Wikipedia, Anandamayi Ma'

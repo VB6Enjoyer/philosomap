@@ -1,0 +1,36 @@
+id: salim-ali
+name: Salim Ali
+native_name: सालिम अली
+kind: scientist
+tier: 3
+born: { year: 1896 }
+died: { year: 1987 }
+origin: { place: Mumbai, modern_country: India, coordinates: { lat: 19.08, lon: 72.88 } }
+eras: [contemporary]
+fields: [natural-philosophy, literature]
+wikidata: Q2904990
+summary: >-
+  Orphan of a Bombay merchant family who shot a sparrow with a yellow throat, took it to the
+  natural history society to ask its name and never stopped. He surveyed the birds of the
+  subcontinent on foot and by motorcycle, and with Dillon Ripley wrote the ten-volume handbook.
+works:
+  - { title: The Book of Indian Birds, date: { year: 1941 } }
+  - { title: The Fall of a Sparrow, date: { year: 1985 } }
+image:
+  file: salim-ali.jpg
+  source: https://commons.wikimedia.org/wiki/File:Salim_ali_mns.jpg
+  license: cc-by-2.5
+  credit: V. Santharam
+relations:
+  - type: collaborated
+    target: nehru
+    confidence: documented
+    note: "Nehru listened to him on what should be kept of India's birds and forests."
+    sources:
+      - 'Wikipedia, Salim Ali'
+  - type: collaborated
+    target: indira-gandhi
+    confidence: documented
+    note: 'She had come to his books on birds in jail, and listened to him: the Silent Valley was not drowned.'
+    sources:
+      - 'Wikipedia, Salim Ali'

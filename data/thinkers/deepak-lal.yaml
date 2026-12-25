@@ -1,0 +1,41 @@
+id: deepak-lal
+name: Deepak Lal
+kind: economist
+tier: 3
+born: { year: 1940 }
+died: { year: 2020 }
+origin: { place: Lahore, modern_country: Pakistan, coordinates: { lat: 31.55, lon: 74.34 } }
+eras: [contemporary]
+fields: [economics, politics, history]
+wikidata: Q1182440
+summary: >-
+  Economist born in Lahore, a planner in Delhi before he turned liberal, who attacked the case for
+  planning development. The Hindu Equilibrium explains caste as a way of tying down labour. He led
+  the Mont Pelerin Society, distrusted moral crusades and defended empires as makers of order.
+key_ideas:
+  - title: The dirigiste dogma
+    text: 'The belief that poor countries need an economics of their own, in which prices do not matter.'
+works:
+  - { title: The Poverty of Development Economics, date: { year: 1983 } }
+  - { title: The Hindu Equilibrium, date: { year: 1988 } }
+  - { title: Reviving the Invisible Hand, date: { year: 2006 } }
+image:
+  file: deepak-lal.jpg
+  source: https://commons.wikimedia.org/wiki/File:30._ISC-Symposium-Deepak_Lal-HSGN_028-01524.tif
+  license: cc-by-sa-4.0
+  credit: Regina Kühne
+relations:
+  - type: influenced_by
+    target: hayek
+    confidence: scholarly
+    note: 'He shared his distrust of economies steered by the state.'
+    sources:
+      - 'Wikipedia, Deepak Lal'
+      - 'Deepak Lal, Reviving the Invisible Hand (2006)'
+  - type: critiqued
+    target: keynes
+    confidence: scholarly
+    note: "He traces the dogma that the state must steer development to Keynes's heritage."
+    sources:
+      - 'Deepak Lal, The Poverty of Development Economics (1983)'
+      - 'Wikipedia, The Poverty of "Development Economics"'

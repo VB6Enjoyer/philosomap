@@ -1,0 +1,33 @@
+id: mallavadin
+name: Mallavādin
+kind: philosopher
+tier: 4
+born: { year: 550, circa: true }
+died: { year: 610, circa: true }
+origin: { place: Valabhi, modern_country: India, coordinates: { lat: 21.89, lon: 71.88 } }
+eras: [classical-indian]
+schools: [jain]
+fields: [logic, metaphysics]
+wikidata: Q105683397
+summary: >-
+  Jain philosopher of Valabhī whose Wheel of Viewpoints sets the schools of India round a wheel
+  where each spoke refutes the one before. The hub is the Jain teaching that each is true from its
+  side. The text was rebuilt from its commentary in the twentieth century.
+key_ideas:
+  - title: The wheel of standpoints
+    text: 'Twelve philosophies, each refuted by the next, and the last by the first.'
+works:
+  - { title: Dvādaśāranayacakra }
+relations:
+  - type: critiqued
+    target: dignaga
+    confidence: scholarly
+    note: "His Wheel of Viewpoints sets each school, Dignāga's among them, to refute the last."
+    sources:
+      - 'Satis Chandra Vidyabhusana, A History of Indian Logic (1921)'
+  - type: influenced_by
+    target: siddhasena-divakara
+    confidence: scholarly
+    note: "He goes on from Siddhasena's doctrine of viewpoints."
+    sources:
+      - 'Satis Chandra Vidyabhusana, A History of Indian Logic (1921)'

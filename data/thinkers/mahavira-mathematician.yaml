@@ -1,0 +1,37 @@
+id: mahavira-mathematician
+name: Mahāvīra (mathematician)
+alt_names: [Mahaviracharya]
+kind: mathematician
+tier: 4
+born: { year: 817, circa: true }
+died: { year: 875, circa: true }
+origin: { place: Karnataka, modern_country: India, coordinates: { lat: 14.52, lon: 75.72 } }
+eras: [later-indian]
+schools: [jain]
+fields: [mathematics]
+wikidata: Q2269861
+summary: >-
+  Jain mathematician at the court of Amoghavarṣa who wrote the first Sanskrit book on mathematics
+  alone, apart from astronomy. He gave general rules for combinations and unit fractions and noted
+  that a negative number has no square root.
+works:
+  - { title: Gaṇitasārasaṅgraha, date: { year: 850 } }
+relations:
+  - type: influenced_by
+    target: brahmagupta
+    confidence: scholarly
+    note: 'He works over his arithmetic, and sets it free from astronomy.'
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'
+  - type: influenced_by
+    target: pingala
+    confidence: scholarly
+    note: "He gives rules for the count of metres, which go back to Piṅgala's."
+    sources:
+      - 'B. Datta and A. N. Singh, History of Hindu Mathematics (1935-1938)'
+  - type: collaborated
+    target: jinasena
+    confidence: scholarly
+    note: 'Both lived under King Amoghavarṣa, whom Jinasena taught.'
+    sources:
+      - 'M. Krishnamachariar, History of Classical Sanskrit Literature (1937)'

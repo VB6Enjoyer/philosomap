@@ -1,0 +1,37 @@
+id: iravati-karve
+name: Irawati Karve
+kind: sociologist
+tier: 3
+born: { year: 1905 }
+died: { year: 1970 }
+origin: { place: Myingyan, modern_country: India, coordinates: { lat: 21.46, lon: 95.39 } }
+eras: [contemporary]
+fields: [history, literature]
+wikidata: Q3595180
+summary: >-
+  Anthropologist of Pune, the first woman in India in the field, who took her doctorate in Berlin
+  under the race theorist Eugen Fischer and came to conclusions against his. She mapped the
+  kinship systems of the whole country. Yuganta looks at the people of the Mahābhārata as men and
+  women, without gods.
+works:
+  - { title: Kinship Organisation in India, date: { year: 1953 } }
+  - { title: Yuganta, date: { year: 1967 } }
+relations:
+  - type: studied_under
+    target: g-s-ghurye
+    confidence: documented
+    note: "She worked with him in Bombay for her master's degree."
+    sources:
+      - 'Wikipedia, Irawati Karve'
+  - type: influenced_by
+    target: vyasa
+    confidence: documented
+    note: 'Yugānta looks at the people of the Mahābhārata as people.'
+    sources:
+      - 'Iravati Karve, Yuganta (1967)'
+  - type: critiqued
+    target: eugen-fischer
+    confidence: documented
+    note: 'He was her teacher in Berlin; she measured skulls, and wrote that they did not bear out his doctrine of race.'
+    sources:
+      - 'Wikipedia, Irawati Karve'
