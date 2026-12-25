@@ -1,0 +1,44 @@
+id: wumen-huikai
+name: 'Wumen Huikai'
+native_name: 無門慧開
+alt_names: ['Wu-men', 'Mumon Ekai']
+kind: theologian
+tier: 3
+born: { year: 1183 }
+died: { year: 1260 }
+origin:
+  {
+    place: 'Qiantang (Hangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 30.25, lon: 120.17 },
+  }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q7991321
+summary: >-
+  Linji monk who worked for six years on the word No until the noon drum woke him. His Gateless Gate gives forty-eight cases, each with a comment and a verse.
+key_ideas:
+  - title: 'The gateless gate'
+    text: 'Make your whole body one lump of doubt and work at this one word.'
+works:
+  - { title: 'The Gateless Gate', date: { year: 1228 } }
+relations:
+  - type: influenced_by
+    target: zhaozhou-congshen
+    confidence: documented
+    note: 'Puts his No first: this one word is the gate of the whole school.'
+    sources:
+      - 'Wumen Huikai, The Gateless Gate (T 2005), case 1'
+  - type: influenced_by
+    target: dahui-zonggao
+    confidence: scholarly
+    note: 'Works the phrase as he had taught.'
+    sources:
+      - 'Wumen Huikai, The Gateless Gate (T 2005), case 1'
+  - type: influenced_by
+    target: yunmen-wenyan
+    confidence: scholarly
+    note: 'Takes five of his cases.'
+    sources:
+      - 'Wumen Huikai, The Gateless Gate (T 2005), case 15, 16, 21, 39, 48'

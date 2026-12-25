@@ -1,0 +1,32 @@
+id: zhang-zhongjing
+name: 'Zhang Zhongjing'
+native_name: 張仲景
+alt_names: ['Zhang Ji']
+kind: scientist
+tier: 4
+born: { year: 150, circa: true }
+died: { year: 219, circa: true }
+origin: { place: 'Nanyang', modern_country: 'China', coordinates: { lat: 33.0, lon: 112.53 } }
+eras: [later-east-asian]
+fields: [natural-philosophy]
+wikidata: Q197350
+summary: >-
+  Physician who, after two thirds of his clan had died of epidemics, wrote the Treatise on Cold Damage, which classes fevers in six stages and gives a prescription for each pattern. It is still studied in East Asian medicine.
+key_ideas:
+  - title: 'Treat the pattern'
+    text: 'The same disease at another stage needs another drug.'
+works:
+  - { title: 'Treatise on Cold Damage' }
+  - { title: 'Essential Prescriptions from the Golden Cabinet' }
+image:
+  file: zhang-zhongjing.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chinese_woodcut,_Famous_medical_figures;_Zhang_Zhongjing_Wellcome_L0039319.jpg
+  license: cc-by-4.0
+  credit: Gan Bozong (Tang period, 618-907)
+relations:
+  - type: influenced_by
+    target: bian-que
+    confidence: documented
+    note: '"Whenever I read of Bian Que''s look at the prince of Guo and of Qi, I sigh at his gift."'
+    sources:
+      - 'Zhang Zhongjing, Treatise on Cold Damage, preface'

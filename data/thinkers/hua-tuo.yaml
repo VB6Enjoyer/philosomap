@@ -1,0 +1,31 @@
+id: hua-tuo
+name: 'Hua Tuo'
+native_name: 華佗
+kind: scientist
+tier: 4
+born: { year: 140, circa: true }
+died: { year: 208 }
+origin:
+  { place: 'Qiao (Bozhou)', modern_country: 'China', coordinates: { lat: 33.84, lon: 115.78 } }
+eras: [later-east-asian]
+fields: [natural-philosophy]
+wikidata: Q31749
+summary: >-
+  Surgeon said to have operated under a drug taken with wine, and inventor of exercises copied from five animals. Cao Cao had him killed for refusing to stay as his private doctor; he burned his book in prison.
+key_ideas:
+  - title: 'A door hinge never rots'
+    text: 'The body wants work, only not to the point of breaking.'
+works:
+  - { title: 'Five Animals Exercises' }
+image:
+  file: hua-tuo.jpg
+  source: https://commons.wikimedia.org/wiki/File:HuaTuo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: cao-cao
+    confidence: documented
+    note: 'Treated his headaches with the needle; when he would not come back he was killed.'
+    sources:
+      - 'Chen Shou, Records of the Three Kingdoms (三國志), ch. 29'

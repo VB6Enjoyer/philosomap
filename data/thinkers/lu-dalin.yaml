@@ -1,0 +1,34 @@
+id: lu-dalin
+name: 'Lü Dalin'
+native_name: 呂大臨
+kind: philosopher
+tier: 4
+born: { year: 1040, circa: true }
+died: { year: 1092, circa: true }
+origin: { place: 'Lantian', modern_country: 'China', coordinates: { lat: 34.15, lon: 109.32 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics, history]
+wikidata: Q4272129
+summary: >-
+  Pupil first of Zhang Zai and then of the Cheng brothers, whose talks he wrote down. He argued with Cheng Yi over whether the mind before feeling is already the mean, and his catalogue of bronzes began Chinese archaeology.
+key_ideas:
+  - title: 'The heart of a newborn'
+    text: 'The mind before it stirs is the mean.'
+works:
+  - { title: 'Illustrated Study of Antiquity (Kaogu tu)', date: { year: 1092 } }
+relations:
+  - type: studied_under
+    target: zhang-zai
+    confidence: documented
+    note: 'Studied with him first, and wrote the account of his life.'
+    sources:
+      - 'History of Song (宋史), ch. 340'
+      - 'Lü Dalin, Account of the Conduct of Master Hengqu'
+  - type: studied_under
+    target: cheng-yi
+    confidence: documented
+    note: "Went to the Chengs after Zhang Zai's death and noted down their talk; he then disputed with Cheng Yi about the mean."
+    sources:
+      - 'History of Song (宋史), ch. 340'
+      - 'Collected Works of the Two Chengs, Writings, ch. 9'

@@ -1,0 +1,36 @@
+id: gongyang-gao
+name: 'Gongyang Gao'
+native_name: 公羊高
+alt_names: ['Gongyang']
+kind: writer
+tier: 4
+origin: { place: 'Qi (Linzi)', modern_country: 'China', coordinates: { lat: 36.83, lon: 118.3 } }
+eras: [classical-chinese]
+schools: [confucian]
+fields: [history, politics]
+wikidata: Q17500076
+summary: >-
+  Named as the source of the Gongyang Commentary, said to have been handed down in his family from Zixia's teaching until it was written down under the Han. It reads each word of the Annals as praise or blame, and became the scripture of Han political thought.
+key_ideas:
+  - title: 'The great unity'
+    text: "Why speak of the king's first month? To exalt the one rule over all."
+works:
+  - { title: 'Gongyang Commentary (attributed)' }
+image:
+  file: gongyang-gao.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-089-%E5%85%AC%E7%BE%8A%E9%AB%98.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: zixia
+    confidence: traditional
+    note: 'Received the Annals from him and passed it on in his family for five generations; the story is Han.'
+    sources:
+      - "Xu Yan, sub-commentary to the Gongyang, citing Dai Hong's preface"
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: "Reads each word of the Annals as Confucius' hidden judgment."
+    sources:
+      - 'Gongyang Commentary, Ai 14'

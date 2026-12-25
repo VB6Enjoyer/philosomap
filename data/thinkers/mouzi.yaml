@@ -1,0 +1,37 @@
+id: mouzi
+name: 'Mouzi'
+native_name: 牟子
+kind: philosopher
+tier: 4
+floruit: { year: 195, circa: true }
+origin:
+  { place: 'Cangwu (Wuzhou)', modern_country: 'China', coordinates: { lat: 23.48, lon: 111.28 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q10796182
+summary: >-
+  Name of a scholar in the far south at the end of the Han who answers thirty-seven objections to Buddhism with quotations from Confucius and Laozi. It is the first Chinese defence of the foreign religion; its date is disputed.
+key_ideas:
+  - title: 'Why shave the head?'
+    text: 'Greater virtue does not cling to small rules: filial duty is in the result.'
+works:
+  - { title: 'Mouzi Lihuolun' }
+relations:
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Turned to the way of the Buddha in the midst of the wars and wrote to defend it.'
+    sources:
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 1'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Answers each objection from the Five Classics and from Laozi.'
+    sources:
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 1'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Quotes the Odes and Documents, he says, because those are what his questioner knows.'
+    sources:
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 1'

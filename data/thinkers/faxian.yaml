@@ -1,0 +1,34 @@
+id: faxian
+name: 'Faxian'
+native_name: 法顯
+alt_names: ['Fa-hsien']
+kind: theologian
+tier: 3
+born: { year: 337 }
+died: { year: 422, circa: true }
+origin:
+  { place: 'Pingyang (Linfen)', modern_country: 'China', coordinates: { lat: 36.08, lon: 111.52 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, history]
+wikidata: Q312978
+summary: >-
+  Monk who set out on foot for India when past sixty, to find the full rules of monastic life, and came home by sea fourteen years later. His record is the first Chinese account of India and Sri Lanka.
+key_ideas:
+  - title: 'Go and fetch the rules'
+    text: 'The discipline in China was full of gaps, so he went to the source.'
+works:
+  - { title: 'A Record of Buddhist Kingdoms', date: { year: 414, circa: true } }
+relations:
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Sighed over the gaps in the monastic rules and went to the places where he had lived.'
+    sources:
+      - 'Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 3'
+      - 'Faxian, A Record of Buddhist Kingdoms'
+  - type: collaborated
+    target: buddhabhadra
+    confidence: documented
+    note: 'Asked him at Jiankang to translate with him the rules that he had brought.'
+    sources:
+      - 'Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 2, 3'

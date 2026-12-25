@@ -1,0 +1,65 @@
+id: liu-an
+name: 'Liu An'
+native_name: 劉安
+alt_names: ['Prince of Huainan', 'Huainanzi']
+kind: philosopher
+tier: 2
+born: { year: -179 }
+died: { year: -122 }
+origin:
+  {
+    place: 'Shouchun (Shou County)',
+    modern_country: 'China',
+    coordinates: { lat: 32.57, lon: 116.78 },
+  }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [metaphysics, politics, natural-philosophy]
+wikidata: Q704525
+summary: >-
+  Prince of Huainan and grandson of the Han founder, who with his guests wrote the Huainanzi, a book of twenty-one chapters on the Way, the heavens, the earth and government, given to the young Emperor Wu. Accused of plotting revolt, he killed himself.
+key_ideas:
+  - title: 'Resonance'
+    text: 'Things of a kind move one another: pluck one string and its like answers.'
+  - title: 'Rule without forcing'
+    text: 'The ruler follows the bent of things, as Yu followed the water.'
+works:
+  - { title: 'Huainanzi', date: { year: -139, circa: true } }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'One chapter of his book does nothing but illustrate sayings of Laozi with stories.'
+    sources:
+      - 'Liu An, Huainanzi, ch. 12'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: scholarly
+    note: 'Takes over his images and much of his wording, above all in the opening chapters.'
+    sources:
+      - 'Liu An, Huainanzi, ch. 1–2, 7'
+  - type: influenced_by
+    target: qu-yuan
+    confidence: documented
+    note: 'Wrote a commentary on the Li Sao for the emperor between dawn and breakfast.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 44'
+  - type: influenced_by
+    target: lu-buwei
+    confidence: scholarly
+    note: 'His round of the twelve months follows the almanac of the Lü Annals.'
+    sources:
+      - 'Liu An, Huainanzi, ch. 5'
+  - type: influenced_by
+    target: zou-yan
+    confidence: scholarly
+    note: "His map of the world and his resonance of like things go back to Zou Yan's school."
+    sources:
+      - 'Liu An, Huainanzi, ch. 4, 6'
+  - type: influenced_by
+    target: wenzi
+    confidence: contested
+    note: 'Most of the received Wenzi is also in his book; the bamboo version shows an older core.'
+    sources:
+      - 'Liu An, Huainanzi, ch. 1'
+      - 'Dingzhou bamboo strips'

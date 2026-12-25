@@ -1,0 +1,39 @@
+id: liu-xin
+name: 'Liu Xin'
+native_name: 劉歆
+kind: writer
+tier: 3
+born: { year: -50, circa: true }
+died: { year: 23 }
+origin: { place: "Chang'an", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, natural-philosophy, mathematics]
+wikidata: Q453449
+summary: >-
+  Son of Liu Xiang, who finished his catalogue of the imperial library, the source of our map of early Chinese schools. He pleaded for the old-script classics, made an astronomical calendar, and served the usurper Wang Mang until he plotted against him and killed himself. Kang Youwei later accused him of forging the texts he found.
+key_ideas:
+  - title: 'Schools come from offices'
+    text: 'Each of the ten schools grew out of a department of the old Zhou government.'
+works:
+  - { title: 'Seven Summaries' }
+  - { title: 'Triple Concordance Calendar' }
+relations:
+  - type: studied_under
+    target: liu-xiang
+    confidence: documented
+    note: 'Worked beside his father in the library and finished the catalogue after his death.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 30, 36'
+  - type: influenced_by
+    target: zuo-qiuming
+    confidence: documented
+    note: 'Found the Zuo Commentary in the palace library, loved it, and used it to explain the Annals.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 36'
+  - type: collaborated
+    target: wang-mang
+    confidence: documented
+    note: 'Made him his state teacher; he supplied the classics for the new dynasty, and in the end plotted against him.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 36, 99'

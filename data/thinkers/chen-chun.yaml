@@ -1,0 +1,41 @@
+id: chen-chun
+name: 'Chen Chun'
+native_name: 陳淳
+alt_names: ['Chen Beixi', "Ch'en Ch'un"]
+kind: philosopher
+tier: 4
+born: { year: 1159 }
+died: { year: 1223 }
+origin:
+  { place: 'Longxi (Zhangzhou)', modern_country: 'China', coordinates: { lat: 24.51, lon: 117.65 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics, philosophy-of-language]
+wikidata: Q16078788
+summary: >-
+  Pupil of Zhu Xi whose dictionary of terms, from destiny and nature to Buddha and Laozi, was the clearest way into Neo-Confucianism in China, Korea and Japan.
+key_ideas:
+  - title: 'Define the words'
+    text: 'Destiny, nature, mind, feeling: each has its place and its border.'
+works:
+  - { title: 'The Meaning of Terms (Beixi ziyi)' }
+relations:
+  - type: studied_under
+    target: zhu-xi
+    confidence: documented
+    note: '"I am glad to have got Chen Chun in the south", said Zhu Xi.'
+    sources:
+      - 'History of Song (宋史), ch. 430'
+  - type: critiqued
+    target: lu-jiuyuan
+    confidence: documented
+    note: 'His followers leave out study and inquiry and end in Chan.'
+    sources:
+      - 'History of Song (宋史), ch. 430'
+      - 'Chen Chun, The Meaning of Terms, supplement'
+  - type: critiqued
+    target: yang-jian
+    confidence: scholarly
+    note: 'Warned the scholars of Yanling against his teaching, which had spread through eastern Zhejiang.'
+    sources:
+      - 'Huang Zongxi and Quan Zuwang, Case Studies of Song and Yuan Scholars (宋元學案), ch. 68, 74'

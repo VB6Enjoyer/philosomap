@@ -1,0 +1,40 @@
+id: sengrui
+name: 'Sengrui'
+native_name: 僧叡
+alt_names: ['Seng-jui']
+kind: theologian
+tier: 4
+born: { year: 371 }
+died: { year: 438 }
+origin:
+  { place: 'Changle (Anyang)', modern_country: 'China', coordinates: { lat: 36.1, lon: 114.35 } }
+eras: [later-east-asian]
+schools: [madhyamaka]
+fields: [philosophy-of-religion]
+wikidata: Q7450607
+summary: >-
+  Pupil first of Dao'an and then of Kumārajīva, whose translations he polished and prefaced. His prefaces are the best witness to how the Chinese gave up their older, half-Daoist reading of emptiness.
+key_ideas:
+  - title: 'The six houses were partial'
+    text: 'Until the Middle Treatise came, we had nothing to set right the views of emptiness.'
+works:
+  - { title: 'Preface to the Middle Treatise' }
+relations:
+  - type: studied_under
+    target: daoan
+    confidence: documented
+    note: 'Speaks of him as his late teacher, who opened the rough road.'
+    sources:
+      - 'Sengyou, Collected Records concerning the Tripitaka (出三藏記集, T 2145), scroll 8'
+  - type: studied_under
+    target: kumarajiva
+    confidence: documented
+    note: 'Joined in his translations; the master asked him to lecture on what they had made.'
+    sources:
+      - 'Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 6'
+  - type: influenced_by
+    target: nagarjuna
+    confidence: documented
+    note: 'Wrote prefaces to his Middle Treatise and Great Treatise.'
+    sources:
+      - 'Sengyou, Collected Records concerning the Tripitaka (出三藏記集, T 2145), scroll 10, 11'

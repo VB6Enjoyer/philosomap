@@ -1,0 +1,39 @@
+id: huang-tingjian
+name: 'Huang Tingjian'
+native_name: 黃庭堅
+alt_names: ["Huang T'ing-chien", 'Shangu']
+kind: writer
+tier: 4
+born: { year: 1045 }
+died: { year: 1105 }
+origin:
+  { place: 'Fenning (Xiushui)', modern_country: 'China', coordinates: { lat: 29.03, lon: 114.57 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [literature, aesthetics, visual-arts]
+wikidata: Q709460
+summary: >-
+  Poet and calligrapher, the best of Su Shi's four pupils and the head of the Jiangxi school. A poet should take old words and turn iron into gold.
+key_ideas:
+  - title: 'Turning iron into gold'
+    text: 'Change the bones and keep the spirit of what earlier men have said.'
+works:
+  - { title: 'Scroll for Zhang Datong' }
+image:
+  file: huang-tingjian.png
+  source: https://commons.wikimedia.org/wiki/File:Huang_Tingjian.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: su-shi
+    confidence: documented
+    note: 'First of the four scholars of his gate.'
+    sources:
+      - 'History of Song (宋史), ch. 444'
+  - type: influenced_by
+    target: du-fu
+    confidence: documented
+    note: '"Du Fu''s verse has no word without its source": he taught a whole school to write from him.'
+    sources:
+      - 'Huang Tingjian, Letter to Hong Jufu'

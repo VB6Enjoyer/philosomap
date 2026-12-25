@@ -1,0 +1,30 @@
+id: wang-zhen
+name: 'Wang Zhen'
+native_name: 王禎
+kind: scientist
+tier: 4
+floruit: { year: 1300 }
+origin: { place: 'Dongping', modern_country: 'China', coordinates: { lat: 35.94, lon: 116.47 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, economics]
+wikidata: Q716074
+summary: >-
+  Magistrate who drew and described every farm tool of north and south so that each might learn from the other, and cut sixty thousand wooden types set in turning tables.
+key_ideas:
+  - title: 'Farming is the root of the world'
+    text: 'Show the tools in pictures and any village can build them.'
+works:
+  - { title: 'Treatise on Agriculture (Nongshu)', date: { year: 1313 } }
+relations:
+  - type: influenced_by
+    target: jia-sixie
+    confidence: scholarly
+    note: 'Draws on his book for the farming of the north.'
+    sources:
+      - 'Wang Zhen, Treatise on Agriculture'
+  - type: influenced_by
+    target: bi-sheng
+    confidence: scholarly
+    note: 'Tells how type was baked of clay, and why wood does better.'
+    sources:
+      - 'Wang Zhen, Treatise on Agriculture, appendix on movable type'

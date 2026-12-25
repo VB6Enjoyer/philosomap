@@ -1,0 +1,33 @@
+id: song-xing
+name: 'Song Xing'
+native_name: 宋鈃
+alt_names: ['Song Keng', 'Songzi', 'Song Rongzi']
+kind: philosopher
+tier: 4
+born: { year: -370, circa: true }
+died: { year: -291, circa: true }
+origin:
+  { place: 'Song (Shangqiu)', modern_country: 'China', coordinates: { lat: 34.41, lon: 115.65 } }
+eras: [classical-chinese]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q173894
+summary: >-
+  Wandering preacher of peace who went from court to court until his hosts were tired of him. He taught that to be insulted is no disgrace, so that there is no reason to fight, and that people's real desires are few.
+key_ideas:
+  - title: 'To be insulted is no disgrace'
+    text: 'See this, and men will stop brawling.'
+works:
+  - { title: 'Songzi (lost)' }
+relations:
+  - type: influenced_by
+    target: mozi
+    confidence: scholarly
+    note: 'Xunzi puts them in one class: they honour use and thrift and make no distinctions.'
+    sources:
+      - 'Xunzi, ch. 6'
+  - type: collaborated
+    target: yin-wen
+    confidence: documented
+    note: 'Named together as the men who wore flat caps and preached that insult is no disgrace.'
+    sources:
+      - 'Zhuangzi, ch. 33'

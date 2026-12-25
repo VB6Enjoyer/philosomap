@@ -1,0 +1,39 @@
+id: xu-shen
+name: 'Xu Shen'
+native_name: 許慎
+kind: writer
+tier: 3
+born: { year: 58, circa: true }
+died: { year: 148, circa: true }
+origin:
+  { place: 'Shaoling (Luohe)', modern_country: 'China', coordinates: { lat: 33.58, lon: 114.04 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [philosophy-of-language]
+wikidata: Q559731
+summary: >-
+  Author of the first dictionary of Chinese that analyses characters by their parts: 9,353 of them under 540 headings. He wrote it to defend the old-script classics against teachers who read later forms as if they had never changed.
+key_ideas:
+  - title: 'Six kinds of writing'
+    text: 'Characters picture, point, combine, or join a meaning to a sound.'
+works:
+  - { title: 'Shuowen Jiezi', date: { year: 100, circa: true } }
+image:
+  file: xu-shen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Xu_shen.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: jia-kui
+    confidence: documented
+    note: "Studied the old script with him, says his son's memorial."
+    sources:
+      - 'Xu Chong, memorial presenting the Shuowen Jiezi (121)'
+  - type: influenced_by
+    target: liu-xin
+    confidence: scholarly
+    note: "Takes from Liu Xin's school the six kinds of characters."
+    sources:
+      - 'Xu Shen, Shuowen Jiezi, postface'
+      - 'Ban Gu, History of the Former Han (漢書), ch. 30'

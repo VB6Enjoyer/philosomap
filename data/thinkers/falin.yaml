@@ -1,0 +1,38 @@
+id: falin
+name: 'Falin'
+native_name: 法琳
+kind: theologian
+tier: 4
+born: { year: 572 }
+died: { year: 640 }
+origin:
+  {
+    place: 'Yingchuan (Xuchang)',
+    modern_country: 'China',
+    coordinates: { lat: 34.03, lon: 113.85 },
+  }
+eras: [later-east-asian]
+fields: [philosophy-of-religion]
+wikidata: Q6763888
+summary: >-
+  Monk who defended Buddhism before the first Tang emperors. For denying that the imperial house descended from Laozi he was condemned, given seven days to see whether calling on Guanyin would save him, and at last banished.
+key_ideas:
+  - title: 'Refuting the heretics'
+    text: 'The Buddha came before Laozi and stands above him.'
+works:
+  - { title: 'Refutation of the Wicked' }
+  - { title: 'Discussion of the Correct' }
+relations:
+  - type: critiqued
+    target: fu-yi
+    confidence: documented
+    note: 'Wrote his Refutation of the Wicked against the eleven points of his memorial.'
+    sources:
+      - 'Falin, Refutation of the Wicked (T 2109)'
+      - 'Daoxuan, Further Lives of Eminent Monks (續高僧傳, T 2060), scroll 24'
+  - type: critiqued
+    target: laozi
+    confidence: scholarly
+    note: 'He was only a minister of the Zhou, and no ancestor of the Tang house.'
+    sources:
+      - 'Yancong, Separate Biography of Falin (T 2051), scroll 2'

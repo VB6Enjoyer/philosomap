@@ -1,0 +1,48 @@
+id: zhong-hui
+name: 'Zhong Hui'
+native_name: 鍾會
+kind: statesman
+tier: 4
+born: { year: 225 }
+died: { year: 264 }
+origin:
+  {
+    place: 'Yingchuan (Xuchang)',
+    modern_country: 'China',
+    coordinates: { lat: 34.04, lon: 113.85 },
+  }
+eras: [later-east-asian]
+schools: [xuanxue]
+fields: [metaphysics, politics]
+wikidata: Q197813
+summary: >-
+  Prodigy and general of Wei who wrote on whether talent and moral nature are the same or different. Snubbed by Ji Kang, he had a hand in his death; he conquered Shu, rebelled and was killed by his soldiers.
+key_ideas:
+  - title: 'Talent and nature'
+    text: 'Same, different, joined or apart: the four sides of the great debate of the salons.'
+works:
+  - { title: 'On the Four Roots (lost)' }
+image:
+  file: zhong-hui.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zhong_Hui_Qing_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: wang-bi
+    confidence: documented
+    note: 'The two were named together for their talk; both wrote on the Changes and Laozi.'
+    sources:
+      - 'Chen Shou, Records of the Three Kingdoms (三國志), ch. 28'
+  - type: influenced_by
+    target: he-yan
+    confidence: documented
+    note: 'Took over his view that the sage has no joy or anger, and developed it with others.'
+    sources:
+      - 'He Shao, Life of Wang Bi, in Chen Shou, Records of the Three Kingdoms (三國志), ch. 28'
+  - type: critiqued
+    target: ji-kang
+    confidence: documented
+    note: 'Told Sima Zhao that Ji Kang was a sleeping dragon who mocked the teaching of names and must not be left alive.'
+    sources:
+      - 'Book of Jin (晉書), ch. 49'

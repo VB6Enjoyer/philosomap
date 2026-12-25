@@ -1,0 +1,40 @@
+id: zhanran
+name: 'Zhanran'
+native_name: 湛然
+alt_names: ['Jingxi Zhanran', 'Chan-jan']
+kind: theologian
+tier: 4
+born: { year: 711 }
+died: { year: 782 }
+origin:
+  { place: 'Jingxi (Yixing)', modern_country: 'China', coordinates: { lat: 31.36, lon: 119.82 } }
+eras: [later-east-asian]
+schools: [tiantai]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q2305079
+summary: >-
+  Reviver of the Tiantai school, of a Confucian family. In the Diamond Scalpel he argues that even trees and stones have the buddha-nature, since nothing is outside the mind.
+key_ideas:
+  - title: 'Insentient things have buddha-nature'
+    text: 'Not a mote of dust is left out of true suchness.'
+works:
+  - { title: 'The Diamond Scalpel' }
+image:
+  file: zhanran.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zhanran.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: zhiyi
+    confidence: documented
+    note: 'Wrote the great commentaries on his three main works.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 6'
+      - 'Zhanran, T 1717, 1719, 1912'
+  - type: critiqued
+    target: fazang
+    confidence: scholarly
+    note: 'Asks why he should have divided buddha-nature from the nature of things: the first belongs to stones too.'
+    sources:
+      - 'Zhanran, The Diamond Scalpel (T 1932)'

@@ -1,0 +1,33 @@
+id: zhu-shijie
+name: 'Zhu Shijie'
+native_name: 朱世傑
+alt_names: ['Chu Shih-chieh']
+kind: mathematician
+tier: 4
+floruit: { year: 1300 }
+origin:
+  { place: 'Zhongdu (Beijing)', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+fields: [mathematics]
+wikidata: Q198126
+summary: >-
+  Travelling teacher who lived twenty years by mathematics, solved equations in four unknowns at once and summed long series. His beginner's book was used in Korea and Japan.
+key_ideas:
+  - title: 'Four elements'
+    text: 'Heaven, earth, man and thing stand for four unknowns round one centre.'
+works:
+  - { title: 'Jade Mirror of the Four Unknowns', date: { year: 1303 } }
+  - { title: 'Introduction to Computational Studies', date: { year: 1299 } }
+relations:
+  - type: influenced_by
+    target: jia-xian
+    confidence: scholarly
+    note: 'Draws the triangle further, to the eighth power, as "the old method".'
+    sources:
+      - 'Zhu Shijie, Jade Mirror of the Four Unknowns (1303)'
+  - type: influenced_by
+    target: li-ye
+    confidence: scholarly
+    note: 'Goes on from one unknown to four.'
+    sources:
+      - 'Zhu Shijie, Jade Mirror of the Four Unknowns (1303), preface by Zu Yi'

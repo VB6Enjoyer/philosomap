@@ -1,0 +1,34 @@
+id: huizhao
+name: 'Huizhao'
+native_name: 慧沼
+alt_names: ['Hui-chao']
+kind: theologian
+tier: 4
+born: { year: 651 }
+died: { year: 714 }
+origin:
+  { place: 'Zizhou (Zibo)', modern_country: 'China', coordinates: { lat: 36.64, lon: 117.96 } }
+eras: [later-east-asian]
+schools: [yogacara]
+fields: [epistemology, philosophy-of-religion]
+wikidata: Q11074159
+summary: >-
+  Pupil of Kuiji, reckoned the second patriarch of the Chinese consciousness-only school, who defended it against Woncheuk and against the claim that every being can become a buddha.
+key_ideas:
+  - title: 'Five kinds of nature'
+    text: 'Some beings, he held, lack the seed of awakening.'
+works:
+  - { title: 'Lamp of the Definitive Meaning of Consciousness-Only' }
+relations:
+  - type: studied_under
+    target: kuiji
+    confidence: documented
+    note: 'Learned from him and defended his readings.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 4'
+  - type: critiqued
+    target: woncheuk
+    confidence: documented
+    note: 'His Lamp of the Definitive Meaning corrects him passage by passage.'
+    sources:
+      - 'Huizhao, Lamp of the Definitive Meaning of Consciousness-Only (T 1832)'

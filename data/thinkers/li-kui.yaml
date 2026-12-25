@@ -1,0 +1,41 @@
+id: li-kui
+name: 'Li Kui'
+native_name: 李悝
+alt_names: ['Li Ke']
+kind: statesman
+tier: 3
+born: { year: -455, circa: true }
+died: { year: -395 }
+origin: { place: 'Wei', modern_country: 'China', coordinates: { lat: 34.8, lon: 114.31 } }
+eras: [classical-chinese]
+schools: [legalist]
+fields: [law, economics, politics]
+wikidata: Q716190
+summary: >-
+  Minister of Marquis Wen of Wei whose Canon of Laws, now lost, was the base of the codes of Qin and Han. He worked out a farm family's budget to show that dear grain hurts townsmen and cheap grain hurts farmers, and had the state buy in good years to sell in bad.
+key_ideas:
+  - title: 'Level the price of grain'
+    text: 'The state buys the surplus of good years and sells it in famine.'
+  - title: 'Use the land to the full'
+    text: 'A tenth more care on every field adds a tenth to the harvest.'
+works:
+  - { title: 'Canon of Laws (lost)' }
+relations:
+  - type: studied_under
+    target: zixia
+    confidence: traditional
+    note: 'The Han catalogue calls Li Ke, usually taken to be the same man, a disciple of Zixia.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 30'
+  - type: collaborated
+    target: ximen-bao
+    confidence: documented
+    note: "Both served Marquis Wen of Wei; Li Ke's friend Zhai Huang boasts of having recommended both."
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 44'
+  - type: collaborated
+    target: wu-qi
+    confidence: documented
+    note: 'Asked by the marquis about Wu Qi, he answers: greedy and lustful, but no general of old was better.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 65'

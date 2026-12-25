@@ -1,0 +1,44 @@
+id: tanluan
+name: 'Tanluan'
+native_name: 曇鸞
+alt_names: ["T'an-luan"]
+kind: theologian
+tier: 4
+born: { year: 476 }
+died: { year: 542 }
+origin:
+  {
+    place: 'Yanmen (Dai County)',
+    modern_country: 'China',
+    coordinates: { lat: 39.07, lon: 112.95 },
+  }
+eras: [later-east-asian]
+schools: [pure-land]
+fields: [philosophy-of-religion]
+wikidata: Q7682005
+summary: >-
+  Monk who, when ill, sought long life from Tao Hongjing, and burned the Daoist's books after Bodhiruci gave him a Pure Land scripture. He taught that birth there rests on Amitābha's power, not on one's own.
+key_ideas:
+  - title: 'Other-power'
+    text: "A weak man cannot fly by himself, but he crosses the sky behind a king's chariot."
+works:
+  - { title: 'Commentary on the Treatise on the Pure Land' }
+relations:
+  - type: influenced_by
+    target: tao-hongjing
+    confidence: documented
+    note: 'Crossed to the south to get from him ten scrolls on long life.'
+    sources:
+      - 'Daoxuan, Further Lives of Eminent Monks (續高僧傳, T 2060), scroll 6'
+  - type: influenced_by
+    target: vasubandhu
+    confidence: documented
+    note: "Wrote his main work as a commentary on Vasubandhu's verses about the Pure Land."
+    sources:
+      - 'Tanluan, Commentary on the Treatise on the Pure Land (T 1819)'
+  - type: influenced_by
+    target: nagarjuna
+    confidence: documented
+    note: 'Took from him the easy and the hard path.'
+    sources:
+      - 'Tanluan, Commentary on the Treatise on the Pure Land (T 1819)'

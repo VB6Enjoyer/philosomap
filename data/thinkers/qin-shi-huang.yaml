@@ -1,0 +1,55 @@
+id: qin-shi-huang
+name: 'Qin Shi Huang'
+native_name: 秦始皇
+alt_names: ['Ying Zheng', 'First Emperor of Qin']
+kind: statesman
+tier: 2
+born: { year: -259 }
+died: { year: -210 }
+origin:
+  { place: 'Zhao (Handan)', modern_country: 'China', coordinates: { lat: 36.61, lon: 114.49 } }
+eras: [classical-chinese]
+schools: [legalist]
+fields: [politics, law]
+wikidata: Q7192
+summary: >-
+  King of Qin who conquered the other states and in 221 BCE made himself First Emperor, with one script, one set of measures and laws, and appointed officials in place of lords. On Li Si's advice he had the books of the schools burned; hundreds of scholars or magicians were put to death, and masses died in forced labour. Han thinkers built their politics on asking why his house fell in fifteen years.
+key_ideas:
+  - title: 'One law for the whole world'
+    text: 'Commanderies under officials, not fiefs under princes.'
+image:
+  file: qin-shi-huang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Qinshihuangdi3.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: li-si
+    confidence: documented
+    note: 'Followed his advice on commanderies, script and the burning of the books.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 6, 87'
+  - type: influenced_by
+    target: lu-buwei
+    confidence: documented
+    note: 'Came to the throne at thirteen with him as regent and "second father"; later he drove him to suicide.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 85'
+  - type: influenced_by
+    target: han-feizi
+    confidence: documented
+    note: '"If I could meet this man and walk with him, I would die without regret." He then had him imprisoned.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 63'
+  - type: influenced_by
+    target: shang-yang
+    confidence: documented
+    note: 'Extended to the whole empire the laws and districts that Shang Yang had given Qin.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 6, 68'
+  - type: influenced_by
+    target: zou-yan
+    confidence: documented
+    note: "Zou Yan's followers brought him the theory; he declared the power of water, dressed the court in black and counted by sixes."
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 6, 28'

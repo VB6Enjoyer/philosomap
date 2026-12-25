@@ -1,0 +1,51 @@
+id: hu-hong
+name: 'Hu Hong'
+native_name: 胡宏
+alt_names: ['Hu Wufeng']
+kind: philosopher
+tier: 3
+born: { year: 1105 }
+died: { year: 1161 }
+origin:
+  {
+    place: "Chong'an (Wuyishan)",
+    modern_country: 'China',
+    coordinates: { lat: 27.76, lon: 118.03 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q4501983
+summary: >-
+  Son of Hu Anguo and founder of the Hunan school. Nature is the root of the world and beyond good and evil, and the mind brings it to completion. Heaven's principle and human desire are the same in substance and differ in function.
+key_ideas:
+  - title: 'The mind completes the nature'
+    text: 'Nature cannot be called good or bad; good is a sigh of praise.'
+works:
+  - { title: 'Knowing Words (Zhiyan)' }
+  - { title: 'Great Annals of Emperors and Kings' }
+relations:
+  - type: studied_under
+    target: hu-anguo
+    confidence: documented
+    note: 'His son, who carried on his learning.'
+    sources:
+      - 'History of Song (宋史), ch. 435'
+  - type: influenced_by
+    target: xie-liangzuo
+    confidence: scholarly
+    note: 'Keeps his reading of humaneness as something one is awake to.'
+    sources:
+      - 'Hu Hong, Knowing Words'
+  - type: critiqued
+    target: sima-guang
+    confidence: documented
+    note: 'Writes against his Doubts about Mencius.'
+    sources:
+      - 'Hu Hong, Explaining the Doubts about Mencius (釋疑孟)'
+  - type: studied_under
+    target: yang-shi
+    confidence: documented
+    note: 'Studied with him when young.'
+    sources:
+      - 'History of Song (宋史), ch. 435'

@@ -1,0 +1,33 @@
+id: yan-shigu
+name: 'Yan Shigu'
+native_name: 顏師古
+kind: writer
+tier: 4
+born: { year: 581 }
+died: { year: 645 }
+origin:
+  { place: "Wannian (Xi'an)", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, philosophy-of-language]
+wikidata: Q1271901
+summary: >-
+  Grandson of Yan Zhitui, who settled the text of the Five Classics for Emperor Taizong and wrote the commentary with which the History of the Former Han has been read since.
+key_ideas:
+  - title: 'Settle the characters first'
+    text: 'Collate the old copies before arguing about the meaning.'
+works:
+  - { title: 'Commentary on the History of the Former Han' }
+relations:
+  - type: influenced_by
+    target: yan-zhitui
+    confidence: documented
+    note: "His grandson, who carries on the family's learning in sounds and texts."
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 73'
+  - type: influenced_by
+    target: ban-gu
+    confidence: documented
+    note: 'Collects twenty-three older commentators on his History and sets them right.'
+    sources:
+      - 'Yan Shigu, preface to the History of the Former Han (641)'

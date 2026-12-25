@@ -1,0 +1,38 @@
+id: lu-yu
+name: 'Lu Yu'
+native_name: 陸羽
+alt_names: ['Lu Hongjian']
+kind: writer
+tier: 4
+born: { year: 733 }
+died: { year: 804, circa: true }
+origin:
+  { place: 'Jingling (Tianmen)', modern_country: 'China', coordinates: { lat: 30.65, lon: 113.17 } }
+eras: [later-east-asian]
+fields: [aesthetics, natural-philosophy]
+wikidata: Q948270
+summary: >-
+  Foundling raised in a monastery, who ran away with a troupe of clowns and wrote the first book on tea. He makes of growing, water, fire and bowl a discipline for persons of plain habits.
+key_ideas:
+  - title: 'A drink for the frugal'
+    text: 'Tea suits people of refined conduct and simple life.'
+works:
+  - { title: 'The Classic of Tea', date: { year: 760, circa: true } }
+image:
+  file: lu-yu.png
+  source: https://commons.wikimedia.org/wiki/File:Lu_Y%C3%BC.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: jiaoran
+    confidence: documented
+    note: 'Friends beyond age, black robe and plain clothes, says Lu Yu himself.'
+    sources:
+      - 'Lu Yu, Autobiography (陸文學自傳)'
+  - type: collaborated
+    target: yan-zhenqing
+    confidence: documented
+    note: 'Worked on his great rhyming dictionary at Huzhou, and had a pavilion from him.'
+    sources:
+      - 'Yan Zhenqing, inscription for the Miaoxi monastery on Mount Zhu'

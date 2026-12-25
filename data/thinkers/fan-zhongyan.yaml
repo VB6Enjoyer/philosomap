@@ -1,0 +1,34 @@
+id: fan-zhongyan
+name: 'Fan Zhongyan'
+native_name: 范仲淹
+kind: statesman
+tier: 3
+born: { year: 989 }
+died: { year: 1052 }
+origin: { place: 'Suzhou', modern_country: 'China', coordinates: { lat: 31.3, lon: 120.62 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [politics, ethics, literature]
+wikidata: Q381822
+summary: >-
+  Minister who led a short reform in 1043, founded schools and gave his clan an estate to feed its poor. He put the scholar's duty in one line: to be first in worrying about the world and last in enjoying it.
+key_ideas:
+  - title: 'First to worry, last to enjoy'
+    text: 'Neither pleased by things nor grieved for oneself.'
+works:
+  - { title: 'Yueyang Tower', date: { year: 1046 } }
+  - { title: 'Ten-Point Memorial', date: { year: 1043 } }
+relations:
+  - type: influenced_by
+    target: mencius
+    confidence: scholarly
+    note: "His line on worry and joy enlarges Mencius' word that a king should share the joys and cares of the people."
+    sources:
+      - 'Fan Zhongyan, Yueyang Tower'
+      - 'Mencius 1B4'
+  - type: collaborated
+    target: ouyang-xiu
+    confidence: documented
+    note: 'Fell with him and rose with him in the reform of 1043.'
+    sources:
+      - 'History of Song (宋史), ch. 314, 319'

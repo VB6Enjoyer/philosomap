@@ -1,0 +1,32 @@
+id: fu-yi
+name: 'Fu Yi'
+native_name: 傅奕
+kind: philosopher
+tier: 4
+born: { year: 555 }
+died: { year: 639 }
+origin:
+  { place: 'Ye (Linzhang)', modern_country: 'China', coordinates: { lat: 36.33, lon: 114.61 } }
+eras: [later-east-asian]
+fields: [politics, philosophy-of-religion]
+wikidata: Q1004339
+summary: >-
+  Grand astrologer who asked the first Tang emperors seven times over to abolish Buddhism: monks shirk taxes, and life and death come from nature, not from a Buddha. He warned his sons against its books and wrote his own epitaph, saying that he died of drink.
+key_ideas:
+  - title: 'Life and death are natural'
+    text: 'Reward and punishment belong to the ruler, not to the Buddha.'
+works:
+  - { title: 'Memorials for the Removal of Buddhism' }
+relations:
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'Seven times he asked the throne to do away with his teaching: unloyal, unfilial, and idle.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 79'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: '"Of the names and principles of Laozi and Zhuangzi and the books of the Duke of Zhou and Confucius you may learn; not of the foreign teaching", he told his sons.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 79'

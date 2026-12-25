@@ -1,0 +1,39 @@
+id: li-chunfeng
+name: 'Li Chunfeng'
+native_name: 李淳風
+kind: mathematician
+tier: 4
+born: { year: 602 }
+died: { year: 670 }
+origin:
+  { place: 'Yong (Fengxiang)', modern_country: 'China', coordinates: { lat: 34.44, lon: 107.62 } }
+eras: [later-east-asian]
+fields: [mathematics, natural-philosophy]
+wikidata: Q712581
+summary: >-
+  Court astronomer who built a new armillary sphere, made the Linde calendar and led the commentary on the ten mathematical classics used in the schools.
+key_ideas:
+  - title: 'Correct the calendar by observing'
+    text: 'Reckoning must be tested by eclipses.'
+works:
+  - { title: 'Linde Calendar', date: { year: 665 } }
+  - { title: 'Commentaries on the Ten Computational Canons' }
+image:
+  file: li-chunfeng.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E6%B7%B3%E9%A2%A8%EF%BC%88%E8%AA%AA%E5%94%90%E6%BC%94%E7%BE%A9%E5%85%A8%E5%82%B3%EF%BC%89.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: liu-hui
+    confidence: documented
+    note: 'Finds fault with his sphere and praises Zu Chongzhi and his son for solving it.'
+    sources:
+      - 'Li Chunfeng, commentary on the Nine Chapters, ch. 4'
+  - type: influenced_by
+    target: zu-chongzhi
+    confidence: documented
+    note: "Gives his son's proof of the volume of the sphere, and records his value of pi."
+    sources:
+      - 'Li Chunfeng, commentary on the Nine Chapters, ch. 4'
+      - 'Book of Sui (隋書), ch. 16'

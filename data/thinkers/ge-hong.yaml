@@ -1,0 +1,78 @@
+id: ge-hong
+name: 'Ge Hong'
+native_name: 葛洪
+alt_names: ['Ko Hung', 'Baopuzi']
+kind: philosopher
+tier: 3
+born: { year: 283 }
+died: { year: 343, circa: true }
+origin: { place: 'Jurong', modern_country: 'China', coordinates: { lat: 31.95, lon: 119.16 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [natural-philosophy, metaphysics, politics]
+wikidata: Q553678
+summary: >-
+  Scholar and alchemist who argued with proofs and examples that anyone may become immortal, and gave the recipes for gold and cinnabar. The Outer Chapters defend rulers against Bao Jingyan's claim that people were happier without them. A remedy of his led to the malaria drug artemisinin.
+key_ideas:
+  - title: 'Immortality can be learned'
+    text: 'That no one you know has done it proves nothing.'
+  - title: 'Rulers are needed'
+    text: 'Without them people would fight like beasts over food.'
+works:
+  - { title: 'Baopuzi (The Master Who Embraces Simplicity)' }
+  - { title: 'Emergency Prescriptions' }
+  - { title: 'Biographies of Divine Immortals' }
+image:
+  file: ge-hong.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%91%9B%E6%B4%AA.jpg
+  license: public-domain
+  credit: 'Ren Xiong (任熊), Drinking Cards with Illustrations of the Immortals'
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: '"The Way is the root of Confucianism and Confucianism is the branch"; but he finds Laozi''s text too general to practise by.'
+    sources:
+      - 'Ge Hong, Baopuzi, Inner Chapters, ch. 8, 10'
+  - type: critiqued
+    target: zhuangzi
+    confidence: documented
+    note: 'He makes life and death equal; that is a billion miles from the immortals.'
+    sources:
+      - 'Ge Hong, Baopuzi, Inner Chapters, ch. 8'
+  - type: debated
+    target: bao-jingyan
+    confidence: documented
+    note: 'Answers him point by point: without rulers, men would fight like animals.'
+    sources:
+      - 'Ge Hong, Baopuzi, Outer Chapters, ch. 48'
+  - type: critiqued
+    target: ruan-ji
+    confidence: scholarly
+    note: 'Denounces the men who copy his bare head and drunken squatting.'
+    sources:
+      - 'Ge Hong, Baopuzi, Outer Chapters, ch. 27'
+  - type: influenced_by
+    target: lu-ji
+    confidence: documented
+    note: 'Admired his writing as a hill of jade, all of it night-shining.'
+    sources:
+      - 'Book of Jin (晉書), ch. 54'
+  - type: influenced_by
+    target: wang-chong
+    confidence: documented
+    note: 'Calls him the greatest talent of his time; the Outer Chapters copy his defence of the moderns.'
+    sources:
+      - 'Ge Hong, Baopuzi, Outer Chapters, ch. 43, 30'
+  - type: influenced_by
+    target: wei-boyang
+    confidence: documented
+    note: 'Counts him among the immortals and tells of his dog and his pill.'
+    sources:
+      - 'Ge Hong, Biographies of Divine Immortals, ch. 2'
+  - type: influenced_by
+    target: heshang-gong
+    confidence: traditional
+    note: 'Tells how he rose into the air before Emperor Wen and gave him his book.'
+    sources:
+      - 'Ge Hong, Biographies of Divine Immortals'

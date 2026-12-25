@@ -1,0 +1,52 @@
+id: li-chunfu
+name: 'Li Chunfu'
+native_name: 李純甫
+alt_names: ['Li Pingshan']
+kind: philosopher
+tier: 4
+born: { year: 1177 }
+died: { year: 1223 }
+origin:
+  { place: 'Hongzhou (Yangyuan)', modern_country: 'China', coordinates: { lat: 40.1, lon: 114.15 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q11097752
+summary: >-
+  Scholar of the Jin who turned from Han Yu to the Buddha and answered the Neo-Confucians line by line: what is good in Zhang Zai and the Chengs, he says, they took from the books they revile.
+key_ideas:
+  - title: 'They borrowed it from the Buddha'
+    text: 'The sages of the west say all that the three teachings say.'
+works:
+  - { title: 'Collected Explanations of the Sounding Way (Mingdao ji shuo)' }
+relations:
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: 'Holds that all three teachings meet in him.'
+    sources:
+      - 'Li Chunfu, Collected Explanations of the Sounding Way'
+      - 'Liu Qi, Returning to Obscurity (歸潛志), ch. 1'
+  - type: critiqued
+    target: cheng-yi
+    confidence: documented
+    note: "Answers him and other Song masters in 217 sections: they stole from the Buddha's books and then cursed them."
+    sources:
+      - 'Li Chunfu, Collected Explanations of the Sounding Way'
+  - type: critiqued
+    target: zhang-zai
+    confidence: documented
+    note: 'Answers his attack on the doctrine of illusion.'
+    sources:
+      - 'Li Chunfu, Collected Explanations of the Sounding Way'
+  - type: critiqued
+    target: zhu-xi
+    confidence: scholarly
+    note: 'Finds Chan in his own reading of the mind.'
+    sources:
+      - 'Li Chunfu, Collected Explanations of the Sounding Way'
+  - type: studied_under
+    target: wansong-xingxiu
+    confidence: documented
+    note: 'Studied Chan with him.'
+    sources:
+      - "Yelü Chucai, Preface to Pingshan's Collected Explanations"

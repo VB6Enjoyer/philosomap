@@ -1,0 +1,39 @@
+id: cai-yuanding
+name: 'Cai Yuanding'
+native_name: 蔡元定
+kind: philosopher
+tier: 4
+born: { year: 1135 }
+died: { year: 1198 }
+origin:
+  { place: 'Jianyang (Fujian)', modern_country: 'China', coordinates: { lat: 27.33, lon: 118.12 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [music, natural-philosophy, metaphysics]
+wikidata: Q15956939
+summary: >-
+  Zhu Xi's neighbour and first pupil, whom he called an old friend rather than a disciple. He worked out music and the numbers of the Changes with him, and died in banishment when Zhu's learning was banned as false.
+key_ideas:
+  - title: 'Number in the pitch pipes'
+    text: 'Eighteen notes let every key be played with its true steps.'
+works:
+  - { title: 'New Book on the Pitch Pipes', date: { year: 1187 } }
+relations:
+  - type: studied_under
+    target: zhu-xi
+    confidence: documented
+    note: '"This is my old friend; he should not sit among the pupils", said Zhu Xi.'
+    sources:
+      - 'History of Song (宋史), ch. 434'
+  - type: influenced_by
+    target: shao-yong
+    confidence: documented
+    note: "Brought up by his father on Shao's book, he worked out its numbers."
+    sources:
+      - 'History of Song (宋史), ch. 434'
+  - type: influenced_by
+    target: zhang-zai
+    confidence: documented
+    note: 'Was given his Correct Discipline by his father as the true pulse of Confucius and Mencius.'
+    sources:
+      - 'History of Song (宋史), ch. 434'

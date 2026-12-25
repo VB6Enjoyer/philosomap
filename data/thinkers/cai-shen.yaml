@@ -1,0 +1,39 @@
+id: cai-shen
+name: 'Cai Shen'
+native_name: 蔡沈
+kind: philosopher
+tier: 4
+born: { year: 1167 }
+died: { year: 1230 }
+origin:
+  { place: 'Jianyang (Fujian)', modern_country: 'China', coordinates: { lat: 27.33, lon: 118.12 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [history, metaphysics, mathematics]
+wikidata: Q15936507
+summary: >-
+  Cai Yuanding's son, who walked with his father into exile and carried home his coffin. Zhu Xi gave him the Book of Documents to explain, and he wrote the commentary by which it was read for five hundred years.
+key_ideas:
+  - title: 'The mind of the two emperors and three kings'
+    text: 'Who finds their mind finds their way of ruling.'
+works:
+  - { title: 'Collected Commentaries on the Documents', date: { year: 1209 } }
+image:
+  file: cai-shen.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%94%A1%E6%B2%88.jpg
+  license: public-domain
+  credit: 王圻辑，万历刻《三才图会》
+relations:
+  - type: studied_under
+    target: cai-yuanding
+    confidence: documented
+    note: 'Was charged by him to finish his work on the numbers of the Great Plan.'
+    sources:
+      - 'History of Song (宋史), ch. 434'
+  - type: studied_under
+    target: zhu-xi
+    confidence: documented
+    note: 'Was given the Documents to explain by him in the last winter of his life.'
+    sources:
+      - 'History of Song (宋史), ch. 434'
+      - 'Cai Shen, preface to the Collected Commentaries on the Documents (1209)'

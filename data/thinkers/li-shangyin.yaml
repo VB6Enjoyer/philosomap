@@ -1,0 +1,39 @@
+id: li-shangyin
+name: 'Li Shangyin'
+native_name: 李商隱
+alt_names: ['Li Shang-yin']
+kind: writer
+tier: 4
+born: { year: 813, circa: true }
+died: { year: 858 }
+origin:
+  { place: 'Henei (Qinyang)', modern_country: 'China', coordinates: { lat: 35.09, lon: 112.94 } }
+eras: [later-east-asian]
+fields: [literature, aesthetics]
+wikidata: Q203782
+summary: >-
+  Poet of late Tang love and loss, in lines so full of allusion that readers still dispute what they are about. He denied that literature belongs to the Way of the Duke of Zhou and Confucius alone.
+key_ideas:
+  - title: 'Untitled'
+    text: 'A feeling may be kept to be remembered, though it was already lost then.'
+works:
+  - { title: 'Untitled Poems' }
+  - { title: 'The Brocade Zither' }
+image:
+  file: li-shangyin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Li_Shangyin.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: du-fu
+    confidence: scholarly
+    note: "Learned from him the weight of the regulated line; Wang Anshi said that only he had got inside Du Fu's fence."
+    sources:
+      - "Cai Juhou, Cai Kuanfu's Remarks on Poetry"
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: '"Is what I hear called the Way made only by the Duke of Zhou and Confucius?"'
+    sources:
+      - 'Li Shangyin, Letter to Governor Cui'

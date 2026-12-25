@@ -1,0 +1,52 @@
+id: wu-cheng
+name: 'Wu Cheng'
+native_name: 吳澄
+alt_names: ["Wu Ch'eng", 'Wu Caolu']
+kind: philosopher
+tier: 3
+born: { year: 1249 }
+died: { year: 1333 }
+origin:
+  {
+    place: 'Chongren (Fuzhou, Jiangxi)',
+    modern_country: 'China',
+    coordinates: { lat: 27.76, lon: 116.06 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q985861
+summary: >-
+  Chief thinker of the south under the Yuan, a grand-pupil of Zhu Xi's school who said openly that it had sunk into words, and that Lu Jiuyuan's honouring of the moral nature must come first.
+key_ideas:
+  - title: 'Honour the moral nature first'
+    text: 'If study does not rest on it, it ends in glosses.'
+works:
+  - { title: 'Observations on the Classics' }
+  - { title: 'Commentary on the Daodejing' }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Studied with a pupil of a pupil of Huang Gan and wished as a youth to be his successor.'
+    sources:
+      - 'History of Yuan (元史), ch. 171'
+      - 'Huang Zongxi and Quan Zuwang, Case Studies of Song and Yuan Scholars (宋元學案), ch. 92'
+  - type: influenced_by
+    target: lu-jiuyuan
+    confidence: documented
+    note: 'Told the academy that Zhu had been strong in inquiry and Lu in honouring the nature, and that the second must be the root.'
+    sources:
+      - 'History of Yuan (元史), ch. 171'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Wrote a commentary on him, with chapters newly divided.'
+    sources:
+      - 'Wu Cheng, Commentary on the Daodejing'
+  - type: critiqued
+    target: chen-chun
+    confidence: documented
+    note: 'To hold as fast to words as he and Rao Lu did is no better than the vulgar learning of recitation.'
+    sources:
+      - 'Wu Cheng, Record of the Studio for Honouring the Moral Nature'

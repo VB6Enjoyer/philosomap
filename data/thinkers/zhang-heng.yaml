@@ -1,0 +1,55 @@
+id: zhang-heng
+name: 'Zhang Heng'
+native_name: 張衡
+alt_names: ['Chang Heng']
+kind: scientist
+tier: 3
+born: { year: 78 }
+died: { year: 139 }
+origin:
+  { place: "Xi'e (Nanyang)", modern_country: 'China', coordinates: { lat: 33.1, lon: 112.52 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, mathematics, literature]
+wikidata: Q197206
+summary: >-
+  Court astronomer and poet who built a water-driven celestial globe and a vessel that signalled distant earthquakes, and explained that the moon shines with the sun's light. He asked the throne to ban the apocryphal prophecies as frauds.
+key_ideas:
+  - title: 'The earth in the heavens like a yolk'
+    text: 'Sky encloses earth as the shell the yolk.'
+  - title: 'Ban the prophecies'
+    text: 'They are the work of men who fooled the age for gain.'
+works:
+  - { title: 'Lingxian' }
+  - { title: 'Rhapsody on the Two Metropolises' }
+  - { title: 'Returning to the Fields' }
+relations:
+  - type: influenced_by
+    target: yang-xiong
+    confidence: documented
+    note: 'Told Cui Yuan that the Great Mystery can stand beside the Five Classics.'
+    sources:
+      - 'Fan Ye, Book of the Later Han (後漢書), ch. 59'
+  - type: influenced_by
+    target: ban-gu
+    confidence: documented
+    note: "Modelled his Two Metropolises on Ban Gu's Two Capitals and worked at it for ten years."
+    sources:
+      - 'Fan Ye, Book of the Later Han (後漢書), ch. 59'
+  - type: influenced_by
+    target: gan-de
+    confidence: scholarly
+    note: 'Built his star chart on the older lists of Shi, Gan and Wuxian.'
+    sources:
+      - 'Book of Jin (晉書), ch. 11'
+  - type: influenced_by
+    target: shi-shen
+    confidence: scholarly
+    note: 'Built his star chart on the older lists of Shi, Gan and Wuxian.'
+    sources:
+      - 'Book of Jin (晉書), ch. 11'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: "Meets the skull that Zhuangzi met, and finds that it is Zhuangzi's own."
+    sources:
+      - 'Zhang Heng, Rhapsody on the Skull'

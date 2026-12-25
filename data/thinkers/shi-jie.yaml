@@ -1,0 +1,40 @@
+id: shi-jie
+name: 'Shi Jie'
+native_name: 石介
+kind: philosopher
+tier: 4
+born: { year: 1005 }
+died: { year: 1045 }
+origin:
+  { place: "Fengfu (Tai'an)", modern_country: 'China', coordinates: { lat: 36.19, lon: 117.13 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q16077100
+summary: >-
+  Fiery lecturer at the academy who called ornate writing, the Buddha and Laozi three monsters. Only when they are gone can anything be done.
+key_ideas:
+  - title: 'Three monsters'
+    text: 'The Buddha and Laozi ruin the Way; flowery writing ruins it too.'
+works:
+  - { title: 'On Strange Things (Guaishuo)' }
+  - { title: 'On the Middle Kingdom' }
+relations:
+  - type: studied_under
+    target: sun-fu
+    confidence: documented
+    note: 'Built him a hall under Mount Tai and served him with staff and shoes like a son, so that people learned again what a teacher is.'
+    sources:
+      - 'History of Song (宋史), ch. 432'
+  - type: influenced_by
+    target: han-yu
+    confidence: documented
+    note: 'No one since Mencius, he says, has fought like him for the Way.'
+    sources:
+      - 'Shi Jie, Revering Han (尊韓)'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'His teaching breaks the bond of ruler, father and wife, and China becomes barbarian.'
+    sources:
+      - 'Shi Jie, On Strange Things; On the Middle Kingdom'

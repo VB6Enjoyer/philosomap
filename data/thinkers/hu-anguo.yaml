@@ -1,0 +1,43 @@
+id: hu-anguo
+name: 'Hu Anguo'
+native_name: 胡安國
+kind: philosopher
+tier: 4
+born: { year: 1074 }
+died: { year: 1138 }
+origin:
+  {
+    place: "Chong'an (Wuyishan)",
+    modern_country: 'China',
+    coordinates: { lat: 27.76, lon: 118.03 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [history, politics, ethics]
+wikidata: Q4501976
+summary: >-
+  Follower of the Cheng brothers' books who spent thirty years on a commentary to the Spring and Autumn Annals, written for a dynasty that had lost the north. It was an examination text for centuries.
+key_ideas:
+  - title: 'The Annals for our time'
+    text: 'Avenge the shame, and keep the state from the barbarian.'
+works:
+  - { title: 'Commentary on the Spring and Autumn Annals' }
+relations:
+  - type: influenced_by
+    target: cheng-yi
+    confidence: documented
+    note: 'Learned from him through his books and his pupils, and asked the emperor to honour him.'
+    sources:
+      - 'History of Song (宋史), ch. 435'
+  - type: collaborated
+    target: yang-shi
+    confidence: documented
+    note: 'Friends in learning, with Xie Liangzuo and You Zuo.'
+    sources:
+      - 'History of Song (宋史), ch. 435'
+  - type: collaborated
+    target: xie-liangzuo
+    confidence: documented
+    note: 'Counted him, You Zuo and Yang Shi as half teachers and half friends.'
+    sources:
+      - 'History of Song (宋史), ch. 435'

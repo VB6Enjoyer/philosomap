@@ -1,0 +1,43 @@
+id: woncheuk
+name: 'Woncheuk'
+native_name: 圓測
+alt_names: ["Wonch'uk", 'Yuance']
+kind: theologian
+tier: 4
+born: { year: 613 }
+died: { year: 696 }
+origin:
+  {
+    place: 'Silla (Gyeongju)',
+    modern_country: 'South Korea',
+    coordinates: { lat: 35.84, lon: 129.21 },
+  }
+eras: [later-east-asian]
+schools: [yogacara]
+fields: [epistemology, philosophy-of-mind]
+wikidata: Q706529
+summary: >-
+  Korean prince who spent his life at Chang'an in Xuanzang's circle and read consciousness-only with more room for the older translations and for emptiness. His commentary on a sutra was turned into Tibetan and used by Tsongkhapa.
+key_ideas:
+  - title: 'All beings can awaken'
+    text: "Against Kuiji's school, he left no class of beings without hope."
+works:
+  - { title: 'Commentary on the Saṃdhinirmocana Sutra' }
+image:
+  file: woncheuk.jpg
+  source: https://commons.wikimedia.org/wiki/File:%EC%9B%90%EC%B8%A1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: xuanzang
+    confidence: documented
+    note: 'Worked with him; the tale that he bribed the doorkeeper to overhear the lectures is slander.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 4'
+  - type: influenced_by
+    target: paramartha
+    confidence: documented
+    note: "Weighs his older translations beside Xuanzang's instead of throwing them out."
+    sources:
+      - 'Woncheuk, Commentary on the Saṃdhinirmocana Sutra (X 369)'

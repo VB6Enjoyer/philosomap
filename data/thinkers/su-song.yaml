@@ -1,0 +1,38 @@
+id: su-song
+name: 'Su Song'
+native_name: 蘇頌
+kind: scientist
+tier: 4
+born: { year: 1020 }
+died: { year: 1101 }
+origin:
+  { place: "Tong'an (Xiamen)", modern_country: 'China', coordinates: { lat: 24.73, lon: 118.15 } }
+eras: [later-east-asian]
+fields: [natural-philosophy]
+wikidata: Q1265657
+summary: >-
+  Minister who had a clock tower forty feet high built at the capital, driven by water and checked by an escapement, and left drawings of each part. He also edited an illustrated book of drugs.
+key_ideas:
+  - title: 'A clock of heaven'
+    text: "If the globe turns with the sky, the maker's reckoning is true."
+works:
+  - { title: 'New Design for an Armillary Clock', date: { year: 1092 } }
+  - { title: 'Illustrated Pharmacopoeia', date: { year: 1061 } }
+image:
+  file: su-song.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%98%87%E9%A0%8C%E5%85%A8%E8%BA%AB.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: zhang-heng
+    confidence: documented
+    note: 'Reviews the machines of his forerunners from Zhang Heng to Yi Xing before describing his own.'
+    sources:
+      - 'Su Song, New Design for an Armillary Clock, memorial'
+  - type: influenced_by
+    target: yi-xing
+    confidence: documented
+    note: 'Reviews the machines of his forerunners from Zhang Heng to Yi Xing before describing his own.'
+    sources:
+      - 'Su Song, New Design for an Armillary Clock, memorial'

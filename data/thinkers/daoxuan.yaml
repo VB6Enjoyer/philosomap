@@ -1,0 +1,45 @@
+id: daoxuan
+name: 'Daoxuan'
+native_name: 道宣
+alt_names: ['Tao-hsüan']
+kind: theologian
+tier: 4
+born: { year: 596 }
+died: { year: 667 }
+origin: { place: "Chang'an", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, history, ethics]
+wikidata: Q2697411
+summary: >-
+  Founder of the Vinaya school of the southern hills and historian of Buddhism. His lives of monks and his collections of debates preserve most of what is known of Chinese Buddhism from the Liang to the early Tang.
+key_ideas:
+  - title: 'The rules belong to the Great Vehicle'
+    text: 'Monastic discipline is a practice of the bodhisattva too.'
+works:
+  - { title: 'Further Lives of Eminent Monks' }
+  - { title: 'Expanded Collection for the Propagation of Buddhism', date: { year: 664 } }
+image:
+  file: daoxuan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daoxuan_(Nara_National_Museum).jpg
+  license: public-domain
+  credit: Kamakura-period artist
+relations:
+  - type: collaborated
+    target: xuanzang
+    confidence: documented
+    note: 'Worked in his translation office and wrote his life.'
+    sources:
+      - 'Daoxuan, Further Lives of Eminent Monks (續高僧傳, T 2060), scroll 4'
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 14'
+  - type: influenced_by
+    target: huijiao
+    confidence: documented
+    note: 'Continued his Lives of Eminent Monks, and blames him for knowing the south only.'
+    sources:
+      - 'Daoxuan, Further Lives of Eminent Monks (續高僧傳, T 2060), scroll 1, preface'
+  - type: influenced_by
+    target: sengyou
+    confidence: documented
+    note: 'Extended his collection of defences of Buddhism from ten scrolls to thirty.'
+    sources:
+      - 'Daoxuan, Expanded Collection for the Propagation of Buddhism (T 2103), preface'

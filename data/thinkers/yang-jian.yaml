@@ -1,0 +1,35 @@
+id: yang-jian
+name: 'Yang Jian'
+native_name: 楊簡
+alt_names: ['Yang Cihu', 'Yang Chien']
+kind: philosopher
+tier: 3
+born: { year: 1141 }
+died: { year: 1226 }
+origin:
+  { place: 'Cixi (Ningbo)', modern_country: 'China', coordinates: { lat: 30.17, lon: 121.27 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q11118980
+summary: >-
+  Lu Jiuyuan's chief pupil, won by one talk about a lawsuit over fans. The Changes, he says, is not a book but myself: heaven and earth are my heaven and earth.
+key_ideas:
+  - title: 'The Changes is the self'
+    text: "Its changes are my changes, and nobody else's."
+works:
+  - { title: 'The Self and the Changes (Ji Yi)' }
+relations:
+  - type: critiqued
+    target: zisi
+    confidence: scholarly
+    note: 'Thinks that the Mean cuts in two what is one when it sets the state before feeling apart.'
+    sources:
+      - 'Yang Jian, Bequeathed Writings of Cihu, ch. 13'
+  - type: studied_under
+    target: lu-jiuyuan
+    confidence: documented
+    note: 'Asked him what the original mind is. "This morning you judged a case about fans, and knew right from wrong: that is it."'
+    sources:
+      - 'Lu Jiuyuan, Chronological Biography, year 1172'
+      - 'History of Song (宋史), ch. 407'

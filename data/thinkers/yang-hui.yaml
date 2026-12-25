@@ -1,0 +1,37 @@
+id: yang-hui
+name: 'Yang Hui'
+native_name: 楊輝
+kind: mathematician
+tier: 4
+born: { year: 1238, circa: true }
+died: { year: 1298, circa: true }
+origin:
+  {
+    place: 'Qiantang (Hangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 30.25, lon: 120.17 },
+  }
+eras: [later-east-asian]
+fields: [mathematics]
+wikidata: Q574521
+summary: >-
+  Teacher of reckoning whose books saved Jia Xian's triangle and Liu Yi's equations, set out magic squares and give the oldest known syllabus for learning mathematics.
+key_ideas:
+  - title: 'Learn in order'
+    text: 'From the tables to the Nine Chapters, with practice each day.'
+works:
+  - { title: 'Detailed Analysis of the Nine Chapters', date: { year: 1261 } }
+  - { title: "Yang Hui's Methods of Computation" }
+relations:
+  - type: influenced_by
+    target: jia-xian
+    confidence: documented
+    note: '"Jia Xian used this method": he copies his triangle and his roots.'
+    sources:
+      - 'Yang Hui, Detailed Analysis of the Nine Chapters (Yongle dadian, ch. 16344)'
+  - type: influenced_by
+    target: liu-hui
+    confidence: scholarly
+    note: 'Explains the Nine Chapters with his notes and those of Li Chunfeng.'
+    sources:
+      - 'Yang Hui, Detailed Analysis of the Nine Chapters (1261), preface'

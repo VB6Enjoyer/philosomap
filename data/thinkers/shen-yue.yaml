@@ -1,0 +1,40 @@
+id: shen-yue
+name: 'Shen Yue'
+native_name: 沈約
+alt_names: ['Shen Yüeh']
+kind: writer
+tier: 4
+born: { year: 441 }
+died: { year: 513 }
+origin:
+  { place: 'Wuxing (Huzhou)', modern_country: 'China', coordinates: { lat: 30.87, lon: 120.09 } }
+eras: [later-east-asian]
+fields: [literature, history, philosophy-of-religion]
+wikidata: Q561165
+summary: >-
+  Poet and historian who claimed to have found what no poet before him had known, the four tones, and made them into rules of verse. He wrote the History of the Song and answered Fan Zhen for the emperor.
+key_ideas:
+  - title: 'Four tones and eight faults'
+    text: 'Light and heavy sounds must alternate within the line.'
+works:
+  - { title: 'Book of Song', date: { year: 493, circa: true } }
+  - { title: 'Manual of the Four Tones (lost)' }
+relations:
+  - type: critiqued
+    target: fan-zhen
+    confidence: documented
+    note: 'Wrote three essays to show that the spirit does not end with the body.'
+    sources:
+      - 'Daoxuan, Expanded Collection (T 2103), scroll 22'
+  - type: collaborated
+    target: emperor-wu-of-liang
+    confidence: documented
+    note: "An old friend from the prince's circle who pressed him to take the throne."
+    sources:
+      - 'Book of Liang (梁書), ch. 13'
+  - type: influenced_by
+    target: xie-lingyun
+    confidence: documented
+    note: 'Gives him a long life in his history, and there sets out his own view of the history of poetry.'
+    sources:
+      - 'Shen Yue, Book of Song (宋書), ch. 67'

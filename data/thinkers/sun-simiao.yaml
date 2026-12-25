@@ -1,0 +1,44 @@
+id: sun-simiao
+name: 'Sun Simiao'
+native_name: 孫思邈
+kind: scientist
+tier: 3
+born: { year: 581, circa: true }
+died: { year: 682 }
+origin:
+  { place: 'Huayuan (Yaozhou)', modern_country: 'China', coordinates: { lat: 34.91, lon: 108.98 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [natural-philosophy, ethics, philosophy-of-religion]
+wikidata: Q981193
+summary: >-
+  Physician and Daoist, called the King of Medicine. He asks that the doctor treat rich and poor, friend and enemy alike, and put the diseases of women and children first.
+key_ideas:
+  - title: 'The great physician'
+    text: 'Look on every sufferer as on your closest kin, and do not think of your own safety.'
+works:
+  - { title: 'Essential Formulas Worth a Thousand in Gold', date: { year: 652 } }
+image:
+  file: sun-simiao.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E5%AD%99%E6%80%9D%E9%82%88.jpeg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Loved to talk of Zhuangzi and Laozi, and quotes them on guarding life.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 191'
+  - type: influenced_by
+    target: ge-hong
+    confidence: scholarly
+    note: 'Follows him in alchemy and in simple cures, and quotes him by name.'
+    sources:
+      - 'Sun Simiao, Essential Formulas Worth a Thousand in Gold, ch. 27'
+  - type: influenced_by
+    target: zhang-zhongjing
+    confidence: documented
+    note: 'Complained that the masters of the south kept his formulas secret, and copied his book into his own last work.'
+    sources:
+      - 'Sun Simiao, Essential Formulas Worth a Thousand in Gold, ch. 9; Supplement, ch. 9–10'

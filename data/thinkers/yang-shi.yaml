@@ -1,0 +1,39 @@
+id: yang-shi
+name: 'Yang Shi'
+native_name: 楊時
+alt_names: ['Yang Guishan']
+kind: philosopher
+tier: 4
+born: { year: 1053 }
+died: { year: 1135 }
+origin:
+  { place: 'Jiangle (Fujian)', modern_country: 'China', coordinates: { lat: 26.73, lon: 117.47 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q4537818
+summary: >-
+  Pupil of both Cheng brothers, remembered for standing in the snow until Cheng Yi woke from his nap. When he left, Cheng Hao said that his Way was going south; through him it reached Zhu Xi.
+key_ideas:
+  - title: 'Before the feelings arise'
+    text: 'In stillness embody the state before joy and anger, and hold it.'
+works:
+  - { title: 'Recorded Sayings of Guishan' }
+image:
+  file: yang-shi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yang_Shih.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: cheng-hao
+    confidence: documented
+    note: 'Cheng Hao watched him leave: "My Way is going south."'
+    sources:
+      - 'History of Song (宋史), ch. 428'
+  - type: studied_under
+    target: cheng-yi
+    confidence: documented
+    note: 'Stood at his door with You Zuo while the snow grew a foot deep.'
+    sources:
+      - 'History of Song (宋史), ch. 428'

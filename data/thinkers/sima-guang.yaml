@@ -1,0 +1,77 @@
+id: sima-guang
+name: 'Sima Guang'
+native_name: 司馬光
+alt_names: ['Ssu-ma Kuang']
+kind: statesman
+tier: 2
+born: { year: 1019 }
+died: { year: 1086 }
+origin:
+  {
+    place: 'Xia County (Yuncheng)',
+    modern_country: 'China',
+    coordinates: { lat: 35.14, lon: 111.22 },
+  }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, politics, ethics]
+wikidata: Q33566
+summary: >-
+  Historian and leader of the opposition to Wang Anshi, whose laws he repealed in his last months. His Comprehensive Mirror tells thirteen centuries year by year for the use of rulers.
+key_ideas:
+  - title: 'History as a mirror'
+    text: 'Let the ruler see in the past what makes for order and ruin.'
+  - title: 'Wealth is limited'
+    text: 'What is not with the people is with the state: there is no third place it can come from.'
+works:
+  - { title: 'Comprehensive Mirror in Aid of Governance', date: { year: 1084 } }
+  - { title: 'Doubts about Mencius' }
+image:
+  file: sima-guang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sima_Guang_1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: shao-yong
+    confidence: documented
+    note: 'Treated him as an elder brother and bought with others the garden he lived in.'
+    sources:
+      - 'History of Song (宋史), ch. 427'
+  - type: critiqued
+    target: wang-anshi
+    confidence: documented
+    note: 'Broke with him over the new laws: lending by officials takes from the people under another name.'
+    sources:
+      - 'Sima Guang, Letter to Wang Jiefu (1070)'
+      - 'History of Song (宋史), ch. 336'
+  - type: critiqued
+    target: sang-hongyang
+    confidence: documented
+    note: 'Han officials told their emperor that taxes need not rise for the state to be rich: a cheat, as Sima Qian saw.'
+    sources:
+      - 'History of Song (宋史), ch. 336'
+  - type: critiqued
+    target: mencius
+    confidence: documented
+    note: 'Wrote eleven doubts: the minister may not depose his lord, and nature holds both good and bad.'
+    sources:
+      - 'Sima Guang, Doubts about Mencius'
+  - type: influenced_by
+    target: yang-xiong
+    confidence: documented
+    note: 'Spent thirty years on his Great Mystery and wrote a Hidden Vacuity on its pattern.'
+    sources:
+      - 'Sima Guang, Reading the Great Mystery'
+  - type: influenced_by
+    target: zuo-qiuming
+    confidence: scholarly
+    note: 'Begins his Mirror where the Zuo Commentary leaves off, or nearly.'
+    sources:
+      - 'Sima Guang, memorial presenting the Comprehensive Mirror; Liu Shu, preface to the Waiji'
+  - type: critiqued
+    target: cao-cao
+    confidence: documented
+    note: 'Cao Cao wished for the throne all his life; only fear of the name kept him from it.'
+    sources:
+      - 'Sima Guang, Comprehensive Mirror (資治通鑑), ch. 68'

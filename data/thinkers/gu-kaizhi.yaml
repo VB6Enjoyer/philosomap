@@ -1,0 +1,45 @@
+id: gu-kaizhi
+name: 'Gu Kaizhi'
+native_name: 顧愷之
+alt_names: ["Ku K'ai-chih"]
+kind: artist
+tier: 3
+born: { year: 345, circa: true }
+died: { year: 406, circa: true }
+origin: { place: 'Wuxi', modern_country: 'China', coordinates: { lat: 31.49, lon: 120.31 } }
+eras: [later-east-asian]
+fields: [visual-arts, aesthetics]
+wikidata: Q378555
+summary: >-
+  Painter called the first in wit, in painting and in folly. He left portraits for years without their eyes, because it is there that the spirit is conveyed. The Admonitions scroll in London is an early copy after him.
+key_ideas:
+  - title: 'Convey the spirit through the form'
+    text: 'It all lies in this thing here, he said, pointing to the pupil.'
+works:
+  - { title: 'Admonitions of the Instructress to the Court Ladies' }
+  - { title: 'Nymph of the Luo River' }
+image:
+  file: gu-kaizhi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gu_Kaizhi.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ji-kang
+    confidence: documented
+    note: 'To paint "the hand sweeping the five strings" is easy, he says of Ji Kang''s verse; "the eye seeing off the wild geese" is hard.'
+    sources:
+      - 'Liu Yiqing, A New Account of the Tales of the World, ch. 21'
+      - 'Book of Jin (晉書), ch. 92'
+  - type: influenced_by
+    target: cao-zhi
+    confidence: traditional
+    note: 'Painted his goddess of the Luo; copies survive.'
+    sources:
+      - 'Nymph of the Luo River (Palace Museum, Beijing; Song copies)'
+  - type: influenced_by
+    target: zhang-hua
+    confidence: traditional
+    note: "The Admonitions scroll illustrates Zhang Hua's poem to the women of the palace."
+    sources:
+      - 'Admonitions Scroll (British Museum, 1903,0408,0.1)'

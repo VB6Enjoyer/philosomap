@@ -1,0 +1,47 @@
+id: li-ao
+name: 'Li Ao'
+native_name: 李翱
+alt_names: ['Li Ao (Tang)']
+kind: philosopher
+tier: 3
+born: { year: 774 }
+died: { year: 836 }
+origin:
+  { place: 'Chenliu (Kaifeng)', modern_country: 'China', coordinates: { lat: 34.68, lon: 114.52 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [ethics, metaphysics, philosophy-of-mind]
+wikidata: Q700284
+summary: >-
+  Friend of Han Yu who set out from the Doctrine of the Mean how one returns to one's nature by stilling the feelings. The question, and part of the answer, came from the Buddhists; the Song Neo-Confucians began where he stopped.
+key_ideas:
+  - title: 'Return to the nature'
+    text: "Nature is Heaven's gift and good; feelings are its clouding, as mud clouds water."
+works:
+  - { title: 'Book on Returning to the Nature (Fuxing shu)' }
+relations:
+  - type: studied_under
+    target: han-yu
+    confidence: documented
+    note: "Learned writing from him, married his cousin's daughter, and mourned him as the man who had restored the ancient style."
+    sources:
+      - 'Li Ao, Sacrificial Address for Han Yu'
+      - 'Old Book of Tang (舊唐書), ch. 160'
+  - type: influenced_by
+    target: zisi
+    confidence: documented
+    note: 'Rests on his Doctrine of the Mean, which Zisi handed on and Qin had burned.'
+    sources:
+      - 'Li Ao, Book on Returning to the Nature, pt. 1'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: 'Traces the learning of nature through Mencius, after whom it was lost.'
+    sources:
+      - 'Li Ao, Book on Returning to the Nature, pt. 1'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'Asks that no more monasteries be built: they feed idle hands and break up families.'
+    sources:
+      - 'Li Ao, Memorial on Doing Away with Buddhist Rites (去佛齋)'

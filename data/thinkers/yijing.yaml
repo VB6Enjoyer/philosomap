@@ -1,0 +1,39 @@
+id: yijing
+name: 'Yijing'
+native_name: 義淨
+alt_names: ['I-ching']
+kind: theologian
+tier: 4
+born: { year: 635 }
+died: { year: 713 }
+origin:
+  { place: 'Qizhou (Jinan)', modern_country: 'China', coordinates: { lat: 36.65, lon: 117.12 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, history]
+wikidata: Q457629
+summary: >-
+  Monk who went by sea to India and back by Sumatra, twenty-five years in all, and wrote down how Indian monks really lived. He translated the rules and many other books for Empress Wu.
+key_ideas:
+  - title: 'See how it is done in India'
+    text: 'He corrected Chinese custom by what he had seen at Nālandā.'
+works:
+  - { title: 'A Record of the Inner Law Sent Home from the South Seas' }
+relations:
+  - type: influenced_by
+    target: faxian
+    confidence: documented
+    note: 'Admired him and Xuanzang from his youth, and went the same way.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 1'
+  - type: influenced_by
+    target: xuanzang
+    confidence: documented
+    note: 'Admired Faxian and Xuanzang from his youth, and went the same way.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 1'
+  - type: collaborated
+    target: wu-zetian
+    confidence: documented
+    note: 'She came out of the eastern gate herself to meet him.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 1'

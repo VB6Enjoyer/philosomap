@@ -1,0 +1,33 @@
+id: sun-chuo
+name: 'Sun Chuo'
+native_name: 孫綽
+kind: writer
+tier: 4
+born: { year: 314, circa: true }
+died: { year: 371, circa: true }
+origin:
+  { place: 'Zhongdu (Pingyao)', modern_country: 'China', coordinates: { lat: 37.19, lon: 112.18 } }
+eras: [later-east-asian]
+fields: [literature, philosophy-of-religion]
+wikidata: Q1111993
+summary: >-
+  Writer of the Eastern Jin who paired seven monks with the Seven Sages of the Bamboo Grove and argued that the Duke of Zhou and Confucius are the Buddha, and the Buddha they. His rhapsody on Mount Tiantai climbs from landscape to emptiness.
+key_ideas:
+  - title: 'The Buddha is Confucius'
+    text: 'One cures the outer sickness, the other lights the inner root.'
+works:
+  - { title: 'Rhapsody on Wandering on Mount Tiantai' }
+  - { title: 'Illustration of the Way (Yudao lun)' }
+relations:
+  - type: influenced_by
+    target: zhi-dun
+    confidence: documented
+    note: 'Matches him with Xiang Xiu: both loved Laozi and Zhuangzi.'
+    sources:
+      - 'Sun Chuo, Essay on Monks and Worthies, in Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 4'
+  - type: influenced_by
+    target: buddha
+    confidence: documented
+    note: '"The Duke of Zhou and Confucius are the Buddha, and the Buddha is the Duke of Zhou and Confucius."'
+    sources:
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 3'

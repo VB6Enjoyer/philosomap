@@ -1,0 +1,33 @@
+id: qu-yuan
+name: 'Qu Yuan'
+native_name: 屈原
+alt_names: ["Ch'ü Yüan"]
+kind: writer
+tier: 2
+born: { year: -340, circa: true }
+died: { year: -278, circa: true }
+origin: { place: 'Zigui', modern_country: 'China', coordinates: { lat: 30.83, lon: 110.98 } }
+eras: [classical-chinese]
+fields: [literature, politics]
+wikidata: Q313330
+summary: >-
+  The first Chinese poet known by name, a minister of Chu slandered and sent away by his king. In the Li Sao he rides through the sky in search of a lord worth serving; he drowned himself in the Miluo river, and the Dragon Boat festival is kept in his memory.
+key_ideas:
+  - title: 'Loyalty that will not bend'
+    text: 'The whole world is muddy and I alone am clear.'
+works:
+  - { title: 'Li Sao' }
+  - { title: 'Heavenly Questions' }
+  - { title: 'Nine Pieces' }
+image:
+  file: qu-yuan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Qu_Yuan_Chen_Hongshou_2.jpg
+  license: public-domain
+  credit: Chen Hongshou
+relations:
+  - type: critiqued
+    target: zhang-yi
+    confidence: documented
+    note: 'Came back from Qi to ask the king why he had not killed the man who had cheated him.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 84'

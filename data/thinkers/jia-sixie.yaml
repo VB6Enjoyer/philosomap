@@ -1,0 +1,34 @@
+id: jia-sixie
+name: 'Jia Sixie'
+native_name: 賈思勰
+kind: writer
+tier: 4
+floruit: { year: 540, circa: true }
+origin:
+  { place: 'Yidu (Shouguang)', modern_country: 'China', coordinates: { lat: 36.88, lon: 118.73 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, economics]
+wikidata: Q6697537
+summary: >-
+  Governor who wrote the oldest complete Chinese book on farming, from ploughing in dry land to brewing, cheese and the profits of planting elms. He collected from books, proverbs and old farmers, and tried things himself.
+key_ideas:
+  - title: 'Follow the season and the soil'
+    text: 'Little work, much gain; go against them, and you toil for nothing.'
+works:
+  - {
+      title: 'Essential Techniques for the Welfare of the People',
+      date: { year: 540, circa: true },
+    }
+relations:
+  - type: influenced_by
+    target: guan-zhong
+    confidence: documented
+    note: 'Quotes him in his preface: one farmer idle, and someone goes hungry.'
+    sources:
+      - 'Jia Sixie, Essential Techniques for the Welfare of the People, preface'
+  - type: influenced_by
+    target: cui-shi
+    confidence: documented
+    note: 'Takes the round of farm work from his Monthly Instructions.'
+    sources:
+      - 'Jia Sixie, Essential Techniques for the Welfare of the People, ch. 3'

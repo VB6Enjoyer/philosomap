@@ -1,0 +1,42 @@
+id: ruan-ji
+name: 'Ruan Ji'
+native_name: 阮籍
+alt_names: ['Juan Chi']
+kind: philosopher
+tier: 3
+born: { year: 210 }
+died: { year: 263 }
+origin: { place: 'Weishi', modern_country: 'China', coordinates: { lat: 34.41, lon: 114.19 } }
+eras: [later-east-asian]
+schools: [xuanxue]
+fields: [ethics, politics, literature, music]
+wikidata: Q142683
+summary: >-
+  Poet of the Bamboo Grove who drank to keep clear of a murderous court. His Master Great Man laughs at the proper gentleman as a louse that thinks the seam of a pair of trousers is the world, and says that rulers were set up and tyranny arose.
+key_ideas:
+  - title: 'Lice in the trousers'
+    text: 'The gentleman keeps to the seams and thinks himself safe, until the fire comes.'
+works:
+  - { title: 'Biography of Master Great Man' }
+  - { title: 'Songs of My Heart' }
+  - { title: 'On Comprehending the Zhuangzi' }
+image:
+  file: ruan-ji.jpg
+  source: https://commons.wikimedia.org/wiki/File:RuanJi.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Wrote On Comprehending the Zhuangzi, and his Great Man is a figure out of that book.'
+    sources:
+      - 'Ruan Ji, On Comprehending the Zhuangzi'
+      - 'Book of Jin (晉書), ch. 49'
+  - type: influenced_by
+    target: laozi
+    confidence: scholarly
+    note: 'Wrote an essay on understanding Laozi, of which fragments remain.'
+    sources:
+      - 'Ruan Ji, On Comprehending Laozi (fragments)'
+      - 'Book of Jin (晉書), ch. 49'

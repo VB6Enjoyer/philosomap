@@ -1,0 +1,62 @@
+id: dahui-zonggao
+name: 'Dahui Zonggao'
+native_name: 大慧宗杲
+alt_names: ['Ta-hui Tsung-kao', 'Daie Sōkō']
+kind: theologian
+tier: 3
+born: { year: 1089 }
+died: { year: 1163 }
+origin:
+  {
+    place: 'Ningguo (Xuancheng)',
+    modern_country: 'China',
+    coordinates: { lat: 30.63, lon: 118.98 },
+  }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q1008018
+summary: >-
+  Linji master who taught laymen and officials to hold one critical phrase, such as Zhaozhou's No, until the great doubt breaks. He attacked silent sitting as heresy, and was banished for siding with the party of war.
+key_ideas:
+  - title: 'Doubt the phrase'
+    text: 'Where you cannot get hold of anything, that is the good place to let go of your life.'
+works:
+  - { title: 'Letters of Dahui' }
+  - { title: 'Treasury of the True Dharma Eye' }
+image:
+  file: dahui-zonggao.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dahui_49th_generation.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: zhang-shangying
+    confidence: documented
+    note: 'Came to ask him for an epitaph for his teacher, and was sent by him to Yuanwu.'
+    sources:
+      - 'Record of Dahui (T 1998A), appended chronicle'
+  - type: studied_under
+    target: yuanwu-keqin
+    confidence: documented
+    note: 'Woke under him at the words "a warm wind comes from the south".'
+    sources:
+      - 'Record of Dahui (T 1998A), scroll 17'
+  - type: critiqued
+    target: yuanwu-keqin
+    confidence: traditional
+    note: 'Is said to have burned the blocks of his Blue Cliff Record, since monks learned it by heart.'
+    sources:
+      - 'Blue Cliff Record (T 2003), postface by Xiling (1302)'
+  - type: critiqued
+    target: hongzhi-zhengjue
+    confidence: scholarly
+    note: 'Calls silent illumination a ghost cave: they sit with closed eyes and take that for the goal. He does not name his friend.'
+    sources:
+      - 'Letters of Dahui (T 1998A), scroll 25–30'
+  - type: influenced_by
+    target: zhaozhou-congshen
+    confidence: documented
+    note: 'Has everyone take up his No, twelve hours of the day.'
+    sources:
+      - 'Letters of Dahui (T 1998A), scroll 26'

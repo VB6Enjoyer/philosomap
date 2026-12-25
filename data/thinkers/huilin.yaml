@@ -1,0 +1,29 @@
+id: huilin
+name: 'Huilin'
+native_name: 慧琳
+kind: theologian
+tier: 4
+floruit: { year: 433, circa: true }
+origin:
+  {
+    place: 'Qin Commandery (Liuhe)',
+    modern_country: 'China',
+    coordinates: { lat: 32.34, lon: 118.84 },
+  }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, politics]
+wikidata: Q55697285
+summary: >-
+  Monk in black robes who was so powerful at the Song court that he was called the black-robed chancellor. His Treatise on Black and White lets a Confucian doubt emptiness, hell and paradise, and wins the argument for him; other monks wanted him expelled.
+key_ideas:
+  - title: 'Emptiness leaves the tree standing'
+    text: 'Take the shade apart: the tree still gives it.'
+works:
+  - { title: 'Treatise on Black and White (Baihei lun)', date: { year: 433, circa: true } }
+relations:
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'His Confucian finds that hell and paradise only frighten and tempt.'
+    sources:
+      - 'Shen Yue, Book of Song (宋書), ch. 97'
