@@ -71,6 +71,26 @@ describe('renderStatsPage', () => {
     expect(record(crowded, 'Most teachers')).toContain('2 others');
   });
 
+  it('says how much rests on Wikipedia alone', () => {
+    const onWikipedia = pageOf(
+      makeDataset({
+        thinkers: [
+          makeThinker('socrates'),
+          makeThinker('plato', {
+            relations: [
+              makeRelation('studied_under', 'socrates', { sources: ['Wikipedia, Plato'] }),
+              makeRelation('critiqued', 'socrates', { sources: ['Wikipedia, Plato', 'Phaedo'] }),
+            ],
+          }),
+        ],
+      }),
+    );
+
+    expect(onWikipedia).toContain(
+      '<dt>Connections resting on Wikipedia alone</dt><dd>1 <span class="share">50.0%</span></dd>',
+    );
+  });
+
   it('escapes names', () => {
     expect(page).toContain('Xenophon &lt;the Athenian&gt;');
     expect(page).not.toContain('<the Athenian>');

@@ -216,3 +216,95 @@ function isSamePlace(left: Origin, right: Origin): boolean {
 function shortPlaceName(place: string): string {
   return place.split(/\s*[,(]/)[0]!;
 }
+
+/** How often one group is tied to another, such as critics of one school to another's thinkers. */
+export interface PairTally {
+  from: string;
+  to: string;
+  count: number;
+}
+
+/**
+ * Counts ties by the groups at their two ends, most first. Someone in several
+ * groups counts for each, so a tie can count for several pairs.
+ *
+ * @param ties pairs of thinker IDs, each from the one who acts to the other.
+ * @param groupsOf the groups, such as schools or a country, a thinker belongs to.
+ */
+export function tallyBetweenGroups(
+  ties: readonly (readonly [string, string])[],
+  groupsOf: (id: string) => readonly string[],
+): PairTally[] {
+  const SEPARATOR = '\n';
+  const pairs = ties.flatMap(([from, to]) =>
+    groupsOf(from).flatMap((group) => groupsOf(to).map((other) => group + SEPARATOR + other)),
+  );
+  return tally(pairs).map(({ key, count }) => {
+    const [from = '', to = ''] = key.split(SEPARATOR);
+    return { from, to, count };
+  });
+}
+
+/** Influences as pairs from the one who influenced to the one influenced. */
+export function influences(edges: readonly GraphEdge[]): [string, string][] {
+  return edges
+    .filter(({ type }) => type === 'influenced_by')
+    .map(({ source, target }) => [target, source]);
+}
+
+/** Criticisms as pairs from the critic to the criticized. */
+export function criticisms(edges: readonly GraphEdge[]): [string, string][] {
+  return edges
+    .filter(({ type }) => type === 'critiqued')
+    .map(({ source, target }) => [source, target]);
+}
+
+/**
+ * Pairs of thinkers by how many different relations they have, most first; a
+ * relation recorded in both directions, such as mutual criticism, counts twice.
+ */
+export function relationsPerPair(edges: readonly GraphEdge[]): PairTally[] {
+  const SEPARATOR = '\n';
+  return tally(edges.map(({ source, target }) => [source, target].sort().join(SEPARATOR))).map(
+    ({ key, count }) => {
+      const [from = '', to = ''] = key.split(SEPARATOR);
+      return { from, to, count };
+    },
+  );
+}
+
+/**
+ * The year in which most thinkers were alive, among those whose birth and death
+ * are both known; the first such year when several tie.
+ */
+export function mostAliveYear(
+  thinkers: readonly MapThinker[],
+): { year: number; count: number } | undefined {
+  const changes = new Map<number, number>();
+  const change = (year: number, by: number) => changes.set(year, (changes.get(year) ?? 0) + by);
+  for (const { kind, born, died } of thinkers) {
+    if (kind === 'band' || !born || !died) continue;
+    change(born.year, 1);
+    change(died.year + 1, -1);
+  }
+  let alive = 0;
+  let most: { year: number; count: number } | undefined;
+  for (const [year, by] of [...changes].sort(([left], [right]) => left - right)) {
+    alive += by;
+    if (alive > (most?.count ?? 0)) most = { year, count: alive };
+  }
+  return most;
+}
+
+/** How many different countries the people each thinker influenced were born in. */
+export function countriesInfluenced(graph: Graph): Tally[] {
+  const countryOf = new Map(
+    graph.thinkers.map(({ id, origin }) => [id, origin?.modern_country] as const),
+  );
+  const reached = new Map<string, Set<string>>();
+  for (const [from, to] of influences(relationsBetweenPeople(graph))) {
+    const country = countryOf.get(to);
+    if (country) reached.set(from, (reached.get(from) ?? new Set()).add(country));
+  }
+  return tally([...reached].flatMap(([id, countries]) => [...countries].map(() => id)));
+}

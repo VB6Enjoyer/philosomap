@@ -6,24 +6,42 @@ import { STATS_PAGE_PATH } from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
 import { familyName, givenName, hasFamilyNameFirst } from './names.ts';
 import { entityLink, layout, section, SITE_PREVIEW_PATH, type Site } from './render.ts';
+import { restingOnWikipedia, sourceAuthor } from './sources.ts';
 import {
   ageAtDeath,
   birthplaces,
   centuryOf,
+  countriesInfluenced,
+  criticisms,
+  influences,
   longestTeachingLine,
+  mostAliveYear,
   mutualCritics,
   reachAcrossTime,
   relationsBetweenPeople,
+  relationsPerPair,
   stepsFrom,
   tally,
+  tallyBetweenGroups,
   tallyBothWays,
   tallySide,
+  type PairTally,
   type Tally,
 } from './stats.ts';
+import {
+  entityRanking,
+  figure,
+  figureGrid,
+  formatCount,
+  pairRanking,
+  plural,
+  rankingList,
+  shareFigure,
+  textRanking,
+  type Figure,
+  type Ranking,
+} from './statsBlocks.ts';
 
-const TOP_COUNT = 10;
-/** More joint winners than this are only counted, not all named. */
-const MAX_WINNERS_NAMED = 3;
 const LONG_DEAD_YEARS = 1000;
 /** John as other languages write it, in names spelled as the data spells them. */
 const JOHNS: ReadonlySet<string> = new Set([
@@ -51,28 +69,6 @@ const RELATION_NAMES: Record<RelationType, string> = {
   debated: 'Debate',
 };
 
-interface Figure {
-  label: string;
-  value: string;
-}
-
-/** One place in a ranking. */
-interface Entry {
-  /** Written only for the few entries shown: finding a page's name walks the whole graph. */
-  markup: () => string;
-  /** What it is ranked by; equal values share a place. */
-  value: number;
-  /** The value in words, such as `17 students`. */
-  detail: string;
-}
-
-/** A question with its answer and the runners-up, best first. */
-interface Ranking {
-  question: string;
-  note?: string;
-  entries: Entry[];
-}
-
 export function renderStatsPage(site: Site): string {
   const { graph } = site;
   const relations = relationsBetweenPeople(graph);
@@ -84,13 +80,12 @@ export function renderStatsPage(site: Site): string {
     type: 'website',
     main: `<h1>Stats</h1>
 <p>Figures from the <a href="/">map</a>, from the plain to the oddly specific, just for the sake of it. They count what has been entered so far, so they say as much about the map as about history.</p>
-${section('The big numbers', figureGrid(bigNumbers(site)))}${section('Connections by type', figureGrid(connectionTypes(graph)))}${section('Connections by certainty', figureGrid(connectionCertainty(graph)))}${section('Records', rankingList(connectionRecords(graph, relations)))}${section('Names', rankingList(nameRecords(graph)))}${section('Places', rankingList(placeRecords(graph)))}${section('Times and lives', rankingList(timeRecords(graph)))}${section('Schools and ideas', rankingList(ideaRecords(graph)))}${section('Oddly specific', rankingList(oddRecords(graph, relations)) + figureGrid(oddNumbers(graph, relations)) + teachingLine(graph, relations))}`,
+${section('The big numbers', figureGrid(bigNumbers(site)))}${section('Connections by type', figureGrid(connectionTypes(graph)))}${section('Connections by certainty', figureGrid(connectionCertainty(graph)))}${section('Sources', figureGrid(sourceNumbers(site)) + rankingList(sourceRecords(site)))}${section('The network', figureGrid(networkNumbers(graph, relations)))}${section('Records', rankingList(connectionRecords(graph, relations)))}${section('Names', rankingList(nameRecords(graph)))}${section('Places', rankingList(placeRecords(graph, relations)))}${section('Times and lives', rankingList(timeRecords(graph)))}${section('Schools and ideas', rankingList(ideaRecords(graph, relations)))}${section('Oddly specific', rankingList(oddRecords(graph, relations)) + figureGrid(oddNumbers(graph, relations)) + teachingLine(graph, relations))}`,
   });
 }
 
-function bigNumbers({ graph, details }: Site): Figure[] {
+function bigNumbers({ graph }: Site): Figure[] {
   const { thinkers } = graph;
-  const sources = Object.values(details.edges).flatMap((edge) => edge.sources);
   const countries = thinkers.map(({ origin }) => origin?.modern_country);
   return [
     figure('Thinkers', thinkers.length),
@@ -101,7 +96,6 @@ function bigNumbers({ graph, details }: Site): Figure[] {
     figure('Countries of birth, as they are today', tally(countries).length),
     figure('Birthplaces', birthplaces(thinkers).length),
     figure('Portraits', thinkers.filter(({ image }) => image).length),
-    figure('Different sources cited', new Set(sources).size),
   ];
 }
 
@@ -115,6 +109,53 @@ function connectionCertainty({ edges }: Graph): Figure[] {
   return tally(edges.map(({ confidence }) => CONFIDENCE_STYLES[confidence].label)).map(
     ({ key, count }) => shareFigure(key, count, edges.length),
   );
+}
+
+function sourceNumbers({ graph, details }: Site): Figure[] {
+  const texts = Object.values(details.edges);
+  const wikipedia = restingOnWikipedia(graph, details);
+  return [
+    figure('Citations', sum(texts.map(({ sources }) => sources.length))),
+    figure('Different sources cited', new Set(texts.flatMap(({ sources }) => sources)).size),
+    shareFigure(
+      'Connections with two sources or more',
+      texts.filter(({ sources }) => sources.length > 1).length,
+      texts.length,
+    ),
+    shareFigure('Connections resting on Wikipedia alone', wikipedia.count, wikipedia.total),
+  ];
+}
+
+function sourceRecords({ details }: Site): Ranking[] {
+  const authors = Object.values(details.edges).flatMap(({ sources }) => sources.map(sourceAuthor));
+  return [
+    {
+      ...textRanking('Most cited author or reference work', tally(authors), 'citation'),
+      note: 'Wikipedia stands in where a better source has yet to be found; the About page says more.',
+    },
+  ];
+}
+
+function networkNumbers(graph: Graph, relations: GraphEdge[]): Figure[] {
+  const { thinkers } = graph;
+  const counts = new Map(connectionTally(relations).map(({ key, count }) => [key, count]));
+  const perThinker = thinkers.map(({ id }) => counts.get(id) ?? 0);
+  const abroad = tallyBetweenGroups(influences(relations), countriesOf(graph));
+  const located = sum(abroad.map(({ count }) => count));
+  const crossing = sum(abroad.filter(({ from, to }) => from !== to).map(({ count }) => count));
+  const cityOf = new Map(
+    birthplaces(thinkers).flatMap((city) => city.thinkers.map((id) => [id, city] as const)),
+  );
+  const fromOneCity = relations.filter(
+    ({ source, target }) => cityOf.has(source) && cityOf.get(source) === cityOf.get(target),
+  );
+  if (perThinker.length === 0) return [];
+  return [
+    figure('Average connections per thinker', (sum(perThinker) / perThinker.length).toFixed(1)),
+    figure('Median connections per thinker', median(perThinker)),
+    shareFigure('Influences that crossed a border', crossing, located),
+    shareFigure('Connections between natives of one city', fromOneCity.length, relations.length),
+  ];
 }
 
 function connectionRecords(graph: Graph, relations: GraphEdge[]): Ranking[] {
@@ -182,7 +223,7 @@ function nameRecords(graph: Graph): Ranking[] {
   ];
 }
 
-function placeRecords(graph: Graph): Ranking[] {
+function placeRecords(graph: Graph, relations: GraphEdge[]): Ranking[] {
   const { thinkers } = graph;
   const located = thinkers
     .flatMap(({ id, origin }) =>
@@ -211,6 +252,19 @@ function placeRecords(graph: Graph): Ranking[] {
       ),
       note: 'By birthplace, in the country it is part of today.',
     },
+    pairRanking(
+      'Nation that influenced another the most',
+      tallyBetweenGroups(influences(relations), countriesOf(graph)).filter(isBetweenTwo),
+      'on',
+      'influence',
+      escapeMarkup,
+    ),
+    entityRanking(
+      graph,
+      'Influenced people from the most nations',
+      countriesInfluenced(graph),
+      'nation',
+    ),
     byLatitude('Born furthest north', located),
     byLatitude('Born furthest south', located.toReversed()),
   ];
@@ -249,8 +303,13 @@ function timeRecords(graph: Graph): Ranking[] {
   ];
 }
 
-function ideaRecords(graph: Graph): Ranking[] {
+function ideaRecords(graph: Graph, relations: GraphEdge[]): Ranking[] {
   const { thinkers, conceptLinks } = graph;
+  const schoolsOf = new Map(thinkers.map(({ id, schools }) => [id, schools]));
+  const schoolCriticisms = tallyBetweenGroups(
+    criticisms(relations),
+    (id) => schoolsOf.get(id) ?? [],
+  );
   return [
     entityRanking(
       graph,
@@ -263,6 +322,34 @@ function ideaRecords(graph: Graph): Ranking[] {
       'Concept with the most thinkers',
       tally(conceptLinks.map(({ concept }) => concept)),
       'thinker',
+    ),
+    entityRanking(
+      graph,
+      'Most criticized concept',
+      tally(conceptLinks.filter(({ role }) => role === 'critiqued').map(({ concept }) => concept)),
+      'critic',
+    ),
+    pairRanking(
+      'School that criticized another the most',
+      schoolCriticisms.filter(isBetweenTwo),
+      'on',
+      'criticism',
+      (id) => entityLink(graph, id),
+    ),
+    entityRanking(
+      graph,
+      'School that quarrelled with itself the most',
+      schoolCriticisms
+        .filter((pair) => !isBetweenTwo(pair))
+        .map(({ from, count }) => ({ key: from, count })),
+      'criticism',
+    ),
+    pairRanking(
+      'Era that influenced another the most',
+      tallyBetweenGroups(influences(relations), firstEraNameOf(graph)).filter(isBetweenTwo),
+      'on',
+      'influence',
+      escapeMarkup,
     ),
     textRanking(
       'Most common field',
@@ -311,6 +398,28 @@ function oddRecords(graph: Graph, relations: GraphEdge[]): Ranking[] {
     },
     entityRanking(
       graph,
+      'More critics than people they influenced',
+      criticSurplus(relations),
+      'more critic',
+    ),
+    pairRanking(
+      'Most tangled relationship',
+      relationsPerPair(relations),
+      'with',
+      'kind of connection',
+      (id) => entityLink(graph, id),
+      'kinds of connection',
+    ),
+    entityRanking(
+      graph,
+      'Worked in the most fields',
+      graph.thinkers
+        .map(({ id, fields }) => ({ key: id, count: fields.length }))
+        .sort((left, right) => right.count - left.count),
+      'field',
+    ),
+    entityRanking(
+      graph,
       'Most other names',
       graph.thinkers
         .map(({ id, alt_names }) => ({ key: id, count: alt_names.length }))
@@ -328,6 +437,7 @@ function oddNumbers(graph: Graph, relations: GraphEdge[]): Figure[] {
   const centreName = thinkers.find(({ id }) => id === centre?.key)?.name;
   const names = new Map(thinkers.map((thinker) => [thinker.id, givenName(thinker)]));
   const ages = thinkers.flatMap((thinker) => ageAtDeath(thinker) ?? []);
+  const crowded = mostAliveYear(thinkers);
   const isJohn = (id: string) => names.get(id) === 'John';
   const fromCentre = centreName
     ? [
@@ -354,6 +464,9 @@ function oddNumbers(graph: Graph, relations: GraphEdge[]): Figure[] {
       'Thinkers with a single connection',
       connections.filter(({ count }) => count === 1).length,
     ),
+    ...(crowded
+      ? [figure(`Most thinkers alive at once, in ${yearLabel(crowded.year)}`, crowded.count)]
+      : []),
     figure('Nobel laureates', thinkers.filter(({ nobel }) => nobel?.won.length).length),
     ...(ages.length > 0
       ? [figure('Average age at death', (sum(ages) / ages.length).toFixed(1))]
@@ -367,96 +480,47 @@ function teachingLine(graph: Graph, relations: GraphEdge[]): string {
   return `<h3>Longest line of teachers and students</h3><p>${plural(line.length, 'thinker')}, each the student of the one before: ${line.map((id) => entityLink(graph, id)).join(' → ')}.</p>`;
 }
 
+/** Thinkers by how many more people criticized than were influenced by them. */
+function criticSurplus(relations: GraphEdge[]): Tally[] {
+  const influenced = new Map(
+    tallySide(relations, 'influenced_by', 'target').map(({ key, count }) => [key, count]),
+  );
+  return tallySide(relations, 'critiqued', 'target')
+    .map(({ key, count }) => ({ key, count: count - (influenced.get(key) ?? 0) }))
+    .filter(({ count }) => count > 0)
+    .sort((left, right) => right.count - left.count);
+}
+
+function countriesOf({ thinkers }: Graph): (id: string) => string[] {
+  const countries = new Map(thinkers.map(({ id, origin }) => [id, origin?.modern_country]));
+  return (id) => {
+    const country = countries.get(id);
+    return country ? [country] : [];
+  };
+}
+
+/** The name of the era a thinker began in, as the only item of a list. */
+function firstEraNameOf({ thinkers, eras }: Graph): (id: string) => string[] {
+  const names = new Map(eras.map(({ id, name }) => [id, name]));
+  const eraOf = new Map(thinkers.map(({ id, eras: own }) => [id, names.get(own[0]!) ?? own[0]!]));
+  return (id) => [eraOf.get(id)!];
+}
+
+function isBetweenTwo({ from, to }: PairTally): boolean {
+  return from !== to;
+}
+
 /** How many relations each thinker has, of any type and on either side. */
 function connectionTally(relations: GraphEdge[]): Tally[] {
   return tally(relations.flatMap(({ source, target }) => [source, target]));
 }
 
-/** Ranks thinkers, schools or concepts, each linked to its page. */
-function entityRanking(
-  graph: Graph,
-  question: string,
-  tallies: Tally[],
-  noun: string,
-  nouns = `${noun}s`,
-): Ranking {
-  return {
-    question,
-    entries: tallies.map(({ key, count }) => ({
-      markup: () => entityLink(graph, key),
-      value: count,
-      detail: plural(count, noun, nouns),
-    })),
-  };
-}
-
-/** Ranks things without a page, such as names and cities. */
-function textRanking(
-  question: string,
-  tallies: Tally[],
-  noun: string,
-  nouns = `${noun}s`,
-): Ranking {
-  return {
-    question,
-    entries: tallies.map(({ key, count }) => ({
-      markup: () => escapeMarkup(key),
-      value: count,
-      detail: plural(count, noun, nouns),
-    })),
-  };
-}
-
-function figureGrid(figures: Figure[]): string {
-  return `<dl class="figures">${figures
-    .map(({ label, value }) => `<div><dt>${escapeMarkup(label)}</dt><dd>${value}</dd></div>`)
-    .join('')}</dl>`;
-}
-
-function rankingList(rankings: Ranking[]): string {
-  return rankings
-    .filter(({ entries }) => entries.length > 0)
-    .map(rankingBlock)
-    .join('');
-}
-
-function rankingBlock({ question, note, entries }: Ranking): string {
-  const best = entries[0]!;
-  const winners = entries.filter(({ value }) => value === best.value);
-  const named = winners.slice(0, MAX_WINNERS_NAMED).map(({ markup }) => markup());
-  const others = winners.length - named.length;
-  const answer = [...named, ...(others > 0 ? [plural(others, 'other')] : [])].join(
-    ' <span class="joint">and</span> ',
-  );
-  const top = entries.slice(0, TOP_COUNT);
-  return `<div class="record"><h3>${escapeMarkup(question)}</h3><p class="record-answer">${answer} <span class="record-value">${best.detail}</span></p>${note ? `<p class="record-note">${escapeMarkup(note)}</p>` : ''}${
-    top.length > 1
-      ? `<details><summary>Top ${top.length}</summary><ol>${top
-          .map(
-            ({ markup, value, detail }) =>
-              // Equal values share a place, as in 1, 2, 2, 4.
-              `<li value="${top.findIndex((entry) => entry.value === value) + 1}">${markup()} <span class="record-value">${detail}</span></li>`,
-          )
-          .join('')}</ol></details>`
-      : ''
-  }</div>`;
-}
-
-function figure(label: string, value: number | string): Figure {
-  return { label, value: typeof value === 'number' ? formatCount(value) : value };
-}
-
-function shareFigure(label: string, count: number, total: number): Figure {
-  const percent = ((count / total) * 100).toFixed(1);
-  return { label, value: `${formatCount(count)} <span class="share">${percent}%</span>` };
-}
-
-function plural(count: number, noun: string, nouns = `${noun}s`): string {
-  return `${formatCount(count)} ${count === 1 ? noun : nouns}`;
-}
-
-function formatCount(count: number): string {
-  return count.toLocaleString('en');
+function median(numbers: readonly number[]): number {
+  const ordered = [...numbers].sort((left, right) => left - right);
+  const middle = Math.floor(ordered.length / 2);
+  return ordered.length % 2 === 1
+    ? ordered[middle]!
+    : (ordered[middle - 1]! + ordered[middle]!) / 2;
 }
 
 function sum(numbers: readonly number[]): number {
