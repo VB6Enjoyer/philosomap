@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A Stats page at `/stats/` (`scripts/pages/renderStats.ts`): totals, connections by type and certainty, and who or what comes first, with a top ten each, from the most students and critics to the commonest surname, the city with the most thinkers and the longest line of teachers and students. It is worked out from the data at every build and linked from the menu (`src/Controls.tsx`) and the text pages.
+- The All thinkers page has an index of its sections that stays in view and marks the one being read, and every section folds (`scripts/pages/render.ts`, `public/thinkers-index.js`, `public/pages.css`). Sections start folded, each with how many it lists; a link such as `/thinkers/#era-medieval` opens its section.
+- A progress bar shows how much of the map has loaded, and then that it is being drawn (`src/loading/`, `index.html`). It appears at once, before the app's code arrives.
 - Commit, PR-title and changelog enforcement (commitlint, Husky, GitHub Actions).
 - PR template organized by Keep a Changelog categories.
 - Code quality, comment, testing and security rules for Claude in `.claude/rules/`.
@@ -216,6 +219,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The map opens much sooner, above all on slow connections: it loads a portrait only once its thinker is in view (`src/map/portraitsInView.ts`), instead of all 5,210 at the start. Until a portrait arrives its thinker is a plain disc.
+- Dragging and zooming are smoother when zoomed in (`src/map/MapCanvas.tsx`, `src/map/nodeLabels.ts`): each frame works out only what changed and the names on screen.
+- The map's data is a quarter smaller to download (`public/graph.json`, `src/data/compile.ts`): who made each portrait and under what terms now comes with the drawer's text, in `public/details.json`.
 - Arranging the network map takes about a third of the time when building the site, and thinkers sit in new places on it (`src/data/layout.ts`).
 - Markus Persson appears with the name he is known by, Notch, and can be found by it (`data/thinkers/markus-persson.yaml`).
 - Bell Hooks's name is capitalized (`data/thinkers/bell-hooks.yaml`). The small letters she chose for it are kept as an alternative name.
@@ -224,6 +230,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The country of birth of seven thinkers: H. H. Wilson and Abul Kalam Azad had India instead of the United Kingdom and Saudi Arabia, and Virgil, Aung San Suu Kyi, Grigorii Maksimov, Camille Pissarro and Ho Kai had a former or differently written name instead of today's country (`data/thinkers/`).
 - Six citations of ancient works that pointed to the wrong passage or claimed too much, in the entries of Charmadas, Aristo of Chios, Chrysippus, Antipater of Tarsus, Diogenes of Babylon and Eudemus (`data/thinkers/`). `docs/NEEDS-SOURCES.md` now says which ancient works were opened to check citations and which were not.
 - Page numbers in some sources no longer show in square brackets: "pdf pp. [12, 14]" now reads "pdf pp. 12, 14" (`data/thinkers/`).
 - Juan Bautista Alberdi's portrait shows his face; the round frame used to cut it off (`data/thinkers/alberdi.yaml`).

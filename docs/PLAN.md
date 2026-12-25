@@ -132,7 +132,7 @@ relations:
    entered twice under two IDs, no duplicated symmetric edges, death after birth, and a warning when a student was born long before
    their teacher.
 3. **Compile** everything into `public/graph.json`, what the map needs to draw, and
-   `public/details.json`, the drawer's text, which the app loads once the map is up.
+   `public/details.json`, the drawer's text and portrait credits, which the app loads once the map is up.
 
 The same validation runs in CI, so a broken data PR cannot merge.
 
@@ -249,8 +249,10 @@ Done:
 - Mobile layout: the drawer becomes a bottom sheet (built in phase 3).
 - Era colours chosen to stay distinct and readable under white initials, checked by a test.
 - Faster first load: zod stays out of the browser bundle, `graph.json` downloads alongside the code,
-  and the drawer's text moved to `details.json`, loaded once the map is up.
-- Text pages for every thinker and school, an index and an About page, readable without the map.
+  the drawer's text moved to `details.json`, loaded once the map is up, and portraits load as their
+  thinkers come into view, behind a progress bar for the map's data.
+- Text pages for every thinker and school, an index, a Stats page and an About page, readable without
+  the map.
 - Link-preview images for every page, drawn at build time.
 - **Concept nodes:** ideas such as natural law or spontaneous order, drawn as squares among the
   thinkers who originated, developed or criticized them, behind a Concepts toggle; each link is

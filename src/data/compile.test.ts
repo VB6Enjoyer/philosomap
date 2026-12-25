@@ -126,6 +126,31 @@ describe('compileGraph', () => {
   });
 });
 
+describe('portraits', () => {
+  const image = {
+    file: 'plato.jpg',
+    source: 'https://commons.wikimedia.org/wiki/File:Plato.jpg',
+    license: 'public-domain',
+    credit: 'Silanion',
+  } as const;
+  const dataset = makeDataset({ thinkers: [makeThinker('plato', { image, wikidata: 'Q859' })] });
+
+  it('gives the map only the file, and leaves out the Wikidata ID it does not use', () => {
+    const [plato] = compileGraph(dataset).thinkers;
+
+    expect(plato?.image).toEqual({ file: 'plato.jpg' });
+    expect(plato).not.toHaveProperty('wikidata');
+  });
+
+  it('keeps who made it and under what terms with the text the drawer shows', () => {
+    expect(compileDetails(dataset).thinkers.plato?.portrait).toEqual({
+      source: image.source,
+      license: image.license,
+      credit: image.credit,
+    });
+  });
+});
+
 describe('compileDetails', () => {
   it("collects each thinker's summary, key ideas and works by ID", () => {
     const keyIdeas = [{ title: 'Forms', text: 'Things copy unchanging Forms.' }];

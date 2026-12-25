@@ -130,6 +130,7 @@ export function Controls(props: ControlsProps) {
   const siteLinks = (
     <>
       <a href="/thinkers/">All thinkers</a>
+      <a href="/stats/">Stats</a>
       <a href="/about/">About</a>
       <button
         type="button"

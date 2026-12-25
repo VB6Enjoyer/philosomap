@@ -1,0 +1,86 @@
+import { describe, expect, it } from 'vitest';
+import { compileDetails, compileGraph } from '../../src/data/compile.ts';
+import type { Dataset } from '../../src/data/schema.ts';
+import { makeDataset, makeRelation, makeThinker } from '../../src/data/testing/factories.ts';
+import { renderStatsPage } from './renderStats.ts';
+
+const pageOf = (dataset: Dataset) =>
+  renderStatsPage({
+    graph: compileGraph(dataset),
+    details: compileDetails(dataset),
+    origin: 'https://example.org',
+  });
+
+const page = pageOf(
+  makeDataset({
+    thinkers: [
+      makeThinker('socrates', { name: 'Socrates' }),
+      makeThinker('plato', {
+        name: 'Plato',
+        relations: [
+          makeRelation('studied_under', 'socrates'),
+          makeRelation('critiqued', 'socrates'),
+        ],
+      }),
+      makeThinker('xenophon', {
+        name: 'Xenophon <the Athenian>',
+        relations: [makeRelation('studied_under', 'socrates')],
+      }),
+    ],
+  }),
+);
+
+/** The block that answers one question. */
+function record(html: string, question: string): string {
+  const block = html
+    .split('<div class="record">')
+    .find((part) => part.includes(`<h3>${question}<`));
+  if (!block) throw new Error(`No record "${question}"`);
+  return block;
+}
+
+describe('renderStatsPage', () => {
+  it('counts what the map holds', () => {
+    expect(page).toContain('<dt>Thinkers</dt><dd>3</dd>');
+    expect(page).toContain('<dt>Connections</dt><dd>3</dd>');
+  });
+
+  it('gives each type of connection its number and share', () => {
+    expect(page).toContain('<dt>Teaching</dt><dd>2 <span class="share">66.7%</span></dd>');
+  });
+
+  it('answers a question with a link to the winner and the number', () => {
+    expect(record(page, 'Taught the most people')).toContain(
+      '<p class="record-answer"><a href="/thinkers/socrates/">Socrates</a> <span class="record-value">2 students</span></p>',
+    );
+  });
+
+  it('names those who tie, and gives them the same place in the ranking', () => {
+    const teachers = record(page, 'Most teachers');
+
+    expect(teachers).toMatch(/Plato<\/a> <span class="joint">and<\/span> <a/);
+    expect(teachers.match(/<li value="1">/g)).toHaveLength(2);
+  });
+
+  it('counts joint winners beyond the third instead of naming them all', () => {
+    const students = ['a', 'b', 'c', 'd', 'e'].map((id) =>
+      makeThinker(id, { relations: [makeRelation('studied_under', 'socrates')] }),
+    );
+    const crowded = pageOf(makeDataset({ thinkers: [makeThinker('socrates'), ...students] }));
+
+    expect(record(crowded, 'Most teachers')).toContain('2 others');
+  });
+
+  it('escapes names', () => {
+    expect(page).toContain('Xenophon &lt;the Athenian&gt;');
+    expect(page).not.toContain('<the Athenian>');
+  });
+
+  it('leaves out questions nothing in the data answers', () => {
+    expect(page).not.toContain('Most debates');
+  });
+
+  it('can be written for an empty map', () => {
+    expect(pageOf(makeDataset())).toContain('<dt>Thinkers</dt><dd>0</dd>');
+  });
+});

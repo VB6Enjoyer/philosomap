@@ -44,17 +44,21 @@ export function chooseNodeLabels(
   { minRadius, viewport, obstacles = [], kept = new Set() }: NodeLabelOptions,
 ): Set<string> {
   const keptNodes = nodes.filter((node) => kept.has(node.id));
+  // Only what is on screen is sorted and compared: zoomed in, that is a few of
+  // thousands of nodes, and this runs on every frame.
   const candidates = nodes
     .filter((node) => node.radius >= minRadius && !kept.has(node.id))
+    .map((node) => ({ id: node.id, node, box: labelBox(node) }))
+    .filter(({ box }) => isOnScreen(box, viewport))
     .sort(
-      (left, right) =>
+      ({ node: left }, { node: right }) =>
         left.tier - right.tier || right.radius - left.radius || left.id.localeCompare(right.id),
-    )
-    .map((node) => ({ id: node.id, box: labelBox(node) }))
-    .filter(({ box }) => isOnScreen(box, viewport));
+    );
+  const reach = boundsOf(candidates.map(({ box }) => box));
+  const discs = nodes.map(discBox).filter((disc) => touches(disc, reach, LABEL_GAP));
   const placed = placeLabels(candidates, {
     gap: LABEL_GAP,
-    obstacles: [...obstacles, ...nodes.map(discBox), ...keptNodes.map(labelBox)],
+    obstacles: [...obstacles, ...discs, ...keptNodes.map(labelBox)],
   });
   for (const node of keptNodes) placed.add(node.id);
   return placed;
@@ -79,6 +83,28 @@ export function labelBox(node: Pick<LabelledNode, 'label' | 'x' | 'y' | 'radius'
     right: left + textWidth(node.label, NODE_LABEL_FONT),
     bottom: node.y + LABEL_HEIGHT / 2,
   };
+}
+
+/** The smallest box holding all of `boxes`; an empty one that nothing touches when there are none. */
+function boundsOf(boxes: readonly Box[]): Box {
+  const bounds = { left: Infinity, top: Infinity, right: -Infinity, bottom: -Infinity };
+  for (const box of boxes) {
+    bounds.left = Math.min(bounds.left, box.left);
+    bounds.top = Math.min(bounds.top, box.top);
+    bounds.right = Math.max(bounds.right, box.right);
+    bounds.bottom = Math.max(bounds.bottom, box.bottom);
+  }
+  return bounds;
+}
+
+/** Whether two boxes are at most `gap` pixels apart. */
+function touches(first: Box, second: Box, gap: number): boolean {
+  return (
+    first.left <= second.right + gap &&
+    first.right >= second.left - gap &&
+    first.top <= second.bottom + gap &&
+    first.bottom >= second.top - gap
+  );
 }
 
 function isOnScreen(box: Box, viewport: { width: number; height: number }): boolean {

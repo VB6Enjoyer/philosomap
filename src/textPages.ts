@@ -2,6 +2,7 @@
 import type { Selection } from './route.ts';
 
 export const INDEX_PAGE_PATH = '/thinkers/';
+export const STATS_PAGE_PATH = '/stats/';
 export const ABOUT_PAGE_PATH = '/about/';
 
 export function thinkerPagePath(id: string): string {

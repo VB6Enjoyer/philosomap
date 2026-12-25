@@ -9,9 +9,11 @@ import {
   type Details,
   type Graph,
   type GraphEdge,
+  type PortraitSource,
   type Relation,
   type RelationText,
   type SchoolText,
+  type Thinker,
   type ThinkerText,
 } from './schema.ts';
 
@@ -40,8 +42,10 @@ export function compileGraph(dataset: Dataset): Graph {
         summary: _summary,
         key_ideas: _keyIdeas,
         works: _works,
+        wikidata: _wikidata,
+        image,
         ...thinker
-      }) => thinker,
+      }) => ({ ...thinker, ...(image && { image: { file: image.file } }) }),
     ),
   );
   const sortedEdges = sortById(edges);
@@ -71,8 +75,8 @@ export function compileGraph(dataset: Dataset): Graph {
  */
 export function compileDetails(dataset: Dataset): Details {
   const thinkers: Record<string, ThinkerText> = {};
-  for (const { id, summary, key_ideas, works } of sortById(publishedThinkers(dataset))) {
-    thinkers[id] = { summary, key_ideas, works };
+  for (const { id, summary, key_ideas, works, image } of sortById(publishedThinkers(dataset))) {
+    thinkers[id] = { summary, key_ideas, works, ...(image && { portrait: portraitSource(image) }) };
   }
   const schools: Record<string, SchoolText> = {};
   for (const { id, summary } of sortById(dataset.schools)) schools[id] = { summary };
@@ -87,6 +91,14 @@ export function compileDetails(dataset: Dataset): Details {
     conceptLinks[id] = { note, sources };
   }
   return { thinkers, schools, edges, concepts, conceptLinks };
+}
+
+function portraitSource({
+  source,
+  license,
+  credit,
+}: NonNullable<Thinker['image']>): PortraitSource {
+  return { source, license, credit };
 }
 
 /** Thinkers laid out by their relations, then each concept among its thinkers. */

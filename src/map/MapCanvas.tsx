@@ -34,6 +34,7 @@ import {
   TIMELINE_NODE_SCALE,
 } from './theme.ts';
 import { placeLabels, type Box } from './labelPlacement.ts';
+import { portraitsInView, type DrawnNode } from './portraitsInView.ts';
 import { textWidth } from './textWidth.ts';
 import {
   centuryTicks,
@@ -80,6 +81,8 @@ interface MapCanvasProps {
   places: readonly Place[] | null;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
+  /** Told when the map is first on screen. */
+  onDrawn: () => void;
 }
 
 /** Rounding of a concept square's corners, as a share of its half-width. */
@@ -135,6 +138,8 @@ interface MapNodeState {
    * thinkers are lit up, only they compete for room.
    */
   hasLabelRoom: boolean;
+  /** It has been in view, so its portrait is loaded and drawn; until then it is a plain disc. */
+  hasPortrait: boolean;
 }
 interface MapEdgeState {
   /** An end is left out at the current zoom. */
@@ -170,6 +175,8 @@ const CAMERA_ANIMATION_MS = 500;
 /** Network nodes drawn smaller than this, in pixels, have no label until hovered. */
 const NETWORK_LABEL_SIZE_THRESHOLD = 10;
 const LAYOUT_ANIMATION_MS = 700;
+/** How long the map must stay still before it loads portraits, so none are fetched for places flown past. */
+const PORTRAIT_DELAY_MS = 150;
 /** Least distance between century gridlines, so their year labels never touch. */
 const MIN_TICK_SPACING = 64;
 /** Lane labels as styled by `.timeline-lane`: 0.8rem italic serif, ending 1.5rem left of the lane. */
@@ -210,6 +217,7 @@ export function MapCanvas({
   land,
   places,
   onHiddenByZoomChange,
+  onDrawn,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   // Paired with the graph it draws: when the graph changes, the old renderer is
@@ -220,11 +228,15 @@ export function MapCanvas({
   const hoveredRef = useRef<string | null>(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const onDrawnRef = useRef(onDrawn);
+  onDrawnRef.current = onDrawn;
   // Sigma's event handlers are bound once, so they read the latest props through refs.
   const highlightRef = useRef(() => {});
   // Which thinkers and labels to draw depends on the camera, so it is redone after every render.
   const updateDetailRef = useRef(() => {});
+  const measureLayoutRatioRef = useRef(() => {});
   const hiddenCountRef = useRef<number | null>(null);
+  const zoomCutRef = useRef<ZoomCut | null>(null);
   const drawn = useMemo(() => drawnOf(visible, concepts), [visible, concepts]);
   const drawsRows = timeline !== null || lineage;
   // Rows and the geography layout open at a scale with room for every label,
@@ -236,21 +248,31 @@ export function MapCanvas({
   // with fewer, smaller nodes.
   /** The camera ratio at which the network is drawn at the scale its layout is made for. */
   const layoutRatioRef = useRef(1);
+  // Only measured after a render: while a change waits to be processed, sigma's
+  // own measure of the map is out of date.
+  measureLayoutRatioRef.current = () => {
+    if (!sigma || keepsNodeSize) return;
+    const layoutRatio = ratioAtScale(sigma, layoutScale);
+    if (Math.abs(layoutRatio / layoutRatioRef.current - 1) <= LAYOUT_RATIO_TOLERANCE) return;
+    layoutRatioRef.current = layoutRatio;
+    // Node sizes depend on it, so draw again with the new value.
+    sigma.scheduleRefresh();
+  };
   updateDetailRef.current = () => {
     if (!sigma) return;
-    if (!keepsNodeSize) {
-      const layoutRatio = ratioAtScale(sigma, layoutScale);
-      if (Math.abs(layoutRatio / layoutRatioRef.current - 1) > LAYOUT_RATIO_TOLERANCE) {
-        layoutRatioRef.current = layoutRatio;
-        // Node sizes depend on it, so draw again with the new value.
-        sigma.scheduleRefresh();
-      }
-    }
     const cameraRatio = sigma.getCamera().ratio;
-    const hiddenCount = updateDetail(sigma, graph, drawn, {
-      relativeZoom: keepsNodeSize ? cameraRatio : cameraRatio / layoutRatioRef.current,
-      thinkerCount: visible.thinkers.size,
-      drawsRows,
+    const relativeZoom = keepsNodeSize ? cameraRatio : cameraRatio / layoutRatioRef.current;
+    const maxTier = drawsRows
+      ? Number.POSITIVE_INFINITY
+      : maxTierShown(relativeZoom, visible.thinkers.size);
+    const previousCut = zoomCutRef.current;
+    const zoomCut =
+      previousCut?.sigma === sigma && previousCut.maxTier === maxTier
+        ? previousCut
+        : cutByZoom(sigma, graph, maxTier);
+    zoomCutRef.current = zoomCut;
+    const hiddenCount = updateLabels(sigma, graph, drawn, {
+      zoomHidden: zoomCut.hidden,
       keepsNodeSize,
       litCentre: highlightCentre(hoveredRef.current, path, selectedId),
       panels: obstacleRects(obstacleRefs),
@@ -288,6 +310,8 @@ export function MapCanvas({
     const container = containerRef.current;
     if (!container) return;
     const instance = createSigma(graph, container);
+    // Measured now rather than on the first render, which would then have to process the whole graph again.
+    layoutRatioRef.current = ratioAtScale(instance, layoutScale);
     instance.on('enterNode', ({ node }) => {
       hoveredRef.current = node;
       highlightRef.current();
@@ -298,13 +322,22 @@ export function MapCanvas({
     });
     instance.on('clickNode', ({ node }) => onSelectRef.current(node));
     instance.on('clickStage', () => onSelectRef.current(null));
-    instance.on('afterRender', () => updateDetailRef.current());
+    // Sigma draws once while it is created, before it knows what to hide; the next render is the map's first.
+    instance.once('afterRender', () => onDrawnRef.current());
+    let portraitTimer: number | undefined;
+    instance.on('afterRender', () => {
+      measureLayoutRatioRef.current();
+      updateDetailRef.current();
+      window.clearTimeout(portraitTimer);
+      portraitTimer = window.setTimeout(() => loadPortraits(instance, graph), PORTRAIT_DELAY_MS);
+    });
     setRenderer({ graph, sigma: instance });
     return () => {
+      window.clearTimeout(portraitTimer);
       instance.kill();
       setRenderer(null);
     };
-  }, [graph]);
+  }, [graph, layoutScale]);
 
   useEffect(() => {
     if (!sigma) return;
@@ -406,7 +439,7 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
       nodes: [
         DEFAULT_STYLES.nodes,
         {
-          image: { attribute: 'image' },
+          image: (attributes, state) => (state.hasPortrait ? attributes.image : ''),
           shape: { attribute: 'shape' },
           labelColor: LABEL_COLOR,
           labelFont: NODE_LABEL_FONT_FAMILY,
@@ -447,12 +480,31 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
   });
 }
 
-interface DetailOptions {
-  /** The zoom compared to the scale the layout is made for: 1 there, smaller when closer. */
-  relativeZoom: number;
-  /** How many thinkers are drawn: how crowded the map is, concepts aside. */
-  thinkerCount: number;
-  drawsRows: boolean;
+/** The tiers left out at a zoom, kept until the zoom changes them: thousands of nodes and edges depend on it. */
+interface ZoomCut {
+  sigma: MapSigma;
+  maxTier: number;
+  /** Nodes whose tier is above `maxTier`. */
+  hidden: ReadonlySet<string>;
+}
+
+/** Leaves out thinkers above `maxTier`, and their relations. */
+function cutByZoom(sigma: MapSigma, graph: MapGraph, maxTier: number): ZoomCut {
+  const hidden = hiddenByZoom(
+    graph.mapNodes((id, attributes) => ({ id, tier: attributes.tier })),
+    maxTier,
+  );
+  syncNodeState(sigma, graph, 'isZoomHidden', (id) => hidden.has(id));
+  syncEdgeState(sigma, graph, 'isZoomHidden', (id) => {
+    const [source, target] = graph.extremities(id);
+    return hidden.has(source) || hidden.has(target);
+  });
+  return { sigma, maxTier, hidden };
+}
+
+interface LabelOptions {
+  /** Nodes left out at the current zoom. */
+  zoomHidden: ReadonlySet<string>;
   keepsNodeSize: boolean;
   /** The hovered or selected node whose neighbourhood is lit, if any. */
   litCentre: string | null;
@@ -461,51 +513,26 @@ interface DetailOptions {
 }
 
 /**
- * Leaves out minor thinkers when the map is zoomed out, and picks the labels
- * that fit without overlapping. Row layouts (timeline, lineage) show every
- * tier. Where nodes keep their size, small ones may have labels too. While
- * thinkers are lit up, only their labels are drawn, and the one lit around
- * keeps its name. No other name is drawn under a panel.
+ * Picks the labels that fit without overlapping. Where nodes keep their size,
+ * small ones may have labels too. While thinkers are lit up, only their labels
+ * are drawn, and the one lit around keeps its name. No other name is drawn
+ * under a panel.
  *
  * @returns How many visible thinkers the zoom leaves out.
  */
-function updateDetail(
+function updateLabels(
   sigma: MapSigma,
   graph: MapGraph,
   drawn: Drawn,
-  { relativeZoom, thinkerCount, drawsRows, keepsNodeSize, litCentre, panels }: DetailOptions,
+  { zoomHidden, keepsNodeSize, litCentre, panels }: LabelOptions,
 ): number {
-  const maxTier = drawsRows ? Number.POSITIVE_INFINITY : maxTierShown(relativeZoom, thinkerCount);
-  const zoomHidden = hiddenByZoom(
-    graph.mapNodes((id, attributes) => ({ id, tier: attributes.tier })),
-    maxTier,
-  );
-  syncNodeState(sigma, graph.nodes(), 'isZoomHidden', zoomHidden);
-  syncEdgeState(
-    sigma,
-    graph.edges(),
-    graph.filterEdges(
-      (_edge, _attributes, source, target) => zoomHidden.has(source) || zoomHidden.has(target),
-    ),
-  );
-
   const onScreen: LabelledNode[] = [];
   const lit: LabelledNode[] = [];
   graph.forEachNode((id, attributes) => {
     if (!drawn.nodes.has(id)) return;
     const isLit = sigma.getNodeState(id).isHighlighted;
     if (zoomHidden.has(id) && !isLit) return;
-    const data = sigma.getNodeDisplayData(id);
-    if (!data) return;
-    const { x, y } = sigma.framedGraphToViewport(data);
-    const node = {
-      id,
-      label: attributes.label,
-      tier: attributes.tier,
-      x,
-      y,
-      radius: sigma.scaleSize(data.size),
-    };
+    const node = { label: attributes.label, ...drawnNode(sigma, id, attributes) };
     if (!zoomHidden.has(id)) onScreen.push(node);
     if (isLit) lit.push(node);
   });
@@ -526,7 +553,7 @@ function updateDetail(
           viewport,
           obstacles,
         });
-  syncNodeState(sigma, graph.nodes(), 'hasLabelRoom', labelled);
+  syncNodeState(sigma, graph, 'hasLabelRoom', (id) => labelled.has(id));
 
   let hiddenCount = 0;
   for (const id of drawn.nodes) if (zoomHidden.has(id)) hiddenCount++;
@@ -546,38 +573,64 @@ function panelBoxes(container: DOMRect, panels: readonly (DOMRect | null)[]): Bo
 }
 
 /**
- * Sets a boolean node state to whether each node is in `on`, touching only nodes
- * whose state changes: every change makes sigma render again, which runs this again.
+ * Where a node is on screen. Read from the graph rather than from sigma's display
+ * data, which it copies whole for each node asked about: too slow for every node
+ * on every frame.
+ */
+function drawnNode(sigma: MapSigma, id: string, attributes: MapNodeAttributes): DrawnNode {
+  const { x, y } = sigma.graphToViewport(attributes);
+  return { id, tier: attributes.tier, x, y, radius: sigma.scaleSize(attributes.size) };
+}
+
+/** Loads the portraits of the nodes in view; those loaded before stay. */
+function loadPortraits(sigma: MapSigma, graph: MapGraph): void {
+  const drawn: DrawnNode[] = [];
+  graph.forEachNode((id, attributes) => {
+    const state = sigma.getNodeState(id);
+    if (state.hasPortrait || state.isHidden) return;
+    if (state.isZoomHidden && !state.isHighlighted) return;
+    drawn.push(drawnNode(sigma, id, attributes));
+  });
+  const inView = portraitsInView(drawn, sigma.getDimensions());
+  if (inView.length > 0) sigma.setNodesState(inView, { hasPortrait: true });
+}
+
+/**
+ * Sets a boolean node state on exactly the nodes `isOn` picks, touching only
+ * those whose state changes: sigma works out every touched node's look anew, and
+ * each change makes it render again.
  */
 function syncNodeState(
   sigma: MapSigma,
-  nodes: readonly string[],
-  key: keyof MapNodeState,
-  on: ReadonlySet<string>,
+  graph: MapGraph,
+  key: 'isHidden' | 'isHighlighted' | 'isZoomHidden' | 'hasLabelRoom',
+  isOn: (id: string) => boolean,
 ): void {
-  const turnOn: string[] = [];
-  const turnOff: string[] = [];
-  for (const id of nodes) {
-    const wanted = on.has(id);
-    if (Boolean(sigma.getNodeState(id)[key]) === wanted) continue;
-    (wanted ? turnOn : turnOff).push(id);
-  }
+  const changed = graph.filterNodes((id) => Boolean(sigma.getNodeState(id)[key]) !== isOn(id));
+  const [turnOn, turnOff] = partition(changed, isOn);
   if (turnOn.length > 0) sigma.setNodesState(turnOn, { [key]: true });
   if (turnOff.length > 0) sigma.setNodesState(turnOff, { [key]: false });
 }
 
-/** syncNodeState for the one edge state the map sets. */
-function syncEdgeState(sigma: MapSigma, edges: readonly string[], hidden: readonly string[]): void {
-  const on = new Set(hidden);
-  const turnOn: string[] = [];
-  const turnOff: string[] = [];
-  for (const id of edges) {
-    const wanted = on.has(id);
-    if (Boolean(sigma.getEdgeState(id).isZoomHidden) === wanted) continue;
-    (wanted ? turnOn : turnOff).push(id);
-  }
-  if (turnOn.length > 0) sigma.setEdgesState(turnOn, { isZoomHidden: true });
-  if (turnOff.length > 0) sigma.setEdgesState(turnOff, { isZoomHidden: false });
+/** syncNodeState for edges. */
+function syncEdgeState(
+  sigma: MapSigma,
+  graph: MapGraph,
+  key: 'isHidden' | 'isHighlighted' | 'isZoomHidden',
+  isOn: (id: string) => boolean,
+): void {
+  const changed = graph.filterEdges((id) => Boolean(sigma.getEdgeState(id)[key]) !== isOn(id));
+  const [turnOn, turnOff] = partition(changed, isOn);
+  if (turnOn.length > 0) sigma.setEdgesState(turnOn, { [key]: true });
+  if (turnOff.length > 0) sigma.setEdgesState(turnOff, { [key]: false });
+}
+
+/** The IDs `isOn` picks, then the rest. */
+function partition(ids: readonly string[], isOn: (id: string) => boolean): [string[], string[]] {
+  const on: string[] = [];
+  const off: string[] = [];
+  for (const id of ids) (isOn(id) ? on : off).push(id);
+  return [on, off];
 }
 
 /** What the map draws: the visible thinkers and relations, and any concepts shown among them. */
@@ -603,16 +656,8 @@ function drawnOf(visible: Visible, concepts: ConceptOverlay | null): Drawn {
 
 function hideAllBut(sigma: MapSigma, graph: MapGraph, drawn: Drawn): void {
   const visibleEdges = new Set(drawn.edges.map((edge) => edge.id));
-  sigma.setNodesState(graph.nodes(), { isHidden: false });
-  sigma.setEdgesState(graph.edges(), { isHidden: false });
-  sigma.setNodesState(
-    graph.filterNodes((id) => !drawn.nodes.has(id)),
-    { isHidden: true },
-  );
-  sigma.setEdgesState(
-    graph.filterEdges((id) => !visibleEdges.has(id)),
-    { isHidden: true },
-  );
+  syncNodeState(sigma, graph, 'isHidden', (id) => !drawn.nodes.has(id));
+  syncEdgeState(sigma, graph, 'isHidden', (id) => !visibleEdges.has(id));
 }
 
 /**
@@ -649,16 +694,8 @@ function highlight(
     }
   }
 
-  sigma.setNodesState(graph.nodes(), { isHighlighted: false });
-  sigma.setEdgesState(graph.edges(), { isHighlighted: false });
-  sigma.setNodesState(
-    [...litNodes].filter((id) => graph.hasNode(id)),
-    { isHighlighted: true },
-  );
-  sigma.setEdgesState(
-    [...litEdges].filter((id) => graph.hasEdge(id)),
-    { isHighlighted: true },
-  );
+  syncNodeState(sigma, graph, 'isHighlighted', (id) => litNodes.has(id));
+  syncEdgeState(sigma, graph, 'isHighlighted', (id) => litEdges.has(id));
 }
 
 /**

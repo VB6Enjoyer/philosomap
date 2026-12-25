@@ -40,6 +40,72 @@ a:focus-visible {
   font-family: var(--serif);
 }
 
+/* Covers the panels too: they do not answer until the map is drawn. */
+.loading {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  background: var(--background);
+  font-family: var(--serif);
+}
+
+.loading p {
+  margin: 0;
+  /* Digits of one width, so the text does not shift as the figure grows. */
+  font-variant-numeric: tabular-nums;
+}
+
+.loading-bar {
+  position: relative;
+  width: min(18rem, 70vw);
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--panel-border);
+}
+
+/* The share loaded, stretched by its inline scale. */
+.loading-bar > div {
+  height: 100%;
+  background: var(--link);
+  transform-origin: left;
+  transition: transform 0.2s ease-out;
+}
+
+/*
+ * A glint that keeps moving while the page is busy drawing the map: browsers
+ * run transform animations apart from the page's code.
+ */
+.loading-bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  animation: loading-glint 1.4s ease-in-out infinite;
+}
+
+@keyframes loading-glint {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-bar::after {
+    animation: none;
+    opacity: 0;
+  }
+}
+
 .map-unavailable {
   max-width: 40rem;
   line-height: 1.5;
