@@ -229,6 +229,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The country of birth of seven thinkers: H. H. Wilson and Abul Kalam Azad had India instead of the United Kingdom and Saudi Arabia, and Virgil, Aung San Suu Kyi, Grigorii Maksimov, Camille Pissarro and Ho Kai had a former or differently written name instead of today's country (`data/thinkers/`).
 - Six citations of ancient works that pointed to the wrong passage or claimed too much, in the entries of Charmadas, Aristo of Chios, Chrysippus, Antipater of Tarsus, Diogenes of Babylon and Eudemus (`data/thinkers/`). `docs/NEEDS-SOURCES.md` now says which ancient works were opened to check citations and which were not.
 - Page numbers in some sources no longer show in square brackets: "pdf pp. [12, 14]" now reads "pdf pp. 12, 14" (`data/thinkers/`).
 - Juan Bautista Alberdi's portrait shows his face; the round frame used to cut it off (`data/thinkers/alberdi.yaml`).
