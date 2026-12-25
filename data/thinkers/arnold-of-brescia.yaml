@@ -1,0 +1,31 @@
+id: arnold-of-brescia
+name: Arnold of Brescia
+kind: religious-leader
+tier: 4
+born: { year: 1100, circa: true }
+died: { year: 1155 }
+origin: { place: Brescia, modern_country: Italy, coordinates: { lat: 45.54, lon: 10.21 } }
+eras: [medieval]
+fields: [politics, philosophy-of-religion]
+wikidata: Q456806
+summary: >-
+  Canon and hearer of Abelard who preached against the wealth of the Church and led the commune of
+  Rome, which drove the pope out. He was hanged and burned, and his ashes were thrown into the
+  Tiber lest the people keep them.
+key_ideas:
+  - title: No clergy with estates
+    text: 'Whoever holds land as a priest cannot be saved, and power belongs to the lay ruler and the people.'
+works:
+  - { title: Commune of Rome }
+image:
+  file: arnold-of-brescia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_busti_del_Pincio_-_Arnaldo_da_Brescia_1000464.JPG
+  license: cc-by-sa-3.0
+  credit: Lalupa
+relations:
+  - type: studied_under
+    target: abelard
+    confidence: scholarly
+    note: 'Is said to have studied with him, and stood beside him at Sens in 1141.'
+    sources:
+      - 'Wikipedia, Arnold of Brescia'

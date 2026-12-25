@@ -1,0 +1,46 @@
+id: theodore-metochites
+name: Theodore Metochites
+native_name: Θεόδωρος Μετοχίτης
+kind: philosopher
+tier: 4
+born: { year: 1270 }
+died: { year: 1332 }
+origin: { place: Constantinople, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [medieval]
+fields: [natural-philosophy, epistemology, politics]
+wikidata: Q221657
+summary: >-
+  Chief minister of the empire who wrote by night, rebuilt the Chora monastery with its mosaics,
+  and lost everything when his emperor fell. His essays doubt Aristotle's physics and mourn a
+  state in decline.
+key_ideas:
+  - title: Sceptics have a point
+    text: 'Outside mathematics and faith, the arguments on both sides of a question are mostly as strong.'
+works:
+  - { title: Miscellanea }
+  - { title: Elements of Astronomy }
+image:
+  file: theodore-metochites.jpg
+  source: https://commons.wikimedia.org/wiki/File:Theodore_Metochites_in_the_Dedication_Mosaic_at_Chora_Church.jpg
+  license: cc-by-sa-3.0
+  credit: José Luiz
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Paraphrased the works on nature, and yet doubts in the Miscellanea that Aristotle deserves his fame.'
+    sources:
+      - 'Wikipedia, Theodore Metochites'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: "Wrote an introduction to Ptolemy's Almagest, which had been neglected."
+    sources:
+      - 'Wikipedia, Theodore Metochites'
+  - type: influenced_by
+    target: plutarch
+    confidence: scholarly
+    note: 'Admired Plutarch and took his essays as a model for his own.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'

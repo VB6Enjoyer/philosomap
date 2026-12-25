@@ -1,0 +1,54 @@
+id: fibonacci
+name: Fibonacci
+alt_names: [Leonardo of Pisa]
+kind: mathematician
+tier: 3
+born: { year: 1170, circa: true }
+died: { year: 1245, circa: true }
+origin: { place: Pisa, modern_country: Italy, coordinates: { lat: 43.72, lon: 10.4 } }
+eras: [medieval]
+fields: [mathematics]
+wikidata: Q8763
+summary: >-
+  Merchant's son who learned to reckon in Algeria and showed Europe how to use Indian numerals for
+  trade, interest and exchange. His riddle about breeding rabbits gave his name to a series of
+  numbers.
+key_ideas:
+  - title: Nine figures and a zero
+    text: With these signs of the Indians any number can be written.
+works:
+  - { title: Book of Calculation, date: { year: 1202 } }
+  - { title: Book of Squares, date: { year: 1225 } }
+image:
+  file: fibonacci.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fibonacci5.jpg
+  license: public-domain
+  credit: Unknown engraver
+relations:
+  - type: collaborated
+    target: michael-scot
+    confidence: documented
+    note: 'Sent him the revised Book of Calculation in 1228.'
+    sources:
+      - 'Wikipedia, Michael Scot'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: collaborated
+    target: frederick-ii
+    confidence: documented
+    note: 'Solved before him the problems that the court had set.'
+    sources:
+      - 'Wikipedia, Fibonacci'
+      - 'Wikipedia, Frederick II, Holy Roman Emperor'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: al-khwarizmi
+    confidence: documented
+    note: 'Draws on his algebra and quotes its examples.'
+    sources:
+      - 'Wikipedia, Al-Khwarizmi'
+  - type: influenced_by
+    target: abraham-bar-hiyya
+    confidence: documented
+    note: 'Used the Latin version of his geometry for his own.'
+    sources:
+      - 'Wikipedia, Abraham bar Hiyya'

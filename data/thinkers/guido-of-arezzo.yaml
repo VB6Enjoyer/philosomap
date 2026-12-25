@@ -1,0 +1,29 @@
+id: guido-of-arezzo
+name: Guido of Arezzo
+kind: musician
+tier: 3
+born: { year: 991, circa: true }
+died: { year: 1050, circa: true }
+eras: [medieval]
+fields: [music]
+wikidata: Q192238
+summary: >-
+  Monk who, tired of singers who spent ten years learning chants by ear, set the notes on coloured
+  lines and named them with syllables from a hymn. All Western notation comes from this.
+key_ideas:
+  - title: Lines for the eye
+    text: 'With notes on lines and six syllables, ut re mi fa sol la, a boy can sing what he has never heard.'
+works:
+  - { title: Micrologus, date: { year: 1026 } }
+image:
+  file: guido-of-arezzo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Guido_van_Arezzo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: boethius
+    confidence: scholarly
+    note: 'Knew Boethius on music, and thought him of use to philosophers rather than singers.'
+    sources:
+      - 'Wikipedia, Guido of Arezzo'

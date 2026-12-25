@@ -1,0 +1,42 @@
+id: henry-suso
+name: Henry Suso
+alt_names: [Heinrich Seuse]
+kind: theologian
+tier: 4
+born: { year: 1295, circa: true }
+died: { year: 1366 }
+eras: [medieval]
+schools: [christian-mysticism]
+fields: [philosophy-of-religion]
+wikidata: Q303435
+summary: >-
+  Dominican who had listened to Eckhart and defended him after his condemnation. He tortured his
+  own body for years, and then stopped, and wrote of Wisdom as a lady to be wooed.
+key_ideas:
+  - title: The servant and Wisdom
+    text: 'Give up yourself, and all things are given back.'
+works:
+  - { title: Little Book of Truth }
+  - { title: Little Book of Eternal Wisdom }
+  - { title: Horologium Sapientiae }
+image:
+  file: henry-suso.jpg
+  source: https://commons.wikimedia.org/wiki/File:Heinrich_v_Berg.jpg
+  license: public-domain
+  credit: Unknown painter
+relations:
+  - type: studied_under
+    target: meister-eckhart
+    confidence: documented
+    note: 'Studied at Cologne while Eckhart taught there, and defended him in the Little Book of Truth.'
+    sources:
+      - 'Wikipedia, Henry Suso'
+      - 'Wikipedia, Meister Eckhart'
+      - 'Stanford Encyclopedia of Philosophy, "Meister Eckhart"'
+  - type: collaborated
+    target: johannes-tauler
+    confidence: documented
+    note: 'Shared with him the leading of the Friends of God on the Rhine.'
+    sources:
+      - 'Wikipedia, Henry Suso'
+      - 'Wikipedia, Johannes Tauler'

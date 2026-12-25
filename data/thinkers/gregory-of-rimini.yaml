@@ -1,0 +1,48 @@
+id: gregory-of-rimini
+name: Gregory of Rimini
+kind: philosopher
+tier: 4
+born: { year: 1300, circa: true }
+died: { year: 1358 }
+origin: { place: Rimini, modern_country: Italy, coordinates: { lat: 44.06, lon: 12.57 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-religion, epistemology]
+wikidata: Q540799
+summary: >-
+  Augustinian friar who brought the new Oxford thinking to Paris and joined it to a strict reading
+  of Augustine. His harsh view of unbaptized infants earned him the name of their torturer.
+key_ideas:
+  - title: Nothing good without grace
+    text: People by themselves cannot do one good act.
+works:
+  - { title: Lectures on the Sentences, date: { year: 1344 } }
+relations:
+  - type: critiqued
+    target: peter-auriol
+    confidence: documented
+    note: 'Defends against him that God knows the future and saves by grace alone.'
+    sources:
+      - 'Wikipedia, Gregory of Rimini'
+      - 'Stanford Encyclopedia of Philosophy, "Gregory of Rimini"'
+  - type: influenced_by
+    target: adam-de-wodeham
+    confidence: documented
+    note: "Brought Wodeham's state of things, as what a sentence signifies, to Paris."
+    sources:
+      - 'Wikipedia, Gregory of Rimini'
+      - 'Stanford Encyclopedia of Philosophy, "Gregory of Rimini"'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Knew Augustine better than anyone in his age and held to him on grace.'
+    sources:
+      - 'Wikipedia, Gregory of Rimini'
+      - 'Stanford Encyclopedia of Philosophy, "Gregory of Rimini"'
+  - type: critiqued
+    target: ockham
+    confidence: documented
+    note: 'Rejects his view that God could make us hate him, and follows him elsewhere.'
+    sources:
+      - 'Wikipedia, Gregory of Rimini'
+      - 'Stanford Encyclopedia of Philosophy, "Gregory of Rimini"'

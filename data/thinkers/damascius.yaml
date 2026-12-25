@@ -1,0 +1,50 @@
+id: damascius
+name: Damascius
+native_name: Δαμάσκιος
+kind: philosopher
+tier: 3
+born: { year: 458, circa: true }
+died: { year: 538, circa: true }
+origin: { place: Damascus, modern_country: Syria, coordinates: { lat: 33.51, lon: 36.29 } }
+eras: [late-antiquity]
+schools: [neoplatonist, academy]
+fields: [metaphysics, epistemology]
+wikidata: Q315360
+summary: >-
+  Last head of the Platonic school at Athens, which he led when Justinian closed the schools in
+  529. He went with Simplicius and others to the court of the Persian king, and pressed
+  Neoplatonism to the edge of what words can do.
+key_ideas:
+  - title: The ineffable
+    text: 'Beyond the One, which is still a principle of things, lies something of which nothing can be said, not even this.'
+works:
+  - { title: Problems and Solutions Concerning First Principles }
+  - { title: Life of Isidore }
+relations:
+  - type: critiqued
+    target: proclus
+    confidence: documented
+    note: "Goes through Proclus's first principles and finds that they still leave out what cannot be spoken of."
+    sources:
+      - 'Wikipedia, Damascius'
+      - 'Wikipedia, Proclus'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Commented on the Parmenides, Phaedo and Philebus.'
+    sources:
+      - 'Wikipedia, Damascius'
+  - type: influenced_by
+    target: iamblichus
+    confidence: documented
+    note: 'Goes back with Iamblichus to an ineffable principle before the One.'
+    sources:
+      - 'Wikipedia, Damascius'
+      - 'Wikipedia, Iamblichus'
+  - type: studied_under
+    target: ammonius-hermiae
+    confidence: documented
+    note: 'Heard him on Plato and on astronomy, and later scorned his deal with the bishop.'
+    sources:
+      - 'Wikipedia, Damascius'
+      - 'Wikipedia, Ammonius Hermiae'

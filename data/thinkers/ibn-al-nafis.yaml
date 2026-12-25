@@ -1,0 +1,42 @@
+id: ibn-al-nafis
+name: Ibn al-Nafīs
+native_name: ابن النفيس
+kind: scientist
+tier: 3
+born: { year: 1213, circa: true }
+died: { year: 1288 }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q319146
+summary: >-
+  Physician at Cairo who described how blood goes from one side of the heart to the other by way
+  of the lungs, three centuries before Europe. He wrote a tale of a man grown on an island who
+  finds out the truths of Islam by himself.
+key_ideas:
+  - title: Blood goes through the lungs
+    text: 'There is no passage in the wall between the chambers of the heart, whatever Galen says.'
+works:
+  - { title: "Commentary on the Anatomy of Avicenna's Canon", date: { year: 1242 } }
+  - { title: The Treatise of Kamil }
+relations:
+  - type: critiqued
+    target: galen
+    confidence: documented
+    note: 'Denied that blood goes through the wall of the heart.'
+    sources:
+      - 'Wikipedia, Ibn al-Nafis'
+      - 'Wikipedia, Galen'
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: 'Commented on the Canon, and corrected its anatomy on the way.'
+    sources:
+      - 'Wikipedia, Ibn al-Nafis'
+      - 'Wikipedia, Avicenna'
+  - type: influenced_by
+    target: ibn-tufayl
+    confidence: scholarly
+    note: 'Wrote his tale of a lone thinker on an island as an answer to Hayy ibn Yaqzan.'
+    sources:
+      - 'Wikipedia, Ibn al-Nafis'
+      - 'Wikipedia, Ibn Tufayl'

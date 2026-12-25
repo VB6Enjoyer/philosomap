@@ -1,0 +1,30 @@
+id: irnerius
+name: Irnerius
+kind: writer
+tier: 4
+born: { year: 1050, circa: true }
+died: { year: 1130, circa: true }
+origin: { place: Bologna, modern_country: Italy, coordinates: { lat: 44.49, lon: 11.34 } }
+eras: [medieval]
+fields: [law]
+wikidata: Q711580
+summary: >-
+  Teacher of the arts at Bologna who turned to the newly found Digest of Justinian, explained it
+  in glosses, and is held to be the founder of the study of Roman law in Europe.
+key_ideas:
+  - title: Law as a study of its own
+    text: 'Read the text of the Romans itself, word by word, and explain it from itself.'
+works:
+  - { title: Glosses on the Digest }
+image:
+  file: irnerius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg
+  license: public-domain
+  credit: Luigi Serra
+relations:
+  - type: influenced_by
+    target: justinian-i
+    confidence: documented
+    note: 'Taught the law from the newly found Digest of Justinian.'
+    sources:
+      - 'Wikipedia, Irnerius'

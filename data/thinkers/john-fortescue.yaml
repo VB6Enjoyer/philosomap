@@ -1,0 +1,31 @@
+id: john-fortescue
+name: John Fortescue
+kind: writer
+tier: 4
+born: { year: 1394, circa: true }
+died: { year: 1479, circa: true }
+eras: [medieval, renaissance]
+fields: [law, politics]
+wikidata: Q568395
+summary: >-
+  Chief justice of England who followed his defeated king into exile. He set the free yeoman of
+  England beside the bent peasant of France, and put the difference down to law. Coke and the
+  parliament men used him.
+key_ideas:
+  - title: Rule that is royal and political
+    text: An English king cannot change the laws or tax his people without their consent.
+works:
+  - { title: In Praise of the Laws of England, date: { year: 1470 } }
+  - { title: The Governance of England }
+image:
+  file: john-fortescue.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_John_Fortescue_by_William_Faithorne,_from_Fortescutus_Illustratus_(1663)_by_Edward_Waterhouse.jpg
+  license: public-domain
+  credit: William Faithorne
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: "Appeals to Aquinas's book on kingship for his rule that is both royal and political."
+    sources:
+      - 'John Fortescue, The Governance of England, chapter 1'

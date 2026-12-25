@@ -1,0 +1,46 @@
+id: henry-of-ghent
+name: Henry of Ghent
+kind: philosopher
+tier: 3
+born: { year: 1217, circa: true }
+died: { year: 1293 }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-religion, epistemology]
+wikidata: Q707637
+summary: >-
+  The leading theologian at Paris between Aquinas and Duns Scotus, not a friar, and a hand in the
+  condemnation of 1277. Scotus worked out most of his own views by arguing with him.
+key_ideas:
+  - title: Being comes first
+    text: 'Before we know this or that thing, we have an unclear notion of being, in which God is already touched.'
+works:
+  - { title: Quodlibeta }
+  - { title: Summa of Ordinary Questions }
+image:
+  file: henry-of-ghent.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Goethals,_PA01085.jpg
+  license: public-domain
+  credit: Unknown engraver
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: "Starts from Avicenna's thought that being is what the mind grasps first."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Henry of Ghent"'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: "Held that sure truth needs God's light, as Augustine had taught."
+    sources:
+      - 'Wikipedia, Henry of Ghent'
+      - 'Stanford Encyclopedia of Philosophy, "Henry of Ghent"'
+  - type: critiqued
+    target: giles-of-rome
+    confidence: documented
+    note: 'Disputed with him on whether being and essence are two things.'
+    sources:
+      - 'Wikipedia, Henry of Ghent'
+      - 'Stanford Encyclopedia of Philosophy, "Henry of Ghent"'
+      - 'Stanford Encyclopedia of Philosophy, "Giles of Rome"'

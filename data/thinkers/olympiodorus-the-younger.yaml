@@ -1,0 +1,46 @@
+id: olympiodorus-the-younger
+name: Olympiodorus the Younger
+native_name: Ολυμπιόδωρος ο νεώτερος
+kind: philosopher
+tier: 4
+born: { year: 500, circa: true }
+died: { year: 570, circa: true }
+origin: { place: Alexandria, modern_country: Egypt, coordinates: { lat: 31.2, lon: 29.92 } }
+eras: [late-antiquity]
+schools: [neoplatonist, alexandrian-school]
+fields: [metaphysics, ethics, logic]
+wikidata: Q974775
+summary: >-
+  One of the last pagan teachers of philosophy at Alexandria. His lectures on Plato and Aristotle,
+  taken down by his pupils, show how a class was held, and how carefully a pagan had to talk
+  before Christian students.
+key_ideas:
+  - title: Virtue in a Christian city
+    text: 'The myths of the poets are to be read for what lies under them, and a pagan may teach them without offence.'
+works:
+  - { title: Commentary on the Gorgias }
+  - { title: Commentary on the Phaedo }
+  - { title: Commentary on the Alcibiades }
+relations:
+  - type: studied_under
+    target: ammonius-hermiae
+    confidence: documented
+    note: 'Heard his lectures at Alexandria and quotes them often.'
+    sources:
+      - 'Wikipedia, Olympiodorus the Younger'
+      - 'Wikipedia, Ammonius Hermiae'
+      - 'Stanford Encyclopedia of Philosophy, "Olympiodorus"'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'His lectures on the Alcibiades, Gorgias and Phaedo survive.'
+    sources:
+      - 'Wikipedia, Olympiodorus the Younger'
+      - 'Stanford Encyclopedia of Philosophy, "Olympiodorus"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Lectured on the Categories and the Meteorology.'
+    sources:
+      - 'Wikipedia, Olympiodorus the Younger'
+      - 'Stanford Encyclopedia of Philosophy, "Olympiodorus"'

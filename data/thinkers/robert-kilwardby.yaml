@@ -1,0 +1,46 @@
+id: robert-kilwardby
+name: Robert Kilwardby
+kind: philosopher
+tier: 4
+born: { year: 1215, circa: true }
+died: { year: 1279 }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, metaphysics, philosophy-of-mind]
+wikidata: Q1364372
+summary: >-
+  English Dominican and archbishop of Canterbury who knew Aristotle's logic as few did. In 1277 he
+  forbade thirty theses at Oxford, some of them held by his brother friar Thomas Aquinas.
+key_ideas:
+  - title: The soul acts on its own
+    text: 'In seeing, it is not the thing that works on the soul, but the soul that takes notice of what befalls the body.'
+works:
+  - { title: On the Rise of the Sciences, date: { year: 1250 } }
+  - { title: Notes on the Prior Analytics }
+image:
+  file: robert-kilwardby.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Kilwardby.jpg
+  license: cc-by-sa-3.0
+  credit: Tommaso da Modena
+relations:
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: "Kept to Augustine's active soul while he explained Aristotle."
+    sources:
+      - 'Wikipedia, Robert Kilwardby'
+      - 'Stanford Encyclopedia of Philosophy, "Robert Kilwardby"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Was one of the first at Paris to comment on the whole of the logic.'
+    sources:
+      - 'Wikipedia, Robert Kilwardby'
+      - 'Stanford Encyclopedia of Philosophy, "Robert Kilwardby"'
+  - type: critiqued
+    target: aquinas
+    confidence: documented
+    note: 'Forbade in 1277 theses on the one form in a human being that Aquinas had held.'
+    sources:
+      - 'Wikipedia, Robert Kilwardby'
+      - 'Stanford Encyclopedia of Philosophy, "Robert Kilwardby"'

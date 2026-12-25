@@ -1,0 +1,59 @@
+id: gerard-of-cremona
+name: Gerard of Cremona
+kind: scientist
+tier: 4
+born: { year: 1114 }
+died: { year: 1187 }
+origin: { place: Cremona, modern_country: Italy, coordinates: { lat: 45.13, lon: 10.02 } }
+eras: [medieval]
+fields: [natural-philosophy, mathematics, philosophy-of-language]
+wikidata: Q367240
+summary: >-
+  Translator who put more than seventy books from Arabic into Latin at Toledo: Ptolemy, Aristotle,
+  Euclid, al-Kindī, al-Fārābī and Avicenna's medicine among them.
+key_ideas:
+  - title: For the love of the Almagest
+    text: 'Finding nothing of it among the Latins he went to Toledo, learned Arabic and stayed.'
+works:
+  - { title: Translation of the Almagest, date: { year: 1175 } }
+  - { title: Translation of the Canon of Medicine }
+relations:
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: 'Went to Toledo for the Almagest and finished its translation in 1175.'
+    sources:
+      - 'Wikipedia, Gerard of Cremona'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: 'Translated the Canon of Medicine.'
+    sources:
+      - 'Wikipedia, Gerard of Cremona'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: al-khwarizmi
+    confidence: documented
+    note: 'Translated his Algebra into Latin.'
+    sources:
+      - 'Wikipedia, Gerard of Cremona'
+      - 'Wikipedia, Al-Khwarizmi'
+  - type: influenced_by
+    target: al-kindi
+    confidence: documented
+    note: 'Translated his treatises, On the Intellect among them.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on the Latin West"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Physics, On the Heavens and the Posterior Analytics from Arabic.'
+    sources:
+      - 'Wikipedia, Gerard of Cremona'
+  - type: influenced_by
+    target: al-zahrawi
+    confidence: documented
+    note: 'Put the surgery into Latin, and Europe learned from it for centuries.'
+    sources:
+      - 'Wikipedia, Al-Zahrawi'

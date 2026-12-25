@@ -1,0 +1,39 @@
+id: abraham-ibn-daud
+name: Abraham ibn Daud
+native_name: אברהם אבן דאוד
+kind: philosopher
+tier: 4
+born: { year: 1110, circa: true }
+died: { year: 1180, circa: true }
+origin: { place: Córdoba, modern_country: Spain, coordinates: { lat: 37.88, lon: -4.78 } }
+eras: [medieval]
+schools: [falsafa]
+fields: [metaphysics, philosophy-of-religion, history]
+wikidata: Q330821
+summary: >-
+  First Jewish philosopher to follow Aristotle by way of Avicenna. He went from Córdoba to Toledo,
+  and may be the learned Jew who helped Gundissalinus with his translations; he died, it is said,
+  for his faith.
+key_ideas:
+  - title: Hold a lamp in each hand
+    text: That of religion and that of science.
+works:
+  - { title: The Exalted Faith, date: { year: 1160 } }
+  - { title: Book of Tradition, date: { year: 1161 } }
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: 'Works with his necessary being and his soul.'
+    sources:
+      - 'Wikipedia, Abraham ibn Daud'
+      - 'Stanford Encyclopedia of Philosophy, "Abraham Ibn Daud"'
+  - type: critiqued
+    target: ibn-gabirol
+    confidence: documented
+    note: 'Attacked him for matter in all things and for saying nothing Jewish.'
+    sources:
+      - 'Wikipedia, Abraham ibn Daud'
+      - 'Wikipedia, Solomon ibn Gabirol'
+      - 'Stanford Encyclopedia of Philosophy, "Abraham Ibn Daud"'
+      - 'Isaac Husik, A History of Mediaeval Jewish Philosophy (1916)'

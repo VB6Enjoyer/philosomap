@@ -1,0 +1,46 @@
+id: chretien-de-troyes
+name: Chrétien de Troyes
+kind: writer
+tier: 3
+born: { year: 1135, circa: true }
+died: { year: 1185, circa: true }
+origin: { place: Troyes, modern_country: France, coordinates: { lat: 48.3, lon: 4.08 } }
+eras: [medieval]
+fields: [literature, ethics]
+wikidata: Q4302
+summary: >-
+  Poet at the courts of Champagne and Flanders who made the Arthurian romance: from him come
+  Lancelot's love for the queen and the Grail that Perceval failed to ask about.
+key_ideas:
+  - title: The knight must find himself
+    text: A feat of arms is worth nothing until its doer has learned what it was for.
+works:
+  - { title: Erec and Enide }
+  - { title: Lancelot }
+  - { title: Yvain }
+  - { title: Perceval }
+image:
+  file: chretien-de-troyes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chr%C3%A9tien_de_Troyes.jpg
+  license: public-domain
+  credit: Unknown author; Bibliothèque nationale de France
+relations:
+  - type: influenced_by
+    target: geoffrey-of-monmouth
+    confidence: scholarly
+    note: "Wrote of Arthur's court after Geoffrey had made it known through Wace's French version."
+    sources:
+      - 'Wikipedia, Chrétien de Troyes'
+  - type: influenced_by
+    target: ovid
+    confidence: documented
+    note: "Says that he had put Ovid's Art of Love into French."
+    sources:
+      - 'Wikipedia, Chrétien de Troyes'
+      - 'Wikipedia, Ovid'
+  - type: collaborated
+    target: eleanor-of-aquitaine
+    confidence: contested
+    note: 'Wrote for her daughter Marie of Champagne; how near he was to her own court is not known.'
+    sources:
+      - 'Wikipedia, Chrétien de Troyes'

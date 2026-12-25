@@ -1,0 +1,47 @@
+id: moses-narboni
+name: Moses Narboni
+native_name: משה נרבוני
+kind: philosopher
+tier: 4
+born: { year: 1300, circa: true }
+died: { year: 1362 }
+origin: { place: Perpignan, modern_country: France, coordinates: { lat: 42.7, lon: 2.9 } }
+eras: [medieval]
+schools: [falsafa]
+fields: [metaphysics, philosophy-of-mind, philosophy-of-religion]
+wikidata: Q1852000
+summary: >-
+  Physician of Perpignan who wandered through Spain during the plague and lost his books in a riot
+  against Jews. He explained Averroes, al-Ghazālī and Ibn Ṭufayl to Hebrew readers.
+key_ideas:
+  - title: Averroes corrects the master
+    text: 'Where Maimonides followed Avicenna, he went wrong.'
+works:
+  - { title: Commentary on the Guide of the Perplexed, date: { year: 1362 } }
+  - { title: Commentary on Hayy ibn Yaqzan, date: { year: 1349 } }
+relations:
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Commented on his works and judged Maimonides by them.'
+    sources:
+      - 'Wikipedia, Moses of Narbonne'
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on Judaic Thought"'
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: 'Wrote one of the best known commentaries on the Guide.'
+    sources:
+      - 'Wikipedia, Moses of Narbonne'
+  - type: influenced_by
+    target: al-ghazali
+    confidence: documented
+    note: 'Commented on the Aims of the Philosophers.'
+    sources:
+      - 'Wikipedia, Moses of Narbonne'
+  - type: influenced_by
+    target: ibn-tufayl
+    confidence: documented
+    note: 'Wrote a commentary on Hayy ibn Yaqzan.'
+    sources:
+      - 'Wikipedia, Moses of Narbonne'

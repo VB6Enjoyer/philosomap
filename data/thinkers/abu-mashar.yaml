@@ -1,0 +1,49 @@
+id: abu-mashar
+name: Abū Maʿshar
+native_name: أبو معشر البلخي
+alt_names: [Albumasar]
+kind: scientist
+tier: 4
+born: { year: 787 }
+died: { year: 886 }
+origin: { place: Balkh, modern_country: Afghanistan, coordinates: { lat: 36.76, lon: 66.9 } }
+eras: [medieval]
+fields: [natural-philosophy]
+wikidata: Q11373
+summary: >-
+  Astrologer of Baghdad who turned to the stars late in life, by a trick, it is told, of
+  al-Kindī's. Through his handbook some of Aristotle's natural philosophy reached the Latins
+  before Aristotle's own books did.
+key_ideas:
+  - title: Great conjunctions
+    text: 'When Saturn and Jupiter meet, religions and kingdoms change.'
+works:
+  - { title: Great Introduction to Astrology, date: { year: 848 } }
+  - { title: Book of Religions and Dynasties }
+image:
+  file: abu-mashar.jpg
+  source: https://commons.wikimedia.org/wiki/File:Albumasar_(Nikolaikirche_Stralsund).jpg
+  license: cc-by-sa-3.0
+  credit: Martin Kraft
+relations:
+  - type: collaborated
+    target: al-kindi
+    confidence: traditional
+    note: 'Began by stirring people against him, and was won over, the story goes, by his mathematics.'
+    sources:
+      - "Wikipedia, Abu Ma'shar al-Balkhi"
+      - 'Stanford Encyclopedia of Philosophy, "al-Kindi"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Set astrology on Aristotle's doctrine of the elements and heavens."
+    sources:
+      - "Wikipedia, Abu Ma'shar al-Balkhi"
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on the Latin West"'
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: 'Built on the Tetrabiblos and corrected it.'
+    sources:
+      - "Wikipedia, Abu Ma'shar al-Balkhi"
+      - 'Wikipedia, Ptolemy'

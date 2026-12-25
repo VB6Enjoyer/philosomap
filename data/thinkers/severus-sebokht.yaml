@@ -1,0 +1,33 @@
+id: severus-sebokht
+name: Severus Sebokht
+kind: philosopher
+tier: 4
+born: { year: 575, circa: true }
+died: { year: 667 }
+origin: { place: Nusaybin, modern_country: Turkey, coordinates: { lat: 37.07, lon: 41.22 } }
+eras: [late-antiquity, medieval]
+fields: [logic, mathematics, natural-philosophy]
+wikidata: Q2275364
+summary: >-
+  Bishop at the monastery of Qenneshre on the Euphrates who wrote in Syriac on Aristotle's logic
+  and on the stars. A letter of his from 662 has the first mention, outside India, of the Indian
+  numerals.
+key_ideas:
+  - title: Science has no one nation
+    text: 'The Hindus reckon with nine signs, and those who think that only Greeks know anything should hear of it.'
+works:
+  - { title: On the Astrolabe }
+  - { title: Letter on the Syrians and science, date: { year: 662 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Wrote on the syllogisms of the Prior Analytics and on On Interpretation.'
+    sources:
+      - 'Wikipedia, Severus Sebokht'
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: "Used Ptolemy's astronomy, and wrote on the astrolabe and the constellations."
+    sources:
+      - 'Wikipedia (Italian), Severo Sebokht'

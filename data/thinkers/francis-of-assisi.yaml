@@ -1,0 +1,34 @@
+id: francis-of-assisi
+name: Francis of Assisi
+kind: religious-leader
+tier: 2
+born: { year: 1182, circa: true }
+died: { year: 1226 }
+origin: { place: Assisi, modern_country: Italy, coordinates: { lat: 43.07, lon: 12.62 } }
+eras: [medieval]
+fields: [philosophy-of-religion, ethics, natural-philosophy, literature]
+wikidata: Q676555
+summary: >-
+  Merchant's son who gave back even his clothes to his father, kissed lepers and founded an order
+  of beggars. He crossed the lines of a crusade to speak with the sultan, and wrote one of the
+  first poems in Italian.
+key_ideas:
+  - title: 'Brother Sun, Sister Water'
+    text: 'All creatures are one family, and to own nothing is to be at home everywhere.'
+works:
+  - { title: Canticle of the Creatures, date: { year: 1225 } }
+  - { title: Rule of the Friars Minor, date: { year: 1223 } }
+  - { title: Testament, date: { year: 1226 } }
+image:
+  file: francis-of-assisi.jpg
+  source: https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg
+  license: public-domain
+  credit: Unknown painter, Subiaco; photo by Parzi
+relations:
+  - type: collaborated
+    target: innocent-iii
+    confidence: documented
+    note: 'Got from him in 1209 the leave to live by his rule of poverty.'
+    sources:
+      - 'Wikipedia, Francis of Assisi'
+      - 'Wikipedia, Pope Innocent III'

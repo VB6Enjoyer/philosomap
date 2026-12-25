@@ -1,0 +1,36 @@
+id: joseph-albo
+name: Joseph Albo
+native_name: יוסף אלבו
+kind: philosopher
+tier: 4
+born: { year: 1380, circa: true }
+died: { year: 1444 }
+eras: [medieval]
+fields: [philosophy-of-religion, law]
+wikidata: Q559622
+summary: >-
+  Preacher in Aragon who took part in the disputation of Tortosa. He boiled down the thirteen
+  articles of Maimonides to three, and told divine law apart from natural law and the laws of men.
+key_ideas:
+  - title: Three roots
+    text: 'God, revelation, and reward and punishment, and no divine law can do without them.'
+works:
+  - { title: Book of Principles, date: { year: 1425 } }
+relations:
+  - type: studied_under
+    target: hasdai-crescas
+    confidence: documented
+    note: 'Was his pupil, and differs from him on many points.'
+    sources:
+      - 'Wikipedia, Joseph Albo'
+      - 'Wikipedia, Hasdai Crescas'
+      - 'Stanford Encyclopedia of Philosophy, "Hasdai Crescas"'
+      - 'Isaac Husik, A History of Mediaeval Jewish Philosophy (1916)'
+  - type: critiqued
+    target: maimonides
+    confidence: documented
+    note: 'Cut his thirteen articles of faith to three.'
+    sources:
+      - 'Wikipedia, Joseph Albo'
+      - 'Wikipedia, Maimonides'
+      - 'Isaac Husik, A History of Mediaeval Jewish Philosophy (1916)'

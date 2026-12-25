@@ -1,0 +1,40 @@
+id: rabbeinu-tam
+name: Rabbeinu Tam
+native_name: רבנו תם
+alt_names: [Jacob ben Meir]
+kind: theologian
+tier: 4
+born: { year: 1100 }
+died: { year: 1171 }
+origin: { place: Ramerupt, modern_country: France, coordinates: { lat: 48.52, lon: 4.3 } }
+eras: [medieval]
+fields: [law, philosophy-of-religion]
+wikidata: Q944289
+summary: >-
+  Grandson of Rashi and leader of the Tosafists, who set the Talmud against itself and solved what
+  seemed to clash. Knights on crusade wounded him and left him for dead.
+key_ideas:
+  - title: Do not mend the text because you do not follow it
+    text: Explain it as it stands.
+works:
+  - { title: Sefer ha-Yashar }
+image:
+  file: rabbeinu-tam.png
+  source: https://commons.wikimedia.org/wiki/File:Rabbenu_Tam.png
+  license: public-domain
+  credit: Meir Kunstadt
+relations:
+  - type: influenced_by
+    target: rashi
+    confidence: documented
+    note: 'Was his grandson, and went on from his commentary by questioning it.'
+    sources:
+      - 'Wikipedia, Rabbeinu Tam'
+      - 'Wikipedia, Rashi'
+  - type: collaborated
+    target: abraham-ibn-ezra
+    confidence: documented
+    note: 'Exchanged poems with him when he came to France.'
+    sources:
+      - 'Wikipedia, Rabbeinu Tam'
+      - 'Wikipedia, Abraham ibn Ezra'

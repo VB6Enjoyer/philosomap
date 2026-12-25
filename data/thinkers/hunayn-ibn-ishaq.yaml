@@ -1,0 +1,49 @@
+id: hunayn-ibn-ishaq
+name: Hunayn ibn Ishaq
+native_name: حنين بن إسحاق
+alt_names: [Johannitius]
+kind: scientist
+tier: 3
+born: { year: 808 }
+died: { year: 873 }
+origin: { place: Al-Hirah, modern_country: Iraq, coordinates: { lat: 31.89, lon: 44.48 } }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-language, epistemology]
+wikidata: Q503130
+summary: >-
+  Arab Christian physician at Baghdad who, with his son and nephew, turned most of Galen and much
+  of Aristotle and Plato into Syriac and Arabic. His letter on how he did it is a first handbook
+  of the craft.
+key_ideas:
+  - title: Translate the sense
+    text: 'Gather several manuscripts, set the best text, and then put across the meaning and not word for word.'
+works:
+  - { title: Epistle on the Translations of Galen }
+  - { title: Questions on Medicine }
+image:
+  file: hunayn-ibn-ishaq.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hunayn_ibn-Ishaq_al-%27Ibadi_Isagoge.jpg
+  license: public-domain
+  credit: From a manuscript of the Isagoge
+relations:
+  - type: critiqued
+    target: sergius-of-reshaina
+    confidence: documented
+    note: "Weighs Sergius's Syriac versions of Galen one by one in his Epistle, and redoes many of them."
+    sources:
+      - 'Wikipedia, Sergius of Reshaina'
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: 'Sought out manuscripts of Galen everywhere and translated about a hundred of his books.'
+    sources:
+      - 'Wikipedia, Hunayn ibn Ishaq'
+      - 'Wikipedia, Galen'
+      - 'Stanford Encyclopedia of Philosophy, "Greek Sources in Arabic and Islamic Philosophy"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated parts of the logic and On the Soul with his son Ishaq.'
+    sources:
+      - 'Wikipedia, Hunayn ibn Ishaq'
+      - 'Stanford Encyclopedia of Philosophy, "Greek Sources in Arabic and Islamic Philosophy"'

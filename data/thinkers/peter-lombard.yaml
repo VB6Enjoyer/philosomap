@@ -1,0 +1,53 @@
+id: peter-lombard
+name: Peter Lombard
+kind: theologian
+tier: 3
+born: { year: 1100, circa: true }
+died: { year: 1160 }
+origin: { place: Lumellogno, modern_country: Italy, coordinates: { lat: 45.42, lon: 8.56 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [philosophy-of-religion]
+wikidata: Q315347
+summary: >-
+  Theologian from Lombardy who became bishop of Paris. His Sentences were the textbook of theology
+  for four centuries: everyone from Aquinas to Luther had to write or lecture on them.
+key_ideas:
+  - title: Weigh the authorities
+    text: 'Set the sayings of the Fathers side by side by subject, and seek where they agree.'
+works:
+  - { title: Four Books of Sentences, date: { year: 1158 } }
+image:
+  file: peter-lombard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Petrus_Lombardus.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: abelard
+    confidence: scholarly
+    note: 'Is thought to have heard him; his book of opposing authorities learned from the Sic et Non.'
+    sources:
+      - 'Wikipedia, Peter Lombard'
+      - 'Wikipedia, Peter Abelard'
+  - type: influenced_by
+    target: gratian
+    confidence: documented
+    note: 'Used the Decretum in the part of the Sentences on the sacraments.'
+    sources:
+      - 'Wikipedia, Peter Lombard'
+      - 'Wikipedia, Gratian (jurist)'
+  - type: influenced_by
+    target: john-of-damascus
+    confidence: documented
+    note: 'Was among the first Latins to use the new translation of the Orthodox Faith.'
+    sources:
+      - 'Wikipedia, Sentences'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: hugh-of-saint-victor
+    confidence: documented
+    note: 'Took much from his book on the sacraments.'
+    sources:
+      - 'Wikipedia, Peter Lombard'
+      - 'Wikipedia, Hugh of Saint Victor'

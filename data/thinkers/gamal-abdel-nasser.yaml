@@ -7,7 +7,7 @@ born: { year: 1918 }
 died: { year: 1970 }
 origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.89 } }
 eras: [contemporary]
-schools: [third-worldist]
+schools: [third-worldist, arab-nationalism]
 fields: [politics]
 wikidata: Q39524
 summary: >-
@@ -48,3 +48,16 @@ relations:
     note: 'Wrote in the school paper on Voltaire, the man of freedom.'
     sources:
       - 'Wikipedia, Gamal Abdel Nasser'
+  - type: influenced_by
+    target: tawfiq-el-hakim
+    confidence: documented
+    note: 'Was moved as a schoolboy by the Return of the Spirit.'
+    sources:
+      - 'Wikipedia, Gamal Abdel Nasser'
+      - 'Wikipedia, Tawfiq al-Hakim'
+  - type: debated
+    target: michel-aflaq
+    confidence: documented
+    note: 'Made the union of 1958 with his party and shut it out.'
+    sources:
+      - 'Wikipedia, Michel Aflaq'

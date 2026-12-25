@@ -1,0 +1,37 @@
+id: john-ball
+name: John Ball
+kind: religious-leader
+tier: 4
+born: { year: 1338, circa: true }
+died: { year: 1381 }
+eras: [medieval]
+fields: [politics, philosophy-of-religion]
+wikidata: Q505824
+summary: >-
+  Priest without a parish who was jailed again and again for preaching that things would not go
+  well in England until there were neither serfs nor lords. He was hanged after the Peasants'
+  Revolt of 1381.
+key_ideas:
+  - title: When Adam delved and Eve span
+    text: 'Who was then the gentleman?'
+works:
+  - { title: Sermon at Blackheath, date: { year: 1381 } }
+image:
+  file: john-ball.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Ball_encouraging_Wat_Tyler_rebels_from_ca_1470_MS_of_Froissart_Chronicles_in_BL.jpg
+  license: public-domain
+  credit: Unknown medieval artist illustrating Froissart's Chronicles
+relations:
+  - type: influenced_by
+    target: john-wycliffe
+    confidence: contested
+    note: 'Was called his follower by the chronicler; he had been preaching long before.'
+    sources:
+      - 'Wikipedia, John Ball (priest)'
+      - 'Wikipedia, John Wycliffe'
+  - type: influenced_by
+    target: william-langland
+    confidence: documented
+    note: 'Weaves Piers the Plowman into his letters to the rebels of 1381.'
+    sources:
+      - 'Wikipedia, Piers Plowman'

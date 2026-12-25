@@ -1,0 +1,48 @@
+id: alain-de-lille
+name: Alain de Lille
+alt_names: [Alanus de Insulis]
+kind: philosopher
+tier: 4
+born: { year: 1128, circa: true }
+died: { year: 1203 }
+origin: { place: Lille, modern_country: France, coordinates: { lat: 50.63, lon: 3.06 } }
+eras: [medieval]
+schools: [school-of-chartres]
+fields: [philosophy-of-religion, metaphysics, literature]
+wikidata: Q4313
+summary: >-
+  Master whom his age called the universal doctor. In one poem Nature laments that people alone
+  break her laws, a book now also read as a document of hatred of love between men; in another she
+  sets out to make a perfect human being.
+key_ideas:
+  - title: God is a sphere
+    text: Its centre is everywhere and its rim nowhere.
+works:
+  - { title: The Complaint of Nature }
+  - { title: Anticlaudianus }
+  - { title: Rules of Theology }
+image:
+  file: alain-de-lille.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alanus_de_Insulis_(Alain_de_Lille)._Woodcut._Wellcome_V0000079.jpg
+  license: cc-by-4.0
+  credit: Unknown engraver; Wellcome Collection
+relations:
+  - type: influenced_by
+    target: bernardus-silvestris
+    confidence: scholarly
+    note: 'Nature as a goddess with a complaint comes to him from the Cosmographia.'
+    sources:
+      - 'Wikipedia (Italian), Alano di Lilla'
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: 'Wrote the Complaint of Nature in the form of the Consolation.'
+    sources:
+      - 'Wikipedia, Alain de Lille'
+  - type: influenced_by
+    target: gilbert-of-poitiers
+    confidence: scholarly
+    note: "His theology works with Gilbert's distinctions."
+    sources:
+      - 'Wikipedia, Alain de Lille'
+      - 'Wikipedia, Gilbert de la Porrée'

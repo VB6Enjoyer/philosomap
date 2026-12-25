@@ -1,0 +1,37 @@
+id: jean-de-jandun
+name: John of Jandun
+alt_names: [Jean de Jandun]
+kind: philosopher
+tier: 4
+born: { year: 1285, circa: true }
+died: { year: 1328 }
+origin: { place: Jandun, modern_country: France, coordinates: { lat: 49.66, lon: 4.55 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-mind]
+wikidata: Q573807
+summary: >-
+  Master of arts at Paris who called himself the ape of Aristotle and Averroes. When his friend
+  Marsilius was found out as the author of the Defender of Peace, he fled with him to the emperor.
+key_ideas:
+  - title: "The Commentator's friend"
+    text: 'Reason shows that there is one mind for all people, and faith alone says otherwise.'
+works:
+  - { title: Questions on the Soul }
+  - { title: Praise of Paris, date: { year: 1323 } }
+relations:
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Followed him as the best reader of Aristotle and held to the one intellect.'
+    sources:
+      - 'Wikipedia, John of Jandun'
+      - 'Wikipedia, Averroes'
+  - type: collaborated
+    target: marsilius-of-padua
+    confidence: documented
+    note: 'Fled Paris with him in 1326; what part he had in the Defender of Peace is now thought small.'
+    sources:
+      - 'Wikipedia, John of Jandun'
+      - 'Wikipedia, Marsilius of Padua'
+      - 'Stanford Encyclopedia of Philosophy, "Marsilius of Padua"'

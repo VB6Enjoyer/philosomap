@@ -1,0 +1,40 @@
+id: william-of-saint-thierry
+name: William of Saint-Thierry
+kind: theologian
+tier: 4
+born: { year: 1080, circa: true }
+died: { year: 1148 }
+origin: { place: Liège, modern_country: Belgium, coordinates: { lat: 50.63, lon: 5.57 } }
+eras: [medieval]
+schools: [christian-mysticism, christian-platonist]
+fields: [philosophy-of-religion, ethics, philosophy-of-mind]
+wikidata: Q1628129
+summary: >-
+  Abbot and friend of Bernard of Clairvaux, who put the case against Abelard into his hands and
+  also attacked William of Conches. His letter to the Carthusians long passed as Bernard's own.
+key_ideas:
+  - title: Love is itself understanding
+    text: In loving God the soul comes to know him.
+works:
+  - { title: The Golden Epistle, date: { year: 1144 } }
+  - { title: On the Nature and Dignity of Love }
+image:
+  file: william-of-saint-thierry.jpg
+  source: https://commons.wikimedia.org/wiki/File:Signy-l%27Abbaye_(Ardennes)_%C3%A9glise,_vitrail_13.JPG
+  license: cc0
+  credit: Havang(nl)
+relations:
+  - type: critiqued
+    target: abelard
+    confidence: documented
+    note: 'Drew up in 1140 the list of errors that led to his condemnation at Sens.'
+    sources:
+      - 'Wikipedia, William of Saint-Thierry'
+      - 'Wikipedia, Peter Abelard'
+  - type: critiqued
+    target: william-of-conches
+    confidence: documented
+    note: 'Accused him of treating God as nature does and of heresy on the Trinity.'
+    sources:
+      - 'Wikipedia, William of Saint-Thierry'
+      - 'Wikipedia, William of Conches'

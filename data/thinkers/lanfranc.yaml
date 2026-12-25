@@ -1,0 +1,33 @@
+id: lanfranc
+name: Lanfranc
+kind: theologian
+tier: 4
+born: { year: 1005, circa: true }
+died: { year: 1089 }
+origin: { place: Pavia, modern_country: Italy, coordinates: { lat: 45.19, lon: 9.15 } }
+eras: [medieval]
+fields: [logic, philosophy-of-religion, law]
+wikidata: Q317098
+summary: >-
+  Lawyer from Pavia who became a monk at Bec and made its school the best in the north. He led the
+  case against Berengar, taught Anselm, and as archbishop of Canterbury ordered the English church
+  for William the Conqueror.
+key_ideas:
+  - title: Substance and appearance
+    text: What the bread is can be changed while all that the senses find remains.
+works:
+  - { title: On the Body and Blood of the Lord, date: { year: 1063 } }
+image:
+  file: lanfranc.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lanfranc-B%C3%A9ranger.jpg
+  license: public-domain
+  credit: Unknown author; Abbey of Bec
+relations:
+  - type: critiqued
+    target: berengar-of-tours
+    confidence: documented
+    note: 'Wrote On the Body and Blood of the Lord against him, and won over the synods.'
+    sources:
+      - 'Wikipedia, Lanfranc'
+      - 'Wikipedia, Berengar of Tours'
+      - 'Reginald Lane Poole, Illustrations of the History of Medieval Thought and Learning (2nd ed., 1920)'

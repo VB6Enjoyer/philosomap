@@ -1,0 +1,31 @@
+id: manegold-of-lautenbach
+name: Manegold of Lautenbach
+kind: theologian
+tier: 4
+born: { year: 1030, circa: true }
+died: { year: 1103, circa: true }
+origin: { place: Lautenbach, modern_country: France, coordinates: { lat: 47.94, lon: 7.16 } }
+eras: [medieval]
+fields: [politics, philosophy-of-religion]
+wikidata: Q66853
+summary: >-
+  Priest from Alsace who defended Gregory VII against the emperor's party. A king, he wrote, is
+  made by a pact with the people, and if he breaks it they are free of him.
+key_ideas:
+  - title: The king as swineherd
+    text: 'Whoever is hired to keep the pigs and loses or kills them is sent away without his pay, and so is a tyrant.'
+works:
+  - { title: Book to Gebhard, date: { year: 1085 } }
+relations:
+  - type: collaborated
+    target: gregory-vii
+    confidence: documented
+    note: "Defended him against the king's party with the pact of ruler and people."
+    sources:
+      - 'Wikipedia, Manegold of Lautenbach'
+  - type: critiqued
+    target: macrobius
+    confidence: documented
+    note: 'Warned against the philosophers, Macrobius first, whose heathen errors do not go with the faith.'
+    sources:
+      - 'Wikipedia, Manegold of Lautenbach'

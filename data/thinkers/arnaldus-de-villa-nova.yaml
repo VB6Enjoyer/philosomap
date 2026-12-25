@@ -1,0 +1,45 @@
+id: arnaldus-de-villa-nova
+name: Arnaldus de Villa Nova
+kind: scientist
+tier: 4
+born: { year: 1240, circa: true }
+died: { year: 1311 }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q356568
+summary: >-
+  Doctor to kings and popes, professor at Montpellier and prophet of the coming Antichrist, who
+  was tried at Paris and protected by the popes he had cured. The books on alchemy under his name
+  are not his.
+key_ideas:
+  - title: Heal the Church and the body
+    text: Both are sick from excess.
+works:
+  - { title: Regimen sanitatis }
+  - { title: On the Time of the Coming of Antichrist }
+image:
+  file: arnaldus-de-villa-nova.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arnaldus_de_Villanova.jpg
+  license: public-domain
+  credit: Unknown engraver
+relations:
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: 'Wrote his medicine by Galen and translated him from Arabic.'
+    sources:
+      - 'Wikipedia, Arnaldus de Villa Nova'
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: "Translated Avicenna's book on the powers of the heart."
+    sources:
+      - 'Wikipedia, Arnaldus de Villa Nova'
+      - 'Wikipedia, Avicenna'
+  - type: influenced_by
+    target: joachim-of-fiore
+    confidence: scholarly
+    note: 'Reckoned the coming of Antichrist in the wake of Joachim.'
+    sources:
+      - 'Wikipedia, Arnaldus de Villa Nova'
+      - 'Wikipedia, Joachim of Fiore'

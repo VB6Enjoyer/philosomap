@@ -1,0 +1,35 @@
+id: joseph-gikatilla
+name: Joseph Gikatilla
+native_name: "יוסף ג'יקטיליה"
+kind: theologian
+tier: 4
+born: { year: 1248 }
+died: { year: 1325, circa: true }
+origin: { place: Medinaceli, modern_country: Spain, coordinates: { lat: 41.17, lon: -2.43 } }
+eras: [medieval]
+schools: [kabbalah]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q1704663
+summary: >-
+  Pupil of Abulafia and friend of Moses de León. His ordered guide to God's names was put into
+  Latin for the Christian kabbalists of the Renaissance.
+key_ideas:
+  - title: Names are gates
+    text: "Each of God's names in the Bible opens one of the ten sefirot."
+works:
+  - { title: Gates of Light }
+  - { title: Nut Garden, date: { year: 1274 } }
+relations:
+  - type: studied_under
+    target: abraham-abulafia
+    confidence: documented
+    note: 'Was taught by him about 1272, and called his best pupil.'
+    sources:
+      - 'Wikipedia, Joseph ben Abraham Gikatilla'
+      - 'Wikipedia, Abraham Abulafia'
+  - type: collaborated
+    target: moses-de-leon
+    confidence: documented
+    note: 'Was his friend, and their books on the sefirot are close.'
+    sources:
+      - 'Wikipedia, Joseph ben Abraham Gikatilla'

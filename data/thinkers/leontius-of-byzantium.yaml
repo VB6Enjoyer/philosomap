@@ -1,0 +1,32 @@
+id: leontius-of-byzantium
+name: Leontius of Byzantium
+native_name: Λεόντιος Βυζάντιος
+kind: theologian
+tier: 4
+born: { year: 485, circa: true }
+died: { year: 543, circa: true }
+origin: { place: Constantinople, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [late-antiquity]
+fields: [metaphysics, logic, philosophy-of-religion]
+wikidata: Q601998
+summary: >-
+  Monk and theologian who brought Aristotle's logical terms to the quarrel about the two natures
+  of Christ. Little is sure of his life, and modern scholars have had to part him from several
+  others of the same name.
+key_ideas:
+  - title: The enhypostatic
+    text: 'A nature need not be a person of its own, for it can have its being in the person of another.'
+relations:
+  - type: critiqued
+    target: severus-of-antioch
+    confidence: documented
+    note: 'Argued in his name against Severus that two natures can be one person without being mixed.'
+    sources:
+      - 'Wikipedia, Leontius of Byzantium'
+      - 'Wikipedia, Severus of Antioch'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Used the logic of substance and quality to say how a nature can exist in the person of another.'
+    sources:
+      - 'Wikipedia, Leontius of Byzantium'

@@ -1,0 +1,48 @@
+id: william-of-auvergne
+name: William of Auvergne
+kind: philosopher
+tier: 4
+born: { year: 1180, circa: true }
+died: { year: 1249 }
+origin: { place: Aurillac, modern_country: France, coordinates: { lat: 44.93, lon: 2.44 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, philosophy-of-mind, philosophy-of-religion]
+wikidata: Q1347826
+summary: >-
+  Bishop of Paris and one of the first Latins to grapple with Avicenna and Aristotle as a whole.
+  He took over much, and fought what he thought false: that the world is eternal and that a chain
+  of minds stands between God and us.
+key_ideas:
+  - title: Being and what a thing is
+    text: 'Only in God are they one, and all else has its being from him.'
+works:
+  - { title: Magisterium divinale }
+  - { title: On the Universe }
+  - { title: On the Soul }
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: 'Took from him the difference of being and essence and the flying man, and fought his chain of minds.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "William of Auvergne"'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Attacks him, as he knew him through Avicenna, on the eternity of the world.'
+    sources:
+      - 'Wikipedia, William of Auvergne'
+      - 'Stanford Encyclopedia of Philosophy, "William of Auvergne"'
+  - type: influenced_by
+    target: ibn-gabirol
+    confidence: documented
+    note: 'Calls Avicebron the noblest of all philosophers and took him for a Christian.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "William of Auvergne"'
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: 'Was among the first Latins to use the Guide, without saying so.'
+    sources:
+      - 'Isaac Husik, A History of Mediaeval Jewish Philosophy (1916)'

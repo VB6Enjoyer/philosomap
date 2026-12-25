@@ -1,0 +1,53 @@
+id: alfred-the-great
+name: Alfred the Great
+kind: statesman
+tier: 3
+born: { year: 849 }
+died: { year: 899 }
+origin: { place: Wantage, modern_country: United Kingdom, coordinates: { lat: 51.59, lon: -1.43 } }
+eras: [medieval]
+fields: [politics, law, philosophy-of-language]
+wikidata: Q83476
+summary: >-
+  King of Wessex who held off the Danes and then, dismayed that hardly anyone south of the Humber
+  could read Latin, had the books he thought most needful put into English, with his own hand in
+  the work.
+key_ideas:
+  - title: Books most needful for all to know
+    text: Let them be put into the language that we can all understand.
+works:
+  - { title: Translation of Boethius }
+  - { title: Translation of the Pastoral Care }
+  - { title: Law code }
+image:
+  file: alfred-the-great.png
+  source: https://commons.wikimedia.org/wiki/File:Alfred_the_Great,_silver_penny;_struck_875%E2%80%93880_(obverse).png
+  license: cc-by-sa-2.5
+  credit: CNG - Classical Numismatic Group
+relations:
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: 'Had the Consolation of Philosophy put into English, with changes of his own.'
+    sources:
+      - 'Wikipedia, Alfred the Great'
+      - 'Wikipedia, Boethius'
+  - type: influenced_by
+    target: gregory-the-great
+    confidence: documented
+    note: 'Translated his Pastoral Care and sent a copy to every bishop.'
+    sources:
+      - 'Wikipedia, Alfred the Great'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Based an English book of thoughts on the Soliloquies.'
+    sources:
+      - 'Wikipedia, Alfred the Great'
+  - type: influenced_by
+    target: bede
+    confidence: documented
+    note: "Bede's history was among the books put into English in his programme."
+    sources:
+      - 'Wikipedia, Alfred the Great'
+      - 'Wikipedia, Bede'

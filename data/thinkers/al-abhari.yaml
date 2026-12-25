@@ -1,0 +1,34 @@
+id: al-abhari
+name: Athīr al-Dīn al-Abharī
+native_name: أثير الدين الأبهري
+kind: philosopher
+tier: 4
+born: { year: 1200, circa: true }
+died: { year: 1264, circa: true }
+eras: [medieval]
+schools: [falsafa]
+fields: [logic, natural-philosophy, metaphysics]
+wikidata: Q643786
+summary: >-
+  Philosopher and astronomer whose two short textbooks, one on logic and one on the whole of
+  philosophy, were learned and commented on in the schools of Islam for six hundred years.
+key_ideas:
+  - title: The least a student must know
+    text: 'Terms, sentences and proofs in a few pages.'
+works:
+  - { title: Isagoge }
+  - { title: Guide to Philosophy }
+relations:
+  - type: studied_under
+    target: fakhr-al-din-razi
+    confidence: scholarly
+    note: 'Is counted among his pupils, or theirs.'
+    sources:
+      - 'Wikipedia, Athir al-Din al-Abhari'
+      - 'Wikipedia, Fakhr al-Din al-Razi'
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: "His Guide to Philosophy puts Avicenna's logic, physics and metaphysics into textbook form."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Arabic and Islamic Philosophy of Language and Logic"'

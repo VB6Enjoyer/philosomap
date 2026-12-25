@@ -1,0 +1,38 @@
+id: jean-froissart
+name: Jean Froissart
+kind: writer
+tier: 4
+born: { year: 1337, circa: true }
+died: { year: 1405, circa: true }
+origin: { place: Valenciennes, modern_country: France, coordinates: { lat: 50.36, lon: 3.52 } }
+eras: [medieval]
+fields: [history, literature]
+wikidata: Q315000
+summary: >-
+  Priest and court poet who rode through England, Scotland, France and Spain collecting stories of
+  the Hundred Years' War. He loved knights, and had little to say for the peasants whom they
+  killed.
+key_ideas:
+  - title: Brave deeds must not be lost
+    text: 'So ask those who were there, on both sides.'
+works:
+  - { title: Chronicles }
+image:
+  file: jean-froissart.jpg
+  source: https://commons.wikimedia.org/wiki/File:Froissart_cour_Napoleon_Louvre.jpg
+  license: public-domain
+  credit: Marie-Lan Nguyen
+relations:
+  - type: critiqued
+    target: john-ball
+    confidence: documented
+    note: 'Calls him a mad priest, and by quoting his sermon has kept it for us.'
+    sources:
+      - 'Wikipedia, John Ball (priest)'
+  - type: collaborated
+    target: geoffrey-chaucer
+    confidence: documented
+    note: "Served the same English queen as he did; each knew the other's verse."
+    sources:
+      - 'Wikipedia, Jean Froissart'
+      - 'Wikipedia, Geoffrey Chaucer'

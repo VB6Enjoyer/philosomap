@@ -1,0 +1,39 @@
+id: piri-reis
+name: Piri Reis
+kind: scientist
+tier: 4
+born: { year: 1470, circa: true }
+died: { year: 1553 }
+origin: { place: Gelibolu, modern_country: Turkey, coordinates: { lat: 40.41, lon: 26.67 } }
+eras: [early-modern]
+fields: [natural-philosophy, history]
+wikidata: Q217915
+summary: >-
+  Ottoman admiral whose map of 1513, found in the palace of Istanbul in 1929, shows the coast of
+  Brazil. His book for sailors describes the harbours of the Mediterranean. He was put to death at
+  past eighty.
+key_ideas:
+  - title: One map out of twenty
+    text: 'Among them, he notes, one drawn by Columbus.'
+works:
+  - { title: World map, date: { year: 1513 } }
+  - { title: Book of the Sea, date: { year: 1521 } }
+relations:
+  - type: influenced_by
+    target: christopher-columbus
+    confidence: documented
+    note: 'Notes on his map that he used one drawn by Columbus.'
+    sources:
+      - 'Wikipedia, Piri Reis'
+  - type: influenced_by
+    target: ptolemy
+    confidence: scholarly
+    note: "Lists among the sources of his map eight that scholars trace to Ptolemy's Geography."
+    sources:
+      - 'Wikipedia, Piri Reis map'
+  - type: collaborated
+    target: suleiman-the-magnificent
+    confidence: documented
+    note: 'Gave him the enlarged Book of the Sea in 1526.'
+    sources:
+      - 'Wikipedia, Piri Reis'

@@ -1,0 +1,26 @@
+id: al-idrisi
+name: Al-Idrīsī
+native_name: الإدريسي
+kind: scientist
+tier: 3
+born: { year: 1100, circa: true }
+died: { year: 1165 }
+origin: { place: Ceuta, modern_country: Spain, coordinates: { lat: 35.89, lon: -5.32 } }
+eras: [medieval]
+fields: [natural-philosophy, history]
+wikidata: Q173441
+summary: >-
+  Geographer who worked for fifteen years at the court of the Norman king Roger II of Sicily, and
+  made for him a silver disc of the world and a book with seventy maps.
+key_ideas:
+  - title: Ask the travellers
+    text: 'What several of them say alike goes on the map, and what they dispute is left off.'
+works:
+  - { title: Book of Roger, date: { year: 1154 } }
+relations:
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: "Set his maps in Ptolemy's climates and mended them from the reports of travellers."
+    sources:
+      - 'Wikipedia, Muhammad al-Idrisi'

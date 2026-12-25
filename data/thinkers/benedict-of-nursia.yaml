@@ -1,0 +1,38 @@
+id: benedict-of-nursia
+name: Benedict of Nursia
+kind: religious-leader
+tier: 3
+born: { year: 480, circa: true }
+died: { year: 547 }
+origin: { place: Norcia, modern_country: Italy, coordinates: { lat: 42.79, lon: 13.09 } }
+eras: [late-antiquity]
+fields: [ethics, philosophy-of-religion, politics]
+wikidata: Q44265
+summary: >-
+  Hermit who became an abbot and wrote at Monte Cassino the short rule by which most monks and
+  nuns of the West came to live. Nearly all that is told of his life comes from Gregory the Great.
+key_ideas:
+  - title: "A school for the Lord's service"
+    text: 'Nothing harsh, prayer and work in turn, and an abbot who hears even the youngest.'
+works:
+  - { title: Rule of Saint Benedict, date: { year: 530 } }
+image:
+  file: benedict-of-nursia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_031.jpg
+  license: public-domain
+  credit: Fra Angelico
+relations:
+  - type: influenced_by
+    target: john-cassian
+    confidence: documented
+    note: 'Drew on the Conferences and Institutes and told his monks to read them.'
+    sources:
+      - 'Wikipedia, Benedict of Nursia'
+      - 'Wikipedia, John Cassian'
+  - type: influenced_by
+    target: basil-of-caesarea
+    confidence: documented
+    note: 'Names the Rule of our holy father Basil as further reading.'
+    sources:
+      - 'Wikipedia, Benedict of Nursia'
+      - 'Wikipedia, Basil of Caesarea'

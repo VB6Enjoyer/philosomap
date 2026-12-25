@@ -1,0 +1,39 @@
+id: suger
+name: Suger
+kind: statesman
+tier: 4
+born: { year: 1081, circa: true }
+died: { year: 1151 }
+eras: [medieval]
+fields: [visual-arts, politics, philosophy-of-religion, aesthetics]
+wikidata: Q137934
+summary: >-
+  Abbot of Saint-Denis, poor man's son, friend and minister of kings, who ruled France during a
+  crusade. The new choir of his church, all light and coloured glass, is held to be the start of
+  Gothic building.
+key_ideas:
+  - title: From material things to what is not material
+    text: The dull mind rises to truth through what shines.
+works:
+  - { title: On What Was Done in His Administration }
+  - { title: Life of Louis VI }
+image:
+  file: suger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Suger_cour_Napoleon_Louvre.jpg
+  license: cc-by-3.0
+  credit: Jastrow
+relations:
+  - type: influenced_by
+    target: pseudo-dionysius
+    confidence: documented
+    note: 'Explained his shining church by the ascent from visible to unseen light.'
+    sources:
+      - 'Wikipedia, Suger'
+      - 'Wikipedia, Pseudo-Dionysius the Areopagite'
+  - type: collaborated
+    target: eleanor-of-aquitaine
+    confidence: documented
+    note: 'Arranged her marriage to Louis and held it together while he lived.'
+    sources:
+      - 'Wikipedia, Suger'
+      - 'Wikipedia, Eleanor of Aquitaine'

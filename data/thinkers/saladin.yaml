@@ -1,0 +1,41 @@
+id: saladin
+name: Saladin
+native_name: صلاح الدين الأيوبي
+alt_names: [Salah al-Din Yusuf ibn Ayyub]
+kind: statesman
+tier: 3
+born: { year: 1137 }
+died: { year: 1193 }
+origin: { place: Tikrit, modern_country: Iraq, coordinates: { lat: 34.6, lon: 43.68 } }
+eras: [medieval]
+fields: [politics, philosophy-of-religion]
+wikidata: Q8581
+summary: >-
+  Kurdish officer who became sultan of Egypt and Syria, put an end to the Fatimid caliphate and
+  took Jerusalem back from the crusaders, sparing its people for a ransom. He also had the
+  philosopher Suhrawardī put to death.
+key_ideas:
+  - title: Win hearts by kindness
+    text: 'And beware of shedding blood, for blood never sleeps.'
+works:
+  - { title: Recapture of Jerusalem, date: { year: 1187 } }
+image:
+  file: saladin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Al-Nasir_I_Salah_al-Din_Yusuf_(Saladin)._AH_564-589_(1169-1193_CE)_%C3%86_Dirham_(30.1mm,_13.28_g,_6h)._Without_mint-name._Dated_AH_586_(AD_1190-91)._Sultan_sitting_facing,_cross-legged,_on_high-backed_throne_(obverse).jpg
+  license: cc-by-sa-2.5
+  credit: Classical Numismatic Group (CNG)
+relations:
+  - type: critiqued
+    target: suhrawardi
+    confidence: documented
+    note: 'Ordered his son at Aleppo to put him to death.'
+    sources:
+      - 'Wikipedia, Saladin'
+      - 'Wikipedia, Shihab al-Din Yahya ibn Habash Suhrawardi'
+      - 'Stanford Encyclopedia of Philosophy, "Suhrawardi"'
+  - type: collaborated
+    target: maimonides
+    confidence: scholarly
+    note: 'Had as his secretary the vizier al-Fadil, who took Maimonides on as physician.'
+    sources:
+      - 'Wikipedia, Maimonides'

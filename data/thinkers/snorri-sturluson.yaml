@@ -1,0 +1,32 @@
+id: snorri-sturluson
+name: Snorri Sturluson
+kind: writer
+tier: 3
+born: { year: 1179 }
+died: { year: 1241 }
+origin: { place: Hvammur, modern_country: Iceland, coordinates: { lat: 65.22, lon: -21.79 } }
+eras: [medieval]
+fields: [literature, history, politics]
+wikidata: Q102323
+summary: >-
+  Icelandic chieftain and speaker of the law whose Edda, written as a handbook for poets, is our
+  main source for Odin, Thor and Loki. He was killed in his cellar on the orders of the king of
+  Norway.
+key_ideas:
+  - title: The gods as poetry
+    text: 'A young poet must know the old tales, though Christians need not believe them.'
+works:
+  - { title: Prose Edda }
+  - { title: Heimskringla }
+image:
+  file: snorri-sturluson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Snorre_Sturluson-Christian_Krohg.jpg
+  license: public-domain
+  credit: Christian Krohg
+relations:
+  - type: influenced_by
+    target: saxo-grammaticus
+    confidence: scholarly
+    note: 'Tells the same old tales of the north a few years later, from other versions.'
+    sources:
+      - 'Wikipedia, Saxo Grammaticus'

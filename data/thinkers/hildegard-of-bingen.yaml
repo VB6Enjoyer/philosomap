@@ -1,0 +1,42 @@
+id: hildegard-of-bingen
+name: Hildegard of Bingen
+alt_names: [Saint Hildegard]
+kind: theologian
+tier: 2
+born: { year: 1098 }
+died: { year: 1179 }
+origin:
+  {
+    place: Bermersheim vor der Höhe,
+    modern_country: Germany,
+    coordinates: { lat: 49.78, lon: 8.1 },
+  }
+eras: [medieval]
+schools: [christian-mysticism]
+fields: [philosophy-of-religion, music, natural-philosophy, ethics]
+wikidata: Q70991
+summary: >-
+  Abbess on the Rhine who saw visions from childhood and from the age of forty-two wrote them
+  down, with the leave of a pope. She composed some seventy songs, wrote on herbs and illness,
+  scolded emperors, and went on preaching tours.
+key_ideas:
+  - title: Greenness
+    text: 'A fresh power of life, viriditas, runs through plants, bodies and souls, and dries up where people do wrong.'
+works:
+  - { title: Scivias, date: { year: 1151 } }
+  - { title: Book of the Rewards of Life }
+  - { title: Book of Divine Works, date: { year: 1174 } }
+  - { title: Ordo Virtutum }
+  - { title: Physica }
+image:
+  file: hildegard-of-bingen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen._Line_engraving_by_W._Marshall_(3x4_cropped).jpg
+  license: cc-by-4.0
+  credit: W. Marshall; Wellcome Collection
+relations:
+  - type: influenced_by
+    target: benedict-of-nursia
+    confidence: documented
+    note: 'Lived by his Rule and wrote an explanation of it.'
+    sources:
+      - 'Wikipedia, Hildegard of Bingen'

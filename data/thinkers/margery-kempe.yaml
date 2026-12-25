@@ -1,0 +1,35 @@
+id: margery-kempe
+name: Margery Kempe
+kind: writer
+tier: 4
+born: { year: 1373, circa: true }
+died: { year: 1438, circa: true }
+origin:
+  { place: "King's Lynn", modern_country: United Kingdom, coordinates: { lat: 52.75, lon: 0.4 } }
+eras: [medieval]
+schools: [christian-mysticism]
+fields: [philosophy-of-religion, literature]
+wikidata: Q509271
+summary: >-
+  Mayor's daughter, brewer and mother of fourteen who wept aloud in churches, went to Jerusalem,
+  Rome and Santiago, and was several times tried for heresy. The book that she dictated is often
+  called the first life story in English.
+key_ideas:
+  - title: I preach not
+    text: 'I go into no pulpit, I use only talk and good words, and that I will do while I live.'
+works:
+  - { title: The Book of Margery Kempe, date: { year: 1438 } }
+relations:
+  - type: studied_under
+    target: julian-of-norwich
+    confidence: documented
+    note: 'Went to see her in her cell and was told to trust what the Spirit put in her.'
+    sources:
+      - 'Wikipedia, Margery Kempe'
+      - 'Wikipedia, Julian of Norwich'
+  - type: influenced_by
+    target: bridget-of-sweden
+    confidence: documented
+    note: 'Had her book read to her and visited her rooms in Rome.'
+    sources:
+      - 'Wikipedia, Margery Kempe'

@@ -1,0 +1,33 @@
+id: ibn-al-shatir
+name: Ibn al-Shāṭir
+native_name: ابن الشاطر
+kind: scientist
+tier: 4
+born: { year: 1304, circa: true }
+died: { year: 1375 }
+origin: { place: Damascus, modern_country: Syria, coordinates: { lat: 33.51, lon: 36.29 } }
+eras: [medieval]
+fields: [natural-philosophy, mathematics]
+wikidata: Q718169
+summary: >-
+  Timekeeper of the great mosque of Damascus who built its sundial and new models of the planets.
+  His Moon is the same as that of Copernicus, and how it got there is still being asked.
+key_ideas:
+  - title: A heaven that obeys its own rules
+    text: Planets can be made to move by even circles only.
+works:
+  - { title: The Final Quest Concerning the Rectification of Principles }
+relations:
+  - type: critiqued
+    target: ptolemy
+    confidence: documented
+    note: 'Did away with his off-centre circles and equant.'
+    sources:
+      - 'Wikipedia, Ibn al-Shatir'
+  - type: influenced_by
+    target: tusi
+    confidence: scholarly
+    note: 'Used the device of two circles that Tusi had found.'
+    sources:
+      - 'Wikipedia, Ibn al-Shatir'
+      - 'Wikipedia, Nasir al-Din al-Tusi'

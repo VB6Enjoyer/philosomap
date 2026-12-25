@@ -1,0 +1,33 @@
+id: hincmar
+name: Hincmar
+alt_names: [Hincmar of Reims]
+kind: theologian
+tier: 4
+born: { year: 806 }
+died: { year: 882 }
+eras: [medieval]
+fields: [philosophy-of-religion, law, politics]
+wikidata: Q712257
+summary: >-
+  Archbishop of Reims, adviser to kings and lawyer, who had Gottschalk condemned, kept a king from
+  putting away his wife, and wrote part of the annals of his age.
+key_ideas:
+  - title: Kings under law
+    text: "A king who breaks God's law on marriage is to be judged like anyone else."
+works:
+  - { title: On the Divorce of King Lothar }
+  - { title: On the Governance of the Palace, date: { year: 882 } }
+relations:
+  - type: critiqued
+    target: gottschalk-of-orbais
+    confidence: documented
+    note: 'Had him flogged and shut up, and wrote against him on predestination.'
+    sources:
+      - 'Wikipedia, Hincmar'
+      - 'Wikipedia, Gottschalk of Orbais'
+  - type: collaborated
+    target: eriugena
+    confidence: documented
+    note: 'Asked him to answer Gottschalk, and came to regret it.'
+    sources:
+      - 'Wikipedia, John Scotus Eriugena'

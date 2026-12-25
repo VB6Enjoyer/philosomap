@@ -1,0 +1,38 @@
+id: berengar-of-tours
+name: Berengar of Tours
+kind: theologian
+tier: 4
+born: { year: 1000, circa: true }
+died: { year: 1088 }
+origin: { place: Tours, modern_country: France, coordinates: { lat: 47.39, lon: 0.69 } }
+eras: [medieval]
+fields: [logic, philosophy-of-religion]
+wikidata: Q435006
+summary: >-
+  Master at Tours who held, with logic as his witness, that bread stays bread on the altar. Synods
+  made him recant again and again, and each time he took it back.
+key_ideas:
+  - title: To take refuge in reason
+    text: "It is by reason that we are in God's image, and to flee it is to give up our honour."
+works:
+  - { title: Rescriptum contra Lanfrannum }
+image:
+  file: berengar-of-tours.jpg
+  source: https://commons.wikimedia.org/wiki/File:B%C3%A9renger_de_Tours.jpg
+  license: public-domain
+  credit: Hendrik Hondius I
+relations:
+  - type: studied_under
+    target: fulbert-of-chartres
+    confidence: documented
+    note: 'Studied at Chartres under Fulbert, who warned him with tears to keep to the Fathers.'
+    sources:
+      - 'Wikipedia, Berengar of Tours'
+      - 'Reginald Lane Poole, Illustrations of the History of Medieval Thought and Learning (2nd ed., 1920)'
+  - type: influenced_by
+    target: ratramnus
+    confidence: documented
+    note: "Defended the book of Ratramnus, which he took for Eriugena's."
+    sources:
+      - 'Wikipedia, Berengar of Tours'
+      - 'Wikipedia, Ratramnus'

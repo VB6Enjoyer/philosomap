@@ -1,0 +1,37 @@
+id: michael-of-ephesus
+name: Michael of Ephesus
+native_name: Μιχαήλ ο Εφέσιος
+kind: philosopher
+tier: 4
+born: { year: 1070, circa: true }
+died: { year: 1130, circa: true }
+eras: [medieval]
+schools: [peripatetic]
+fields: [natural-philosophy, ethics, logic]
+wikidata: Q6835560
+summary: >-
+  Commentator who worked in the circle of Anna Komnene. She was said to have ruined his eyes by
+  making him work through the night. He gave Aristotle's writings on animals their first
+  commentaries.
+key_ideas:
+  - title: Filling the gaps
+    text: 'He took up those books of Aristotle, on animals and on politics, that nobody had explained before.'
+works:
+  - { title: Commentary on Parts of Animals }
+  - { title: Commentary on the Sophistical Refutations }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Commented on the books on animals, the Politics and the ends of the Metaphysics.'
+    sources:
+      - 'Wikipedia, Michael of Ephesus'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'
+  - type: collaborated
+    target: eustratius-of-nicaea
+    confidence: documented
+    note: 'Worked with him on the commentary on the Ethics for Anna Komnene.'
+    sources:
+      - 'Wikipedia, Michael of Ephesus'
+      - 'Wikipedia, Eustratius of Nicaea'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'

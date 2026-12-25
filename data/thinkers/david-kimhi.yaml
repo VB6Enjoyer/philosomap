@@ -1,0 +1,36 @@
+id: david-kimhi
+name: David Kimhi
+native_name: 'רד"ק'
+alt_names: [Radak]
+kind: theologian
+tier: 4
+born: { year: 1160, circa: true }
+died: { year: 1235 }
+origin: { place: Narbonne, modern_country: France, coordinates: { lat: 43.18, lon: 3.0 } }
+eras: [medieval]
+fields: [philosophy-of-language, philosophy-of-religion]
+wikidata: Q733619
+summary: >-
+  Grammarian and commentator of Narbonne whose works Christian Hebraists learned from in the
+  Renaissance, and the makers of the King James Bible too. He took the side of Maimonides in the
+  great quarrel.
+key_ideas:
+  - title: What the words plainly say
+    text: 'Grammar first, and the sermon after.'
+works:
+  - { title: Mikhlol }
+  - { title: Commentary on the Prophets }
+relations:
+  - type: influenced_by
+    target: maimonides
+    confidence: documented
+    note: 'Defended the Guide in the quarrel of 1232, and explained Ezekiel by it.'
+    sources:
+      - 'Wikipedia, David Kimhi'
+      - 'Wikipedia, Maimonides'
+  - type: influenced_by
+    target: abraham-ibn-ezra
+    confidence: documented
+    note: 'Builds on his plain reading and grammar.'
+    sources:
+      - 'Wikipedia, David Kimhi'

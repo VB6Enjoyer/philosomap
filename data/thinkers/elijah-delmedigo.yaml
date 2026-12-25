@@ -1,0 +1,40 @@
+id: elijah-delmedigo
+name: Elijah Delmedigo
+native_name: אליהו דלמדיגו
+kind: philosopher
+tier: 4
+born: { year: 1458, circa: true }
+died: { year: 1493 }
+origin: { place: Heraklion, modern_country: Greece, coordinates: { lat: 35.34, lon: 25.13 } }
+eras: [renaissance]
+schools: [falsafa]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q463405
+summary: >-
+  Jew of Crete who taught in Padua, translated Averroes for Pico della Mirandola and drew the line
+  between what reason shows and what the law asks one to accept.
+key_ideas:
+  - title: Not every tradition is old
+    text: The Zohar cannot be the work of the ancient rabbi.
+works:
+  - { title: Examination of Religion, date: { year: 1490 } }
+image:
+  file: elijah-delmedigo.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elia_del_Medigo_2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Took from the Decisive Treatise how religion and philosophy live side by side.'
+    sources:
+      - 'Wikipedia, Elia del Medigo'
+      - 'Wikipedia, Averroes'
+      - 'Stanford Encyclopedia of Philosophy, "Elijah Delmedigo"'
+  - type: critiqued
+    target: moses-de-leon
+    confidence: scholarly
+    note: 'Argued that the Zohar is no work of the ancient Simeon bar Yohai.'
+    sources:
+      - 'Wikipedia, Zohar'

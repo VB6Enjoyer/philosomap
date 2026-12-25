@@ -1,0 +1,47 @@
+id: rabanus-maurus
+name: Rabanus Maurus
+alt_names: [Hrabanus Maurus]
+kind: theologian
+tier: 4
+born: { year: 780, circa: true }
+died: { year: 856 }
+origin: { place: Mainz, modern_country: Germany, coordinates: { lat: 50.0, lon: 8.27 } }
+eras: [medieval]
+fields: [philosophy-of-religion, philosophy-of-language, logic]
+wikidata: Q160441
+summary: >-
+  Pupil of Alcuin, abbot of Fulda and archbishop of Mainz, called the teacher of Germany. He
+  gathered what was known into an encyclopedia and wrote poems in which pictures are hidden among
+  the letters.
+key_ideas:
+  - title: Take the gold of the Egyptians
+    text: What the pagans say well can be used by those who will teach.
+works:
+  - { title: On the Institution of the Clergy, date: { year: 819 } }
+  - { title: On the Nature of Things }
+  - { title: In Praise of the Holy Cross }
+image:
+  file: rabanus-maurus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rabanus_Maurus.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: alcuin
+    confidence: documented
+    note: 'Studied with him at Tours, and got from him the name Maurus.'
+    sources:
+      - 'Wikipedia, Rabanus Maurus'
+      - 'Wikipedia, Alcuin'
+  - type: influenced_by
+    target: isidore-of-seville
+    confidence: documented
+    note: 'His encyclopedia reworks the Etymologies and adds the hidden sense of things.'
+    sources:
+      - 'Wikipedia, Rabanus Maurus'
+  - type: critiqued
+    target: gottschalk-of-orbais
+    confidence: documented
+    note: "Refused to free him from his monk's vow and had him condemned at Mainz in 848."
+    sources:
+      - 'Wikipedia, Gottschalk of Orbais'

@@ -1,0 +1,57 @@
+id: maximus-the-confessor
+name: Maximus the Confessor
+native_name: Μάξιμος ο Ομολογητής
+alt_names: [Maximos the Confessor]
+kind: theologian
+tier: 3
+born: { year: 580, circa: true }
+died: { year: 662 }
+eras: [late-antiquity, medieval]
+schools: [christian-platonist]
+fields: [metaphysics, philosophy-of-religion, ethics]
+wikidata: Q206842
+summary: >-
+  Byzantine monk who rethought Dionysius and Origen: every creature carries a reason, a logos,
+  that has its home in the one Logos. He held against emperor and patriarch that Christ had two
+  wills, was tried for it, and lost his tongue and his right hand.
+key_ideas:
+  - title: The two wills of Christ
+    text: 'A will belongs to a nature, so Christ has a human will beside the divine one, and saves human freedom from within.'
+works:
+  - { title: Ambigua }
+  - { title: Questions to Thalassius }
+  - { title: Centuries on Love }
+image:
+  file: maximus-the-confessor.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maksim_ispovednik.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: pseudo-dionysius
+    confidence: documented
+    note: 'Took over his language of procession and return and wrote on his hard places, bending them towards Christ.'
+    sources:
+      - 'Wikipedia, Maximus the Confessor'
+      - 'Wikipedia, Pseudo-Dionysius the Areopagite'
+      - 'Stanford Encyclopedia of Philosophy, "Pseudo-Dionysius the Areopagite"'
+  - type: critiqued
+    target: origen
+    confidence: documented
+    note: 'Turned round the Origenist story of souls that fell from rest into bodies: motion comes from being made, and rest is the goal.'
+    sources:
+      - 'Wikipedia, Maximus the Confessor'
+      - 'Wikipedia, Origen'
+  - type: influenced_by
+    target: gregory-of-nazianzus
+    confidence: documented
+    note: "His Ambigua explain difficult passages in Gregory's sermons."
+    sources:
+      - 'Wikipedia, Maximus the Confessor'
+      - 'Wikipedia, Gregory of Nazianzus'
+  - type: studied_under
+    target: sophronius-of-jerusalem
+    confidence: scholarly
+    note: 'Lived in his monastic circle in North Africa and took from him the opposition to one energy in Christ.'
+    sources:
+      - 'Wikipedia, Maximus the Confessor'

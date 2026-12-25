@@ -1,0 +1,38 @@
+id: michael-of-cesena
+name: Michael of Cesena
+kind: theologian
+tier: 4
+born: { year: 1270, circa: true }
+died: { year: 1342 }
+origin: { place: Cesena, modern_country: Italy, coordinates: { lat: 44.14, lon: 12.24 } }
+eras: [medieval]
+fields: [philosophy-of-religion, law, politics]
+wikidata: Q1352704
+summary: >-
+  General of the Franciscans who fled from Avignon by night in 1328 with Ockham and took refuge
+  with the emperor Louis. The question was whether one can use things without owning them.
+key_ideas:
+  - title: Christ owned nothing
+    text: And a pope who denies it falls into heresy and is no pope.
+works:
+  - { title: Appeals against John XXII }
+image:
+  file: michael-of-cesena.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michel_de_C%C3%A9s%C3%A8ne.jpg
+  license: public-domain
+  credit: Andrea di Bonaiuto
+relations:
+  - type: collaborated
+    target: ockham
+    confidence: documented
+    note: "Had him study the pope's bulls on poverty, and fled with him from Avignon in 1328."
+    sources:
+      - 'Wikipedia, Michael of Cesena'
+      - 'Wikipedia, William of Ockham'
+      - 'Stanford Encyclopedia of Philosophy, "William of Ockham"'
+  - type: collaborated
+    target: marsilius-of-padua
+    confidence: documented
+    note: "Lived with him at the emperor's court in Munich."
+    sources:
+      - 'Wikipedia, Marsilius of Padua'

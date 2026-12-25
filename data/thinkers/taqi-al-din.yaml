@@ -1,0 +1,35 @@
+id: taqi-al-din
+name: Taqi al-Din
+alt_names: [Taqi al-Din Muhammad ibn Maʿruf]
+kind: scientist
+tier: 4
+born: { year: 1526 }
+died: { year: 1585 }
+origin: { place: Damascus, modern_country: Syria, coordinates: { lat: 33.51, lon: 36.29 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics]
+wikidata: Q1379164
+summary: >-
+  Astronomer and engineer who built an observatory at Istanbul as good as Tycho Brahe's. In 1580
+  it was pulled down by order of the sultan, after he had read good fortune in a comet and it had
+  not come.
+key_ideas:
+  - title: A clock for the stars
+    text: 'With hour, minute and second dials the heavens can be timed.'
+works:
+  - { title: Observatory of Istanbul, date: { year: 1577 } }
+  - { title: The Brightest Stars for the Construction of Mechanical Clocks, date: { year: 1559 } }
+relations:
+  - type: critiqued
+    target: ptolemy
+    confidence: scholarly
+    note: "Measured the Sun's course anew with fewer points than Ptolemy had needed."
+    sources:
+      - "Wikipedia, Taqi ad-Din Muhammad ibn Ma'ruf"
+  - type: influenced_by
+    target: al-jazari
+    confidence: scholarly
+    note: 'Went on with the machines and water-raising engines of al-Jazari.'
+    sources:
+      - "Wikipedia, Taqi ad-Din Muhammad ibn Ma'ruf"
+      - 'Wikipedia, Ismail al-Jazari'

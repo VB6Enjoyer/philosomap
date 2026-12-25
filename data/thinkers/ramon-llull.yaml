@@ -1,0 +1,54 @@
+id: ramon-llull
+name: Ramon Llull
+kind: philosopher
+tier: 2
+born: { year: 1232, circa: true }
+died: { year: 1316 }
+origin: { place: Palma de Mallorca, modern_country: Spain, coordinates: { lat: 39.57, lon: 2.65 } }
+eras: [medieval]
+fields: [logic, philosophy-of-religion, literature]
+wikidata: Q193660
+summary: >-
+  Courtier of Mallorca who, after a vision, learned Arabic from a slave and gave his life to
+  winning Muslims by argument. He built a machine of turning wheels for finding truths, wrote the
+  first novels in Catalan, and later called for a crusade as well.
+key_ideas:
+  - title: The Art
+    text: "Turn wheels lettered with God's attributes, and every truth can be found and shown, to believers of any faith."
+works:
+  - { title: Ars Magna }
+  - { title: Blanquerna }
+  - { title: The Book of the Lover and the Beloved }
+  - { title: Book of the Gentile and the Three Wise Men }
+image:
+  file: ramon-llull.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ramon_Llull.jpg
+  license: public-domain
+  credit: Unknown engraver
+relations:
+  - type: collaborated
+    target: raymond-of-penyafort
+    confidence: documented
+    note: 'Was talked out of going to Paris by him, and stayed to learn Arabic in Mallorca.'
+    sources:
+      - 'Wikipedia, Raymond of Peñafort'
+  - type: influenced_by
+    target: al-ghazali
+    confidence: documented
+    note: 'Put a digest of his logic into Catalan verse.'
+    sources:
+      - 'Wikipedia, Ramon Llull'
+  - type: critiqued
+    target: averroes
+    confidence: documented
+    note: 'Wrote at Paris a row of tracts against the followers of Averroes.'
+    sources:
+      - 'Wikipedia, Ramon Llull'
+      - 'Stanford Encyclopedia of Philosophy, "Ramon Llull"'
+  - type: influenced_by
+    target: francis-of-assisi
+    confidence: scholarly
+    note: 'Was moved to give up his goods by a sermon on Saint Francis.'
+    sources:
+      - 'Wikipedia, Ramon Llull'
+      - 'Stanford Encyclopedia of Philosophy, "Ramon Llull"'

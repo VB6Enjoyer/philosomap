@@ -1,0 +1,51 @@
+id: gennadius-scholarius
+name: Gennadius Scholarius
+native_name: Γεννάδιος Σχολάριος
+alt_names: [George Scholarios]
+kind: philosopher
+tier: 4
+born: { year: 1400, circa: true }
+died: { year: 1473, circa: true }
+origin: { place: Constantinople, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [medieval, renaissance]
+schools: [scholastic]
+fields: [logic, metaphysics, philosophy-of-religion]
+wikidata: Q381211
+summary: >-
+  Judge and philosopher who admired Aquinas and yet turned against the union with Rome. After the
+  fall of the city Mehmed II made him patriarch and asked him to set out his faith. He had
+  Pletho's Laws burned.
+key_ideas:
+  - title: A Greek Thomist
+    text: 'Had Thomas been born in the East, nothing would keep him from being counted among our saints.'
+works:
+  - { title: Against the Ignorance of Pletho }
+  - { title: Confession of Faith }
+relations:
+  - type: studied_under
+    target: mark-of-ephesus
+    confidence: documented
+    note: 'Was his pupil and took over from him the lead of those against the union.'
+    sources:
+      - 'Wikipedia, Gennadius Scholarius'
+      - 'Wikipedia, Mark of Ephesus'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Translated and summed up works of Aquinas and called himself his disciple.'
+    sources:
+      - 'Wikipedia, Gennadius Scholarius'
+  - type: critiqued
+    target: gemistus-pletho
+    confidence: documented
+    note: 'Defended Aristotle against him and had his Laws burned as pagan.'
+    sources:
+      - 'Wikipedia, Gennadius Scholarius'
+      - 'Wikipedia, Gemistos Plethon'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'
+  - type: influenced_by
+    target: peter-of-spain
+    confidence: documented
+    note: 'Translated his handbook of logic into Greek.'
+    sources:
+      - 'Wikipedia, Gennadius Scholarius'

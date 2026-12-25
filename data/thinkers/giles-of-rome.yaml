@@ -1,0 +1,42 @@
+id: giles-of-rome
+name: Giles of Rome
+alt_names: [Aegidius Romanus]
+kind: theologian
+tier: 4
+born: { year: 1243, circa: true }
+died: { year: 1316 }
+origin: { place: Rome, modern_country: Italy, coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [politics, philosophy-of-religion, metaphysics]
+wikidata: Q380647
+summary: >-
+  Pupil of Aquinas and general of the Augustinian friars. He wrote the most read of all mirrors
+  for princes, and then the most far-going defence of the pope's power over all goods and kings.
+key_ideas:
+  - title: No lordship without the Church
+    text: 'Whoever is not under her owns nothing rightly, not even his field.'
+works:
+  - { title: On the Government of Princes, date: { year: 1280 } }
+  - { title: On Ecclesiastical Power, date: { year: 1302 } }
+image:
+  file: giles-of-rome.jpg
+  source: https://commons.wikimedia.org/wiki/File:IRHT_063616-p.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: studied_under
+    target: aquinas
+    confidence: scholarly
+    note: 'Heard him, it is held, at Paris in 1269–1272.'
+    sources:
+      - 'Wikipedia, Giles of Rome'
+      - 'Wikipedia, Thomas Aquinas'
+      - 'Stanford Encyclopedia of Philosophy, "Giles of Rome"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Based the mirror for princes on the Ethics, Politics and Rhetoric.'
+    sources:
+      - 'Wikipedia, Giles of Rome'
+      - 'Stanford Encyclopedia of Philosophy, "Giles of Rome"'

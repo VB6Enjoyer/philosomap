@@ -1,0 +1,47 @@
+id: william-of-moerbeke
+name: William of Moerbeke
+kind: scientist
+tier: 4
+born: { year: 1215, circa: true }
+died: { year: 1286, circa: true }
+origin: { place: Moerbeke, modern_country: Belgium, coordinates: { lat: 51.17, lon: 3.93 } }
+eras: [medieval]
+fields: [philosophy-of-language]
+wikidata: Q538267
+summary: >-
+  Flemish Dominican, later bishop of Corinth, who put nearly all of Aristotle, with Proclus and
+  Archimedes, from Greek into Latin. The Politics had not been read in the West before him.
+key_ideas:
+  - title: Word for word
+    text: A version so close that lost Greek can be got back out of the Latin.
+works:
+  - { title: "Translation of Aristotle's Politics" }
+  - { title: "Translation of Proclus' Elements of Theology", date: { year: 1268 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated or revised nearly all of Aristotle from the Greek.'
+    sources:
+      - 'Wikipedia, William of Moerbeke'
+      - 'Wikipedia, Aristotle'
+  - type: influenced_by
+    target: proclus
+    confidence: documented
+    note: 'Translated the Elements of Theology in 1268, and other works that are lost in Greek.'
+    sources:
+      - 'Wikipedia, William of Moerbeke'
+  - type: influenced_by
+    target: archimedes
+    confidence: documented
+    note: 'Translated his works in 1269.'
+    sources:
+      - 'Wikipedia, William of Moerbeke'
+      - 'Wikipedia, Archimedes'
+  - type: collaborated
+    target: witelo
+    confidence: documented
+    note: 'Was friend to Witelo, who dedicated the Perspectiva to him.'
+    sources:
+      - 'Wikipedia, William of Moerbeke'
+      - 'Wikipedia, Vitello'
