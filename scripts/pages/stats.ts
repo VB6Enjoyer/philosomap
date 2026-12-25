@@ -1,0 +1,218 @@
+/** Works out the figures and rankings of the Stats page from the compiled graph. */
+import type { Graph, GraphEdge, MapThinker, RelationType } from '../../src/data/schema.ts';
+
+/** Something counted, such as a thinker's ID or a city, and how many times. */
+export interface Tally {
+  key: string;
+  count: number;
+}
+
+/** Counts each key, the most frequent first and equals in alphabetical order. */
+export function tally(keys: Iterable<string | undefined>): Tally[] {
+  const counts = new Map<string, number>();
+  for (const key of keys) if (key !== undefined) counts.set(key, (counts.get(key) ?? 0) + 1);
+  return [...counts]
+    .map(([key, count]) => ({ key, count }))
+    .sort(
+      (left, right) =>
+        // A fixed locale, so the generated page is the same on every machine.
+        right.count - left.count || left.key.localeCompare(right.key, 'en'),
+    );
+}
+
+/** The relations between two people, leaving out those of schools. */
+export function relationsBetweenPeople(graph: Graph): GraphEdge[] {
+  const people = new Set(graph.thinkers.map(({ id }) => id));
+  return graph.edges.filter(({ source, target }) => people.has(source) && people.has(target));
+}
+
+/**
+ * How many relations of a type each thinker has on one side: `source` is who
+ * studied, was influenced or criticized; `target`, whom they learned from or
+ * criticized. Types without a direction count on both.
+ */
+export function tallySide(
+  edges: readonly GraphEdge[],
+  type: RelationType,
+  side: 'source' | 'target',
+): Tally[] {
+  return tally(
+    edges
+      .filter((edge) => edge.type === type)
+      .flatMap((edge) => (edge.symmetric ? [edge.source, edge.target] : [edge[side]])),
+  );
+}
+
+/** Pairs with a relation of `first` and one of `second` from the same thinker to the same other. */
+export function tallyBothWays(
+  edges: readonly GraphEdge[],
+  first: RelationType,
+  second: RelationType,
+): Tally[] {
+  const pairs = new Set(
+    edges.filter(({ type }) => type === first).map(({ source, target }) => `${source} ${target}`),
+  );
+  return tally(
+    edges
+      .filter(({ type, source, target }) => type === second && pairs.has(`${source} ${target}`))
+      .map(({ source }) => source),
+  );
+}
+
+/** Each pair of thinkers who criticized each other, once. */
+export function mutualCritics(edges: readonly GraphEdge[]): [string, string][] {
+  const criticisms = new Set(
+    edges
+      .filter(({ type }) => type === 'critiqued')
+      .map(({ source, target }) => `${source} ${target}`),
+  );
+  return [...criticisms]
+    .map((pair) => pair.split(' ') as [string, string])
+    .filter(([critic, target]) => critic < target && criticisms.has(`${target} ${critic}`));
+}
+
+/** Years from one year to a later one, minding that no year zero lies between BCE and CE. */
+export function yearsBetween(from: number, to: number): number {
+  return to - from - (from < 0 && to > 0 ? 1 : 0);
+}
+
+/** Age at death in years, give or take one; undefined unless both years are known exactly. */
+export function ageAtDeath({ kind, born, died }: MapThinker): number | undefined {
+  if (kind === 'band' || !born || !died || born.circa || died.circa) return undefined;
+  return yearsBetween(born.year, died.year);
+}
+
+/** The century a year falls in: 1 for years 1 to 100, -1 for 100 to 1 BCE. */
+export function centuryOf(year: number): number {
+  return Math.sign(year) * Math.ceil(Math.abs(year) / 100);
+}
+
+/** An influence across time: how many years lie between one's death and the other's birth. */
+export interface Reach {
+  from: string;
+  to: string;
+  years: number;
+}
+
+/** Relations of a type to someone who died before the other was born, the longest gap first. */
+export function reachAcrossTime(graph: Graph, type: RelationType): Reach[] {
+  const thinkers = new Map(graph.thinkers.map((thinker) => [thinker.id, thinker]));
+  return relationsBetweenPeople(graph)
+    .filter((edge) => edge.type === type)
+    .flatMap(({ source, target }) => {
+      const died = (thinkers.get(target)?.died ?? thinkers.get(target)?.floruit)?.year;
+      const born = (thinkers.get(source)?.born ?? thinkers.get(source)?.floruit)?.year;
+      if (died === undefined || born === undefined || died >= born) return [];
+      return [{ from: target, to: source, years: yearsBetween(died, born) }];
+    })
+    .sort((left, right) => right.years - left.years || left.to.localeCompare(right.to, 'en'));
+}
+
+/**
+ * The longest line of teachers and students, first teacher to last student.
+ * Should a line loop back on itself, the loop is not followed.
+ */
+export function longestTeachingLine(edges: readonly GraphEdge[]): string[] {
+  const students = new Map<string, string[]>();
+  for (const { type, source, target } of edges) {
+    if (type === 'studied_under') students.set(target, [...(students.get(target) ?? []), source]);
+  }
+  const lines = new Map<string, string[]>();
+  const open = new Set<string>();
+  const lineFrom = (teacher: string): string[] => {
+    const known = lines.get(teacher);
+    if (known) return known;
+    open.add(teacher);
+    let longest: string[] = [];
+    for (const student of students.get(teacher) ?? []) {
+      if (open.has(student)) continue;
+      const line = lineFrom(student);
+      if (line.length > longest.length) longest = line;
+    }
+    open.delete(teacher);
+    const line = [teacher, ...longest];
+    lines.set(teacher, line);
+    return line;
+  };
+  let longest: string[] = [];
+  for (const teacher of students.keys()) {
+    const line = lineFrom(teacher);
+    if (line.length > longest.length) longest = line;
+  }
+  return longest;
+}
+
+/** How many steps along relations lead from one thinker to every other that can be reached. */
+export function stepsFrom(edges: readonly GraphEdge[], start: string): Map<string, number> {
+  const neighbours = new Map<string, string[]>();
+  for (const { source, target } of edges) {
+    neighbours.set(source, [...(neighbours.get(source) ?? []), target]);
+    neighbours.set(target, [...(neighbours.get(target) ?? []), source]);
+  }
+  const steps = new Map([[start, 0]]);
+  // A Map visits entries added while it is being walked, so it doubles as the queue.
+  for (const [id, distance] of steps) {
+    for (const next of neighbours.get(id) ?? []) {
+      if (!steps.has(next)) steps.set(next, distance + 1);
+    }
+  }
+  return steps;
+}
+
+/** A birthplace under its most used name, and the thinkers born there. */
+export interface Birthplace {
+  name: string;
+  thinkers: string[];
+}
+
+/** How far apart, in degrees, two places of one name can be and still be one city. */
+const SAME_CITY_DEGREES = 0.5;
+
+/**
+ * Birthplaces, those where most were born first. The data names and locates one
+ * city in several ways, so places count as one when they share a spot on the map
+ * (Edo and Tokyo) or a name nearby; Salem in Oregon is not Salem in Massachusetts.
+ */
+export function birthplaces(thinkers: readonly MapThinker[]): Birthplace[] {
+  let groups: { origins: Origin[]; thinkers: string[] }[] = [];
+  for (const { id, origin } of thinkers) {
+    if (!origin) continue;
+    const isHere = ({ origins }: { origins: Origin[] }) =>
+      origins.some((known) => isSamePlace(known, origin));
+    // More than one match means that this place shows them to be the same city.
+    const matches = groups.filter(isHere);
+    const [group = { origins: [], thinkers: [] }, ...others] = matches;
+    group.origins.push(origin, ...others.flatMap(({ origins }) => origins));
+    group.thinkers.push(id, ...others.flatMap(({ thinkers: born }) => born));
+    if (matches.length === 0) groups.push(group);
+    if (others.length > 0) groups = groups.filter((known) => !others.includes(known));
+  }
+  return groups
+    .map(({ origins, thinkers: born }) => ({
+      name: tally(origins.map(({ place }) => shortPlaceName(place)))[0]!.key,
+      thinkers: born,
+    }))
+    .sort(
+      (left, right) =>
+        right.thinkers.length - left.thinkers.length || left.name.localeCompare(right.name, 'en'),
+    );
+}
+
+type Origin = NonNullable<MapThinker['origin']>;
+
+function isSamePlace(left: Origin, right: Origin): boolean {
+  const shareName = () => shortPlaceName(left.place) === shortPlaceName(right.place);
+  if (!left.coordinates || !right.coordinates) {
+    return left.modern_country === right.modern_country && shareName();
+  }
+  const degreesApart = Math.max(
+    Math.abs(left.coordinates.lat - right.coordinates.lat),
+    Math.abs(left.coordinates.lon - right.coordinates.lon),
+  );
+  return degreesApart === 0 || (degreesApart <= SAME_CITY_DEGREES && shareName());
+}
+
+/** `Qufu` for `Qufu, state of Lu`. */
+function shortPlaceName(place: string): string {
+  return place.split(/\s*[,(]/)[0]!;
+}

@@ -23,6 +23,7 @@ import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
   INDEX_PAGE_PATH,
+  STATS_PAGE_PATH,
   conceptPagePath,
   schoolPagePath,
   thinkerPagePath,
@@ -313,7 +314,7 @@ function conceptLinks(
   );
 }
 
-function layout(
+export function layout(
   { origin }: Site,
   {
     path: pagePath,
@@ -346,7 +347,7 @@ ${previewTags({ origin, path: pagePath, image, title, description, type })}
 <link rel="stylesheet" href="/pages.css">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a><nav><a href="${INDEX_PAGE_PATH}">All thinkers</a><a href="${ABOUT_PAGE_PATH}">About</a></nav></header>
+<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a><nav><a href="${INDEX_PAGE_PATH}">All thinkers</a><a href="${STATS_PAGE_PATH}">Stats</a><a href="${ABOUT_PAGE_PATH}">About</a></nav></header>
 <main>
 ${main}
 </main>
@@ -398,7 +399,7 @@ export function mapPreviewTags(origin: string): string {
   });
 }
 
-function section(heading: string, body: string): string {
+export function section(heading: string, body: string): string {
   return `<section><h2>${escapeMarkup(heading)}</h2>${body}</section>\n`;
 }
 
@@ -411,7 +412,7 @@ function mapLink(kind: EntityKind, id: string, name: string): string {
 }
 
 /** A link to a thinker's, school's or concept's page; plain text if the ID is unknown. */
-function entityLink(graph: Graph, id: string): string {
+export function entityLink(graph: Graph, id: string): string {
   const thinker = graph.thinkers.find((candidate) => candidate.id === id);
   if (thinker) return `<a href="${thinkerPagePath(id)}">${escapeMarkup(thinker.name)}</a>`;
   const school = graph.schools.find((candidate) => candidate.id === id);

@@ -1,4 +1,4 @@
-/* Styles for the static pages under /thinkers/, /schools/ and /about/ (see scripts/pages/). */
+/* Styles for the static pages under /thinkers/, /schools/, /concepts/, /stats/ and /about/ (see scripts/pages/). */
 :root {
   --background: #0e1117;
   --panel-border: #262e3b;
@@ -321,4 +321,91 @@ main > section dl dd {
     border: 0;
     white-space: nowrap;
   }
+}
+
+/* The Stats page. */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1.25rem 1.5rem;
+}
+
+/* The figure stands above its label, though its label comes first when read aloud. */
+.figures > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+main > section .figures dt {
+  margin: 0;
+  color: var(--text-muted);
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+main > section .figures dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  line-height: 1.3;
+}
+
+.figures .share {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.record {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.record h3 {
+  margin: 0;
+  color: var(--text-muted);
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+.record p {
+  margin: 0;
+}
+
+.record-answer {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+}
+
+.record-value {
+  margin-left: 0.35rem;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+.joint {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.record .record-note {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.record summary {
+  width: max-content;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.record summary:hover {
+  color: var(--link);
+}
+
+.record ol {
+  margin: 0.5rem 0 0.25rem;
+  padding-left: 2rem;
 }

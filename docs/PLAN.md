@@ -251,7 +251,8 @@ Done:
 - Faster first load: zod stays out of the browser bundle, `graph.json` downloads alongside the code,
   the drawer's text moved to `details.json`, loaded once the map is up, and portraits load as their
   thinkers come into view, behind a progress bar for the map's data.
-- Text pages for every thinker and school, an index and an About page, readable without the map.
+- Text pages for every thinker and school, an index, a Stats page and an About page, readable without
+  the map.
 - Link-preview images for every page, drawn at build time.
 - **Concept nodes:** ideas such as natural law or spontaneous order, drawn as squares among the
   thinkers who originated, developed or criticized them, behind a Concepts toggle; each link is
