@@ -18,6 +18,9 @@ import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { Legend } from './Legend.tsx';
 import { useLegendMaxHeight } from './legendFit.ts';
+import { afterPaint } from './loading/afterPaint.ts';
+import { LoadingScreen } from './loading/LoadingScreen.tsx';
+import type { LoadingStage } from './loading/progress.ts';
 import { buildMapGraph } from './map/buildMapGraph.ts';
 import { geographyLayout, placedOnly, shownPlaces } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
@@ -39,40 +42,59 @@ const CONCEPT_LAYOUTS: ReadonlySet<LayoutMode> = new Set(['constellation', 'time
 const TIMELINE_FOLLOW_COUNT = 6;
 
 type LoadState =
-  | { status: 'loading' }
-  | { status: 'loaded'; index: GraphIndex }
-  | { status: 'failed'; message: string };
+  LoadingStage | { stage: 'loaded'; index: GraphIndex } | { stage: 'failed'; message: string };
 
 export function App() {
-  const [state, setState] = useState<LoadState>({ status: 'loading' });
+  const [state, setState] = useState<LoadState>({ stage: 'downloading', share: null });
+  // The map takes a moment to draw after its data is in; the loading screen covers it until then.
+  const [isDrawn, setIsDrawn] = useState(false);
+  const onDrawn = useCallback(() => setIsDrawn(true), []);
   // Checked once: sigma cannot draw without it, and would otherwise throw on mount.
   const [canDrawMap] = useState(supportsWebGl2);
 
   useEffect(() => {
     if (!canDrawMap) return;
-    fetchJson<Graph>('/graph.json')
-      .then((graph) => setState({ status: 'loaded', index: indexGraph(graph) }))
-      .catch((error: unknown) =>
-        setState({
-          status: 'failed',
-          message: error instanceof Error ? error.message : String(error),
-        }),
-      );
+    let cancelled = false;
+    const report = (next: LoadState) => {
+      if (!cancelled) setState(next);
+    };
+    loadGraph(report).catch((error: unknown) =>
+      report({ stage: 'failed', message: error instanceof Error ? error.message : String(error) }),
+    );
+    return () => {
+      cancelled = true;
+    };
   }, [canDrawMap]);
 
   if (!canDrawMap) return <MapUnavailable selection={parseHash(window.location.hash)} />;
-  if (state.status === 'loading') return <p className="status">Loading the map…</p>;
-  if (state.status === 'failed') {
+  if (state.stage === 'failed') {
     return (
       <p className="status" role="alert">
         Could not load the map: {state.message}
       </p>
     );
   }
-  return <MapView index={state.index} />;
+  const loading: LoadingStage = state.stage === 'loaded' ? { stage: 'drawing' } : state;
+  return (
+    <>
+      {state.stage === 'loaded' && <MapView index={state.index} onDrawn={onDrawn} />}
+      {!isDrawn && <LoadingScreen loading={loading} />}
+    </>
+  );
 }
 
-function MapView({ index }: { index: GraphIndex }) {
+async function loadGraph(onChange: (state: LoadState) => void): Promise<void> {
+  const graph = await fetchJson<Graph>('/graph.json', {
+    expectedBytes: __GRAPH_BYTES__,
+    onProgress: (share) => onChange({ stage: 'downloading', share }),
+  });
+  onChange({ stage: 'drawing' });
+  // Building the map blocks the page, so let it show the last step first.
+  await afterPaint();
+  onChange({ stage: 'loaded', index: indexGraph(graph) });
+}
+
+function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void }) {
   const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
   const geography = useMemo(() => geographyLayout(index.graph.thinkers), [index]);
@@ -298,6 +320,7 @@ function MapView({ index }: { index: GraphIndex }) {
         land={land}
         places={places}
         onHiddenByZoomChange={setHiddenByZoom}
+        onDrawn={onDrawn}
       />
       <Controls
         ref={controlsRef}

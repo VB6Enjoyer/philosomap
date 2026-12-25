@@ -8,7 +8,15 @@
     <link rel="preload" href="/graph.json" as="fetch" crossorigin="anonymous" />
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Shown until the app's code has run; the same markup as src/loading/LoadingScreen.tsx. -->
+    <div id="root">
+      <div class="loading">
+        <p>Loading the map…</p>
+        <div class="loading-bar" role="progressbar" aria-label="Loading the map">
+          <div style="transform: scaleX(0)"></div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

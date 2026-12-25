@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A progress bar shows how much of the map has loaded, and then that it is being drawn (`src/loading/`, `index.html`). It appears at once, before the app's code arrives.
 - Commit, PR-title and changelog enforcement (commitlint, Husky, GitHub Actions).
 - PR template organized by Keep a Changelog categories.
 - Code quality, comment, testing and security rules for Claude in `.claude/rules/`.

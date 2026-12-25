@@ -81,6 +81,8 @@ interface MapCanvasProps {
   places: readonly Place[] | null;
   /** Told how many of the visible thinkers the network leaves out until the camera zooms in. */
   onHiddenByZoomChange: (count: number) => void;
+  /** Told when the map is first on screen. */
+  onDrawn: () => void;
 }
 
 /** Rounding of a concept square's corners, as a share of its half-width. */
@@ -215,6 +217,7 @@ export function MapCanvas({
   land,
   places,
   onHiddenByZoomChange,
+  onDrawn,
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   // Paired with the graph it draws: when the graph changes, the old renderer is
@@ -225,6 +228,8 @@ export function MapCanvas({
   const hoveredRef = useRef<string | null>(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const onDrawnRef = useRef(onDrawn);
+  onDrawnRef.current = onDrawn;
   // Sigma's event handlers are bound once, so they read the latest props through refs.
   const highlightRef = useRef(() => {});
   // Which thinkers and labels to draw depends on the camera, so it is redone after every render.
@@ -317,6 +322,8 @@ export function MapCanvas({
     });
     instance.on('clickNode', ({ node }) => onSelectRef.current(node));
     instance.on('clickStage', () => onSelectRef.current(null));
+    // Sigma draws once while it is created, before it knows what to hide; the next render is the map's first.
+    instance.once('afterRender', () => onDrawnRef.current());
     let portraitTimer: number | undefined;
     instance.on('afterRender', () => {
       measureLayoutRatioRef.current();
