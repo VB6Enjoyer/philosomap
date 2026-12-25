@@ -1,0 +1,34 @@
+id: walter-burley
+name: Walter Burley
+kind: philosopher
+tier: 4
+born: { year: 1275, circa: true }
+died: { year: 1344, circa: true }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, metaphysics]
+wikidata: Q1862572
+summary: >-
+  English logician who, provoked by Ockham, became the firmest realist of his day. He knew
+  Aristotle so well that the age called him the plain and clear doctor.
+key_ideas:
+  - title: Universals are out there
+    text: 'They are real things and not names, and propositions too have something real that answers to them.'
+works:
+  - { title: De puritate artis logicae }
+  - { title: Commentary on the Physics }
+relations:
+  - type: critiqued
+    target: ockham
+    confidence: documented
+    note: "Wrote his later logic and physics against Ockham's names."
+    sources:
+      - 'Wikipedia, Walter Burley'
+      - 'Stanford Encyclopedia of Philosophy, "Walter Burley"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Commented on Aristotle some fifty times.'
+    sources:
+      - 'Wikipedia, Walter Burley'
+      - 'Stanford Encyclopedia of Philosophy, "Walter Burley"'

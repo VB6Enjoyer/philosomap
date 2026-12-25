@@ -1,0 +1,36 @@
+id: john-of-paris
+name: John of Paris
+alt_names: [Jean Quidort]
+kind: theologian
+tier: 4
+born: { year: 1255, circa: true }
+died: { year: 1306 }
+origin: { place: Paris, modern_country: France, coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [politics, philosophy-of-religion, law]
+wikidata: Q717037
+summary: >-
+  Dominican who took the side of the king of France against the pope: kingship comes from God
+  through the people's choice, and even a pope can be put down.
+key_ideas:
+  - title: "Property is a person's own"
+    text: "It comes from each one's work, so neither pope nor king is the owner of what people have."
+works:
+  - { title: On Royal and Papal Power, date: { year: 1302 } }
+relations:
+  - type: critiqued
+    target: giles-of-rome
+    confidence: documented
+    note: 'Answered him that neither goods nor kings hang on the pope.'
+    sources:
+      - 'Wikipedia, John of Paris'
+      - 'Wikipedia, Giles of Rome'
+      - 'Stanford Encyclopedia of Philosophy, "Medieval Political Philosophy"'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Defended Aquinas against the corrections of a Franciscan.'
+    sources:
+      - 'Wikipedia, Thomas Aquinas'
+      - 'Stanford Encyclopedia of Philosophy, "Medieval Political Philosophy"'

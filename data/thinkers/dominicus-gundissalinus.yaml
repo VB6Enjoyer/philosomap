@@ -1,0 +1,52 @@
+id: dominicus-gundissalinus
+name: Dominicus Gundissalinus
+kind: philosopher
+tier: 4
+born: { year: 1115, circa: true }
+died: { year: 1190, circa: true }
+origin: { place: Segovia, modern_country: Spain, coordinates: { lat: 40.95, lon: -4.12 } }
+eras: [medieval]
+fields: [metaphysics, logic, epistemology]
+wikidata: Q1237726
+summary: >-
+  Archdeacon at Toledo who, with a Jewish partner who read him the Arabic, put Avicenna's work on
+  the soul into Latin. In books of his own he was the first Latin to work with what he had
+  translated.
+key_ideas:
+  - title: A new map of knowledge
+    text: 'Physics, metaphysics and politics must stand beside the seven arts.'
+works:
+  - { title: On the Division of Philosophy }
+  - { title: On the Procession of the World }
+  - { title: On the Soul }
+relations:
+  - type: influenced_by
+    target: avicenna
+    confidence: documented
+    note: 'Translated his On the Soul and built his own book on the soul on it.'
+    sources:
+      - 'Wikipedia, Dominicus Gundissalinus'
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on the Latin West"'
+  - type: influenced_by
+    target: ibn-gabirol
+    confidence: documented
+    note: 'Translated the Fountain of Life and took over its matter in all created things.'
+    sources:
+      - 'Wikipedia, Dominicus Gundissalinus'
+      - 'Wikipedia, Solomon ibn Gabirol'
+      - 'Stanford Encyclopedia of Philosophy, "Solomon Ibn Gabirol [Avicebron]"'
+  - type: influenced_by
+    target: al-farabi
+    confidence: documented
+    note: "Based On the Division of Philosophy on al-Farabi's list of the sciences."
+    sources:
+      - 'Wikipedia, Dominicus Gundissalinus'
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on the Latin West"'
+  - type: collaborated
+    target: abraham-ibn-daud
+    confidence: scholarly
+    note: 'Worked with a Jew called Avendauth, who is thought to be Ibn Daud.'
+    sources:
+      - 'Wikipedia, Dominicus Gundissalinus'
+      - 'Wikipedia, Abraham ibn Daud'
+      - 'Stanford Encyclopedia of Philosophy, "Abraham Ibn Daud"'

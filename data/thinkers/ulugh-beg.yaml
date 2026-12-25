@@ -1,0 +1,40 @@
+id: ulugh-beg
+name: Ulugh Beg
+native_name: الغبیگ
+kind: mathematician
+tier: 3
+born: { year: 1394 }
+died: { year: 1449 }
+origin: { place: Soltaniyeh, modern_country: Iran, coordinates: { lat: 36.43, lon: 48.79 } }
+eras: [medieval]
+fields: [mathematics, natural-philosophy, politics]
+wikidata: Q486088
+summary: >-
+  Grandson of Timur who ruled Samarkand and preferred its stars. His observatory fixed the places
+  of a thousand stars better than anyone since Ptolemy. His own son had him killed.
+key_ideas:
+  - title: 'Religions fade like mist, kingdoms fall'
+    text: But the works of science last for all time.
+works:
+  - { title: Zij-i Sultani, date: { year: 1437 } }
+  - { title: Observatory of Samarkand }
+relations:
+  - type: influenced_by
+    target: tusi
+    confidence: documented
+    note: "Built his observatory after the one at Maragha, and improved on Tusi's tables."
+    sources:
+      - 'Wikipedia, Ulugh Beg'
+  - type: collaborated
+    target: jamshid-al-kashi
+    confidence: documented
+    note: 'Called him to Samarkand to build and lead the observatory.'
+    sources:
+      - 'Wikipedia, Ulugh Beg'
+      - 'Wikipedia, Jamshid al-Kashi'
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: "Measured the stars anew and found many of Ptolemy's places wrong."
+    sources:
+      - 'Wikipedia, Ulugh Beg'

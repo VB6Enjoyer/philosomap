@@ -1,0 +1,52 @@
+id: samuel-ibn-tibbon
+name: Samuel ibn Tibbon
+native_name: שמואל בן יהודה אבן תיבון
+kind: philosopher
+tier: 4
+born: { year: 1165, circa: true }
+died: { year: 1232 }
+origin: { place: Lunel, modern_country: France, coordinates: { lat: 43.68, lon: 4.14 } }
+eras: [medieval]
+schools: [falsafa]
+fields: [philosophy-of-language, philosophy-of-religion, metaphysics]
+wikidata: Q338123
+summary: >-
+  Physician of Provence who translated Maimonides into Hebrew and asked him, by letter, what he
+  meant. He went on to read the Bible in the light of Aristotle's books on nature.
+key_ideas:
+  - title: A new language for thought
+    text: 'Where Hebrew lacks a word, make one after the Arabic.'
+works:
+  - { title: Translation of the Guide of the Perplexed, date: { year: 1204 } }
+  - { title: Commentary on Ecclesiastes }
+  - { title: Treatise on the Gathering of the Waters }
+relations:
+  - type: collaborated
+    target: maimonides
+    confidence: documented
+    note: 'Translated the Guide with his advice by letter.'
+    sources:
+      - 'Wikipedia, Samuel ibn Tibbon'
+      - 'Wikipedia, Maimonides'
+      - 'Stanford Encyclopedia of Philosophy, "Samuel Ibn Tibbon"'
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Was the first to put Averroes into Hebrew.'
+    sources:
+      - 'Wikipedia, Samuel ibn Tibbon'
+      - 'Wikipedia, Averroes'
+      - 'Stanford Encyclopedia of Philosophy, "Samuel Ibn Tibbon"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated the Meteorology, the first work of Aristotle in Hebrew.'
+    sources:
+      - 'Wikipedia, Samuel ibn Tibbon'
+      - 'Stanford Encyclopedia of Philosophy, "Samuel Ibn Tibbon"'
+  - type: critiqued
+    target: judah-alharizi
+    confidence: documented
+    note: 'Said that his version of the Guide was full of mistakes.'
+    sources:
+      - 'Wikipedia, Yehuda Alharizi'

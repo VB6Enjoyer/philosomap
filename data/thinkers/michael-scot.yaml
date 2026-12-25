@@ -1,0 +1,43 @@
+id: michael-scot
+name: Michael Scot
+kind: scientist
+tier: 4
+born: { year: 1175, circa: true }
+died: { year: 1232, circa: true }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-language]
+wikidata: Q559548
+summary: >-
+  Scottish scholar who translated at Toledo and then served Frederick II as astrologer. He put
+  Aristotle's books on animals and Averroes into Latin. Dante set him in Hell among the
+  soothsayers.
+key_ideas:
+  - title: Translator of the Commentator
+    text: From him the Latins got the long commentaries of Averroes on the soul and the heavens.
+works:
+  - { title: Translation of Averroes on the Soul }
+  - { title: Liber introductorius }
+relations:
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Translated the long commentaries on On the Soul and On the Heavens.'
+    sources:
+      - 'Wikipedia, Michael Scot'
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on the Latin West"'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: collaborated
+    target: frederick-ii
+    confidence: documented
+    note: 'Was his astrologer and dedicated books to him.'
+    sources:
+      - 'Wikipedia, Michael Scot'
+      - 'Wikipedia, Frederick II, Holy Roman Emperor'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Translated his books on animals from Arabic.'
+    sources:
+      - 'Wikipedia, Michael Scot'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'

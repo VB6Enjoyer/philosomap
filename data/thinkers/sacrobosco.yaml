@@ -1,0 +1,26 @@
+id: sacrobosco
+name: Johannes de Sacrobosco
+alt_names: [John of Holywood]
+kind: mathematician
+tier: 4
+born: { year: 1195, circa: true }
+died: { year: 1256, circa: true }
+eras: [medieval]
+fields: [mathematics, natural-philosophy]
+wikidata: Q433841
+summary: >-
+  Master at Paris whose short book on the sphere was the textbook of astronomy for four hundred
+  years. He also showed that the calendar had drifted, and taught reckoning with Indian numerals.
+key_ideas:
+  - title: The Earth is round
+    text: "A ship's mast sinks below the line of the sea, and stars rise that were hidden."
+works:
+  - { title: On the Sphere of the World, date: { year: 1230 } }
+  - { title: Algorismus }
+relations:
+  - type: influenced_by
+    target: ptolemy
+    confidence: documented
+    note: 'Took the plan of the Sphere from the Almagest and its Arabic digests.'
+    sources:
+      - 'Wikipedia, Johannes de Sacrobosco'

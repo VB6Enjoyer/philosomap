@@ -1,0 +1,38 @@
+id: notker-labeo
+name: Notker Labeo
+kind: writer
+tier: 4
+born: { year: 950, circa: true }
+died: { year: 1022 }
+eras: [medieval]
+fields: [philosophy-of-language, logic]
+wikidata: Q673977
+summary: >-
+  Monk of Saint Gall who turned Boethius, Aristotle and the Psalms into German for his pupils,
+  something, he wrote, that hardly anyone had dared before. He had to make up words for logic. He
+  died of the plague.
+key_ideas:
+  - title: "Faster in one's own tongue"
+    text: What is hardly grasped in a foreign one is soon grasped in the language of home.
+works:
+  - { title: 'German translations of Boethius, Aristotle and Martianus Capella' }
+relations:
+  - type: influenced_by
+    target: martianus-capella
+    confidence: documented
+    note: 'Put the first two books of the Marriage into Old High German.'
+    sources:
+      - 'Wikipedia, Notker Labeo'
+      - 'Wikipedia, Martianus Capella'
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: 'Translated and explained the Consolation of Philosophy.'
+    sources:
+      - 'Wikipedia, Notker Labeo'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Translated the Categories and On Interpretation from Boethius's Latin."
+    sources:
+      - 'Wikipedia, Notker Labeo'

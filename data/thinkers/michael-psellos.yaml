@@ -1,0 +1,43 @@
+id: michael-psellos
+name: Michael Psellos
+native_name: Μιχαήλ Ψελλός
+kind: philosopher
+tier: 3
+born: { year: 1018 }
+died: { year: 1078, circa: true }
+origin: { place: Constantinople, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [medieval]
+schools: [neoplatonist]
+fields: [metaphysics, history, natural-philosophy, philosophy-of-mind]
+wikidata: Q294109
+summary: >-
+  Courtier, professor and monk who held the title of Consul of the Philosophers. He brought Plato
+  and Proclus back to Byzantine classrooms, and in the Chronographia drew the emperors he had
+  served with all their weaknesses.
+key_ideas:
+  - title: Philosophy reborn
+    text: He boasts that he found wisdom breathless and by his own effort brought it to life.
+works:
+  - { title: Chronographia }
+  - { title: De omnifaria doctrina }
+relations:
+  - type: influenced_by
+    target: proclus
+    confidence: documented
+    note: 'Read Proclus as the height of ancient wisdom and took much of his philosophy from him.'
+    sources:
+      - 'Wikipedia, Michael Psellos'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Put Plato above Aristotle and was accused of being more Platonist than Christian.'
+    sources:
+      - 'Wikipedia, Michael Psellos'
+  - type: critiqued
+    target: michael-keroularios
+    confidence: documented
+    note: 'Wrote the accusation against the patriarch in 1058, and then a speech in his praise after his death.'
+    sources:
+      - 'Wikipedia, Michael Psellos'
+      - 'Wikipedia, Michael I Cerularius'

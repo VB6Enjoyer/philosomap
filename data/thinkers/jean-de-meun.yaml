@@ -1,0 +1,33 @@
+id: jean-de-meun
+name: Jean de Meun
+kind: writer
+tier: 4
+born: { year: 1240, circa: true }
+died: { year: 1305, circa: true }
+origin: { place: Meung-sur-Loire, modern_country: France, coordinates: { lat: 47.83, lon: 1.7 } }
+eras: [medieval]
+fields: [literature, ethics, politics]
+wikidata: Q544925
+summary: >-
+  Paris scholar who added some seventeen thousand lines to a love poem left unfinished, and filled
+  them with learning, satire on friars and scorn of women. Christine de Pizan attacked the book
+  for it.
+key_ideas:
+  - title: Nobody is born noble
+    text: 'Only virtue makes a gentle heart, and kings were first chosen from the strongest villein.'
+works:
+  - { title: Romance of the Rose }
+  - { title: "Translation of Boethius' Consolation" }
+relations:
+  - type: influenced_by
+    target: alain-de-lille
+    confidence: documented
+    note: 'Took his Nature, her priest Genius and her complaint for the second part of the Rose.'
+    sources:
+      - 'Wikipedia (German), Jean de Meung'
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: 'Translated the Consolation of Philosophy into French.'
+    sources:
+      - 'Wikipedia, Jean de Meun'

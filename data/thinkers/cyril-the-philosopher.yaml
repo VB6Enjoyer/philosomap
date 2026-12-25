@@ -1,0 +1,35 @@
+id: cyril-the-philosopher
+name: Cyril the Philosopher
+native_name: Άγιος Κύριλλος
+alt_names: [Constantine the Philosopher, Saint Cyril]
+kind: theologian
+tier: 3
+born: { year: 827, circa: true }
+died: { year: 869 }
+origin: { place: Thessaloniki, modern_country: Greece, coordinates: { lat: 40.64, lon: 22.94 } }
+eras: [medieval]
+fields: [philosophy-of-language, philosophy-of-religion]
+wikidata: Q351026
+summary: >-
+  Scholar and envoy who, with his brother Methodius, was sent to the Slavs of Moravia. He made an
+  alphabet for them and translated the Gospels, and argued at Venice against those who allowed
+  only Hebrew, Greek and Latin.
+key_ideas:
+  - title: Every tongue may pray
+    text: 'Rain falls on all alike, and it is shameful to hold that God can be praised in only three languages.'
+works:
+  - { title: Glagolitic alphabet, date: { year: 863 } }
+relations:
+  - type: studied_under
+    target: photios
+    confidence: traditional
+    note: 'His Life says that Photius taught him at the palace school in Constantinople.'
+    sources:
+      - 'Wikipedia, Cyril the Philosopher'
+      - 'Wikipedia, Photios I of Constantinople'
+  - type: studied_under
+    target: leo-the-mathematician
+    confidence: traditional
+    note: 'His Life names Leo as his teacher of geometry and dialectic.'
+    sources:
+      - 'Wikipedia, Leo the Mathematician'

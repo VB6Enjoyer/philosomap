@@ -1,0 +1,34 @@
+id: thierry-of-chartres
+name: Thierry of Chartres
+kind: philosopher
+tier: 4
+born: { year: 1100, circa: true }
+died: { year: 1155, circa: true }
+eras: [medieval]
+schools: [school-of-chartres]
+fields: [natural-philosophy, metaphysics, mathematics]
+wikidata: Q658109
+summary: >-
+  Chancellor of Chartres, perhaps Bernard's brother, who read Genesis as a natural philosopher and
+  spoke of the Trinity in terms of number. He put together a library of the seven arts in two
+  volumes.
+key_ideas:
+  - title: Creation according to physics
+    text: 'Once God had made the four elements, heat and motion brought forth the rest in order.'
+works:
+  - { title: Heptateuchon }
+  - { title: Treatise on the Works of the Six Days }
+relations:
+  - type: collaborated
+    target: bernard-of-chartres
+    confidence: scholarly
+    note: 'Was long taken to be his younger brother; both taught at Chartres.'
+    sources:
+      - 'Wikipedia, Thierry of Chartres'
+      - 'Wikipedia, Bernard of Chartres'
+  - type: influenced_by
+    target: boethius
+    confidence: documented
+    note: "Lectured on Boethius's theological tracts and arithmetic."
+    sources:
+      - 'Wikipedia, Thierry of Chartres'

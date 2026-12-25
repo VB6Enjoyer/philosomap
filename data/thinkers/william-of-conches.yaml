@@ -1,0 +1,48 @@
+id: william-of-conches
+name: William of Conches
+kind: philosopher
+tier: 4
+born: { year: 1090, circa: true }
+died: { year: 1154, circa: true }
+origin: { place: Conches-en-Ouche, modern_country: France, coordinates: { lat: 48.96, lon: 0.94 } }
+eras: [medieval]
+schools: [school-of-chartres]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q615260
+summary: >-
+  Norman master who explained the world by atoms and natural powers, and scolded those who would
+  have people believe like peasants. Attacked for it, he took back some points and went to teach
+  the sons of the count of Anjou.
+key_ideas:
+  - title: Look for the cause
+    text: 'To say that God can do it is no answer, for God can make a calf from a log, but does he?'
+works:
+  - { title: Philosophy of the World }
+  - { title: Dragmaticon }
+relations:
+  - type: influenced_by
+    target: adelard-of-bath
+    confidence: scholarly
+    note: 'Is close to him in explaining nature by its own causes and in the use of Arabic medicine.'
+    sources:
+      - 'Wikipedia, Adelard of Bath'
+  - type: studied_under
+    target: bernard-of-chartres
+    confidence: documented
+    note: 'Was taught grammar and Plato by him.'
+    sources:
+      - 'Wikipedia, William of Conches'
+      - 'Wikipedia, Bernard of Chartres'
+      - 'Reginald Lane Poole, Illustrations of the History of Medieval Thought and Learning (2nd ed., 1920)'
+  - type: influenced_by
+    target: constantine-the-african
+    confidence: documented
+    note: 'Took his elements and his medicine from the Pantegni.'
+    sources:
+      - 'Wikipedia, William of Conches'
+  - type: influenced_by
+    target: priscian
+    confidence: documented
+    note: 'Wrote glosses on his grammar.'
+    sources:
+      - 'Wikipedia, William of Conches'

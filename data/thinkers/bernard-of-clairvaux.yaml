@@ -8,6 +8,7 @@ died: { year: 1153 }
 origin:
   { place: Fontaine-lès-Dijon, modern_country: France, coordinates: { lat: 47.34, lon: 5.02 } }
 eras: [medieval]
+schools: [christian-mysticism]
 fields: [philosophy-of-religion, ethics]
 wikidata: Q188411
 summary: >-
@@ -44,3 +45,30 @@ relations:
     note: 'Preached in her honour with such warmth that Dante makes him her last herald.'
     sources:
       - 'Bernard of Clairvaux, Homilies in Praise of the Blessed Virgin Mary'
+  - type: critiqued
+    target: gilbert-of-poitiers
+    confidence: documented
+    note: 'Brought him to trial at Reims in 1148, and could not get him condemned.'
+    sources:
+      - 'Wikipedia, Bernard of Clairvaux'
+      - 'Wikipedia, Gilbert de la Porrée'
+      - 'Reginald Lane Poole, Illustrations of the History of Medieval Thought and Learning (2nd ed., 1920)'
+  - type: collaborated
+    target: hildegard-of-bingen
+    confidence: documented
+    note: 'Answered her letter and, by later account, spoke for her visions before the pope at Trier.'
+    sources:
+      - 'Wikipedia, Hildegard of Bingen'
+  - type: collaborated
+    target: william-of-saint-thierry
+    confidence: documented
+    note: 'Was his close friend, wrote for him, and was set on Abelard by him.'
+    sources:
+      - 'Wikipedia, Bernard of Clairvaux'
+      - 'Wikipedia, William of Saint-Thierry'
+  - type: critiqued
+    target: arnold-of-brescia
+    confidence: documented
+    note: "Hunted him from country to country with letters, as Abelard's shield bearer."
+    sources:
+      - 'Wikipedia, Arnold of Brescia'

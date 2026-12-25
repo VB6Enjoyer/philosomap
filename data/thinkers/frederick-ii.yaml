@@ -1,0 +1,35 @@
+id: frederick-ii
+name: Frederick II
+alt_names: [Stupor Mundi]
+kind: statesman
+tier: 3
+born: { year: 1194 }
+died: { year: 1250 }
+origin: { place: Jesi, modern_country: Italy, coordinates: { lat: 43.52, lon: 13.24 } }
+eras: [medieval]
+fields: [politics, natural-philosophy, law]
+wikidata: Q130221
+summary: >-
+  Emperor and king of Sicily, called the wonder of the world, who spoke with Muslim and Jewish
+  scholars, won Jerusalem by treaty, and was twice put under the ban by popes. His book on falcons
+  rests on what he had seen himself.
+key_ideas:
+  - title: To show things that are as they are
+    text: Aristotle is to be followed when he agrees with what we have seen.
+works:
+  - { title: Constitutions of Melfi, date: { year: 1231 } }
+  - { title: The Art of Hunting with Birds }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Read On Animals and corrects it from what he had seen of birds.'
+    sources:
+      - 'Wikipedia, Frederick II, Holy Roman Emperor'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: collaborated
+    target: ibn-sabin
+    confidence: scholarly
+    note: "Sent questions on philosophy to the Arab world that Ibn Sab'in answered."
+    sources:
+      - "Wikipedia, Ibn Sab'in"

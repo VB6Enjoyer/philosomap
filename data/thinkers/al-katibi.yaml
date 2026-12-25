@@ -1,0 +1,41 @@
+id: al-katibi
+name: Najm al-Dīn al-Kātibī
+native_name: نجم الدين الكاتبي القزويني
+kind: philosopher
+tier: 4
+born: { year: 1203 }
+died: { year: 1277 }
+origin: { place: Qazvin, modern_country: Iran, coordinates: { lat: 36.27, lon: 50.0 } }
+eras: [medieval]
+schools: [falsafa]
+fields: [logic, metaphysics]
+wikidata: Q2669359
+summary: >-
+  Logician of Qazvin and one of the founders of the observatory of Maragha. His logic was the
+  advanced textbook of the schools into the twentieth century.
+key_ideas:
+  - title: Always and by necessity
+    text: 'What holds always need not hold by necessity, and logic must mind the difference.'
+works:
+  - { title: Al-Risala al-Shamsiyya }
+  - { title: Hikmat al-ʿAyn }
+relations:
+  - type: studied_under
+    target: al-abhari
+    confidence: documented
+    note: 'Studied with him before he joined the observatory.'
+    sources:
+      - 'Wikipedia, Najm al-Din al-Qazwini al-Katibi'
+      - 'Wikipedia, Athir al-Din al-Abhari'
+  - type: collaborated
+    target: tusi
+    confidence: documented
+    note: 'Worked with him at Maragha, and exchanged letters on the proof of God.'
+    sources:
+      - 'Wikipedia, Najm al-Din al-Qazwini al-Katibi'
+  - type: influenced_by
+    target: fakhr-al-din-razi
+    confidence: scholarly
+    note: 'Went on in logic from his criticism of Avicenna.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Arabic and Islamic Philosophy of Language and Logic"'

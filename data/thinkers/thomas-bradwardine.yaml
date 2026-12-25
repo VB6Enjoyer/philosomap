@@ -1,0 +1,39 @@
+id: thomas-bradwardine
+name: Thomas Bradwardine
+kind: mathematician
+tier: 4
+born: { year: 1290, circa: true }
+died: { year: 1349 }
+eras: [medieval]
+schools: [scholastic]
+fields: [mathematics, natural-philosophy, philosophy-of-religion]
+wikidata: Q461116
+summary: >-
+  Oxford mathematician, called the profound doctor, who died of the plague weeks after becoming
+  archbishop of Canterbury. He put motion into a mathematical law, and held against the thinkers
+  of free will that God's grace does it all.
+key_ideas:
+  - title: Double the speed
+    text: That takes not twice the force but the ratio of force to resistance multiplied by itself.
+works:
+  - { title: On the Ratios of Velocities in Motions, date: { year: 1328 } }
+  - { title: The Cause of God against Pelagius, date: { year: 1344 } }
+relations:
+  - type: critiqued
+    target: ockham
+    confidence: scholarly
+    note: 'Attacks the new Pelagians, who thought that people can earn grace.'
+    sources:
+      - 'Wikipedia, Thomas Bradwardine'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Took from Augustine the grace that comes before all merit.'
+    sources:
+      - 'Wikipedia, Thomas Bradwardine'
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: "Showed that Aristotle's rule of force and speed gives false results, and put a new one in its place."
+    sources:
+      - 'Wikipedia, Thomas Bradwardine'

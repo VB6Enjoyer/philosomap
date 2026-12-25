@@ -1,0 +1,42 @@
+id: prochoros-kydones
+name: Prochoros Kydones
+kind: theologian
+tier: 4
+born: { year: 1330, circa: true }
+died: { year: 1369, circa: true }
+origin: { place: Thessaloniki, modern_country: Greece, coordinates: { lat: 40.64, lon: 22.94 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q7247406
+summary: >-
+  Monk of Athos and younger brother of Demetrios, who translated Aquinas, Augustine and Boethius,
+  and turned their arguments on the teaching of Palamas. A synod condemned him in 1368.
+key_ideas:
+  - title: God is simple
+    text: To part his working from his being is to make two gods.
+works:
+  - { title: On Essence and Energy }
+relations:
+  - type: critiqued
+    target: gregory-palamas
+    confidence: documented
+    note: "Attacked with Aquinas's arguments the light of Tabor and the energies, and was condemned in 1368."
+    sources:
+      - 'Wikipedia, Prochoros Kydones'
+      - 'Wikipedia, Demetrios Kydones'
+  - type: collaborated
+    target: demetrios-kydones
+    confidence: documented
+    note: 'Translated the Latins together with his elder brother, who defended him to the end.'
+    sources:
+      - 'Wikipedia, Prochoros Kydones'
+      - 'Wikipedia, Demetrios Kydones'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Translated parts of the Summa theologiae and reasoned from it.'
+    sources:
+      - 'Wikipedia, Prochoros Kydones'
+      - 'Wikipedia, Demetrios Kydones'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'

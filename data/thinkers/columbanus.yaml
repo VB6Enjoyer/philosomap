@@ -1,0 +1,32 @@
+id: columbanus
+name: Columbanus
+kind: religious-leader
+tier: 4
+born: { year: 543, circa: true }
+died: { year: 615 }
+origin: { place: Leinster, modern_country: Ireland, coordinates: { lat: 53.0, lon: -7.0 } }
+eras: [late-antiquity, medieval]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q319653
+summary: >-
+  Irish monk who left home for good, founded Luxeuil and Bobbio, and told kings and popes to their
+  faces where they were wrong. The libraries of his houses saved many ancient books.
+key_ideas:
+  - title: Pilgrims for Christ
+    text: Life is a road and not a homeland.
+works:
+  - { title: Monastic Rule }
+  - { title: Letters }
+relations:
+  - type: influenced_by
+    target: jerome
+    confidence: scholarly
+    note: 'Quotes Jerome and defends Easter reckonings by his authority.'
+    sources:
+      - 'Columbanus, Letters (Letter 1, to Gregory the Great)'
+  - type: critiqued
+    target: gregory-the-great
+    confidence: documented
+    note: 'Wrote to him in defence of the Irish date of Easter, with more wit than meekness.'
+    sources:
+      - 'Wikipedia, Columbanus'

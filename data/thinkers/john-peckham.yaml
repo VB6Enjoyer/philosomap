@@ -1,0 +1,55 @@
+id: john-peckham
+name: John Peckham
+alt_names: [John Pecham]
+kind: theologian
+tier: 4
+born: { year: 1230, circa: true }
+died: { year: 1292 }
+eras: [medieval]
+schools: [scholastic]
+fields: [philosophy-of-religion, natural-philosophy, mathematics]
+wikidata: Q1322939
+summary: >-
+  Franciscan, pupil of Bonaventure and archbishop of Canterbury, who opposed Aquinas on the soul.
+  His handbook of optics was read until Kepler's time.
+key_ideas:
+  - title: Against new words
+    text: The teaching of Augustine is being emptied by a philosophy that goes the other way.
+works:
+  - { title: Perspectiva communis }
+  - { title: Questions on the Soul }
+relations:
+  - type: studied_under
+    target: bonaventure
+    confidence: documented
+    note: 'Studied at Paris under Bonaventure and followed him.'
+    sources:
+      - 'Wikipedia, John Peckham'
+  - type: critiqued
+    target: aquinas
+    confidence: documented
+    note: "Disputed with him at Paris about the soul's one form, and renewed the Oxford ban on it."
+    sources:
+      - 'Wikipedia, John Peckham'
+      - 'Wikipedia, Thomas Aquinas'
+  - type: influenced_by
+    target: ibn-al-haytham
+    confidence: documented
+    note: "His optics is a digest of Ibn al-Haytham's."
+    sources:
+      - 'Wikipedia, John Peckham'
+      - 'Wikipedia, Ibn al-Haytham'
+  - type: influenced_by
+    target: roger-bacon
+    confidence: documented
+    note: 'Learned his optics from Bacon, a brother of the same order.'
+    sources:
+      - 'Wikipedia, John Peckham'
+      - 'Wikipedia, Roger Bacon'
+      - 'Stanford Encyclopedia of Philosophy, "Roger Bacon"'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Defended the teaching of Augustine against new readings of Aristotle.'
+    sources:
+      - 'Wikipedia, John Peckham'

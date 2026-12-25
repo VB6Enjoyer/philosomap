@@ -1,0 +1,35 @@
+id: eustratius-of-nicaea
+name: Eustratius of Nicaea
+native_name: Ευστράτιος ο Νικαίας
+kind: philosopher
+tier: 4
+born: { year: 1050, circa: true }
+died: { year: 1120, circa: true }
+eras: [medieval]
+schools: [peripatetic, neoplatonist]
+fields: [ethics, logic, philosophy-of-religion]
+wikidata: Q3561265
+summary: >-
+  Bishop and pupil of Italos who wrote on Aristotle for the princess Anna Komnene. Tried in 1117
+  for his use of logic on Christ, he lost his see; his commentary on the Ethics, put into Latin,
+  was read by Albert and Aquinas.
+key_ideas:
+  - title: Christ reasoned
+    text: 'He too argued in syllogisms, so logic has its place in theology.'
+works:
+  - { title: Commentary on Nicomachean Ethics I and VI }
+relations:
+  - type: studied_under
+    target: john-italos
+    confidence: documented
+    note: 'Studied with Italos and dropped him when he was condemned.'
+    sources:
+      - 'Wikipedia, Eustratius of Nicaea'
+      - 'Wikipedia, John Italus'
+      - 'Stanford Encyclopedia of Philosophy, "Byzantine Philosophy"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Commented on the Nicomachean Ethics and the second book of the Posterior Analytics.'
+    sources:
+      - 'Wikipedia, Eustratius of Nicaea'

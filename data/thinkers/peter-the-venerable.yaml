@@ -1,0 +1,42 @@
+id: peter-the-venerable
+name: Peter the Venerable
+kind: theologian
+tier: 4
+born: { year: 1092, circa: true }
+died: { year: 1156 }
+eras: [medieval]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q643487
+summary: >-
+  Abbot of Cluny who gave shelter to the condemned Abelard and wrote Heloise a famous letter on
+  his death. He paid for the first Latin Qurʾān, in order to refute it, and wrote harshly against
+  the Jews.
+key_ideas:
+  - title: Not by arms but by words
+    text: 'I approach you not as our people often do, but with reason, not in hatred but in love.'
+works:
+  - { title: Against the Sect of the Saracens }
+  - { title: Letters }
+relations:
+  - type: collaborated
+    target: abelard
+    confidence: documented
+    note: 'Took him in at Cluny after Sens and made his peace with Bernard.'
+    sources:
+      - 'Wikipedia, Peter the Venerable'
+      - 'Wikipedia, Peter Abelard'
+      - 'Stanford Encyclopedia of Philosophy, "Peter Abelard"'
+  - type: collaborated
+    target: heloise
+    confidence: documented
+    note: "Wrote to her about Abelard's last days and brought his body to her."
+    sources:
+      - 'Wikipedia, Peter the Venerable'
+      - 'Wikipedia, Heloise'
+  - type: debated
+    target: bernard-of-clairvaux
+    confidence: documented
+    note: "Answered Bernard's attacks on the soft life of Cluny, and stayed his friend."
+    sources:
+      - 'Wikipedia, Peter the Venerable'
+      - 'Wikipedia, Bernard of Clairvaux'

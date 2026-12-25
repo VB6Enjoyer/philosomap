@@ -1,0 +1,34 @@
+id: constantine-the-african
+name: Constantine the African
+kind: scientist
+tier: 4
+born: { year: 1020, circa: true }
+died: { year: 1098, circa: true }
+origin: { place: Carthage, modern_country: Tunisia, coordinates: { lat: 36.85, lon: 10.32 } }
+eras: [medieval]
+fields: [natural-philosophy, philosophy-of-language]
+wikidata: Q468641
+summary: >-
+  Traveller from North Africa who became a monk at Monte Cassino and put a library of Arabic
+  medicine into Latin, often without saying whose books they were. The school of Salerno lived on
+  it.
+key_ideas:
+  - title: Medicine from the south
+    text: He gave the Latin world the medical books that Arabs had made from Galen.
+works:
+  - { title: Pantegni }
+  - { title: Viaticum }
+relations:
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: "Brought back Galen's medicine by way of its Arabic heirs."
+    sources:
+      - 'Wikipedia, Galen'
+  - type: influenced_by
+    target: isaac-israeli
+    confidence: documented
+    note: 'Translated his books on fevers, foods and urine, and the Definitions passed to the Latins too.'
+    sources:
+      - 'Wikipedia, Constantine the African'
+      - 'Wikipedia, Isaac Israeli ben Solomon'

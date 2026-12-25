@@ -1,0 +1,43 @@
+id: paul-of-venice
+name: Paul of Venice
+alt_names: [Paolo Nicoletti]
+kind: philosopher
+tier: 4
+born: { year: 1369, circa: true }
+died: { year: 1429 }
+origin: { place: Udine, modern_country: Italy, coordinates: { lat: 46.06, lon: 13.24 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [logic, metaphysics]
+wikidata: Q2064265
+summary: >-
+  Augustinian friar who studied at Oxford and brought its logic to Padua. His short handbook of
+  logic was used in Italian schools for two centuries.
+key_ideas:
+  - title: Different and yet the same
+    text: A universal and a single thing are one in reality and differ in form.
+works:
+  - { title: Logica Parva }
+  - { title: Logica Magna }
+  - { title: Summa of Natural Philosophy, date: { year: 1408 } }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Commented on Aristotle in the manner of Averroes.'
+    sources:
+      - 'Wikipedia, Paul of Venice'
+      - 'Stanford Encyclopedia of Philosophy, "Paul of Venice"'
+  - type: influenced_by
+    target: walter-burley
+    confidence: documented
+    note: 'Took his realism of universals largely from Burley.'
+    sources:
+      - 'Wikipedia, Paul of Venice'
+      - 'Stanford Encyclopedia of Philosophy, "Paul of Venice"'
+  - type: influenced_by
+    target: william-of-heytesbury
+    confidence: scholarly
+    note: 'Brought the Oxford sophisms to Padua.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "William Heytesbury"'

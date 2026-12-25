@@ -1,0 +1,42 @@
+id: alfonso-x
+name: Alfonso X of Castile
+alt_names: [Alfonso the Wise]
+kind: statesman
+tier: 4
+born: { year: 1221 }
+died: { year: 1284 }
+origin: { place: Toledo, modern_country: Spain, coordinates: { lat: 39.86, lon: -4.03 } }
+eras: [medieval]
+fields: [law, natural-philosophy, history, literature]
+wikidata: Q47595
+summary: >-
+  King who lost his crown to his son and won a name as the Wise. Christians, Jews and Muslims at
+  his court wrote law, history, astronomy and a book of chess, and his songs to Mary run to more
+  than four hundred.
+key_ideas:
+  - title: "A people's own tongue for law and science"
+    text: What the king would have known should be written in Castilian.
+works:
+  - { title: Siete Partidas, date: { year: 1265 } }
+  - { title: Alfonsine Tables }
+  - { title: Cantigas de Santa Maria }
+  - { title: General Estoria }
+relations:
+  - type: influenced_by
+    target: justinian-i
+    confidence: scholarly
+    note: 'The Siete Partidas rest largely on Roman law.'
+    sources:
+      - 'Wikipedia, Siete Partidas'
+  - type: influenced_by
+    target: isidore-of-seville
+    confidence: documented
+    note: "Used Isidore's histories for his history of Spain."
+    sources:
+      - 'Wikipedia, Alfonso X of Castile'
+  - type: influenced_by
+    target: ptolemy
+    confidence: scholarly
+    note: "Had the tables of the stars worked out anew on Ptolemy's system."
+    sources:
+      - 'Wikipedia, Alfonso X of Castile'

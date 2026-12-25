@@ -1,0 +1,46 @@
+id: godfrey-of-fontaines
+name: Godfrey of Fontaines
+kind: philosopher
+tier: 4
+born: { year: 1250, circa: true }
+died: { year: 1308, circa: true }
+eras: [medieval]
+schools: [scholastic]
+fields: [metaphysics, politics, ethics]
+wikidata: Q332288
+summary: >-
+  Master at Paris from the land of Liège who defended Aquinas and called for the condemnation of
+  1277 to be put right. He judged that Marguerite Porete's book was good, though not for everyone.
+key_ideas:
+  - title: The mind moves the will
+    text: 'We want what we see as good, and all law is for the common good or no law at all.'
+works:
+  - { title: Quodlibeta }
+relations:
+  - type: collaborated
+    target: marguerite-porete
+    confidence: documented
+    note: 'Gave his approval to her book, with a warning that it was not for all.'
+    sources:
+      - 'Wikipedia, Marguerite Porete'
+  - type: debated
+    target: henry-of-ghent
+    confidence: documented
+    note: 'Was his standing opponent in the yearly debates at Paris.'
+    sources:
+      - 'Wikipedia, Godfrey of Fontaines'
+      - 'Stanford Encyclopedia of Philosophy, "Godfrey of Fontaines"'
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: "Kept Aquinas's writings in his library and defended them after 1277."
+    sources:
+      - 'Wikipedia, Godfrey of Fontaines'
+      - 'Stanford Encyclopedia of Philosophy, "Godfrey of Fontaines"'
+  - type: influenced_by
+    target: siger-of-brabant
+    confidence: scholarly
+    note: 'Copied works of Siger and Boethius of Dacia as a student.'
+    sources:
+      - 'Wikipedia, Godfrey of Fontaines'
+      - 'Stanford Encyclopedia of Philosophy, "Godfrey of Fontaines"'

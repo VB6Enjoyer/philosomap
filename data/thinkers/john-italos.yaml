@@ -1,0 +1,44 @@
+id: john-italos
+name: John Italos
+native_name: Ιωάννης ο Ιταλός
+alt_names: [John Italus]
+kind: philosopher
+tier: 4
+born: { year: 1025, circa: true }
+died: { year: 1082, circa: true }
+origin: { place: Calabria, modern_country: Italy, coordinates: { lat: 39.0, lon: 16.5 } }
+eras: [medieval]
+schools: [neoplatonist]
+fields: [logic, metaphysics]
+wikidata: Q947651
+summary: >-
+  Son of a soldier from southern Italy who followed Psellos as Consul of the Philosophers. In 1082
+  the emperor had him tried, and eleven propositions, on Platonic Ideas and on souls that change
+  bodies, were put under a curse that is still read out.
+key_ideas:
+  - title: Reason on its own
+    text: Questions of nature and logic can be followed to the end without asking theology first.
+works:
+  - { title: Questions and Answers }
+relations:
+  - type: studied_under
+    target: michael-psellos
+    confidence: documented
+    note: 'Was his pupil and followed him as Consul of the Philosophers.'
+    sources:
+      - 'Wikipedia, Michael Psellos'
+      - 'Stanford Encyclopedia of Philosophy, "John Italos"'
+  - type: influenced_by
+    target: proclus
+    confidence: documented
+    note: 'Lectured on Proclus, Plato and Iamblichus as well as Aristotle.'
+    sources:
+      - 'Wikipedia, John Italus'
+      - 'Stanford Encyclopedia of Philosophy, "John Italos"'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Commented on the Topics and on parts of the logic.'
+    sources:
+      - 'Wikipedia, John Italus'
+      - 'Stanford Encyclopedia of Philosophy, "John Italos"'

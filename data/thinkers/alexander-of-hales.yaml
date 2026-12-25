@@ -1,0 +1,35 @@
+id: alexander-of-hales
+name: Alexander of Hales
+kind: theologian
+tier: 4
+born: { year: 1185, circa: true }
+died: { year: 1245 }
+origin:
+  { place: Halesowen, modern_country: United Kingdom, coordinates: { lat: 52.45, lon: -2.05 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [philosophy-of-religion, ethics, metaphysics]
+wikidata: Q457968
+summary: >-
+  English master at Paris who, already famous and past fifty, put on the grey habit and so gave
+  the Franciscans their first chair at the university. The Summa under his name was the work of a
+  team.
+key_ideas:
+  - title: Teach from the Sentences
+    text: A master may take Peter Lombard and not the Bible as his text.
+works:
+  - { title: Glosses on the Sentences }
+  - { title: Summa fratris Alexandri }
+relations:
+  - type: influenced_by
+    target: peter-lombard
+    confidence: documented
+    note: 'Was the first Paris master to lecture on the Sentences instead of the Bible.'
+    sources:
+      - 'Wikipedia, Alexander of Hales'
+  - type: influenced_by
+    target: francis-of-assisi
+    confidence: documented
+    note: 'Became a Franciscan about 1236, and the order got its first chair at Paris with him.'
+    sources:
+      - 'Wikipedia, Alexander of Hales'

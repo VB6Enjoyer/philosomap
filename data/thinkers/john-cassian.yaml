@@ -1,0 +1,33 @@
+id: john-cassian
+name: John Cassian
+kind: theologian
+tier: 4
+born: { year: 360, circa: true }
+died: { year: 435, circa: true }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q313795
+summary: >-
+  Monk who had lived with the desert fathers of Egypt and brought their wisdom to Gaul, where he
+  founded two houses at Marseille. Against Augustine he left the human will a part in its own
+  rescue.
+key_ideas:
+  - title: Grace and effort meet
+    text: 'At times the wish for good starts in us, and God runs to meet it.'
+works:
+  - { title: Institutes }
+  - { title: Conferences, date: { year: 426 } }
+relations:
+  - type: influenced_by
+    target: evagrius-ponticus
+    confidence: scholarly
+    note: "Brought Evagrius's eight thoughts to the West without naming him."
+    sources:
+      - 'Wikipedia, John Cassian'
+      - 'Wikipedia, Evagrius Ponticus'
+  - type: critiqued
+    target: augustine
+    confidence: documented
+    note: 'Held against him that the first step to God can come from us.'
+    sources:
+      - 'Wikipedia, John Cassian'

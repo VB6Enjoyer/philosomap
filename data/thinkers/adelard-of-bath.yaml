@@ -1,0 +1,50 @@
+id: adelard-of-bath
+name: Adelard of Bath
+kind: philosopher
+tier: 4
+born: { year: 1080, circa: true }
+died: { year: 1152, circa: true }
+origin: { place: Bath, modern_country: United Kingdom, coordinates: { lat: 51.38, lon: -2.36 } }
+eras: [medieval]
+fields: [natural-philosophy, mathematics, epistemology]
+wikidata: Q312372
+summary: >-
+  English traveller who went, he says, to learn from the Arabs, and came back with Euclid and the
+  tables of al-Khwārizmī. In a talk with his nephew he explains the world by natural causes before
+  calling on God.
+key_ideas:
+  - title: 'Led by reason, not by a halter'
+    text: 'Authority drags people about like cattle, and we have been given reason to tell true from false.'
+works:
+  - { title: Natural Questions }
+  - { title: On the Same and the Different }
+  - { title: "Translation of Euclid's Elements" }
+relations:
+  - type: influenced_by
+    target: al-khwarizmi
+    confidence: documented
+    note: 'Put his astronomical tables into Latin in 1126.'
+    sources:
+      - 'Wikipedia, Adelard of Bath'
+      - 'Wikipedia, Al-Khwarizmi'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Made the first full Latin version of the Elements, from Arabic.'
+    sources:
+      - 'Wikipedia, Adelard of Bath'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: "Quotes the Timaeus and tries to settle the quarrel over universals with Plato's help."
+    sources:
+      - 'Wikipedia, Adelard of Bath'
+  - type: influenced_by
+    target: abu-mashar
+    confidence: documented
+    note: 'Translated his Abbreviation of the Introduction to Astrology.'
+    sources:
+      - "Wikipedia, Abu Ma'shar al-Balkhi"
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'

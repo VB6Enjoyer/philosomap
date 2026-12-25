@@ -1,0 +1,39 @@
+id: peter-damian
+name: Peter Damian
+kind: theologian
+tier: 4
+born: { year: 1007 }
+died: { year: 1072 }
+origin: { place: Ravenna, modern_country: Italy, coordinates: { lat: 44.42, lon: 12.2 } }
+eras: [medieval]
+fields: [philosophy-of-religion, ethics, metaphysics]
+wikidata: Q258369
+summary: >-
+  Hermit and cardinal who fought the sale of church offices and the abuse of boys and novices by
+  priests. He distrusted philosophy, and in the course of it raised one of its good questions,
+  whether God could make Rome never to have been.
+key_ideas:
+  - title: 'Can God undo the past?'
+    text: Logic is a servant in the house of faith and must not set limits to what God can do.
+works:
+  - { title: On Divine Omnipotence, date: { year: 1065 } }
+  - { title: Book of Gomorrah, date: { year: 1051 } }
+relations:
+  - type: collaborated
+    target: gregory-vii
+    confidence: documented
+    note: 'Worked with him for the reform of the Church and called him his holy Satan.'
+    sources:
+      - 'Wikipedia, Peter Damian'
+  - type: debated
+    target: humbert-of-silva-candida
+    confidence: documented
+    note: 'Held against him that sacraments given by simoniac priests are valid.'
+    sources:
+      - 'Wikipedia, Humbert of Silva Candida'
+  - type: critiqued
+    target: jerome
+    confidence: scholarly
+    note: 'Went beyond Jerome, who had said that God cannot make a virgin of one who has fallen.'
+    sources:
+      - 'Wikipedia, Peter Damian'

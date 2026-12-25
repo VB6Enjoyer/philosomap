@@ -1,0 +1,27 @@
+id: geoffrey-of-monmouth
+name: Geoffrey of Monmouth
+kind: writer
+tier: 4
+born: { year: 1100, circa: true }
+died: { year: 1155, circa: true }
+origin: { place: Monmouth, modern_country: United Kingdom, coordinates: { lat: 51.81, lon: -2.72 } }
+eras: [medieval]
+fields: [literature, history]
+wikidata: Q188344
+summary: >-
+  Cleric at Oxford whose history of Britain is mostly invention, and gave the world King Arthur,
+  Merlin and the story of Lear. Critics called him a liar in his own century.
+key_ideas:
+  - title: A past for Britain
+    text: 'Ninety-nine kings from a Trojan named Brutus onward, taken, he says, from a very old book.'
+works:
+  - { title: History of the Kings of Britain, date: { year: 1136 } }
+  - { title: Life of Merlin }
+relations:
+  - type: influenced_by
+    target: bede
+    confidence: documented
+    note: 'Filled the gaps in Bede with kings of his own making.'
+    sources:
+      - 'Wikipedia, Geoffrey of Monmouth'
+      - 'Wikipedia, Bede'

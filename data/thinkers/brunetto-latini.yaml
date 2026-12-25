@@ -1,0 +1,33 @@
+id: brunetto-latini
+name: Brunetto Latini
+kind: writer
+tier: 4
+born: { year: 1220, circa: true }
+died: { year: 1294 }
+origin: { place: Florence, modern_country: Italy, coordinates: { lat: 43.77, lon: 11.26 } }
+eras: [medieval]
+fields: [philosophy-of-language, politics, literature]
+wikidata: Q366328
+summary: >-
+  Notary and chancellor of Florence who, in exile, wrote an encyclopedia in French that ends with
+  politics, the noblest art. He put Cicero into Italian. Dante met him in Hell, and honours him
+  there.
+key_ideas:
+  - title: How a man makes himself eternal
+    text: 'Dante says that Brunetto taught him this, hour by hour.'
+works:
+  - { title: Li Livres dou Tresor }
+  - { title: Tesoretto }
+relations:
+  - type: influenced_by
+    target: cicero
+    confidence: documented
+    note: 'Translated On Invention into Italian and explained it.'
+    sources:
+      - 'Wikipedia, Brunetto Latini'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Put a digest of the Nicomachean Ethics into the second book of the Tresor.'
+    sources:
+      - 'Wikipedia, Brunetto Latini'

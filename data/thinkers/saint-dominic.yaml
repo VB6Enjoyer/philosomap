@@ -1,0 +1,33 @@
+id: saint-dominic
+name: Saint Dominic
+kind: religious-leader
+tier: 3
+born: { year: 1170, circa: true }
+died: { year: 1221 }
+origin: { place: Caleruega, modern_country: Spain, coordinates: { lat: 41.82, lon: -3.49 } }
+eras: [medieval]
+fields: [philosophy-of-religion]
+wikidata: Q44091
+summary: >-
+  Castilian canon who preached to the Cathars in the south of France and founded an order of poor
+  and learned preachers. The Inquisition that his friars later ran was set up after his death.
+key_ideas:
+  - title: Arm yourself with learning
+    text: Heretics who live simply and know their Bible are won only by preachers who do so too.
+works:
+  - { title: Order of Preachers, date: { year: 1216 } }
+relations:
+  - type: collaborated
+    target: innocent-iii
+    confidence: documented
+    note: 'Preached in the land of the Cathars with his backing.'
+    sources:
+      - 'Wikipedia, Dominic de Guzmán'
+      - 'Wikipedia, Pope Innocent III'
+  - type: influenced_by
+    target: augustine
+    confidence: documented
+    note: 'Gave his friars the Rule of Augustine to live by.'
+    sources:
+      - 'Wikipedia, Dominic de Guzmán'
+      - 'Wikipedia, Augustine of Hippo'

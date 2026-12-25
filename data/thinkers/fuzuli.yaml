@@ -1,0 +1,43 @@
+id: fuzuli
+name: Fuzuli
+kind: writer
+tier: 3
+born: { year: 1480, circa: true }
+died: { year: 1556 }
+eras: [early-modern]
+schools: [sufism]
+fields: [literature, philosophy-of-religion, ethics]
+wikidata: Q178379
+summary: >-
+  Poet of Iraq who wrote in Azerbaijani Turkish, Persian and Arabic with equal ease. His love
+  story is a road to God, and his letter of complaint about officials who kept back his pension is
+  still quoted.
+key_ideas:
+  - title: I gave them greetings
+    text: 'They did not take them, since they were not a bribe.'
+works:
+  - { title: Leyla and Mecnun, date: { year: 1535 } }
+  - { title: Şikâyetname }
+  - { title: Divan }
+relations:
+  - type: influenced_by
+    target: nizami-ganjavi
+    confidence: documented
+    note: "Wrote his Leyla and Mecnun in rivalry with Nizami's."
+    sources:
+      - 'Wikipedia, Fuzuli (poet)'
+      - 'Wikipedia, Nizami Ganjavi'
+  - type: influenced_by
+    target: hafez
+    confidence: documented
+    note: 'Wrote ghazals in Persian in the wake of Hafez.'
+    sources:
+      - 'Wikipedia, Fuzuli (poet)'
+  - type: collaborated
+    target: suleiman-the-magnificent
+    confidence: documented
+    note: 'Greeted his entry into Baghdad with odes, and waited in vain for the pension.'
+    sources:
+      - 'Wikipedia, Fuzuli (poet)'
+      - 'Wikipedia, Suleiman the Magnificent'
+      - 'E. J. W. Gibb, A History of Ottoman Poetry (1900–1909)'

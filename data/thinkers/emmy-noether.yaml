@@ -1,0 +1,36 @@
+id: emmy-noether
+name: Emmy Noether
+kind: mathematician
+tier: 2
+born: { year: 1882 }
+died: { year: 1935 }
+origin: { place: Erlangen, modern_country: Germany, coordinates: { lat: 49.6, lon: 11.0 } }
+eras: [contemporary]
+fields: [mathematics, natural-philosophy]
+wikidata: Q7099
+summary: >-
+  Mathematician who changed algebra by asking what structures have in common, and whose theorem
+  lies at the root of modern physics. She taught for years without pay because she was a woman,
+  was dismissed in 1933 as a Jew, and died in America.
+key_ideas:
+  - title: To every symmetry belongs a law of conservation
+    text: "Because nature's laws are the same tomorrow, energy is kept."
+works:
+  - { title: Invariant Variation Problems, date: { year: 1918 } }
+  - { title: Theory of Ideals in Rings, date: { year: 1921 } }
+relations:
+  - type: collaborated
+    target: hilbert
+    confidence: documented
+    note: 'Came to Göttingen at his call in 1915 and lectured for years under his name.'
+    sources:
+      - 'Wikipedia, Emmy Noether'
+      - 'Wikipedia, David Hilbert'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'Cleared up how energy is kept in his theory; he praised her in a letter after her death.'
+    sources:
+      - 'Wikipedia, Emmy Noether'
+      - 'Wikipedia, Albert Einstein'
+      - 'Stanford Encyclopedia of Philosophy, "Symmetry and Symmetry Breaking"'

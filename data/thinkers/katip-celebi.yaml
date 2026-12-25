@@ -1,0 +1,46 @@
+id: katip-celebi
+name: Kâtip Çelebi
+kind: writer
+tier: 3
+born: { year: 1609 }
+died: { year: 1657 }
+origin: { place: Istanbul, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [early-modern]
+fields: [history, natural-philosophy, politics]
+wikidata: Q390123
+summary: >-
+  Clerk of the army, self-taught, who spent an inheritance on books. He listed fourteen and a half
+  thousand titles, wrote a geography that used European atlases, and warned his people that
+  turning from the sciences would cost them dear.
+key_ideas:
+  - title: Let people be
+    text: 'Quarrels over coffee, tobacco and dancing dervishes only show that habits cannot be forbidden away.'
+works:
+  - { title: Kashf al-Zunun, date: { year: 1652 } }
+  - { title: Cihannüma }
+  - { title: The Balance of Truth, date: { year: 1656 } }
+relations:
+  - type: influenced_by
+    target: tashkopruzade
+    confidence: documented
+    note: 'Had his Key to Happiness as a starting point for his own great bibliography.'
+    sources:
+      - 'Wikipedia, Taşköprüzade'
+  - type: influenced_by
+    target: ibn-khaldun
+    confidence: documented
+    note: 'Uses his ages of the state to diagnose the Ottoman one.'
+    sources:
+      - 'Wikipedia, Ibn Khaldun'
+  - type: influenced_by
+    target: gerardus-mercator
+    confidence: documented
+    note: "Translated Mercator's Atlas Minor with the help of a convert."
+    sources:
+      - 'Wikipedia, Kâtip Çelebi'
+  - type: critiqued
+    target: birgivi
+    confidence: scholarly
+    note: 'Weighs his strictness in The Balance of Truth and seeks the middle way.'
+    sources:
+      - 'Wikipedia (Turkish), İmam Birgivî'

@@ -1,0 +1,31 @@
+id: accursius
+name: Accursius
+kind: writer
+tier: 4
+born: { year: 1182, circa: true }
+died: { year: 1260, circa: true }
+origin: { place: Impruneta, modern_country: Italy, coordinates: { lat: 43.68, lon: 11.25 } }
+eras: [medieval]
+fields: [law]
+wikidata: Q339824
+summary: >-
+  Jurist of Bologna who boiled down a century of comment on Roman law into some ninety-seven
+  thousand glosses. Courts came to say that what the Gloss does not know, the court does not know.
+key_ideas:
+  - title: One gloss in place of a hundred
+    text: 'What the masters of Bologna had said was sifted, set side by side and tied to the text.'
+works:
+  - { title: Great Gloss, date: { year: 1230 } }
+relations:
+  - type: influenced_by
+    target: irnerius
+    confidence: documented
+    note: 'His Great Gloss gathers up the work of the school that Irnerius had begun.'
+    sources:
+      - 'Wikipedia, Glossator'
+  - type: influenced_by
+    target: justinian-i
+    confidence: documented
+    note: "Covered the whole of Justinian's law books with glosses."
+    sources:
+      - 'Wikipedia, Accursius'

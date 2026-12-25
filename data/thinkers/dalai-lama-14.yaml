@@ -6,7 +6,7 @@ tier: 2
 born: { year: 1935 }
 origin: { place: Taktser, modern_country: China, coordinates: { lat: 36.38, lon: 101.87 } }
 eras: [contemporary]
-schools: [vajrayana]
+schools: [vajrayana, gelug]
 fields: [ethics, philosophy-of-religion, politics]
 wikidata: Q17293
 nobel:
@@ -30,3 +30,16 @@ relations:
     note: Trained in the Gelug curriculum Tsongkhapa founded and teaches his works.
     sources:
       - 'Dalai Lama, Freedom in Exile (1990)'
+  - type: influenced_by
+    target: dromton
+    confidence: traditional
+    note: 'The line of Dalai Lamas is traced back in spirit to him.'
+    sources:
+      - 'Wikipedia, Dromtön'
+  - type: influenced_by
+    target: fifth-dalai-lama
+    confidence: documented
+    note: 'Is the fourteenth of the line that he made rulers of Tibet.'
+    sources:
+      - 'Wikipedia, 14th Dalai Lama'
+      - 'Wikipedia, 5th Dalai Lama'

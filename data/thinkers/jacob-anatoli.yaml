@@ -1,0 +1,48 @@
+id: jacob-anatoli
+name: Jacob Anatoli
+native_name: יעקב אנטולי
+kind: philosopher
+tier: 4
+born: { year: 1194, circa: true }
+died: { year: 1256 }
+eras: [medieval]
+schools: [falsafa]
+fields: [logic, philosophy-of-religion, philosophy-of-language]
+wikidata: Q958438
+summary: >-
+  Son-in-law of Samuel ibn Tibbon who worked at Naples for Frederick II and put Averroes into
+  Hebrew. In his sermons he quotes his Christian friend Michael Scot.
+key_ideas:
+  - title: Learn from whoever knows
+    text: Truth does not ask from which people it comes.
+works:
+  - { title: Goad for Students }
+  - { title: "Translation of Averroes' logic", date: { year: 1232 } }
+relations:
+  - type: studied_under
+    target: samuel-ibn-tibbon
+    confidence: documented
+    note: 'Was his son-in-law and learned philosophy from him.'
+    sources:
+      - 'Wikipedia, Jacob Anatoli'
+      - 'Stanford Encyclopedia of Philosophy, "Samuel Ibn Tibbon"'
+  - type: collaborated
+    target: michael-scot
+    confidence: documented
+    note: 'Quotes him in his sermons as the sage with whom he had become close.'
+    sources:
+      - 'Wikipedia, Jacob Anatoli'
+      - 'Charles Homer Haskins, Studies in the History of Mediaeval Science (1924)'
+  - type: influenced_by
+    target: averroes
+    confidence: documented
+    note: 'Translated his middle commentaries on the logic.'
+    sources:
+      - 'Wikipedia, Jacob Anatoli'
+      - 'Stanford Encyclopedia of Philosophy, "Influence of Arabic and Islamic Philosophy on Judaic Thought"'
+  - type: collaborated
+    target: frederick-ii
+    confidence: documented
+    note: 'Lived at Naples on his pay and praises his love of learning.'
+    sources:
+      - 'Wikipedia, Jacob Anatoli'

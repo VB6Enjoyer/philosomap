@@ -1,0 +1,41 @@
+id: pierre-dailly
+name: "Pierre d'Ailly"
+alt_names: [Petrus de Alliaco]
+kind: theologian
+tier: 4
+born: { year: 1351, circa: true }
+died: { year: 1420 }
+origin: { place: Compiègne, modern_country: France, coordinates: { lat: 49.42, lon: 2.83 } }
+eras: [medieval]
+schools: [scholastic]
+fields: [philosophy-of-religion, politics, logic]
+wikidata: Q318580
+summary: >-
+  Cardinal, chancellor of Paris and leader at the Council of Constance, which ended the schism and
+  burned Jan Hus. Columbus filled the margins of his book of geography with notes.
+key_ideas:
+  - title: The Church is more than the pope
+    text: A council can judge him when he fails.
+works:
+  - { title: Imago mundi, date: { year: 1410 } }
+  - { title: On Insolubles }
+relations:
+  - type: influenced_by
+    target: ockham
+    confidence: documented
+    note: "Held to Ockham's way in logic and in theology."
+    sources:
+      - "Wikipedia, Pierre d'Ailly"
+  - type: influenced_by
+    target: roger-bacon
+    confidence: documented
+    note: "Copied, without saying so, Bacon's pages on how near Spain is to India."
+    sources:
+      - 'Wikipedia (German), Pierre d’Ailly'
+  - type: critiqued
+    target: jan-hus
+    confidence: documented
+    note: 'Presided over his examination at Constance.'
+    sources:
+      - "Wikipedia, Pierre d'Ailly"
+      - 'Wikipedia, Jan Hus'

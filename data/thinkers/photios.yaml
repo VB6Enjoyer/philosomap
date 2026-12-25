@@ -1,0 +1,37 @@
+id: photios
+name: Photios I of Constantinople
+native_name: Άγιος Φώτιος ο Μέγας
+alt_names: [Photius]
+kind: theologian
+tier: 3
+born: { year: 815, circa: true }
+died: { year: 893, circa: true }
+origin: { place: Constantinople, modern_country: Turkey, coordinates: { lat: 41.01, lon: 28.95 } }
+eras: [medieval]
+fields: [philosophy-of-religion, literature, logic]
+wikidata: Q243187
+summary: >-
+  The most learned man of ninth-century Byzantium, raised from layman to patriarch within a week.
+  His quarrel with Rome over his election, over Bulgaria and over a word in the creed foreshadowed
+  the split of the churches.
+key_ideas:
+  - title: A library in one book
+    text: '280 reports on what he had read, many of them on books that are now lost.'
+works:
+  - { title: Bibliotheca }
+  - { title: Amphilochia }
+  - { title: Mystagogy of the Holy Spirit, date: { year: 886 } }
+relations:
+  - type: critiqued
+    target: damascius
+    confidence: documented
+    note: 'Read his Life of Isidore and other books, and judged the style obscure and the faith impious.'
+    sources:
+      - 'Wikipedia, Damascius'
+  - type: studied_under
+    target: leo-the-mathematician
+    confidence: contested
+    note: 'Is sometimes named among his pupils, though Photius himself never says so.'
+    sources:
+      - 'Wikipedia, Leo the Mathematician'
+      - 'Wikipedia, Photios I of Constantinople'

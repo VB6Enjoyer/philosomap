@@ -1,0 +1,39 @@
+id: sergius-of-reshaina
+name: Sergius of Reshaina
+kind: philosopher
+tier: 4
+died: { year: 536 }
+origin: { place: Ras al-Ayn, modern_country: Syria, coordinates: { lat: 36.85, lon: 40.07 } }
+eras: [late-antiquity]
+schools: [alexandrian-school]
+fields: [logic, natural-philosophy]
+wikidata: Q3050099
+summary: >-
+  Priest and physician, trained at Alexandria, who put Galen, the writings of Dionysius the
+  Areopagite and introductions to Aristotle into Syriac. With him begins the road by which Greek
+  learning later came to Arabic.
+key_ideas:
+  - title: Logic as a tool
+    text: Without it neither medicine nor the Scriptures can be understood.
+works:
+  - { title: "On the Aim of All of Aristotle's Writings" }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: "Wrote in Syriac the first introductions to Aristotle's logic and its aim."
+    sources:
+      - 'Wikipedia, Sergius of Reshaina'
+  - type: influenced_by
+    target: galen
+    confidence: documented
+    note: "Translated some thirty of Galen's books into Syriac."
+    sources:
+      - 'Wikipedia, Sergius of Reshaina'
+  - type: influenced_by
+    target: pseudo-dionysius
+    confidence: documented
+    note: 'Made the first Syriac version of the writings of Dionysius.'
+    sources:
+      - 'Wikipedia, Sergius of Reshaina'
+      - 'Wikipedia, Pseudo-Dionysius the Areopagite'

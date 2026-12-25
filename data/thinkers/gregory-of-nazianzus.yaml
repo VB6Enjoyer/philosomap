@@ -1,0 +1,43 @@
+id: gregory-of-nazianzus
+name: Gregory of Nazianzus
+native_name: Άγιος Γρηγόριος Ναζιανζηνός ο Θεολόγος
+alt_names: [Gregory the Theologian]
+kind: theologian
+tier: 3
+born: { year: 329, circa: true }
+died: { year: 390 }
+eras: [late-antiquity]
+schools: [christian-platonist]
+fields: [philosophy-of-religion, literature, aesthetics]
+wikidata: Q44011
+summary: >-
+  Bishop who hated office, friend of Basil and one of the three Cappadocians. His five sermons at
+  Constantinople gave the doctrine of the Trinity its words, and in verse he wrote about himself
+  as few had before.
+key_ideas:
+  - title: Not for everyone is it to talk about God
+    text: "Nor at all times nor before all, but after long care for one's own soul."
+works:
+  - { title: Five Theological Orations, date: { year: 380 } }
+  - { title: Poems }
+relations:
+  - type: collaborated
+    target: basil-of-caesarea
+    confidence: documented
+    note: 'Studied with him at Athens and shared his monastic plans, and never forgave being made a bishop by him.'
+    sources:
+      - 'Wikipedia, Gregory of Nazianzus'
+      - 'Wikipedia, Basil of Caesarea'
+  - type: collaborated
+    target: gregory-of-nyssa
+    confidence: documented
+    note: 'Belongs with him and Basil to the three Cappadocians who shaped the doctrine of the Trinity.'
+    sources:
+      - 'Wikipedia, Gregory of Nazianzus'
+      - 'Wikipedia, Gregory of Nyssa'
+  - type: influenced_by
+    target: origen
+    confidence: documented
+    note: "Made with Basil, it is held, the Philokalia, a choice from Origen's writings."
+    sources:
+      - 'Wikipedia, Origen'
