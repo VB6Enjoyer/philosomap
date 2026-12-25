@@ -189,3 +189,136 @@ main > section dl dd {
   color: var(--text-muted);
   font-size: 0.75rem;
 }
+
+/* The All thinkers page: an index that stays in view beside foldable sections. */
+.index-page {
+  --index-bar-height: 0px;
+}
+
+.index-page .site-header,
+.index-page main {
+  max-width: 64rem;
+}
+
+.index-layout {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: 2.5rem;
+  margin-top: 1.5rem;
+}
+
+.section-links {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  max-height: 100vh;
+  overflow: auto;
+}
+
+.section-links ul {
+  margin: 0;
+  padding: 0.75rem 0;
+  list-style: none;
+}
+
+.section-links a {
+  display: block;
+  padding: 0.25rem 0.75rem;
+  border-left: 2px solid var(--panel-border);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.section-links a:hover,
+.section-links a[aria-current] {
+  border-color: var(--link);
+  color: var(--link);
+}
+
+.section-tools {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0.75rem 0;
+}
+
+.section-tools[hidden] {
+  display: none;
+}
+
+.section-tools button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.section-tools button:hover {
+  text-decoration: underline;
+}
+
+.index-section {
+  scroll-margin-top: var(--index-bar-height);
+}
+
+/* Stays in view while its list is scrolled, so a section can be folded from anywhere in it. */
+.index-section summary {
+  position: sticky;
+  top: var(--index-bar-height);
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--panel-border);
+  background: var(--background);
+  /* A row of whole pixels: at a fraction, the next row can cover this one's line. */
+  line-height: 2rem;
+  cursor: pointer;
+}
+
+.index-section h2 {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.index-section summary:hover h2 {
+  color: var(--link);
+}
+
+.section-count {
+  margin-left: 0.4rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* On narrow screens the index is one row across the top, scrolled sideways. */
+@media (max-width: 48rem) {
+  .index-page {
+    --index-bar-height: 3rem;
+  }
+
+  .index-layout {
+    display: block;
+  }
+
+  .section-links {
+    z-index: 1;
+    height: var(--index-bar-height);
+    margin: 0 -1.25rem;
+    border-bottom: 1px solid var(--panel-border);
+    background: var(--background);
+  }
+
+  .section-links ul {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 0.5rem;
+  }
+
+  .section-links a {
+    border: 0;
+    white-space: nowrap;
+  }
+}

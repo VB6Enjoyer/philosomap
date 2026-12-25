@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The All thinkers page has an index of its sections that stays in view and marks the one being read, and every section folds (`scripts/pages/render.ts`, `public/thinkers-index.js`, `public/pages.css`). Sections start folded, each with how many it lists; a link such as `/thinkers/#era-medieval` opens its section.
 - A progress bar shows how much of the map has loaded, and then that it is being drawn (`src/loading/`, `index.html`). It appears at once, before the app's code arrives.
 - Commit, PR-title and changelog enforcement (commitlint, Husky, GitHub Actions).
 - PR template organized by Keep a Changelog categories.

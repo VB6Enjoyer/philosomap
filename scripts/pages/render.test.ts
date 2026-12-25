@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
 import {
@@ -239,6 +241,35 @@ describe('renderIndexPage', () => {
 
   it('lists every concept', () => {
     expect(page).toContain('<a href="/concepts/forms/">Theory of Forms</a>');
+  });
+
+  it('links to every section from its index, in the order of the page', () => {
+    const linked = [...page.matchAll(/<a href="#([^"]+)">/g)].map((match) => match[1]);
+    const sections = [...page.matchAll(/<details class="index-section" id="([^"]+)">/g)].map(
+      (match) => match[1],
+    );
+
+    expect(linked).toEqual(sections);
+    expect(sections).toContain('schools');
+    expect(sections).toContain('concepts');
+  });
+
+  it('folds each section under its name and how many it lists', () => {
+    expect(page).toContain(
+      '<summary><h2>Schools</h2> <span class="section-count">1</span></summary>',
+    );
+  });
+
+  it('leaves out a section with nothing to list', () => {
+    const withoutConcepts = renderIndexPage({ ...site, graph: { ...site.graph, concepts: [] } });
+
+    expect(withoutConcepts).not.toContain('Concepts');
+  });
+
+  it('loads a script that exists', () => {
+    const script = page.match(/<script type="module" src="([^"]+)">/)?.[1];
+
+    expect(existsSync(resolve(import.meta.dirname, `../../public${script}`))).toBe(true);
   });
 });
 

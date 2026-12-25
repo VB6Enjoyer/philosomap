@@ -57,6 +57,8 @@ export function conceptPreviewPath(id: string): string {
 
 /** The preview image of the index, the About page and the map itself. */
 export const SITE_PREVIEW_PATH = '/previews/site.png';
+/** The All thinkers page's script, in `public/`. */
+const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
 /** The page of one thinker: everything the drawer shows, with links to related pages. */
 export function renderThinkerPage(site: Site, id: string): string {
@@ -201,30 +203,53 @@ export function renderIndexPage(site: Site): string {
   const schools = [...graph.schools].sort((left, right) => compareNames(left.name, right.name));
   const concepts = [...graph.concepts].sort((left, right) => compareNames(left.name, right.name));
 
+  const sections: IndexSection[] = [
+    ...eras.map(({ era, thinkers }) => ({
+      id: `era-${era.id}`,
+      title: era.name,
+      items: thinkers.map((thinker) => {
+        const lifespan = formatLifespan(thinker);
+        return `${entityLink(graph, thinker.id)}${lifespan ? ` <span class="lifespan">${escapeMarkup(lifespan)}</span>` : ''}`;
+      }),
+    })),
+    { id: 'schools', title: 'Schools', items: schools.map(({ id }) => entityLink(graph, id)) },
+    { id: 'concepts', title: 'Concepts', items: concepts.map(({ id }) => entityLink(graph, id)) },
+  ].filter(({ items }) => items.length > 0);
+
   return layout(site, {
     path: INDEX_PAGE_PATH,
     image: SITE_PREVIEW_PATH,
     title: 'All thinkers',
     description: `The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
     type: 'website',
+    bodyClass: 'index-page',
     main: `<h1>All thinkers</h1>
 <p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
-${eras
-  .map(({ era, thinkers }) =>
-    section(
-      era.name,
-      `<ul class="columns">${thinkers
-        .map((thinker) => {
-          const lifespan = formatLifespan(thinker);
-          return `<li>${entityLink(graph, thinker.id)}${lifespan ? ` <span class="lifespan">${escapeMarkup(lifespan)}</span>` : ''}</li>`;
-        })
-        .join('')}</ul>`,
-    ),
-  )
-  .join(
-    '',
-  )}${section('Schools', `<ul class="columns">${schools.map((school) => `<li>${entityLink(graph, school.id)}</li>`).join('')}</ul>`)}${concepts.length > 0 ? section('Concepts', `<ul class="columns">${concepts.map((concept) => `<li>${entityLink(graph, concept.id)}</li>`).join('')}</ul>`) : ''}`,
+<div class="index-layout">
+<nav class="section-links" aria-label="Sections"><ul>${sections
+      .map(({ id, title }) => `<li><a href="#${id}">${escapeMarkup(title)}</a></li>`)
+      .join('')}</ul></nav>
+<div>
+<p class="section-tools" hidden><button type="button" data-open-all>Expand all</button><button type="button" data-close-all>Collapse all</button></p>
+${sections.map(collapsibleSection).join('\n')}
+</div>
+</div>
+<script type="module" src="${INDEX_SCRIPT_PATH}"></script>`,
   });
+}
+
+/** One foldable list on the All thinkers page. */
+interface IndexSection {
+  /** Its anchor on the page. */
+  id: string;
+  title: string;
+  /** Each entry's markup. */
+  items: string[];
+}
+
+/** Starts folded, so the whole page can be taken in at a glance; opens without the page's script. */
+function collapsibleSection({ id, title, items }: IndexSection): string {
+  return `<details class="index-section" id="${id}"><summary><h2>${escapeMarkup(title)}</h2> <span class="section-count">${items.length}</span></summary><ul class="columns">${items.map((item) => `<li>${item}</li>`).join('')}</ul></details>`;
 }
 
 /** The About page, around text written as HTML in `pages/about.html`. */
@@ -296,6 +321,7 @@ function layout(
     title,
     description,
     type,
+    bodyClass,
     main,
   }: {
     /** The page's own path, e.g. `/thinkers/plato/`. */
@@ -305,6 +331,8 @@ function layout(
     title: string;
     description: string;
     type: 'article' | 'website';
+    /** For a page laid out unlike the others. */
+    bodyClass?: string;
     main: string;
   },
 ): string {
@@ -317,7 +345,7 @@ function layout(
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
 <link rel="stylesheet" href="/pages.css">
 </head>
-<body>
+<body${bodyClass ? ` class="${bodyClass}"` : ''}>
 <header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a><nav><a href="${INDEX_PAGE_PATH}">All thinkers</a><a href="${ABOUT_PAGE_PATH}">About</a></nav></header>
 <main>
 ${main}
