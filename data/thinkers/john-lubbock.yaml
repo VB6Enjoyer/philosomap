@@ -1,0 +1,40 @@
+id: john-lubbock
+name: 'John Lubbock'
+kind: scientist
+tier: 3
+born: { year: 1834 }
+died: { year: 1913 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, history, politics]
+wikidata: Q312503
+summary: >-
+  English banker, naturalist and member of Parliament, a neighbour of Darwin. He divided the Stone Age into an old and a new period and gave them the names still used, studied ants and bees by experiment, and carried the laws on bank holidays and ancient monuments.
+key_ideas:
+  - title: 'Palaeolithic and Neolithic'
+    text: 'Chipped tools and polished tools belong to two very different ages.'
+  - title: 'Savages as ancestors'
+    text: 'He took living peoples as pictures of our own past, a method later rejected.'
+works:
+  - { title: 'Pre-historic Times', date: { year: 1865 } }
+  - { title: 'The Origin of Civilisation', date: { year: 1870 } }
+  - { title: 'Ants, Bees and Wasps', date: { year: 1882 } }
+image:
+  file: john-lubbock.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Lubbock72.jpg
+  license: public-domain
+  credit: Lock & Whitfield
+relations:
+  - type: collaborated
+    target: darwin
+    confidence: documented
+    note: "Grew up as his neighbour at Downe, and used his finds in archaeology to support Darwin's theory."
+    sources:
+      - 'Wikipedia, John Lubbock, 1st Baron Avebury'
+  - type: collaborated
+    target: thomas-huxley
+    confidence: documented
+    note: "Spoke on Huxley's side in the Oxford debate of 1860. Both were founders of the X Club."
+    sources:
+      - 'Wikipedia, John Lubbock, 1st Baron Avebury'

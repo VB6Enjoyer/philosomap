@@ -1,0 +1,40 @@
+id: ulysses-grant
+name: 'Ulysses S. Grant'
+kind: statesman
+tier: 1
+born: { year: 1822 }
+died: { year: 1885 }
+origin:
+  {
+    place: 'Point Pleasant, Ohio',
+    modern_country: 'United States',
+    coordinates: { lat: 38.9, lon: -84.23 },
+  }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q34836
+summary: >-
+  American general who won the Civil War by pressing the enemy on every front and never letting go. As president he sent troops to break the Ku Klux Klan and signed the law that made voting free of race, while friends around him stole. He wrote his memoirs, a classic of plain prose, while dying.
+key_ideas:
+  - title: 'Unconditional surrender'
+    text: 'Find the enemy, strike him as hard as you can, and keep moving on.'
+works:
+  - { title: 'Personal Memoirs', date: { year: 1885 } }
+image:
+  file: ulysses-grant.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880.jpg
+  license: public-domain
+  credit: Brady-Handy Photograph Collection, Library of Congress
+relations:
+  - type: collaborated
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Lincoln gave him command of all the armies in 1864.'
+    sources:
+      - 'Wikipedia, Ulysses S. Grant'
+  - type: collaborated
+    target: mark-twain
+    confidence: documented
+    note: 'Twain published his memoirs, which saved his family from ruin.'
+    sources:
+      - 'Wikipedia, Ulysses S. Grant'

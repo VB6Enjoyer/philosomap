@@ -1,0 +1,40 @@
+id: david-rittenhouse
+name: 'David Rittenhouse'
+kind: scientist
+tier: 3
+born: { year: 1732 }
+died: { year: 1796 }
+origin:
+  {
+    place: 'Paper Mill Run, Pennsylvania',
+    modern_country: 'United States',
+    coordinates: { lat: 40.03, lon: -75.19 },
+  }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics, politics]
+wikidata: Q902703
+summary: >-
+  Self-taught Pennsylvania clockmaker and astronomer who built two famous mechanical models of the planets and observed the transit of Venus in 1769. He was treasurer of the state in the Revolution, president of the American Philosophical Society after Franklin and first director of the Mint.
+key_ideas:
+  - title: 'Mechanics of the heavens'
+    text: 'A machine of gears can show the place of each planet for thousands of years.'
+works:
+  - { title: 'An Oration on Astronomy', date: { year: 1775 } }
+image:
+  file: david-rittenhouse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Willson_Peale_-_David_Rittenhouse_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Charles Willson Peale
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Worked together in the Philosophical Society, and Rittenhouse followed him as its president.'
+    sources:
+      - 'Wikipedia, David Rittenhouse'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Served with him in the Whig Society that defended the constitution of Pennsylvania.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1375'

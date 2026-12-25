@@ -1,0 +1,29 @@
+id: pierre-vilar
+name: 'Pierre Vilar'
+kind: writer
+tier: 2
+born: { year: 1906 }
+died: { year: 2003 }
+origin: { place: 'Frontignan', modern_country: 'France', coordinates: { lat: 43.45, lon: 3.75 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [history, economics]
+wikidata: Q2553887
+summary: >-
+  French historian who made Catalonia and Spain his subject and Marxism his method. He explained the rise of modern Catalonia from the land up, and his short History of Spain, banned under Franco, was read there in smuggled copies.
+key_ideas:
+  - title: 'Total history'
+    text: 'Prices, crops, classes and national feeling have to be explained together.'
+  - title: 'The nation in history'
+    text: 'Nations are made, by classes that need a market and a state.'
+works:
+  - { title: 'History of Spain', date: { year: 1947 } }
+  - { title: 'Catalonia in Modern Spain', date: { year: 1962 } }
+  - { title: 'A History of Gold and Money', date: { year: 1969 } }
+relations:
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Points out that the foreign press on which Marx relied had eyes only for Madrid.'
+    sources:
+      - 'Karl Marx and Friedrich Engels, Escritos sobre España, ed. Pedro Ribas (Trotta, 1998), p. 56'

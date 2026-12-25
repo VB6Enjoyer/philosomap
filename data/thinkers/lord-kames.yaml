@@ -1,0 +1,37 @@
+id: lord-kames
+name: 'Henry Home, Lord Kames'
+kind: philosopher
+tier: 3
+born: { year: 1696 }
+died: { year: 1782 }
+origin:
+  {
+    place: 'Kames, Berwickshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 55.72, lon: -2.35 },
+  }
+eras: [early-modern]
+schools: [scottish-enlightenment]
+fields: [ethics, law, aesthetics, history]
+wikidata: Q1341370
+summary: >-
+  Scottish judge and philosopher, patron of Hume, Smith, Boswell and Millar. He held that people have a moral sense and an innate feeling for property, and he sketched how law changes as nations pass from hunting to herding, farming and trade. He also argued that human races were created separately.
+key_ideas:
+  - title: 'The four stages'
+    text: 'Law and manners grow with the way a people gets its living.'
+works:
+  - { title: 'Essays on the Principles of Morality and Natural Religion', date: { year: 1751 } }
+  - { title: 'Historical Law-Tracts', date: { year: 1758 } }
+  - { title: 'Elements of Criticism', date: { year: 1762 } }
+image:
+  file: lord-kames.jpg
+  source: https://commons.wikimedia.org/wiki/File:Henry_Home,_Lord_Kames_by_David_Martin.jpg
+  license: public-domain
+  credit: David Martin; National Galleries Scotland - 822
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: "Friends since Franklin's visit to Scotland in 1759, who wrote to each other about empire and trade."
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 755'

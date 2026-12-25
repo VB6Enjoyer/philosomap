@@ -1,0 +1,29 @@
+id: diogenes-laertius
+name: 'Diogenes Laertius'
+kind: writer
+tier: 2
+floruit: { year: 230, circa: true }
+eras: [roman-imperial]
+fields: [history, ethics, metaphysics]
+wikidata: Q59138
+summary: >-
+  Greek writer of whom nothing is known but his book: ten rolls on the lives, sayings and doctrines of the philosophers, from Thales to Epicurus. It is careless, gossipy and beyond price, since most of the books he drew on are lost. Without him we would not have the letters of Epicurus.
+key_ideas:
+  - title: 'Life and doctrine together'
+    text: 'A joke or a manner of dying may tell as much about a philosopher as his theories.'
+  - title: 'Two successions'
+    text: 'Philosophy came down in two lines, one from Ionia and one from Italy.'
+works:
+  - { title: 'Lives and Opinions of Eminent Philosophers' }
+image:
+  file: diogenes-laertius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Diogenes_Laertius.jpg
+  license: public-domain
+  credit: Unidentified engraver
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Ends his book with Epicurus, and quotes his words with more care than those of others.'
+    sources:
+      - 'Wikipedia, Lives and Opinions of Eminent Philosophers'

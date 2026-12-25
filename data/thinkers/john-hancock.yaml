@@ -1,0 +1,33 @@
+id: john-hancock
+name: 'John Hancock'
+kind: statesman
+tier: 2
+born: { year: 1737 }
+died: { year: 1793 }
+origin:
+  {
+    place: 'Braintree, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.21, lon: -71.0 },
+  }
+eras: [early-modern]
+fields: [politics, economics]
+wikidata: Q272774
+summary: >-
+  Boston merchant, one of the richest men in the colonies, who paid for much of the resistance to Britain. The seizure of his ship Liberty in 1768 set off a riot. He presided over the Continental Congress and signed the Declaration of Independence first, and largest, and was the first governor of the state of Massachusetts.
+key_ideas:
+  - title: 'The merchant as patriot'
+    text: 'Trade and property were at stake, and he put his own fortune behind the cause.'
+image:
+  file: john-hancock.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Hancock_1770-crop.jpg
+  license: public-domain
+  credit: John Singleton Copley; Massachusetts Historical Society
+relations:
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: "The merchant's money and the organiser's skill led the resistance in Boston. They were the two men General Gage meant to seize."
+    sources:
+      - 'Wikipedia, John Hancock'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 871, 1091'

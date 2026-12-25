@@ -1,0 +1,60 @@
+id: john-wesley
+name: 'John Wesley'
+kind: religious-leader
+tier: 1
+born: { year: 1703 }
+died: { year: 1791 }
+origin:
+  { place: 'Epworth', modern_country: 'United Kingdom', coordinates: { lat: 53.52, lon: -0.82 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q213393
+summary: >-
+  English clergyman who founded Methodism. After an unhappy mission in Georgia he felt his heart strangely warmed at a meeting in London, and then rode and preached for fifty years, organising converts into small classes. He taught free grace for all, attacked the slave trade and opposed the American rebels.
+key_ideas:
+  - title: 'Free grace'
+    text: 'Christ died for all, and everyone may accept or refuse salvation.'
+  - title: 'Christian perfection'
+    text: 'A believer can grow in this life into a love of God that leaves no room for wilful sin.'
+works:
+  - { title: 'Thoughts Upon Slavery', date: { year: 1774 } }
+  - { title: 'A Plain Account of Christian Perfection', date: { year: 1766 } }
+  - { title: 'A Calm Address to Our American Colonies', date: { year: 1775 } }
+image:
+  file: john-wesley.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_John_Wesley_(by_George_Romney).jpg
+  license: public-domain
+  credit: George Romney
+relations:
+  - type: collaborated
+    target: james-oglethorpe
+    confidence: documented
+    note: 'Went to Georgia at his invitation as minister of Savannah.'
+    sources:
+      - 'Wikipedia, John Wesley'
+  - type: debated
+    target: george-whitefield
+    confidence: documented
+    note: "Wesley's sermon Free Grace attacked predestination, Whitefield answered it, and the two led separate wings. Wesley preached at his memorial."
+    sources:
+      - 'Wikipedia, John Wesley'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 659'
+  - type: influenced_by
+    target: jacobus-arminius
+    confidence: documented
+    note: 'Named his magazine The Arminian Magazine and defended the freedom of the will to accept grace.'
+    sources:
+      - 'Wikipedia, Jacobus Arminius'
+  - type: influenced_by
+    target: anthony-benezet
+    confidence: scholarly
+    note: 'Wrote Thoughts Upon Slavery after reading him and used long passages from his book.'
+    sources:
+      - 'John Wesley, Journal, 12 February 1772'
+      - 'John Wesley, Thoughts Upon Slavery (1774)'
+  - type: influenced_by
+    target: samuel-johnson
+    confidence: documented
+    note: "Turned Johnson's Taxation No Tyranny into his own short address to the American colonies."
+    sources:
+      - 'Wikipedia, John Wesley'

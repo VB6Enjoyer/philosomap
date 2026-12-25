@@ -1,0 +1,38 @@
+id: jean-paul-marat
+name: 'Jean-Paul Marat'
+kind: writer
+tier: 1
+born: { year: 1743 }
+died: { year: 1793 }
+origin: { place: 'Boudry', modern_country: 'Switzerland', coordinates: { lat: 46.95, lon: 6.84 } }
+eras: [early-modern]
+fields: [politics, natural-philosophy]
+wikidata: Q122290
+summary: >-
+  Physician and self-taught physicist who became the angriest journalist of the French Revolution. In The Friend of the People he denounced traitors by name and asked for heads by the hundred. Charlotte Corday stabbed him in his bath, and David painted him as a martyr.
+key_ideas:
+  - title: 'Watching those in power'
+    text: 'A people that trusts its representatives is already lost.'
+  - title: 'Killing to prevent killing'
+    text: 'He argued that a few hundred executions in time would save many thousands of lives, reasoning that prepared massacres.'
+works:
+  - { title: 'The Chains of Slavery', date: { year: 1774 } }
+  - { title: 'The Friend of the People', date: { year: 1789 } }
+image:
+  file: jean-paul-marat.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean-Paul_Marat_-_portrait_peint_par_Joseph_Boze.jpg
+  license: public-domain
+  credit: Joseph Boze
+relations:
+  - type: critiqued
+    target: lafayette
+    confidence: documented
+    note: 'His paper attacked Lafayette, whose guards fired on the crowd in July 1791 and seized the paper soon after.'
+    sources:
+      - 'Wikipedia, Jean-Paul Marat'
+  - type: critiqued
+    target: antoine-lavoisier
+    confidence: documented
+    note: 'Lavoisier made the Academy correct his claim that it had approved his work on fire. Marat later attacked him and academic privilege in print.'
+    sources:
+      - 'Wikipedia, Jean-Paul Marat'

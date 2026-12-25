@@ -1,0 +1,30 @@
+id: charles-cornwallis
+name: 'Charles Cornwallis'
+kind: statesman
+tier: 2
+born: { year: 1738 }
+died: { year: 1805 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q164723
+summary: >-
+  British general who surrendered at Yorktown in 1781, the defeat that decided the American war. He had voted against the Stamp Act in the Lords. As governor-general of India he fixed the land tax of Bengal for ever and barred Indians from high office, and as viceroy of Ireland he put down the rising of 1798 and carried the Union.
+key_ideas:
+  - title: 'The permanent settlement'
+    text: 'Landlords sure of a fixed tax would improve their estates.'
+works:
+  - { title: 'Cornwallis Code', date: { year: 1793 } }
+image:
+  file: charles-cornwallis.png
+  source: https://commons.wikimedia.org/wiki/File:Charles_Cornwallis,_1st_Marquess_Cornwallis.png
+  license: public-domain
+  credit: Thomas Gainsborough
+relations:
+  - type: debated
+    target: george-washington
+    confidence: documented
+    note: 'Surrendered his army to him at Yorktown in 1781.'
+    sources:
+      - 'Wikipedia, Charles Cornwallis, 1st Marquess Cornwallis'

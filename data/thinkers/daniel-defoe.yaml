@@ -1,0 +1,41 @@
+id: daniel-defoe
+name: 'Daniel Defoe'
+kind: writer
+tier: 1
+born: { year: 1660, circa: true }
+died: { year: 1731 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [literature, politics, economics]
+wikidata: Q40946
+summary: >-
+  English merchant, spy and writer of more than two hundred works. He was put in the pillory for a pamphlet that mimicked the enemies of the dissenters too well. He was near sixty when he wrote Robinson Crusoe, one of the first English novels and a favourite tale of economists. His Review argued about trade and politics three times a week.
+key_ideas:
+  - title: 'The shipwrecked man'
+    text: 'Alone on an island, a man must plan, save and divide his time among his wants.'
+  - title: 'Trade makes the gentleman'
+    text: 'A country’s greatness rests on commerce, which has raised more families than war.'
+works:
+  - { title: 'The Shortest Way with the Dissenters', date: { year: 1702 } }
+  - { title: 'Robinson Crusoe', date: { year: 1719 } }
+  - { title: 'Moll Flanders', date: { year: 1722 } }
+  - { title: 'A Journal of the Plague Year', date: { year: 1722 } }
+image:
+  file: daniel-defoe.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Defoe_Kneller_Style.jpg
+  license: public-domain
+  credit: Unknown, style of Sir Godfrey Kneller
+relations:
+  - type: collaborated
+    target: william-iii-of-england
+    confidence: documented
+    note: 'Wrote for him, above all in The True-Born Englishman, which mocked those who objected to a foreign king.'
+    sources:
+      - 'Wikipedia, Daniel Defoe'
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: 'Turned his contract theory into verse in Jure Divino.'
+    sources:
+      - 'Daniel Defoe, Jure Divino (1706)'

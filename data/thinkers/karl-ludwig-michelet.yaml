@@ -1,0 +1,30 @@
+id: karl-ludwig-michelet
+name: 'Karl Ludwig Michelet'
+kind: philosopher
+tier: 4
+born: { year: 1801 }
+died: { year: 1893 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.4 } }
+eras: [nineteenth-century]
+schools: [german-idealist]
+fields: [philosophy-of-mind, ethics, history]
+wikidata: Q62221
+summary: >-
+  German philosopher, pupil and editor of Hegel, who taught in Berlin for more than sixty years and defended the master to the last. He stood on the left of the school, holding that God is personal only in human persons, and helped found the Philosophical Society of Berlin.
+key_ideas:
+  - title: 'The immortality of spirit'
+    text: 'What survives is not the single soul but the spirit that lived in it.'
+works:
+  - { title: 'History of the Last Systems of Philosophy in Germany', date: { year: 1837 } }
+image:
+  file: karl-ludwig-michelet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Michelet_karl_ludwig.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: hegel
+    confidence: documented
+    note: 'Took his doctorate under Hegel and edited his lectures on the history of philosophy.'
+    sources:
+      - 'Wikipedia, Karl Ludwig Michelet'

@@ -1,0 +1,35 @@
+id: william-laud
+name: 'William Laud'
+kind: religious-leader
+tier: 2
+born: { year: 1573 }
+died: { year: 1645 }
+origin:
+  { place: 'Reading', modern_country: 'United Kingdom', coordinates: { lat: 51.45, lon: -0.97 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q325408
+summary: >-
+  Archbishop of Canterbury under Charles I who enforced one order of worship across England and punished Puritan writers through the prerogative courts. His pressure drove thousands to New England, and his prayer book started the war with Scotland. Parliament had him beheaded.
+key_ideas:
+  - title: 'The beauty of holiness'
+    text: 'Outward order and ceremony hold the church together, and the law should impose them.'
+image:
+  file: william-laud.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Laud.jpg
+  license: public-domain
+  credit: After Anthony van Dyck
+relations:
+  - type: critiqued
+    target: roger-williams
+    confidence: documented
+    note: 'Pursued him for his views until he left England in 1630.'
+    sources:
+      - 'Wikipedia, Roger Williams'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 176'
+  - type: influenced_by
+    target: jacobus-arminius
+    confidence: scholarly
+    note: "Stood with those in the English church who shared the Dutch theologian's doubts about predestination, and his party was called Arminian for it."
+    sources:
+      - 'Wikipedia, William Laud'

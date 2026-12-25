@@ -1,0 +1,38 @@
+id: luis-de-camoes
+name: 'Luís de Camões'
+kind: writer
+tier: 1
+born: { year: 1524, circa: true }
+died: { year: 1580 }
+origin: { place: 'Lisbon', modern_country: 'Portugal', coordinates: { lat: 38.72, lon: -9.14 } }
+eras: [renaissance]
+fields: [literature, history]
+wikidata: Q590
+summary: >-
+  The great poet of the Portuguese language. He lost an eye as a soldier in Morocco, spent seventeen years in the East and came home poor. The Lusiads sings the voyage of Vasco da Gama as Virgil had sung Aeneas, and lets an old man on the beach curse the whole enterprise.
+key_ideas:
+  - title: 'The epic of a people'
+    text: 'The hero is not one man but the Portuguese.'
+  - title: 'Love as contradiction'
+    text: 'In his sonnets love is a fire that burns unseen, a wound that hurts and is not felt.'
+works:
+  - { title: 'The Lusiads', date: { year: 1572 } }
+  - { title: 'Rhymes', date: { year: 1595 } }
+image:
+  file: luis-de-camoes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cam%C3%B5es,_por_Fern%C3%A3o_Gomes.jpg
+  license: public-domain
+  credit: Fernão Gomes
+relations:
+  - type: influenced_by
+    target: virgil
+    confidence: documented
+    note: 'Wrote his epic of the Portuguese voyages in the line of the Aeneid.'
+    sources:
+      - 'Wikipedia, Luís de Camões'
+  - type: influenced_by
+    target: petrarch
+    confidence: documented
+    note: 'Wrote his sonnets in the Italian style that comes from Petrarch.'
+    sources:
+      - 'Wikipedia, Luís de Camões'

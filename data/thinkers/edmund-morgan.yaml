@@ -1,0 +1,40 @@
+id: edmund-morgan
+name: 'Edmund S. Morgan'
+kind: writer
+tier: 2
+born: { year: 1916 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'Minneapolis',
+    modern_country: 'United States',
+    coordinates: { lat: 44.98, lon: -93.27 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q365672
+summary: >-
+  American historian at Yale, a pupil of Perry Miller, who wrote on the Puritans, the Stamp Act and the founders in prose anyone can read. In his most important book he asked how a people so devoted to liberty came to depend on slavery, and found that in Virginia each made the other possible.
+key_ideas:
+  - title: 'The American paradox'
+    text: 'Slavery let white Virginians, rich and poor, think of themselves as equal and free.'
+  - title: 'The sovereign people as a fiction'
+    text: 'Government by the people is a belief that the few must keep up to rule, and that in turn binds them.'
+works:
+  - { title: 'The Stamp Act Crisis', date: { year: 1953 } }
+  - { title: 'The Puritan Dilemma', date: { year: 1958 } }
+  - { title: 'American Slavery, American Freedom', date: { year: 1975 } }
+  - { title: 'Inventing the People', date: { year: 1988 } }
+relations:
+  - type: studied_under
+    target: perry-miller
+    confidence: documented
+    note: 'Studied under him at Harvard, and found in him a guide though both were unbelievers writing on Puritans.'
+    sources:
+      - 'Wikipedia, Edmund Morgan (historian)'
+  - type: influenced_by
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Wrote a short life of him late in his own.'
+    sources:
+      - 'Wikipedia, Edmund Morgan (historian)'

@@ -1,0 +1,45 @@
+id: william-h-prescott
+name: 'William H. Prescott'
+kind: writer
+tier: 2
+born: { year: 1796 }
+died: { year: 1859 }
+origin:
+  {
+    place: 'Salem, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.52, lon: -70.9 },
+  }
+eras: [nineteenth-century]
+fields: [history, literature]
+wikidata: Q505844
+summary: >-
+  American historian, almost blind, who worked from papers copied for him in the archives of Spain and wrote with the help of a frame that guided his hand. His Conquest of Mexico and Conquest of Peru told the fall of two empires as great drama and rest on a serious study of the sources.
+key_ideas:
+  - title: 'History as epic'
+    text: 'Accurate documents do not forbid a story with heroes and a tragic end.'
+works:
+  - {
+      title: 'The History of the Reign of Ferdinand and Isabella the Catholic',
+      date: { year: 1837 },
+    }
+  - { title: 'The History of the Conquest of Mexico', date: { year: 1843 } }
+  - { title: 'A History of the Conquest of Peru', date: { year: 1847 } }
+image:
+  file: william-h-prescott.jpg
+  source: https://commons.wikimedia.org/wiki/File:William_Hickling_Prescott_by_Southworth_%26_Hawes,_c1850-9-crop.jpg
+  license: public-domain
+  credit: Southworth & Hawes
+relations:
+  - type: influenced_by
+    target: ferdinand-ii-of-aragon
+    confidence: documented
+    note: 'Made his name with a history of the reign of Ferdinand and Isabella.'
+    sources:
+      - 'Wikipedia, William H. Prescott'
+  - type: influenced_by
+    target: hernan-cortes
+    confidence: documented
+    note: 'Told the story of Cortés in The History of the Conquest of Mexico.'
+    sources:
+      - 'Wikipedia, William H. Prescott'

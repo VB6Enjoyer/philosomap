@@ -1,0 +1,41 @@
+id: robert-molesworth
+name: 'Robert Molesworth'
+kind: writer
+tier: 3
+born: { year: 1656 }
+died: { year: 1725 }
+origin: { place: 'Dublin', modern_country: 'Ireland', coordinates: { lat: 53.35, lon: -6.26 } }
+eras: [early-modern]
+fields: [politics, history]
+wikidata: Q7347739
+summary: >-
+  Irish Whig politician whose book on Denmark showed how a free people had handed itself to an absolute king within four days. It was a warning to England. He translated Hotman, and around him gathered Toland, Shaftesbury and the young Hutcheson.
+key_ideas:
+  - title: 'How liberty is lost'
+    text: 'A standing army, a servile clergy and a weary people are enough to turn a free state into a despotism.'
+works:
+  - { title: 'An Account of Denmark', date: { year: 1694 } }
+image:
+  file: robert-molesworth.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Molesworth,_1st_Viscount_Molesworth.jpg
+  license: public-domain
+  credit: Peter Pelham, after Thomas Gibson
+relations:
+  - type: influenced_by
+    target: francois-hotman
+    confidence: documented
+    note: 'Translated Francogallia into English and gave it a preface that states his own Whig creed.'
+    sources:
+      - 'François Hotman, Franco-Gallia, trans. Robert Molesworth (1711)'
+  - type: collaborated
+    target: john-toland
+    confidence: documented
+    note: 'Was a patron to him and a friend.'
+    sources:
+      - 'Wikipedia, John Toland'
+  - type: collaborated
+    target: shaftesbury
+    confidence: documented
+    note: "Friends. Shaftesbury's letters to him were published by Toland."
+    sources:
+      - 'Wikipedia, Robert Molesworth, 1st Viscount Molesworth'

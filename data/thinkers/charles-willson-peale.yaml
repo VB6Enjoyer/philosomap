@@ -1,0 +1,46 @@
+id: charles-willson-peale
+name: 'Charles Willson Peale'
+kind: artist
+tier: 3
+born: { year: 1741 }
+died: { year: 1827 }
+origin:
+  {
+    place: "Queen Anne's County, Maryland",
+    modern_country: 'United States',
+    coordinates: { lat: 39.04, lon: -76.08 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [visual-arts, natural-philosophy, politics]
+wikidata: Q454945
+summary: >-
+  American painter of Washington and the leaders of the Revolution, a radical in Pennsylvania politics and founder of the first great museum in the country. There he showed the skeleton of a mastodon that he had dug up himself. He named his children after artists and several became painters.
+key_ideas:
+  - title: 'A world in miniature'
+    text: 'A museum open to the public should set out nature in order, for instruction and delight.'
+works:
+  - { title: 'The Artist in His Museum', date: { year: 1822 } }
+image:
+  file: charles-willson-peale.jpg
+  source: https://commons.wikimedia.org/wiki/File:CharlesWillsonPeale.jpeg
+  license: public-domain
+  credit: Charles Willson Peale
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Painted him seven times from life, more than any other artist.'
+    sources:
+      - 'Wikipedia, Charles Willson Peale'
+  - type: collaborated
+    target: paine
+    confidence: documented
+    note: 'Painted him and led the Whig Society with him.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1375, 1550'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Friends who wrote to each other for years about farming, machines and the museum.'
+    sources:
+      - 'Wikipedia, Charles Willson Peale'

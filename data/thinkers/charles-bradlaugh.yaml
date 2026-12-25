@@ -1,0 +1,38 @@
+id: charles-bradlaugh
+name: 'Charles Bradlaugh'
+kind: statesman
+tier: 3
+born: { year: 1833 }
+died: { year: 1891 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [politics, philosophy-of-religion]
+wikidata: Q387458
+summary: >-
+  English atheist, republican and founder of the National Secular Society. Elected to Parliament in 1880, he was kept out for years because he would not or could not take a religious oath, and was elected again and again until he sat. With Annie Besant he was tried for publishing a pamphlet on birth control.
+key_ideas:
+  - title: 'The right to affirm'
+    text: "A citizen's word binds without an appeal to God."
+  - title: 'Atheism plainly stated'
+    text: 'He did not deny a God: he said that the word gave him no clear idea.'
+works:
+  - { title: 'A Plea for Atheism', date: { year: 1864 } }
+image:
+  file: charles-bradlaugh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Bradlaugh.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: debated
+    target: george-holyoake
+    confidence: documented
+    note: 'Led the two wings of the secularists. Holyoake left with others in 1877 to found a union of their own.'
+    sources:
+      - 'Wikipedia, George Holyoake'
+  - type: collaborated
+    target: annie-besant
+    confidence: documented
+    note: 'Published a pamphlet on birth control with her in 1877 and stood trial beside her.'
+    sources:
+      - 'Wikipedia, Charles Bradlaugh'

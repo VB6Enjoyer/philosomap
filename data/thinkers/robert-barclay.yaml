@@ -1,0 +1,42 @@
+id: robert-barclay
+name: 'Robert Barclay'
+kind: theologian
+tier: 3
+born: { year: 1648 }
+died: { year: 1690 }
+origin:
+  {
+    place: 'Gordonstoun',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 57.71, lon: -3.37 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, epistemology]
+wikidata: Q443578
+summary: >-
+  Scottish Quaker who gave his movement its fullest theology, written first in Latin and argued in the manner of the schools. A friend of the Duke of York, he helped win protection for Friends, and was named governor of East Jersey without ever going there.
+key_ideas:
+  - title: 'The inward light'
+    text: 'God gives every person a saving light, by which even Scripture is to be understood.'
+works:
+  - { title: 'An Apology for the True Christian Divinity', date: { year: 1676 } }
+relations:
+  - type: collaborated
+    target: george-fox
+    confidence: documented
+    note: 'Travelled with Fox and Penn in Holland and Germany in 1677.'
+    sources:
+      - 'Wikipedia, Robert Barclay'
+  - type: collaborated
+    target: william-penn
+    confidence: documented
+    note: 'Fellow leader and defender of the Friends. They travelled in Holland and Germany together and shared in the East Jersey venture.'
+    sources:
+      - 'Wikipedia, Robert Barclay'
+  - type: collaborated
+    target: james-ii-of-england
+    confidence: documented
+    note: 'Was a friend of James when he was Duke of York and used it to win relief for Quakers.'
+    sources:
+      - 'Wikipedia, Robert Barclay'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 383'

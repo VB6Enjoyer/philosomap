@@ -1,0 +1,49 @@
+id: walter-raleigh
+name: 'Walter Raleigh'
+alt_names: ['Walter Ralegh']
+kind: writer
+tier: 2
+born: { year: 1552, circa: true }
+died: { year: 1618 }
+origin:
+  {
+    place: 'Hayes Barton, Devon',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 50.65, lon: -3.33 },
+  }
+eras: [renaissance, early-modern]
+fields: [history, literature, politics]
+wikidata: Q189144
+summary: >-
+  English courtier, soldier, poet and promoter of colonies, a favourite of Elizabeth I. He paid for the settlement at Roanoke, which failed, and searched Guiana for El Dorado. Imprisoned in the Tower by James I, he wrote a history of the world there, and was beheaded in 1618.
+key_ideas:
+  - title: 'Command of the sea'
+    text: 'Whoever commands the sea commands the trade, and with it the riches of the world.'
+works:
+  - { title: 'The Discovery of Guiana', date: { year: 1596 } }
+  - { title: 'The History of the World', date: { year: 1614 } }
+image:
+  file: walter-raleigh.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Walter_Ralegh_by_%27H%27_monogrammist.jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: influenced_by
+    target: richard-hakluyt
+    confidence: documented
+    note: 'Hakluyt wrote the Discourse of Western Planting at his request, to win the queen for the Virginia venture.'
+    sources:
+      - 'Wikipedia, Richard Hakluyt'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 28'
+  - type: collaborated
+    target: elizabeth-i
+    confidence: documented
+    note: 'Rose as her favourite, received the patent for Virginia from her, and named the land for her.'
+    sources:
+      - 'Wikipedia, Walter Raleigh'
+  - type: collaborated
+    target: edmund-spenser
+    confidence: documented
+    note: 'Neighbours as planters in Ireland. Raleigh brought Spenser to court, and Spenser addressed to him the letter that explains The Faerie Queene.'
+    sources:
+      - 'Wikipedia, Edmund Spenser'

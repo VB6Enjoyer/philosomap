@@ -1,0 +1,43 @@
+id: beaumarchais
+name: 'Pierre Beaumarchais'
+kind: writer
+tier: 2
+born: { year: 1732 }
+died: { year: 1799 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [literature, politics]
+wikidata: Q70326
+summary: >-
+  French watchmaker, playwright and secret agent. His barber Figaro, a servant cleverer than his master, delighted audiences and alarmed the king. Through a front company he shipped arms to the American rebels before France entered the war, and was never fully paid. He also founded the first society to defend the rights of authors.
+key_ideas:
+  - title: 'What have you done to deserve it?'
+    text: 'You took the trouble to be born, and nothing more, says Figaro of the nobleman.'
+works:
+  - { title: 'The Barber of Seville', date: { year: 1775 } }
+  - { title: 'The Marriage of Figaro', date: { year: 1784 } }
+image:
+  file: beaumarchais.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre-Augustin_Caron_de_Beaumarchais_par_Jean-Marc_Nattier.jpg
+  license: public-domain
+  credit: Jean-Marc Nattier
+relations:
+  - type: collaborated
+    target: comte-de-vergennes
+    confidence: documented
+    note: 'Pressed him to arm the Americans and ran the front company that did it.'
+    sources:
+      - 'Wikipedia, Charles Gravier, comte de Vergennes'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1226, 1227'
+  - type: collaborated
+    target: voltaire
+    confidence: documented
+    note: 'Set up a press at Kehl and lost a fortune printing his complete works.'
+    sources:
+      - 'Wikipedia, Pierre Beaumarchais'
+  - type: influenced_by
+    target: diderot
+    confidence: scholarly
+    note: 'Followed his theory of serious drama about ordinary people in his first plays.'
+    sources:
+      - 'Beaumarchais, Essai sur le genre dramatique sérieux (1767)'

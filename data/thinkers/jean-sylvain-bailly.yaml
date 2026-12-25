@@ -1,0 +1,36 @@
+id: jean-sylvain-bailly
+name: 'Jean Sylvain Bailly'
+kind: scientist
+tier: 3
+born: { year: 1736 }
+died: { year: 1793 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [early-modern]
+fields: [natural-philosophy, politics, history]
+wikidata: Q1685301
+summary: >-
+  French astronomer who worked on the moons of Jupiter and wrote a history of astronomy. In June 1789 he presided over the oath of the tennis court and in July became the first mayor of Paris. A shooting at the Champ de Mars ruined his name, and he was guillotined.
+key_ideas:
+  - title: 'The nation assembled'
+    text: "The nation, once assembled, cannot be given orders, he answered the king's messenger."
+works:
+  - { title: 'History of Ancient Astronomy', date: { year: 1775 } }
+  - { title: 'Memoirs of a Witness of the Revolution', date: { year: 1804 } }
+image:
+  file: jean-sylvain-bailly.png
+  source: https://commons.wikimedia.org/wiki/File:Jean_Sylvain_Bailly,_Maire_de_Paris.png
+  license: public-domain
+  credit: Jean-Laurent Mosnier
+relations:
+  - type: collaborated
+    target: lafayette
+    confidence: documented
+    note: 'Bailly was mayor of Paris while Lafayette commanded its National Guard, and gave him his orders.'
+    sources:
+      - 'Wikipedia, Jean Sylvain Bailly'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Sat with him on the royal commission of 1784 that found nothing behind animal magnetism.'
+    sources:
+      - 'Wikipedia, Royal Commission on Animal Magnetism'

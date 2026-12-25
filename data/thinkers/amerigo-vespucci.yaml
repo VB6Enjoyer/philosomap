@@ -1,0 +1,30 @@
+id: amerigo-vespucci
+name: 'Amerigo Vespucci'
+kind: writer
+tier: 2
+born: { year: 1454 }
+died: { year: 1512 }
+origin: { place: 'Florence', modern_country: 'Italy', coordinates: { lat: 43.77, lon: 11.26 } }
+eras: [renaissance]
+fields: [literature, politics]
+wikidata: Q47674
+summary: >-
+  Florentine merchant and navigator who sailed along South America for Spain and Portugal. Letters printed under his name described the lands as a new world and not as the edge of Asia. The mapmaker Martin Waldseemüller named the continent after him in 1507.
+key_ideas:
+  - title: 'A new world'
+    text: 'The lands across the ocean were a continent unknown to the ancients.'
+works:
+  - { title: 'Mundus Novus', date: { year: 1503 } }
+image:
+  file: amerigo-vespucci.jpg
+  source: https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: christopher-columbus
+    confidence: documented
+    note: 'Helped fit out ships for Columbus as an agent of the Medici business in Seville, and stayed on good terms with him.'
+    sources:
+      - 'Wikipedia, Amerigo Vespucci'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 16'

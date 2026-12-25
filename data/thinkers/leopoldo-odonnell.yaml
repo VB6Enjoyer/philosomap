@@ -1,0 +1,40 @@
+id: leopoldo-odonnell
+name: "Leopoldo O'Donnell"
+kind: statesman
+tier: 3
+born: { year: 1809 }
+died: { year: 1867 }
+origin:
+  {
+    place: 'Santa Cruz de Tenerife',
+    modern_country: 'Spain',
+    coordinates: { lat: 28.47, lon: -16.25 },
+  }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q454265
+summary: >-
+  Spanish general who began a palace revolt in 1854, found that it had become a revolution and in 1856 shelled it out of existence. As head of the Liberal Union he governed longer than anyone in the reign of Isabella II and led a popular war against Morocco. As governor of Cuba he had put down an alleged slave plot with torture.
+key_ideas:
+  - title: 'The Liberal Union'
+    text: 'A party of the centre should gather what is useful in both camps.'
+works:
+  - { title: 'Manifesto of Manzanares', date: { year: 1854 } }
+image:
+  file: leopoldo-odonnell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Leopoldo_O%27Donnell_y_Jorris.jpg
+  license: public-domain
+  credit: Unidentified painter; Museo del Ejército, Toledo
+relations:
+  - type: collaborated
+    target: baldomero-espartero
+    confidence: documented
+    note: 'Governed with him from 1854 to 1856, then overthrew the alliance.'
+    sources:
+      - "Wikipedia, Leopoldo O'Donnell"
+  - type: debated
+    target: ramon-maria-narvaez
+    confidence: documented
+    note: 'Rivals who took turns in power under Isabella II, and accused each other in the Senate in 1857.'
+    sources:
+      - 'Karl Marx and Friedrich Engels, Escritos sobre España, ed. Pedro Ribas (Trotta, 1998), pp. 189, 190'

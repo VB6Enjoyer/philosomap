@@ -1,0 +1,31 @@
+id: john-herschel
+name: 'John Herschel'
+kind: scientist
+tier: 2
+born: { year: 1792 }
+died: { year: 1871 }
+origin:
+  { place: 'Slough', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.59 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, philosophy-of-science, mathematics]
+wikidata: Q14278
+summary: >-
+  English astronomer, chemist and philosopher of science, son of William Herschel. He surveyed the southern sky from the Cape, did early work in photography and gave the art several of its words. His Preliminary Discourse taught a generation, Darwin among them, what it means to look for causes.
+key_ideas:
+  - title: 'True causes'
+    text: 'A hypothesis should name a cause that we know to exist and to be able to do the work.'
+works:
+  - { title: 'A Preliminary Discourse on the Study of Natural Philosophy', date: { year: 1831 } }
+  - { title: 'Outlines of Astronomy', date: { year: 1849 } }
+image:
+  file: john-herschel.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Herschel_by_Jula_Margaret_Cameron,_Abril_1867.jpg
+  license: public-domain
+  credit: Julia Margaret Cameron; Metropolitan Museum of Art
+relations:
+  - type: collaborated
+    target: charles-babbage
+    confidence: documented
+    note: 'Friends from their student days in Cambridge.'
+    sources:
+      - 'Wikipedia, John Herschel'

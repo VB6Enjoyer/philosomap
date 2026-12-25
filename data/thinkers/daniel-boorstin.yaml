@@ -1,0 +1,50 @@
+id: daniel-boorstin
+name: 'Daniel J. Boorstin'
+kind: writer
+tier: 2
+born: { year: 1914 }
+died: { year: 2004 }
+origin:
+  {
+    place: 'Atlanta, Georgia',
+    modern_country: 'United States',
+    coordinates: { lat: 33.75, lon: -84.39 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q551252
+summary: >-
+  American historian and Librarian of Congress. A communist for a short time in his youth, he came to praise the practical, untheoretical genius of American life. In The Image he described events staged only to be reported, and celebrities known for being well known.
+key_ideas:
+  - title: 'The pseudo-event'
+    text: 'Much of the news is made in order to be news.'
+  - title: 'The givenness of American politics'
+    text: 'Americans had no need of political theory because they took their values from their own past and land.'
+works:
+  - { title: 'The Genius of American Politics', date: { year: 1953 } }
+  - { title: 'The Americans', date: { year: 1958 } }
+  - { title: 'The Image', date: { year: 1962 } }
+image:
+  file: daniel-boorstin.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Boorstin.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: james-oglethorpe
+    confidence: documented
+    note: 'Compared the fixed rations and rules of early Georgia to a well-run jail.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 612'
+  - type: influenced_by
+    target: william-blackstone
+    confidence: documented
+    note: 'Made his Commentaries the subject of his first book.'
+    sources:
+      - 'Daniel J. Boorstin, The Mysterious Science of the Law (1941)'
+  - type: critiqued
+    target: jefferson
+    confidence: scholarly
+    note: 'Read him and his circle as men whose hurry for results starved their philosophy.'
+    sources:
+      - 'Wikipedia, Daniel J. Boorstin'

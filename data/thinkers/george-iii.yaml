@@ -1,0 +1,41 @@
+id: george-iii
+name: 'George III'
+kind: statesman
+tier: 1
+born: { year: 1738 }
+died: { year: 1820 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q127318
+summary: >-
+  King of Great Britain and Ireland for sixty years. He tried to choose his own ministers and to stand above party, and he pressed the war against the American colonies after many of his ministers had lost heart. The Declaration of Independence is a list of charges against him. He spent his last decade blind and mentally ill.
+key_ideas:
+  - title: 'The blow must decide'
+    text: 'The New England governments were in rebellion, and blows would decide whether they were subject to the country or independent.'
+image:
+  file: george-iii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_George_III_(1738-1820)_-_RCIN_405307_-_Royal_Collection.jpg
+  license: public-domain
+  credit: Allan Ramsay; Royal Collection
+relations:
+  - type: influenced_by
+    target: earl-of-bute
+    confidence: documented
+    note: 'Was tutored by him, called him his dearest friend and made him chief minister.'
+    sources:
+      - 'Wikipedia, George III'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 754'
+  - type: critiqued
+    target: john-wilkes
+    confidence: documented
+    note: 'Called him that devil Wilkes and pressed for his expulsion from the Commons.'
+    sources:
+      - 'Wikipedia, John Wilkes'
+  - type: critiqued
+    target: charles-james-fox
+    confidence: documented
+    note: 'Detested him, threw out his India Bill and kept him from office for most of his life.'
+    sources:
+      - 'Wikipedia, Charles James Fox'

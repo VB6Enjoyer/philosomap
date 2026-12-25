@@ -1,0 +1,44 @@
+id: christopher-columbus
+name: 'Christopher Columbus'
+kind: statesman
+tier: 1
+born: { year: 1451 }
+died: { year: 1506 }
+origin: { place: 'Genoa', modern_country: 'Italy', coordinates: { lat: 44.41, lon: 8.93 } }
+eras: [renaissance]
+fields: [politics, natural-philosophy]
+wikidata: Q7322
+summary: >-
+  Genoese navigator who, reckoning the earth much too small, sailed west for Asia in 1492 and reached the Caribbean. He made four voyages and never gave up the belief that he had found the Indies. As governor of Hispaniola he enslaved and mutilated its people, and was sent home in chains for his misrule.
+key_ideas:
+  - title: 'West to reach the East'
+    text: 'He trusted a wrong figure for the size of the globe, and an unknown continent saved him.'
+  - title: 'The discovery and the disaster'
+    text: 'His voyages joined two halves of the world and began the ruin of the peoples of one of them.'
+works:
+  - { title: 'Letter on the First Voyage', date: { year: 1493 } }
+  - { title: 'Book of Prophecies', date: { year: 1501 } }
+image:
+  file: christopher-columbus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_(1520).jpg
+  license: public-domain
+  credit: Ridolfo del Ghirlandaio
+relations:
+  - type: collaborated
+    target: isabella-i-of-castile
+    confidence: documented
+    note: 'She agreed in 1492 to pay for his voyage, after years of waiting.'
+    sources:
+      - 'Wikipedia, Isabella I of Castile'
+  - type: collaborated
+    target: ferdinand-ii-of-aragon
+    confidence: documented
+    note: 'Sailed under a contract with him and Isabella, and spent his last years claiming what it had promised.'
+    sources:
+      - 'Wikipedia, Christopher Columbus'
+  - type: influenced_by
+    target: marco-polo
+    confidence: documented
+    note: 'Owned a copy of the Travels, filled its margins with notes and hoped to reach the lands it describes.'
+    sources:
+      - 'Wikipedia, Marco Polo'

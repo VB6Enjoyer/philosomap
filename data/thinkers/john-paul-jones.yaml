@@ -1,0 +1,34 @@
+id: john-paul-jones
+name: 'John Paul Jones'
+kind: statesman
+tier: 3
+born: { year: 1747 }
+died: { year: 1792 }
+origin:
+  { place: 'Kirkbean', modern_country: 'United Kingdom', coordinates: { lat: 54.92, lon: -3.59 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q314333
+summary: >-
+  Scottish-born captain of the American navy who raided the coasts of Britain and in 1779 took the frigate Serapis from the deck of his own sinking ship. He later served Catherine the Great as an admiral and died in Paris.
+key_ideas:
+  - title: 'Harm’s way'
+    text: 'He wanted no ship that did not sail fast, for he meant to go in harm’s way.'
+image:
+  file: john-paul-jones.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Paul_Jones_by_Charles_Willson_Peale,_c1781.jpg
+  license: public-domain
+  credit: Charles Willson Peale; NPS.gov
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: "Named the Bonhomme Richard after Franklin's almanac."
+    sources:
+      - 'Wikipedia, John Paul Jones'
+  - type: collaborated
+    target: catherine-the-great
+    confidence: documented
+    note: 'Served in her Black Sea fleet against the Turks as a rear admiral.'
+    sources:
+      - 'Wikipedia, John Paul Jones'

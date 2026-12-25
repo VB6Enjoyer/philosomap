@@ -1,0 +1,37 @@
+id: paul-brousse
+name: 'Paul Brousse'
+kind: statesman
+tier: 3
+born: { year: 1844 }
+died: { year: 1912 }
+origin: { place: 'Montpellier', modern_country: 'France', coordinates: { lat: 43.61, lon: 3.88 } }
+eras: [nineteenth-century]
+fields: [politics, economics]
+wikidata: Q1153056
+summary: >-
+  French physician who began as a fiery anarchist in Barcelona and in the Swiss Jura, where he edited papers that praised propaganda by the deed. Back in France he led the possibilists, socialists who wanted gains that could be won now, and town councils that ran water, gas and trams.
+key_ideas:
+  - title: 'The policy of the possible'
+    text: 'Split the goal into stages, and demand at once whatever can be had.'
+  - title: 'Municipal socialism'
+    text: 'A town that owns its services is a first piece of the new society.'
+works:
+  - { title: 'Collective Property and Public Services', date: { year: 1883 } }
+image:
+  file: paul-brousse.jpg
+  source: https://commons.wikimedia.org/wiki/File:Brousse_Marius.jpg
+  license: public-domain
+  credit: Marius Rouffiac
+relations:
+  - type: collaborated
+    target: james-guillaume
+    confidence: documented
+    note: 'Worked with him in the Jura Federation.'
+    sources:
+      - 'Wikipedia, Paul Brousse'
+  - type: critiqued
+    target: jules-guesde
+    confidence: documented
+    note: "Broke with Guesde and the Marxists in 1882, when the French workers' party split at Saint-Étienne."
+    sources:
+      - 'Wikipedia, Paul Brousse'

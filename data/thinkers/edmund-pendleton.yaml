@@ -1,0 +1,45 @@
+id: edmund-pendleton
+name: 'Edmund Pendleton'
+kind: statesman
+tier: 4
+born: { year: 1721 }
+died: { year: 1803 }
+origin:
+  {
+    place: 'Caroline County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 38.03, lon: -77.35 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q3048125
+summary: >-
+  Virginia judge without much schooling who led the conservatives of the colony's revolution against Patrick Henry. He presided over the convention that told its delegates to propose independence, revised the laws with Jefferson and Wythe, and chaired the convention that ratified the federal Constitution.
+key_ideas:
+  - title: 'Keep the frame of society'
+    text: 'Rights are safest where property and old laws are changed as little as possible.'
+image:
+  file: edmund-pendleton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edmund_Pendleton_1872_crop.jpg
+  license: public-domain
+  credit: Henry Bryan Hall
+relations:
+  - type: critiqued
+    target: patrick-henry
+    confidence: documented
+    note: 'Led the conservatives against him from the Stamp Act resolves onward.'
+    sources:
+      - 'Wikipedia, Edmund Pendleton'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 863, 1269'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Revised the laws of Virginia with him and Wythe, and fought him over ending entail and the established church.'
+    sources:
+      - 'Wikipedia, Edmund Pendleton'
+  - type: collaborated
+    target: george-wythe
+    confidence: documented
+    note: 'Rivals at the bar and colleagues on the bench and in revising the laws.'
+    sources:
+      - 'Wikipedia, Edmund Pendleton'

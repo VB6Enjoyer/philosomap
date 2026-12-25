@@ -1,0 +1,30 @@
+id: john-robinson-pastor
+name: 'John Robinson'
+kind: religious-leader
+tier: 4
+born: { year: 1576, circa: true }
+died: { year: 1625 }
+origin:
+  {
+    place: 'Sturton le Steeple',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.36, lon: -0.81 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion]
+wikidata: Q723274
+summary: >-
+  English minister of the Separatists who left the Church of England and lived in exile in Leiden. Part of his congregation sailed on the Mayflower while he stayed behind with the rest. He told them that God had more truth yet to break forth out of his holy word.
+key_ideas:
+  - title: 'The gathered church'
+    text: 'A true church is a company of believers joined by covenant, free of bishops.'
+works:
+  - { title: 'A Justification of Separation from the Church of England', date: { year: 1610 } }
+relations:
+  - type: critiqued
+    target: myles-standish
+    confidence: documented
+    note: 'Wrote that it would have been a happy thing if the settlers had converted some before they killed any.'
+    sources:
+      - 'Wikipedia, Myles Standish'

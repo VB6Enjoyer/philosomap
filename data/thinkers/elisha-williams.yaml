@@ -1,0 +1,34 @@
+id: elisha-williams
+name: 'Elisha Williams'
+kind: religious-leader
+tier: 4
+born: { year: 1694 }
+died: { year: 1755 }
+origin:
+  {
+    place: 'Hatfield, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.37, lon: -72.6 },
+  }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q5361826
+summary: >-
+  Congregational minister, rector of Yale, soldier and judge. When Connecticut forbade travelling preachers to speak without leave, he published an answer drawn from Locke: civil government exists to protect property and person, and has no say in matters of faith.
+key_ideas:
+  - title: 'Private judgement'
+    text: 'Everyone has an equal right to follow the dictates of their own conscience in religion.'
+works:
+  - { title: 'The Essential Rights and Liberties of Protestants', date: { year: 1744 } }
+image:
+  file: elisha-williams.jpg
+  source: https://commons.wikimedia.org/wiki/File:Elisha_Williams_fourth_Rector_of_Yale_College_1726_to_1735.jpg
+  license: public-domain
+  credit: unknown painter
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "His pamphlet on the rights of Protestants argues from Locke's account of equal natural rights and property."
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 694'

@@ -1,0 +1,38 @@
+id: bettina-von-arnim
+name: 'Bettina von Arnim'
+kind: writer
+tier: 2
+born: { year: 1785 }
+died: { year: 1859 }
+origin: { place: 'Frankfurt', modern_country: 'Germany', coordinates: { lat: 50.11, lon: 8.68 } }
+eras: [nineteenth-century]
+fields: [literature, politics, music]
+wikidata: Q57236
+summary: >-
+  German Romantic writer, composer and friend of Goethe, Beethoven and the Brothers Grimm. In her fifties she turned to politics. This Book Belongs to the King put the misery of Berlin's poor before Frederick William IV, with notes on the families of one slum street.
+key_ideas:
+  - title: "A people's king"
+    text: 'A king should hear the poor directly and free himself from his ministers.'
+  - title: 'Letters made into art'
+    text: 'She reworked real correspondence into books that are half memory and half invention.'
+works:
+  - { title: "Goethe's Correspondence with a Child", date: { year: 1835 } }
+  - { title: 'This Book Belongs to the King', date: { year: 1843 } }
+image:
+  file: bettina-von-arnim.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bettina_von_Arnim_portrait.jpg
+  license: public-domain
+  credit: Anonymous
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Knew him from 1807 and made of their letters a book of her own, half true and half invented.'
+    sources:
+      - 'Wikipedia, Bettina von Arnim'
+  - type: collaborated
+    target: beethoven
+    confidence: documented
+    note: 'Met him in Vienna in 1810 and brought him and Goethe together.'
+    sources:
+      - 'Wikipedia, Bettina von Arnim'

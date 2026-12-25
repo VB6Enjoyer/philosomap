@@ -1,0 +1,44 @@
+id: baron-von-steuben
+name: 'Friedrich Wilhelm von Steuben'
+kind: statesman
+tier: 3
+born: { year: 1730 }
+died: { year: 1794 }
+origin: { place: 'Magdeburg', modern_country: 'Germany', coordinates: { lat: 52.13, lon: 11.62 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q213525
+summary: >-
+  Prussian captain who arrived at Valley Forge in 1778 with an inflated title and a letter from Franklin, and taught the American army to drill. His manual was used for decades. He remarked that an American soldier, unlike a European, has to be told why before he will do a thing.
+key_ideas:
+  - title: 'Explain the order'
+    text: 'Free men follow drill when they are shown the reason for it.'
+works:
+  - {
+      title: 'Regulations for the Order and Discipline of the Troops of the United States',
+      date: { year: 1779 },
+    }
+image:
+  file: baron-von-steuben.jpg
+  source: https://commons.wikimedia.org/wiki/File:Baron_Steuben_by_Peale,_1780.jpg
+  license: public-domain
+  credit: Charles Willson Peale; Pennsylvania Academy of the Fine Arts
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Drilled his army at Valley Forge and wrote its manual.'
+    sources:
+      - 'Wikipedia, Friedrich Wilhelm von Steuben'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Franklin wrote to Washington for him and let his rank grow in the telling.'
+    sources:
+      - 'Wikipedia, Friedrich Wilhelm von Steuben'
+  - type: collaborated
+    target: frederick-the-great
+    confidence: documented
+    note: "Served on his staff in the Seven Years' War."
+    sources:
+      - 'Wikipedia, Friedrich Wilhelm von Steuben'

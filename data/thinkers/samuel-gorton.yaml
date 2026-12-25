@@ -1,0 +1,43 @@
+id: samuel-gorton
+name: 'Samuel Gorton'
+kind: religious-leader
+tier: 4
+born: { year: 1593, circa: true }
+died: { year: 1677 }
+origin:
+  {
+    place: 'Gorton, Manchester',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.47, lon: -2.17 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q7411513
+summary: >-
+  English clothier and lay preacher without a church who was thrown out of one New England colony after another. Massachusetts took him by force from his own land, tried him for blasphemy and put him in irons. He went to England, won protection, and founded Warwick, Rhode Island.
+key_ideas:
+  - title: 'No sacred office'
+    text: 'Christ is present in every believer, so no minister or magistrate stands between the soul and God.'
+works:
+  - { title: 'Simplicities Defence against Seven-Headed Policy', date: { year: 1646 } }
+relations:
+  - type: critiqued
+    target: william-coddington
+    confidence: documented
+    note: "Refused to accept the authority of the island's magistrates under him, and was whipped and expelled."
+    sources:
+      - 'Wikipedia, Samuel Gorton'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 189'
+  - type: critiqued
+    target: john-winthrop
+    confidence: documented
+    note: 'Told the story of his seizure and trial by the Massachusetts magistrates in Simplicities Defence.'
+    sources:
+      - 'Wikipedia, Samuel Gorton'
+  - type: collaborated
+    target: miantonomoh
+    confidence: documented
+    note: 'Bought the land of Shawomet from him, which gave Massachusetts a reason to move against both.'
+    sources:
+      - 'Wikipedia, Samuel Gorton'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 191'

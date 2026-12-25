@@ -1,0 +1,30 @@
+id: winthrop-jordan
+name: 'Winthrop D. Jordan'
+kind: writer
+tier: 4
+born: { year: 1931 }
+died: { year: 2007 }
+origin:
+  {
+    place: 'Worcester, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.26, lon: -71.8 },
+  }
+eras: [contemporary]
+fields: [history]
+wikidata: Q8026574
+summary: >-
+  American historian of slavery and race who traced how the English came to think of Africans as different and lower before and while they enslaved them. His article of 1968 on the evidence made scholars take seriously the case that Jefferson was the father of Sally Hemings's children.
+key_ideas:
+  - title: 'White over black'
+    text: 'Slavery and prejudice grew together, each feeding the other, and not one from the other.'
+works:
+  - { title: 'White Over Black', date: { year: 1968 } }
+  - { title: 'Tumult and Silence at Second Creek', date: { year: 1993 } }
+relations:
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Examined his thoughts on race and reopened the question of his children with Sally Hemings.'
+    sources:
+      - 'Wikipedia, Winthrop Jordan'

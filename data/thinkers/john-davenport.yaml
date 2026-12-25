@@ -1,0 +1,36 @@
+id: john-davenport
+name: 'John Davenport'
+kind: religious-leader
+tier: 4
+born: { year: 1597 }
+died: { year: 1670 }
+origin:
+  { place: 'Coventry', modern_country: 'United Kingdom', coordinates: { lat: 52.41, lon: -1.51 } }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, politics]
+wikidata: Q1699759
+summary: >-
+  Puritan minister who founded the New Haven colony, the strictest in New England, where only church members voted and Mosaic law stood in for English law. He hid two of the judges who had condemned Charles I.
+key_ideas:
+  - title: 'Rule by the saints'
+    text: 'Civil power is safest in the hands of members of the church.'
+image:
+  file: john-davenport.jpg
+  source: https://commons.wikimedia.org/wiki/File:Reverend_John_Davenport_by_the_Davenport_Limner_1670.jpeg
+  license: public-domain
+  credit: '"Davenport Limner" (unknown); Yale University Art Gallery'
+relations:
+  - type: critiqued
+    target: anne-hutchinson
+    confidence: documented
+    note: 'Took part in her church trial soon after landing in Boston.'
+    sources:
+      - 'Wikipedia, John Davenport (minister)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 211'
+  - type: collaborated
+    target: john-cotton
+    confidence: documented
+    note: 'Cotton talked him into leaving the Church of England, and he stayed with Cotton in Boston before founding New Haven.'
+    sources:
+      - 'Wikipedia, John Davenport (minister)'

@@ -1,0 +1,42 @@
+id: benjamin-hoadly
+name: 'Benjamin Hoadly'
+kind: religious-leader
+tier: 3
+born: { year: 1676 }
+died: { year: 1761 }
+origin:
+  { place: 'Westerham', modern_country: 'United Kingdom', coordinates: { lat: 51.27, lon: 0.07 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q4888821
+summary: >-
+  Whig bishop who preached before George I that Christ had left no one on earth with authority over the consciences of others. The storm it raised, the Bangorian controversy, brought out hundreds of pamphlets. His case for resistance to bad rulers was much read in the American colonies.
+key_ideas:
+  - title: 'No visible authority in Christ’s kingdom'
+    text: 'Christ is the sole lawgiver of his church, and has left no deputy to make laws for conscience.'
+works:
+  - { title: 'The Nature of the Kingdom, or Church, of Christ', date: { year: 1717 } }
+image:
+  file: benjamin-hoadly.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Hoadly_by_Sarah_Hoadly.jpg
+  license: public-domain
+  credit: Sarah Hoadly (1676-1743)
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: "Turned Locke's doctrine of government by consent into sermons and tracts."
+    sources:
+      - "Benjamin Hoadly, The Original and Institution of Civil Government, Discuss'd (1710)"
+  - type: collaborated
+    target: samuel-clarke
+    confidence: documented
+    note: "Friends. Hoadly wrote the life printed with Clarke's works."
+    sources:
+      - 'Samuel Clarke, Works (1738), with a life of the author by Benjamin Hoadly'
+  - type: critiqued
+    target: filmer
+    confidence: documented
+    note: 'Refuted his claim that kings inherit the authority of Adam.'
+    sources:
+      - "Benjamin Hoadly, The Original and Institution of Civil Government, Discuss'd (1710)"

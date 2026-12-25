@@ -1,0 +1,33 @@
+id: thomas-brattle
+name: 'Thomas Brattle'
+kind: scientist
+tier: 4
+born: { year: 1658 }
+died: { year: 1713 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [natural-philosophy, mathematics]
+wikidata: Q7787846
+summary: >-
+  Boston merchant and treasurer of Harvard who observed the comet of 1680 and sent his figures to England, where Newton used them. In October 1692 he wrote a letter that took the Salem proceedings apart point by point. He helped found the liberal Brattle Street Church.
+key_ideas:
+  - title: 'Against the new Salem philosophy'
+    text: 'To condemn people on the word of the afflicted and their visions is superstition and not reason.'
+works:
+  - { title: 'Letter on the Salem witchcraft', date: { year: 1692 } }
+relations:
+  - type: critiqued
+    target: william-stoughton
+    confidence: documented
+    note: 'His letter singles out the chief judge as the one most zealous in the proceedings.'
+    sources:
+      - 'Wikipedia, Thomas Brattle'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 446'
+  - type: collaborated
+    target: benjamin-colman
+    confidence: documented
+    note: 'Gave the land for the new church and led the merchants who called Colman to it.'
+    sources:
+      - 'Wikipedia, Benjamin Colman'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 521'

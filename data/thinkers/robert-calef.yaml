@@ -1,0 +1,30 @@
+id: robert-calef
+name: 'Robert Calef'
+kind: writer
+tier: 4
+born: { year: 1648 }
+died: { year: 1719 }
+origin:
+  {
+    place: 'Stanstead, Suffolk',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.11, lon: 0.69 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q7342693
+summary: >-
+  Boston cloth merchant who wrote the fiercest attack on the Salem witch trials and on Cotton Mather's part in them. No printer in Boston would take the book, so it came out in London, and Increase Mather is said to have had it burned in Harvard Yard.
+key_ideas:
+  - title: 'No witches by Scripture'
+    text: 'The Bible gives no way of telling who is a witch, and those who claimed one shed innocent blood.'
+works:
+  - { title: 'More Wonders of the Invisible World', date: { year: 1700 } }
+relations:
+  - type: critiqued
+    target: cotton-mather
+    confidence: documented
+    note: 'Attacked his part in the witch hunt and his handling of the possessed girl Margaret Rule. Mather had him arrested for slander.'
+    sources:
+      - 'Wikipedia, Robert Calef'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 449'

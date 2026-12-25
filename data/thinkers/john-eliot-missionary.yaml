@@ -1,0 +1,42 @@
+id: john-eliot-missionary
+name: 'John Eliot'
+kind: religious-leader
+tier: 3
+born: { year: 1604 }
+died: { year: 1690 }
+origin:
+  {
+    place: 'Widford, Hertfordshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.83, lon: 0.06 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion, philosophy-of-language, politics]
+wikidata: Q187818
+summary: >-
+  English Puritan minister at Roxbury who learned the Massachusett language and translated the Bible into it, the first Bible printed in America. He gathered converts in praying towns and stood by them when they were interned during King Philip's War. His book on a commonwealth ruled by Scripture was banned as an attack on kings.
+key_ideas:
+  - title: 'Scripture in the hearers’ own tongue'
+    text: 'People should read the word of God in the language they speak.'
+works:
+  - { title: 'The Christian Commonwealth', date: { year: 1659 } }
+  - { title: 'Eliot Indian Bible', date: { year: 1663 } }
+image:
+  file: john-eliot-missionary.jpg
+  source: https://commons.wikimedia.org/wiki/File:Appletons%27_Eliot_John.jpg
+  license: public-domain
+  credit: Jacques Reich (based on the "Whiting portrait")
+relations:
+  - type: collaborated
+    target: thomas-hooker
+    confidence: documented
+    note: 'Taught in his school in Essex as a young man and was led to the ministry by him.'
+    sources:
+      - 'Wikipedia, John Eliot (missionary)'
+  - type: critiqued
+    target: anne-hutchinson
+    confidence: documented
+    note: 'Was one of the ministers who testified against her.'
+    sources:
+      - 'Wikipedia, John Eliot (missionary)'

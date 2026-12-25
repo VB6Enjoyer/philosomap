@@ -1,0 +1,39 @@
+id: francisco-pizarro
+name: 'Francisco Pizarro'
+kind: statesman
+tier: 2
+born: { year: 1475, circa: true }
+died: { year: 1541 }
+origin: { place: 'Trujillo', modern_country: 'Spain', coordinates: { lat: 39.46, lon: -5.88 } }
+eras: [renaissance]
+fields: [politics]
+wikidata: Q44741
+summary: >-
+  Spanish conqueror of Peru, a swineherd's boy in legend and certainly unable to write. In 1532 he seized the Inca Atahualpa in the midst of his army, took a room full of gold as ransom and had him killed all the same. He founded Lima and was murdered there by the friends of a rival.
+key_ideas:
+  - title: 'Seize the head'
+    text: 'An empire that obeys one man can be taken by taking him.'
+image:
+  file: francisco-pizarro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Francisco_Pizarro.jpg
+  license: public-domain
+  credit: Amable-Paul Coutan
+relations:
+  - type: critiqued
+    target: atahualpa
+    confidence: documented
+    note: 'Captured him at Cajamarca, took a room full of gold as ransom and let him be strangled all the same.'
+    sources:
+      - 'Wikipedia, Francisco Pizarro'
+  - type: influenced_by
+    target: hernan-cortes
+    confidence: documented
+    note: 'Was a distant cousin of Cortés, whose conquest of Mexico came ten years before his own of Peru.'
+    sources:
+      - 'Wikipedia, Francisco Pizarro'
+  - type: collaborated
+    target: vasco-nunez-de-balboa
+    confidence: documented
+    note: 'Arrested him in the name of the governor, who had him beheaded.'
+    sources:
+      - 'Wikipedia, Vasco Núñez de Balboa'

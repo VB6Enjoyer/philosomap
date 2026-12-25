@@ -1,0 +1,32 @@
+id: daniel-boone
+name: 'Daniel Boone'
+kind: statesman
+tier: 2
+born: { year: 1734 }
+died: { year: 1820 }
+origin:
+  {
+    place: 'Oley Valley, Pennsylvania',
+    modern_country: 'United States',
+    coordinates: { lat: 40.29, lon: -75.78 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q316661
+summary: >-
+  American hunter and pioneer who in 1775 cut the Wilderness Road through the Cumberland Gap for the land company of Richard Henderson and founded Boonesborough in Kentucky, on hunting grounds of the Shawnee and Cherokee. A short book of 1784 made him famous in Europe, and Byron put him in Don Juan. He lost all his own land claims.
+key_ideas:
+  - title: 'Beyond the last settlement'
+    text: 'The land past the mountains was open to whoever had the skill to live there.'
+image:
+  file: daniel-boone.jpg
+  source: https://commons.wikimedia.org/wiki/File:Unfinished_portrait_of_Daniel_Boone_by_Chester_Harding_1820.jpg
+  license: public-domain
+  credit: Chester Harding
+relations:
+  - type: collaborated
+    target: george-rogers-clark
+    confidence: documented
+    note: 'Fought beside him in the defence of Kentucky and the raids on the Shawnee.'
+    sources:
+      - 'Wikipedia, Daniel Boone'

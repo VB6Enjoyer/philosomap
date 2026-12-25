@@ -1,0 +1,44 @@
+id: eric-foner
+name: 'Eric Foner'
+kind: writer
+tier: 2
+born: { year: 1943 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q3056269
+summary: >-
+  American historian at Columbia whose history of Reconstruction overturned the old picture of the years after the Civil War as a time of black misrule. He has written on the free labour ideas of the early Republican Party, on Thomas Paine and the artisans of Philadelphia, and on how Lincoln came to emancipation.
+key_ideas:
+  - title: 'An unfinished revolution'
+    text: 'Reconstruction was a first attempt at a democracy of black and white, and was brought down by violence.'
+  - title: 'Free labour'
+    text: 'Northerners opposed slavery in the name of a society where anyone could rise by work.'
+works:
+  - { title: 'Free Soil, Free Labor, Free Men', date: { year: 1970 } }
+  - { title: 'Tom Paine and Revolutionary America', date: { year: 1976 } }
+  - { title: 'Reconstruction', date: { year: 1988 } }
+image:
+  file: eric-foner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eric_Foner,_New_York_City,_New_York,_September_15,_2009.jpg
+  license: public-domain
+  credit: Luath at English Wikipedia
+relations:
+  - type: influenced_by
+    target: paine
+    confidence: documented
+    note: 'Placed him among the artisans of Philadelphia in Tom Paine and Revolutionary America.'
+    sources:
+      - 'Wikipedia, Eric Foner'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1572'
+  - type: influenced_by
+    target: abraham-lincoln
+    confidence: documented
+    note: 'Followed the growth of his views on slavery in The Fiery Trial, which won the Pulitzer Prize.'
+    sources:
+      - 'Wikipedia, Eric Foner'

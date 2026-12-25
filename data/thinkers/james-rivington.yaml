@@ -1,0 +1,36 @@
+id: james-rivington
+name: 'James Rivington'
+kind: writer
+tier: 4
+born: { year: 1724 }
+died: { year: 1802 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [politics, literature]
+wikidata: Q6142176
+summary: >-
+  English-born bookseller whose New York newspaper gave both sides until the Sons of Liberty wrecked his press. He came back under British occupation as the king's printer. Papers and later finds suggest that all the while he passed secrets to Washington.
+key_ideas:
+  - title: 'A press open to all parties'
+    text: 'A printer may publish what either side brings him and leave readers to judge.'
+works:
+  - { title: "Rivington's New-York Gazetteer", date: { year: 1773 } }
+image:
+  file: james-rivington.jpg
+  source: https://commons.wikimedia.org/wiki/File:James_Rivington_(cropped_3x4).jpg
+  license: public-domain
+  credit: Popular Graphic Arts
+relations:
+  - type: collaborated
+    target: samuel-seabury
+    confidence: documented
+    note: 'Printed his pamphlets against Congress.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1080'
+  - type: collaborated
+    target: george-washington
+    confidence: scholarly
+    note: 'Is believed to have passed him British secrets from the coffee house and the press.'
+    sources:
+      - 'Wikipedia, James Rivington'

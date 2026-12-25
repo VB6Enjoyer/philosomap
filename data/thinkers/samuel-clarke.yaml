@@ -1,0 +1,51 @@
+id: samuel-clarke
+name: 'Samuel Clarke'
+kind: philosopher
+tier: 2
+born: { year: 1675 }
+died: { year: 1729 }
+origin:
+  { place: 'Norwich', modern_country: 'United Kingdom', coordinates: { lat: 52.63, lon: 1.3 } }
+eras: [early-modern]
+fields: [metaphysics, philosophy-of-religion, ethics, natural-philosophy]
+wikidata: Q381073
+summary: >-
+  English philosopher and clergyman, friend and spokesman of Newton. He offered a proof of God from the need for a first being that exists by necessity, and held that right and wrong are fitting relations as plain to reason as those of numbers. In letters he defended real space and time against Leibniz. His doubts about the Trinity cost him promotion.
+key_ideas:
+  - title: 'Eternal fitness of things'
+    text: 'Moral duties follow from the relations of persons and things, before any command.'
+  - title: 'Absolute space'
+    text: 'Space and time are real and not merely the order of bodies and events.'
+works:
+  - { title: 'A Demonstration of the Being and Attributes of God', date: { year: 1705 } }
+  - { title: 'The Leibniz–Clarke Correspondence', date: { year: 1717 } }
+image:
+  file: samuel-clarke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rev_Samuel_Clarke.jpg
+  license: public-domain
+  credit: Attributed to Charles Jervas
+relations:
+  - type: debated
+    target: leibniz
+    confidence: documented
+    note: 'Exchanged letters with him in 1715 and 1716 on whether space and time are real things or relations.'
+    sources:
+      - 'Wikipedia, Samuel Clarke'
+  - type: collaborated
+    target: newton
+    confidence: documented
+    note: 'Friend and neighbour, who turned his Opticks into Latin and spoke for him against Leibniz.'
+    sources:
+      - 'Wikipedia, Samuel Clarke'
+  - type: critiqued
+    target: hobbes
+    confidence: documented
+    note: 'Aimed his Boyle lectures at his necessity and at the idea that right and wrong come from agreement.'
+    sources:
+      - 'Wikipedia, Samuel Clarke'
+  - type: critiqued
+    target: spinoza
+    confidence: documented
+    note: 'Argued against him that God acts by choice and is not the same as the world.'
+    sources:
+      - 'Wikipedia, Samuel Clarke'

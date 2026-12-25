@@ -1,0 +1,40 @@
+id: casimir-pulaski
+name: 'Casimir Pulaski'
+alt_names: ['Kazimierz Pułaski']
+kind: statesman
+tier: 3
+born: { year: 1745 }
+died: { year: 1779 }
+origin: { place: 'Warsaw', modern_country: 'Poland', coordinates: { lat: 52.23, lon: 21.01 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q381854
+summary: >-
+  Polish nobleman and cavalry commander who fought in the Confederation of Bar against Russian power. In exile he joined the American army, where he built up the cavalry, and was killed at the siege of Savannah.
+key_ideas:
+  - title: 'Where freedom is being defended'
+    text: 'He wrote to Washington that he came where freedom was defended, to serve it and to live or die for it.'
+image:
+  file: casimir-pulaski.png
+  source: https://commons.wikimedia.org/wiki/File:Kazimierz_Pu%C5%82aski.PNG
+  license: public-domain
+  credit: Jan Styka
+relations:
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Covered his retreat at Brandywine and was made commander of his cavalry.'
+    sources:
+      - 'Wikipedia, Casimir Pulaski'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Was recommended by him to Washington as an officer famous for defending his country.'
+    sources:
+      - 'Wikipedia, Casimir Pulaski'
+  - type: critiqued
+    target: catherine-the-great
+    confidence: scholarly
+    note: 'Fought in the Confederation of Bar against the hold of her government on Poland.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1234'

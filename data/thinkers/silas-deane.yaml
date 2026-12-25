@@ -1,0 +1,45 @@
+id: silas-deane
+name: 'Silas Deane'
+kind: statesman
+tier: 4
+born: { year: 1738 }
+died: { year: 1789 }
+origin:
+  {
+    place: 'Groton, Connecticut',
+    modern_country: 'United States',
+    coordinates: { lat: 41.35, lon: -72.08 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q947190
+summary: >-
+  Connecticut merchant sent to Paris in 1776 as the first American envoy. With Beaumarchais he sent arms that made Saratoga possible, and he signed up officers such as Lafayette. Accused of profiting from public business, he was recalled, wrote letters despairing of independence and died in poverty and disgrace.
+key_ideas:
+  - title: 'Public credit and private trade'
+    text: 'A merchant could serve his country and his own account in the same cargo.'
+image:
+  file: silas-deane.jpg
+  source: https://commons.wikimedia.org/wiki/File:Silas_Deane_(William_Johnston).jpg
+  license: public-domain
+  credit: William Johnston
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Fellow envoys who signed the French alliance. Franklin stood by him longer than most.'
+    sources:
+      - 'Wikipedia, Silas Deane'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1472'
+  - type: collaborated
+    target: beaumarchais
+    confidence: documented
+    note: 'Arranged with him the secret shipment of arms.'
+    sources:
+      - 'Wikipedia, Silas Deane'
+  - type: collaborated
+    target: lafayette
+    confidence: documented
+    note: 'Signed him up as a major general at nineteen.'
+    sources:
+      - 'Wikipedia, Silas Deane'

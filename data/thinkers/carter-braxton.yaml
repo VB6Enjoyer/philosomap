@@ -1,0 +1,45 @@
+id: carter-braxton
+name: 'Carter Braxton'
+kind: statesman
+tier: 4
+born: { year: 1736 }
+died: { year: 1797 }
+origin:
+  {
+    place: 'King and Queen County, Virginia',
+    modern_country: 'United States',
+    coordinates: { lat: 37.71, lon: -76.88 },
+  }
+eras: [early-modern]
+fields: [politics, economics]
+wikidata: Q647979
+summary: >-
+  Virginia planter and merchant who signed the Declaration of Independence, though he had called independence a delusive bait. He answered John Adams with a plan for a governor and upper house chosen for life. He shared in war contracts with Robert Morris, took part in the slave trade and died in debt.
+key_ideas:
+  - title: 'A mixed government'
+    text: 'Private virtue is no base for a state; a senate for life must balance the people.'
+works:
+  - {
+      title: 'An Address to the Convention of the Colony and Ancient Dominion of Virginia',
+      date: { year: 1776 },
+    }
+image:
+  file: carter-braxton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Unidentified_Artist_-_Carter_Braxton_-_NPG.98.33_-_National_Portrait_Gallery.jpg
+  license: public-domain
+  credit: anonymous
+relations:
+  - type: critiqued
+    target: john-adams
+    confidence: documented
+    note: "Wrote his Address to the Virginia convention against the plan in Adams's Thoughts on Government."
+    sources:
+      - 'Wikipedia, Carter Braxton'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1269'
+  - type: collaborated
+    target: robert-morris
+    confidence: documented
+    note: 'Partner in his shipments and wartime contracts.'
+    sources:
+      - 'Wikipedia, Carter Braxton'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1225'

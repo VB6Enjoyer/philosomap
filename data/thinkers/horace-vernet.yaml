@@ -1,0 +1,30 @@
+id: horace-vernet
+name: 'Horace Vernet'
+kind: artist
+tier: 3
+born: { year: 1789 }
+died: { year: 1863 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+fields: [visual-arts, history]
+wikidata: Q161145
+summary: >-
+  French painter of battles, horses and the conquest of Algeria, who worked at great speed and on a huge scale. Critics such as Baudelaire despised him; the public, and Louis Philippe, could not have enough.
+key_ideas:
+  - title: 'War as reportage'
+    text: 'He painted the soldier as he looked, not as a hero from antiquity.'
+works:
+  - { title: 'The Barrière de Clichy', date: { year: 1820 } }
+  - { title: 'The Taking of the Smala of Abd el-Kader', date: { year: 1844 } }
+image:
+  file: horace-vernet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Horace_Vernet_Adrien_Nadar_1858.jpg
+  license: public-domain
+  credit: Adrien Alban Tournachon
+relations:
+  - type: collaborated
+    target: louis-philippe-i
+    confidence: documented
+    note: 'Painted a series of battles for him while he was still duke of Orléans.'
+    sources:
+      - 'Wikipedia, Horace Vernet'

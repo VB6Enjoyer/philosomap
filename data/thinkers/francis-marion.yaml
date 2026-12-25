@@ -1,0 +1,33 @@
+id: francis-marion
+name: 'Francis Marion'
+alt_names: ['Swamp Fox']
+kind: statesman
+tier: 3
+born: { year: 1732, circa: true }
+died: { year: 1795 }
+origin:
+  {
+    place: 'Berkeley County, South Carolina',
+    modern_country: 'United States',
+    coordinates: { lat: 33.2, lon: -79.95 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q960315
+summary: >-
+  South Carolina planter and militia officer who fought the British from the swamps with a small, unpaid and changing band. The British officer Tarleton gave him the name Swamp Fox. He held people in slavery and had earlier fought in the campaign that burned Cherokee towns.
+key_ideas:
+  - title: 'Strike and vanish'
+    text: 'A few riders who know the country can cut the supply lines of an army.'
+image:
+  file: francis-marion.jpg
+  source: https://commons.wikimedia.org/wiki/File:General_Francis_Marion_(NYPL_b13050113-421073).tiff
+  license: public-domain
+  credit: Scan by NYPL
+relations:
+  - type: collaborated
+    target: thomas-sumter
+    confidence: scholarly
+    note: 'The two best known partisan leaders of South Carolina, with little liking for each other.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1431, 1438, 1454'

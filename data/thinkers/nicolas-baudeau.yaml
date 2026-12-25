@@ -1,0 +1,30 @@
+id: nicolas-baudeau
+name: 'Nicolas Baudeau'
+kind: economist
+tier: 4
+born: { year: 1730 }
+died: { year: 1792 }
+origin: { place: 'Amboise', modern_country: 'France', coordinates: { lat: 47.41, lon: 0.98 } }
+eras: [early-modern]
+schools: [physiocrat]
+fields: [economics]
+wikidata: Q923557
+summary: >-
+  French abbé and economist who founded the journal Éphémérides du citoyen to oppose the physiocrats, was won over by one of them and turned it into their paper. He explained their doctrine more clearly than its founders did and gave the entrepreneur a larger place as one who bears risk and cuts cost.
+key_ideas:
+  - title: 'The entrepreneur'
+    text: 'A farmer who plans, invents and takes the risk of a harvest lives by the gap between uncertain sales and fixed costs.'
+works:
+  - { title: 'Première introduction à la philosophie économique', date: { year: 1771 } }
+image:
+  file: nicolas-baudeau.jpg
+  source: https://commons.wikimedia.org/wiki/File:Abb%C3%A9_Nicolas_Baudeau.jpg
+  license: public-domain
+  credit: Unknown author; Institut Coppet
+relations:
+  - type: influenced_by
+    target: quesnay
+    confidence: documented
+    note: 'Opposed the physiocrats at first, joined them in 1766 and made his journal their organ.'
+    sources:
+      - 'Wikipedia, Nicolas Baudeau'

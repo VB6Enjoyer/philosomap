@@ -1,0 +1,36 @@
+id: tadeusz-kosciuszko
+name: 'Tadeusz Kościuszko'
+kind: statesman
+tier: 2
+born: { year: 1746 }
+died: { year: 1817 }
+origin:
+  { place: 'Mereczowszczyzna', modern_country: 'Belarus', coordinates: { lat: 52.61, lon: 25.41 } }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q191479
+summary: >-
+  Polish military engineer who fortified Saratoga and West Point for the Americans. At home in 1794 he led a national rising against Russia and Prussia and proclaimed relief for the serfs. He left his American pay in Jefferson's hands to buy the freedom of slaves, a trust that was never carried out.
+key_ideas:
+  - title: 'For our freedom and yours'
+    text: 'A nation cannot be free while most of its people are serfs.'
+works:
+  - { title: 'Proclamation of Połaniec', date: { year: 1794 } }
+image:
+  file: tadeusz-kosciuszko.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tadevu%C5%A1_Ka%C5%9Bciu%C5%A1ka._%D0%A2%D0%B0%D0%B4%D1%8D%D0%B2%D1%83%D1%88_%D0%9A%D0%B0%D1%81%D1%8C%D1%86%D1%8E%D1%88%D0%BA%D0%B0_(J._Grassi,_1792).jpg
+  license: public-domain
+  credit: Josef Grassi
+relations:
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Friends for twenty years. Jefferson was named to carry out his will and freed no one with it.'
+    sources:
+      - 'Wikipedia, Tadeusz Kościuszko'
+  - type: critiqued
+    target: catherine-the-great
+    confidence: documented
+    note: 'Led the Polish rising of 1794 against her armies and was kept in prison until her death.'
+    sources:
+      - 'Wikipedia, Tadeusz Kościuszko'

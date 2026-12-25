@@ -1,0 +1,34 @@
+id: walter-scott
+name: 'Walter Scott'
+kind: writer
+tier: 1
+born: { year: 1771 }
+died: { year: 1832 }
+origin:
+  { place: 'Edinburgh', modern_country: 'United Kingdom', coordinates: { lat: 55.95, lon: -3.19 } }
+eras: [nineteenth-century]
+fields: [literature, history]
+wikidata: Q79025
+summary: >-
+  Scottish poet and novelist who made the historical novel. In Waverley and the books that followed, ordinary people are caught between an old world that is dying and a new one that wins. All Europe imitated him. Ruined by the failure of his printers, he wrote himself to death to pay what he owed.
+key_ideas:
+  - title: 'The middling hero'
+    text: 'A decent, undecided young man, carried between two camps, lets the reader see both.'
+  - title: 'History from below the throne'
+    text: 'Custom, dress and speech tell more of an age than its treaties do.'
+works:
+  - { title: 'Waverley', date: { year: 1814 } }
+  - { title: 'Rob Roy', date: { year: 1817 } }
+  - { title: 'Ivanhoe', date: { year: 1819 } }
+image:
+  file: walter-scott.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg
+  license: public-domain
+  credit: Henry Raeburn
+relations:
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: "Began as a translator of Goethe's play on the knight Götz."
+    sources:
+      - 'Wikipedia, Walter Scott'

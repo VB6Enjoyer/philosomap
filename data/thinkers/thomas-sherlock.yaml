@@ -1,0 +1,36 @@
+id: thomas-sherlock
+name: 'Thomas Sherlock'
+kind: religious-leader
+tier: 4
+born: { year: 1678 }
+died: { year: 1761 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q3404865
+summary: >-
+  Bishop of London who defended the miracles of the Gospels against the deists in the form of a mock trial of the witnesses. He was in charge of the Church of England in the colonies, wanted a bishop there, and told London that a Virginia law on clergy pay came near to treason.
+key_ideas:
+  - title: 'The witnesses on trial'
+    text: 'Tested as a court would test them, the apostles were neither deceived nor deceivers.'
+works:
+  - { title: 'The Tryal of the Witnesses of the Resurrection of Jesus', date: { year: 1729 } }
+image:
+  file: thomas-sherlock.jpg
+  source: https://commons.wikimedia.org/wiki/File:ThomasSherlock.jpg
+  license: public-domain
+  credit: John Vanderbank
+relations:
+  - type: collaborated
+    target: thomas-secker
+    confidence: documented
+    note: 'Both pressed the government for Anglican bishops in America.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 681'
+  - type: debated
+    target: benjamin-hoadly
+    confidence: documented
+    note: 'Led the attack on him in the Bangorian controversy, from their old rivalry at Cambridge.'
+    sources:
+      - 'Wikipedia, Thomas Sherlock'

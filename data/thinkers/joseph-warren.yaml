@@ -1,0 +1,40 @@
+id: joseph-warren
+name: 'Joseph Warren'
+kind: statesman
+tier: 3
+born: { year: 1741 }
+died: { year: 1775 }
+origin:
+  {
+    place: 'Roxbury, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.33, lon: -71.08 },
+  }
+eras: [early-modern]
+fields: [politics, rhetoric]
+wikidata: Q590644
+summary: >-
+  Boston physician who wrote the Suffolk Resolves, which called for resistance to the Coercive Acts, and sent Paul Revere and William Dawes out on the night before Lexington. He was president of the provincial congress and a newly named general, but fought as a volunteer at Bunker Hill and was killed there.
+key_ideas:
+  - title: 'No obedience is due'
+    text: 'The acts against Massachusetts were attempts to enslave America and should be rejected as such.'
+works:
+  - { title: 'Suffolk Resolves', date: { year: 1774 } }
+image:
+  file: joseph-warren.jpg
+  source: https://commons.wikimedia.org/wiki/File:JosephWarrenByCopley.jpeg
+  license: public-domain
+  credit: John Singleton Copley
+relations:
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: 'Was his closest partner in the Boston committees and took his place when he went to Congress.'
+    sources:
+      - 'Wikipedia, Joseph Warren'
+  - type: collaborated
+    target: paul-revere
+    confidence: documented
+    note: 'Sent him to Lexington on the night of 18 April 1775. Revere later identified his body by a false tooth he had made.'
+    sources:
+      - 'Wikipedia, Joseph Warren'

@@ -1,0 +1,41 @@
+id: alexander-mcdougall
+name: 'Alexander McDougall'
+kind: statesman
+tier: 4
+born: { year: 1732, circa: true }
+died: { year: 1786 }
+origin:
+  { place: 'Islay', modern_country: 'United Kingdom', coordinates: { lat: 55.76, lon: -6.18 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q659951
+summary: >-
+  Scottish-born seaman and merchant, a leader of the Sons of Liberty in New York. In 1770 he was jailed for a broadside against the assembly's money for British troops, and visitors came in groups of forty-five in honour of Wilkes. He became a general and the first president of the Bank of New York.
+key_ideas:
+  - title: 'To the betrayed inhabitants'
+    text: 'An assembly that pays for a standing army among its own people has sold them.'
+works:
+  - {
+      title: 'To the Betrayed Inhabitants of the City and Colony of New York',
+      date: { year: 1769 },
+    }
+image:
+  file: alexander-mcdougall.jpg
+  source: https://commons.wikimedia.org/wiki/File:AlexanderMcdougall.jpg
+  license: public-domain
+  credit: H. B. Hall; NYPL
+relations:
+  - type: influenced_by
+    target: john-wilkes
+    confidence: documented
+    note: 'Stayed in jail as Wilkes had done and was called the Wilkes of America.'
+    sources:
+      - 'Wikipedia, Alexander McDougall'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 968'
+  - type: collaborated
+    target: isaac-sears
+    confidence: documented
+    note: 'Led the Sons of Liberty in New York together.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 929, 984'
+      - 'Wikipedia, Isaac Sears'

@@ -1,0 +1,36 @@
+id: henry-neville
+name: 'Henry Neville'
+kind: writer
+tier: 4
+born: { year: 1620 }
+died: { year: 1694 }
+origin:
+  {
+    place: 'Billingbear, Berkshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.44, lon: -0.81 },
+  }
+eras: [early-modern]
+fields: [politics, literature]
+wikidata: Q1238565
+summary: >-
+  English republican, friend of James Harrington and defender of his ideas. In Plato Redivivus he adapted them to a monarchy, proposing that councils chosen by Parliament should share the king's powers. He also wrote The Isle of Pines, a mocking tale of a shipwrecked man and his many descendants, and translated Machiavelli.
+key_ideas:
+  - title: 'Power follows property'
+    text: 'Since land had passed from crown and lords to the commons, government had to change with it.'
+works:
+  - { title: 'The Isle of Pines', date: { year: 1668 } }
+  - { title: 'Plato Redivivus', date: { year: 1681 } }
+relations:
+  - type: collaborated
+    target: james-harrington
+    confidence: documented
+    note: 'Friends and fellow republicans. Hobbes thought that Neville had a finger in Oceana.'
+    sources:
+      - 'John Aubrey, Brief Lives, on James Harrington'
+  - type: influenced_by
+    target: machiavelli
+    confidence: documented
+    note: 'Published him in English, with a made-up letter in which Machiavelli defends himself.'
+    sources:
+      - 'Henry Neville (ed.), The Works of the Famous Nicolas Machiavel (1675)'

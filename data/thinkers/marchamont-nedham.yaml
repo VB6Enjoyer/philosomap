@@ -1,0 +1,32 @@
+id: marchamont-nedham
+name: 'Marchamont Nedham'
+kind: writer
+tier: 3
+born: { year: 1620 }
+died: { year: 1678 }
+origin:
+  { place: 'Burford', modern_country: 'United Kingdom', coordinates: { lat: 51.81, lon: -1.64 } }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q3289688
+summary: >-
+  English journalist who wrote for Parliament, then for the king, then for the Republic. In his weekly Mercurius Politicus he explained republican government from Roman examples, and argued that the people themselves are the best keepers of their liberties. John Adams wrote a volume to refute him.
+key_ideas:
+  - title: 'The people are the best keepers of liberty'
+    text: 'Power should pass often from hand to hand through elected assemblies, so that no one makes it a possession.'
+works:
+  - { title: 'The Case of the Commonwealth of England, Stated', date: { year: 1650 } }
+  - { title: 'The Excellencie of a Free-State', date: { year: 1656 } }
+relations:
+  - type: collaborated
+    target: milton
+    confidence: documented
+    note: 'Milton licensed his newspaper for the Commonwealth. The two are said to have been close friends.'
+    sources:
+      - 'Wikipedia, Marchamont Nedham'
+  - type: influenced_by
+    target: machiavelli
+    confidence: scholarly
+    note: 'Took from him the case that the people are the best guardians of freedom.'
+    sources:
+      - 'Wikipedia, Marchamont Nedham'

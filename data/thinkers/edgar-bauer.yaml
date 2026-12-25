@@ -1,0 +1,33 @@
+id: edgar-bauer
+name: 'Edgar Bauer'
+kind: writer
+tier: 3
+born: { year: 1820 }
+died: { year: 1886 }
+origin:
+  { place: 'Charlottenburg', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.3 } }
+eras: [nineteenth-century]
+schools: [young-hegelian]
+fields: [politics, philosophy-of-religion]
+wikidata: Q67299
+summary: >-
+  German Young Hegelian, younger brother of Bruno Bauer and one of the Free, the circle that met in a Berlin wine bar. His attack on church and state earned him four years in a fortress. In exile in London he passed reports on other exiles to the Danish police, and he ended as a conservative.
+key_ideas:
+  - title: 'No reform, only criticism'
+    text: 'Liberal compromise keeps the old state alive; a free community has no use for the state at all.'
+works:
+  - { title: 'Bruno Bauer and His Opponents', date: { year: 1842 } }
+  - { title: "Criticism's Quarrel with Church and State", date: { year: 1844 } }
+relations:
+  - type: collaborated
+    target: bruno-bauer
+    confidence: documented
+    note: "Brothers in the same Young Hegelian circle, attacked together in The Holy Family. Edgar's later turn to conservative journalism parted them."
+    sources:
+      - 'Wikipedia, Edgar Bauer'
+  - type: collaborated
+    target: stirner
+    confidence: documented
+    note: 'Both belonged to the Young Hegelian circle around Bruno Bauer in Berlin.'
+    sources:
+      - 'Wikipedia, Edgar Bauer'

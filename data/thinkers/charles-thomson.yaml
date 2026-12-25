@@ -1,0 +1,53 @@
+id: charles-thomson
+name: 'Charles Thomson'
+kind: statesman
+tier: 4
+born: { year: 1729 }
+died: { year: 1824 }
+origin:
+  {
+    place: 'Maghera, County Londonderry',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 54.84, lon: -6.67 },
+  }
+eras: [early-modern]
+fields: [politics, history]
+wikidata: Q1066244
+summary: >-
+  Irish-born merchant and teacher in Philadelphia, called the Sam Adams of that city. He was secretary of the Continental Congress through its whole life of fifteen years. He designed the final Great Seal of the United States, translated the Greek Bible and destroyed his own history of the Revolution so as not to spoil the reputation of its heroes.
+key_ideas:
+  - title: 'Leave the legend'
+    text: 'Let the world admire the wisdom of the great men; he would not undeceive it.'
+works:
+  - { title: 'The Holy Bible, Translated from the Greek', date: { year: 1808 } }
+image:
+  file: charles-thomson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Thomson_full_portrait_-_Joseph_Wright_(frame_cropped).jpg
+  license: public-domain
+  credit: Joseph Wright
+relations:
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Franklin helped him to his first teaching post, and they shared the Junto and the Philosophical Society.'
+    sources:
+      - 'Wikipedia, Charles Thomson'
+  - type: collaborated
+    target: john-dickinson
+    confidence: documented
+    note: 'Worked with him to bring Philadelphia to the side of Boston in May 1774.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1046'
+  - type: collaborated
+    target: jefferson
+    confidence: documented
+    note: 'Wrote notes on the Indians for his Notes on the State of Virginia.'
+    sources:
+      - 'Wikipedia, Charles Thomson'
+  - type: influenced_by
+    target: samuel-adams
+    confidence: scholarly
+    note: 'Was called the Samuel Adams of Philadelphia for his work there as an organiser.'
+    sources:
+      - 'Wikipedia, Charles Thomson'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1046'

@@ -1,0 +1,29 @@
+id: augustin-jean-fresnel
+name: 'Augustin-Jean Fresnel'
+kind: scientist
+tier: 2
+born: { year: 1788 }
+died: { year: 1827 }
+origin: { place: 'Broglie', modern_country: 'France', coordinates: { lat: 49.01, lon: 0.53 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, mathematics]
+wikidata: Q187241
+summary: >-
+  French engineer of roads who in his free time showed that light behaves as a wave, and a wave that swings across its path. A judge who meant to refute him found that his theory put a bright spot in the middle of a shadow; the spot was there. His stepped lens made lighthouses visible for many miles.
+key_ideas:
+  - title: 'Light as a transverse wave'
+    text: 'Interference, diffraction and polarisation follow from one picture.'
+works:
+  - { title: 'Memoir on the Diffraction of Light', date: { year: 1818 } }
+image:
+  file: augustin-jean-fresnel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fresnel_-_%C5%92uvres_compl%C3%A8tes_d%27Augustin_Fresnel_tome_1_(page_6_crop).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: newton
+    confidence: documented
+    note: "Overthrew the picture of light as a stream of particles which Newton's authority had upheld."
+    sources:
+      - 'Wikipedia, Augustin-Jean Fresnel'

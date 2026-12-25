@@ -1,0 +1,37 @@
+id: daniel-dulany
+name: 'Daniel Dulany the Younger'
+kind: writer
+tier: 4
+born: { year: 1722 }
+died: { year: 1797 }
+origin:
+  {
+    place: 'Annapolis, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 38.98, lon: -76.49 },
+  }
+eras: [early-modern]
+fields: [law, politics]
+wikidata: Q5217012
+summary: >-
+  Maryland lawyer whose pamphlet of 1765 took apart the claim that Americans were virtually represented in Parliament; Pitt quoted it in the Commons. He would not go on to independence, lost to Charles Carroll in a public debate over fees and lost his property as a neutral.
+key_ideas:
+  - title: 'Virtual representation is a cobweb'
+    text: 'English non-voters share the interests of voters; a member taxing America takes no share of the burden.'
+works:
+  - {
+      title: 'Considerations on the Propriety of Imposing Taxes in the British Colonies',
+      date: { year: 1765 },
+    }
+image:
+  file: daniel-dulany.jpg
+  source: https://commons.wikimedia.org/wiki/File:Daniel_Dulaney_the_Younger.jpg
+  license: public-domain
+  credit: unknown late 18th engraver
+relations:
+  - type: critiqued
+    target: george-grenville
+    confidence: scholarly
+    note: 'Refuted the claim of his ministry that Americans were virtually represented in Parliament.'
+    sources:
+      - 'Daniel Dulany, Considerations on the Propriety of Imposing Taxes in the British Colonies (1765)'

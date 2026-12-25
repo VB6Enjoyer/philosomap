@@ -1,0 +1,47 @@
+id: john-clarke-baptist
+name: 'John Clarke'
+kind: religious-leader
+tier: 4
+born: { year: 1609 }
+died: { year: 1676 }
+origin:
+  {
+    place: 'Westhorpe, Suffolk',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.29, lon: 1.0 },
+  }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q4222969
+summary: >-
+  English physician and Baptist minister, a founder of Newport. Arrested in Massachusetts for preaching, he published an account of its persecutions. In London he spent twelve years winning the Rhode Island charter of 1663, which set down that no one should be troubled for differences of opinion in religion.
+key_ideas:
+  - title: 'A lively experiment'
+    text: 'A civil state may stand and best be maintained with full liberty in religious concernments.'
+works:
+  - { title: 'Ill Newes from New-England', date: { year: 1652 } }
+image:
+  file: john-clarke-baptist.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Clarke_picture.jpg
+  license: public-domain
+  credit: Guilliam de Ville; Frick Art Reference Library Photoarchive
+relations:
+  - type: collaborated
+    target: roger-williams
+    confidence: documented
+    note: "Sailed with him to England in 1651 to have Coddington's commission cancelled, and stayed on to win the charter of 1663."
+    sources:
+      - 'Wikipedia, John Clarke (Baptist minister)'
+  - type: critiqued
+    target: william-coddington
+    confidence: documented
+    note: 'Went to London to have his commission withdrawn.'
+    sources:
+      - 'Wikipedia, William Coddington'
+  - type: critiqued
+    target: john-endecott
+    confidence: documented
+    note: 'Challenged him to a public dispute on baptism after his arrest and printed the story. Endecott had told him that he deserved death.'
+    sources:
+      - 'Wikipedia, John Endecott'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 197, 201'

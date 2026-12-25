@@ -1,0 +1,32 @@
+id: thomas-morton-colonist
+name: 'Thomas Morton'
+kind: writer
+tier: 4
+born: { year: 1579, circa: true }
+died: { year: 1647 }
+origin:
+  { place: 'Devon', modern_country: 'United Kingdom', coordinates: { lat: 50.72, lon: -3.72 } }
+eras: [early-modern]
+fields: [literature, politics]
+wikidata: Q176584
+summary: >-
+  English lawyer who ran a trading post at Merrymount near Boston, freed the servants, traded guns with the Algonquians and set up a maypole. The Plymouth settlers arrested him and shipped him home. He answered with a book that mocks the Puritans and praises the native people.
+key_ideas:
+  - title: 'The merry host'
+    text: 'Friendship and trade with the native people would do more than Puritan severity.'
+works:
+  - { title: 'New English Canaan', date: { year: 1637 } }
+relations:
+  - type: critiqued
+    target: myles-standish
+    confidence: documented
+    note: 'Mocked the captain who had arrested him as Captain Shrimp.'
+    sources:
+      - 'Wikipedia, Myles Standish'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 154'
+  - type: critiqued
+    target: john-endecott
+    confidence: documented
+    note: 'Endecott cut down his maypole. In New English Canaan Morton makes him a bully called Captain Littleworth.'
+    sources:
+      - 'Wikipedia, John Endecott'

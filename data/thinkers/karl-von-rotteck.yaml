@@ -1,0 +1,35 @@
+id: karl-von-rotteck
+name: 'Karl von Rotteck'
+kind: writer
+tier: 3
+born: { year: 1775 }
+died: { year: 1840 }
+origin:
+  {
+    place: 'Freiburg im Breisgau',
+    modern_country: 'Germany',
+    coordinates: { lat: 47.99, lon: 7.85 },
+  }
+eras: [nineteenth-century]
+fields: [politics, history, law]
+wikidata: Q213943
+summary: >-
+  Liberal historian and politician of Baden, dismissed from his chair for his opposition. His world history judged kings and conquerors by the rights of man and stood on the shelves of the German middle class. With Welcker he edited the Staatslexikon, the handbook of early German liberalism.
+key_ideas:
+  - title: 'The law of reason'
+    text: 'A state is just when it follows what free people would agree to, whatever its history says.'
+works:
+  - { title: 'General History', date: { year: 1812 } }
+  - { title: 'Staatslexikon', date: { year: 1834 } }
+image:
+  file: karl-von-rotteck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Carl_von_Rotteck.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: "His theory of the state rested on Rousseau's idea of a general will."
+    sources:
+      - 'Wikipedia, Karl von Rotteck'

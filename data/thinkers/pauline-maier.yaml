@@ -1,0 +1,50 @@
+id: pauline-maier
+name: 'Pauline Maier'
+kind: writer
+tier: 3
+born: { year: 1938 }
+died: { year: 2013 }
+origin:
+  {
+    place: 'St. Paul, Minnesota',
+    modern_country: 'United States',
+    coordinates: { lat: 44.95, lon: -93.09 },
+  }
+eras: [contemporary]
+fields: [history, politics]
+wikidata: Q7155052
+summary: >-
+  American historian at MIT, a pupil of Bernard Bailyn. She showed that the leaders of the resistance to Britain tried to hold crowds in check and turned to revolution step by step. She also found some ninety local declarations of independence that came before Jefferson's, and wrote the history of the debates over the Constitution.
+key_ideas:
+  - title: 'An ordered resistance'
+    text: 'Radicals moved to revolution only as each peaceful means failed.'
+  - title: 'Many declarations'
+    text: 'Jefferson’s text was the work of a committee and a Congress, and drew on what towns and counties had already said.'
+works:
+  - { title: 'From Resistance to Revolution', date: { year: 1972 } }
+  - { title: 'American Scripture', date: { year: 1997 } }
+  - { title: 'Ratification', date: { year: 2010 } }
+image:
+  file: pauline-maier.jpg
+  source: https://commons.wikimedia.org/wiki/File:GWBookPrize.Maier.jpg
+  license: cc-by-sa-3.0
+  credit: WashingtonWiki
+relations:
+  - type: studied_under
+    target: bernard-bailyn
+    confidence: documented
+    note: 'Wrote her doctorate under him at Harvard.'
+    sources:
+      - 'Wikipedia, Pauline Maier'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Argued in American Scripture that the Declaration was the work of many hands and that he is overrated as its author.'
+    sources:
+      - 'Pauline Maier, American Scripture: Making the Declaration of Independence (1997)'
+  - type: influenced_by
+    target: samuel-adams
+    confidence: scholarly
+    note: 'Cleared him of the charge of being a mere agitator.'
+    sources:
+      - 'Wikipedia, Pauline Maier'

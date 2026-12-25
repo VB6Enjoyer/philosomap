@@ -1,0 +1,58 @@
+id: john-toland
+name: 'John Toland'
+kind: philosopher
+tier: 3
+born: { year: 1670 }
+died: { year: 1722 }
+origin: { place: 'Inishowen', modern_country: 'Ireland', coordinates: { lat: 55.2, lon: -7.3 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, metaphysics, politics]
+wikidata: Q335820
+summary: >-
+  Irish freethinker who wrote that nothing in Christianity is above reason; Ireland's parliament had the book burned. He edited Milton, Harrington and Sidney, wrote to the queen of Prussia that motion belongs to matter by its nature, and seems to have coined the word pantheist.
+key_ideas:
+  - title: 'No mysteries'
+    text: 'A doctrine that cannot be understood cannot be believed, only repeated.'
+  - title: 'Matter in motion'
+    text: 'Activity is as much a part of matter as extension.'
+works:
+  - { title: 'Christianity Not Mysterious', date: { year: 1696 } }
+  - { title: 'Letters to Serena', date: { year: 1704 } }
+  - { title: 'Pantheisticon', date: { year: 1720 } }
+image:
+  file: john-toland.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Toland.jpg
+  license: public-domain
+  credit: J. D. Philippin, born Sysang (1729 - 1791)
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: documented
+    note: "Drew from the Essay the claim that nothing in Christianity is above reason, to Locke's embarrassment."
+    sources:
+      - 'Wikipedia, John Toland'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 671'
+  - type: influenced_by
+    target: spinoza
+    confidence: scholarly
+    note: 'Criticised him for leaving motion unexplained, and still took his one nature as the ground of pantheism.'
+    sources:
+      - 'Wikipedia, John Toland'
+  - type: influenced_by
+    target: james-harrington
+    confidence: documented
+    note: 'Edited his works in 1700 and wrote his life.'
+    sources:
+      - 'Wikipedia, John Toland'
+  - type: influenced_by
+    target: milton
+    confidence: documented
+    note: 'Wrote an early life of him and stressed the republican.'
+    sources:
+      - 'Wikipedia, John Toland'
+  - type: influenced_by
+    target: algernon-sidney
+    confidence: scholarly
+    note: 'Is held to have prepared the first edition of his Discourses.'
+    sources:
+      - 'Wikipedia, John Toland'

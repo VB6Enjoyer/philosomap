@@ -1,0 +1,42 @@
+id: clinton-rossiter
+name: 'Clinton Rossiter'
+kind: writer
+tier: 3
+born: { year: 1917 }
+died: { year: 1970 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.17 },
+  }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q3460114
+summary: >-
+  American political scientist at Cornell who wrote on the presidency, emergency powers and American conservatism. In his view the men of 1776 were conservative revolutionaries who fought to keep the rights they had. His edition of The Federalist is the one most students use.
+key_ideas:
+  - title: 'Constitutional dictatorship'
+    text: 'Democracies in crisis must grant emergency powers, and need rules for taking them back.'
+works:
+  - { title: 'Constitutional Dictatorship', date: { year: 1948 } }
+  - { title: 'Seedtime of the Republic', date: { year: 1953 } }
+  - { title: 'Conservatism in America', date: { year: 1955 } }
+image:
+  file: clinton-rossiter.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clinton_Rossiter_1965.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: locke
+    confidence: scholarly
+    note: 'Weighed how far the colonists drew on him in Seedtime of the Republic.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1099'
+  - type: influenced_by
+    target: alexander-hamilton
+    confidence: documented
+    note: 'Argued that the Constitution as it works today is above all his.'
+    sources:
+      - 'Wikipedia, Clinton Rossiter'

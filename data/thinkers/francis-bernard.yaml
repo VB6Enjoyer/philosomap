@@ -1,0 +1,35 @@
+id: francis-bernard
+name: 'Francis Bernard'
+kind: statesman
+tier: 4
+born: { year: 1712 }
+died: { year: 1779 }
+origin:
+  {
+    place: 'Brightwell-cum-Sotwell',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.61, lon: -1.16 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q368299
+summary: >-
+  Governor of Massachusetts from 1760 to 1769, whose reports of disorder brought British troops to Boston. When his private letters were printed there, the assembly asked the king to remove him. Church bells rang on the day he left.
+key_ideas:
+  - title: 'A nobility for America'
+    text: 'The colonies should have an upper house of peers for life to steady them.'
+works:
+  - { title: 'Select Letters on the Trade and Government of America', date: { year: 1774 } }
+image:
+  file: francis-bernard.png
+  source: https://commons.wikimedia.org/wiki/File:FrancisBernard.png
+  license: public-domain
+  credit: engraver unknown
+relations:
+  - type: collaborated
+    target: thomas-hutchinson
+    confidence: documented
+    note: 'Governor and deputy, blamed together for bringing troops to Boston.'
+    sources:
+      - 'Wikipedia, Sir Francis Bernard, 1st Baronet'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 802'

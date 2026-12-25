@@ -1,0 +1,36 @@
+id: horace-walpole
+name: 'Horace Walpole'
+kind: writer
+tier: 2
+born: { year: 1717 }
+died: { year: 1797 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+fields: [literature, history, aesthetics]
+wikidata: Q309903
+summary: >-
+  English writer, youngest son of Robert Walpole, who built a mock Gothic house at Strawberry Hill and wrote the first Gothic novel. His thousands of letters are a running history of his age. He coined the word serendipity, and he sided with the Americans.
+key_ideas:
+  - title: 'The Gothic romance'
+    text: 'Fiction may mix the marvellous of old romances with the natural behaviour of modern people.'
+works:
+  - { title: 'The Castle of Otranto', date: { year: 1764 } }
+image:
+  file: horace-walpole.jpg
+  source: https://commons.wikimedia.org/wiki/File:Horace_Walpole.jpg
+  license: public-domain
+  credit: Joshua Reynolds
+relations:
+  - type: collaborated
+    target: robert-walpole
+    confidence: documented
+    note: 'His youngest son, who sat in Parliament and defended his memory.'
+    sources:
+      - 'Wikipedia, Horace Walpole'
+  - type: critiqued
+    target: john-burgoyne
+    confidence: documented
+    note: 'Laughed at his boastful proclamation and called him Pomposo.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1321'

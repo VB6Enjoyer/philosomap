@@ -1,0 +1,36 @@
+id: paul-revere
+name: 'Paul Revere'
+kind: artist
+tier: 2
+born: { year: 1735 }
+died: { year: 1818 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [visual-arts, politics]
+wikidata: Q327071
+summary: >-
+  Boston silversmith and engraver whose print of the Boston Massacre did much to spread anger against the British troops. He carried messages for the committees of the resistance, and on 18 April 1775 rode to warn Lexington. Longfellow's poem of 1860 made the ride a legend.
+key_ideas:
+  - title: 'The craftsman’s network'
+    text: 'Clubs of artisans and couriers tied the towns together faster than any army could move.'
+works:
+  - { title: 'The Bloody Massacre', date: { year: 1770 } }
+image:
+  file: paul-revere.jpg
+  source: https://commons.wikimedia.org/wiki/File:J_S_Copley_-_Paul_Revere.jpg
+  license: public-domain
+  credit: John Singleton Copley
+relations:
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: 'Carried messages for the committees and rode to warn him and Hancock.'
+    sources:
+      - 'Wikipedia, Paul Revere'
+  - type: collaborated
+    target: thomas-young
+    confidence: scholarly
+    note: 'Both were among the radicals behind the Boston Tea Party.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1031'

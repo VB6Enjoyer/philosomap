@@ -1,0 +1,36 @@
+id: john-wheelwright
+name: 'John Wheelwright'
+kind: religious-leader
+tier: 4
+born: { year: 1592, circa: true }
+died: { year: 1679 }
+origin:
+  {
+    place: 'Saleby, Lincolnshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.27, lon: 0.14 },
+  }
+eras: [early-modern]
+schools: [reformation]
+fields: [philosophy-of-religion]
+wikidata: Q6263734
+summary: >-
+  Puritan minister and brother-in-law of Anne Hutchinson who took her side in the dispute over grace. Massachusetts convicted him of sedition for a sermon and banished him, and he founded Exeter, New Hampshire. The sentence was later lifted.
+key_ideas:
+  - title: 'Grace before works'
+    text: 'Good conduct is no proof of salvation, which rests on the free grace of God alone.'
+works:
+  - { title: 'A Fast-Day Sermon', date: { year: 1637 } }
+image:
+  file: john-wheelwright.jpg
+  source: https://commons.wikimedia.org/wiki/File:Wheelwright.John.AmAntiquarianSoc.jpg
+  license: public-domain
+  credit: Attributed to John Coles Sr.; American Antiquarian Society
+relations:
+  - type: collaborated
+    target: anne-hutchinson
+    confidence: documented
+    note: 'Her brother-in-law and the preacher whose sermon her friends defended. Both were banished.'
+    sources:
+      - 'Wikipedia, John Wheelwright'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 181, 182'

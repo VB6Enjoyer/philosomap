@@ -1,0 +1,46 @@
+id: charles-carroll-of-carrollton
+name: 'Charles Carroll of Carrollton'
+kind: statesman
+tier: 3
+born: { year: 1737 }
+died: { year: 1832 }
+origin:
+  {
+    place: 'Annapolis, Maryland',
+    modern_country: 'United States',
+    coordinates: { lat: 38.98, lon: -76.49 },
+  }
+eras: [early-modern, nineteenth-century]
+fields: [politics]
+wikidata: Q466009
+summary: >-
+  Maryland landowner, one of the richest men in America, barred from office as a Catholic until the Revolution. Writing as First Citizen he beat the lawyer Daniel Dulany in a newspaper war over fees set by the governor. He was the only Catholic to sign the Declaration and the last signer to die. He held hundreds of people in slavery while calling it an evil.
+key_ideas:
+  - title: 'Fees are taxes'
+    text: 'Charges set by proclamation take property without the consent of the people’s delegates.'
+works:
+  - { title: 'First Citizen letters', date: { year: 1773 } }
+image:
+  file: charles-carroll-of-carrollton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Carroll_of_Carrollton_-_Michael_Laty.jpg
+  license: public-domain
+  credit: Michael Laty (died 1848)
+relations:
+  - type: debated
+    target: daniel-dulany
+    confidence: documented
+    note: "First Citizen against Antilon in the Maryland Gazette of 1773, over officers' fees fixed by proclamation."
+    sources:
+      - 'Wikipedia, Charles Carroll of Carrollton'
+  - type: collaborated
+    target: benjamin-franklin
+    confidence: documented
+    note: 'Travelled with him and Samuel Chase to Canada in 1776 to win it for the Revolution.'
+    sources:
+      - 'Wikipedia, Charles Carroll of Carrollton'
+  - type: collaborated
+    target: samuel-chase
+    confidence: documented
+    note: 'Allies in Maryland politics, sent to Canada together.'
+    sources:
+      - 'Wikipedia, Charles Carroll of Carrollton'

@@ -1,0 +1,31 @@
+id: edmund-spenser
+name: 'Edmund Spenser'
+kind: writer
+tier: 2
+born: { year: 1552, circa: true }
+died: { year: 1599 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [renaissance]
+fields: [literature, politics]
+wikidata: Q4352055
+summary: >-
+  English poet whose Faerie Queene is a vast allegory of the virtues in praise of Elizabeth I. He spent half his life as an official and planter in Ireland, and in a dialogue on that country he recommended breaking its people by famine and the destruction of their customs.
+key_ideas:
+  - title: 'To fashion a gentleman'
+    text: 'A poem can form a person in virtue by making its examples delightful.'
+works:
+  - { title: 'The Faerie Queene', date: { year: 1590 } }
+  - { title: 'A View of the Present State of Ireland', date: { year: 1596 } }
+image:
+  file: edmund-spenser.jpg
+  source: https://commons.wikimedia.org/wiki/File:Edmund_Spenser_oil_painting.JPG
+  license: public-domain
+  credit: English School / Unidentified painter
+relations:
+  - type: influenced_by
+    target: elizabeth-i
+    confidence: documented
+    note: 'Praised her as Gloriana, the Faerie Queen, and received a pension from her.'
+    sources:
+      - 'Wikipedia, Edmund Spenser'

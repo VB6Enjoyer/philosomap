@@ -1,0 +1,44 @@
+id: joseph-reed
+name: 'Joseph Reed'
+kind: statesman
+tier: 4
+born: { year: 1741 }
+died: { year: 1785 }
+origin:
+  {
+    place: 'Trenton, New Jersey',
+    modern_country: 'United States',
+    coordinates: { lat: 40.22, lon: -74.76 },
+  }
+eras: [early-modern]
+fields: [politics, law]
+wikidata: Q883556
+summary: >-
+  Philadelphia lawyer who was Washington's secretary and then president of Pennsylvania for three years. He prosecuted loyalists and brought the charges against Benedict Arnold. He helped pass the law of 1780 for the gradual end of slavery.
+key_ideas:
+  - title: 'My price'
+    text: 'He said he was not worth purchasing, but such as he was the king of Great Britain was not rich enough to do it.'
+image:
+  file: joseph-reed.jpg
+  source: https://commons.wikimedia.org/wiki/File:Joseph_Reed_by_Pierre_Eug%C3%A8ne_du_Simiti%C3%A8re.jpg
+  license: public-domain
+  credit: Benoît-Louis Prévost / Pierre Eugene du Simitiere
+relations:
+  - type: critiqued
+    target: benedict-arnold
+    confidence: documented
+    note: 'Published the charges of corruption in Philadelphia that led to his court-martial.'
+    sources:
+      - 'Wikipedia, Benedict Arnold'
+  - type: collaborated
+    target: george-washington
+    confidence: documented
+    note: 'Was his first military secretary.'
+    sources:
+      - 'Wikipedia, Joseph Reed (politician)'
+  - type: collaborated
+    target: george-bryan
+    confidence: documented
+    note: 'President and vice-president of Pennsylvania from the same party.'
+    sources:
+      - 'Wikipedia, George Bryan'

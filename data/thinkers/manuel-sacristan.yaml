@@ -1,0 +1,40 @@
+id: manuel-sacristan
+name: 'Manuel Sacristán'
+kind: philosopher
+tier: 2
+born: { year: 1925 }
+died: { year: 1985 }
+origin: { place: 'Madrid', modern_country: 'Spain', coordinates: { lat: 40.42, lon: -3.7 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [logic, philosophy-of-science, politics]
+wikidata: Q2576969
+summary: >-
+  Spanish philosopher who went from a Falangist youth to the underground Communist Party, taught logic in Barcelona and lost his post for his politics. He translated and edited Marx, Gramsci and Lukács without piety, and in his last years joined red to green, peace and feminism.
+key_ideas:
+  - title: 'Marxism is not a science but a tradition'
+    text: 'It is a project for changing the world that must learn from the sciences and be revised.'
+  - title: 'A new alliance'
+    text: "The workers' movement has to take up the ecological limits of growth."
+works:
+  - { title: 'Introduction to Logic and Formal Analysis', date: { year: 1964 } }
+  - { title: 'The Place of Philosophy in Higher Studies', date: { year: 1968 } }
+image:
+  file: manuel-sacristan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Manuel_Sacrist%C3%A1n-1963_(cropped).jpg
+  license: public-domain
+  credit: Vera Sacristan
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "Translated Marx's writings on Spain in 1960, and was the most rigorous reader of Marx in Franco's Spain."
+    sources:
+      - 'Karl Marx and Friedrich Engels, Escritos sobre España, ed. Pedro Ribas (Trotta, 1998), pp. 17, 49'
+      - 'Wikipedia, Manuel Sacristán'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Edited the anthology through which Spain came to know him.'
+    sources:
+      - 'Wikipedia, Manuel Sacristán'

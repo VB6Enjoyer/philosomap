@@ -1,0 +1,29 @@
+id: benjamin-edes
+name: 'Benjamin Edes'
+kind: writer
+tier: 4
+born: { year: 1732 }
+died: { year: 1803 }
+origin:
+  {
+    place: 'Charlestown, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.38, lon: -71.06 },
+  }
+eras: [early-modern]
+fields: [politics]
+wikidata: Q4888501
+summary: >-
+  Printer who with John Gill made the Boston Gazette the main paper of the resistance. He belonged to the Loyal Nine, who organised the first riots against the Stamp Act, and men met in his parlour before the Boston Tea Party. He died poor.
+key_ideas:
+  - title: 'The press as an engine'
+    text: 'Essays, satire and reports printed week after week turned complaints into a movement.'
+works:
+  - { title: 'Boston Gazette', date: { year: 1755 } }
+relations:
+  - type: collaborated
+    target: samuel-adams
+    confidence: documented
+    note: 'Printed his essays, unsigned or under many names, in the Boston Gazette.'
+    sources:
+      - 'Wikipedia, Benjamin Edes'

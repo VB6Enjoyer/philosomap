@@ -1,0 +1,34 @@
+id: count-of-cabarrus
+name: 'Francisco Cabarrús'
+kind: economist
+tier: 3
+born: { year: 1752 }
+died: { year: 1810 }
+origin: { place: 'Bayonne', modern_country: 'France', coordinates: { lat: 43.49, lon: -1.47 } }
+eras: [early-modern]
+schools: [spanish-enlightenment]
+fields: [economics, politics, law]
+wikidata: Q2602960
+summary: >-
+  Merchant of Bayonne who came to Madrid, invented the paper money called vales reales and founded the Bank of San Carlos, the ancestor of the Bank of Spain. He was a friend of Jovellanos and was imprisoned like him. In his Letters he asked for lay schools for all, divorce and equal citizens. He died as a minister of Joseph Bonaparte.
+key_ideas:
+  - title: 'The first catechism is civic'
+    text: 'Schools should teach every child the constitution before anything the clergy adds.'
+works:
+  - {
+      title: 'Letters on the Obstacles That Nature, Opinion and the Laws Oppose to Public Happiness',
+      date: { year: 1808 },
+    }
+relations:
+  - type: collaborated
+    target: joseph-bonaparte
+    confidence: documented
+    note: 'Was his minister of finance.'
+    sources:
+      - 'Wikipedia, Francisco Cabarrús'
+  - type: collaborated
+    target: gaspar-melchor-de-jovellanos
+    confidence: documented
+    note: 'Belonged to the same circle of reformers around Charles III.'
+    sources:
+      - 'Wikipedia, Francisco Cabarrús'

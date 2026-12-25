@@ -1,0 +1,32 @@
+id: leonard-levy
+name: 'Leonard Levy'
+kind: writer
+tier: 3
+born: { year: 1923 }
+died: { year: 2006 }
+origin: { place: 'Toronto', modern_country: 'Canada', coordinates: { lat: 43.65, lon: -79.38 } }
+eras: [contemporary]
+fields: [history, law, politics]
+wikidata: Q6525497
+summary: >-
+  American constitutional historian who found that the generation that wrote the First Amendment still believed that seditious words could be punished. He also wrote a critical study of Jefferson's record on civil liberties. His history of the right against self-incrimination won the Pulitzer Prize.
+key_ideas:
+  - title: 'The legacy of suppression'
+    text: 'Early Americans talked of a free press but meant only that no one should need a licence to print.'
+works:
+  - { title: 'Legacy of Suppression', date: { year: 1960 } }
+  - { title: 'Jefferson and Civil Liberties', date: { year: 1963 } }
+  - { title: 'Origins of the Fifth Amendment', date: { year: 1968 } }
+relations:
+  - type: critiqued
+    target: andrew-hamilton-lawyer
+    confidence: documented
+    note: 'Argued that the Zenger case did little to change the law, and that assemblies were a greater danger to printers than judges.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 646, 647, 769'
+  - type: critiqued
+    target: jefferson
+    confidence: documented
+    note: 'Set out the darker side of his record on civil liberties.'
+    sources:
+      - 'Wikipedia, Leonard Levy'

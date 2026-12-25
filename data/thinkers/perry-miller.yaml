@@ -1,0 +1,34 @@
+id: perry-miller
+name: 'Perry Miller'
+kind: writer
+tier: 2
+born: { year: 1905 }
+died: { year: 1963 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+fields: [history, philosophy-of-religion, literature]
+wikidata: Q1219277
+summary: >-
+  American historian at Harvard, an atheist who made the thought of the Puritans a serious subject again. He read their sermons as one great system built on the covenant between God and man, and followed it down to Jonathan Edwards.
+key_ideas:
+  - title: 'The covenant'
+    text: 'The Puritans bound an unknowable God to terms, and built church and state on the bargain.'
+works:
+  - { title: 'The New England Mind', date: { year: 1939 } }
+  - { title: 'Jonathan Edwards', date: { year: 1949 } }
+  - { title: 'Errand into the Wilderness', date: { year: 1956 } }
+relations:
+  - type: influenced_by
+    target: jonathan-edwards
+    confidence: documented
+    note: 'Wrote his life as that of a modern mind born too early, and began the edition of his works.'
+    sources:
+      - 'Wikipedia, Perry Miller'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 768'
+  - type: influenced_by
+    target: cotton-mather
+    confidence: scholarly
+    note: 'Took the writings of the Mathers seriously as thought, in The New England Mind.'
+    sources:
+      - 'Perry Miller, The New England Mind: From Colony to Province (1953)'

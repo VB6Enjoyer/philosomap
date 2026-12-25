@@ -1,0 +1,44 @@
+id: charles-chauncy
+name: 'Charles Chauncy'
+kind: religious-leader
+tier: 4
+born: { year: 1705 }
+died: { year: 1787 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [early-modern]
+fields: [philosophy-of-religion, politics]
+wikidata: Q5076207
+summary: >-
+  Minister of the First Church in Boston for sixty years and the leading critic of the Great Awakening, which he thought was enthusiasm in the bad sense. He fought the plan for Anglican bishops in America and in old age taught that all people would be saved.
+key_ideas:
+  - title: 'Reason against enthusiasm'
+    text: 'An enlightened mind, and not raised affections, should guide those who call themselves men.'
+works:
+  - { title: 'Seasonable Thoughts on the State of Religion in New England', date: { year: 1743 } }
+  - { title: 'The Mystery Hid from Ages', date: { year: 1784 } }
+image:
+  file: charles-chauncy.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Chauncy_by_MacKay.jpg
+  license: public-domain
+  credit: McKay
+relations:
+  - type: critiqued
+    target: george-whitefield
+    confidence: scholarly
+    note: 'Toured the colonies collecting the disorders of the revival and wrote against its leader.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 660'
+  - type: debated
+    target: jonathan-edwards
+    confidence: documented
+    note: "Seasonable Thoughts answers Edwards's defence of the revival, which placed religion in the affections."
+    sources:
+      - 'Wikipedia, Jonathan Edwards (theologian)'
+  - type: collaborated
+    target: jonathan-mayhew
+    confidence: documented
+    note: 'Fellow leaders of the liberal clergy of Boston against bishops and against the Stamp Act.'
+    sources:
+      - 'Wikipedia, Charles Chauncy (1705–1787)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 871'

@@ -1,0 +1,37 @@
+id: charles-inglis
+name: 'Charles Inglis'
+kind: religious-leader
+tier: 4
+born: { year: 1734 }
+died: { year: 1816 }
+origin:
+  { place: 'Glencolumbkille', modern_country: 'Ireland', coordinates: { lat: 54.71, lon: -8.73 } }
+eras: [early-modern]
+fields: [politics, philosophy-of-religion]
+wikidata: Q5079283
+summary: >-
+  Irish-born Anglican clergyman at Trinity Church in New York who wrote one of the first answers to Paine's Common Sense and went on praying for the king with Washington's soldiers in the pews. He left with the British and became the first bishop of Nova Scotia.
+key_ideas:
+  - title: 'Against independence'
+    text: 'A republic would bring ruinous war, and suits neither the country nor its people.'
+works:
+  - { title: 'The True Interest of America Impartially Stated', date: { year: 1776 } }
+image:
+  file: charles-inglis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Inglis_by_Robert_Field.jpg
+  license: public-domain
+  credit: Robert Field
+relations:
+  - type: critiqued
+    target: paine
+    confidence: documented
+    note: 'His True Interest of America Impartially Stated is an answer to Common Sense.'
+    sources:
+      - 'Wikipedia, Charles Inglis (bishop)'
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), pp. 1278, 1279'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'Cited him for the need of monarchy and an aristocracy and in praise of the British constitution.'
+    sources:
+      - 'Murray N. Rothbard, Conceived in Liberty (single-volume ed., Mises Institute, 2011), p. 1279'
