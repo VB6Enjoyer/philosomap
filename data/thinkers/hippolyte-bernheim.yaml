@@ -1,0 +1,30 @@
+id: hippolyte-bernheim
+name: 'Hippolyte Bernheim'
+kind: scientist
+tier: 3
+born: { year: 1840 }
+died: { year: 1919 }
+origin: { place: 'Mulhouse', modern_country: 'France', coordinates: { lat: 47.75, lon: 7.34 } }
+eras: [nineteenth-century]
+fields: [psychology]
+wikidata: Q661050
+summary: >-
+  French physician who led the Nancy school of hypnotism with Liébeault. Against Charcot, Bernheim held that hypnosis is not a sign of illness but plain suggestion, to which everyone is open, and from this drew one of the first psychotherapies.
+key_ideas:
+  - title: 'Suggestion'
+    text: 'What a hypnotised person does comes from ideas that another has put there, not from a diseased nerve.'
+works:
+  - { title: 'On Suggestion and Its Applications to Therapy', date: { year: 1886 } }
+image:
+  file: hippolyte-bernheim.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bernheim.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: critiqued
+    target: jean-martin-charcot
+    confidence: documented
+    note: 'Held that the hysterical fits shown at his lectures were the work of suggestion.'
+    sources:
+      - 'Thomas Szasz, El mito de la enfermedad mental (Spanish edition of The Myth of Mental Illness), p. 43'
+      - 'Wikipedia, Hippolyte Bernheim'
