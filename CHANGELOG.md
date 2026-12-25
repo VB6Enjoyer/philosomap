@@ -216,6 +216,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The map opens much sooner, above all on slow connections: it loads a portrait only once its thinker is in view (`src/map/portraitsInView.ts`), instead of all 5,210 at the start. Until a portrait arrives its thinker is a plain disc.
+- Dragging and zooming are smoother when zoomed in (`src/map/MapCanvas.tsx`, `src/map/nodeLabels.ts`): each frame works out only what changed and the names on screen.
 - The map's data is a quarter smaller to download (`public/graph.json`, `src/data/compile.ts`): who made each portrait and under what terms now comes with the drawer's text, in `public/details.json`.
 - Arranging the network map takes about a third of the time when building the site, and thinkers sit in new places on it (`src/data/layout.ts`).
 - Markus Persson appears with the name he is known by, Notch, and can be found by it (`data/thinkers/markus-persson.yaml`).

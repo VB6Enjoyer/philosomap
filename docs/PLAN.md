@@ -249,7 +249,8 @@ Done:
 - Mobile layout: the drawer becomes a bottom sheet (built in phase 3).
 - Era colours chosen to stay distinct and readable under white initials, checked by a test.
 - Faster first load: zod stays out of the browser bundle, `graph.json` downloads alongside the code,
-  and the drawer's text moved to `details.json`, loaded once the map is up.
+  the drawer's text moved to `details.json`, loaded once the map is up, and portraits load as their
+  thinkers come into view, behind a progress bar for the map's data.
 - Text pages for every thinker and school, an index and an About page, readable without the map.
 - Link-preview images for every page, drawn at build time.
 - **Concept nodes:** ideas such as natural law or spontaneous order, drawn as squares among the
