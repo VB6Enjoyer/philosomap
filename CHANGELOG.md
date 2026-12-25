@@ -238,4 +238,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main
 
+- Citations of the Indian thinkers in `data/thinkers/` that rested on unopened books are checked: 234 of 274 pairs are settled, about sixty with a corrected note, type, date or source (Periyar's press printed another essay of Russell's than the map said, and Lohia and Ambedkar wrote of an alliance, not one party). Four ties that nothing bears out are gone, and Manmohan Singh gains his Cambridge teachers Robinson, Kaldor, Dobb, Kahn and Robertson. The 40 still open are listed in `docs/NEEDS-SOURCES.md`.
 - Citations of the Japanese and Korean thinkers in `data/thinkers/` are checked: 374 relations now also cite a Wikipedia article that states them, eighteen that nothing bears out are gone, and several have a corrected type or note (Itō Kiyoshi builds on Wiener and did not work with him).
