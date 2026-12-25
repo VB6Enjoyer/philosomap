@@ -1,0 +1,47 @@
+id: domenico-losurdo
+name: 'Domenico Losurdo'
+kind: philosopher
+tier: 2
+born: { year: 1941 }
+died: { year: 2018 }
+origin:
+  { place: 'Sannicandro di Bari', modern_country: 'Italy', coordinates: { lat: 41.0, lon: 16.8 } }
+eras: [contemporary]
+fields: [politics, history]
+wikidata: Q1237192
+summary: >-
+  Italian Marxist philosopher and historian who taught at Urbino. His Liberalism: A Counter-History shows how the great liberals lived with slavery and colonial conquest, and his long study of Nietzsche reads him as a political enemy of equality. His attempt to clear Stalin's name was widely criticised.
+key_ideas:
+  - title: 'Liberty for the free'
+    text: 'Liberalism grew up together with racial slavery, and drew a line between those who had rights and those who did not.'
+  - title: 'Aristocratic radicalism'
+    text: 'Nietzsche belongs to politics: his whole work is a revolt against democracy and socialism.'
+works:
+  - { title: 'Nietzsche, il ribelle aristocratico', date: { year: 2002 } }
+  - { title: 'Liberalism: A Counter-History', date: { year: 2005 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Was a Marxist philosopher and communist all his life.'
+    sources:
+      - 'Wikipedia, Domenico Losurdo'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Read Hegel as the philosopher of modern freedom, against liberal critics.'
+    sources:
+      - 'Wikipedia, Domenico Losurdo'
+  - type: critiqued
+    target: nietzsche
+    confidence: documented
+    note: 'Reads his whole work as a political revolt against equality, an aristocratic radicalism.'
+    sources:
+      - 'Wikipedia, Domenico Losurdo'
+      - 'Paul Gottfried, "Hans-Hermann Hoppe and the Libertarian Right", in Jörg Guido Hülsmann and Stephan Kinsella (eds.), Property, Freedom, and Society: Essays in Honor of Hans-Hermann Hoppe (Mises Institute, 2009), p. 35'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Shows that Locke, a father of liberalism, held shares in the slave trade.'
+    sources:
+      - 'Domenico Losurdo, Liberalism: A Counter-History (Verso, 2011)'
