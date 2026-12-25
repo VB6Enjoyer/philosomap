@@ -1,0 +1,33 @@
+id: zhu-zaiyu
+name: 'Zhu Zaiyu'
+native_name: 朱載堉
+alt_names: ['Chu Tsai-yü', 'Prince of Zheng']
+kind: scientist
+tier: 3
+born: { year: 1536 }
+died: { year: 1611 }
+origin: { place: 'Qinyang', modern_country: 'China', coordinates: { lat: 35.09, lon: 112.94 } }
+eras: [later-east-asian]
+fields: [music, mathematics]
+wikidata: Q198136
+summary: >-
+  Ming prince who lived nineteen years in an earthen hut to protest his father's jailing and later gave up his title. With an abacus of eighty-one rows he worked out the twelfth root of two to twenty-five places and so the exact division of the octave into twelve equal steps, about when Europe was looking for it.
+key_ideas:
+  - title: 'Equal temperament'
+    text: 'Divide by the twelfth root of two, and the scale comes back to its start.'
+works:
+  - { title: 'New Explanation of the Theory of Calculated Pitch', date: { year: 1584 } }
+  - { title: 'Collected Works of Music and Calendar' }
+relations:
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'Would not follow him and Cai Yuanding, whose twelve pipes do not come back to where they began.'
+    sources:
+      - 'Zhu Zaiyu, Essential Meaning of Pitch Pipes (律呂精義, 1596)'
+  - type: critiqued
+    target: cai-yuanding
+    confidence: documented
+    note: 'His New Book of Pitch Pipes keeps the old thirds that never close.'
+    sources:
+      - 'Zhu Zaiyu, Essential Meaning of Pitch Pipes (律呂精義, 1596)'

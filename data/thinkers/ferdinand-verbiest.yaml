@@ -1,0 +1,41 @@
+id: ferdinand-verbiest
+name: 'Ferdinand Verbiest'
+native_name: 南懷仁
+alt_names: ['Nan Huairen']
+kind: theologian
+tier: 3
+born: { year: 1623 }
+died: { year: 1688 }
+origin: { place: 'Pittem', modern_country: 'Belgium', coordinates: { lat: 50.99, lon: 3.27 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [natural-philosophy, philosophy-of-religion, logic]
+wikidata: Q378277
+summary: >-
+  Flemish Jesuit who beat the court astronomers by foretelling a shadow, rebuilt the Beijing observatory, cast cannon, taught the Kangxi Emperor geometry and drove a small steam cart. He offered the emperor a summa of Western philosophy, which was turned down.
+key_ideas:
+  - title: 'Astronomy leads philosophy'
+    text: 'And philosophy leads to the faith.'
+works:
+  - { title: 'Study of the Fathoming of Principles (Qiongli xue)', date: { year: 1683 } }
+  - { title: 'Astronomia Europaea' }
+relations:
+  - type: influenced_by
+    target: adam-schall-von-bell
+    confidence: documented
+    note: 'Came to Beijing as his helper, defended him in court and took over his work.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 272'
+      - 'Ferdinand Verbiest, Astronomia Europaea (1687)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'His Fathoming of Principles gives the emperor the logic of the Coimbra school.'
+    sources:
+      - 'Ferdinand Verbiest, Study of the Fathoming of Principles (窮理學, 1683)'
+  - type: influenced_by
+    target: tycho-brahe
+    confidence: documented
+    note: 'Built six instruments for Beijing after his Mechanica.'
+    sources:
+      - 'Ferdinand Verbiest, Astronomia Europaea (1687)'

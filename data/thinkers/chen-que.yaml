@@ -1,0 +1,34 @@
+id: chen-que
+name: 'Chen Que'
+native_name: 陳確
+alt_names: ['Chen Qianchu']
+kind: philosopher
+tier: 4
+born: { year: 1604 }
+died: { year: 1677 }
+origin: { place: 'Haining', modern_country: 'China', coordinates: { lat: 30.53, lon: 120.68 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, epistemology]
+wikidata: Q10565611
+summary: >-
+  Pupil of Liu Zongzhou who declared the Great Learning no work of the sages and denied that desire and principle are enemies: desire where it is just right is principle. He campaigned against wasting fortunes on geomancers and graves.
+key_ideas:
+  - title: 'Heavenly principle in human desire'
+    text: 'Without desire there would be nothing for principle to show itself in.'
+works:
+  - { title: 'On the Great Learning (Daxue bian)' }
+  - { title: 'On Burial' }
+relations:
+  - type: studied_under
+    target: liu-zongzhou
+    confidence: documented
+    note: 'Went to him at forty, in the last two years.'
+    sources:
+      - 'Chen Que, Collected Works (陳確集)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: "The Great Learning is not a book of the sages. Heaven's principle is human desire that has found its right place."
+    sources:
+      - 'Chen Que, Critique of the Great Learning (大學辨)'

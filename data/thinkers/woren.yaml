@@ -1,0 +1,33 @@
+id: woren
+name: 'Woren'
+native_name: 倭仁
+alt_names: ['Wo-jen']
+kind: philosopher
+tier: 4
+born: { year: 1804 }
+died: { year: 1871 }
+origin: { place: 'Kaifeng', modern_country: 'China', coordinates: { lat: 34.8, lon: 114.31 } }
+eras: [nineteenth-century]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q10888422
+summary: >-
+  Mongol grand secretary and strict follower of Zhu Xi, who opposed the teaching of Western science at court: a state stands on ritual and right and not on cleverness, and never has mathematics saved a people from decline.
+key_ideas:
+  - title: 'Ritual, not skill'
+    text: "The root is in men's hearts and not in techniques."
+works:
+  - { title: 'Memorial on the Tongwen Guan', date: { year: 1867 } }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Held to him to the letter.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 391'
+  - type: critiqued
+    target: li-shanlan
+    confidence: scholarly
+    note: 'Would have no astronomers and mathematicians teaching at court: the root is in the heart and not in skills.'
+    sources:
+      - 'Woren, Memorial on the Tongwen Guan (1867)'

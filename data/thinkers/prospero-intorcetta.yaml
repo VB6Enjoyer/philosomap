@@ -1,0 +1,34 @@
+id: prospero-intorcetta
+name: 'Prospero Intorcetta'
+native_name: 殷鐸澤
+alt_names: ['Yin Duoze']
+kind: theologian
+tier: 4
+born: { year: 1625 }
+died: { year: 1696 }
+origin:
+  { place: 'Piazza Armerina', modern_country: 'Italy', coordinates: { lat: 37.38, lon: 14.37 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q3924133
+summary: >-
+  Sicilian Jesuit who printed the Doctrine of the Mean in Latin and Chinese at Canton and Goa and led the translators of Confucius Philosopher of the Chinese.
+key_ideas:
+  - title: 'Confucius in Latin'
+    text: 'A moral and political science without revelation.'
+works:
+  - { title: 'Political and Moral Science of the Chinese', date: { year: 1669 } }
+relations:
+  - type: influenced_by
+    target: zisi
+    confidence: documented
+    note: 'Translated the Doctrine of the Mean.'
+    sources:
+      - 'Prospero Intorcetta, Sinarum scientia politico-moralis (1669)'
+  - type: collaborated
+    target: philippe-couplet
+    confidence: documented
+    note: 'Worked with him on the Latin Confucius.'
+    sources:
+      - 'Confucius Sinarum Philosophus (1687)'

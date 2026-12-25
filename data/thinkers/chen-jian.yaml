@@ -1,0 +1,42 @@
+id: chen-jian
+name: 'Chen Jian'
+native_name: 陳建
+alt_names: ["Ch'en Chien"]
+kind: philosopher
+tier: 4
+born: { year: 1497 }
+died: { year: 1567 }
+origin: { place: 'Dongguan', modern_country: 'China', coordinates: { lat: 23.05, lon: 113.75 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [epistemology, history]
+wikidata: Q17164322
+summary: >-
+  Cantonese scholar who set the letters of Zhu Xi and Lu Jiuyuan in order of date to show that they had never agreed, against Wang Yangming's claim that Zhu had come round in old age. Lu, he said, is Chan in Confucian dress.
+key_ideas:
+  - title: 'Tell the likeness from the thing'
+    text: 'Chan and Confucian words sound alike, and that is the danger.'
+works:
+  - {
+      title: 'Comprehensive Discrimination of Obscurations to Learning (Xuebu tongbian)',
+      date: { year: 1548 },
+    }
+relations:
+  - type: critiqued
+    target: wang-yangming
+    confidence: documented
+    note: 'Showed from the dates that his "final views of Zhu Xi" were often early letters, and called his school Chan in disguise.'
+    sources:
+      - 'Chen Jian, Penetrating the Obscuration of Learning (學蔀通辨, 1548)'
+  - type: critiqued
+    target: lu-jiuyuan
+    confidence: documented
+    note: 'Buddhism outside and Buddhism inside, he said, with a coat of Confucian words.'
+    sources:
+      - 'Chen Jian, Penetrating the Obscuration of Learning (學蔀通辨, 1548)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Wanted to clear his name of having come round to Lu Jiuyuan in old age.'
+    sources:
+      - 'Chen Jian, Penetrating the Obscuration of Learning (學蔀通辨, 1548)'

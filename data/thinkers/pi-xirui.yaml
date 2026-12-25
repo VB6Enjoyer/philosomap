@@ -1,0 +1,38 @@
+id: pi-xirui
+name: 'Pi Xirui'
+native_name: 皮錫瑞
+alt_names: ["P'i Hsi-jui"]
+kind: writer
+tier: 4
+born: { year: 1850 }
+died: { year: 1908 }
+origin: { place: 'Changsha', modern_country: 'China', coordinates: { lat: 28.23, lon: 112.94 } }
+eras: [nineteenth-century]
+fields: [history, politics]
+wikidata: Q11581124
+summary: >-
+  New Text scholar who lectured for reform in Hunan and lost his degree for it, and then wrote the first history of the study of the classics. They are the work of Confucius and were made to be used.
+key_ideas:
+  - title: 'The classics have a history'
+    text: 'Han learning was fine because it was for use.'
+works:
+  - { title: 'History of Classical Studies', date: { year: 1907 } }
+relations:
+  - type: influenced_by
+    target: fu-sheng
+    confidence: documented
+    note: 'Named his study after him and rebuilt his commentary.'
+    sources:
+      - 'Pi Xirui, Commentary on the Great Tradition of the Documents (尚書大傳疏證, 1896)'
+  - type: collaborated
+    target: tan-sitong
+    confidence: documented
+    note: 'Lectured beside him in the Southern Study Society.'
+    sources:
+      - 'Pi Xirui, Diary of Shifu Hall (師伏堂日記), 1898'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'All six classics are his work; without this there is no study of the classics.'
+    sources:
+      - 'Pi Xirui, History of Classical Studies (經學歷史, 1907)'

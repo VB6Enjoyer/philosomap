@@ -1,0 +1,49 @@
+id: xia-zengyou
+name: 'Xia Zengyou'
+native_name: 夏曾佑
+kind: writer
+tier: 4
+born: { year: 1863 }
+died: { year: 1924 }
+origin: { place: 'Hangzhou', modern_country: 'China', coordinates: { lat: 30.25, lon: 120.17 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, politics]
+wikidata: Q10932074
+summary: >-
+  Friend of Yan Fu, Tan Sitong and Liang Qichao, who tested new poems with them and wrote the first history of China in chapters and periods, with evolution as its thread.
+key_ideas:
+  - title: 'The scenery of evolution'
+    text: 'History has its ages as the earth has its layers.'
+works:
+  - { title: 'Textbook of Chinese History', date: { year: 1904 } }
+relations:
+  - type: collaborated
+    target: yan-fu
+    confidence: documented
+    note: 'Founded the paper Guowen bao in Tianjin with him, and wrote on why people love novels.'
+    sources:
+      - 'Yan Fu and Xia Zengyou, Announcement of Our Policy to Print Fiction (1897)'
+  - type: collaborated
+    target: tan-sitong
+    confidence: documented
+    note: 'Tried a "revolution in poetry" with him and Liang, full of words from the Bible and the sutras.'
+    sources:
+      - "Liang Qichao, Poetry Talks from the Ice-Drinker's Studio (飲冰室詩話)"
+  - type: collaborated
+    target: liang-qichao
+    confidence: documented
+    note: '"Whom I love most as a friend": they quarrelled every day over the New Text.'
+    sources:
+      - 'Liang Qichao, In Memory of Mr Xia Suiqing (亡友夏穗卿先生, 1924)'
+  - type: influenced_by
+    target: darwin
+    confidence: scholarly
+    note: 'Set the past of China into ages by his evolution.'
+    sources:
+      - 'Xia Zengyou, Textbook of Chinese History (1904)'
+  - type: critiqued
+    target: xunzi
+    confidence: documented
+    note: 'All the evil of the schools comes from Lanling: he drove him out with Liang and Tan.'
+    sources:
+      - 'Liang Qichao, In Memory of Mr Xia Suiqing (亡友夏穗卿先生, 1924)'

@@ -1,0 +1,51 @@
+id: huang-zongyan
+name: 'Huang Zongyan'
+native_name: 黃宗炎
+kind: philosopher
+tier: 4
+born: { year: 1616 }
+died: { year: 1686 }
+origin: { place: 'Yuyao', modern_country: 'China', coordinates: { lat: 30.04, lon: 121.15 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [metaphysics, history]
+wikidata: Q45418419
+summary: >-
+  Younger brother of Huang Zongxi, twice nearly executed as a resister, who showed that the diagrams before the Book of Changes came from Daoists and that Zhou Dunyi's Supreme Ultimate was a chart of the elixir turned upside down.
+key_ideas:
+  - title: 'The diagrams are not Confucian'
+    text: "They came into the classic from an alchemist's furnace."
+works:
+  - { title: 'Critique of Diagrams (Tuxue bianhuo)' }
+relations:
+  - type: studied_under
+    target: liu-zongzhou
+    confidence: documented
+    note: 'Studied with him like his brother.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: critiqued
+    target: zhou-dunyi
+    confidence: documented
+    note: 'His Diagram is a chart of the elixir read from top to bottom.'
+    sources:
+      - 'Huang Zongyan, Critique of Diagrams (圖學辨惑)'
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: critiqued
+    target: shao-yong
+    confidence: documented
+    note: 'The charts of the Former Heaven are not in the classic.'
+    sources:
+      - 'Huang Zongyan, Critique of Diagrams (圖學辨惑)'
+  - type: critiqued
+    target: chen-tuan
+    confidence: documented
+    note: "From him, he says, came the charts that the Song took for Fuxi's."
+    sources:
+      - 'Huang Zongyan, Critique of Diagrams (圖學辨惑)'
+  - type: collaborated
+    target: huang-zongxi
+    confidence: documented
+    note: 'Brothers, who fought the conquest together.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'

@@ -1,0 +1,37 @@
+id: cheng-yaotian
+name: 'Cheng Yaotian'
+native_name: 程瑤田
+kind: philosopher
+tier: 4
+born: { year: 1725 }
+died: { year: 1814 }
+origin:
+  {
+    place: 'She County (Huizhou)',
+    modern_country: 'China',
+    coordinates: { lat: 29.86, lon: 118.42 },
+  }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history, ethics, natural-philosophy]
+wikidata: Q11596253
+summary: >-
+  Friend of Dai Zhen who grew the nine grains to know what the classics meant and measured old bells and jades. In the words of the sage the rule in things is meant, not principle: principle leads to quarrels.
+key_ideas:
+  - title: 'Rule, not principle'
+    text: 'Speak of feeling and yielding, and people will understand each other.'
+works:
+  - { title: 'Comprehensive Studies of Art' }
+relations:
+  - type: studied_under
+    target: jiang-yong
+    confidence: documented
+    note: 'Fellow student there of Dai Zhen.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: collaborated
+    target: dai-zhen
+    confidence: documented
+    note: 'Friend who went beyond him: not principle but rule.'
+    sources:
+      - 'Cheng Yaotian, Comprehensive Studies of Art (通藝錄)'

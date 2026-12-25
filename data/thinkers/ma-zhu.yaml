@@ -1,0 +1,38 @@
+id: ma-zhu
+name: 'Ma Zhu'
+native_name: 馬注
+kind: theologian
+tier: 4
+born: { year: 1640 }
+died: { year: 1711, circa: true }
+origin:
+  { place: 'Baoshan (Yunnan)', modern_country: 'China', coordinates: { lat: 25.11, lon: 99.17 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q55621612
+summary: >-
+  Descendant of the Prophet through the governor Sayyid Ajall, who asked the Kangxi Emperor in vain to recognise Islam as the ally of Confucian learning, and wrote its guide in ten scrolls.
+key_ideas:
+  - title: 'Compass of the faith'
+    text: 'Confucius speaks of this world; what is before birth and after death he leaves to us.'
+works:
+  - { title: 'Guide to Islam (Qingzhen zhinan)', date: { year: 1683 } }
+relations:
+  - type: influenced_by
+    target: muhammad
+    confidence: documented
+    note: 'Traced his family to him and asked the emperor to honour it like that of Confucius.'
+    sources:
+      - 'Ma Zhu, Guide to Islam (清真指南)'
+  - type: influenced_by
+    target: wang-daiyu
+    confidence: scholarly
+    note: 'Counted him among those who opened the teaching in Chinese.'
+    sources:
+      - 'Zvi Ben-Dor Benite, The Dao of Muhammad (2005)'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'His Way stops short of what is before life and after death.'
+    sources:
+      - 'Ma Zhu, Guide to Islam (清真指南)'

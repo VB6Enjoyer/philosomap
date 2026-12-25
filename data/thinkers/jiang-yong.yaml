@@ -1,0 +1,40 @@
+id: jiang-yong
+name: 'Jiang Yong'
+native_name: 江永
+kind: philosopher
+tier: 4
+born: { year: 1681 }
+died: { year: 1762 }
+origin:
+  { place: 'Wuyuan (Huizhou)', modern_country: 'China', coordinates: { lat: 29.25, lon: 117.86 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [philosophy-of-language, mathematics, history]
+wikidata: Q11134628
+summary: >-
+  Village teacher of Dai Zhen, master of old sounds, rites, music and Western astronomy, who revered Zhu Xi and wrote the standard notes on his Reflections on Things at Hand.
+key_ideas:
+  - title: 'Count the old rhymes'
+    text: 'Gu Yanwu was strong in evidence and weak in listening to sounds.'
+works:
+  - { title: 'Standards of Ancient Rhymes' }
+  - { title: 'Collected Notes on Reflections on Things at Hand' }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Finished the great book on ritual that he had left, and annotated his Reflections.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: influenced_by
+    target: gu-yanwu
+    confidence: documented
+    note: 'Corrected his ten classes of rhymes to thirteen.'
+    sources:
+      - 'Jiang Yong, Standards of Ancient Rhymes (古韻標準)'
+  - type: influenced_by
+    target: mei-wending
+    confidence: documented
+    note: 'Took up his astronomy and corrected it, on the side of the Western method.'
+    sources:
+      - 'Jiang Yong, Wings to Mei (翼梅)'

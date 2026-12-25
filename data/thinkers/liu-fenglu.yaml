@@ -1,0 +1,39 @@
+id: liu-fenglu
+name: 'Liu Fenglu'
+native_name: 劉逢祿
+alt_names: ['Liu Feng-lu']
+kind: philosopher
+tier: 4
+born: { year: 1776 }
+died: { year: 1829 }
+origin: { place: 'Changzhou', modern_country: 'China', coordinates: { lat: 31.78, lon: 119.96 } }
+eras: [later-east-asian]
+fields: [history, politics]
+wikidata: Q10900452
+summary: >-
+  Grandson of Zhuang Cunyu, who made He Xiu's three ages the key to the Annals and claimed that Liu Xin had tampered with the Zuo Commentary. Gong Zizhen and Wei Yuan learned from him.
+key_ideas:
+  - title: 'The Zuo is no commentary on the Annals'
+    text: 'It was a book of its own until Liu Xin cut it up.'
+works:
+  - { title: "Explication of Master He's Precedents in the Gongyang" }
+relations:
+  - type: studied_under
+    target: zhuang-cunyu
+    confidence: documented
+    note: 'Examined by his grandfather at eleven, who said that this boy would carry on his learning.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 482'
+      - 'Benjamin Elman, Classicism, Politics, and Kinship (1990)'
+  - type: influenced_by
+    target: he-xiu
+    confidence: documented
+    note: 'Built on his three ages and his precedents.'
+    sources:
+      - "Liu Fenglu, Explication of Master He's Precedents in the Gongyang (公羊何氏釋例)"
+  - type: critiqued
+    target: liu-xin
+    confidence: documented
+    note: 'He forged the additions that turned the Zuo into a commentary.'
+    sources:
+      - 'Liu Fenglu, Evidential Study of the Zuo Commentary (左氏春秋考證)'

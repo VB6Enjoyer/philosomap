@@ -1,0 +1,56 @@
+id: mao-qiling
+name: 'Mao Qiling'
+native_name: 毛奇齡
+kind: writer
+tier: 4
+born: { year: 1623 }
+died: { year: 1716 }
+origin:
+  {
+    place: 'Xiaoshan (Hangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 30.18, lon: 120.26 },
+  }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history, music, ethics]
+wikidata: Q704075
+summary: >-
+  Quarrelsome scholar who corrected everyone and Zhu Xi most, showing hundreds of mistakes in the Four Books, but defended the forged Documents against Yan Ruoqu. He stayed true to Wang Yangming.
+key_ideas:
+  - title: 'Zhu Xi corrected'
+    text: 'Let the classic explain the classic.'
+works:
+  - { title: 'Corrections to the Four Books' }
+  - { title: 'Defence of the Old Text Documents' }
+relations:
+  - type: critiqued
+    target: li-gong
+    confidence: documented
+    note: 'Wrote against his reading of the Great Learning, since it came from Yan Yuan.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: debated
+    target: yan-ruoqu
+    confidence: documented
+    note: 'Wrote a Complaint for the Old Text Documents against his proofs, and could not overturn them.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: critiqued
+    target: zhu-xi
+    confidence: contested
+    note: 'Put a straw man of him in the courtyard, it was said, and beat him while he read.'
+    sources:
+      - 'Quan Zuwang, Separate Biography of Xihe (蕭山毛檢討別傳)'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: scholarly
+    note: "Defended his countryman's learning."
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: debated
+    target: zhu-yizun
+    confidence: scholarly
+    note: 'Friends who disputed about poetry and the classics.'
+    sources:
+      - 'Mao Qiling, Collected Works of Xihe (西河合集)'

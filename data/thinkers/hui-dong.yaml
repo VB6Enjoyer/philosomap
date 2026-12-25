@@ -1,0 +1,46 @@
+id: hui-dong
+name: 'Hui Dong'
+native_name: 惠棟
+alt_names: ['Hui Tung']
+kind: philosopher
+tier: 3
+born: { year: 1697 }
+died: { year: 1758 }
+origin: { place: 'Suzhou', modern_country: 'China', coordinates: { lat: 31.3, lon: 120.62 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [philosophy-of-language, history]
+wikidata: Q11073410
+summary: >-
+  Third generation of a Suzhou family of scholars, who rebuilt the Han reading of the Book of Changes from scraps. What is old is to be trusted: the meaning of the classics lies in their glosses, and these came down by mouth from the Han teachers.
+key_ideas:
+  - title: 'Han learning'
+    text: 'The ancient glosses cannot be changed, and the masters of the classics cannot be done without.'
+works:
+  - { title: 'Transmission of the Zhou Changes (Zhouyi shu)' }
+  - { title: 'Ancient Meanings of the Nine Classics' }
+relations:
+  - type: influenced_by
+    target: zheng-xuan
+    confidence: documented
+    note: 'Rebuilt his and the other Han readings of the Book of Changes from scraps.'
+    sources:
+      - 'Hui Dong, Han Learning on the Changes (易漢學)'
+  - type: influenced_by
+    target: jing-fang
+    confidence: documented
+    note: 'Recovered his method of the hexagram breaths.'
+    sources:
+      - 'Hui Dong, Han Learning on the Changes (易漢學)'
+  - type: critiqued
+    target: shao-yong
+    confidence: documented
+    note: 'His Former Heaven charts are Daoist and unknown to the Han.'
+    sources:
+      - 'Hui Dong, Han Learning on the Changes (易漢學)'
+  - type: influenced_by
+    target: yan-ruoqu
+    confidence: documented
+    note: 'Went on with the proof against the Old Text Documents.'
+    sources:
+      - 'Hui Dong, Examination of the Old Text Documents (古文尚書考)'

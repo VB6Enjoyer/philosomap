@@ -1,0 +1,37 @@
+id: wan-sitong
+name: 'Wan Sitong'
+native_name: 萬斯同
+kind: writer
+tier: 4
+born: { year: 1638 }
+died: { year: 1702 }
+origin:
+  {
+    place: 'Yin County (Ningbo)',
+    modern_country: 'China',
+    coordinates: { lat: 29.87, lon: 121.55 },
+  }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history]
+wikidata: Q11353853
+summary: >-
+  Pupil of Huang Zongxi who wrote most of the draft of the Ming history in Beijing, without title, salary or office, out of duty to the fallen dynasty. An official history made by many hands, he said, is like asking passers-by about a house.
+key_ideas:
+  - title: 'History from the veritable records'
+    text: 'Know the man and his age, and then the words.'
+works:
+  - { title: 'Draft Ming History' }
+relations:
+  - type: studied_under
+    target: huang-zongxi
+    confidence: documented
+    note: "Followed him, and heard from him of Liu Zongzhou's watchfulness in solitude."
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 484'
+  - type: critiqued
+    target: song-lian
+    confidence: scholarly
+    note: 'Found the official History of Yuan that he had led in haste a warning.'
+    sources:
+      - 'Wan Sitong, Collected Works of Shiyuan (石園文集)'

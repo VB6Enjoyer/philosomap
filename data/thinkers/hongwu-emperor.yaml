@@ -1,0 +1,39 @@
+id: hongwu-emperor
+name: 'Hongwu Emperor'
+native_name: 朱元璋
+alt_names: ['Zhu Yuanzhang', 'Ming Taizu']
+kind: statesman
+tier: 3
+born: { year: 1328 }
+died: { year: 1398 }
+origin: { place: 'Fengyang', modern_country: 'China', coordinates: { lat: 32.87, lon: 117.56 } }
+eras: [later-east-asian]
+fields: [politics, law]
+wikidata: Q9957
+summary: >-
+  Orphaned peasant and beggar monk who drove out the Mongols and founded the Ming. He preached the duties of the village to every household, abolished the office of chancellor, had tens of thousands killed in purges, and cut the passages from the Mencius that put the people above the ruler.
+key_ideas:
+  - title: 'Everyone in his place'
+    text: "Villages are to govern, teach and watch themselves under the emperor's word."
+works:
+  - { title: 'Great Announcements (Yuzhi dagao)' }
+  - { title: "Placard of the People's Instructions" }
+relations:
+  - type: critiqued
+    target: mencius
+    confidence: documented
+    note: 'Had the passages that put the people above the ruler cut out of the Mencius.'
+    sources:
+      - 'Liu Sanwu, Abridged Text of the Mencius (孟子節文, 1394)'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Wrote a commentary on the Laozi, which taught him, he says, that people who do not fear death cannot be frightened with it.'
+    sources:
+      - 'Zhu Yuanzhang, Imperial Commentary on the Daodejing, Preface'
+  - type: critiqued
+    target: gao-qi
+    confidence: documented
+    note: 'Had him cut in two at the waist over an inscription for a prefect.'
+    sources:
+      - 'History of Ming (明史), ch. 285'

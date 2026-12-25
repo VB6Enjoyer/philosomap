@@ -1,0 +1,39 @@
+id: ma-jianzhong
+name: 'Ma Jianzhong'
+native_name: 馬建忠
+kind: writer
+tier: 4
+born: { year: 1845 }
+died: { year: 1900 }
+origin:
+  { place: 'Dantu (Zhenjiang)', modern_country: 'China', coordinates: { lat: 32.13, lon: 119.42 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-language, economics, politics]
+wikidata: Q3267877
+summary: >-
+  Catholic educated by Jesuits and in Paris, who wrote the first grammar of Chinese by a Chinese on the model of Latin, and argued that a people grows rich by exporting and by being trusted.
+key_ideas:
+  - title: 'Every language has its rules'
+    text: 'Children lose years because nobody tells them how a sentence is made.'
+works:
+  - { title: "Mr Ma's Grammar (Mashi wentong)", date: { year: 1898 } }
+  - { title: 'On Enriching the People' }
+relations:
+  - type: collaborated
+    target: li-hongzhang
+    confidence: documented
+    note: 'Served him as diplomat.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 446'
+  - type: influenced_by
+    target: liu-xie
+    confidence: documented
+    note: 'Set the rules of Latin grammar beside his: a chapter comes from sentences and a sentence from words.'
+    sources:
+      - "Ma Jianzhong, Mr Ma's Grammar (馬氏文通, 1898), Preface"
+  - type: influenced_by
+    target: han-yu
+    confidence: documented
+    note: 'Took his examples from the best old prose down to him, and no later.'
+    sources:
+      - "Ma Jianzhong, Mr Ma's Grammar (馬氏文通, 1898), General Notes"

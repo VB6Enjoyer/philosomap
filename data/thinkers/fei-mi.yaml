@@ -1,0 +1,38 @@
+id: fei-mi
+name: 'Fei Mi'
+native_name: 費密
+kind: philosopher
+tier: 4
+born: { year: 1625 }
+died: { year: 1701 }
+origin:
+  { place: 'Xinfan (Chengdu)', modern_country: 'China', coordinates: { lat: 30.9, lon: 104.1 } }
+eras: [later-east-asian]
+fields: [ethics, politics]
+wikidata: Q7210422
+summary: >-
+  Sichuan scholar who lost everything in the wars and concluded that Song talk of principle and mind had cut Confucius's Way from the affairs of men. The Han scholars passed it on, and it lies in making the realm safe.
+key_ideas:
+  - title: 'The Way of use'
+    text: 'Rites, farming, soldiers and laws are the Way; speech about nature is not.'
+works:
+  - { title: 'Extended Record of the Way (Hongdao shu)' }
+relations:
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'His line of the Way skips fifteen hundred years of men who kept the classics alive.'
+    sources:
+      - 'Fei Mi, Extended Record of the Way (弘道書)'
+  - type: studied_under
+    target: sun-qifeng
+    confidence: scholarly
+    note: 'Went to him at Sumen in his later years.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 501'
+  - type: influenced_by
+    target: zheng-xuan
+    confidence: documented
+    note: 'The Way was handed down by the Han teachers, him before all.'
+    sources:
+      - 'Fei Mi, Extended Record of the Way (弘道書)'

@@ -1,0 +1,46 @@
+id: li-gong
+name: 'Li Gong'
+native_name: 李塨
+alt_names: ['Li Kung']
+kind: philosopher
+tier: 3
+born: { year: 1659 }
+died: { year: 1733 }
+origin:
+  { place: 'Li County (Hebei)', modern_country: 'China', coordinates: { lat: 38.49, lon: 115.57 } }
+eras: [later-east-asian]
+fields: [ethics, politics]
+wikidata: Q4260681
+summary: >-
+  Pupil of Yan Yuan who made him known in Beijing. He added the books of the evidential scholars to his master's practice. Principle is only the pattern in things: apart from affairs there is none.
+key_ideas:
+  - title: 'Principle is in affairs'
+    text: 'It is like the grain in wood, and not a thing beside the wood.'
+works:
+  - { title: 'Great Learning Explained' }
+  - { title: "On Heaven's Way and Its Use" }
+relations:
+  - type: studied_under
+    target: yan-yuan
+    confidence: documented
+    note: 'His first pupil, who wrote his life and carried his teaching to the capital.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: studied_under
+    target: mao-qiling
+    confidence: documented
+    note: 'Studied music and the classics with him.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: collaborated
+    target: wan-sitong
+    confidence: documented
+    note: 'Won him over in Beijing to his way of reading the investigation of things.'
+    sources:
+      - 'Feng Chen, Chronological Life of Li Shugu (李恕谷先生年譜)'
+  - type: debated
+    target: fang-bao
+    confidence: documented
+    note: 'Friends who changed pupils and could not change each other about the Chengs and Zhu.'
+    sources:
+      - 'Fang Bao, Letter to Li Gangzhu (與李剛主書)'

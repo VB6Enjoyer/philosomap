@@ -1,0 +1,58 @@
+id: wei-yuan
+name: 'Wei Yuan'
+native_name: 魏源
+alt_names: ['Wei Yüan']
+kind: writer
+tier: 2
+born: { year: 1794 }
+died: { year: 1857 }
+origin:
+  { place: 'Shaoyang (Hunan)', modern_country: 'China', coordinates: { lat: 27.24, lon: 111.47 } }
+eras: [nineteenth-century]
+fields: [politics, history, economics]
+wikidata: Q597003
+summary: >-
+  Scholar who after the Opium War wrote the first Chinese book on the countries of the world, to learn the best skills of the barbarians in order to control them. He praised the American and Swiss ways of government. China took little notice, but Japan did.
+key_ideas:
+  - title: 'Learn from them to master them'
+    text: 'Ships, guns and the training of men are their three strengths.'
+works:
+  - { title: 'Illustrated Treatise on the Maritime Kingdoms', date: { year: 1843 } }
+  - { title: 'Collected Writings on Statecraft (compiler)' }
+relations:
+  - type: studied_under
+    target: liu-fenglu
+    confidence: documented
+    note: 'Learned the Gongyang from him in Beijing.'
+    sources:
+      - 'Benjamin Elman, Classicism, Politics, and Kinship (1990)'
+  - type: collaborated
+    target: lin-zexu
+    confidence: documented
+    note: 'Got from him in 1841 the drafts of his Gazetteer of the Four Continents, and the charge to make a book of them.'
+    sources:
+      - 'Wei Yuan, Illustrated Treatise on the Maritime Kingdoms (海國圖志, 1843), Preface'
+  - type: influenced_by
+    target: sun-tzu
+    confidence: documented
+    note: 'Wrote notes on him, and on the Laozi, as books about saving an age.'
+    sources:
+      - 'Wei Yuan, Collected Commentaries on the Sunzi (孫子集注), Preface'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: '"A book for saving the world."'
+    sources:
+      - 'Wei Yuan, Original Meaning of the Laozi (老子本義)'
+  - type: influenced_by
+    target: dong-zhongshu
+    confidence: documented
+    note: 'Set his great meaning above the glosses of He Xiu.'
+    sources:
+      - 'Wei Yuan, Explaining the Subtleties of Master Dong (董子春秋發微), Preface'
+  - type: critiqued
+    target: dai-zhen
+    confidence: scholarly
+    note: 'Han learning locked up the bright minds of the realm and led them into uselessness.'
+    sources:
+      - 'Wei Yuan, Life of Li Shenqi (武進李申耆先生傳)'

@@ -1,0 +1,43 @@
+id: weng-fanggang
+name: 'Weng Fanggang'
+native_name: 翁方綱
+kind: writer
+tier: 4
+born: { year: 1733 }
+died: { year: 1818 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+fields: [literature, aesthetics, history]
+wikidata: Q11610448
+summary: >-
+  Calligrapher, collector of rubbings and critic, who wanted poetry to have texture, built of learning and fact, and thought Dai Zhen went much too far against Zhu Xi.
+key_ideas:
+  - title: 'Texture'
+    text: 'Principle and evidence are the muscle of a poem.'
+works:
+  - { title: 'Poetry Talks of the Stone Islet' }
+relations:
+  - type: critiqued
+    target: wang-zhong
+    confidence: documented
+    note: 'Called him a criminal against the teaching of names who should lose his degree.'
+    sources:
+      - 'Weng Fanggang, Postscript to the Mozi (書墨子)'
+  - type: critiqued
+    target: dai-zhen
+    confidence: documented
+    note: 'A man who can do glosses should not want to talk of nature and the Way.'
+    sources:
+      - 'Weng Fanggang, On Principle: Refuting Dai Zhen (理說駁戴震作)'
+  - type: influenced_by
+    target: wang-shizhen-yuyang
+    confidence: documented
+    note: 'Took over his spirit and tone and filled it with texture.'
+    sources:
+      - 'Weng Fanggang, On Spirit and Tone (神韻論)'
+  - type: influenced_by
+    target: su-shi
+    confidence: scholarly
+    note: 'Named his studio after his treasure, a Song edition of his poems.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 485'

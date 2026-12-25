@@ -1,0 +1,45 @@
+id: mei-wending
+name: 'Mei Wending'
+native_name: 梅文鼎
+alt_names: ['Mei Wen-ting']
+kind: scientist
+tier: 3
+born: { year: 1633 }
+died: { year: 1721 }
+origin: { place: 'Xuancheng', modern_country: 'China', coordinates: { lat: 30.95, lon: 118.76 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [mathematics, natural-philosophy]
+wikidata: Q11114865
+summary: >-
+  First mathematician of the Qing, who explained Chinese and Western methods side by side in clear words and brought old algebra back. He believed that Western learning had once come out of China, a thought that pleased the emperor.
+key_ideas:
+  - title: 'Mathematics has no East or West'
+    text: 'Take what is right, wherever it comes from.'
+works:
+  - { title: 'Complete Books on Calendar and Mathematics' }
+relations:
+  - type: influenced_by
+    target: wang-xishan
+    confidence: documented
+    note: 'Copied out his papers and set him above all other astronomers of the time.'
+    sources:
+      - 'Mei Wending, Notes on Books of Calendar and Mathematics (勿庵曆算書目)'
+  - type: influenced_by
+    target: guo-shoujing
+    confidence: documented
+    note: 'Explained his Season-Granting system from the ground up.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 506'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Proved his plane theorems with the old Chinese right triangle.'
+    sources:
+      - 'Mei Wending, Explanations of Geometry by Right Triangles (幾何通解)'
+  - type: influenced_by
+    target: xu-guangqi
+    confidence: scholarly
+    note: 'Went on with his plan to melt both methods into one.'
+    sources:
+      - 'Mei Wending, Doubts about Calendar Learning (曆學疑問)'

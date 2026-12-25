@@ -1,0 +1,54 @@
+id: yongzheng-emperor
+name: 'Yongzheng Emperor'
+native_name: 雍正帝
+alt_names: ['Yinzhen', 'Yung-cheng']
+kind: statesman
+tier: 3
+born: { year: 1678 }
+died: { year: 1735 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+fields: [politics, philosophy-of-religion]
+wikidata: Q317839
+summary: >-
+  Hard-working autocrat who freed hereditary outcasts, put land and head tax into one, and argued in print with a schoolmaster who had plotted against him: virtue makes an emperor and not birth, and Chinese and barbarian are one house. He also gave himself out as a Chan master and judged Chan's quarrels.
+key_ideas:
+  - title: 'Answering a rebel in print'
+    text: 'Shun was an eastern and King Wen a western barbarian; did that lessen them?'
+works:
+  - {
+      title: 'Record of Great Righteousness Resolving Confusion (Dayi juemi lu)',
+      date: { year: 1730 },
+    }
+  - { title: 'Selected Sayings by Imperial Hand' }
+relations:
+  - type: debated
+    target: zeng-jing
+    confidence: documented
+    note: 'Answered him question by question, printed the whole and had it read in every school.'
+    sources:
+      - 'Record of Great Righteousness Resolving Confusion (大義覺迷錄, 1730)'
+  - type: critiqued
+    target: lu-liuliang
+    confidence: documented
+    note: 'Had his corpse cut up and refuted his books.'
+    sources:
+      - 'Record of Great Righteousness Resolving Confusion (大義覺迷錄, 1730)'
+  - type: critiqued
+    target: hanyue-fazang
+    confidence: documented
+    note: 'Called his teaching demonic, had the blocks burned and his line struck out of the order.'
+    sources:
+      - 'Yongzheng Emperor, Selecting Demons and Discriminating Heterodoxy (揀魔辨異錄, 1733)'
+  - type: influenced_by
+    target: yongming-yanshou
+    confidence: documented
+    note: 'Named him the greatest master since Bodhidharma.'
+    sources:
+      - 'Yongzheng Emperor, Selected Sayings by Imperial Hand (御選語錄, 1733)'
+  - type: influenced_by
+    target: yunqi-zhuhong
+    confidence: documented
+    note: 'Took him into his selection of masters for the Pure Land.'
+    sources:
+      - 'Yongzheng Emperor, Selected Sayings by Imperial Hand (御選語錄, 1733)'

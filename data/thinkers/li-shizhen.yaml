@@ -1,0 +1,39 @@
+id: li-shizhen
+name: 'Li Shizhen'
+native_name: 李時珍
+alt_names: ['Li Shih-chen']
+kind: scientist
+tier: 3
+born: { year: 1518 }
+died: { year: 1593 }
+origin:
+  { place: 'Qizhou (Qichun)', modern_country: 'China', coordinates: { lat: 30.06, lon: 115.36 } }
+eras: [later-east-asian]
+fields: [natural-philosophy]
+wikidata: Q698925
+summary: >-
+  Doctor who spent twenty-seven years checking the old books of drugs against plants, animals, hunters and fishermen. His 1,892 entries go from water and fire up to man and refuse many a belief, such as that mercury makes one live for ever.
+key_ideas:
+  - title: 'Name, class and test'
+    text: 'From the small to the great, from the low to the noble.'
+works:
+  - { title: 'Compendium of Materia Medica (Bencao gangmu)', date: { year: 1578 } }
+relations:
+  - type: influenced_by
+    target: tao-hongjing
+    confidence: documented
+    note: 'Built on the materia medica that he had arranged.'
+    sources:
+      - 'Li Shizhen, Compendium of Materia Medica (本草綱目, 1596), ch. 1'
+  - type: critiqued
+    target: su-song
+    confidence: documented
+    note: 'Checked and corrected his Illustrated Pharmacopoeia with the others.'
+    sources:
+      - 'Li Shizhen, Compendium of Materia Medica (本草綱目, 1596), ch. 1'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: scholarly
+    note: 'Called his arrangement by headings and details after his history, and his study of nature part of the investigation of things.'
+    sources:
+      - 'Li Shizhen, Compendium of Materia Medica (本草綱目), General Notes'

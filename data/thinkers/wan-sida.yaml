@@ -1,0 +1,37 @@
+id: wan-sida
+name: 'Wan Sida'
+native_name: 萬斯大
+kind: philosopher
+tier: 4
+born: { year: 1633 }
+died: { year: 1683 }
+origin:
+  {
+    place: 'Yin County (Ningbo)',
+    modern_country: 'China',
+    coordinates: { lat: 29.87, lon: 121.55 },
+  }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history]
+wikidata: Q3615303
+summary: >-
+  Pupil of Huang Zongxi who gave himself to the ritual books and doubted that the Rites of Zhou came from the Duke of Zhou.
+key_ideas:
+  - title: 'One must know all the classics to know one'
+    text: 'And use the classics to explain the commentaries.'
+works:
+  - { title: 'Doubts on Learning Rites' }
+relations:
+  - type: studied_under
+    target: huang-zongxi
+    confidence: documented
+    note: 'Pupil of his, and strongest in the ritual books.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: critiqued
+    target: duke-of-zhou
+    confidence: documented
+    note: 'The Rites of Zhou is not by him.'
+    sources:
+      - 'Wan Sida, Criticism of the Rites of Zhou (周官辨非)'

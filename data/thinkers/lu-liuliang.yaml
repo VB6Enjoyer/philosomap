@@ -1,0 +1,51 @@
+id: lu-liuliang
+name: 'Lü Liuliang'
+native_name: 呂留良
+alt_names: ['Lü Wancun']
+kind: philosopher
+tier: 3
+born: { year: 1629 }
+died: { year: 1683 }
+origin:
+  {
+    place: 'Tongxiang (Jiaxing)',
+    modern_country: 'China',
+    coordinates: { lat: 30.63, lon: 120.56 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q836027
+summary: >-
+  Doctor and editor of examination essays who hid in his notes on the Four Books a doctrine of resistance: the line between Chinese and barbarian is greater than the duty between ruler and minister. Fifty years after his death the Yongzheng Emperor had his corpse cut up and his family killed or enslaved.
+key_ideas:
+  - title: 'Chinese and barbarian'
+    text: 'There is a duty higher than loyalty to whoever sits on the throne.'
+works:
+  - { title: 'Lectures on the Four Books' }
+relations:
+  - type: collaborated
+    target: zhang-luxiang
+    confidence: documented
+    note: 'Invited him to teach in his house and learned from him to follow Zhu Xi.'
+    sources:
+      - 'Zhang Lüxiang, Collected Works of Yangyuan (楊園先生全集)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: '"If he would save the learning, a man must begin with Master Zhu."'
+    sources:
+      - 'Lü Liuliang, Lectures on the Four Books (四書講義)'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: "Confucius praised Guan Zhong, who had served his lord's enemy, because he kept the barbarians out: so that comes before loyalty."
+    sources:
+      - 'Analects 14.17'
+      - 'Lü Liuliang, Lectures on the Four Books (四書講義)'
+  - type: collaborated
+    target: huang-zongxi
+    confidence: scholarly
+    note: 'Friends who printed Song poems together and fell out over a purchase of books.'
+    sources:
+      - 'Quan Zuwang, Collected Works of Jieqi Pavilion (鮚埼亭集)'

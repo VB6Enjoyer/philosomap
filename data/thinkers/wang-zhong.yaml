@@ -1,0 +1,45 @@
+id: wang-zhong
+name: 'Wang Zhong'
+native_name: 汪中
+alt_names: ['Wang Chung']
+kind: philosopher
+tier: 3
+born: { year: 1744 }
+died: { year: 1794 }
+origin: { place: 'Yangzhou', modern_country: 'China', coordinates: { lat: 32.39, lon: 119.43 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history, ethics]
+wikidata: Q11136379
+summary: >-
+  Bookseller's boy who raised Xunzi and Mozi out of contempt: Mozi was a good man who wanted to save the age, and Xunzi passed on the classics. The Great Learning is no word of Confucius. He also wrote against forcing betrothed girls to stay unmarried for a dead man, and was called a criminal against the teaching.
+key_ideas:
+  - title: 'Justice for the philosophers'
+    text: "Mencius's abuse is not history."
+works:
+  - { title: 'Account of Learning (Shuxue)' }
+relations:
+  - type: influenced_by
+    target: gu-yanwu
+    confidence: documented
+    note: '"The learning of my youth was a private following of Gu Ningren."'
+    sources:
+      - 'Wang Zhong, Letter to Magistrate Bi'
+  - type: influenced_by
+    target: xunzi
+    confidence: documented
+    note: 'It was he who handed the classics on after the seventy pupils were dead.'
+    sources:
+      - 'Wang Zhong, General Discussion of Xunzi (荀卿子通論)'
+  - type: influenced_by
+    target: mozi
+    confidence: documented
+    note: 'A benevolent man, and in the Warring States the only match for the Confucians.'
+    sources:
+      - 'Wang Zhong, Preface to the Mozi (墨子序)'
+  - type: critiqued
+    target: mencius
+    confidence: documented
+    note: 'To call Mozi a man without a father was a slander.'
+    sources:
+      - 'Wang Zhong, Preface to the Mozi (墨子序)'

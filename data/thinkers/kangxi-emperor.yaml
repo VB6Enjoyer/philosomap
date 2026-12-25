@@ -1,0 +1,71 @@
+id: kangxi-emperor
+name: 'Kangxi Emperor'
+native_name: 康熙帝
+alt_names: ['Xuanye', "K'ang-hsi"]
+kind: statesman
+tier: 2
+born: { year: 1654 }
+died: { year: 1722 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [politics, natural-philosophy, mathematics]
+wikidata: Q17790
+summary: >-
+  Emperor for sixty-one years, who beat his regents at sixteen, took Taiwan and fought the Dzungars. He studied Zhu Xi with tutors and geometry, music and anatomy with Jesuits, allowed Christianity in 1692 and forbade it after Rome's envoys told him that they knew better than he what ancestor rites mean.
+key_ideas:
+  - title: 'One principle for all'
+    text: 'Mathematics, crops and the classics all repay one who checks for himself.'
+works:
+  - { title: 'Sacred Edict' }
+  - { title: 'Compendium of Observational and Computational Astronomy (patron)' }
+relations:
+  - type: collaborated
+    target: mei-wending
+    confidence: documented
+    note: 'Talked mathematics with him in his boat for three days in 1705 and gave him four characters in his own hand.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 506'
+  - type: critiqued
+    target: dai-mingshi
+    confidence: documented
+    note: 'Had him beheaded for his use of the Southern Ming reign names.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 484'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Had him moved up among the ten wise men in the temple of Confucius in 1712, and his complete works edited.'
+    sources:
+      - 'Imperially Edited Complete Works of Master Zhu (御纂朱子全書, 1714), Preface'
+  - type: collaborated
+    target: li-guangdi
+    confidence: documented
+    note: '"No one knows him as I do, and no one knows me as Guangdi does."'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 262'
+  - type: studied_under
+    target: xiong-cilu
+    confidence: documented
+    note: 'Heard him explain the classics day by day.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 262'
+  - type: studied_under
+    target: ferdinand-verbiest
+    confidence: documented
+    note: 'Learned mathematics and astronomy from him, sitting with the instruments.'
+    sources:
+      - 'Ferdinand Verbiest, Astronomia Europaea (1687)'
+      - 'Draft History of Qing (清史稿), ch. 272'
+  - type: influenced_by
+    target: euclid
+    confidence: scholarly
+    note: 'Read a Manchu geometry drawn from him and Pardies.'
+    sources:
+      - "Joachim Bouvet, Portrait historique de l'Empereur de la Chine (1697)"
+  - type: influenced_by
+    target: joachim-bouvet
+    confidence: documented
+    note: 'Had him and Gerbillon teach him geometry in Manchu.'
+    sources:
+      - "Joachim Bouvet, Portrait historique de l'Empereur de la Chine (1697)"

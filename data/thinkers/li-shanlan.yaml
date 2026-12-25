@@ -1,0 +1,58 @@
+id: li-shanlan
+name: 'Li Shanlan'
+native_name: 李善蘭
+alt_names: ['Li Shan-lan']
+kind: scientist
+tier: 3
+born: { year: 1811 }
+died: { year: 1882 }
+origin: { place: 'Haining', modern_country: 'China', coordinates: { lat: 30.53, lon: 120.68 } }
+eras: [nineteenth-century]
+fields: [mathematics, natural-philosophy]
+wikidata: Q715748
+summary: >-
+  Mathematician who found his own way to integrals and series and then, with Alexander Wylie and others, put the last nine books of Euclid, De Morgan's algebra, Loomis's calculus and Herschel's astronomy into Chinese. Many of its words for mathematics, function and calculus among them, are his.
+key_ideas:
+  - title: 'Cones and series'
+    text: 'Everything has its number, and numbers build up like cones.'
+works:
+  - { title: 'Studies of the Zeguxi Studio' }
+  - { title: 'Elements of Geometry, books 7–15 (translation)', date: { year: 1857 } }
+relations:
+  - type: collaborated
+    target: alexander-wylie
+    confidence: documented
+    note: 'Finished the Euclid that Ricci and Xu Guangqi had left at the sixth book.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 507'
+      - 'Elements of Geometry, books 7–15 (1857), Preface'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Had wondered since fifteen what stood in the missing nine books.'
+    sources:
+      - 'Elements of Geometry, books 7–15 (1857), Preface by Li Shanlan'
+  - type: influenced_by
+    target: xu-guangqi
+    confidence: documented
+    note: 'Finished what he had wished to finish.'
+    sources:
+      - 'Elements of Geometry, books 7–15 (1857), Preface by Li Shanlan'
+  - type: critiqued
+    target: ruan-yuan
+    confidence: documented
+    note: 'He rejects the moving earth without trying it: the sun at the centre is proved as a mountain is iron.'
+    sources:
+      - 'Joseph Edkins and Li Shanlan, On Astronomy (談天, 1859), Preface by Li Shanlan'
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'Gave the Chinese his system for good.'
+    sources:
+      - 'Alexander Wylie and Li Shanlan, On Astronomy (談天, 1859), Preface by Li Shanlan'
+  - type: influenced_by
+    target: newton
+    confidence: scholarly
+    note: 'Began to translate the Principia and did not finish.'
+    sources:
+      - 'Alexander Wylie and Li Shanlan, On Astronomy (談天, 1859), Preface'

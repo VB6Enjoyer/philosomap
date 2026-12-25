@@ -1,0 +1,45 @@
+id: ji-yun
+name: 'Ji Yun'
+native_name: 紀昀
+alt_names: ['Ji Xiaolan', 'Chi Yün']
+kind: writer
+tier: 3
+born: { year: 1724 }
+died: { year: 1805 }
+origin:
+  {
+    place: 'Xian County (Hebei)',
+    modern_country: 'China',
+    coordinates: { lat: 38.19, lon: 116.12 },
+  }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [literature, history]
+wikidata: Q711989
+summary: >-
+  Chief editor of the Four Treasuries, whose catalogue judges ten thousand books in favour of Han learning. In his ghost stories the spirits laugh at the hypocrites of principle.
+key_ideas:
+  - title: 'Han and Song learning'
+    text: 'Take the strong side of each and leave the quarrel of gates.'
+works:
+  - { title: 'Annotated Catalogue of the Four Treasuries', date: { year: 1789 } }
+  - { title: 'Notes of the Thatched Abode of Close Observations' }
+relations:
+  - type: influenced_by
+    target: pu-songling
+    confidence: documented
+    note: 'Answered his tales with shorter ones: he should tell what he has heard, and how could he have heard what lovers whisper?'
+    sources:
+      - 'Sheng Shiyan, Postscript to Seen and Heard on a Summer Sojourn (姑妄聽之跋)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'His catalogue is fair in form and blames the quarrels of his school at every chance.'
+    sources:
+      - 'Annotated Catalogue of the Four Treasuries (四庫全書總目), Classics, General Preface'
+  - type: critiqued
+    target: li-zhi
+    confidence: documented
+    note: 'Wild and against the teaching: his books ought to be burned; the title stays only to show his crime.'
+    sources:
+      - 'Annotated Catalogue of the Four Treasuries (四庫全書總目), A Book to Hide'

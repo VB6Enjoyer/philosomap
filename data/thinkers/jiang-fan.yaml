@@ -1,0 +1,32 @@
+id: jiang-fan
+name: 'Jiang Fan'
+native_name: 江藩
+kind: writer
+tier: 4
+born: { year: 1761 }
+died: { year: 1831 }
+origin: { place: 'Yangzhou', modern_country: 'China', coordinates: { lat: 32.39, lon: 119.43 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history]
+wikidata: Q10379377
+summary: >-
+  Pupil of Hui Dong's pupils who wrote the history of Han learning in the Qing as the story of the one right school, and put Gu Yanwu and Huang Zongxi in an appendix.
+key_ideas:
+  - title: 'The line of Han learning'
+    text: 'The classics went dark under the Song and came back to light in our dynasty.'
+works:
+  - { title: 'Record of Han Learning Masters', date: { year: 1818 } }
+relations:
+  - type: influenced_by
+    target: hui-dong
+    confidence: documented
+    note: 'Learned from his pupils and wrote history from his side.'
+    sources:
+      - 'Jiang Fan, Record of Han Learning Masters (漢學師承記, 1818)'
+  - type: critiqued
+    target: huang-zongxi
+    confidence: documented
+    note: 'Put him and Gu Yanwu at the end, since they had not left the Song wholly behind.'
+    sources:
+      - 'Jiang Fan, Record of Han Learning Masters (漢學師承記, 1818)'

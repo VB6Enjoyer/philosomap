@@ -1,0 +1,45 @@
+id: fang-dongshu
+name: 'Fang Dongshu'
+native_name: 方東樹
+kind: philosopher
+tier: 4
+born: { year: 1772 }
+died: { year: 1851 }
+origin: { place: 'Tongcheng', modern_country: 'China', coordinates: { lat: 31.05, lon: 116.95 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, epistemology]
+wikidata: Q11084856
+summary: >-
+  Poor secretary in Ruan Yuan's office who wrote against his patron's whole school: they prove every character and lose the world. Their attack on principle, he said, is worse than Buddhism.
+key_ideas:
+  - title: 'What use are your proofs?'
+    text: 'A thousand pages on a word, and not one on how to live.'
+works:
+  - { title: 'An Assessment of Han Learning (Hanxue shangdui)', date: { year: 1824 } }
+relations:
+  - type: studied_under
+    target: yao-nai
+    confidence: documented
+    note: 'His pupil, who alone of them made war on Han learning.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 486'
+  - type: critiqued
+    target: ruan-yuan
+    confidence: documented
+    note: 'Wrote against him while living in his office at Canton.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 486'
+      - 'Fang Dongshu, An Assessment of Han Learning (漢學商兌, 1824)'
+  - type: critiqued
+    target: jiang-fan
+    confidence: documented
+    note: 'His book answers his Record of Han Learning Masters.'
+    sources:
+      - 'Fang Dongshu, An Assessment of Han Learning (漢學商兌, 1824)'
+  - type: critiqued
+    target: dai-zhen
+    confidence: documented
+    note: 'To say that the ruler should give the people what they want and forget principle is to open the gate to chaos.'
+    sources:
+      - 'Fang Dongshu, An Assessment of Han Learning (漢學商兌, 1824)'

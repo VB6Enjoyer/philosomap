@@ -1,0 +1,44 @@
+id: yongle-emperor
+name: 'Yongle Emperor'
+native_name: 朱棣
+alt_names: ['Zhu Di', 'Ming Chengzu']
+kind: statesman
+tier: 4
+born: { year: 1360 }
+died: { year: 1424 }
+origin: { place: 'Nanjing', modern_country: 'China', coordinates: { lat: 32.06, lon: 118.8 } }
+eras: [later-east-asian]
+fields: [ethics, politics]
+wikidata: Q9965
+summary: >-
+  Third Ming emperor, who took the throne from his nephew by war, moved the capital to Beijing and sent out Zheng He's fleets. He had the learning of his day copied into the largest encyclopedia of its time and made Zhu Xi's readings the set books of the examinations.
+key_ideas:
+  - title: 'One learning for the examinations'
+    text: 'The Great Compendia fixed what every candidate had to know until 1905.'
+works:
+  - { title: "The Method of the Mind of Sages' Learning" }
+relations:
+  - type: critiqued
+    target: fang-xiaoru
+    confidence: documented
+    note: 'Told him to write the edict of accession, and had him and his kin put to death when he refused.'
+    sources:
+      - 'History of Ming (明史), ch. 141'
+  - type: collaborated
+    target: yao-guangxiao
+    confidence: documented
+    note: 'The monk urged him to rebel and planned the war that made him emperor.'
+    sources:
+      - 'History of Ming (明史), ch. 145'
+  - type: collaborated
+    target: zheng-he
+    confidence: documented
+    note: 'Sent him out with the fleets and into the Western Ocean.'
+    sources:
+      - 'History of Ming (明史), ch. 304'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "Had the Great Compendia of the Four Books and Five Classics made from Zhu Xi's school the text for all examinations."
+    sources:
+      - 'Great Compendium on the Four Books (四書大全, 1415), Preface'

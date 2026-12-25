@@ -1,0 +1,33 @@
+id: joachim-bouvet
+name: 'Joachim Bouvet'
+native_name: 白晉
+alt_names: ['Bai Jin']
+kind: theologian
+tier: 3
+born: { year: 1656 }
+died: { year: 1730 }
+origin: { place: 'Le Mans', modern_country: 'France', coordinates: { lat: 48.0, lon: 0.2 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [philosophy-of-religion, mathematics]
+wikidata: Q3088895
+summary: >-
+  Mathematician sent by Louis XIV, who taught the Kangxi Emperor geometry and found the whole Christian revelation hidden in the Book of Changes. He sent Leibniz the table of hexagrams that turned out to be binary numbers.
+key_ideas:
+  - title: 'Figures of the Changes'
+    text: "Fuxi's lines are the remains of the oldest wisdom of mankind."
+works:
+  - { title: 'Portrait of the Emperor of China', date: { year: 1697 } }
+relations:
+  - type: influenced_by
+    target: shao-yong
+    confidence: documented
+    note: "The order of hexagrams that he sent to Leibniz as Fuxi's is his."
+    sources:
+      - 'Joachim Bouvet, Letter to Leibniz (4 November 1701)'
+  - type: influenced_by
+    target: fuxi
+    confidence: documented
+    note: 'Took him for the lawgiver of all old peoples, one with Hermes, Zoroaster and Enoch.'
+    sources:
+      - 'Joachim Bouvet, Letters to Leibniz'

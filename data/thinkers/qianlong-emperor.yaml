@@ -1,0 +1,63 @@
+id: qianlong-emperor
+name: 'Qianlong Emperor'
+native_name: 乾隆帝
+alt_names: ['Hongli', "Ch'ien-lung"]
+kind: statesman
+tier: 3
+born: { year: 1711 }
+died: { year: 1799 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+fields: [politics, visual-arts, literature]
+wikidata: Q19133
+summary: >-
+  Emperor at the height of Qing power, writer of some forty thousand poems and collector of everything. He had all books of the realm copied into the Four Treasuries and used the search to destroy thousands that offended him. His armies wiped out the Dzungars. To George III he wrote that China needed nothing.
+key_ideas:
+  - title: 'Collect and destroy'
+    text: 'The greatest library of its age was also its greatest censorship.'
+works:
+  - { title: 'Complete Library of the Four Treasuries (patron)', date: { year: 1782 } }
+  - { title: 'Letter to George III' }
+relations:
+  - type: critiqued
+    target: li-zhi
+    confidence: documented
+    note: 'Had his books burned wherever they were found.'
+    sources:
+      - 'Annotated Catalogue of the Four Treasuries (四庫全書總目), A Book to Hide'
+  - type: critiqued
+    target: qian-qianyi
+    confidence: documented
+    note: 'A man who served two dynasties and slandered the second should not be read; put him among the Twice-Serving Ministers.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 484'
+  - type: critiqued
+    target: lu-liuliang
+    confidence: documented
+    note: "Kept the ban on him, and executed Zeng Jing against his father's pardon."
+    sources:
+      - 'Jonathan Spence, Treason by the Book (2001)'
+  - type: critiqued
+    target: zeng-jing
+    confidence: documented
+    note: 'Had him cut to pieces a month after coming to the throne, though his father had pardoned him.'
+    sources:
+      - 'Jonathan Spence, Treason by the Book (2001)'
+  - type: critiqued
+    target: cheng-yi
+    confidence: documented
+    note: 'The order of the world depends on the ruler, and not on his chief ministers as Cheng Yi thought.'
+    sources:
+      - "Qianlong Emperor, On Reading Master Cheng's Discussion of the Classics Mat"
+  - type: collaborated
+    target: ji-yun
+    confidence: documented
+    note: 'Made him chief editor of the Four Treasuries, and teased and scolded him.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 320'
+  - type: critiqued
+    target: george-iii
+    confidence: documented
+    note: '"We possess all things. I set no value on objects strange or ingenious."'
+    sources:
+      - 'Qianlong Emperor, Letter to George III (1793)'

@@ -1,0 +1,42 @@
+id: chen-zilong
+name: 'Chen Zilong'
+native_name: 陳子龍
+kind: writer
+tier: 4
+born: { year: 1608 }
+died: { year: 1647 }
+origin:
+  {
+    place: 'Songjiang (Shanghai)',
+    modern_country: 'China',
+    coordinates: { lat: 31.01, lon: 121.23 },
+  }
+eras: [later-east-asian]
+fields: [literature, politics]
+wikidata: Q15712352
+summary: >-
+  Poet who edited five hundred scrolls of Ming papers on statecraft and Xu Guangqi's book on farming. He fought the Manchus and drowned himself when caught.
+key_ideas:
+  - title: 'Learning for the affairs of the age'
+    text: 'The scholars of our day study what cannot be used.'
+works:
+  - { title: 'Collected Ming Writings on Statecraft', date: { year: 1638 } }
+relations:
+  - type: collaborated
+    target: xu-guangqi
+    confidence: documented
+    note: 'Edited his Complete Treatise on Agriculture from the papers he had left.'
+    sources:
+      - "Xu Guangqi, Complete Treatise on Agriculture (農政全書, 1639), Editor's Notes"
+  - type: influenced_by
+    target: li-mengyang
+    confidence: scholarly
+    note: "Held to the poetry of the Former and Latter Seven against Gong'an and Jingling."
+    sources:
+      - 'History of Ming (明史), ch. 277'
+  - type: collaborated
+    target: liu-rushi
+    confidence: scholarly
+    note: 'Loved her, and they wrote lyrics to each other.'
+    sources:
+      - 'Chen Yinke, An Alternative Biography of Liu Rushi (柳如是別傳)'

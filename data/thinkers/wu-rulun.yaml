@@ -1,0 +1,43 @@
+id: wu-rulun
+name: 'Wu Rulun'
+native_name: 吳汝綸
+kind: writer
+tier: 4
+born: { year: 1840 }
+died: { year: 1903 }
+origin: { place: 'Tongcheng', modern_country: 'China', coordinates: { lat: 31.05, lon: 116.95 } }
+eras: [nineteenth-century]
+fields: [literature, politics]
+wikidata: Q10919602
+summary: >-
+  Last master of the Tongcheng prose, pupil of Zeng Guofan, who wrote the prefaces to Yan Fu's Huxley and Adam Smith and told him what good prose must do. He went to Japan to study its schools and died before he could use what he saw.
+key_ideas:
+  - title: 'Refined words for new things'
+    text: 'A great teaching in poor style will not go far.'
+works:
+  - { title: 'Preface to On Evolution', date: { year: 1898 } }
+relations:
+  - type: studied_under
+    target: zeng-guofan
+    confidence: documented
+    note: 'One of his four best pupils in prose.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 486'
+  - type: influenced_by
+    target: yao-nai
+    confidence: scholarly
+    note: 'Last great name of his school.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 486'
+  - type: collaborated
+    target: yan-fu
+    confidence: documented
+    note: 'Read his Huxley in manuscript and wrote the preface.'
+    sources:
+      - 'Wu Rulun, Preface to On Evolution (天演論, 1898)'
+  - type: collaborated
+    target: li-hongzhang
+    confidence: documented
+    note: 'Worked in his office and edited his papers.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 486'

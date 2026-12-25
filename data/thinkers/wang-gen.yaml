@@ -1,0 +1,41 @@
+id: wang-gen
+name: 'Wang Gen'
+native_name: 王艮
+alt_names: ['Wang Xinzhai', 'Wang Ken']
+kind: philosopher
+tier: 3
+born: { year: 1483 }
+died: { year: 1541 }
+origin:
+  {
+    place: 'Dongtai (Taizhou, Jiangsu)',
+    modern_country: 'China',
+    coordinates: { lat: 32.85, lon: 120.32 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian, school-of-mind]
+fields: [ethics, politics]
+wikidata: Q8011232
+summary: >-
+  Salt worker with four years of school who dreamt that he held up the falling sky. He came to Wang Yangming in an antique hat, argued, and stayed. The Way is the daily life of common people, he taught, and one's own body is the measure of family, state and world.
+key_ideas:
+  - title: 'Everyday life of the people is the Way'
+    text: 'Anything apart from it is heresy.'
+works:
+  - { title: 'Song of Joy in Learning' }
+  - { title: 'The Way of the Enlightened and Wise for Self-Preservation' }
+relations:
+  - type: studied_under
+    target: wang-yangming
+    confidence: documented
+    note: 'Came in an antique gown and hat, took the higher seat, argued, gave way, and became his pupil. The master changed his name.'
+    sources:
+      - 'History of Ming (明史), ch. 283'
+      - 'Huang Zongxi, Case Studies of Ming Confucians (明儒學案), ch. 32'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Travelled in a cart like the one he read of, with his teaching written on it.'
+    sources:
+      - 'History of Ming (明史), ch. 283'
+      - 'Huang Zongxi, Case Studies of Ming Confucians (明儒學案), ch. 32'

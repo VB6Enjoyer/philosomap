@@ -1,0 +1,41 @@
+id: liao-ping
+name: 'Liao Ping'
+native_name: 廖平
+alt_names: ["Liao P'ing"]
+kind: philosopher
+tier: 3
+born: { year: 1852 }
+died: { year: 1932 }
+origin:
+  { place: 'Jingyan (Leshan)', modern_country: 'China', coordinates: { lat: 29.65, lon: 104.07 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, metaphysics, politics]
+wikidata: Q11064333
+summary: >-
+  Sichuan scholar who changed his system six times. First he separated New and Old Text by their rites, then made Confucius the author of all six classics and the Old Text a forgery, and at last found in them the laws of the planet and of the spirits.
+key_ideas:
+  - title: 'Confucius the lawgiver'
+    text: 'The classics tell not of the past but of what is to come.'
+works:
+  - { title: 'Study of New and Old (Jingu xue kao)', date: { year: 1886 } }
+  - { title: 'Knowing the Sage' }
+  - { title: 'Refuting Liu' }
+relations:
+  - type: studied_under
+    target: zhang-zhidong
+    confidence: documented
+    note: 'Pupil at the academy that he had founded in Chengdu. Zhang told him that wind and rain await him who climbs too high.'
+    sources:
+      - 'Liao Zongze, Chronological Life of Liao Jiping (廖季平年譜)'
+  - type: critiqued
+    target: liu-xin
+    confidence: documented
+    note: 'He is the forger of the Old Text and of the Rites of Zhou.'
+    sources:
+      - 'Liao Ping, Refuting Liu (闢劉篇, 1888)'
+  - type: critiqued
+    target: zheng-xuan
+    confidence: documented
+    note: 'He muddled New Text and Old, which have different systems.'
+    sources:
+      - 'Liao Ping, Study of New and Old (今古學考, 1886)'
