@@ -1,0 +1,22 @@
+id: chaerephon
+name: 'Chaerephon'
+kind: philosopher
+tier: 4
+floruit: { year: -420, circa: true }
+origin: { place: 'Sphettus', modern_country: 'Greece', coordinates: { lat: 37.91, lon: 23.83 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [ethics]
+wikidata: Q744125
+summary: >-
+  Thin and pale companion of Socrates, who asked the oracle at Delphi whether anyone was wiser. The answer no set Socrates on his mission. Chaerephon went into exile with the democrats and died before the trial.
+key_ideas:
+  - title: 'The question to Delphi'
+    text: 'Is anyone wiser than Socrates?'
+relations:
+  - type: collaborated
+    target: socrates
+    confidence: documented
+    note: 'Friend from youth, who asked the oracle about him.'
+    sources:
+      - 'Plato, Apology 21a'

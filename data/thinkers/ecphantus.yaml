@@ -1,0 +1,33 @@
+id: ecphantus
+name: 'Ecphantus'
+kind: philosopher
+tier: 4
+floruit: { year: -400, circa: true }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [classical-greek]
+schools: [pythagorean]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q375127
+summary: >-
+  Pythagorean of Syracuse who made the units of number into bodies, much like atoms, moved by a divine power called mind and soul. Ecphantus had the earth turn on its own centre from west to east.
+key_ideas:
+  - title: 'Units as atoms'
+    text: 'The monads of the Pythagoreans are small indivisible bodies.'
+image:
+  file: ecphantus.png
+  source: https://commons.wikimedia.org/wiki/File:Ecfanto.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: influenced_by
+    target: democritus
+    confidence: scholarly
+    note: 'Turned the Pythagorean units into small indivisible bodies, close to atoms.'
+    sources:
+      - 'Aëtius, Opinions I.3.19 (Diels–Kranz 51 A2)'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Listed among the Pythagoreans.'
+    sources:
+      - 'Aëtius, Opinions I.3.19 (Diels–Kranz 51 A2)'

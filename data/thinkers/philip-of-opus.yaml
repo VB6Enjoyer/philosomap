@@ -1,0 +1,24 @@
+id: philip-of-opus
+name: 'Philip of Opus'
+kind: philosopher
+tier: 4
+floruit: { year: -345, circa: true }
+origin: { place: 'Opus', modern_country: 'Greece', coordinates: { lat: 38.65, lon: 23.0 } }
+eras: [classical-greek]
+schools: [academy]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q555818
+summary: >-
+  Secretary of Plato in his last years, who copied out the Laws from the wax and is widely taken for the author of the Epinomis, where wisdom is the science of the stars.
+key_ideas:
+  - title: 'Star gods'
+    text: 'The heavenly bodies are living gods, and piety begins with astronomy.'
+works:
+  - { title: 'Epinomis (attributed)' }
+relations:
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: 'Copied out the Laws, which Plato had left on wax tablets.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.37'

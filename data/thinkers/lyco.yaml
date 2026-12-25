@@ -1,0 +1,34 @@
+id: lyco
+name: 'Lyco of Troas'
+kind: philosopher
+tier: 4
+born: { year: -299, circa: true }
+died: { year: -225, circa: true }
+origin: { place: 'Troas', modern_country: 'Turkey', coordinates: { lat: 39.75, lon: 26.16 } }
+eras: [hellenistic]
+schools: [peripatetic]
+fields: [ethics, rhetoric]
+wikidata: Q934510
+summary: >-
+  Head of the Lyceum for forty-four years after Strato, a fine speaker, a sportsman and a friend of kings, under whom the school lost its weight in science.
+key_ideas:
+  - title: 'Shame and honour'
+    text: 'Children need these two as horses need bridle and spur.'
+image:
+  file: lyco.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lyco_Nuremberg_Chronicle.jpg
+  license: public-domain
+  credit: Hartmann Schedel, derivative work by Singinglemon
+relations:
+  - type: studied_under
+    target: strato-of-lampsacus
+    confidence: documented
+    note: 'Was left the school in his will.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.62 and V.65'
+  - type: debated
+    target: hieronymus-of-rhodes
+    confidence: documented
+    note: 'Hated him, and alone stayed away from the yearly feast that he held.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.68'

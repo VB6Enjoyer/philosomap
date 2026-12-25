@@ -1,0 +1,27 @@
+id: pisistratus
+name: 'Pisistratus'
+kind: statesman
+tier: 3
+born: { year: -600, circa: true }
+died: { year: -527, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [presocratic]
+fields: [politics]
+wikidata: Q242172
+summary: >-
+  Tyrant of Athens, who took power three times, once with a wound he had given himself and once with a tall woman dressed as Athena. Even his critics allowed that he kept the laws of Solon, lent money to poor farmers and ruled mildly. Tradition gives him the first ordered text of Homer.
+key_ideas:
+  - title: 'A mild tyranny'
+    text: 'Keep the laws and offices in place, and your friends in the offices.'
+image:
+  file: pisistratus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Statue_of_Peisistratos.jpg
+  license: cc0
+  credit: Statens Museum for Kunst via Europeana website
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: traditional
+    note: 'Credited with having the poems set in order, a tradition many scholars doubt.'
+    sources:
+      - 'Cicero, On the Orator III.137'

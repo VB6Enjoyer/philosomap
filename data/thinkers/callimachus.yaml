@@ -1,0 +1,58 @@
+id: callimachus
+name: 'Callimachus'
+kind: writer
+tier: 2
+born: { year: -305, circa: true }
+died: { year: -240, circa: true }
+origin: { place: 'Cyrene', modern_country: 'Libya', coordinates: { lat: 32.82, lon: 21.86 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q192417
+summary: >-
+  Poet and scholar of Alexandria, who preferred small and finished poems to long ones and set the taste of Rome two centuries later. His Pinakes, in 120 rolls, was the first great library catalogue.
+key_ideas:
+  - title: 'A big book is a big evil'
+    text: 'Keep the Muse slender, and drive where no carts have worn the road.'
+  - title: 'Learned poetry'
+    text: 'Nothing is sung without a witness: the poet is also a scholar.'
+works:
+  - { title: 'Aetia (fragments)' }
+  - { title: 'Hymns' }
+  - { title: 'Epigrams' }
+  - { title: 'Pinakes (lost)' }
+image:
+  file: callimachus.png
+  source: https://commons.wikimedia.org/wiki/File:WHToms_Callimachus.png
+  license: public-domain
+  credit: Wiliam Henry Toms
+relations:
+  - type: influenced_by
+    target: conon-of-samos
+    confidence: documented
+    note: 'Wrote a poem on the lock of hair that he had found among the stars.'
+    sources:
+      - 'Callimachus, Aetia, fragment 110 (Pfeiffer)'
+  - type: critiqued
+    target: euhemerus
+    confidence: documented
+    note: 'Calls him an old babbler who scribbles wicked books.'
+    sources:
+      - 'Callimachus, Iambus 1, fragment 191 (Pfeiffer)'
+  - type: debated
+    target: apollonius-of-rhodes
+    confidence: contested
+    note: 'Later writers tell of a feud between teacher and pupil over long poems; scholars doubt it.'
+    sources:
+      - 'Suda, "Callimachus"'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Said that he was no judge of poets.'
+    sources:
+      - 'Proclus, Commentary on the Timaeus I.90'
+  - type: influenced_by
+    target: aratus
+    confidence: documented
+    note: 'Praised his fine verses and sleepless nights.'
+    sources:
+      - 'Callimachus, Epigram 27 (Pfeiffer)'

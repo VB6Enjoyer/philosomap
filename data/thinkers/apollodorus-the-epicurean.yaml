@@ -1,0 +1,30 @@
+id: apollodorus-the-epicurean
+name: 'Apollodorus the Epicurean'
+kind: philosopher
+tier: 4
+floruit: { year: -130, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [ethics]
+wikidata: Q2369009
+summary: >-
+  Head of the Garden in the second century BCE, nicknamed the Tyrant of the Garden, who wrote more than four hundred books.
+key_ideas:
+  - title: 'No borrowed words'
+    text: 'Take the quotations out of the books of Chrysippus, he said, and the page is blank.'
+works:
+  - { title: 'Life of Epicurus (lost)' }
+relations:
+  - type: critiqued
+    target: chrysippus
+    confidence: documented
+    note: 'Said that without its quotations his page would be blank.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.181'
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Wrote his life and headed his school.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.2 and X.25'

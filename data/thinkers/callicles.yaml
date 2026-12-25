@@ -1,0 +1,23 @@
+id: callicles
+name: 'Callicles'
+kind: philosopher
+tier: 3
+floruit: { year: -410, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [ethics, politics]
+wikidata: Q553801
+summary: >-
+  Young Athenian politician in Plato's Gorgias, and nowhere else, so perhaps invented. Callicles says without shame that the strong should have more, that laws are made by the weak to hold them down, and that philosophy is a game for boys.
+key_ideas:
+  - title: 'The justice of nature'
+    text: 'By nature it is right that the better and stronger rule and have more than the weaker.'
+  - title: 'Let desires grow'
+    text: "To live well is to let one's appetites be as great as possible and to be able to serve them."
+relations:
+  - type: collaborated
+    target: gorgias
+    confidence: traditional
+    note: 'His host at Athens.'
+    sources:
+      - 'Plato, Gorgias 447b'

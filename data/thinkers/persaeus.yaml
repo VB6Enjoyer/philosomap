@@ -1,0 +1,38 @@
+id: persaeus
+name: 'Persaeus of Citium'
+kind: philosopher
+tier: 4
+born: { year: -305, circa: true }
+died: { year: -243 }
+origin: { place: 'Citium', modern_country: 'Cyprus', coordinates: { lat: 34.92, lon: 33.63 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics, politics]
+wikidata: Q662932
+summary: >-
+  Zeno's housemate and favourite pupil, sent in his place to the Macedonian court. Persaeus was made commander of the citadel of Corinth and lost it.
+key_ideas:
+  - title: 'Gods from usefulness'
+    text: 'People gave the name of gods to those who had found things of great use for life.'
+works:
+  - { title: 'Spartan Constitution (lost)' }
+relations:
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: documented
+    note: 'Lived in his house and went to the king of Macedon in his place.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.6–9 and VII.36'
+  - type: collaborated
+    target: antigonus-ii
+    confidence: documented
+    note: 'Tutor of his son and commander of the citadel of Corinth.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.6 and VII.36'
+      - 'Plutarch, Life of Aratus 18 and 23'
+  - type: debated
+    target: aristo-of-chios
+    confidence: documented
+    note: 'Fooled him with a pair of twins, to refute the claim that the wise man never holds a mere opinion.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.162'

@@ -1,0 +1,39 @@
+id: ptolemy-ii
+name: 'Ptolemy II Philadelphus'
+kind: statesman
+tier: 3
+born: { year: -309 }
+died: { year: -246 }
+origin: { place: 'Kos', modern_country: 'Greece', coordinates: { lat: 36.89, lon: 27.29 } }
+eras: [hellenistic]
+fields: [politics]
+wikidata: Q39576
+summary: >-
+  King under whom the library of Alexandria grew into the greatest of the ancient world. A legend has Ptolemy call seventy-two Jewish elders to translate the law of Moses. He married his full sister Arsinoe.
+key_ideas:
+  - title: 'All the books of the world'
+    text: 'A court should own everything that has been written, in Greek and out of Greek.'
+image:
+  file: ptolemy-ii.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ptolemy_II_MAN_Napoli_Inv5600.jpg
+  license: cc-by-2.5
+  credit: Marie-Lan Nguyen (2011)
+relations:
+  - type: studied_under
+    target: strato-of-lampsacus
+    confidence: documented
+    note: 'Gave him eighty talents for his lessons.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.58'
+  - type: studied_under
+    target: zenodotus
+    confidence: documented
+    note: 'Teacher of the royal children.'
+    sources:
+      - 'Suda, "Zenodotus"'
+  - type: debated
+    target: demetrius-of-phalerum
+    confidence: documented
+    note: 'Kept him in custody for having advised his father to choose another heir.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.78'

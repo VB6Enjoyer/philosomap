@@ -1,0 +1,48 @@
+id: catullus
+name: 'Catullus'
+kind: writer
+tier: 2
+born: { year: -84, circa: true }
+died: { year: -54, circa: true }
+origin: { place: 'Verona', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 10.99 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q163079
+summary: >-
+  Poet of Verona who wrote of his love and hate for a woman he calls Lesbia, of friends, and in the filthiest terms of enemies, Caesar among them. Catullus brought the learned, polished manner of Alexandria to Rome.
+key_ideas:
+  - title: 'I hate and love'
+    text: 'Why do I do so, you ask? I do not know, but I feel it happen and it is torture.'
+works:
+  - { title: 'Poems' }
+relations:
+  - type: influenced_by
+    target: callimachus
+    confidence: documented
+    note: 'Turned his Lock of Berenice into Latin.'
+    sources:
+      - 'Catullus, Poems 65 and 66'
+  - type: influenced_by
+    target: sappho
+    confidence: documented
+    note: 'Turns her poem on jealousy into Latin and calls his beloved Lesbia.'
+    sources:
+      - 'Catullus, Poem 51'
+  - type: critiqued
+    target: julius-caesar
+    confidence: documented
+    note: 'Lampooned him and his officer Mamurra, and was asked to dinner after an apology.'
+    sources:
+      - 'Catullus, Poems 29, 54, 57 and 93; Suetonius, Life of Caesar 73'
+  - type: debated
+    target: cicero
+    confidence: documented
+    note: 'Thanks him as the best of all advocates, perhaps with a smile.'
+    sources:
+      - 'Catullus, Poem 49'
+  - type: collaborated
+    target: hortensius
+    confidence: scholarly
+    note: 'Sent him, if he is the Hortalus of the poem, his Latin version of Callimachus.'
+    sources:
+      - 'Catullus, Poem 65'

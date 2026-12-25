@@ -1,0 +1,50 @@
+id: menander
+name: 'Menander'
+kind: writer
+tier: 2
+born: { year: -342, circa: true }
+died: { year: -290, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [hellenistic]
+fields: [literature, ethics]
+wikidata: Q118992
+summary: >-
+  Chief poet of the New Comedy of manners, about young love, lost children, clever slaves and sour fathers. Known for ages only from quotations and Roman versions, Menander came back on papyri from the sands of Egypt.
+key_ideas:
+  - title: 'Being human'
+    text: 'How graceful a thing is a human being when he is human.'
+  - title: 'Character is fate'
+    text: "A person's own ways, more than chance, make happiness or ruin."
+works:
+  - { title: 'The Bad-Tempered Man (Dyskolos)' }
+  - { title: 'The Woman of Samos (in part)' }
+image:
+  file: menander.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9C%D0%B5%D0%BD%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%90_850.jpg
+  license: cc-by-sa-3.0
+  credit: George Shuklin
+relations:
+  - type: studied_under
+    target: theophrastus
+    confidence: documented
+    note: 'Heard him at the Lyceum.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.36'
+  - type: collaborated
+    target: demetrius-of-phalerum
+    confidence: documented
+    note: 'Nearly stood trial for being his friend.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.79'
+  - type: influenced_by
+    target: euripides
+    confidence: documented
+    note: 'Takes up his plots of lost children and recognition.'
+    sources:
+      - "Quintilian, The Orator's Education X.1.69"
+  - type: collaborated
+    target: epicurus
+    confidence: documented
+    note: 'Served with him as a youth in training at Athens.'
+    sources:
+      - 'Strabo, Geography XIV.1.18'

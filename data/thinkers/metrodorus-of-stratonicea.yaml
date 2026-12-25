@@ -1,0 +1,28 @@
+id: metrodorus-of-stratonicea
+name: 'Metrodorus of Stratonicea'
+kind: philosopher
+tier: 4
+floruit: { year: -110, circa: true }
+origin: { place: 'Stratonicea', modern_country: 'Turkey', coordinates: { lat: 37.31, lon: 28.07 } }
+eras: [hellenistic]
+schools: [academy]
+fields: [epistemology]
+wikidata: Q203911
+summary: >-
+  The one well-known deserter from the Epicureans, who went over to Carneades. Metrodorus said that everybody had misunderstood his teacher: he had fought the Stoics and never meant that nothing can be known.
+key_ideas:
+  - title: 'Doubt as a weapon'
+    text: 'Carneades attacked the Stoic mark of truth, not every opinion.'
+relations:
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Left his school for the Academy.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.9'
+  - type: studied_under
+    target: carneades
+    confidence: documented
+    note: 'Heard him, and was thought to know his teaching well.'
+    sources:
+      - 'Cicero, On the Orator I.45; Academica II.16'

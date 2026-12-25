@@ -1,0 +1,55 @@
+id: ennius
+name: 'Ennius'
+kind: writer
+tier: 3
+born: { year: -239 }
+died: { year: -169 }
+origin: { place: 'Rudiae', modern_country: 'Italy', coordinates: { lat: 40.33, lon: 18.15 } }
+eras: [hellenistic]
+fields: [literature, history, philosophy-of-religion]
+wikidata: Q47130
+summary: >-
+  Father of Roman poetry, who said that he had three hearts, Greek, Oscan and Latin. Ennius told the history of Rome in Homer's verse, after a dream in which Homer's soul had passed into him, and turned the book of Euhemerus on the gods into Latin.
+key_ideas:
+  - title: 'Rome stands on its ways'
+    text: 'On ancient customs and on men the Roman state is built.'
+works:
+  - { title: 'Annals (fragments)' }
+  - { title: 'Euhemerus (fragments)' }
+image:
+  file: ennius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Quintus_Ennius.jpg
+  license: cc-by-sa-4.0
+  credit: "PGS 1984 - information from the source may be found on the original file. I did the manual job - (there: extracting the high resolution PDF scan from Google Books - since there's no automatic option)…"
+relations:
+  - type: influenced_by
+    target: euhemerus
+    confidence: documented
+    note: 'Turned his book into Latin.'
+    sources:
+      - 'Cicero, On the Nature of the Gods I.119'
+      - 'Lactantius, Divine Institutes I.11'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Dreamed that his soul had passed into him.'
+    sources:
+      - 'Cicero, Academica II.51; Persius, Satires 6.10–11'
+  - type: influenced_by
+    target: pythagoras
+    confidence: scholarly
+    note: 'Explained the dream by the rebirth of souls.'
+    sources:
+      - 'Persius, Satires 6.10–11 with scholia'
+  - type: influenced_by
+    target: epicharmus
+    confidence: documented
+    note: 'Wrote a poem on nature named after him.'
+    sources:
+      - 'Cicero, Academica II.51'
+  - type: influenced_by
+    target: scipio-africanus
+    confidence: documented
+    note: 'Sang his victories.'
+    sources:
+      - 'Cicero, On the Orator III.167; Aulus Gellius, Attic Nights IV.7'

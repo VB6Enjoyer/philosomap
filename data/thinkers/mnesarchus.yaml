@@ -1,0 +1,22 @@
+id: mnesarchus
+name: 'Mnesarchus'
+kind: philosopher
+tier: 4
+floruit: { year: -100, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics]
+wikidata: Q223383
+summary: >-
+  Pupil of Panaetius and one of the leading Stoics of Athens about 100 BCE. His pupil Antiochus went over to the Academy.
+key_ideas:
+  - title: 'Philosophy before rhetoric'
+    text: 'Orators are only workers with a quick and practised tongue.'
+relations:
+  - type: studied_under
+    target: panaetius
+    confidence: documented
+    note: 'Taught in Athens as one of his pupils.'
+    sources:
+      - 'Cicero, On the Orator I.45'

@@ -1,0 +1,36 @@
+id: duris-of-samos
+name: 'Duris of Samos'
+kind: writer
+tier: 4
+born: { year: -340, circa: true }
+died: { year: -270, circa: true }
+origin: { place: 'Samos', modern_country: 'Greece', coordinates: { lat: 37.75, lon: 26.98 } }
+eras: [hellenistic]
+fields: [history, visual-arts]
+wikidata: Q521203
+summary: >-
+  Tyrant of Samos and historian who wanted history to move its readers as a tragedy does. Duris loved costumes, scandals and catastrophes.
+key_ideas:
+  - title: 'History as theatre'
+    text: 'Ephorus and Theopompus cared only for writing and missed the pleasure of vivid showing.'
+works:
+  - { title: 'Macedonian History (fragments)' }
+relations:
+  - type: studied_under
+    target: theophrastus
+    confidence: contested
+    note: 'Called his pupil in our text of Athenaeus, which may be faulty.'
+    sources:
+      - 'Athenaeus, The Learned Banqueters IV, 128a'
+  - type: critiqued
+    target: ephorus
+    confidence: documented
+    note: 'Said that he fell short of events and cared only for writing.'
+    sources:
+      - 'Photius, Library 176'
+  - type: critiqued
+    target: theopompus
+    confidence: documented
+    note: 'Said that he fell short of events and cared only for writing.'
+    sources:
+      - 'Photius, Library 176'

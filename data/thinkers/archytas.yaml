@@ -1,0 +1,41 @@
+id: archytas
+name: 'Archytas of Tarentum'
+alt_names: ['Archytas']
+kind: philosopher
+tier: 3
+born: { year: -428, circa: true }
+died: { year: -350, circa: true }
+origin: { place: 'Tarentum', modern_country: 'Italy', coordinates: { lat: 40.47, lon: 17.23 } }
+eras: [classical-greek]
+schools: [pythagorean]
+fields: [mathematics, music, natural-philosophy, politics]
+wikidata: Q202001
+summary: >-
+  Pythagorean mathematician, seven times elected general of Tarentum. Archytas found the ratios of the musical scales, solved the doubling of the cube with a construction in three dimensions, and got Plato out of the hands of the tyrant of Syracuse.
+key_ideas:
+  - title: 'The four sciences'
+    text: 'Astronomy, geometry, arithmetic and music are sisters.'
+  - title: 'Beyond the edge'
+    text: 'If the universe had an edge, one could stretch out a hand beyond it; so it has none.'
+  - title: 'Calculation and concord'
+    text: 'Fair reckoning ends civil strife, since rich and poor can then trust each other.'
+works:
+  - { title: 'On Mathematics (fragments)' }
+image:
+  file: archytas.jpg
+  source: https://commons.wikimedia.org/wiki/File:Archytas_of_Taras.jpg
+  license: cc-by-sa-4.0
+  credit: NikonZ7II
+relations:
+  - type: studied_under
+    target: philolaus
+    confidence: traditional
+    note: 'Cicero names him as the pupil of Philolaus.'
+    sources:
+      - 'Cicero, On the Orator III.139'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Counted among the last great Pythagoreans.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.79'

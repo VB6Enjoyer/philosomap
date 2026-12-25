@@ -1,0 +1,40 @@
+id: menedemus
+name: 'Menedemus of Eretria'
+kind: philosopher
+tier: 3
+born: { year: -345, circa: true }
+died: { year: -261, circa: true }
+origin: { place: 'Eretria', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 23.8 } }
+eras: [classical-greek, hellenistic]
+fields: [ethics, logic]
+wikidata: Q990589
+summary: >-
+  Builder and tent maker who became a philosopher, moved the school of Phaedo to Eretria and led his city. Menedemus taught without order on benches round the room, and starved himself to death when his country was not set free.
+key_ideas:
+  - title: 'One virtue'
+    text: 'Courage, justice and the rest are names of one and the same thing, as a man is also a human being.'
+relations:
+  - type: debated
+    target: alexinus
+    confidence: documented
+    note: 'Asked by him whether he had stopped beating his father, said that he neither did nor had.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.135–136'
+  - type: studied_under
+    target: stilpo
+    confidence: documented
+    note: 'Heard him at Megara with his friend Asclepiades.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.126'
+  - type: influenced_by
+    target: phaedo
+    confidence: documented
+    note: 'Took over the school that he had founded in Elis and moved it to Eretria.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.105 and II.126'
+  - type: critiqued
+    target: persaeus
+    confidence: documented
+    note: 'Called him a philosopher perhaps, but as a man the worst alive.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.143–144'

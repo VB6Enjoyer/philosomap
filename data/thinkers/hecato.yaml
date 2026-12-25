@@ -1,0 +1,24 @@
+id: hecato
+name: 'Hecato of Rhodes'
+kind: philosopher
+tier: 4
+floruit: { year: -100, circa: true }
+origin: { place: 'Rhodes', modern_country: 'Greece', coordinates: { lat: 36.44, lon: 28.22 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics]
+wikidata: Q924215
+summary: >-
+  Pupil of Panaetius who wrote on duties and on hard cases: may a good man, in a famine, let his slaves go hungry? Seneca loved to quote him.
+key_ideas:
+  - title: 'Love in order to be loved'
+    text: 'I will show you a love charm without drugs: if you want to be loved, love.'
+works:
+  - { title: 'On Duty (lost)' }
+relations:
+  - type: studied_under
+    target: panaetius
+    confidence: documented
+    note: 'Cicero calls him his pupil and quotes his book on duties.'
+    sources:
+      - 'Cicero, On Duties III.63'

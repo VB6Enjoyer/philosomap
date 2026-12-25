@@ -1,0 +1,34 @@
+id: metrocles
+name: 'Metrocles'
+kind: philosopher
+tier: 4
+floruit: { year: -300, circa: true }
+origin: { place: 'Maroneia', modern_country: 'Greece', coordinates: { lat: 40.87, lon: 25.51 } }
+eras: [classical-greek, hellenistic]
+schools: [cynic]
+fields: [ethics]
+wikidata: Q1287486
+summary: >-
+  Brother of Hipparchia, who wanted to starve himself after breaking wind while practising a speech. Crates came, did the same on purpose, and won Metrocles for the Cynics. He burned his notes and is said to have started the collecting of Cynic anecdotes.
+key_ideas:
+  - title: 'Nature is no disgrace'
+    text: 'What the body does by nature is nothing to be ashamed of.'
+relations:
+  - type: studied_under
+    target: crates-of-thebes
+    confidence: documented
+    note: 'Was cured of his shame by him and became his follower.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.94'
+  - type: studied_under
+    target: theophrastus
+    confidence: documented
+    note: 'Studied with him before he turned Cynic.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.94'
+  - type: collaborated
+    target: hipparchia
+    confidence: documented
+    note: 'Her brother, through whom she met Crates.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.94 and VI.96'

@@ -1,0 +1,37 @@
+id: plautus
+name: 'Plautus'
+kind: writer
+tier: 3
+born: { year: -254, circa: true }
+died: { year: -184, circa: true }
+origin: { place: 'Sarsina', modern_country: 'Italy', coordinates: { lat: 43.92, lon: 12.14 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q47160
+summary: >-
+  Roman comic poet who took Greek plots and filled them with songs, puns and slaves who outwit their masters. Twenty of his plays are the oldest complete works in Latin.
+key_ideas:
+  - title: 'Man is a wolf to man'
+    text: 'A man is a wolf and no man to another as long as he does not know him.'
+works:
+  - { title: 'The Pot of Gold' }
+  - { title: 'The Brothers Menaechmus' }
+  - { title: 'The Braggart Soldier' }
+image:
+  file: plautus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Plautus_18th_century_engraving_(cropped).jpg
+  license: public-domain
+  credit: Pierre François Barrois; Plautus 18th century engraving (, after
+relations:
+  - type: influenced_by
+    target: menander
+    confidence: documented
+    note: 'Took plots from him, among them that of The Two Bacchises.'
+    sources:
+      - 'Plautus, The Two Bacchises; papyrus of Menander, The Double Deceiver'
+  - type: influenced_by
+    target: philemon
+    confidence: documented
+    note: 'Took The Merchant and The Three-Penny Day from him.'
+    sources:
+      - 'Plautus, prologues to The Merchant and Trinummus'

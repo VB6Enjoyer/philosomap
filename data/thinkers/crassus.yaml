@@ -1,0 +1,33 @@
+id: crassus
+name: 'Marcus Licinius Crassus'
+kind: statesman
+tier: 3
+born: { year: -115, circa: true }
+died: { year: -53 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics, economics]
+wikidata: Q175121
+summary: >-
+  Richest man in Rome, who bought burning houses cheap and put out the fires, crushed the rising of Spartacus and crucified six thousand of his men. The third man in the pact with Caesar and Pompey, Crassus died in a needless war on the Parthians.
+key_ideas:
+  - title: 'Rich enough'
+    text: 'No man is rich who cannot keep an army out of his income.'
+image:
+  file: crassus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Late_Roman_Republic_bust_in_the_Glyptothek,_Copenhagen.jpg
+  license: cc0
+  credit: Diagram Lajard
+relations:
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'Stood surety for his debts and joined him and Pompey.'
+    sources:
+      - 'Plutarch, Life of Crassus 7 and 14'
+  - type: debated
+    target: spartacus
+    confidence: documented
+    note: 'Crushed his rising.'
+    sources:
+      - 'Plutarch, Life of Crassus 8–11'

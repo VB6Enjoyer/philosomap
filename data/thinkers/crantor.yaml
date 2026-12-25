@@ -1,0 +1,37 @@
+id: crantor
+name: 'Crantor'
+kind: philosopher
+tier: 3
+born: { year: -335, circa: true }
+died: { year: -275, circa: true }
+origin: { place: 'Soli', modern_country: 'Turkey', coordinates: { lat: 36.74, lon: 34.54 } }
+eras: [hellenistic]
+schools: [academy]
+fields: [ethics, metaphysics]
+wikidata: Q434773
+summary: >-
+  Member of the Academy who wrote the first commentary on Plato, on the Timaeus. His little book On Grief, which Cicero called golden, says that one should feel sorrow and not kill it.
+key_ideas:
+  - title: 'Measured feeling'
+    text: 'Not to feel pain at all comes at a high price: a savage soul and a numb body.'
+works:
+  - { title: 'On Grief (fragments)' }
+relations:
+  - type: studied_under
+    target: xenocrates
+    confidence: documented
+    note: 'Came from Soli to hear him with Polemo.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.24'
+  - type: studied_under
+    target: polemo
+    confidence: documented
+    note: 'Studied with him, and is said to have refused to open a school of his own beside him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IV.24–25'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'The first to write a commentary on him.'
+    sources:
+      - 'Proclus, Commentary on the Timaeus I.76'

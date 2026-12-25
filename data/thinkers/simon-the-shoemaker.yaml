@@ -1,0 +1,24 @@
+id: simon-the-shoemaker
+name: 'Simon the Shoemaker'
+kind: philosopher
+tier: 4
+floruit: { year: -430, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [ethics]
+wikidata: Q3780768
+summary: >-
+  Shoemaker near the Athenian market who wrote down what Socrates said in his shop. A house with hobnails and a cup marked with the name Simon has been dug up there, though not everyone believes that the shoemaker wrote dialogues. Offered support by Pericles, he said that he would not sell his freedom to speak.
+key_ideas:
+  - title: 'Philosophy in the workshop'
+    text: "One can think and talk as an equal without leaving one's trade."
+works:
+  - { title: 'Shoemaker dialogues (lost)' }
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Took notes of what he said in the shop.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.122'

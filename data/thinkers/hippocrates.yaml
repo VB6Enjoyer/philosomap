@@ -1,0 +1,58 @@
+id: hippocrates
+name: 'Hippocrates'
+kind: scientist
+tier: 2
+born: { year: -460, circa: true }
+died: { year: -370, circa: true }
+origin: { place: 'Kos', modern_country: 'Greece', coordinates: { lat: 36.89, lon: 27.29 } }
+eras: [classical-greek]
+fields: [natural-philosophy, ethics]
+wikidata: Q5264
+summary: >-
+  Physician of Kos and the most famous name in Greek medicine. About sixty treatises go under it, by many hands; none can be shown to be his. The best of them look for the natural cause of each disease, note its course day by day, and leave the gods out.
+key_ideas:
+  - title: 'Natural causes'
+    text: 'The so-called sacred disease is no more divine than any other; people call it so because they do not understand it.'
+  - title: 'Help, or do no harm'
+    text: 'In illness make a habit of two things: to help, or at least not to harm.'
+  - title: 'Airs, waters, places'
+    text: 'Climate, water and customs shape the health and the character of peoples.'
+works:
+  - { title: 'Hippocratic Corpus (by many authors)' }
+  - { title: 'Hippocratic Oath (attributed)' }
+image:
+  file: hippocrates.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hippocrates_rubens.jpg
+  license: public-domain
+  credit: Paulus Pontius / After Peter Paul Rubens
+relations:
+  - type: studied_under
+    target: democritus
+    confidence: traditional
+    note: 'The ancient Life makes him a hearer of Democritus.'
+    sources:
+      - 'Soranus, Life of Hippocrates 2'
+  - type: studied_under
+    target: gorgias
+    confidence: traditional
+    note: 'The ancient Life makes him a hearer of Gorgias.'
+    sources:
+      - 'Soranus, Life of Hippocrates 2'
+  - type: studied_under
+    target: herodicus
+    confidence: traditional
+    note: 'The ancient Life makes him his teacher.'
+    sources:
+      - 'Soranus, Life of Hippocrates 2'
+  - type: critiqued
+    target: empedocles
+    confidence: documented
+    note: 'A treatise under his name says that talk like that of Empedocles belongs less to medicine than to painting.'
+    sources:
+      - 'Hippocratic Corpus, On Ancient Medicine 20'
+  - type: influenced_by
+    target: alcmaeon-of-croton
+    confidence: scholarly
+    note: 'A treatise under his name puts thought in the brain, as he had done.'
+    sources:
+      - 'Hippocratic Corpus, On the Sacred Disease 14–17'

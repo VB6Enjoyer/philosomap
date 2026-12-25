@@ -1,0 +1,30 @@
+id: apelles
+name: 'Apelles'
+kind: artist
+tier: 3
+born: { year: -370, circa: true }
+died: { year: -306, circa: true }
+origin: { place: 'Colophon', modern_country: 'Turkey', coordinates: { lat: 38.11, lon: 27.14 } }
+eras: [classical-greek, hellenistic]
+fields: [visual-arts]
+wikidata: Q216822
+summary: >-
+  The most admired painter of antiquity, none of whose pictures survives. Apelles was the painter of Alexander, let no day go by without a line, and told a shoemaker who found fault with a painted leg to stick to the sandal.
+key_ideas:
+  - title: 'Know when to stop'
+    text: 'He praised a rival in all things but one: that he did not know when to take his hand from the picture.'
+works:
+  - { title: 'Aphrodite Rising from the Sea (lost)' }
+  - { title: 'Calumny (lost)' }
+image:
+  file: apelles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Formella_18,_apelle_o_la_pittura,_nino_pisano,_1334-1336_dettaglio_01.JPG
+  license: cc-by-2.5
+  credit: sailko; Self-photographed
+relations:
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'The only painter whom he allowed to portray him.'
+    sources:
+      - 'Pliny the Elder, Natural History XXXV.85'

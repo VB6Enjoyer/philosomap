@@ -1,0 +1,43 @@
+id: theopompus
+name: 'Theopompus'
+kind: writer
+tier: 4
+born: { year: -378, circa: true }
+died: { year: -320, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [classical-greek, hellenistic]
+fields: [history, politics]
+wikidata: Q4318
+summary: >-
+  Historian with a savage tongue, who built his main work round one man, Philip of Macedon, called him the greatest Europe had borne, and then painted him as a drunkard and a cheat.
+key_ideas:
+  - title: 'History around one man'
+    text: 'An age can be told as the life of the person who dominates it.'
+works:
+  - { title: 'Philippica (fragments)' }
+  - { title: 'Hellenica (fragments)' }
+relations:
+  - type: critiqued
+    target: hermias
+    confidence: documented
+    note: 'Called him a barbarian slave and a eunuch who had bought his standing.'
+    sources:
+      - 'Didymus, On Demosthenes, cols. 4–5'
+  - type: studied_under
+    target: isocrates
+    confidence: traditional
+    note: 'Named as his pupil, on slight evidence.'
+    sources:
+      - 'Cicero, On the Orator II.94'
+  - type: critiqued
+    target: philip-ii-of-macedon
+    confidence: documented
+    note: 'Calls him the greatest man of Europe and a gambler, drunkard and breaker of friends.'
+    sources:
+      - 'Polybius, Histories VIII.9–11'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Wrote against his school and called most of his dialogues useless and false.'
+    sources:
+      - 'Athenaeus, The Learned Banqueters XI, 508c–d'

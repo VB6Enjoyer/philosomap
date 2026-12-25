@@ -1,0 +1,35 @@
+id: philonides
+name: 'Philonides of Laodicea'
+kind: mathematician
+tier: 4
+born: { year: -200, circa: true }
+died: { year: -130, circa: true }
+origin: { place: 'Laodicea', modern_country: 'Syria', coordinates: { lat: 35.52, lon: 35.78 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [mathematics, ethics]
+wikidata: Q9259819
+summary: >-
+  Epicurean and mathematician at the Seleucid court, friend of kings and of Apollonius of Perga. A life found on papyrus says that Philonides won Demetrius I to the teaching of the Garden.
+key_ideas:
+  - title: 'Geometry in the Garden'
+    text: 'His life shows that not every Epicurean gave up mathematics.'
+relations:
+  - type: collaborated
+    target: apollonius-of-perga
+    confidence: documented
+    note: 'Was introduced by him to Eudemus at Ephesus and could ask for the second book of the Conics.'
+    sources:
+      - 'Apollonius of Perga, Conics II, preface'
+  - type: influenced_by
+    target: epicurus
+    confidence: documented
+    note: 'Collected his letters and those of his friends.'
+    sources:
+      - 'Life of Philonides (Herculaneum papyrus 1044)'
+  - type: collaborated
+    target: antiochus-iv
+    confidence: scholarly
+    note: 'Won his favour for the school of Epicurus.'
+    sources:
+      - 'Life of Philonides (Herculaneum papyrus 1044)'

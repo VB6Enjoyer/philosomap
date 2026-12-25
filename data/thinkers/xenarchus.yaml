@@ -1,0 +1,29 @@
+id: xenarchus
+name: 'Xenarchus of Seleucia'
+kind: philosopher
+tier: 4
+floruit: { year: -25, circa: true }
+origin: { place: 'Seleucia', modern_country: 'Turkey', coordinates: { lat: 36.38, lon: 33.94 } }
+eras: [hellenistic, roman-imperial]
+schools: [peripatetic]
+fields: [natural-philosophy]
+wikidata: Q1960573
+summary: >-
+  Peripatetic who wrote a whole book against Aristotle's fifth element, the stuff of the heavens. Strabo heard his lectures; Augustus was his friend.
+key_ideas:
+  - title: 'No fifth element'
+    text: 'Fire in its proper place may move in a circle, so the stars need no special matter.'
+works:
+  - { title: 'Against the Fifth Element (fragments)' }
+image:
+  file: xenarchus.png
+  source: https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_097r_2.png
+  license: public-domain
+  credit: Hartmann Schedel
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Wrote a book against his fifth element.'
+    sources:
+      - "Simplicius, On Aristotle's On the Heavens 13–25"

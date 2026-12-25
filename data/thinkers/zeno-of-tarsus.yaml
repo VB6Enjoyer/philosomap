@@ -1,0 +1,22 @@
+id: zeno-of-tarsus
+name: 'Zeno of Tarsus'
+kind: philosopher
+tier: 4
+floruit: { year: -200, circa: true }
+origin: { place: 'Tarsus', modern_country: 'Turkey', coordinates: { lat: 36.92, lon: 34.9 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [natural-philosophy, ethics]
+wikidata: Q189767
+summary: >-
+  Successor of Chrysippus as head of the Stoa, who left few books and many pupils. Zeno is said to have doubted that the world is burned up at the end of each cycle.
+key_ideas:
+  - title: 'Doubt about the burning'
+    text: 'Whether all things turn to fire in turn may be left open.'
+relations:
+  - type: studied_under
+    target: chrysippus
+    confidence: documented
+    note: 'His successor.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.35'

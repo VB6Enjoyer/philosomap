@@ -1,0 +1,31 @@
+id: apollodorus-of-seleucia
+name: 'Apollodorus of Seleucia'
+kind: philosopher
+tier: 4
+floruit: { year: -150, circa: true }
+origin: { place: 'Seleucia', modern_country: 'Iraq', coordinates: { lat: 33.09, lon: 44.52 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics, natural-philosophy]
+wikidata: Q248616
+summary: >-
+  Pupil of Diogenes of Babylon whose handbooks of Stoic ethics and physics were much used. Apollodorus called the Cynic life a short cut to virtue.
+key_ideas:
+  - title: 'The short cut'
+    text: 'The wise man will play the Cynic, for that is a direct road to virtue.'
+works:
+  - { title: 'Ethics (lost)' }
+  - { title: 'Physics (lost)' }
+relations:
+  - type: studied_under
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Listed among his pupils.'
+    sources:
+      - 'Index of the Stoics (Herculaneum papyrus 1018), col. 51'
+  - type: influenced_by
+    target: diogenes-of-sinope
+    confidence: documented
+    note: 'Calls the Cynic life a short cut to virtue.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.121'

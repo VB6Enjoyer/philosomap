@@ -1,0 +1,28 @@
+id: asclepiades-of-phlius
+name: 'Asclepiades of Phlius'
+kind: philosopher
+tier: 4
+born: { year: -350, circa: true }
+died: { year: -270, circa: true }
+origin: { place: 'Phlius', modern_country: 'Greece', coordinates: { lat: 37.85, lon: 22.65 } }
+eras: [classical-greek, hellenistic]
+fields: [ethics]
+wikidata: Q2087377
+summary: >-
+  Lifelong friend and partner of Menedemus. As poor students the two worked nights in a mill to pay for their lessons.
+key_ideas:
+  - title: 'Friendship'
+    text: 'The two shared house, work and teaching to the end.'
+relations:
+  - type: collaborated
+    target: menedemus
+    confidence: documented
+    note: 'Friend for life.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.126 and II.137'
+  - type: studied_under
+    target: stilpo
+    confidence: documented
+    note: 'Took his friend Menedemus away from other studies to hear him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.126'

@@ -1,0 +1,33 @@
+id: scipio-africanus
+name: 'Scipio Africanus'
+kind: statesman
+tier: 2
+born: { year: -236 }
+died: { year: -183 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics]
+wikidata: Q2253
+summary: >-
+  Roman general who took Spain, carried the war to Africa and beat Hannibal at Zama in 202 BCE. Accused of corruption by the party of Cato, Scipio tore up his accounts and left Rome for good.
+key_ideas:
+  - title: 'Never less alone'
+    text: 'He said that he was never less idle than when idle, and never less alone than when alone.'
+image:
+  file: scipio-africanus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Escipi%C3%B3n_africano.JPG
+  license: cc-by-sa-3.0
+  credit: Miguel Hermoso Cuesta
+relations:
+  - type: debated
+    target: hannibal
+    confidence: documented
+    note: 'Beat him at Zama.'
+    sources:
+      - 'Livy, History of Rome XXX.29–35; Polybius, Histories XV.5–14'
+  - type: influenced_by
+    target: xenophon
+    confidence: contested
+    note: 'Always had his Cyropaedia in his hands, says Cicero, perhaps of the younger Scipio.'
+    sources:
+      - 'Cicero, Tusculan Disputations II.62'

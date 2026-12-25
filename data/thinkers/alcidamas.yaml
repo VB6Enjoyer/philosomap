@@ -1,0 +1,33 @@
+id: alcidamas
+name: 'Alcidamas'
+kind: philosopher
+tier: 3
+floruit: { year: -390, circa: true }
+origin: { place: 'Elaea', modern_country: 'Turkey', coordinates: { lat: 38.94, lon: 27.04 } }
+eras: [classical-greek]
+schools: [sophist]
+fields: [rhetoric, politics]
+wikidata: Q444459
+summary: >-
+  Pupil of Gorgias who taught speaking without a script and despised written speeches as statues of real ones. In a speech for the freed Messenians Alcidamas wrote one of the earliest condemnations of slavery.
+key_ideas:
+  - title: 'Nobody is born a slave'
+    text: 'God has left all men free; nature has made no one a slave.'
+  - title: 'Living speech'
+    text: 'A written speech cannot meet the moment; a speech that lives comes from the mind as it is needed.'
+works:
+  - { title: 'On Those Who Write Written Speeches' }
+  - { title: 'Messenian Speech (fragment)' }
+relations:
+  - type: studied_under
+    target: gorgias
+    confidence: traditional
+    note: 'Called his pupil in ancient lists.'
+    sources:
+      - 'Suda, "Gorgias"; "Alcidamas"'
+  - type: debated
+    target: isocrates
+    confidence: scholarly
+    note: 'Wrote against men who polish speeches on paper and cannot speak, which is aimed at him.'
+    sources:
+      - 'Alcidamas, On Those Who Write Written Speeches'

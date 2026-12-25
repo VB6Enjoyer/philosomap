@@ -1,0 +1,52 @@
+id: mark-antony
+name: 'Mark Antony'
+kind: statesman
+tier: 2
+born: { year: -83 }
+died: { year: -30 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics]
+wikidata: Q51673
+summary: >-
+  Caesar's lieutenant, whose funeral speech turned Rome against the murderers. Antony shared the world with Octavian, had Cicero killed for his speeches, and lost all with Cleopatra at Actium.
+key_ideas:
+  - title: 'The new Dionysus'
+    text: 'In the East he ruled as a god among his guests, which his enemies in Rome made into treason.'
+image:
+  file: mark-antony.jpg
+  source: https://commons.wikimedia.org/wiki/File:M_Antonius.jpg
+  license: public-domain
+  credit: Commons member Amadscientist created the file from the book by William Smith, Abel Hendy Jones Greenidge, Andrew Dickson White
+relations:
+  - type: collaborated
+    target: julius-caesar
+    confidence: documented
+    note: 'His officer and fellow consul, who offered him the crown.'
+    sources:
+      - 'Plutarch, Life of Antony 5–12'
+  - type: debated
+    target: brutus
+    confidence: documented
+    note: 'Beat him at Philippi and covered his body with his own cloak.'
+    sources:
+      - 'Plutarch, Life of Antony 22'
+      - 'Plutarch, Life of Brutus 53'
+  - type: collaborated
+    target: augustus
+    confidence: documented
+    note: 'Divided the empire with him and married his sister.'
+    sources:
+      - 'Plutarch, Life of Antony 19–31'
+  - type: debated
+    target: augustus
+    confidence: documented
+    note: 'Lost to him at Actium.'
+    sources:
+      - 'Plutarch, Life of Antony 53–68'
+  - type: influenced_by
+    target: alexander-the-great
+    confidence: scholarly
+    note: 'Named his son after him and wanted to rival him in the East.'
+    sources:
+      - 'Plutarch, Life of Antony 36 and 54'

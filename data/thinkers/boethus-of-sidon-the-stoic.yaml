@@ -1,0 +1,34 @@
+id: boethus-of-sidon-the-stoic
+name: 'Boethus of Sidon the Stoic'
+kind: philosopher
+tier: 4
+floruit: { year: -150, circa: true }
+origin: { place: 'Sidon', modern_country: 'Lebanon', coordinates: { lat: 33.56, lon: 35.37 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [natural-philosophy, epistemology]
+wikidata: Q738605
+summary: >-
+  Stoic who thought for himself: Boethus denied the burning of the world and said that god is the sphere of the fixed stars, not a mind in everything. Not to be confused with the Peripatetic of the same name.
+key_ideas:
+  - title: 'The world will not burn'
+    text: 'If the world perished without a cause, something would come from nothing.'
+relations:
+  - type: studied_under
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Listed among his pupils.'
+    sources:
+      - 'Index of the Stoics (Herculaneum papyrus 1018), col. 51'
+  - type: influenced_by
+    target: aristotle
+    confidence: scholarly
+    note: 'Took from him, against his own school, that the world is not destroyed.'
+    sources:
+      - 'Philo of Alexandria (attributed), On the Eternity of the World 76–84'
+  - type: influenced_by
+    target: aratus
+    confidence: documented
+    note: 'Wrote a commentary on his poem in four books.'
+    sources:
+      - 'Geminus, Introduction to the Phenomena XVII.48'

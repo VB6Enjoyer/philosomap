@@ -1,0 +1,36 @@
+id: alcaeus
+name: 'Alcaeus of Mytilene'
+kind: writer
+tier: 3
+born: { year: -625, circa: true }
+died: { year: -580, circa: true }
+origin: { place: 'Mytilene', modern_country: 'Greece', coordinates: { lat: 39.1, lon: 26.55 } }
+eras: [presocratic]
+fields: [literature, politics]
+wikidata: Q212872
+summary: >-
+  Aristocrat and lyric poet of Lesbos whose songs are about wine, exile and the party wars of his city. Alcaeus made the ship in a storm a picture of the state.
+key_ideas:
+  - title: 'The ship of state'
+    text: 'The city is a vessel taking water in a storm of factions.'
+works:
+  - { title: 'Fragments' }
+image:
+  file: alcaeus.png
+  source: https://commons.wikimedia.org/wiki/File:Alcaeus_(poet)_-_Project_Gutenberg_eText_12369.png
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: critiqued
+    target: pittacus
+    confidence: documented
+    note: 'Calls him flat-footed, fat and dirty, and curses the people who made him tyrant.'
+    sources:
+      - 'Aristotle, Politics III.14, 1285a'
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers I.81'
+  - type: debated
+    target: sappho
+    confidence: traditional
+    note: 'Fellow poet of Lesbos; verses in which he speaks shyly and she answers were read as theirs.'
+    sources:
+      - 'Aristotle, Rhetoric I.9, 1367a'

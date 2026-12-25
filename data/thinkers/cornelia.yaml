@@ -1,0 +1,29 @@
+id: cornelia
+name: 'Cornelia'
+kind: statesman
+tier: 3
+born: { year: -190, circa: true }
+died: { year: -100, circa: true }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics, rhetoric]
+wikidata: Q234533
+summary: >-
+  Daughter of Scipio Africanus and mother of the Gracchi, for whose schooling Cornelia chose the best Greek teachers. Asked for her jewels, the story says, she showed her sons. She refused the hand of a king of Egypt.
+key_ideas:
+  - title: 'These are my jewels'
+    text: "A mother's wealth is the education of her children."
+works:
+  - { title: 'Letters (fragments, disputed)' }
+image:
+  file: cornelia.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Cornelia_madre_dei_Gracchi_(Inv.039)_-_Alessandro_Varotari.jpg
+  license: public-domain
+  credit: Didier Descouens
+relations:
+  - type: influenced_by
+    target: scipio-africanus
+    confidence: documented
+    note: 'His daughter, who told guests about his life.'
+    sources:
+      - 'Plutarch, Life of Gaius Gracchus 19'

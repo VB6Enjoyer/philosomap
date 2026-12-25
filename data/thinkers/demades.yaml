@@ -1,0 +1,34 @@
+id: demades
+name: 'Demades'
+kind: statesman
+tier: 4
+born: { year: -380, circa: true }
+died: { year: -319 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.84 } }
+eras: [classical-greek, hellenistic]
+fields: [rhetoric, politics]
+wikidata: Q211430
+summary: >-
+  Orator who had been a sailor and never wrote his speeches down. Taken prisoner at Chaeronea, Demades shamed the drunken Philip into dignity, and afterwards spoke for Macedon in Athens, for pay.
+key_ideas:
+  - title: 'The laws of Draco'
+    text: 'They were written, he said, not in ink but in blood.'
+relations:
+  - type: critiqued
+    target: draco
+    confidence: documented
+    note: 'Said that his laws were written in blood and not in ink.'
+    sources:
+      - 'Plutarch, Life of Solon 17'
+  - type: debated
+    target: demosthenes
+    confidence: documented
+    note: 'His opponent, who also once stood up to help him when he was at a loss.'
+    sources:
+      - 'Plutarch, Life of Demosthenes 8–10'
+  - type: critiqued
+    target: philip-ii-of-macedon
+    confidence: documented
+    note: 'Asked him why he played Thersites when fortune had cast him as Agamemnon.'
+    sources:
+      - 'Diodorus Siculus, Library of History XVI.87'

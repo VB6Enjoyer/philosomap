@@ -1,0 +1,35 @@
+id: theocritus
+name: 'Theocritus'
+kind: writer
+tier: 3
+born: { year: -300, circa: true }
+died: { year: -260, circa: true }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [hellenistic]
+fields: [literature]
+wikidata: Q219484
+summary: >-
+  Sicilian poet who invented pastoral, in which herdsmen sing against each other in the shade. Theocritus also wrote city sketches, such as two chattering women at a festival in Alexandria.
+key_ideas:
+  - title: 'The song contest'
+    text: 'Shepherds with pipes and lovesick songs become a mirror for town poets.'
+works:
+  - { title: 'Idylls' }
+image:
+  file: theocritus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Teocrito_(Ritratto).jpg
+  license: public-domain
+  credit: Max Karl Baldamus
+relations:
+  - type: collaborated
+    target: ptolemy-ii
+    confidence: documented
+    note: 'Wrote his praise and lived for a time under him.'
+    sources:
+      - 'Theocritus, Idyll XVII'
+  - type: debated
+    target: apollonius-of-rhodes
+    confidence: scholarly
+    note: 'Told two of the same stories as he did, on Hylas and Polydeuces, in another way.'
+    sources:
+      - 'Theocritus, Idylls XIII and XXII'

@@ -1,0 +1,33 @@
+id: monimus
+name: 'Monimus of Syracuse'
+kind: philosopher
+tier: 4
+floruit: { year: -340, circa: true }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [classical-greek]
+schools: [cynic]
+fields: [ethics, epistemology]
+wikidata: Q942439
+summary: >-
+  Slave of a banker of Corinth who pretended to be mad, throwing the money about, until his master let him go and he could follow Diogenes. Monimus called all opinion vapour.
+key_ideas:
+  - title: 'All is vapour'
+    text: 'What people take for real is only what they suppose.'
+image:
+  file: monimus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Monimus_Zapf.jpg
+  license: public-domain
+  credit: Gottlieb Friedrich Riedel
+relations:
+  - type: studied_under
+    target: diogenes-of-sinope
+    confidence: documented
+    note: "Left a banker's house to follow him."
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.82'
+  - type: influenced_by
+    target: crates-of-thebes
+    confidence: documented
+    note: 'Kept company with him too.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.82'

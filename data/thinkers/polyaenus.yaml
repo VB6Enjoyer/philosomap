@@ -1,0 +1,30 @@
+id: polyaenus
+name: 'Polyaenus of Lampsacus'
+kind: mathematician
+tier: 4
+born: { year: -340, circa: true }
+died: { year: -278, circa: true }
+origin: { place: 'Lampsacus', modern_country: 'Turkey', coordinates: { lat: 40.35, lon: 26.69 } }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [mathematics, ethics]
+wikidata: Q740432
+summary: >-
+  Well-known mathematician who, once won over by Epicurus, held that the whole of geometry is false. One of the four leaders of the school, loved for his gentleness.
+key_ideas:
+  - title: 'Farewell to geometry'
+    text: 'A science of points without parts cannot be true of a world of atoms.'
+relations:
+  - type: studied_under
+    target: epicurus
+    confidence: documented
+    note: 'Gave up mathematics for him.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil I.20; Academica II.106'
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.24'
+  - type: collaborated
+    target: metrodorus-the-epicurean
+    confidence: scholarly
+    note: 'Remembered with him on a common feast day, by the will of Epicurus.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.18'

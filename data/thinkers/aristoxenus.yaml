@@ -1,0 +1,64 @@
+id: aristoxenus
+name: 'Aristoxenus'
+kind: philosopher
+tier: 3
+born: { year: -370, circa: true }
+died: { year: -300, circa: true }
+origin: { place: 'Tarentum', modern_country: 'Italy', coordinates: { lat: 40.47, lon: 17.23 } }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [music, history]
+wikidata: Q335156
+summary: >-
+  Pupil of Aristotle and the greatest Greek writer on music, who trusted the trained ear above the ratios of the Pythagoreans. Passed over as head of the Lyceum, Aristoxenus wrote spiteful lives of Socrates and Plato.
+key_ideas:
+  - title: 'Judge by the ear'
+    text: 'What is in tune is decided by hearing and understanding, not by numbers.'
+  - title: 'The soul as attunement'
+    text: 'The soul is a tuning of the body, as harmony is of the strings.'
+works:
+  - { title: 'Elements of Harmony' }
+  - { title: 'Life of Pythagoras (fragments)' }
+relations:
+  - type: influenced_by
+    target: archytas
+    confidence: documented
+    note: 'Wrote his life.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.79 and VIII.82'
+  - type: critiqued
+    target: heraclides-ponticus
+    confidence: documented
+    note: 'Accused him of writing tragedies and passing them off as works of Thespis.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.92'
+  - type: studied_under
+    target: aristotle
+    confidence: documented
+    note: 'Came to him after other teachers and stayed at the Lyceum.'
+    sources:
+      - 'Cicero, Tusculan Disputations I.41'
+  - type: critiqued
+    target: pythagoras
+    confidence: scholarly
+    note: 'Wrote his life with respect, and rejected his way of judging music by numbers.'
+    sources:
+      - 'Aristoxenus, Elements of Harmony II'
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: 'Wrote a hostile life of him as hot-tempered and led by lust.'
+    sources:
+      - 'Porphyry, History of Philosophy, book III (fragments)'
+  - type: critiqued
+    target: plato
+    confidence: documented
+    note: 'Said that nearly all of the Republic was in a book by Protagoras.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.37'
+  - type: debated
+    target: theophrastus
+    confidence: contested
+    note: 'Lost to him the headship of the Lyceum and spoke ill of Aristotle for it.'
+    sources:
+      - 'Suda, "Aristoxenus"'

@@ -1,0 +1,25 @@
+id: stesichorus
+name: 'Stesichorus'
+kind: writer
+tier: 4
+born: { year: -630, circa: true }
+died: { year: -555, circa: true }
+origin: { place: 'Himera', modern_country: 'Italy', coordinates: { lat: 37.97, lon: 13.82 } }
+eras: [presocratic]
+fields: [literature]
+wikidata: Q332797
+summary: >-
+  Sicilian lyric poet who retold the epics for the chorus. Legend says that Stesichorus went blind for slandering Helen, and saw again when he wrote that she never went to Troy.
+key_ideas:
+  - title: 'The recantation'
+    text: 'That story is not true: only a phantom of Helen went to Troy.'
+works:
+  - { title: 'Palinode (fragments)' }
+  - { title: 'Geryoneis (fragments)' }
+relations:
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Carried the weight of epic on the lyre, says Quintilian, and could have rivalled him.'
+    sources:
+      - "Quintilian, The Orator's Education X.1.62"

@@ -1,0 +1,30 @@
+id: hypsicles
+name: 'Hypsicles'
+kind: mathematician
+tier: 4
+floruit: { year: -175, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [hellenistic]
+fields: [mathematics, natural-philosophy]
+wikidata: Q929483
+summary: >-
+  Author of what is handed down as the fourteenth book of Euclid's Elements. Hypsicles was also the first Greek known to divide the circle of the zodiac into 360 parts.
+key_ideas:
+  - title: '360 degrees'
+    text: 'The Babylonian division of the circle enters Greek astronomy.'
+works:
+  - { title: 'Elements, book XIV' }
+  - { title: 'On Rising Times' }
+relations:
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Added a book to his Elements.'
+    sources:
+      - 'Euclid, Elements XIV, preface'
+  - type: influenced_by
+    target: apollonius-of-perga
+    confidence: documented
+    note: 'Set out from his comparison of the two solids in one sphere, which his father had studied.'
+    sources:
+      - 'Euclid, Elements XIV, preface'

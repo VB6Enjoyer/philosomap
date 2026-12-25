@@ -1,0 +1,41 @@
+id: philistus
+name: 'Philistus'
+kind: writer
+tier: 4
+born: { year: -432, circa: true }
+died: { year: -356 }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [classical-greek]
+fields: [history, politics]
+wikidata: Q712572
+summary: >-
+  Historian of Sicily and general of its tyrants, whom Cicero called almost a small Thucydides. Philistus defended the rule he served, and died for it when his fleet was beaten.
+key_ideas:
+  - title: 'History from inside power'
+    text: "A tyrant's helper writes the best informed and least free account of him."
+works:
+  - { title: 'History of Sicily (fragments)' }
+image:
+  file: philistus.png
+  source: https://commons.wikimedia.org/wiki/File:Philistus.png
+  license: public-domain
+  credit: Giuseppe Emanuele Ortolani
+relations:
+  - type: collaborated
+    target: dionysius-i
+    confidence: documented
+    note: 'Helped him to power, commanded his castle and was then banished by him.'
+    sources:
+      - 'Plutarch, Life of Dion 11'
+  - type: collaborated
+    target: dionysius-ii
+    confidence: documented
+    note: 'Called back to work against Dion and Plato.'
+    sources:
+      - 'Plutarch, Life of Dion 11 and 13–14'
+  - type: influenced_by
+    target: thucydides
+    confidence: documented
+    note: 'Imitated him, says Cicero.'
+    sources:
+      - 'Cicero, On the Orator II.57'

@@ -1,0 +1,31 @@
+id: cebes
+name: 'Cebes of Thebes'
+kind: philosopher
+tier: 4
+floruit: { year: -400, circa: true }
+origin: { place: 'Thebes', modern_country: 'Greece', coordinates: { lat: 38.32, lon: 23.32 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [metaphysics]
+wikidata: Q965144
+summary: >-
+  Theban friend of Socrates, the hardest man to convince in the Phaedo. The soul might outlast many bodies, Cebes says, as a weaver outlasts many cloaks, and still wear out at last. The Tablet under his name is by a later moralist.
+key_ideas:
+  - title: 'The weaver and the cloak'
+    text: 'To last longer than the body is not yet to be deathless.'
+works:
+  - { title: 'Tablet of Cebes (later, attributed)' }
+relations:
+  - type: studied_under
+    target: philolaus
+    confidence: documented
+    note: 'Had heard him at Thebes, Socrates recalls in the Phaedo.'
+    sources:
+      - 'Plato, Phaedo 61d–e'
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'With him on the last day.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.125'
+      - 'Plato, Phaedo 59c'

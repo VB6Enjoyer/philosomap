@@ -1,0 +1,29 @@
+id: philo-of-byzantium
+name: 'Philo of Byzantium'
+kind: scientist
+tier: 4
+floruit: { year: -240, circa: true }
+origin: { place: 'Byzantium', modern_country: 'Turkey', coordinates: { lat: 41.01, lon: 28.98 } }
+eras: [hellenistic]
+fields: [natural-philosophy, mathematics]
+wikidata: Q334570
+summary: >-
+  Engineer who wrote a handbook of mechanics, with parts on levers, harbours, catapults and sieges, and described machines run by air and water.
+key_ideas:
+  - title: 'Trial and formula'
+    text: 'Catapult makers came to the right size of the bore by testing step by step, until it could be put in a rule.'
+works:
+  - { title: 'Compendium of Mechanics (in part)' }
+relations:
+  - type: influenced_by
+    target: ctesibius
+    confidence: documented
+    note: 'Describes his catapult driven by compressed air.'
+    sources:
+      - 'Philo of Byzantium, Belopoeica 77–78'
+  - type: influenced_by
+    target: polykleitos
+    confidence: documented
+    note: 'Quotes him: perfection comes little by little through many numbers.'
+    sources:
+      - 'Philo of Byzantium, Belopoeica 50'

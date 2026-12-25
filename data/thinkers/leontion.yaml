@@ -1,0 +1,35 @@
+id: leontion
+name: 'Leontion'
+kind: philosopher
+tier: 4
+floruit: { year: -300, circa: true }
+eras: [hellenistic]
+schools: [epicurean]
+fields: [ethics]
+wikidata: Q2414934
+summary: >-
+  Companion of Metrodorus and member of the Garden, called a courtesan by hostile writers. Leontion wrote a book against Theophrastus, in good Attic, as even Cicero allows.
+key_ideas:
+  - title: 'A woman in the Garden'
+    text: 'The school of Epicurus took in women and slaves as friends and thinkers.'
+works:
+  - { title: 'Against Theophrastus (lost)' }
+relations:
+  - type: studied_under
+    target: epicurus
+    confidence: documented
+    note: 'One of the women of the Garden, to whom he wrote.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.5–7'
+  - type: collaborated
+    target: metrodorus-the-epicurean
+    confidence: documented
+    note: 'His companion.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers X.6 and X.23'
+  - type: critiqued
+    target: theophrastus
+    confidence: documented
+    note: 'Wrote a book against him, in pure Attic.'
+    sources:
+      - 'Cicero, On the Nature of the Gods I.93'

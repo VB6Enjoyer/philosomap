@@ -1,0 +1,31 @@
+id: phaedo
+name: 'Phaedo of Elis'
+kind: philosopher
+tier: 3
+floruit: { year: -395, circa: true }
+origin: { place: 'Elis', modern_country: 'Greece', coordinates: { lat: 37.89, lon: 21.37 } }
+eras: [classical-greek]
+schools: [socratic]
+fields: [ethics]
+wikidata: Q380190
+summary: >-
+  Noble of Elis, captured in war and forced into a brothel in Athens, whom the friends of Socrates bought free. Phaedo was with him on the last day, and Plato's dialogue on the soul carries his name. He later founded a school at home.
+key_ideas:
+  - title: 'Philosophy can heal'
+    text: 'In his dialogue Zopyrus even a bad nature is cured by training.'
+works:
+  - { title: 'Zopyrus (fragments)' }
+  - { title: 'Simon (lost)' }
+relations:
+  - type: studied_under
+    target: socrates
+    confidence: documented
+    note: 'Freed at his urging, and with him on the last day.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.105'
+  - type: influenced_by
+    target: simon-the-shoemaker
+    confidence: scholarly
+    note: 'Named a dialogue after him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.105'

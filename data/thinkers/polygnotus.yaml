@@ -1,0 +1,28 @@
+id: polygnotus
+name: 'Polygnotus'
+kind: artist
+tier: 4
+floruit: { year: -460, circa: true }
+origin: { place: 'Thasos', modern_country: 'Greece', coordinates: { lat: 40.78, lon: 24.72 } }
+eras: [classical-greek]
+fields: [visual-arts]
+wikidata: Q182855
+summary: >-
+  Painter of large walls at Athens and Delphi, the first to show feeling and character in the face. Aristotle told the young to look at Polygnotus, who painted people better than they are.
+key_ideas:
+  - title: 'Character'
+    text: 'Painting can show what kind of person someone is.'
+works:
+  - { title: 'Capture of Troy, Delphi (lost)' }
+image:
+  file: polygnotus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Polygnotos_fr%C3%A5n_Thasus,_verksam_omkr._450_f_Kr,_m%C3%A5lare_-_Nationalmuseum_-_31856.tif
+  license: public-domain
+  credit: Unknown author; Nationalmuseum
+relations:
+  - type: collaborated
+    target: cimon
+    confidence: documented
+    note: 'Painted for his circle and is said to have given a Trojan woman the face of his sister Elpinice.'
+    sources:
+      - 'Plutarch, Life of Cimon 4'

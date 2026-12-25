@@ -1,0 +1,40 @@
+id: laelius
+name: 'Gaius Laelius'
+kind: statesman
+tier: 4
+born: { year: -190, circa: true }
+died: { year: -129, circa: true }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [hellenistic]
+fields: [politics, ethics, rhetoric]
+wikidata: Q1283514
+summary: >-
+  Friend of Scipio Aemilianus, called the Wise, some say because he dropped a land reform when the rich objected. Cicero's dialogue on friendship has Laelius for its speaker.
+key_ideas:
+  - title: 'Friendship'
+    text: 'It rests on agreement in all things human and divine, with good will and affection.'
+relations:
+  - type: collaborated
+    target: terence
+    confidence: traditional
+    note: 'Said to have helped him with his plays.'
+    sources:
+      - 'Cicero, Letters to Atticus VII.3; Suetonius, Life of Terence'
+  - type: studied_under
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Heard him, and later Panaetius.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil II.24'
+  - type: influenced_by
+    target: panaetius
+    confidence: documented
+    note: 'Heard him, after Diogenes.'
+    sources:
+      - 'Cicero, On the Ends of Good and Evil II.24'
+  - type: critiqued
+    target: blossius
+    confidence: documented
+    note: 'Asked him, in the inquiry, whether he would have burned the Capitol for Tiberius.'
+    sources:
+      - 'Cicero, On Friendship 37'

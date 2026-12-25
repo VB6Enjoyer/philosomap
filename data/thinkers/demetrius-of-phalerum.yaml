@@ -1,0 +1,48 @@
+id: demetrius-of-phalerum
+name: 'Demetrius of Phalerum'
+kind: statesman
+tier: 3
+born: { year: -350, circa: true }
+died: { year: -280, circa: true }
+origin: { place: 'Phalerum', modern_country: 'Greece', coordinates: { lat: 37.94, lon: 23.7 } }
+eras: [classical-greek, hellenistic]
+schools: [peripatetic]
+fields: [politics, rhetoric, literature]
+wikidata: Q313286
+summary: >-
+  Pupil of the Lyceum who governed Athens for ten years on behalf of Macedon, with laws against luxury. Driven out, Demetrius went to Egypt, where he advised the first Ptolemy and is linked with the founding of the library.
+key_ideas:
+  - title: 'The philosopher in office'
+    text: 'Cicero saw in him almost the only man who excelled in both study and government.'
+works:
+  - { title: 'Fables of Aesop (lost collection)' }
+image:
+  file: demetrius-of-phalerum.jpg
+  source: https://commons.wikimedia.org/wiki/File:Bust_of_Demetrius_Phalereus_at_Kunsthistorisches_Museum.jpg
+  license: cc-by-sa-4.0
+  credit: Yair Haklai
+relations:
+  - type: influenced_by
+    target: aesop
+    confidence: documented
+    note: 'Made the first known collection of his fables.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.80'
+  - type: studied_under
+    target: theophrastus
+    confidence: documented
+    note: 'His pupil at the Lyceum.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.75'
+  - type: collaborated
+    target: theophrastus
+    confidence: documented
+    note: 'Helped him to own a garden, though he was a foreigner.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.39'
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Wrote a defence of him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.57'

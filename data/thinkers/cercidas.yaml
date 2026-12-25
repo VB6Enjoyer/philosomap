@@ -1,0 +1,30 @@
+id: cercidas
+name: 'Cercidas of Megalopolis'
+kind: writer
+tier: 4
+floruit: { year: -225, circa: true }
+origin: { place: 'Megalopolis', modern_country: 'Greece', coordinates: { lat: 37.4, lon: 22.14 } }
+eras: [hellenistic]
+schools: [cynic]
+fields: [literature, politics, ethics]
+wikidata: Q1279413
+summary: >-
+  Poet, general and lawgiver of Megalopolis with Cynic leanings. In a poem found on papyrus Cercidas asks the rich of his city to share and to care for the sick before the revolution comes.
+key_ideas:
+  - title: 'Why do the pigs have the gold?'
+    text: 'The gods ask to be blamed when misers grow fat and decent people have nothing.'
+works:
+  - { title: 'Meliambs (fragments)' }
+relations:
+  - type: influenced_by
+    target: diogenes-of-sinope
+    confidence: documented
+    note: 'Praises him as a true son of Zeus and a heavenly dog.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VI.76–77'
+  - type: collaborated
+    target: aratus-of-sicyon
+    confidence: documented
+    note: 'Sent by him as an envoy to the king of Macedon.'
+    sources:
+      - 'Polybius, Histories II.48–50'

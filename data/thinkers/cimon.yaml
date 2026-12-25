@@ -1,0 +1,34 @@
+id: cimon
+name: 'Cimon'
+kind: statesman
+tier: 3
+born: { year: -510, circa: true }
+died: { year: -450 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.72 } }
+eras: [classical-greek]
+fields: [politics]
+wikidata: Q218102
+summary: >-
+  Athenian general, son of Miltiades, who drove the Persians from the Aegean and opened his orchards to the poor. Cimon stood for friendship with Sparta, was exiled for it, and died besieging Cyprus.
+key_ideas:
+  - title: 'Two horses in one yoke'
+    text: 'Athens and Sparta should pull together for Greece.'
+relations:
+  - type: critiqued
+    target: ephialtes
+    confidence: documented
+    note: 'Opposed his reforms and tried to give the Areopagus its powers back.'
+    sources:
+      - 'Plutarch, Life of Cimon 15'
+  - type: influenced_by
+    target: miltiades
+    confidence: documented
+    note: 'His father, whose fine he had to pay.'
+    sources:
+      - 'Plutarch, Life of Cimon 4'
+  - type: debated
+    target: themistocles
+    confidence: documented
+    note: 'His rival, raised by the nobles against him.'
+    sources:
+      - 'Plutarch, Life of Cimon 5'

@@ -1,0 +1,43 @@
+id: hypereides
+name: 'Hypereides'
+kind: statesman
+tier: 4
+born: { year: -390, circa: true }
+died: { year: -322 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.72 } }
+eras: [classical-greek]
+fields: [rhetoric, politics]
+wikidata: Q314447
+summary: >-
+  Witty Athenian orator and enemy of Macedon, who prosecuted his ally Demosthenes for taking a bribe. Hypereides was killed on the orders of Antipater after the Lamian War.
+key_ideas:
+  - title: 'For the fallen'
+    text: 'They gave their lives that others might live free.'
+works:
+  - { title: 'Funeral Oration' }
+  - { title: 'Against Demosthenes (fragments)' }
+image:
+  file: hypereides.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arte_romana,_iperide,_II_sec._ca..JPG
+  license: cc-by-sa-3.0
+  credit: Sailko
+relations:
+  - type: critiqued
+    target: demosthenes
+    confidence: documented
+    note: 'Prosecuted his old ally for taking money from Harpalus.'
+    sources:
+      - 'Hypereides, Against Demosthenes'
+  - type: studied_under
+    target: isocrates
+    confidence: traditional
+    note: 'Listed among his pupils.'
+    sources:
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 848d'
+  - type: studied_under
+    target: plato
+    confidence: traditional
+    note: 'Chamaeleon adds him to the list of his hearers.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers III.46'
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 848d'

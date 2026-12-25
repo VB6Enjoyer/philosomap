@@ -1,0 +1,37 @@
+id: nigidius-figulus
+name: 'Nigidius Figulus'
+kind: philosopher
+tier: 4
+born: { year: -98, circa: true }
+died: { year: -45 }
+eras: [hellenistic]
+schools: [pythagorean]
+fields: [natural-philosophy, philosophy-of-language, philosophy-of-religion]
+wikidata: Q175042
+summary: >-
+  Senator and the most learned Roman after Varro, who, Cicero says, brought the teaching of the Pythagoreans back to life. Nigidius wrote on grammar, gods, animals and stars, and died in the exile that Caesar had imposed.
+key_ideas:
+  - title: 'Names by nature'
+    text: 'We point with the lips towards ourselves when we say we, and towards others when we say you.'
+works:
+  - { title: 'Grammatical Notes (fragments)' }
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Brought his teaching back to life, says Cicero.'
+    sources:
+      - 'Cicero, Timaeus 1'
+  - type: collaborated
+    target: cicero
+    confidence: documented
+    note: 'Helped him against Catiline and talked philosophy with him on his travels.'
+    sources:
+      - 'Cicero, Timaeus 1; Letters to Friends IV.13'
+      - 'Plutarch, Life of Cicero 20'
+  - type: debated
+    target: julius-caesar
+    confidence: documented
+    note: 'Took the side of Pompey against him and died in exile.'
+    sources:
+      - 'Cicero, Letters to Friends IV.13; Jerome, Chronicle'

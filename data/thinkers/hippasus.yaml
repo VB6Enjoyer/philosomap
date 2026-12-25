@@ -1,0 +1,28 @@
+id: hippasus
+name: 'Hippasus'
+kind: philosopher
+tier: 4
+floruit: { year: -500, circa: true }
+origin: { place: 'Metapontum', modern_country: 'Italy', coordinates: { lat: 40.42, lon: 16.82 } }
+eras: [presocratic]
+schools: [pythagorean]
+fields: [mathematics, metaphysics]
+wikidata: Q298860
+summary: >-
+  Early Pythagorean who took fire as the first principle and experimented with musical ratios. Late stories say that Hippasus was drowned at sea for giving away a secret of geometry, often taken to be the existence of irrational lengths; no early source says so.
+key_ideas:
+  - title: 'Fire'
+    text: 'Everything comes from fire and returns to it.'
+image:
+  file: hippasus.png
+  source: https://commons.wikimedia.org/wiki/File:Hippasus_Metapontinus_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Named among the early Pythagoreans, with a doctrine of his own.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.84'
+      - 'Iamblichus, On the Pythagorean Life 88'

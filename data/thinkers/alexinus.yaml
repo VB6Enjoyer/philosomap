@@ -1,0 +1,30 @@
+id: alexinus
+name: 'Alexinus'
+kind: philosopher
+tier: 4
+born: { year: -339, circa: true }
+died: { year: -265, circa: true }
+origin: { place: 'Elis', modern_country: 'Greece', coordinates: { lat: 37.89, lon: 21.37 } }
+eras: [hellenistic]
+schools: [megarian]
+fields: [logic]
+wikidata: Q2617709
+summary: >-
+  Megarian so fond of quarrel that people changed his name to Elenxinus, the refuter. Alexinus turned the arguments of Zeno the Stoic upside down, and died from stepping on a reed while swimming in the Alpheus.
+key_ideas:
+  - title: 'The mirror argument'
+    text: 'If the world is wise because wise is better than not wise, then it is also a poet and a grammarian.'
+relations:
+  - type: influenced_by
+    target: eubulides
+    confidence: documented
+    note: 'Of his school.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.109'
+  - type: critiqued
+    target: zeno-of-citium
+    confidence: documented
+    note: 'Turned his proofs that the world is wise back on him.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.109–110'
+      - 'Sextus Empiricus, Against the Physicists I.104–110'

@@ -1,0 +1,42 @@
+id: lysias
+name: 'Lysias'
+kind: writer
+tier: 3
+born: { year: -445, circa: true }
+died: { year: -380, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [rhetoric, law]
+wikidata: Q310164
+summary: >-
+  Speech writer in Athens, a resident foreigner of Syracusan family, whose brother was killed by the Thirty. Lysias wrote for clients of all sorts in plain Attic that fits the character of each speaker.
+key_ideas:
+  - title: 'Plain style'
+    text: 'A speech persuades best when it does not sound like one.'
+works:
+  - { title: 'Against Eratosthenes' }
+  - { title: 'On the Murder of Eratosthenes' }
+image:
+  file: lysias.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lisia,_replica_del_I_sec_da_orig._greco_del_IV_sec._ac.,_6130.JPG
+  license: cc-by-3.0
+  credit: Sailko
+relations:
+  - type: critiqued
+    target: theramenes
+    confidence: documented
+    note: 'Paints him as a traitor who brought down democracy twice.'
+    sources:
+      - 'Lysias, Against Eratosthenes 62–78'
+  - type: collaborated
+    target: thrasybulus
+    confidence: documented
+    note: 'Gave him money, shields and men, and nearly had citizenship from him in return.'
+    sources:
+      - 'Pseudo-Plutarch, Lives of the Ten Orators 835f–836a'
+  - type: collaborated
+    target: socrates
+    confidence: traditional
+    note: 'Wrote a defence for him, which Socrates found fine and unsuitable.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.40–41'

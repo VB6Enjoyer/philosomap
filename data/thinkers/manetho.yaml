@@ -1,0 +1,29 @@
+id: manetho
+name: 'Manetho'
+kind: writer
+tier: 3
+floruit: { year: -280, circa: true }
+origin: { place: 'Sebennytos', modern_country: 'Egypt', coordinates: { lat: 30.97, lon: 31.24 } }
+eras: [hellenistic]
+fields: [history, philosophy-of-religion]
+wikidata: Q174380
+summary: >-
+  Egyptian priest who wrote the history of his country in Greek for the first Ptolemies. His division of the kings into thirty dynasties is still the frame of Egyptology. A passage on lepers and Moses was later used against the Jews.
+key_ideas:
+  - title: 'Dynasties'
+    text: 'Three thousand years of kings are ordered by families.'
+works:
+  - { title: 'Aegyptiaca (fragments)' }
+relations:
+  - type: critiqued
+    target: herodotus
+    confidence: documented
+    note: 'Corrects him on Egypt.'
+    sources:
+      - 'Josephus, Against Apion I.73'
+  - type: collaborated
+    target: ptolemy-ii
+    confidence: traditional
+    note: 'Wrote for him, by the ancient account.'
+    sources:
+      - 'George Syncellus, Chronography'

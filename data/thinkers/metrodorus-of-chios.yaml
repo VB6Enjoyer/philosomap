@@ -1,0 +1,26 @@
+id: metrodorus-of-chios
+name: 'Metrodorus of Chios'
+kind: philosopher
+tier: 4
+floruit: { year: -380, circa: true }
+origin: { place: 'Chios', modern_country: 'Greece', coordinates: { lat: 38.4, lon: 26.02 } }
+eras: [classical-greek]
+schools: [atomist]
+fields: [epistemology, natural-philosophy]
+wikidata: Q535769
+summary: >-
+  Atomist in the line of Democritus who opened his book by saying that none of us knows anything, not even whether we know or do not know. Ancient writers saw Metrodorus as a bridge from the atomists to the Sceptics.
+key_ideas:
+  - title: 'Not even that'
+    text: 'We do not know even whether we know nothing.'
+  - title: 'Many worlds'
+    text: 'One world in the boundless void would be as odd as one ear of corn in a wide field.'
+works:
+  - { title: 'On Nature (fragments)' }
+relations:
+  - type: studied_under
+    target: democritus
+    confidence: traditional
+    note: 'Some said that Democritus himself had taught him, others that it was Nessas.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.58'

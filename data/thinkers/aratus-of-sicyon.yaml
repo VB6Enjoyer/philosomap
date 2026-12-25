@@ -1,0 +1,36 @@
+id: aratus-of-sicyon
+name: 'Aratus of Sicyon'
+kind: statesman
+tier: 3
+born: { year: -271 }
+died: { year: -213 }
+origin: { place: 'Sicyon', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 22.71 } }
+eras: [hellenistic]
+fields: [politics, history]
+wikidata: Q317331
+summary: >-
+  Statesman who at twenty freed his city from a tyrant and built the Achaean League into a power, only to call the Macedonians back into Greece for fear of Cleomenes and land reform. His memoirs defend it all.
+key_ideas:
+  - title: 'Cities in a league'
+    text: 'Weak towns are saved by being bound together, as parts of one body.'
+works:
+  - { title: 'Memoirs (lost)' }
+image:
+  file: aratus-of-sicyon.png
+  source: https://commons.wikimedia.org/wiki/File:Aratus_of_Sicyon.png
+  license: public-domain
+  credit: Published by Guillaume Rouille (1518?-1589)
+relations:
+  - type: debated
+    target: cleomenes-iii
+    confidence: documented
+    note: 'Called in the Macedonians sooner than give way to him.'
+    sources:
+      - 'Plutarch, Life of Aratus 38'
+      - 'Plutarch, Life of Cleomenes 16'
+  - type: debated
+    target: agis-iv
+    confidence: documented
+    note: 'Turned down his wish for battle when they were allies.'
+    sources:
+      - 'Plutarch, Life of Agis 13–15'

@@ -1,0 +1,48 @@
+id: sphaerus
+name: 'Sphaerus'
+kind: philosopher
+tier: 3
+born: { year: -285, circa: true }
+died: { year: -210, circa: true }
+origin: { place: 'Borysthenes', modern_country: 'Ukraine', coordinates: { lat: 46.69, lon: 31.9 } }
+eras: [hellenistic]
+schools: [stoic]
+fields: [ethics, politics, logic]
+wikidata: Q2311453
+summary: >-
+  Stoic adviser of the reforming king Cleomenes of Sparta, whom Sphaerus helped to bring back the old education and the common meals. At another court King Ptolemy fooled him with wax pomegranates: he had assented, he said, only to its being reasonable that they were pomegranates.
+key_ideas:
+  - title: 'Reasonable, not certain'
+    text: 'To grasp a thing is more than to judge it likely.'
+works:
+  - { title: 'On the Spartan Constitution (lost)' }
+image:
+  file: sphaerus.png
+  source: https://commons.wikimedia.org/wiki/File:Spherus_Bosphoranus_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png
+  license: public-domain
+  credit: Girolamo Olgiati
+relations:
+  - type: studied_under
+    target: cleanthes
+    confidence: documented
+    note: 'Heard him after Zeno.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.37 and VII.177'
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: documented
+    note: 'Heard him before Cleanthes.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.177'
+  - type: influenced_by
+    target: lycurgus
+    confidence: documented
+    note: 'Wrote on him and Socrates, and on the Spartan state.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.178'
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Wrote on him and Lycurgus.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.178'

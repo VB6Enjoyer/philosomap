@@ -1,0 +1,61 @@
+id: hipparchus
+name: 'Hipparchus'
+kind: scientist
+tier: 2
+born: { year: -190, circa: true }
+died: { year: -120, circa: true }
+origin: { place: 'Nicaea', modern_country: 'Turkey', coordinates: { lat: 40.43, lon: 29.72 } }
+eras: [hellenistic]
+fields: [natural-philosophy, mathematics]
+wikidata: Q159905
+summary: >-
+  The greatest observer among the ancient astronomers. Hipparchus found that the equinoxes slowly shift, drew up a catalogue of stars, made the first table of chords, and set models of the sun and moon against Babylonian records.
+key_ideas:
+  - title: 'Precession'
+    text: 'Compared with older sightings, the stars have moved along the zodiac by at least a degree a century.'
+  - title: 'Measure first'
+    text: 'A model that does not fit the observations is to be given up.'
+works:
+  - { title: 'Commentary on Aratus and Eudoxus' }
+image:
+  file: hipparchus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Head_of_Hipparchus_(cropped).jpg
+  license: public-domain
+  credit: William Henry Smyth
+relations:
+  - type: influenced_by
+    target: timocharis
+    confidence: documented
+    note: 'Compared his sightings of the star Spica with his own and found that it had moved.'
+    sources:
+      - 'Ptolemy, Almagest VII.1–3'
+  - type: critiqued
+    target: eudoxus
+    confidence: documented
+    note: 'Wrote on the mistakes in his Phaenomena.'
+    sources:
+      - 'Hipparchus, Commentary on the Phaenomena of Aratus and Eudoxus I'
+  - type: critiqued
+    target: aratus
+    confidence: documented
+    note: 'Wrote on the mistakes in his poem, as he had copied them from Eudoxus.'
+    sources:
+      - 'Hipparchus, Commentary on the Phaenomena of Aratus and Eudoxus I'
+  - type: critiqued
+    target: eratosthenes
+    confidence: documented
+    note: 'Wrote against his geography for its want of measurements.'
+    sources:
+      - 'Strabo, Geography I.2.2; II.1'
+  - type: influenced_by
+    target: apollonius-of-perga
+    confidence: scholarly
+    note: 'Worked with the epicycles and off-centre circles that he had studied.'
+    sources:
+      - 'Ptolemy, Almagest XII.1'
+  - type: influenced_by
+    target: callippus
+    confidence: documented
+    note: 'Refined his cycle and the length of the year.'
+    sources:
+      - 'Ptolemy, Almagest III.1'

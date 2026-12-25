@@ -1,0 +1,37 @@
+id: apollodorus-of-athens
+name: 'Apollodorus of Athens'
+kind: writer
+tier: 4
+born: { year: -180, circa: true }
+died: { year: -120, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [hellenistic]
+fields: [history, philosophy-of-religion, literature]
+wikidata: Q205704
+summary: >-
+  Scholar who wrote a history in verse from the fall of Troy with dates for kings, battles, poets and philosophers. The dates given for early thinkers are mostly his, reached by setting their prime at forty. The Library of myths under his name is later.
+key_ideas:
+  - title: 'The prime at forty'
+    text: "When a birth year is unknown, count back forty years from the thinker's chief work or a great event."
+works:
+  - { title: 'Chronicles (fragments)' }
+  - { title: 'On the Gods (fragments)' }
+relations:
+  - type: studied_under
+    target: aristarchus-of-samothrace
+    confidence: documented
+    note: 'Worked with him in Alexandria.'
+    sources:
+      - 'Suda, "Apollodorus"'
+  - type: studied_under
+    target: diogenes-of-babylon
+    confidence: scholarly
+    note: 'Was a Stoic pupil of his first.'
+    sources:
+      - 'Index of the Stoics (Herculaneum papyrus 1018), cols. 51–52'
+  - type: influenced_by
+    target: eratosthenes
+    confidence: documented
+    note: 'Built his chronicle on his dates.'
+    sources:
+      - 'Felix Jacoby, Apollodors Chronik (1902)'

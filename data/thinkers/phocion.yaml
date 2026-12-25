@@ -1,0 +1,40 @@
+id: phocion
+name: 'Phocion'
+kind: statesman
+tier: 3
+born: { year: -402 }
+died: { year: -318 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.97, lon: 23.72 } }
+eras: [classical-greek, hellenistic]
+fields: [politics, ethics]
+wikidata: Q175942
+summary: >-
+  Athenian general elected forty-five times without asking for it, who told the people what they did not want to hear and advised peace with Macedon. They condemned Phocion to death in a riot of an assembly, and later put up his statue.
+key_ideas:
+  - title: 'Unpopular truth'
+    text: 'When the crowd applauded him he asked his friends whether he had said something bad.'
+relations:
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: 'As a boy heard Plato, and later Xenocrates.'
+    sources:
+      - 'Plutarch, Life of Phocion 4'
+  - type: collaborated
+    target: xenocrates
+    confidence: documented
+    note: 'Heard him at the Academy and went with him to plead with Antipater for Athens.'
+    sources:
+      - 'Plutarch, Life of Phocion 4 and 27'
+  - type: debated
+    target: demosthenes
+    confidence: documented
+    note: 'Demosthenes called him the chopper of his speeches.'
+    sources:
+      - 'Plutarch, Life of Phocion 5'
+  - type: collaborated
+    target: demades
+    confidence: documented
+    note: 'Worked with him for peace with Macedon, though the one was poor and the other proud of his gains.'
+    sources:
+      - 'Plutarch, Life of Phocion 20, 26 and 30'

@@ -1,0 +1,60 @@
+id: ptolemy-i
+name: 'Ptolemy I Soter'
+kind: statesman
+tier: 3
+born: { year: -367, circa: true }
+died: { year: -282 }
+origin: { place: 'Macedon', modern_country: 'Greece', coordinates: { lat: 40.76, lon: 22.52 } }
+eras: [hellenistic]
+fields: [politics, history]
+wikidata: Q168261
+summary: >-
+  General of Alexander who took Egypt as his share, stole the conqueror's body and founded the last line of pharaohs. Ptolemy wrote a sober history of the campaigns and drew thinkers to Alexandria, where he or his son founded the Museum and the library.
+key_ideas:
+  - title: 'Knowledge at court'
+    text: 'A king may gain more fame by feeding scholars than by winning wars.'
+works:
+  - { title: 'History of Alexander (lost)' }
+image:
+  file: ptolemy-i.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ptolemy_I_Soter_Louvre_Ma849_A.jpg
+  license: public-domain
+  credit: Marie-Lan Nguyen
+relations:
+  - type: collaborated
+    target: alexander-the-great
+    confidence: documented
+    note: 'Boyhood friend, general and historian.'
+    sources:
+      - 'Arrian, Anabasis of Alexander I, preface; III.6'
+  - type: collaborated
+    target: demetrius-of-phalerum
+    confidence: documented
+    note: 'Took him in and heard his advice, first of all to read books on kingship.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.78'
+      - 'Plutarch, Sayings of Kings and Commanders 189d'
+  - type: collaborated
+    target: stilpo
+    confidence: documented
+    note: 'Made much of him at Megara and wanted to take him to Egypt.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.115'
+  - type: collaborated
+    target: euclid
+    confidence: traditional
+    note: 'Asked for a shorter way than the Elements; there is no royal road to geometry.'
+    sources:
+      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
+  - type: collaborated
+    target: theophrastus
+    confidence: documented
+    note: 'Sent an embassy to win him for his court.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.37'
+  - type: collaborated
+    target: diodorus-cronus
+    confidence: documented
+    note: 'Laughed at him when he could not answer Stilpo.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.111'

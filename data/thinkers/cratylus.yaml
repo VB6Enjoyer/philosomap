@@ -1,0 +1,23 @@
+id: cratylus
+name: 'Cratylus'
+kind: philosopher
+tier: 3
+floruit: { year: -410, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [philosophy-of-language, metaphysics]
+wikidata: Q125247
+summary: >-
+  Follower of Heraclitus who pushed his doctrine of change to its end: one cannot step into the same river even once. Aristotle says that Cratylus finally gave up speaking and only moved a finger. A dialogue of Plato on the origin of names is called after him.
+key_ideas:
+  - title: 'Not even once'
+    text: 'If all things flow, nothing stays long enough to be named.'
+  - title: 'Right names'
+    text: 'Each thing has a name that belongs to it by nature, not by agreement.'
+relations:
+  - type: influenced_by
+    target: heraclitus
+    confidence: documented
+    note: 'Went beyond him: one cannot step even once into the same river.'
+    sources:
+      - 'Aristotle, Metaphysics IV.5, 1010a'

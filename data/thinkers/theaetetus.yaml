@@ -1,0 +1,28 @@
+id: theaetetus
+name: 'Theaetetus'
+kind: mathematician
+tier: 3
+born: { year: -417, circa: true }
+died: { year: -369 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [mathematics, epistemology]
+wikidata: Q920912
+summary: >-
+  Athenian mathematician who made a general theory of irrational lines and studied the five regular solids. Plato, who had known Theaetetus, gave his name to the dialogue on what knowledge is, after he died of wounds and sickness from a battle.
+key_ideas:
+  - title: 'Kinds of the irrational'
+    text: 'Lines that share no measure with a given line can be sorted into classes.'
+relations:
+  - type: studied_under
+    target: theodorus-of-cyrene
+    confidence: documented
+    note: 'His star pupil, praised for a quick and gentle mind.'
+    sources:
+      - 'Plato, Theaetetus 143d–147d'
+  - type: debated
+    target: socrates
+    confidence: traditional
+    note: 'Tries three times to say what knowledge is.'
+    sources:
+      - 'Plato, Theaetetus'

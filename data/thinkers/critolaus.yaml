@@ -1,0 +1,51 @@
+id: critolaus
+name: 'Critolaus'
+kind: philosopher
+tier: 3
+born: { year: -200, circa: true }
+died: { year: -118, circa: true }
+origin: { place: 'Phaselis', modern_country: 'Turkey', coordinates: { lat: 36.52, lon: 30.55 } }
+eras: [hellenistic]
+schools: [peripatetic]
+fields: [ethics, natural-philosophy, rhetoric]
+wikidata: Q1073837
+summary: >-
+  Head of the Lyceum who revived its science and went to Rome in 155 BCE with Carneades and Diogenes of Babylon. Critolaus argued that the world has no beginning or end.
+key_ideas:
+  - title: 'The balance'
+    text: 'Put virtue in one scale and all goods of the body and of fortune in the other: virtue outweighs land and sea.'
+  - title: 'Always human beings'
+    text: 'Like comes from like, so there was never a first man, nor a first world.'
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Defended him on the eternity of the world and the fifth element.'
+    sources:
+      - 'Philo of Alexandria (attributed), On the Eternity of the World 55–75'
+  - type: collaborated
+    target: carneades
+    confidence: documented
+    note: 'Went with him to Rome to plead for Athens in 155 BCE.'
+    sources:
+      - 'Aulus Gellius, Attic Nights VI.14'
+      - 'Cicero, On the Orator II.155'
+  - type: collaborated
+    target: diogenes-of-babylon
+    confidence: documented
+    note: 'Went with him to Rome to plead for Athens in 155 BCE.'
+    sources:
+      - 'Aulus Gellius, Attic Nights VI.14'
+      - 'Cicero, On the Orator II.155'
+  - type: critiqued
+    target: demosthenes
+    confidence: documented
+    note: 'Told how he took a bribe and then feigned a sore throat.'
+    sources:
+      - 'Aulus Gellius, Attic Nights XI.9'
+  - type: studied_under
+    target: aristo-of-ceos
+    confidence: contested
+    note: 'Named after him in the line of the school, though the link is unsure.'
+    sources:
+      - 'Plutarch, On Exile 605b'

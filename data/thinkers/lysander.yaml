@@ -1,0 +1,38 @@
+id: lysander
+name: 'Lysander'
+kind: statesman
+tier: 3
+died: { year: -395 }
+origin: { place: 'Sparta', modern_country: 'Greece', coordinates: { lat: 37.08, lon: 22.43 } }
+eras: [classical-greek]
+fields: [politics]
+wikidata: Q143559
+summary: >-
+  Spartan admiral who destroyed the Athenian fleet at Aegospotami, starved Athens into surrender and set up juntas of ten in its former cities. Lysander was the first living Greek to receive altars as a god.
+key_ideas:
+  - title: 'Lion and fox'
+    text: 'Where the skin of the lion does not reach, it must be patched with that of the fox.'
+image:
+  file: lysander.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lysander-Sparta.jpg
+  license: public-domain
+  credit: Published by Guillaume Rouille(1518?-1589)
+relations:
+  - type: collaborated
+    target: critias
+    confidence: scholarly
+    note: 'Backed the Thirty whom he led.'
+    sources:
+      - 'Xenophon, Hellenica II.4.28; III.4.2'
+  - type: collaborated
+    target: agesilaus-ii
+    confidence: documented
+    note: 'Made him king, and then was pushed aside by him.'
+    sources:
+      - 'Plutarch, Life of Lysander 22–24'
+  - type: debated
+    target: alcibiades
+    confidence: documented
+    note: 'Beat his lieutenant at Notium and later had him killed.'
+    sources:
+      - 'Plutarch, Life of Alcibiades 35 and 38–39'

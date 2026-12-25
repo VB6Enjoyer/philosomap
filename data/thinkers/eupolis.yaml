@@ -1,0 +1,42 @@
+id: eupolis
+name: 'Eupolis'
+kind: writer
+tier: 4
+born: { year: -446, circa: true }
+died: { year: -411, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [literature, politics]
+wikidata: Q459517
+summary: >-
+  Third of the great poets of Old Comedy with Cratinus and Aristophanes. Eupolis mocked Alcibiades, the sophists who sponged on rich Callias, and Socrates.
+key_ideas:
+  - title: 'The great dead'
+    text: 'In the Demes the statesmen of the past come up from the underworld to judge Athens.'
+works:
+  - { title: 'The Demes (fragments)' }
+  - { title: 'The Flatterers (fragments)' }
+image:
+  file: eupolis.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eupolis.jpg
+  license: cc-by-sa-4.0
+  credit: Museo Nazionale di Atene
+relations:
+  - type: critiqued
+    target: protagoras
+    confidence: documented
+    note: 'Mocked him in the Flatterers.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.50'
+  - type: critiqued
+    target: alcibiades
+    confidence: documented
+    note: 'Attacked him and his circle in the Dippers.'
+    sources:
+      - 'Ancient testimonies to Eupolis, Baptae (Kassel–Austin)'
+  - type: critiqued
+    target: socrates
+    confidence: documented
+    note: 'I hate Socrates too, says one of his characters, the chattering beggar.'
+    sources:
+      - 'Eupolis, fragment 386 (Kassel–Austin)'

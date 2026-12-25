@@ -1,0 +1,47 @@
+id: cornelius-nepos
+name: 'Cornelius Nepos'
+kind: writer
+tier: 4
+born: { year: -110, circa: true }
+died: { year: -25, circa: true }
+origin: { place: 'Cisalpine Gaul', modern_country: 'Italy', coordinates: { lat: 45.19, lon: 9.16 } }
+eras: [hellenistic]
+fields: [history]
+wikidata: Q109594
+summary: >-
+  Friend of Cicero, Atticus and Catullus, whose short lives of foreign generals are the oldest biographies in Latin that survive.
+key_ideas:
+  - title: 'Other peoples, other customs'
+    text: "What is shameful in Rome may be honourable in Greece, so judge by each people's ways."
+works:
+  - { title: 'On Eminent Men (in part)' }
+image:
+  file: cornelius-nepos.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cornelio_Nepote.jpg
+  license: public-domain
+  credit: Gutht Soul
+relations:
+  - type: collaborated
+    target: catullus
+    confidence: documented
+    note: 'Had his little book dedicated to him.'
+    sources:
+      - 'Catullus, Poem 1'
+  - type: collaborated
+    target: titus-pomponius-atticus
+    confidence: documented
+    note: 'Friend who wrote his life.'
+    sources:
+      - 'Cornelius Nepos, Atticus'
+  - type: influenced_by
+    target: cato-the-elder
+    confidence: documented
+    note: 'Wrote his life at the wish of Atticus.'
+    sources:
+      - 'Cornelius Nepos, Cato'
+  - type: collaborated
+    target: cicero
+    confidence: documented
+    note: 'Exchanged letters with him.'
+    sources:
+      - 'Suetonius, Life of Caesar 55; Macrobius, Saturnalia II.1.14'

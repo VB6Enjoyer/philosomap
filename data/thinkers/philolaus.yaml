@@ -1,0 +1,27 @@
+id: philolaus
+name: 'Philolaus'
+kind: philosopher
+tier: 3
+born: { year: -470, circa: true }
+died: { year: -385, circa: true }
+origin: { place: 'Croton', modern_country: 'Italy', coordinates: { lat: 39.08, lon: 17.13 } }
+eras: [presocratic, classical-greek]
+schools: [pythagorean]
+fields: [metaphysics, mathematics, natural-philosophy]
+wikidata: Q212338
+summary: >-
+  The first Pythagorean known to have written a book. Philolaus explained the world as a fitting together of unlimited and limiting things, and moved the earth from the centre, making it circle a central fire with the sun, the planets and a counter-earth.
+key_ideas:
+  - title: 'Limiters and unlimiteds'
+    text: 'Nature is joined together from things without limit and things that limit, by harmony.'
+  - title: 'The moving earth'
+    text: 'The earth is one of the heavenly bodies and circles a hidden fire at the centre.'
+works:
+  - { title: 'On Nature (fragments)' }
+relations:
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'The first to set down a Pythagorean system in a book.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VIII.84–85'

@@ -1,0 +1,25 @@
+id: andronicus-of-rhodes
+name: 'Andronicus of Rhodes'
+kind: philosopher
+tier: 3
+floruit: { year: -60, circa: true }
+origin: { place: 'Rhodes', modern_country: 'Greece', coordinates: { lat: 36.44, lon: 28.22 } }
+eras: [hellenistic]
+schools: [peripatetic]
+fields: [logic, metaphysics]
+wikidata: Q352988
+summary: >-
+  Peripatetic who put the school writings of Aristotle in order and published lists of them. The arrangement of the works, and probably the name Metaphysics for the books after the Physics, go back to his edition.
+key_ideas:
+  - title: 'An ordered Aristotle'
+    text: 'Treatises on one subject belong together, and study should start with logic.'
+works:
+  - { title: 'Edition and catalogue of Aristotle' }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Put his works in order and published lists of them.'
+    sources:
+      - 'Plutarch, Life of Sulla 26'
+      - 'Porphyry, Life of Plotinus 24'

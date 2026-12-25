@@ -1,0 +1,36 @@
+id: dion
+name: 'Dion of Syracuse'
+kind: statesman
+tier: 3
+born: { year: -408 }
+died: { year: -354 }
+origin: { place: 'Syracuse', modern_country: 'Italy', coordinates: { lat: 37.07, lon: 15.29 } }
+eras: [classical-greek]
+schools: [academy]
+fields: [politics]
+wikidata: Q457885
+summary: >-
+  Brother-in-law of the tyrant of Syracuse, won for philosophy by Plato at twenty. Dion hoped to make his nephew a philosopher king, was exiled, came back with a small army in 357 BCE, and was murdered as a tyrant himself by a man from Plato's circle.
+key_ideas:
+  - title: 'Philosophy in power'
+    text: 'A state is well when its ruler learns to govern himself.'
+relations:
+  - type: studied_under
+    target: plato
+    confidence: documented
+    note: 'Met him at twenty and took fire at once.'
+    sources:
+      - 'Plutarch, Life of Dion 4'
+      - 'Plato (attributed), Seventh Letter 327a–b'
+  - type: collaborated
+    target: speusippus
+    confidence: documented
+    note: 'Lived close to him at Athens and was urged by him to free Syracuse.'
+    sources:
+      - 'Plutarch, Life of Dion 17 and 22'
+  - type: debated
+    target: dionysius-ii
+    confidence: documented
+    note: 'Tried to make a philosopher of him, was exiled and drove him out.'
+    sources:
+      - 'Plutarch, Life of Dion 9–14 and 22–30'

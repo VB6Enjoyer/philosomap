@@ -1,0 +1,35 @@
+id: hecataeus-of-abdera
+name: 'Hecataeus of Abdera'
+kind: writer
+tier: 4
+floruit: { year: -300, circa: true }
+origin: { place: 'Abdera', modern_country: 'Greece', coordinates: { lat: 40.95, lon: 24.98 } }
+eras: [hellenistic]
+fields: [history, philosophy-of-religion]
+wikidata: Q471916
+summary: >-
+  Greek in the service of the first Ptolemy who drew Egypt as a philosopher's state, and gave the earliest Greek account of Moses and the Jews.
+key_ideas:
+  - title: 'Egypt as teacher'
+    text: 'The oldest and wisest laws are those of the Egyptians, from whom Greek sages learned.'
+works:
+  - { title: 'On the Egyptians (fragments)' }
+relations:
+  - type: studied_under
+    target: pyrrho
+    confidence: documented
+    note: 'Named among his pupils.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers IX.69'
+  - type: collaborated
+    target: ptolemy-i
+    confidence: documented
+    note: 'Travelled in Egypt and wrote in his service.'
+    sources:
+      - 'Diodorus Siculus, Library of History I.46'
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'Gives the oldest Greek account of him as founder and lawgiver.'
+    sources:
+      - 'Diodorus Siculus, Library of History XL.3'

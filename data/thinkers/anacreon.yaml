@@ -1,0 +1,29 @@
+id: anacreon
+name: 'Anacreon'
+kind: writer
+tier: 3
+born: { year: -575, circa: true }
+died: { year: -490, circa: true }
+origin: { place: 'Teos', modern_country: 'Turkey', coordinates: { lat: 38.2, lon: 26.84 } }
+eras: [presocratic]
+fields: [literature, music]
+wikidata: Q213484
+summary: >-
+  Lyric poet of wine, boys and old age, kept by the tyrants of Samos and Athens. The light verses that Europe imitated as anacreontic are by later hands.
+key_ideas:
+  - title: 'Love as a game'
+    text: 'Love throws a purple ball at the poet, who laughs at his own white hair.'
+works:
+  - { title: 'Fragments' }
+image:
+  file: anacreon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arte_romana,_testa_di_anacreonte,_130-140_dc._ca._02.JPG
+  license: cc-by-sa-3.0
+  credit: Sailko
+relations:
+  - type: collaborated
+    target: polycrates
+    confidence: documented
+    note: 'Lived at his court; Herodotus shows the two at table together.'
+    sources:
+      - 'Herodotus, Histories 3.121'

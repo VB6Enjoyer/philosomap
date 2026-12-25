@@ -1,0 +1,28 @@
+id: aristarchus-of-samothrace
+name: 'Aristarchus of Samothrace'
+kind: writer
+tier: 3
+born: { year: -216, circa: true }
+died: { year: -144, circa: true }
+origin: { place: 'Samothrace', modern_country: 'Greece', coordinates: { lat: 40.45, lon: 25.59 } }
+eras: [hellenistic]
+fields: [literature, philosophy-of-language]
+wikidata: Q312114
+summary: >-
+  The prince of ancient critics, librarian of Alexandria, whose name became a word for a severe judge of books. His text and commentary of Homer lie behind the one we read.
+key_ideas:
+  - title: 'Homer from Homer'
+    text: 'A poet is to be explained out of his own usage and not by allegory.'
+relations:
+  - type: studied_under
+    target: aristophanes-of-byzantium
+    confidence: documented
+    note: 'Followed him at the library of Alexandria.'
+    sources:
+      - 'Suda, "Aristarchus"'
+  - type: influenced_by
+    target: homer
+    confidence: documented
+    note: 'Edited and explained him out of his own usage.'
+    sources:
+      - 'Venetus A manuscript of the Iliad, scholia'

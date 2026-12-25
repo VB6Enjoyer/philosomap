@@ -1,0 +1,53 @@
+id: dionysius-the-renegade
+name: 'Dionysius the Renegade'
+kind: philosopher
+tier: 4
+born: { year: -330, circa: true }
+died: { year: -250, circa: true }
+origin:
+  { place: 'Heraclea Pontica', modern_country: 'Turkey', coordinates: { lat: 41.28, lon: 31.41 } }
+eras: [hellenistic]
+fields: [ethics, literature]
+wikidata: Q969976
+summary: >-
+  Pupil of Zeno who suffered so from his eyes, or his kidneys, that he could no longer call pain indifferent, and went over to the Cyrenaics or Epicureans.
+key_ideas:
+  - title: 'Pain refutes the Stoa'
+    text: 'I gave years to philosophy and cannot bear this pain; so pain is an evil.'
+relations:
+  - type: studied_under
+    target: zeno-of-citium
+    confidence: documented
+    note: 'Left him when pain in the eyes proved stronger than doctrine.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.37 and VII.166–167'
+  - type: studied_under
+    target: heraclides-ponticus
+    confidence: documented
+    note: 'His first teacher, in his native city.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.166'
+  - type: critiqued
+    target: heraclides-ponticus
+    confidence: documented
+    note: 'Tricked him into quoting as Sophocles a play that he had written himself.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers V.92–93'
+  - type: studied_under
+    target: alexinus
+    confidence: documented
+    note: 'One of several teachers before Zeno.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.166'
+  - type: studied_under
+    target: menedemus
+    confidence: documented
+    note: 'One of several teachers before Zeno.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.166'
+  - type: influenced_by
+    target: aratus
+    confidence: documented
+    note: 'Took him for his model as a poet.'
+    sources:
+      - 'Diogenes Laërtius, Lives of the Eminent Philosophers VII.167'

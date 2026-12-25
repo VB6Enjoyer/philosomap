@@ -1,0 +1,36 @@
+id: cratinus
+name: 'Cratinus'
+kind: writer
+tier: 4
+born: { year: -519, circa: true }
+died: { year: -422, circa: true }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [classical-greek]
+fields: [literature, politics]
+wikidata: Q350517
+summary: >-
+  Older rival of Aristophanes, the first great political comedian, whose favourite target was Pericles the onion-headed Zeus. Written off as a drunk, Cratinus answered with a play about his marriage to Comedy and his affair with the Bottle, and beat the Clouds.
+key_ideas:
+  - title: 'Wine and water'
+    text: 'A water drinker will never bring forth anything clever.'
+works:
+  - { title: 'The Wine Flask (fragments)' }
+relations:
+  - type: critiqued
+    target: hippo
+    confidence: documented
+    note: 'Mocked him for godlessness in a play.'
+    sources:
+      - 'Scholion on Aristophanes, Clouds 96 (Diels–Kranz 38 A2)'
+  - type: critiqued
+    target: aspasia
+    confidence: documented
+    note: 'Called her a dog-eyed concubine.'
+    sources:
+      - 'Plutarch, Life of Pericles 24'
+  - type: critiqued
+    target: pericles
+    confidence: documented
+    note: 'Mocked his long head and called him a tyrant born of Strife and old Time.'
+    sources:
+      - 'Plutarch, Life of Pericles 3 and 13'

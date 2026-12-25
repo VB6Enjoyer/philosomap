@@ -1,0 +1,23 @@
+id: myron
+name: 'Myron'
+kind: artist
+tier: 4
+floruit: { year: -460, circa: true }
+origin: { place: 'Eleutherae', modern_country: 'Greece', coordinates: { lat: 38.18, lon: 23.38 } }
+eras: [classical-greek]
+fields: [visual-arts]
+wikidata: Q192211
+summary: >-
+  Sculptor of the Discus Thrower, who caught bodies at the still point between two movements. His bronze cow was so lifelike, the epigrams say, that calves tried to suck it.
+key_ideas:
+  - title: 'The held moment'
+    text: 'A statue can show motion by choosing the instant in which it turns.'
+works:
+  - { title: 'Discobolus (known from copies)' }
+relations:
+  - type: debated
+    target: polykleitos
+    confidence: traditional
+    note: 'Fellow pupil and rival, down to the kind of bronze they used.'
+    sources:
+      - 'Pliny the Elder, Natural History XXXIV.10'

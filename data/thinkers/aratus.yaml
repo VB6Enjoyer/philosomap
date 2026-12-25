@@ -1,0 +1,47 @@
+id: aratus
+name: 'Aratus'
+kind: writer
+tier: 3
+born: { year: -315, circa: true }
+died: { year: -240, circa: true }
+origin: { place: 'Soli', modern_country: 'Turkey', coordinates: { lat: 36.74, lon: 34.54 } }
+eras: [hellenistic]
+fields: [literature, natural-philosophy]
+wikidata: Q180671
+summary: >-
+  Poet of the stars, who put the astronomy of Eudoxus into verse with a Stoic hymn to Zeus at the start. For centuries only Homer was read more. Paul quotes a line of Aratus in Athens.
+key_ideas:
+  - title: 'We too are his children'
+    text: 'All the streets are full of Zeus, who gives signs to men through the stars.'
+works:
+  - { title: 'Phaenomena' }
+image:
+  file: aratus.jpg
+  source: https://commons.wikimedia.org/wiki/File:Aratos_von_Soloi.jpg
+  license: public-domain
+  credit: Wikimedia Commons
+relations:
+  - type: influenced_by
+    target: eudoxus
+    confidence: documented
+    note: 'Put his book on the stars into verse.'
+    sources:
+      - 'Hipparchus, Commentary on the Phaenomena of Aratus and Eudoxus I'
+  - type: influenced_by
+    target: hesiod
+    confidence: documented
+    note: 'Took his manner for a model, says Callimachus.'
+    sources:
+      - 'Callimachus, Epigram 27 (Pfeiffer)'
+  - type: collaborated
+    target: persaeus
+    confidence: scholarly
+    note: 'Went with him to the court of Macedon.'
+    sources:
+      - 'Ancient Lives of Aratus (Life I, Achilles)'
+  - type: collaborated
+    target: antigonus-ii
+    confidence: traditional
+    note: 'Wrote at his court, who is said to have given him the subject.'
+    sources:
+      - 'Ancient Lives of Aratus (Life I, Achilles)'
