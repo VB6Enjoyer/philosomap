@@ -1,0 +1,43 @@
+id: cheng-xuanying
+name: 'Cheng Xuanying'
+native_name: 成玄英
+kind: philosopher
+tier: 4
+floruit: { year: 640 }
+origin:
+  {
+    place: 'Shanzhou (Sanmenxia)',
+    modern_country: 'China',
+    coordinates: { lat: 34.77, lon: 111.18 },
+  }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q1069899
+summary: >-
+  Daoist priest called to court in 631, who read Laozi and Zhuangzi by the method of double mystery, taken from the Buddhist logic of emptiness. Zhuangzi is still printed with his notes.
+key_ideas:
+  - title: 'Double mystery'
+    text: 'First let go of being and nothing; then let go of the letting go.'
+works:
+  - { title: 'Commentary on the Zhuangzi' }
+  - { title: 'Commentary on the Daodejing' }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Reads the "mystery and again mystery" of his first chapter as a double letting go.'
+    sources:
+      - 'Cheng Xuanying, Commentary on the Daodejing, ch. 1'
+  - type: influenced_by
+    target: guo-xiang
+    confidence: documented
+    note: "Writes his notes as a commentary on Guo Xiang's."
+    sources:
+      - 'Cheng Xuanying, preface to the Zhuangzi'
+  - type: influenced_by
+    target: nagarjuna
+    confidence: scholarly
+    note: 'His fourfold denial comes from the Buddhist Middle Way.'
+    sources:
+      - 'Cheng Xuanying, Commentary on the Daodejing, ch. 1'

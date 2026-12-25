@@ -1,0 +1,53 @@
+id: sengzhao
+name: 'Sengzhao'
+native_name: 僧肇
+alt_names: ['Seng-chao']
+kind: theologian
+tier: 3
+born: { year: 384, circa: true }
+died: { year: 414 }
+origin: { place: "Chang'an", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+schools: [madhyamaka]
+fields: [metaphysics, epistemology, philosophy-of-language]
+wikidata: Q724293
+summary: >-
+  Copyist converted from Laozi by reading a sutra, and Kumārajīva's most gifted pupil. His essays state Nāgārjuna's middle way in Chinese for the first time: things do not move from past to present, and what is empty is not simply absent.
+key_ideas:
+  - title: 'Things do not shift'
+    text: 'Past things stay in the past; the river flows and does not run.'
+  - title: 'Prajna has no knowing'
+    text: 'Because it knows no object, it knows all.'
+works:
+  - { title: 'Zhaolun' }
+relations:
+  - type: studied_under
+    target: kumarajiva
+    confidence: documented
+    note: 'Went to him at Guzang and worked with him in the translation hall.'
+    sources:
+      - 'Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 6'
+  - type: influenced_by
+    target: nagarjuna
+    confidence: documented
+    note: 'Sets his middle way in Chinese: things neither exist nor do not.'
+    sources:
+      - 'Sengzhao, Zhaolun, ch. 2'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Thought his book beautiful but not yet the full good; the Vimalakīrti gave him that.'
+    sources:
+      - 'Huijiao, Lives of Eminent Monks (高僧傳, T 2059), scroll 6'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: scholarly
+    note: 'Writes in his idiom, and uses his boat stolen from the gully by night.'
+    sources:
+      - 'Sengzhao, Zhaolun, ch. 1'
+  - type: critiqued
+    target: zhi-dun
+    confidence: scholarly
+    note: 'Matter as such is emptiness, he answers; it does not need to be made matter first.'
+    sources:
+      - 'Sengzhao, Zhaolun, ch. 2'

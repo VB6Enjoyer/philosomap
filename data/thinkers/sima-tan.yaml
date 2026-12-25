@@ -1,0 +1,45 @@
+id: sima-tan
+name: 'Sima Tan'
+native_name: 司馬談
+kind: writer
+tier: 4
+born: { year: -165, circa: true }
+died: { year: -110 }
+origin:
+  { place: 'Xiayang (Hancheng)', modern_country: 'China', coordinates: { lat: 35.48, lon: 110.44 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [history, metaphysics]
+wikidata: Q2401828
+summary: >-
+  Court astrologer of the Han whose essay on the six schools first sorted early Chinese thinkers into Yin-Yang, Confucian, Mohist, Names, Law and the Way, ranking the last above all. Dying, he charged his son to finish his history.
+key_ideas:
+  - title: 'Six schools'
+    text: 'A hundred roads to one end: each knows how to order the realm, and only the Way takes the best of each.'
+works:
+  - { title: 'On the Essentials of the Six Schools' }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Studied the Way with Master Huang and ranks its school first of six.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 130'
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: 'The Confucians are broad and lack the essential: much toil and little result.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 130'
+  - type: critiqued
+    target: mozi
+    confidence: documented
+    note: 'Thrifty and hard to follow, though their care for the root is not to be thrown away.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 130'
+  - type: critiqued
+    target: gongsun-long
+    confidence: scholarly
+    note: 'The School of Names ties itself in knots and loses touch with human feeling.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 130'

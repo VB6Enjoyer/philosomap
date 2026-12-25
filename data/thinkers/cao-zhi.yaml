@@ -1,0 +1,42 @@
+id: cao-zhi
+name: 'Cao Zhi'
+native_name: 曹植
+alt_names: ["Ts'ao Chih"]
+kind: writer
+tier: 4
+born: { year: 192 }
+died: { year: 232 }
+origin:
+  { place: 'Qiao (Bozhou)', modern_country: 'China', coordinates: { lat: 33.84, lon: 115.78 } }
+eras: [later-east-asian]
+fields: [literature]
+wikidata: Q698890
+summary: >-
+  Brother and rival of the first Wei emperor, the most admired poet before Tao Yuanming. The Goddess of the Luo tells of a love that cannot cross between gods and men. He also exposed the tricks of the magicians kept at his father's court.
+key_ideas:
+  - title: 'The goddess of the Luo'
+    text: 'Startled like a swan, supple like a dragon, she cannot stay.'
+works:
+  - { title: 'Goddess of the Luo' }
+  - { title: 'On Discriminating the Way' }
+relations:
+  - type: influenced_by
+    target: song-yu
+    confidence: documented
+    note: "Moved by Song Yu's goddess, he says, he wrote his own."
+    sources:
+      - 'Cao Zhi, Goddess of the Luo, preface'
+      - 'Xiao Tong, Selections of Refined Literature (Wenxuan), ch. 19'
+  - type: collaborated
+    target: cao-pi
+    confidence: traditional
+    note: 'Brothers and rivals for the succession; the poem of the beans burning on beanstalks is a later story.'
+    sources:
+      - 'Chen Shou, Records of the Three Kingdoms (三國志), ch. 19'
+      - 'Liu Yiqing, A New Account of the Tales of the World, ch. 4'
+  - type: influenced_by
+    target: huan-tan
+    confidence: documented
+    note: 'Quotes his discussions against the immortals to unmask the magicians of the court.'
+    sources:
+      - 'Cao Zhi, On Discriminating the Way'

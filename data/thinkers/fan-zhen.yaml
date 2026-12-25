@@ -1,0 +1,42 @@
+id: fan-zhen
+name: 'Fan Zhen'
+native_name: 范縝
+kind: philosopher
+tier: 3
+born: { year: 450, circa: true }
+died: { year: 515, circa: true }
+origin:
+  { place: 'Wuyin (Biyang)', modern_country: 'China', coordinates: { lat: 32.72, lon: 113.33 } }
+eras: [later-east-asian]
+fields: [philosophy-of-mind, philosophy-of-religion, metaphysics]
+wikidata: Q31765
+summary: >-
+  Official who told a Buddhist prince that people's lots are like petals blown from one tree, some onto cushions and some into the privy. His essay argues that the spirit is to the body as sharpness is to the knife. The emperor set over sixty courtiers to refute him; he would not take it back for a post.
+key_ideas:
+  - title: 'The knife and its sharpness'
+    text: 'Take away the blade and there is no sharpness; so there is no spirit without a body.'
+  - title: 'Petals in the wind'
+    text: 'Fortune is chance, not reward.'
+works:
+  - { title: 'On the Extinction of the Spirit (Shenmie lun)', date: { year: 490, circa: true } }
+relations:
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'The Buddha harms government and the monks corrupt custom; and there is no spirit left to be reborn.'
+    sources:
+      - 'Book of Liang (梁書), ch. 48'
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 9'
+  - type: influenced_by
+    target: huan-tan
+    confidence: scholarly
+    note: 'Huan Tan had said the same with a candle; Fan Zhen sharpens it into function and substance.'
+    sources:
+      - 'Book of Liang (梁書), ch. 48'
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 5, 9'
+  - type: influenced_by
+    target: xunzi
+    confidence: scholarly
+    note: 'Bases his respect for sacrifice without ghosts on the Confucian view that rites are for the living.'
+    sources:
+      - 'Book of Liang (梁書), ch. 48'

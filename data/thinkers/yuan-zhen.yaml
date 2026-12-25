@@ -1,0 +1,33 @@
+id: yuan-zhen
+name: 'Yuan Zhen'
+native_name: 元稹
+alt_names: ['Yüan Chen']
+kind: writer
+tier: 4
+born: { year: 779 }
+died: { year: 831 }
+origin: { place: 'Luoyang', modern_country: 'China', coordinates: { lat: 34.62, lon: 112.45 } }
+eras: [later-east-asian]
+fields: [literature, politics]
+wikidata: Q468709
+summary: >-
+  Poet and official, Bai Juyi's friend and partner in the New Music Bureau poems, who ranked Du Fu above Li Bai. His Story of Yingying is the seed of the Romance of the Western Chamber.
+key_ideas:
+  - title: 'New titles for real matters'
+    text: 'Do not hide the present behind old tunes.'
+works:
+  - { title: 'The Story of Yingying' }
+  - { title: 'Epitaph for Du Fu' }
+relations:
+  - type: influenced_by
+    target: du-fu
+    confidence: documented
+    note: '"Since there have been poets there has been none like him."'
+    sources:
+      - 'Yuan Zhen, Epitaph for Du Fu (813)'
+  - type: critiqued
+    target: li-bai
+    confidence: documented
+    note: 'He does not reach the hedge round Du Fu, let alone his hall.'
+    sources:
+      - 'Yuan Zhen, Epitaph for Du Fu (813)'

@@ -1,0 +1,41 @@
+id: wang-wei
+name: 'Wang Wei'
+native_name: 王維
+alt_names: ['Wang Mojie']
+kind: writer
+tier: 3
+born: { year: 699 }
+died: { year: 761 }
+origin: { place: 'Qi (Taiyuan)', modern_country: 'China', coordinates: { lat: 37.35, lon: 112.33 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [literature, visual-arts, philosophy-of-religion]
+wikidata: Q313605
+summary: >-
+  Poet, painter, musician and lay Buddhist, who took his by-name from the holy layman Vimalakīrti. His quatrains leave the person out, so that only an empty hill and a voice remain.
+key_ideas:
+  - title: 'Painting in the poem'
+    text: 'Su Shi said it: in his poems there are paintings, in his paintings poems.'
+works:
+  - { title: 'Wang River Collection' }
+  - { title: 'Epitaph for the Chan Master Huineng' }
+relations:
+  - type: influenced_by
+    target: huineng
+    confidence: documented
+    note: "Wrote the epitaph for him at Shenhui's request, the oldest record of him."
+    sources:
+      - 'Wang Wei, Epitaph for the Chan Master Neng'
+  - type: influenced_by
+    target: shenhui
+    confidence: documented
+    note: 'Heard him say that practice is not wanted, since all beings are pure from the start.'
+    sources:
+      - 'Shenhui, Recorded Sayings (Dunhuang ms.)'
+      - 'Wang Wei, Epitaph for the Chan Master Neng'
+  - type: influenced_by
+    target: tao-yuanming
+    confidence: documented
+    note: 'Drinks and farms in his manner, and once scolds him for giving up his post over a bow.'
+    sources:
+      - 'Wang Wei, Peach Blossom Spring; Letter to Wei the Recluse'

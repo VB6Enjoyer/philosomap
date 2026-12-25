@@ -1,0 +1,27 @@
+id: wang-fu
+name: 'Wang Fu'
+native_name: 王符
+kind: philosopher
+tier: 4
+born: { year: 78, circa: true }
+died: { year: 163, circa: true }
+origin:
+  { place: 'Linjing (Zhenyuan)', modern_country: 'China', coordinates: { lat: 35.68, lon: 107.2 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [politics, economics]
+wikidata: Q290825
+summary: >-
+  Scholar kept from office because his mother was a concubine, who wrote as a hidden man against favouritism at court, showy burials and the abandoning of the frontier. Wealth, he says, comes from farming, craft and trade when each sticks to what is useful.
+key_ideas:
+  - title: 'Judge by ability, not birth'
+    text: 'A state fails when the great recommend only the great.'
+works:
+  - { title: 'Comments of a Recluse (Qianfu lun)' }
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Argues from the classics for choosing the worthy over the well born.'
+    sources:
+      - 'Wang Fu, Comments of a Recluse, ch. 1–4'

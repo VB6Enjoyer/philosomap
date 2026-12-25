@@ -1,0 +1,32 @@
+id: li-quan
+name: 'Li Quan'
+native_name: 李筌
+kind: philosopher
+tier: 4
+floruit: { year: 750 }
+origin: { place: 'Luoyang', modern_country: 'China', coordinates: { lat: 34.62, lon: 112.45 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [philosophy-of-religion, politics]
+wikidata: Q11097662
+summary: >-
+  Officer and Daoist of the eighth century who said that he had found the Yinfu Scripture in a cave and had it explained by an old woman. He wrote a commentary on it and a manual of war.
+key_ideas:
+  - title: 'Steal the workings of Heaven'
+    text: 'Heaven, man and the ten thousand things rob each other; use it in time.'
+works:
+  - { title: 'Commentary on the Yinfu Scripture' }
+  - { title: 'Secret Classic of Taibai' }
+relations:
+  - type: influenced_by
+    target: yellow-emperor
+    confidence: traditional
+    note: 'Held that the Yinfu Scripture was his.'
+    sources:
+      - 'Li Quan, commentary on the Yinfu Scripture'
+  - type: influenced_by
+    target: sun-tzu
+    confidence: documented
+    note: 'Wrote a commentary on him that stands among the eleven of the Song edition.'
+    sources:
+      - 'Eleven Commentators on Sunzi (十一家注孫子)'

@@ -1,0 +1,60 @@
+id: emperor-taizong-of-tang
+name: 'Emperor Taizong of Tang'
+native_name: 唐太宗
+alt_names: ['Li Shimin']
+kind: statesman
+tier: 3
+born: { year: 598 }
+died: { year: 649 }
+origin:
+  { place: 'Wugong (Xianyang)', modern_country: 'China', coordinates: { lat: 34.26, lon: 108.2 } }
+eras: [later-east-asian]
+fields: [politics, history]
+wikidata: Q9701
+summary: >-
+  Second Tang emperor, who took the throne by killing his brothers and then ruled by listening to those who told him he was wrong. His talks with his ministers became a handbook for rulers from Korea to the Mongols.
+key_ideas:
+  - title: 'Three mirrors'
+    text: "Bronze to set the hat straight, history to know rise and fall, people to know one's own faults."
+  - title: 'The boat and the water'
+    text: 'The people carry the ruler, and can sink him.'
+works:
+  - { title: 'Model for an Emperor (Difan)' }
+relations:
+  - type: collaborated
+    target: kong-yingda
+    confidence: documented
+    note: 'Set him to fix the meaning of the Five Classics.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 73'
+  - type: collaborated
+    target: xuanzang
+    confidence: documented
+    note: 'Asked him to leave the robe and serve him, and wrote the preface to his translations.'
+    sources:
+      - "Huili and Yancong, Life of the Master of the Law of Ci'en Monastery (T 2053), scroll 6"
+  - type: influenced_by
+    target: wang-xizhi
+    confidence: documented
+    note: 'Wrote his praise in the Book of Jin and is said to have taken his Orchid Pavilion into the grave.'
+    sources:
+      - 'Book of Jin (晉書), ch. 80'
+  - type: critiqued
+    target: emperor-wu-of-liang
+    confidence: documented
+    note: 'He talked of emptiness until his own officers could not ride a horse, and starved in his palace: a warning.'
+    sources:
+      - 'Wu Jing, Essentials of Government of the Zhenguan Era (貞觀政要), ch. 21'
+  - type: critiqued
+    target: qin-shi-huang
+    confidence: documented
+    note: 'Sought the immortals and was cheated by magicians.'
+    sources:
+      - 'Wu Jing, Essentials of Government of the Zhenguan Era (貞觀政要), ch. 21'
+  - type: collaborated
+    target: wei-zheng
+    confidence: documented
+    note: '"With a man for a mirror one sees one''s faults. Now that Wei Zheng is gone I have lost a mirror."'
+    sources:
+      - 'Wu Jing, Essentials of Government of the Zhenguan Era (貞觀政要), ch. 3'
+      - 'Old Book of Tang (舊唐書), ch. 71'

@@ -1,0 +1,54 @@
+id: li-bai
+name: 'Li Bai'
+native_name: 李白
+alt_names: ['Li Po', 'Li Bo', 'Li Taibai']
+kind: writer
+tier: 2
+born: { year: 701 }
+died: { year: 762 }
+origin:
+  { place: 'Suyab (Tokmok)', modern_country: 'Kyrgyzstan', coordinates: { lat: 42.8, lon: 75.2 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [literature, philosophy-of-religion]
+wikidata: Q7071
+summary: >-
+  With Du Fu the most famous poet of China: drinker, wanderer and ordained Daoist, called the banished immortal. In his verse the self is large, the court small, and the moon a companion.
+key_ideas:
+  - title: 'The banished immortal'
+    text: 'Heaven made me with a talent, and it must be used.'
+works:
+  - { title: 'Bring in the Wine' }
+  - { title: 'Quiet Night Thought' }
+  - { title: 'Drinking Alone under the Moon' }
+relations:
+  - type: collaborated
+    target: du-fu
+    confidence: documented
+    note: 'Shared a blanket with him in the autumn of 745; Du Fu dreamed of him for years.'
+    sources:
+      - 'Du Fu, With Li Bai Looking for the Hermit Fan; Dreaming of Li Bai'
+  - type: influenced_by
+    target: sima-chengzhen
+    confidence: documented
+    note: 'Met him as a young man: "you have the air of the immortals", said the old master, and he wrote the great bird for it.'
+    sources:
+      - 'Li Bai, Rhapsody on the Great Peng Bird, preface'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Is the great bird of his first chapter in poem after poem.'
+    sources:
+      - 'Li Bai, Rhapsody on the Great Peng Bird; To Li Yong'
+  - type: influenced_by
+    target: qu-yuan
+    confidence: documented
+    note: '"Qu Yuan''s songs hang with the sun and moon; the king of Chu''s towers are bare hills."'
+    sources:
+      - 'Li Bai, Song on the River'
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: '"I am the madman of Chu, who laughs at Confucius with a phoenix song."'
+    sources:
+      - 'Li Bai, Song of Mount Lu'

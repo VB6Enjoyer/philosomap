@@ -1,0 +1,33 @@
+id: zizhang
+name: 'Zizhang'
+native_name: 顓孫師
+alt_names: ['Zhuansun Shi', 'Tzu-chang']
+kind: philosopher
+tier: 4
+born: { year: -503 }
+died: { year: -447, circa: true }
+origin:
+  { place: 'Chen (Huaiyang)', modern_country: 'China', coordinates: { lat: 33.73, lon: 114.89 } }
+eras: [classical-chinese]
+schools: [confucian]
+fields: [ethics]
+wikidata: Q11447909
+summary: >-
+  Youngest of the leading disciples, high-minded and hard to keep up with, whose followers Han Fei lists first among the eight sects of Confucians. He held that a gentleman makes room for everyone.
+key_ideas:
+  - title: 'Make room for all'
+    text: 'If I am worthy, whom should I not put up with? If I am not, others will keep me away.'
+relations:
+  - type: studied_under
+    target: confucius
+    confidence: documented
+    note: "Wrote the master's advice on his sash; Confucius thought that he went too far."
+    sources:
+      - 'Analects 11.16, 15.6'
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 67'
+  - type: debated
+    target: zixia
+    confidence: documented
+    note: 'Zixia would refuse unworthy company; Zizhang answers that the gentleman bears with all.'
+    sources:
+      - 'Analects 19.3'

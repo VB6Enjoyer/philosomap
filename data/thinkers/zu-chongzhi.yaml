@@ -1,0 +1,46 @@
+id: zu-chongzhi
+name: 'Zu Chongzhi'
+native_name: 祖沖之
+alt_names: ["Tsu Ch'ung-chih"]
+kind: mathematician
+tier: 3
+born: { year: 429 }
+died: { year: 500 }
+origin:
+  { place: 'Jiankang (Nanjing)', modern_country: 'China', coordinates: { lat: 32.06, lon: 118.8 } }
+eras: [later-east-asian]
+fields: [mathematics, natural-philosophy]
+wikidata: Q227444
+summary: >-
+  Mathematician who placed π between 3.1415926 and 3.1415927 and gave the fraction 355/113, not bettered for nine hundred years. His calendar allowed for the slow drift of the solstice; courtiers fought it, and he answered that one should not trust the ancients and doubt the present.
+key_ideas:
+  - title: 'Trust the measurement'
+    text: 'Do not believe the old and doubt the new: look at the shadow.'
+works:
+  - { title: 'Zhuishu (lost)' }
+  - { title: 'Daming Calendar' }
+relations:
+  - type: influenced_by
+    target: liu-hui
+    confidence: scholarly
+    note: 'Carries the cutting of the circle much further than Liu Hui.'
+    sources:
+      - 'Book of Sui (隋書), ch. 16'
+  - type: critiqued
+    target: he-chengtian
+    confidence: documented
+    note: "Told the emperor that He's new calendar was too rough, and offered his own."
+    sources:
+      - 'Book of Southern Qi (南齊書), ch. 52'
+  - type: critiqued
+    target: liu-xin
+    confidence: documented
+    note: 'Lists his false number for the bronze measure among the worst faults of the reckoners.'
+    sources:
+      - 'Shen Yue, Book of Song (宋書), ch. 13'
+  - type: critiqued
+    target: zhang-heng
+    confidence: documented
+    note: 'Blames him for repeating the old mistake about the sphere without correcting it.'
+    sources:
+      - 'Shen Yue, Book of Song (宋書), ch. 13'

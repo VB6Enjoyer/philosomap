@@ -1,0 +1,27 @@
+id: liu-hui
+name: 'Liu Hui'
+native_name: 劉徽
+kind: mathematician
+tier: 3
+born: { year: 225, circa: true }
+died: { year: 295, circa: true }
+origin:
+  { place: 'Zixiang (Zouping)', modern_country: 'China', coordinates: { lat: 36.86, lon: 117.74 } }
+eras: [later-east-asian]
+fields: [mathematics]
+wikidata: Q316304
+summary: >-
+  Mathematician who in 263 supplied the Nine Chapters with reasons for their rules. He cut the circle into polygons of up to 3,072 sides to find π as 3.1416, and measured far heights by double sighting.
+key_ideas:
+  - title: 'Cut the circle'
+    text: 'The finer the cut, the less is lost, until nothing is lost.'
+works:
+  - { title: 'Commentary on the Nine Chapters', date: { year: 263 } }
+  - { title: 'Sea Island Mathematical Manual' }
+relations:
+  - type: influenced_by
+    target: duke-of-zhou
+    confidence: traditional
+    note: "Derives the Nine Chapters from the arithmetic among the Duke of Zhou's six arts."
+    sources:
+      - 'Liu Hui, preface to the Nine Chapters'

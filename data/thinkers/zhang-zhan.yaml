@@ -1,0 +1,38 @@
+id: zhang-zhan
+name: 'Zhang Zhan'
+native_name: 張湛
+kind: philosopher
+tier: 4
+floruit: { year: 370, circa: true }
+origin:
+  { place: 'Gaoping (Jinxiang)', modern_country: 'China', coordinates: { lat: 35.07, lon: 116.31 } }
+eras: [later-east-asian]
+schools: [xuanxue]
+fields: [metaphysics]
+wikidata: Q60993108
+summary: >-
+  Eastern Jin official whose commentary is the oldest on the Liezi; he says how the book was pieced together in his family from saved copies. Many think that he or his circle wrote part of it.
+key_ideas:
+  - title: 'All ends in the utmost void'
+    text: 'What is born must end; only the unborn does not.'
+works:
+  - { title: 'Commentary on the Liezi' }
+relations:
+  - type: influenced_by
+    target: liezi
+    confidence: documented
+    note: 'Wrote the commentary through which the book has come down.'
+    sources:
+      - 'Zhang Zhan, preface to the Liezi'
+  - type: influenced_by
+    target: he-yan
+    confidence: documented
+    note: 'Saves pieces of his lost essays by quoting them.'
+    sources:
+      - 'Zhang Zhan, commentary on Liezi, ch. 1, 4'
+  - type: influenced_by
+    target: xiang-xiu
+    confidence: documented
+    note: 'Quotes his readings of the Zhuangzi again and again.'
+    sources:
+      - 'Zhang Zhan, commentary on Liezi, ch. 2'

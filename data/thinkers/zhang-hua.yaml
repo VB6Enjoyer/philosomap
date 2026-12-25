@@ -1,0 +1,34 @@
+id: zhang-hua
+name: 'Zhang Hua'
+native_name: 張華
+kind: writer
+tier: 4
+born: { year: 232 }
+died: { year: 300 }
+origin:
+  { place: "Fangcheng (Gu'an)", modern_country: 'China', coordinates: { lat: 39.44, lon: 116.3 } }
+eras: [later-east-asian]
+fields: [literature, natural-philosophy]
+wikidata: Q712345
+summary: >-
+  Poet and chief minister of the Western Jin who kept the state running under a weak emperor until a coup killed him. His Treatise of Manifold Things gathers wonders of distant lands, plants and beasts.
+key_ideas:
+  - title: 'The wren'
+    text: 'Small and useless, it nests on one twig and nobody hunts it.'
+works:
+  - { title: 'Treatise of Manifold Things (Bowuzhi)' }
+  - { title: 'Rhapsody on the Wren' }
+relations:
+  - type: collaborated
+    target: chen-shou
+    confidence: documented
+    note: 'Admired his talent and brought him into office.'
+    sources:
+      - 'Book of Jin (晉書), ch. 82'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'His wren comes from the bird in the Zhuangzi that needs one twig.'
+    sources:
+      - 'Zhang Hua, Rhapsody on the Wren'
+      - 'Xiao Tong, Selections of Refined Literature (Wenxuan), ch. 13'

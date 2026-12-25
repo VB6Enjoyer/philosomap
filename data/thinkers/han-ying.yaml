@@ -1,0 +1,38 @@
+id: han-ying
+name: 'Han Ying'
+native_name: 韓嬰
+kind: writer
+tier: 4
+born: { year: -200, circa: true }
+died: { year: -130, circa: true }
+origin: { place: 'Yan (Beijing)', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [literature, ethics]
+wikidata: Q4495608
+summary: >-
+  Han scholar of the Book of Songs, whose Outer Commentary tells moral anecdotes and caps each with a verse. He was not worsted when he debated with Dong Zhongshu before Emperor Wu.
+key_ideas:
+  - title: 'The nature is a cocoon'
+    text: 'It becomes silk only when a good hand reels it.'
+works:
+  - { title: 'Outer Commentary on the Han Songs' }
+relations:
+  - type: debated
+    target: dong-zhongshu
+    confidence: documented
+    note: 'Argued with him before Emperor Wu, and Dong could not get the better of him.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 88'
+  - type: influenced_by
+    target: xunzi
+    confidence: scholarly
+    note: 'His stories quote Xunzi more than forty times, softening what he says of human nature.'
+    sources:
+      - 'Han Ying, Outer Commentary on the Han Songs, ch. 4–5'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Hangs the sayings and deeds of Confucius and his disciples on the verses of the Songs.'
+    sources:
+      - 'Han Ying, Outer Commentary on the Han Songs, ch. 1'

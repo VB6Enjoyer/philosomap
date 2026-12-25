@@ -1,0 +1,48 @@
+id: liu-xiang
+name: 'Liu Xiang'
+native_name: 劉向
+kind: writer
+tier: 3
+born: { year: -77 }
+died: { year: -6 }
+origin: { place: "Chang'an", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, literature, ethics]
+wikidata: Q465282
+summary: >-
+  Imperial librarian who collated the books of early China. The Xunzi, the Zhanguoce and many other texts are read today in the form he gave them. He also gathered moral tales, among them the Biographies of Exemplary Women.
+key_ideas:
+  - title: 'Put the books in order'
+    text: 'Compare every copy, strike out the doubles and write a note on the author.'
+  - title: 'Nature is inborn and still'
+    text: 'Feelings arise from contact with things and go outward.'
+works:
+  - { title: 'Garden of Stories (Shuoyuan)' }
+  - { title: 'New Prefaces (Xinxu)' }
+  - { title: 'Biographies of Exemplary Women' }
+relations:
+  - type: influenced_by
+    target: xunzi
+    confidence: documented
+    note: 'Cut 322 bundles down to thirty-two chapters: the Xunzi that we read.'
+    sources:
+      - 'Liu Xiang, report on the Xunzi'
+  - type: influenced_by
+    target: jizi
+    confidence: documented
+    note: "Wrote on the Great Plan to read the disasters of his day as warnings against the empress's clan."
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 27A, 36'
+  - type: influenced_by
+    target: qu-yuan
+    confidence: documented
+    note: 'Collected the Songs of Chu and added Nine Laments of his own.'
+    sources:
+      - 'Wang Yi, Chuci zhangju, ch. 16'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Gathers his sayings and stories to teach rulers.'
+    sources:
+      - 'Liu Xiang, Garden of Stories, ch. 1–3'

@@ -1,0 +1,34 @@
+id: zanning
+name: 'Zanning'
+native_name: 贊寧
+alt_names: ['Tsan-ning']
+kind: theologian
+tier: 4
+born: { year: 919 }
+died: { year: 1001 }
+origin:
+  { place: 'Deqing (Huzhou)', modern_country: 'China', coordinates: { lat: 30.54, lon: 119.96 } }
+eras: [later-east-asian]
+fields: [history, philosophy-of-religion]
+wikidata: Q11635056
+summary: >-
+  Monk and court historian who wrote the Song lives of eminent monks and a short history of the Buddhist order for the emperor. The Buddha's law, he said plainly, stands only with the ruler's help.
+key_ideas:
+  - title: 'The three teachings serve one ruler'
+    text: 'Let each keep to its part, and the state is at peace.'
+works:
+  - { title: 'Song Lives of Eminent Monks', date: { year: 988 } }
+  - { title: 'Topical History of the Buddhist Order' }
+relations:
+  - type: influenced_by
+    target: daoxuan
+    confidence: documented
+    note: 'Continues his Lives of Eminent Monks and keeps his ten classes.'
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 1, preface'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: "Honours him as the other half of the state's teaching, and asks the monks to respect the Confucians."
+    sources:
+      - 'Zanning, Topical History of the Buddhist Order (T 2126), scroll 3'

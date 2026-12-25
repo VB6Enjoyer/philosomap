@@ -1,0 +1,51 @@
+id: qisong
+name: 'Qisong'
+native_name: 契嵩
+alt_names: ["Ch'i-sung"]
+kind: theologian
+tier: 4
+born: { year: 1007 }
+died: { year: 1072 }
+origin:
+  {
+    place: 'Tengzhou (Teng County)',
+    modern_country: 'China',
+    coordinates: { lat: 23.37, lon: 110.91 },
+  }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q10942390
+summary: >-
+  Chan monk who answered Han Yu and Ouyang Xiu in their own ancient style: the five precepts are the five virtues, and the Buddhists have a classic of filial piety. He also drew up the line of twenty-eight Indian patriarchs.
+key_ideas:
+  - title: 'Filial piety comes first'
+    text: 'It is the beginning of the precepts.'
+works:
+  - { title: 'Essays on Assisting the Teaching (Fujiao bian)', date: { year: 1061 } }
+  - { title: 'Record of the True Lineage' }
+relations:
+  - type: critiqued
+    target: han-yu
+    confidence: documented
+    note: 'Wrote thirty chapters against him: he does not know nature and fate, and contradicts himself.'
+    sources:
+      - 'Qisong, Tanjin Collection (鐔津文集, T 2115), scroll 14–16'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: "The Buddhists' five precepts and the Confucians' humaneness and duty come from one mind that wants people to be good."
+    sources:
+      - 'Qisong, Essays on Assisting the Teaching, in Tanjin Collection (T 2115), scroll 1–3'
+  - type: influenced_by
+    target: huineng
+    confidence: documented
+    note: 'Edited his Platform Sutra and wrote a praise of it.'
+    sources:
+      - 'Qisong, In Praise of the Platform Sutra, in Tanjin Collection (T 2115), scroll 3'
+  - type: collaborated
+    target: ouyang-xiu
+    confidence: traditional
+    note: 'Showed him his book at the capital; Ouyang said he had not known there were such men among the monks.'
+    sources:
+      - 'Zhipan, Complete Chronicle of the Buddha and Patriarchs (佛祖統紀, T 2035), scroll 45'

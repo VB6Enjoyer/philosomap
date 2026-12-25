@@ -1,0 +1,34 @@
+id: kuiji
+name: 'Kuiji'
+native_name: 窺基
+alt_names: ["Ci'en", "K'uei-chi"]
+kind: theologian
+tier: 3
+born: { year: 632 }
+died: { year: 682 }
+origin: { place: "Chang'an", modern_country: 'China', coordinates: { lat: 34.27, lon: 108.95 } }
+eras: [later-east-asian]
+schools: [yogacara]
+fields: [epistemology, logic, philosophy-of-mind]
+wikidata: Q2796191
+summary: >-
+  Nephew of a Tang general and Xuanzang's closest pupil, who worked his translations into a school of consciousness-only. He also wrote the standard Chinese handbook of Buddhist logic.
+key_ideas:
+  - title: 'Consciousness only'
+    text: 'No outer object exists as we take it, but consciousness itself is not nothing.'
+works:
+  - { title: 'Commentary on the Cheng weishi lun' }
+  - { title: 'Great Commentary on Buddhist Logic' }
+relations:
+  - type: studied_under
+    target: xuanzang
+    confidence: documented
+    note: "Taken by him from a general's family, he became the chief of his pupils."
+    sources:
+      - 'Zanning, Song Lives of Eminent Monks (宋高僧傳, T 2061), scroll 4'
+  - type: influenced_by
+    target: vasubandhu
+    confidence: documented
+    note: 'Explains his Thirty Verses through the ten Indian commentators.'
+    sources:
+      - 'Kuiji, Commentary on the Cheng weishi lun (T 1830)'

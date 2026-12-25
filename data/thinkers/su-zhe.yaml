@@ -1,0 +1,45 @@
+id: su-zhe
+name: 'Su Zhe'
+native_name: 蘇轍
+alt_names: ["Su Ch'e"]
+kind: writer
+tier: 4
+born: { year: 1039 }
+died: { year: 1112 }
+origin: { place: 'Meishan', modern_country: 'China', coordinates: { lat: 30.08, lon: 103.85 } }
+eras: [later-east-asian]
+fields: [literature, politics, metaphysics]
+wikidata: Q1155951
+summary: >-
+  Su Shi's younger brother, who left Wang Anshi's planning office over the loans to farmers and shared his brother's banishment. He read Laozi as agreeing with Confucius and the Buddha.
+key_ideas:
+  - title: 'The spirit of writing'
+    text: "Writing cannot be learned by study, but one's vital force can be nourished."
+works:
+  - { title: 'Commentary on the Laozi' }
+  - { title: 'Letter to Han Qi' }
+relations:
+  - type: studied_under
+    target: su-xun
+    confidence: documented
+    note: 'Learned with his brother from their father.'
+    sources:
+      - 'History of Song (宋史), ch. 339'
+  - type: collaborated
+    target: su-shi
+    confidence: documented
+    note: 'Offered his own offices to buy his brother out of prison.'
+    sources:
+      - 'History of Song (宋史), ch. 339'
+  - type: critiqued
+    target: wang-anshi
+    confidence: documented
+    note: 'Told him that clerks will steal from the farm loans and good people will be flogged for debt.'
+    sources:
+      - 'History of Song (宋史), ch. 339'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'His brother said that with this commentary Buddha and Laozi would never have been two.'
+    sources:
+      - 'Su Zhe, Commentary on the Laozi, postface by Su Shi'

@@ -1,0 +1,37 @@
+id: dan-zhu
+name: 'Dan Zhu'
+native_name: 啖助
+kind: philosopher
+tier: 4
+born: { year: 724 }
+died: { year: 770 }
+origin:
+  {
+    place: 'Zhaozhou (Zhaoxian)',
+    modern_country: 'China',
+    coordinates: { lat: 37.75, lon: 114.78 },
+  }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, ethics]
+wikidata: Q17001311
+summary: >-
+  Scholar who read the Spring and Autumn Annals for himself, setting aside all three commentaries where they seemed wrong. The free criticism of the classics under the Song begins with him.
+key_ideas:
+  - title: 'Leave the commentaries, read the classic'
+    text: "None of the three has the whole of the sage's meaning."
+works:
+  - { title: 'Collected Commentaries on the Annals (lost)' }
+relations:
+  - type: critiqued
+    target: zuo-qiuming
+    confidence: documented
+    note: 'The author of the commentary was not the man Confucius praises, and mixes in many tales.'
+    sources:
+      - 'Lu Chun, Compiled Examples of the Annals, ch. 1'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'In the Annals, he says, the sage meant to save an age from its ruin by going back to the simple loyalty of Xia.'
+    sources:
+      - 'Lu Chun, Compiled Examples of the Annals, ch. 1'

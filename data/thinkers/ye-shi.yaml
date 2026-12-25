@@ -1,0 +1,54 @@
+id: ye-shi
+name: 'Ye Shi'
+native_name: 葉適
+alt_names: ['Yeh Shih', 'Ye Shuixin']
+kind: philosopher
+tier: 3
+born: { year: 1150 }
+died: { year: 1223 }
+origin:
+  { place: 'Yongjia (Wenzhou)', modern_country: 'China', coordinates: { lat: 28.0, lon: 120.67 } }
+eras: [later-east-asian]
+fields: [politics, economics, ethics]
+wikidata: Q697553
+summary: >-
+  Head of the Yongjia school. Duty without results is empty talk, he says; merchants and rich families hold up the state and should be let alone; paper money drives out the good. He also denied the line of the Way that the Neo-Confucians drew.
+key_ideas:
+  - title: 'Duty needs results'
+    text: 'Where there is no benefit, the Way and duty are useless empty words.'
+  - title: 'Let the rich be'
+    text: "They carry the state's burdens from top to bottom."
+works:
+  - { title: 'Records of Study (Xixue jiyan)' }
+  - { title: 'Fiscal Plans' }
+relations:
+  - type: influenced_by
+    target: chen-fuliang
+    confidence: documented
+    note: 'Knew him for forty years and carried on his work.'
+    sources:
+      - 'Ye Shi, Epitaph for Chen Fuliang'
+  - type: critiqued
+    target: dong-zhongshu
+    confidence: documented
+    note: '"Do right and do not seek the profit" sounds fine and is quite empty: the ancients gave profit to others.'
+    sources:
+      - 'Ye Shi, Records of Study, ch. 23'
+  - type: critiqued
+    target: zengzi
+    confidence: documented
+    note: 'Denies that Confucius gave him alone the Way, and with that the whole line of the Neo-Confucians.'
+    sources:
+      - 'Ye Shi, Records of Study, ch. 13'
+  - type: critiqued
+    target: wang-anshi
+    confidence: documented
+    note: 'He mistook the raising of money for the managing of wealth, and named the Duke of Zhou for it.'
+    sources:
+      - 'Ye Shi, Fiscal Plans, pt. 1'
+  - type: collaborated
+    target: zhu-xi
+    confidence: documented
+    note: 'Defended him in 1188 against the name of false learning, though he did not share it.'
+    sources:
+      - 'History of Song (宋史), ch. 434'

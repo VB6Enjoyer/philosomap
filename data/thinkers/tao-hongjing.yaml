@@ -1,0 +1,47 @@
+id: tao-hongjing
+name: 'Tao Hongjing'
+native_name: 陶弘景
+alt_names: ["T'ao Hung-ching"]
+kind: religious-leader
+tier: 3
+born: { year: 456 }
+died: { year: 536 }
+origin:
+  { place: 'Moling (Nanjing)', modern_country: 'China', coordinates: { lat: 31.95, lon: 118.84 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [philosophy-of-religion, natural-philosophy]
+wikidata: Q981888
+summary: >-
+  Hermit of Mount Mao whom the emperor consulted so often that he was called the chancellor in the mountains. He edited the revelations of Highest Clarity, ranked the gods, tested drugs and wrote the pharmacology on which later ones were built.
+key_ideas:
+  - title: 'The chancellor in the mountains'
+    text: 'What is there here? White clouds; I can enjoy them but not send them to you.'
+works:
+  - { title: 'Declarations of the Perfected (Zhengao)' }
+  - { title: 'Collected Commentaries on the Materia Medica' }
+relations:
+  - type: influenced_by
+    target: ge-hong
+    confidence: documented
+    note: 'At ten he read his Lives of the Immortals day and night: "To see blue clouds and white sun no longer seems far."'
+    sources:
+      - 'Book of Liang (梁書), ch. 51'
+  - type: influenced_by
+    target: wei-huacun
+    confidence: documented
+    note: 'Collected and dated the pages in which she and other spirits spoke to Yang Xi.'
+    sources:
+      - 'Tao Hongjing, Declarations of the Perfected (Zhengao)'
+  - type: influenced_by
+    target: lu-xiujing
+    confidence: traditional
+    note: "Learned from Sun Youyue, Lu's pupil, and corrected Lu's copies."
+    sources:
+      - 'Yunji qiqian, ch. 5, 107'
+  - type: collaborated
+    target: emperor-wu-of-liang
+    confidence: documented
+    note: "Found him the name of his dynasty; after that the emperor's messengers were always on the road to his mountain."
+    sources:
+      - 'Book of Liang (梁書), ch. 51'

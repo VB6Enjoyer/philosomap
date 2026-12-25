@@ -1,0 +1,36 @@
+id: zou-yan
+name: 'Zou Yan'
+native_name: 鄒衍
+alt_names: ['Tsou Yen', 'Zouzi']
+kind: philosopher
+tier: 3
+born: { year: -305, circa: true }
+died: { year: -240, circa: true }
+origin: { place: 'Qi (Linzi)', modern_country: 'China', coordinates: { lat: 36.83, lon: 118.3 } }
+eras: [classical-chinese]
+fields: [natural-philosophy, history]
+wikidata: Q227022
+summary: >-
+  The leading cosmologist of the Jixia academy, who explained the rise and fall of dynasties by the turning of the five phases and taught that China was only one of eighty-one parts of the world. Princes swept the road for him. The First Emperor adopted his cycle; his books are lost.
+key_ideas:
+  - title: 'The five powers in turn'
+    text: 'Earth, wood, metal, fire and water each have their dynasty, and each overcomes the last.'
+  - title: 'China is one part in eighty-one'
+    text: 'Nine continents each hold nine regions, ringed by seas.'
+works:
+  - { title: 'Zouzi (lost)' }
+relations:
+  - type: debated
+    target: gongsun-long
+    confidence: documented
+    note: "Asked at the Lord of Pingyuan's about the white horse, he called such talk harmful to the great Way, and Gongsun Long was dismissed."
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 76'
+      - 'Liu Xiang, Bielu (quoted in the commentary there)'
+  - type: influenced_by
+    target: jizi
+    confidence: scholarly
+    note: 'Turns the five phases, first listed in the Great Plan, into a law of history.'
+    sources:
+      - 'Book of Documents, Hong fan'
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 74'

@@ -1,0 +1,40 @@
+id: emperor-huizong-of-song
+name: 'Emperor Huizong'
+native_name: 宋徽宗
+alt_names: ['Zhao Ji']
+kind: artist
+tier: 4
+born: { year: 1082 }
+died: { year: 1135 }
+origin: { place: 'Kaifeng', modern_country: 'China', coordinates: { lat: 34.8, lon: 114.31 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [visual-arts, aesthetics, philosophy-of-religion]
+wikidata: Q7486
+summary: >-
+  Emperor who painted, wrote a hand of his own called Slender Gold, set painters examinations on lines of verse, wrote on tea and on Laozi, and lost his empire. He died a prisoner of the Jurchen.
+key_ideas:
+  - title: 'Painting as an examination'
+    text: 'Show the hidden temple by a monk drawing water, not by its roof.'
+works:
+  - { title: 'Treatise on Tea' }
+  - { title: 'Commentary on the Daodejing' }
+relations:
+  - type: collaborated
+    target: mi-fu
+    confidence: documented
+    note: 'Made him doctor of painting and calligraphy at court.'
+    sources:
+      - 'History of Song (宋史), ch. 444'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Wrote a commentary on him and took Daoist titles.'
+    sources:
+      - 'Emperor Huizong, Commentary on the Daodejing (道藏)'
+  - type: critiqued
+    target: su-shi
+    confidence: documented
+    note: 'Had the printing blocks of his works destroyed with those of his party.'
+    sources:
+      - 'History of Song (宋史), ch. 19'

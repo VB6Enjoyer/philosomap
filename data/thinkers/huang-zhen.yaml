@@ -1,0 +1,40 @@
+id: huang-zhen
+name: 'Huang Zhen'
+native_name: 黃震
+kind: philosopher
+tier: 4
+born: { year: 1213 }
+died: { year: 1281 }
+origin:
+  { place: 'Cixi (Ningbo)', modern_country: 'China', coordinates: { lat: 30.17, lon: 121.27 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, history, politics]
+wikidata: Q11178611
+summary: >-
+  Magistrate who fought a famine with the notice that hoarders would lose their goods and grain thieves their heads. In his notes on everything he read he defends Zhu Xi and yet corrects him.
+key_ideas:
+  - title: 'The Way is a road'
+    text: 'It is the ordinary path in daily use, not something dark and hidden.'
+works:
+  - { title: 'Daily Notes of Mr Huang' }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Honours him first, and will not follow him everywhere.'
+    sources:
+      - 'History of Song (宋史), ch. 438'
+      - 'Huang Zhen, Daily Notes'
+  - type: critiqued
+    target: xie-liangzuo
+    confidence: documented
+    note: 'With him Chan first came into the learning of the Chengs.'
+    sources:
+      - 'Huang Zhen, Daily Notes, ch. 41'
+  - type: critiqued
+    target: lu-jiuyuan
+    confidence: scholarly
+    note: 'The mind handed on from sage to sage is not a thing for sitting and pointing at.'
+    sources:
+      - 'Huang Zhen, Daily Notes, ch. 5, 42'

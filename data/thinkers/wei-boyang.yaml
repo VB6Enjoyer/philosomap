@@ -1,0 +1,31 @@
+id: wei-boyang
+name: 'Wei Boyang'
+native_name: 魏伯陽
+kind: scientist
+tier: 4
+floruit: { year: 150, circa: true }
+origin: { place: 'Shangyu', modern_country: 'China', coordinates: { lat: 30.03, lon: 120.87 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [natural-philosophy, metaphysics]
+wikidata: Q911053
+summary: >-
+  Alchemist of the second century to whom the Token for the Agreement of the Three is given: the hexagrams of the Changes, the teaching of Laozi and the furnace explain each other. Later masters read it as a guide to alchemy inside the body.
+key_ideas:
+  - title: 'Three in one accord'
+    text: 'The Changes, the Way and the fire obey the same turning of yin and yang.'
+works:
+  - { title: 'Cantong Qi (attributed)' }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: traditional
+    note: "Joins Laozi's teaching on nature to the hexagrams and the furnace."
+    sources:
+      - 'Cantong Qi'
+  - type: influenced_by
+    target: jing-fang
+    confidence: scholarly
+    note: 'Uses the pairing of trigrams with the phases of the moon that goes back to him.'
+    sources:
+      - 'Cantong Qi'

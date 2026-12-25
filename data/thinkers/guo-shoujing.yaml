@@ -1,0 +1,38 @@
+id: guo-shoujing
+name: 'Guo Shoujing'
+native_name: 郭守敬
+alt_names: ['Kuo Shou-ching']
+kind: scientist
+tier: 4
+born: { year: 1231 }
+died: { year: 1316 }
+origin: { place: 'Xingtai', modern_country: 'China', coordinates: { lat: 37.07, lon: 114.5 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, mathematics]
+wikidata: Q733082
+summary: >-
+  Engineer and astronomer of Khubilai who measured the sun's shadow from the South China Sea to Siberia, built new instruments and a year of 365.2425 days, and brought water to Beijing.
+key_ideas:
+  - title: 'A calendar rests on measuring'
+    text: 'And for measuring nothing comes before the instruments.'
+works:
+  - { title: 'Season-Granting Calendar (Shoushi li)', date: { year: 1281 } }
+relations:
+  - type: influenced_by
+    target: zu-chongzhi
+    confidence: documented
+    note: 'Names the change he brought into calendars among the thirteen reformers before his own time.'
+    sources:
+      - 'History of Yuan (元史), ch. 164'
+  - type: influenced_by
+    target: yi-xing
+    confidence: documented
+    note: 'Follows him in measuring along the meridian, from thirteen stations to twenty-seven.'
+    sources:
+      - 'History of Yuan (元史), ch. 164'
+  - type: collaborated
+    target: xu-heng
+    confidence: documented
+    note: 'Made the Season-Granting Calendar with him.'
+    sources:
+      - 'History of Yuan (元史), ch. 158, 164'

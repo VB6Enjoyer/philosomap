@@ -1,0 +1,33 @@
+id: chen-fuliang
+name: 'Chen Fuliang'
+native_name: 陳傅良
+alt_names: ["Ch'en Fu-liang"]
+kind: philosopher
+tier: 4
+born: { year: 1137 }
+died: { year: 1203 }
+origin:
+  { place: 'Yongjia (Wenzhou)', modern_country: 'China', coordinates: { lat: 28.0, lon: 120.67 } }
+eras: [later-east-asian]
+fields: [history, politics]
+wikidata: Q15934288
+summary: >-
+  Pupil of Xue Jixuan and teacher of the Yongjia school's next generation. He wrote the first history of the Chinese army and asked how each institution had come about.
+key_ideas:
+  - title: 'Study how institutions grew'
+    text: 'To change a law, first know why it was made.'
+works:
+  - { title: 'Military Systems through the Ages' }
+relations:
+  - type: studied_under
+    target: xue-jixuan
+    confidence: documented
+    note: 'Gave up his own full school to follow him.'
+    sources:
+      - 'History of Song (宋史), ch. 434'
+  - type: collaborated
+    target: zhang-shi
+    confidence: documented
+    note: 'Made friends with him and Lü Zuqian at the academy.'
+    sources:
+      - 'History of Song (宋史), ch. 434'

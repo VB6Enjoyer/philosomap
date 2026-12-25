@@ -1,0 +1,40 @@
+id: liu-yuxi
+name: 'Liu Yuxi'
+native_name: 劉禹錫
+alt_names: ['Liu Yü-hsi']
+kind: philosopher
+tier: 3
+born: { year: 772 }
+died: { year: 842 }
+origin: { place: 'Jiaxing', modern_country: 'China', coordinates: { lat: 30.75, lon: 120.76 } }
+eras: [later-east-asian]
+fields: [metaphysics, politics, literature]
+wikidata: Q706837
+summary: >-
+  Poet and Liu Zongyuan's friend in reform and exile. His essay on Heaven gives nature and mankind different powers: Heaven makes things grow and fight, men make right and wrong.
+key_ideas:
+  - title: 'Heaven and man each win'
+    text: 'Where law works, people do not call on Heaven; where it is lax, they do.'
+works:
+  - { title: 'On Heaven', date: { year: 814, circa: true } }
+  - { title: 'Inscription on a Humble Room' }
+relations:
+  - type: debated
+    target: liu-zongyuan
+    confidence: documented
+    note: 'Goes beyond his friend, who answered Han Yu in anger, to work out what belongs to Heaven and what to man.'
+    sources:
+      - 'Liu Yuxi, On Heaven (天論), pt. 1'
+  - type: influenced_by
+    target: xunzi
+    confidence: scholarly
+    note: "Heaven and man have each their part: the thought is Xunzi's, carried further."
+    sources:
+      - 'Liu Yuxi, On Heaven (天論)'
+      - 'Xunzi, ch. 17'
+  - type: influenced_by
+    target: huineng
+    confidence: documented
+    note: 'Wrote a second inscription for him.'
+    sources:
+      - 'Liu Yuxi, Second Stele for the Chan Master Dajian (816)'

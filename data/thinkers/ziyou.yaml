@@ -1,0 +1,38 @@
+id: ziyou
+name: 'Ziyou'
+native_name: 言偃
+alt_names: ['Yan Yan', 'Tzu-yu']
+kind: philosopher
+tier: 4
+born: { year: -506 }
+died: { year: -443, circa: true }
+origin: { place: 'Suzhou', modern_country: 'China', coordinates: { lat: 31.3, lon: 120.62 } }
+eras: [classical-chinese]
+schools: [confucian]
+fields: [ethics, politics]
+wikidata: Q8193964
+summary: >-
+  Disciple of Confucius from the southern state of Wu, noted for learning, who governed a small town with music. In the Record of Rites Confucius describes to him the Great Unity, when the world belonged to all.
+key_ideas:
+  - title: 'Music even for a small town'
+    text: 'A gentleman who has studied the Way loves people; a commoner who has is easy to lead.'
+relations:
+  - type: studied_under
+    target: confucius
+    confidence: documented
+    note: "Answers his teasing about lute music in a small town with the teacher's own words."
+    sources:
+      - 'Analects 11.3, 17.4'
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 67'
+  - type: critiqued
+    target: zixia
+    confidence: documented
+    note: 'His pupils can sprinkle and sweep, but where is the root? Zixia replies that one must begin somewhere.'
+    sources:
+      - 'Analects 19.12'
+  - type: critiqued
+    target: zizhang
+    confidence: documented
+    note: '"My friend Zhang does what is hard, but he is not yet humane."'
+    sources:
+      - 'Analects 19.15'

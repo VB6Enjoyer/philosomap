@@ -1,0 +1,45 @@
+id: shen-kuo
+name: 'Shen Kuo'
+native_name: 沈括
+alt_names: ['Shen Kua']
+kind: scientist
+tier: 2
+born: { year: 1031 }
+died: { year: 1095 }
+origin:
+  {
+    place: 'Qiantang (Hangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 30.25, lon: 120.17 },
+  }
+eras: [later-east-asian]
+fields: [natural-philosophy, mathematics, history]
+wikidata: Q270085
+summary: >-
+  Official who after a lost war wrote down in his garden what he knew: that the compass needle points a little east of south, that fossil shells show an old seashore, how Bi Sheng printed with movable type, how to add up a stack of jars.
+key_ideas:
+  - title: 'The sea was here'
+    text: 'Shells in a mountain wall hundreds of miles inland mark an ancient shore.'
+  - title: 'Regularity and its changes'
+    text: 'Principles have a constant and a changing side; the second must be observed.'
+works:
+  - { title: 'Dream Pool Essays', date: { year: 1088 } }
+relations:
+  - type: collaborated
+    target: wang-anshi
+    confidence: documented
+    note: 'Served his new laws, inspecting water works and arms, and fell with them.'
+    sources:
+      - 'History of Song (宋史), ch. 331'
+  - type: influenced_by
+    target: yi-xing
+    confidence: documented
+    note: 'Praises his calendar and explains how he counted all possible games of go.'
+    sources:
+      - 'Shen Kuo, Dream Pool Essays, ch. 7, 18'
+  - type: influenced_by
+    target: bi-sheng
+    confidence: documented
+    note: "The only witness to his movable type, which came into the hands of Shen's own younger kinsmen."
+    sources:
+      - 'Shen Kuo, Dream Pool Essays, ch. 18'

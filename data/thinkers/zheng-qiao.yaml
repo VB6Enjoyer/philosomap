@@ -1,0 +1,46 @@
+id: zheng-qiao
+name: 'Zheng Qiao'
+native_name: 鄭樵
+alt_names: ["Cheng Ch'iao"]
+kind: writer
+tier: 3
+born: { year: 1104 }
+died: { year: 1162 }
+origin: { place: 'Putian', modern_country: 'China', coordinates: { lat: 25.45, lon: 119.01 } }
+eras: [later-east-asian]
+fields: [history, philosophy-of-language]
+wikidata: Q699266
+summary: >-
+  Scholar who lived thirty years in the hills of Fujian and wrote a history of everything. History must run through all ages, not stop at one dynasty, and it should add pictures and tables and leave out omens and moral verdicts.
+key_ideas:
+  - title: 'The way of joining and passing through'
+    text: 'Rivers meet in the sea; the ages belong in one book.'
+  - title: 'Pictures beside words'
+    text: 'A chart is the warp, a text the weft.'
+works:
+  - { title: 'Comprehensive Treatises (Tongzhi)', date: { year: 1161 } }
+relations:
+  - type: influenced_by
+    target: sima-qian
+    confidence: documented
+    note: 'He alone after Confucius wrote a history that runs through; the only pity is that he had too few books.'
+    sources:
+      - 'Zheng Qiao, Comprehensive Treatises, preface'
+  - type: critiqued
+    target: ban-gu
+    confidence: documented
+    note: 'A flashy writer without learning, who cut history into single dynasties and copied the rest.'
+    sources:
+      - 'Zheng Qiao, Comprehensive Treatises, preface'
+  - type: critiqued
+    target: dong-zhongshu
+    confidence: scholarly
+    note: 'Calls the reading of disasters as signs a teaching that cheats Heaven.'
+    sources:
+      - 'Zheng Qiao, Comprehensive Treatises, Treatise on Disasters and Omens, preface'
+  - type: critiqued
+    target: liu-xin
+    confidence: documented
+    note: 'His catalogue records the books and forgets the pictures.'
+    sources:
+      - 'Zheng Qiao, Comprehensive Treatises, Treatise on Charts'

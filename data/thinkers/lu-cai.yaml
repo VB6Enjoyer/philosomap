@@ -1,0 +1,39 @@
+id: lu-cai
+name: 'Lü Cai'
+native_name: 呂才
+kind: philosopher
+tier: 4
+born: { year: 600, circa: true }
+died: { year: 665 }
+origin:
+  { place: 'Boping (Liaocheng)', modern_country: 'China', coordinates: { lat: 36.58, lon: 116.11 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, music, logic]
+wikidata: Q13645456
+summary: >-
+  Musician and polymath whom Taizong told to put the books of divination in order, and who prefaced them with arguments that they do not work: men of one birth hour have different fates, and graves make no one rich.
+key_ideas:
+  - title: 'Fate is not in the birth hour'
+    text: 'The four hundred thousand buried alive at Changping did not all share one star.'
+works:
+  - { title: 'Prefaces to the Book of Yin and Yang' }
+relations:
+  - type: influenced_by
+    target: wang-chong
+    confidence: scholarly
+    note: 'Repeats his argument that thousands who die together did not all share one fate.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 79'
+      - 'Wang Chong, Lunheng, ch. 6'
+  - type: debated
+    target: xuanzang
+    confidence: documented
+    note: 'Attacked the logic that he had brought from India in forty points; Xuanzang met him and silenced him, say the monks.'
+    sources:
+      - "Huili and Yancong, Life of the Master of the Law of Ci'en Monastery (T 2053), scroll 8"
+  - type: collaborated
+    target: emperor-taizong-of-tang
+    confidence: documented
+    note: 'Put his books of yin and yang in order at his command.'
+    sources:
+      - 'Old Book of Tang (舊唐書), ch. 79'

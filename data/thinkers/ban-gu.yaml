@@ -1,0 +1,65 @@
+id: ban-gu
+name: 'Ban Gu'
+native_name: 班固
+alt_names: ['Pan Ku']
+kind: writer
+tier: 3
+born: { year: 32 }
+died: { year: 92 }
+origin: { place: 'Fufeng', modern_country: 'China', coordinates: { lat: 34.37, lon: 107.9 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [history, literature]
+wikidata: Q439681
+summary: >-
+  Author of the History of Han, the model of all later dynastic histories, whose treatise on literature divides early thinkers into ten schools. He edited the court debate on the classics in the White Tiger Hall, and died in prison.
+key_ideas:
+  - title: 'The three bonds'
+    text: 'Ruler guides minister, father guides son, husband guides wife.'
+works:
+  - { title: 'History of the Former Han (Hanshu)' }
+  - { title: 'Comprehensive Discussions in the White Tiger Hall' }
+  - { title: 'Rhapsody on the Two Capitals' }
+relations:
+  - type: influenced_by
+    target: ban-biao
+    confidence: documented
+    note: "Began from his father's drafts and quotes his verdicts."
+    sources:
+      - 'Fan Ye, Book of the Later Han (後漢書), ch. 40A–B'
+  - type: influenced_by
+    target: sima-qian
+    confidence: documented
+    note: 'Took over much of his text for the early reigns and turned his plan into that of a single dynasty.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 100B'
+  - type: critiqued
+    target: sima-qian
+    confidence: documented
+    note: 'Repeats that his judgments stray from the sage, and adds that for all his learning he could not save himself.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 62'
+  - type: influenced_by
+    target: liu-xin
+    confidence: documented
+    note: '"Now we cut out its essentials": his treatise on literature is Liu Xin''s catalogue shortened.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 30'
+  - type: critiqued
+    target: qu-yuan
+    confidence: documented
+    note: 'He showed off his talent, bore a grudge against his king and threw himself into a river.'
+    sources:
+      - 'Ban Gu, preface to the Li Sao (quoted in Wang Yi, Chuci zhangju)'
+  - type: critiqued
+    target: wang-mang
+    confidence: documented
+    note: 'His life of the usurper calls him worse than any rebel on record.'
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 99C'
+  - type: influenced_by
+    target: dong-zhongshu
+    confidence: scholarly
+    note: "The White Tiger discussions, which he edited, rest on Dong's three bonds and five phases."
+    sources:
+      - 'Ban Gu, Comprehensive Discussions in the White Tiger Hall, ch. 29'

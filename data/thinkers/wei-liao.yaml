@@ -1,0 +1,36 @@
+id: wei-liao
+name: 'Wei Liao'
+native_name: 尉繚
+kind: statesman
+tier: 4
+floruit: { year: -300, circa: true }
+origin: { place: 'Wei', modern_country: 'China', coordinates: { lat: 34.8, lon: 114.31 } }
+eras: [classical-chinese]
+fields: [politics]
+wikidata: Q10957469
+summary: >-
+  Name on a military book of the Warring States, part of which was found at Yinqueshan. It mocks lucky days and omens, asks for hard discipline, and holds that an army should not attack towns without fault. An adviser of the First Emperor had the same name.
+key_ideas:
+  - title: 'Human effort, not lucky days'
+    text: "Heaven's signs win no battles; plans and orders do."
+works:
+  - { title: 'Wei Liaozi' }
+relations:
+  - type: influenced_by
+    target: wu-qi
+    confidence: documented
+    note: 'Quotes his cases, among them the soldier put to death for charging without orders.'
+    sources:
+      - 'Wei Liaozi, ch. 3, 8'
+  - type: influenced_by
+    target: sun-tzu
+    confidence: documented
+    note: '"Who had thirty thousand men and none under heaven could stand against him? Master Wu."'
+    sources:
+      - 'Wei Liaozi, ch. 3'
+  - type: collaborated
+    target: qin-shi-huang
+    confidence: contested
+    note: 'A Wei Liao advised the king of Qin to buy off the ministers of his rivals. That he wrote the book is doubted.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 6'

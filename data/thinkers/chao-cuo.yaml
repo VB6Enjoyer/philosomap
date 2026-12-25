@@ -1,0 +1,44 @@
+id: chao-cuo
+name: 'Chao Cuo'
+native_name: 晁錯
+kind: statesman
+tier: 4
+born: { year: -200, circa: true }
+died: { year: -154 }
+origin:
+  {
+    place: 'Yingchuan (Xuchang)',
+    modern_country: 'China',
+    coordinates: { lat: 34.04, lon: 113.85 },
+  }
+eras: [later-east-asian]
+schools: [legalist]
+fields: [politics, economics]
+wikidata: Q1185798
+summary: >-
+  Minister who studied the laws of Shen Buhai and Shang Yang and wanted to cut down the kingdoms of the imperial princes. They rebelled, and the emperor had him cut in two to appease them. His memorial on grain asked the state to honour farmers above merchants.
+key_ideas:
+  - title: 'Value grain'
+    text: 'The law despises merchants, yet merchants are rich; it honours farmers, yet farmers are poor.'
+works:
+  - { title: 'On Valuing Grain' }
+relations:
+  - type: studied_under
+    target: fu-sheng
+    confidence: documented
+    note: 'Sent by the emperor to learn the Documents from him.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 101, 121'
+  - type: influenced_by
+    target: shen-buhai
+    confidence: documented
+    note: 'Studied his doctrine of forms and names with Zhang Hui.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 101'
+  - type: influenced_by
+    target: shang-yang
+    confidence: documented
+    note: 'Studied his laws; like him he set farming and war above trade, and like him was killed by the great families.'
+    sources:
+      - 'Sima Qian, Records of the Grand Historian (史記), ch. 101'
+      - 'Ban Gu, History of the Former Han (漢書), ch. 24A'

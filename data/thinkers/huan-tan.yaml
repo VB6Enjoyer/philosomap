@@ -1,0 +1,34 @@
+id: huan-tan
+name: 'Huan Tan'
+native_name: 桓譚
+alt_names: ["Huan T'an"]
+kind: philosopher
+tier: 3
+born: { year: -43, circa: true }
+died: { year: 28, circa: true }
+origin:
+  { place: 'Xiang (Suixi)', modern_country: 'China', coordinates: { lat: 33.92, lon: 116.77 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, politics]
+wikidata: Q1131375
+summary: >-
+  Plain-spoken official who rejected the prophetic books that the new emperor relied on, and nearly lost his head for it. He compared body and spirit to a candle and its flame: when the wax is gone the fire cannot burn on the bare wick.
+key_ideas:
+  - title: 'The candle and the flame'
+    text: 'Spirit cannot outlast the body; no one becomes immortal.'
+works:
+  - { title: 'New Discussions (Xinlun)' }
+relations:
+  - type: debated
+    target: liu-xin
+    confidence: documented
+    note: 'Often went to him to argue over doubtful points; he tells how Liu could not explain why a clay dragon brings rain.'
+    sources:
+      - 'Fan Ye, Book of the Later Han (後漢書), ch. 28A'
+      - 'Wang Chong, Lunheng, ch. 47'
+  - type: influenced_by
+    target: yang-xiong
+    confidence: documented
+    note: "Told those who asked that Yang's book would surely last, though neither they nor he would see it."
+    sources:
+      - 'Ban Gu, History of the Former Han (漢書), ch. 87B'

@@ -1,0 +1,48 @@
+id: wang-ruoxu
+name: 'Wang Ruoxu'
+native_name: 王若虛
+kind: writer
+tier: 4
+born: { year: 1174 }
+died: { year: 1243 }
+origin:
+  {
+    place: 'Gaocheng (Shijiazhuang)',
+    modern_country: 'China',
+    coordinates: { lat: 38.02, lon: 114.85 },
+  }
+eras: [later-east-asian]
+fields: [literature, history, epistemology]
+wikidata: Q10416678
+summary: >-
+  Critic of the Jin who went through the classics, Sima Qian and the poets, marking what does not make sense. Neither the Han commentators nor the Song masters are spared, and Huang Tingjian least of all.
+key_ideas:
+  - title: 'Get it from yourself'
+    text: 'Writing has no fixed form, only a right one.'
+works:
+  - { title: 'Collection of the Old Man South of the Hutuo' }
+relations:
+  - type: critiqued
+    target: huang-tingjian
+    confidence: documented
+    note: 'To "turn iron into gold" is only a sharper word for stealing.'
+    sources:
+      - 'Wang Ruoxu, Hunan Remarks on Poetry (滹南詩話), ch. 3'
+  - type: influenced_by
+    target: su-shi
+    confidence: scholarly
+    note: 'His writing is like water that finds its own shape.'
+    sources:
+      - 'Wang Ruoxu, Hunan Remarks on Poetry (滹南詩話), ch. 2'
+  - type: critiqued
+    target: sima-qian
+    confidence: documented
+    note: 'Gives eleven chapters to his mistakes.'
+    sources:
+      - 'Wang Ruoxu, Hunan Collection, Discriminating Doubts about the Records of the Historian'
+  - type: influenced_by
+    target: bai-juyi
+    confidence: documented
+    note: 'He tells feeling to the end, and it goes into the liver and spleen of the reader.'
+    sources:
+      - 'Wang Ruoxu, Hunan Remarks on Poetry (滹南詩話), ch. 1'

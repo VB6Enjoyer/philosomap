@@ -1,0 +1,35 @@
+id: gu-huan
+name: 'Gu Huan'
+native_name: 顧歡
+alt_names: ['Ku Huan']
+kind: philosopher
+tier: 4
+born: { year: 420, circa: true }
+died: { year: 483, circa: true }
+origin:
+  { place: 'Yanguan (Haining)', modern_country: 'China', coordinates: { lat: 30.51, lon: 120.68 } }
+eras: [later-east-asian]
+schools: [daoist]
+fields: [philosophy-of-religion]
+wikidata: Q11665201
+summary: >-
+  Daoist teacher whose essay On Barbarians and Chinese set off the fiercest religious dispute of the age: the Buddha and Laozi teach one way, he said, but the foreign form is fit for foreigners.
+key_ideas:
+  - title: 'Boat and cart'
+    text: 'Both reach the far place, but one does not go on the river and the other on land.'
+works:
+  - { title: 'On Barbarians and Chinese (Yixia lun)', date: { year: 467 } }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Wrote on his book, and holds that Laozi and the Buddha were one sage in two lands.'
+    sources:
+      - 'Book of Southern Qi (南齊書), ch. 54'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: "The foreign teaching breaks what is evil, but to cut one's hair and leave one's parents is not for the Chinese."
+    sources:
+      - 'Book of Southern Qi (南齊書), ch. 54'
+      - 'Sengyou, Collection for the Propagation of Buddhism (弘明集, T 2102), scroll 6, 7'

@@ -1,0 +1,45 @@
+id: deng-mu
+name: 'Deng Mu'
+native_name: 鄧牧
+alt_names: ['Teng Mu']
+kind: philosopher
+tier: 3
+born: { year: 1247 }
+died: { year: 1306 }
+origin:
+  {
+    place: 'Qiantang (Hangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 30.25, lon: 120.17 },
+  }
+eras: [later-east-asian]
+fields: [politics, ethics]
+wikidata: Q6689967
+summary: >-
+  Hermit who after the fall of the Song called himself a man of none of the three teachings. Rulers strip the world to feed one man and fear robbers because they are robbers; better do away with officials and let the people order themselves.
+key_ideas:
+  - title: 'The ruler as robber'
+    text: 'Heaven did not set up a ruler for his own sake; why must the world serve him?'
+  - title: 'Away with the officials'
+    text: 'Let the districts be, and see whether order and disorder do not come by themselves.'
+works:
+  - { title: 'The Lute of Boya (Boya qin)' }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: scholarly
+    note: 'Dreams of small villages without officials, as in his eightieth chapter.'
+    sources:
+      - 'Deng Mu, The Way of Officials (吏道)'
+  - type: critiqued
+    target: qin-shi-huang
+    confidence: documented
+    note: 'Since Qin, rulers have used up the wealth of the world to set themselves on high.'
+    sources:
+      - 'Deng Mu, The Way of Rulers (君道)'
+  - type: influenced_by
+    target: emperor-yao
+    confidence: documented
+    note: 'Praises his thatched roof and his joy at giving up the throne.'
+    sources:
+      - 'Deng Mu, The Way of Rulers (君道)'

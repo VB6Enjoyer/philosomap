@@ -1,0 +1,33 @@
+id: you-zuo
+name: 'You Zuo'
+native_name: 游酢
+kind: philosopher
+tier: 4
+born: { year: 1053 }
+died: { year: 1123 }
+origin:
+  { place: 'Jianyang (Fujian)', modern_country: 'China', coordinates: { lat: 27.33, lon: 118.12 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q4533465
+summary: >-
+  Pupil of the Cheng brothers who stood in the snow at Cheng Yi's door with Yang Shi. Later he turned to Chan and told Confucians to read the Buddhists before attacking them.
+key_ideas:
+  - title: 'Read before you refute'
+    text: 'Earlier scholars did not know their books well; how could they answer them?'
+works:
+  - { title: 'Explanations of the Mean and the Analects' }
+relations:
+  - type: studied_under
+    target: cheng-yi
+    confidence: documented
+    note: 'Stood at his door with Yang Shi while the snow grew a foot deep.'
+    sources:
+      - 'History of Song (宋史), ch. 428'
+  - type: studied_under
+    target: cheng-hao
+    confidence: documented
+    note: 'Cheng Hao called him to the school he had opened at Fugou, and he gave up all he had learned before to study with him.'
+    sources:
+      - 'History of Song (宋史), ch. 428'

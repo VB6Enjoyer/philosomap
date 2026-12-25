@@ -1,0 +1,41 @@
+id: lu-zuqian
+name: 'Lü Zuqian'
+native_name: 呂祖謙
+alt_names: ["Lü Tsu-ch'ien"]
+kind: philosopher
+tier: 3
+born: { year: 1137 }
+died: { year: 1181 }
+origin:
+  { place: 'Wuzhou (Jinhua)', modern_country: 'China', coordinates: { lat: 29.08, lon: 119.65 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [history, ethics, metaphysics]
+wikidata: Q4272132
+summary: >-
+  Historian and peacemaker who made with Zhu Xi the anthology Reflections on Things at Hand and brought him together with Lu Jiuyuan at Goose Lake to settle their quarrel. It did not work.
+key_ideas:
+  - title: 'Put yourself in the event'
+    text: 'Read history as if you stood there: what would you do?'
+works:
+  - { title: 'Reflections on Things at Hand', date: { year: 1175 } }
+  - { title: 'Extensive Discussions on the Zuo Commentary' }
+relations:
+  - type: collaborated
+    target: lu-jiuyuan
+    confidence: documented
+    note: 'Picked out his paper unsigned at the examination of 1172, and led him to meet Zhu Xi.'
+    sources:
+      - 'History of Song (宋史), ch. 434'
+  - type: collaborated
+    target: chen-liang
+    confidence: documented
+    note: 'His nearest friend, who wept that nobody else had understood him.'
+    sources:
+      - 'Chen Liang, Sacrificial Address for Lü Donglai'
+  - type: influenced_by
+    target: zuo-qiuming
+    confidence: documented
+    note: 'Made his commentary into a school of history and of writing.'
+    sources:
+      - 'Lü Zuqian, Extensive Discussions on the Zuo Commentary'

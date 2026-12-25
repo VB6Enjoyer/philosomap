@@ -1,0 +1,49 @@
+id: zhong-rong
+name: 'Zhong Rong'
+native_name: 鍾嶸
+alt_names: ['Chung Jung']
+kind: writer
+tier: 4
+born: { year: 468, circa: true }
+died: { year: 518, circa: true }
+origin:
+  {
+    place: 'Yingchuan (Xuchang)',
+    modern_country: 'China',
+    coordinates: { lat: 34.04, lon: 113.85 },
+  }
+eras: [later-east-asian]
+fields: [aesthetics, literature]
+wikidata: Q6353207
+summary: >-
+  Critic who ranked 122 poets in three classes and traced each to a source. Poetry comes from the vital breath that moves things and things that move people; learned allusions and Shen Yue's tone rules only cramp it.
+key_ideas:
+  - title: 'Seek it straight'
+    text: 'The best lines are not borrowed from books; they come from what the eye meets.'
+works:
+  - { title: 'Grades of Poetry (Shipin)', date: { year: 515, circa: true } }
+relations:
+  - type: critiqued
+    target: shen-yue
+    confidence: documented
+    note: 'His rules of tone make writers fuss over nothing and hurt true beauty.'
+    sources:
+      - 'Zhong Rong, Grades of Poetry (Shipin), preface'
+  - type: critiqued
+    target: lu-ji
+    confidence: documented
+    note: 'His essay runs through everything and judges nothing.'
+    sources:
+      - 'Zhong Rong, Grades of Poetry (Shipin), preface'
+  - type: influenced_by
+    target: cao-zhi
+    confidence: documented
+    note: 'Sets him among poets where the Duke of Zhou and Confucius stand among men.'
+    sources:
+      - 'Zhong Rong, Grades of Poetry (Shipin), upper grade'
+  - type: influenced_by
+    target: tao-yuanming
+    confidence: documented
+    note: 'Puts him only in the middle grade, but calls him the ancestor of all recluse poets.'
+    sources:
+      - 'Zhong Rong, Grades of Poetry (Shipin), middle grade'

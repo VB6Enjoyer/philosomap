@@ -1,0 +1,49 @@
+id: liu-yin
+name: 'Liu Yin'
+native_name: 劉因
+kind: philosopher
+tier: 4
+born: { year: 1249 }
+died: { year: 1293 }
+origin:
+  {
+    place: 'Rongcheng (Baoding)',
+    modern_country: 'China',
+    coordinates: { lat: 39.04, lon: 115.86 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, history, metaphysics]
+wikidata: Q4271308
+summary: >-
+  Northern Neo-Confucian and poet who declined office twice, saying that otherwise the Way would not be honoured. In antiquity there were no classics, he notes, only histories.
+key_ideas:
+  - title: 'The classics were histories'
+    text: "The Odes, Documents and Annals became classics in the sage's hands."
+works:
+  - { title: 'Collection of Jingxiu' }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Finds in him the greatest and the most exact.'
+    sources:
+      - 'History of Yuan (元史), ch. 171'
+  - type: influenced_by
+    target: zhuge-liang
+    confidence: documented
+    note: 'Took the name of his studio, Quiet Cultivation, from his line that quiet cultivates the self.'
+    sources:
+      - 'History of Yuan (元史), ch. 171'
+  - type: influenced_by
+    target: zhao-fu
+    confidence: scholarly
+    note: 'Read the books of the Song masters, which Zhao had brought north, and cried out that he had known there must be such things.'
+    sources:
+      - 'History of Yuan (元史), ch. 171, 189'
+  - type: influenced_by
+    target: shao-yong
+    confidence: documented
+    note: 'Of the Song masters, he says, Shao is the greatest, Zhou the finest, the Chengs the most correct, and Zhu Xi has all three.'
+    sources:
+      - 'History of Yuan (元史), ch. 171'
