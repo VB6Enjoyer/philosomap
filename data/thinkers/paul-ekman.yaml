@@ -1,0 +1,49 @@
+id: paul-ekman
+name: 'Paul Ekman'
+kind: psychologist
+tier: 2
+born: { year: 1934 }
+died: { year: 2025 }
+origin:
+  {
+    place: 'Washington, D.C.',
+    modern_country: 'United States',
+    coordinates: { lat: 38.91, lon: -77.04 },
+  }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q355527
+summary: >-
+  American psychologist of emotion and the face. After work in New Guinea, Ekman argued against the anthropologists of the day that a few emotions are shown by the same faces everywhere. Later studies have cast doubt on how universal they are, and on the use of this work to catch liars at airports.
+key_ideas:
+  - title: 'Basic emotions'
+    text: 'Anger, fear, disgust, joy, sadness and surprise have the same faces in every culture.'
+  - title: 'Microexpressions'
+    text: 'A feeling that someone hides may still cross the face for a fraction of a second.'
+works:
+  - { title: 'Telling Lies', date: { year: 1985 } }
+image:
+  file: paul-ekman.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Ekman.jpg
+  license: cc-by-sa-3.0
+  credit: Paul Ekman Group, LLC
+relations:
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'Took up his neglected claim that all people show the emotions with the same faces.'
+    sources:
+      - 'Wikipedia, Paul Ekman'
+      - 'Facundo Manes and Mateo Niro, Usar el cerebro (Planeta, 2014), p. 190'
+  - type: critiqued
+    target: margaret-mead
+    confidence: documented
+    note: 'Set out to test her view that faces are learned like words, and found against it.'
+    sources:
+      - 'Wikipedia, Paul Ekman'
+  - type: influenced_by
+    target: gregory-bateson
+    confidence: documented
+    note: 'Received from Bateson the films made in Bali with which he compared gestures.'
+    sources:
+      - 'Wikipedia, Paul Ekman'

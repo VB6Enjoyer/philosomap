@@ -1,0 +1,35 @@
+id: hans-vaihinger
+name: 'Hans Vaihinger'
+kind: philosopher
+tier: 3
+born: { year: 1852 }
+died: { year: 1933 }
+eras: [contemporary]
+schools: [neo-kantian]
+fields: [epistemology, philosophy-of-science]
+wikidata: Q76518
+summary: >-
+  German philosopher and Kant scholar who argued in The Philosophy of 'As If' that people think with useful fictions, such as the atom or the free will, which they know to be false or cannot prove. Vaihinger wrote most of it more than thirty years before daring to print it.
+key_ideas:
+  - title: 'As if'
+    text: 'An idea that is false, and known to be false, can still be worth having, because it helps us to act and to calculate.'
+works:
+  - { title: "The Philosophy of 'As If'", date: { year: 1911 } }
+image:
+  file: hans-vaihinger.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hans_Vaihinger.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Named Kant first among those who had used fictions of this kind before.'
+    sources:
+      - 'Wikipedia, Hans Vaihinger'
+  - type: influenced_by
+    target: friedrich-albert-lange
+    confidence: documented
+    note: 'Felt confirmed by his history of materialism.'
+    sources:
+      - 'Wikipedia, Hans Vaihinger'

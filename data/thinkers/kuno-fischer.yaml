@@ -1,0 +1,41 @@
+id: kuno-fischer
+name: 'Kuno Fischer'
+kind: philosopher
+tier: 3
+born: { year: 1824 }
+died: { year: 1907 }
+eras: [nineteenth-century]
+fields: [history, epistemology]
+wikidata: Q61255
+summary: >-
+  German historian of philosophy, professor at Jena and Heidelberg, whose lectures and many-volumed history of modern philosophy were read all over Europe. Fischer's book on Kant of 1860 helped to start the return to Kant.
+key_ideas:
+  - title: 'Rationalists and empiricists'
+    text: 'The philosophers before Kant fall into two camps, those who trust reason and those who trust experience; the scheme is still taught, and disputed.'
+works:
+  - { title: "Kant's Life and the Foundations of His Doctrine", date: { year: 1860 } }
+  - { title: 'History of Modern Philosophy' }
+image:
+  file: kuno-fischer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ernst_Kuno_Berthold_Fischer_(HeidICON_3746)_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Universitätsbibliothek Heidelberg
+relations:
+  - type: critiqued
+    target: stirner
+    confidence: documented
+    note: 'Attacked him in 1847 among the modern sophists.'
+    sources:
+      - 'Luis Andrés Bredlow, prologue to Max Stirner, Escritos menores (Pepitas de calabaza, 2013), p. 21'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Belonged, broadly, to his school.'
+    sources:
+      - 'Wikipedia, Kuno Fischer'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Wrote the book on Kant that gave the return to him its first push.'
+    sources:
+      - 'Wikipedia, Kuno Fischer'

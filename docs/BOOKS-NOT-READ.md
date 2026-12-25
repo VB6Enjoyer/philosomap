@@ -11,20 +11,11 @@ waiting for their batch are not listed.
 
 ## Read only in part
 
-Ties taken from these books carry no page numbers.
+Ties taken from this book carry no page numbers.
 
-- Thomas Szasz, _El mito de la enfermedad mental_ (24) and _Ideología y enfermedad mental_ (11)
-- Facundo Manes, _Usar el cerebro_ (16)
-- Eric Hobsbawm, _Historia del siglo XX_ (36)
-- Blas Jaime and J. Pedro Viegas Barros, _La lengua chaná_ (21)
-- Christopher Browning, _Ordinary Men_ (18)
-- James Legge, _The She King_ (15), whose text is also badly recognised
+- Thomas Szasz, _Ideología y enfermedad mental_ (11)
 
 ## Over 10 MB and not opened
-
-### Philosophy, mind, science and culture
-
-- Max Stirner, _Escritos menores_ (11)
 
 ### Probably not needed
 

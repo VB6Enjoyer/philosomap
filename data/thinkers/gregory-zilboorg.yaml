@@ -1,0 +1,37 @@
+id: gregory-zilboorg
+name: 'Gregory Zilboorg'
+kind: psychologist
+tier: 4
+born: { year: 1890 }
+died: { year: 1959 }
+origin: { place: 'Kyiv', modern_country: 'Ukraine', coordinates: { lat: 50.45, lon: 30.52 } }
+eras: [contemporary]
+schools: [psychoanalytic]
+fields: [psychology, history]
+wikidata: Q1545432
+summary: >-
+  Psychoanalyst and historian of psychiatry, born in Kyiv, who worked for the labour ministry under Kerensky before leaving Russia. Zilboorg wrote the first widely read history of medical psychology and made the first English translation of Zamyatin's We. Biographers report that Zilboorg took money and gifts from patients.
+key_ideas:
+  - title: 'Witches as the mentally ill'
+    text: 'Many of those burned as witches were sick people whom no doctor would claim; later historians have rejected this.'
+works:
+  - { title: 'The Medical Man and the Witch During the Renaissance', date: { year: 1935 } }
+  - { title: 'A History of Medical Psychology', date: { year: 1941 } }
+image:
+  file: gregory-zilboorg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gregory_Zilboorg_01.jpg
+  license: public-domain
+  credit: Unknown photographer
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Wrote a book on Freud and practised his method in New York.'
+    sources:
+      - 'Wikipedia, Gregory Zilboorg'
+  - type: influenced_by
+    target: yevgeny-zamyatin
+    confidence: documented
+    note: 'Made the first English translation of We.'
+    sources:
+      - 'Wikipedia, Gregory Zilboorg'
