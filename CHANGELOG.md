@@ -236,3 +236,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - On short desktop windows the legend no longer grows up behind the toolbar (`src/legendFit.ts`, `src/Legend.tsx`): it takes only the room under the controls and scrolls if it needs more, and steps aside while a panel such as Filters fills that room.
 
 [Unreleased]: https://github.com/VB6Enjoyer/philosomap/commits/main
+
+- Citations of the Japanese and Korean thinkers in `data/thinkers/` are checked: 374 relations now also cite a Wikipedia article that states them, eighteen that nothing bears out are gone, and several have a corrected type or note (Itō Kiyoshi builds on Wiener and did not work with him).
