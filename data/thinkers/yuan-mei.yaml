@@ -1,0 +1,69 @@
+id: yuan-mei
+name: 'Yuan Mei'
+native_name: 袁枚
+alt_names: ['Yüan Mei', 'Suiyuan']
+kind: writer
+tier: 3
+born: { year: 1716 }
+died: { year: 1797 }
+origin: { place: 'Hangzhou', modern_country: 'China', coordinates: { lat: 30.25, lon: 120.17 } }
+eras: [later-east-asian]
+fields: [literature, aesthetics, ethics]
+wikidata: Q147220
+summary: >-
+  Poet who retired at thirty-three to a garden in Nanjing and lived by his pen, his cookbook and his ghosts. Poetry is one's own nature and feeling. He taught women to write and was abused for it by Zhang Xuecheng, and held that desire is where the sage's rule begins.
+key_ideas:
+  - title: 'Native sensibility'
+    text: 'A man without desire would not even care to rule well.'
+works:
+  - { title: 'Suiyuan Talks on Poetry' }
+  - { title: 'What the Master Would Not Speak Of' }
+  - { title: 'Recipes from the Garden of Contentment' }
+image:
+  file: yuan-mei.jpg
+  source: https://commons.wikimedia.org/wiki/File:YuanMeiLuoPingI_(cropped).jpg
+  license: public-domain
+  credit: Luo Ping
+relations:
+  - type: collaborated
+    target: cao-xueqin
+    confidence: contested
+    note: 'Said that the Garden in the novel had been his own; few believe it.'
+    sources:
+      - 'Yuan Mei, Suiyuan Talks on Poetry (隨園詩話), ch. 2'
+  - type: critiqued
+    target: wang-shizhen-yuyang
+    confidence: documented
+    note: 'A fine poet of his age; his admirers overrate him and his enemies wrong him.'
+    sources:
+      - 'Yuan Mei, Suiyuan Talks on Poetry (隨園詩話), ch. 2'
+  - type: influenced_by
+    target: yuan-hongdao
+    confidence: scholarly
+    note: "Put native sensibility at the heart of poetry again, and thought the Gong'an school a mere quarrel of gates."
+    sources:
+      - 'Yuan Mei, Suiyuan Talks on Poetry (隨園詩話)'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: 'Quotes him: in writing one should look first for true meaning, as in a child who bows.'
+    sources:
+      - 'Yuan Mei, Suiyuan Talks on Poetry (隨園詩話), ch. 3'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'The line of the Way is an invention, and a man without feelings is no sage.'
+    sources:
+      - 'Yuan Mei, Collected Prose of the Cang Hill House (小倉山房文集)'
+  - type: debated
+    target: weng-fanggang
+    confidence: scholarly
+    note: 'Laughed at those who take a pile of notes for poetry.'
+    sources:
+      - 'Yuan Mei, Suiyuan Talks on Poetry (隨園詩話)'
+  - type: collaborated
+    target: xu-dachun
+    confidence: documented
+    note: 'Was cured by him of a crooked arm and wrote his life.'
+    sources:
+      - 'Yuan Mei, Life of Xu Lingtai (徐靈胎先生傳)'

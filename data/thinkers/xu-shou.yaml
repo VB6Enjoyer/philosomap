@@ -1,0 +1,46 @@
+id: xu-shou
+name: 'Xu Shou'
+native_name: 徐壽
+alt_names: ['Hsü Shou']
+kind: scientist
+tier: 4
+born: { year: 1818 }
+died: { year: 1884 }
+origin: { place: 'Wuxi', modern_country: 'China', coordinates: { lat: 31.57, lon: 120.3 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, music]
+wikidata: Q11070428
+summary: >-
+  Self-taught engineer who carved the parts of a steam engine from a drawing and with John Fryer made the Chinese names of the chemical elements. In a letter printed in Nature he showed by trial that open pipes do not halve their pitch as both the ancients and Tyndall said.
+key_ideas:
+  - title: 'Try it'
+    text: 'An old rule is worth what the pipe says.'
+works:
+  - { title: 'Mirror of the Origins of Chemistry (translation)', date: { year: 1871 } }
+image:
+  file: xu-shou.jpg
+  source: https://commons.wikimedia.org/wiki/File:Xu_Shou.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: john-fryer
+    confidence: documented
+    note: 'Translated chemistry and physics with him at the Jiangnan arsenal, and founded the Shanghai Polytechnic with him.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 505'
+      - 'David Wright, Translating Science (2000)'
+  - type: collaborated
+    target: hua-hengfang
+    confidence: documented
+    note: 'Neighbours from Wuxi who built the steamship.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 505'
+      - 'Draft History of Qing (清史稿), ch. 507'
+  - type: influenced_by
+    target: zhu-zaiyu
+    confidence: documented
+    note: 'Tried his pipes and found that he was right against the ancients.'
+    sources:
+      - 'Xu Shou, "On Pitch Pipes" (考證律呂說), Chinese Scientific Magazine (1880)'
+      - 'Nature, 10 March 1881'

@@ -1,0 +1,38 @@
+id: xue-xuan
+name: 'Xue Xuan'
+native_name: 薛瑄
+alt_names: ['Hsüeh Hsüan']
+kind: philosopher
+tier: 3
+born: { year: 1389 }
+died: { year: 1464 }
+origin: { place: 'Hejin', modern_country: 'China', coordinates: { lat: 35.6, lon: 110.71 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q15623910
+summary: >-
+  Head of the Hedong school, who held that since Zhu Xi the Way is clear and needs no more books, only practice. He would not bow to the eunuch Wang Zhen and was nearly put to death for it. He was the first Ming scholar given a place in the temple of Confucius.
+key_ideas:
+  - title: 'No more writing, only practice'
+    text: 'Since Master Zhu the Way has been made plain.'
+works:
+  - { title: 'Record of Reading (Dushu lu)' }
+image:
+  file: xue-xuan.png
+  source: https://commons.wikimedia.org/wiki/File:Xue_Xuan.png
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: '"Since Zhu Xi the Way has been made quite clear. There is no need for more books: just practise it."'
+    sources:
+      - 'History of Ming (明史), ch. 282'
+  - type: influenced_by
+    target: zhang-zai
+    confidence: scholarly
+    note: 'Followed him in the habit of writing down each insight, since thoughts not noted are blocked again.'
+    sources:
+      - 'Huang Zongxi, Case Studies of Ming Confucians (明儒學案), ch. 7'

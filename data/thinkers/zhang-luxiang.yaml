@@ -1,0 +1,50 @@
+id: zhang-luxiang
+name: 'Zhang Lüxiang'
+native_name: 張履祥
+alt_names: ['Zhang Yangyuan']
+kind: philosopher
+tier: 4
+born: { year: 1611 }
+died: { year: 1674 }
+origin:
+  {
+    place: 'Tongxiang (Jiaxing)',
+    modern_country: 'China',
+    coordinates: { lat: 30.63, lon: 120.56 },
+  }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, economics]
+wikidata: Q11066949
+summary: >-
+  Pupil of Liu Zongzhou who left Wang Yangming for Zhu Xi, farmed, and completed a handbook of farming with accounts of labour, manure and silk. A scholar must know the plough, or he loses honesty and shame.
+key_ideas:
+  - title: 'Plough and read'
+    text: 'Who farms knows how hard goods are come by and does not beg.'
+works:
+  - { title: 'Supplement to the Agricultural Book' }
+image:
+  file: zhang-luxiang.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%B1%A5%E7%A5%A5%E9%81%BA%E5%83%8F.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: liu-zongzhou
+    confidence: documented
+    note: "Went to him in 1644 with Huang Zongxi's friends."
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: critiqued
+    target: wang-yangming
+    confidence: documented
+    note: 'Turned from him to Zhu Xi: the Instructions make men proud and light.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+      - 'Zhang Lüxiang, Collected Works of Yangyuan (楊園先生全集)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: scholarly
+    note: 'First of the Qing scholars to go back to him.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'

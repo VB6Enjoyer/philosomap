@@ -1,0 +1,38 @@
+id: robert-morrison
+name: 'Robert Morrison'
+native_name: 馬禮遜
+kind: theologian
+tier: 4
+born: { year: 1782 }
+died: { year: 1834 }
+origin:
+  { place: 'Morpeth', modern_country: 'United Kingdom', coordinates: { lat: 55.17, lon: -1.69 } }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q559754
+summary: >-
+  First Protestant missionary in China, who learned Chinese in hiding at Canton, finished the Bible and a dictionary in six volumes, and in twenty-five years baptised about ten people.
+key_ideas:
+  - title: 'Words first'
+    text: 'The Bible and the dictionary would work when he could not.'
+works:
+  - { title: 'Dictionary of the Chinese Language', date: { year: 1823 } }
+  - { title: 'Chinese Bible' }
+image:
+  file: robert-morrison.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Morrison_by_John_Richard_Wildman.jpg
+  license: public-domain
+  credit: John R. Wildman
+relations:
+  - type: collaborated
+    target: liang-fa
+    confidence: scholarly
+    note: 'Ordained him.'
+    sources:
+      - 'Christopher Daily, Robert Morrison and the Protestant Plan for China (2013)'
+  - type: critiqued
+    target: confucius
+    confidence: scholarly
+    note: 'Taught his books and found in them nothing about God or the life to come.'
+    sources:
+      - 'Robert Morrison, Dictionary of the Chinese Language (1815), "Confucius"'

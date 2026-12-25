@@ -1,0 +1,37 @@
+id: zhu-yizun
+name: 'Zhu Yizun'
+native_name: 朱彝尊
+kind: writer
+tier: 4
+born: { year: 1629 }
+died: { year: 1709 }
+origin: { place: 'Jiaxing', modern_country: 'China', coordinates: { lat: 30.75, lon: 120.75 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [literature, history]
+wikidata: Q11094003
+summary: >-
+  Poet and scholar who listed every book ever written on the classics, extant or lost, in three hundred scrolls, and led the Zhejiang school of the song lyric.
+key_ideas:
+  - title: 'Know what has been lost'
+    text: 'Learning begins with a list of what there was to read.'
+works:
+  - { title: 'Critique of Classical Studies (Jingyi kao)' }
+image:
+  file: zhu-yizun.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E6%9C%B1%E5%BD%9D%E5%B0%8A1.jpg
+  license: public-domain
+  credit: 'Huang Xiaoquan (黃小泉)'
+relations:
+  - type: collaborated
+    target: gu-yanwu
+    confidence: documented
+    note: 'Friends who hunted for old stones together.'
+    sources:
+      - 'Zhu Yizun, Collected Works of the Pavilion for Airing Books (曝書亭集)'
+  - type: influenced_by
+    target: ma-duanlin
+    confidence: scholarly
+    note: 'Modelled his catalogue of works on the classics on his notes on books.'
+    sources:
+      - 'Zhu Yizun, Critique of Classical Studies (經義考)'

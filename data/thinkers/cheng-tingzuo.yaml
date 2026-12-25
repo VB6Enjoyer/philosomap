@@ -1,0 +1,37 @@
+id: cheng-tingzuo
+name: 'Cheng Tingzuo'
+native_name: 程廷祚
+kind: philosopher
+tier: 4
+born: { year: 1691 }
+died: { year: 1767 }
+origin: { place: 'Nanjing', modern_country: 'China', coordinates: { lat: 32.06, lon: 118.8 } }
+eras: [later-east-asian]
+fields: [ethics, history]
+wikidata: Q45422907
+summary: >-
+  Follower of Yan Yuan and Li Gong in Nanjing and friend of Wu Jingzi, who had to be careful in print, since the Song masters were the state's. He seems to have been the model of a sage in The Scholars.
+key_ideas:
+  - title: 'Principle is the pattern of things'
+    text: 'And not a thing that Heaven puts into them.'
+works:
+  - { title: 'Explanation of the Analects' }
+relations:
+  - type: studied_under
+    target: li-gong
+    confidence: documented
+    note: 'Asked him many questions when he came to Nanjing in 1720.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: influenced_by
+    target: yan-yuan
+    confidence: documented
+    note: '"In old times what harmed the Way came from outside the Confucians, and today it comes from within."'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'Principle is the pattern in things and nothing more.'
+    sources:
+      - 'Cheng Tingzuo, Explanation of the Analects (論語說)'

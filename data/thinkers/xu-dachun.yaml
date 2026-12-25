@@ -1,0 +1,39 @@
+id: xu-dachun
+name: 'Xu Dachun'
+native_name: 徐大椿
+alt_names: ['Xu Lingtai']
+kind: scientist
+tier: 4
+born: { year: 1693 }
+died: { year: 1771 }
+origin:
+  { place: 'Wujiang (Suzhou)', modern_country: 'China', coordinates: { lat: 31.16, lon: 120.64 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, music]
+wikidata: Q10296339
+summary: >-
+  Doctor who attacked the fashion for warming tonics and for changing the ancients' recipes at will, and also wrote on how to sing plays.
+key_ideas:
+  - title: 'Use drugs like soldiers'
+    text: 'Only when one must, and knowing exactly against whom.'
+works:
+  - { title: 'On the Origins and Development of Medicine', date: { year: 1757 } }
+relations:
+  - type: critiqued
+    target: ye-tianshi
+    confidence: documented
+    note: 'Wrote notes on his cases, full of blame and of respect.'
+    sources:
+      - 'Xu Dachun, Commentary on the Case Records (徐批臨證指南醫案)'
+  - type: critiqued
+    target: zhang-jiebin
+    confidence: scholarly
+    note: 'His warming tonics have killed more than they cured.'
+    sources:
+      - 'Xu Dachun, Correcting the Thorough Knowledge of Medicine (醫貫砭)'
+  - type: influenced_by
+    target: zhang-zhongjing
+    confidence: documented
+    note: 'Go back to him, whose drugs each have their reason.'
+    sources:
+      - 'Xu Dachun, Classified Formulas from the Treatise on Cold Damage (傷寒論類方)'

@@ -1,0 +1,45 @@
+id: adam-schall-von-bell
+name: 'Johann Adam Schall von Bell'
+native_name: 湯若望
+alt_names: ['Tang Ruowang']
+kind: theologian
+tier: 4
+born: { year: 1591 }
+died: { year: 1666 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q76732
+summary: >-
+  Jesuit astronomer who gave China a new calendar, cast cannon for the Ming and headed the astronomical office of the Qing, whose young emperor called him grandpa. In 1665 he was condemned to be cut to pieces, and was spared after an earthquake.
+key_ideas:
+  - title: 'Stars before sermons'
+    text: 'A calendar that is right opens the door.'
+works:
+  - { title: 'Calendar According to the New Western Method' }
+image:
+  file: adam-schall-von-bell.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adam_Schall_(detail).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: xu-guangqi
+    confidence: documented
+    note: 'Worked in his office for reforming the calendar.'
+    sources:
+      - 'History of Ming (明史), ch. 326'
+      - 'Draft History of Qing (清史稿), ch. 272'
+  - type: influenced_by
+    target: tycho-brahe
+    confidence: documented
+    note: 'The new calendar rests on his system, in which the planets go round the sun and the sun round the earth.'
+    sources:
+      - 'Chongzhen Calendar Compendium (崇禎曆書, 1634)'
+  - type: influenced_by
+    target: galileo
+    confidence: documented
+    note: 'Wrote on the telescope from his discoveries, and names him in Chinese.'
+    sources:
+      - 'Adam Schall, On the Far-Seeing Glass (遠鏡說, 1626)'

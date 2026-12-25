@@ -1,0 +1,50 @@
+id: empress-dowager-cixi
+name: 'Empress Dowager Cixi'
+native_name: 慈禧太后
+alt_names: ["Tz'u-hsi"]
+kind: statesman
+tier: 3
+born: { year: 1835 }
+died: { year: 1908 }
+origin: { place: 'Beijing', modern_country: 'China', coordinates: { lat: 39.9, lon: 116.4 } }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q47842
+summary: >-
+  Concubine who ruled China from behind a screen for most of forty-seven years. She let the provinces build arsenals, stopped the reforms of 1898, had six reformers beheaded and the emperor shut up, backed the Boxers against the world, and then ordered most of the reforms herself.
+key_ideas:
+  - title: 'From behind the curtain'
+    text: 'What she stopped in 1898 she decreed in 1901, too late.'
+works:
+  - { title: 'Reform Edict', date: { year: 1901 } }
+image:
+  file: empress-dowager-cixi.png
+  source: https://commons.wikimedia.org/wiki/File:The_Ci-Xi_Imperial_Dowager_Empress_(9.2).PNG
+  license: public-domain
+  credit: John Yu Shuinling
+relations:
+  - type: critiqued
+    target: guangxu-emperor
+    confidence: documented
+    note: 'Took his power on 21 September 1898 and shut him up on an island in the palace lake.'
+    sources:
+      - 'Luke Kwong, A Mosaic of the Hundred Days (1984)'
+      - 'Draft History of Qing (清史稿), ch. 473'
+  - type: critiqued
+    target: tan-sitong
+    confidence: documented
+    note: 'Had him and five others beheaded without a trial.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 464'
+  - type: collaborated
+    target: li-hongzhang
+    confidence: scholarly
+    note: 'Relied on him for every treaty.'
+    sources:
+      - 'Luke Kwong, A Mosaic of the Hundred Days (1984)'
+  - type: collaborated
+    target: zhang-zhidong
+    confidence: documented
+    note: 'Listened to him on schools and examinations after 1901.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 437'

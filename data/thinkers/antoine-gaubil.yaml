@@ -1,0 +1,33 @@
+id: antoine-gaubil
+name: 'Antoine Gaubil'
+native_name: 宋君榮
+alt_names: ['Song Junrong']
+kind: scientist
+tier: 4
+born: { year: 1689 }
+died: { year: 1759 }
+origin: { place: 'Gaillac', modern_country: 'France', coordinates: { lat: 43.9, lon: 1.9 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [natural-philosophy, history]
+wikidata: Q586221
+summary: >-
+  Jesuit astronomer in Beijing for thirty-six years, who worked through the old eclipses, translated the Book of Documents and wrote the life of Genghis Khan from Chinese sources.
+key_ideas:
+  - title: 'Eclipses date the kings'
+    text: 'The sky keeps a chronology that no scribe can forge.'
+works:
+  - { title: 'Observations Drawn from the Ancient Chinese Books', date: { year: 1729 } }
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: scholarly
+    note: 'Translated the Book of Documents, and reckoned its first eclipse to 2155 BC.'
+    sources:
+      - 'Antoine Gaubil, Le Chou-king (1770)'
+  - type: influenced_by
+    target: guo-shoujing
+    confidence: documented
+    note: 'Explained his astronomy to Europe.'
+    sources:
+      - "Antoine Gaubil, Histoire abrégée de l'astronomie chinoise (1732)"

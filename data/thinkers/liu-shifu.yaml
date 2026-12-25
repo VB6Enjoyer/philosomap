@@ -1,0 +1,74 @@
+id: liu-shifu
+name: 'Liu Shifu'
+native_name: 劉師復
+alt_names: ['Shifu', 'Sifu']
+kind: philosopher
+tier: 3
+born: { year: 1884 }
+died: { year: 1915 }
+origin:
+  {
+    place: 'Xiangshan (Zhongshan)',
+    modern_country: 'China',
+    coordinates: { lat: 22.52, lon: 113.38 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [anarchist, anarcho-communist]
+fields: [politics, ethics]
+wikidata: Q1388319
+summary: >-
+  Assassin who lost a hand to his own bomb, read Kropotkin and became the purest of China's anarchists. His Conscience Society bound its members to no meat, no tobacco, no servants, no marriage, no surname, no office and no religion. He worked himself to death over his journal and would not eat meat to be cured.
+key_ideas:
+  - title: 'Anarchist communism'
+    text: 'No landlord, capitalist, chief, soldier, police, court, law, religion or marriage.'
+works:
+  - { title: 'Goals and Methods of the Anarchist-Communist Party', date: { year: 1914 } }
+  - { title: 'The Voice of the People (Minsheng)' }
+image:
+  file: liu-shifu.png
+  source: https://commons.wikimedia.org/wiki/File:Sifo.png
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: '"Our principles are those of Kropotkin."'
+    sources:
+      - 'Liu Shifu, Goals and Methods of the Anarchist-Communist Party (1914)'
+  - type: influenced_by
+    target: tolstoy
+    confidence: scholarly
+    note: 'Learned from him to do without meat, servants and force in private life.'
+    sources:
+      - 'Edward Krebs, Shifu, Soul of Chinese Anarchism (1998)'
+  - type: influenced_by
+    target: emma-goldman
+    confidence: documented
+    note: 'Wrote to her, and printed her essays in his paper.'
+    sources:
+      - 'Edward Krebs, Shifu, Soul of Chinese Anarchism (1998)'
+  - type: critiqued
+    target: sun-yat-sen
+    confidence: documented
+    note: 'Neither his state socialism nor the single tax is socialism.'
+    sources:
+      - 'Liu Shifu, The Socialism of Sun Yat-sen and Jiang Kanghu (1914)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'His collectivism leaves private property in goods and wants a state.'
+    sources:
+      - 'Liu Shifu, The Socialism of Sun Yat-sen and Jiang Kanghu (1914)'
+  - type: critiqued
+    target: wu-zhihui
+    confidence: scholarly
+    note: 'Asked why an anarchist sits with politicians.'
+    sources:
+      - 'Edward Krebs, Shifu, Soul of Chinese Anarchism (1998)'
+  - type: influenced_by
+    target: zamenhof
+    confidence: documented
+    note: 'Learned Esperanto and printed his paper in it.'
+    sources:
+      - 'The Voice of the People (民聲, 1914)'

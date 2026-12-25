@@ -1,0 +1,46 @@
+id: philippe-couplet
+name: 'Philippe Couplet'
+native_name: 柏應理
+alt_names: ['Bo Yingli']
+kind: theologian
+tier: 3
+born: { year: 1623 }
+died: { year: 1693 }
+origin: { place: 'Mechelen', modern_country: 'Belgium', coordinates: { lat: 51.03, lon: 4.48 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [philosophy-of-religion, ethics, history]
+wikidata: Q774062
+summary: >-
+  Jesuit who brought a young Chinese convert to Louis XIV and published in Paris the book from which Europe learned of Confucius: a teacher of pure natural reason, set against the atheism of the later commentators.
+key_ideas:
+  - title: 'The philosopher of the Chinese'
+    text: 'The first of them knew the true God without Moses.'
+works:
+  - { title: 'Confucius Sinarum Philosophus', date: { year: 1687 } }
+  - { title: 'Chronological Table of the Chinese Monarchy' }
+image:
+  file: philippe-couplet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philip-Couplet-sj.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Showed him to Europe as a philosopher of natural reason, with life and portrait.'
+    sources:
+      - 'Confucius Sinarum Philosophus (1687)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'Blamed the "new interpreters" of the Song for having made atheists of the Chinese.'
+    sources:
+      - 'Confucius Sinarum Philosophus (1687), Preliminary Declaration'
+  - type: influenced_by
+    target: zhang-juzheng
+    confidence: documented
+    note: 'Followed his plain commentary on the Four Books and praised it.'
+    sources:
+      - 'Confucius Sinarum Philosophus (1687), Preliminary Declaration'
+      - 'David Mungello, Curious Land (1985), ch. 8'

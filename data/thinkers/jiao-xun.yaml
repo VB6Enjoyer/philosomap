@@ -1,0 +1,53 @@
+id: jiao-xun
+name: 'Jiao Xun'
+native_name: 焦循
+alt_names: ['Chiao Hsün']
+kind: philosopher
+tier: 3
+born: { year: 1763 }
+died: { year: 1820 }
+origin: { place: 'Yangzhou', modern_country: 'China', coordinates: { lat: 32.39, lon: 119.43 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [mathematics, ethics, epistemology, literature]
+wikidata: Q15904979
+summary: >-
+  Mathematician and commentator who worked out the Book of Changes as a game of exchange, and praised the village theatre. Nature is good because man can change: heresy is to hold to one thing and not to put oneself in the other's place.
+key_ideas:
+  - title: 'Go through to the other'
+    text: "The one thread of Confucius is to reach others by one's own feeling."
+works:
+  - { title: 'Three Books on the Changes' }
+  - { title: 'Correct Meaning of the Mencius' }
+  - { title: 'Talks on Flower Drum Plays' }
+relations:
+  - type: influenced_by
+    target: dai-zhen
+    confidence: documented
+    note: 'Defended his book on the Mencius as the best that he had written.'
+    sources:
+      - 'Jiao Xun, In Defence of Dai (申戴)'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: 'Wrote the great Qing commentary on him.'
+    sources:
+      - 'Jiao Xun, Correct Meaning of the Mencius (孟子正義)'
+  - type: collaborated
+    target: ruan-yuan
+    confidence: documented
+    note: 'Kinsman by marriage, whom he helped in his work.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 482'
+  - type: critiqued
+    target: hui-dong
+    confidence: scholarly
+    note: "To follow the Han only because it is Han is to have no mind of one's own."
+    sources:
+      - 'Jiao Xun, Letter to Wang Yinzhi'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: 'Found in his innate knowing the means to stir up the simple, as Zhu Xi is for the learned.'
+    sources:
+      - 'Jiao Xun, On Innate Knowing (良知論)'

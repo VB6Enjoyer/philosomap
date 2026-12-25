@@ -1,0 +1,105 @@
+id: matteo-ricci
+name: 'Matteo Ricci'
+native_name: 利瑪竇
+alt_names: ['Li Madou', 'Li Ma-tou']
+kind: theologian
+tier: 2
+born: { year: 1552 }
+died: { year: 1610 }
+origin: { place: 'Macerata', modern_country: 'Italy', coordinates: { lat: 43.3, lon: 13.45 } }
+eras: [renaissance, later-east-asian]
+schools: [scholastic]
+fields: [philosophy-of-religion, ethics, mathematics, natural-philosophy]
+wikidata: Q233340
+summary: >-
+  Jesuit who put on the robe of a Chinese scholar, learned the classics by heart and brought maps, clocks and Euclid to Beijing. The Lord on High of the ancient books is our God, he argued, while Buddhism and the Song philosophy had led China away from him. Rites for ancestors and Confucius he let stand, which Rome later forbade.
+key_ideas:
+  - title: 'Return to the original Confucianism'
+    text: 'The sages of antiquity knew and served one Lord of Heaven.'
+works:
+  - { title: 'On Friendship', date: { year: 1595 } }
+  - { title: 'The True Meaning of the Lord of Heaven', date: { year: 1603 } }
+  - { title: 'Map of the Myriad Countries of the World' }
+image:
+  file: matteo-ricci.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg
+  license: public-domain
+  credit: 'Emmanuel Pereira (游文輝)'
+relations:
+  - type: studied_under
+    target: christopher-clavius
+    confidence: documented
+    note: 'His teacher at the Roman College, whose Euclid and Sphere he put into Chinese.'
+    sources:
+      - 'Matteo Ricci and Nicolas Trigault, On the Christian Expedition to China (1615)'
+      - 'Matteo Ricci, Preface to the Elements of Geometry (1607)'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Confucius had known the true God under the name of the Lord on High, he taught; only later men forgot.'
+    sources:
+      - 'Matteo Ricci, The True Meaning of the Lord of Heaven (天主實義, 1603)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'The Supreme Ultimate, which is mere principle, cannot be the maker of anything.'
+    sources:
+      - 'Matteo Ricci, The True Meaning of the Lord of Heaven (天主實義, 1603), ch. 2'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: 'Attacked emptiness, rebirth and the ban on killing animals.'
+    sources:
+      - 'Matteo Ricci, The True Meaning of the Lord of Heaven (天主實義, 1603), chs. 5 and 7'
+  - type: influenced_by
+    target: aquinas
+    confidence: scholarly
+    note: 'Gave his proofs of God and of the soul in Chinese dialogue.'
+    sources:
+      - 'Matteo Ricci, The True Meaning of the Lord of Heaven (天主實義, 1603)'
+  - type: influenced_by
+    target: epictetus
+    confidence: documented
+    note: 'His Twenty-five Sayings are a free version of the Handbook.'
+    sources:
+      - 'Matteo Ricci, Twenty-five Sayings (二十五言, 1605)'
+      - "Christopher Spalatin, Matteo Ricci's Use of Epictetus (1975)"
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: 'Dictated the first six books in Chinese.'
+    sources:
+      - 'Elements of Geometry (幾何原本, 1607)'
+  - type: collaborated
+    target: xu-guangqi
+    confidence: documented
+    note: 'Translated Euclid with him. Xu learned astronomy, mathematics and firearms from him.'
+    sources:
+      - 'History of Ming (明史), ch. 251'
+      - 'Elements of Geometry (幾何原本, 1607)'
+  - type: collaborated
+    target: li-zhizao
+    confidence: documented
+    note: 'Made the great world map of 1602 and books on arithmetic with him.'
+    sources:
+      - 'Ricci and Li Zhizao, Map of the Myriad Countries (坤輿萬國全圖, 1602)'
+  - type: collaborated
+    target: li-zhi
+    confidence: documented
+    note: 'Met him three times. Li admired him as the finest man he knew, and wondered what he had come for.'
+    sources:
+      - 'Li Zhi, Another Book to Burn (續焚書), ch. 1'
+      - 'Matteo Ricci and Nicolas Trigault, On the Christian Expedition to China (1615)'
+  - type: debated
+    target: yunqi-zhuhong
+    confidence: documented
+    note: 'Argued about killing animals and about God in books printed against each other.'
+    sources:
+      - 'Zhuhong, Jottings under a Bamboo Window (竹窗隨筆)'
+      - 'Disputation Letters (辯學遺牘)'
+  - type: collaborated
+    target: jiao-hong
+    confidence: documented
+    note: 'Met him in Nanjing with Li Zhi.'
+    sources:
+      - 'Matteo Ricci and Nicolas Trigault, On the Christian Expedition to China (1615)'

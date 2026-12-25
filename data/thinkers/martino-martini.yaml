@@ -1,0 +1,39 @@
+id: martino-martini
+name: 'Martino Martini'
+native_name: 衛匡國
+alt_names: ['Wei Kuangguo']
+kind: theologian
+tier: 4
+born: { year: 1614 }
+died: { year: 1661 }
+origin: { place: 'Trento', modern_country: 'Italy', coordinates: { lat: 46.07, lon: 11.12 } }
+eras: [early-modern]
+schools: [scholastic]
+fields: [history, philosophy-of-religion]
+wikidata: Q1243676
+summary: >-
+  Jesuit who gave Europe its first good atlas of China, an eyewitness account of the Manchu conquest and a history whose dates went back before Noah's flood, which troubled biblical chronology. He won Rome's leave for the Chinese rites in 1656.
+key_ideas:
+  - title: "China's years"
+    text: 'A record of kings older than the flood.'
+works:
+  - { title: 'New Atlas of China', date: { year: 1655 } }
+  - { title: 'First Decade of Chinese History', date: { year: 1658 } }
+image:
+  file: martino-martini.jpg
+  source: https://commons.wikimedia.org/wiki/File:Martino_Martini.JPG
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: athanasius-kircher
+    confidence: documented
+    note: 'Learned mathematics from him in Rome and wrote to him from the voyage.'
+    sources:
+      - 'David Mungello, Curious Land (1985)'
+  - type: influenced_by
+    target: matteo-ricci
+    confidence: documented
+    note: 'Defended his way with the Chinese rites in Rome and won in 1656.'
+    sources:
+      - 'David Mungello, Curious Land (1985)'

@@ -1,0 +1,40 @@
+id: zhu-ciqi
+name: 'Zhu Ciqi'
+native_name: 朱次琦
+alt_names: ['Zhu Jiujiang']
+kind: philosopher
+tier: 4
+born: { year: 1807 }
+died: { year: 1882 }
+origin:
+  { place: 'Nanhai (Foshan)', modern_country: 'China', coordinates: { lat: 23.03, lon: 113.13 } }
+eras: [nineteenth-century]
+schools: [neo-confucian]
+fields: [ethics, history]
+wikidata: Q11094298
+summary: >-
+  Teacher in a Cantonese village who wanted no Han and no Song but Confucius, and conduct and use before words. Before he died he burned his manuscripts. Kang Youwei was his pupil.
+key_ideas:
+  - title: 'Four conducts and five studies'
+    text: 'Learning is for clearing the way of the self and saving the age.'
+works:
+  - { title: 'Lectures at Lishan' }
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'He gathered the learning of the Song, and also refined that of the Han.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: influenced_by
+    target: zheng-xuan
+    confidence: documented
+    note: 'He gathered the learning of the Han.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 480'
+  - type: critiqued
+    target: ruan-yuan
+    confidence: scholarly
+    note: 'His great collection put petty things first, and the learning of the realm went to pieces.'
+    sources:
+      - 'Jian Chaoliang, Chronological Life of Zhu Jiujiang (朱九江先生年譜)'

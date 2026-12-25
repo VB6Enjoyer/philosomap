@@ -1,0 +1,36 @@
+id: wang-zheng
+name: 'Wang Zheng'
+native_name: 王徵
+alt_names: ['Philip Wang']
+kind: scientist
+tier: 4
+born: { year: 1571 }
+died: { year: 1644 }
+origin:
+  { place: "Jingyang (Xi'an)", modern_country: 'China', coordinates: { lat: 34.53, lon: 108.84 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, philosophy-of-religion]
+wikidata: Q12010394
+summary: >-
+  Engineer and Christian convert who published with Johann Schreck the first Chinese book on Western machines. He starved himself to death rather than serve the rebels who took Xi'an.
+key_ideas:
+  - title: 'Whatever helps the people'
+    text: 'Never mind whether it is crude or fine, Chinese or Western.'
+works:
+  - {
+      title: 'Diagrams and Explanations of the Wonderful Machines of the Far West',
+      date: { year: 1627 },
+    }
+relations:
+  - type: collaborated
+    target: adam-schall-von-bell
+    confidence: scholarly
+    note: 'Helped him with his books, and worked on Western machines with Johann Schreck.'
+    sources:
+      - 'Schreck and Wang Zheng, Diagrams and Explanations of the Wonderful Machines of the Far West (1627)'
+  - type: influenced_by
+    target: diego-de-pantoja
+    confidence: documented
+    note: 'Found in his Seven Victories what neither Buddhists nor Daoists had given him.'
+    sources:
+      - 'Wang Zheng, Discourse on Fearing Heaven and Loving Man (畏天愛人極論, 1628)'

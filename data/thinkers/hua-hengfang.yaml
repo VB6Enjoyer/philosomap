@@ -1,0 +1,37 @@
+id: hua-hengfang
+name: 'Hua Hengfang'
+native_name: 華蘅芳
+kind: scientist
+tier: 4
+born: { year: 1833 }
+died: { year: 1902 }
+origin: { place: 'Wuxi', modern_country: 'China', coordinates: { lat: 31.57, lon: 120.3 } }
+eras: [nineteenth-century]
+fields: [mathematics]
+wikidata: Q10905903
+summary: >-
+  Mathematician who with Xu Shou built China's first steamship and with John Fryer brought probability theory, algebra and calculus into Chinese. Mathematics, he told beginners, is learned by the mind and not from the book.
+key_ideas:
+  - title: 'Learn by thinking'
+    text: 'Do not read a proof; find it.'
+works:
+  - { title: 'Mathematical Notes (Xuesuan bitan)', date: { year: 1882 } }
+  - { title: 'Mathematics of Doubt (translation)' }
+image:
+  file: hua-hengfang.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%8F%AF%E8%98%85%E8%8A%B3.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: john-fryer
+    confidence: documented
+    note: 'Put algebra, calculus and the theory of chances into Chinese with him.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 507'
+  - type: influenced_by
+    target: li-shanlan
+    confidence: documented
+    note: 'Asked him as a young man, and was told that the meaning of the calculus is not to be read off the page.'
+    sources:
+      - 'Hua Hengfang, Mathematical Notes (學算筆談, 1882)'

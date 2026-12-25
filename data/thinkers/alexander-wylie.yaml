@@ -1,0 +1,38 @@
+id: alexander-wylie
+name: 'Alexander Wylie'
+native_name: 偉烈亞力
+kind: scientist
+tier: 4
+born: { year: 1815 }
+died: { year: 1887 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [nineteenth-century]
+fields: [mathematics, history, natural-philosophy]
+wikidata: Q2603327
+summary: >-
+  Cabinetmaker who taught himself Chinese from a Latin grammar, finished with Li Shanlan the Euclid that Ricci had begun, and showed Europe that the Chinese had solved higher equations five centuries before Horner.
+key_ideas:
+  - title: 'Justice for Chinese mathematics'
+    text: "Horner's method stands in books of the thirteenth century."
+works:
+  - { title: 'Jottings on the Science of the Chinese', date: { year: 1852 } }
+  - { title: 'Notes on Chinese Literature' }
+image:
+  file: alexander-wylie.jpg
+  source: https://commons.wikimedia.org/wiki/File:AlexanderWylie.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: influenced_by
+    target: qin-jiushao
+    confidence: documented
+    note: "Showed that he had Horner's method in 1247."
+    sources:
+      - 'Alexander Wylie, "Jottings on the Science of the Chinese: Arithmetic", North-China Herald (1852)'
+  - type: influenced_by
+    target: matteo-ricci
+    confidence: documented
+    note: 'Went on where he had stopped.'
+    sources:
+      - 'Elements of Geometry, books 7–15 (1857), Preface by Wylie'

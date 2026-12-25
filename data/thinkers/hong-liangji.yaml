@@ -1,0 +1,44 @@
+id: hong-liangji
+name: 'Hong Liangji'
+native_name: 洪亮吉
+alt_names: ['Hung Liang-chi']
+kind: writer
+tier: 3
+born: { year: 1746 }
+died: { year: 1809 }
+origin: { place: 'Changzhou', modern_country: 'China', coordinates: { lat: 31.78, lon: 119.96 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [politics, economics, history]
+wikidata: Q709241
+summary: >-
+  Scholar who wrote five years before Malthus that people double and double again while fields and houses do not, that wages fall and prices rise, and that Heaven answers with flood and plague. He was condemned to death for criticising the court and sent to Yili instead.
+key_ideas:
+  - title: 'Livelihood'
+    text: 'In a hundred years there are twenty mouths where there was one.'
+works:
+  - { title: 'Opinions (Yiyan)', date: { year: 1793 } }
+image:
+  file: hong-liangji.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hong_Liangji.jpg
+  license: public-domain
+  credit: 'Yu Ji (余集)'
+relations:
+  - type: collaborated
+    target: zhang-xuecheng
+    confidence: scholarly
+    note: 'Friends who disagreed about how to write a gazetteer.'
+    sources:
+      - 'Zhang Xuecheng, General Meaning of Literature and History (文史通義) , On Gazetteers'
+  - type: collaborated
+    target: wang-zhong
+    confidence: documented
+    note: "Colleagues in Zhu Yun's office who shouted at each other over the classics in a boat."
+    sources:
+      - 'Hong Liangji, Anecdotes about Wang Zhong (又書三友人遺事)'
+  - type: influenced_by
+    target: wang-chong
+    confidence: scholarly
+    note: 'Denies spirits and fate that care for man in his manner.'
+    sources:
+      - 'Hong Liangji, Opinions (意言, 1793)'

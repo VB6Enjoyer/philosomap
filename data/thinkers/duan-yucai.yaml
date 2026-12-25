@@ -1,0 +1,49 @@
+id: duan-yucai
+name: 'Duan Yucai'
+native_name: 段玉裁
+alt_names: ["Tuan Yü-ts'ai"]
+kind: writer
+tier: 3
+born: { year: 1735 }
+died: { year: 1815 }
+origin:
+  { place: 'Jintan (Changzhou)', modern_country: 'China', coordinates: { lat: 31.75, lon: 119.57 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [philosophy-of-language, history]
+wikidata: Q3274694
+summary: >-
+  Pupil of Dai Zhen who gave over thirty years to the commentary on the oldest analytic dictionary. Characters that share a phonetic share a rhyme, he showed, and sound, form and meaning have to be sought together.
+key_ideas:
+  - title: 'Sound, form, meaning'
+    text: 'Each has its old and its new, and one is found by the other.'
+works:
+  - {
+      title: 'Commentary on Explaining Simple and Analysing Compound Characters',
+      date: { year: 1815 },
+    }
+image:
+  file: duan-yucai.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E6%AE%B5%E7%8E%89%E8%A3%81.jpg
+  license: public-domain
+  credit: 'Huang Xiaoquan (黃小泉)'
+relations:
+  - type: studied_under
+    target: dai-zhen
+    confidence: documented
+    note: 'Insisted on being his pupil, though Dai refused for years.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+      - 'Duan Yucai, Chronological Life of Mr Dai Dongyuan (戴東原先生年譜)'
+  - type: influenced_by
+    target: xu-shen
+    confidence: documented
+    note: 'Gave thirty years to a commentary on his dictionary.'
+    sources:
+      - 'Duan Yucai, Commentary on Explaining Simple and Analysing Compound Characters (說文解字注, 1815)'
+  - type: influenced_by
+    target: gu-yanwu
+    confidence: documented
+    note: 'Raised his ten classes of old rhymes to seventeen.'
+    sources:
+      - 'Duan Yucai, Tables of the Sounds of the Six Scripts (六書音均表)'

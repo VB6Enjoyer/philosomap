@@ -1,0 +1,39 @@
+id: chen-chi
+name: 'Chen Chi'
+native_name: 陳熾
+kind: economist
+tier: 4
+born: { year: 1855 }
+died: { year: 1900 }
+origin:
+  { place: 'Ruijin (Jiangxi)', modern_country: 'China', coordinates: { lat: 25.88, lon: 116.03 } }
+eras: [nineteenth-century]
+fields: [economics, politics]
+wikidata: Q11658380
+summary: >-
+  Official who wrote China's first books on wealth as a science, to continue Adam Smith, asked for a parliament and died of grief after the reforms failed.
+key_ideas:
+  - title: 'Produce, then divide'
+    text: 'A nation grows rich by making more and not by saving.'
+works:
+  - { title: 'Continuation of the Wealth of Nations (Xu fuguo ce)', date: { year: 1896 } }
+  - { title: 'Book of Utility (Yong shu)' }
+relations:
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Wrote a Continuation of The Wealth of Nations, the book that made England rich.'
+    sources:
+      - 'Chen Chi, Continuation of the Wealth of Nations (續富國策, 1896), Preface'
+  - type: collaborated
+    target: kang-youwei
+    confidence: documented
+    note: 'Friend and helper in the Society for the Study of National Strengthening.'
+    sources:
+      - 'Kang Youwei, Chronological Autobiography (康南海自編年譜)'
+  - type: influenced_by
+    target: zheng-guanying
+    confidence: documented
+    note: 'Wrote a preface to his Words of Warning.'
+    sources:
+      - 'Zheng Guanying, Words of Warning in a Flourishing Age (1894), Preface by Chen Chi'

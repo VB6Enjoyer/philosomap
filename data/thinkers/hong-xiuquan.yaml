@@ -1,0 +1,55 @@
+id: hong-xiuquan
+name: 'Hong Xiuquan'
+native_name: 洪秀全
+alt_names: ["Hung Hsiu-ch'üan"]
+kind: religious-leader
+tier: 2
+born: { year: 1814 }
+died: { year: 1864 }
+origin:
+  {
+    place: 'Huaxian (Guangzhou)',
+    modern_country: 'China',
+    coordinates: { lat: 23.39, lon: 113.21 },
+  }
+eras: [nineteenth-century]
+fields: [philosophy-of-religion, politics]
+wikidata: Q334732
+summary: >-
+  Failed candidate who saw in a fever an old man give him a sword, and read later in a tract that this was God and he himself Jesus's younger brother. His Heavenly Kingdom forbade idols, opium and foot-binding, promised land in common and equality, and turned into a harem court. The war cost perhaps twenty million lives.
+key_ideas:
+  - title: "The Heavenly Father's family"
+    text: 'All men are brothers and all women sisters; how can one hold land against the other?'
+works:
+  - { title: 'Land System of the Heavenly Dynasty', date: { year: 1853 } }
+  - { title: 'Exhortations to the Age to Awake to the Original Way' }
+image:
+  file: hong-xiuquan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hong_Xiuquan.jpg
+  license: public-domain
+  credit: Ford & West Lith.
+relations:
+  - type: influenced_by
+    target: liang-fa
+    confidence: documented
+    note: 'Read his tract again in 1843 and understood his dream.'
+    sources:
+      - 'Theodore Hamberg, The Visions of Hung-Siu-tshuen (1854)'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'Took him for his elder brother.'
+    sources:
+      - 'Taiping Heavenly Chronicle (太平天日, 1862)'
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: 'Let God have him scolded and whipped in heaven for the errors in his books.'
+    sources:
+      - 'Taiping Heavenly Chronicle (太平天日, 1862)'
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'Printed the Ten Commandments as the law of heaven and earth.'
+    sources:
+      - 'Book of Heavenly Commandments (天條書, 1852)'

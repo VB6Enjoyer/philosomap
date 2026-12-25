@@ -1,0 +1,31 @@
+id: john-fryer
+name: 'John Fryer'
+native_name: 傅蘭雅
+alt_names: ['Fu Lanya']
+kind: scientist
+tier: 4
+born: { year: 1839 }
+died: { year: 1928 }
+origin: { place: 'Hythe', modern_country: 'United Kingdom', coordinates: { lat: 51.07, lon: 1.08 } }
+eras: [nineteenth-century]
+fields: [natural-philosophy, politics, economics]
+wikidata: Q10889011
+summary: >-
+  Translator at the Jiangnan arsenal who put more than a hundred scientific books into Chinese, founded the first science magazine and a polytechnic in Shanghai, and later taught at Berkeley. His version of a Scottish primer on political economy brought the words of liberalism to China.
+key_ideas:
+  - title: 'Science for China in Chinese'
+    text: 'A nation learns in its own tongue.'
+works:
+  - { title: 'Homely Words to Aid Government (Zuozhi chuyan)', date: { year: 1885 } }
+image:
+  file: john-fryer.jpg
+  source: https://commons.wikimedia.org/wiki/File:John_Fryer_1839_1928.JPG
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: young-john-allen
+    confidence: documented
+    note: 'Colleagues in the translation office at Shanghai.'
+    sources:
+      - 'Adrian Bennett, John Fryer (1967)'

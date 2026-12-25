@@ -1,0 +1,50 @@
+id: song-shu
+name: 'Song Shu'
+native_name: 宋恕
+alt_names: ['Song Heng']
+kind: philosopher
+tier: 4
+born: { year: 1862 }
+died: { year: 1910 }
+origin:
+  { place: 'Pingyang (Wenzhou)', modern_country: 'China', coordinates: { lat: 27.66, lon: 120.57 } }
+eras: [nineteenth-century]
+fields: [ethics, politics, history]
+wikidata: Q45669977
+summary: >-
+  Scholar of Wenzhou who blamed two thousand years of ruin on the men who robed Legalism as Confucianism, Dong Zhongshu and the Song masters among them, and asked for schools, a parliament, easy divorce and an end to the cult of chaste widows.
+key_ideas:
+  - title: 'Take the side of the weak'
+    text: "The teaching that helps the strong against the weak is not Confucius's."
+works:
+  - { title: 'Humble Opinions of Liuzhai (Liuzhai beiyi)', date: { year: 1892 } }
+image:
+  file: song-shu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Song_Shu.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: dong-zhongshu
+    confidence: documented
+    note: 'One of the four who robed Legalism as the teaching of Confucius.'
+    sources:
+      - 'Song Shu, Humble Opinions of Liuzhai (六齋卑議)'
+  - type: critiqued
+    target: cheng-yi
+    confidence: documented
+    note: 'His "to starve is a small thing" has made more dead women than any war.'
+    sources:
+      - 'Song Shu, Humble Opinions of Liuzhai (六齋卑議)'
+  - type: collaborated
+    target: zhang-taiyan
+    confidence: scholarly
+    note: 'Friend who first gave him books on Buddhism and argued with him about Xunzi.'
+    sources:
+      - 'Zhang Taiyan, Chronological Autobiography (太炎先生自定年譜)'
+  - type: studied_under
+    target: yu-yue
+    confidence: documented
+    note: 'Pupil of his, who told him that his book is worthy of the great men of old.'
+    sources:
+      - 'Yu Yue, Postscript to Humble Opinions of Liuzhai'

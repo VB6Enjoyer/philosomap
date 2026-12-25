@@ -1,0 +1,44 @@
+id: ho-kai
+name: 'Ho Kai'
+native_name: 何啟
+alt_names: ['He Qi', 'Kai Ho Kai']
+kind: statesman
+tier: 4
+born: { year: 1859 }
+died: { year: 1914 }
+origin:
+  { place: 'Hong Kong', modern_country: 'Hong Kong', coordinates: { lat: 22.28, lon: 114.16 } }
+eras: [nineteenth-century]
+fields: [politics, law, economics]
+wikidata: Q4922176
+summary: >-
+  Hong Kong doctor and barrister who with Hu Liyuan answered the mandarins point by point from English liberalism: every man has rights from Heaven, government is the people's servant, and leave trade to those whose money is in it. Sun Yat-sen heard him at the medical college he had founded.
+key_ideas:
+  - title: "The people's right"
+    text: 'A state lives by the trust of its people, and trust by fairness.'
+works:
+  - { title: 'True Meaning of the New Government (with Hu Liyuan)', date: { year: 1899 } }
+image:
+  file: ho-kai.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sir_Sai_Ho.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: hu-liyuan
+    confidence: documented
+    note: 'Wrote in English what he put into Chinese and enlarged.'
+    sources:
+      - 'Ho Kai and Hu Liyuan, True Meaning of the New Government (新政真詮, 1899)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: scholarly
+    note: 'Drew on English liberalism for the rights of the people and free trade.'
+    sources:
+      - 'Tsai Jung-fang, "The Predicament of the Comprador Ideologists", Modern China 7 (1981)'
+  - type: critiqued
+    target: kang-youwei
+    confidence: documented
+    note: "In 1898 found his reforms begun at the wrong end: he wants a parliament and offers a king's decree."
+    sources:
+      - "Ho Kai and Hu Liyuan, On Kang's Speech (康說書後, 1898)"

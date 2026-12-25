@@ -1,0 +1,36 @@
+id: young-john-allen
+name: 'Young John Allen'
+native_name: 林樂知
+kind: theologian
+tier: 4
+born: { year: 1836 }
+died: { year: 1907 }
+origin:
+  {
+    place: 'Burke County, Georgia',
+    modern_country: 'United States',
+    coordinates: { lat: 33.06, lon: -82.0 },
+  }
+eras: [nineteenth-century]
+fields: [politics, philosophy-of-religion, ethics]
+wikidata: Q506237
+summary: >-
+  Methodist whose Globe Magazine brought world news to Chinese officials for decades. A country can be judged by how it treats its women, he told them.
+key_ideas:
+  - title: 'Women measure a civilisation'
+    text: 'Half the people in chains hold back the rest.'
+works:
+  - { title: 'The Globe Magazine (Wanguo gongbao)' }
+  - { title: 'Women in All Lands', date: { year: 1903 } }
+image:
+  file: young-john-allen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Young_John_Allen.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: timothy-richard
+    confidence: documented
+    note: 'Worked with him in the Society for the Diffusion of Christian and General Knowledge.'
+    sources:
+      - 'Timothy Richard, Forty-Five Years in China (1916)'

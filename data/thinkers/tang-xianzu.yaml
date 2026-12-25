@@ -1,0 +1,61 @@
+id: tang-xianzu
+name: 'Tang Xianzu'
+native_name: 湯顯祖
+alt_names: ["T'ang Hsien-tsu"]
+kind: writer
+tier: 2
+born: { year: 1550 }
+died: { year: 1616 }
+origin:
+  {
+    place: 'Linchuan (Fuzhou, Jiangxi)',
+    modern_country: 'China',
+    coordinates: { lat: 27.98, lon: 116.35 },
+  }
+eras: [later-east-asian]
+fields: [literature, ethics]
+wikidata: Q945333
+summary: >-
+  Playwright who died in the same year as Shakespeare. In The Peony Pavilion a girl dies of longing for a man in her dream and comes back to life for him. What reason says cannot be, feeling says must be.
+key_ideas:
+  - title: 'Feeling beyond life and death'
+    text: 'Love that cannot make the living die and the dead live is not yet the utmost.'
+works:
+  - { title: 'The Peony Pavilion', date: { year: 1598 } }
+  - { title: 'The Handan Dream' }
+image:
+  file: tang-xianzu.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E9%A1%AF%E7%A5%96.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: luo-rufang
+    confidence: documented
+    note: 'His pupil at thirteen, who learned from him that life itself is what gives life.'
+    sources:
+      - 'Tang Xianzu, Collected Works'
+  - type: influenced_by
+    target: li-zhi
+    confidence: documented
+    note: 'Read A Book to Burn and mourned him in verse.'
+    sources:
+      - 'Tang Xianzu, Collected Works'
+  - type: collaborated
+    target: zibo-zhenke
+    confidence: documented
+    note: 'The monk wished to win him for the order. He answered that where feeling is there principle is not, and the other way round.'
+    sources:
+      - 'Tang Xianzu, Collected Works, Letter to Daguan'
+  - type: critiqued
+    target: zhu-xi
+    confidence: scholarly
+    note: '"One only says that by principle it cannot be; how does one know that by feeling it must be?"'
+    sources:
+      - 'Tang Xianzu, The Peony Pavilion, Preface'
+  - type: critiqued
+    target: wang-shizhen
+    confidence: traditional
+    note: 'Marked in his prose the borrowings from the Han and Tang.'
+    sources:
+      - 'Qian Qianyi, Short Biographies from the Collected Poetry of the Successive Reigns'

@@ -1,0 +1,33 @@
+id: huang-wan
+name: 'Huang Wan'
+native_name: 黃綰
+kind: philosopher
+tier: 4
+born: { year: 1480 }
+died: { year: 1554 }
+origin:
+  { place: 'Huangyan (Taizhou)', modern_country: 'China', coordinates: { lat: 28.65, lon: 121.26 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [metaphysics, ethics]
+wikidata: Q45600140
+summary: >-
+  Friend, then pupil of Wang Yangming, whose son he took in and married to his daughter. In old age he turned against the teaching as empty Chan and set the mean, desire and profit back in their due place.
+key_ideas:
+  - title: 'Stop at the mean'
+    text: 'Feelings and gain cannot be done away with, only put in measure.'
+works:
+  - { title: 'Clarifying the Way (Mingdao bian)', date: { year: 1550 } }
+relations:
+  - type: studied_under
+    target: wang-yangming
+    confidence: documented
+    note: 'Friend, pupil and in-law, and guardian of his little son.'
+    sources:
+      - 'Huang Zongxi, Case Studies of Ming Confucians (明儒學案), ch. 13'
+  - type: critiqued
+    target: wang-yangming
+    confidence: documented
+    note: 'In old age found that his doctrine had come out of Chan and led pupils to emptiness.'
+    sources:
+      - 'Huang Wan, Clarifying the Way (明道編)'

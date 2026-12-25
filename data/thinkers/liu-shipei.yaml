@@ -1,0 +1,82 @@
+id: liu-shipei
+name: 'Liu Shipei'
+native_name: 劉師培
+alt_names: ["Liu Shih-p'ei", 'Liu Guanghan']
+kind: philosopher
+tier: 3
+born: { year: 1884 }
+died: { year: 1919 }
+origin:
+  { place: 'Yizheng (Yangzhou)', modern_country: 'China', coordinates: { lat: 32.27, lon: 119.18 } }
+eras: [nineteenth-century, contemporary]
+schools: [evidential-learning, anarchist]
+fields: [history, politics, philosophy-of-language]
+wikidata: Q6852590
+summary: >-
+  Fourth generation of a family of scholars, who found a Rousseau in ancient China, founded with his wife He-Yin Zhen in Tokyo the first Chinese anarchist journals, and called for equal labour in which everyone does every trade in turn. Then he sold his friends to the viceroy, backed Yuan Shikai as emperor and died a professor at thirty-five.
+key_ideas:
+  - title: 'Equalise human powers'
+    text: 'Whoever depends on another is not free, so each should do all kinds of work.'
+works:
+  - { title: 'Essential Meaning of the Chinese Social Contract', date: { year: 1903 } }
+  - { title: 'On Equalising Human Powers', date: { year: 1907 } }
+image:
+  file: liu-shipei.jpg
+  source: https://commons.wikimedia.org/wiki/File:Liu_Shipei.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: collaborated
+    target: he-yin-zhen
+    confidence: documented
+    note: 'Husband and wife, who edited Natural Justice in Tokyo.'
+    sources:
+      - 'Natural Justice (天義, 1907–1908)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'Gathered from the classics to Dai Zhen all that sounds like his Social Contract.'
+    sources:
+      - 'Liu Shipei, Essential Meaning of the Chinese Social Contract (中國民約精義, 1903)'
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: 'Printed and praised his mutual aid.'
+    sources:
+      - 'Liu Shipei, Brief Account of the Theory of Kropotkin (苦魯巴特金學術述略, 1907)'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Printed his letter to a Chinese and loved his farmers.'
+    sources:
+      - 'Natural Justice (天義, 1907)'
+  - type: influenced_by
+    target: bao-jingyan
+    confidence: documented
+    note: 'Called him an anarchist before all others.'
+    sources:
+      - "Liu Shipei, On Bao Sheng's Learning (鮑生學術發微, 1907)"
+  - type: influenced_by
+    target: xu-xing
+    confidence: documented
+    note: 'He would have all plough; better that all do every work in turn.'
+    sources:
+      - 'Liu Shipei, On Equalising Human Powers (人類均力說, 1907)'
+  - type: influenced_by
+    target: kotoku-shusui
+    confidence: documented
+    note: 'Heard him open the lectures of his Society for the Study of Socialism in Tokyo.'
+    sources:
+      - 'Natural Justice (天義, 1907)'
+  - type: influenced_by
+    target: dai-zhen
+    confidence: scholarly
+    note: 'Prized him for giving back to people their desires.'
+    sources:
+      - 'Liu Shipei, Extended Study of Principle (理學字義通釋)'
+  - type: collaborated
+    target: zhang-taiyan
+    confidence: documented
+    note: 'Closest in learning and friends in revolution, until he went over to the viceroy.'
+    sources:
+      - 'Zhang Taiyan, Letters to Liu Shenshu'

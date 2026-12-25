@@ -1,0 +1,51 @@
+id: hu-wei
+name: 'Hu Wei'
+native_name: 胡渭
+kind: philosopher
+tier: 4
+born: { year: 1633 }
+died: { year: 1714 }
+origin:
+  { place: 'Deqing (Huzhou)', modern_country: 'China', coordinates: { lat: 30.54, lon: 119.96 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history, natural-philosophy]
+wikidata: Q11611790
+summary: >-
+  Geographer of the Yellow River and its changing beds, who proved that the River Chart and Luo Writing of the Song philosophers had nothing to do with the old Book of Changes.
+key_ideas:
+  - title: 'Clear away the charts'
+    text: 'Nine parts of the Changes can be read without a single diagram.'
+works:
+  - { title: 'Clarification of the Diagrams in the Changes (Yitu mingbian)' }
+  - { title: 'A Modest Approach to the Tribute of Yu' }
+image:
+  file: hu-wei.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E8%83%A1%E6%B8%AD.jpg
+  license: public-domain
+  credit: 'Yang Pengqiu (楊鵬秋)'
+relations:
+  - type: critiqued
+    target: shao-yong
+    confidence: documented
+    note: 'His charts are his own and a fine thing, but not the Book of Changes.'
+    sources:
+      - 'Hu Wei, Clarification of the Diagrams in the Changes (易圖明辨, 1706)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'Should not have put nine charts before the classic.'
+    sources:
+      - 'Hu Wei, Clarification of the Diagrams in the Changes (易圖明辨, 1706)'
+  - type: collaborated
+    target: yan-ruoqu
+    confidence: documented
+    note: 'Worked with him on the gazetteer of the empire.'
+    sources:
+      - 'Draft History of Qing (清史稿), ch. 481'
+  - type: influenced_by
+    target: huang-zongyan
+    confidence: scholarly
+    note: 'Went on where he and Huang Zongxi had begun.'
+    sources:
+      - 'Liang Qichao, Intellectual Trends in the Qing Period (清代學術概論, 1921)'

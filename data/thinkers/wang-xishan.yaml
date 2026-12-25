@@ -1,0 +1,46 @@
+id: wang-xishan
+name: 'Wang Xishan'
+native_name: 王錫闡
+alt_names: ['Wang Hsi-shan']
+kind: scientist
+tier: 4
+born: { year: 1628 }
+died: { year: 1682 }
+origin:
+  { place: 'Wujiang (Suzhou)', modern_country: 'China', coordinates: { lat: 31.16, lon: 120.64 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, mathematics]
+wikidata: Q15913733
+summary: >-
+  Loyalist astronomer who climbed on his roof every clear night. He joined Chinese and European methods, foretold the transit of planets across the sun, and told both sides where they were wrong.
+key_ideas:
+  - title: 'Test against the sky'
+    text: 'If it fits, ask why it fits; if it does not, ask why it does not.'
+works:
+  - { title: "New Method of Xiao'an (Xiao'an xinfa)", date: { year: 1663 } }
+relations:
+  - type: collaborated
+    target: gu-yanwu
+    confidence: documented
+    note: '"In learning that joins heaven and man I do not come up to Wang Yinxu."'
+    sources:
+      - 'Gu Yanwu, On My Betters (廣師)'
+  - type: critiqued
+    target: tycho-brahe
+    confidence: documented
+    note: 'Knew his system from the Chongzhen compendium, corrected it and drew his own.'
+    sources:
+      - "Wang Xishan, New Method of Xiao'an (曉庵新法, 1663)"
+      - 'Nathan Sivin, "Wang Hsi-shan", Dictionary of Scientific Biography 14 (1976)'
+  - type: critiqued
+    target: adam-schall-von-bell
+    confidence: documented
+    note: 'The new method boasts of its fit and does not know why it fits.'
+    sources:
+      - "Wang Xishan, New Method of Xiao'an (曉庵新法, 1663), Preface"
+  - type: collaborated
+    target: lu-liuliang
+    confidence: scholarly
+    note: 'Loyalist friends, with Zhang Lüxiang the third.'
+    sources:
+      - 'Nathan Sivin, "Wang Hsi-shan", Dictionary of Scientific Biography 14 (1976)'

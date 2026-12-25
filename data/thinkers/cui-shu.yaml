@@ -1,0 +1,40 @@
+id: cui-shu
+name: 'Cui Shu'
+native_name: 崔述
+alt_names: ["Ts'ui Shu"]
+kind: writer
+tier: 3
+born: { year: 1740 }
+died: { year: 1816 }
+origin:
+  { place: 'Daming (Hebei)', modern_country: 'China', coordinates: { lat: 36.28, lon: 115.15 } }
+eras: [later-east-asian]
+schools: [evidential-learning]
+fields: [history, epistemology]
+wikidata: Q3700732
+summary: >-
+  Poor northern scholar who trusted nothing about antiquity that was not in the oldest books and noticed that the later a writer lived, the more he knew of the earliest times. Nobody read him until Japanese scholars and then Gu Jiegang printed him.
+key_ideas:
+  - title: 'The later, the more they know'
+    text: 'Sima Qian begins with the Yellow Emperor, and others long before.'
+works:
+  - { title: 'Record of Beliefs Investigated (Kaoxin lu)' }
+relations:
+  - type: critiqued
+    target: sima-qian
+    confidence: documented
+    note: 'He begins with the Yellow Emperor, whom Confucius never named.'
+    sources:
+      - 'Cui Shu, Record of Beliefs Investigated (考信錄), Essentials'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'A careful man, who still took stories for facts; and that is why one must look for oneself.'
+    sources:
+      - 'Cui Shu, Record of Beliefs Investigated (考信錄), Essentials'
+  - type: influenced_by
+    target: liu-zhiji
+    confidence: scholarly
+    note: 'Praised him for doubting antiquity.'
+    sources:
+      - 'Cui Shu, Record of Beliefs Investigated (考信錄), Essentials'

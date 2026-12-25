@@ -1,0 +1,46 @@
+id: lu-longqi
+name: 'Lu Longqi'
+native_name: 陸隴其
+alt_names: ['Lu Jiashu']
+kind: philosopher
+tier: 4
+born: { year: 1630 }
+died: { year: 1693 }
+origin:
+  { place: 'Pinghu (Jiaxing)', modern_country: 'China', coordinates: { lat: 30.7, lon: 121.02 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics]
+wikidata: Q15943064
+summary: >-
+  Magistrate loved by his people and stern guardian of Zhu Xi, who held that the Ming fell by its learning and its learning by Wang Yangming. He was the first Qing scholar honoured in the temple of Confucius.
+key_ideas:
+  - title: 'Only Zhu Xi'
+    text: 'To honour Confucius one must honour Master Zhu and close other roads.'
+works:
+  - { title: 'Collected Works of Sanyu Hall' }
+image:
+  file: lu-longqi.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E9%99%B8%E9%9A%B4%E5%85%B6.jpg
+  license: public-domain
+  credit: 'Yang Pengqiu (楊鵬秋)'
+relations:
+  - type: influenced_by
+    target: lu-liuliang
+    confidence: documented
+    note: 'Met him in 1672, and took from him that Wang Yangming must be shut out.'
+    sources:
+      - 'Lu Longqi, Diary (三魚堂日記)'
+      - 'Lu Longqi, Funeral Address for Lü Wancun'
+  - type: critiqued
+    target: wang-yangming
+    confidence: documented
+    note: 'The Ming fell not by bandits or parties but by its learning.'
+    sources:
+      - 'Lu Longqi, On Learning and Methods (學術辨)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Who honours Zhu Xi honours Confucius, and who does not should go no further.'
+    sources:
+      - 'Lu Longqi, Collected Works of Sanyu Hall (三魚堂文集)'

@@ -1,0 +1,63 @@
+id: xu-guangqi
+name: 'Xu Guangqi'
+native_name: 徐光啟
+alt_names: ['Paul Xu', "Hsü Kuang-ch'i"]
+kind: statesman
+tier: 2
+born: { year: 1562 }
+died: { year: 1633 }
+origin: { place: 'Shanghai', modern_country: 'China', coordinates: { lat: 31.23, lon: 121.47 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, mathematics, politics, philosophy-of-religion]
+wikidata: Q420427
+summary: >-
+  Grand secretary baptised as Paul, who put the first six books of Euclid into Chinese with Matteo Ricci, reformed the calendar with the Jesuits, planted sweet potatoes against famine and wrote the great book on farming. The new teaching, he told the emperor, can complete Confucianism and replace Buddhism.
+key_ideas:
+  - title: 'Translate, master, surpass'
+    text: 'To go beyond them we must first understand them, and to understand them we must first translate.'
+works:
+  - { title: 'Elements of Geometry (translation with Ricci)', date: { year: 1607 } }
+  - { title: 'Complete Treatise on Agriculture', date: { year: 1639 } }
+image:
+  file: xu-guangqi.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E5%BE%90%E5%85%89%E5%95%9F.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: matteo-ricci
+    confidence: documented
+    note: 'Studied astronomy, calendar and firearms with "the man of the Western Ocean, Li Madou, and mastered his arts".'
+    sources:
+      - 'History of Ming (明史), ch. 251'
+  - type: influenced_by
+    target: euclid
+    confidence: documented
+    note: '"Four things are needless with this book: doubt, conjecture, trial and change."'
+    sources:
+      - 'Xu Guangqi, Various Reflections on the Elements (幾何原本雜議)'
+  - type: influenced_by
+    target: jia-sixie
+    confidence: documented
+    note: 'Gathered his and all older books on farming into one, and added his own trials.'
+    sources:
+      - 'Xu Guangqi, Complete Treatise on Agriculture (農政全書, 1639)'
+  - type: influenced_by
+    target: wang-zhen
+    confidence: documented
+    note: 'Took over his tools and pictures.'
+    sources:
+      - 'Xu Guangqi, Complete Treatise on Agriculture (農政全書, 1639)'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: '"It fills up what Confucianism lacks and drives out Buddhism", he said of the new faith.'
+    sources:
+      - 'Matteo Ricci and Nicolas Trigault, On the Christian Expedition to China (1615)'
+  - type: studied_under
+    target: jiao-hong
+    confidence: scholarly
+    note: 'Came first in the examination of 1597, when Jiao Hong picked his paper out of the failures.'
+    sources:
+      - 'History of Ming (明史), ch. 251'
+      - 'History of Ming (明史), ch. 288'

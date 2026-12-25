@@ -1,0 +1,54 @@
+id: jiao-hong
+name: 'Jiao Hong'
+native_name: 焦竑
+alt_names: ['Chiao Hung']
+kind: writer
+tier: 4
+born: { year: 1540 }
+died: { year: 1620 }
+origin: { place: 'Nanjing', modern_country: 'China', coordinates: { lat: 32.06, lon: 118.8 } }
+eras: [later-east-asian]
+schools: [neo-confucian, school-of-mind]
+fields: [history, philosophy-of-religion, philosophy-of-language]
+wikidata: Q11567603
+summary: >-
+  First in the palace examination, friend and printer of Li Zhi, and a bibliographer of vast reading. Confucius, Laozi and the Buddha taught one nature and one life, he held. He also showed that the Odes rhymed by ancient sounds, not by loose rhyme.
+key_ideas:
+  - title: 'The three teachings are one'
+    text: 'There is one Way; the walls round it were built later.'
+works:
+  - { title: 'Wings to the Laozi' }
+  - { title: "Jottings from Jiao's Studio" }
+relations:
+  - type: studied_under
+    target: geng-dingxiang
+    confidence: documented
+    note: 'Named by him head of the pupils in Nanjing.'
+    sources:
+      - 'History of Ming (明史), ch. 288'
+      - 'Huang Zongxi, Case Studies of Ming Confucians (明儒學案), ch. 35'
+  - type: influenced_by
+    target: luo-rufang
+    confidence: documented
+    note: 'Taught in his spirit.'
+    sources:
+      - 'History of Ming (明史), ch. 288'
+  - type: collaborated
+    target: li-zhi
+    confidence: documented
+    note: 'Closest friend, who printed his books and buried him.'
+    sources:
+      - 'History of Ming (明史), ch. 288'
+      - 'Li Zhi, A Book to Hide (藏書), Preface by Jiao Hong'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'Gathered the best of the old commentators on him in his Wings to the Laozi.'
+    sources:
+      - 'Jiao Hong, Wings to the Laozi (老子翼, 1587)'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'Did the same for him in the Wings to the Zhuangzi.'
+    sources:
+      - 'Jiao Hong, Wings to the Zhuangzi (莊子翼, 1588)'
