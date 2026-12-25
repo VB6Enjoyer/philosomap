@@ -1,0 +1,45 @@
+id: dazai-shundai
+name: 'Dazai Shundai'
+native_name: 太宰春台
+kind: philosopher
+tier: 4
+born: { year: 1680 }
+died: { year: 1747 }
+origin:
+  { place: 'Iida (Nagano)', modern_country: 'Japan', coordinates: { lat: 35.51, lon: 137.82 } }
+eras: [later-east-asian]
+schools: [ancient-learning]
+fields: [politics, economics, ethics]
+wikidata: Q6563258
+summary: >-
+  Pupil of Ogyū Sorai who wrote the most systematic Japanese book on political economy of his day, and advised domains to sell their own products. Before the sages, he added, Japan had not even a word for the Way, which enraged the scholars of National Learning.
+key_ideas:
+  - title: 'Economy means to order the world and relieve the people'
+    text: 'If trade rules the age, let the lords trade.'
+works:
+  - { title: 'Economic Records', date: { year: 1729 } }
+  - { title: 'On the Way of the Sages', date: { year: 1735 } }
+image:
+  file: dazai-shundai.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dazai_Syundai.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: muro-kyuso
+    confidence: documented
+    note: "He held that the forty-seven rōnin had struck the wrong man at the wrong time, against Kyūsō's praise."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 22'
+  - type: studied_under
+    target: ogyu-sorai
+    confidence: documented
+    note: "He was the chief heir of Sorai's political teaching, as Hattori Nankaku was of his poetry."
+    sources:
+      - 'Maruyama Masao, Studies in the Intellectual History of Tokugawa Japan (1952), ch. 4'
+  - type: influenced_by
+    target: guan-zhong
+    confidence: documented
+    note: 'He tells the lords to enrich the domain first, as Guan Zhong had enriched Qi.'
+    sources:
+      - 'Dazai Shundai, Economic Records (1729)'

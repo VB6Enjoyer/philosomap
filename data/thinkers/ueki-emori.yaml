@@ -1,0 +1,61 @@
+id: ueki-emori
+name: 'Ueki Emori'
+native_name: 植木枝盛
+kind: philosopher
+tier: 3
+born: { year: 1857 }
+died: { year: 1892 }
+origin: { place: 'Kōchi', modern_country: 'Japan', coordinates: { lat: 33.56, lon: 133.53 } }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q7204799
+summary: >-
+  Orator of the people's rights movement who learned politics from lectures and newspapers, drafted a constitution with a federation, wide rights and a right to revolt, and wrote for the equality of women. The makers of the constitution of 1946 knew his draft.
+key_ideas:
+  - title: 'The right of resistance'
+    text: 'When government breaks the constitution, the people may depose it.'
+works:
+  - { title: "On People's Rights and Liberty", date: { year: 1879 } }
+  - { title: 'Draft of a Constitution for Japan', date: { year: 1881 } }
+image:
+  file: ueki-emori.jpg
+  source: https://commons.wikimedia.org/wiki/File:Emori_Ueki.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: kato-hiroyuki
+    confidence: documented
+    note: 'He answered his New Theory in 1882 with a defence of the rights given by heaven.'
+    sources:
+      - 'Ueki Emori, In Defence of the Theory of Natural Rights (1882)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: "He knew the Social Contract from the first translations, and took from it the people's right to depose its government."
+    sources:
+      - "Ueki Emori, On People's Rights and Liberty (1879)"
+  - type: influenced_by
+    target: nakamura-masanao
+    confidence: documented
+    note: "He read Mill's On Liberty in Nakamura's Japanese."
+    sources:
+      - 'Ueki Emori, reading diary'
+  - type: collaborated
+    target: itagaki-taisuke
+    confidence: documented
+    note: "He was Itagaki's secretary and wrote for his party."
+    sources:
+      - 'Marius Jansen, The Making of Modern Japan (2000), ch. 12'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: "Nakamura's translation of On Liberty taught him to call for freedom of speech without limits."
+    sources:
+      - 'Ueki Emori, On Freedom of Speech (1880)'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "He argued for the equality of women from Spencer's Social Statics."
+    sources:
+      - 'Ueki Emori, Women of the East (1889)'

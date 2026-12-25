@@ -1,0 +1,39 @@
+id: park-yeol
+name: 'Park Yeol'
+native_name: 박열
+alt_names: ['Pak Yŏl']
+kind: philosopher
+tier: 4
+born: { year: 1902 }
+died: { year: 1974 }
+origin:
+  { place: 'Mungyeong', modern_country: 'South Korea', coordinates: { lat: 36.59, lon: 128.19 } }
+eras: [contemporary]
+schools: [anarchist]
+fields: [politics]
+wikidata: Q623514
+summary: >-
+  Anarchist in Tokyo, partner of Kaneko Fumiko, with whom he was sentenced to death in 1926 for a plot against the emperor that hardly existed. She died in prison; he was held for twenty-two years, later turned to the right, and died in the North.
+key_ideas:
+  - title: 'Negation'
+    text: "I deny the emperor and the state, and the judges' right to try me."
+works:
+  - { title: 'Declaration from an Outlaw Korean', date: { year: 1922 } }
+image:
+  file: park-yeol.jpg
+  source: https://commons.wikimedia.org/wiki/File:Park_Yeol.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: fumiko-kaneko
+    confidence: documented
+    note: 'She read a poem of his and sought him out; they lived and published together, and were condemned together.'
+    sources:
+      - 'Kaneko Fumiko, The Prison Memoirs of a Japanese Woman (1931)'
+  - type: influenced_by
+    target: osugi-sakae
+    confidence: documented
+    note: "He came to anarchism in Ōsugi's circle in Tokyo."
+    sources:
+      - 'Hwang, Anarchism in Korea (2016)'

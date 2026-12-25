@@ -1,0 +1,42 @@
+id: kuga-katsunan
+name: 'Kuga Katsunan'
+native_name: 陸羯南
+kind: writer
+tier: 4
+born: { year: 1857 }
+died: { year: 1907 }
+origin: { place: 'Hirosaki', modern_country: 'Japan', coordinates: { lat: 40.6, lon: 140.46 } }
+eras: [nineteenth-century]
+fields: [politics]
+wikidata: Q3200221
+summary: >-
+  Editor of the newspaper Nihon, who translated Joseph de Maistre and attacked both the slavish copying of the West and the arbitrary rule of ministers. Masaoka Shiki reformed haiku in his columns.
+key_ideas:
+  - title: "Nationalism as the independence of a people's spirit"
+    text: 'It needs liberty at home as well as respect abroad.'
+works:
+  - { title: 'Current Political Thought', date: { year: 1891 } }
+image:
+  file: kuga-katsunan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kuga_Katsunan.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: joseph-de-maistre
+    confidence: documented
+    note: "He translated part of the Study on Sovereignty in 1885, and took from it that a constitution grows out of a people's past."
+    sources:
+      - 'Kenneth Pyle, The New Generation in Meiji Japan (1969)'
+  - type: collaborated
+    target: miyake-setsurei
+    confidence: documented
+    note: "Nihon and Miyake's Japanese People were two arms of one movement, and later joined."
+    sources:
+      - 'Pyle, The New Generation in Meiji Japan (1969)'
+  - type: critiqued
+    target: tokutomi-soho
+    confidence: documented
+    note: "He held national character against Tokutomi's wholesale Westernisation."
+    sources:
+      - 'Pyle, The New Generation in Meiji Japan (1969)'

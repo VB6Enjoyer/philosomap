@@ -1,0 +1,45 @@
+id: hyujeong
+name: 'Hyujeong'
+native_name: 휴정
+alt_names: ['Seosan Daesa', 'Hyujŏng']
+kind: religious-leader
+tier: 3
+born: { year: 1520 }
+died: { year: 1604 }
+origin: { place: 'Anju', modern_country: 'North Korea', coordinates: { lat: 39.62, lon: 125.66 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q841216
+summary: >-
+  Seon master who joined meditation, study and the chanting of Amida, and from whom most Korean monks count their lineage. At seventy-two he called the monks to arms against Hideyoshi's invasion.
+key_ideas:
+  - title: "Seon is the Buddha's mind and doctrine his words"
+    text: 'Words lead to where there are no words.'
+works:
+  - { title: 'Mirror of the Seon School', date: { year: 1564 } }
+  - { title: 'Mirror of the Three Teachings' }
+image:
+  file: hyujeong.jpg
+  source: https://commons.wikimedia.org/wiki/File:Korea-Joseon-Seosan_Daesa-02.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: linji
+    confidence: documented
+    note: "He puts Linji's line first among the five houses of Seon."
+    sources:
+      - 'Hyujeong, Mirror of the Seon School (1564)'
+  - type: influenced_by
+    target: jinul
+    confidence: documented
+    note: "He keeps Jinul's order, study first and then the critical phrase beyond study."
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 20"
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'He wrote mirrors of all three teachings, and calls Confucius and Laozi companions on the road.'
+    sources:
+      - 'Hyujeong, Mirror of the Three Teachings'

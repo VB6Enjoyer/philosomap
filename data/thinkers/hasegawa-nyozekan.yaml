@@ -1,0 +1,44 @@
+id: hasegawa-nyozekan
+name: 'Hasegawa Nyozekan'
+native_name: 長谷川如是閑
+kind: writer
+tier: 4
+born: { year: 1875 }
+died: { year: 1969 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [nineteenth-century, contemporary]
+fields: [politics]
+wikidata: Q5678773
+summary: >-
+  Liberal journalist who took from English sociology a cool view of the state, was driven from his newspaper in 1918, and published one of the first analyses of Japanese fascism, soon banned.
+key_ideas:
+  - title: 'The state is one institution among others'
+    text: 'It grew by conquest and lives by groups that it did not make.'
+works:
+  - { title: 'Critique of the Modern State', date: { year: 1921 } }
+  - { title: 'Critique of Japanese Fascism', date: { year: 1932 } }
+  - { title: 'The Japanese Character', date: { year: 1938 } }
+image:
+  file: hasegawa-nyozekan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nyozekan_Hasegawa.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: l-t-hobhouse
+    confidence: documented
+    note: 'His critique of the state as an institution of conquest draws on English sociology, Hobhouse first.'
+    sources:
+      - 'Andrew Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'He read Spencer as a youth, and kept to an evolutionary view of institutions.'
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: influenced_by
+    target: kuga-katsunan
+    confidence: documented
+    note: "He began at Kuga's newspaper, and thought of himself as heir to its independent spirit."
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'

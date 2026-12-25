@@ -1,0 +1,64 @@
+id: akutagawa
+name: 'Akutagawa Ryūnosuke'
+native_name: 芥川龍之介
+kind: writer
+tier: 2
+born: { year: 1892 }
+died: { year: 1927 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [literature, ethics]
+wikidata: Q186326
+summary: >-
+  Pupil of Sōseki who retold old tales with a modern cold eye. Kurosawa's Rashomon is made of two of them. He argued with Tanizaki that plot is not what makes a novel, and killed himself at thirty-five for a vague unease about the future.
+key_ideas:
+  - title: 'Seven witnesses, no truth'
+    text: 'Each tells the crime so as to save his pride.'
+works:
+  - { title: 'Rashōmon', date: { year: 1915 } }
+  - { title: 'In a Grove', date: { year: 1922 } }
+  - { title: 'Kappa', date: { year: 1927 } }
+  - { title: 'Words of a Dwarf', date: { year: 1927 } }
+image:
+  file: akutagawa.jpg
+  source: https://commons.wikimedia.org/wiki/File:Akutagawa_Ryunosuke_photo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: shiga-naoya
+    confidence: documented
+    note: "In his last year he held up Shiga's story without a plot as the purest prose, and one that he could not write."
+    sources:
+      - 'Akutagawa Ryunosuke, Literary, All Too Literary (1927)'
+  - type: studied_under
+    target: natsume-soseki
+    confidence: documented
+    note: "He joined Sōseki's Thursday circle; a letter in praise of The Nose made his name."
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: debated
+    target: tanizaki-junichiro
+    confidence: documented
+    note: 'In 1927 they argued over whether a novel lives by its plot, until his death broke it off.'
+    sources:
+      - 'Akutagawa Ryunosuke, Literary, All Too Literary (1927)'
+      - "Tanizaki Jun'ichiro, Garrulous Talk (1927)"
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: "The Spider's Thread is a scene from The Brothers Karamazov, moved to the Buddhist hell."
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: influenced_by
+    target: august-strindberg
+    confidence: documented
+    note: "He names Strindberg's Confession of a Fool as what he read in his last dread."
+    sources:
+      - 'Akutagawa Ryunosuke, Spinning Gears (1927)'
+  - type: influenced_by
+    target: mori-ogai
+    confidence: documented
+    note: "He learned from Ōgai's historical tales how to tell the past without ornament."
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'

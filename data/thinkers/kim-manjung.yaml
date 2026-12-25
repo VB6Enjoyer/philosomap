@@ -1,0 +1,40 @@
+id: kim-manjung
+name: 'Kim Manjung'
+native_name: 김만중
+alt_names: ['Kim Man-jung', 'Seopo']
+kind: writer
+tier: 3
+born: { year: 1637 }
+died: { year: 1692 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [buddhist, neo-confucian]
+fields: [literature, philosophy-of-language, philosophy-of-religion]
+wikidata: Q496510
+summary: >-
+  Statesman who, in banishment, wrote for his mother a novel in which a monk dreams a whole life of glory with eight women and wakes. He defended writing in Korean and read Buddhism and Zhu Xi without prejudice.
+key_ideas:
+  - title: 'A parrot copies speech'
+    text: 'The song of a woodcutter in our tongue is truer than fine verse in Chinese.'
+works:
+  - { title: 'The Cloud Dream of the Nine', date: { year: 1687 } }
+  - { title: "Seopo's Random Notes" }
+image:
+  file: kim-manjung.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kim_Man-jung.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He observed that Zhu Xi had borrowed his picture of mind from the Buddhists whom he fought.'
+    sources:
+      - "Kim Manjung, Seopo's Random Notes"
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: jeong-cheol
+    confidence: documented
+    note: 'He calls his three songs the only true writing that Korea has had.'
+    sources:
+      - "Kim Manjung, Seopo's Random Notes"

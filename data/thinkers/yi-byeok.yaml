@@ -1,0 +1,39 @@
+id: yi-byeok
+name: 'Yi Byeok'
+native_name: 이벽
+alt_names: ['Yi Pyŏk', 'John Baptist']
+kind: theologian
+tier: 4
+born: { year: 1754 }
+died: { year: 1785 }
+origin:
+  {
+    place: 'Namyangju (Gwangju, Gyeonggi)',
+    modern_country: 'South Korea',
+    coordinates: { lat: 37.6, lon: 127.22 },
+  }
+eras: [later-east-asian]
+schools: [silhak]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q8053436
+summary: >-
+  Confucian who gave the talks on Catholic doctrine out of which the Korean church grew, sent Yi Seunghun to be baptised in Beijing, and was shut in by his father until he died.
+key_ideas:
+  - title: "Heaven's Lord completes the classics"
+    text: 'A creed taken from books before a priest had come.'
+works:
+  - { title: 'Essentials of the Holy Teaching (attributed)' }
+  - { title: 'Hymn to the Reverence of God (attributed)' }
+relations:
+  - type: influenced_by
+    target: matteo-ricci
+    confidence: documented
+    note: "Ricci's True Meaning made him a believer before any priest had come."
+    sources:
+      - 'Charles Dallet, History of the Church of Korea (1874)'
+  - type: influenced_by
+    target: yi-ik
+    confidence: scholarly
+    note: "The Jesuit books had come to him by way of Yi Ik's school."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'

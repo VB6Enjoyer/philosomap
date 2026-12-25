@@ -1,0 +1,43 @@
+id: gwon-geun
+name: 'Gwon Geun'
+native_name: 권근
+alt_names: ['Kwŏn Kŭn', 'Yangchon']
+kind: philosopher
+tier: 4
+born: { year: 1352 }
+died: { year: 1409 }
+origin:
+  { place: 'Kaesong', modern_country: 'North Korea', coordinates: { lat: 37.97, lon: 126.55 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, metaphysics, philosophy-of-religion]
+wikidata: Q6450511
+summary: >-
+  Pupil of Yi Saek who went over to the new dynasty and drew the first Korean diagrams of Neo-Confucian thought. The debate on the Four and the Seven grew from distinctions that he drew.
+key_ideas:
+  - title: 'Heaven and man in one picture'
+    text: 'Show the beginner how the mind, principle and vital force hang together.'
+works:
+  - { title: 'Diagrams and Explanations for Entering upon Learning', date: { year: 1390 } }
+  - { title: 'Shallow Views on the Five Classics' }
+relations:
+  - type: studied_under
+    target: yi-saek
+    confidence: documented
+    note: 'He was his pupil.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 14"
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: collaborated
+    target: jeong-dojeon
+    confidence: documented
+    note: 'He wrote the preface and notes to his tracts against the Buddhists.'
+    sources:
+      - "Jeong Dojeon, The Mind, Material Force and Principle, with Gwon's notes"
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+  - type: influenced_by
+    target: zhou-dunyi
+    confidence: documented
+    note: "His first picture is made after Zhou's Diagram of the Great Ultimate."
+    sources:
+      - 'Gwon Geun, Diagrams and Explanations for Entering upon Learning (1390)'

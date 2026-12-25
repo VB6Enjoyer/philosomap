@@ -1,0 +1,64 @@
+id: nishi-amane
+name: 'Nishi Amane'
+native_name: 西周
+kind: philosopher
+tier: 3
+born: { year: 1829 }
+died: { year: 1897 }
+origin: { place: 'Tsuwano', modern_country: 'Japan', coordinates: { lat: 34.47, lon: 131.77 } }
+eras: [nineteenth-century]
+schools: [meirokusha]
+fields: [metaphysics, logic, ethics]
+wikidata: Q906354
+summary: >-
+  Doctor's son sent to Leiden in 1862, where he read Mill and Comte. He coined the Japanese words for philosophy, reason, induction, and many more, now used in China and Korea too, taught that health, knowledge and wealth are the three treasures of man, and drafted moral rules for soldiers.
+key_ideas:
+  - title: 'Tetsugaku'
+    text: 'A new word for philosophy, which ties all the sciences into one.'
+works:
+  - { title: 'A New Theory of the Hundred and One', date: { year: 1874 } }
+  - { title: 'The Three Treasures of Man', date: { year: 1875 } }
+image:
+  file: nishi-amane.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nishi_Amane.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'He translated Utilitarianism into Chinese in 1877, and based his Three Treasures on it.'
+    sources:
+      - 'Thomas Havens, Nishi Amane and Modern Japanese Thought (1970)'
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 583-587'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: "His New Theory of the Hundred and One orders the sciences by Comte's three stages."
+    sources:
+      - 'Thomas Havens, Nishi Amane and Modern Japanese Thought (1970)'
+  - type: influenced_by
+    target: ogyu-sorai
+    confidence: documented
+    note: 'As a youth he read Sorai when ill, lying down out of disrespect for a heretic, and got up convinced.'
+    sources:
+      - 'Thomas Havens, Nishi Amane and Modern Japanese Thought (1970), ch. 2'
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He says that Zhu Xi mixed up two things, the principle of nature and the rule of morals.'
+    sources:
+      - 'Thomas Havens, Nishi Amane and Modern Japanese Thought (1970), ch. 6'
+  - type: critiqued
+    target: kato-hiroyuki
+    confidence: documented
+    note: 'He answered Katō in the Meiji Six journal on the time for an elected assembly, and found him too timid in reasoning and too quick in comparison.'
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted'
+  - type: debated
+    target: fukuzawa-yukichi
+    confidence: documented
+    note: "Against Fukuzawa's view that scholars should stay out of office he held that each has his own gift."
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted, no. 2'

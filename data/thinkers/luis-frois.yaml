@@ -1,0 +1,31 @@
+id: luis-frois
+name: 'Luís Fróis'
+kind: writer
+tier: 4
+born: { year: 1532 }
+died: { year: 1597 }
+origin: { place: 'Lisbon', modern_country: 'Portugal', coordinates: { lat: 38.72, lon: -9.14 } }
+eras: [later-east-asian]
+fields: [history]
+wikidata: Q553687
+summary: >-
+  Portuguese Jesuit who lived over thirty years in Japan, knew Oda Nobunaga well, and set down six hundred small contrasts of custom without deciding which is better.
+key_ideas:
+  - title: 'Everything the other way round'
+    text: 'We mount from the left, they from the right.'
+works:
+  - { title: 'History of Japan' }
+  - { title: 'Treatise on the Contradictions between Europe and Japan', date: { year: 1585 } }
+relations:
+  - type: collaborated
+    target: alessandro-valignano
+    confidence: documented
+    note: 'He was his interpreter before Nobunaga; Valignano held back his History as too long.'
+    sources:
+      - 'Moran, The Japanese and the Jesuits (1993)'
+  - type: collaborated
+    target: francis-xavier
+    confidence: documented
+    note: "He met Xavier at Goa as a youth, before the saint's last journey."
+    sources:
+      - 'Schurhammer, Francis Xavier (1973-1982)'

@@ -1,0 +1,44 @@
+id: aizawa-seishisai
+name: 'Aizawa Seishisai'
+native_name: 会沢正志斎
+kind: philosopher
+tier: 3
+born: { year: 1782 }
+died: { year: 1863 }
+origin: { place: 'Mito', modern_country: 'Japan', coordinates: { lat: 36.37, lon: 140.47 } }
+eras: [later-east-asian]
+schools: [mito-school]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2090901
+summary: >-
+  Scholar of Mito who had questioned English whalers in 1824 and concluded that the West conquers by religion. His answer was a state cult of the emperor and expulsion of the foreigner; in old age he advised opening the ports.
+key_ideas:
+  - title: 'Kokutai'
+    text: 'The essence of the state is the unity of rites and rule under a line that never broke.'
+works:
+  - { title: 'New Theses', date: { year: 1825 } }
+image:
+  file: aizawa-seishisai.png
+  source: https://commons.wikimedia.org/wiki/File:Aizawa_Seishisai_Portrait_Ibaraki_Prefectural_Museum_of_History.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ogyu-sorai
+    confidence: documented
+    note: 'He took from Sorai the thought that rites are tools with which a ruler shapes the people.'
+    sources:
+      - 'Bob Wakabayashi, Anti-Foreignism and Western Learning in Early-Modern Japan (1986)'
+  - type: influenced_by
+    target: tokugawa-mitsukuni
+    confidence: documented
+    note: 'He worked for fifty years in the history office that Mitsukuni had founded.'
+    sources:
+      - 'Wakabayashi, Anti-Foreignism and Western Learning (1986)'
+  - type: critiqued
+    target: motoori-norinaga
+    confidence: documented
+    note: 'He held that Norinaga had seen the age of the gods and thrown away the moral order that goes with it.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kokugaku (Native Japan Studies) School"'
+      - 'Wakabayashi, Anti-Foreignism and Western Learning (1986)'

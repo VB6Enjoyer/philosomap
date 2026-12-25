@@ -1,0 +1,44 @@
+id: watanabe-kazan
+name: 'Watanabe Kazan'
+native_name: 渡辺崋山
+kind: artist
+tier: 4
+born: { year: 1793 }
+died: { year: 1841 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [nineteenth-century]
+schools: [dutch-learning]
+fields: [visual-arts, politics]
+wikidata: Q3130609
+summary: >-
+  Painter who joined Western shading to Japanese line, steward of a poor domain, and centre of a circle that studied Dutch books. For an unprinted criticism of the shogunate he was sentenced to confinement, and killed himself so as not to harm his lord.
+key_ideas:
+  - title: 'A frog in the well'
+    text: 'The West measures the world while we measure rank.'
+works:
+  - { title: 'Portrait of Takami Senseki', date: { year: 1837 } }
+  - { title: 'A Private Proposal on an Uncertain Matter', date: { year: 1838 } }
+image:
+  file: watanabe-kazan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Watanabe_Kazan.jpg
+  license: public-domain
+  credit: Tsubaki Chinzan (Tahara Municipal Museum)
+relations:
+  - type: studied_under
+    target: sato-issai
+    confidence: documented
+    note: 'He studied under Issai, and painted his portrait in 1821.'
+    sources:
+      - 'Donald Keene, Frog in the Well: Portraits of Japan by Watanabe Kazan (2006)'
+  - type: collaborated
+    target: takano-choei
+    confidence: documented
+    note: 'Chōei translated Dutch books for his circle, and the two fell together in 1839.'
+    sources:
+      - 'Keene, Frog in the Well (2006)'
+  - type: collaborated
+    target: takizawa-bakin
+    confidence: documented
+    note: "Bakin asked him to draw his dead son, who had been Kazan's fellow pupil."
+    sources:
+      - 'Keene, Frog in the Well (2006)'

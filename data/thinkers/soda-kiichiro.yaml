@@ -1,0 +1,49 @@
+id: soda-kiichiro
+name: 'Sōda Kiichirō'
+native_name: 左右田喜一郎
+kind: philosopher
+tier: 4
+born: { year: 1881 }
+died: { year: 1927 }
+origin: { place: 'Yokohama', modern_country: 'Japan', coordinates: { lat: 35.44, lon: 139.64 } }
+eras: [contemporary]
+fields: [economics, epistemology, ethics]
+wikidata: Q11479668
+summary: >-
+  Banker and pupil of Rickert who founded economic philosophy in Japan, preached a culturalism of the free person, and questioned whether Nishida's logic of place had stepped beyond what Kant allows. It was he who first spoke in print of Nishidan philosophy.
+key_ideas:
+  - title: 'Culture as the ground of value'
+    text: 'Economic value is one cultural value among others and must answer to them.'
+works:
+  - { title: 'Money and Value', date: { year: 1909 } }
+  - { title: 'Problems of Economic Philosophy', date: { year: 1917 } }
+image:
+  file: soda-kiichiro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kiichiro_Soda.jpg
+  license: public-domain
+  credit: Iwanami Shoten
+relations:
+  - type: studied_under
+    target: heinrich-rickert
+    confidence: documented
+    note: 'He studied with him, and took from him the idea of cultural value.'
+    sources:
+      - 'Tessa Morris-Suzuki, A History of Japanese Economic Thought (1989), ch. 3'
+  - type: critiqued
+    target: nishida
+    confidence: documented
+    note: "In 1926 he asked whether the logic of place had not left Kant's limits behind, and used the words Nishidan philosophy."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Nishida Kitaro"'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'He argued that Marxism turns one side of culture into its cause.'
+    sources:
+      - 'Tessa Morris-Suzuki, A History of Japanese Economic Thought (1989), ch. 3'
+  - type: studied_under
+    target: fukuda-tokuzo
+    confidence: documented
+    note: "He was Fukuda's pupil at the commercial college before Germany."
+    sources:
+      - 'Tessa Morris-Suzuki, A History of Japanese Economic Thought (1989), ch. 3'

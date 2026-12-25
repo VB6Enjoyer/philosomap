@@ -1,0 +1,36 @@
+id: sejong
+name: 'Sejong the Great'
+native_name: 세종
+alt_names: ['King Sejong', 'Yi Do']
+kind: statesman
+tier: 2
+born: { year: 1397 }
+died: { year: 1450 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [philosophy-of-language, politics, philosophy-of-science]
+wikidata: Q37682
+summary: >-
+  Fourth king of Joseon, who made the Korean alphabet, its consonants drawn from the shapes of the mouth, and carried it through against his own scholars. He gathered young men in the Hall of Worthies, had rain measured and farming described, and polled a hundred and seventy thousand subjects on a tax.
+key_ideas:
+  - title: 'Letters a fool can learn in ten days'
+    text: 'The simple people have something to say and cannot write it.'
+works:
+  - { title: 'The Correct Sounds for the Instruction of the People', date: { year: 1446 } }
+  - { title: 'Straight Talk on Farming', date: { year: 1429 } }
+  - { title: "Songs of the Moon's Reflection on a Thousand Rivers", date: { year: 1447 } }
+relations:
+  - type: influenced_by
+    target: mencius
+    confidence: scholarly
+    note: "His government speaks Mencius' language: the people are the root, and must have regular livelihood."
+    sources:
+      - 'The Annals of the Joseon Dynasty (조선왕조실록)'
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 15"
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'He had the Family Rites and the Illustrated Three Bonds spread through the country.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 15"

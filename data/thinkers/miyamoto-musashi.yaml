@@ -1,0 +1,32 @@
+id: miyamoto-musashi
+name: 'Miyamoto Musashi'
+native_name: 宮本武蔵
+kind: writer
+tier: 3
+born: { year: 1584, circa: true }
+died: { year: 1645 }
+origin: { place: 'Harima', modern_country: 'Japan', coordinates: { lat: 34.85, lon: 134.6 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [ethics, visual-arts]
+wikidata: Q193344
+summary: >-
+  Swordsman who said that he had won more than sixty duels before he was thirty, and wrote in a cave at the end of his life a book of strategy in five parts, earth, water, fire, wind and void. He painted birds in a few strokes of ink.
+key_ideas:
+  - title: 'The void'
+    text: 'When you have got the rhythm of everything there is no guard and no school left.'
+works:
+  - { title: 'The Book of Five Rings', date: { year: 1645 } }
+  - { title: 'The Way of Walking Alone', date: { year: 1645 } }
+image:
+  file: miyamoto-musashi.png
+  source: https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi-Portrait-Edo-period.png
+  license: public-domain
+  credit: Unknown author (Kumamoto Prefectural Museum of Art)
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: scholarly
+    note: 'His void and his talk of rhythm have been traced to Zen and Daoist reading; he himself says that he borrows from no old book.'
+    sources:
+      - 'Miyamoto Musashi, The Book of Five Rings (1645)'

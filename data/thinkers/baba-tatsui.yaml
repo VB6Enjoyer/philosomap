@@ -1,0 +1,55 @@
+id: baba-tatsui
+name: 'Baba Tatsui'
+native_name: 馬場辰猪
+kind: statesman
+tier: 4
+born: { year: 1850 }
+died: { year: 1888 }
+origin: { place: 'Kōchi', modern_country: 'Japan', coordinates: { lat: 33.56, lon: 133.53 } }
+eras: [nineteenth-century]
+fields: [politics, law]
+wikidata: Q11667928
+summary: >-
+  Lawyer trained in London and orator of the Liberal Party, who answered Katō Hiroyuki, broke with Itagaki over his paid tour of Europe, and died in Philadelphia after a stay in prison.
+key_ideas:
+  - title: 'Natural rights are not a mirage'
+    text: 'Equality is a law of human nature as gravity is of matter.'
+works:
+  - { title: 'On Natural Rights', date: { year: 1883 } }
+  - { title: 'The Political Condition of Japan', date: { year: 1888 } }
+image:
+  file: baba-tatsui.jpg
+  source: https://commons.wikimedia.org/wiki/File:Baba_Tatsui.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: fukuzawa-yukichi
+    confidence: documented
+    note: 'He was a pupil at Keiō, and Fukuzawa sent him words of encouragement in London.'
+    sources:
+      - 'Eugene Soviak, "The Case of Baba Tatsui" (1963)'
+  - type: critiqued
+    target: kato-hiroyuki
+    confidence: documented
+    note: 'His lectures of 1882 defend natural rights against the New Theory of Human Rights.'
+    sources:
+      - 'Baba Tatsui, On Natural Rights (1883)'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "He set the law of equal liberty from Spencer's Social Statics against Katō's Darwinism."
+    sources:
+      - 'Soviak, "The Case of Baba Tatsui" (1963)'
+  - type: critiqued
+    target: itagaki-taisuke
+    confidence: documented
+    note: 'He left the Liberal Party when Itagaki took money of doubtful origin for a tour of Europe.'
+    sources:
+      - 'Soviak, "The Case of Baba Tatsui" (1963)'
+  - type: critiqued
+    target: mori-arinori
+    confidence: documented
+    note: "From London he refuted, in the preface to a Japanese grammar, Mori's idea of making English the national language."
+    sources:
+      - 'Baba Tatsui, Elementary Grammar of the Japanese Language (1873)'

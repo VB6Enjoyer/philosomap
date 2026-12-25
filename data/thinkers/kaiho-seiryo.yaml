@@ -1,0 +1,33 @@
+id: kaiho-seiryo
+name: 'Kaiho Seiryō'
+native_name: 海保青陵
+kind: economist
+tier: 4
+born: { year: 1755 }
+died: { year: 1817 }
+origin: { place: 'Miyazu', modern_country: 'Japan', coordinates: { lat: 35.54, lon: 135.19 } }
+eras: [later-east-asian]
+schools: [ancient-learning]
+fields: [economics, politics]
+wikidata: Q6561857
+summary: >-
+  Wandering scholar who told lords to stop despising trade and learn it. The relation of lord and vassal, he said, has from of old been a market.
+key_ideas:
+  - title: 'Everything is a commodity'
+    text: 'Ruler and retainer too buy and sell, rice against service.'
+works:
+  - { title: 'Talks on Economic Practice', date: { year: 1813 } }
+relations:
+  - type: influenced_by
+    target: ogyu-sorai
+    confidence: documented
+    note: "He was taught by Sorai's pupil Usami Shinsui, and kept of the Way only the calculation."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 430-435'
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 6'
+  - type: critiqued
+    target: mencius
+    confidence: documented
+    note: "He laughs at the Confucians who despise profit and know Mencius' first page by heart."
+    sources:
+      - 'Kaiho Seiryo, Talks on Economic Practice (1813)'

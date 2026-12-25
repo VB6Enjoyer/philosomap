@@ -1,0 +1,33 @@
+id: seki-takakazu
+name: 'Seki Takakazu'
+native_name: 関孝和
+alt_names: ['Seki Kōwa']
+kind: mathematician
+tier: 3
+born: { year: 1642, circa: true }
+died: { year: 1708 }
+origin:
+  { place: 'Fujioka (Gunma)', modern_country: 'Japan', coordinates: { lat: 36.26, lon: 139.07 } }
+eras: [later-east-asian]
+fields: [mathematics]
+wikidata: Q470531
+summary: >-
+  Samurai accountant who raised Japanese mathematics to equal its contemporaries in Europe. He worked out determinants about the time of Leibniz, Bernoulli numbers, and the area of the circle to ten places and more.
+key_ideas:
+  - title: 'Solving for the hidden'
+    text: 'A notation for unknowns freed Japanese algebra from counting rods.'
+works:
+  - { title: 'Methods for Discovering Mathematics', date: { year: 1674 } }
+  - { title: 'Compendium of Mathematics', date: { year: 1712 } }
+image:
+  file: seki-takakazu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Seki_Kowa.jpg
+  license: public-domain
+  credit: Unknown author (Ichinoseki City Museum)
+relations:
+  - type: influenced_by
+    target: zhu-shijie
+    confidence: documented
+    note: "His algebra grew out of Zhu Shijie's Introduction to Computational Studies, which had come by way of Korea."
+    sources:
+      - 'Smith and Mikami, A History of Japanese Mathematics (1914)'

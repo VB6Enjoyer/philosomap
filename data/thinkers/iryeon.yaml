@@ -1,0 +1,40 @@
+id: iryeon
+name: 'Iryeon'
+native_name: 일연
+alt_names: ['Il-yeon']
+kind: religious-leader
+tier: 3
+born: { year: 1206 }
+died: { year: 1289 }
+origin:
+  { place: 'Gyeongsan', modern_country: 'South Korea', coordinates: { lat: 35.82, lon: 128.74 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [history, philosophy-of-religion, literature]
+wikidata: Q484286
+summary: >-
+  Seon monk who, in the years of Mongol rule, collected the legends, songs and temple tales that Kim Busik had left out, the myth of Dangun and the old songs of Silla among them.
+key_ideas:
+  - title: 'Founding wonders'
+    text: 'Why should our founders not be born of wonders? Those of China were.'
+works:
+  - { title: 'Memorabilia of the Three Kingdoms', date: { year: 1281 } }
+relations:
+  - type: critiqued
+    target: kim-busik
+    confidence: scholarly
+    note: 'He opens with the marvels that Kim had left out, and asks why one should wonder at them.'
+    sources:
+      - 'Iryeon, Samguk yusa, bk. 1'
+  - type: influenced_by
+    target: jinul
+    confidence: documented
+    note: 'His memorial stele calls him a distant heir of Jinul, though he belonged to another branch of Seon.'
+    sources:
+      - 'Stele of the National Preceptor Bogak at Ingaksa (1295)'
+  - type: influenced_by
+    target: wonhyo
+    confidence: documented
+    note: "He tells Wonhyo's life under the title Wonhyo the unbridled."
+    sources:
+      - 'Iryeon, Samguk yusa, bk. 4'

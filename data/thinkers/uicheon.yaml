@@ -1,0 +1,65 @@
+id: uicheon
+name: 'Uicheon'
+native_name: 의천
+alt_names: ["Ŭich'ŏn", 'Daegak']
+kind: religious-leader
+tier: 3
+born: { year: 1055 }
+died: { year: 1101 }
+origin:
+  { place: 'Kaesong', modern_country: 'North Korea', coordinates: { lat: 37.97, lon: 126.55 } }
+eras: [later-east-asian]
+schools: [tiantai, huayan]
+fields: [philosophy-of-religion, history]
+wikidata: Q624466
+summary: >-
+  King's son who became a monk, slipped off to Song China against his father's wish, and came back with thousands of books. He printed the treatises of all East Asian schools and founded the Cheontae order to join doctrine and practice.
+key_ideas:
+  - title: 'Teaching and contemplation together'
+    text: 'Whoever only studies or only sits holds half.'
+works:
+  - { title: 'Catalogue of the Doctrinal Works of All the Schools', date: { year: 1090 } }
+image:
+  file: uicheon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Uicheon.jpg
+  license: public-domain
+  credit: Doil (Seonamsa)
+relations:
+  - type: influenced_by
+    target: zhiyi
+    confidence: documented
+    note: "On Zhiyi's memorial tower he vowed to carry his school to Korea."
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 9"
+  - type: influenced_by
+    target: wonhyo
+    confidence: documented
+    note: 'He offered sacrifice to Wonhyo as the only master who had reconciled all schools.'
+    sources:
+      - 'Uicheon, Address to Wonhyo'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Buddhism"'
+  - type: influenced_by
+    target: chengguan
+    confidence: documented
+    note: 'He looked to Chengguan for the joining of study and contemplation.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 9"
+  - type: critiqued
+    target: gyunyeo
+    confidence: documented
+    note: "He left Gyunyeo's works out of his catalogue, and warned students against their muddy style."
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 9"
+  - type: critiqued
+    target: huineng
+    confidence: documented
+    note: 'He tells with approval that the Liao emperor had the Platform Sutra burned as a forgery.'
+    sources:
+      - "Uicheon, postscript to Jiezhu's On the Separate Transmission"
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 9"
+  - type: collaborated
+    target: su-shi
+    confidence: contested
+    note: 'Su Shi asked the throne to send him and all such embassies away, as spies and a cost; the prince had come for books.'
+    sources:
+      - 'Su Shi, memorials of 1089'

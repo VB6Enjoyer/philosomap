@@ -1,0 +1,39 @@
+id: nakai-chikuzan
+name: 'Nakai Chikuzan'
+native_name: 中井竹山
+kind: philosopher
+tier: 4
+born: { year: 1730 }
+died: { year: 1804 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics, economics]
+wikidata: Q5368002
+summary: >-
+  Head of the Kaitokudō, the merchants' academy of Osaka, in its best years. He attacked Ogyū Sorai with force and gave the shogun's minister a plan of reform, schools for all among it.
+key_ideas:
+  - title: 'A school for townsmen'
+    text: 'Students are equal in the lecture hall, whatever their birth.'
+works:
+  - { title: 'Refutation of the Refutations', date: { year: 1785 } }
+  - { title: 'Words among the Reeds', date: { year: 1789 } }
+relations:
+  - type: critiqued
+    target: ogyu-sorai
+    confidence: documented
+    note: "His Refutation of the Refutations goes against Sorai's Analects, sentence by sentence, with moral anger."
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'
+  - type: collaborated
+    target: nakai-riken
+    confidence: documented
+    note: 'The brothers divided the Kaitokudō between them: Chikuzan ran it, and Riken read.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'
+  - type: collaborated
+    target: matsudaira-sadanobu
+    confidence: documented
+    note: 'In 1788 the chief minister sought him out in Osaka, and Chikuzan answered with a plan of reform.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'

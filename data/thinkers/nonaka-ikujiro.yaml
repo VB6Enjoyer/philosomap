@@ -1,0 +1,50 @@
+id: nonaka-ikujiro
+name: 'Nonaka Ikujirō'
+native_name: 野中郁次郎
+kind: economist
+tier: 4
+born: { year: 1935 }
+died: { year: 2025 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [economics, epistemology]
+wikidata: Q1150063
+summary: >-
+  Management scholar who took Polanyi's tacit knowledge and Nishida's place to explain how Japanese firms invent. With military historians he also studied how the imperial army had failed to learn.
+key_ideas:
+  - title: 'From tacit to explicit and back'
+    text: 'A firm is a place where knowledge is made and not a machine that handles it.'
+works:
+  - { title: 'The Knowledge-Creating Company', date: { year: 1995 } }
+  - { title: 'The Essence of Failure', date: { year: 1984 } }
+image:
+  file: nonaka-ikujiro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ikujiro_Nonaka.jpg
+  license: cc-by-4.0
+  credit: The Japan Academy
+relations:
+  - type: influenced_by
+    target: michael-polanyi
+    confidence: documented
+    note: "His spiral starts from Polanyi's we can know more than we can tell."
+    sources:
+      - 'Nonaka and Takeuchi, The Knowledge-Creating Company (1995)'
+  - type: influenced_by
+    target: nishida
+    confidence: documented
+    note: 'He took the word ba, place, for a shared space in which knowledge is born from Nishida.'
+    sources:
+      - 'Nonaka and Konno, "The Concept of Ba" (1998)'
+      - 'Stanford Encyclopedia of Philosophy, "Nishida Kitaro"'
+  - type: critiqued
+    target: herbert-simon
+    confidence: documented
+    note: 'He holds against Simon that a firm does not only handle information and solve problems, but makes both.'
+    sources:
+      - 'Nonaka and Takeuchi, The Knowledge-Creating Company (1995)'
+  - type: critiqued
+    target: frederick-winslow-taylor
+    confidence: documented
+    note: "Taylor, he says, never saw the worker's experience as a source of knowledge."
+    sources:
+      - 'Nonaka and Takeuchi, The Knowledge-Creating Company (1995)'

@@ -1,0 +1,42 @@
+id: jeong-jedu
+name: 'Jeong Jedu'
+native_name: 정제두
+alt_names: ['Chŏng Che-du', 'Hagok']
+kind: philosopher
+tier: 3
+born: { year: 1649 }
+died: { year: 1736 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [school-of-mind]
+fields: [ethics, philosophy-of-mind, metaphysics]
+wikidata: Q12616003
+summary: >-
+  The one great Korean follower of Wang Yangming, in a land where that was heresy. He withdrew to Ganghwa Island, and his school went on there quietly in a few families for two centuries.
+key_ideas:
+  - title: 'Innate knowing is the living principle'
+    text: 'A mind that is alive knows, as a body that is alive feels pain.'
+works:
+  - { title: 'Debates on Learning' }
+  - { title: 'Testaments' }
+relations:
+  - type: studied_under
+    target: yun-jeung
+    confidence: documented
+    note: 'He studied with Yun Jeung and with Park Sechae, who wrote to call him back from Wang Yangming.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: "He says that Wang's innate knowing is the true reading of Confucius and Mencius."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'To look for principle in things, he says, is to part it from the mind.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

@@ -1,0 +1,44 @@
+id: sogi
+name: 'Sōgi'
+native_name: 宗祇
+kind: writer
+tier: 4
+born: { year: 1421 }
+died: { year: 1502 }
+origin: { place: 'Kii (Wakayama)', modern_country: 'Japan', coordinates: { lat: 34.1, lon: 135.4 } }
+eras: [later-east-asian]
+schools: [buddhist]
+fields: [literature, aesthetics]
+wikidata: Q923562
+summary: >-
+  Zen monk of obscure birth who became the greatest master of linked verse, lectured courtiers and warlords on the classics, and died on a journey.
+key_ideas:
+  - title: 'The way of verse as a road'
+    text: "A poet's age is spent in lodgings."
+works:
+  - { title: 'Three Poets at Minase', date: { year: 1488 } }
+  - { title: 'Journey to Shirakawa', date: { year: 1468 } }
+image:
+  file: sogi.jpg
+  source: https://commons.wikimedia.org/wiki/File:S%C5%8Dgi.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: shinkei
+    confidence: documented
+    note: 'He learned linked verse from Shinkei, and put him among his seven sages of the art.'
+    sources:
+      - 'Donald Keene, Seeds in the Heart (1993), ch. 24'
+  - type: studied_under
+    target: ichijo-kaneyoshi
+    confidence: documented
+    note: 'He heard the regent on The Tale of Genji.'
+    sources:
+      - 'Donald Keene, Seeds in the Heart (1993), ch. 24'
+  - type: influenced_by
+    target: saigyo
+    confidence: documented
+    note: "His Journey to Shirakawa walks in Saigyō's footsteps."
+    sources:
+      - 'Donald Keene, Seeds in the Heart (1993), ch. 24'

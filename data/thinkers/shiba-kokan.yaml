@@ -1,0 +1,44 @@
+id: shiba-kokan
+name: 'Shiba Kōkan'
+native_name: 司馬江漢
+kind: artist
+tier: 4
+born: { year: 1747 }
+died: { year: 1818 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+schools: [dutch-learning]
+fields: [visual-arts, philosophy-of-science]
+wikidata: Q652953
+summary: >-
+  Painter who forged Harunobu as a youth, made the first Japanese etchings, painted in oils, and told the public of Copernicus. From emperor to beggar, he wrote, all are human.
+key_ideas:
+  - title: 'Pictures as useful tools'
+    text: 'What does not look like the thing explains nothing.'
+works:
+  - { title: 'Copper-plate View of Mimeguri', date: { year: 1783 } }
+  - { title: 'Notes of Shunparō', date: { year: 1811 } }
+image:
+  file: shiba-kokan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Shiba_Kokan.JPG
+  license: public-domain
+  credit: Takahashi Yuichi
+relations:
+  - type: collaborated
+    target: hiraga-gennai
+    confidence: documented
+    note: "He went on Gennai's mining expeditions, and moved in his circle."
+    sources:
+      - 'Donald Keene, The Japanese Discovery of Europe (1952), ch. 3'
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'He put the turning earth before the Japanese public in picture books, from what the Nagasaki interpreters had translated.'
+    sources:
+      - 'Donald Keene, The Japanese Discovery of Europe (1952), ch. 3'
+  - type: influenced_by
+    target: maeno-ryotaku
+    confidence: documented
+    note: 'From Ryōtaku and the Ōtsuki circle he had the recipe with which he made his etchings.'
+    sources:
+      - 'Donald Keene, The Japanese Discovery of Europe (1952), ch. 3'

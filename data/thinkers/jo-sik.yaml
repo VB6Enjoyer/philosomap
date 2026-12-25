@@ -1,0 +1,48 @@
+id: jo-sik
+name: 'Jo Sik'
+native_name: 조식
+alt_names: ['Cho Sik', 'Nammyeong']
+kind: philosopher
+tier: 3
+born: { year: 1501 }
+died: { year: 1572 }
+origin:
+  { place: 'Hapcheon', modern_country: 'South Korea', coordinates: { lat: 35.57, lon: 128.17 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q486257
+summary: >-
+  Recluse who turned down every post, telling the king that the queen mother was a widow in a palace and he an orphan. He mocked those who cannot sweep a floor and talk of heavenly principle, Yi Hwang's circle among them. His pupils raised armies against the Japanese in 1592.
+key_ideas:
+  - title: 'Inner reverence, outward righteousness'
+    text: 'He had both words cut on the sword that he carried, and wore a bell to keep awake.'
+works:
+  - { title: 'Memorial of Dansong', date: { year: 1555 } }
+  - { title: 'Notes on Learning' }
+relations:
+  - type: debated
+    target: yi-hwang
+    confidence: documented
+    note: 'Born in the same year and living in the same province, they wrote with respect and never met; Jo blamed his circle for chasing after heavenly principle.'
+    sources:
+      - 'Jo Sik, letter to Yi Hwang (1564)'
+  - type: critiqued
+    target: gi-daeseung
+    confidence: scholarly
+    note: 'He wrote in 1564 of young men who cannot sweep a floor and talk of heavenly principle to win a name, with the debate on the Four and the Seven in mind.'
+    sources:
+      - 'Jo Sik, letter to Yi Hwang (1564)'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: 'He taught that a people is water that carries the boat of the king, and can sink it.'
+    sources:
+      - 'Jo Sik, Rhapsody on a Dangerous Place among the People'
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'He took his pen name, Nammyeong, the southern darkness, from Zhuangzi.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

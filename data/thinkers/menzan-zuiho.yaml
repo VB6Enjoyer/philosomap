@@ -1,0 +1,38 @@
+id: menzan-zuiho
+name: 'Menzan Zuihō'
+native_name: 面山瑞方
+kind: religious-leader
+tier: 4
+born: { year: 1683 }
+died: { year: 1769 }
+origin: { place: 'Kumamoto', modern_country: 'Japan', coordinates: { lat: 32.8, lon: 130.71 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion, history]
+wikidata: Q15989205
+summary: >-
+  Sōtō monk who spent his life collating the manuscripts of Dōgen and returned his school to them. Most of what later readers knew of Dōgen passed through his hands.
+key_ideas:
+  - title: 'Dōgen from Dōgen'
+    text: 'Read the founder by his own words and sources.'
+works:
+  - { title: 'Shōbōgenzō Glosses' }
+  - { title: 'Self-enjoyment Samādhi', date: { year: 1738 } }
+image:
+  file: menzan-zuiho.jpg
+  source: https://commons.wikimedia.org/wiki/File:MenzanZuihoDrawing.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: dogen
+    confidence: documented
+    note: "He spent some forty years in collating and glossing Dōgen's works."
+    sources:
+      - 'David Riggs, "The Rekindling of a Tradition: Menzan Zuiho" (2002)'
+  - type: critiqued
+    target: hakuin
+    confidence: scholarly
+    note: "He held up Dōgen's sitting against the kōan training that Hakuin was making the rule in the other school."
+    sources:
+      - 'David Riggs, "The Rekindling of a Tradition: Menzan Zuiho" (2002)'

@@ -1,0 +1,43 @@
+id: asada-akira
+name: 'Asada Akira'
+native_name: 浅田彰
+kind: philosopher
+tier: 4
+born: { year: 1957 }
+origin: { place: 'Kobe', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.2 } }
+eras: [contemporary]
+fields: [politics, aesthetics]
+wikidata: Q418681
+summary: >-
+  Economist who at twenty-six sold a hundred and fifty thousand copies of a book on Lacan, Deleuze and Derrida. With Karatani he edited the journal Critical Space.
+key_ideas:
+  - title: 'Run away'
+    text: 'Be schizo and not paranoid, leave the home and the firm and keep moving.'
+works:
+  - { title: 'Structure and Power', date: { year: 1983 } }
+  - { title: 'On Escape', date: { year: 1984 } }
+relations:
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: 'His first book ends in Deleuze and Guattari, whom it made a fashion.'
+    sources:
+      - 'Asada Akira, Structure and Power (1983)'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'He goes through Lacan, and past him.'
+    sources:
+      - 'Asada Akira, Structure and Power (1983)'
+  - type: influenced_by
+    target: derrida
+    confidence: documented
+    note: 'He sets Derrida against structures that close upon themselves.'
+    sources:
+      - 'Asada Akira, Structure and Power (1983)'
+  - type: collaborated
+    target: karatani-kojin
+    confidence: documented
+    note: 'They edited Critical Space from 1991 to 2002.'
+    sources:
+      - 'Karatani Kojin, Architecture as Metaphor (1983)'

@@ -1,0 +1,39 @@
+id: kim-jangsaeng
+name: 'Kim Jangsaeng'
+native_name: 김장생
+alt_names: ['Kim Chang-saeng', 'Sagye']
+kind: philosopher
+tier: 4
+born: { year: 1548 }
+died: { year: 1631 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q497127
+summary: >-
+  Pupil of Yi I who made the study of ritual the chief learning of the seventeenth century and was the teacher of Song Siyeol.
+key_ideas:
+  - title: 'Rites hold the realm together'
+    text: 'A detail of mourning is never only a detail.'
+works:
+  - { title: 'Compendium of Family Rites', date: { year: 1599 } }
+image:
+  file: kim-jangsaeng.jpg
+  source: https://commons.wikimedia.org/wiki/File:Korea-Portrait_of_Kim_Jangsaeng.jpg
+  license: public-domain
+  credit: Unknown author (National Museum of Korea)
+relations:
+  - type: studied_under
+    target: yi-i
+    confidence: documented
+    note: 'He was the chief heir of his school.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "He made of Zhu Xi's Family Rites a book for every case."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

@@ -1,0 +1,44 @@
+id: sugita-genpaku
+name: 'Sugita Genpaku'
+native_name: 杉田玄白
+kind: scientist
+tier: 3
+born: { year: 1733 }
+died: { year: 1817 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+schools: [dutch-learning]
+fields: [philosophy-of-science, history]
+wikidata: Q1385286
+summary: >-
+  Physician who in 1771 compared the plates of a Dutch anatomy with a dissected corpse, and began the next day to translate it with friends who hardly knew the alphabet. Their book of 1774 opened Western science to Japan. In old age he told the story.
+key_ideas:
+  - title: 'Seeing for oneself'
+    text: 'At the execution ground the body agreed with the Dutch book and not with the Chinese.'
+works:
+  - { title: 'New Book of Anatomy', date: { year: 1774 } }
+  - { title: 'The Beginnings of Dutch Learning', date: { year: 1815 } }
+image:
+  file: sugita-genpaku.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sugita_Genpaku.jpg
+  license: public-domain
+  credit: Ishikawa Tairō (Waseda University Library)
+relations:
+  - type: studied_under
+    target: maeno-ryotaku
+    confidence: documented
+    note: 'He and his friends had their first lessons in Dutch from Ryōtaku.'
+    sources:
+      - 'Sugita Genpaku, The Beginnings of Dutch Learning (1815)'
+  - type: collaborated
+    target: hiraga-gennai
+    confidence: documented
+    note: 'They were close friends and talked of putting Dutch books into Japanese; Genpaku wrote his epitaph.'
+    sources:
+      - 'Sugita Genpaku, The Beginnings of Dutch Learning (1815)'
+  - type: influenced_by
+    target: ogyu-sorai
+    confidence: documented
+    note: "He says that Sorai's book on war made him ask whether medicine too must go by what is there."
+    sources:
+      - 'Sugita Genpaku, Night Talks with My Shadow (1802)'

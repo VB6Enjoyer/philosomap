@@ -1,0 +1,39 @@
+id: kumazawa-banzan
+name: 'Kumazawa Banzan'
+native_name: 熊沢蕃山
+kind: philosopher
+tier: 3
+born: { year: 1619 }
+died: { year: 1691 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+schools: [school-of-mind, neo-confucian]
+fields: [politics, ethics, economics, natural-philosophy]
+wikidata: Q1037304
+summary: >-
+  Pupil of Tōju who ran the domain of Okayama, relieved famine, saved the woods and rivers, and proposed to end the lords' ruinous attendance in Edo. For that he died in confinement.
+key_ideas:
+  - title: 'Time, place and rank'
+    text: 'Laws and rites must fit the land and the hour, not the Chinese books.'
+works:
+  - { title: 'Questions on the Great Learning', date: { year: 1686 } }
+  - { title: 'Accumulating Righteousness' }
+image:
+  file: kumazawa-banzan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kumazawa_Banzan_portrait.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: nakae-toju
+    confidence: documented
+    note: "He came back again and again to Tōju's gate until he was let in, and studied with him for some eight months."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+      - 'Uchimura Kanzo, Representative Men of Japan (1908), ch. 4'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: scholarly
+    note: 'He took from both Zhu Xi and Wang Yangming what served the time and the place.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

@@ -1,0 +1,49 @@
+id: kita-ikki
+name: 'Kita Ikki'
+native_name: 北一輝
+kind: writer
+tier: 3
+born: { year: 1883 }
+died: { year: 1937 }
+origin: { place: 'Sado', modern_country: 'Japan', coordinates: { lat: 38.02, lon: 138.37 } }
+eras: [contemporary]
+fields: [politics]
+wikidata: Q721416
+summary: >-
+  Brewer's son who took part in the Chinese revolution of 1911 and then drew up a plan for a national socialism under martial law and for an empire abroad. Young officers who read it rebelled in February 1936; he was shot although he had not led them.
+key_ideas:
+  - title: "A coup in the emperor's name"
+    text: 'Suspend the constitution for three years, limit private wealth, and lead Asia.'
+works:
+  - { title: "The Theory of Japan's National Polity and Pure Socialism", date: { year: 1906 } }
+  - { title: 'An Outline Plan for the Reorganisation of Japan', date: { year: 1923 } }
+image:
+  file: kita-ikki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kita_Ikki.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: minobe-tatsukichi
+    confidence: scholarly
+    note: 'He took the emperor for an organ of the state too, and mocked the professors who would not say what follows from it.'
+    sources:
+      - 'George Wilson, Radical Nationalist in Japan: Kita Ikki (1969)'
+  - type: collaborated
+    target: okawa-shumei
+    confidence: documented
+    note: 'Ōkawa fetched him home from Shanghai in 1919; they founded the Yūzonsha, and quarrelled in 1923.'
+    sources:
+      - 'Wilson, Radical Nationalist in Japan (1969)'
+  - type: influenced_by
+    target: nichiren
+    confidence: documented
+    note: 'He lived by the Lotus Sutra, and ends his plan with it.'
+    sources:
+      - 'Wilson, Radical Nationalist in Japan (1969)'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: 'His first book builds socialism on the evolution of the species.'
+    sources:
+      - "Kita Ikki, The Theory of Japan's National Polity and Pure Socialism (1906)"

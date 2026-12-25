@@ -1,0 +1,42 @@
+id: raphael-von-koeber
+name: 'Raphael von Koeber'
+kind: philosopher
+tier: 3
+born: { year: 1848 }
+died: { year: 1923 }
+origin:
+  { place: 'Nizhny Novgorod', modern_country: 'Russia', coordinates: { lat: 56.33, lon: 44.0 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, aesthetics, metaphysics, music]
+wikidata: Q321612
+summary: >-
+  German Russian who studied music under Tchaikovsky's Moscow teachers and philosophy at Jena and taught at Tokyo for twenty-one years. Nishida, Hatano, Kuki, Watsuji and Sōseki heard him, and loved him more for what he was than for what he taught.
+key_ideas:
+  - title: 'Read the sources, and learn Greek'
+    text: 'Philosophy is first of all a way of living with great minds.'
+works:
+  - { title: 'Shorter Writings', date: { year: 1918 } }
+image:
+  file: raphael-von-koeber.jpg
+  source: https://commons.wikimedia.org/wiki/File:Raphael_von_Koeber.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: rudolf-eucken
+    confidence: scholarly
+    note: 'He took his degree at Jena, where Eucken taught.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553-582'
+  - type: influenced_by
+    target: eduard-von-hartmann
+    confidence: documented
+    note: "He wrote a book on Hartmann's system, and came to Japan on his word."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553-582'
+  - type: influenced_by
+    target: schopenhauer
+    confidence: documented
+    note: "He wrote on Schopenhauer's doctrine of redemption."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553-582'

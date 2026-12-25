@@ -1,0 +1,57 @@
+id: abe-masao
+name: 'Abe Masao'
+native_name: 阿部正雄
+kind: philosopher
+tier: 4
+born: { year: 1915 }
+died: { year: 2006 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [contemporary]
+schools: [kyoto-school, chan]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q1975693
+summary: >-
+  Pupil of Hisamatsu who, after D. T. Suzuki, was the chief partner of Christian and Jewish theologians in dialogue.
+key_ideas:
+  - title: 'Dynamic emptiness'
+    text: 'God empties himself wholly, and not only in the Son.'
+works:
+  - { title: 'Zen and Western Thought', date: { year: 1985 } }
+  - { title: 'Kenotic God and Dynamic Sunyata', date: { year: 1990 } }
+relations:
+  - type: studied_under
+    target: hisamatsu-shinichi
+    confidence: documented
+    note: "He came to Zen out of the Pure Land through Hisamatsu's harsh teaching."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: influenced_by
+    target: dogen
+    confidence: documented
+    note: 'His studies of Dōgen on Buddha-nature opened that text to the West.'
+    sources:
+      - 'Abe Masao, A Study of Dogen (1992)'
+  - type: collaborated
+    target: dt-suzuki
+    confidence: documented
+    note: "He was with Suzuki at Columbia in the fifties, and was taken for his heir as Zen's spokesman."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: debated
+    target: paul-tillich
+    confidence: documented
+    note: 'He heard Tillich at Union, and disputed his being beyond non-being.'
+    sources:
+      - 'Abe Masao, Zen and Western Thought (1985)'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'Heidegger, he says, has asked about nothing and has not been emptied by it.'
+    sources:
+      - 'Abe Masao, Zen and Western Thought (1985)'
+  - type: influenced_by
+    target: nishida
+    confidence: documented
+    note: 'He translated An Inquiry into the Good, and carried the logic of place into talk with theologians.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'

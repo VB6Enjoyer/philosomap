@@ -1,0 +1,51 @@
+id: uisang
+name: 'Uisang'
+native_name: 의상
+alt_names: ['Ŭisang']
+kind: religious-leader
+tier: 3
+born: { year: 625 }
+died: { year: 702 }
+origin:
+  {
+    place: 'Silla (Gyeongju)',
+    modern_country: 'South Korea',
+    coordinates: { lat: 35.84, lon: 129.21 },
+  }
+eras: [later-east-asian]
+schools: [huayan, buddhist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q483049
+summary: >-
+  Friend of Wonhyo who went on to China without him and became a pupil of Zhiyan beside Fazang. He put the whole Huayan teaching into 210 characters laid out as a maze without beginning or end, and founded Hwaeom Buddhism in Silla.
+key_ideas:
+  - title: 'One is all and all is one'
+    text: 'In a single mote of dust are the ten directions.'
+works:
+  - { title: 'Ocean Seal Diagram of the Dharma Realm of the One Vehicle', date: { year: 668 } }
+image:
+  file: uisang.jpg
+  source: https://commons.wikimedia.org/wiki/File:%EC%9D%98%EC%83%81%EB%8C%80%EC%82%AC_%EC%98%81%EC%A0%95.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: wonhyo
+    confidence: documented
+    note: 'They set out for China together twice; Wonhyo turned back, by the legend after drinking from a skull in the dark, and Uisang went on.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Buddhism"'
+      - 'Samguk yusa, bk. 4'
+  - type: studied_under
+    target: zhiyan
+    confidence: documented
+    note: "He studied Huayan under Zhiyan on Mount Zhongnan until the master's death."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Buddhism"'
+  - type: collaborated
+    target: fazang
+    confidence: documented
+    note: 'His younger fellow pupil Fazang sent him his books twenty years later with a letter asking for his corrections.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 4"
+      - 'Stanford Encyclopedia of Philosophy, "Korean Buddhism"'

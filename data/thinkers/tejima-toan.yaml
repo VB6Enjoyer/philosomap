@@ -1,0 +1,36 @@
+id: tejima-toan
+name: 'Tejima Toan'
+native_name: 手島堵庵
+kind: philosopher
+tier: 4
+born: { year: 1718 }
+died: { year: 1786 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+fields: [ethics]
+wikidata: Q11497006
+summary: >-
+  Merchant's son who carried on Ishida Baigan's Heart Learning, simplified it, and spread it with sermons, children's classes and printed sheets through all Japan.
+key_ideas:
+  - title: 'Without pondering'
+    text: 'The original mind is what acts before self-will comes in.'
+works:
+  - { title: 'Knowing the Original Mind' }
+image:
+  file: tejima-toan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tejima_Toan_(extracted).jpg
+  license: public-domain
+  credit: Tejima Toan
+relations:
+  - type: studied_under
+    target: ishida-baigan
+    confidence: documented
+    note: 'He joined Baigan at eighteen, and led the movement after his death.'
+    sources:
+      - 'Janine Sawada, Confucian Values and Popular Zen (1993)'
+  - type: influenced_by
+    target: bankei
+    confidence: documented
+    note: "His word pondering, and his trust in the original mind, come close to Bankei's Unborn, which he read."
+    sources:
+      - 'Janine Sawada, Confucian Values and Popular Zen (1993)'

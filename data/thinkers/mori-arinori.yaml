@@ -1,0 +1,50 @@
+id: mori-arinori
+name: 'Mori Arinori'
+native_name: 森有礼
+kind: statesman
+tier: 4
+born: { year: 1847 }
+died: { year: 1889 }
+origin: { place: 'Kagoshima', modern_country: 'Japan', coordinates: { lat: 31.6, lon: 130.56 } }
+eras: [nineteenth-century]
+schools: [meirokusha]
+fields: [politics, ethics, philosophy-of-language]
+wikidata: Q1194472
+summary: >-
+  Diplomat who founded the Meiji Six Society, wanted religious freedom and even English as the national language, and as minister built the state school system for the nation's sake. A nationalist stabbed him on the day of the constitution.
+key_ideas:
+  - title: 'Marriage by contract between equals'
+    text: 'So he argued, and so he married.'
+works:
+  - { title: 'Education in Japan', date: { year: 1873 } }
+  - { title: 'On Wives and Concubines', date: { year: 1874 } }
+image:
+  file: mori-arinori.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arinori_Mori_2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: "He asked Spencer's advice on the constitution, and was told to change as little as he could."
+    sources:
+      - 'Yamashita Shigekazu, "Herbert Spencer and Meiji Japan" (1984)'
+  - type: collaborated
+    target: nishimura-shigeki
+    confidence: documented
+    note: 'Nishimura gathered the members for the Meiji Six Society that Mori had thought of in America.'
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted'
+  - type: collaborated
+    target: fukuzawa-yukichi
+    confidence: documented
+    note: "Fukuzawa declined to head the society, and signed as witness to Mori's marriage contract in 1875."
+    sources:
+      - 'Ivan Hall, Mori Arinori (1973)'
+  - type: critiqued
+    target: fukuzawa-yukichi
+    confidence: documented
+    note: 'He replied that to serve the public in office does not make a scholar servile.'
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted, no. 2'

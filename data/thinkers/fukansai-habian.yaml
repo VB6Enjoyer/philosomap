@@ -1,0 +1,44 @@
+id: fukansai-habian
+name: 'Fukansai Habian'
+native_name: 不干斎ハビアン
+alt_names: ['Fabian Fucan']
+kind: writer
+tier: 4
+born: { year: 1565, circa: true }
+died: { year: 1621 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q5427645
+summary: >-
+  Zen acolyte turned Jesuit brother who wrote the first Japanese comparison of religions, to prove Christianity against Buddhism, Confucianism and Shinto. He left the order with a nun, and in 1620 published a refutation of his old faith point by point.
+key_ideas:
+  - title: 'Against every creed in turn'
+    text: 'Buddhism comes to nothing, and Deus is no better than a tyrant.'
+works:
+  - { title: 'Myōtei Dialogues', date: { year: 1605 } }
+  - { title: 'Deus Destroyed', date: { year: 1620 } }
+image:
+  file: fukansai-habian.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fucan_Fabian.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: hayashi-razan
+    confidence: documented
+    note: 'In their talk of 1606 he defended a round earth and a Lord above principle.'
+    sources:
+      - 'Hayashi Razan, Against the Jesuits (1606)'
+  - type: critiqued
+    target: honen
+    confidence: documented
+    note: 'His Dialogues judge the Pure Land schools, like all Buddhism, to end in emptiness.'
+    sources:
+      - 'Fukansai Habian, Myotei Dialogues (1605)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He objects that the Great Ultimate has no mind and so cannot be the maker of the world.'
+    sources:
+      - 'Fukansai Habian, Myotei Dialogues (1605)'

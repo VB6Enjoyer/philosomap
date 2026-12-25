@@ -1,0 +1,32 @@
+id: ito-togai
+name: 'Itō Tōgai'
+native_name: 伊藤東涯
+kind: philosopher
+tier: 4
+born: { year: 1670 }
+died: { year: 1736 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+schools: [ancient-learning]
+fields: [philosophy-of-language, history, ethics]
+wikidata: Q6561006
+summary: >-
+  Eldest son of Itō Jinsai who edited and published his father's works, kept his school in Kyoto, and wrote careful histories of Confucian ideas and of Chinese institutions.
+key_ideas:
+  - title: 'Doctrines have a history'
+    text: 'The words principle and nature did not mean to Confucius what they mean to Zhu Xi.'
+works:
+  - { title: 'Changes in Confucian Learning Past and Present', date: { year: 1722 } }
+  - { title: 'Institutions Compared' }
+image:
+  file: ito-togai.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E8%97%A4%E6%9D%B1%E6%B6%AF%E5%83%8F.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: ito-jinsai
+    confidence: documented
+    note: "He was his father's pupil, editor and successor."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'

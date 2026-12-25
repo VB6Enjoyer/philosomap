@@ -1,0 +1,50 @@
+id: inoue-tetsujiro
+name: 'Inoue Tetsujirō'
+native_name: 井上哲次郎
+kind: philosopher
+tier: 4
+born: { year: 1856 }
+died: { year: 1944 }
+origin: { place: 'Fukuoka', modern_country: 'Japan', coordinates: { lat: 33.59, lon: 130.4 } }
+eras: [nineteenth-century, contemporary]
+schools: [confucian]
+fields: [metaphysics, ethics, history]
+wikidata: Q382335
+summary: >-
+  First Japanese professor of philosophy at Tokyo, back from six years in Germany. He accused Christians of disloyalty after Uchimura's refusal to bow, and in three volumes created the picture of Edo Confucianism as schools that is still in use.
+key_ideas:
+  - title: 'Phenomenon is reality'
+    text: 'The two are one thing seen apart by thought.'
+works:
+  - { title: 'Commentary on the Rescript on Education', date: { year: 1891 } }
+  - { title: 'The Philosophy of the Japanese Wang Yangming School', date: { year: 1900 } }
+image:
+  file: inoue-tetsujiro.jpg
+  source: https://commons.wikimedia.org/wiki/File:INOUE_Tetsujiro.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: eduard-von-hartmann
+    confidence: documented
+    note: 'He knew Hartmann in Berlin, and had him name a teacher for Tokyo, who was Koeber.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 611'
+  - type: critiqued
+    target: uchimura-kanzo
+    confidence: documented
+    note: "He made Uchimura's refusal to bow the proof that Christianity cannot live with the Rescript on Education."
+    sources:
+      - 'Inoue Tetsujiro, The Clash between Education and Religion (1893)'
+  - type: influenced_by
+    target: yamaga-soko
+    confidence: documented
+    note: "He printed Sokō's works as the first book of bushidō."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: "He set Wang Yangming's followers up as a school of moral heroes for the nation."
+    sources:
+      - 'Inoue Tetsujiro, The Philosophy of the Japanese Wang Yangming School (1900)'

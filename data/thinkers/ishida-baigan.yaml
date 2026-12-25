@@ -1,0 +1,35 @@
+id: ishida-baigan
+name: 'Ishida Baigan'
+native_name: 石田梅岩
+kind: philosopher
+tier: 3
+born: { year: 1685 }
+died: { year: 1744 }
+origin:
+  { place: 'Tanba (Kameoka)', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.57 } }
+eras: [later-east-asian]
+schools: [buddhist, neo-confucian]
+fields: [ethics, economics]
+wikidata: Q1319454
+summary: >-
+  Clerk in a Kyoto shop who opened free lectures in his house, to women too, behind a screen. His Heart Learning took from Zhu Xi, Zen and Shinto what helps a townsman know his own heart, and defended trade against its despisers.
+key_ideas:
+  - title: "The merchant's way"
+    text: "His profit is the samurai's stipend, and as honest."
+works:
+  - { title: 'City and Country Dialogues', date: { year: 1739 } }
+  - { title: 'On Household Economy', date: { year: 1744 } }
+relations:
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: "He built his teaching on Mencius' word that to know one's mind to the full is to know one's nature."
+    sources:
+      - 'Ishida Baigan, City and Country Dialogues (1739)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "He uses Zhu Xi's nature and principle to say that a merchant's mind is the same as a sage's."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 411-415'
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

@@ -1,0 +1,33 @@
+id: nakai-riken
+name: 'Nakai Riken'
+native_name: 中井履軒
+kind: philosopher
+tier: 4
+born: { year: 1732 }
+died: { year: 1817 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, philosophy-of-language, natural-philosophy]
+wikidata: Q6563588
+summary: >-
+  Recluse of the Kaitokudō who trimmed the Confucian classics of speculation, examined them like a historian, and also wrote on anatomy and the microscope.
+key_ideas:
+  - title: 'Plain sense in the classics'
+    text: "The commentators' metaphysics is not in the text."
+works:
+  - { title: 'Seven Classics, with Emendations' }
+  - { title: 'Record of the Dreamed Kingdom' }
+relations:
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He stayed in the school, and struck the metaphysics out of its commentaries.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'
+  - type: critiqued
+    target: ito-jinsai
+    confidence: scholarly
+    note: 'He agreed that the Doctrine of the Mean is later than Confucius, but put it back at the centre.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'

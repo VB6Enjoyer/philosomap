@@ -1,0 +1,49 @@
+id: ando-shoeki
+name: 'Andō Shōeki'
+native_name: 安藤昌益
+kind: philosopher
+tier: 3
+born: { year: 1703 }
+died: { year: 1762 }
+origin: { place: 'Ōdate', modern_country: 'Japan', coordinates: { lat: 40.27, lon: 140.56 } }
+eras: [later-east-asian]
+fields: [natural-philosophy, politics, ethics]
+wikidata: Q2846168
+summary: >-
+  Physician in the far north who condemned Confucius, the Buddha, Laozi, Shinto and the samurai alike as thieves who had made a world of law out of a world of nature, where there is neither high nor low and man and woman are one person. Almost unknown until 1899.
+key_ideas:
+  - title: 'Direct cultivation'
+    text: 'Everyone should till his own food, and he who eats without tilling is a robber of the way.'
+works:
+  - { title: 'The Way of Nature and Labour', date: { year: 1753 } }
+relations:
+  - type: critiqued
+    target: confucius
+    confidence: documented
+    note: 'He counts Confucius among those who ate without tilling and dressed it up as humaneness.'
+    sources:
+      - 'Ando Shoeki, The Way of Nature and Labour (1753)'
+  - type: critiqued
+    target: prince-shotoku
+    confidence: documented
+    note: 'He blamed Prince Shōtoku for bringing in Buddhism and the love of rank.'
+    sources:
+      - 'Ando Shoeki, The Way of Nature and Labour (1753)'
+  - type: critiqued
+    target: laozi
+    confidence: documented
+    note: 'Even Laozi, he says, took nature for his private profit and did not till.'
+    sources:
+      - 'Ando Shoeki, The Way of Nature and Labour (1753)'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: "He charges the Buddha with leaving home and living from other men's labour."
+    sources:
+      - 'Ando Shoeki, The Way of Nature and Labour (1753)'
+  - type: critiqued
+    target: ogyu-sorai
+    confidence: scholarly
+    note: "Without naming him often, he turns Sorai's praise of the sages who made the Way into the charge against them."
+    sources:
+      - 'Maruyama Masao, Studies in the Intellectual History of Tokugawa Japan (1952), ch. 8'

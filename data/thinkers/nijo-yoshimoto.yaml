@@ -1,0 +1,31 @@
+id: nijo-yoshimoto
+name: 'Nijō Yoshimoto'
+native_name: 二条良基
+kind: writer
+tier: 4
+born: { year: 1320 }
+died: { year: 1388 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+fields: [literature, aesthetics]
+wikidata: Q541021
+summary: >-
+  Regent who raised linked verse from a game to an art with rules and an anthology of its own, and who admired the boy actor Zeami, whom he taught courtly learning.
+key_ideas:
+  - title: 'Linked verse'
+    text: 'Each link turns away from the last but one, so nothing may stay.'
+works:
+  - { title: 'Tsukuba Collection', date: { year: 1356 } }
+  - { title: 'New Rules of Linked Verse', date: { year: 1372 } }
+image:
+  file: nijo-yoshimoto.jpg
+  source: https://commons.wikimedia.org/wiki/File:Yoshimoto_Nijo.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: zeami-motokiyo
+    confidence: documented
+    note: 'He taught the boy actor linked verse and gave him the name Fujiwaka.'
+    sources:
+      - 'Donald Keene, Seeds in the Heart (1993), ch. 27'

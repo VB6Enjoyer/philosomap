@@ -1,0 +1,44 @@
+id: sakuma-shozan
+name: 'Sakuma Shōzan'
+native_name: 佐久間象山
+kind: philosopher
+tier: 3
+born: { year: 1811 }
+died: { year: 1864 }
+origin:
+  { place: 'Matsushiro (Nagano)', modern_country: 'Japan', coordinates: { lat: 36.56, lon: 138.2 } }
+eras: [nineteenth-century]
+schools: [neo-confucian, dutch-learning]
+fields: [politics, philosophy-of-science, ethics]
+wikidata: Q739298
+summary: >-
+  Follower of Zhu Xi who took the investigation of things to mean making cannon, glass and telegraphs from Dutch books. He was jailed for his pupil Yoshida Shōin's attempt to sail away with Perry, and cut down in Kyoto for riding on a Western saddle.
+key_ideas:
+  - title: 'Eastern ethics, Western technique'
+    text: 'Keep to the one and master the other.'
+works:
+  - { title: 'Reflections on My Errors', date: { year: 1855 } }
+image:
+  file: sakuma-shozan.jpg
+  source: https://commons.wikimedia.org/wiki/File:SakumaShozan.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: sato-issai
+    confidence: documented
+    note: 'He studied under Issai, and refused to hear him on Wang Yangming.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'He took the investigation of things for a call to learn mechanics and gunnery.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 28'
+  - type: influenced_by
+    target: wei-yuan
+    confidence: documented
+    note: 'He called Wei Yuan a comrade overseas, though he found his gunnery poor.'
+    sources:
+      - 'Sakuma Shozan, Reflections on My Errors (1855)'

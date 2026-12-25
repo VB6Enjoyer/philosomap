@@ -1,0 +1,39 @@
+id: hyesim
+name: 'Hyesim'
+native_name: 혜심
+alt_names: ["Chin'gak Hyesim"]
+kind: religious-leader
+tier: 4
+born: { year: 1178 }
+died: { year: 1234 }
+origin: { place: 'Hwasun', modern_country: 'South Korea', coordinates: { lat: 35.06, lon: 126.99 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q12625175
+summary: >-
+  Jinul's successor, who had first trained for the Confucian examinations. He gathered over eleven hundred cases of the old masters in the first Korean collection of its kind, and made the critical phrase the main road of Korean Seon.
+key_ideas:
+  - title: 'Work with the word'
+    text: 'Is there Buddha-nature in a dog? No, he said, and hold to that.'
+works:
+  - { title: 'Collection of Prose and Verse on Seon Gongans', date: { year: 1226 } }
+relations:
+  - type: studied_under
+    target: jinul
+    confidence: documented
+    note: 'He was his heir at Songgwang-sa.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 10"
+  - type: influenced_by
+    target: dahui-zonggao
+    confidence: documented
+    note: "He made Dahui's critical phrase the rule."
+    sources:
+      - 'Buswell, Tracing Back the Radiance (1991)'
+  - type: influenced_by
+    target: zhaozhou-congshen
+    confidence: documented
+    note: 'He wrote a tract on the dog of Zhaozhou and ten ways of going wrong with it.'
+    sources:
+      - 'Hyesim, On the Dog without Buddha-Nature'

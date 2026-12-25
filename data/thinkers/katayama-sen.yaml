@@ -1,0 +1,51 @@
+id: katayama-sen
+name: 'Katayama Sen'
+native_name: 片山潜
+kind: statesman
+tier: 4
+born: { year: 1859 }
+died: { year: 1933 }
+origin: { place: 'Okayama', modern_country: 'Japan', coordinates: { lat: 34.66, lon: 133.93 } }
+eras: [nineteenth-century, contemporary]
+schools: [marxist]
+fields: [politics]
+wikidata: Q1194361
+summary: >-
+  Farmer's son, educated at Grinnell and Yale, Christian organiser of the first Japanese unions, who shook hands with Plekhanov at Amsterdam while their countries were at war. He held to the ballot against Kōtoku, later turned communist, and is buried in the Kremlin wall.
+key_ideas:
+  - title: "The worker's own organisation"
+    text: 'Not heroes but unions.'
+works:
+  - { title: 'The Labor Movement in Japan', date: { year: 1918 } }
+  - { title: 'Our Socialism', date: { year: 1903 } }
+image:
+  file: katayama-sen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sen_Katayama.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: kotoku-shusui
+    confidence: documented
+    note: 'They were founders of the Social Democratic Party of 1901.'
+    sources:
+      - 'Hyman Kublin, Asian Revolutionary: The Life of Sen Katayama (1964)'
+  - type: critiqued
+    target: kotoku-shusui
+    confidence: documented
+    note: "He defended the ballot against Kōtoku's turn to the general strike in 1907."
+    sources:
+      - 'F. G. Notehelfer, Kotoku Shusui: Portrait of a Japanese Radical (1971)'
+      - 'Kublin, Asian Revolutionary (1964)'
+  - type: collaborated
+    target: georgi-plekhanov
+    confidence: documented
+    note: 'At the Amsterdam congress of 1904 they shook hands on the platform while their countries were at war.'
+    sources:
+      - 'Kublin, Asian Revolutionary (1964)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: "In America and Mexico after 1917 he went over to the Bolsheviks, and ended on the Comintern's executive."
+    sources:
+      - 'Kublin, Asian Revolutionary (1964)'

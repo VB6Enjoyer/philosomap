@@ -1,0 +1,41 @@
+id: park-sedang
+name: 'Park Sedang'
+native_name: 박세당
+alt_names: ['Pak Se-dang', 'Seogye']
+kind: philosopher
+tier: 4
+born: { year: 1629 }
+died: { year: 1703 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [silhak]
+fields: [ethics, natural-philosophy, philosophy-of-religion]
+wikidata: Q12596773
+summary: >-
+  Official who retired at forty to farm near Seoul. He wrote notes on the Four Books that departed from Zhu Xi, and on Laozi and Zhuangzi, was denounced by Song Siyeol's party as an enemy of the Way, and died that year.
+key_ideas:
+  - title: 'To go far, begin with what is near'
+    text: 'Zhu Xi set the lofty before the plain.'
+works:
+  - { title: 'Thoughtful Elucidations of the Classics', date: { year: 1703 } }
+  - { title: 'Compendium on Farming', date: { year: 1676 } }
+  - { title: 'Notes on Laozi' }
+image:
+  file: park-sedang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Park_Se-dang.jpg
+  license: public-domain
+  credit: Jo Se-geol
+relations:
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: "He found Zhu Xi's Great Learning and Mean out of order, and put them in an order of his own."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'He wrote a commentary on Laozi as a book on how to govern oneself and others.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

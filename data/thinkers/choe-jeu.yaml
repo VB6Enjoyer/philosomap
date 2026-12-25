@@ -1,0 +1,48 @@
+id: choe-jeu
+name: 'Choe Jeu'
+native_name: 최제우
+alt_names: ["Ch'oe Che-u", 'Suun']
+kind: religious-leader
+tier: 2
+born: { year: 1824 }
+died: { year: 1864 }
+origin:
+  { place: 'Gyeongju', modern_country: 'South Korea', coordinates: { lat: 35.84, lon: 129.21 } }
+eras: [nineteenth-century]
+schools: [donghak]
+fields: [philosophy-of-religion, ethics, politics]
+wikidata: Q489310
+summary: >-
+  Son of a poor scholar and a remarried widow, who in 1860 heard the Lord of Heaven say that my heart is your heart. He preached an Eastern Learning against the Western one, freed his two slave women, adopted one and married the other to his son, and was beheaded after three years.
+key_ideas:
+  - title: 'To bear the Lord of Heaven'
+    text: 'Every human being carries heaven within, and there is neither high nor low.'
+works:
+  - { title: 'Bible of Eastern Learning', date: { year: 1880 } }
+  - { title: 'Songs of Yongdam', date: { year: 1881 } }
+image:
+  file: choe-jeu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Choe_Je-u.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: jesus
+    confidence: documented
+    note: 'The Way is one, he says, but the learning is another: the Westerners pray for themselves alone.'
+    sources:
+      - 'Choe Jeu, Bible of Eastern Learning (1880)'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'The Way of Confucius and mine are the same in the great and differ in the small, he says.'
+    sources:
+      - 'Choe Jeu, Bible of Eastern Learning (1880)'
+      - 'Carl Young, Eastern Learning and the Heavenly Way (2014)'
+  - type: influenced_by
+    target: choe-chiwon
+    confidence: scholarly
+    note: 'A Choe of Gyeongju, he counted himself a descendant of the Silla scholar who had spoken of a Way of our own.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

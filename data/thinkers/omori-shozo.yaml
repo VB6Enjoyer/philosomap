@@ -1,0 +1,33 @@
+id: omori-shozo
+name: 'Ōmori Shōzō'
+native_name: 大森荘蔵
+kind: philosopher
+tier: 4
+born: { year: 1921 }
+died: { year: 1997 }
+origin: { place: 'Okayama', modern_country: 'Japan', coordinates: { lat: 34.66, lon: 133.93 } }
+eras: [contemporary]
+fields: [epistemology, philosophy-of-mind, philosophy-of-science]
+wikidata: Q11436412
+summary: >-
+  Trained as a physicist, he brought analytic philosophy to Japan and taught a generation at Tokyo with an argument, against Descartes, that perception has no inner screen.
+key_ideas:
+  - title: 'Double depiction'
+    text: "The physicist's world and the seen one are the same laid over itself, and no mind stands between."
+works:
+  - { title: 'Things and Mind', date: { year: 1976 } }
+  - { title: 'Time and the Self', date: { year: 1992 } }
+relations:
+  - type: influenced_by
+    target: wittgenstein
+    confidence: documented
+    note: 'He turned from physics to philosophy by way of Wittgenstein, and translated the Blue Book.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 936-941'
+  - type: critiqued
+    target: descartes
+    confidence: documented
+    note: 'The step from the eye to an image in the mind is for him the first mistake of modern philosophy.'
+    sources:
+      - 'Omori Shozo, Things and Mind (1976)'
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 936-941'

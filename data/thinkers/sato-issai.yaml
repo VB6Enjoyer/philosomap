@@ -1,0 +1,37 @@
+id: sato-issai
+name: 'Satō Issai'
+native_name: 佐藤一斎
+kind: philosopher
+tier: 4
+born: { year: 1772 }
+died: { year: 1859 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+schools: [neo-confucian, school-of-mind]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q6463901
+summary: >-
+  Head of the shogun's academy who taught Zhu Xi in public and, it was said, Wang Yangming in private. Among his pupils were Sakuma Shōzan and Watanabe Kazan, and Saigō copied out a hundred of his maxims.
+key_ideas:
+  - title: 'Carry one lamp through the dark night'
+    text: 'Do not fear the dark, trust the lamp.'
+works:
+  - { title: 'Four Records of My Mind', date: { year: 1853 } }
+image:
+  file: sato-issai.jpg
+  source: https://commons.wikimedia.org/wiki/File:A_portrait_of_Satoh_Issai_by_Watanabe_Kazan.jpg
+  license: public-domain
+  credit: Watanabe Kazan (Tokyo National Museum)
+relations:
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: 'At court he taught Zhu Xi, and on his desk lay Wang Yangming: people said that he was Zhu outside and Wang inside.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'
+  - type: studied_under
+    target: nakai-chikuzan
+    confidence: documented
+    note: 'He studied for some months in Osaka with Chikuzan.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 5'

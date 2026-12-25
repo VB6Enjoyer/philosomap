@@ -1,0 +1,44 @@
+id: minakata-kumagusu
+name: 'Minakata Kumagusu'
+native_name: 南方熊楠
+kind: scientist
+tier: 3
+born: { year: 1867 }
+died: { year: 1941 }
+origin: { place: 'Wakayama', modern_country: 'Japan', coordinates: { lat: 34.23, lon: 135.17 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-science, philosophy-of-religion, history]
+wikidata: Q6862791
+summary: >-
+  Self-taught naturalist who worked in the British Museum, wrote some fifty notes for Nature, was dismissed for a fight, and studied slime moulds in the woods of Kumano. He saved those woods, writing of ecology in 1911, when the state merged village shrines and felled their groves.
+key_ideas:
+  - title: 'Points where causes meet'
+    text: 'From the crossing of many chains the whole can be read.'
+works:
+  - { title: 'Letters to Doki Hōryū', date: { year: 1903 } }
+  - { title: 'On Shrine Mergers', date: { year: 1912 } }
+image:
+  file: minakata-kumagusu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Minakata_Kumagusu.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: sun-yat-sen
+    confidence: documented
+    note: 'They met in the British Museum in 1897, and again in Wakayama in 1901.'
+    sources:
+      - 'Carmen Blacker, "Minakata Kumagusu: A Neglected Japanese Genius" (1983)'
+  - type: debated
+    target: yanagita-kunio
+    confidence: documented
+    note: 'Their letters of 1911 to 1914 founded folklore study in Japan, and ended in a quarrel over method and over sex.'
+    sources:
+      - 'Blacker, "Minakata Kumagusu" (1983)'
+      - 'Ronald Morse, Yanagita Kunio and the Folklore Movement (1990)'
+  - type: influenced_by
+    target: james-george-frazer
+    confidence: documented
+    note: 'He read The Golden Bough in London, and sent it to Yanagita as the model.'
+    sources:
+      - 'Blacker, "Minakata Kumagusu" (1983)'

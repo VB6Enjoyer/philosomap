@@ -1,0 +1,37 @@
+id: tokugawa-ieyasu
+name: 'Tokugawa Ieyasu'
+native_name: 徳川家康
+kind: statesman
+tier: 3
+born: { year: 1543 }
+died: { year: 1616 }
+origin: { place: 'Okazaki', modern_country: 'Japan', coordinates: { lat: 34.95, lon: 137.17 } }
+eras: [later-east-asian]
+fields: [politics, law]
+wikidata: Q171977
+summary: >-
+  Warlord who won Japan at Sekigahara in 1600 and founded the shogunate that kept it at peace for two and a half centuries. He had Confucian books printed, took Fujiwara Seika's pupil Hayashi Razan into service, and banned Christianity.
+key_ideas:
+  - title: 'Peace by balance'
+    text: 'Hostages, marriages, land and law held two hundred and sixty lords in place.'
+works:
+  - { title: 'Laws for the Military Houses', date: { year: 1615 } }
+image:
+  file: tokugawa-ieyasu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG
+  license: public-domain
+  credit: "Kanō Tan'yū (Osaka Castle)"
+relations:
+  - type: collaborated
+    target: hayashi-razan
+    confidence: documented
+    note: 'From 1607 Razan served him with drafts, lectures and the printing of books.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 21'
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: collaborated
+    target: fujiwara-seika
+    confidence: documented
+    note: 'Seika lectured to him on the Chinese classics in 1593, but would not take service.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

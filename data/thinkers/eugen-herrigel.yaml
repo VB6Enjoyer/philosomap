@@ -1,0 +1,38 @@
+id: eugen-herrigel
+name: 'Eugen Herrigel'
+kind: philosopher
+tier: 4
+born: { year: 1884 }
+died: { year: 1955 }
+origin:
+  { place: 'Lichtenau (Baden)', modern_country: 'Germany', coordinates: { lat: 48.73, lon: 8.0 } }
+eras: [contemporary]
+schools: [chan]
+fields: [philosophy-of-religion, philosophy-of-mind]
+wikidata: Q76218
+summary: >-
+  Neo-Kantian who taught at Sendai from 1924 and practised archery under Awa Kenzō. His little book formed the Western picture of Zen, though it rests partly on misunderstandings between a master and his interpreter. He joined the Nazi party in 1937 and was rector at Erlangen during the war.
+key_ideas:
+  - title: 'It shoots'
+    text: 'The arrow leaves when nobody lets it go.'
+works:
+  - { title: 'Zen in the Art of Archery', date: { year: 1948 } }
+image:
+  file: eugen-herrigel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eugen_Herrigel_(1922).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: heinrich-rickert
+    confidence: documented
+    note: "He wrote his thesis in Rickert's circle at Heidelberg."
+    sources:
+      - 'Yamada, Shots in the Dark (2009)'
+  - type: influenced_by
+    target: dt-suzuki
+    confidence: documented
+    note: "He reads his archery by Suzuki's essays; Suzuki wrote the preface to the book in English."
+    sources:
+      - 'Eugen Herrigel, Zen in the Art of Archery (1948)'
+      - 'Yamada, Shots in the Dark (2009)'

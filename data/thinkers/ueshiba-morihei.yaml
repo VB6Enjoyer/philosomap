@@ -1,0 +1,39 @@
+id: ueshiba-morihei
+name: 'Ueshiba Morihei'
+native_name: 植芝盛平
+alt_names: ['O-Sensei']
+kind: religious-leader
+tier: 3
+born: { year: 1883 }
+died: { year: 1969 }
+origin: { place: 'Wakayama', modern_country: 'Japan', coordinates: { lat: 34.23, lon: 135.17 } }
+eras: [contemporary]
+schools: [shinto]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q182130
+summary: >-
+  Farmer's son and jūjutsu fighter who met Deguchi Onisaburō while his father was dying, followed him to Mongolia, and turned a deadly art into aikido, which joins the attacker's force instead of meeting it. He taught officers during the war years.
+key_ideas:
+  - title: 'True victory is victory over oneself'
+    text: 'The way of the warrior is to protect all things.'
+works:
+  - { title: 'Budō', date: { year: 1938 } }
+  - { title: 'The Art of Peace' }
+image:
+  file: ueshiba-morihei.jpg
+  source: https://commons.wikimedia.org/wiki/File:Morihei_Ueshiba_1939.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: deguchi-onisaburo
+    confidence: documented
+    note: 'He settled near him in 1920, and went with him to Mongolia in 1924.'
+    sources:
+      - 'John Stevens, Invincible Warrior (1997)'
+  - type: collaborated
+    target: kano-jigoro
+    confidence: documented
+    note: 'Kanō saw him in 1930, called this his ideal of budō, and sent him two pupils.'
+    sources:
+      - 'John Stevens, Three Budo Masters (1995)'

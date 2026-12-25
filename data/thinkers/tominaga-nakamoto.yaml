@@ -1,0 +1,45 @@
+id: tominaga-nakamoto
+name: 'Tominaga Nakamoto'
+native_name: 富永仲基
+kind: philosopher
+tier: 3
+born: { year: 1715 }
+died: { year: 1746 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [later-east-asian]
+fields: [history, philosophy-of-religion, philosophy-of-language]
+wikidata: Q4389511
+summary: >-
+  Son of an Osaka soy-sauce brewer who showed, before anyone in Europe, that the Buddhist scriptures are layers of growing doctrine and not the words of one man. He judged Confucianism and Shinto the same way, and left as the true way ordinary decency. He died at thirty-one.
+key_ideas:
+  - title: 'Superseding'
+    text: 'Every teacher adds something on top of the last, and dates it further back.'
+works:
+  - { title: 'Emerging from Meditation', date: { year: 1745 } }
+  - { title: 'Writings of an Old Man', date: { year: 1746 } }
+relations:
+  - type: critiqued
+    target: ogyu-sorai
+    confidence: documented
+    note: "He said that Sorai had seen how Jinsai fell short, and had not seen that the sages' Way itself was a move in an argument."
+    sources:
+      - 'Tominaga Nakamoto, Writings of an Old Man (1746)'
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 4'
+  - type: critiqued
+    target: ito-jinsai
+    confidence: documented
+    note: 'Jinsai, he says, thought that Mencius had the bloodline of Confucius, and did not see that the schools were vying.'
+    sources:
+      - 'Tominaga Nakamoto, Writings of an Old Man (1746)'
+  - type: critiqued
+    target: buddha
+    confidence: documented
+    note: "He showed that most of the scriptures under the Buddha's name are later additions, laid one on the other."
+    sources:
+      - 'Tominaga Nakamoto, Emerging from Meditation (1745)'
+  - type: critiqued
+    target: kukai
+    confidence: documented
+    note: 'He counts the esoteric teaching as the last layer to be laid on.'
+    sources:
+      - 'Tominaga Nakamoto, Emerging from Meditation (1745)'

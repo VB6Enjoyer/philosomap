@@ -1,0 +1,77 @@
+id: tosaka-jun
+name: 'Tosaka Jun'
+native_name: 戸坂潤
+kind: philosopher
+tier: 3
+born: { year: 1900 }
+died: { year: 1945 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [politics, philosophy-of-science, metaphysics]
+wikidata: Q2445240
+summary: >-
+  Pupil of Nishida and Tanabe who named the Kyoto School in order to criticise it, founded a society for the study of materialism, and showed that liberalism and Japanism share an idealism. He died of prison, six days before the surrender.
+key_ideas:
+  - title: 'The Japanese ideology'
+    text: 'A philosophy that reads the present out of old words serves the police.'
+works:
+  - { title: 'The Japanese Ideology', date: { year: 1935 } }
+  - { title: 'Space as Character' }
+  - { title: 'Thought and Custom', date: { year: 1936 } }
+image:
+  file: tosaka-jun.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jun_Tosaka.JPG
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: nishida
+    confidence: documented
+    note: 'He came to Kyoto to study under Nishida, and stayed on speaking terms with him.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Stanford Encyclopedia of Philosophy, "Nishida Kitaro"'
+  - type: critiqued
+    target: nishida
+    confidence: documented
+    note: 'The logic of place, he says, interprets what the world means, and leaves out what the world is.'
+    sources:
+      - 'Tosaka Jun, "Is the Logic of Nothingness a Logic?" (1935)'
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: studied_under
+    target: tanabe
+    confidence: documented
+    note: 'He was a pupil of Tanabe in the philosophy of science.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: critiqued
+    target: tanabe
+    confidence: documented
+    note: 'His essay of 1932 named the Kyoto School for its idealism, Tanabe with Nishida.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: critiqued
+    target: watsuji
+    confidence: documented
+    note: "He says that Watsuji's ethics reads a social order out of the dictionary, and climate in place of history."
+    sources:
+      - 'Tosaka Jun, The Japanese Ideology (1935)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'His title recalls The German Ideology, and his book does for Japan what that did for Germany.'
+    sources:
+      - 'Tosaka Jun, The Japanese Ideology (1935)'
+  - type: collaborated
+    target: hasegawa-nyozekan
+    confidence: documented
+    note: 'They founded the Society for the Study of Materialism in 1932.'
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: collaborated
+    target: miki-kiyoshi
+    confidence: documented
+    note: 'They were friends and fellow pupils; both died in prison in 1945.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'

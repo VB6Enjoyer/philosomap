@@ -1,0 +1,49 @@
+id: tokugawa-mitsukuni
+name: 'Tokugawa Mitsukuni'
+native_name: 徳川光圀
+kind: statesman
+tier: 4
+born: { year: 1628 }
+died: { year: 1701 }
+origin: { place: 'Mito', modern_country: 'Japan', coordinates: { lat: 36.37, lon: 140.47 } }
+eras: [later-east-asian]
+schools: [mito-school, neo-confucian]
+fields: [history, politics]
+wikidata: Q1194944
+summary: >-
+  Lord of Mito, moved by Sima Qian in his youth, who set scholars to write a history of Japan on the Chinese model that was finished only in 1906. It took the side of the southern court. He brought Zhu Shunshui from Nagasaki and paid for Keichū's work on the Man'yōshū.
+key_ideas:
+  - title: 'Names and duty'
+    text: 'A true history sets right who was sovereign and who was rebel.'
+works:
+  - { title: 'History of Great Japan' }
+image:
+  file: tokugawa-mitsukuni.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tokugawa_Mitsukuni.jpg
+  license: public-domain
+  credit: Unknown author (Kyoto University Library)
+relations:
+  - type: studied_under
+    target: zhu-shunshui
+    confidence: documented
+    note: 'He took the Ming exile as his teacher in 1665, and had him plan a garden and teach the rites of Confucius.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 24'
+  - type: influenced_by
+    target: sima-qian
+    confidence: documented
+    note: "At eighteen he read the life of Bo Yi and Shu Qi in Sima Qian, and gave up his place to his elder brother's line."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 24'
+  - type: collaborated
+    target: keichu
+    confidence: documented
+    note: "He asked Keichū to finish the commentary on the Man'yōshū for which he had the texts collected."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kokugaku (Native Japan Studies) School"'
+  - type: influenced_by
+    target: kitabatake-chikafusa
+    confidence: documented
+    note: 'His history follows Kitabatake in holding the southern court for the true one.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 24'

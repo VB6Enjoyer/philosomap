@@ -1,0 +1,50 @@
+id: nambara-shigeru
+name: 'Nanbara Shigeru'
+native_name: 南原繁
+kind: philosopher
+tier: 4
+born: { year: 1889 }
+died: { year: 1974 }
+origin:
+  { place: 'Sanuki (Kagawa)', modern_country: 'Japan', coordinates: { lat: 34.3, lon: 134.05 } }
+eras: [contemporary]
+schools: [non-church]
+fields: [politics, philosophy-of-religion]
+wikidata: Q8011277
+summary: >-
+  Pupil of Uchimura, scholar of Kant and Fichte, who in 1942 printed a book against the religion of Nazism, and as president of Tokyo University after the war asked for a peace with all sides. Maruyama Masao was his pupil.
+key_ideas:
+  - title: 'Justice as a value of its own'
+    text: 'Politics is neither a servant of culture nor a god.'
+works:
+  - { title: 'State and Religion', date: { year: 1942 } }
+image:
+  file: nambara-shigeru.jpg
+  source: https://commons.wikimedia.org/wiki/File:NANBARA_Shigeru.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: uchimura-kanzo
+    confidence: documented
+    note: "He belonged to Uchimura's Bible circle from 1911 to the end."
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "He adds justice to Kant's values as one with equal right."
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: influenced_by
+    target: fichte
+    confidence: documented
+    note: "He gave years to Fichte's national education, and wrote of a German people's state without race."
+    sources:
+      - 'Barshay, State and Intellectual in Imperial Japan (1988)'
+  - type: critiqued
+    target: tanabe
+    confidence: documented
+    note: "State and Religion ends by warning against Tanabe's making of the state into an absolute."
+    sources:
+      - 'Nanbara Shigeru, State and Religion (1942)'

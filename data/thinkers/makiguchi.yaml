@@ -1,0 +1,56 @@
+id: makiguchi
+name: 'Makiguchi Tsunesaburō'
+native_name: 牧口常三郎
+kind: philosopher
+tier: 3
+born: { year: 1871 }
+died: { year: 1944 }
+origin: { place: 'Niigata', modern_country: 'Japan', coordinates: { lat: 37.9, lon: 139.02 } }
+eras: [nineteenth-century, contemporary]
+schools: [buddhist]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q1196300
+summary: >-
+  Primary school principal who wanted children to learn from their own surroundings, for their own happiness. He joined his theory of value to Nichiren's faith, founded what became Soka Gakkai, refused the talisman of the state shrine, and died in prison.
+key_ideas:
+  - title: 'Create value'
+    text: 'Beauty, gain and good are made in living, and truth is not one of them.'
+works:
+  - { title: 'The Geography of Human Life', date: { year: 1903 } }
+  - { title: 'The System of Value-Creating Pedagogy', date: { year: 1930 } }
+image:
+  file: makiguchi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tsunesaburo_Makiguchi.jpg
+  license: public-domain
+  credit: Soka Gakkai
+relations:
+  - type: influenced_by
+    target: nichiren
+    confidence: documented
+    note: "He came to the Lotus in 1928, and died rather than take in the shrine's talisman."
+    sources:
+      - 'Dayle Bethel, Makiguchi the Value Creator (1973)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'He recasts the values of the neo-Kantians, and strikes truth out from among them.'
+    sources:
+      - 'Makiguchi Tsunesaburo, The System of Value-Creating Pedagogy (1930)'
+  - type: collaborated
+    target: yanagita-kunio
+    confidence: documented
+    note: "They made field trips together, and belonged to Nitobe's circle for the study of the homeland."
+    sources:
+      - 'Bethel, Makiguchi the Value Creator (1973)'
+  - type: collaborated
+    target: nitobe-inazo
+    confidence: documented
+    note: 'Nitobe wrote a preface for his System.'
+    sources:
+      - 'Bethel, Makiguchi the Value Creator (1973)'
+  - type: influenced_by
+    target: dewey
+    confidence: scholarly
+    note: 'He names Dewey among those who start from the life of the child.'
+    sources:
+      - 'Makiguchi Tsunesaburo, The System of Value-Creating Pedagogy (1930)'

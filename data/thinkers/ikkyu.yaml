@@ -1,0 +1,39 @@
+id: ikkyu
+name: 'Ikkyū Sōjun'
+native_name: 一休宗純
+kind: religious-leader
+tier: 3
+born: { year: 1394 }
+died: { year: 1481 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion, literature]
+wikidata: Q467613
+summary: >-
+  Reputed son of an emperor, abbot, drinker and poet who burned his certificate of awakening, attacked the trade in Zen and wrote of his love in old age for the blind singer Mori. The makers of the tea ceremony and Nō drama sat at his feet.
+key_ideas:
+  - title: 'Crazy cloud'
+    text: 'Rather an honest brothel than a temple that sells enlightenment.'
+works:
+  - { title: 'Crazy Cloud Anthology' }
+  - { title: 'Skeletons', date: { year: 1457 } }
+image:
+  file: ikkyu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Ikky%C5%AB_by_Bokusai.jpg
+  license: public-domain
+  credit: Bokusai
+relations:
+  - type: influenced_by
+    target: daito-kokushi
+    confidence: documented
+    note: "He held himself heir of Daitō's Zen, and mocked those who forgot that the founder had lived among beggars."
+    sources:
+      - 'Heinrich Dumoulin, Zen Buddhism: A History, Japan (1990), ch. 4'
+      - 'Ikkyu Sojun, Crazy Cloud Anthology'
+  - type: critiqued
+    target: rennyo
+    confidence: contested
+    note: 'Later tales make the two trade witty verses as friends; the documents show little more than that they lived at one time.'
+    sources:
+      - 'Donald Keene, Seeds in the Heart (1993), ch. 28'

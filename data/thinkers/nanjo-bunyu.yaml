@@ -1,0 +1,40 @@
+id: nanjo-bunyu
+name: "Nanjō Bun'yū"
+native_name: 南条文雄
+kind: religious-leader
+tier: 4
+born: { year: 1849 }
+died: { year: 1927 }
+origin: { place: 'Gifu', modern_country: 'Japan', coordinates: { lat: 35.42, lon: 136.76 } }
+eras: [nineteenth-century, contemporary]
+schools: [pure-land]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q1186145
+summary: >-
+  Priest of Higashi Hongan-ji sent to Oxford, where with Max Müller he edited the Sanskrit of the Pure Land sutras, the Diamond and the Heart. His catalogue is still quoted by its numbers. He sent lost books back to Yang Wenhui in China.
+key_ideas:
+  - title: 'Back to the Sanskrit'
+    text: 'The sutras that Japan recites have an original.'
+works:
+  - {
+      title: 'Catalogue of the Chinese Translation of the Buddhist Tripitaka',
+      date: { year: 1883 },
+    }
+image:
+  file: nanjo-bunyu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nanj%C5%8D_Bun%27y%C5%AB_1.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: yang-wenhui
+    confidence: documented
+    note: 'They met in London, and he sent Yang some three hundred Chinese Buddhist books that had been lost in China.'
+    sources:
+      - 'Holmes Welch, The Buddhist Revival in China (1968)'
+  - type: influenced_by
+    target: shinran
+    confidence: documented
+    note: "A priest of Shinran's order, he looked in Oxford for the Sanskrit of the sutras on which its faith rests."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005)'

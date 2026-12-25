@@ -1,0 +1,63 @@
+id: arai-hakuseki
+name: 'Arai Hakuseki'
+native_name: 新井白石
+kind: statesman
+tier: 3
+born: { year: 1657 }
+died: { year: 1725 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [history, politics, philosophy-of-religion]
+wikidata: Q467616
+summary: >-
+  Son of a poor samurai who governed as adviser to two shoguns, reformed the coinage, and wrote history by causes rather than by blame. He questioned the captured priest Sidotti for days, admired his knowledge, and wrote the first fair account of Europe.
+key_ideas:
+  - title: 'Their learning is of matter'
+    text: 'The West excels in astronomy and tools, and its doctrine of a creator does not hold together.'
+works:
+  - { title: 'Tidings of the West', date: { year: 1715 } }
+  - { title: 'Lessons from History', date: { year: 1712 } }
+  - { title: 'Told Round a Brushwood Fire', date: { year: 1716 } }
+image:
+  file: arai-hakuseki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Arai_Hakuseki_-_Japanischer_Gelehrter.jpg
+  license: public-domain
+  credit: Unknown author (Waseda University Library)
+relations:
+  - type: studied_under
+    target: kinoshita-junan
+    confidence: documented
+    note: "He was Jun'an's pupil from 1686, and owed to him his first great post."
+    sources:
+      - 'Arai Hakuseki, Told Round a Brushwood Fire (1716)'
+  - type: collaborated
+    target: philip-sidotti
+    confidence: documented
+    note: 'In the winter of 1709 he questioned him four times, and their respect was mutual.'
+    sources:
+      - 'Arai Hakuseki, Tidings of the West (1715)'
+  - type: influenced_by
+    target: philip-sidotti
+    confidence: documented
+    note: "His knowledge of the countries and tools of Europe comes from Sidotti's answers."
+    sources:
+      - 'Arai Hakuseki, Tidings of the West (1715)'
+  - type: critiqued
+    target: philip-sidotti
+    confidence: documented
+    note: 'He found the man wise when he spoke of the earth, and foolish when he spoke of his God.'
+    sources:
+      - 'Arai Hakuseki, Tidings of the West (1715)'
+  - type: debated
+    target: ogyu-sorai
+    confidence: documented
+    note: 'The two chief scholars of Edo disagreed on coinage and rites and spoke of each other with disdain.'
+    sources:
+      - 'Maruyama Masao, Studies in the Intellectual History of Tokugawa Japan (1952), ch. 3'
+  - type: influenced_by
+    target: matteo-ricci
+    confidence: documented
+    note: "He used Ricci's world map to follow what the prisoner told him."
+    sources:
+      - 'Arai Hakuseki, Tidings of the West (1715)'

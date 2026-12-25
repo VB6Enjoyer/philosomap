@@ -1,0 +1,46 @@
+id: heo-mok
+name: 'Heo Mok'
+native_name: 허목
+alt_names: ['Hŏ Mok', 'Misu']
+kind: philosopher
+tier: 4
+born: { year: 1595 }
+died: { year: 1682 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, history]
+wikidata: Q379655
+summary: >-
+  Head of the Southerners at court, who disputed with Song Siyeol how long a queen should mourn a king, and thereby what a king is. Yi Ik looked back to him.
+key_ideas:
+  - title: 'Back behind Zhu Xi'
+    text: 'The Six Classics themselves are the source.'
+works:
+  - { title: 'Recorded Sayings of Misu' }
+image:
+  file: heo-mok.jpg
+  source: https://commons.wikimedia.org/wiki/File:Korea-Portrait_of_Heo_Mok-Joseon_02.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: yi-hwang
+    confidence: documented
+    note: "He came to Yi Hwang's learning through his teacher Jeong Gu."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: song-siyeol
+    confidence: documented
+    note: 'He began the quarrel over the mourning for King Hyojong in 1660: one year or three.'
+    sources:
+      - 'The Annals of the Joseon Dynasty (조선왕조실록)'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: scholarly
+    note: 'He went back behind Zhu Xi to the old texts of the classics, and wrote little on principle.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

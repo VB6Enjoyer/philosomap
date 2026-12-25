@@ -1,0 +1,45 @@
+id: fujiwara-seika
+name: 'Fujiwara Seika'
+native_name: 藤原惺窩
+kind: philosopher
+tier: 3
+born: { year: 1561 }
+died: { year: 1619 }
+origin: { place: 'Harima', modern_country: 'Japan', coordinates: { lat: 34.85, lon: 134.6 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q655390
+summary: >-
+  Zen monk who put off the robe and lectured to Ieyasu in Confucian dress. From a captive Korean scholar he learned the books of Zhu Xi, and he is counted as the beginner of Neo-Confucianism in Japan, though he was gentle with Lu Jiuyuan and Wang Yangming.
+key_ideas:
+  - title: 'All under heaven under one principle'
+    text: 'It is the same in Japan, Korea, China and the southern lands.'
+works:
+  - { title: 'Essentials of Cultivated Words' }
+  - { title: 'Collected Works of Seika' }
+image:
+  file: fujiwara-seika.jpg
+  source: https://commons.wikimedia.org/wiki/File:A_portrait_of_Fujiwara_Seika_%E8%97%A4%E5%8E%9F%E6%83%BA%E7%AA%A9%E5%83%8F.jpg
+  license: public-domain
+  credit: Watanabe Kazan
+relations:
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "He had a Korean captive, Kang Hang, help him to edit the classics by Zhu Xi's commentaries."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 21'
+  - type: influenced_by
+    target: yi-hwang
+    confidence: scholarly
+    note: "He prized Zhu Xi's talks with his teacher Li Tong, in the edition that carried an afterword by Yi Hwang."
+    sources:
+      - 'Abe Yoshio, Zhu Xi Learning in Japan and Korea (1965)'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: scholarly
+    note: 'He would not cast out Lu Jiuyuan and Wang Yangming, as his pupil Razan urged him to do.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

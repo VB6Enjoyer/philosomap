@@ -1,0 +1,31 @@
+id: utamaro
+name: 'Kitagawa Utamaro'
+native_name: 喜多川歌麿
+kind: artist
+tier: 3
+born: { year: 1753, circa: true }
+died: { year: 1806 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+fields: [visual-arts]
+wikidata: Q272045
+summary: >-
+  Master of the colour print whose close-up women of Edo were among the first to charm Paris. He was put in chains for a print of the hero Hideyoshi, and died soon after.
+key_ideas:
+  - title: 'The half-length portrait'
+    text: 'A turned neck or a lifted hand is enough to tell one woman from another.'
+works:
+  - { title: 'Ten Studies in Female Physiognomy', date: { year: 1792 } }
+  - { title: 'Picture Book of Selected Insects', date: { year: 1788 } }
+image:
+  file: utamaro.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kitagawa_Utamaro_portrait_(cropped).jpg
+  license: public-domain
+  credit: Attributed to Chōbunsai Eishi (British Museum)
+relations:
+  - type: studied_under
+    target: toriyama-sekien
+    confidence: documented
+    note: "He grew up in Sekien's studio, and his teacher wrote the afterword to his book of insects."
+    sources:
+      - 'Julie Nelson Davis, Utamaro and the Spectacle of Beauty (2007)'

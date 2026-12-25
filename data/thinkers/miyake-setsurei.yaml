@@ -1,0 +1,43 @@
+id: miyake-setsurei
+name: 'Miyake Setsurei'
+native_name: 三宅雪嶺
+kind: philosopher
+tier: 4
+born: { year: 1860 }
+died: { year: 1945 }
+origin: { place: 'Kanazawa', modern_country: 'Japan', coordinates: { lat: 36.56, lon: 136.66 } }
+eras: [nineteenth-century, contemporary]
+fields: [metaphysics, politics]
+wikidata: Q6884225
+summary: >-
+  Philosopher and journalist who founded the magazine Japanese People to defend national character against imitation, and supported the miners' victims at Ashio and, in a preface, the memory of Kōtoku.
+key_ideas:
+  - title: 'The universe as a living organism'
+    text: 'Nations are its organs, and each owes the whole its own gift.'
+works:
+  - { title: 'Truth, Goodness and Beauty of the Japanese', date: { year: 1891 } }
+  - { title: 'The Universe', date: { year: 1909 } }
+image:
+  file: miyake-setsurei.jpg
+  source: https://commons.wikimedia.org/wiki/File:Miyake_Setsurei_2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: ernest-fenollosa
+    confidence: documented
+    note: 'He studied philosophy under Fenollosa at Tokyo.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553-582'
+  - type: collaborated
+    target: kotoku-shusui
+    confidence: documented
+    note: "He wrote the preface to Kōtoku's last book after its author had been hanged."
+    sources:
+      - 'F. G. Notehelfer, Kotoku Shusui: Portrait of a Japanese Radical (1971)'
+  - type: critiqued
+    target: tokutomi-soho
+    confidence: documented
+    note: "His magazine was set up in 1888 against the doctrine of The Nation's Friend."
+    sources:
+      - 'Pyle, The New Generation in Meiji Japan (1969)'

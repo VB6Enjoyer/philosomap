@@ -1,0 +1,43 @@
+id: nishimura-shigeki
+name: 'Nishimura Shigeki'
+native_name: 西村茂樹
+kind: philosopher
+tier: 4
+born: { year: 1828 }
+died: { year: 1902 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [nineteenth-century]
+schools: [meirokusha, confucian]
+fields: [ethics, politics]
+wikidata: Q3022461
+summary: >-
+  Member of the Meiji Six Society who feared that Western law without morals would dissolve the country, and founded a society for moral training. The empress sponsored his textbooks for girls.
+key_ideas:
+  - title: 'A morality for the nation'
+    text: 'Confucian ground, worked with Western philosophy, and no religion.'
+works:
+  - { title: 'On Japanese Morality', date: { year: 1887 } }
+image:
+  file: nishimura-shigeki.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nishimura_Shigeki_(2).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: studied_under
+    target: sakuma-shozan
+    confidence: documented
+    note: 'He learned gunnery from Shōzan, who sent him to Dutch books.'
+    sources:
+      - 'Donald Shively, "Nishimura Shigeki: A Confucian View of Modernization" (1965)'
+  - type: critiqued
+    target: fukuzawa-yukichi
+    confidence: scholarly
+    note: 'He feared that teaching independence and gain without a moral code would leave the people nothing to stand on.'
+    sources:
+      - 'Nishimura Shigeki, On Japanese Morality (1887)'
+  - type: influenced_by
+    target: comte
+    confidence: documented
+    note: 'He took from Comte a morality without revelation, and joined it to Confucius.'
+    sources:
+      - 'Nishimura Shigeki, On Japanese Morality (1887)'

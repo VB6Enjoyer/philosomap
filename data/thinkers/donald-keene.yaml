@@ -1,0 +1,67 @@
+id: donald-keene
+name: 'Donald Keene'
+kind: writer
+tier: 3
+born: { year: 1922 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+fields: [literature, history]
+wikidata: Q1240040
+summary: >-
+  American who found The Tale of Genji in a Times Square bookshop in 1940, read the diaries of dead Japanese soldiers as a navy interpreter, and spent seventy years translating and writing the history of their literature. He became a Japanese citizen after the disaster of 2011.
+key_ideas:
+  - title: 'A literature for the world'
+    text: 'Bashō and Chikamatsu can be read as we read anyone.'
+works:
+  - { title: 'The Japanese Discovery of Europe', date: { year: 1952 } }
+  - { title: 'Anthology of Japanese Literature', date: { year: 1955 } }
+  - { title: 'Chronicles of My Life', date: { year: 2008 } }
+image:
+  file: donald-keene.jpg
+  source: https://commons.wikimedia.org/wiki/File:Donald_Keene.jpg
+  license: cc-by-sa-2.0
+  credit: Aurelio Asiain
+relations:
+  - type: influenced_by
+    target: arthur-waley
+    confidence: documented
+    note: "Waley's Genji, bought for forty-nine cents, set his life on its way, and he became the older man's friend."
+    sources:
+      - 'Donald Keene, Chronicles of My Life (2008)'
+  - type: collaborated
+    target: yukio-mishima
+    confidence: documented
+    note: 'He was his friend and translator, and had a last letter from him, posted on the day of his death.'
+    sources:
+      - 'Donald Keene, Five Modern Japanese Novelists (2003)'
+  - type: collaborated
+    target: kobo-abe
+    confidence: documented
+    note: 'He was his friend and translated his plays.'
+    sources:
+      - 'Keene, Five Modern Japanese Novelists (2003)'
+  - type: influenced_by
+    target: yoshida-kenko
+    confidence: documented
+    note: 'He translated the Essays in Idleness in 1967, and drew from it what beauty is to the Japanese.'
+    sources:
+      - 'Donald Keene, "Japanese Aesthetics" (1969)'
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Aesthetics"'
+  - type: collaborated
+    target: kawabata
+    confidence: documented
+    note: 'He was a friend, and translated some of his work.'
+    sources:
+      - 'Keene, Five Modern Japanese Novelists (2003)'
+  - type: collaborated
+    target: tanizaki-junichiro
+    confidence: documented
+    note: 'He sent him his essays on Japan, and was a guest of his house.'
+    sources:
+      - 'Keene, Five Modern Japanese Novelists (2003)'

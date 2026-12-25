@@ -1,0 +1,55 @@
+id: moon-sunmyung
+name: 'Sun Myung Moon'
+native_name: 문선명
+alt_names: ['Mun Sŏn-myŏng']
+kind: religious-leader
+tier: 3
+born: { year: 1920 }
+died: { year: 2012 }
+origin:
+  {
+    place: 'Jeongju (North Pyongan)',
+    modern_country: 'North Korea',
+    coordinates: { lat: 39.69, lon: 125.21 },
+  }
+eras: [contemporary]
+fields: [philosophy-of-religion, politics]
+wikidata: Q296734
+summary: >-
+  Founder of the Unification Church, who said that Jesus had called him at fifteen to complete his work, and declared himself Messiah. Known for mass weddings, a business empire, The Washington Times and anticommunist politics, he was convicted of tax fraud in America. Former members and courts, in Japan above all, have charged his church with ruinous pressure for donations.
+key_ideas:
+  - title: 'Restoring the family'
+    text: 'Adam and Eve fell by unlawful love, and a true couple must found mankind anew.'
+works:
+  - { title: 'Exposition of the Divine Principle', date: { year: 1966 } }
+image:
+  file: moon-sunmyung.png
+  source: https://commons.wikimedia.org/wiki/File:Rev._Sun_Myung_Moon_speaks,_Las_Vegas,_NV,_USA_on_April_4,_2010.png
+  license: cc-by-sa-3.0
+  credit: David Roberts
+relations:
+  - type: critiqued
+    target: kim-il-sung
+    confidence: documented
+    note: 'He was in a North Korean labour camp until 1950, preached against communism for forty years, and embraced Kim at Pyongyang in 1991.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+      - 'George Chryssides, The Advent of Sun Myung Moon (1991)'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: 'He says that Jesus, who should have married and founded a family, left him the task.'
+    sources:
+      - 'Exposition of the Divine Principle (1966)'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: "His movement's Victory over Communism lectures refute Marx point by point."
+    sources:
+      - 'Chryssides, The Advent of Sun Myung Moon (1991)'
+  - type: collaborated
+    target: gorbachev
+    confidence: documented
+    note: 'He met him at the Kremlin in April 1990.'
+    sources:
+      - 'Chryssides, The Advent of Sun Myung Moon (1991)'
