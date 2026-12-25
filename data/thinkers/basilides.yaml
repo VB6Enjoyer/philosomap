@@ -1,0 +1,25 @@
+id: basilides
+name: 'Basilides'
+kind: theologian
+tier: 3
+floruit: { year: 130, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q345277
+summary: >-
+  Gnostic teacher of Alexandria under Hadrian, who wrote the first known commentaries on a gospel. The reports of his system disagree with one another.
+key_ideas:
+  - title: 'The God who is not'
+    text: 'Before all there was nothing, and a God beyond being who made a world out of no thing.'
+  - title: 'Suffering is just'
+    text: 'No one suffers without cause, not even the martyrs.'
+works:
+  - { title: 'Exegetica (fragments)' }
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: contested
+    note: "Hippolytus says that his God beyond being came out of Aristotle's books."
+    sources:
+      - 'Hippolytus, Refutation of All Heresies VII.14-20'

@@ -1,0 +1,34 @@
+id: ezekiel
+name: 'Ezekiel'
+kind: religious-leader
+tier: 2
+born: { year: -622, circa: true }
+died: { year: -570, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q194064
+summary: >-
+  Priest carried off to Babylonia, who saw the chariot of God by a canal and a valley of dry bones come to life. His vision of the throne became the root of Jewish mysticism.
+key_ideas:
+  - title: 'Each for their own guilt'
+    text: 'The child shall not bear the sin of the parent; the soul that sins shall die.'
+  - title: 'God is not tied to a place'
+    text: 'The glory leaves the temple and appears among the exiles.'
+  - title: 'Dry bones'
+    text: 'A dead people can be raised again.'
+works:
+  - { title: 'Book of Ezekiel' }
+image:
+  file: ezekiel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ezekiel-icon.jpg
+  license: public-domain
+  credit: 18 century icon painter; Iconostasis of Kizhi monastery, Russia
+relations:
+  - type: influenced_by
+    target: jeremiah
+    confidence: scholarly
+    note: 'Shares the saying about sour grapes and the hope of a new heart.'
+    sources:
+      - 'Jeremiah 31:29-33'
+      - 'Ezekiel 18:2 and 36:26'

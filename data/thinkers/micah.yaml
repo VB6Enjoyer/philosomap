@@ -1,0 +1,37 @@
+id: micah
+name: 'Micah'
+kind: religious-leader
+tier: 3
+floruit: { year: -720, circa: true }
+origin: { place: 'Moresheth', modern_country: 'Israel', coordinates: { lat: 31.63, lon: 34.85 } }
+eras: [ancient-near-east]
+fields: [ethics, politics, philosophy-of-religion]
+wikidata: Q2804969
+summary: >-
+  Village prophet of Judah, of the time of Isaiah, who said that Zion would be ploughed like a field because its judges took bribes and its rich seized houses. A century later his words saved Jeremiah's life.
+key_ideas:
+  - title: 'What does the Lord require?'
+    text: 'To do justice, to love mercy and to walk humbly with your God.'
+  - title: 'Everyone under their own vine'
+    text: 'Nations will beat their swords into ploughshares, and none shall make them afraid.'
+works:
+  - { title: 'Book of Micah' }
+image:
+  file: micah.jpg
+  source: https://commons.wikimedia.org/wiki/File:Micah_prophet.jpg
+  license: public-domain
+  credit: 18 century icon painter
+relations:
+  - type: influenced_by
+    target: isaiah
+    confidence: contested
+    note: 'The two books share the oracle of swords beaten into ploughshares; which had it first is not known.'
+    sources:
+      - 'Micah 4:1-4'
+      - 'Isaiah 2:2-4'
+  - type: influenced_by
+    target: amos
+    confidence: scholarly
+    note: 'Carries on his attack on those who eat the flesh of the poor.'
+    sources:
+      - 'Micah 2:1-2 and 3:1-3'

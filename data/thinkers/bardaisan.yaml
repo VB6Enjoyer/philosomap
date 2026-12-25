@@ -1,0 +1,27 @@
+id: bardaisan
+name: 'Bardaisan'
+alt_names: ['Bardesanes']
+kind: philosopher
+tier: 3
+born: { year: 154 }
+died: { year: 222 }
+origin: { place: 'Edessa', modern_country: 'Turkey', coordinates: { lat: 37.16, lon: 38.79 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, ethics, natural-philosophy]
+wikidata: Q354342
+summary: >-
+  Philosopher and poet at the court of Edessa, the first great author in Syriac. He argued that peoples under the same stars live by different customs, so that the stars do not rule our choices.
+key_ideas:
+  - title: 'Freedom against fate'
+    text: 'Nature and fate bind the body and fortune, but the will is free.'
+  - title: 'Laws of the countries'
+    text: 'Indians, Persians and Britons are each different whatever the hour of their birth.'
+works:
+  - { title: 'Book of the Laws of the Countries (by his pupil Philip)' }
+relations:
+  - type: critiqued
+    target: marcion
+    confidence: documented
+    note: 'Wrote dialogues against his followers.'
+    sources:
+      - 'Eusebius, Ecclesiastical History IV.30'

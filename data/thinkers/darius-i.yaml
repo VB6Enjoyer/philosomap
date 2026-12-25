@@ -1,0 +1,38 @@
+id: darius-i
+name: 'Darius I'
+alt_names: ['Darius the Great']
+kind: statesman
+tier: 3
+born: { year: -550, circa: true }
+died: { year: -486 }
+origin: { place: 'Persepolis', modern_country: 'Iran', coordinates: { lat: 29.93, lon: 52.89 } }
+eras: [ancient-near-east]
+fields: [politics]
+wikidata: Q44387
+summary: >-
+  King of Persia who put down revolts from Egypt to India, cut the empire into provinces with fixed taxes, struck gold coins and built a royal road. On the rock at Behistun he told his deeds in three languages, which later let scholars read cuneiform.
+key_ideas:
+  - title: 'The Lie'
+    text: 'Rebellion is falsehood; the king by the favour of Ahuramazda upholds truth.'
+  - title: 'Rule by provinces'
+    text: 'Peoples keep their own laws and gods and pay a fixed tribute.'
+works:
+  - { title: 'Behistun Inscription' }
+image:
+  file: darius-i.jpg
+  source: https://commons.wikimedia.org/wiki/File:Darius_the_great._jpg.jpg
+  license: cc-by-sa-4.0
+  credit: Surenae
+relations:
+  - type: influenced_by
+    target: cyrus-the-great
+    confidence: documented
+    note: 'Claimed kinship with him and ruled the empire he had made.'
+    sources:
+      - 'Behistun Inscription'
+  - type: influenced_by
+    target: zoroaster
+    confidence: contested
+    note: "Praises Ahuramazda and hates the Lie, in words close to the prophet's hymns, but never names him."
+    sources:
+      - 'Behistun Inscription'

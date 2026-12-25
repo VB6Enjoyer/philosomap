@@ -1,0 +1,26 @@
+id: stephen
+name: 'Saint Stephen'
+kind: religious-leader
+tier: 3
+died: { year: 34, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q161775
+summary: >-
+  Greek-speaking Jew of the first church in Jerusalem, stoned after a speech against the temple and its keepers. He is honoured as the first Christian martyr.
+key_ideas:
+  - title: 'God does not live in houses made by hands'
+    text: 'The whole history of Israel, he says, is of a God on the move and prophets killed.'
+image:
+  file: stephen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Saint_Stephen_(Carlo_Crivelli).jpg
+  license: public-domain
+  credit: Carlo Crivelli; National Gallery, London
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: traditional
+    note: 'Tells the story of Israel around him, as a prophet the people would not obey.'
+    sources:
+      - 'Acts 7:20-44'

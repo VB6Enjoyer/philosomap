@@ -1,0 +1,21 @@
+id: apollos
+name: 'Apollos'
+kind: religious-leader
+tier: 4
+floruit: { year: 54, circa: true }
+origin: { place: 'Alexandria', modern_country: 'Egypt', coordinates: { lat: 31.2, lon: 29.9 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, rhetoric]
+wikidata: Q335114
+summary: >-
+  Eloquent Jew of Alexandria who preached at Ephesus and Corinth and had a party of his own there. Luther guessed that he wrote the Letter to the Hebrews.
+key_ideas:
+  - title: 'Eloquence and scripture'
+    text: 'He was mighty in the scriptures and refuted his opponents in public.'
+relations:
+  - type: collaborated
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Paul planted and he watered.'
+    sources:
+      - '1 Corinthians 3:6'

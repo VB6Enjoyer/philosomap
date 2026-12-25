@@ -1,0 +1,22 @@
+id: pontius-pilate
+name: 'Pontius Pilate'
+kind: statesman
+tier: 3
+floruit: { year: 30 }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [roman-imperial]
+fields: [politics, law]
+wikidata: Q17131
+summary: >-
+  Roman prefect of Judaea from 26 to 36, who had Jesus crucified. Philo and Josephus describe a harsh and stubborn man; the Gospels make him waver. An inscription found at Caesarea in 1961 bears his name.
+key_ideas:
+  - title: 'What is truth?'
+    text: 'The question he asks in the Gospel of John, without waiting for the answer.'
+relations:
+  - type: debated
+    target: jesus
+    confidence: traditional
+    note: 'Questioned him on kingship and truth, and had him crucified.'
+    sources:
+      - 'John 18:33-38'
+      - 'Tacitus, Annals XV.44'

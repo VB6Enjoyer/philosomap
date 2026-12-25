@@ -1,0 +1,31 @@
+id: zechariah
+name: 'Zechariah'
+kind: religious-leader
+tier: 4
+floruit: { year: -520, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q604259
+summary: >-
+  Prophet of the return from Babylon, who urged the rebuilding of the temple with night visions of horsemen, lampstands and angels.
+key_ideas:
+  - title: 'Not by might'
+    text: 'Not by might nor by power, but by my spirit.'
+  - title: 'A king on a donkey'
+    text: 'The one who comes to Jerusalem is humble and cuts off the war chariot.'
+works:
+  - { title: 'Book of Zechariah (in part)' }
+image:
+  file: zechariah.jpg
+  source: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%B8%D1%8F_(%D0%9A%D0%B8%D0%B6%D0%B8).jpg
+  license: public-domain
+  credit: Unknown Russian icon painter
+relations:
+  - type: influenced_by
+    target: jeremiah
+    confidence: documented
+    note: 'Asks about the seventy years of anger that he had foretold.'
+    sources:
+      - 'Zechariah 1:12'
+      - 'Jeremiah 25:11-12'

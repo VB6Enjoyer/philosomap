@@ -1,0 +1,44 @@
+id: ezra
+name: 'Ezra'
+alt_names: ['Esdras', 'Uzayr']
+kind: religious-leader
+tier: 2
+floruit: { year: -458, circa: true }
+origin: { place: 'Babylon', modern_country: 'Iraq', coordinates: { lat: 32.54, lon: 44.42 } }
+eras: [ancient-near-east]
+fields: [law, philosophy-of-religion]
+wikidata: Q191787
+summary: >-
+  Priest and scribe who came from Babylon with the law of Moses and read it aloud to the people of Jerusalem from morning to noon. Judaism as a religion of the book is often dated from him. He also made the men send away their foreign wives. Some scholars doubt parts of the story.
+key_ideas:
+  - title: 'A people of the book'
+    text: 'The law is read out, explained and studied by all, not kept by priests alone.'
+  - title: 'Separation'
+    text: 'The returned exiles keep apart from the peoples of the land.'
+works:
+  - { title: 'Book of Ezra (its subject)' }
+image:
+  file: ezra.jpg
+  source: https://commons.wikimedia.org/wiki/File:Esdras-Ezra.jpg
+  license: public-domain
+  credit: Published by Guillaume Rouille (1518?-1589)
+relations:
+  - type: influenced_by
+    target: moses
+    confidence: documented
+    note: 'Came from Babylon as a ready scribe in his law and read it to the people.'
+    sources:
+      - 'Ezra 7:6'
+      - 'Nehemiah 8:1-8'
+  - type: collaborated
+    target: nehemiah
+    confidence: contested
+    note: 'The Bible sets them side by side at the reading of the law; historians doubt that they worked at the same time.'
+    sources:
+      - 'Nehemiah 8:9'
+  - type: influenced_by
+    target: cyrus-the-great
+    confidence: documented
+    note: 'His book opens with the decree that let the exiles go home.'
+    sources:
+      - 'Ezra 1:1-4'

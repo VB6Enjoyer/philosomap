@@ -1,0 +1,37 @@
+id: polycarp
+name: 'Polycarp'
+kind: religious-leader
+tier: 3
+born: { year: 69, circa: true }
+died: { year: 155, circa: true }
+origin: { place: 'Smyrna', modern_country: 'Turkey', coordinates: { lat: 38.42, lon: 27.14 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q192371
+summary: >-
+  Bishop of Smyrna who, by Irenaeus's account, had known John, and so tied the second century to the first. The story of his burning is the oldest account of a Christian martyr outside the Bible.
+key_ideas:
+  - title: 'Eighty-six years'
+    text: 'I have served him eighty-six years and he has done me no wrong: how can I curse my king?'
+works:
+  - { title: 'Letter to the Philippians' }
+relations:
+  - type: collaborated
+    target: ignatius-of-antioch
+    confidence: documented
+    note: 'Received a letter from him and passed the others on.'
+    sources:
+      - 'Polycarp, To the Philippians 13'
+  - type: studied_under
+    target: john-the-apostle
+    confidence: traditional
+    note: 'Irenaeus heard him tell of his talks with John; some think another John is meant.'
+    sources:
+      - 'Eusebius, Ecclesiastical History V.20.6'
+      - 'Irenaeus, Against Heresies III.3.4'
+  - type: critiqued
+    target: marcion
+    confidence: traditional
+    note: 'Said to his face: I know you, first-born of Satan.'
+    sources:
+      - 'Irenaeus, Against Heresies III.3.4'

@@ -1,0 +1,35 @@
+id: clement-of-rome
+name: 'Clement of Rome'
+alt_names: ['Clement I']
+kind: religious-leader
+tier: 3
+died: { year: 99, circa: true }
+origin: { place: 'Rome', modern_country: 'Italy', coordinates: { lat: 41.89, lon: 12.48 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion, politics]
+wikidata: Q42887
+summary: >-
+  Head of the church of Rome at the end of the first century, by tradition the third after Peter. The letter to Corinth that goes under his name is among the oldest Christian writings outside the New Testament.
+key_ideas:
+  - title: 'Order in the church'
+    text: 'Those duly appointed may not be thrown out: the world, the army and the body all live by order.'
+works:
+  - { title: 'First Epistle of Clement (attributed)', date: { year: 96, circa: true } }
+image:
+  file: clement-of-rome.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clemens_Romanus.jpg
+  license: public-domain
+  credit: Unknown
+relations:
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Reminds Corinth of the letter Paul had sent them about their parties.'
+    sources:
+      - '1 Clement 47'
+  - type: studied_under
+    target: saint-peter
+    confidence: traditional
+    note: 'By tradition ordained by him.'
+    sources:
+      - 'Tertullian, Prescription against Heretics 32'

@@ -1,0 +1,28 @@
+id: ibn-masud
+name: 'Ibn Masud'
+kind: religious-leader
+tier: 3
+born: { year: 594, circa: true }
+died: { year: 653, circa: true }
+origin: { place: 'Mecca', modern_country: 'Saudi Arabia', coordinates: { lat: 21.42, lon: 39.83 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, law]
+wikidata: Q423557
+summary: >-
+  Shepherd who became one of the first Muslims and a great reciter of the Quran. Sent to Kufa as teacher, he stands at the head of the Iraqi school of law. He did not want to give up his own copy of the text to Uthman's.
+key_ideas:
+  - title: 'Learn by tens'
+    text: 'We would not go past ten verses until we knew what they meant and did it.'
+relations:
+  - type: studied_under
+    target: muhammad
+    confidence: documented
+    note: 'Learnt some seventy suras from his own mouth.'
+    sources:
+      - 'Sahih al-Bukhari, Virtues of the Quran, 5000'
+  - type: critiqued
+    target: uthman
+    confidence: traditional
+    note: 'Would not hand over his own copy to be burnt.'
+    sources:
+      - 'Ibn Abi Dawud, Kitab al-Masahif'

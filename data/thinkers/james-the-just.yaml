@@ -1,0 +1,44 @@
+id: james-the-just
+name: 'James the Just'
+alt_names: ['James, brother of Jesus']
+kind: religious-leader
+tier: 3
+died: { year: 62 }
+origin: { place: 'Nazareth', modern_country: 'Israel', coordinates: { lat: 32.7, lon: 35.3 } }
+eras: [roman-imperial]
+fields: [ethics, philosophy-of-religion, law]
+wikidata: Q26925
+summary: >-
+  Brother of Jesus and head of the church in Jerusalem, who kept the Jewish law. Josephus tells of his stoning by order of a high priest. The letter under his name, which some scholars think later, is the sharpest word on wealth in the New Testament.
+key_ideas:
+  - title: 'Faith without works is dead'
+    text: 'Show me your faith apart from your works, and I will show you my faith by them.'
+  - title: 'The wages you kept back'
+    text: 'The pay withheld from the harvesters cries out against the rich.'
+works:
+  - { title: 'Epistle of James (attributed)' }
+image:
+  file: james-the-just.jpg
+  source: https://commons.wikimedia.org/wiki/File:Saint_James_the_Just.jpg
+  license: public-domain
+  credit: Unknown icon painter
+relations:
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: "His brother, who came to believe after the resurrection by Paul's account."
+    sources:
+      - '1 Corinthians 15:7'
+  - type: debated
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Over whether Gentile believers must keep the law of Moses.'
+    sources:
+      - 'Galatians 2:9-12'
+      - 'Acts 15:13-21'
+  - type: collaborated
+    target: saint-peter
+    confidence: documented
+    note: 'With him and John, one of the three pillars of the church in Jerusalem.'
+    sources:
+      - 'Galatians 2:9'

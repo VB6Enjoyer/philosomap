@@ -1,0 +1,41 @@
+id: qoheleth
+name: 'Qoheleth'
+alt_names: ['Ecclesiastes', 'The Preacher', 'Koheleth']
+kind: philosopher
+tier: 2
+floruit: { year: -250, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [ancient-near-east, hellenistic]
+fields: [ethics, metaphysics, literature]
+summary: >-
+  The Preacher, or Gatherer, whose name stands for the unknown author of Ecclesiastes. He speaks as a king in Jerusalem, so tradition took him for Solomon, but the language is of about the third century BCE.
+key_ideas:
+  - title: 'All is breath'
+    text: 'Vanity of vanities: wealth, work and wisdom pass like vapour, and one fate meets the wise and the fool.'
+  - title: 'A time for everything'
+    text: 'A time to be born and a time to die, but no one can find out the whole.'
+  - title: 'Eat your bread with joy'
+    text: 'Since nothing lasts, take the good of the day, for it is the gift of God.'
+works:
+  - { title: 'Ecclesiastes', date: { year: -250, circa: true } }
+relations:
+  - type: influenced_by
+    target: gilgamesh
+    confidence: scholarly
+    note: "The advice to eat, wear white and enjoy one's wife follows the ale-wife's words almost in order."
+    sources:
+      - 'Ecclesiastes 9:7-9'
+      - 'Epic of Gilgamesh, Old Babylonian version, tablet from Sippar'
+  - type: influenced_by
+    target: solomon
+    confidence: scholarly
+    note: 'Speaks behind the mask of the wise and wealthy king.'
+    sources:
+      - 'Ecclesiastes 1:12-2:11'
+  - type: influenced_by
+    target: epicurus
+    confidence: contested
+    note: 'Some hear a Greek voice in his advice to enjoy the day; others find it all in the East.'
+    sources:
+      - 'Ecclesiastes 9:7-10'
+      - 'Martin Hengel, Judaism and Hellenism (1974)'

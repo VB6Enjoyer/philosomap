@@ -1,0 +1,25 @@
+id: ignatius-of-antioch
+name: 'Ignatius of Antioch'
+kind: religious-leader
+tier: 3
+died: { year: 110, circa: true }
+origin: { place: 'Antioch', modern_country: 'Turkey', coordinates: { lat: 36.2, lon: 36.16 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q44170
+summary: >-
+  Bishop of Antioch who, on his way to be thrown to the beasts in Rome, wrote seven letters to churches. They press for one bishop in each city and are the first to speak of the catholic church.
+key_ideas:
+  - title: 'One bishop'
+    text: 'Do nothing without the bishop.'
+  - title: 'Let me be food for the beasts'
+    text: "I am God's wheat, ground by their teeth."
+works:
+  - { title: 'Seven letters' }
+relations:
+  - type: influenced_by
+    target: paul-the-apostle
+    confidence: documented
+    note: 'Wishes to be found in his footsteps on the way to Rome.'
+    sources:
+      - 'Ignatius, To the Ephesians 12'

@@ -1,0 +1,37 @@
+id: ibn-abbas
+name: 'Ibn Abbas'
+alt_names: ['Abd Allah ibn Abbas']
+kind: religious-leader
+tier: 3
+born: { year: 619, circa: true }
+died: { year: 687, circa: true }
+origin: { place: 'Mecca', modern_country: 'Saudi Arabia', coordinates: { lat: 21.42, lon: 39.83 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, philosophy-of-language]
+wikidata: Q423600
+summary: >-
+  Cousin of Muhammad, called the sea for his learning, from whom most of the oldest explanations of the Quran claim to come. He explained rare words from old Arabic poetry.
+key_ideas:
+  - title: 'Poetry as dictionary'
+    text: 'If the Quran is unclear, look in the poems of the Arabs.'
+works:
+  - { title: 'Commentary on the Quran (attributed)' }
+relations:
+  - type: studied_under
+    target: muhammad
+    confidence: documented
+    note: 'His young cousin, for whom he prayed that he be given understanding of the book.'
+    sources:
+      - 'Sahih al-Bukhari, Book of Knowledge, 75'
+  - type: studied_under
+    target: ali-ibn-abi-talib
+    confidence: traditional
+    note: 'Served and learnt from him.'
+    sources:
+      - 'Al-Tabari, History of the Prophets and Kings, on the year 36'
+  - type: influenced_by
+    target: kab-al-ahbar
+    confidence: traditional
+    note: 'Questioned him on what the Jewish books say.'
+    sources:
+      - 'Al-Tabari, Tafsir'

@@ -1,0 +1,35 @@
+id: ashurbanipal
+name: 'Ashurbanipal'
+kind: statesman
+tier: 3
+born: { year: -685, circa: true }
+died: { year: -631, circa: true }
+origin: { place: 'Nineveh', modern_country: 'Iraq', coordinates: { lat: 36.36, lon: 43.15 } }
+eras: [ancient-near-east]
+fields: [politics, history]
+wikidata: Q171191
+summary: >-
+  Last great king of Assyria, as proud of reading old tablets as of killing lions. He had the learning of Babylon collected at Nineveh; its ruins gave the modern world Gilgamesh and the Babylonian story of creation. His armies destroyed Elam and boasted of their cruelty.
+key_ideas:
+  - title: 'The royal library'
+    text: 'He sent agents for every rare tablet, so that the knowledge of the gods would be in one place.'
+works:
+  - { title: 'Library of Ashurbanipal' }
+image:
+  file: ashurbanipal.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ashurbanipal,_detail_of_a_lion-hunt_scene_from_Nineveh,_7th_century_BC,_the_British_Museum.jpg
+  license: cc-by-sa-4.0
+  credit: Osama Shukir Muhammed Amin FRCP(Glasg)
+relations:
+  - type: influenced_by
+    target: sin-leqi-unninni
+    confidence: documented
+    note: 'His library at Nineveh kept the copies from which the epic is chiefly known.'
+    sources:
+      - 'Andrew George, The Babylonian Gilgamesh Epic (2003)'
+  - type: influenced_by
+    target: sargon-of-akkad
+    confidence: documented
+    note: 'The birth legend of Sargon was copied for the libraries of Assyrian Nineveh.'
+    sources:
+      - 'James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, The Legend of Sargon'

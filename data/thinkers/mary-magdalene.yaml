@@ -1,0 +1,29 @@
+id: mary-magdalene
+name: 'Mary Magdalene'
+kind: religious-leader
+tier: 3
+floruit: { year: 30 }
+origin: { place: 'Magdala', modern_country: 'Israel', coordinates: { lat: 32.84, lon: 35.51 } }
+eras: [roman-imperial]
+fields: [philosophy-of-religion]
+wikidata: Q63070
+summary: >-
+  Follower of Jesus who stood by the cross and, in the Gospel of John, was the first to see him risen and was sent to tell the others. That she had been a prostitute is a later mix-up, spread by Gregory the Great. A Gnostic gospel bears her name.
+key_ideas:
+  - title: 'Apostle to the apostles'
+    text: 'The first message of the resurrection was carried by a woman, whom the men did not believe.'
+works:
+  - { title: 'Gospel of Mary (attributed)' }
+image:
+  file: mary-magdalene.jpg
+  source: https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_The_Repentant_Magdalen_-_Google_Art_Project.jpg
+  license: public-domain
+  credit: Philippe de Champaigne
+relations:
+  - type: studied_under
+    target: jesus
+    confidence: documented
+    note: 'Followed him from Galilee and called him teacher.'
+    sources:
+      - 'Luke 8:1-3'
+      - 'John 20:16'

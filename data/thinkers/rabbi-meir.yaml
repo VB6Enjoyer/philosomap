@@ -1,0 +1,28 @@
+id: rabbi-meir
+name: 'Rabbi Meir'
+kind: religious-leader
+tier: 3
+floruit: { year: 150, circa: true }
+origin: { place: 'Tiberias', modern_country: 'Israel', coordinates: { lat: 32.79, lon: 35.53 } }
+eras: [roman-imperial]
+schools: [tannaim]
+fields: [law, ethics]
+wikidata: Q1621623
+summary: >-
+  Pupil of Akiva whose teaching lies under much of the Mishnah: a ruling with no name is taken to be his. He told fables of foxes, went on learning from the apostate Elisha, and was married to the learned Beruriah.
+key_ideas:
+  - title: 'Eat the fruit, throw away the peel'
+    text: 'He found a pomegranate, they said of his learning from a heretic.'
+relations:
+  - type: studied_under
+    target: akiva
+    confidence: documented
+    note: 'One of the pupils who carried his teaching on after the revolt.'
+    sources:
+      - 'Babylonian Talmud, Yevamot 62b'
+  - type: studied_under
+    target: elisha-ben-abuyah
+    confidence: documented
+    note: 'Went on learning from him after he had left the faith.'
+    sources:
+      - 'Babylonian Talmud, Hagigah 15a-b'

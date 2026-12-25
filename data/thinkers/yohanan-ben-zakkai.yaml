@@ -1,0 +1,38 @@
+id: yohanan-ben-zakkai
+name: 'Yohanan ben Zakkai'
+kind: religious-leader
+tier: 2
+died: { year: 80, circa: true }
+origin: { place: 'Jerusalem', modern_country: 'Israel', coordinates: { lat: 31.78, lon: 35.23 } }
+eras: [roman-imperial]
+schools: [tannaim]
+fields: [law, ethics, philosophy-of-religion]
+wikidata: Q733660
+summary: >-
+  Sage who, by a famous story, had himself carried out of besieged Jerusalem in a coffin and asked Vespasian for Yavne and its scholars. There, with the temple gone, Judaism was rebuilt around study and prayer.
+key_ideas:
+  - title: 'Deeds of kindness'
+    text: 'We have another atonement as good as sacrifice: acts of loving kindness.'
+  - title: 'Plant first'
+    text: 'If you are planting a tree and they say the Messiah is here, plant it, and then go out to meet him.'
+relations:
+  - type: influenced_by
+    target: hosea
+    confidence: traditional
+    note: 'Comforts a pupil in the ruins of the temple with his words on mercy.'
+    sources:
+      - 'Avot de-Rabbi Natan A 4'
+      - 'Hosea 6:6'
+  - type: studied_under
+    target: hillel
+    confidence: traditional
+    note: 'By tradition the youngest of his pupils.'
+    sources:
+      - 'Mishnah, Avot 2:8'
+      - 'Babylonian Talmud, Sukkah 28a'
+  - type: studied_under
+    target: shammai
+    confidence: traditional
+    note: 'The Mishnah says that he received the law from Hillel and Shammai.'
+    sources:
+      - 'Mishnah, Avot 2:8'

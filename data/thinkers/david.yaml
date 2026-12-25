@@ -1,0 +1,39 @@
+id: david
+name: 'David'
+alt_names: ['Dawud']
+kind: statesman
+tier: 2
+died: { year: -970, circa: true }
+floruit: { year: -1000, circa: true }
+origin: { place: 'Bethlehem', modern_country: 'Palestine', coordinates: { lat: 31.7, lon: 35.21 } }
+eras: [ancient-near-east]
+fields: [politics, literature, philosophy-of-religion]
+wikidata: Q41370
+summary: >-
+  Shepherd who became king of Israel and made Jerusalem its capital, in the Bible a hero, an adulterer and a penitent. Tradition gives him the Psalms, and Jews and Christians look for the Messiah from his line; the Quran counts him a prophet. A stele of the ninth century BCE names his house, but little else is confirmed.
+key_ideas:
+  - title: 'The king can be rebuked'
+    text: 'You are the man, says the prophet Nathan, and David confesses.'
+  - title: 'A broken heart'
+    text: 'God does not want burnt offerings but a contrite spirit.'
+works:
+  - { title: 'Psalms (traditionally attributed)' }
+image:
+  file: david.jpg
+  source: https://commons.wikimedia.org/wiki/File:King_David,_the_King_of_Israel.jpg
+  license: public-domain
+  credit: Gerard van Honthorst
+relations:
+  - type: influenced_by
+    target: akhenaten
+    confidence: contested
+    note: 'Psalm 104 has images in common with the great hymn to the Aten; whether one goes back to the other is argued.'
+    sources:
+      - 'Psalm 104'
+      - 'Great Hymn to the Aten'
+  - type: influenced_by
+    target: samuel
+    confidence: traditional
+    note: 'Was anointed by him as king while Saul still reigned.'
+    sources:
+      - '1 Samuel 16:1-13'

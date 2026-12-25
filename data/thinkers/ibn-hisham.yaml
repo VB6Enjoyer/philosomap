@@ -1,0 +1,29 @@
+id: ibn-hisham
+name: 'Ibn Hisham'
+kind: writer
+tier: 4
+died: { year: 833 }
+origin: { place: 'Basra', modern_country: 'Iraq', coordinates: { lat: 30.51, lon: 47.78 } }
+eras: [medieval]
+fields: [history, philosophy-of-language]
+wikidata: Q461096
+summary: >-
+  Grammarian who settled in Egypt and edited Ibn Ishaq's life of Muhammad, leaving out, he says, what was shameful to repeat, doubtful, or not to do with the Prophet.
+key_ideas:
+  - title: "The editor's knife"
+    text: 'What later ages read as the first life of Muhammad is his cut of it.'
+works:
+  - { title: 'The Prophetic Biography (edition of Ibn Ishaq)' }
+relations:
+  - type: influenced_by
+    target: ibn-ishaq
+    confidence: documented
+    note: 'Edited his life of Muhammad, cut it and added notes.'
+    sources:
+      - 'Ibn Hisham, The Prophetic Biography, preface'
+  - type: influenced_by
+    target: wahb-ibn-munabbih
+    confidence: documented
+    note: 'Handed on his book on the kings of Himyar.'
+    sources:
+      - 'Ibn Hisham, Kitab al-Tijan'

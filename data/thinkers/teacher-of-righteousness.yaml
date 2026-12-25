@@ -1,0 +1,29 @@
+id: teacher-of-righteousness
+name: 'Teacher of Righteousness'
+kind: religious-leader
+tier: 3
+floruit: { year: -140, circa: true }
+origin: { place: 'Qumran', modern_country: 'Palestine', coordinates: { lat: 31.74, lon: 35.46 } }
+eras: [hellenistic]
+fields: [philosophy-of-religion, law]
+wikidata: Q1813424
+summary: >-
+  Nameless priest whom the community of the Dead Sea Scrolls honoured as its founder, persecuted by one they call the Wicked Priest. Who he was, and even in which reign he lived, is still argued.
+key_ideas:
+  - title: 'Mysteries made known'
+    text: 'God showed him what the words of the prophets mean for the last days.'
+works:
+  - { title: 'Thanksgiving Hymns (some attributed)' }
+relations:
+  - type: influenced_by
+    target: habakkuk
+    confidence: documented
+    note: 'The Dead Sea commentary on the prophet reads every verse as speaking of the Teacher and his enemies.'
+    sources:
+      - 'Pesher Habakkuk (1QpHab)'
+  - type: influenced_by
+    target: isaiah
+    confidence: documented
+    note: 'His community went into the desert to prepare the way, as the prophet had said.'
+    sources:
+      - 'Community Rule (1QS) VIII.12-16'

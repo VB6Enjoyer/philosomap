@@ -1,0 +1,36 @@
+id: zayd-ibn-thabit
+name: 'Zayd ibn Thabit'
+kind: religious-leader
+tier: 3
+born: { year: 611, circa: true }
+died: { year: 665, circa: true }
+origin: { place: 'Medina', modern_country: 'Saudi Arabia', coordinates: { lat: 24.47, lon: 39.61 } }
+eras: [late-antiquity]
+fields: [philosophy-of-religion, law]
+wikidata: Q144302
+summary: >-
+  Young scribe of Muhammad to whom, by tradition, Abu Bakr and then Uthman gave the task of putting the Quran together from palm stalks, stones and the memories of men. He was also the authority on the law of inheritance.
+key_ideas:
+  - title: 'Heavier than a mountain'
+    text: 'Had they asked me to move a mountain it would not have been harder, he said of the task.'
+works:
+  - { title: 'Collection of the Quran' }
+relations:
+  - type: studied_under
+    target: muhammad
+    confidence: documented
+    note: 'Wrote down the revelation for him.'
+    sources:
+      - 'Sahih al-Bukhari, Virtues of the Quran, 4986'
+  - type: collaborated
+    target: abu-bakr
+    confidence: traditional
+    note: 'Gathered the scattered pieces of the Quran by his order.'
+    sources:
+      - 'Sahih al-Bukhari, Virtues of the Quran, 4986'
+  - type: collaborated
+    target: uthman
+    confidence: traditional
+    note: 'Led the group that wrote out the standard copies.'
+    sources:
+      - 'Sahih al-Bukhari, Virtues of the Quran, 4987'

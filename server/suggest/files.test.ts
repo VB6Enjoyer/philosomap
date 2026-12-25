@@ -19,7 +19,8 @@ const THINKER_FILE = path.resolve(import.meta.dirname, '../../data/thinkers/new-
 
 const relation: Relation = {
   type: 'critiqued',
-  target: 'anaxagoras',
+  // These tests read the real plato.yaml, so the target is somebody it can never record.
+  target: 'descartes',
   confidence: 'scholarly',
   note: 'Mocks his "Mind" in the Phaedo: it promised causes: but gave none — #1 complaint.',
   sources: ['Plato, Phaedo 97b–99d'],
