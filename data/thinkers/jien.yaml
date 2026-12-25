@@ -1,0 +1,38 @@
+id: jien
+name: 'Jien'
+native_name: 慈円
+kind: religious-leader
+tier: 3
+born: { year: 1155 }
+died: { year: 1225 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+schools: [tiantai]
+fields: [history, politics, literature]
+wikidata: Q715993
+summary: >-
+  Four times head of Tendai, brother of a regent and a prolific poet, who wrote the first attempt to explain the whole course of Japanese history. The rule of warriors is no accident but the principle of the last age, he told a court bent on war with them.
+key_ideas:
+  - title: 'Dōri'
+    text: 'History moves by principles that change from age to age, and the wise ruler acts by the principle of his time.'
+works:
+  - { title: 'Gukanshō', date: { year: 1219 } }
+relations:
+  - type: collaborated
+    target: saigyo
+    confidence: documented
+    note: 'They exchanged poems, and Jien preserved sayings of the older poet.'
+    sources:
+      - 'LaFleur, Awesome Nightfall (2003)'
+  - type: critiqued
+    target: honen
+    confidence: documented
+    note: "His history calls Hōnen's following an excess that let its members eat fish and take women."
+    sources:
+      - 'Jien, Gukansho (1219), bk. 6'
+  - type: critiqued
+    target: eisai
+    confidence: documented
+    note: "He thought Eisai's asking for the title of Great Teacher a disgrace."
+    sources:
+      - 'Jien, Gukansho (1219), bk. 6'

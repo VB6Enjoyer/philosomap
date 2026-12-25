@@ -1,0 +1,48 @@
+id: ernest-fenollosa
+name: 'Ernest Fenollosa'
+kind: writer
+tier: 3
+born: { year: 1853 }
+died: { year: 1908 }
+origin:
+  {
+    place: 'Salem, Massachusetts',
+    modern_country: 'United States',
+    coordinates: { lat: 42.52, lon: -70.9 },
+  }
+eras: [nineteenth-century]
+fields: [aesthetics, history, literature]
+wikidata: Q933253
+summary: >-
+  Lecturer in philosophy at Tokyo who taught Hegel and Spencer, discovered Japanese painting while the Japanese were selling it, and saved much of it with his pupil Okakura. His notes, given to Ezra Pound by his widow, changed English verse, though the theory of the characters is mostly wrong.
+key_ideas:
+  - title: 'The Chinese sign is a picture of an act'
+    text: 'Verbs are what poetry should be made of.'
+works:
+  - { title: 'Epochs of Chinese and Japanese Art', date: { year: 1912 } }
+  - { title: 'The Chinese Written Character as a Medium for Poetry', date: { year: 1919 } }
+relations:
+  - type: collaborated
+    target: okakura-kakuzo
+    confidence: documented
+    note: 'His pupil and interpreter went with him from temple to temple; together they opened the hidden Kannon of Hōryū-ji in 1884.'
+    sources:
+      - 'Ernest Fenollosa, Epochs of Chinese and Japanese Art (1912)'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'He lectured to the Japanese on Hegel, and saw in art the meeting of East and West as thesis and antithesis.'
+    sources:
+      - 'Lawrence Chisolm, Fenollosa: The Far East and American Culture (1963)'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'He taught Spencer beside Hegel at Tokyo from 1878.'
+    sources:
+      - 'Chisolm, Fenollosa (1963)'
+  - type: influenced_by
+    target: emerson
+    confidence: scholarly
+    note: "A son of Salem, he heard Emerson's oneness of nature in Chinese verbs."
+    sources:
+      - 'Chisolm, Fenollosa (1963)'

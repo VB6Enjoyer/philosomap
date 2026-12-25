@@ -1,0 +1,75 @@
+id: miki-kiyoshi
+name: 'Miki Kiyoshi'
+native_name: 三木清
+kind: philosopher
+tier: 3
+born: { year: 1897 }
+died: { year: 1945 }
+origin: { place: 'Harima', modern_country: 'Japan', coordinates: { lat: 34.85, lon: 134.6 } }
+eras: [contemporary]
+schools: [kyoto-school, marxist]
+fields: [metaphysics, history, politics]
+wikidata: Q1894578
+summary: >-
+  Pupil of Nishida and of Heidegger who brought Marx into the talk of Japanese philosophers. In a government study group of the thirties he hoped to bend the empire toward cooperation in Asia. Arrested for helping a friend, he died in prison six weeks after the war had ended.
+key_ideas:
+  - title: 'The logic of imagination'
+    text: 'Feeling and reason meet in making forms, and history is the making of them.'
+works:
+  - { title: 'A Study of Man in Pascal', date: { year: 1926 } }
+  - { title: 'The Philosophical Foundation of Historical Materialism' }
+  - { title: 'The Logic of Imagination', date: { year: 1939 } }
+  - { title: 'Notes on Life', date: { year: 1941 } }
+relations:
+  - type: studied_under
+    target: nishida
+    confidence: documented
+    note: 'An Inquiry into the Good brought him to Kyoto.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Miki Kiyoshi, Reading and Life (1942)'
+  - type: studied_under
+    target: heidegger
+    confidence: documented
+    note: 'He heard him at Marburg in 1923 and 1924, and wrote on Pascal under his spell.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 702-707'
+  - type: studied_under
+    target: heinrich-rickert
+    confidence: documented
+    note: 'He studied at Heidelberg with him in 1922.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 702-707'
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: 'His first book reads Pascal as an analysis of human being between nothing and the infinite.'
+    sources:
+      - 'Miki Kiyoshi, A Study of Man in Pascal (1926)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "The schema of Kant's imagination is where his logic of imagination begins."
+    sources:
+      - 'Miki Kiyoshi, The Logic of Imagination (1939)'
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'He read historical materialism as a science of man, for which the party called him an idealist.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Germaine Hoston, Marxism and the Crisis of Development in Prewar Japan (1986)'
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'He wrote in 1933 that Heidegger had gone over to the pathos of blood and soil.'
+    sources:
+      - 'Miki Kiyoshi, "Heidegger and the Fate of Philosophy" (1933)'
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: collaborated
+    target: fumimaro-konoe
+    confidence: documented
+    note: "He was the philosopher of the study group that Prince Konoe's circle set up."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 702-707'

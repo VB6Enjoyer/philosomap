@@ -1,0 +1,39 @@
+id: futabatei-shimei
+name: 'Futabatei Shimei'
+native_name: 二葉亭四迷
+kind: writer
+tier: 4
+born: { year: 1864 }
+died: { year: 1909 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [nineteenth-century]
+fields: [literature]
+wikidata: Q22665
+summary: >-
+  Student of Russian who wrote the first modern Japanese novel, about a clerk unable to act, in the language people speak. From Belinsky he took his theory and from Turgenev, whom he translated, a new prose.
+key_ideas:
+  - title: 'Fiction in the spoken tongue'
+    text: 'The idea shines through a form taken from life.'
+works:
+  - { title: 'The Drifting Cloud', date: { year: 1887 } }
+  - { title: 'General Theory of the Novel', date: { year: 1886 } }
+relations:
+  - type: studied_under
+    target: tsubouchi-shoyo
+    confidence: documented
+    note: "He went to him with questions on The Essence of the Novel, and printed his own novel under Shōyō's name at first."
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: influenced_by
+    target: vissarion-belinsky
+    confidence: documented
+    note: 'His theory of the novel comes from Belinsky, whom he translated in part.'
+    sources:
+      - "Marleigh Ryan, Japan's First Modern Novel (1967)"
+  - type: influenced_by
+    target: ivan-turgenev
+    confidence: documented
+    note: "His version of a tale from the Sportsman's Sketches gave Japanese prose a new way of seeing trees."
+    sources:
+      - 'Futabatei Shimei, The Rendezvous (1888)'
+      - 'Donald Keene, Dawn to the West (1984)'

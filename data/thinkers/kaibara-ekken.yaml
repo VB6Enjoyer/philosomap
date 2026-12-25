@@ -1,0 +1,47 @@
+id: kaibara-ekken
+name: 'Kaibara Ekken'
+native_name: 貝原益軒
+alt_names: ['Kaibara Ekiken']
+kind: philosopher
+tier: 3
+born: { year: 1630 }
+died: { year: 1714 }
+origin: { place: 'Fukuoka', modern_country: 'Japan', coordinates: { lat: 33.59, lon: 130.4 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, natural-philosophy, metaphysics]
+wikidata: Q1721396
+summary: >-
+  Physician, botanist and author of the most widely read moral books of his time. In his last work he set out his doubts about Zhu Xi: principle is only the order of vital energy and cannot come before it.
+key_ideas:
+  - title: 'One body with all things'
+    text: 'We owe heaven and earth the service of children, and so must not waste a plant or a beast.'
+works:
+  - { title: 'Precepts on Health', date: { year: 1713 } }
+  - { title: 'Great Doubts', date: { year: 1714 } }
+  - { title: 'Medicinal Herbs of Japan', date: { year: 1709 } }
+relations:
+  - type: influenced_by
+    target: luo-qinshun
+    confidence: documented
+    note: "Luo's criticism gave him his main ground for not parting vital force from principle."
+    sources:
+      - 'Kaibara Ekken, Great Doubts (1714)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He had believed in Zhu Xi for decades, and in his last book put down where he could not follow him.'
+    sources:
+      - 'Kaibara Ekken, Great Doubts (1714)'
+  - type: critiqued
+    target: ito-jinsai
+    confidence: documented
+    note: "He wrote a rebuttal of Jinsai's Boys' Questions, though both doubted Zhu Xi."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: collaborated
+    target: kinoshita-junan
+    confidence: documented
+    note: "They belonged to the same Kyoto circle of Matsunaga Sekigo's school."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

@@ -1,0 +1,46 @@
+id: ishikawa-takuboku
+name: 'Ishikawa Takuboku'
+native_name: 石川啄木
+kind: writer
+tier: 4
+born: { year: 1886 }
+died: { year: 1912 }
+origin: { place: 'Morioka', modern_country: 'Japan', coordinates: { lat: 39.7, lon: 141.15 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, politics]
+wikidata: Q467747
+summary: >-
+  Poor and debt-ridden poet who wrote in three lines what working life feels like. After the treason trial of 1910, whose files he copied in secret, he called for enemies to be named, the state above all. He died of consumption at twenty-six.
+key_ideas:
+  - title: 'Poems to eat'
+    text: 'Verse should be as needful as pickles with rice.'
+works:
+  - { title: 'A Handful of Sand', date: { year: 1910 } }
+  - { title: 'Sad Toys', date: { year: 1912 } }
+  - { title: 'The Impasse of Our Age', date: { year: 1910 } }
+  - { title: 'Romaji Diary', date: { year: 1909 } }
+relations:
+  - type: influenced_by
+    target: kropotkin
+    confidence: documented
+    note: "After the treason trial he copied out Kropotkin's Appeal to the Young, and called himself a social revolutionary."
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: influenced_by
+    target: kotoku-shusui
+    confidence: documented
+    note: "He read the files of the trial at a lawyer's desk, and copied Kōtoku's defence."
+    sources:
+      - 'Ishikawa Takuboku, A Letter from Prison (1911)'
+  - type: collaborated
+    target: yosano-akiko
+    confidence: documented
+    note: 'She and her husband printed his first poems and gave him a home in Tokyo.'
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: critiqued
+    target: natsume-soseki
+    confidence: scholarly
+    note: "He earned his bread as a proofreader at Sōseki's newspaper, and thought its novelists had stopped short of naming the enemy, the state."
+    sources:
+      - 'Ishikawa Takuboku, The Impasse of Our Age (1910)'

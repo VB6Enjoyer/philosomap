@@ -1,0 +1,45 @@
+id: muro-kyuso
+name: 'Muro Kyūsō'
+native_name: 室鳩巣
+kind: philosopher
+tier: 4
+born: { year: 1658 }
+died: { year: 1734 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q6565179
+summary: >-
+  Follower of Zhu Xi who held his ground against Itō Jinsai and Ogyū Sorai, praised the forty-seven rōnin as righteous men, and served the shogun Yoshimune.
+key_ideas:
+  - title: 'The debt to the lord'
+    text: 'It is as wide as heaven, and duty asks no return.'
+works:
+  - { title: 'Records of the Righteous Men of Akō', date: { year: 1703 } }
+  - { title: 'Conversations of Shundai', date: { year: 1732 } }
+relations:
+  - type: studied_under
+    target: kinoshita-junan
+    confidence: documented
+    note: "The lord of Kaga sent him as a youth to study with Jun'an in Kyoto."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'
+  - type: critiqued
+    target: ito-jinsai
+    confidence: documented
+    note: 'He defended Zhu Xi against Jinsai, whom he took to be teaching the young to despise their betters.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'
+  - type: critiqued
+    target: ogyu-sorai
+    confidence: documented
+    note: "He defended Zhu Xi against Sorai's reduction of the Way to institutions."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2'
+  - type: collaborated
+    target: arai-hakuseki
+    confidence: documented
+    note: 'Fellow pupils and friends: Hakuseki recommended him to the shogunate.'
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005), vol. 2, ch. 22'

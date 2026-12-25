@@ -1,0 +1,35 @@
+id: seol-chong
+name: 'Seol Chong'
+native_name: 설총
+alt_names: ["Sŏl Ch'ong"]
+kind: philosopher
+tier: 4
+born: { year: 655, circa: true }
+died: { year: 730, circa: true }
+origin:
+  { place: 'Gyeongju', modern_country: 'South Korea', coordinates: { lat: 35.84, lon: 129.21 } }
+eras: [later-east-asian]
+schools: [confucian]
+fields: [ethics, philosophy-of-language, literature]
+wikidata: Q490448
+summary: >-
+  Son of the monk Wonhyo and a princess, who read the Confucian classics aloud in the language of Silla, and by tradition ordered the system of writing Korean with Chinese signs. He admonished his king with a fable about flowers.
+key_ideas:
+  - title: 'The peony and the pasqueflower'
+    text: 'A king must choose the plain honest servant over the rose who flatters him.'
+works:
+  - { title: 'Parable of the King of Flowers' }
+relations:
+  - type: studied_under
+    target: wonhyo
+    confidence: traditional
+    note: 'He was his son, by the princess Yoseok.'
+    sources:
+      - 'Samguk sagi, bk. 46'
+      - 'Samguk yusa, bk. 4'
+  - type: influenced_by
+    target: mencius
+    confidence: scholarly
+    note: 'He taught the nine classics in the tongue of Silla, and admonished his king by parable as Mencius had done.'
+    sources:
+      - 'Samguk sagi, bk. 46'

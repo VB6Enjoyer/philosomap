@@ -1,0 +1,50 @@
+id: yamagata-banto
+name: 'Yamagata Bantō'
+native_name: 山片蟠桃
+kind: philosopher
+tier: 3
+born: { year: 1748 }
+died: { year: 1821 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [later-east-asian]
+schools: [dutch-learning]
+fields: [metaphysics, philosophy-of-science, economics, history]
+wikidata: Q6565600
+summary: >-
+  Clerk who saved a great Osaka rice house and then, going blind, dictated an encyclopaedia of reason: many solar systems, no gods in the age of the gods, no ghosts, and a market that sets the price of rice better than any officer.
+key_ideas:
+  - title: 'No hell, no paradise, no self after death'
+    text: 'There are only heaven, earth and man.'
+works:
+  - { title: 'In Place of Dreams', date: { year: 1820 } }
+relations:
+  - type: studied_under
+    target: nakai-chikuzan
+    confidence: documented
+    note: 'He attended the Kaitokudō as a clerk, and thanks Chikuzan and Riken as his masters.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 6'
+  - type: studied_under
+    target: nakai-riken
+    confidence: documented
+    note: 'He submitted his great work to Riken, who made corrections.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 6'
+  - type: critiqued
+    target: motoori-norinaga
+    confidence: documented
+    note: 'He mocked Norinaga for taking the age of the gods as history.'
+    sources:
+      - 'Yamagata Banto, In Place of Dreams (1820)'
+  - type: influenced_by
+    target: shizuki-tadao
+    confidence: documented
+    note: "His many suns and worlds come from Shizuki's book on Newton's astronomy."
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 6'
+  - type: influenced_by
+    target: tominaga-nakamoto
+    confidence: scholarly
+    note: 'His page on the later making of the sutras repeats what Nakamoto had shown.'
+    sources:
+      - 'Tetsuo Najita, Visions of Virtue in Tokugawa Japan (1987), ch. 6'

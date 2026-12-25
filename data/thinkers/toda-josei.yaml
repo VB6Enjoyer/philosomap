@@ -1,0 +1,33 @@
+id: toda-josei
+name: 'Toda Jōsei'
+native_name: 戸田城聖
+kind: religious-leader
+tier: 4
+born: { year: 1900 }
+died: { year: 1958 }
+origin: { place: 'Kaga', modern_country: 'Japan', coordinates: { lat: 36.3, lon: 136.31 } }
+eras: [contemporary]
+schools: [buddhist]
+fields: [philosophy-of-religion]
+wikidata: Q1195296
+summary: >-
+  Teacher who followed Makiguchi to prison, came out in 1945 alone, and rebuilt Soka Gakkai from a few hundred to three-quarters of a million households by hard conversion. In 1957 he called whoever uses nuclear weapons a devil.
+key_ideas:
+  - title: 'Human revolution'
+    text: 'Change one life and in the end you change a nation.'
+works:
+  - { title: 'The Human Revolution', date: { year: 1957 } }
+  - { title: 'Lectures on the Lotus Sutra' }
+relations:
+  - type: studied_under
+    target: makiguchi
+    confidence: documented
+    note: 'He was a teacher in his school, printed his System, and went to prison with him.'
+    sources:
+      - 'Bethel, Makiguchi the Value Creator (1973)'
+  - type: influenced_by
+    target: nichiren
+    confidence: documented
+    note: "He rebuilt the movement on aggressive conversion after Nichiren's word."
+    sources:
+      - "Levi McLaughlin, Soka Gakkai's Human Revolution (2019)"

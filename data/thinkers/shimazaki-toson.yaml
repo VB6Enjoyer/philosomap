@@ -1,0 +1,50 @@
+id: shimazaki-toson
+name: 'Shimazaki Tōson'
+native_name: 島崎藤村
+kind: writer
+tier: 4
+born: { year: 1872 }
+died: { year: 1943 }
+origin:
+  {
+    place: 'Magome (Nakatsugawa)',
+    modern_country: 'Japan',
+    coordinates: { lat: 35.53, lon: 137.57 },
+  }
+eras: [nineteenth-century, contemporary]
+fields: [literature, history]
+wikidata: Q1093783
+summary: >-
+  Poet of the new verse and then chief novelist of Japanese naturalism. His last great book follows his own father, a follower of Hirata Atsutane's school, through the Restoration into madness.
+key_ideas:
+  - title: 'Say what you are'
+    text: "The outcast's son breaks his father's commandment to hide."
+works:
+  - { title: 'Seedlings', date: { year: 1897 } }
+  - { title: 'The Broken Commandment', date: { year: 1906 } }
+  - { title: 'Before the Dawn', date: { year: 1935 } }
+relations:
+  - type: collaborated
+    target: kitamura-tokoku
+    confidence: documented
+    note: "They were companions on the magazine Literary World; the friend's suicide runs through his novel Spring."
+    sources:
+      - 'Shimazaki Toson, Spring (1908)'
+  - type: influenced_by
+    target: rousseau
+    confidence: documented
+    note: 'The Confessions, he says, showed him himself for the first time.'
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: influenced_by
+    target: hirata-atsutane
+    confidence: documented
+    note: 'His novel shows what became of the followers of Atsutane, like his father, when the Restoration had no use for them.'
+    sources:
+      - 'Shimazaki Toson, Before the Dawn (1935)'
+  - type: influenced_by
+    target: dostoevsky
+    confidence: documented
+    note: 'The plot of The Broken Commandment owes much to Crime and Punishment.'
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'

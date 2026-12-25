@@ -1,0 +1,33 @@
+id: philipp-franz-von-siebold
+name: 'Philipp Franz von Siebold'
+kind: scientist
+tier: 3
+born: { year: 1796 }
+died: { year: 1866 }
+origin: { place: 'Würzburg', modern_country: 'Germany', coordinates: { lat: 49.79, lon: 9.95 } }
+eras: [nineteenth-century]
+schools: [dutch-learning]
+fields: [philosophy-of-science, history]
+wikidata: Q77140
+summary: >-
+  Bavarian doctor of the Dutch trading post at Nagasaki who taught Western medicine to more than fifty Japanese and took dissertations on their country in payment. A forbidden map in his baggage got him expelled, and his friends jailed.
+key_ideas:
+  - title: 'Everything on Japan, from its maps to its snails'
+    text: 'A country in a museum.'
+works:
+  - { title: 'Nippon', date: { year: 1832 } }
+  - { title: 'Flora Japonica', date: { year: 1835 } }
+  - { title: 'Fauna Japonica', date: { year: 1833 } }
+relations:
+  - type: influenced_by
+    target: engelbert-kaempfer
+    confidence: documented
+    note: 'He measured himself by Kaempfer, and put up a stone to him at Deshima.'
+    sources:
+      - 'Philipp Franz von Siebold, Nippon (1832)'
+  - type: influenced_by
+    target: alexander-von-humboldt
+    confidence: scholarly
+    note: 'His collecting of a whole country, from plants to customs, follows the pattern that Humboldt had set.'
+    sources:
+      - 'Donald Keene, The Japanese Discovery of Europe (1952), ch. 6'

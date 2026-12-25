@@ -1,0 +1,50 @@
+id: doi-takeo
+name: 'Doi Takeo'
+native_name: 土居健郎
+kind: psychologist
+tier: 3
+born: { year: 1920 }
+died: { year: 2009 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [psychology]
+wikidata: Q1167700
+summary: >-
+  Psychiatrist who found, on coming to America and being asked whether he was hungry, that his language had words for needs which psychoanalysis overlooked.
+key_ideas:
+  - title: 'Amae'
+    text: 'The wish to be loved without asking has a word in Japanese, and is known everywhere.'
+works:
+  - { title: 'The Anatomy of Dependence', date: { year: 1971 } }
+  - { title: 'The Anatomy of Self', date: { year: 1985 } }
+relations:
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: "He found that Freud's narcissism leaves out the wish to be loved, which comes first."
+    sources:
+      - 'Doi Takeo, The Anatomy of Dependence (1971)'
+  - type: studied_under
+    target: kosawa-heisaku
+    confidence: documented
+    note: 'He was analysed by Kosawa in the fifties, and broke with him.'
+    sources:
+      - 'Doi Takeo, The Anatomy of Dependence (1971)'
+  - type: influenced_by
+    target: motoori-norinaga
+    confidence: scholarly
+    note: "He takes over Norinaga's pity of things as a sign of how amae feels when it is refined."
+    sources:
+      - 'Doi Takeo, The Anatomy of Dependence (1971)'
+  - type: influenced_by
+    target: ruth-benedict
+    confidence: documented
+    note: "Benedict's book moved him to ask what Japanese feeling is made of."
+    sources:
+      - 'Doi Takeo, The Anatomy of Dependence (1971)'
+  - type: critiqued
+    target: morita-shoma
+    confidence: documented
+    note: "He reads Morita's nervous patients as people who cannot bring themselves to amae, and thinks that Morita missed it."
+    sources:
+      - 'Doi Takeo, The Anatomy of Dependence (1971)'

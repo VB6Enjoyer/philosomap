@@ -1,0 +1,39 @@
+id: tsuda-mamichi
+name: 'Tsuda Mamichi'
+native_name: 津田真道
+kind: philosopher
+tier: 4
+born: { year: 1829 }
+died: { year: 1903 }
+origin: { place: 'Tsuyama', modern_country: 'Japan', coordinates: { lat: 35.07, lon: 134.0 } }
+eras: [nineteenth-century]
+schools: [meirokusha, dutch-learning]
+fields: [law, politics, metaphysics]
+wikidata: Q3284999
+summary: >-
+  Companion of Nishi Amane at Leiden, who wrote the first Japanese book on Western public law, held that spirit is nothing but the working of matter, and argued against torture and the death penalty.
+key_ideas:
+  - title: 'Desire is the spur of progress'
+    text: 'Heaven gave it, and to stifle it is against nature.'
+works:
+  - { title: 'On Western Public Law', date: { year: 1868 } }
+  - { title: 'On Desire', date: { year: 1874 } }
+relations:
+  - type: collaborated
+    target: nishi-amane
+    confidence: documented
+    note: "They went together to Leiden in 1862, and divided Simon Vissering's lectures between them for translation."
+    sources:
+      - 'Thomas Havens, Nishi Amane and Modern Japanese Thought (1970), ch. 3'
+  - type: influenced_by
+    target: montesquieu
+    confidence: documented
+    note: 'He quotes the Spirit of the Laws against torture.'
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted, nos. 7, 10'
+  - type: critiqued
+    target: fukuzawa-yukichi
+    confidence: documented
+    note: 'He agreed that the people must be independent, and held that scholars in office can work for it too.'
+    sources:
+      - 'Meiroku Zasshi (1874-1875), trans. William Braisted, no. 2'

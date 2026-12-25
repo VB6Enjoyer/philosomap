@@ -1,0 +1,38 @@
+id: hatano-seiichi
+name: 'Hatano Seiichi'
+native_name: 波多野精一
+kind: philosopher
+tier: 4
+born: { year: 1877 }
+died: { year: 1950 }
+origin: { place: 'Matsumoto', modern_country: 'Japan', coordinates: { lat: 36.24, lon: 137.97 } }
+eras: [nineteenth-century, contemporary]
+fields: [philosophy-of-religion, history]
+wikidata: Q7446704
+summary: >-
+  Christian philosopher, colleague of Nishida in Kyoto, author of the first solid Japanese history of Western philosophy, who built his philosophy of religion on the reality of the other.
+key_ideas:
+  - title: 'Eternity is love'
+    text: 'In it the other does not perish, and so time is overcome.'
+works:
+  - { title: 'Philosophy of Religion', date: { year: 1935 } }
+  - { title: 'Time and Eternity', date: { year: 1943 } }
+relations:
+  - type: studied_under
+    target: raphael-von-koeber
+    confidence: documented
+    note: 'He studied under Koeber at Tokyo.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553-582'
+  - type: collaborated
+    target: nishida
+    confidence: documented
+    note: 'Nishida had him called to Kyoto in 1917.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'His philosophy of religion starts from the primacy of practical reason.'
+    sources:
+      - 'Hatano Seiichi, Philosophy of Religion (1935)'

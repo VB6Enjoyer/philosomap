@@ -1,0 +1,44 @@
+id: tsubouchi-shoyo
+name: 'Tsubouchi Shōyō'
+native_name: 坪内逍遥
+kind: writer
+tier: 4
+born: { year: 1859 }
+died: { year: 1935 }
+origin: { place: 'Gifu', modern_country: 'Japan', coordinates: { lat: 35.42, lon: 136.76 } }
+eras: [nineteenth-century, contemporary]
+fields: [literature, aesthetics]
+wikidata: Q706196
+summary: >-
+  Critic who freed fiction from the duty to reward virtue, for which he blamed Bakin, and then gave his life to translating all of Shakespeare.
+key_ideas:
+  - title: 'Human feeling is the marrow of the novel'
+    text: 'It should show it and not preach.'
+works:
+  - { title: 'The Essence of the Novel', date: { year: 1885 } }
+  - { title: 'Complete Works of Shakespeare in Japanese', date: { year: 1928 } }
+relations:
+  - type: critiqued
+    target: takizawa-bakin
+    confidence: documented
+    note: 'He holds up the eight heroes of Bakin as moral puppets, for whom virtue has no struggle.'
+    sources:
+      - 'Tsubouchi Shoyo, The Essence of the Novel (1885)'
+  - type: influenced_by
+    target: motoori-norinaga
+    confidence: documented
+    note: "He quotes Norinaga's defence of the Tale of Genji to show that novels need not preach."
+    sources:
+      - 'Tsubouchi Shoyo, The Essence of the Novel (1885)'
+  - type: influenced_by
+    target: shakespeare
+    confidence: documented
+    note: 'He translated all the plays between 1884 and 1928.'
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'
+  - type: debated
+    target: mori-ogai
+    confidence: documented
+    note: 'In 1891 and 1892 they argued over ideals in literature: he wanted description, Ōgai a judgement from the standpoint of beauty.'
+    sources:
+      - 'Donald Keene, Dawn to the West (1984)'

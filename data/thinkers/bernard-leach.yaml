@@ -1,0 +1,44 @@
+id: bernard-leach
+name: 'Bernard Leach'
+kind: artist
+tier: 4
+born: { year: 1887 }
+died: { year: 1979 }
+origin: { place: 'Hong Kong', modern_country: 'China', coordinates: { lat: 22.28, lon: 114.16 } }
+eras: [contemporary]
+schools: [bahai]
+fields: [visual-arts, aesthetics]
+wikidata: Q2898210
+summary: >-
+  English potter who learned his craft in Japan, with Yanagi and Hamada as friends, and set up the workshop at St Ives. He put Yanagi's thought into English.
+key_ideas:
+  - title: 'East and West in one pot'
+    text: 'Beauty is born and not made.'
+works:
+  - { title: "A Potter's Book", date: { year: 1940 } }
+  - { title: 'The Unknown Craftsman, with Yanagi', date: { year: 1972 } }
+relations:
+  - type: collaborated
+    target: yanagi-soetsu
+    confidence: documented
+    note: "He was drawn into the White Birch circle in 1911, and translated Yanagi's essays in old age."
+    sources:
+      - 'Bernard Leach, Beyond East and West (1978)'
+  - type: influenced_by
+    target: william-blake
+    confidence: documented
+    note: 'He gave Blake to Yanagi, who wrote the first Japanese book on him.'
+    sources:
+      - 'Bernard Leach, Beyond East and West (1978)'
+  - type: influenced_by
+    target: lafcadio-hearn
+    confidence: documented
+    note: 'Reading Hearn made him sail for Japan.'
+    sources:
+      - 'Bernard Leach, Beyond East and West (1978)'
+  - type: influenced_by
+    target: william-morris
+    confidence: documented
+    note: "He held the potter to Morris's unity of designer and maker."
+    sources:
+      - "Bernard Leach, A Potter's Book (1940)"

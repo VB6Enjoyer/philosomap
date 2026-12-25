@@ -1,0 +1,38 @@
+id: oka-kiyoshi
+name: 'Oka Kiyoshi'
+native_name: 岡潔
+kind: mathematician
+tier: 3
+born: { year: 1901 }
+died: { year: 1978 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [contemporary]
+fields: [mathematics, ethics]
+wikidata: Q1062061
+summary: >-
+  Mathematician who, alone in a village, solved the three great problems of functions of several complex variables. In later essays he grieved over the loss of feeling in Japanese schools and argued with Kobayashi Hideo.
+key_ideas:
+  - title: 'Mathematics is an art of feeling'
+    text: 'It grows from emotion, as a violet comes up in spring.'
+works:
+  - { title: 'On Analytic Functions of Several Variables', date: { year: 1936 } }
+  - { title: 'Ten Talks on a Spring Night', date: { year: 1963 } }
+relations:
+  - type: influenced_by
+    target: matsuo-basho
+    confidence: documented
+    note: "He read Bashō's circle for a year before his first great paper, so as to know where feeling and research are one."
+    sources:
+      - 'Oka Kiyoshi, Ten Talks on a Spring Night (1963)'
+  - type: influenced_by
+    target: dogen
+    confidence: documented
+    note: 'The Shōbōgenzō lay on his desk for years.'
+    sources:
+      - 'Oka Kiyoshi, Ten Talks on a Spring Night (1963)'
+  - type: collaborated
+    target: kobayashi-hideo
+    confidence: documented
+    note: 'Their talk of 1965 on numbers and feeling became a book.'
+    sources:
+      - 'Kobayashi and Oka, Constructing the Human (1965)'

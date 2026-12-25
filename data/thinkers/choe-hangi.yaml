@@ -1,0 +1,55 @@
+id: choe-hangi
+name: 'Choe Hangi'
+native_name: 최한기
+alt_names: ["Ch'oe Han-gi", 'Hyegang']
+kind: philosopher
+tier: 3
+born: { year: 1803 }
+died: { year: 1877 }
+origin:
+  { place: 'Kaesong', modern_country: 'North Korea', coordinates: { lat: 37.97, lon: 126.55 } }
+eras: [nineteenth-century]
+schools: [silhak]
+fields: [epistemology, natural-philosophy, philosophy-of-science, politics]
+wikidata: Q12619924
+summary: >-
+  Scholar who spent his fortune on new books from China and joined Copernicus, Newton and Western anatomy to an old theory of vital force. All peoples will come to one understanding, he thought, by trade and by the comparison of what they have measured.
+key_ideas:
+  - title: 'Knowing begins with experience'
+    text: 'The mind at birth is clear like spring water, and takes its colours afterwards.'
+works:
+  - { title: 'Writings on Pneumatology', date: { year: 1836 } }
+  - { title: 'Study of Humanity', date: { year: 1860 } }
+  - { title: 'The Movement and Change of Vital Force', date: { year: 1857 } }
+relations:
+  - type: influenced_by
+    target: john-herschel
+    confidence: scholarly
+    note: "He made his Movements of the Stars out of the Chinese version of Herschel's astronomy."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'He took up gravitation, and explained it by the turning of vital force.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: copernicus
+    confidence: documented
+    note: 'He was among the first in Korea to teach that the earth goes round the sun.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'There is no principle before what has been experienced, he says: what the Song scholars call principle is a guess of the mind.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+  - type: critiqued
+    target: jesus
+    confidence: scholarly
+    note: "He took the Westerners' measures and left them their God, whose tales he thought unproved."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'

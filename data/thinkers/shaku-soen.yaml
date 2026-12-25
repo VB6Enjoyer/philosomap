@@ -1,0 +1,34 @@
+id: shaku-soen
+name: 'Shaku Sōen'
+native_name: 釈宗演
+alt_names: ['Soyen Shaku']
+kind: religious-leader
+tier: 4
+born: { year: 1860 }
+died: { year: 1919 }
+origin: { place: 'Fukui', modern_country: 'Japan', coordinates: { lat: 36.06, lon: 136.22 } }
+eras: [nineteenth-century, contemporary]
+schools: [chan]
+fields: [philosophy-of-religion]
+wikidata: Q3481283
+summary: >-
+  Zen abbot of Engaku-ji, once a student of Theravada in Ceylon, who spoke at the World's Parliament of Religions in Chicago in 1893 and sent his pupil D. T. Suzuki to America. He refused to join Tolstoy in condemning the war with Russia.
+key_ideas:
+  - title: 'Buddhism as a religion of cause and effect'
+    text: 'It has no quarrel with science.'
+works:
+  - { title: 'Sermons of a Buddhist Abbot', date: { year: 1906 } }
+relations:
+  - type: collaborated
+    target: dt-suzuki
+    confidence: documented
+    note: 'He sent his pupil Suzuki to Illinois in 1897, to help Paul Carus.'
+    sources:
+      - 'DT Suzuki, "Early Memories" (1964)'
+      - 'Heinrich Dumoulin, Zen Buddhism: A History, Japan (1990)'
+  - type: critiqued
+    target: tolstoy
+    confidence: documented
+    note: 'Asked by Tolstoy to condemn the war with Russia together, he answered that the Buddha teaches war too, when it brings peace.'
+    sources:
+      - 'Brian Victoria, Zen at War (1997)'

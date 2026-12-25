@@ -1,0 +1,52 @@
+id: yukawa-hideki
+name: 'Yukawa Hideki'
+native_name: 湯川秀樹
+kind: scientist
+tier: 3
+born: { year: 1907 }
+died: { year: 1981 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+fields: [philosophy-of-science]
+wikidata: Q155777
+summary: >-
+  Physicist who predicted the meson and in 1949 was the first Japanese to win a Nobel Prize. He was brought up on the Chinese classics and often turned to Zhuangzi, whose Chaos dies when holes are bored in it. He signed the Russell-Einstein manifesto.
+key_ideas:
+  - title: 'Force by exchange'
+    text: 'A particle no one had seen must carry what holds the nucleus together.'
+works:
+  - { title: 'On the Interaction of Elementary Particles', date: { year: 1935 } }
+  - { title: 'The Traveler', date: { year: 1958 } }
+  - { title: 'Creativity and Intuition', date: { year: 1973 } }
+relations:
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: "He turned to Zhuangzi's fable of Chaos when he thought about elementary particles."
+    sources:
+      - 'Yukawa Hideki, Creativity and Intuition (1973)'
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: "He read Laozi as a boy against his grandfather's Confucian drill."
+    sources:
+      - 'Yukawa Hideki, The Traveler (1958)'
+  - type: influenced_by
+    target: miura-baien
+    confidence: scholarly
+    note: 'He wrote on him with admiration as a forerunner of scientific doubt in Japan.'
+    sources:
+      - 'Yukawa Hideki, Creativity and Intuition (1973)'
+  - type: collaborated
+    target: einstein
+    confidence: documented
+    note: 'They met at Princeton in 1948, and both signed the manifesto of 1955 against nuclear war.'
+    sources:
+      - 'Yukawa Hideki, The Traveler (1958)'
+      - 'The Russell-Einstein Manifesto (1955)'
+  - type: collaborated
+    target: russell
+    confidence: documented
+    note: 'He signed the Russell-Einstein manifesto.'
+    sources:
+      - 'The Russell-Einstein Manifesto (1955)'

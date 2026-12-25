@@ -1,0 +1,44 @@
+id: kobayashi-issa
+name: 'Kobayashi Issa'
+native_name: 小林一茶
+kind: writer
+tier: 3
+born: { year: 1763 }
+died: { year: 1828 }
+origin:
+  {
+    place: 'Kashiwabara (Nagano)',
+    modern_country: 'Japan',
+    coordinates: { lat: 36.81, lon: 138.21 },
+  }
+eras: [later-east-asian]
+schools: [pure-land]
+fields: [literature]
+wikidata: Q312709
+summary: >-
+  Farmer's son from the snow country who wrote some twenty thousand haiku on fleas, frogs, sparrows, poverty and his dead children. He trusted in Amida, and could not quite be consoled.
+key_ideas:
+  - title: 'And yet'
+    text: 'This world of dew is a world of dew, and yet, and yet.'
+works:
+  - { title: 'The Spring of My Life', date: { year: 1819 } }
+  - { title: "Journal of My Father's Last Days", date: { year: 1801 } }
+relations:
+  - type: influenced_by
+    target: matsuo-basho
+    confidence: documented
+    note: "He walked Bashō's northern road as a young man, and signed himself of his school with a wink."
+    sources:
+      - 'Donald Keene, World within Walls (1976), ch. 14'
+  - type: influenced_by
+    target: shinran
+    confidence: documented
+    note: 'A follower of the True Pure Land, he ends his Spring of My Life with trust in Amida and nothing else.'
+    sources:
+      - 'Kobayashi Issa, The Spring of My Life (1819)'
+  - type: critiqued
+    target: yosa-buson
+    confidence: scholarly
+    note: "His rough, homely verse has been read as the answer to Buson's painter's finish."
+    sources:
+      - 'Donald Keene, World within Walls (1976), ch. 14'

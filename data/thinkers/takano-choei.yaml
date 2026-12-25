@@ -1,0 +1,47 @@
+id: takano-choei
+name: 'Takano Chōei'
+native_name: 高野長英
+kind: scientist
+tier: 4
+born: { year: 1804 }
+died: { year: 1850 }
+origin:
+  { place: 'Mizusawa (Iwate)', modern_country: 'Japan', coordinates: { lat: 39.14, lon: 141.14 } }
+eras: [nineteenth-century]
+schools: [dutch-learning]
+fields: [philosophy-of-science, politics, history]
+wikidata: Q944693
+summary: >-
+  Doctor, pupil of Siebold, who criticised in a dream-story the firing on a foreign ship. Given life in prison, he got out when it burned, lived in hiding as a translator, burned his face with acid, and was caught and killed.
+key_ideas:
+  - title: 'A history of Western philosophy in Japanese'
+    text: 'From Thales to Newton and Locke, in a few pages.'
+works:
+  - { title: 'Story of a Dream', date: { year: 1838 } }
+  - { title: 'Theories of the Western Scholars' }
+  - { title: 'Essentials of Medicine', date: { year: 1832 } }
+relations:
+  - type: studied_under
+    target: philipp-franz-von-siebold
+    confidence: documented
+    note: "He was among the best pupils of Siebold's school at Nagasaki, and wrote Dutch papers on whales and tea for him."
+    sources:
+      - 'Donald Keene, The Japanese Discovery of Europe (1952), ch. 6'
+  - type: influenced_by
+    target: thales
+    confidence: documented
+    note: 'His sketch of Western philosophers, the first in Japanese, starts with Thales.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 553'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'He names Newton as the one who opened a true science of nature.'
+    sources:
+      - 'Takano Choei, Theories of the Western Scholars'
+  - type: studied_under
+    target: hirose-tanso
+    confidence: traditional
+    note: 'He is counted among the pupils of his school at Hita.'
+    sources:
+      - 'Kassel, Tokugawa Confucian Education (1996)'

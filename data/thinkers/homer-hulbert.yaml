@@ -1,0 +1,38 @@
+id: homer-hulbert
+name: 'Homer Hulbert'
+kind: writer
+tier: 4
+born: { year: 1863 }
+died: { year: 1949 }
+origin:
+  { place: 'New Haven', modern_country: 'United States', coordinates: { lat: 41.31, lon: -72.93 } }
+eras: [nineteenth-century, contemporary]
+fields: [history, politics, philosophy-of-language]
+wikidata: Q5890091
+summary: >-
+  American teacher who wrote a geography in Korean letters for schoolchildren, carried the king's appeals to Washington and to The Hague in 1907, and wished rather to be buried in Korea than in Westminster Abbey, as he is.
+key_ideas:
+  - title: 'Hangul is a better instrument than any alphabet in the West'
+    text: 'He wrote so in the eighteen-nineties.'
+works:
+  - { title: 'The History of Korea', date: { year: 1905 } }
+  - { title: 'The Passing of Korea', date: { year: 1906 } }
+relations:
+  - type: influenced_by
+    target: sejong
+    confidence: documented
+    note: "He praised Sejong's letters as better for their use than any other alphabet, and spread them in schoolbooks."
+    sources:
+      - 'Homer Hulbert, The Passing of Korea (1906)'
+  - type: collaborated
+    target: seo-jaepil
+    confidence: documented
+    note: 'He helped to print The Independent.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: collaborated
+    target: syngman-rhee
+    confidence: documented
+    note: 'Rhee, who had known him since his youth, called him back to Korea in 1949, where he died within a week.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

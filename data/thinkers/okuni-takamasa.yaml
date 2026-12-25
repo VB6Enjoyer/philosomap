@@ -1,0 +1,32 @@
+id: okuni-takamasa
+name: 'Ōkuni Takamasa'
+native_name: 大国隆正
+kind: philosopher
+tier: 4
+born: { year: 1793 }
+died: { year: 1871 }
+origin: { place: 'Edo (Tokyo)', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [nineteenth-century]
+schools: [kokugaku, shinto]
+fields: [philosophy-of-religion, politics]
+wikidata: Q6535446
+summary: >-
+  Pupil of Hirata Atsutane who answered Grotius's law of nations with a Shinto one, and whose pupils led the religious policy of the first Meiji years.
+key_ideas:
+  - title: 'A law of nations from the age of the gods'
+    text: 'The emperor stands above all kings.'
+works:
+  - { title: 'New True Law of Nations', date: { year: 1867 } }
+relations:
+  - type: studied_under
+    target: hirata-atsutane
+    confidence: documented
+    note: "He entered Atsutane's school at fourteen."
+    sources:
+      - 'John Breen, "Accommodating the Alien: Okuni Takamasa" (1996)'
+  - type: critiqued
+    target: grotius
+    confidence: documented
+    note: "He answers the book of the law of nations with a true one, in which Japan's emperor stands first."
+    sources:
+      - 'Okuni Takamasa, New True Law of Nations (1867)'

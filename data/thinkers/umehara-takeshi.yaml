@@ -1,0 +1,51 @@
+id: umehara-takeshi
+name: 'Umehara Takeshi'
+native_name: 梅原猛
+kind: philosopher
+tier: 4
+born: { year: 1925 }
+died: { year: 2019 }
+origin: { place: 'Sendai', modern_country: 'Japan', coordinates: { lat: 38.27, lon: 140.87 } }
+eras: [contemporary]
+fields: [history, philosophy-of-religion, aesthetics]
+wikidata: Q3818175
+summary: >-
+  Philosopher who deserted the Kyoto School's dread for a laughing look at Japanese religion, and wrote bold books on Hōryū-ji as a temple built to calm an angry ghost. Archaeologists objected; readers loved them.
+key_ideas:
+  - title: 'The forest at the root'
+    text: 'Jōmon hunters gave Japan a faith in which plants, beasts and men return to one life.'
+works:
+  - { title: 'The Hidden Cross', date: { year: 1972 } }
+  - { title: 'The Concept of Hell', date: { year: 1967 } }
+  - { title: 'Yamato Takeru', date: { year: 1986 } }
+relations:
+  - type: critiqued
+    target: watsuji
+    confidence: documented
+    note: 'He says that Watsuji saw Hōryū-ji as a museum, and had no ear for the dead for whom it was built.'
+    sources:
+      - 'Umehara Takeshi, The Hidden Cross (1972)'
+  - type: critiqued
+    target: maruyama-masao
+    confidence: documented
+    note: 'He charges Maruyama and D. T. Suzuki with never having looked at Buddhism, or at more of it than Zen.'
+    sources:
+      - 'Umehara Takeshi, Beauty and Religion (1967)'
+  - type: critiqued
+    target: dt-suzuki
+    confidence: documented
+    note: 'He says that Suzuki took Zen for all of Japanese religion, and left out Shingon and Pure Land.'
+    sources:
+      - 'Umehara Takeshi, Beauty and Religion (1967)'
+  - type: influenced_by
+    target: kukai
+    confidence: documented
+    note: "He set Kūkai's esoteric Buddhism in the centre of Japanese thought."
+    sources:
+      - 'Umehara Takeshi, The Thought of Kukai (1980)'
+  - type: influenced_by
+    target: orikuchi-shinobu
+    confidence: documented
+    note: "His angry ghosts come after Orikuchi's strangers."
+    sources:
+      - 'Umehara Takeshi, The Hidden Cross (1972)'

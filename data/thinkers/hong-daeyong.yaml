@@ -1,0 +1,47 @@
+id: hong-daeyong
+name: 'Hong Daeyong'
+native_name: 홍대용
+alt_names: ['Hong Tae-yong', 'Damheon']
+kind: philosopher
+tier: 3
+born: { year: 1731 }
+died: { year: 1783 }
+origin:
+  { place: 'Cheonan', modern_country: 'South Korea', coordinates: { lat: 36.81, lon: 127.11 } }
+eras: [later-east-asian]
+schools: [silhak]
+fields: [natural-philosophy, philosophy-of-science, politics]
+wikidata: Q5894051
+summary: >-
+  Astronomer and musician who built a private observatory, talked with the Jesuits in Beijing, and made friends for life with Chinese scholars. In his dialogue a hermit proves to a pedant that the earth turns, that space is endless, and that every people may call itself the middle.
+key_ideas:
+  - title: 'Seen from heaven, men and things are equal'
+    text: 'And the turning earth has no centre for China to be.'
+works:
+  - { title: 'Dialogue on Mount Yiwulü' }
+  - { title: 'Beijing Diary', date: { year: 1766 } }
+relations:
+  - type: influenced_by
+    target: ferdinand-verbiest
+    confidence: scholarly
+    note: 'He knew the instruments of the Jesuit bureau, and built his own.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: zhang-zai
+    confidence: scholarly
+    note: "His vital force that fills an endless heaven comes from Zhang Zai's void."
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000)"
+  - type: influenced_by
+    target: zhuangzi
+    confidence: documented
+    note: 'His hermit talks like Zhuangzi: seen from the side of things, things are noble and men low.'
+    sources:
+      - 'Hong Daeyong, Dialogue on Mount Yiwulu'
+  - type: critiqued
+    target: zhu-xi
+    confidence: scholarly
+    note: 'His hermit makes fun of a scholar who has read all of the Song masters for thirty years.'
+    sources:
+      - 'Hong Daeyong, Dialogue on Mount Yiwulu'

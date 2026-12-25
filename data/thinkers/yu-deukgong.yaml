@@ -1,0 +1,40 @@
+id: yu-deukgong
+name: 'Yu Deukgong'
+native_name: 유득공
+alt_names: ['Yu Tŭk-kong', 'Yeongjae']
+kind: writer
+tier: 4
+born: { year: 1748 }
+died: { year: 1807 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [later-east-asian]
+schools: [silhak]
+fields: [history, literature]
+wikidata: Q626626
+summary: >-
+  Book inspector and friend of Park Jiwon who was the first to write Balhae, the northern kingdom, into the history of Korea beside Silla.
+key_ideas:
+  - title: 'North and South'
+    text: 'Goryeo failed to write the history of Balhae, and so lost the land with its name.'
+works:
+  - { title: 'A Study of Balhae', date: { year: 1784 } }
+  - { title: 'Nostalgic Reflections on Twenty-one Capitals', date: { year: 1778 } }
+relations:
+  - type: collaborated
+    target: park-jega
+    confidence: documented
+    note: 'They were poets and book inspectors together.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: studied_under
+    target: park-jiwon
+    confidence: documented
+    note: 'He was of his circle.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: kim-busik
+    confidence: scholarly
+    note: 'He blames the historians of Goryeo for having left Balhae out.'
+    sources:
+      - 'Yu Deukgong, A Study of Balhae (1784), preface'

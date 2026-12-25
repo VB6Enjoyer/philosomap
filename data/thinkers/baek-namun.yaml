@@ -1,0 +1,47 @@
+id: baek-namun
+name: 'Baek Namun'
+native_name: 백남운
+alt_names: ['Paek Nam-un']
+kind: economist
+tier: 4
+born: { year: 1894 }
+died: { year: 1979 }
+origin: { place: 'Gochang', modern_country: 'South Korea', coordinates: { lat: 35.44, lon: 126.7 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [economics, history]
+wikidata: Q626523
+summary: >-
+  First to write the economic history of Korea with Marx, against both Japanese scholars of its backwardness and nationalists of its uniqueness. He called for a front of left and right in 1946, and became minister of education in the North.
+key_ideas:
+  - title: 'No special path'
+    text: 'Korea went through the same stages as all the world, and was no stagnant exception.'
+works:
+  - { title: 'Social and Economic History of Korea', date: { year: 1933 } }
+  - { title: 'Economic History of Feudal Korea', date: { year: 1937 } }
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: "He wrote the history of Korea by Marx's stages."
+    sources:
+      - 'Baek Namun, Social and Economic History of Korea (1933)'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: shin-chaeho
+    confidence: scholarly
+    note: 'He turned against those who, like Shin and Choe Namseon, had made of Dangun a special spirit of Korea.'
+    sources:
+      - 'Baek Namun, Social and Economic History of Korea (1933)'
+  - type: critiqued
+    target: choe-namseon
+    confidence: documented
+    note: "He called his theory of Dangun a mystery in the service of a people's vanity."
+    sources:
+      - 'Baek Namun, Social and Economic History of Korea (1933)'
+  - type: critiqued
+    target: fukuda-tokuzo
+    confidence: documented
+    note: "His books are written against Fukuda's judgement that Korea had stood still for a thousand years."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

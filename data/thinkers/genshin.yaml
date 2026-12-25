@@ -1,0 +1,39 @@
+id: genshin
+name: 'Genshin'
+native_name: 源信
+alt_names: ['Eshin Sōzu']
+kind: religious-leader
+tier: 3
+born: { year: 942 }
+died: { year: 1017 }
+origin: { place: 'Nara', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.8 } }
+eras: [later-east-asian]
+schools: [pure-land, tiantai]
+fields: [philosophy-of-religion]
+wikidata: Q1009263
+summary: >-
+  Tendai monk whose handbook of quotations describes the hells and paradise so vividly that it shaped Japanese painting, sermons and deathbeds for centuries. He advised contemplation of Amida and, for those who cannot manage it, the bare saying of his name.
+key_ideas:
+  - title: 'Loathe this defiled world'
+    text: 'Whoever has seen the hells clearly will long for the Pure Land.'
+works:
+  - { title: 'Essentials of Birth in the Pure Land', date: { year: 985 } }
+relations:
+  - type: influenced_by
+    target: shandao
+    confidence: documented
+    note: 'His Essentials quotes Shandao on the deathbed and on calling the name.'
+    sources:
+      - 'Genshin, Essentials of Birth in the Pure Land (985)'
+  - type: influenced_by
+    target: daochuo
+    confidence: documented
+    note: "He quotes at length from Daochuo's collection on the Pure Land."
+    sources:
+      - 'Genshin, Essentials of Birth in the Pure Land (985)'
+  - type: influenced_by
+    target: kuya
+    confidence: scholarly
+    note: "The itinerant's preaching had prepared the ground on which Mount Hiei took up Amida's name."
+    sources:
+      - 'De Bary, Gluck and Tiedemann, eds., Sources of Japanese Tradition (2nd ed., 2001-2005)'

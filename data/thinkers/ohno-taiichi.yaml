@@ -1,0 +1,37 @@
+id: ohno-taiichi
+name: 'Ōno Taiichi'
+native_name: 大野耐一
+kind: entrepreneur
+tier: 4
+born: { year: 1912 }
+died: { year: 1990 }
+origin: { place: 'Dalian', modern_country: 'China', coordinates: { lat: 38.91, lon: 121.6 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q504100
+summary: >-
+  Engineer who, starting from looms and from American supermarkets, built with workers and suppliers a way of making cars without stocks. Ask why five times, he told them, and you will find the cause.
+key_ideas:
+  - title: 'Just in time'
+    text: 'Make only what the next man takes, and stop the line when something is wrong.'
+works:
+  - { title: 'Toyota Production System', date: { year: 1978 } }
+relations:
+  - type: influenced_by
+    target: henry-ford
+    confidence: documented
+    note: "He calls Ford's Today and Tomorrow the start of his thinking, and says that a living Ford would have done as Toyota did."
+    sources:
+      - 'Ohno Taiichi, Toyota Production System (1978)'
+  - type: critiqued
+    target: henry-ford
+    confidence: documented
+    note: 'Ford made big lots of one thing cheap; he wanted small lots of many.'
+    sources:
+      - 'Ohno Taiichi, Toyota Production System (1978)'
+  - type: critiqued
+    target: frederick-winslow-taylor
+    confidence: scholarly
+    note: 'He gave back to the men on the line some of the thinking that Taylor had taken away; critics say that he took away their pauses too.'
+    sources:
+      - 'Ohno Taiichi, Toyota Production System (1978)'

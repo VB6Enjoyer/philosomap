@@ -1,0 +1,40 @@
+id: yamaga-soko
+name: 'Yamaga Sokō'
+native_name: 山鹿素行
+kind: philosopher
+tier: 3
+born: { year: 1622 }
+died: { year: 1685 }
+origin:
+  { place: 'Aizuwakamatsu', modern_country: 'Japan', coordinates: { lat: 37.49, lon: 139.93 } }
+eras: [later-east-asian]
+schools: [ancient-learning]
+fields: [politics, ethics, history]
+wikidata: Q1095270
+summary: >-
+  Teacher of military science who threw out Zhu Xi for the plain words of Confucius, and was exiled for printing it. In exile he argued that Japan, whose throne had never been broken, is the true Central Kingdom.
+key_ideas:
+  - title: 'The business of the samurai'
+    text: 'He does not till, make or trade, so he must live as an example of duty.'
+works:
+  - { title: "Essentials of the Sages' Teaching", date: { year: 1665 } }
+  - { title: 'The True Central Kingdom', date: { year: 1669 } }
+relations:
+  - type: studied_under
+    target: hayashi-razan
+    confidence: documented
+    note: "He entered Razan's school at nine."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: critiqued
+    target: zhu-xi
+    confidence: documented
+    note: 'He says that the Song scholars, with their quiet sitting, had led him away from the daily work of the sages.'
+    sources:
+      - "Yamaga Soko, Essentials of the Sages' Teaching (1665)"
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'He wanted to learn directly from the Duke of Zhou and Confucius and from no one later.'
+    sources:
+      - "Yamaga Soko, Essentials of the Sages' Teaching (1665)"

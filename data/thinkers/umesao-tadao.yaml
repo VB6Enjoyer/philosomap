@@ -1,0 +1,33 @@
+id: umesao-tadao
+name: 'Umesao Tadao'
+native_name: 梅棹忠夫
+kind: sociologist
+tier: 4
+born: { year: 1920 }
+died: { year: 2010 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [contemporary]
+fields: [history, philosophy-of-science]
+wikidata: Q3137555
+summary: >-
+  Pupil of Imanishi, traveller and founder of the ethnological museum of Osaka, who explained civilisations by their place between desert and coast, and wrote of an information industry in 1963.
+key_ideas:
+  - title: 'Two zones'
+    text: 'Japan and Western Europe grew in parallel at the sheltered edges of Eurasia.'
+works:
+  - { title: 'An Ecological View of History', date: { year: 1957 } }
+  - { title: 'The Art of Intellectual Production', date: { year: 1969 } }
+  - { title: 'Information Industry', date: { year: 1963 } }
+relations:
+  - type: studied_under
+    target: imanishi-kinji
+    confidence: documented
+    note: 'He climbed and explored with Imanishi from his student days, in China and in Mongolia.'
+    sources:
+      - 'Asquith, introduction to A Japanese View of Nature (2002)'
+  - type: critiqued
+    target: arnold-toynbee
+    confidence: documented
+    note: 'He wrote his Ecological View as an answer to Toynbee, for whom Japan was a branch of China.'
+    sources:
+      - 'Umesao Tadao, An Ecological View of History (1957)'

@@ -1,0 +1,51 @@
+id: hayashi-razan
+name: 'Hayashi Razan'
+native_name: 林羅山
+kind: philosopher
+tier: 3
+born: { year: 1583 }
+died: { year: 1657 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [later-east-asian]
+schools: [neo-confucian, shinto]
+fields: [politics, ethics, history]
+wikidata: Q558279
+summary: >-
+  Adviser to four shoguns who gave the new order its Confucian vocabulary and founded the school that became the state academy. He read Shinto as a form of principle and fought Buddhism and Christianity, though he had to wear a monk's head to be employed.
+key_ideas:
+  - title: 'Above and below in their places'
+    text: 'Heaven is high and earth low, and so ruler and subject.'
+works:
+  - { title: 'The Three Virtues', date: { year: 1629 } }
+  - { title: 'Study of Shrines in Our Country' }
+relations:
+  - type: studied_under
+    target: fujiwara-seika
+    confidence: documented
+    note: "He became Seika's pupil in 1604, bringing a list of over four hundred books that he had read."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "At eighteen he was already lecturing in public on Zhu Xi's Analects."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: critiqued
+    target: fukansai-habian
+    confidence: documented
+    note: 'In 1606 he disputed with the Jesuit brother about God and the shape of the earth, which Razan would not have round.'
+    sources:
+      - 'Hayashi Razan, Against the Jesuits (1606)'
+  - type: influenced_by
+    target: chen-chun
+    confidence: documented
+    note: "He put Chen Chun's Meanings of Terms into Japanese for beginners."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: critiqued
+    target: laozi
+    confidence: scholarly
+    note: 'He read Laozi and wrote notes on him, yet argued that his Way leaves human relations behind.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'

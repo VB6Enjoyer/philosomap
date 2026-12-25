@@ -1,0 +1,51 @@
+id: yoshida-shoin
+name: 'Yoshida Shōin'
+native_name: 吉田松陰
+kind: philosopher
+tier: 3
+born: { year: 1830 }
+died: { year: 1859 }
+origin: { place: 'Hagi', modern_country: 'Japan', coordinates: { lat: 34.41, lon: 131.4 } }
+eras: [nineteenth-century]
+schools: [school-of-mind, mito-school]
+fields: [politics, ethics]
+wikidata: Q559747
+summary: >-
+  Teacher who tried to stow away on Perry's ship and taught in prison and then in a shed, for little more than a year, boys who would rule Japan. He was executed at twenty-nine for confessing a plot that nobody had discovered.
+key_ideas:
+  - title: 'Rise like grass'
+    text: 'If lords and samurai will not act, let the unknown men in the fields do it.'
+works:
+  - { title: "Record of the Spirit of Yamato's Prison", date: { year: 1859 } }
+  - { title: 'Lectures on Mencius', date: { year: 1856 } }
+relations:
+  - type: studied_under
+    target: sakuma-shozan
+    confidence: documented
+    note: "He studied with Shōzan in Edo, who sent him off with a poem to board Perry's ship."
+    sources:
+      - 'Marius Jansen, The Making of Modern Japan (2000), ch. 9'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: 'He lectured on Mencius to his fellow prisoners.'
+    sources:
+      - 'Yoshida Shoin, Lectures on Mencius (1856)'
+  - type: influenced_by
+    target: yamaga-soko
+    confidence: documented
+    note: "He was heir by adoption to his domain's chair in Sokō's military school."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Confucian Philosophy"'
+  - type: influenced_by
+    target: aizawa-seishisai
+    confidence: documented
+    note: 'He walked to Mito in 1851 to hear Aizawa, and read the New Theses again and again.'
+    sources:
+      - 'Marius Jansen, The Making of Modern Japan (2000), ch. 9'
+  - type: influenced_by
+    target: li-zhi
+    confidence: documented
+    note: 'In his last prison he read A Book to Burn, and wrote that Li Zhi had said what he felt about death.'
+    sources:
+      - 'Yoshida Shoin, letters of 1859'

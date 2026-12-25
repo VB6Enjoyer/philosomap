@@ -1,0 +1,36 @@
+id: yi-jinsang
+name: 'Yi Jinsang'
+native_name: 이진상
+alt_names: ['Yi Chin-sang', 'Hanju']
+kind: philosopher
+tier: 4
+born: { year: 1818 }
+died: { year: 1886 }
+origin:
+  { place: 'Seongju', modern_country: 'South Korea', coordinates: { lat: 35.92, lon: 128.28 } }
+eras: [nineteenth-century]
+schools: [neo-confucian]
+fields: [metaphysics, philosophy-of-mind]
+wikidata: Q16183556
+summary: >-
+  Scholar who drew from Yi Hwang the conclusion that Yi Hwang had avoided. His book was burned in public by the master's own academy.
+key_ideas:
+  - title: 'Mind is principle'
+    text: "Not in Wang Yangming's sense, he insists, but in Yi Hwang's rightly read."
+works:
+  - { title: 'Mind Is Principle', date: { year: 1861 } }
+  - { title: 'Comprehensive Record of the Study of Principle' }
+relations:
+  - type: influenced_by
+    target: yi-hwang
+    confidence: documented
+    note: "He took Yi Hwang's lead of principle to its end: mind is principle."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: wang-yangming
+    confidence: documented
+    note: 'Wang, he says, uses the same words and means vital force by them.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

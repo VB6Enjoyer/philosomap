@@ -1,0 +1,39 @@
+id: sakata-shoichi
+name: 'Sakata Shōichi'
+native_name: 坂田昌一
+kind: scientist
+tier: 4
+born: { year: 1911 }
+died: { year: 1970 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+schools: [marxist]
+fields: [philosophy-of-science]
+wikidata: Q1391854
+summary: >-
+  Colleague of Yukawa who made Engels's Dialectics of Nature a tool of research and proposed that particles are built of a few others, a step toward quarks. Mao admired his articles. He ran his laboratory at Nagoya by a democratic charter.
+key_ideas:
+  - title: 'Strata without end'
+    text: 'There is no last particle, and so ask what this one is made of.'
+works:
+  - { title: 'Theoretical Physics and Dialectics of Nature', date: { year: 1947 } }
+  - { title: 'On a Composite Model for the New Particles', date: { year: 1956 } }
+relations:
+  - type: collaborated
+    target: yukawa-hideki
+    confidence: documented
+    note: 'He worked with him on the meson at Osaka and Kyoto.'
+    sources:
+      - 'Sakata Shoichi, Theoretical Physics and Dialectics of Nature (1947)'
+  - type: influenced_by
+    target: engels
+    confidence: documented
+    note: 'Dialectics of Nature, he says, shone on his research like a precious stone.'
+    sources:
+      - 'Sakata Shoichi, "My Classic: Engels''s Dialectics of Nature"'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'The electron is as inexhaustible as the atom, he quotes from Materialism and Empirio-criticism.'
+    sources:
+      - 'Sakata Shoichi, "New Concepts of Elementary Particles" (1961)'

@@ -1,0 +1,52 @@
+id: koyama-iwao
+name: 'Kōyama Iwao'
+native_name: 高山岩男
+kind: philosopher
+tier: 4
+born: { year: 1905 }
+died: { year: 1993 }
+origin: { place: 'Yamagata', modern_country: 'Japan', coordinates: { lat: 38.24, lon: 140.36 } }
+eras: [contemporary]
+schools: [kyoto-school]
+fields: [history, politics]
+wikidata: Q11669351
+summary: >-
+  Pupil of Nishida, author of a typology of cultures, and one of the four of the debates on world history, for which he was purged. His later logic is of call and response.
+key_ideas:
+  - title: 'Many worlds in one'
+    text: 'Europe is one world among others and not the world itself.'
+works:
+  - { title: 'The Philosophy of World History', date: { year: 1942 } }
+  - { title: 'Call and Response' }
+relations:
+  - type: studied_under
+    target: nishida
+    confidence: documented
+    note: 'He was his pupil, and wrote in 1935 the first systematic account of his philosophy.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Stanford Encyclopedia of Philosophy, "Nishida Kitaro"'
+  - type: studied_under
+    target: tanabe
+    confidence: documented
+    note: 'He heard Tanabe at Kyoto, and later joined his logic of species to a typology of cultures.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: collaborated
+    target: nishitani
+    confidence: documented
+    note: 'They sat together at the round tables of 1941 and 1942.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "His many world histories are set against Hegel's single one."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: critiqued
+    target: hegel
+    confidence: documented
+    note: 'World history, he says, is not the way of one spirit to Europe.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'

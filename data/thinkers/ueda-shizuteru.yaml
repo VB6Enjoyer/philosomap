@@ -1,0 +1,47 @@
+id: ueda-shizuteru
+name: 'Ueda Shizuteru'
+native_name: 上田閑照
+kind: philosopher
+tier: 4
+born: { year: 1926 }
+died: { year: 2019 }
+origin: { place: 'Tokyo', modern_country: 'Japan', coordinates: { lat: 35.69, lon: 139.69 } }
+eras: [contemporary]
+schools: [kyoto-school, chan]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q430420
+summary: >-
+  Pupil of Nishitani who wrote in Germany on Meister Eckhart and Zen, and read Nishida by the ox-herding pictures. He was the last great name of the third generation in Kyoto.
+key_ideas:
+  - title: 'Twofold being in the world'
+    text: 'We live in a horizon, and in the open expanse beyond it.'
+works:
+  - { title: 'Zen and Philosophy' }
+  - { title: 'The Birth of God in the Soul: Meister Eckhart', date: { year: 1965 } }
+relations:
+  - type: studied_under
+    target: nishitani
+    confidence: documented
+    note: 'He was his pupil and successor.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+  - type: influenced_by
+    target: meister-eckhart
+    confidence: documented
+    note: "His German thesis is on Eckhart's birth of God in the soul and his breakthrough to the godhead."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Stanford Encyclopedia of Philosophy, "Japanese Philosophy"'
+  - type: influenced_by
+    target: nishida
+    confidence: documented
+    note: 'He edited and explained Nishida, and read pure experience by Zen.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Stanford Encyclopedia of Philosophy, "Nishida Kitaro"'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: "He doubles Heidegger's being-in-the-world by an open expanse beyond it."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'

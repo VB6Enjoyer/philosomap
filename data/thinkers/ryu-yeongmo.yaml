@@ -1,0 +1,40 @@
+id: ryu-yeongmo
+name: 'Ryu Yeongmo'
+native_name: 류영모
+alt_names: ['Yu Yŏng-mo', 'Daseok']
+kind: philosopher
+tier: 3
+born: { year: 1890 }
+died: { year: 1981 }
+origin: { place: 'Seoul', modern_country: 'South Korea', coordinates: { lat: 37.57, lon: 126.98 } }
+eras: [contemporary]
+fields: [philosophy-of-religion, metaphysics, philosophy-of-language]
+wikidata: Q12594296
+summary: >-
+  Christian lay thinker who ate once a day, taught at the YMCA of Seoul for thirty-five years, and found his theology in the shapes and sounds of Korean letters, with Laozi, the Buddha and Tolstoy beside the Gospel of John.
+key_ideas:
+  - title: 'The One who is by not being'
+    text: 'God is the Absent One, and the self must be left like a shell for the breath to rise.'
+works:
+  - { title: "Daseok's Diary", date: { year: 1974 } }
+  - { title: 'Laozi in Korean', date: { year: 1959 } }
+relations:
+  - type: influenced_by
+    target: laozi
+    confidence: documented
+    note: 'He was the first to put Laozi into pure Korean, and lectured on him for decades.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Reading Tolstoy, he left the church for the Gospel in 1912 or so.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: jesus
+    confidence: documented
+    note: "He calls Jesus the one who did what the Father's life in him wanted, and not a God to be prayed to."
+    sources:
+      - "Ryu Yeongmo, Daseok's Diary"

@@ -1,0 +1,39 @@
+id: kimura-bin
+name: 'Kimura Bin'
+native_name: 木村敏
+kind: psychologist
+tier: 4
+born: { year: 1931 }
+died: { year: 2021 }
+origin: { place: 'Kyoto', modern_country: 'Japan', coordinates: { lat: 35.01, lon: 135.77 } }
+eras: [contemporary]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q11518909
+summary: >-
+  Psychiatrist and reader of Nishida, Watsuji and Heidegger, who told apart illnesses by the time in which they are lived: before the feast, after the feast, and within it.
+key_ideas:
+  - title: 'Aida'
+    text: 'The self is born in the between, and schizophrenia is a wound there.'
+works:
+  - { title: 'Between Person and Person', date: { year: 1972 } }
+  - { title: 'Time and Self', date: { year: 1982 } }
+relations:
+  - type: influenced_by
+    target: nishida
+    confidence: documented
+    note: "He reads the between in his patients with Nishida's words for self and other."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "The Kyoto School"'
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 958-972'
+  - type: influenced_by
+    target: watsuji
+    confidence: documented
+    note: "From Watsuji's betweenness he has the word aida."
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 958-972'
+  - type: influenced_by
+    target: heidegger
+    confidence: documented
+    note: 'His phenomenology of time in madness starts from Being and Time, and corrects it.'
+    sources:
+      - 'Heisig, Kasulis and Maraldo, eds., Japanese Philosophy: A Sourcebook (2011), pp. 958-972'

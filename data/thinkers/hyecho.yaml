@@ -1,0 +1,45 @@
+id: hyecho
+name: 'Hyecho'
+native_name: 혜초
+alt_names: ["Hye Ch'o"]
+kind: religious-leader
+tier: 4
+born: { year: 704 }
+died: { year: 787 }
+origin:
+  {
+    place: 'Silla (Gyeongju)',
+    modern_country: 'South Korea',
+    coordinates: { lat: 35.84, lon: 129.21 },
+  }
+eras: [later-east-asian]
+schools: [vajrayana, buddhist]
+fields: [philosophy-of-religion, history]
+wikidata: Q707608
+summary: >-
+  Monk of Silla who as a young man travelled by sea to India and home by land as far as the Arabs' borders. His travel notes, thought lost, were identified by Paul Pelliot at Dunhuang in 1908. He later worked in Chang'an with the esoteric masters.
+key_ideas:
+  - title: 'To see for oneself'
+    text: 'He wrote down dress, food, kings and faith, and where the monasteries lay in ruins.'
+works:
+  - { title: 'Memoir of a Pilgrimage to the Five Regions of India', date: { year: 727 } }
+relations:
+  - type: studied_under
+    target: vajrabodhi
+    confidence: documented
+    note: "He became his pupil at Guangzhou, and copied a tantra at his bidding in Chang'an."
+    sources:
+      - 'Hyecho, preface to the Manjusri Tantra of a Thousand Bowls'
+      - "Donald Lopez, Hyecho's Journey (2017)"
+  - type: influenced_by
+    target: amoghavajra
+    confidence: documented
+    note: 'Amoghavajra names him in his will among his six chief disciples.'
+    sources:
+      - "Lopez, Hyecho's Journey (2017)"
+  - type: influenced_by
+    target: xuanzang
+    confidence: scholarly
+    note: 'His notes go over the lands that Xuanzang had described, and find fewer monks in them.'
+    sources:
+      - "Lopez, Hyecho's Journey (2017)"

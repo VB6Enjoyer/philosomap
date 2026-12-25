@@ -1,0 +1,77 @@
+id: fukuzawa-yukichi
+name: 'Fukuzawa Yukichi'
+native_name: 福澤諭吉
+kind: philosopher
+tier: 2
+born: { year: 1835 }
+died: { year: 1901 }
+origin: { place: 'Osaka', modern_country: 'Japan', coordinates: { lat: 34.69, lon: 135.5 } }
+eras: [nineteenth-century]
+schools: [meirokusha, dutch-learning]
+fields: [politics, ethics, economics]
+wikidata: Q355447
+summary: >-
+  Low samurai who learned Dutch, found at Yokohama that the world read English, began again, and went three times to the West. His books taught Japan what a bank, a parliament and a hospital are, and that the old learning had bred servility. He founded Keiō school and a newspaper, and later wrote harshly about China and Korea.
+key_ideas:
+  - title: 'Heaven makes no man above another'
+    text: 'What sets people apart is learning, and a country is independent when each person is.'
+works:
+  - { title: 'An Encouragement of Learning', date: { year: 1872 } }
+  - { title: 'An Outline of a Theory of Civilisation', date: { year: 1875 } }
+  - { title: 'Autobiography', date: { year: 1899 } }
+relations:
+  - type: studied_under
+    target: ogata-koan
+    confidence: documented
+    note: "He calls the years at Kōan's school the hardest and merriest of his life."
+    sources:
+      - 'Fukuzawa Yukichi, Autobiography (1899)'
+  - type: influenced_by
+    target: john-stuart-mill
+    confidence: documented
+    note: 'His notes in Utilitarianism, and his use of the Subjection of Women and Representative Government, show how closely he read him.'
+    sources:
+      - 'Carmen Blacker, The Japanese Enlightenment (1964)'
+  - type: influenced_by
+    target: francois-guizot
+    confidence: documented
+    note: 'His Outline takes its history of European civilisation from Guizot.'
+    sources:
+      - 'Fukuzawa Yukichi, An Outline of a Theory of Civilisation (1875), ch. 8'
+  - type: influenced_by
+    target: henry-thomas-buckle
+    confidence: documented
+    note: 'From Buckle he has the belief that the knowledge of a people, and not the virtue of a few, moves history.'
+    sources:
+      - 'Fukuzawa Yukichi, An Outline of a Theory of Civilisation (1875), chs. 4-6'
+  - type: influenced_by
+    target: herbert-spencer
+    confidence: documented
+    note: 'He used The Study of Sociology as a textbook at Keiō.'
+    sources:
+      - 'Carmen Blacker, The Japanese Enlightenment (1964)'
+  - type: influenced_by
+    target: sugita-genpaku
+    confidence: documented
+    note: "He had Genpaku's memoir printed in 1869, and wrote that he and his friends could not read it without tears."
+    sources:
+      - 'Fukuzawa Yukichi, preface to The Beginnings of Dutch Learning (1890)'
+  - type: critiqued
+    target: katsu-kaishu
+    confidence: documented
+    note: "He blamed him for giving up Edo without a fight and then serving the victors; Kaishū answered that what he did was his, and praise and blame were other people's."
+    sources:
+      - 'Fukuzawa Yukichi, On Fighting to the Bitter End (1891)'
+  - type: critiqued
+    target: confucius
+    confidence: scholarly
+    note: 'He blamed Confucius less for his ethics than for making relations between a few persons the rule for a state.'
+    sources:
+      - 'Fukuzawa Yukichi, An Outline of a Theory of Civilisation (1875), ch. 4'
+  - type: influenced_by
+    target: jefferson
+    confidence: documented
+    note: 'He put the Declaration of Independence into Japanese in 1866; the first line of his Encouragement, that heaven makes no man above another, echoes it.'
+    sources:
+      - 'Fukuzawa Yukichi, Conditions in the West (1866)'
+      - 'Carmen Blacker, The Japanese Enlightenment (1964)'

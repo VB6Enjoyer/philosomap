@@ -1,0 +1,49 @@
+id: gihwa
+name: 'Gihwa'
+native_name: 기화
+alt_names: ['Kihwa', 'Hamheo Deuktong']
+kind: religious-leader
+tier: 4
+born: { year: 1376 }
+died: { year: 1433 }
+origin:
+  { place: 'Chungju', modern_country: 'South Korea', coordinates: { lat: 36.99, lon: 127.93 } }
+eras: [later-east-asian]
+schools: [chan]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q5560381
+summary: >-
+  Confucian student who, when a friend died at twenty-one, became a Seon monk under Muhak. He answered the attacks of Jeong Dojeon's party without anger: the Confucian speaks of being one body with all things, and the Buddhist lives by it.
+key_ideas:
+  - title: 'The three teachings meet'
+    text: 'Humaneness and not killing are one thing, and a hunter who quotes Mencius has not seen it.'
+works:
+  - { title: 'Exposition of the Correct' }
+  - { title: 'Annotations on the Diamond Sutra in Five Commentaries' }
+relations:
+  - type: critiqued
+    target: jeong-dojeon
+    confidence: documented
+    note: "His Exposition of the Correct meets the charges of Jeong's party one by one."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'
+  - type: studied_under
+    target: muhak-jacho
+    confidence: documented
+    note: 'He awoke under him at Hoeamsa.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: mencius
+    confidence: documented
+    note: 'He asks the readers of Mencius why the gentleman should keep away from the kitchen and still eat.'
+    sources:
+      - 'Gihwa, Exposition of the Correct'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Philosophy"'
+  - type: influenced_by
+    target: wonhyo
+    confidence: documented
+    note: "He wrote a commentary on the Awakening that goes on from Wonhyo's reading."
+    sources:
+      - 'A. Charles Muller, trans., The Sutra of Perfect Enlightenment (1999)'

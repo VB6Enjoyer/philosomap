@@ -1,0 +1,49 @@
+id: an-jeongbok
+name: 'An Jeongbok'
+native_name: 안정복
+alt_names: ['An Chŏng-bok', 'Sunam']
+kind: writer
+tier: 4
+born: { year: 1712 }
+died: { year: 1791 }
+origin:
+  { place: 'Jecheon', modern_country: 'South Korea', coordinates: { lat: 37.13, lon: 128.19 } }
+eras: [later-east-asian]
+schools: [silhak, neo-confucian]
+fields: [history, philosophy-of-religion]
+wikidata: Q6821059
+summary: >-
+  Pupil of Yi Ik who wrote the first critical general history of Korea, with an appendix weighing the legends, and the calmest refutation of the Catholicism that his own younger friends were taking up.
+key_ideas:
+  - title: 'A history of our own line of rule'
+    text: 'From Gija and the Three Han on, and not as an appendix to China.'
+works:
+  - { title: 'Outline of the History of the Eastern Country', date: { year: 1778 } }
+  - { title: 'Questions and Answers on the Learning of Heaven', date: { year: 1785 } }
+relations:
+  - type: studied_under
+    target: yi-ik
+    confidence: documented
+    note: 'He became his pupil at thirty-five.'
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: critiqued
+    target: matteo-ricci
+    confidence: documented
+    note: "He goes against Ricci's Heaven's Lord by question and answer, and says that serving heaven is one thing and begging it for favours another."
+    sources:
+      - 'An Jeongbok, Questions and Answers on the Learning of Heaven (1785)'
+      - 'Stanford Encyclopedia of Philosophy, "Korean Confucianism"'
+  - type: critiqued
+    target: yi-byeok
+    confidence: documented
+    note: 'He wrote to Yi Byeok and his friends to call them back from the Western creed.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: yu-hyeongwon
+    confidence: documented
+    note: 'He wrote his life and took up his history.'
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'

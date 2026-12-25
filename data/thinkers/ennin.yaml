@@ -1,0 +1,35 @@
+id: ennin
+name: 'Ennin'
+native_name: 円仁
+alt_names: ['Jikaku Daishi']
+kind: religious-leader
+tier: 4
+born: { year: 794 }
+died: { year: 864 }
+origin: { place: 'Tochigi', modern_country: 'Japan', coordinates: { lat: 36.38, lon: 139.73 } }
+eras: [later-east-asian]
+schools: [tiantai, vajrayana]
+fields: [philosophy-of-religion]
+wikidata: Q732282
+summary: >-
+  Pupil of Saichō whose diary of nine years in Tang China is the best eyewitness account of the great persecution of Buddhism in 845. He came home with chanting of Amida's name and esoteric rites, and made Tendai fit to rival Kūkai's school.
+key_ideas:
+  - title: 'Esoteric Tendai'
+    text: 'The Lotus and the secret rites are one teaching, equal in principle.'
+works:
+  - { title: 'Record of a Pilgrimage to China in Search of the Law' }
+relations:
+  - type: studied_under
+    target: saicho
+    confidence: documented
+    note: "He entered Mount Hiei at fifteen and was Saichō's closest pupil in his last years."
+    sources:
+      - 'Ennin, Record of a Pilgrimage to China (838-847)'
+      - "Edwin Reischauer, Ennin's Travels in T'ang China (1955)"
+  - type: influenced_by
+    target: kukai
+    confidence: documented
+    note: "He went to China to learn the esoteric rites in which Kūkai's school had left Tendai behind."
+    sources:
+      - 'Stanford Encyclopedia of Philosophy, "Kukai"'
+      - "Edwin Reischauer, Ennin's Travels in T'ang China (1955)"

@@ -1,0 +1,33 @@
+id: shizuki-tadao
+name: 'Shizuki Tadao'
+native_name: 志筑忠雄
+kind: scientist
+tier: 4
+born: { year: 1760 }
+died: { year: 1806 }
+origin: { place: 'Nagasaki', modern_country: 'Japan', coordinates: { lat: 32.75, lon: 129.88 } }
+eras: [later-east-asian]
+schools: [dutch-learning]
+fields: [philosophy-of-science, philosophy-of-language]
+wikidata: Q6531390
+summary: >-
+  Interpreter at Nagasaki who retired to translate a Dutch textbook of Newton's physics, adding a theory of his own on the origin of the solar system. Translating Kaempfer, he made the word sakoku, the closed country.
+key_ideas:
+  - title: 'New words for new things'
+    text: 'Gravity, centripetal force, atom had first to be coined in Japanese.'
+works:
+  - { title: 'New Book of Calendrical Phenomena', date: { year: 1802 } }
+  - { title: 'On the Closed Country', date: { year: 1801 } }
+relations:
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: "From John Keill's textbook in Dutch he taught Japan gravity, mass and centripetal force."
+    sources:
+      - 'Shizuki Tadao, New Book of Calendrical Phenomena (1802)'
+  - type: influenced_by
+    target: engelbert-kaempfer
+    confidence: documented
+    note: "In 1801 he translated Kaempfer's essay in praise of Japan's seclusion, and made for it the word sakoku."
+    sources:
+      - 'Shizuki Tadao, On the Closed Country (1801)'

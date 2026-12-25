@@ -1,0 +1,42 @@
+id: jeong-mongju
+name: 'Jeong Mongju'
+native_name: 정몽주
+alt_names: ['Chŏng Mong-ju', 'Poeun']
+kind: philosopher
+tier: 3
+born: { year: 1337 }
+died: { year: 1392 }
+origin: { place: 'Pohang', modern_country: 'South Korea', coordinates: { lat: 36.02, lon: 129.34 } }
+eras: [later-east-asian]
+schools: [neo-confucian]
+fields: [ethics, politics]
+wikidata: Q469423
+summary: >-
+  Diplomat and teacher whom Yi Saek called the founder of the school of principle in Korea. He would not join Yi Seonggye, answered his son's verse with a poem of loyalty, and was struck down on a bridge in Kaesong.
+key_ideas:
+  - title: 'Though I die a hundred times over'
+    text: 'Loyalty does not change with the dynasty.'
+works:
+  - { title: 'Song of a Loyal Heart' }
+  - { title: 'Collected Works of Poeun' }
+relations:
+  - type: studied_under
+    target: yi-saek
+    confidence: scholarly
+    note: 'He taught under Yi Saek at the academy, who said that whatever he touched on fell in with principle.'
+    sources:
+      - "Lee, De Bary and Ch'oe, eds., Sources of Korean Tradition (1997-2000), ch. 14"
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: debated
+    target: jeong-dojeon
+    confidence: documented
+    note: 'Friends in youth, they fell out over the change of dynasty, for which he died.'
+    sources:
+      - 'The Annals of the Joseon Dynasty (조선왕조실록)'
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: "He set up a family shrine by Zhu Xi's rites."
+    sources:
+      - 'Encyclopedia of Korean Culture (한국민족문화대백과사전)'
