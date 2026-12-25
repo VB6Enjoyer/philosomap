@@ -5,7 +5,7 @@
  * page links to the same thinker, school or concept on the map.
  *
  * Every piece of data goes through `escapeMarkup`; the About text is ours and is
- * inserted as written.
+ * inserted as written, but for its figures (see about.ts).
  */
 import {
   groupConceptLinks,
@@ -29,6 +29,7 @@ import {
   thinkerPagePath,
 } from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
+import { fillFigures } from './about.ts';
 
 export interface Site {
   graph: Graph;
@@ -41,7 +42,7 @@ const SITE_NAME = 'Philosomap';
 const MAP_DESCRIPTION =
   'An interactive map of human thought: who taught, influenced and criticized whom, from the Presocratics to today, with sources for every link.';
 const ABOUT_DESCRIPTION =
-  'What Philosomap is, how to read the map, what its confidence levels mean and where its data comes from.';
+  'What Philosomap is for, what it covers, how its thinkers, relations and sources are chosen, its known limits, and how to use and cite its data.';
 
 /** Where `build:previews` writes each page's link-preview image. */
 export function thinkerPreviewPath(id: string): string {
@@ -261,7 +262,7 @@ export function renderAboutPage(site: Site, aboutHtml: string): string {
     title: 'About',
     description: ABOUT_DESCRIPTION,
     type: 'website',
-    main: aboutHtml,
+    main: fillFigures(aboutHtml, site),
   });
 }
 

@@ -323,6 +323,14 @@ main > section dl dd {
   }
 }
 
+/* The About page's methodology: its headings stand above the bold terms they define. */
+h3[id] {
+  margin-top: 2rem;
+  font-weight: normal;
+  font-size: 1.2rem;
+  font-family: var(--serif);
+}
+
 /* The Stats page. */
 .figures {
   display: grid;
