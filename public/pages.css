@@ -13,9 +13,11 @@ a {
   text-decoration: none;
 }
 
-/* In a sentence or a table, colour alone would not tell a link from the words around it. */
+/* In sentences, tables and lists, colour alone would not tell a link from the words around it. */
 p a,
-td a {
+td a,
+main > section li:not(.relations li, .columns li) a,
+main > section dl:not(.figures) dd a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
