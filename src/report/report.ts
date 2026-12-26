@@ -3,20 +3,15 @@
  * report as a new issue on GitHub, for when the site cannot send it.
  */
 import type { Report } from '../../server/suggest/request.ts';
+import type { NamedEntry } from '../namedEntry.ts';
 import { FORM_LIMITS } from '../suggest/form.ts';
-import type { Selection } from '../route.ts';
 
 export type ReportKind = Report['report'];
-
-/** The entry a report is about. */
-export interface ReportedEntry extends Selection {
-  name: string;
-}
 
 export interface ReportSubject {
   kind: ReportKind;
   /** Null for the site as a whole. */
-  entry: ReportedEntry | null;
+  entry: NamedEntry | null;
 }
 
 export interface ReportDraft {

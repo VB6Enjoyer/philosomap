@@ -451,7 +451,7 @@ function fact(term: string, html: string): string {
 function entryActions(kind: EntityKind, id: string, name: string): string {
   const button = (report: ReportKind) =>
     `<button type="button" class="link-button" data-report="${report}" aria-haspopup="dialog">${REPORT_TITLES[report]}</button>`;
-  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden><button type="button" class="favorite-button" data-favorite aria-pressed="false">Favorite</button>${button('addition')}${button('problem')}</div>`;
+  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden><button type="button" class="favorite-button" data-favorite aria-pressed="false">Favorite</button><button type="button" class="link-button" data-cite aria-haspopup="dialog">Cite</button>${button('addition')}${button('problem')}</div>`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

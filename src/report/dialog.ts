@@ -1,5 +1,5 @@
 /** The dialog that sends a report. Plain DOM, since the text pages open it too. */
-import { button, element } from '../dom.ts';
+import { button, element, openDialog } from '../dom.ts';
 import { FORM_LIMITS } from '../suggest/form.ts';
 import { sendSuggestion } from '../suggest/send.ts';
 import {
@@ -11,7 +11,6 @@ import {
 } from './report.ts';
 
 const DIALOG_CLASS = 'report-dialog';
-const HEADING_ID = 'report-dialog-heading';
 const MESSAGE_ROWS = 6;
 /** Only a link to an issue on GitHub is shown to the reader. */
 const ISSUE_URL = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/\d+$/;
@@ -120,23 +119,17 @@ export function openReportDialog(subject: ReportSubject): void {
     if (!send.disabled) void submit();
   });
 
-  const dialog = element('dialog', { className: `display-dialog ${DIALOG_CLASS}` }, [
-    element('h2', {
-      id: HEADING_ID,
-      textContent: entry ? `${REPORT_TITLES[kind]}: ${entry.name}` : REPORT_TITLES[kind],
-    }),
-    element('p', {
-      textContent:
-        'This opens a public issue on GitHub, so leave out anything private. You need no account.',
-    }),
-    form,
-  ]);
-  dialog.setAttribute('aria-labelledby', HEADING_ID);
-  // Escape closes the dialog alone, not the map's details as well.
-  dialog.addEventListener('keydown', (event) => event.stopPropagation());
-  dialog.addEventListener('close', () => dialog.remove());
-  document.body.append(dialog);
-  dialog.showModal();
+  const dialog = openDialog(
+    DIALOG_CLASS,
+    entry ? `${REPORT_TITLES[kind]}: ${entry.name}` : REPORT_TITLES[kind],
+    [
+      element('p', {
+        textContent:
+          'This opens a public issue on GitHub, so leave out anything private. You need no account.',
+      }),
+      form,
+    ],
+  );
   message.focus();
 }
 

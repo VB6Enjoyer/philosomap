@@ -3,9 +3,11 @@
  * built as `/page-tools.js` (scripts/browserScripts.ts). The pages keep those
  * buttons hidden until it runs, since they do nothing without it.
  */
+import { enableCitationButtons } from './cite/buttons.ts';
 import { enableFavorites } from './favorites/pageFavorites.ts';
 import { enableReportButtons } from './report/buttons.ts';
 
+enableCitationButtons();
 enableFavorites();
 enableReportButtons();
 for (const hidden of document.querySelectorAll<HTMLElement>('[data-needs-script]')) {

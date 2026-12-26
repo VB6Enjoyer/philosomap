@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A Cite button under the name of every thinker, school and concept, in the drawer and on its page, gives its citation in APA, MLA, Chicago and BibTeX form with the date it was read, ready to copy (`src/cite/`).
 - Nine more guided tours (`data/tours/`): philosophy in the Islamic world, liberalism in Argentina, anarchism, existentialism, knowledge from Descartes to Kant, logic and language, the self in Indian thought, the earth in motion, and the equality of women.
 - The map's search also finds thinkers by their works and key ideas, saying which one matched: "Republic" finds Plato and Zeno of Citium (`src/explore/search.ts`, `src/explore/textIndex.ts`).
 - Readers can report a bug from the menu of the map and of every page, and every thinker, school and concept has "Suggest an addition" and "Report a problem" under its name, in the drawer and on its page (`src/report/`, `src/details/EntryActions.tsx`, `scripts/pages/render.ts`). Each report opens an issue on GitHub, without an account (`server/suggest/report.ts`), or links to GitHub's own form where the site cannot send it. It needs the "Issues" permission on the GitHub token; see "Reports from readers" in `CONTRIBUTING.md`.

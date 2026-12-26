@@ -437,6 +437,40 @@
   text-decoration: underline;
 }
 
+/* Citations: see src/cite/dialog.ts */
+
+.citation {
+  margin-top: 1rem;
+}
+
+.citation-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.citation-heading h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.display-dialog .citation-text {
+  margin: 0.3rem 0 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+pre.citation-text {
+  white-space: pre-wrap;
+}
+
 /* An entry's buttons, in the map's drawer and on the text pages */
 
 .entry-actions {

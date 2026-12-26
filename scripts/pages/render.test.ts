@@ -203,6 +203,12 @@ describe('entry pages', () => {
     expect(page).toMatch(/data-report="addition"[^>]*>Suggest an addition</);
     expect(page).toMatch(/data-report="problem"[^>]*>Report a problem</);
   });
+
+  it('have a button that shows how to cite them', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(
+      /data-entry="school\/academy"[^>]*>.*<button[^>]* data-cite [^>]*>Cite</,
+    );
+  });
 });
 
 describe('every page', () => {

@@ -1,9 +1,8 @@
 /**
  * Makes the report buttons of the text pages work. A button's `data-report` is
- * the kind of report; the entry it is about is on the nearest `data-entry`,
- * such as `thinker/plato`, with its name in `data-entry-name`.
+ * the kind of report; src/namedEntry.ts finds the entry it is about.
  */
-import { parseHash } from '../route.ts';
+import { entryAround } from '../namedEntry.ts';
 import { openReportDialog } from './dialog.ts';
 import { REPORT_TITLES, type ReportKind, type ReportSubject } from './report.ts';
 
@@ -11,9 +10,7 @@ import { REPORT_TITLES, type ReportKind, type ReportSubject } from './report.ts'
 export function reportSubject(target: Element): ReportSubject | null {
   const kind = target.closest<HTMLElement>('[data-report]')?.dataset.report;
   if (kind === undefined || !isReportKind(kind)) return null;
-  const { entry, entryName } = target.closest<HTMLElement>('[data-entry]')?.dataset ?? {};
-  const selection = entry ? parseHash(`#/${entry}`) : null;
-  return { kind, entry: selection && { ...selection, name: entryName ?? selection.id } };
+  return { kind, entry: entryAround(target) };
 }
 
 export function enableReportButtons(): void {
