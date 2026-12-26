@@ -28,37 +28,47 @@ relations:
   - type: studied_under
     target: isocrates
     confidence: contested
-    note: "Is named by some scholars as his student. Others say he only had copies of the teacher's rules."
+    note: 'Went to Isaeus instead, says Plutarch, who also passes on a report that he got hold of the rules of Isocrates in secret.'
     sources:
-      - 'Wikipedia, Demosthenes'
+      - text: 'Plutarch, Life of Demosthenes 5'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: critiqued
     target: philip-ii-of-macedon
     confidence: documented
     note: "Spent his career warning the Athenians against Philip's growing power, in the speeches called Philippics."
     sources:
-      - 'Wikipedia, Demosthenes'
+      - text: 'Demosthenes, Third Philippic 22–24'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: critiqued
     target: alexander-the-great
     confidence: documented
-    note: "Took a leading part in the revolt of Athens after Philip's death, and helped plan another."
+    note: "Urged the Greeks to rise after Philip's death, and called the young king a child and a simpleton."
     sources:
-      - 'Wikipedia, Demosthenes'
+      - text: 'Plutarch, Life of Demosthenes 23'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: studied_under
     target: isaeus
     confidence: documented
     note: 'Chose him over Isocrates, for his skill in court.'
     sources:
-      - 'Plutarch, Life of Demosthenes 5'
+      - text: 'Plutarch, Life of Demosthenes 5'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: debated
     target: aeschines
     confidence: documented
     note: 'Accused him over the embassy to Philip and beat him in the case of the crown.'
     sources:
-      - 'Demosthenes, On the Crown; On the False Embassy'
-      - 'Aeschines, Against Ctesiphon'
+      - text: 'Demosthenes, On the Crown 52'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
+      - 'Demosthenes, On the False Embassy'
+      - text: 'Plutarch, Life of Demosthenes 24'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
+      - text: 'Aeschines, Against Ctesiphon 12–13'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: studied_under
     target: eubulides
     confidence: traditional
     note: 'Probably a pupil, and cured by him of his faulty r.'
     sources:
-      - 'Diogenes Laërtius, Lives of the Eminent Philosophers II.108'
+      - text: 'Diogenes Laërtius, Lives of the Eminent Philosophers II.108'
+        checked: { by: 'AI assistant', on: 2026-12-26 }

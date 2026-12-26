@@ -276,6 +276,25 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   be read. That another 3,000 or so cited pages name the right people was seen by a script, which is
   no proof of what they say, so they are not marked.
 
+- **Classical Greeks, checked from end to end**: in December 2026 every citation of a relation
+  between two Presocratic or classical Greek thinkers was looked up, 539 on 475 relations. The texts
+  were read in translation, not in Greek. The Presocratic fragments were read in Burnet; Geminus,
+  Pappus, Stobaeus, Proclus on Hippias and Simplicius on Callippus as quoted by Heath; and
+  Dionysius, _On Isaeus_ 20, as quoted by Jebb.
+  - Not opened, because no free text was at hand, and so not marked: the ancient introductions to
+    the _Persians_ and the _Clouds_; the ancient notes on Pindar's second Olympian, on the _Clouds_
+    and on _Iliad_ XX; the testimonies on Eupolis's _Baptae_ and his fragment 386; the _Life of
+    Sophocles_; Marcellinus; Soranus; Didymus; Agathemerus; Alexander on the _Prior Analytics_;
+    Simplicius on Eudemus; Porphyry on Socrates; Sextus's _Against the Logicians_; the _Theology of
+    Arithmetic_; Dionysius, _On Isaeus_ 1 and 2; Hypereides, _Against Demosthenes_; the inscription
+    from Delphi (SIG³ 275); Guthrie; and Jaeger. In Demosthenes's _On the False Embassy_ no exact
+    passage has been picked out.
+  - Opened without settling the matter: Diogenes Laertius VII.16 does not say clearly that Philo was
+    the pupil of Diodorus Cronus; _Politics_ 1267b has Hippodamus lay out the Piraeus but does not
+    name Pericles; the lines of Simonides in Diodorus XI.11 were not found in Booth's translation.
+  - Still resting on Wikipedia: Herodotus's debt to Homer, and Isocrates's school as a rival of
+    Plato's.
+
 - **The wave of thinkers for the smaller schools**: every tie that cites a Wikipedia article was
   checked for a mention of the other person in it. About 600 other citations, and the links of these
   thinkers to concepts, give a book, article or page from general knowledge, without the text being

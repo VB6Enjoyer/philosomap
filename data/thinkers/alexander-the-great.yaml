@@ -31,18 +31,21 @@ relations:
   - type: studied_under
     target: aristotle
     confidence: documented
-    note: 'Had him as a tutor until he was sixteen, and learned from him to love Homer.'
+    note: 'Taught by him near Mieza, in ethics, politics and, as Plutarch believed, medicine.'
     sources:
-      - 'Wikipedia, Alexander the Great'
+      - text: 'Plutarch, Life of Alexander 7–8'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: influenced_by
     target: homer
     confidence: documented
-    note: "Carried with him on campaign the Iliad with Aristotle's notes."
+    note: 'Carried with him on campaign the Iliad that Aristotle had corrected.'
     sources:
-      - 'Wikipedia, Alexander the Great'
+      - text: 'Plutarch, Life of Alexander 8 and 26'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: studied_under
     target: menaechmus
     confidence: traditional
     note: 'Asked him for a short way to geometry and was told that all must take the same road.'
     sources:
-      - 'Stobaeus, Anthology II.31.115'
+      - text: 'Stobaeus, Anthology II.31.115'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
