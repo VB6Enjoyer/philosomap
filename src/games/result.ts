@@ -2,14 +2,23 @@
 import { challengeHash, type Challenge } from './challenge.ts';
 import { GAME_INFO, challengeLabel } from './gameInfo.ts';
 
+export type Mark = 'right' | 'close' | 'wrong';
+
 export interface ResultRow {
-  /** Null once hidden. */
-  thinkerId: string | null;
+  /** Whose faces stand beside the row; none once hidden. */
+  thinkerIds: readonly string[];
+  /** A thinker, or what was asked. */
   name: string;
-  /** What the row says of the thinker, such as "3 clues, 75 points", or how the one before relates to them. */
+  /** What only those who have played may read, such as the answer to what was asked. */
+  secret?: string;
+  /** How it went, such as "3 clues, 75 points", or how the thinker before relates to this one. */
   note: string;
-  /** Whether the game was to find them, so that naming them gives the answer away. */
+  /** Whether the game was to find who `name` names, which gives the answer away. */
   isAnswer: boolean;
+  /** Whether the faces give the answer away though the name does not. */
+  areFacesSecret?: boolean;
+  /** Stands for the row in a text without answers, where a line for each would say little. */
+  mark?: Mark;
 }
 
 export interface ResultSection {
@@ -27,6 +36,8 @@ export interface GameResult {
 }
 
 const HIDDEN_NAME = '?';
+const MARK_SIGNS: Record<Mark, string> = { right: '🟩', close: '🟨', wrong: '🟥' };
+export const MARK_LABELS: Record<Mark, string> = { right: 'right', close: 'close', wrong: 'wrong' };
 
 /** "1 clue", "3 clues". */
 export function countOf(count: number, one: string): string {
@@ -42,9 +53,11 @@ export function withoutAnswers(result: GameResult): GameResult {
   const sections = result.sections.map((section) => ({
     ...section,
     rows: section.rows.map((row) => {
+      const { secret: _secret, ...open } = row;
       // In a route, how anyone relates to a hidden thinker is a hint of who that is.
-      const shown = section.isRoute ? { ...row, note: '' } : row;
-      return row.isAnswer ? { ...shown, thinkerId: null, name: HIDDEN_NAME } : shown;
+      const shown = section.isRoute ? { ...open, note: '' } : open;
+      if (row.isAnswer) return { ...shown, thinkerIds: [], name: HIDDEN_NAME };
+      return row.areFacesSecret ? { ...shown, thinkerIds: [] } : shown;
     }),
   }));
   return { ...result, sections };
@@ -55,17 +68,41 @@ export function challengeAddress(challenge: Challenge, origin: string): string {
   return `${origin}/games/${challengeHash(challenge)}`;
 }
 
-/** The result as text to paste in a message. */
-export function resultText(challenge: Challenge, result: GameResult, origin: string): string {
+/** The result as text to paste in a message, which spoils nothing without the answers. */
+export function resultText(
+  challenge: Challenge,
+  result: GameResult,
+  origin: string,
+  { hasAnswers }: { hasAnswers: boolean },
+): string {
+  const { sections } = hasAnswers ? result : withoutAnswers(result);
   return [
     `Philosomap: ${GAME_INFO[challenge.game].title} (${challengeLabel(challenge)})`,
     pointsText(result),
-    ...result.sections.flatMap(sectionLines),
+    ...sections.flatMap((section) => {
+      const marks = hasAnswers ? null : marksLine(section);
+      return marks ?? sectionLines(section, sections.length > 1);
+    }),
     challengeAddress(challenge, origin),
   ].join('\n');
 }
 
-function sectionLines({ heading, isRoute, rows }: ResultSection): string[] {
+/** The section as a row of coloured squares, or null where rows have no marks. */
+function marksLine({ heading, rows }: ResultSection): string | null {
+  if (!rows.every(({ mark }) => mark)) return null;
+  return `${heading}: ${rows.map(({ mark }) => mark && MARK_SIGNS[mark]).join('')}`;
+}
+
+function sectionLines({ heading, isRoute, rows }: ResultSection, isOneOfMany: boolean): string[] {
   if (isRoute) return [`${heading}: ${rows.map(({ name }) => name).join(' → ')}`];
-  return rows.map(({ name, note }, index) => `${index + 1}. ${name}: ${note}`);
+  const lines = rows.map((row, index) => {
+    const separator = row.name.endsWith('?') && row.secret ? '' : ':';
+    return `${index + 1}. ${row.name}${separator} ${noteOf(row)}`;
+  });
+  return isOneOfMany ? [heading, ...lines] : lines;
+}
+
+/** Everything a row says beside its name. */
+export function noteOf({ secret, note }: ResultRow): string {
+  return [secret, note].filter(Boolean).join(', ');
 }

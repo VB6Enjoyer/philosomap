@@ -2,19 +2,17 @@ import { useState } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { openPictureChoiceDialog } from '../picture/dialog.ts';
 import { siteOrigin } from '../siteOrigin.ts';
-import { thinkerPagePath } from '../textPages.ts';
 import type { Challenge } from './challenge.ts';
 import { loadDetails } from './gameData.ts';
 import { GAME_INFO } from './gameInfo.ts';
 import { playNew } from './GamesHome.tsx';
 import { PageHeading } from './PageHeading.tsx';
-import { ThinkerFace } from './ThinkerFace.tsx';
+import { ResultRows } from './ResultRows.tsx';
 import {
   pointsText,
   resultText,
   withoutAnswers,
   type GameResult,
-  type ResultRow,
   type ResultSection,
 } from './result.ts';
 
@@ -27,8 +25,9 @@ interface ResultViewProps {
 /** How a game went, to look over and to share. */
 export function ResultView({ index, challenge, result }: ResultViewProps) {
   const [message, setMessage] = useState('');
-  const copy = (shared: GameResult) => {
-    navigator.clipboard.writeText(resultText(challenge, shared, siteOrigin())).then(
+  const copy = (hasAnswers: boolean) => {
+    const text = resultText(challenge, result, siteOrigin(), { hasAnswers });
+    navigator.clipboard.writeText(text).then(
       () => setMessage('Copied. Paste it wherever you like.'),
       () => setMessage('Your browser did not allow copying.'),
     );
@@ -61,10 +60,10 @@ export function ResultView({ index, challenge, result }: ResultViewProps) {
         whoever plays it.
       </p>
       <div className="game-actions">
-        <button type="button" className="game-button" onClick={() => copy(withoutAnswers(result))}>
+        <button type="button" className="game-button" onClick={() => copy(false)}>
           Copy score
         </button>
-        <button type="button" className="game-button" onClick={() => copy(result)}>
+        <button type="button" className="game-button" onClick={() => copy(true)}>
           Copy with answers
         </button>
         <button
@@ -85,28 +84,8 @@ function Section({ index, section }: { index: GraphIndex; section: ResultSection
   return (
     <section>
       <h3>{section.heading}</h3>
-      <ol className="result-rows">
-        {section.rows.map((row) => (
-          <Row key={row.thinkerId} index={index} row={row} isRoute={section.isRoute} />
-        ))}
-      </ol>
+      <ResultRows index={index} rows={section.rows} isRoute={section.isRoute} />
     </section>
-  );
-}
-
-function Row({ index, row, isRoute }: { index: GraphIndex; row: ResultRow; isRoute: boolean }) {
-  const thinker = row.thinkerId && index.thinkers.get(row.thinkerId);
-  const note = row.note && <span className="games-note">{row.note}</span>;
-  return (
-    <li>
-      {thinker && <ThinkerFace index={index} thinker={thinker} />}
-      <span>
-        {/* In a route the note leads from the thinker above to this one. */}
-        {isRoute && note}
-        <a href={thinker ? thinkerPagePath(thinker.id) : undefined}>{row.name}</a>
-        {!isRoute && note}
-      </span>
-    </li>
   );
 }
 

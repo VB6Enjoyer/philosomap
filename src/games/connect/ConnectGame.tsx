@@ -4,12 +4,13 @@ import type { MapThinker } from '../../data/schema.ts';
 import { normalizeForSearch } from '../../explore/words.ts';
 import { formatLifespan } from '../../format/dates.ts';
 import { challengeHash, type Challenge } from '../challenge.ts';
+import { connectionsOf } from '../connections.ts';
 import { PageHeading } from '../PageHeading.tsx';
 import { seededRandom } from '../random.ts';
 import { countOf, type GameResult } from '../result.ts';
+import { ThinkerCard } from '../ThinkerCard.tsx';
 import { ThinkerFace } from '../ThinkerFace.tsx';
 import {
-  connectionsOf,
   hasArrived,
   pickPair,
   startConnect,
@@ -51,14 +52,15 @@ function Route({ world, pair, onFinish }: Omit<ConnectGameProps, 'challenge'> & 
 
   return (
     <>
-      <div className="connect-ends">
-        <EndCard world={world} label="From" thinker={start} />
-        <EndCard world={world} label="To" thinker={goal} />
+      <div className="thinker-cards">
+        <ThinkerCard world={world} label="From" thinker={start} />
+        <ThinkerCard world={world} label="To" thinker={goal} />
       </div>
       <div className="game-bar">
         <p>
           {state.route.map((id, index) => (
-            <span key={id}>
+            // The same thinker can be passed twice.
+            <span key={index}>
               {index > 0 && ' → '}
               {world.thinkers.get(id)?.name}
             </span>
@@ -97,29 +99,6 @@ function Route({ world, pair, onFinish }: Omit<ConnectGameProps, 'challenge'> & 
   );
 }
 
-function EndCard({
-  world,
-  label,
-  thinker,
-}: {
-  world: GraphIndex;
-  label: string;
-  thinker: MapThinker;
-}) {
-  const eras = thinker.eras.map((id) => world.eras.get(id)?.name).filter(Boolean);
-  return (
-    <div className="connect-end">
-      <ThinkerFace index={world} thinker={thinker} isLarge />
-      <div>
-        <span className="games-note">{label}</span>
-        <strong>{thinker.name}</strong>
-        <span className="games-note">{formatLifespan(thinker)}</span>
-        <span className="games-note">{eras.join(', ')}</span>
-      </div>
-    </div>
-  );
-}
-
 interface ConnectionsProps {
   world: GraphIndex;
   here: MapThinker;
@@ -149,7 +128,7 @@ function Connections({ world, here, isFirst, onPick }: ConnectionsProps) {
           onChange={(event) => setQuery(event.target.value)}
         />
       )}
-      <ul className="connect-choices">
+      <ul className="choices">
         {shown.map(({ id, name, relation }) => {
           const thinker = world.thinkers.get(id)!;
           return (

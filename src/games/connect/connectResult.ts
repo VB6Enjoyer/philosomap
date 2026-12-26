@@ -1,9 +1,9 @@
 import type { GraphIndex } from '../../data/graphIndex.ts';
+import { connectionsOf } from '../connections.ts';
 import { countOf, type GameResult, type ResultRow } from '../result.ts';
 import {
   POINTS_PER_STEP,
   connectPoints,
-  connectionsOf,
   hasArrived,
   type ConnectState,
   type Pair,
@@ -35,7 +35,7 @@ function routeRows(world: GraphIndex, route: readonly string[], pair: Pair): Res
     const from = route[index - 1];
     const step = from && connectionsOf(world, from).find((connection) => connection.id === id);
     return {
-      thinkerId: id,
+      thinkerIds: [id],
       name: world.thinkers.get(id)?.name ?? id,
       note: step ? step.relation : '',
       isAnswer: id !== pair.startId && id !== pair.goalId,

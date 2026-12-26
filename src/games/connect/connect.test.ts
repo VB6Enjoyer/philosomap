@@ -2,17 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { compileGraph } from '../../data/compile.ts';
 import { indexGraph } from '../../data/graphIndex.ts';
 import { makeDataset, makeRelation, makeThinker } from '../../data/testing/factories.ts';
+import { connectionsOf, describeRelations, relationsBetween } from '../connections.ts';
 import { seededRandom } from '../random.ts';
 import { gameWorld } from '../world.ts';
-import {
-  connectPoints,
-  connectionsOf,
-  hasArrived,
-  pickPair,
-  startConnect,
-  stepBack,
-  stepTo,
-} from './connect.ts';
+import { connectPoints, hasArrived, pickPair, startConnect, stepBack, stepTo } from './connect.ts';
 
 /** a – b – c – d, one taught by the next, and `minor`, who links a to d. */
 const INDEX = indexGraph(
@@ -69,6 +62,15 @@ describe('connectionsOf', () => {
     const all = connectionsOf(gameWorld(INDEX, 'impossible'), 'a');
     expect(all.map(({ id }) => id)).toEqual(['b', 'minor']);
     expect(all[0]!.relation).toBe('critiqued and studied under');
+  });
+});
+
+describe('relations between two thinkers', () => {
+  it('are found from either side, and put in words from the first', () => {
+    expect(relationsBetween(EASY, 'b', 'a').map(({ type }) => type)).toHaveLength(2);
+    expect(describeRelations(EASY, 'c', 'b')).toBe('c taught b');
+    expect(describeRelations(EASY, 'b', 'c')).toBe('b studied under c');
+    expect(describeRelations(EASY, 'a', 'c')).toBeNull();
   });
 });
 

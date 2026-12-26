@@ -4,7 +4,7 @@ import type { GraphIndex } from '../../data/graphIndex.ts';
 import type { Details, MapThinker, ThinkerText } from '../../data/schema.ts';
 import { kindLabel } from '../../format/kind.ts';
 import { initials } from '../../map/avatar.ts';
-import { connectionsOf } from '../connect/connect.ts';
+import { connectionsOf } from '../connections.ts';
 import { pickOne, shuffled, type Random } from '../random.ts';
 import { namesThinker, withoutName } from './redact.ts';
 

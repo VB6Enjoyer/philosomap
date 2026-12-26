@@ -22,6 +22,7 @@ import type { Challenge } from './challenge.ts';
 import { GAME_INFO, challengeLabel } from './gameInfo.ts';
 import {
   challengeAddress,
+  noteOf,
   pointsText,
   type GameResult,
   type ResultRow,
@@ -30,18 +31,33 @@ import {
 import { eraColorOf } from './ThinkerFace.tsx';
 
 const COLUMN_WIDTH = 330;
+/** A single column has room for whole questions. */
+const SINGLE_COLUMN_WIDTH = 540;
 const HEAD_HEIGHT = 130;
 const SECTION_HEAD_HEIGHT = 44;
 const ROW_HEIGHT = 84;
 const FACE_RADIUS = 29;
-const TEXT_LEFT = 2 * FACE_RADIUS + 16;
+/** How far the second of two faces stands to the right of the first, which it partly covers. */
+const FACE_STEP = 40;
+const TEXT_GAP = 16;
 const NAME_LINE_HEIGHT = 21;
 const NOTE_LINE_HEIGHT = 17;
 
-interface PlacedRow {
-  row: ResultRow;
+interface Face {
+  name: string;
   color: string;
   image: HTMLImageElement | undefined;
+}
+
+interface PlacedRow {
+  row: ResultRow;
+  faces: Face[];
+}
+
+interface Column {
+  width: number;
+  /** Where its texts start, past the widest row of faces. */
+  textLeft: number;
 }
 
 /** @throws Error when the browser cannot make the picture. */
@@ -56,11 +72,12 @@ export async function drawResult(
   const portraits = look.portraits ? creditedPortraits(index, details, result) : [];
   const images = await loadImages(portraits.map(({ url }) => url));
   const shown = portraits.filter(({ url }) => images.has(url));
-  const imageOf = (id: string | null) =>
+  const imageOf = (id: string) =>
     images.get(portraits.find((portrait) => portrait.id === id)?.url ?? '');
 
   const address = challengeAddress(challenge, siteOrigin());
-  const columnsWidth = result.sections.length * COLUMN_WIDTH;
+  const columnWidth = result.sections.length === 1 ? SINGLE_COLUMN_WIDTH : COLUMN_WIDTH;
+  const columnsWidth = result.sections.length * columnWidth;
   const width = Math.max(columnsWidth, textWidth(address, FOOT_FONT)) + 2 * PICTURE_MARGIN;
   const longest = Math.max(...result.sections.map(({ rows }) => rows.length));
   const bodyHeight = HEAD_HEIGHT + SECTION_HEAD_HEIGHT + longest * ROW_HEIGHT;
@@ -78,14 +95,18 @@ export async function drawResult(
   return drawImage({ width, height: bodyHeight + foot.height }, colors.background, (context) => {
     paintHead(context, challenge, result, colors, look);
     result.sections.forEach((section, column) => {
-      const rows = section.rows.map((row) => {
-        const thinker = row.thinkerId && index.thinkers.get(row.thinkerId);
-        const color = thinker ? eraColorOf(index, thinker, look.palette) : colors.land;
-        return { row, color, image: imageOf(row.thinkerId) };
-      });
+      const rows = section.rows.map((row) => ({
+        row,
+        faces: row.thinkerIds.flatMap((id) => {
+          const thinker = index.thinkers.get(id);
+          if (!thinker) return [];
+          const color = eraColorOf(index, thinker, look.palette);
+          return [{ name: thinker.name, color, image: imageOf(id) }];
+        }),
+      }));
       context.save();
-      context.translate(PICTURE_MARGIN + column * COLUMN_WIDTH, HEAD_HEIGHT);
-      paintSection(context, section, rows, colors, look);
+      context.translate(PICTURE_MARGIN + column * columnWidth, HEAD_HEIGHT);
+      paintSection(context, section, rows, columnWidth, colors, look);
       context.restore();
     });
     foot.draw(context, bodyHeight);
@@ -94,10 +115,10 @@ export async function drawResult(
 
 /** The portraits whose makers the picture can credit, by thinker. */
 function creditedPortraits(index: GraphIndex, details: Details, { sections }: GameResult) {
-  const ids = new Set(sections.flatMap(({ rows }) => rows.map(({ thinkerId }) => thinkerId)));
+  const ids = new Set(sections.flatMap(({ rows }) => rows.flatMap(({ thinkerIds }) => thinkerIds)));
   return [...ids].flatMap((id) => {
-    const thinker = id && index.thinkers.get(id);
-    const portrait = id && details.thinkers[id]?.portrait;
+    const thinker = index.thinkers.get(id);
+    const portrait = details.thinkers[id]?.portrait;
     if (!thinker || !portrait || !thinker.image) return [];
     return [{ id, name: thinker.name, portrait, url: portraitUrl(thinker, '') }];
   });
@@ -125,6 +146,7 @@ function paintSection(
   context: CanvasRenderingContext2D,
   { heading, isRoute }: ResultSection,
   rows: readonly PlacedRow[],
+  width: number,
   colors: PageColors,
   look: MapLook,
 ): void {
@@ -141,50 +163,56 @@ function paintSection(
     context.lineWidth = 2;
     context.stroke();
   }
-  rows.forEach((placed, position) => {
+  const mostFaces = Math.max(1, ...rows.map(({ faces }) => faces.length));
+  const textLeft = 2 * FACE_RADIUS + (mostFaces - 1) * FACE_STEP + TEXT_GAP;
+  rows.forEach(({ row, faces }, position) => {
     const y = (position + 0.5) * ROW_HEIGHT;
-    paintFace(context, placed, y, colors);
-    paintRowText(context, placed.row, y, isRoute, colors, look);
+    paintFaces(context, faces, y, colors);
+    paintRowText(context, row, y, isRoute, { width, textLeft }, colors, look);
   });
 }
 
-function paintFace(
+function paintFaces(
   context: CanvasRenderingContext2D,
-  { row, color, image }: PlacedRow,
+  faces: readonly Face[],
   y: number,
   colors: PageColors,
 ): void {
-  const disc = { x: FACE_RADIUS, y, radius: FACE_RADIUS, shape: 'circle' } as const;
-  // The line of a route must not show through what is see-through.
-  drawShape(context, { ...disc, color: colors.background });
-  if (row.thinkerId) {
-    drawShape(context, { ...disc, color, name: row.name }, image);
-    return;
-  }
-  drawShape(context, { ...disc, color });
+  const disc = { y, radius: FACE_RADIUS, shape: 'circle' } as const;
+  faces.forEach(({ name, color, image }, position) => {
+    const x = FACE_RADIUS + position * FACE_STEP;
+    // Neither the line of a route nor the face behind may show through what is see-through.
+    drawShape(context, { ...disc, x, radius: FACE_RADIUS + 2, color: colors.background });
+    drawShape(context, { ...disc, x, color, name }, image);
+  });
+  if (faces.length > 0) return;
+  drawShape(context, { ...disc, x: FACE_RADIUS, color: colors.land });
   context.save();
   context.font = `${FACE_RADIUS}px sans-serif`;
   context.textAlign = 'center';
   context.fillStyle = colors.muted;
-  context.fillText(row.name, FACE_RADIUS, y);
+  context.fillText('?', FACE_RADIUS, y);
   context.restore();
 }
 
 function paintRowText(
   context: CanvasRenderingContext2D,
-  { thinkerId, name, note }: ResultRow,
+  row: ResultRow,
   y: number,
   isRoute: boolean,
+  { width, textLeft }: Column,
   colors: PageColors,
   { label: { family }, sansFamily }: MapLook,
 ): void {
-  const width = COLUMN_WIDTH - TEXT_LEFT - PICTURE_MARGIN;
+  const room = width - textLeft - PICTURE_MARGIN;
   const nameFont = `17px ${family}`;
   const noteFont = `13px ${sansFamily}`;
-  const names = (thinkerId ? wrapText(name, width, nameFont) : []).map((text) => ({
+  // The disc already says that a hidden thinker is one to find.
+  const isHidden = row.isAnswer && row.thinkerIds.length === 0;
+  const names = (isHidden ? [] : wrapText(row.name, room, nameFont)).map((text) => ({
     ...{ text, font: nameFont, color: colors.text, height: NAME_LINE_HEIGHT },
   }));
-  const notes = wrapText(note, width, noteFont).map((text) => ({
+  const notes = wrapText(noteOf(row), room, noteFont).map((text) => ({
     ...{ text, font: noteFont, color: colors.muted, height: NOTE_LINE_HEIGHT },
   }));
   // In a route the note leads from the thinker above to this one.
@@ -193,7 +221,7 @@ function paintRowText(
   for (const { text, font, color, height } of lines) {
     context.font = font;
     context.fillStyle = color;
-    context.fillText(text, TEXT_LEFT, top + height / 2);
+    context.fillText(text, textLeft, top + height / 2);
     top += height;
   }
 }

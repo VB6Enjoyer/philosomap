@@ -93,14 +93,14 @@ main .portrait {
   display: block;
 }
 
-.connect-ends {
+.thinker-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
   gap: 0.75rem;
   margin: 1rem 0;
 }
 
-.connect-end {
+.thinker-card {
   display: flex;
   align-items: center;
   gap: 0.9rem;
@@ -110,19 +110,19 @@ main .portrait {
   background: var(--panel);
 }
 
-.connect-end > div {
+.thinker-card > div {
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
 
-.connect-end strong {
+.thinker-card strong {
   font-family: var(--serif);
   font-size: 1.15rem;
   font-weight: normal;
 }
 
-main .connect-end .portrait {
+main .thinker-card .portrait {
   width: 4.5rem;
   height: 4.5rem;
 }
@@ -155,7 +155,7 @@ main .connect-end .portrait {
   font: inherit;
 }
 
-.connect-choices {
+.choices {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
   gap: 0.5rem;
@@ -164,7 +164,7 @@ main .connect-end .portrait {
   list-style: none;
 }
 
-.connect-choices button {
+.choices button {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -180,8 +180,94 @@ main .connect-end .portrait {
   cursor: pointer;
 }
 
-.connect-choices button:hover {
+.choices button:hover {
   border-color: var(--link);
+}
+
+/* Rows drag by the mouse anywhere, and by touch from the handle, so that the page still scrolls. */
+.sortable {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sortable li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: var(--panel);
+  cursor: grab;
+  user-select: none;
+}
+
+.sortable li.is-dragged {
+  border-color: var(--link);
+  box-shadow: 0 0 0 1px var(--link);
+  cursor: grabbing;
+}
+
+/* The browser would drag the picture instead of the row. */
+.sortable .portrait {
+  pointer-events: none;
+}
+
+.sortable strong {
+  flex: 1;
+  min-width: 0;
+}
+
+.sortable button {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.sortable button:hover {
+  border-color: var(--link);
+}
+
+.sortable button[aria-disabled='true'] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.drag-handle {
+  padding: 0.6rem 0.4rem;
+  color: var(--text-muted);
+  font-size: 1.25rem;
+  line-height: 1;
+  touch-action: none;
+}
+
+.quiz-prompt {
+  font-size: 1.25rem;
+}
+
+.quiz-about {
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--link);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+}
+
+.review .thinker-card {
+  margin: 1rem 0;
+}
+
+.review .thinker-cards .thinker-card {
+  margin: 0;
 }
 
 .clues {
@@ -251,7 +337,26 @@ main .answer .portrait {
   padding: 0.45rem 0;
 }
 
-.result-rows li > span {
+.result-rows .faces {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Two faces overlap a little, to stay together. */
+.result-rows .faces .portrait + .portrait {
+  margin-left: -0.75rem;
+}
+
+/* Signs for the eye; the words after them say the same. */
+.mark-right::before {
+  content: '✓ ' / '';
+}
+
+.mark-wrong::before {
+  content: '✗ ' / '';
+}
+
+.result-rows li > span:not(.faces) {
   display: flex;
   flex-direction: column;
 }

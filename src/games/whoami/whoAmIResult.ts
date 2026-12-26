@@ -19,7 +19,7 @@ export function whoAmIResult(
         rows: rounds.map(({ outcome, shown }, index) => {
           const { thinkerId } = riddles[index]!;
           return {
-            thinkerId,
+            thinkerIds: [thinkerId],
             name: world.thinkers.get(thinkerId)?.name ?? thinkerId,
             note:
               outcome === 'found'
