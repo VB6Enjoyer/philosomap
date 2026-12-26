@@ -268,6 +268,14 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
 
 ## On the map, needing checks
 
+- **Citations and their marks**: a citation without a `checked` mark has not been compared with its
+  text on record, even where a batch below says that its book was opened. In December 2026 the
+  excerpts around 240 citations between major thinkers were read again, from books whose page
+  numbers match: 116 bore out the note and are marked. For the other 124 the excerpt was too short,
+  was only the start of a chapter, or named the person for another reason, so a longer passage has to
+  be read. That another 3,000 or so cited pages name the right people was seen by a script, which is
+  no proof of what they say, so they are not marked.
+
 - **The wave of thinkers for the smaller schools**: every tie that cites a Wikipedia article was
   checked for a mention of the other person in it. About 600 other citations, and the links of these
   thinkers to concepts, give a book, article or page from general knowledge, without the text being
