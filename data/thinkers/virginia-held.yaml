@@ -1,0 +1,47 @@
+id: virginia-held
+name: 'Virginia Held'
+kind: philosopher
+tier: 4
+born: { year: 1929 }
+died: { year: 2026 }
+origin:
+  { place: 'Mendham', modern_country: 'United States', coordinates: { lat: 40.78, lon: -74.6 } }
+eras: [contemporary]
+schools: [ethics-of-care]
+fields: [ethics, politics]
+wikidata: Q16190540
+summary: >-
+  The New York philosopher who made the ethics of care a moral theory in its own right, able to
+  speak of states and markets as well as of families. Liberal theory begins from independent
+  adults, she observed, and nobody begins that way.
+key_ideas:
+  - title: 'Care before justice'
+    text: 'There can be care without justice, as in most families in history. There can be no justice without care, for no child would live to claim it.'
+works:
+  - { title: 'Rights and Goods', date: { year: 1984 } }
+  - { title: 'Feminist Morality', date: { year: 1993 } }
+  - { title: 'The Ethics of Care: Personal, Political, and Global', date: { year: 2006 } }
+image:
+  file: virginia-held.jpg
+  source: https://commons.wikimedia.org/wiki/File:Virginia_Held_at_2013_Mellon_Sawyer_Seminar.jpg
+  license: cc-by-3.0
+  credit: GC Mellon Sawyer
+relations:
+  - type: influenced_by
+    target: carol-gilligan
+    confidence: documented
+    note: 'Started from her finding that many women speak of moral problems in terms of care and connection.'
+    sources:
+      - 'Virginia Held, Feminist Morality: Transforming Culture, Society, and Politics (1993)'
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Objected to modelling society on a contract between strangers rather than on the bond of a mother and a child.'
+    sources:
+      - "Virginia Held, 'Non-contractual Society: A Feminist View', Canadian Journal of Philosophy, supp. vol. 13 (1987)"
+  - type: influenced_by
+    target: sara-ruddick
+    confidence: documented
+    note: 'Took from her the view that mothering is a practice with its own way of thinking.'
+    sources:
+      - 'Virginia Held, The Ethics of Care: Personal, Political, and Global (2006)'

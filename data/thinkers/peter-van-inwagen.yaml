@@ -1,0 +1,49 @@
+id: peter-van-inwagen
+name: 'Peter van Inwagen'
+alt_names: ['Peter Jan van Inwagen']
+kind: philosopher
+tier: 3
+born: { year: 1942 }
+origin:
+  { place: 'Rochester', modern_country: 'United States', coordinates: { lat: 43.17, lon: -77.61 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q1972246
+summary: >-
+  An American metaphysician who made the case that freedom and determinism exclude each other so
+  sharply that all later debate starts from it. He also holds that there are no chairs, only
+  particles arranged chairwise, while there are living beings. He became a Christian in middle
+  life.
+key_ideas:
+  - title: 'The consequence argument'
+    text: 'If all is fixed, our acts follow from the laws of nature and the far past. Neither is up to us, so our acts are not up to us either.'
+works:
+  - { title: 'An Essay on Free Will', date: { year: 1983 } }
+  - { title: 'Material Beings', date: { year: 1990 } }
+  - { title: 'The Problem of Evil', date: { year: 2006 } }
+image:
+  file: peter-van-inwagen.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_van_inwagen.jpg
+  license: cc-by-sa-4.0
+  credit: Heller jonas
+relations:
+  - type: debated
+    target: david-lewis
+    confidence: documented
+    note: 'Got from him the most famous reply to the consequence argument: in one sense we could break the laws.'
+    sources:
+      - "David Lewis, 'Are We Free to Break the Laws?', Theoria 47 (1981)"
+  - type: debated
+    target: daniel-dennett
+    confidence: documented
+    note: 'Denied his claim that a free will worth wanting is safe in a determined world.'
+    sources:
+      - 'Peter van Inwagen, An Essay on Free Will (1983)'
+      - 'Daniel Dennett, Elbow Room (1984)'
+  - type: influenced_by
+    target: quine
+    confidence: documented
+    note: 'Took from him the way to ask what there is.'
+    sources:
+      - "Peter van Inwagen, 'Meta-Ontology', Erkenntnis 48 (1998)"

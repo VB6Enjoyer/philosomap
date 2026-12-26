@@ -10,7 +10,7 @@ interface SourcingNoteProps {
   details: DetailsState;
 }
 
-/** What the entry's connections rest on, with a way to improve it when that is Wikipedia. */
+/** What the entry's connections rest on, with ways to improve it. */
 export function SourcingNote({ index, entry, details }: SourcingNoteProps) {
   if (details.status !== 'loaded') return null;
   const { edges, conceptLinks } = index.graph;
@@ -35,6 +35,17 @@ export function SourcingNote({ index, entry, details }: SourcingNoteProps) {
           </button>
         </>
       )}
+      <br />
+      {sourcing.checks}{' '}
+      <button
+        type="button"
+        className="link-button"
+        aria-haspopup="dialog"
+        onClick={() => openReportDialog({ kind: 'check', entry })}
+      >
+        Check a citation
+      </button>{' '}
+      <a href="/about/#criteria-checked">What this means</a>
     </p>
   );
 }

@@ -1,0 +1,34 @@
+id: theon-of-smyrna
+name: 'Theon of Smyrna'
+native_name: 'Θέων ὁ Σμυρναῖος'
+kind: mathematician
+tier: 4
+born: { year: 70, circa: true }
+died: { year: 135, circa: true }
+origin: { place: 'İzmir', modern_country: 'Turkey', coordinates: { lat: 38.41, lon: 27.14 } }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [mathematics, music, natural-philosophy]
+wikidata: Q705950
+summary: >-
+  A teacher of mathematics whose handbook for readers of Plato survives in good part. It is not
+  deep, and it is precious, for it keeps passages of lost writers on number, harmony and the
+  planets.
+key_ideas:
+  - title: 'Five steps up'
+    text: 'Arithmetic, geometry, solid geometry, astronomy and music purify the mind for philosophy.'
+works:
+  - { title: 'Mathematics Useful for Reading Plato' }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wrote his book for those who wish to read Plato without having studied mathematics.'
+    sources:
+      - 'Theon of Smyrna, Mathematics Useful for Reading Plato, preface'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Followed the Pythagoreans on the powers of the first ten numbers.'
+    sources:
+      - 'Theon of Smyrna, Mathematics Useful for Reading Plato'

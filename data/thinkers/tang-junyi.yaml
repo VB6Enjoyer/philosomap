@@ -1,0 +1,52 @@
+id: tang-junyi
+name: 'Tang Junyi'
+alt_names: ['Tang Chun-i']
+kind: philosopher
+tier: 3
+born: { year: 1909 }
+died: { year: 1978 }
+origin: { place: 'Sichuan', modern_country: 'China', coordinates: { lat: 30.0, lon: 103.0 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [ethics, metaphysics, history]
+wikidata: Q7682698
+summary: >-
+  A Sichuanese philosopher who fled to Hong Kong in 1949 and helped to found New Asia College for
+  students who had lost everything. His last work orders all philosophies as nine horizons of one
+  mind, from scattered things up to the moral life of the Confucians.
+key_ideas:
+  - title: 'The moral self'
+    text: 'Culture in all its forms, family, state, science, art, is the work of a self that seeks to go beyond itself.'
+works:
+  - { title: 'The Spiritual Value of Chinese Culture', date: { year: 1953 } }
+  - { title: 'Life, Existence and the Horizons of Mind', date: { year: 1977 } }
+image:
+  file: tang-junyi.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tang_Chun-i_-_New_Asia_College_and_Yale-China_Association_Cooperation_1954_(cropped).jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: mou-zongsan
+    confidence: documented
+    note: 'Friends for life, they wrote the 1958 manifesto for Chinese culture with two others.'
+    sources:
+      - 'Carsun Chang, Hsieh Yu-wei, Hsu Foo-kwan, Mou Chung-san and Tang Chun-i, A Manifesto for a Re-appraisal of Sinology and Reconstruction of Chinese Culture (1958)'
+  - type: studied_under
+    target: xiong-shili
+    confidence: documented
+    note: 'Attended his lectures in 1927 and became his follower.'
+    sources:
+      - 'Wikipedia, Tang Chun-i'
+  - type: studied_under
+    target: liang-shuming
+    confidence: documented
+    note: 'Was briefly his student in Beijing.'
+    sources:
+      - 'Wikipedia, Tang Chun-i'
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Took from him the ascent of mind through its own forms, and put Confucian virtue at the summit.'
+    sources:
+      - 'Wikipedia, Tang Chun-i'

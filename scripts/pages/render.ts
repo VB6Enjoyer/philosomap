@@ -15,7 +15,8 @@ import {
 import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imageLicense.ts';
 import { groupRelations } from '../../src/details/relations.ts';
 import { sourcingOf } from '../../src/details/sourcing.ts';
-import type { Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import { checkMark, citationText } from '../../src/data/citation.ts';
+import type { Citation, Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
@@ -296,15 +297,22 @@ function relations({ graph, details }: Site, id: string): string {
             .map(({ otherId, edge }) => {
               const text = details.edges[edge.id];
               return `<li>${entityLink(graph, otherId)} ${confidenceTag(edge.confidence)}${
-                text
-                  ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
-                  : ''
+                text ? `<p>${escapeMarkup(text.note)}</p>${citations(text.sources)}` : ''
               }</li>`;
             })
             .join('')}</ul>`,
       )
       .join(''),
   );
+}
+
+/** A connection's sources, each with whether it was compared with the text; see src/details/CitationList.tsx. */
+function citations(sources: readonly Citation[]): string {
+  const items = sources.map((source) => {
+    const { status, label } = checkMark(source);
+    return `<li><cite>${escapeMarkup(citationText(source))}</cite> <span class="check check-${status}">${escapeMarkup(label)}</span></li>`;
+  });
+  return `<ul class="citations">${items.join('')}</ul>`;
 }
 
 /** How sure a link is; the hidden part is for screen readers, since the word alone would run on from the name. */
@@ -327,9 +335,7 @@ function conceptLinks(
             .map(({ otherId, link }) => {
               const text = details.conceptLinks[link.id];
               return `<li>${entityLink(graph, otherId)} ${confidenceTag(link.confidence)}${
-                text
-                  ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
-                  : ''
+                text ? `<p>${escapeMarkup(text.note)}</p>${citations(text.sources)}` : ''
               }</li>`;
             })
             .join('')}</ul>`,
@@ -490,7 +496,7 @@ function sourcingNote(
     sourcing.share < 1
       ? ' <button type="button" class="link-button" data-report="addition" aria-haspopup="dialog" data-needs-script hidden>Suggest a better source</button>'
       : '';
-  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}</p>\n`;
+  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}<br>${escapeMarkup(sourcing.checks)} <button type="button" class="link-button" data-report="check" aria-haspopup="dialog" data-needs-script hidden>${REPORT_TITLES.check}</button> <a href="${ABOUT_PAGE_PATH}#criteria-checked">What this means</a></p>\n`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

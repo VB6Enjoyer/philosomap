@@ -1,0 +1,35 @@
+id: wolfgang-metzger
+name: 'Wolfgang Metzger'
+kind: psychologist
+tier: 4
+born: { year: 1899 }
+died: { year: 1979 }
+origin: { place: 'Heidelberg', modern_country: 'Germany', coordinates: { lat: 49.41, lon: 8.69 } }
+eras: [contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology, aesthetics, philosophy-of-mind]
+wikidata: Q95197
+summary: >-
+  The student who kept Gestalt psychology alive in Germany when its founders were driven out, at
+  the price of joining Nazi organizations and trying to make the theory fit them. His Laws of
+  Seeing, full of pictures, is still the best introduction to the subject. After the war he taught
+  in Münster, and wrote on how to bring up children in freedom.
+key_ideas:
+  - title: 'An even field'
+    text: 'Look into a mist with no edge anywhere and you see no surface at all. The world begins with a difference.'
+works:
+  - { title: 'Laws of Seeing', date: { year: 1936 } }
+  - { title: 'Psychologie', date: { year: 1941 } }
+relations:
+  - type: studied_under
+    target: max-wertheimer
+    confidence: documented
+    note: 'Was his assistant in Frankfurt and took over his institute after his flight.'
+    sources:
+      - 'Mitchell Ash, Gestalt Psychology in German Culture, 1890–1967 (1995)'
+  - type: studied_under
+    target: wolfgang-kohler
+    confidence: documented
+    note: 'Studied with him in Berlin.'
+    sources:
+      - 'Mitchell Ash, Gestalt Psychology in German Culture, 1890–1967 (1995)'

@@ -1,0 +1,46 @@
+id: edward-thorndike
+name: 'Edward Thorndike'
+alt_names: ['Edward Lee Thorndike']
+kind: psychologist
+tier: 3
+born: { year: 1874 }
+died: { year: 1949 }
+origin:
+  {
+    place: 'Williamsburg',
+    modern_country: 'United States',
+    coordinates: { lat: 42.39, lon: -72.73 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [behaviorist]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q309765
+summary: >-
+  He shut hungry cats in boxes with a latch and timed how long they took to get out, and saw no
+  flash of insight, only a slow falling away of useless moves. From there he went on to measure
+  schoolchildren, words and intelligence. He believed that much of talent is inherited and wrote
+  for eugenics.
+key_ideas:
+  - title: 'The law of effect'
+    text: 'What is followed by satisfaction is stamped in, and what is followed by annoyance is stamped out.'
+works:
+  - { title: 'Animal Intelligence', date: { year: 1898 } }
+  - { title: 'Educational Psychology', date: { year: 1903 } }
+image:
+  file: edward-thorndike.png
+  source: https://commons.wikimedia.org/wiki/File:PSM_V80_D211_Edward_Lee_Thorndike.png
+  license: public-domain
+  credit: Unknown author; Popular Science Monthly Volume 80
+relations:
+  - type: studied_under
+    target: william-james
+    confidence: documented
+    note: "Was his student at Harvard, and kept his chickens in James's cellar when his landlady would not have them."
+    sources:
+      - 'Geraldine Jonçich, The Sane Positivist: A Biography of Edward L. Thorndike (1968)'
+  - type: influenced_by
+    target: darwin
+    confidence: documented
+    note: "Started from the question of how animals learn, which Darwin's followers had answered with anecdotes."
+    sources:
+      - 'Edward L. Thorndike, Animal Intelligence (1898)'

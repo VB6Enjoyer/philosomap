@@ -1,0 +1,46 @@
+id: max-more
+name: 'Max More'
+alt_names: ["Max T. O'Connor"]
+kind: philosopher
+tier: 4
+born: { year: 1964 }
+origin:
+  { place: 'Bristol', modern_country: 'United Kingdom', coordinates: { lat: 51.45, lon: -2.6 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q254016
+summary: >-
+  The English philosopher who gave transhumanism its present meaning in an essay of 1990 and
+  founded the Extropy Institute in California. Later he ran Alcor, which keeps the frozen dead.
+  His thesis asked whether we stay the same person when we change this much.
+key_ideas:
+  - title: 'Extropy'
+    text: 'The opposite of running down. Intelligence, order and life can grow without a limit set in advance.'
+works:
+  - { title: 'Transhumanism: Toward a Futurist Philosophy', date: { year: 1990 } }
+  - { title: 'The Principles of Extropy', date: { year: 1990 } }
+image:
+  file: max-more.jpg
+  source: https://commons.wikimedia.org/wiki/File:Max_More,_Stanford_2006_(square_crop).jpg
+  license: cc-by-sa-2.0
+  credit: 'null0'
+relations:
+  - type: influenced_by
+    target: julian-huxley
+    confidence: scholarly
+    note: 'Gave a sharper sense to the word that Huxley had put into circulation.'
+    sources:
+      - 'Max More and Natasha Vita-More (eds.), The Transhumanist Reader (2013)'
+  - type: influenced_by
+    target: hayek
+    confidence: documented
+    note: 'Took spontaneous order as one of the principles of extropy.'
+    sources:
+      - 'Max More, The Extropian Principles, version 3.0 (1998)'
+  - type: collaborated
+    target: robert-ettinger
+    confidence: scholarly
+    note: 'Carried on the cryonics that Ettinger had started, as head of Alcor from 2011.'
+    sources:
+      - 'Max More and Natasha Vita-More (eds.), The Transhumanist Reader (2013)'

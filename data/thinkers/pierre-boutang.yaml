@@ -1,0 +1,41 @@
+id: pierre-boutang
+name: 'Pierre Boutang'
+kind: philosopher
+tier: 4
+born: { year: 1916 }
+died: { year: 1998 }
+origin: { place: 'Saint-Étienne', modern_country: 'France', coordinates: { lat: 45.43, lon: 4.39 } }
+eras: [contemporary]
+schools: [action-francaise]
+fields: [metaphysics, politics, literature]
+wikidata: Q3384169
+summary: >-
+  A hot-tempered philosopher and royalist, dismissed from teaching for having served Vichy and
+  General Giraud, and given back a chair at the Sorbonne only in 1976. He tried to rid Maurras's
+  monarchism of its hatred of Jews, and his talks with George Steiner were a surprise to both
+  sides.
+key_ideas:
+  - title: 'Being keeps its secret'
+    text: 'What is most worth knowing is not hidden like a safe but like a person, who opens only to love.'
+works:
+  - { title: 'Ontologie du secret', date: { year: 1973 } }
+  - { title: 'Reprendre le pouvoir', date: { year: 1977 } }
+relations:
+  - type: studied_under
+    target: charles-maurras
+    confidence: documented
+    note: 'Was his favourite disciple, and wrote a long book on his life and work.'
+    sources:
+      - "Pierre Boutang, Maurras, la destinée et l'œuvre (1984)"
+  - type: collaborated
+    target: gabriel-marcel
+    confidence: documented
+    note: 'Was his friend, and wrote a study of him.'
+    sources:
+      - 'Pierre Boutang, Gabriel Marcel interrogé par Pierre Boutang (1977)'
+  - type: critiqued
+    target: sartre
+    confidence: documented
+    note: 'Attacked him in a pamphlet that asked whether he was possessed.'
+    sources:
+      - 'Pierre Boutang and Bernard Pingaud, Sartre est-il un possédé? (1946)'

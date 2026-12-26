@@ -1,0 +1,38 @@
+id: benjamin-whichcote
+name: 'Benjamin Whichcote'
+kind: theologian
+tier: 4
+born: { year: 1609 }
+died: { year: 1683 }
+origin:
+  {
+    place: 'Stoke-on-Trent',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 53.00, lon: -2.18 },
+  }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [philosophy-of-religion, ethics]
+wikidata: Q1436859
+summary: >-
+  The preacher from whom the Cambridge Platonists learnt. For twenty years on Sunday afternoons he
+  told Puritan Cambridge that heaven is first a temper of mind and then a place. Most of what he
+  said is known from the notes and sayings his hearers kept.
+key_ideas:
+  - title: 'The candle of the Lord'
+    text: "To go against reason is to go against God, for reason is God's own voice in us."
+works:
+  - { title: 'Moral and Religious Aphorisms', date: { year: 1703 } }
+image:
+  file: benjamin-whichcote.jpg
+  source: https://commons.wikimedia.org/wiki/File:Benjamin_Whichcote_by_Mary_Beale.jpg
+  license: public-domain
+  credit: Mary Beale
+relations:
+  - type: influenced_by
+    target: plotinus
+    confidence: scholarly
+    note: 'Was reproached by his old tutor for having read too much in the Platonists.'
+    sources:
+      - 'Benjamin Whichcote and Anthony Tuckney, Eight Letters (1753)'
+      - "Stanford Encyclopedia of Philosophy, 'The Cambridge Platonists'"

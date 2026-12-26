@@ -1,0 +1,35 @@
+id: boris-tomashevsky
+name: 'Boris Tomashevsky'
+native_name: 'Борис Викторович Томашевский'
+kind: writer
+tier: 4
+born: { year: 1890 }
+died: { year: 1957 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [russian-formalist]
+fields: [literature, aesthetics]
+wikidata: Q2628650
+summary: >-
+  A trained engineer who counted syllables. He brought statistics into the study of verse and
+  wrote the textbook from which the formalists' ideas spread, with its tidy account of motifs,
+  bound and free. He was also one of the chief editors of Pushkin.
+key_ideas:
+  - title: 'Story and plot'
+    text: 'The story is what happened, in order. The plot is how the reader comes to learn of it.'
+works:
+  - { title: 'Theory of Literature: Poetics', date: { year: 1925 } }
+relations:
+  - type: influenced_by
+    target: viktor-shklovsky
+    confidence: documented
+    note: 'Gave a clear and teachable form to his distinction between story and plot.'
+    sources:
+      - 'Boris Tomashevsky, Theory of Literature: Poetics (1925)'
+  - type: influenced_by
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Edited his works and wrote a biography of him.'
+    sources:
+      - 'Boris Tomashevsky, Pushkin (1925)'

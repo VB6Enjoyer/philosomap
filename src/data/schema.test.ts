@@ -67,6 +67,20 @@ describe('thinkerSchema', () => {
     expect(parseThinker({ relations: [validRelation] }).success).toBe(true);
   });
 
+  it('accepts a source checked by somebody on a date', () => {
+    const sources = [{ text: 'Plato, Parmenides 127b', checked: { by: 'Ana', on: '2027-01-15' } }];
+    expect(parseThinker({ relations: [{ ...validRelation, sources }] }).success).toBe(true);
+  });
+
+  it.each([
+    ['a check without a name', { by: '', on: '2027-01-15' }],
+    ['a check on a day that does not exist', { by: 'Ana', on: '2027-02-30' }],
+    ['a source object without a check', undefined],
+  ])('rejects %s', (_, checked) => {
+    const sources = [{ text: 'Plato, Parmenides 127b', checked }];
+    expect(parseThinker({ relations: [{ ...validRelation, sources }] }).success).toBe(false);
+  });
+
   it('rejects a relation without sources', () => {
     expect(parseThinker({ relations: [{ ...validRelation, sources: [] }] }).success).toBe(false);
   });

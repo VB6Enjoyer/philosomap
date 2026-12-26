@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { computeLayout, overlappingPairs, placeConcepts, type NetworkLayout } from './layout.ts';
-import { CONCEPT_NODE_SIZE, FIT_AREA, nodeSize, tierShownAtZoom } from './nodeSize.ts';
+import { computeLayout, overlappingPairs, type NetworkLayout } from './layout.ts';
+import { CONCEPT_TIER, FIT_AREA, nodeSize, tierShownAtZoom } from './nodeSize.ts';
 
 const thinkers = [
   { id: 'socrates', tier: 1, born: { year: -470 } },
@@ -156,71 +156,69 @@ describe('computeLayout', () => {
   });
 });
 
-describe('placeConcepts', () => {
-  const tiers = [
-    { id: 'menger', tier: 1 },
-    { id: 'hayek', tier: 1 },
-    { id: 'hume', tier: 1 },
-  ];
-  const positions = {
-    menger: { x: 0, y: 0 },
-    hayek: { x: 1000, y: 0 },
-    hume: { x: 500, y: 600 },
-  };
-  /** Layout units per pixel with the thinkers fitted to the screen, as the map opens. */
-  const unitsPerPixel = Math.max(1000 / FIT_AREA.width, 600 / FIT_AREA.height);
-  const pixelsPerUnit = 1 / unitsPerPixel;
-  const pixelsBetween = (first: { x: number; y: number }, second: { x: number; y: number }) =>
-    Math.hypot(first.x - second.x, first.y - second.y) / unitsPerPixel;
-
-  it('places a concept among the thinkers linked to it', () => {
-    const placed = placeConcepts(
-      [{ id: 'spontaneous-order', thinkers: ['menger', 'hayek'] }],
-      tiers,
-      positions,
-      pixelsPerUnit,
+describe('computeLayout with concepts', () => {
+  /** A canonical teacher among so many minor students that their circles fill the map. */
+  const students = Array.from({ length: 400 }, (_, index) => ({
+    id: `student-${index}`,
+    tier: 4,
+    born: { year: -400 + index },
+  }));
+  const school = [{ id: 'teacher', tier: 1, born: { year: -420 } }, ...students];
+  const lessons = students.map(({ id }) => ({ source: id, target: 'teacher' }));
+  const distanceBetween = (
+    positions: NetworkLayout['positions'],
+    first: string,
+    second: string,
+  ): number =>
+    Math.hypot(
+      positions[first]!.x - positions[second]!.x,
+      positions[first]!.y - positions[second]!.y,
     );
 
-    expect(placed['spontaneous-order']).toEqual({ x: 500, y: 0 });
+  it('places a concept near the thinkers linked to it, not past the edge of a full map', () => {
+    const { positions } = computeLayout(school, lessons, [{ id: 'virtue', thinkers: ['teacher'] }]);
+    const farthest = Math.max(
+      ...students.map(({ id }) => distanceBetween(positions, id, 'teacher')),
+    );
+
+    expect(distanceBetween(positions, 'virtue', 'teacher')).toBeLessThan(farthest / 2);
   });
 
-  it('keeps a concept clear of the thinker it sits on', () => {
-    const placed = placeConcepts(
-      [{ id: 'catallaxy', thinkers: ['hayek'] }],
-      tiers,
-      positions,
-      pixelsPerUnit,
+  it('keeps a canonical thinker in the middle of a crowd of students', () => {
+    const { positions } = computeLayout(school, lessons);
+    const middle = (axis: 'x' | 'y') =>
+      students.reduce((sum, { id }) => sum + positions[id]![axis], 0) / students.length;
+    const teacher = positions.teacher!;
+    const farthest = Math.max(
+      ...students.map(({ id }) => distanceBetween(positions, id, 'teacher')),
     );
 
-    expect(pixelsBetween(placed.catallaxy!, positions.hayek)).toBeGreaterThanOrEqual(
-      nodeSize(1) + CONCEPT_NODE_SIZE,
-    );
-    expect(pixelsBetween(placed.catallaxy!, positions.hayek)).toBeLessThan(
-      3 * (nodeSize(1) + CONCEPT_NODE_SIZE),
-    );
+    expect(Math.hypot(teacher.x - middle('x'), teacher.y - middle('y'))).toBeLessThan(farthest / 4);
   });
 
-  it('keeps concepts of the same thinkers clear of each other', () => {
-    const placed = placeConcepts(
-      [
-        { id: 'catallaxy', thinkers: ['menger', 'hayek'] },
-        { id: 'spontaneous-order', thinkers: ['menger', 'hayek'] },
-      ],
-      tiers,
-      positions,
-      pixelsPerUnit,
-    );
+  it('keeps concepts clear of the thinkers and of each other', () => {
+    const concepts = Array.from({ length: 12 }, (_, index) => ({
+      id: `concept-${index}`,
+      thinkers: ['teacher', 'student-1'],
+    }));
+    const { positions, pixelsPerUnit } = computeLayout(school, lessons, concepts);
+    const nodes = [...school, ...concepts.map(({ id }) => ({ id, tier: CONCEPT_TIER }))];
 
-    expect(pixelsBetween(placed.catallaxy!, placed['spontaneous-order']!)).toBeGreaterThanOrEqual(
-      2 * CONCEPT_NODE_SIZE,
-    );
+    expect(Object.keys(positions)).toHaveLength(nodes.length);
+    expect(overlappingPairs(positions, nodes, pixelsPerUnit)).toEqual([]);
+  });
+
+  it('leaves out a concept linked to nobody on the map', () => {
+    const { positions } = computeLayout(school, lessons, [{ id: 'virtue', thinkers: ['nobody'] }]);
+
+    expect(positions).not.toHaveProperty('virtue');
   });
 
   it('returns the same positions for the same input', () => {
-    const concepts = [{ id: 'catallaxy', thinkers: ['hayek', 'hume'] }];
+    const concepts = [{ id: 'virtue', thinkers: ['teacher', 'student-3'] }];
 
-    expect(placeConcepts(concepts, tiers, positions, pixelsPerUnit)).toEqual(
-      placeConcepts(concepts, tiers, positions, pixelsPerUnit),
+    expect(computeLayout(school, lessons, concepts)).toEqual(
+      computeLayout(school, lessons, concepts),
     );
   });
 });

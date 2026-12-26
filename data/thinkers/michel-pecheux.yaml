@@ -1,0 +1,43 @@
+id: michel-pecheux
+name: 'Michel Pêcheux'
+kind: philosopher
+tier: 4
+born: { year: 1938 }
+died: { year: 1983 }
+origin: { place: 'Tours', modern_country: 'France', coordinates: { lat: 47.39, lon: 0.69 } }
+eras: [contemporary]
+schools: [structural-marxism]
+fields: [philosophy-of-language, politics]
+wikidata: Q2504441
+summary: >-
+  A French philosopher in a psychology laboratory who wrote programs to analyse political speeches
+  and a theory of why such analysis is needed. We think that our words are our own, he argued,
+  because we forget where they come from. He took his own life at forty-five, and is read above
+  all in Brazil.
+key_ideas:
+  - title: 'Words change sides'
+    text: 'A word has no meaning of its own. It takes its meaning from the position of those who use it.'
+works:
+  - { title: 'Automatic Discourse Analysis', date: { year: 1969 } }
+  - { title: 'Language, Semantics and Ideology', date: { year: 1975 } }
+relations:
+  - type: studied_under
+    target: louis-althusser
+    confidence: documented
+    note: 'Studied with him, and applied his theory of ideology to language.'
+    sources:
+      - 'Michel Pêcheux, Language, Semantics and Ideology (1975)'
+      - 'Wikipedia, Michel Pêcheux'
+  - type: critiqued
+    target: frege
+    confidence: documented
+    note: 'Used him against the view that meaning belongs to the speaker, and faulted him for taking ideology for a mere flaw of language.'
+    sources:
+      - 'Michel Pêcheux, Language, Semantics and Ideology (1975)'
+  - type: influenced_by
+    target: lacan
+    confidence: documented
+    note: 'Took from him the subject who is spoken before he speaks.'
+    sources:
+      - 'Wikipedia, Michel Pêcheux'
+      - 'Michel Pêcheux, Language, Semantics and Ideology (1975)'

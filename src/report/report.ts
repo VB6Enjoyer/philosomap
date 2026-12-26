@@ -25,6 +25,7 @@ export const REPORT_TITLES: Record<ReportKind, string> = {
   bug: 'Report a bug',
   problem: 'Report a problem',
   addition: 'Suggest an addition',
+  check: 'Check a citation',
 };
 
 const NEW_ISSUE_URL = 'https://github.com/VB6Enjoyer/philosomap/issues/new';

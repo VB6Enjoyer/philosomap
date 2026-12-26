@@ -1,0 +1,45 @@
+id: pyotr-kireevsky
+name: 'Pyotr Kireevsky'
+alt_names: ['Peter Kireevsky']
+kind: scientist
+tier: 4
+born: { year: 1808 }
+died: { year: 1856 }
+origin: { place: 'Dolbino', modern_country: 'Russia', coordinates: { lat: 53.78, lon: 36.02 } }
+eras: [nineteenth-century]
+schools: [slavophile]
+fields: [literature, history]
+wikidata: Q2703872
+summary: >-
+  The younger of the Kireevsky brothers, who gave his life to one task and published almost
+  nothing. He gathered thousands of folk songs from the mouths of peasants, with the help of half
+  the writers of Russia, and became a Slavophile before his brother did.
+key_ideas:
+  - title: 'The people have a memory'
+    text: 'What the educated forgot in a hundred years, villages have kept in their songs.'
+works:
+  - { title: 'Songs Collected by P. V. Kireevsky', date: { year: 1860 } }
+image:
+  file: pyotr-kireevsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Petr_Kireevskiy.jpg
+  license: public-domain
+  credit: 'Emmanuil Dmitriev-Mamonov'
+relations:
+  - type: collaborated
+    target: ivan-kireevsky
+    confidence: documented
+    note: 'Brought his brother round to the old Russia of the Church and the commune.'
+    sources:
+      - 'Andrzej Walicki, The Slavophile Controversy (1975)'
+  - type: collaborated
+    target: alexander-pushkin
+    confidence: documented
+    note: 'Received from him a notebook of songs he had collected himself.'
+    sources:
+      - 'Wikipedia, Pyotr Kireevsky'
+  - type: studied_under
+    target: schelling
+    confidence: documented
+    note: 'Heard his lectures in Munich in 1829 and 1830.'
+    sources:
+      - 'Andrzej Walicki, The Slavophile Controversy (1975)'

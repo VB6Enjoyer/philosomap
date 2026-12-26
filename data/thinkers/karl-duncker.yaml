@@ -1,0 +1,37 @@
+id: karl-duncker
+name: 'Karl Duncker'
+kind: psychologist
+tier: 4
+born: { year: 1903 }
+died: { year: 1940 }
+origin: { place: 'Leipzig', modern_country: 'Germany', coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology, philosophy-of-mind, ethics]
+wikidata: Q75388
+summary: >-
+  The most gifted pupil of the Berlin school. With a candle, some matches and a box of tacks he
+  showed how habit blinds us to a solution. The Nazis kept him from a post because his parents
+  were communists and his wife had been Jewish by descent. He took his own life in America at
+  thirty-seven.
+key_ideas:
+  - title: 'The box that is only a box'
+    text: 'We fail to use a thing in a new way because we see it as what it is for.'
+works:
+  - { title: 'On Problem Solving', date: { year: 1935 } }
+  - { title: 'Ethical Relativity?', date: { year: 1939 } }
+relations:
+  - type: studied_under
+    target: max-wertheimer
+    confidence: documented
+    note: 'Was his student in Berlin, and took over his study of thinking that sees what a problem needs.'
+    sources:
+      - 'Karl Duncker, Zur Psychologie des produktiven Denkens (1935)'
+      - 'Wikipedia, Karl Duncker'
+  - type: studied_under
+    target: wolfgang-kohler
+    confidence: documented
+    note: 'Was his assistant in Berlin, and was called by him to Swarthmore.'
+    sources:
+      - "Simone Schnall, 'Life as the Problem: Karl Duncker's Context', From Past to Future 1 (1999)"
+      - 'Wikipedia, Karl Duncker'

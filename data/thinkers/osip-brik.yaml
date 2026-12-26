@@ -1,0 +1,42 @@
+id: osip-brik
+name: 'Osip Brik'
+native_name: 'Осип Максимович Брик'
+kind: writer
+tier: 4
+born: { year: 1888 }
+died: { year: 1945 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [contemporary]
+schools: [russian-formalist]
+fields: [literature, politics, visual-arts]
+wikidata: Q738721
+summary: >-
+  A lawyer and patron in whose flat the formalists met, and in whose household Mayakovsky lived
+  with his wife Lili. He financed the first volumes of the school, wrote little and set others
+  going. He also worked for a time for the secret police.
+key_ideas:
+  - title: 'If there had been no Pushkin'
+    text: 'Works are made by the state of the art and by social demand. Someone else would have written Eugene Onegin.'
+works:
+  - { title: 'Sound Repetitions', date: { year: 1917 } }
+  - { title: 'The So-Called Formal Method', date: { year: 1923 } }
+  - { title: 'Rhythm and Syntax', date: { year: 1927 } }
+image:
+  file: osip-brik.jpg
+  source: https://commons.wikimedia.org/wiki/File:Osip_Brik.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: roman-jakobson
+    confidence: documented
+    note: 'Was his friend in the Moscow circle, and shared his ear for the sounds of verse.'
+    sources:
+      - 'Roman Jakobson, My Futurist Years (1992)'
+      - 'Wikipedia, Osip Brik'
+  - type: collaborated
+    target: viktor-shklovsky
+    confidence: documented
+    note: 'Printed with him the first collections on the theory of poetic language.'
+    sources:
+      - 'Victor Erlich, Russian Formalism: History, Doctrine (1955)'

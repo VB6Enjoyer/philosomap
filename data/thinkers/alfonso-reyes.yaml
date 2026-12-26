@@ -1,0 +1,54 @@
+id: alfonso-reyes
+name: 'Alfonso Reyes'
+alt_names: ['Alfonso Reyes Ochoa']
+kind: writer
+tier: 3
+born: { year: 1889 }
+died: { year: 1959 }
+origin: { place: 'Monterrey', modern_country: 'Mexico', coordinates: { lat: 25.68, lon: -100.32 } }
+eras: [contemporary]
+schools: [ateneo-de-la-juventud]
+fields: [literature, aesthetics]
+wikidata: Q462721
+summary: >-
+  Mexico's great man of letters, a general's son whose father was shot dead in 1913 before the
+  National Palace. He lived by his pen in Madrid, was ambassador in Buenos Aires and Rio, and
+  wrote on Greece, Góngora, cooking and the theory of literature in the clearest Spanish of his
+  time.
+key_ideas:
+  - title: 'A right to the table'
+    text: 'Latin America came late to the feast of civilization, but it is now of age, and may sit down with the rest.'
+works:
+  - { title: 'Visión de Anáhuac', date: { year: 1917 } }
+  - { title: 'Ifigenia cruel', date: { year: 1924 } }
+  - { title: 'El deslinde', date: { year: 1944 } }
+image:
+  file: alfonso-reyes.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alfonsoreyes1924.jpg
+  license: cc-by-sa-4.0
+  credit: Casasola Archive
+relations:
+  - type: collaborated
+    target: henriquez-urena
+    confidence: documented
+    note: 'Learnt from him how to read, and kept up a lifelong correspondence with him.'
+    sources:
+      - 'Pedro Henríquez Ureña and Alfonso Reyes, Correspondencia 1907–1914 (ed. José Luis Martínez, 1986)'
+  - type: collaborated
+    target: vasconcelos
+    confidence: documented
+    note: 'Founded with him and others the Ateneo de la Juventud in 1909.'
+    sources:
+      - 'Conferencias del Ateneo de la Juventud (ed. Juan Hernández Luna, 1962)'
+  - type: collaborated
+    target: borges
+    confidence: documented
+    note: 'They met in Buenos Aires in the late 1920s. Borges called him the finest prose stylist in the Spanish language.'
+    sources:
+      - "Jorge Luis Borges, 'In memoriam A. R.', El hacedor (1960)"
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Kept returning to him as a master of the balanced life, and wrote a book on his path.'
+    sources:
+      - 'Alfonso Reyes, Trayectoria de Goethe (1954)'

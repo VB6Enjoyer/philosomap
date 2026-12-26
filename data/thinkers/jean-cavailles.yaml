@@ -1,0 +1,65 @@
+id: jean-cavailles
+name: 'Jean Cavaillès'
+kind: philosopher
+tier: 3
+born: { year: 1903 }
+died: { year: 1944 }
+origin:
+  {
+    place: "Saint-Maixent-l'École",
+    modern_country: 'France',
+    coordinates: { lat: 46.41, lon: -0.21 },
+  }
+eras: [contemporary]
+schools: [french-epistemology]
+fields: [mathematics, logic, philosophy-of-science]
+wikidata: Q515633
+summary: >-
+  A Protestant officer's son who studied how mathematics comes to change by its own inner need,
+  and who with the same coolness blew up German installations. He founded a Resistance network,
+  was betrayed, and was shot at Arras in 1944. His last book, written in prison, set the course
+  for French philosophy of science.
+key_ideas:
+  - title: 'A philosophy of the concept'
+    text: 'Science does not flow from a consciousness. It grows by the necessity of its own ideas.'
+works:
+  - { title: 'Méthode axiomatique et formalisme', date: { year: 1938 } }
+  - { title: 'Sur la logique et la théorie de la science', date: { year: 1947 } }
+image:
+  file: jean-cavailles.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jean_Cavaill%C3%A8s.jpg
+  license: cc-by-sa-3.0
+  credit: Jean Cavaillès
+relations:
+  - type: studied_under
+    target: leon-brunschvicg
+    confidence: documented
+    note: 'Worked under his direction from 1928.'
+    sources:
+      - 'Wikipedia, Jean Cavaillès'
+      - 'Jean Cavaillès, Méthode axiomatique et formalisme (1938)'
+  - type: critiqued
+    target: husserl
+    confidence: documented
+    note: 'Turned against him: if logic rests on a consciousness, it is not absolute, and if it is absolute, it needs no consciousness.'
+    sources:
+      - 'Jean Cavaillès, Sur la logique et la théorie de la science (1947)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Said that he was a Spinozist, who saw necessity everywhere, in mathematics and in the struggle too.'
+    sources:
+      - "Raymond Aron, 'Jean Cavaillès', Terre des hommes (1945)"
+  - type: influenced_by
+    target: hilbert
+    confidence: documented
+    note: 'Studied at Göttingen how his programme came about and what Gödel had done to it.'
+    sources:
+      - 'Jean Cavaillès, Méthode axiomatique et formalisme (1938)'
+  - type: collaborated
+    target: emmy-noether
+    confidence: documented
+    note: 'Edited with her the letters of Cantor and Dedekind.'
+    sources:
+      - 'Briefwechsel Cantor–Dedekind (ed. E. Noether and J. Cavaillès, 1937)'
+      - 'Wikipedia, Jean Cavaillès'

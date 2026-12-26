@@ -1,0 +1,38 @@
+id: john-smith-platonist
+name: 'John Smith (Platonist)'
+kind: theologian
+tier: 4
+born: { year: 1618 }
+died: { year: 1652 }
+origin:
+  {
+    place: 'Northamptonshire',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 52.3, lon: -0.8 },
+  }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [philosophy-of-religion, metaphysics]
+wikidata: Q2314046
+summary: >-
+  A farmer's son who died of consumption at thirty-three and left ten discourses, published by his
+  friends. They argue for the soul's immortality and for knowledge of God by goodness, in some of
+  the finest English prose of the time.
+key_ideas:
+  - title: 'Divinity is a divine life'
+    text: 'God is known by a purified heart and not by syllogisms, as the sun is seen only by an eye that has become like the sun.'
+works:
+  - { title: 'Select Discourses', date: { year: 1660 } }
+relations:
+  - type: studied_under
+    target: benjamin-whichcote
+    confidence: documented
+    note: 'Was his pupil at Emmanuel, and was helped by him with money as well as with teaching.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'The Cambridge Platonists'"
+  - type: influenced_by
+    target: plotinus
+    confidence: documented
+    note: 'Quotes his saying that the eye must grow like the sun in order to see it.'
+    sources:
+      - "John Smith, Select Discourses (1660), 'Of the True Way or Method of Attaining to Divine Knowledge'"

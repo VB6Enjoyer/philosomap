@@ -1,0 +1,39 @@
+id: pierre-paul-royer-collard
+name: 'Pierre-Paul Royer-Collard'
+kind: philosopher
+tier: 4
+born: { year: 1763 }
+died: { year: 1845 }
+origin: { place: 'Sompuis', modern_country: 'France', coordinates: { lat: 48.68, lon: 4.38 } }
+eras: [early-modern, nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [epistemology, politics]
+wikidata: Q965524
+summary: >-
+  Lawyer, deputy and professor, who in 1811 stumbled on a book by Thomas Reid and used it to break
+  the hold of the Ideologues on French philosophy. He taught for less than three years, and Cousin
+  was in the room. In parliament he led the doctrinaires, who wanted neither the old monarchy nor
+  the sovereign people.
+key_ideas:
+  - title: 'Scepticism has no share'
+    text: 'One does not make room for doubt. Once let into the mind, it takes the whole house.'
+works:
+  - { title: 'Fragments philosophiques', date: { year: 1913 } }
+image:
+  file: pierre-paul-royer-collard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre_Paul_Royer-Collard.jpg
+  license: public-domain
+  credit: Louis-Léopold Boilly
+relations:
+  - type: influenced_by
+    target: thomas-reid
+    confidence: documented
+    note: "Took his lectures from Reid's defence of common sense against the theory of ideas."
+    sources:
+      - 'Les fragments philosophiques de Royer-Collard (ed. André Schimberg, 1913)'
+  - type: critiqued
+    target: condillac
+    confidence: documented
+    note: "Turned Reid's arguments on his reduction of all thought to sensation."
+    sources:
+      - 'Les fragments philosophiques de Royer-Collard (ed. André Schimberg, 1913)'

@@ -1,0 +1,53 @@
+id: rene-menil
+name: 'René Ménil'
+kind: philosopher
+tier: 4
+born: { year: 1907 }
+died: { year: 2004 }
+origin: { place: 'Gros-Morne', modern_country: 'France', coordinates: { lat: 14.72, lon: -61.03 } }
+eras: [contemporary]
+schools: [negritude]
+fields: [aesthetics, politics]
+wikidata: Q3426670
+summary: >-
+  Philosopher of Martinique, surrealist and communist, who signed the furious little review
+  Légitime Défense in Paris in 1932 and founded Tropiques with the Césaires under the Vichy
+  censor. Later he became the sharpest critic of negritude from inside: it mistook a myth about
+  the soul for a people's history.
+key_ideas:
+  - title: 'Seen from outside'
+    text: "The exotic Antillean is the one the visitor sees. The danger is to see oneself with the visitor's eyes."
+works:
+  - { title: 'Tracées: Identité, négritude, esthétique aux Antilles', date: { year: 1981 } }
+  - { title: 'Tropiques (with Aimé and Suzanne Césaire)', date: { year: 1941 } }
+image:
+  file: rene-menil.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rrmenil.jpg
+  license: cc-by-sa-4.0
+  credit: Jacmgt
+relations:
+  - type: collaborated
+    target: suzanne-cesaire
+    confidence: documented
+    note: 'Founded and wrote with her and her husband the review Tropiques.'
+    sources:
+      - 'Tropiques (Fort-de-France, 1941–1945)'
+  - type: collaborated
+    target: cesaire
+    confidence: documented
+    note: 'Taught in the same school and edited Tropiques with him, and criticized him later on negritude.'
+    sources:
+      - 'Tropiques (Fort-de-France, 1941–1945)'
+      - 'René Ménil, Tracées (1981)'
+  - type: critiqued
+    target: senghor
+    confidence: documented
+    note: 'Rejected his Black soul made of feeling and rhythm as the colonial picture turned upside down.'
+    sources:
+      - 'René Ménil, Tracées: Identité, négritude, esthétique aux Antilles (1981)'
+  - type: influenced_by
+    target: andre-breton
+    confidence: documented
+    note: 'Followed surrealism as a way to free the Antillean imagination.'
+    sources:
+      - 'Légitime Défense (Paris, 1932)'

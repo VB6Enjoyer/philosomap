@@ -1,0 +1,46 @@
+id: helene-metzger
+name: 'Hélène Metzger'
+alt_names: ['Hélène Bruhl']
+kind: scientist
+tier: 3
+born: { year: 1889 }
+died: { year: 1944 }
+origin: { place: 'Chatou', modern_country: 'France', coordinates: { lat: 48.89, lon: 2.16 } }
+eras: [contemporary]
+schools: [french-epistemology]
+fields: [philosophy-of-science, history]
+wikidata: Q17296722
+summary: >-
+  A French historian of chemistry who never got a post, among other reasons because she was a
+  woman. She read forgotten chemists on their own terms and not as people who had failed to be
+  Lavoisier. In 1944 she was deported from Lyon to Auschwitz and did not come back. Kuhn named her
+  among those who had shown him the way.
+key_ideas:
+  - title: 'Become their contemporary'
+    text: 'To understand an old theory, forget for a while what came after, and think as those who held it did.'
+works:
+  - {
+      title: 'Les doctrines chimiques en France du début du XVIIe à la fin du XVIIIe siècle',
+      date: { year: 1923 },
+    }
+  - { title: 'Newton, Stahl, Boerhaave et la doctrine chimique', date: { year: 1930 } }
+  - { title: 'Attraction universelle et religion naturelle', date: { year: 1938 } }
+relations:
+  - type: collaborated
+    target: alexandre-koyre
+    confidence: documented
+    note: 'Belonged with him to the small circle that made the history of science a history of thought.'
+    sources:
+      - 'Cristina Chimisso, Writing the History of the Mind: Philosophy and Science in France, 1900 to 1960s (2008)'
+  - type: influenced_by
+    target: emile-meyerson
+    confidence: documented
+    note: 'Was close to him, but saw in science more than the search for identity.'
+    sources:
+      - 'Cristina Chimisso, Writing the History of the Mind: Philosophy and Science in France, 1900 to 1960s (2008)'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Followed how his attraction was used by theologians and turned into chemistry.'
+    sources:
+      - 'Hélène Metzger, Attraction universelle et religion naturelle chez quelques commentateurs anglais de Newton (1938)'

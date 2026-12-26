@@ -50,13 +50,26 @@ export const coordinatesSchema = z.strictObject({
   lon: z.number().min(-180).max(180),
 });
 
+/** Someone opened the cited passage and found that it supports the note. */
+export const checkSchema = z.strictObject({
+  /** The name of the person who checked it, or `AI_CHECKER` in vocabulary.ts. */
+  by: nonEmptyText,
+  on: z.iso.date(),
+});
+
+/** A source: its reference alone until it is checked, then with the check. */
+export const citationSchema = z.union(
+  [nonEmptyText, z.strictObject({ text: nonEmptyText, checked: checkSchema })],
+  { error: 'must be a reference, or `text` with `checked: { by: name, on: YYYY-MM-DD }`' },
+);
+
 export const relationSchema = z.strictObject({
   type: z.enum(RELATION_TYPES),
   /** ID of a thinker or a school. */
   target: idSchema,
   confidence: z.enum(CONFIDENCE_LEVELS),
   note: nonEmptyText,
-  sources: z.array(nonEmptyText).min(1),
+  sources: z.array(citationSchema).min(1),
 });
 
 export const imageSchema = z.strictObject({
@@ -155,7 +168,7 @@ export const conceptLinkSchema = z.strictObject({
   role: z.enum(CONCEPT_ROLES),
   confidence: z.enum(CONFIDENCE_LEVELS),
   note: nonEmptyText,
-  sources: z.array(nonEmptyText).min(1),
+  sources: z.array(citationSchema).min(1),
 });
 
 /** An idea that thinkers originated, developed or criticized, such as natural law. */
@@ -199,6 +212,8 @@ export type NobelPrize = (typeof NOBEL_PRIZES)[number];
 export type NobelRecord = z.infer<typeof nobelRecordSchema>;
 export type Field = (typeof FIELDS)[number];
 export type Relation = z.infer<typeof relationSchema>;
+export type Check = z.infer<typeof checkSchema>;
+export type Citation = z.infer<typeof citationSchema>;
 export type Thinker = z.infer<typeof thinkerSchema>;
 /** Who made a portrait, under what terms, and where it comes from. */
 export type PortraitSource = Omit<z.infer<typeof imageSchema>, 'file'>;

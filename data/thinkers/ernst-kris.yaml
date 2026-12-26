@@ -1,0 +1,51 @@
+id: ernst-kris
+name: 'Ernst Kris'
+alt_names: ['Ernst Walter Kris']
+kind: psychologist
+tier: 4
+born: { year: 1900 }
+died: { year: 1957 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [contemporary]
+schools: [ego-psychology]
+fields: [psychology, aesthetics]
+wikidata: Q88026
+summary: >-
+  Curator of goldsmiths' work at the Vienna museum and analyst in the evenings. He showed that the
+  lives of great artists are told with the same few legends everywhere. In exile he analysed Nazi
+  broadcasts for the BBC, and in New York became one of the three builders of ego psychology.
+key_ideas:
+  - title: 'Regression in the service of the ego'
+    text: 'The artist goes down into dream and play as others do, and knows the way back.'
+works:
+  - {
+      title: 'Legend, Myth, and Magic in the Image of the Artist (with Otto Kurz)',
+      date: { year: 1934 },
+    }
+  - { title: 'Psychoanalytic Explorations in Art', date: { year: 1952 } }
+relations:
+  - type: collaborated
+    target: heinz-hartmann
+    confidence: documented
+    note: 'Wrote with him and Loewenstein the papers that laid down the theory of ego psychology.'
+    sources:
+      - "Heinz Hartmann, Ernst Kris and Rudolph Loewenstein, 'Comments on the Formation of Psychic Structure', The Psychoanalytic Study of the Child 2 (1946)"
+  - type: collaborated
+    target: anna-freud
+    confidence: documented
+    note: 'Founded with her The Psychoanalytic Study of the Child.'
+    sources:
+      - 'The Psychoanalytic Study of the Child 1 (1945)'
+      - 'Wikipedia, Ernst Kris'
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Edited his early letters to Fliess, and extended his view of jokes to art.'
+    sources:
+      - 'Sigmund Freud, The Origins of Psycho-Analysis (ed. Marie Bonaparte, Anna Freud and Ernst Kris, 1950)'
+  - type: collaborated
+    target: ernst-gombrich
+    confidence: documented
+    note: 'Wrote with him on caricature, and set him on the road to the psychology of pictures.'
+    sources:
+      - "Ernst Kris and E. H. Gombrich, 'The Principles of Caricature' (1938)"

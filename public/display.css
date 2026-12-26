@@ -538,6 +538,42 @@ pre.citation-text {
   background: var(--text-muted);
 }
 
+/* One citation a line, each with whether it was compared with the text. */
+.citations {
+  margin: 0.15rem 0 0;
+  padding: 0;
+  color: var(--text-muted);
+  list-style: none;
+}
+
+.citations .check {
+  white-space: nowrap;
+}
+
+/* A circle, empty, half full or full, for those who do not tell the colours apart. */
+.check::before {
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.35em;
+  border: 1px solid currentcolor;
+  border-radius: 50%;
+  content: '';
+}
+
+.check-ai::before {
+  background: linear-gradient(90deg, currentcolor 50%, transparent 50%);
+}
+
+.check-person::before {
+  background: currentcolor;
+}
+
+.check-ai,
+.check-person {
+  color: var(--text);
+}
+
 /* The star is drawn here, so that screen readers hear only "Favorite, pressed". */
 .favorite-button {
   padding: 0.2rem 0.7rem;

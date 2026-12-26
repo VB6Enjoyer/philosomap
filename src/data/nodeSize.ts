@@ -4,15 +4,18 @@
  * appears, none of the nodes drawn overlap; the map draws them by the same rules.
  */
 
+/** A concept's square, from its centre to a corner: about the width of a tier-2 circle. */
+export const CONCEPT_NODE_SIZE = 16;
+
+/** Stands for a tier where concepts, which have none, are sized and spaced like thinkers. */
+export const CONCEPT_TIER = 0;
+
 /** Index = tier (1 = canonical … 4 = minor); canonical thinkers are drawn largest. */
-const NODE_SIZE_BY_TIER = [0, 20, 14, 11, 8] as const;
+const NODE_SIZE_BY_TIER = [CONCEPT_NODE_SIZE, 20, 14, 11, 8] as const;
 
 export function nodeSize(tier: number): number {
   return NODE_SIZE_BY_TIER[tier] ?? NODE_SIZE_BY_TIER[4];
 }
-
-/** A concept's square, from its centre to a corner: about the width of a tier-2 circle. */
-export const CONCEPT_NODE_SIZE = 16;
 
 /**
  * Screen area, in pixels, that the whole map is fitted into when it opens (a
@@ -25,9 +28,10 @@ export const FIT_AREA = { width: 1000, height: 640 };
  * fitted into FIT_AREA; smaller is closer), at or below which each tier is drawn.
  * Index = tier. Canonical thinkers stay in view on screens much smaller than
  * FIT_AREA, such as phones, where the fitted map is that much further out; the
- * others appear as the reader zooms in.
+ * others appear as the reader zooms in. Concepts are drawn at every zoom, but are
+ * kept clear only out to about where a laptop opens: more would crowd out a phone.
  */
-const TIER_SHOWN_AT_ZOOM = [0, 6, 0.9, 0.5, 0.25] as const;
+const TIER_SHOWN_AT_ZOOM = [2.4, 6, 0.9, 0.5, 0.25] as const;
 
 /** The relative zoom (see TIER_SHOWN_AT_ZOOM) at or below which `tier` is drawn. */
 export function tierShownAtZoom(tier: number): number {

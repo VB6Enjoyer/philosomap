@@ -1,0 +1,38 @@
+id: nikolay-umov
+name: 'Nikolay Umov'
+native_name: 'Николай Алексеевич Умов'
+alt_names: ['Nikolai Umov']
+kind: scientist
+tier: 4
+born: { year: 1846 }
+died: { year: 1915 }
+origin: { place: 'Ulyanovsk', modern_country: 'Russia', coordinates: { lat: 54.32, lon: 48.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [russian-cosmism]
+fields: [natural-philosophy, philosophy-of-science]
+wikidata: Q2996992
+summary: >-
+  A Moscow physicist who worked out how energy flows through bodies, ten years before Poynting did
+  the same for electricity. In public lectures he described the human being as nature's instrument
+  against chaos, with a duty to study and to create. He resigned with a hundred colleagues in 1911
+  when the government broke the freedom of the university.
+key_ideas:
+  - title: 'Against the slope'
+    text: 'Matter runs down into disorder. Life climbs up out of it, and thinking life is meant to help.'
+works:
+  - {
+      title: 'The Evolution of Living Matter and the Tasks of the Proletariat of the Spirit',
+      date: { year: 1906 },
+    }
+image:
+  file: nikolay-umov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Umov.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: vladimir-vernadsky
+    confidence: documented
+    note: 'Resigned from Moscow University in the same protest of 1911, and shared his interest in the cosmic place of life.'
+    sources:
+      - 'George M. Young, The Russian Cosmists (2012)'

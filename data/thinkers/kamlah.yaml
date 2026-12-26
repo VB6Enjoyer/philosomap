@@ -1,0 +1,43 @@
+id: kamlah
+name: 'Wilhelm Kamlah'
+kind: philosopher
+tier: 4
+born: { year: 1905 }
+died: { year: 1976 }
+origin:
+  { place: 'Neugattersleben', modern_country: 'Germany', coordinates: { lat: 51.85, lon: 11.7 } }
+eras: [contemporary]
+schools: [erlangen-constructivism]
+fields: [philosophy-of-language, ethics, logic]
+wikidata: Q123903
+summary: >-
+  A theologian and historian who came back from the war to teach philosophy, and in 1962 brought
+  the mathematician Lorenzen to Erlangen. Their "Logical Propaedeutic", a school of reasonable
+  talk, was the first book of the Erlangen school. He ended his life by his own decision, which he
+  had defended as a human right.
+key_ideas:
+  - title: 'Rebuilding speech'
+    text: 'Before we argue we should agree, step by step and with examples, on how each word is to be used.'
+works:
+  - { title: 'Christentum und Geschichtlichkeit', date: { year: 1940 } }
+  - { title: 'Logische Propädeutik (with Paul Lorenzen)', date: { year: 1967 } }
+  - { title: 'Philosophische Anthropologie', date: { year: 1972 } }
+relations:
+  - type: collaborated
+    target: lorenzen
+    confidence: documented
+    note: 'Wrote the Logical Propaedeutic together and founded the Erlangen school.'
+    sources:
+      - 'Wilhelm Kamlah and Paul Lorenzen, Logische Propädeutik: Vorschule des vernünftigen Redens (1967)'
+  - type: studied_under
+    target: rudolf-bultmann
+    confidence: documented
+    note: 'Studied theology with him at Marburg, and took from him the question of what faith means for human existence.'
+    sources:
+      - "Jürgen Mittelstraß (ed.), Enzyklopädie Philosophie und Wissenschaftstheorie, art. 'Kamlah'"
+  - type: critiqued
+    target: heidegger
+    confidence: documented
+    note: 'A student of his at Marburg, he turned against a language that cannot be checked by those who are to agree with it.'
+    sources:
+      - "Wilhelm Kamlah, 'Martin Heidegger und die Technik', Deutsche Universitätszeitung (1954)"

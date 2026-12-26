@@ -1,0 +1,61 @@
+id: gaston-bachelard
+name: 'Gaston Bachelard'
+kind: philosopher
+tier: 2
+born: { year: 1884 }
+died: { year: 1962 }
+origin: { place: 'Bar-sur-Aube', modern_country: 'France', coordinates: { lat: 48.23, lon: 4.71 } }
+eras: [contemporary]
+schools: [french-epistemology]
+fields: [philosophy-of-science, aesthetics, epistemology]
+wikidata: Q270800
+summary: >-
+  A post office clerk from Champagne who taught himself science, became a schoolteacher of physics
+  and at fifty-six a professor at the Sorbonne. By day he wrote on how the new physics broke with
+  common sense. By night he wrote on how we dream of fire, water, attics and shells. He saw no way
+  of joining the two, and was glad to have both.
+key_ideas:
+  - title: 'The epistemological obstacle'
+    text: 'We know against something we knew before. Science moves by breaking with common sense and with its own past.'
+works:
+  - { title: 'The New Scientific Spirit', date: { year: 1934 } }
+  - { title: 'The Formation of the Scientific Mind', date: { year: 1938 } }
+  - { title: 'The Psychoanalysis of Fire', date: { year: 1938 } }
+  - { title: 'The Philosophy of No', date: { year: 1940 } }
+  - { title: 'The Poetics of Space', date: { year: 1957 } }
+image:
+  file: gaston-bachelard.jpg
+  source: https://commons.wikimedia.org/wiki/File:Gaston_Bachelard.jpg
+  license: cc-by-sa-3.0-nl
+  credit: 'Unknown photographer; Dutch National Archives (Anefo)'
+relations:
+  - type: studied_under
+    target: leon-brunschvicg
+    confidence: documented
+    note: 'Wrote his second thesis under him.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Gaston Bachelard'"
+  - type: critiqued
+    target: emile-meyerson
+    confidence: documented
+    note: 'Held against him that science does not go on doing what common sense does, but breaks with it.'
+    sources:
+      - 'Gaston Bachelard, La valeur inductive de la relativité (1929)'
+  - type: critiqued
+    target: bergson
+    confidence: documented
+    note: 'Agreed with him on almost everything, he said, except continuity. Time is made of instants.'
+    sources:
+      - 'Gaston Bachelard, The Dialectic of Duration (1936)'
+  - type: influenced_by
+    target: einstein
+    confidence: documented
+    note: 'Took relativity as the proof that reason must sometimes change its first principles.'
+    sources:
+      - 'Gaston Bachelard, The New Scientific Spirit (1934)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Borrowed his method to look for what in our images of fire keeps us from knowing it, and changed it as he pleased.'
+    sources:
+      - 'Gaston Bachelard, The Psychoanalysis of Fire (1938)'

@@ -1,0 +1,44 @@
+id: james-q-wilson
+name: 'James Q. Wilson'
+alt_names: ['James Quinn Wilson']
+kind: sociologist
+tier: 4
+born: { year: 1931 }
+died: { year: 2012 }
+origin:
+  { place: 'Denver', modern_country: 'United States', coordinates: { lat: 39.74, lon: -104.98 } }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [politics, law, ethics]
+wikidata: Q636710
+summary: >-
+  American political scientist who wrote the standard book on how government offices really work.
+  His article on broken windows changed how cities were policed; critics blame it for the arrest
+  of the poor for trifles, and doubt that it was what brought crime down.
+key_ideas:
+  - title: 'Broken windows'
+    text: 'One pane left unmended tells everyone that nobody cares, and worse follows.'
+works:
+  - { title: 'Thinking About Crime', date: { year: 1975 } }
+  - { title: 'Broken Windows (with George L. Kelling)', date: { year: 1982 } }
+  - { title: 'Bureaucracy', date: { year: 1989 } }
+  - { title: 'The Moral Sense', date: { year: 1993 } }
+relations:
+  - type: collaborated
+    target: richard-herrnstein
+    confidence: documented
+    note: 'Wrote with him a long study of crime as a choice shaped by temperament and upbringing.'
+    sources:
+      - 'James Q. Wilson and Richard J. Herrnstein, Crime and Human Nature (1985)'
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Went back to his moral sentiments to argue that people are born with a disposition to judge.'
+    sources:
+      - 'James Q. Wilson, The Moral Sense (1993)'
+  - type: collaborated
+    target: irving-kristol
+    confidence: documented
+    note: 'Was among the regular writers of his journal, The Public Interest.'
+    sources:
+      - 'Irving Kristol, Neoconservatism: The Autobiography of an Idea (1995)'

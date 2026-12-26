@@ -1,0 +1,51 @@
+id: damaris-masham
+name: 'Damaris Cudworth Masham'
+alt_names: ['Lady Masham']
+kind: philosopher
+tier: 3
+born: { year: 1659 }
+died: { year: 1708 }
+origin:
+  { place: 'Cambridge', modern_country: 'United Kingdom', coordinates: { lat: 52.21, lon: 0.12 } }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [ethics, philosophy-of-religion, epistemology]
+wikidata: Q2332520
+summary: >-
+  Cudworth's daughter, who learnt philosophy at home because no university would have her. Locke
+  lived in her house for his last thirteen years. She defended the love of ordinary creatures
+  against those who wanted to keep all love for God, and the schooling of women against everyone.
+key_ideas:
+  - title: 'Teach the mothers'
+    text: 'Children get their first reason and religion from women, so a country that keeps women ignorant harms itself.'
+works:
+  - { title: 'A Discourse Concerning the Love of God', date: { year: 1696 } }
+  - {
+      title: 'Occasional Thoughts in Reference to a Vertuous or Christian Life',
+      date: { year: 1705 },
+    }
+relations:
+  - type: studied_under
+    target: ralph-cudworth
+    confidence: documented
+    note: 'Was his daughter and was brought up among his books. She later defended his system to Leibniz.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Lady Damaris Masham'"
+  - type: collaborated
+    target: locke
+    confidence: documented
+    note: 'They were friends from 1682 to his death at her house in 1704, and she wrote the first account of his life.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Lady Damaris Masham'"
+  - type: debated
+    target: leibniz
+    confidence: documented
+    note: 'Asked him in letters how he knew that his simple substances and his pre-established harmony were more than a hypothesis.'
+    sources:
+      - 'G. W. Leibniz, Philosophische Schriften, ed. C. I. Gerhardt, vol. III (correspondence with Lady Masham, 1704–1705)'
+  - type: critiqued
+    target: malebranche
+    confidence: documented
+    note: 'Answered that if creatures cause us no pleasure, there is no reason left why God made us among them.'
+    sources:
+      - 'Damaris Masham, A Discourse Concerning the Love of God (1696)'

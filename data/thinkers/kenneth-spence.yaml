@@ -1,0 +1,42 @@
+id: kenneth-spence
+name: 'Kenneth Spence'
+alt_names: ['Kenneth Wartinbee Spence']
+kind: psychologist
+tier: 4
+born: { year: 1907 }
+died: { year: 1967 }
+origin:
+  { place: 'Chicago', modern_country: 'United States', coordinates: { lat: 41.88, lon: -87.63 } }
+eras: [contemporary]
+schools: [behaviorist]
+fields: [psychology, philosophy-of-science]
+wikidata: Q6390705
+summary: >-
+  The iron man of learning theory, who ruled the department at Iowa for a quarter of a century and
+  trained more doctors of psychology than almost anyone. He defended and repaired Hull's system,
+  adding incentive to habit and drive.
+key_ideas:
+  - title: 'Choice from slopes'
+    text: 'An animal that seems to grasp a relation may only be following two overlapping gradients of habit.'
+works:
+  - { title: 'Behavior Theory and Conditioning', date: { year: 1956 } }
+relations:
+  - type: studied_under
+    target: clark-l-hull
+    confidence: documented
+    note: 'Worked with him at Yale, and wrote the foreword to the later edition of his Principles.'
+    sources:
+      - 'Wikipedia, Clark L. Hull'
+      - 'Kenneth W. Spence, Behavior Theory and Conditioning (1956)'
+  - type: critiqued
+    target: wolfgang-kohler
+    confidence: documented
+    note: 'Explained by simple conditioning the choices in which Köhler had seen the perception of relations.'
+    sources:
+      - "Kenneth W. Spence, 'The Differential Response in Animals to Stimuli Varying within a Single Dimension', Psychological Review 44 (1937)"
+  - type: debated
+    target: karl-lashley
+    confidence: documented
+    note: 'Argued with him over whether animals learn a choice little by little or all at once.'
+    sources:
+      - "Kenneth W. Spence, 'Continuous versus Non-continuous Interpretations of Discrimination Learning', Psychological Review 47 (1940)"

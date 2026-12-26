@@ -1,0 +1,39 @@
+id: franz-bohm
+name: 'Franz Böhm'
+alt_names: ['Franz Boehm']
+kind: economist
+tier: 4
+born: { year: 1895 }
+died: { year: 1977 }
+origin: { place: 'Constance', modern_country: 'Germany', coordinates: { lat: 47.66, lon: 9.18 } }
+eras: [contemporary]
+schools: [ordoliberal]
+fields: [law, economics, politics]
+wikidata: Q69289
+summary: >-
+  The lawyer among the founders of the Freiburg school. He left a government office because it did
+  nothing against cartels. In 1938 he was banned from teaching for defending Jews at a dinner
+  table. After the war he fought for the German law against cartels and led the talks on
+  reparations to Israel.
+key_ideas:
+  - title: 'Competition disarms'
+    text: 'It is the most ingenious instrument in history for taking power away from people. It needs law to stay so.'
+works:
+  - { title: 'Wettbewerb und Monopolkampf', date: { year: 1933 } }
+  - {
+      title: 'Die Ordnung der Wirtschaft als geschichtliche Aufgabe und rechtsschöpferische Leistung',
+      date: { year: 1937 },
+    }
+relations:
+  - type: collaborated
+    target: walter-eucken
+    confidence: documented
+    note: 'Founded with him the Freiburg school and its yearbook, Ordo.'
+    sources:
+      - "Franz Böhm, Walter Eucken and Hans Grossmann-Doerth, 'Our Task' (The Ordo Manifesto, 1936)"
+  - type: collaborated
+    target: ludwig-erhard
+    confidence: scholarly
+    note: 'Pressed as a member of parliament for the law against cartels that Erhard brought in.'
+    sources:
+      - 'Anthony Nicholls, Freedom with Responsibility: The Social Market Economy in Germany, 1918–1963 (1994)'

@@ -1,0 +1,33 @@
+id: alcinous
+name: 'Alcinous'
+alt_names: ['Alkinoos']
+kind: philosopher
+tier: 4
+floruit: { year: 150, circa: true }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [metaphysics, logic, ethics, epistemology]
+wikidata: Q936686
+summary: >-
+  Author of a short handbook of Plato's teaching, and otherwise a blank. It sets out logic,
+  physics and ethics in the order of the schools and puts Aristotle's syllogisms and unmoved mover
+  into Plato's mouth. It is our best picture of what a student of Platonism was taught in the
+  second century.
+key_ideas:
+  - title: 'Ideas in the mind of God'
+    text: "The Forms are God's thoughts, and he thinks them for ever."
+works:
+  - { title: 'The Handbook of Platonism (Didaskalikos)' }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Summed up his teaching as a system.'
+    sources:
+      - 'Alcinous, The Handbook of Platonism (trans. John Dillon, 1993)'
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Took over his logic, and the God who moves the world as an object of desire.'
+    sources:
+      - 'Alcinous, The Handbook of Platonism (trans. John Dillon, 1993), chs. 6 and 10'

@@ -1,0 +1,54 @@
+id: hans-freyer
+name: 'Hans Freyer'
+kind: sociologist
+tier: 4
+born: { year: 1887 }
+died: { year: 1969 }
+origin: { place: 'Leipzig', modern_country: 'Germany', coordinates: { lat: 51.34, lon: 12.37 } }
+eras: [contemporary]
+schools: [conservative-revolution]
+fields: [politics, history]
+wikidata: Q73172
+summary: >-
+  The first professor of sociology in Germany. He called for a "revolution from the right" two
+  years before Hitler took power, welcomed it, and took over the sociological society so as to
+  close it down. He was disappointed, went off to Budapest, and after the war wrote soberly on the
+  industrial age.
+key_ideas:
+  - title: 'The people against society'
+    text: "Industrial society has swallowed the left's revolution. The next would come from the right, he claimed, and be made by the people as a whole."
+works:
+  - { title: 'Theory of Objective Mind', date: { year: 1923 } }
+  - { title: 'Sociology as a Science of Reality', date: { year: 1930 } }
+  - { title: 'Revolution from the Right', date: { year: 1931 } }
+image:
+  file: hans-freyer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Freyer_hans_1887-1969.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Reworked his objective spirit into a theory of culture.'
+    sources:
+      - 'Hans Freyer, Theory of Objective Mind: An Introduction to the Philosophy of Culture (1923)'
+  - type: influenced_by
+    target: wilhelm-dilthey
+    confidence: documented
+    note: 'Continued his work on how life takes shape in lasting forms.'
+    sources:
+      - 'Hans Freyer, Theory of Objective Mind: An Introduction to the Philosophy of Culture (1923)'
+      - 'Wikipedia, Hans Freyer'
+  - type: critiqued
+    target: marx
+    confidence: documented
+    note: 'Agreed that society had been a class struggle, and said that the workers had made their peace with it.'
+    sources:
+      - 'Hans Freyer, Revolution von rechts (1931)'
+  - type: influenced_by
+    target: ferdinand-tonnies
+    confidence: documented
+    note: 'Took over his community and society as stages of history.'
+    sources:
+      - 'Jerry Z. Muller, The Other God That Failed: Hans Freyer and the Deradicalization of German Conservatism (1987)'

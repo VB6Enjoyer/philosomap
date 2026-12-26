@@ -1,0 +1,56 @@
+id: henri-massis
+name: 'Henri Massis'
+kind: writer
+tier: 4
+born: { year: 1886 }
+died: { year: 1970 }
+origin:
+  {
+    place: '18th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.89, lon: 2.34 },
+  }
+eras: [contemporary]
+schools: [action-francaise]
+fields: [literature, politics]
+wikidata: Q3131604
+summary: >-
+  A critic who judged books as a prosecutor. In 1935 he wrote the manifesto that defended
+  Mussolini's war on Ethiopia as the work of civilization, and in the war he advised Marshal
+  Pétain. He was elected to the French Academy in 1960 all the same.
+key_ideas:
+  - title: 'The defence of the West'
+    text: 'Europe is Rome, reason and the Church. The danger comes from the East and from those at home who prefer it.'
+works:
+  - {
+      title: "Les jeunes gens d'aujourd'hui (with Alfred de Tarde, as Agathon)",
+      date: { year: 1913 },
+    }
+  - { title: 'Jugements', date: { year: 1923 } }
+  - { title: "Défense de l'Occident", date: { year: 1927 } }
+relations:
+  - type: influenced_by
+    target: charles-maurras
+    confidence: documented
+    note: 'Followed him for half a century, and wrote on him and his time.'
+    sources:
+      - 'Henri Massis, Maurras et notre temps (1951)'
+  - type: critiqued
+    target: andre-gide
+    confidence: documented
+    note: 'Called him a demoniac, a writer who set out to undo the idea of man.'
+    sources:
+      - 'Henri Massis, Jugements II (1924)'
+  - type: influenced_by
+    target: antonio-salazar
+    confidence: documented
+    note: 'Visited him and published his conversations as a model for France.'
+    sources:
+      - 'Henri Massis, Chefs (1939)'
+      - 'Wikipedia, Henri Massis'
+  - type: collaborated
+    target: jacques-maritain
+    confidence: documented
+    note: 'Stood with him for the Catholic revival of the 1920s, until the pope condemned the Action Française and their paths parted.'
+    sources:
+      - 'Henri Massis, Maurras et notre temps (1951)'

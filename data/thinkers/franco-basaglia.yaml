@@ -1,0 +1,52 @@
+id: franco-basaglia
+name: 'Franco Basaglia'
+kind: psychologist
+tier: 4
+born: { year: 1924 }
+died: { year: 1980 }
+origin: { place: 'Venice', modern_country: 'Italy', coordinates: { lat: 45.44, lon: 12.33 } }
+eras: [contemporary]
+schools: [anti-psychiatry]
+fields: [psychology, politics]
+wikidata: Q929630
+summary: >-
+  The psychiatrist who, on his first day as director of the asylum at Gorizia, refused to sign the
+  register of patients to be tied to their beds. He opened the doors, held assemblies with the
+  inmates, and in Trieste closed the hospital altogether. The Italian law of 1978 that abolished
+  asylums carries his name.
+key_ideas:
+  - title: 'Freedom is therapeutic'
+    text: 'Put the illness in brackets, and look at the person whom the institution has made ill a second time.'
+works:
+  - { title: "The Institution Denied (L'istituzione negata)", date: { year: 1968 } }
+image:
+  file: franco-basaglia.jpg
+  source: https://commons.wikimedia.org/wiki/File:1979_-_BasagliaFoto800.jpg
+  license: cc-by-sa-3.0
+  credit: Harald Bischoff
+relations:
+  - type: influenced_by
+    target: sartre
+    confidence: documented
+    note: 'Took from him the question of what an intellectual or a doctor does with his power over others, and discussed it with him in print.'
+    sources:
+      - 'Franco Basaglia and Franca Ongaro Basaglia (eds.), Crimini di pace (1975)'
+  - type: influenced_by
+    target: erving-goffman
+    confidence: documented
+    note: 'Had Asylums published in Italian with an introduction of his own, written with Franca Ongaro.'
+    sources:
+      - 'Erving Goffman, Asylums, Italian edition with an introduction by Franco Basaglia and Franca Ongaro Basaglia (1968)'
+  - type: influenced_by
+    target: husserl
+    confidence: documented
+    note: 'Began by asking, with the phenomenologists, how the patient lives the illness.'
+    sources:
+      - 'John Foot, The Man Who Closed the Asylums (2015)'
+      - 'Wikipedia, Franco Basaglia'
+  - type: influenced_by
+    target: fanon
+    confidence: documented
+    note: 'Read his resignation letter from the hospital at Blida as the choice every psychiatrist faces.'
+    sources:
+      - "Franco Basaglia (ed.), L'istituzione negata (1968)"

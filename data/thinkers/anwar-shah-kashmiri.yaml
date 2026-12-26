@@ -1,0 +1,40 @@
+id: anwar-shah-kashmiri
+name: 'Anwar Shah Kashmiri'
+kind: religious-leader
+tier: 4
+born: { year: 1875 }
+died: { year: 1933 }
+origin: { place: 'Lolab Valley', modern_country: 'India', coordinates: { lat: 34.5, lon: 74.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [deobandi]
+fields: [philosophy-of-religion, law]
+wikidata: Q4778059
+summary: >-
+  Scholar of hadith from Kashmir, famous for a memory that kept whole libraries. He taught at
+  Deoband for twelve years, left it over a quarrel with its managers, and spent his last strength
+  in the court case of Bahawalpur, where he argued that the Ahmadis stand outside Islam.
+key_ideas:
+  - title: 'Hadith as a whole'
+    text: 'A report of the Prophet is to be read with all its versions side by side before any school of law may lean on it.'
+works:
+  - { title: 'Fayd al-Bari (lectures on the Sahih of al-Bukhari)', date: { year: 1938 } }
+relations:
+  - type: studied_under
+    target: mahmud-hasan-deobandi
+    confidence: documented
+    note: 'Read hadith with him at Deoband and took his chair when he left for the Hijaz.'
+    sources:
+      - 'Wikipedia, Anwar Shah Kashmiri'
+      - 'Wikipedia, Mahmud Hasan Deobandi'
+  - type: studied_under
+    target: rashid-ahmad-gangohi
+    confidence: documented
+    note: 'Received from him a licence to teach hadith and guidance in the Sufi path.'
+    sources:
+      - 'Wikipedia, Anwar Shah Kashmiri'
+  - type: critiqued
+    target: mirza-ghulam-ahmad
+    confidence: documented
+    note: 'Wrote several books against his claim to prophecy and testified against his followers at Bahawalpur.'
+    sources:
+      - 'Anwar Shah Kashmiri, Ikfar al-Mulhidin (1924)'

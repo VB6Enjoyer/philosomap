@@ -1,0 +1,48 @@
+id: clark-l-hull
+name: 'Clark L. Hull'
+alt_names: ['Clark Leonard Hull']
+kind: psychologist
+tier: 4
+born: { year: 1884 }
+died: { year: 1952 }
+origin:
+  { place: 'Akron', modern_country: 'United States', coordinates: { lat: 43.02, lon: -78.49 } }
+eras: [contemporary]
+schools: [behaviorist]
+fields: [psychology, philosophy-of-science]
+wikidata: Q28882
+summary: >-
+  A farm boy from Michigan, left lame by polio, who built his own instruments. At Yale he tried to
+  give psychology the form of Newton's Principia, with postulates and equations of learning. For
+  ten years half the experiments in the field tested him, and soon after his death hardly anyone
+  believed in the system.
+key_ideas:
+  - title: 'Behaviour by theorem'
+    text: 'Set down postulates on habit and drive, deduce what the rat will do, and then go and see.'
+works:
+  - { title: 'Principles of Behavior', date: { year: 1943 } }
+relations:
+  - type: influenced_by
+    target: ivan-pavlov
+    confidence: documented
+    note: 'Took the conditioned reflex, in the translation of 1927, as his starting point.'
+    sources:
+      - 'Clark L. Hull, Principles of Behavior (1943)'
+  - type: influenced_by
+    target: edward-thorndike
+    confidence: documented
+    note: 'Turned his law of effect into a law of reinforcement by the lowering of a need.'
+    sources:
+      - 'Clark L. Hull, Principles of Behavior (1943)'
+  - type: debated
+    target: edward-tolman
+    confidence: documented
+    note: 'Held against him that rats learn habits and not maps. Their schools fought it out in the mazes for twenty years.'
+    sources:
+      - 'Laurence Smith, Behaviorism and Logical Positivism: A Reassessment of the Alliance (1986)'
+  - type: influenced_by
+    target: newton
+    confidence: documented
+    note: 'Kept the Principia on his desk and gave it to his students as a model.'
+    sources:
+      - "Clark L. Hull, 'Mind, Mechanism, and Adaptive Behavior', Psychological Review 44 (1937)"

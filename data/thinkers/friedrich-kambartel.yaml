@@ -1,0 +1,46 @@
+id: friedrich-kambartel
+name: 'Friedrich Kambartel'
+kind: philosopher
+tier: 4
+born: { year: 1935 }
+died: { year: 2022 }
+origin: { place: 'Münster', modern_country: 'Germany', coordinates: { lat: 51.96, lon: 7.63 } }
+eras: [contemporary]
+schools: [erlangen-constructivism]
+fields: [epistemology, philosophy-of-science, ethics]
+wikidata: Q106634
+summary: >-
+  A mathematician who became the first professor of philosophy at the new university of Constance.
+  His main book argues against two illusions, that knowledge is built from given sensations and
+  that mathematics is an empty play of forms. Later he moved from the Erlangen programme towards
+  Wittgenstein.
+key_ideas:
+  - title: 'No bare experience'
+    text: 'What we call experience is already formed by the way we speak and act, so neither pure data nor pure form can be the ground of knowledge.'
+works:
+  - { title: 'Erfahrung und Struktur', date: { year: 1968 } }
+  - { title: 'Philosophie der humanen Welt', date: { year: 1989 } }
+image:
+  file: friedrich-kambartel.png
+  source: https://commons.wikimedia.org/wiki/File:Foto_Friedrich_Kambartel.png
+  license: cc-by-sa-4.0
+  credit: Unibasel72704
+relations:
+  - type: critiqued
+    target: hilbert
+    confidence: documented
+    note: 'Argued that formalism, taken as an account of what mathematics is, leaves out the acts that give its signs a meaning.'
+    sources:
+      - 'Friedrich Kambartel, Erfahrung und Struktur: Bausteine zu einer Kritik des Empirismus und Formalismus (1968)'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Took his "simple ideas" as the model of an empiricism that forgets how experience is formed.'
+    sources:
+      - 'Friedrich Kambartel, Erfahrung und Struktur: Bausteine zu einer Kritik des Empirismus und Formalismus (1968)'
+  - type: influenced_by
+    target: frege
+    confidence: documented
+    note: "Was one of the editors of Frege's posthumous writings."
+    sources:
+      - 'Gottlob Frege, Nachgelassene Schriften, ed. H. Hermes, F. Kambartel and F. Kaulbach (1969)'

@@ -1,0 +1,33 @@
+id: adolphe-franck
+name: 'Adolphe Franck'
+kind: philosopher
+tier: 4
+born: { year: 1809 }
+died: { year: 1893 }
+origin: { place: 'Liocourt', modern_country: 'France', coordinates: { lat: 48.91, lon: 6.34 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [history, philosophy-of-religion, law]
+wikidata: Q365733
+summary: >-
+  The first Jew to pass the French state examination in philosophy, and professor of natural law
+  at the Collège de France. He edited the great dictionary of Cousin's school, and wrote the first
+  modern scholarly book on the Kabbalah, wrong on its age and right that it was worth studying.
+key_ideas:
+  - title: 'Philosophy has its history everywhere'
+    text: 'Even in the secret books of the Jews one finds a system of being and mind.'
+works:
+  - { title: 'La Kabbale, ou la philosophie religieuse des Hébreux', date: { year: 1843 } }
+  - { title: 'Dictionnaire des sciences philosophiques', date: { year: 1844 } }
+image:
+  file: adolphe-franck.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adolphe_Franck.jpg
+  license: public-domain
+  credit: Jules Bastien-Lepage
+relations:
+  - type: influenced_by
+    target: victor-cousin
+    confidence: documented
+    note: 'Belonged to his circle and gathered it for the dictionary that summed up its philosophy.'
+    sources:
+      - 'Adolphe Franck (ed.), Dictionnaire des sciences philosophiques (1844–1852)'

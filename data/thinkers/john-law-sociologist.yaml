@@ -1,0 +1,39 @@
+id: john-law-sociologist
+name: 'John Law (sociologist)'
+kind: sociologist
+tier: 4
+born: { year: 1946 }
+country: 'United Kingdom'
+eras: [contemporary]
+schools: [actor-network-theory]
+fields: [philosophy-of-science, politics]
+wikidata: Q645685
+summary: >-
+  The British sociologist who explained Portuguese sea power by tying together ships, sails,
+  winds, stars and sailors in one network. He gave actor-network theory much of its English
+  vocabulary, and then wrote against turning it into a theory with a fixed method.
+key_ideas:
+  - title: 'Method makes worlds'
+    text: 'Ways of researching do not just report reality. They help to bring one version of it about.'
+works:
+  - { title: 'Power, Action and Belief', date: { year: 1986 } }
+  - { title: 'After Method: Mess in Social Science Research', date: { year: 2004 } }
+relations:
+  - type: collaborated
+    target: michel-callon
+    confidence: documented
+    note: 'Wrote with him on how engineers build society and machine at one stroke.'
+    sources:
+      - "John Law and Michel Callon, 'Engineering and Sociology in a Military Aircraft Project', Social Problems 35 (1988)"
+  - type: collaborated
+    target: bruno-latour
+    confidence: documented
+    note: 'Edited the collection in which Latour and Callon set out the approach for English readers.'
+    sources:
+      - 'John Law (ed.), Power, Action and Belief: A New Sociology of Knowledge? (1986)'
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: "Reads networks as arrangements that produce their subjects, as Foucault's discourses do, though smaller and less orderly."
+    sources:
+      - 'John Law, Organizing Modernity (1994)'

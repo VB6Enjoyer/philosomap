@@ -1,0 +1,35 @@
+id: ernst-niekisch
+name: 'Ernst Niekisch'
+kind: writer
+tier: 4
+born: { year: 1889 }
+died: { year: 1967 }
+origin: { place: 'Trzebnica', modern_country: 'Poland', coordinates: { lat: 51.31, lon: 17.06 } }
+eras: [contemporary]
+schools: [conservative-revolution]
+fields: [politics]
+wikidata: Q70767
+summary: >-
+  A schoolteacher who led the Munich soviet for a few weeks in 1919 and later the "National
+  Bolsheviks", who wanted Lenin's discipline for a German end. His writings share in the
+  antisemitism of that camp. He warned in 1932 that Hitler would be Germany's ruin, was sentenced
+  to life in prison in 1939, and came out nearly blind.
+key_ideas:
+  - title: 'Look to the East'
+    text: 'Germany should turn its back on Rome and the West, and ally itself with Russia.'
+works:
+  - { title: 'Hitler, ein deutsches Verhängnis', date: { year: 1932 } }
+  - { title: 'Das Reich der niederen Dämonen', date: { year: 1953 } }
+relations:
+  - type: collaborated
+    target: ernst-junger
+    confidence: documented
+    note: 'Printed him in his journal Resistance and stayed his friend. Jünger burned their papers when he was arrested.'
+    sources:
+      - 'Louis Dupeux, National-Bolschewismus in Deutschland 1919–1933 (1985)'
+  - type: critiqued
+    target: hitler
+    confidence: documented
+    note: 'Called him a German disaster, a Catholic southerner who would lead the country to ruin.'
+    sources:
+      - 'Ernst Niekisch, Hitler, ein deutsches Verhängnis (1932)'

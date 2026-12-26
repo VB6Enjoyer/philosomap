@@ -1,0 +1,56 @@
+id: favorinus
+name: 'Favorinus'
+alt_names: ['Favorinus of Arelate']
+kind: philosopher
+tier: 4
+born: { year: 85, circa: true }
+died: { year: 155, circa: true }
+origin: { place: 'Arelate', modern_country: 'France', coordinates: { lat: 43.68, lon: 4.63 } }
+eras: [roman-imperial]
+schools: [pyrrhonist]
+fields: [rhetoric, epistemology]
+wikidata: Q554387
+summary: >-
+  The star speaker of Hadrian's age, born in Gaul without fully formed male organs, and proud of
+  three paradoxes: a Gaul who spoke Greek, a eunuch tried for adultery, and a man who had
+  quarrelled with an emperor and lived. He wrote ten books on the Pyrrhonian modes, but leaned to
+  the Academy.
+key_ideas:
+  - title: 'Say it both ways'
+    text: 'The best teaching argues for and against, and leaves the judgement to the pupil.'
+works:
+  - { title: 'On Exile' }
+  - { title: 'Corinthian Oration' }
+relations:
+  - type: collaborated
+    target: plutarch
+    confidence: documented
+    note: 'Were friends. Plutarch dedicated to him a book on the principle of cold.'
+    sources:
+      - 'Plutarch, On the Principle of Cold 945F, 955C'
+  - type: critiqued
+    target: epictetus
+    confidence: documented
+    note: "Wrote a dialogue against him, in which one of Plutarch's slaves argues with the Stoic."
+    sources:
+      - 'Galen, On the Best Method of Teaching 1'
+  - type: collaborated
+    target: aulus-gellius
+    confidence: documented
+    note: 'Was his admired teacher, whose talk fills many of the Attic Nights.'
+    sources:
+      - 'Aulus Gellius, Attic Nights II.26, XII.1'
+      - 'Wikipedia, Favorinus'
+  - type: debated
+    target: hadrian
+    confidence: documented
+    note: 'Fell out of his favour. When corrected by him on a word, he yielded to the master of thirty legions.'
+    sources:
+      - 'Historia Augusta, Hadrian 15.12–13'
+      - 'Philostratus, Lives of the Sophists I.8'
+  - type: influenced_by
+    target: pyrrho
+    confidence: documented
+    note: 'Wrote ten books on the modes of his school.'
+    sources:
+      - 'Philostratus, Lives of the Sophists I.8'

@@ -1,0 +1,54 @@
+id: alexander-schmemann
+name: 'Alexander Schmemann'
+kind: theologian
+tier: 3
+born: { year: 1921 }
+died: { year: 1983 }
+origin: { place: 'Tallinn', modern_country: 'Estonia', coordinates: { lat: 59.44, lon: 24.75 } }
+eras: [contemporary]
+schools: [neopatristic]
+fields: [philosophy-of-religion]
+wikidata: Q1860711
+summary: >-
+  An émigré of the Russian Paris who built up the seminary of St Vladimir near New York and an
+  American Orthodox Church. He explained the whole faith from what happens in worship, and spoke
+  every week for thirty years to listeners behind the Iron Curtain. His journals show how religion
+  itself could bore him.
+key_ideas:
+  - title: 'Man the priest'
+    text: 'We are hungry beings, and the world is our food. To take it with thanks is to give it back to God.'
+works:
+  - { title: 'Introduction to Liturgical Theology', date: { year: 1961 } }
+  - { title: 'For the Life of the World', date: { year: 1963 } }
+  - { title: 'Journals', date: { year: 1983 } }
+image:
+  file: alexander-schmemann.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alexander_Schmemann.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: sergei-bulgakov
+    confidence: documented
+    note: 'Was his student at the Institute of Saint Sergius, and admired the man more than the system.'
+    sources:
+      - "Alexander Schmemann, 'Trois images', Le Messager orthodoxe 57 (1972)"
+      - 'Wikipedia, Alexander Schmemann'
+  - type: collaborated
+    target: georges-florovsky
+    confidence: documented
+    note: 'Was brought by him to New York in 1951, and later replaced him as dean after a painful break.'
+    sources:
+      - 'Wikipedia, Alexander Schmemann'
+  - type: collaborated
+    target: solzhenitsyn
+    confidence: documented
+    note: 'Became his friend in exile, and wrote of him with love and growing doubt.'
+    sources:
+      - 'The Journals of Father Alexander Schmemann, 1973–1983 (2000)'
+  - type: collaborated
+    target: john-meyendorff
+    confidence: documented
+    note: "Worked with him at St Vladimir's Seminary for a quarter of a century."
+    sources:
+      - "John Meyendorff, 'A Life Worth Living', St Vladimir's Theological Quarterly 28 (1984)"

@@ -1,0 +1,39 @@
+id: adrian-pabst
+name: 'Adrian Pabst'
+kind: sociologist
+tier: 4
+born: { year: 1976 }
+origin: { place: 'Munich', modern_country: 'Germany', coordinates: { lat: 48.14, lon: 11.57 } }
+eras: [contemporary]
+schools: [postliberal]
+fields: [politics]
+wikidata: Q15781786
+summary: >-
+  A German-born political thinker in Britain who gave postliberal ideas a programme that leans to
+  the left: work with dignity, strong towns, and an international order of cultures rather than of
+  markets. He warns against the authoritarian friends of the word postliberal.
+key_ideas:
+  - title: 'A politics of belonging'
+    text: 'Freedom without bonds turns into loneliness, and loneliness turns to strong men.'
+works:
+  - { title: 'Metaphysics', date: { year: 2012 } }
+  - { title: 'The Politics of Virtue (with John Milbank)', date: { year: 2016 } }
+  - { title: 'Postliberal Politics', date: { year: 2021 } }
+image:
+  file: adrian-pabst.jpg
+  source: https://commons.wikimedia.org/wiki/File:Adrian_Pabst,_IEIS_conference_%C2%ABThe_Politics_of_Virtue,_the_crisis_of_liberalism_and_the_post-liberal_future%C2%BB.jpg
+  license: cc-by-sa-3.0-lu
+  credit: Jwh
+relations:
+  - type: collaborated
+    target: john-milbank
+    confidence: documented
+    note: 'Wrote with him a book that lays the crisis of the West on liberalism itself.'
+    sources:
+      - 'John Milbank and Adrian Pabst, The Politics of Virtue: Post-Liberalism and the Human Future (2016)'
+  - type: influenced_by
+    target: karl-polanyi
+    confidence: documented
+    note: 'Used his account of how markets tore themselves loose from society.'
+    sources:
+      - 'Adrian Pabst, Postliberal Politics: The Coming Era of Renewal (2021)'

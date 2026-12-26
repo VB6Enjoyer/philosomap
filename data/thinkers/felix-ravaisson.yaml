@@ -1,0 +1,56 @@
+id: felix-ravaisson
+name: 'Félix Ravaisson'
+alt_names: ['Félix Ravaisson-Mollien']
+kind: philosopher
+tier: 3
+born: { year: 1813 }
+died: { year: 1900 }
+origin: { place: 'Namur', modern_country: 'Belgium', coordinates: { lat: 50.47, lon: 4.87 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [metaphysics, aesthetics, philosophy-of-mind]
+wikidata: Q1479519
+summary: >-
+  The philosopher and curator who put the Venus de Milo back on her right axis. His forty-page
+  thesis on habit found the bridge between mind and matter in what everyone does each day. His
+  report of 1867 foretold a new spiritualism in France, and the generation of Bergson took it as a
+  programme.
+key_ideas:
+  - title: 'Habit'
+    text: 'As we repeat an act, effort fades and desire takes over. Habit shows will turning into nature, and lets us guess that nature is a sleeping will.'
+works:
+  - { title: "Essai sur la métaphysique d'Aristote", date: { year: 1837 } }
+  - { title: "Of Habit (De l'habitude)", date: { year: 1838 } }
+  - { title: 'La philosophie en France au XIXe siècle', date: { year: 1867 } }
+image:
+  file: felix-ravaisson.jpg
+  source: https://commons.wikimedia.org/wiki/File:Felix_Ravaisson-Mollien.jpg
+  license: public-domain
+  credit: Remi Mathis
+relations:
+  - type: influenced_by
+    target: aristotle
+    confidence: documented
+    note: 'Won the prize of the Academy for a study of his metaphysics, and took from him the idea of nature as desire.'
+    sources:
+      - "Félix Ravaisson, Essai sur la métaphysique d'Aristote (1837–1846)"
+  - type: influenced_by
+    target: maine-de-biran
+    confidence: documented
+    note: 'Continued his essay on habit, but saw in it more than the weakening of thought.'
+    sources:
+      - "Félix Ravaisson, De l'habitude (1838)"
+      - 'Wikipedia, Félix Ravaisson-Mollien'
+  - type: influenced_by
+    target: schelling
+    confidence: documented
+    note: 'Heard him in Munich and translated his judgement on French philosophy.'
+    sources:
+      - "Félix Ravaisson, 'Jugement de Schelling sur la philosophie de M. Cousin', Revue germanique (1835)"
+  - type: critiqued
+    target: victor-cousin
+    confidence: documented
+    note: 'Began in his school, then called his method a philosophy of the outside, which describes the mind and never enters it.'
+    sources:
+      - 'Félix Ravaisson, La philosophie en France au XIXe siècle (1867)'
+      - 'Wikipedia, Félix Ravaisson-Mollien'

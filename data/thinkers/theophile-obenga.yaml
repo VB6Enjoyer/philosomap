@@ -1,0 +1,46 @@
+id: theophile-obenga
+name: 'Théophile Obenga'
+kind: scientist
+tier: 4
+born: { year: 1936 }
+origin:
+  {
+    place: 'Republic of the Congo',
+    modern_country: 'Republic of the Congo',
+    coordinates: { lat: -0.75, lon: 15.38 },
+  }
+eras: [contemporary]
+schools: [afrocentric]
+fields: [history, philosophy-of-language]
+wikidata: Q3526683
+summary: >-
+  A Congolese Egyptologist, linguist and for a time foreign minister of his country, and the
+  closest ally of Cheikh Anta Diop. He holds that Egypt belongs to the history of Africa and that
+  African philosophy begins on the Nile.
+key_ideas:
+  - title: 'One family of languages'
+    text: 'Ancient Egyptian and the languages of Black Africa, he argues, descend from one mother tongue, which he calls "negro-Egyptian". Most linguists do not accept it.'
+works:
+  - { title: "L'Afrique dans l'Antiquité", date: { year: 1973 } }
+  - {
+      title: "Origine commune de l'égyptien ancien, du copte et des langues négro-africaines modernes",
+      date: { year: 1993 },
+    }
+image:
+  file: theophile-obenga.jpg
+  source: https://commons.wikimedia.org/wiki/File:Obenga_2.JPG
+  license: cc-by-sa-3.0
+  credit: Teham
+relations:
+  - type: collaborated
+    target: cheikh-anta-diop
+    confidence: documented
+    note: 'The two defended the African origin of the ancient Egyptians side by side at the UNESCO symposium in Cairo in 1974.'
+    sources:
+      - 'UNESCO, The Peopling of Ancient Egypt and the Deciphering of Meroitic Script (1978)'
+  - type: influenced_by
+    target: cheikh-anta-diop
+    confidence: documented
+    note: "Took up his comparison of Egyptian with African languages and made it his life's work."
+    sources:
+      - 'Wikipedia, Théophile Obenga'

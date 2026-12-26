@@ -1,0 +1,65 @@
+id: alain-locke
+name: 'Alain Locke'
+alt_names: ['Alain LeRoy Locke']
+kind: philosopher
+tier: 3
+born: { year: 1885 }
+died: { year: 1954 }
+origin:
+  {
+    place: 'Philadelphia',
+    modern_country: 'United States',
+    coordinates: { lat: 39.95, lon: -75.16 },
+  }
+eras: [contemporary]
+schools: [bahai, pragmatist]
+fields: [aesthetics, ethics, politics]
+wikidata: Q2120917
+summary: >-
+  The first African American Rhodes scholar, and for decades head of philosophy at Howard
+  University. His anthology The New Negro gave the Harlem Renaissance its name and its programme.
+  He joined the Bahá'í Faith in 1918, and thought that peace needs not one culture but respect
+  among many.
+key_ideas:
+  - title: 'Values are felt first'
+    text: 'What we hold to be good or beautiful starts in feeling. So no culture may call its values the only ones, and all can learn to translate.'
+works:
+  - { title: 'The New Negro', date: { year: 1925 } }
+  - { title: 'Values and Imperatives', date: { year: 1935 } }
+image:
+  file: alain-locke.jpg
+  source: https://commons.wikimedia.org/wiki/File:Alain_LeRoy_Locke_cr.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: horace-kallen
+    confidence: documented
+    note: 'Talked over with him at Harvard and Oxford the idea they came to call cultural pluralism.'
+    sources:
+      - "Horace Kallen, 'Alain Locke and Cultural Pluralism', Journal of Philosophy 54 (1957)"
+  - type: influenced_by
+    target: franz-boas
+    confidence: documented
+    note: 'Took from him the case that races have no fixed ranks, and applied it to culture.'
+    sources:
+      - 'Alain Locke, Race Contacts and Interracial Relations (lectures of 1916; ed. Jeffrey Stewart, 1992)'
+  - type: collaborated
+    target: langston-hughes
+    confidence: documented
+    note: 'Printed his poems in The New Negro and backed him for years.'
+    sources:
+      - 'Alain Locke (ed.), The New Negro (1925)'
+      - 'Jeffrey Stewart, The New Negro: The Life of Alain Locke (2018)'
+  - type: debated
+    target: du-bois
+    confidence: documented
+    note: 'Differed with him on whether art should be propaganda. Locke said that beauty serves the race better.'
+    sources:
+      - "Alain Locke, 'Art or Propaganda?', Harlem 1 (1928)"
+  - type: influenced_by
+    target: alexius-meinong
+    confidence: documented
+    note: 'Worked on his theory of value in Berlin and for his Harvard thesis.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Alain LeRoy Locke'"

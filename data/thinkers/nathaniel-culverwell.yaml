@@ -1,0 +1,36 @@
+id: nathaniel-culverwell
+name: 'Nathaniel Culverwell'
+alt_names: ['Culverwel']
+kind: theologian
+tier: 4
+born: { year: 1619 }
+died: { year: 1651 }
+origin:
+  { place: 'London', modern_country: 'United Kingdom', coordinates: { lat: 51.51, lon: -0.13 } }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [philosophy-of-religion, law, epistemology]
+wikidata: Q2725559
+summary: >-
+  A Cambridge preacher who defended reason to Puritans as no enemy of faith. He took more from the
+  scholastics on natural law than from Plato, and rejected inborn ideas, so he stands at the edge
+  of the group he is counted with. He was dead by thirty-two.
+key_ideas:
+  - title: 'The light of nature'
+    text: 'Reason is a lesser light lit from a greater. It can find the moral law, but does not make it.'
+works:
+  - { title: 'An Elegant and Learned Discourse of the Light of Nature', date: { year: 1652 } }
+relations:
+  - type: influenced_by
+    target: suarez
+    confidence: documented
+    note: 'Took from him the view that natural law needs both reason and the will of a lawgiver.'
+    sources:
+      - 'Nathaniel Culverwell, An Elegant and Learned Discourse of the Light of Nature (1652)'
+      - "Stanford Encyclopedia of Philosophy, 'The Cambridge Platonists'"
+  - type: collaborated
+    target: benjamin-whichcote
+    confidence: scholarly
+    note: 'Belonged to the same college, and like him preached on reason as the candle of the Lord.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'The Cambridge Platonists'"

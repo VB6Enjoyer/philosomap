@@ -1,0 +1,50 @@
+id: gertrude-himmelfarb
+name: 'Gertrude Himmelfarb'
+alt_names: ['Bea Kristol']
+kind: scientist
+tier: 4
+born: { year: 1922 }
+died: { year: 2019 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [history, ethics, politics]
+wikidata: Q2898270
+summary: >-
+  An American historian of Victorian Britain who took its morals seriously when that was out of
+  fashion. She set the British Enlightenment, with its social affections, above the French one
+  with its reason. She was married to Irving Kristol for sixty-seven years.
+key_ideas:
+  - title: 'Virtues, not values'
+    text: 'The Victorians spoke of virtues, which bind. We speak of values, which anyone may have or drop.'
+works:
+  - { title: 'Lord Acton', date: { year: 1952 } }
+  - { title: 'On Liberty and Liberalism', date: { year: 1974 } }
+  - { title: 'The Idea of Poverty', date: { year: 1984 } }
+  - { title: 'The De-moralization of Society', date: { year: 1995 } }
+relations:
+  - type: collaborated
+    target: irving-kristol
+    confidence: documented
+    note: 'Married him in 1942 and shared with him the path from Trotsky to Burke.'
+    sources:
+      - 'Irving Kristol, Neoconservatism: The Autobiography of an Idea (1995)'
+  - type: influenced_by
+    target: lord-acton
+    confidence: documented
+    note: 'Wrote her first book on him, as a man of conscience in politics.'
+    sources:
+      - 'Gertrude Himmelfarb, Lord Acton: A Study in Conscience and Politics (1952)'
+  - type: critiqued
+    target: john-stuart-mill
+    confidence: documented
+    note: 'Argued that On Liberty was the work of another Mill, and at odds with everything else he wrote.'
+    sources:
+      - 'Gertrude Himmelfarb, On Liberty and Liberalism: The Case of John Stuart Mill (1974)'
+  - type: critiqued
+    target: foucault
+    confidence: documented
+    note: 'Attacked him and the postmodern historians for dissolving truth into power.'
+    sources:
+      - 'Gertrude Himmelfarb, On Looking into the Abyss (1994)'

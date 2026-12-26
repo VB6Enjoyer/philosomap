@@ -1,0 +1,40 @@
+id: eva-kittay
+name: 'Eva Feder Kittay'
+kind: philosopher
+tier: 4
+born: { year: 1946 }
+origin: { place: 'Malmö', modern_country: 'Sweden', coordinates: { lat: 55.58, lon: 13.0 } }
+eras: [contemporary]
+schools: [ethics-of-care]
+fields: [ethics, politics, philosophy-of-language]
+wikidata: Q16730899
+summary: >-
+  An American philosopher born to survivors of the Holocaust, whose daughter Sesha has severe
+  cognitive disabilities. From that life she questioned theories of justice that count only those
+  who can cooperate, and asked what is owed to the people, mostly women, who do the caring.
+key_ideas:
+  - title: "Everyone is some mother's child"
+    text: 'All of us begin and most of us end in dependency. A just society looks after those who need care and also those who give it.'
+works:
+  - { title: 'Metaphor', date: { year: 1987 } }
+  - { title: "Love's Labor", date: { year: 1999 } }
+  - { title: 'Learning from My Daughter', date: { year: 2019 } }
+relations:
+  - type: critiqued
+    target: rawls
+    confidence: documented
+    note: 'Showed that his citizens, "fully cooperating over a complete life", leave out dependents and those who look after them.'
+    sources:
+      - "Eva Feder Kittay, Love's Labor: Essays on Women, Equality, and Dependency (1999)"
+  - type: critiqued
+    target: peter-singer
+    confidence: documented
+    note: 'Rejected his comparison of people with severe cognitive disabilities to animals, to his face and in print.'
+    sources:
+      - "Eva Feder Kittay, 'At the Margins of Moral Personhood', Ethics 116 (2005)"
+  - type: influenced_by
+    target: carol-gilligan
+    confidence: documented
+    note: "Edited the first volume of philosophers' responses to her work."
+    sources:
+      - 'Eva Feder Kittay and Diana T. Meyers (eds.), Women and Moral Theory (1987)'

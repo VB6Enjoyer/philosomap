@@ -1,0 +1,48 @@
+id: jules-simon
+name: 'Jules Simon'
+alt_names: ['Jules François Suisse']
+kind: statesman
+tier: 4
+born: { year: 1814 }
+died: { year: 1896 }
+origin: { place: 'Lorient', modern_country: 'France', coordinates: { lat: 47.75, lon: -3.37 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [politics, ethics, history]
+wikidata: Q548532
+summary: >-
+  Cousin's substitute at the Sorbonne, who in 1851 opened his lecture by condemning the coup of
+  Louis-Napoleon and lost his chair. He wrote on duty, on natural religion and on women in the
+  factories, and in the Third Republic became minister of education and prime minister.
+key_ideas:
+  - title: 'Not a party but a right'
+    text: 'Freedom of conscience belongs to those who are wrong as well as to those who are right.'
+works:
+  - { title: "Histoire de l'école d'Alexandrie", date: { year: 1844 } }
+  - { title: 'Le Devoir', date: { year: 1853 } }
+  - { title: 'La liberté de conscience', date: { year: 1857 } }
+  - { title: "L'Ouvrière", date: { year: 1861 } }
+image:
+  file: jules-simon.jpg
+  source: https://commons.wikimedia.org/wiki/File:Jules_Simon_-_Nadar.jpg
+  license: public-domain
+  credit: Nadar
+relations:
+  - type: studied_under
+    target: victor-cousin
+    confidence: documented
+    note: 'Was his pupil, his substitute at the Sorbonne, and in old age his ironic biographer.'
+    sources:
+      - 'Jules Simon, Victor Cousin (1887)'
+  - type: critiqued
+    target: napoleon-iii
+    confidence: documented
+    note: 'Refused him the oath after the coup of 1851 and sat among the few republicans in his parliament.'
+    sources:
+      - "Encyclopaedia Britannica (11th ed., 1911), 'Simon, Jules François'"
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Built his ethics on duty known by conscience, softened by a belief in Providence.'
+    sources:
+      - 'Jules Simon, Le Devoir (1853)'

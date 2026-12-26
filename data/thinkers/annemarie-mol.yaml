@@ -1,0 +1,41 @@
+id: annemarie-mol
+name: 'Annemarie Mol'
+kind: philosopher
+tier: 4
+born: { year: 1958 }
+origin:
+  { place: 'Schaesberg', modern_country: 'Netherlands', coordinates: { lat: 50.89, lon: 6.02 } }
+eras: [contemporary]
+schools: [actor-network-theory]
+fields: [metaphysics, philosophy-of-science, ethics]
+wikidata: Q2851465
+summary: >-
+  A Dutch philosopher who went into a hospital to study hardened arteries and found several
+  diseases under one name, held together by work. She asks what good is done in practice, and sets
+  the logic of care against the logic of choice.
+key_ideas:
+  - title: 'The body multiple'
+    text: 'Under the microscope, on the operating table and in the consulting room, one illness is done in different ways. Reality is more than one and less than many.'
+works:
+  - { title: 'The Body Multiple', date: { year: 2002 } }
+  - { title: 'The Logic of Care', date: { year: 2008 } }
+  - { title: 'Eating in Theory', date: { year: 2021 } }
+image:
+  file: annemarie-mol.jpg
+  source: https://commons.wikimedia.org/wiki/File:AnnemarieMol2012.jpg
+  license: cc-by-sa-4.0
+  credit: NWO; NWO Spinoza Prize 2012
+relations:
+  - type: collaborated
+    target: john-law-sociologist
+    confidence: documented
+    note: 'Wrote with him on networks and fluids, and on how complexity is handled.'
+    sources:
+      - "Annemarie Mol and John Law, 'Regions, Networks and Fluids: Anaemia and Social Topology', Social Studies of Science 24 (1994)"
+      - "Annemarie Mol and John Law, 'Regions, Networks and Fluids: Anaemia and Social Topology', Social Studies of Science 24 (1994); John Law and Annemarie Mol (eds.), Complexities (2002)"
+  - type: influenced_by
+    target: foucault
+    confidence: documented
+    note: 'Moved his question about the ordering of bodies from history to the daily practice of a hospital.'
+    sources:
+      - 'Annemarie Mol, The Body Multiple: Ontology in Medical Practice (2002)'

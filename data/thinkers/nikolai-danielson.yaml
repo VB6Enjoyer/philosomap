@@ -1,0 +1,41 @@
+id: nikolai-danielson
+name: 'Nikolai Danielson'
+alt_names: ['Nikolai-on']
+kind: economist
+tier: 4
+born: { year: 1844 }
+died: { year: 1918 }
+origin: { place: 'Moscow', modern_country: 'Russia', coordinates: { lat: 55.75, lon: 37.62 } }
+eras: [nineteenth-century, contemporary]
+schools: [narodnik]
+fields: [economics]
+wikidata: Q4154520
+summary: >-
+  A clerk of a St Petersburg credit society who translated all three volumes of Capital into
+  Russian, the first translation of the book anywhere. He wrote to Marx and then to Engels for
+  twenty-five years, sent them crates of statistics, and drew from Marx the conclusion that Russia
+  should keep its village communes.
+key_ideas:
+  - title: 'A capitalism with no market'
+    text: 'Capitalism ruins the peasants who should buy its goods. In Russia it cuts off the branch it sits on.'
+works:
+  - { title: 'Outlines of Our Social Economy after the Reform', date: { year: 1893 } }
+image:
+  file: nikolai-danielson.jpg
+  source: https://commons.wikimedia.org/wiki/File:DanielsonNF.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: marx
+    confidence: documented
+    note: 'Translated Capital and supplied him with books and figures on Russia.'
+    sources:
+      - 'Marx to N. F. Danielson, 10 April 1879, Marx and Engels Collected Works, vol. 45'
+      - 'Wikipedia, Nikolai Danielson'
+  - type: debated
+    target: engels
+    confidence: documented
+    note: 'Argued with him in letters over whether Russia could avoid the capitalist road. Engels thought it too late.'
+    sources:
+      - 'Engels to N. F. Danielson, 24 February 1893, Marx and Engels Collected Works, vol. 50'

@@ -1,0 +1,47 @@
+id: leon-brunschvicg
+name: 'Léon Brunschvicg'
+kind: philosopher
+tier: 3
+born: { year: 1869 }
+died: { year: 1944 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century, contemporary]
+schools: [french-epistemology]
+fields: [epistemology, mathematics, philosophy-of-science]
+wikidata: Q951066
+summary: >-
+  The leading professor of philosophy in France between the wars, and the teacher against whom
+  Sartre's generation rebelled. He followed the mind's progress through the sciences, and edited
+  Pascal in the order everyone used. Forced out in 1940 as a Jew, he died in hiding in Savoy.
+key_ideas:
+  - title: 'The mind is its history'
+    text: 'Reason is not a fixed set of categories. It makes itself, and one can see it do so in the history of mathematics.'
+works:
+  - { title: 'La modalité du jugement', date: { year: 1897 } }
+  - { title: 'Les étapes de la philosophie mathématique', date: { year: 1912 } }
+  - { title: 'Le progrès de la conscience dans la philosophie occidentale', date: { year: 1927 } }
+relations:
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: "Kept his turn to the mind's own activity and dropped his fixed table of categories."
+    sources:
+      - 'Léon Brunschvicg, La modalité du jugement (1897)'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Took from him knowledge as joy and self-transformation, and wrote a book on him.'
+    sources:
+      - 'Léon Brunschvicg, Spinoza et ses contemporains (1923)'
+  - type: influenced_by
+    target: pascal
+    confidence: documented
+    note: 'Edited the Pensées in the order that was standard for half a century.'
+    sources:
+      - 'Blaise Pascal, Pensées et opuscules (ed. Léon Brunschvicg, 1897)'
+  - type: collaborated
+    target: elie-halevy
+    confidence: documented
+    note: 'Founded with him and Xavier Léon the Revue de métaphysique et de morale.'
+    sources:
+      - 'Wikipedia, Léon Brunschvicg'

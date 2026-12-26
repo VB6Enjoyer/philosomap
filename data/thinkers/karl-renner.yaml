@@ -1,0 +1,46 @@
+id: karl-renner
+name: 'Karl Renner'
+alt_names: ['Rudolf Springer']
+kind: statesman
+tier: 4
+born: { year: 1870 }
+died: { year: 1950 }
+origin:
+  {
+    place: 'Dolní Dunajovice',
+    modern_country: 'Czech Republic',
+    coordinates: { lat: 48.85, lon: 16.59 },
+  }
+eras: [nineteenth-century, contemporary]
+schools: [austro-marxism]
+fields: [law, politics]
+wikidata: Q11726
+summary: >-
+  Youngest of some eighteen children of a wine grower, twice the founder of an Austrian republic,
+  in 1918 and 1945. He proposed that nations in one state should govern their schools and culture
+  as churches do, by membership and not by territory. In 1938 he said publicly that he would vote
+  yes to the union with Hitler's Germany.
+key_ideas:
+  - title: 'Same law, new use'
+    text: 'The words of the law on property hardly change. What property does to people changes completely.'
+works:
+  - { title: 'The Institutions of Private Law and Their Social Functions', date: { year: 1904 } }
+  - { title: 'The Struggle of the Austrian Nations over the State', date: { year: 1902 } }
+image:
+  file: karl-renner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Karl_Renner_1905.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Took from Capital the question of how legal forms serve the economy, and answered it in detail.'
+    sources:
+      - 'Karl Renner, The Institutions of Private Law and Their Social Functions (1904; English translation, 1949)'
+  - type: collaborated
+    target: otto-bauer
+    confidence: documented
+    note: 'Worked out with him the plan of cultural autonomy for nations, and led against him the moderate wing of the party.'
+    sources:
+      - 'Tom Bottomore and Patrick Goode (eds.), Austro-Marxism (1978)'

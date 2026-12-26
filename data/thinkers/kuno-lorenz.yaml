@@ -1,0 +1,39 @@
+id: kuno-lorenz
+name: 'Kuno Lorenz'
+kind: philosopher
+tier: 4
+born: { year: 1932 }
+origin: { place: 'Vachdorf', modern_country: 'Germany', coordinates: { lat: 50.53, lon: 10.54 } }
+eras: [contemporary]
+schools: [erlangen-constructivism]
+fields: [logic, philosophy-of-language]
+wikidata: Q88045
+summary: >-
+  The pupil who turned Lorenzen's sketch of a logic of dialogue into a full theory. Two speakers
+  attack and defend by fixed rules, and logic is what remains when one of them can always win. He
+  later extended the idea of dialogue to signs, actions and the philosophies of India.
+key_ideas:
+  - title: 'Logic as a game'
+    text: 'A sentence is logically true when whoever asserts it can win the debate against every opponent.'
+works:
+  - { title: 'Arithmetik und Logik als Spiele', date: { year: 1961 } }
+  - { title: 'Dialogische Logik (with Paul Lorenzen)', date: { year: 1978 } }
+  - { title: 'Einführung in die philosophische Anthropologie', date: { year: 1990 } }
+image:
+  file: kuno-lorenz.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kuno_Lorenz.jpg
+  license: cc-by-sa-4.0
+  credit: Lorenz2304
+relations:
+  - type: studied_under
+    target: lorenzen
+    confidence: documented
+    note: 'Took his doctorate under him at Kiel in 1961 with a thesis on arithmetic and logic as games.'
+    sources:
+      - 'Wikipedia, Kuno Lorenz'
+  - type: collaborated
+    target: lorenzen
+    confidence: documented
+    note: 'Published dialogical logic together.'
+    sources:
+      - 'Paul Lorenzen and Kuno Lorenz, Dialogische Logik (1978)'

@@ -22,12 +22,16 @@ relations:
   - type: studied_under
     target: socrates
     confidence: documented
-    note: 'Was his pupil, and is said to have been saved by him at Potidaea.'
+    note: 'Kept his company as a young man, and was saved by him in battle at Potidaea.'
     sources:
-      - 'Wikipedia, Alcibiades'
+      - text: 'Plutarch, Life of Alcibiades 7'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
+      - text: 'Xenophon, Memorabilia I.2.12'
+        checked: { by: 'AI assistant', on: 2026-12-26 }
   - type: collaborated
     target: pericles
     confidence: documented
     note: 'Had him as guardian after his father fell in battle.'
     sources:
-      - 'Wikipedia, Alcibiades'
+      - text: 'Plutarch, Life of Alcibiades 1'
+        checked: { by: 'AI assistant', on: 2026-12-26 }

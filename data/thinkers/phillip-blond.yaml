@@ -1,0 +1,38 @@
+id: phillip-blond
+name: 'Phillip Blond'
+kind: writer
+tier: 4
+born: { year: 1966 }
+origin:
+  { place: 'Liverpool', modern_country: 'United Kingdom', coordinates: { lat: 53.41, lon: -2.99 } }
+eras: [contemporary]
+schools: [postliberal]
+fields: [politics, philosophy-of-religion]
+wikidata: Q2701399
+summary: >-
+  An English theologian turned political adviser, whose essay on "red Toryism" was in the air when
+  David Cameron spoke of a Big Society. He wants assets, shops and public services handed to local
+  associations.
+key_ideas:
+  - title: 'Red Tory'
+    text: 'The free market of the right and the free lifestyle of the left are one liberalism. Between them they left single people face to face with the state.'
+works:
+  - { title: 'Red Tory', date: { year: 2010 } }
+image:
+  file: phillip-blond.jpg
+  source: https://commons.wikimedia.org/wiki/File:Phillip_Blond,_2018.jpg
+  license: cc-by-sa-4.0
+  credit: Rwendland
+relations:
+  - type: studied_under
+    target: john-milbank
+    confidence: documented
+    note: 'Was his student at Cambridge.'
+    sources:
+      - 'Wikipedia, Phillip Blond'
+  - type: influenced_by
+    target: chesterton
+    confidence: documented
+    note: 'Took up distributism, with property spread wide, for a new kind of conservative.'
+    sources:
+      - 'Phillip Blond, Red Tory: How Left and Right Have Broken Britain and How We Can Fix It (2010)'

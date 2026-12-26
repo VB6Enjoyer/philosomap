@@ -1,0 +1,42 @@
+id: parameshvara
+name: 'Parameshvara'
+native_name: 'വടശ്ശേരി പരമേശ്വരൻ'
+alt_names: ['Vatasseri Parameshvara Nambudiri']
+kind: mathematician
+tier: 4
+born: { year: 1380, circa: true }
+died: { year: 1460, circa: true }
+origin: { place: 'Alathur', modern_country: 'India', coordinates: { lat: 10.65, lon: 76.55 } }
+eras: [medieval]
+schools: [kerala-school]
+fields: [mathematics, natural-philosophy]
+wikidata: Q891045
+summary: >-
+  Astronomer of Kerala who watched eclipses for fifty-five years and then mended the ancient
+  constants to fit them. He knew a form of the mean value theorem for the inverse sine, and gave
+  the radius of the circle around a quadrilateral, found in Europe three centuries later.
+key_ideas:
+  - title: 'Trust the sky'
+    text: 'When the tables and the eclipse disagree, it is the tables that must be corrected.'
+works:
+  - { title: 'Drigganita', date: { year: 1431 } }
+  - { title: 'Goladipika', date: { year: 1443 } }
+relations:
+  - type: studied_under
+    target: madhava-of-sangamagrama
+    confidence: documented
+    note: 'Studied with the founder of the school.'
+    sources:
+      - 'Wikipedia, Parameshvara Nambudiri'
+  - type: influenced_by
+    target: aryabhata
+    confidence: documented
+    note: 'Wrote a commentary on his Aryabhatiya.'
+    sources:
+      - 'Parameshvara, Bhatadipika'
+  - type: influenced_by
+    target: bhaskara-i
+    confidence: documented
+    note: 'Commented on his two manuals of astronomy.'
+    sources:
+      - 'Kim Plofker, Mathematics in India (2009), ch. 7'

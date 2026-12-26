@@ -1,0 +1,43 @@
+id: robert-kane
+name: 'Robert Kane'
+alt_names: ['Robert Hilary Kane']
+kind: philosopher
+tier: 4
+born: { year: 1938 }
+died: { year: 2024 }
+origin:
+  { place: 'Boston', modern_country: 'United States', coordinates: { lat: 42.36, lon: -71.06 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q913046
+summary: >-
+  The philosopher who gave free will without determinism its most careful defence. He asked for no
+  soul outside nature, only for a brain in which, when we are torn, small chances can count, and
+  either way we will have done what we were trying to do.
+key_ideas:
+  - title: 'Self-forming actions'
+    text: 'A few torn decisions in a life are not settled by anything beforehand. By making them we make the self that acts later.'
+works:
+  - { title: 'Free Will and Values', date: { year: 1985 } }
+  - { title: 'The Significance of Free Will', date: { year: 1996 } }
+relations:
+  - type: studied_under
+    target: wilfrid-sellars
+    confidence: documented
+    note: 'Studied with him at Yale, and set out to answer his claim that free will of this kind has no place in the scientific picture.'
+    sources:
+      - 'Wikipedia, Robert Kane (philosopher)'
+  - type: debated
+    target: daniel-dennett
+    confidence: documented
+    note: 'Got a chapter from him that tries to show that the moment of chance does no work.'
+    sources:
+      - 'Daniel Dennett, Freedom Evolves (2003), ch. 4'
+      - 'Wikipedia, Robert Kane (philosopher)'
+  - type: critiqued
+    target: harry-frankfurt
+    confidence: documented
+    note: 'Argued that our wills must at times be formed by us, and not only be the wills we want to have.'
+    sources:
+      - 'Robert Kane, The Significance of Free Will (1996)'

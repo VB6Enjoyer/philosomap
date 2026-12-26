@@ -28,6 +28,10 @@ const QUESTIONS: Record<ReportKind, { label: string; hint: string }> = {
     label: 'What should be added?',
     hint: 'A work, a key idea, a date, a connection… Please name your sources.',
   },
+  check: {
+    label: 'Which citation did you check, and what does the text say?',
+    hint: 'Name the citation, the edition and the page you read, and whether it supports the note. With your name below, the entry can say who checked it.',
+  },
 };
 
 /** Messages not yet sent, by subject, so closing the dialog by mistake loses nothing. */

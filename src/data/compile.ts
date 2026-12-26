@@ -1,5 +1,5 @@
 import { relationKey } from './integrity.ts';
-import { computeLayout, placeConcepts, type NetworkLayout } from './layout.ts';
+import { computeLayout, type NetworkLayout } from './layout.ts';
 import {
   isDraft,
   isSymmetricRelation,
@@ -101,24 +101,21 @@ function portraitSource({
   return { source, license, credit };
 }
 
-/** Thinkers laid out by their relations, then each concept among its thinkers. */
+/** Thinkers laid out by their relations, with each concept among its thinkers. */
 function layOutNetwork(
   thinkers: Graph['thinkers'],
   edges: GraphEdge[],
   links: readonly ConceptLink[],
 ): NetworkLayout {
-  const { positions, pixelsPerUnit } = computeLayout(thinkers, edges);
   const concepts = new Map<string, string[]>();
   for (const { concept, thinker } of links) {
     concepts.set(concept, [...(concepts.get(concept) ?? []), thinker]);
   }
-  const placed = placeConcepts(
-    [...concepts].map(([id, linked]) => ({ id, thinkers: linked })),
+  return computeLayout(
     thinkers,
-    positions,
-    pixelsPerUnit,
+    edges,
+    [...concepts].map(([id, linked]) => ({ id, thinkers: linked })),
   );
-  return { positions: { ...positions, ...placed }, pixelsPerUnit };
 }
 
 /** Every concept's links to published thinkers, each with the ID the map gives it. */

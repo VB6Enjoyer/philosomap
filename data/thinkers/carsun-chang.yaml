@@ -1,0 +1,52 @@
+id: carsun-chang
+name: 'Carsun Chang'
+alt_names: ['Zhang Junmai', 'Chang Chun-mai']
+kind: philosopher
+tier: 4
+born: { year: 1886 }
+died: { year: 1969 }
+origin: { place: 'Shanghai', modern_country: 'China', coordinates: { lat: 31.23, lon: 121.47 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [politics, metaphysics, law]
+wikidata: Q2782947
+summary: >-
+  Philosopher and party leader who wanted a third way between the Nationalists and the Communists,
+  and drafted the constitution of 1946 which is still in force in Taiwan. His lecture of 1923 on
+  science and the view of life opened the great debate of the new Chinese intellectuals. He died
+  in exile in California.
+key_ideas:
+  - title: 'Science and the view of life'
+    text: "Science finds laws. It cannot tell anyone how to live, for that is free and one's own."
+works:
+  - { title: 'The Development of Neo-Confucian Thought', date: { year: 1957 } }
+image:
+  file: carsun-chang.jpg
+  source: https://commons.wikimedia.org/wiki/File:Zhang_Junmai.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: rudolf-eucken
+    confidence: documented
+    note: 'Studied with him at Jena and wrote a book with him on the problem of life in China and Europe.'
+    sources:
+      - 'Rudolf Eucken and Carsun Chang, Das Lebensproblem in China und in Europa (1922)'
+  - type: influenced_by
+    target: bergson
+    confidence: documented
+    note: 'Called on him the case for a free will that science cannot reach.'
+    sources:
+      - 'Wikipedia, Carsun Chang'
+  - type: collaborated
+    target: tang-junyi
+    confidence: documented
+    note: 'Drafted the manifesto of 1958 with him after they had talked in the United States.'
+    sources:
+      - 'Carsun Chang, Hsieh Yu-wei, Hsu Foo-kwan, Mou Chung-san and Tang Chun-i, A Manifesto for a Re-appraisal of Sinology and Reconstruction of Chinese Culture (1958)'
+  - type: debated
+    target: hu-shih
+    confidence: documented
+    note: 'Hu Shih took the side of science against him in the debate of 1923.'
+    sources:
+      - "Charlotte Furth, Ting Wen-chiang: Science and China's New Culture (1970)"

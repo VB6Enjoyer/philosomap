@@ -1,0 +1,37 @@
+id: thrasyllus
+name: 'Thrasyllus'
+alt_names: ['Thrasyllus of Mendes', 'Tiberius Claudius Thrasyllus']
+kind: philosopher
+tier: 4
+died: { year: 36 }
+country: 'Egypt'
+eras: [hellenistic, roman-imperial]
+schools: [middle-platonist]
+fields: [metaphysics, natural-philosophy, music]
+wikidata: Q725225
+summary: >-
+  Court astrologer and friend of the emperor Tiberius, who also knew his Plato. The order in nine
+  tetralogies, in which Plato's works are still printed today, is attributed to him. Tiberius is
+  said to have tested him on a cliff in Rhodes, from which wrong prophets were thrown.
+key_ideas:
+  - title: 'Plato by fours'
+    text: 'The dialogues are to be read in groups of four, as tragedies were staged.'
+relations:
+  - type: collaborated
+    target: tiberius
+    confidence: documented
+    note: 'Was his teacher and companion on Rhodes and his astrologer in Rome.'
+    sources:
+      - 'Tacitus, Annals VI.20–21'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Arranged his dialogues in nine groups of four.'
+    sources:
+      - 'Diogenes Laertius, Lives of Eminent Philosophers III.56–61'
+  - type: influenced_by
+    target: democritus
+    confidence: documented
+    note: 'Arranged his writings by fours too, and wrote an introduction to them.'
+    sources:
+      - 'Diogenes Laertius, Lives of Eminent Philosophers IX.41, 45'

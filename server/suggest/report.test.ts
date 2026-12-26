@@ -36,6 +36,16 @@ describe('fileReport', () => {
     expect(issue.labels).toEqual([REPORT_LABEL, 'data']);
   });
 
+  it('sets a citation check apart from other reports', async () => {
+    const issue = await filed({
+      report: 'check',
+      about: { kind: 'thinker', id: 'plato' },
+      message: 'Phaedo 59b says so.',
+    });
+    expect(issue.title).toBe('Citation check in Plato: Phaedo 59b says so.');
+    expect(issue.labels).toEqual([REPORT_LABEL, 'data', 'citation-check']);
+  });
+
   it('keeps a reader’s Markdown from closing the block it is quoted in', async () => {
     const { body } = await filed({ message: 'Look:\n````\n@someone ![x](https://e.example/x)' });
     expect(body).toContain('`````text\nLook:\n````\n@someone ![x](https://e.example/x)\n`````');

@@ -1,0 +1,35 @@
+id: ma-yifu
+name: 'Ma Yifu'
+alt_names: ['Ma Fu']
+kind: philosopher
+tier: 4
+born: { year: 1883 }
+died: { year: 1967 }
+origin: { place: 'Chengdu', modern_country: 'China', coordinates: { lat: 30.66, lon: 104.06 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [ethics, aesthetics]
+wikidata: Q7190666
+summary: >-
+  Poet, calligrapher and recluse, who had read the Western philosophers in America before he
+  turned back to the classics and shut himself in a temple by the West Lake. The war brought him
+  out to lecture to a university on the run, and to found an academy in Sichuan. He was counted
+  with Xiong and Liang as one of the three sages of the new Confucianism.
+key_ideas:
+  - title: 'The Six Arts'
+    text: 'All learning, Western learning included, can be gathered under the six classics that Confucius taught.'
+works:
+  - { title: 'Taihe Yishan Lectures', date: { year: 1940 } }
+relations:
+  - type: collaborated
+    target: xiong-shili
+    confidence: documented
+    note: 'Wrote the preface to his New Treatise and called him to teach at his academy, where the two friends fell out.'
+    sources:
+      - 'Xiong Shili, New Treatise on the Uniqueness of Consciousness (1932), preface by Ma Yifu'
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Read the classics by his order of inquiry, reverence and practice.'
+    sources:
+      - 'Ma Yifu, Fuxing Shuyuan Lectures (1940)'

@@ -1,0 +1,46 @@
+id: jurgen-mittelstrass
+name: 'Jürgen Mittelstraß'
+alt_names: ['Jurgen Mittelstrass']
+kind: philosopher
+tier: 4
+born: { year: 1936 }
+origin: { place: 'Düsseldorf', modern_country: 'Germany', coordinates: { lat: 51.23, lon: 6.78 } }
+eras: [contemporary]
+schools: [erlangen-constructivism]
+fields: [philosophy-of-science, history, epistemology]
+wikidata: Q95189
+summary: >-
+  Philosopher of science at Constance and editor of a great German encyclopedia of philosophy. He
+  began with the Greek astronomers and the rule that theory must "save the phenomena", and has
+  argued since that science is something people do for reasons, and can be judged by them.
+key_ideas:
+  - title: 'Knowing how to use knowledge'
+    text: 'Science gives us power over things and no direction for using it. Reason has to supply both.'
+works:
+  - { title: 'Die Rettung der Phänomene', date: { year: 1962 } }
+  - { title: 'Neuzeit und Aufklärung', date: { year: 1970 } }
+  - { title: 'Enzyklopädie Philosophie und Wissenschaftstheorie', date: { year: 1980 } }
+image:
+  file: jurgen-mittelstrass.jpg
+  source: https://commons.wikimedia.org/wiki/File:Die_Zukunft_der_Wissensspeicher_-_J%C3%BCrgen_Mittelstra%C3%9F_1.JPG
+  license: cc-by-sa-3.0
+  credit: Picture taken by Marcus Cyron
+relations:
+  - type: studied_under
+    target: kamlah
+    confidence: documented
+    note: 'Took his doctorate at Erlangen in 1961 with Kamlah.'
+    sources:
+      - 'Jürgen Mittelstraß, Die Rettung der Phänomene (1962), preface'
+  - type: influenced_by
+    target: lorenzen
+    confidence: documented
+    note: 'Carried the constructive programme from mathematics and physics into the history of science.'
+    sources:
+      - 'Jürgen Mittelstraß, Die Möglichkeit von Wissenschaft (1974)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Traced to him, and to his circle, the demand that astronomy explain the wandering of the planets by even circular motions.'
+    sources:
+      - 'Jürgen Mittelstraß, Die Rettung der Phänomene (1962)'

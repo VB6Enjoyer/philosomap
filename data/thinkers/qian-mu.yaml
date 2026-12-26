@@ -1,0 +1,49 @@
+id: qian-mu
+name: 'Qian Mu'
+alt_names: ["Ch'ien Mu"]
+kind: scientist
+tier: 3
+born: { year: 1895 }
+died: { year: 1990 }
+origin: { place: 'Wuxi', modern_country: 'China', coordinates: { lat: 31.57, lon: 120.28 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [history, ethics]
+wikidata: Q707313
+summary: >-
+  A village schoolteacher without a degree who became one of the great historians of China. During
+  the war with Japan he wrote a history of the nation to show what was worth saving, and in Hong
+  Kong he founded New Asia College with a handful of refugees. He went blind and kept on
+  dictating.
+key_ideas:
+  - title: 'Warmth and respect'
+    text: 'Whoever reads the history of their own country should do so with a certain warmth, and not look down on the past from the present.'
+works:
+  - { title: 'Chronology of Liu Xiang and Liu Xin', date: { year: 1930 } }
+  - { title: 'Outline of National History', date: { year: 1940 } }
+  - { title: 'A New Study of Master Zhu', date: { year: 1971 } }
+image:
+  file: qian-mu.jpg
+  source: https://commons.wikimedia.org/wiki/File:Qian_Mu.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: critiqued
+    target: kang-youwei
+    confidence: documented
+    note: 'Showed year by year that Liu Xin could not have forged the ancient classics, as Kang had claimed.'
+    sources:
+      - 'Qian Mu, Chronology of Liu Xiang and Liu Xin (1930)'
+  - type: collaborated
+    target: tang-junyi
+    confidence: documented
+    note: 'Founded New Asia College with him in 1949, but declined to sign the manifesto of 1958.'
+    sources:
+      - "Wikipedia, Ch'ien Mu"
+      - "Yu Ying-shih, 'Qian Mu and the New Confucians' (1991)"
+  - type: influenced_by
+    target: zhu-xi
+    confidence: documented
+    note: 'Gave him five volumes, as the thinker who gathered up everything before him.'
+    sources:
+      - 'Qian Mu, A New Study of Master Zhu (1971)'

@@ -1,0 +1,49 @@
+id: apuleius
+name: 'Apuleius'
+alt_names: ['Lucius Apuleius Madaurensis', 'Apuleius of Madauros']
+kind: writer
+tier: 3
+born: { year: 125, circa: true }
+died: { year: 170, circa: true }
+origin: { place: 'Madauros', modern_country: 'Algeria', coordinates: { lat: 36.08, lon: 7.9 } }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [literature, rhetoric, philosophy-of-religion]
+wikidata: Q170512
+summary: >-
+  The African orator who called himself a Platonic philosopher and wrote the only Latin novel to
+  survive whole. A curious man is turned into a donkey and led through all the miseries of the
+  empire until Isis saves him. Accused of having won a rich widow by magic, he defended himself in
+  a dazzling speech.
+key_ideas:
+  - title: 'The go-betweens'
+    text: 'The gods do not mix with men. Between them in the air live the daimones, who carry up prayers and bring down gifts.'
+works:
+  - { title: 'Metamorphoses (The Golden Ass)' }
+  - { title: 'Apology' }
+  - { title: 'On the God of Socrates' }
+  - { title: 'On Plato and His Doctrine' }
+image:
+  file: apuleius.jpg
+  source: https://commons.wikimedia.org/wiki/File:Apuleius-Kontorniat.jpg
+  license: public-domain
+  credit: Johann Jacob Bernoulli
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Wrote a survey of his doctrine and counted himself of his family.'
+    sources:
+      - 'Apuleius, On Plato and His Doctrine; Apology 64'
+  - type: influenced_by
+    target: socrates
+    confidence: documented
+    note: 'Explained the voice that held Socrates back as his guardian daimon.'
+    sources:
+      - 'Apuleius, On the God of Socrates'
+  - type: influenced_by
+    target: plutarch
+    confidence: documented
+    note: "Made the hero of his novel a descendant of Plutarch, by the mother's side."
+    sources:
+      - 'Apuleius, Metamorphoses I.2'

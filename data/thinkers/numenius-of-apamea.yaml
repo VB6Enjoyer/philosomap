@@ -1,0 +1,46 @@
+id: numenius-of-apamea
+name: 'Numenius of Apamea'
+native_name: 'Νουμήνιος ὁ ἐξ Ἀπαμείας'
+kind: philosopher
+tier: 3
+floruit: { year: 150, circa: true }
+origin: { place: 'Apamea', modern_country: 'Syria', coordinates: { lat: 35.42, lon: 36.4 } }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q707344
+summary: >-
+  A Platonist and Pythagorean of Syria who looked behind Plato for an older wisdom, in Pythagoras
+  and also among Brahmins, Jews, Magi and Egyptians. His ladder of divine beings leads straight to
+  Plotinus, who had to be defended against the charge of copying him.
+key_ideas:
+  - title: 'Two gods, or three'
+    text: 'The first God is at rest and is the Good itself. The second looks at him and makes the world.'
+works:
+  - { title: 'On the Good' }
+  - { title: 'On the Infidelity of the Academy toward Plato' }
+relations:
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Asked, "What is Plato but Moses speaking Attic Greek?"'
+    sources:
+      - 'Clement of Alexandria, Stromata I.22.150 (Numenius, fr. 8 des Places)'
+  - type: influenced_by
+    target: pythagoras
+    confidence: documented
+    note: 'Held that Plato had his philosophy from him, and that it must be cleaned of later additions.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIV.5 (Numenius, fr. 24 des Places)'
+  - type: critiqued
+    target: arcesilaus
+    confidence: documented
+    note: "Accused him of having turned Plato's school over to doubt."
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIV.5–6 (Numenius, frs. 24–25 des Places)'
+  - type: critiqued
+    target: carneades
+    confidence: documented
+    note: 'Told how he fooled his hearers with false reasons that looked like true ones.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XIV.8 (Numenius, fr. 27 des Places)'
