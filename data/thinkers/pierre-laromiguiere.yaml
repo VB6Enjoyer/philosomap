@@ -1,0 +1,38 @@
+id: pierre-laromiguiere
+name: 'Pierre Laromiguière'
+kind: philosopher
+tier: 4
+born: { year: 1756 }
+died: { year: 1837 }
+origin: { place: 'Aveyron', modern_country: 'France', coordinates: { lat: 44.25, lon: 2.7 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue]
+fields: [epistemology, philosophy-of-mind]
+wikidata: Q345815
+summary: >-
+  A former priest and a beloved teacher, who turned down every honour. In his Sorbonne lectures of
+  1811 he left Condillac's system standing and moved one stone: the mind is active. The house
+  began to fall, and his listener Cousin finished it off.
+key_ideas:
+  - title: 'To look is not to see'
+    text: 'The senses only receive. Attention goes to meet what they bring, and with attention thinking begins.'
+works:
+  - { title: 'Leçons de philosophie', date: { year: 1815 } }
+image:
+  file: pierre-laromiguiere.jpg
+  source: https://commons.wikimedia.org/wiki/File:Pierre_Laromigui%C3%A8re.jpg
+  license: public-domain
+  credit: Charles-Paul-Jérome de Bréa
+relations:
+  - type: critiqued
+    target: condillac
+    confidence: documented
+    note: 'Put attention, an act of the mind, in the place of passive sensation as the source of its powers.'
+    sources:
+      - 'Pierre Laromiguière, Leçons de philosophie (1815–1818)'
+  - type: influenced_by
+    target: antoine-destutt-de-tracy
+    confidence: documented
+    note: 'Owed to him much of his analysis of ideas.'
+    sources:
+      - 'Wikipedia, Pierre Laromiguière'

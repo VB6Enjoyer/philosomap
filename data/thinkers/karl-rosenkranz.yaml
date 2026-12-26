@@ -1,0 +1,47 @@
+id: karl-rosenkranz
+name: 'Karl Rosenkranz'
+alt_names: ['Johann Karl Friedrich Rosenkranz']
+kind: philosopher
+tier: 4
+born: { year: 1805 }
+died: { year: 1879 }
+origin: { place: 'Magdeburg', modern_country: 'Germany', coordinates: { lat: 52.13, lon: 11.64 } }
+eras: [nineteenth-century]
+schools: [german-idealist]
+fields: [aesthetics, history, metaphysics]
+wikidata: Q62315
+summary: >-
+  The Hegelian of the middle, who sat for forty-six years in Kant's chair at Königsberg and kept
+  out of the quarrels of left and right. He wrote the first life of Hegel, from papers since lost,
+  and the first book on the aesthetics of the ugly.
+key_ideas:
+  - title: 'The ugly has a place'
+    text: 'Ugliness is the beautiful turned against itself. Art may show it, and laughter sets it free.'
+works:
+  - { title: 'Life of Hegel', date: { year: 1844 } }
+  - { title: 'Aesthetics of Ugliness', date: { year: 1853 } }
+image:
+  file: karl-rosenkranz.png
+  source: https://commons.wikimedia.org/wiki/File:Johann_Karl_Friedrich_Rosenkranz.png
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: "Knew him, defended him and wrote his life at the family's request."
+    sources:
+      - 'Karl Rosenkranz, Georg Wilhelm Friedrich Hegels Leben (1844)'
+      - 'Wikipedia, Karl Rosenkranz'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Edited his works in twelve volumes, and brought back the first edition of the Critique of Pure Reason.'
+    sources:
+      - "Immanuel Kant's sämmtliche Werke (ed. Karl Rosenkranz and Friedrich Wilhelm Schubert, 1838–1842)"
+  - type: critiqued
+    target: schelling
+    confidence: documented
+    note: 'Judged his late lectures in Berlin a return to what Hegel had overcome.'
+    sources:
+      - 'Karl Rosenkranz, Schelling: Vorlesungen (1843)'

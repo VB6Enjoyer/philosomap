@@ -1,0 +1,38 @@
+id: peter-howitt
+name: 'Peter Howitt'
+alt_names: ['Peter Wilkinson Howitt']
+kind: economist
+tier: 4
+born: { year: 1946 }
+origin: { place: 'Guelph', modern_country: 'Canada', coordinates: { lat: 43.55, lon: -80.25 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q7174757
+summary: >-
+  A Canadian economist who began by asking what Keynes had really meant, and why money and
+  unemployment go together. With Philippe Aghion he then showed how steady growth can come out of
+  countless small ruins. They shared the Nobel Prize in 2025.
+key_ideas:
+  - title: 'Growth hurts'
+    text: 'Every innovation makes some earlier one worthless, and those who lose have a reason to resist it.'
+works:
+  - { title: 'Endogenous Growth Theory (with Philippe Aghion)', date: { year: 1998 } }
+  - { title: 'The Economics of Growth (with Philippe Aghion)', date: { year: 2009 } }
+image:
+  file: peter-howitt.jpg
+  source: https://commons.wikimedia.org/wiki/File:Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Karen Zhou
+relations:
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Put his creative destruction at the centre of the theory of growth.'
+    sources:
+      - "Philippe Aghion and Peter Howitt, 'A Model of Growth through Creative Destruction', Econometrica 60 (1992)"
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Looked for the failures of coordination behind his theory of unemployment.'
+    sources:
+      - 'Peter Howitt, The Keynesian Recovery and Other Essays (1990)'

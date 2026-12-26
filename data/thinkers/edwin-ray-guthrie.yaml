@@ -1,0 +1,35 @@
+id: edwin-ray-guthrie
+name: 'Edwin Ray Guthrie'
+kind: psychologist
+tier: 4
+born: { year: 1886 }
+died: { year: 1959 }
+origin:
+  { place: 'Lincoln', modern_country: 'United States', coordinates: { lat: 40.81, lon: -96.68 } }
+eras: [contemporary]
+schools: [behaviorist]
+fields: [psychology]
+wikidata: Q3781125
+summary: >-
+  A philosopher of logic from Nebraska who became the simplest of the behaviourists. He needed no
+  rewards and no repetitions, only one thing happening next to another. He wrote it down with
+  stories of girls who throw their coats on the floor, and it made him the most readable too.
+key_ideas:
+  - title: 'Learning at one stroke'
+    text: 'Whatever we last did in a situation, we shall do again. To break a habit, get another act done in the same place.'
+works:
+  - { title: 'The Psychology of Learning', date: { year: 1935 } }
+  - { title: 'Cats in a Puzzle Box (with George Horton)', date: { year: 1946 } }
+relations:
+  - type: critiqued
+    target: edward-thorndike
+    confidence: documented
+    note: 'Put cats in the box again and argued that the reward teaches nothing. It only takes the animal away before it can unlearn.'
+    sources:
+      - 'Edwin R. Guthrie and George P. Horton, Cats in a Puzzle Box (1946)'
+  - type: influenced_by
+    target: john-b-watson
+    confidence: documented
+    note: 'Kept his plan of a psychology of movements and stimuli after others had made it more complicated.'
+    sources:
+      - 'Edwin R. Guthrie, The Psychology of Learning (1935)'

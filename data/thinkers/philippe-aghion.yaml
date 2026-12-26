@@ -1,0 +1,48 @@
+id: philippe-aghion
+name: 'Philippe Aghion'
+alt_names: ['Philippe Mario Aghion']
+kind: economist
+tier: 3
+born: { year: 1956 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [contemporary]
+fields: [economics]
+wikidata: Q376364
+summary: >-
+  A French economist, son of the founder of the fashion house Chloé, who with Peter Howitt wrote
+  down the mathematics of creative destruction in 1992. They shared the Nobel Prize in economics
+  in 2025 with Joel Mokyr.
+key_ideas:
+  - title: "Yesterday's innovators"
+    text: 'New firms grow by displacing old ones, and the winners then try to stop the next. Policy should protect the worker and not the job.'
+works:
+  - { title: 'Endogenous Growth Theory (with Peter Howitt)', date: { year: 1998 } }
+  - {
+      title: 'The Power of Creative Destruction (with Céline Antonin and Simon Bunel)',
+      date: { year: 2020 },
+    }
+image:
+  file: philippe-aghion.jpg
+  source: https://commons.wikimedia.org/wiki/File:Phillipe_Aghion_-_The_State_of_France_(cropped%2Boptimised).jpg
+  license: cc-by-sa-2.0
+  credit: 'Center for the Study of Europe, Boston University; derivative work by TeKaBe'
+relations:
+  - type: collaborated
+    target: peter-howitt
+    confidence: documented
+    note: 'Built with him the model of growth by creative destruction.'
+    sources:
+      - "Philippe Aghion and Peter Howitt, 'A Model of Growth through Creative Destruction', Econometrica 60 (1992)"
+  - type: influenced_by
+    target: joseph-schumpeter
+    confidence: documented
+    note: 'Turned his picture of capitalism, which destroys the old by making the new, into a model that can be tested.'
+    sources:
+      - "Philippe Aghion and Peter Howitt, 'A Model of Growth through Creative Destruction', Econometrica 60 (1992)"
+  - type: collaborated
+    target: joel-mokyr
+    confidence: documented
+    note: 'Shared the Nobel Prize of 2025 with him, and uses his history of ideas about useful knowledge.'
+    sources:
+      - 'Philippe Aghion, Céline Antonin and Simon Bunel, The Power of Creative Destruction (2020)'
+      - 'Wikipedia, Philippe Aghion'

@@ -1,0 +1,48 @@
+id: friedrich-adler
+name: 'Friedrich Adler'
+alt_names: ['Friedrich Wolfgang Adler', 'Fritz Adler']
+kind: statesman
+tier: 4
+born: { year: 1879 }
+died: { year: 1960 }
+origin: { place: 'Vienna', modern_country: 'Austria', coordinates: { lat: 48.21, lon: 16.37 } }
+eras: [nineteenth-century, contemporary]
+schools: [austro-marxism]
+fields: [politics, philosophy-of-science]
+wikidata: Q93503
+summary: >-
+  A physicist, son of the party leader, who stood aside so that a chair at Zurich could go to his
+  friend Einstein. In 1916 he shot the Austrian prime minister at lunch to protest against the
+  war, and used his trial to accuse it. Freed in 1918, he refused to lead the communists, and was
+  secretary of the Socialist International until 1940.
+key_ideas:
+  - title: 'Marx needs no metaphysics'
+    text: 'History can be explained by labour without first deciding what matter is.'
+works:
+  - { title: 'Ernst Machs Überwindung des mechanischen Materialismus', date: { year: 1918 } }
+  - { title: "J'accuse: An Address in Court", date: { year: 1917 } }
+image:
+  file: friedrich-adler.jpg
+  source: https://commons.wikimedia.org/wiki/File:Friedrich_Wolfgang_Adler.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: "Defended his philosophy as the natural companion of Marx's, and wrote a book on it in prison."
+    sources:
+      - 'Friedrich Adler, Ernst Machs Überwindung des mechanischen Materialismus (1918)'
+  - type: debated
+    target: einstein
+    confidence: documented
+    note: 'Friends and neighbours in Zurich, they argued later over relativity, which Adler tried to refute from his cell.'
+    sources:
+      - "Peter Galison, 'The Assassin of Relativity', in Einstein for the 21st Century (2008)"
+      - 'Wikipedia, Friedrich Adler (politician)'
+  - type: collaborated
+    target: otto-bauer
+    confidence: documented
+    note: 'Edited with him the monthly Der Kampf.'
+    sources:
+      - 'Wikipedia, Friedrich Adler (politician)'

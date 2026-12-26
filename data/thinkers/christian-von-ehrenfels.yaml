@@ -1,0 +1,48 @@
+id: christian-von-ehrenfels
+name: 'Christian von Ehrenfels'
+kind: philosopher
+tier: 4
+born: { year: 1859 }
+died: { year: 1932 }
+origin: { place: 'Rodaun', modern_country: 'Austria', coordinates: { lat: 48.13, lon: 16.26 } }
+eras: [nineteenth-century, contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology, ethics, philosophy-of-mind]
+wikidata: Q78603
+summary: >-
+  The Austrian baron whose paper of 1890 gave Gestalt its name and its problem. He held that value
+  is what we desire or would desire, taught in Prague for over thirty years, wrote dramas in
+  Wagner's manner, and argued for polygamy on eugenic grounds, which embarrassed his friends.
+key_ideas:
+  - title: 'The melody stays'
+    text: 'Move a tune to another key and every note is changed, and it is the same tune. So it is more than its notes.'
+works:
+  - { title: 'On Gestalt Qualities', date: { year: 1890 } }
+  - { title: 'System der Werttheorie', date: { year: 1897 } }
+relations:
+  - type: studied_under
+    target: franz-brentano
+    confidence: documented
+    note: 'Heard him in Vienna, and changed subjects from farming to philosophy.'
+    sources:
+      - 'Barry Smith, Austrian Philosophy: The Legacy of Franz Brentano (1994)'
+      - 'Wikipedia, Christian von Ehrenfels'
+  - type: studied_under
+    target: alexius-meinong
+    confidence: documented
+    note: 'Followed him to Graz and took his doctorate there, and later disputed with him on what value is.'
+    sources:
+      - 'Barry Smith, Austrian Philosophy: The Legacy of Franz Brentano (1994)'
+      - 'Wikipedia, Christian von Ehrenfels'
+  - type: influenced_by
+    target: ernst-mach
+    confidence: documented
+    note: 'Started from his remark that we sense shapes and melodies directly.'
+    sources:
+      - "Christian von Ehrenfels, 'Über Gestaltqualitäten', Vierteljahrsschrift für wissenschaftliche Philosophie 14 (1890)"
+  - type: influenced_by
+    target: wagner
+    confidence: documented
+    note: 'Made pilgrimages to Bayreuth, once on foot.'
+    sources:
+      - 'Reinhard Fabian (ed.), Christian von Ehrenfels: Leben und Werk (1986)'

@@ -1,0 +1,48 @@
+id: d-s-mirsky
+name: 'D. S. Mirsky'
+native_name: 'Дмитрий Петрович Святополк-Мирский'
+alt_names: ['Dmitry Svyatopolk-Mirsky']
+kind: writer
+tier: 4
+born: { year: 1890 }
+died: { year: 1939 }
+country: 'Russia'
+eras: [contemporary]
+schools: [eurasianist]
+fields: [literature, politics]
+wikidata: Q354394
+summary: >-
+  Prince, Guards officer and émigré, who wrote in English what many still think the best history
+  of Russian literature. He joined the Eurasians in London, moved with their left wing to Marxism,
+  and went back to Moscow in 1932. He was arrested in 1937 and died in a camp near Magadan.
+key_ideas:
+  - title: 'The rhythm of the age'
+    text: 'Good criticism hears where a time is going before the time knows.'
+works:
+  - { title: 'A History of Russian Literature', date: { year: 1926 } }
+  - { title: 'Lenin', date: { year: 1931 } }
+  - { title: 'The Intelligentsia of Great Britain', date: { year: 1935 } }
+image:
+  file: d-s-mirsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dmitrij_SvyatopolkMirskij.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: pyotr-suvchinsky
+    confidence: documented
+    note: 'Edited with him the review Versty and the weekly Eurasia.'
+    sources:
+      - 'G. S. Smith, D. S. Mirsky: A Russian-English Life, 1890–1939 (2000)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Wrote his life at the moment when he himself was becoming a communist.'
+    sources:
+      - 'D. S. Mirsky, Lenin (1931)'
+  - type: critiqued
+    target: ts-eliot
+    confidence: documented
+    note: 'Buried bourgeois poetry in an essay on The Waste Land, though he admired it.'
+    sources:
+      - "D. S. Mirsky, 'T. S. Eliot et la fin de la poésie bourgeoise', Échanges 5 (1931)"

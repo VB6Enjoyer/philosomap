@@ -1,0 +1,41 @@
+id: cecil-chesterton
+name: 'Cecil Chesterton'
+kind: writer
+tier: 4
+born: { year: 1879 }
+died: { year: 1918 }
+origin:
+  { place: 'Kensington', modern_country: 'United Kingdom', coordinates: { lat: 51.5, lon: -0.19 } }
+eras: [nineteenth-century, contemporary]
+schools: [distributist]
+fields: [politics, history]
+wikidata: Q2943680
+summary: >-
+  Journalist and younger brother of G. K. Chesterton, who moved from the Fabians to Belloc's camp.
+  His paper exposed cabinet ministers dealing in Marconi shares in 1912, in articles laced with
+  hatred of Jews, and he was convicted of libel. He enlisted as a private and died in a French
+  hospital weeks after the armistice.
+key_ideas:
+  - title: 'Two parties, one house'
+    text: 'The great parties quarrel in public and dine together. The voter is asked to choose between two shows by one company.'
+works:
+  - { title: 'The Party System (with Hilaire Belloc)', date: { year: 1911 } }
+  - { title: 'A History of the United States', date: { year: 1919 } }
+image:
+  file: cecil-chesterton.jpg
+  source: https://commons.wikimedia.org/wiki/File:Cecil_Chesterton.jpg
+  license: public-domain
+  credit: 'Russell & Sons'
+relations:
+  - type: collaborated
+    target: hilaire-belloc
+    confidence: documented
+    note: 'Wrote The Party System together and took over his weekly.'
+    sources:
+      - 'Hilaire Belloc and Cecil Chesterton, The Party System (1911)'
+  - type: collaborated
+    target: chesterton
+    confidence: documented
+    note: 'His brother and best opponent in argument, who took over the paper when he went to the war.'
+    sources:
+      - 'G. K. Chesterton, Autobiography (1936)'

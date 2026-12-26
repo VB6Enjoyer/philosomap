@@ -1,0 +1,55 @@
+id: xiong-shili
+name: 'Xiong Shili'
+alt_names: ['Hsiung Shih-li']
+kind: philosopher
+tier: 3
+born: { year: 1885 }
+died: { year: 1968 }
+origin:
+  { place: 'Huangzhou District', modern_country: 'China', coordinates: { lat: 30.44, lon: 114.88 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [metaphysics, epistemology]
+wikidata: Q699536
+summary: >-
+  A soldier of the 1911 revolution who gave up on politics and went to study Buddhism. He came out
+  of it a Confucian: the Yogacara masters had seen that there are no fixed things, he held, but
+  had missed that reality is creative. Most of the New Confucians of the next generation were his
+  pupils.
+key_ideas:
+  - title: 'The ocean and the waves'
+    text: 'Reality is not behind things. It is their ceaseless change, as the ocean is nothing other than its waves.'
+works:
+  - { title: 'New Treatise on the Uniqueness of Consciousness', date: { year: 1932 } }
+  - { title: 'Tiyong lun (Treatise on Reality and Function)', date: { year: 1958 } }
+image:
+  file: xiong-shili.jpg
+  source: https://commons.wikimedia.org/wiki/File:%E7%86%8A%E5%8D%81%E5%8A%9B_1960s.jpg
+  license: public-domain
+  credit: 'Unknown author'
+relations:
+  - type: studied_under
+    target: ouyang-jingwu
+    confidence: documented
+    note: 'Studied Yogacara under him in Nanjing for two years, then broke with it in print.'
+    sources:
+      - 'Wikipedia, Xiong Shili'
+  - type: critiqued
+    target: vasubandhu
+    confidence: documented
+    note: 'Rejected his storehouse of seeds as a second world hidden behind this one.'
+    sources:
+      - 'Xiong Shili, New Treatise on the Uniqueness of Consciousness (1932)'
+  - type: critiqued
+    target: xuanzang
+    confidence: documented
+    note: 'Criticized the Consciousness-Only system that Xuanzang had brought to China.'
+    sources:
+      - 'Xiong Shili, New Treatise on the Uniqueness of Consciousness (1932)'
+      - 'Wikipedia, Xiong Shili'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: 'Took from him the original mind, one with heaven and earth, as the reality one finds by looking within.'
+    sources:
+      - 'John Makeham (ed.), New Confucianism: A Critical Examination (2003)'

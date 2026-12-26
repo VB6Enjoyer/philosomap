@@ -1,0 +1,47 @@
+id: lawrence-grossberg
+name: 'Lawrence Grossberg'
+kind: sociologist
+tier: 4
+born: { year: 1947 }
+origin:
+  { place: 'Brooklyn', modern_country: 'United States', coordinates: { lat: 40.65, lon: -73.95 } }
+eras: [contemporary]
+schools: [cultural-studies]
+fields: [politics, music]
+wikidata: Q5488594
+summary: >-
+  The American who carried cultural studies across the Atlantic. He studied in Birmingham, wrote
+  on rock music as a map of what people care about, and edited the journal Cultural Studies for
+  nearly thirty years. He asks scholars to tell better stories about the present, and to accept
+  that it is complicated.
+key_ideas:
+  - title: 'What matters to people'
+    text: 'Politics is won with moods. The right understood that caring can be cut off from hoping.'
+works:
+  - { title: 'We Gotta Get Out of This Place', date: { year: 1992 } }
+  - { title: 'Cultural Studies in the Future Tense', date: { year: 2010 } }
+image:
+  file: lawrence-grossberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lawrence_Grossberg_en_la_Universidad_Aut%C3%B3noma_de_Aguascalientes_01.JPG
+  license: cc-by-sa-4.0
+  credit: Luisalvaz
+relations:
+  - type: studied_under
+    target: stuart-hall
+    confidence: documented
+    note: 'Studied with him, and made his way of thinking about a moment in history his own.'
+    sources:
+      - 'Lawrence Grossberg, Cultural Studies in the Future Tense (2010)'
+      - 'Wikipedia, Lawrence Grossberg'
+  - type: studied_under
+    target: richard-hoggart
+    confidence: documented
+    note: 'Studied at the Birmingham Centre while he was its head.'
+    sources:
+      - 'Wikipedia, Lawrence Grossberg'
+  - type: influenced_by
+    target: deleuze
+    confidence: documented
+    note: 'Took from him, and from Guattari, a way to speak of affect.'
+    sources:
+      - 'Lawrence Grossberg, We Gotta Get Out of This Place: Popular Conservatism and Postmodern Culture (1992)'

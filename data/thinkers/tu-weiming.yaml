@@ -1,0 +1,42 @@
+id: tu-weiming
+name: 'Tu Weiming'
+alt_names: ['Du Weiming']
+kind: philosopher
+tier: 3
+born: { year: 1940 }
+origin: { place: 'Kunming', modern_country: 'China', coordinates: { lat: 25.04, lon: 102.71 } }
+eras: [contemporary]
+schools: [new-confucian]
+fields: [ethics, philosophy-of-religion]
+wikidata: Q710092
+summary: >-
+  Born in Kunming, raised in Taiwan and long a professor at Harvard, he took the third generation
+  of New Confucianism into English and into talks with other religions. He speaks of a "cultural
+  China" that includes everyone who takes part in it, whatever their passport.
+key_ideas:
+  - title: 'Learning to be human'
+    text: 'A person is not a finished thing but a centre of relations, and becomes human by widening them to family, country, world and heaven.'
+works:
+  - { title: "Neo-Confucian Thought in Action: Wang Yang-ming's Youth", date: { year: 1976 } }
+  - { title: 'Centrality and Commonality', date: { year: 1976 } }
+  - { title: 'Confucian Thought: Selfhood as Creative Transformation', date: { year: 1985 } }
+relations:
+  - type: studied_under
+    target: mou-zongsan
+    confidence: documented
+    note: 'Studied under him as an undergraduate at Tunghai.'
+    sources:
+      - 'Wikipedia, Tu Weiming'
+  - type: studied_under
+    target: xu-fuguan
+    confidence: documented
+    note: 'Heard his lectures at Tunghai and was sent by him towards the Confucian classics.'
+    sources:
+      - 'Wikipedia, Hsu Fu-kuan'
+      - 'Wikipedia, Tu Weiming'
+  - type: influenced_by
+    target: wang-yangming
+    confidence: documented
+    note: "Wrote his first book on Wang's youth, read as a search for the self."
+    sources:
+      - "Tu Weiming, Neo-Confucian Thought in Action: Wang Yang-ming's Youth (1976)"

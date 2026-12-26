@@ -1,0 +1,39 @@
+id: fujita-yukoku
+name: 'Fujita Yūkoku'
+native_name: '藤田幽谷'
+kind: philosopher
+tier: 4
+born: { year: 1774 }
+died: { year: 1827 }
+origin: { place: 'Mito', modern_country: 'Japan', coordinates: { lat: 36.37, lon: 140.47 } }
+eras: [early-modern, nineteenth-century]
+schools: [mito-school]
+fields: [politics, history]
+wikidata: Q6564493
+summary: >-
+  Son of a dealer in old clothes who at eighteen wrote the essay from which the later Mito school
+  grew. He put the domain's great history of Japan at the service of the present, with reverence
+  for the emperor and alarm at foreign ships.
+key_ideas:
+  - title: 'Names in order'
+    text: 'If the shogun honours the emperor, the lords will honour the shogun, and so on down. The order holds from the top.'
+works:
+  - { title: 'Seimeiron (On the Rectification of Names)', date: { year: 1791 } }
+image:
+  file: fujita-yukoku.jpg
+  source: https://commons.wikimedia.org/wiki/File:Portrait_of_Yukoku_Fujita.jpg
+  license: public-domain
+  credit: 'Kusakawa Shigetoo'
+relations:
+  - type: influenced_by
+    target: confucius
+    confidence: documented
+    note: 'Took his teaching that government starts with the right use of names, and applied it to emperor and shogun.'
+    sources:
+      - 'Fujita Yūkoku, Seimeiron (1791)'
+  - type: influenced_by
+    target: tokugawa-mitsukuni
+    confidence: documented
+    note: 'Directed the office that was still writing the history of Japan he had begun a century earlier.'
+    sources:
+      - 'J. Victor Koschmann, The Mito Ideology: Discourse, Reform, and Insurrection in Late Tokugawa Japan, 1790–1864 (1987)'

@@ -1,0 +1,42 @@
+id: michael-tooley
+name: 'Michael Tooley'
+kind: philosopher
+tier: 4
+born: { year: 1941 }
+origin: { place: 'Toronto', modern_country: 'Canada', coordinates: { lat: 43.67, lon: -79.39 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [metaphysics, ethics, philosophy-of-religion]
+wikidata: Q14949641
+summary: >-
+  A Canadian metaphysician known for two very different things. He showed, with Armstrong and
+  Dretske, how laws of nature can be more than regularities. And he argued that only a being that
+  can want to go on living has a right to life, which made him a target when he extended it to
+  newborns.
+key_ideas:
+  - title: 'Laws as ties between universals'
+    text: 'That all things of a kind behave alike is no accident. It holds because one property makes the other necessary.'
+works:
+  - { title: 'Abortion and Infanticide', date: { year: 1983 } }
+  - { title: 'Causation: A Realist Approach', date: { year: 1987 } }
+  - { title: 'Knowledge of God (with Alvin Plantinga)', date: { year: 2008 } }
+relations:
+  - type: collaborated
+    target: armstrong
+    confidence: scholarly
+    note: 'Came at the same time as him, and on his own, to the view that laws relate universals.'
+    sources:
+      - "Michael Tooley, 'The Nature of Laws', Canadian Journal of Philosophy 7 (1977)"
+      - 'D. M. Armstrong, What Is a Law of Nature? (1983)'
+  - type: debated
+    target: alvin-plantinga
+    confidence: documented
+    note: 'Debated with him whether we can know that there is a God.'
+    sources:
+      - 'Alvin Plantinga and Michael Tooley, Knowledge of God (2008)'
+  - type: debated
+    target: william-lane-craig
+    confidence: documented
+    note: 'Debated the existence of God with him at the University of Colorado in 1994.'
+    sources:
+      - 'Wikipedia, Michael Tooley'

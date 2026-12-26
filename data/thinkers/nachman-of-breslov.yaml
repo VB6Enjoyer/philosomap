@@ -1,0 +1,42 @@
+id: nachman-of-breslov
+name: 'Nachman of Breslov'
+alt_names: ['Nachman of Bratslav']
+kind: religious-leader
+tier: 3
+born: { year: 1772 }
+died: { year: 1810 }
+origin: { place: 'Medzhybizh', modern_country: 'Ukraine', coordinates: { lat: 49.44, lon: 27.4 } }
+eras: [early-modern]
+schools: [hasidism]
+fields: [philosophy-of-religion, literature]
+wikidata: Q467182
+summary: >-
+  Great-grandson of the Baal Shem Tov, who told his followers that despair does not exist, and
+  fought it himself every day. In his last years he taught by strange unfinished tales of lost
+  princesses and exchanged children. He died of consumption at thirty-eight, and named no
+  successor.
+key_ideas:
+  - title: 'The narrow bridge'
+    text: 'The whole world is a very narrow bridge, and the main thing is not to be afraid.'
+works:
+  - { title: 'Likutei Moharan', date: { year: 1808 } }
+  - { title: 'Sippurei Maasiyot (Tales)', date: { year: 1815 } }
+relations:
+  - type: influenced_by
+    target: baal-shem-tov
+    confidence: documented
+    note: "Grew up in his great-grandfather's house and set out to renew what he had begun."
+    sources:
+      - 'Nathan of Breslov, Hayyei Moharan'
+  - type: critiqued
+    target: maimonides
+    confidence: documented
+    note: 'Forbade his followers to read the Guide for the Perplexed: philosophy cannot answer the questions it raises, and faith begins where it stops.'
+    sources:
+      - 'Arthur Green, Tormented Master: A Life of Rabbi Nahman of Bratslav (1979)'
+  - type: influenced_by
+    target: isaac-luria
+    confidence: documented
+    note: "Turned Luria's empty space, left when God withdrew, into the place where doubt has no answer but silence."
+    sources:
+      - 'Nachman of Breslov, Likutei Moharan I, 64'

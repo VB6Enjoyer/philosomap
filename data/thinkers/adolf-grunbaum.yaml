@@ -1,0 +1,54 @@
+id: adolf-grunbaum
+name: 'Adolf Grünbaum'
+alt_names: ['Adolf Grunbaum']
+kind: philosopher
+tier: 3
+born: { year: 1923 }
+died: { year: 2018 }
+origin: { place: 'Cologne', modern_country: 'Germany', coordinates: { lat: 50.94, lon: 6.96 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-science, philosophy-of-religion]
+wikidata: Q361974
+summary: >-
+  He fled Cologne as a boy, came back in American uniform as an interrogator, and built up at
+  Pittsburgh the leading centre for the philosophy of science. He argued with everyone: with
+  physicists on the geometry of time, with analysts on evidence, and with believers on why there
+  is something rather than nothing.
+key_ideas:
+  - title: 'False, not unfalsifiable'
+    text: 'Freud did make claims that can be tested. They were tested, and they fail.'
+works:
+  - { title: 'Philosophical Problems of Space and Time', date: { year: 1963 } }
+  - { title: 'The Foundations of Psychoanalysis', date: { year: 1984 } }
+relations:
+  - type: critiqued
+    target: popper
+    confidence: documented
+    note: "Showed that psychoanalysis passes Popper's own test of being refutable, so that the test does not do what he wanted."
+    sources:
+      - 'Adolf Grünbaum, The Foundations of Psychoanalysis: A Philosophical Critique (1984)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Argued that what patients say on the couch cannot prove the theory, since the doctor may have suggested it.'
+    sources:
+      - 'Adolf Grünbaum, The Foundations of Psychoanalysis: A Philosophical Critique (1984)'
+  - type: critiqued
+    target: habermas
+    confidence: documented
+    note: 'Rejected his reading of Freud as a science of meanings, outside the reach of causes.'
+    sources:
+      - 'Adolf Grünbaum, The Foundations of Psychoanalysis: A Philosophical Critique (1984)'
+  - type: studied_under
+    target: carl-gustav-hempel
+    confidence: documented
+    note: 'Wrote his doctorate at Yale under him.'
+    sources:
+      - "Adolf Grünbaum, 'Autobiographical–Philosophical Narrative', in Philosophy of Religion, Physics, and Psychoanalysis (ed. A. Jokić, 2009)"
+  - type: critiqued
+    target: richard-swinburne
+    confidence: documented
+    note: 'Denied that the existence of the world calls for an explanation, least of all for a God as the simplest one.'
+    sources:
+      - "Adolf Grünbaum, 'The Poverty of Theistic Cosmology', British Journal for the Philosophy of Science 55 (2004)"

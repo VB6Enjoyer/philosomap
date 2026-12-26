@@ -1,0 +1,37 @@
+id: calvenus-taurus
+name: 'Calvenus Taurus'
+alt_names: ['Lucius Calvenus Taurus', 'Calvisius Taurus']
+kind: philosopher
+tier: 4
+born: { year: 105, circa: true }
+origin: { place: 'Berytus', modern_country: 'Lebanon', coordinates: { lat: 33.9, lon: 35.52 } }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [metaphysics, ethics]
+wikidata: Q447741
+summary: >-
+  A teacher of Platonism in Athens whose dinners and scoldings we know from the notes of a
+  student. He sent away young men who wanted Plato for his style, and distinguished four senses in
+  which a thing may be called generated.
+key_ideas:
+  - title: 'The world that has no birthday'
+    text: 'Plato speaks of the making of the world as one speaks of drawing a figure. It has a cause, and had no beginning.'
+relations:
+  - type: critiqued
+    target: epicurus
+    confidence: documented
+    note: 'Attacked his view that pleasure is the highest good.'
+    sources:
+      - 'Aulus Gellius, Attic Nights IX.5'
+  - type: influenced_by
+    target: plutarch
+    confidence: documented
+    note: 'Called him "our Plutarch", most learned and wise.'
+    sources:
+      - 'Aulus Gellius, Attic Nights I.26'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Explained that the birth of the world in the Timaeus is not to be taken as an event in time.'
+    sources:
+      - 'John Philoponus, On the Eternity of the World against Proclus VI.8'

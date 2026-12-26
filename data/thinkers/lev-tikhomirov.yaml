@@ -1,0 +1,34 @@
+id: lev-tikhomirov
+name: 'Lev Tikhomirov'
+kind: writer
+tier: 4
+born: { year: 1852 }
+died: { year: 1923 }
+origin: { place: 'Gelendzhik', modern_country: 'Russia', coordinates: { lat: 44.56, lon: 38.08 } }
+eras: [nineteenth-century, contemporary]
+schools: [narodnik]
+fields: [politics]
+wikidata: Q961887
+summary: >-
+  The chief writer of the People's Will, who penned its letter to the new tsar after the murder of
+  the old one. In exile he lost his faith in revolution, asked Alexander III for pardon and got
+  it, and became the main theorist of Russian monarchy. Both sides thought him a traitor or a
+  trophy.
+key_ideas:
+  - title: 'The moral ideal and the crown'
+    text: 'Where a people shares one moral ideal, it trusts power to one person. Where it shares none, it can only count votes.'
+works:
+  - { title: 'Why I Ceased to Be a Revolutionary', date: { year: 1888 } }
+  - { title: 'Monarchist Statehood', date: { year: 1905 } }
+image:
+  file: lev-tikhomirov.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tikhomirov2.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: pyotr-lavrov
+    confidence: documented
+    note: "Edited with him in Paris the Messenger of the People's Will."
+    sources:
+      - 'Franco Venturi, Roots of Revolution (1960)'

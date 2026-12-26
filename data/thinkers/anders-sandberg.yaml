@@ -1,0 +1,32 @@
+id: anders-sandberg
+name: 'Anders Sandberg'
+kind: scientist
+tier: 4
+born: { year: 1972 }
+origin:
+  { place: 'Solna Municipality', modern_country: 'Sweden', coordinates: { lat: 59.37, lon: 18.02 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [philosophy-of-science, ethics]
+wikidata: Q3545269
+summary: >-
+  A Swedish neuroscientist who worked for many years at the Future of Humanity Institute in
+  Oxford, on enhancing the mind, copying brains into computers and how civilizations end. He is
+  known for calculating anything, down to what would happen if the earth turned into blueberries.
+key_ideas:
+  - title: 'Do the sum'
+    text: 'Before fearing or hoping for a far future, work out what the laws of physics allow.'
+works:
+  - { title: 'Whole Brain Emulation: A Roadmap (with Nick Bostrom)', date: { year: 2008 } }
+image:
+  file: anders-sandberg.jpg
+  source: https://commons.wikimedia.org/wiki/File:Anders_Sandberg_FHI.jpg
+  license: cc-by-4.0
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: nick-bostrom
+    confidence: documented
+    note: 'Wrote with him on brain emulation and on the ethics of enhancement.'
+    sources:
+      - 'Anders Sandberg and Nick Bostrom, Whole Brain Emulation: A Roadmap (Future of Humanity Institute, 2008)'

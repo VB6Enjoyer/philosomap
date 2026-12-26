@@ -1,0 +1,41 @@
+id: george-antonius
+name: 'George Antonius'
+native_name: 'جورج حبيب أنطونيوس'
+kind: scientist
+tier: 4
+born: { year: 1891 }
+died: { year: 1942 }
+origin:
+  { place: 'Deyr el-Qamar', modern_country: 'Lebanon', coordinates: { lat: 33.7, lon: 35.57 } }
+eras: [contemporary]
+schools: [arab-nationalism]
+fields: [history, politics]
+wikidata: Q1371658
+summary: >-
+  A Lebanese official of the British administration in Jerusalem who resigned over its unfairness
+  to Arab staff. His one book told English readers the story of the Arab movement, and printed for
+  the first time the wartime letters in which Britain had promised independence. Historians have
+  corrected its account of the beginnings and still read it.
+key_ideas:
+  - title: 'Promises on paper'
+    text: 'The same land was promised to the Arabs in letters and to others in declarations. Justice begins by reading both.'
+works:
+  - { title: 'The Arab Awakening', date: { year: 1938 } }
+image:
+  file: george-antonius.jpg
+  source: https://commons.wikimedia.org/wiki/File:G._Antonius.jpg
+  license: public-domain
+  credit: Unknown author; Institute of Palestine Studies 82/28
+relations:
+  - type: critiqued
+    target: t-e-lawrence
+    confidence: documented
+    note: 'Checked his account of the Arab revolt against Arab witnesses, and found it full of errors.'
+    sources:
+      - 'George Antonius, The Arab Awakening: The Story of the Arab National Movement (1938)'
+  - type: influenced_by
+    target: butrus-al-bustani
+    confidence: documented
+    note: 'Saw in him and his friends of the 1850s and 1860s the first awakening of the Arab nation.'
+    sources:
+      - 'George Antonius, The Arab Awakening: The Story of the Arab National Movement (1938)'

@@ -1,0 +1,48 @@
+id: lise-vogel
+name: 'Lise Vogel'
+kind: sociologist
+tier: 4
+born: { year: 1938 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [materialist-feminist]
+fields: [politics, economics]
+wikidata: Q60302384
+summary: >-
+  An art historian turned sociologist, a veteran of the civil rights movement in Mississippi. Her
+  book of 1983 found almost no readers. When it was printed again thirty years later, it became
+  the starting point of social reproduction theory.
+key_ideas:
+  - title: 'Reproducing the worker'
+    text: "Capital needs a new supply of workers every day and every generation, but does not produce it. Women's place follows from how that need is met."
+works:
+  - { title: 'Marxism and the Oppression of Women: Toward a Unitary Theory', date: { year: 1983 } }
+image:
+  file: lise-vogel.jpg
+  source: https://commons.wikimedia.org/wiki/File:Lise_Vogel_(16811844859)_(cropped).jpg
+  license: cc-by-2.0
+  credit: 'Rosa-Luxemburg-Stiftung, Berlin'
+relations:
+  - type: influenced_by
+    target: marx
+    confidence: documented
+    note: 'Built her theory on his chapters on the reproduction of labour power.'
+    sources:
+      - 'Lise Vogel, Marxism and the Oppression of Women: Toward a Unitary Theory (1983)'
+  - type: critiqued
+    target: engels
+    confidence: documented
+    note: 'Found in his Origin of the Family two separate explanations that he never joined.'
+    sources:
+      - 'Lise Vogel, Marxism and the Oppression of Women: Toward a Unitary Theory (1983)'
+  - type: critiqued
+    target: mariarosa-dalla-costa
+    confidence: documented
+    note: 'Answered that housework makes useful things but no value, and so cannot be waged like factory work.'
+    sources:
+      - 'Lise Vogel, Marxism and the Oppression of Women: Toward a Unitary Theory (1983)'

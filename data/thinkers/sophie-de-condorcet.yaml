@@ -1,0 +1,55 @@
+id: sophie-de-condorcet
+name: 'Sophie de Condorcet'
+alt_names: ['Sophie de Grouchy', 'Marquise de Condorcet']
+kind: philosopher
+tier: 3
+born: { year: 1764 }
+died: { year: 1822 }
+origin:
+  { place: 'Meulan-en-Yvelines', modern_country: 'France', coordinates: { lat: 49.01, lon: 1.91 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue]
+fields: [ethics, politics]
+wikidata: Q2641456
+summary: >-
+  Hostess of one of the last salons of the old order, where Jefferson and Paine came to talk. She
+  hid her husband during the Terror, urged him to write his last book, and kept herself and her
+  daughter by painting miniatures. To her translation of Adam Smith she added eight letters that
+  quietly correct him.
+key_ideas:
+  - title: 'Sympathy starts in the cradle'
+    text: "We feel with others because our first pleasures and pains came to us through somebody's care. Good laws should build on it."
+works:
+  - { title: 'Letters on Sympathy', date: { year: 1798 } }
+image:
+  file: sophie-de-condorcet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Sophiedecondorcet.jpg
+  license: public-domain
+  credit: Sophie de Condorcet
+relations:
+  - type: collaborated
+    target: condorcet
+    confidence: documented
+    note: 'Married him in 1786, shared his politics, and edited his works after his death.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Sophie de Grouchy'"
+  - type: critiqued
+    target: adam-smith
+    confidence: documented
+    note: 'Translated his Theory of Moral Sentiments, and blamed him for stating sympathy without asking where it comes from.'
+    sources:
+      - 'Sophie de Grouchy, Letters on Sympathy (1798; trans. Sandrine Bergès, 2019)'
+  - type: collaborated
+    target: pierre-jean-georges-cabanis
+    confidence: documented
+    note: 'Addressed the Letters on Sympathy to him. He was married to her sister.'
+    sources:
+      - 'Sophie de Grouchy, Letters on Sympathy (1798; trans. Sandrine Bergès, 2019)'
+      - 'Wikipedia, Sophie de Condorcet'
+  - type: collaborated
+    target: paine
+    confidence: scholarly
+    note: 'Worked with him on a republican journal in 1791 and translated him.'
+    sources:
+      - "Stanford Encyclopedia of Philosophy, 'Sophie de Grouchy'"
+      - 'Wikipedia, Sophie de Condorcet'

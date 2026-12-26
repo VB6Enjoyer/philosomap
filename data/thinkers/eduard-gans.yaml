@@ -1,0 +1,52 @@
+id: eduard-gans
+name: 'Eduard Gans'
+kind: philosopher
+tier: 4
+born: { year: 1797 }
+died: { year: 1839 }
+origin: { place: 'Berlin', modern_country: 'Germany', coordinates: { lat: 52.52, lon: 13.38 } }
+eras: [nineteenth-century]
+schools: [german-idealist]
+fields: [law, politics, history]
+wikidata: Q68645
+summary: >-
+  Jurist, and friend of Heine, who with him founded a society for the scientific study of Judaism.
+  Prussia barred Jews from university chairs, so he was baptized. His crowded Berlin lectures gave
+  Hegel's philosophy of right a liberal turn, and spoke of the misery of workers to an audience
+  that included Marx.
+key_ideas:
+  - title: 'Right moves with history'
+    text: 'Law is neither pure reason nor old custom. It is reason that takes shape in time.'
+works:
+  - { title: 'Das Erbrecht in weltgeschichtlicher Entwicklung', date: { year: 1824 } }
+  - { title: 'Rückblicke auf Personen und Zustände', date: { year: 1836 } }
+image:
+  file: eduard-gans.jpg
+  source: https://commons.wikimedia.org/wiki/File:Eduard_Gans.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: influenced_by
+    target: hegel
+    confidence: documented
+    note: 'Lectured in his place on the philosophy of right, and edited that book and the lectures on history.'
+    sources:
+      - 'G. W. F. Hegel, Grundlinien der Philosophie des Rechts (ed. Eduard Gans, 1833)'
+  - type: critiqued
+    target: friedrich-carl-von-savigny
+    confidence: documented
+    note: 'Fought him for years: possession, and all law, has a reason and not only a past.'
+    sources:
+      - 'Eduard Gans, Über die Grundlage des Besitzes (1839)'
+  - type: collaborated
+    target: heinrich-heine
+    confidence: documented
+    note: 'Founded with others the Society for the Culture and Science of the Jews, which Heine joined. Heine scolded him for his baptism in a poem, though he had been baptized himself.'
+    sources:
+      - 'Hanns Günther Reissner, Eduard Gans: Ein Leben im Vormärz (1965)'
+  - type: influenced_by
+    target: saint-simon
+    confidence: scholarly
+    note: 'Visited his followers in Paris in 1830, and took from them the question of labour.'
+    sources:
+      - 'Eduard Gans, Rückblicke auf Personen und Zustände (1836)'

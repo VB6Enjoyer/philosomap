@@ -1,0 +1,42 @@
+id: david-rapaport
+name: 'David Rapaport'
+kind: psychologist
+tier: 4
+born: { year: 1911 }
+died: { year: 1960 }
+origin: { place: 'Budapest', modern_country: 'Hungary', coordinates: { lat: 47.5, lon: 19.04 } }
+eras: [contemporary]
+schools: [ego-psychology]
+fields: [psychology, philosophy-of-mind]
+wikidata: Q365290
+summary: >-
+  A Hungarian who came to Kansas in 1938 and taught American hospitals to use psychological tests
+  with care. He set himself to turn Freud's scattered ideas into one ordered theory, with its
+  postulates stated. He died at forty-nine, and some of his students then took the theory down
+  again.
+key_ideas:
+  - title: "The ego's two freedoms"
+    text: 'Our drives keep us from being slaves of what surrounds us, and our contact with the world keeps us from being slaves of our drives.'
+works:
+  - { title: 'Emotions and Memory', date: { year: 1942 } }
+  - { title: 'Organization and Pathology of Thought', date: { year: 1951 } }
+  - { title: 'The Structure of Psychoanalytic Theory', date: { year: 1960 } }
+relations:
+  - type: influenced_by
+    target: heinz-hartmann
+    confidence: documented
+    note: 'Built on his idea that parts of the ego are free of conflict from birth.'
+    sources:
+      - "David Rapaport, 'The Autonomy of the Ego', Bulletin of the Menninger Clinic 15 (1951)"
+  - type: influenced_by
+    target: freud
+    confidence: documented
+    note: 'Rebuilt his general theory as a system and noted what could be tested in it.'
+    sources:
+      - 'David Rapaport, The Structure of Psychoanalytic Theory (1960)'
+  - type: influenced_by
+    target: erik-erikson
+    confidence: scholarly
+    note: 'Placed his stages of life in the line of the theory from Freud to Hartmann.'
+    sources:
+      - "David Rapaport, 'A Historical Survey of Psychoanalytic Ego Psychology', introduction to Erik Erikson, Identity and the Life Cycle (1959)"

@@ -1,0 +1,46 @@
+id: kurt-goldstein
+name: 'Kurt Goldstein'
+kind: psychologist
+tier: 4
+born: { year: 1878 }
+died: { year: 1965 }
+origin: { place: 'Katowice', modern_country: 'Poland', coordinates: { lat: 50.25, lon: 19.0 } }
+eras: [nineteenth-century, contemporary]
+schools: [gestalt-psychologist]
+fields: [psychology, philosophy-of-mind, natural-philosophy]
+wikidata: Q62418
+summary: >-
+  The neurologist who cared for soldiers with head wounds and refused to see them as broken
+  machines. Every creature, he found, strives to realize itself with what it has. The Gestapo
+  arrested him in 1933 and he wrote his main book in Amsterdam in five weeks. The philosopher
+  Cassirer was his cousin.
+key_ideas:
+  - title: 'The whole answers'
+    text: 'An injured brain does not lose one piece. The whole creature finds a new and narrower order in which it can live.'
+works:
+  - { title: 'The Organism', date: { year: 1934 } }
+  - { title: 'Human Nature in the Light of Psychopathology', date: { year: 1940 } }
+image:
+  file: kurt-goldstein.jpg
+  source: https://commons.wikimedia.org/wiki/File:KurtGoldstein_1_(cropped).jpg
+  license: cc-by-sa-4.0
+  credit: Wikimedia Commons
+relations:
+  - type: collaborated
+    target: ernst-cassirer
+    confidence: documented
+    note: 'Showed him his patients in Frankfurt, who then filled a chapter of the Philosophy of Symbolic Forms.'
+    sources:
+      - 'Ernst Cassirer, The Philosophy of Symbolic Forms, vol. 3 (1929), part II, ch. 6'
+  - type: collaborated
+    target: max-wertheimer
+    confidence: documented
+    note: 'Founded with him and others the journal of the school, Psychologische Forschung.'
+    sources:
+      - 'Psychologische Forschung 1 (1921)'
+  - type: influenced_by
+    target: goethe
+    confidence: documented
+    note: 'Took from him a way of knowing that looks for the basic form and does not cut it up.'
+    sources:
+      - 'Kurt Goldstein, The Organism (1934)'

@@ -1,0 +1,52 @@
+id: nathan-glazer
+name: 'Nathan Glazer'
+kind: sociologist
+tier: 4
+born: { year: 1923 }
+died: { year: 2019 }
+origin:
+  {
+    place: 'New York City',
+    modern_country: 'United States',
+    coordinates: { lat: 40.71, lon: -74.01 },
+  }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [politics]
+wikidata: Q930197
+summary: >-
+  A tailor's son from the Bronx who went from socialist student to sceptic of the welfare state.
+  He helped to show that American immigrants had not melted, opposed quotas by race, and twenty
+  years later changed his mind in public. He never quite accepted the label neoconservative.
+key_ideas:
+  - title: 'The limits of social policy'
+    text: 'Each reform weakens the family or the custom that used to do the work, and so calls for the next.'
+works:
+  - { title: 'The Lonely Crowd (with David Riesman and Reuel Denney)', date: { year: 1950 } }
+  - { title: 'Beyond the Melting Pot (with Daniel Patrick Moynihan)', date: { year: 1963 } }
+  - { title: 'Affirmative Discrimination', date: { year: 1975 } }
+  - { title: 'We Are All Multiculturalists Now', date: { year: 1997 } }
+image:
+  file: nathan-glazer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nathan_Glazer_1964.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: daniel-patrick-moynihan
+    confidence: documented
+    note: 'Wrote with him on the peoples of New York who had not melted together.'
+    sources:
+      - 'Nathan Glazer and Daniel Patrick Moynihan, Beyond the Melting Pot (1963)'
+  - type: collaborated
+    target: daniel-bell
+    confidence: documented
+    note: 'Was with him at the City College of New York, and edited with him The Public Interest.'
+    sources:
+      - "Nathan Glazer, 'Neoconservative from the Start', The Public Interest 159 (2005)"
+  - type: collaborated
+    target: irving-kristol
+    confidence: documented
+    note: 'Took over from Bell as his fellow editor of The Public Interest.'
+    sources:
+      - "Nathan Glazer, 'Neoconservative from the Start', The Public Interest 159 (2005)"

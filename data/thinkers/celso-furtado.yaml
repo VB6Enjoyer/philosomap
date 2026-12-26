@@ -1,0 +1,41 @@
+id: celso-furtado
+name: 'Celso Furtado'
+kind: economist
+tier: 3
+born: { year: 1920 }
+died: { year: 2004 }
+origin: { place: 'Pombal', modern_country: 'Brazil', coordinates: { lat: -6.77, lon: -37.8 } }
+eras: [contemporary]
+schools: [dependency-theory]
+fields: [economics, history]
+wikidata: Q984416
+summary: >-
+  An economist from the poor north-east of Brazil who wrote the classic economic history of his
+  country, and led the agency that was to lift his region out of drought and misery. The generals
+  took away his political rights in 1964. After their fall he was minister of culture.
+key_ideas:
+  - title: 'Underdevelopment is not a stage'
+    text: 'It is a structure of its own, made when modern industry was set down among older economies.'
+works:
+  - { title: 'The Economic Growth of Brazil', date: { year: 1959 } }
+  - { title: 'Development and Underdevelopment', date: { year: 1961 } }
+  - { title: 'O mito do desenvolvimento econômico', date: { year: 1974 } }
+image:
+  file: celso-furtado.jpg
+  source: https://commons.wikimedia.org/wiki/File:Celso_Furtado.tif
+  license: public-domain
+  credit: Unknown; Arquivo Nacional
+relations:
+  - type: collaborated
+    target: prebisch
+    confidence: documented
+    note: 'Worked with him at the Economic Commission for Latin America from its first years, and spread its ideas in Brazil.'
+    sources:
+      - 'Celso Furtado, A fantasia organizada (1985)'
+  - type: influenced_by
+    target: keynes
+    confidence: documented
+    note: 'Used his economics to explain how Brazil escaped the depression by burning coffee.'
+    sources:
+      - 'Celso Furtado, The Economic Growth of Brazil (1959), ch. 31'
+      - 'Wikipedia, Celso Furtado'

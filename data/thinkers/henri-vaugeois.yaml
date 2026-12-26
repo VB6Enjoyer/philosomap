@@ -1,0 +1,39 @@
+id: henri-vaugeois
+name: 'Henri Vaugeois'
+kind: writer
+tier: 4
+born: { year: 1864 }
+died: { year: 1916 }
+origin: { place: "L'Aigle", modern_country: 'France', coordinates: { lat: 48.77, lon: 0.63 } }
+eras: [nineteenth-century, contemporary]
+schools: [action-francaise]
+fields: [politics]
+wikidata: Q1082853
+summary: >-
+  A teacher of philosophy and a republican, who in the middle of the Dreyfus affair founded the
+  Action Française with Maurice Pujo, against the captain's defenders. It was Maurras who later
+  turned him and it to the monarchy. He edited its review and newspaper until his early death.
+key_ideas:
+  - title: 'A reaction first of all'
+    text: 'One must stop arguing about principles and look at what a country needs in order to live.'
+works:
+  - { title: "La morale de Kant dans l'Université de France", date: { year: 1917 } }
+image:
+  file: henri-vaugeois.jpg
+  source: https://commons.wikimedia.org/wiki/File:Vaugeois,_Henri.jpg
+  license: public-domain
+  credit: Maurice Joron (1883-1937)
+relations:
+  - type: collaborated
+    target: charles-maurras
+    confidence: documented
+    note: 'Took him into the movement he had founded, and was converted by him to monarchy.'
+    sources:
+      - 'Eugen Weber, Action Française: Royalism and Reaction in Twentieth-Century France (1962)'
+      - 'Wikipedia, Henri Vaugeois'
+  - type: critiqued
+    target: kant
+    confidence: documented
+    note: 'Blamed his morals, as taught in the schools of the Republic, for loosening the bond between Frenchmen and France.'
+    sources:
+      - "Henri Vaugeois, La morale de Kant dans l'Université de France (1917)"

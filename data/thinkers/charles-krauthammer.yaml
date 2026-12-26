@@ -1,0 +1,48 @@
+id: charles-krauthammer
+name: 'Charles Krauthammer'
+kind: writer
+tier: 4
+born: { year: 1950 }
+died: { year: 2018 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [politics]
+wikidata: Q1065216
+summary: >-
+  A psychiatrist, paralysed since a diving accident in his first year at medical school, who
+  became one of the most widely read columnists in the United States. He gave the Reagan Doctrine
+  its name and the post-Soviet world its best-known description, and defended the invasion of Iraq
+  to the end.
+key_ideas:
+  - title: 'The unipolar moment'
+    text: 'After the Cold War one power stands alone. It should not be shy about laying down rules and enforcing them.'
+works:
+  - { title: 'The Unipolar Moment', date: { year: 1990 } }
+  - { title: 'Things That Matter', date: { year: 2013 } }
+image:
+  file: charles-krauthammer.jpg
+  source: https://commons.wikimedia.org/wiki/File:Charles_Krauthammer.jpg
+  license: public-domain
+  credit: 'Mary Anne Fackelman'
+relations:
+  - type: debated
+    target: francis-fukuyama
+    confidence: documented
+    note: "Was told by him that he took no account of how badly Iraq had gone, and answered that Fukuyama's realism was no policy."
+    sources:
+      - "Francis Fukuyama, 'The Neoconservative Moment', The National Interest 76 (2004)"
+      - "Charles Krauthammer, 'In Defense of Democratic Realism', The National Interest 77 (2004)"
+  - type: collaborated
+    target: ronald-reagan
+    confidence: scholarly
+    note: 'Coined the phrase "Reagan Doctrine" for his help to rebels against communist governments.'
+    sources:
+      - "Charles Krauthammer, 'The Reagan Doctrine', Time (1 April 1985)"
+  - type: critiqued
+    target: donald-trump
+    confidence: documented
+    note: 'Refused to vote for him, and opposed him from the right.'
+    sources:
+      - 'Wikipedia, Charles Krauthammer'

@@ -1,0 +1,50 @@
+id: clara-thompson
+name: 'Clara Thompson'
+alt_names: ['Clara Mabel Thompson']
+kind: psychologist
+tier: 4
+born: { year: 1893 }
+died: { year: 1958 }
+origin:
+  { place: 'Providence', modern_country: 'United States', coordinates: { lat: 41.82, lon: -71.41 } }
+eras: [contemporary]
+schools: [neo-freudian]
+fields: [psychology]
+wikidata: Q273601
+summary: >-
+  A New England doctor who meant to be a missionary, lost her faith and became an analyst. She
+  went to Budapest to be treated by Ferenczi, brought his methods home, and was the first head of
+  the William Alanson White Institute in New York.
+key_ideas:
+  - title: 'Not envy but want'
+    text: 'What women envy men is not an organ but the freedom that goes with it.'
+works:
+  - { title: 'Psychoanalysis: Evolution and Development', date: { year: 1950 } }
+  - { title: 'Interpersonal Psychoanalysis', date: { year: 1964 } }
+relations:
+  - type: studied_under
+    target: sandor-ferenczi
+    confidence: documented
+    note: 'Was his patient and pupil in Budapest until his death in 1933.'
+    sources:
+      - "Clara Thompson, 'The Therapeutic Technique of Sándor Ferenczi', International Journal of Psychoanalysis 24 (1943)"
+      - 'Wikipedia, Clara Thompson'
+  - type: collaborated
+    target: harry-stack-sullivan
+    confidence: documented
+    note: 'Went to Budapest at his urging, and founded the White Institute with him, Fromm and others.'
+    sources:
+      - 'Clara Thompson, Psychoanalysis: Evolution and Development (1950)'
+      - 'Wikipedia, Clara Thompson'
+  - type: collaborated
+    target: erich-fromm
+    confidence: documented
+    note: 'Founded the White Institute with him in the 1940s.'
+    sources:
+      - 'Clara Thompson, Interpersonal Psychoanalysis (ed. Maurice Green, 1964)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Explained by the position of women in society what he had put down to their bodies.'
+    sources:
+      - 'Clara Thompson, ''"Penis Envy" in Women'', Psychiatry 6 (1943)'

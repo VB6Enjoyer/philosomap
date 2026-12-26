@@ -1,0 +1,51 @@
+id: boris-eikhenbaum
+name: 'Boris Eikhenbaum'
+native_name: 'Борис Михайлович Эйхенбаум'
+alt_names: ['Boris Eichenbaum']
+kind: writer
+tier: 4
+born: { year: 1886 }
+died: { year: 1959 }
+origin: { place: 'Krasny', modern_country: 'Russia', coordinates: { lat: 54.56, lon: 31.43 } }
+eras: [contemporary]
+schools: [russian-formalist]
+fields: [literature, aesthetics]
+wikidata: Q893723
+summary: >-
+  The Petersburg scholar who showed that Gogol's sad tale of a clerk is built from puns and tones
+  of voice, not from pity. His study of Tolstoy grew over thirty years into four volumes that
+  brought the history back in. In 1949 he was thrown out of the university in the campaign against
+  "cosmopolitans".
+key_ideas:
+  - title: 'How it is made'
+    text: 'Do not ask what the author felt. Look at how the sentences are put together to make us feel.'
+works:
+  - { title: 'How Gogol''s "Overcoat" Is Made', date: { year: 1919 } }
+  - { title: 'The Young Tolstoy', date: { year: 1922 } }
+  - { title: 'The Theory of the "Formal Method"', date: { year: 1926 } }
+relations:
+  - type: collaborated
+    target: viktor-shklovsky
+    confidence: documented
+    note: 'Belonged with him to the society for the study of poetic language, and defended its results.'
+    sources:
+      - 'Boris Eikhenbaum, ''The Theory of the "Formal Method"'' (1926)'
+  - type: influenced_by
+    target: tolstoy
+    confidence: documented
+    note: 'Read his early diaries as exercises in style, and followed him for the rest of his life.'
+    sources:
+      - 'Boris Eikhenbaum, The Young Tolstoy (1922)'
+  - type: influenced_by
+    target: nikolai-gogol
+    confidence: documented
+    note: 'Took his Overcoat apart to see how it works.'
+    sources:
+      - 'Boris Eikhenbaum, ''How Gogol''s "Overcoat" Is Made'' (1919)'
+  - type: debated
+    target: trotsky
+    confidence: documented
+    note: 'Answered his attack on the formalists by saying that a method cannot be refuted by asking what class it serves.'
+    sources:
+      - 'Victor Erlich, Russian Formalism: History, Doctrine (1955)'
+      - 'Leon Trotsky, Literature and Revolution (1924), ch. 5'

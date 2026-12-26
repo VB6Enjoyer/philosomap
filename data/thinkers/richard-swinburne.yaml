@@ -1,0 +1,61 @@
+id: richard-swinburne
+name: 'Richard Swinburne'
+alt_names: ['Richard Granville Swinburne']
+kind: philosopher
+tier: 3
+born: { year: 1934 }
+origin:
+  { place: 'Smethwick', modern_country: 'United Kingdom', coordinates: { lat: 52.49, lon: -1.97 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-religion, philosophy-of-mind, philosophy-of-science]
+wikidata: Q712709
+summary: >-
+  The Oxford philosopher who argues for God with Bayes's theorem. In three books he set out what
+  the claim means, why it is probable and why it is reasonable to believe it, and he then did the
+  same for the main Christian doctrines. He was an Anglican, and became Orthodox in 1995.
+key_ideas:
+  - title: 'God as the simplest hypothesis'
+    text: 'Weigh the order of the world, consciousness and religious experience as a scientist weighs evidence. Together they make God more likely than not.'
+works:
+  - { title: 'The Coherence of Theism', date: { year: 1977 } }
+  - { title: 'The Existence of God', date: { year: 1979 } }
+  - { title: 'The Evolution of the Soul', date: { year: 1986 } }
+image:
+  file: richard-swinburne.jpg
+  source: https://commons.wikimedia.org/wiki/File:Richard_Swinburne.jpeg
+  license: cc-by-sa-4.0
+  credit: Andrzej Zet
+relations:
+  - type: influenced_by
+    target: aquinas
+    confidence: documented
+    note: 'Followed his plan of proving from what all can see, and exchanged proof for probability.'
+    sources:
+      - 'Richard Swinburne, The Existence of God (1979)'
+      - 'Wikipedia, Richard Swinburne'
+  - type: debated
+    target: mackie
+    confidence: documented
+    note: 'Got a book-length answer from him, which found the probabilities much lower.'
+    sources:
+      - 'J. L. Mackie, The Miracle of Theism (1982)'
+  - type: critiqued
+    target: hume
+    confidence: documented
+    note: 'Answered his objections to the argument from design with the order of the laws of nature.'
+    sources:
+      - "Richard Swinburne, 'The Argument from Design', Philosophy 43 (1968)"
+  - type: influenced_by
+    target: descartes
+    confidence: documented
+    note: 'Defended, like him, that we are souls that have bodies.'
+    sources:
+      - 'Richard Swinburne, The Evolution of the Soul (1986)'
+      - 'Wikipedia, Richard Swinburne'
+  - type: debated
+    target: richard-dawkins
+    confidence: documented
+    note: 'Was mocked by him for his defence of suffering, and answered him in print.'
+    sources:
+      - "Richard Swinburne, 'Response to Richard Dawkins's Comments on My Writings in The God Delusion' (2006)"

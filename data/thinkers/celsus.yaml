@@ -1,0 +1,31 @@
+id: celsus
+name: 'Celsus'
+kind: philosopher
+tier: 3
+floruit: { year: 177, circa: true }
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [philosophy-of-religion]
+wikidata: Q315370
+summary: >-
+  Author of the first book we know of against the Christians. He had read their scriptures, and
+  had a Jew speak against Jesus before taking the word himself. The book was burnt and is lost,
+  but Origen quoted most of it in order to answer it, and so saved it.
+key_ideas:
+  - title: 'The old account'
+    text: 'What is true has been known by all wise peoples since antiquity. A god who comes down late, to one corner of the world, is not worth believing in.'
+works:
+  - { title: 'The True Word (Alēthēs logos)' }
+relations:
+  - type: critiqued
+    target: jesus
+    confidence: documented
+    note: 'Said that he had learnt magic in Egypt and passed himself off as a god.'
+    sources:
+      - 'Origen, Against Celsus I.28'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Set against the Gospels what Plato had said better, and without threats.'
+    sources:
+      - 'Origen, Against Celsus VI.1–12'

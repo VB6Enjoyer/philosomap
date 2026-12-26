@@ -1,0 +1,42 @@
+id: abram-kardiner
+name: 'Abram Kardiner'
+kind: psychologist
+tier: 4
+born: { year: 1891 }
+died: { year: 1981 }
+origin:
+  { place: 'Manhattan', modern_country: 'United States', coordinates: { lat: 40.73, lon: -73.99 } }
+eras: [contemporary]
+schools: [neo-freudian]
+fields: [psychology]
+wikidata: Q2637855
+summary: >-
+  A New York analyst who was treated by Freud himself for six months in 1921 and wrote it down
+  with humour half a century later. He held a seminar in which anthropologists and analysts read
+  each other's cultures, and his study of shell shock prepared what is now called post-traumatic
+  stress.
+key_ideas:
+  - title: 'Basic personality'
+    text: 'People raised in the same way share a groundwork of character, and make gods and laws in its likeness.'
+works:
+  - { title: 'The Individual and His Society', date: { year: 1939 } }
+  - { title: 'The Traumatic Neuroses of War', date: { year: 1941 } }
+  - { title: 'My Analysis with Freud', date: { year: 1977 } }
+image:
+  file: abram-kardiner.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dr._Abram_Kardiner,_psychiatrist,_cropped.jpg
+  license: public-domain
+  credit: Gotfryd, Bernard, photographer; Dr. Abram Kardiner, psychiatrist
+relations:
+  - type: studied_under
+    target: freud
+    confidence: documented
+    note: 'Lay on his couch in Vienna in 1921 and 1922, and left with affection and doubts.'
+    sources:
+      - 'Abram Kardiner, My Analysis with Freud: Reminiscences (1977)'
+  - type: critiqued
+    target: freud
+    confidence: documented
+    note: 'Rejected instincts and inherited memories as the source of culture, and put child rearing in their place.'
+    sources:
+      - 'Abram Kardiner, The Individual and His Society (1939)'

@@ -1,0 +1,37 @@
+id: giovanni-amendola
+name: 'Giovanni Amendola'
+kind: statesman
+tier: 4
+born: { year: 1882 }
+died: { year: 1926 }
+origin: { place: 'Naples', modern_country: 'Italy', coordinates: { lat: 40.84, lon: 14.25 } }
+eras: [contemporary]
+fields: [politics, philosophy-of-mind]
+wikidata: Q1345358
+summary: >-
+  A student of Kant and of theosophy who became the leader of the liberal opposition to Mussolini.
+  He first used the word "totalitarian", against the fascists' new election law. Blackshirts beat
+  him on a road in Tuscany in July 1925, and he died of it in Cannes the next year.
+key_ideas:
+  - title: 'A totalitarian system'
+    text: 'The word he found in 1923 for a rule that keeps for itself both the majority and the minority.'
+works:
+  - { title: 'La volontà è il bene', date: { year: 1911 } }
+image:
+  file: giovanni-amendola.jpg
+  source: https://commons.wikimedia.org/wiki/File:Giovanni_Amendola_1923.jpg
+  license: public-domain
+  credit: Unknown author; Comune Salerno.it
+relations:
+  - type: critiqued
+    target: mussolini
+    confidence: documented
+    note: 'Led the deputies who left parliament after the murder of Matteotti, and published the proof that he had known of it.'
+    sources:
+      - 'Giovanni Amendola, La democrazia italiana contro il fascismo, 1922–1924 (1960)'
+  - type: influenced_by
+    target: kant
+    confidence: scholarly
+    note: 'Built on him his idea that the good lies in the will that masters itself.'
+    sources:
+      - 'Giovanni Amendola, La volontà è il bene (1911)'

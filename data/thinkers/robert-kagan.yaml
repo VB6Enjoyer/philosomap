@@ -1,0 +1,46 @@
+id: robert-kagan
+name: 'Robert Kagan'
+kind: scientist
+tier: 4
+born: { year: 1958 }
+origin: { place: 'Athens', modern_country: 'Greece', coordinates: { lat: 37.98, lon: 23.73 } }
+eras: [contemporary]
+schools: [neoconservative]
+fields: [politics, history]
+wikidata: Q711031
+summary: >-
+  An American historian of foreign policy who founded with William Kristol a think tank that
+  pressed for the overthrow of Saddam Hussein. He calls himself a liberal and holds that the
+  liberal order is a garden, which the jungle takes back when nobody weeds. He left the Republican
+  party in 2016.
+key_ideas:
+  - title: 'Mars and Venus'
+    text: "Europe can live by Kant's rules because America stands guard by those of Hobbes."
+works:
+  - { title: 'Of Paradise and Power', date: { year: 2003 } }
+  - { title: 'Dangerous Nation', date: { year: 2006 } }
+  - { title: 'The Jungle Grows Back', date: { year: 2018 } }
+image:
+  file: robert-kagan.jpg
+  source: https://commons.wikimedia.org/wiki/File:Robert_Kagan_Fot_Mariusz_Kubik_02.jpg
+  license: cc-by-3.0
+  credit: Mariusz Kubik
+relations:
+  - type: collaborated
+    target: william-kristol
+    confidence: documented
+    note: 'Asked with him for a foreign policy of "benevolent global hegemony".'
+    sources:
+      - "William Kristol and Robert Kagan, 'Toward a Neo-Reaganite Foreign Policy', Foreign Affairs 75 (1996)"
+  - type: influenced_by
+    target: hobbes
+    confidence: documented
+    note: 'Uses his war of all against all to describe the world as Americans see it.'
+    sources:
+      - 'Robert Kagan, Of Paradise and Power: America and Europe in the New World Order (2003)'
+  - type: debated
+    target: francis-fukuyama
+    confidence: scholarly
+    note: 'Answered the end of history with the return of history and of its ambitions.'
+    sources:
+      - 'Robert Kagan, The Return of History and the End of Dreams (2008)'

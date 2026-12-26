@@ -1,0 +1,41 @@
+id: madeleine-akrich
+name: 'Madeleine Akrich'
+kind: sociologist
+tier: 4
+born: { year: 1959 }
+origin:
+  {
+    place: 'Boulogne-Billancourt',
+    modern_country: 'France',
+    coordinates: { lat: 48.84, lon: 2.24 },
+  }
+eras: [contemporary]
+schools: [actor-network-theory]
+fields: [philosophy-of-science]
+wikidata: Q3275582
+summary: >-
+  A French engineer turned sociologist, who followed lighting kits and generators from the drawing
+  board to African villages and watched what users did with them. She showed that designers write
+  their picture of the user into the thing.
+key_ideas:
+  - title: 'Scripts'
+    text: 'Like a film, a machine comes with a script that tells its users what to do. They may play another part.'
+works:
+  - { title: 'The De-scription of Technical Objects', date: { year: 1992 } }
+  - {
+      title: 'Sociologie de la traduction (with Michel Callon and Bruno Latour)',
+      date: { year: 2006 },
+    }
+relations:
+  - type: collaborated
+    target: michel-callon
+    confidence: documented
+    note: "Worked with him in the Centre for the Sociology of Innovation in Paris and published the school's founding texts with him."
+    sources:
+      - 'Madeleine Akrich, Michel Callon and Bruno Latour, Sociologie de la traduction: textes fondateurs (2006)'
+  - type: collaborated
+    target: bruno-latour
+    confidence: documented
+    note: 'Drew up with him a common vocabulary for how people and things act on one another.'
+    sources:
+      - "Madeleine Akrich and Bruno Latour, 'A Summary of a Convenient Vocabulary for the Semiotics of Human and Nonhuman Assemblies' (1992)"

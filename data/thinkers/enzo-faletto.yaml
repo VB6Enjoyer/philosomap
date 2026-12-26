@@ -1,0 +1,30 @@
+id: enzo-faletto
+name: 'Enzo Faletto'
+kind: sociologist
+tier: 4
+born: { year: 1935 }
+died: { year: 2003 }
+origin: { place: 'Santiago', modern_country: 'Chile', coordinates: { lat: -33.44, lon: -70.65 } }
+eras: [contemporary]
+schools: [dependency-theory]
+fields: [politics, history]
+wikidata: Q3055539
+summary: >-
+  Chilean sociologist and beloved teacher, half of the most famous book of Latin American social
+  science. While others went into exile, he stayed in Santiago under Pinochet and wrote on what
+  authoritarian rule does to a society.
+key_ideas:
+  - title: 'Dependence has local owners'
+    text: 'The world market acts through classes and alliances inside each country, and they can be changed.'
+works:
+  - {
+      title: 'Dependency and Development in Latin America (with Fernando Henrique Cardoso)',
+      date: { year: 1969 },
+    }
+relations:
+  - type: collaborated
+    target: cardoso
+    confidence: documented
+    note: 'Wrote with him the book that brought politics into dependency theory.'
+    sources:
+      - 'Fernando Henrique Cardoso and Enzo Faletto, Dependencia y desarrollo en América Latina (1969)'

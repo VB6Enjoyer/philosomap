@@ -1,0 +1,49 @@
+id: sankara-variar
+name: 'Shankara Variyar'
+alt_names: ['Sankara Variar', 'Śaṅkara Vāriyar']
+kind: mathematician
+tier: 4
+born: { year: 1500, circa: true }
+died: { year: 1560, circa: true }
+country: 'India'
+eras: [medieval]
+schools: [kerala-school]
+fields: [mathematics, natural-philosophy]
+wikidata: Q3635198
+summary: >-
+  The writer who put the proofs of the Kerala school into Sanskrit. His verse commentary on
+  Nilakantha's Tantrasangraha sets out how the infinite series for the arc and the sine are
+  reached, and his work on the Lilavati keeps passages of Madhava that are found nowhere else.
+key_ideas:
+  - title: 'The proof belongs in the book'
+    text: 'A rule for the circle is worth setting down only with the reasoning that yields it.'
+works:
+  - { title: 'Yuktidipika' }
+  - { title: 'Kriyakramakari' }
+relations:
+  - type: influenced_by
+    target: nilakantha-somayaji
+    confidence: documented
+    note: 'Wrote two commentaries on his Tantrasangraha.'
+    sources:
+      - 'Shankara Variyar, Yuktidipika'
+      - 'Wikipedia, Sankara Variar'
+  - type: influenced_by
+    target: jyeshthadeva
+    confidence: documented
+    note: 'Said that he set out in verse what the learned Jyeshthadeva had explained.'
+    sources:
+      - 'Kim Plofker, Mathematics in India (2009), ch. 7'
+  - type: influenced_by
+    target: bhaskara-ii
+    confidence: documented
+    note: 'Wrote the longest commentary on the Lilavati.'
+    sources:
+      - 'Shankara Variyar, Kriyakramakari'
+      - 'Wikipedia, Sankara Variar'
+  - type: influenced_by
+    target: madhava-of-sangamagrama
+    confidence: documented
+    note: 'Quotes his verses on the circumference of the circle.'
+    sources:
+      - 'Shankara Variyar, Kriyakramakari'

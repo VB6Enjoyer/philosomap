@@ -1,0 +1,36 @@
+id: john-romanides
+name: 'John Romanides'
+kind: theologian
+tier: 4
+born: { year: 1927 }
+died: { year: 2001 }
+origin: { place: 'Piraeus', modern_country: 'Greece', coordinates: { lat: 37.94, lon: 23.65 } }
+eras: [contemporary]
+schools: [neopatristic]
+fields: [philosophy-of-religion, history]
+wikidata: Q965165
+summary: >-
+  A Greek American priest whose thesis shook the theology of Athens by denying that anyone
+  inherits guilt. He went on to argue that the split of the churches was the work of Frankish
+  conquerors who had taken over the Roman West, a thesis that historians doubt and his many
+  followers do not.
+key_ideas:
+  - title: 'Religion as a sickness'
+    text: "The mind is dark and must be healed in the heart. Doctrine is a doctor's knowledge, not a philosophy."
+works:
+  - { title: 'The Ancestral Sin', date: { year: 1957 } }
+  - { title: 'Franks, Romans, Feudalism, and Doctrine', date: { year: 1981 } }
+relations:
+  - type: studied_under
+    target: georges-florovsky
+    confidence: documented
+    note: 'Studied with him, and kept him as a guide.'
+    sources:
+      - 'Wikipedia, John Romanides'
+  - type: critiqued
+    target: augustine
+    confidence: documented
+    note: 'Blamed him for original guilt and for a doctrine of God that the Fathers would not have known.'
+    sources:
+      - 'John Romanides, The Ancestral Sin (1957)'
+      - 'John Romanides, Franks, Romans, Feudalism, and Doctrine (1981)'

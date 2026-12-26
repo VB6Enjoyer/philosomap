@@ -1,0 +1,48 @@
+id: john-henrik-clarke
+name: 'John Henrik Clarke'
+alt_names: ['Dr. Clarke']
+kind: scientist
+tier: 4
+born: { year: 1915 }
+died: { year: 1998 }
+origin:
+  {
+    place: 'Union Springs',
+    modern_country: 'United States',
+    coordinates: { lat: 32.14, lon: -85.71 },
+  }
+eras: [contemporary]
+schools: [afrocentric]
+fields: [history, politics]
+wikidata: Q3181728
+summary: >-
+  A sharecropper's son from Alabama who came to Harlem at eighteen and learnt his history in
+  libraries and study circles. He helped to found the African Heritage Studies Association in
+  1968, against a field then run by white scholars, and taught that Africa's past must be told by
+  Africans.
+key_ideas:
+  - title: 'A stolen past'
+    text: 'A people who are taught that they have no history will accept the place that others give them.'
+works:
+  - { title: 'Malcolm X: The Man and His Times', date: { year: 1969 } }
+  - { title: 'Marcus Garvey and the Vision of Africa', date: { year: 1974 } }
+  - { title: 'African People in World History', date: { year: 1993 } }
+relations:
+  - type: influenced_by
+    target: cheikh-anta-diop
+    confidence: documented
+    note: 'Brought his books to English readers and wrote an essay on his "historical legacy".'
+    sources:
+      - 'Wikipedia, John Henrik Clarke'
+  - type: collaborated
+    target: malcolm-x
+    confidence: documented
+    note: 'Helped to draft the charter of his Organization of Afro-American Unity in 1964, and edited a memorial volume on him.'
+    sources:
+      - 'John Henrik Clarke (ed.), Malcolm X: The Man and His Times (1969)'
+  - type: influenced_by
+    target: marcus-garvey
+    confidence: documented
+    note: "Collected Garvey's writings and studies of him in one volume, prepared with Amy Jacques Garvey."
+    sources:
+      - 'John Henrik Clarke (ed.), Marcus Garvey and the Vision of Africa (1974)'

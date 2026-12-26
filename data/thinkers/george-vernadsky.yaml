@@ -1,0 +1,42 @@
+id: george-vernadsky
+name: 'George Vernadsky'
+alt_names: ['Georgy Vernadsky']
+kind: scientist
+tier: 4
+born: { year: 1887 }
+died: { year: 1973 }
+origin:
+  { place: 'Saint Petersburg', modern_country: 'Russia', coordinates: { lat: 59.95, lon: 30.32 } }
+eras: [contemporary]
+schools: [eurasianist]
+fields: [history]
+wikidata: Q12538981
+summary: >-
+  Son of the geochemist, he left Russia with the White army and taught at Yale for thirty years.
+  He gave the Eurasians their history, in which the khans prepared the tsars' great state, and
+  wrote with others the first large history of Russia in English.
+key_ideas:
+  - title: 'Forest and steppe'
+    text: 'Russian history is the meeting of the people of the woods with those of the grasslands, and the Mongols belong to it.'
+works:
+  - { title: 'A History of Russia', date: { year: 1929 } }
+  - { title: 'Kievan Russia', date: { year: 1948 } }
+  - { title: 'The Mongols and Russia', date: { year: 1953 } }
+image:
+  file: george-vernadsky.jpg
+  source: https://commons.wikimedia.org/wiki/File:George_Vernandsky_1909.jpg
+  license: public-domain
+  credit: Unknown author
+relations:
+  - type: collaborated
+    target: pyotr-savitsky
+    confidence: documented
+    note: 'Worked with him in Prague and took from him geography as the frame of history.'
+    sources:
+      - 'Marlène Laruelle, Russian Eurasianism: An Ideology of Empire (2008)'
+  - type: collaborated
+    target: vladimir-vernadsky
+    confidence: documented
+    note: 'His father, with whom he kept up a correspondence across the border.'
+    sources:
+      - "Charles Halperin, 'Russia and the Steppe: George Vernadsky and Eurasianism', Forschungen zur osteuropäischen Geschichte 36 (1985)"

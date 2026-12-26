@@ -1,0 +1,38 @@
+id: david-pearce
+name: 'David Pearce'
+kind: philosopher
+tier: 4
+born: { year: 1959 }
+origin:
+  { place: 'Brighton', modern_country: 'United Kingdom', coordinates: { lat: 50.82, lon: -0.14 } }
+eras: [contemporary]
+schools: [transhumanist]
+fields: [ethics, philosophy-of-mind]
+wikidata: Q3545154
+summary: >-
+  An English philosopher who put on the early web a manifesto for ending all suffering in all
+  sentient life by biotechnology. In 1998 he founded with Nick Bostrom the World Transhumanist
+  Association. He is a vegan, and holds that nature should not be admired but repaired.
+key_ideas:
+  - title: 'Abolish suffering'
+    text: 'Pain is a product of genes, and genes can be rewritten. We could live on gradients of bliss, and spare the animals too.'
+works:
+  - { title: 'The Hedonistic Imperative', date: { year: 1995 } }
+image:
+  file: david-pearce.jpg
+  source: https://commons.wikimedia.org/wiki/File:David_Pearce_(transhumanist),_September_2013.jpg
+  license: cc-by-sa-4.0
+  credit: Marco Vega
+relations:
+  - type: collaborated
+    target: nick-bostrom
+    confidence: documented
+    note: 'Founded with him the World Transhumanist Association.'
+    sources:
+      - "Nick Bostrom, 'A History of Transhumanist Thought', Journal of Evolution and Technology 14 (2005)"
+  - type: influenced_by
+    target: bentham
+    confidence: scholarly
+    note: 'Took his goal of the greatest happiness as a job for genetics.'
+    sources:
+      - 'David Pearce, The Hedonistic Imperative (1995)'

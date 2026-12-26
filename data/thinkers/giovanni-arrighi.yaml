@@ -1,0 +1,59 @@
+id: giovanni-arrighi
+name: 'Giovanni Arrighi'
+kind: sociologist
+tier: 3
+born: { year: 1937 }
+died: { year: 2009 }
+origin: { place: 'Milan', modern_country: 'Italy', coordinates: { lat: 45.47, lon: 9.19 } }
+eras: [contemporary]
+schools: [world-systems-theory]
+fields: [economics, history, politics]
+wikidata: Q375310
+summary: >-
+  An economist from Milan whose teaching in Rhodesia cured him of textbook economics and got him
+  deported. He rewrote the history of capitalism as four long cycles, and in his last book, on
+  China, asked whether there can be markets without capitalism.
+key_ideas:
+  - title: 'The sign of autumn'
+    text: 'Four times, from Genoa to the United States, a leading power has turned from making things to making money out of money. Each time it was near its end.'
+works:
+  - { title: 'The Geometry of Imperialism', date: { year: 1978 } }
+  - { title: 'The Long Twentieth Century', date: { year: 1994 } }
+  - { title: 'Adam Smith in Beijing', date: { year: 2007 } }
+image:
+  file: giovanni-arrighi.jpg
+  source: https://commons.wikimedia.org/wiki/File:2007_Giovanni_Arrighi_lecture_in_South_Africa.jpg
+  license: cc-by-sa-3.0
+  credit: Kkharris
+relations:
+  - type: collaborated
+    target: immanuel-wallerstein
+    confidence: documented
+    note: 'Built up with him the research programme on the modern world-system at Binghamton.'
+    sources:
+      - 'Giovanni Arrighi, Terence K. Hopkins and Immanuel Wallerstein, Antisystemic Movements (1989)'
+      - 'Wikipedia, Giovanni Arrighi'
+  - type: influenced_by
+    target: fernand-braudel
+    confidence: documented
+    note: 'Took from him the picture of capitalism as the top floor, where the great traders make their own rules.'
+    sources:
+      - 'Giovanni Arrighi, The Long Twentieth Century (1994)'
+  - type: influenced_by
+    target: gramsci
+    confidence: documented
+    note: 'Carried his idea of hegemony from classes to states.'
+    sources:
+      - "Giovanni Arrighi, 'The Three Hegemonies of Historical Capitalism', Review 13 (1990)"
+  - type: influenced_by
+    target: adam-smith
+    confidence: documented
+    note: 'Read him as a critic of capitalists, whose advice China had followed better than Europe.'
+    sources:
+      - 'Giovanni Arrighi, Adam Smith in Beijing: Lineages of the Twenty-First Century (2007)'
+  - type: debated
+    target: andre-gunder-frank
+    confidence: documented
+    note: 'Debated with him whether there was a world system centred on China long before Europe rose.'
+    sources:
+      - "Giovanni Arrighi, 'The World According to Andre Gunder Frank', Review 22 (1999)"

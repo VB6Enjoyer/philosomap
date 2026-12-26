@@ -1,0 +1,51 @@
+id: john-hick
+name: 'John Hick'
+alt_names: ['John Harwood Hick']
+kind: theologian
+tier: 3
+born: { year: 1922 }
+died: { year: 2012 }
+origin:
+  { place: 'Scarborough', modern_country: 'United Kingdom', coordinates: { lat: 54.28, lon: -0.4 } }
+eras: [contemporary]
+schools: [analytic]
+fields: [philosophy-of-religion]
+wikidata: Q531931
+summary: >-
+  An English minister who first defended the Christian answer to suffering and then, among his
+  Sikh, Muslim and Hindu neighbours in Birmingham, came to think that the great religions are
+  different human answers to one Reality. His church twice called him to account for heresy.
+key_ideas:
+  - title: 'A place to grow'
+    text: 'The world is not a cage for pets but a school for souls. A place where nothing could go wrong would teach nobody to love.'
+works:
+  - { title: 'Faith and Knowledge', date: { year: 1957 } }
+  - { title: 'Evil and the God of Love', date: { year: 1966 } }
+  - { title: 'An Interpretation of Religion', date: { year: 1989 } }
+relations:
+  - type: influenced_by
+    target: irenaeus
+    confidence: documented
+    note: "Set his view of man as a child who is to grow against Augustine's tale of a fall from perfection."
+    sources:
+      - 'John Hick, Evil and the God of Love (1966)'
+  - type: critiqued
+    target: augustine
+    confidence: documented
+    note: 'Blamed him for making evil a punishment and the world a ruin.'
+    sources:
+      - 'John Hick, Evil and the God of Love (1966)'
+  - type: influenced_by
+    target: kant
+    confidence: documented
+    note: 'Used his difference between a thing in itself and as it appears to speak of the one Real and its many faces.'
+    sources:
+      - 'John Hick, An Interpretation of Religion: Human Responses to the Transcendent (1989)'
+      - 'Wikipedia, John Hick'
+  - type: debated
+    target: benedict-xvi
+    confidence: documented
+    note: 'Was named by him as the chief voice of a relativism that threatens the faith, and protested.'
+    sources:
+      - "Joseph Ratzinger, 'Relativism: The Central Problem for Faith Today' (1996)"
+      - 'Wikipedia, John Hick'

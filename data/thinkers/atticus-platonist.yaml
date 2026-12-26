@@ -1,0 +1,32 @@
+id: atticus-platonist
+name: 'Atticus (Platonist)'
+kind: philosopher
+tier: 4
+born: { year: 150 }
+died: { year: 200 }
+floruit: { year: 175, circa: true }
+country: 'Greece'
+eras: [roman-imperial]
+schools: [middle-platonist]
+fields: [metaphysics, ethics]
+wikidata: Q758060
+summary: >-
+  The angriest of the Platonists, a teacher in Athens under Marcus Aurelius. He read Plato
+  literally, so that the world really did begin, and attacked colleagues who mixed him with
+  Aristotle. Long pieces of his polemic survive because a bishop liked it.
+key_ideas:
+  - title: 'Keep Aristotle out'
+    text: 'Who denies providence and the immortal soul has nothing to teach a Platonist.'
+relations:
+  - type: critiqued
+    target: aristotle
+    confidence: documented
+    note: 'Attacked him for tying happiness to luck, denying providence and making the world eternal.'
+    sources:
+      - 'Eusebius, Preparation for the Gospel XV.4–13 (Atticus, frs. 1–9 des Places)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Insisted that the making of the world in the Timaeus be taken at its word.'
+    sources:
+      - "Proclus, Commentary on Plato's Timaeus I.276–277"

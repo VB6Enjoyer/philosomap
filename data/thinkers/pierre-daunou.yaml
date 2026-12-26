@@ -1,0 +1,41 @@
+id: pierre-daunou
+name: 'Pierre Daunou'
+alt_names: ['Pierre Claude François Daunou']
+kind: scientist
+tier: 4
+born: { year: 1761 }
+died: { year: 1840 }
+origin:
+  { place: 'Boulogne-sur-Mer', modern_country: 'France', coordinates: { lat: 50.73, lon: 1.61 } }
+eras: [early-modern, nineteenth-century]
+schools: [ideologue]
+fields: [history, politics, law]
+wikidata: Q178991
+summary: >-
+  A former priest who voted against the death of the king and drafted much of the constitution of
+  1795. He organized the central schools and the Institute, where the Ideologues had their class.
+  Napoleon could not win him and could not do without him, and put him in charge of the archives.
+key_ideas:
+  - title: 'Guarantees'
+    text: 'A government is known not by its name but by what it may not do to a person.'
+works:
+  - { title: 'Essai sur les garanties individuelles', date: { year: 1819 } }
+  - { title: "Cours d'études historiques", date: { year: 1842 } }
+image:
+  file: pierre-daunou.jpg
+  source: https://commons.wikimedia.org/wiki/File:AduC_258_Daunou_(P.C.F.,_1761-1840).JPG
+  license: public-domain
+  credit: H. Rousseau (graphic designer), E. Thomas (engraver)
+relations:
+  - type: collaborated
+    target: volney
+    confidence: scholarly
+    note: "Belonged with him to the Institute's class of moral and political sciences until Bonaparte closed it."
+    sources:
+      - "Martin Staum, Minerva's Message: Stabilizing the French Revolution (1996)"
+  - type: debated
+    target: napoleon
+    confidence: documented
+    note: 'Drafted a constitution for him in 1799, saw it rewritten, and was dropped by him from the Tribunate.'
+    sources:
+      - "Encyclopaedia Britannica (11th ed., 1911), 'Daunou, Pierre Claude François'"

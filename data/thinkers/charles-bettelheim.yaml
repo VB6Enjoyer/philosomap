@@ -1,0 +1,54 @@
+id: charles-bettelheim
+name: 'Charles Bettelheim'
+kind: economist
+tier: 4
+born: { year: 1913 }
+died: { year: 2006 }
+origin:
+  {
+    place: '17th arrondissement of Paris',
+    modern_country: 'France',
+    coordinates: { lat: 48.88, lon: 2.31 },
+  }
+eras: [contemporary]
+schools: [structural-marxism]
+fields: [economics, politics]
+wikidata: Q658357
+summary: >-
+  A French economist who advised Nehru, Nasser and Castro. He looked for real socialism in the
+  Soviet Union, then in China, and argued that planning does not abolish the market or the bosses
+  by decree. When Mao's heirs changed course in 1977 he resigned from the friendship society with
+  an open letter.
+key_ideas:
+  - title: 'Property on paper'
+    text: 'Nationalizing a factory does not change who gives orders in it. A state can own everything and still be run by a class.'
+works:
+  - { title: 'Economic Calculation and Forms of Property', date: { year: 1970 } }
+  - { title: 'Class Struggles in the USSR', date: { year: 1974 } }
+relations:
+  - type: debated
+    target: che-guevara
+    confidence: documented
+    note: 'Argued with him in Havana, in the great debate of 1963 and 1964, that money and profit could not yet be done without.'
+    sources:
+      - "Charles Bettelheim, 'On Socialist Planning and the Level of Development of the Productive Forces' (1964), in Bertram Silverman (ed.), Man and Socialism in Cuba (1971)"
+      - 'Wikipedia, Charles Bettelheim'
+  - type: collaborated
+    target: louis-althusser
+    confidence: documented
+    note: 'Worked close to him on what a mode of production is.'
+    sources:
+      - 'Wikipedia, Charles Bettelheim'
+      - 'Charles Bettelheim, Economic Calculation and Forms of Property (1970)'
+  - type: influenced_by
+    target: mao-zedong
+    confidence: documented
+    note: 'Saw in the Cultural Revolution the answer to what had gone wrong in Russia.'
+    sources:
+      - 'Charles Bettelheim, Cultural Revolution and Industrial Organization in China (1973)'
+  - type: debated
+    target: paul-sweezy
+    confidence: documented
+    note: 'Exchanged with him a series of articles on what makes a society socialist.'
+    sources:
+      - 'Paul Sweezy and Charles Bettelheim, On the Transition to Socialism (1971)'

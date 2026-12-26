@@ -1,0 +1,31 @@
+id: menodotus-of-nicomedia
+name: 'Menodotus of Nicomedia'
+kind: philosopher
+tier: 4
+floruit: { year: 120, circa: true }
+origin: { place: 'Nicomedia', modern_country: 'Turkey', coordinates: { lat: 40.76, lon: 29.92 } }
+eras: [roman-imperial]
+schools: [pyrrhonist]
+fields: [epistemology, natural-philosophy]
+wikidata: Q1047689
+summary: >-
+  Doctor and sceptic, a leader of the Empiric school of medicine. He threw out theory with a
+  rudeness that annoyed Galen, who wrote a book against him. Diogenes Laertius puts him in the
+  line of teachers that leads from Pyrrho to Sextus.
+key_ideas:
+  - title: 'Likeness as a guide'
+    text: 'A doctor need not know hidden causes. It is enough to remember what helped and to try it where the case is alike.'
+relations:
+  - type: influenced_by
+    target: pyrrho
+    confidence: documented
+    note: 'Is listed in the succession of his school as one of those who revived it.'
+    sources:
+      - 'Diogenes Laertius, Lives of Eminent Philosophers IX.115–116'
+  - type: critiqued
+    target: asclepiades-of-bithynia
+    confidence: documented
+    note: 'Attacked his theories of disease with great violence.'
+    sources:
+      - 'Galen, On the Natural Faculties I.14'
+      - 'Wikipedia, Menodotus of Nicomedia'

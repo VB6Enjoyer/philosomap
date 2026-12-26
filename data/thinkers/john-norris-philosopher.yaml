@@ -1,0 +1,61 @@
+id: john-norris-philosopher
+name: 'John Norris (philosopher)'
+alt_names: ['John Norris of Bemerton']
+kind: theologian
+tier: 4
+born: { year: 1657 }
+died: { year: 1711 }
+origin:
+  {
+    place: 'Collingbourne Kingston',
+    modern_country: 'United Kingdom',
+    coordinates: { lat: 51.3, lon: -1.66 },
+  }
+eras: [early-modern]
+schools: [cambridge-platonist]
+fields: [metaphysics, philosophy-of-religion]
+wikidata: Q3182195
+summary: >-
+  A country parson near Salisbury who became the English champion of Malebranche. He wrote the
+  first printed criticism of Locke's Essay, in the very year it came out. He is often counted as
+  the last of the Cambridge Platonists, though he was an Oxford man.
+key_ideas:
+  - title: 'All things in God'
+    text: 'The truths we see are eternal, and nothing eternal can live in our minds. We see them where they are, in God.'
+works:
+  - { title: 'Practical Discourses', date: { year: 1690 } }
+  - {
+      title: 'An Essay towards the Theory of the Ideal or Intelligible World',
+      date: { year: 1701 },
+    }
+relations:
+  - type: influenced_by
+    target: malebranche
+    confidence: documented
+    note: 'Built his Ideal World on the doctrine that we see all things in God.'
+    sources:
+      - 'John Norris, An Essay towards the Theory of the Ideal or Intelligible World (1701–1704)'
+  - type: critiqued
+    target: locke
+    confidence: documented
+    note: 'Objected at once that Locke says where ideas come from but never what they are.'
+    sources:
+      - "John Norris, Cursory Reflections upon a Book call'd An Essay concerning Human Understanding (1690)"
+  - type: debated
+    target: damaris-masham
+    confidence: documented
+    note: 'They were friends, until she attacked in print his doctrine that only God should be loved with desire.'
+    sources:
+      - 'Damaris Masham, A Discourse Concerning the Love of God (1696)'
+  - type: collaborated
+    target: mary-astell
+    confidence: documented
+    note: 'Published the letters in which she questioned him on pain, pleasure and the love of God.'
+    sources:
+      - 'John Norris and Mary Astell, Letters Concerning the Love of God (1695)'
+  - type: collaborated
+    target: henry-more
+    confidence: documented
+    note: 'Exchanged letters with him on ethics and on the nature of spirits.'
+    sources:
+      - 'John Norris, The Theory and Regulation of Love, with letters between the author and Dr. More (1688)'

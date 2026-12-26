@@ -1,0 +1,49 @@
+id: paul-janet
+name: 'Paul Janet'
+kind: philosopher
+tier: 4
+born: { year: 1823 }
+died: { year: 1899 }
+origin: { place: 'Paris', modern_country: 'France', coordinates: { lat: 48.86, lon: 2.35 } }
+eras: [nineteenth-century]
+schools: [eclectic-spiritualist]
+fields: [metaphysics, politics, philosophy-of-mind]
+wikidata: Q565381
+summary: >-
+  The most open-minded of Cousin's heirs, who taught at the Sorbonne for a third of a century. He
+  defended purpose in nature against the materialists and the Darwinians, and wrote a history of
+  political ideas that was long the standard one. The psychologist Pierre Janet was his nephew.
+key_ideas:
+  - title: 'Ends in nature'
+    text: 'If a cause can be found for every step, one may still ask why the steps lead somewhere.'
+works:
+  - { title: 'Le matérialisme contemporain', date: { year: 1864 } }
+  - {
+      title: 'Histoire de la science politique dans ses rapports avec la morale',
+      date: { year: 1872 },
+    }
+  - { title: 'Les causes finales', date: { year: 1876 } }
+image:
+  file: paul-janet.jpg
+  source: https://commons.wikimedia.org/wiki/File:Paul_Janet.jpg
+  license: public-domain
+  credit: Unknown, published by Open Court Pub. Co.
+relations:
+  - type: studied_under
+    target: victor-cousin
+    confidence: documented
+    note: 'Was his secretary in his youth, and later wrote a fair account of the man and his work.'
+    sources:
+      - 'Paul Janet, Victor Cousin et son œuvre (1885)'
+  - type: critiqued
+    target: darwin
+    confidence: documented
+    note: 'Argued that natural selection explains what survives but not how fitting variations arise together.'
+    sources:
+      - 'Paul Janet, Le matérialisme contemporain (1864)'
+  - type: collaborated
+    target: pierre-janet
+    confidence: documented
+    note: 'Pushed his nephew to study philosophy along with medicine.'
+    sources:
+      - 'Henri Ellenberger, The Discovery of the Unconscious (1970), ch. 6'

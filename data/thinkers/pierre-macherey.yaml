@@ -1,0 +1,40 @@
+id: pierre-macherey
+name: 'Pierre Macherey'
+kind: philosopher
+tier: 4
+born: { year: 1938 }
+origin: { place: 'Belfort', modern_country: 'France', coordinates: { lat: 47.64, lon: 6.86 } }
+eras: [contemporary]
+schools: [structural-marxism]
+fields: [literature, metaphysics, aesthetics]
+wikidata: Q326897
+summary: >-
+  One of the five authors of Reading Capital, and the one who took its way of reading to novels. A
+  critic should not fill the gaps in a book but ask why they had to be there. He later wrote a
+  commentary on the whole of Spinoza's Ethics.
+key_ideas:
+  - title: 'What the book cannot say'
+    text: 'A work is not created but produced, and it is most telling where it falls silent.'
+works:
+  - { title: 'A Theory of Literary Production', date: { year: 1966 } }
+  - { title: 'Hegel or Spinoza', date: { year: 1979 } }
+relations:
+  - type: studied_under
+    target: louis-althusser
+    confidence: documented
+    note: 'Was his student, and wrote with him Reading Capital.'
+    sources:
+      - 'Louis Althusser et al., Lire le Capital (1965)'
+      - 'Wikipedia, Pierre Macherey'
+  - type: influenced_by
+    target: spinoza
+    confidence: documented
+    note: 'Showed that Hegel had to misread him, because Spinoza had already answered.'
+    sources:
+      - 'Pierre Macherey, Hegel or Spinoza (1979)'
+  - type: influenced_by
+    target: lenin
+    confidence: documented
+    note: 'Took his articles on Tolstoy as a model of how a book reflects its time in a broken mirror.'
+    sources:
+      - 'Pierre Macherey, A Theory of Literary Production (1966)'

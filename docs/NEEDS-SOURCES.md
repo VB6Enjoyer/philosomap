@@ -221,8 +221,8 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   James, Mariarosa Dalla Costa, Nancy Hartsock, Dorothy Smith, Uma Narayan, Ochy Curiel, Yuderkys
   Espinosa and Martha Nussbaum. Not looked into closely.
 - **Analysts for a second pass**: Edward Glover, James and Alix Strachey, Paula Heimann, Harold
-  Searles, Clara Thompson, August Aichhorn, Ernst Kris, Edith Jacobson, Masud Khan, Jean-Bertrand
-  Pontalis, André Green, Serge Leclaire, Franco Basaglia, Arnaldo Rascovsky, David
+  Searles, August Aichhorn, Edith Jacobson, Masud Khan, Jean-Bertrand
+  Pontalis, André Green, Serge Leclaire, Arnaldo Rascovsky, David
   Liberman, Emilio Rodrigué, Silvia Bleichmar, León Rozitchner and Germán García. Not looked into
   closely.
 
@@ -230,8 +230,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   Holland, Norman Packard, Kevin Warwick, Christopher Langton, Per Bak, Leonard Kleinrock, Whitfield
   Diffie, David Chaum, Karl Steinbuch, René Thom, Trevor Pinch, Wiebe Bijker, Alexander Galloway,
   Benjamin Bratton, Abraham Moles, Edsger Dijkstra, Donald Knuth, Friedrich Dessauer, Lawrence K.
-  Frank, Robin Hanson, Amílcar Herrera and Gaston Bachelard. Bachelard would tie Canguilhem, Foucault
-  and Althusser together. Not looked into closely.
+  Frank and Robin Hanson. Not looked into closely.
 - **Postcolonial thinkers for a second pass**: Leela Gandhi, Fernando Coronil, Edgardo Lander,
   Catherine Walsh, Rey Chow, Chen Kuan-hsing, Naoki Sakai, Gauri Viswanathan, Sankaran Krishna, Ailton
   Krenak, Jomo Kenyatta, René Maran, Jamaica Kincaid, Jean Rhys, Nadine Gordimer, George Lamming,
@@ -259,10 +258,24 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
   - Pictures offered by Wikidata but not used, because the licence claim is not believable or no source is given: Halil İnalcık; Qusṭanṭīn Zurayq; Nizār Qabbānī; Tawfīq al-Ḥakīm; Ḥusayn Muruwwa; Zakī Najīb Maḥmūd; Ju Mipham; ʿAbd al-Raḥmān Badawī; Necip Fazıl Kısakürek; Naṣr Abū Zayd; Patrul Rinpoche; Mahmoud Darwish; Khedrup Je; Thangtong Gyalpo; Ngawang Lobsang Gyatso, 5th Dalai Lama; Jamgön Kongtrul. Because it is not clear that the person is shown: Michael I Keroularios; Humbert of Silva Candida; Leo Africanus; Isaac the Blind; Haji Bektash Veli; Butön Rinchen Drub; Nicholas of Autrecourt; Ali Qushji; Taqi al-Din; Dhuoda; Jacob ben Asher. Because they are modern statues, icons and drawings, calligraphy, coins, buildings or pages: Severus of Antioch; Theodore Abu Qurra; Kassia; Cyril the Philosopher; Symeon the New Theologian; Barlaam of Calabria; Nicholas Kabasilas; Mark of Ephesus; Gennadius Scholarius; Mkhitar Gosh; Ioane Petritsi; Martianus Capella; Hincmar; Adelard of Bath; Gerard of Cremona; Geoffrey of Monmouth; Dietrich of Freiberg; Ubertino of Casale; Thomas Bradwardine; Gregory of Rimini; Marguerite Porete; William of Auvergne; Julian of Norwich; Geert Groote; Abū al-Hudhayl al-ʿAllāf; Al-Kulaynī; Al-Sharīf al-Murtaḍā; Shaykh al-Ṭūsī; Al-Bāqillānī; Al-Khwārizmī; ʿAbd al-Jabbār; Al-Zahrāwī; Al-Māwardī; Bahmanyār; Niẓām al-Mulk; Al-Zamakhsharī; Ibn Tūmart; Al-Idrīsī; Al-Jazarī; Najm al-Dīn Kubrā; Al-Shushtarī; Quṭb al-Dīn al-Shīrāzī; Ibn al-Nafīs; Al-ʿAllāma al-Ḥillī; Ibn Baṭṭūṭa; Ḥaydar Āmulī; Al-Sharīf al-Jurjānī; Jamshīd al-Kāshī; Sheikh Bedreddin; Al-Suyūṭī; Yunus Emre; Abraham bar Ḥiyya; Judah Alharizi; Ebussuud Efendi; Piri Reis; Taşköprüzade; Birgivi Mehmed; Evliya Çelebi; İbrahim Müteferrika; Şeyh Gâlib; Nestor the Chronicler; Notker Labeo; Yaşar Kemal; Yeshe Tsogyal; Gampopa; Longchenpa; John Cassian; Cyril of Alexandria.
 
 - **Concepts, first large batch** (86 files added to `data/concepts/`):
-  - Left out because they are not on the map, though each has a clear part in a concept: Diagoras of Melos (atheism); Giovanni Amendola (totalitarianism); Gaston Bachelard (paradigm shift); Adolf Grünbaum (falsifiability); Jean-François Lyotard (language games); Philippe Aghion and Peter Howitt (creative destruction); Peter Markie, Susanna Siegel and Michael Tooley (phenomenal conservatism); Peter van Inwagen and Robert Kane (free will); John Hick and Richard Swinburne (problem of evil, design argument).
+  - Left out because they are not on the map, though each has a clear part in a concept: Peter Markie and Susanna Siegel (phenomenal conservatism).
+
+- **Thinkers for the smaller schools** (219 files added to `data/thinkers/`):
+  - Left out for want of a tie, a page to check the facts against, or a closer look: Yosef ben-Jochannan (afrocentric); Shabbir Ahmad Usmani and Ubaidullah Sindhi (Deobandi); Peter Sterry (Cambridge Platonists); Shams al-Din al-Shahrazuri (illuminationist); the two Dashtakis and Qazi Sa'id Qumi (school of Isfahan); Achyuta Pisharati (Kerala school); Shakib Arslan and Samih al-Qasim (Arab nationalism); Howard Rachlin (behaviorist); George Lindbeck (postliberal); Vania Bambirra and Marcel Roche (dependency theory); Floyd Hunter (elite theory); Antoine Hennion (actor-network theory); Sergey Stepnyak-Kravchinsky (narodnik); Nikolai Alekseev (Eurasianist); He Lin (New Confucian).
+  - Not on the map though a tie was found: William Rowe, whose argument from evil Peter van Inwagen answers; Louis-Claude de Saint-Martin, who disputed with Garat at the Normal School in 1795.
+  - Schools that stay small because few of their people are known by name, or because more names would add little: Eleatics, Milesians, School of Names, Mohists, Ājīvikas, Lokāyata, Vaiśeṣika, atomists, Mandaeism, Yazidism, Samaritanism, the Druze, illuminationists, Gelug and Hindutva.
+  - Pictures offered by Wikidata but not used, because the licence claim is not believable, or it is not clear that the person is shown: Henri Massis, Pierre Boutang, Ernst Niekisch, Charles Bettelheim, Franz Böhm, Diagoras, Damaris Masham, Baha al-Din al-Amili, Levi Yitzchok of Berditchev, Mahmud Hasan Deobandi, Moon Ik-hwan and Menachem Mendel Schneerson.
 
 ## On the map, needing checks
 
+- **The wave of thinkers for the smaller schools**: every tie that cites a Wikipedia article was
+  checked for a mention of the other person in it. About 600 other citations, and the links of these
+  thinkers to concepts, give a book, article or page from general knowledge, without the text being
+  opened. In 160 ties the other person is not named in the thinker's English Wikipedia article
+  either, so those deserve the first look: among them Karenga on Nyerere, Basaglia on Fanon, Mosher
+  on Laing, Culverwell on Suárez, Edgar Jung on Pareto, Goldstein on Goethe, Dye on Mosca, Umov on
+  Vernadsky, Max More on Hayek and Maximus of Tyre on Homer. Works carry the year of their first edition where the
+  articles only give a later one.
 - **Links of the first large batch of concepts** (`data/concepts/`): most cite a work and its
   section from general knowledge, without the text being opened. Titles and years were compared with
   the works listed under the thinkers; the section and page numbers still need checking against the
