@@ -7,11 +7,21 @@ import { REPORT_TITLES } from '../report/report.ts';
 
 const ENTRY_REPORTS: readonly ReportKind[] = ['addition', 'problem'];
 
+interface EntryActionsProps extends NamedEntry {
+  /** Only thinkers can be compared. */
+  onCompare?: () => void;
+}
+
 /** What a reader can do with an entry, under its name so it is found without scrolling. */
-export function EntryActions({ kind, id, name }: NamedEntry) {
+export function EntryActions({ kind, id, name, onCompare }: EntryActionsProps) {
   return (
     <div className="entry-actions">
       <FavoriteButton id={id} />
+      {onCompare && (
+        <button type="button" className="link-button" onClick={onCompare}>
+          Compare
+        </button>
+      )}
       <button
         type="button"
         className="link-button"

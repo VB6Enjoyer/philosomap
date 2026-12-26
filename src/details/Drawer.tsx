@@ -13,6 +13,8 @@ interface DrawerProps {
   onClose: () => void;
   /** Opens the suggestion form for a new relation of this thinker. */
   onSuggestRelation: (thinker: string) => void;
+  /** Opens the comparison of this thinker with another, yet to be picked. */
+  onCompare: (thinker: string) => void;
   ref?: Ref<HTMLElement>;
 }
 
@@ -23,6 +25,7 @@ export function Drawer({
   details,
   onClose,
   onSuggestRelation,
+  onCompare,
   ref,
 }: DrawerProps) {
   useEffect(() => {
@@ -43,6 +46,7 @@ export function Drawer({
         selection={selection}
         details={details}
         onSuggestRelation={onSuggestRelation}
+        onCompare={onCompare}
       />
     </aside>
   );
@@ -53,6 +57,7 @@ function DrawerContent({
   selection,
   details,
   onSuggestRelation,
+  onCompare,
 }: Omit<DrawerProps, 'onClose' | 'ref'>) {
   if (selection.kind === 'thinker') {
     const thinker = index.thinkers.get(selection.id);
@@ -64,6 +69,7 @@ function DrawerContent({
           thinker={thinker}
           details={details}
           onSuggestRelation={() => onSuggestRelation(thinker.id)}
+          onCompare={() => onCompare(thinker.id)}
         />
       );
   } else if (selection.kind === 'school') {

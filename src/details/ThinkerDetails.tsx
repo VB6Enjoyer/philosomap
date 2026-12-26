@@ -22,6 +22,7 @@ interface ThinkerDetailsProps {
   thinker: MapThinker;
   details: DetailsState;
   onSuggestRelation: () => void;
+  onCompare: () => void;
 }
 
 export function ThinkerDetails({
@@ -29,6 +30,7 @@ export function ThinkerDetails({
   thinker,
   details,
   onSuggestRelation,
+  onCompare,
 }: ThinkerDetailsProps) {
   const text = details.status === 'loaded' ? details.details.thinkers[thinker.id] : undefined;
   const lifespan = formatLifespan(thinker);
@@ -52,7 +54,7 @@ export function ThinkerDetails({
         </div>
       </header>
 
-      <EntryActions kind="thinker" id={thinker.id} name={thinker.name} />
+      <EntryActions kind="thinker" id={thinker.id} name={thinker.name} onCompare={onCompare} />
 
       <dl className="facts">
         {thinker.origin && (

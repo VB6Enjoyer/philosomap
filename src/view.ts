@@ -1,7 +1,7 @@
 /**
  * The map view a link carries besides the selection: layout, sizing, concepts,
- * hidden connections, filters, focus depth, lineage generations, time slider year, path and guided
- * tour step, as a query after the route, e.g.
+ * hidden connections, filters, focus depth, lineage generations, time slider year, path, comparison
+ * and guided tour step, as a query after the route, e.g.
  * `#/thinker/plato?layout=timeline&focus=2&relation=critiqued`. Only what
  * differs from the default view is written, so plain links stay plain.
  */
@@ -18,7 +18,7 @@ import {
 
 export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage', 'geography'] as const;
 export type LayoutMode = (typeof LAYOUT_MODES)[number];
-export type OpenPanel = 'filters' | 'path' | 'tours' | 'favorites' | 'suggest' | null;
+export type OpenPanel = 'filters' | 'path' | 'compare' | 'tours' | 'favorites' | 'suggest' | null;
 
 /** What a thinker's circle size shows: their tier, or how many thinkers shown they taught or influenced. */
 export const NODE_SIZINGS = ['rank', 'influence'] as const;
@@ -48,7 +48,7 @@ export interface MapViewState {
   concepts: boolean;
   /** Whether relations are left off the map, but for the selection's and a traced path's. */
   connectionsHidden: boolean;
-  /** The open tool panel. Links carry it only as a path or a tour, which open their panels. */
+  /** The open tool panel. Links carry it only as a path, a comparison or a tour, which open their panels. */
   panel: OpenPanel;
   filters: Filters;
   focusDepth: number;
@@ -57,6 +57,8 @@ export interface MapViewState {
   /** The time slider's year, negative before the common era; null when the slider is closed. */
   year: number | null;
   pathEnds: PathEnds;
+  /** The two thinkers set side by side. */
+  compared: PathEnds;
   /** The guided tour under way, or null when none is. */
   tour: TourPosition | null;
 }
@@ -72,6 +74,7 @@ export const DEFAULT_VIEW: MapViewState = {
   generations: 2,
   year: null,
   pathEnds: { fromId: null, toId: null },
+  compared: { fromId: null, toId: null },
   tour: null,
 };
 
@@ -84,6 +87,12 @@ const LIST_PARAMS = [
   ['nobel', 'nobel'],
   ['relationTypes', 'relation'],
 ] as const satisfies readonly (readonly [keyof Filters, string])[];
+
+/** The panels about two thinkers; each writes them under its own name. */
+const PAIR_PARAMS = [
+  ['path', 'pathEnds'],
+  ['compare', 'compared'],
+] as const;
 
 const LIST_SEPARATOR = ',';
 /** The value of `concepts` in a link that shows them. */
@@ -108,8 +117,10 @@ export function viewQuery(view: MapViewState): string {
   if (view.filters.minimumCertainty !== NO_FILTERS.minimumCertainty) {
     params.push(['certainty', view.filters.minimumCertainty]);
   }
-  const { fromId, toId } = view.pathEnds;
-  if (view.panel === 'path' && fromId && toId) params.push(['path', joinList([fromId, toId])]);
+  for (const [panel, ends] of PAIR_PARAMS) {
+    const { fromId, toId } = view[ends];
+    if (view.panel === panel && fromId && toId) params.push([panel, joinList([fromId, toId])]);
+  }
   // Steps count from one in links, as the tour panel numbers them.
   if (view.tour) params.push(['tour', view.tour.id], ['step', String(view.tour.step + 1)]);
   return params.map(([name, value]) => `${name}=${value}`).join('&');
@@ -124,15 +135,19 @@ export function parseView(query: string): MapViewState | null {
   if (query === '') return null;
   const params = new URLSearchParams(query);
   const list = (name: string) => (params.get(name) ?? '').split(LIST_SEPARATOR).filter(Boolean);
-  const path = list('path').filter(isId);
-  const hasPath = path.length === 2;
+  const pair = (name: string): PathEnds | null => {
+    const [fromId, toId, ...others] = list(name).filter(isId);
+    return fromId && toId && others.length === 0 ? { fromId, toId } : null;
+  };
+  const path = pair('path');
+  const compared = pair('compare');
   const tour = linkedTour(params);
   return {
     layout: oneOf(LAYOUT_MODES, params.get('layout')) ?? DEFAULT_VIEW.layout,
     sizing: oneOf(NODE_SIZINGS, params.get('size')) ?? DEFAULT_VIEW.sizing,
     concepts: params.get('concepts') === CONCEPTS_SHOWN,
     connectionsHidden: params.get('connections') === CONNECTIONS_HIDDEN,
-    panel: hasPath ? 'path' : tour ? 'tours' : DEFAULT_VIEW.panel,
+    panel: path ? 'path' : compared ? 'compare' : tour ? 'tours' : DEFAULT_VIEW.panel,
     focusDepth: oneOf(FOCUS_DEPTHS, Number(params.get('focus'))) ?? DEFAULT_VIEW.focusDepth,
     generations: oneOf(LINEAGE_GENERATIONS, Number(params.get('gen'))) ?? DEFAULT_VIEW.generations,
     year: wholeNumber(params.get('year')) ?? DEFAULT_VIEW.year,
@@ -145,7 +160,8 @@ export function parseView(query: string): MapViewState | null {
       relationTypes: new Set(list('relation').flatMap((type) => oneOf(RELATION_TYPES, type) ?? [])),
       minimumCertainty: certaintyThreshold(params.get('certainty')) ?? NO_FILTERS.minimumCertainty,
     },
-    pathEnds: hasPath ? { fromId: path[0]!, toId: path[1]! } : DEFAULT_VIEW.pathEnds,
+    pathEnds: path ?? DEFAULT_VIEW.pathEnds,
+    compared: compared ?? DEFAULT_VIEW.compared,
     tour,
   };
 }
@@ -159,7 +175,7 @@ function linkedTour(params: URLSearchParams): TourPosition | null {
 }
 
 /**
- * `view` without the eras, schools, path ends and tour the dataset lacks, so an
+ * `view` without the eras, schools, pairs of thinkers and tour the dataset lacks, so an
  * old link to a renamed entry shows the map rather than an empty one. A step
  * past the end of a tour that has since been shortened becomes its last step.
  */
@@ -167,10 +183,9 @@ export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
   const eras = new Set(graph.eras.map(({ id }) => id));
   const schools = new Set(graph.schools.map(({ id }) => id));
   const thinkers = new Set(graph.thinkers.map(({ id }) => id));
-  const { fromId, toId } = view.pathEnds;
-  const pathIsKnown =
-    fromId !== null && toId !== null && thinkers.has(fromId) && thinkers.has(toId);
-  const pathIsNamed = view.panel === 'path' && (fromId !== null || toId !== null);
+  const lostPair = PAIR_PARAMS.find(
+    ([panel, ends]) => view.panel === panel && namesUnknown(view[ends], thinkers),
+  );
   return {
     ...view,
     filters: {
@@ -178,11 +193,15 @@ export function keepKnownView(view: MapViewState, graph: Graph): MapViewState {
       eras: new Set([...view.filters.eras].filter((id) => eras.has(id))),
       schools: new Set([...view.filters.schools].filter((id) => schools.has(id))),
     },
-    ...(pathIsNamed && !pathIsKnown
-      ? { panel: DEFAULT_VIEW.panel, pathEnds: DEFAULT_VIEW.pathEnds }
-      : {}),
+    ...(lostPair && { panel: DEFAULT_VIEW.panel, [lostPair[1]]: DEFAULT_VIEW[lostPair[1]] }),
     tour: knownTour(view.tour, graph),
   };
+}
+
+/** Whether any thinker is named, but not two that are on the map. */
+function namesUnknown({ fromId, toId }: PathEnds, thinkers: ReadonlySet<string>): boolean {
+  const named = [fromId, toId].filter((id) => id !== null);
+  return named.length > 0 && (named.length < 2 || named.some((id) => !thinkers.has(id)));
 }
 
 function knownTour(position: TourPosition | null, graph: Graph): TourPosition | null {

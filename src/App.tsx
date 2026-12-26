@@ -7,6 +7,7 @@ import { randomThinker } from './explore/random.ts';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
 import { useDrawerFocus } from './details/useDrawerFocus.ts';
+import { comparisonSteps } from './explore/compare.ts';
 import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
 import { conceptsWithoutConnections, withoutConnections } from './explore/connections.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
@@ -38,7 +39,7 @@ import { parseHash } from './route.ts';
 import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import { INDEX_PAGE_PATH } from './textPages.ts';
 import { useMapLocation } from './useMapLocation.ts';
-import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
+import type { LayoutMode, MapViewState, OpenPanel, PathEnds } from './view.ts';
 
 /** Layouts that draw concepts: lineage and geography are about people alone. */
 const CONCEPT_LAYOUTS: ReadonlySet<LayoutMode> = new Set(['constellation', 'timeline']);
@@ -142,6 +143,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     generations,
     year,
     pathEnds,
+    compared,
     tour,
   } = view;
   const updateView = (changes: Partial<MapViewState>) =>
@@ -254,11 +256,20 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
     return shortestPath(visible.edges, pathEnds.fromId, pathEnds.toId);
   }, [panel, pathEnds, visible]);
+  // A comparison lights the thinkers the two have in common, as a path does its steps;
+  // with none, it lights the shortest path, or the two would be lost in the crowd.
+  const comparison = useMemo(() => {
+    const { fromId, toId } = compared;
+    if (panel !== 'compare' || !fromId || !toId) return undefined;
+    const steps = comparisonSteps(visible.edges, fromId, toId);
+    return steps.length > 0 ? steps : shortestPath(visible.edges, fromId, toId);
+  }, [panel, compared, visible]);
+  const traced = path ?? comparison;
   // Hidden connections still show the selection's, so a click shows whom a thinker is tied to.
   const connectedId = selectedThinker ?? selectedConcept;
   const drawnVisible = useMemo(
-    () => (connectionsHidden ? withoutConnections(visible, connectedId, path ?? null) : visible),
-    [connectionsHidden, visible, connectedId, path],
+    () => (connectionsHidden ? withoutConnections(visible, connectedId, traced ?? null) : visible),
+    [connectionsHidden, visible, connectedId, traced],
   );
   const drawnConcepts = useMemo(
     () =>
@@ -286,14 +297,14 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     [selectedConcept, conceptOverlay],
   );
   const frameIds = useMemo(() => {
-    if (framedConcept && !path?.length) return framedConcept;
-    const targets = cameraTargets(path, shownLineage || focusId ? arranged : null, framedThinker);
+    if (framedConcept && !traced?.length) return framedConcept;
+    const targets = cameraTargets(traced, shownLineage || focusId ? arranged : null, framedThinker);
     // Favorites alone may be scattered far apart, or hidden under the panels.
     if (targets.length === 0 && showsOnlyFavorites) return [...mappable.thinkers].sort();
     return targets;
   }, [
     framedConcept,
-    path,
+    traced,
     shownLineage,
     focusId,
     arranged,
@@ -319,12 +330,20 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   const openPanel = (next: OpenPanel) => {
     if (next === 'path' && !pathEnds.fromId && selectedThinker) {
       updateView({ panel: next, pathEnds: { fromId: selectedThinker, toId: pathEnds.toId } });
+    } else if (next === 'compare' && !compared.fromId && selectedThinker) {
+      updateView({ panel: next, compared: { fromId: selectedThinker, toId: compared.toId } });
     } else updateView({ panel: next });
   };
   const [suggestPrefill, setSuggestPrefill] = useState<SuggestPrefill | null>(null);
   const suggestRelation = (thinker: string) => {
     setSuggestPrefill((current) => ({ thinker, at: (current?.at ?? 0) + 1 }));
     updateView({ panel: 'suggest' });
+  };
+  const compare = (next: PathEnds) => {
+    const changed: MapViewState = { ...view, panel: 'compare', compared: next };
+    // With both picked, the details make way for the two on the map.
+    if (next.fromId && next.toId) select(null, changed);
+    else setView(() => changed);
   };
   const drawerRef = useRef<HTMLElement>(null);
   const announcement = useDrawerFocus(drawerRef, selection && `${selection.kind}/${selection.id}`);
@@ -354,7 +373,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         favorites={favoriteSet}
         alwaysShown={alwaysShown}
         concepts={drawnConcepts}
-        path={path ?? null}
+        path={traced ?? null}
         positions={
           shownLayout === 'timeline'
             ? timelinePositions
@@ -407,6 +426,8 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         pathEnds={pathEnds}
         onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
         path={path}
+        compared={compared}
+        onComparedChange={compare}
         narrowed={
           countActiveFilters(filters) > 0 ||
           showsOnlyFavorites ||
@@ -453,6 +474,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
           details={details}
           onClose={closeDrawer}
           onSuggestRelation={suggestRelation}
+          onCompare={(thinker) => compare({ fromId: thinker, toId: null })}
         />
       )}
     </main>

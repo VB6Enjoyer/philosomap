@@ -345,7 +345,7 @@ a:focus-visible {
 
 .path-end {
   display: grid;
-  grid-template-columns: 3rem 1fr;
+  grid-template-columns: 3.75rem 1fr;
   align-items: center;
 }
 
@@ -358,6 +358,61 @@ a:focus-visible {
   align-items: center;
   font-family: var(--serif);
   font-size: 1rem;
+}
+
+.compare-table {
+  width: 100%;
+  margin-top: 0.75rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  line-height: 1.4;
+}
+
+.compare-table thead th {
+  padding: 0 0.5rem 0.2rem 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: normal;
+  text-align: left;
+}
+
+.compare-table tbody th,
+.compare-common h2 {
+  padding: 0.55rem 0 0.1rem;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.compare-table td {
+  padding: 0 0.5rem 0 0;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+.compare-table ul,
+.compare-common ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.compare-common {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--panel-border);
+  line-height: 1.5;
+}
+
+.compare-common h2,
+.compare-common p {
+  margin: 0;
+}
+
+.compare-note {
+  color: var(--text-muted);
 }
 
 .path-steps {

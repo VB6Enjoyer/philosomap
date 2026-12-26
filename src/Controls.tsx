@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type Ref } from 'react';
 import type { DetailsState } from './details/useDetails.ts';
 import type { GraphIndex } from './data/graphIndex.ts';
 import type { Tour } from './data/schema.ts';
+import { ComparePanel } from './explore/ComparePanel.tsx';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
 import { FilterPanel } from './explore/FilterPanel.tsx';
 import type { PathStep } from './explore/path.ts';
@@ -20,6 +21,7 @@ import {
   type LayoutMode,
   type NodeSizing,
   type OpenPanel,
+  type PathEnds,
   type TourPosition,
 } from './view.ts';
 
@@ -79,9 +81,11 @@ interface ControlsProps {
   onFocusDepthChange: (depth: number) => void;
   /** Focus mode needs a selected thinker to centre on. */
   canFocus: boolean;
-  pathEnds: { fromId: string | null; toId: string | null };
+  pathEnds: PathEnds;
   onPathEndsChange: (fromId: string | null, toId: string | null) => void;
   path: PathStep[] | null | undefined;
+  compared: PathEnds;
+  onComparedChange: (compared: PathEnds) => void;
   /** Whether filters or focus mode hide part of the map. */
   narrowed: boolean;
   /** Visible thinkers the network leaves out until the camera zooms in. */
@@ -302,6 +306,15 @@ export function Controls(props: ControlsProps) {
           <button
             type="button"
             className="tool-button"
+            title="Set two thinkers side by side"
+            aria-expanded={panel === 'compare'}
+            onClick={() => togglePanel('compare')}
+          >
+            Compare
+          </button>
+          <button
+            type="button"
+            className="tool-button"
             aria-expanded={props.timeShown}
             onClick={props.onTimeToggle}
           >
@@ -397,6 +410,18 @@ export function Controls(props: ControlsProps) {
           onChangeEnds={props.onPathEndsChange}
           path={props.path}
           narrowed={props.narrowed}
+        />
+      )}
+      {panel === 'compare' && (
+        <ComparePanel
+          index={index}
+          details={details}
+          compared={props.compared}
+          onChange={props.onComparedChange}
+          onFindPath={() => {
+            props.onPathEndsChange(props.compared.fromId, props.compared.toId);
+            onPanelChange('path');
+          }}
         />
       )}
       {panel === 'tours' && (

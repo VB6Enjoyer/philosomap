@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A Compare panel (`src/explore/ComparePanel.tsx`), also opened from the drawer of any thinker, sets two thinkers side by side: their dates, schools, fields, key ideas and works, then whom both learned from, influenced, criticized or debated, whom one followed and the other criticized, and the concepts they share. The map lights those they have in common, or the shortest path between them when there are none, and the link carries the comparison (`src/view.ts`).
 - A Cite button under the name of every thinker, school and concept, in the drawer and on its page, gives its citation in APA, MLA, Chicago and BibTeX form with the date it was read, ready to copy (`src/cite/`).
 - Every entry says under its summary how many of its connections cite a work other than Wikipedia, and asks for better sources where some do not (`src/details/sourcing.ts`, `scripts/pages/render.ts`).
 - Nine more guided tours (`data/tours/`): philosophy in the Islamic world, liberalism in Argentina, anarchism, existentialism, knowledge from Descartes to Kant, logic and language, the self in Indian thought, the earth in motion, and the equality of women.
