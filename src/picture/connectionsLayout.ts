@@ -17,7 +17,7 @@ export interface PictureNode {
   /** Orders entries within a sector; those without a year come last. */
   year: number | undefined;
   color: string;
-  /** Address of a portrait or of drawn initials; null leaves a plain shape of `color`. */
+  /** Address of a portrait; without one, a disc of `color` has the initials of the name. */
   image: string | null;
   shape: 'circle' | 'square';
 }

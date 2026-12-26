@@ -82,10 +82,7 @@ export function pictureNode(index: GraphIndex, id: string, look: PictureLook): P
     tier: thinker.tier,
     year: estimatedBirthYear(thinker),
     color,
-    image: mapPortraitUrl(
-      { name: thinker.name, image: isShown ? thinker.image : undefined },
-      color,
-    ),
+    image: isShown && thinker.image ? mapPortraitUrl(thinker, color) : null,
     shape: 'circle',
   };
 }

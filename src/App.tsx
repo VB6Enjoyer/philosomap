@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
 import { logDataProblems } from './data/problemLog.ts';
-import type { Graph } from './data/schema.ts';
+import type { Details, Graph } from './data/schema.ts';
 import { ErrorBoundary } from './ErrorBoundary.tsx';
 import { Controls } from './Controls.tsx';
 import { randomThinker } from './explore/random.ts';
@@ -33,7 +33,7 @@ import { buildMapGraph } from './map/buildMapGraph.ts';
 import { geographyLayout, placedOnly, shownPlaces } from './map/geography.ts';
 import { influenceSizes } from './map/influence.ts';
 import { lineageLayout } from './map/lineageLayout.ts';
-import { MapCanvas } from './map/MapCanvas.tsx';
+import { MapCanvas, type MapHandle } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
 import { useLandPath } from './map/useLandPath.ts';
 import { useMapLook } from './map/useMapLook.ts';
@@ -44,6 +44,11 @@ import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import { INDEX_PAGE_PATH } from './textPages.ts';
 import { findEntry } from './namedEntry.ts';
 import { recent } from './recent/recent.ts';
+import { openPictureChoiceDialog } from './picture/dialog.ts';
+import { siteOrigin } from './siteOrigin.ts';
+import { mapLook } from './map/look.ts';
+import type { MapArea, MapScene } from './map/mapScene.ts';
+import { currentDisplay } from './display/current.ts';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel, PathEnds } from './view.ts';
 
@@ -385,6 +390,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     if (next.fromId && next.toId) select(null, changed);
     else setView(() => changed);
   };
+  const mapRef = useRef<MapHandle>(null);
   const drawerRef = useRef<HTMLElement>(null);
   const announcement = useDrawerFocus(drawerRef, selection && `${selection.kind}/${selection.id}`);
   const controlsRef = useRef<HTMLDivElement>(null);
@@ -403,6 +409,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         {announcement}
       </p>
       <MapCanvas
+        ref={mapRef}
         graph={mapGraph}
         look={look}
         // The lineage is lit as a whole, not just the selected thinker's neighbours.
@@ -495,6 +502,10 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
           onTourStart={(next) => goTo(startTour(view, next))}
           onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
           onTourLeave={() => updateView({ tour: null })}
+          onSaveImage={() => {
+            const text = details.status === 'loaded' ? details.details : null;
+            if (mapRef.current) offerMapPictures(index, mapRef.current, text);
+          }}
           onRandom={() => {
             const id = randomThinker(mappable.thinkers, selectedThinker);
             if (id) select({ kind: 'thinker', id });
@@ -530,6 +541,40 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
       )}
     </main>
   );
+}
+
+/** Offers pictures of the map as it is when each is chosen. */
+function offerMapPictures(index: GraphIndex, map: MapHandle, details: Details | null): void {
+  const draw = async (area: MapArea) => {
+    const { drawMap } = await import('./picture/mapPicture.ts');
+    const look = mapLook(currentDisplay());
+    const scene = map.scene(area);
+    if (!scene) throw new Error('The map is not drawn yet');
+    return drawMap(scene, look, {
+      title: area === 'whole' ? `Philosomap: ${countOf(scene)}` : 'Philosomap',
+      address: `${siteOrigin()}/${window.location.hash}`,
+      eras: index.graph.eras,
+      details,
+    });
+  };
+  openPictureChoiceDialog('Save the map as an image', [
+    {
+      label: 'What is on screen',
+      fileName: 'philosomap',
+      description: 'The part of the map on screen, with a legend under it.',
+      draw: () => draw('screen'),
+    },
+    {
+      label: 'The whole map',
+      fileName: 'philosomap-whole',
+      description: 'All of the map that the filters leave, with a legend under it.',
+      draw: () => draw('whole'),
+    },
+  ]);
+}
+
+function countOf({ nodes, edges }: MapScene): string {
+  return `${nodes.length} thinkers and concepts, ${edges.length} connections`;
 }
 
 /** What the camera should show: the path, else the focused neighbourhood, else the selection. */

@@ -40,7 +40,7 @@ export function avatarDataUrl(text: string, backgroundColor: string): string {
 }
 
 /** White, or black on a disc too light for it, as some colour-blind and grayscale ones are. */
-function textColorOn(background: string): string {
+export function textColorOn(background: string): string {
   const value = Number.parseInt(background.slice(1), 16);
   const [red, green, blue] = [value >> 16, (value >> 8) & 255, value & 255].map((channel) => {
     const share = channel / 255;

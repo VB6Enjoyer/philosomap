@@ -104,6 +104,8 @@ interface ControlsProps {
   onTourStart: (tour: Tour) => void;
   onTourStep: (step: number) => void;
   onTourLeave: () => void;
+  /** Offers a picture of the map. */
+  onSaveImage: () => void;
   /** Opens a random thinker among those the filters leave on the map. */
   onRandom: () => void;
 }
@@ -355,6 +357,15 @@ export function Controls(props: ControlsProps) {
             onClick={() => togglePanel('tours')}
           >
             Tours
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="Make a picture of the map"
+            aria-haspopup="dialog"
+            onClick={props.onSaveImage}
+          >
+            Save as image
           </button>
           {props.layout === 'lineage' ? (
             <div className="segmented" role="group" aria-label="Generations shown each way">

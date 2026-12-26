@@ -329,7 +329,8 @@
 }
 
 .display-values span,
-.display-actions button {
+.display-actions button,
+.picture-choices button {
   display: inline-block;
   padding: 0.35rem 0.8rem;
   border: 1px solid var(--panel-border);
@@ -441,6 +442,23 @@
 
 .picture-dialog {
   width: min(64rem, calc(100vw - 1.5rem));
+}
+
+.picture-choices,
+.picture-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.picture-choices {
+  margin-top: 0.75rem;
+}
+
+.picture-choices [aria-pressed='true'] {
+  border-color: var(--link);
+  background: var(--link);
+  color: var(--background);
 }
 
 .picture-preview img {

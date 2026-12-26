@@ -65,8 +65,7 @@ export function EntryActions({ index, details, kind, id, name, onCompare }: Entr
 }
 
 function showConnections(index: GraphIndex, details: DetailsState, entry: NamedEntry): void {
-  openPictureDialog({
-    heading: `Connections of ${entry.name}`,
+  openPictureDialog(`Connections of ${entry.name}`, {
     fileName: `philosomap-${entry.id}`,
     description: `${entry.name} in the middle of the entries connected to it, grouped by relation. They are also listed on the entry’s page.`,
     draw: async () => {

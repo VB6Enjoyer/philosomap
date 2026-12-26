@@ -10,7 +10,7 @@ import type { NamedEntry } from '../namedEntry.ts';
 import { siteOrigin } from '../siteOrigin.ts';
 import { textPagePath } from '../textPages.ts';
 import {
-  drawPng,
+  drawImage,
   drawShape,
   drawText,
   layoutFoot,
@@ -56,7 +56,7 @@ const LINE_OPACITIES = [
 /** Wide enough for the credits to be readable under an entry with few connections. */
 const MIN_WIDTH = 720;
 
-/** @returns a PNG of the entry with all its connections round it. */
+/** @returns an image of the entry with all its connections round it. */
 export async function drawConnections(
   index: GraphIndex,
   details: Details | null,
@@ -69,11 +69,9 @@ export async function drawConnections(
   const layout = layoutConnections(groups, centre, look.label.family);
 
   const nodes = [centre.node, ...layout.links.map(({ node }) => node)];
-  const images = await loadImages(
-    new Map(nodes.flatMap((node) => (node.image ? [[node.image, node]] : []))),
-  );
+  const images = await loadImages(nodes.flatMap(({ image }) => image ?? []));
   const portraits = [...new Set(nodes)].flatMap(({ id, name, image }) => {
-    const portrait = image?.startsWith('data:') ? undefined : details?.thinkers[id]?.portrait;
+    const portrait = image ? details?.thinkers[id]?.portrait : undefined;
     return portrait ? [{ name, portrait }] : [];
   });
 
@@ -94,9 +92,8 @@ export async function drawConnections(
     },
     width,
     colors,
-    textWidth,
   );
-  return drawPng({ width, height: mapHeight + foot.height }, colors.background, (context) => {
+  return drawImage({ width, height: mapHeight + foot.height }, colors.background, (context) => {
     context.save();
     context.translate(width / 2 - (bounds.left + bounds.right) / 2, PICTURE_MARGIN - bounds.top);
     paintConnections(context, layout, centre, { images, colors, look });
@@ -174,7 +171,7 @@ function paintConnections(
   context.globalAlpha = 1;
 
   for (const { x, y, radius, color, node, lines } of links) {
-    drawShape(context, { ...node, x, y, radius: radius + RING_WIDTH, color }, undefined);
+    drawShape(context, { x, y, radius: radius + RING_WIDTH, color, shape: node.shape });
     drawShape(context, { ...node, x, y, radius }, imageOf(node));
     lines.forEach((line, position) =>
       drawText(context, line, {

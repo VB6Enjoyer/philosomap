@@ -1,6 +1,7 @@
-/** Drawing shared by the site's pictures: discs, names, the foot with its credits, and the PNG itself. */
-import { avatarDataUrl, initials } from '../map/avatar.ts';
+/** Drawing shared by the site's pictures: discs, names, the foot with its credits, and the image file itself. */
+import { initials, textColorOn } from '../map/avatar.ts';
 import { reportBrokenPortrait } from '../map/portrait.ts';
+import { textWidth } from '../map/textWidth.ts';
 import { wrapText } from './text.ts';
 
 /** The colours of the page the reader has on screen. */
@@ -11,6 +12,7 @@ export interface PageColors {
   land: string;
   landOutline: string;
   gridLine: string;
+  link: string;
 }
 
 export function pageColors(): PageColors {
@@ -23,6 +25,7 @@ export function pageColors(): PageColors {
     land: color('land'),
     landOutline: color('land-outline'),
     gridLine: color('grid-line'),
+    link: color('link'),
   };
 }
 
@@ -32,21 +35,37 @@ export interface Shape {
   radius: number;
   color: string;
   shape: 'circle' | 'square';
+  /** Whose initials stand on a disc without a portrait. */
+  name?: string;
 }
 
-/** Draws a disc or square, with its image over it if that has loaded. */
+const INITIALS_FONT = "Georgia, 'Times New Roman', serif";
+/** Size of the letters, as a share of the disc's radius; the same as on the map (avatar.ts). */
+const INITIALS_SHARE = 0.8;
+
+/** Draws a disc or square, with the portrait over it if there is one and it has loaded. */
 export function drawShape(
   context: CanvasRenderingContext2D,
-  { x, y, radius, color, shape }: Shape,
-  image: HTMLImageElement | undefined,
+  { x, y, radius, color, shape, name }: Shape,
+  image?: HTMLImageElement,
 ): void {
   context.beginPath();
   if (shape === 'circle') context.arc(x, y, radius, 0, 2 * Math.PI);
   else context.rect(x - radius, y - radius, 2 * radius, 2 * radius);
   context.fillStyle = color;
   context.fill();
-  if (!image) return;
   context.save();
+  if (!image) {
+    if (shape === 'circle' && name) {
+      context.font = `${INITIALS_SHARE * radius}px ${INITIALS_FONT}`;
+      context.textAlign = 'center';
+      context.textBaseline = 'middle';
+      context.fillStyle = textColorOn(color);
+      context.fillText(initials(name), x, y);
+    }
+    context.restore();
+    return;
+  }
   context.clip();
   // Covers the disc, cut off evenly at both ends, as on the map.
   const side = Math.min(image.naturalWidth, image.naturalHeight);
@@ -72,22 +91,16 @@ export function drawText(
 }
 const TEXT_RIM = 4;
 
-/**
- * Loads images by address, leaving out those that cannot be shown. A broken
- * portrait is logged, and replaced by the initials of `names`.
- *
- * @param names Whom each image shows, with the colour of their disc.
- */
-export async function loadImages(
-  names: ReadonlyMap<string, { name: string; color: string }>,
-): Promise<Map<string, HTMLImageElement>> {
+/** Loads portraits by address, leaving out, and logging, those that cannot be shown. */
+export async function loadImages(urls: readonly string[]): Promise<Map<string, HTMLImageElement>> {
   const loaded = await Promise.all(
-    [...names].map(async ([url, { name, color }]) => {
-      const image = await loadImage(url).catch(() => {
+    [...new Set(urls)].map(async (url) => {
+      try {
+        return [[url, await loadImage(url)] as const];
+      } catch {
         reportBrokenPortrait(url);
-        return loadImage(avatarDataUrl(initials(name), color)).catch(() => null);
-      });
-      return image ? [[url, image] as const] : [];
+        return [];
+      }
     }),
   );
   return new Map(loaded.flat());
@@ -103,8 +116,8 @@ async function loadImage(url: string): Promise<HTMLImageElement> {
 export interface LegendItem {
   label: string;
   color: string;
-  /** Lengths of dash and gap, or empty for a solid line. */
-  dash: readonly number[];
+  /** Lengths of the line's dash and gap, or empty for a solid one; null for a dot. */
+  dash: readonly number[] | null;
 }
 
 export interface Foot {
@@ -119,6 +132,7 @@ const FOOT_SIZE = 14;
 const CREDIT_SIZE = 9;
 const CREDIT_LINE_HEIGHT = 12;
 const LEGEND_LINE = 28;
+const LEGEND_DOT = 12;
 const LEGEND_GAP = 18;
 const ROW_HEIGHT = 24;
 /** Pixels kept clear at the edges of a picture. */
@@ -135,7 +149,6 @@ export function layoutFoot(
   { title, address, legend, credits }: Foot,
   width: number,
   colors: PageColors,
-  measure: (text: string, font: string) => number,
 ): PlacedFoot {
   const inner = width - 2 * PICTURE_MARGIN;
   const titleFont = `600 ${FOOT_SIZE}px system-ui, sans-serif`;
@@ -147,7 +160,7 @@ export function layoutFoot(
   let left = 0;
   let row = 0;
   const items = legend.map((item) => {
-    const itemWidth = LEGEND_LINE + LEGEND_GAP / 2 + measure(item.label, font);
+    const itemWidth = signWidthOf(item) + LEGEND_GAP / 2 + textWidth(item.label, font);
     if (left > 0 && left + itemWidth > inner) {
       left = 0;
       row++;
@@ -177,13 +190,19 @@ export function layoutFoot(
     context.lineWidth = 2;
     for (const item of items) {
       const y = legendTop + (item.row + 0.5) * ROW_HEIGHT;
-      context.beginPath();
-      context.setLineDash(item.dash);
-      context.strokeStyle = item.color;
-      context.moveTo(item.left, y);
-      context.lineTo(item.left + LEGEND_LINE, y);
-      context.stroke();
-      write(item.label, item.left + LEGEND_LINE + LEGEND_GAP / 2, y, font, colors.muted);
+      const signWidth = signWidthOf(item);
+      if (item.dash) {
+        context.beginPath();
+        context.setLineDash(item.dash);
+        context.strokeStyle = item.color;
+        context.moveTo(item.left, y);
+        context.lineTo(item.left + signWidth, y);
+        context.stroke();
+      } else {
+        const radius = signWidth / 2;
+        drawShape(context, { ...item, x: item.left + radius, y, radius, shape: 'circle' });
+      }
+      write(item.label, item.left + signWidth + LEGEND_GAP / 2, y, font, colors.muted);
     }
     context.setLineDash([]);
     creditLines.forEach((line, index) =>
@@ -194,18 +213,27 @@ export function layoutFoot(
   return { height, draw };
 }
 
+function signWidthOf({ dash }: LegendItem): number {
+  return dash ? LEGEND_LINE : LEGEND_DOT;
+}
+
 /** Twice the size it is laid out at, so that it stays sharp when zoomed or printed. */
 const BEST_SCALE = 2;
 /** Pixels a picture may have: as many as keep the file easy to send, then what every phone can draw. */
 const PIXEL_LIMITS = [32_000_000, 16_000_000] as const;
 
+/** Over this many pixels a picture is a JPEG, a fraction of the size of the PNG and hard to tell from it. */
+const MAX_PNG_PIXELS = 12_000_000;
+const JPEG_QUALITY = 0.9;
+
 /**
- * Draws a picture and returns it as a PNG, as sharp as the browser lets it be.
+ * Draws a picture and returns it as a PNG or, a large one, as a JPEG, as sharp
+ * as the browser lets it be.
  *
  * @param paint Called with a context scaled to `width` by `height`, once for each size tried.
  * @throws Error when the browser cannot make a picture even at the smallest size.
  */
-export async function drawPng(
+export async function drawImage(
   { width, height }: { width: number; height: number },
   background: string,
   paint: (context: CanvasRenderingContext2D) => void,
@@ -222,8 +250,11 @@ export async function drawPng(
     context.fillRect(0, 0, width, height);
     paint(context);
     // Browsers give nothing, rather than an error, for a canvas larger than they allow.
-    const png = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
-    if (png) return png;
+    const type = canvas.width * canvas.height > MAX_PNG_PIXELS ? 'image/jpeg' : 'image/png';
+    const image = await new Promise<Blob | null>((resolve) =>
+      canvas.toBlob(resolve, type, JPEG_QUALITY),
+    );
+    if (image) return image;
   }
   throw new Error('This browser could not make a picture of that size.');
 }
