@@ -52,6 +52,12 @@ export function ThinkerDetails({
             </dd>
           </>
         )}
+        {thinker.country && (
+          <>
+            <dt>Country</dt>
+            <dd>{thinker.country}</dd>
+          </>
+        )}
         <dt>Era</dt>
         <dd>{eraNames.join(', ')}</dd>
         {thinker.schools.length > 0 && (

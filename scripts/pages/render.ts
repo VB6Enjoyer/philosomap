@@ -30,6 +30,7 @@ import {
 } from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
 import { fillFigures } from './about.ts';
+import { lookupOf } from './lookup.ts';
 
 export interface Site {
   graph: Graph;
@@ -42,7 +43,7 @@ const SITE_NAME = 'Philosomap';
 const MAP_DESCRIPTION =
   'An interactive map of human thought: who taught, influenced and criticized whom, from the Presocratics to today, with sources for every link.';
 const ABOUT_DESCRIPTION =
-  'What Philosomap is for, what it covers, how its thinkers, relations and sources are chosen, its known limits, and how to use and cite its data.';
+  'The purpose, long-term goals and scope of Philosomap, how its thinkers, relations and sources are chosen, its known limits, and how to use and cite its data.';
 
 /** Where `build:previews` writes each page's link-preview image. */
 export function thinkerPreviewPath(id: string): string {
@@ -65,13 +66,11 @@ const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 /** The page of one thinker: everything the drawer shows, with links to related pages. */
 export function renderThinkerPage(site: Site, id: string): string {
   const { graph, details } = site;
-  const thinker = graph.thinkers.find((candidate) => candidate.id === id);
+  const thinker = lookupOf(graph).thinkers.get(id);
   const text = details.thinkers[id];
   if (!thinker || !text) throw new Error(`No thinker "${id}" to write a page for`);
   const lifespan = formatLifespan(thinker);
-  const eraNames = thinker.eras.map(
-    (era) => graph.eras.find((known) => known.id === era)?.name ?? era,
-  );
+  const eraNames = thinker.eras.map((era) => lookupOf(graph).eras.get(era)?.name ?? era);
 
   const facts = [
     thinker.origin &&
@@ -82,6 +81,7 @@ export function renderThinkerPage(site: Site, id: string): string {
             (thinker.origin.modern_country ? ` (today ${thinker.origin.modern_country})` : ''),
         ),
       ),
+    thinker.country && fact('Country', escapeMarkup(thinker.country)),
     fact('Era', escapeMarkup(eraNames.join(', '))),
     thinker.schools.length > 0 &&
       fact(
@@ -136,19 +136,17 @@ ${portrait}<h1>${escapeMarkup(thinker.name)}</h1>
 ${thinker.native_name ? `<p class="native-name">${escapeMarkup(thinker.native_name)}</p>\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(graph.conceptLinks, id))}</article>`,
+${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
 }
 
 /** The page of one school: its summary, members and relations. */
 export function renderSchoolPage(site: Site, id: string): string {
   const { graph, details } = site;
-  const school = graph.schools.find((candidate) => candidate.id === id);
+  const school = lookupOf(graph).schools.get(id);
   const text = details.schools[id];
   if (!school || !text) throw new Error(`No school "${id}" to write a page for`);
-  const eraNames = school.eras.map(
-    (era) => graph.eras.find((known) => known.id === era)?.name ?? era,
-  );
+  const eraNames = school.eras.map((era) => lookupOf(graph).eras.get(era)?.name ?? era);
   const members = graph.thinkers.filter((thinker) => thinker.schools.includes(id));
 
   return layout(site, {
@@ -170,7 +168,7 @@ ${members.length > 0 ? section('Members', `<ul class="columns">${members.map((me
 /** The page of one concept: its summary and the thinkers linked to it, grouped by role. */
 export function renderConceptPage(site: Site, id: string): string {
   const { graph, details } = site;
-  const concept = graph.concepts.find((candidate) => candidate.id === id);
+  const concept = lookupOf(graph).concepts.get(id);
   const text = details.concepts[id];
   if (!concept || !text) throw new Error(`No concept "${id}" to write a page for`);
 
@@ -185,7 +183,7 @@ export function renderConceptPage(site: Site, id: string): string {
 <h1>${escapeMarkup(concept.name)}</h1>
 ${concept.alt_names.length > 0 ? `<p class="native-name">Also ${escapeMarkup(concept.alt_names.join(', '))}</p>\n` : ''}${mapLink('concept', concept.id, concept.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${conceptLinks(site, 'Thinkers', groupConceptLinks(graph.conceptLinks, id))}</article>`,
+${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
 }
 
@@ -267,7 +265,7 @@ export function renderAboutPage(site: Site, aboutHtml: string): string {
 }
 
 function relations({ graph, details }: Site, id: string): string {
-  const groups = groupRelations(graph.edges, id);
+  const groups = groupRelations(lookupOf(graph).edges.get(id) ?? [], id);
   if (groups.length === 0) return '';
   return section(
     'Relations',
@@ -414,11 +412,11 @@ function mapLink(kind: EntityKind, id: string, name: string): string {
 
 /** A link to a thinker's, school's or concept's page; plain text if the ID is unknown. */
 export function entityLink(graph: Graph, id: string): string {
-  const thinker = graph.thinkers.find((candidate) => candidate.id === id);
+  const thinker = lookupOf(graph).thinkers.get(id);
   if (thinker) return `<a href="${thinkerPagePath(id)}">${escapeMarkup(thinker.name)}</a>`;
-  const school = graph.schools.find((candidate) => candidate.id === id);
+  const school = lookupOf(graph).schools.get(id);
   if (school) return `<a href="${schoolPagePath(id)}">${escapeMarkup(school.name)}</a>`;
-  const concept = graph.concepts.find((candidate) => candidate.id === id);
+  const concept = lookupOf(graph).concepts.get(id);
   if (concept) return `<a href="${conceptPagePath(id)}">${escapeMarkup(concept.name)}</a>`;
   return escapeMarkup(id);
 }

@@ -1,19 +1,20 @@
 <h1>About Philosomap</h1>
 
 <p>
-  Philosomap is an open database and map of philosophical genealogy: who taught, influenced,
-  criticized, worked with or argued with whom, from the ancient Near East to the present. It holds
-  {{thinkers}} thinkers and {{relations}} relations between them, each with a note, at least one
-  source and a statement of how certain it is.
+  Philosomap is an open database and interactive map of philosophical genealogy. It records who
+  taught, influenced, criticized, collaborated with or debated whom, from the ancient Near East to
+  the present. It currently holds {{thinkers}} thinkers and {{relations}} relations, each relation
+  with an explanatory note, at least one source and an assessment of its certainty.
 </p>
 <p>
-  <a href="/">Open the map</a>, browse <a href="/thinkers/">all thinkers</a> as a plain list, or see
-  <a href="/stats/">the figures</a>.
+  <a href="/">Open the map</a>, browse the <a href="/thinkers/">index of thinkers</a>, or consult
+  the <a href="/stats/">statistics</a>.
 </p>
 
 <nav aria-label="On this page">
   <ul>
-    <li><a href="#goal">Goal and uses</a></li>
+    <li><a href="#goal">Purpose and uses</a></li>
+    <li><a href="#future">Long-term goals</a></li>
     <li><a href="#scope">Scope</a></li>
     <li><a href="#reading">Reading the map</a></li>
     <li>
@@ -21,62 +22,94 @@
       <a href="#criteria-schools">schools and eras</a>, <a href="#criteria-concepts">concepts</a>,
       <a href="#criteria-relations">relations</a>, <a href="#criteria-certainty">certainty</a>,
       <a href="#criteria-sources">sources</a>, <a href="#criteria-neutrality">neutrality</a>,
-      <a href="#making">how entries are made</a>,
-      <a href="#checks">checks</a>
+      <a href="#making">preparation of entries</a>,
+      <a href="#checks">validation</a>
     </li>
-    <li><a href="#limits">Known limits</a></li>
+    <li><a href="#limits">Current limitations</a></li>
     <li><a href="#using">Using and citing the data</a></li>
-    <li><a href="#open-data">Open data and corrections</a></li>
+    <li><a href="#open-data">Open data and contributions</a></li>
   </ul>
 </nav>
 
 <section id="goal">
-  <h2>Goal and uses</h2>
+  <h2>Purpose and uses</h2>
   <p>
-    Histories of philosophy tell how ideas passed from one person to the next, but the links are
-    scattered across books, each covering one period or tradition. Philosomap gathers them in one
-    place, in one format, so that they can be followed across traditions, checked against their
-    sources and corrected. “Genealogy” is meant in the plain sense of descent, who learned from
-    whom, rather than as the critical method of Nietzsche or Foucault.
+    Histories of philosophy describe how ideas passed from one thinker to another, but the evidence
+    is dispersed across works that usually treat a single period or tradition. Philosomap brings
+    these connections together in a common format, so that they can be traced across traditions,
+    verified against their sources and corrected. “Genealogy” is used here in the sense of
+    intellectual descent, not of the critical method associated with Nietzsche and Foucault.
   </p>
-  <p>It is meant to serve:</p>
+  <p>The project is intended for:</p>
   <ul>
     <li>
-      <strong>Students and teachers</strong>, to see where a thinker stands, find a way from one
-      thinker to another, or follow a guided tour.
+      <strong>Education:</strong> situating a thinker among their teachers, students, allies and
+      critics, tracing the path between two thinkers, and following guided tours.
     </li>
     <li>
-      <strong>Researchers</strong>, to find leads: a forgotten intermediary, a critic from another
-      tradition, or the passage a claim of influence rests on.
+      <strong>Research:</strong> identifying intermediaries, critics from other traditions, and the
+      passages on which claims of influence rest.
     </li>
     <li>
-      <strong>Digital humanities</strong>, as a structured dataset to query, analyse as a network or
-      link to others through Wikidata identifiers.
+      <strong>Digital humanities:</strong> a structured dataset that can be queried, analysed as a
+      network, and linked to other resources through Wikidata identifiers.
     </li>
   </ul>
   <p>
-    It does not replace an encyclopedia or the sources themselves. A relation is a short, sourced
-    claim that points to where the evidence is.
+    Each relation is a concise claim that directs the reader to its evidence. It complements the
+    sources and does not replace them.
   </p>
+</section>
+
+<section id="future">
+  <h2>Long-term goals</h2>
+  <p>
+    The long-term aim is for Philosomap to become a universal encyclopedia of philosophy, organized
+    around the relations between thinkers, schools and ideas. The project intends to work towards:
+  </p>
+  <ul>
+    <li>
+      <strong>Accuracy.</strong> Verifying existing entries, replacing general reference works with
+      primary sources and scholarship, and correcting errors.
+    </li>
+    <li>
+      <strong>Coverage.</strong> Adding thinkers, schools and concepts, with priority to the
+      traditions, regions and languages that are least represented.
+    </li>
+    <li>
+      <strong>Depth.</strong> Including biographies, and direct quotations from the sources where
+      copyright allows, so that a claim can be read alongside its evidence.
+    </li>
+    <li><strong>Languages.</strong> Translating the map and its entries.</li>
+    <li>
+      <strong>Education and research.</strong> Developing the map as a teaching resource and the
+      dataset as a reference suitable for academic work.
+    </li>
+    <li>
+      <strong>Collaboration.</strong> Working with specialists, libraries and universities, whose
+      collections and expertise these goals depend on.
+    </li>
+  </ul>
 </section>
 
 <section id="scope">
   <h2>Scope</h2>
   <ul>
     <li>
-      <strong>People.</strong> Philosophers, and the scientists, economists, theologians, writers,
-      artists, statesmen and others who shaped philosophical, religious, political or economic
-      thought, or were shaped by it.
+      <strong>People.</strong> Philosophers, together with the scientists, economists, theologians,
+      writers, artists, statesmen and others who shaped philosophical, religious, political or
+      economic thought, or were shaped by it.
     </li>
     <li>
-      <strong>Time and place.</strong> From the third millennium BCE to today, with no tradition
-      left out on principle. The Greek, Roman, Near Eastern, Jewish, Christian, Islamic, Indian,
-      Chinese, Japanese, Korean, Tibetan, European and American traditions are covered, some far
-      better than others (see <a href="#limits">Known limits</a>).
+      <strong>Period and region.</strong> From the third millennium BCE to the present, with no
+      tradition excluded in principle. Coverage currently includes the Greek, Roman, Near Eastern,
+      Jewish, Christian, Islamic, Indian, Chinese, Japanese, Korean, Tibetan, European and American
+      traditions, to differing degrees (see <a href="#limits">Current limitations</a>).
     </li>
     <li>
-      <strong>Relations.</strong> Ties between named people, or between a person and a school, that
-      a source reports. Broad likenesses between ideas, with no known contact, are not recorded.
+      <strong>Relations.</strong> Connections reported by a source between identified people, or
+      between a person and a school. Similarities between ideas without evidence of contact are not
+      recorded.
     </li>
   </ul>
 </section>
@@ -85,39 +118,39 @@
   <h2>Reading the map</h2>
   <ul>
     <li>
-      Each circle is a thinker, coloured by era. Bigger circles are more canonical thinkers; with
-      <em>Size: Influence</em>, they are those who taught or influenced more of the thinkers shown.
+      Each circle represents a thinker, coloured by era. Larger circles indicate more canonical
+      thinkers or, with <em>Size: Influence</em>, those who taught or influenced more of the
+      thinkers shown.
     </li>
     <li>
-      Each line is a relation: from teacher to student, from the one who influenced to the one
-      influenced, or from critic to the criticized. Collaborations and debates have no direction.
+      Each line represents a relation. Its direction runs from teacher to student, from the thinker
+      who influenced to the one influenced, or from critic to the criticized. Collaborations and
+      debates have no direction.
     </li>
     <li>
-      A solid line is documented, a dashed line rests on tradition or scholarly inference, and a
-      dotted line is contested.
+      Solid lines are documented, dashed lines rest on tradition or scholarly inference, and dotted
+      lines are contested.
     </li>
     <li>
-      Zoomed out, the network shows only the best-known thinkers; zoom in to see the rest. The
-      timeline places everyone by birth year, with a row for each school. The lineage shows the
-      selected thinker's teachers and influences above them and their students and those they
-      influenced below, up to three generations each way. The geography layout places thinkers at
-      their birthplace on a map of the coastlines, naming the places once you zoom in.
-      <em>Years</em> opens a slider: drag it or press play to watch thinkers appear in the order
-      they were born.
+      The <strong>network</strong> shows only the most prominent thinkers when zoomed out, and the
+      rest as the view is enlarged. The <strong>timeline</strong> places thinkers by year of birth,
+      with a row for each school. The <strong>lineage</strong> shows the selected thinker's teachers
+      and influences above them, and their students and those they influenced below, up to three
+      generations in each direction. The <strong>geography</strong> layout places thinkers at their
+      birthplace. <em>Years</em> opens a slider that shows thinkers in the order in which they were
+      born.
     </li>
     <li>
-      Click a thinker to read about them. Search, filters, focus mode and the path finder help you
-      find your way.
+      Selecting a thinker opens their entry. Search, filters, focus mode and the path finder narrow
+      the map to a particular question.
     </li>
     <li>
-      <em>Concepts</em> adds ideas to the network and the timeline, such as natural law or
-      emptiness, as squares linked to the thinkers who originated, developed, adopted or criticized
-      them. Click one to read what it is and who said what about it.
+      <em>Concepts</em> adds ideas, such as natural law or emptiness, as squares linked to the
+      thinkers who originated, developed, adopted or criticized them.
     </li>
     <li>
-      <em>Tours</em> lists guided tours, such as from Socrates to the Stoics: each step opens a
-      thinker and says a few words about where they fit. Back and Next move through the tour, and a
-      tour's link opens it at the step you were on.
+      <em>Tours</em> lists guided sequences of thinkers with a short commentary, such as from
+      Socrates to the Stoics.
     </li>
   </ul>
 </section>
@@ -125,91 +158,96 @@
 <section id="methodology">
   <h2>Methodology</h2>
   <p>
-    These are the criteria that entries are written and corrected by. Where the data still falls
-    short of them, <a href="#limits">Known limits</a> says so.
+    The following criteria govern the preparation and correction of entries. Where the present data
+    does not yet meet them, this is stated under <a href="#limits">Current limitations</a>.
   </p>
 
-  <h3 id="criteria-thinkers">Who is included</h3>
-  <p>A person belongs on the map when all three hold:</p>
+  <h3 id="criteria-thinkers">Selection of thinkers</h3>
+  <p>A person is included when three conditions are met:</p>
   <ul>
     <li>
-      They put forward, passed on, applied or opposed ideas, or their life or work became a subject
-      of other thinkers' arguments. Fame alone is not enough, and lack of it is no bar.
+      They advanced, transmitted, applied or opposed ideas, or their life or work became a subject
+      of other thinkers' arguments. Renown is neither sufficient nor required.
     </li>
     <li>
-      At least one tie to somebody already on the map can be sourced. Someone who cannot be tied to
-      anyone waits on a public
+      At least one relation to a thinker already on the map can be sourced. Those for whom none has
+      been found are kept on a public
       <a href="https://github.com/VB6Enjoyer/philosomap/blob/main/docs/NEEDS-SOURCES.md"
-        >list of names needing sources</a
+        >list of names requiring sources</a
       >.
     </li>
-    <li>
-      They can be told apart from everyone else and are not entered already under another name.
-    </li>
+    <li>They can be reliably identified and are not already present under another name.</li>
   </ul>
   <p>
-    Figures of legend or uncertain history, such as the Yellow Emperor, are included when a
-    tradition argued from them. A band is entered as one thinker when its work was made as a group.
-    Thinkers are added in waves, by tradition, period, movement or the books being read, so that
-    each new group is tied to those already there.
+    Legendary figures and those of uncertain historicity, such as the Yellow Emperor, are included
+    when a tradition appealed to them. Musical groups are entered as a single thinker when their
+    work is collective. Thinkers are added in groups defined by tradition, period, movement or the
+    literature under review, so that each group is connected to those already present.
   </p>
   <p>
-    Each thinker also has a prominence from 1 (canonical) to 4 (minor), which sets how large they
-    are drawn and how soon they appear when zooming in. It is an editorial judgement made to keep
-    the map readable, not a measure of worth, and should not be used as data.
+    Each thinker is assigned a prominence from 1 (canonical) to 4 (minor), which determines their
+    size on the map and the zoom level at which they appear. The first rank is kept for those whose
+    own ideas shaped whole traditions, or on whom many of the relations recorded here converge.
+    Rulers, artists and scientists are ranked by their part in the history of thought and not by
+    their fame, so that most of them stand below it. Prominence is an editorial aid to legibility,
+    not a measure of merit, and is not suitable for analysis.
   </p>
 
   <h3 id="criteria-schools">Schools and eras</h3>
   <p>
-    A school is a tradition, movement or circle that goes by a recognised name and has at least two
-    members on the map. Thinkers are placed in one when they counted themselves in it or are
-    commonly counted in it, and may belong to several or none. Being influenced by a school is not
-    membership. Eras are broad periods used for colour and filtering; a few follow a region, such as
-    “Later East Asian”, because European periods do not fit it.
+    A school is a tradition, movement or circle with a recognized name and at least two members on
+    the map. Thinkers are assigned to a school when they identified with it or are commonly counted
+    among its members, and may belong to several or to none. Influence by a school does not
+    constitute membership. Eras are broad periods used for colour and filtering. Some are regional,
+    such as “Later East Asian”, where European periodization does not apply.
   </p>
 
   <h3 id="criteria-concepts">Concepts</h3>
   <p>
-    A concept is a named idea that several thinkers on the map put forward, developed or disputed.
-    Each thinker linked to it has one role, sourced and graded like a relation:
+    A concept is a named idea that several thinkers on the map proposed, developed or disputed. Each
+    thinker linked to it is assigned one role, sourced and assessed in the same way as a relation:
   </p>
   <dl>
     <dt>Originated</dt>
-    <dd>First set out the idea, or is credited with it, even before it had its name.</dd>
+    <dd>
+      First formulated the idea, or is credited with doing so, even if it was named only later.
+    </dd>
     <dt>Developed</dt>
     <dd>Extended, systematized or applied it.</dd>
     <dt>Adopted</dt>
-    <dd>Rested their own work on it; merely agreeing is not enough.</dd>
+    <dd>Based their own work on it. Agreement alone is not sufficient.</dd>
     <dt>Critiqued</dt>
     <dd>Argued against it.</dd>
   </dl>
 
   <h3 id="criteria-relations">Relations</h3>
-  <p>There are five types, and two people can have more than one:</p>
+  <p>Relations are of five types, and two thinkers may share more than one:</p>
   <dl>
     <dt>Studied under</dt>
     <dd>
-      Was personally taught by the other or belonged to their circle. Reading someone's books does
-      not count.
+      Received personal instruction from the other, or belonged to their circle. Reading their works
+      is not sufficient.
     </dd>
     <dt>Influenced by</dt>
     <dd>
-      Took up the other's ideas, by their own account or that of a source. Resemblance alone does
-      not count.
+      Drew on the other's ideas, by their own account or according to a source. Resemblance alone is
+      not sufficient.
     </dd>
     <dt>Critiqued</dt>
     <dd>Argued against the other's ideas or public conduct.</dd>
     <dt>Collaborated</dt>
     <dd>Worked together, for example on a book, a journal, an institution or a cause.</dd>
     <dt>Debated</dt>
-    <dd>Had a real two-way exchange or rivalry. One-sided criticism is “critiqued”.</dd>
+    <dd>
+      Engaged in a reciprocal exchange or rivalry. One-sided criticism is recorded as “critiqued”.
+    </dd>
   </dl>
   <p>
-    The first three have a direction and are recorded on the side of the one who acted: the student,
-    the one influenced, the critic. Every relation has a note saying what the tie was.
+    The first three are directional and are recorded under the thinker who acted: the student, the
+    one influenced, or the critic. Every relation includes a note describing its nature.
   </p>
 
-  <h3 id="criteria-certainty">How certain each relation is</h3>
+  <h3 id="criteria-certainty">Assessment of certainty</h3>
   <dl>
     <dt>Documented</dt>
     <dd>Attested by the thinkers themselves or by reliable contemporary sources.</dd>
@@ -221,95 +259,103 @@
     <dd>Proposed but actively disputed.</dd>
   </dl>
   <p>
-    When the evidence is unclear, the weaker level is chosen and the note says why. The level is
-    judged from the source cited, which may itself be reporting the evidence at second hand.
+    Where the evidence is unclear, the weaker level is assigned and the note explains why. The level
+    is assessed from the source cited, which may itself report the evidence at second hand.
   </p>
 
   <h3 id="criteria-sources">Sources</h3>
-  <p>Every relation cites at least one source. In order of preference:</p>
+  <p>Every relation cites at least one source, in the following order of preference:</p>
   <ol>
     <li>
-      The thinkers' own works, letters and memoirs, by passage or page where the text could be read.
+      The thinkers' own works, letters and memoirs, cited by passage or page where the text could be
+      consulted.
     </li>
     <li>Ancient and medieval biographers, commentators and official histories.</li>
-    <li>Modern scholarship: books, articles and specialist encyclopedias.</li>
+    <li>Modern scholarship: monographs, articles and specialist encyclopedias.</li>
     <li>
-      General reference works, above all Wikipedia, in the language that covers the person best,
-      until something better is found.
+      General reference works, principally Wikipedia in its various languages, where no better
+      source has yet been found.
     </li>
   </ol>
   <p>
-    Names, dates, birthplaces and identifiers come mostly from Wikidata and are corrected where
-    another source is better. Notes and summaries are written for Philosomap, not copied, and
-    nothing is taken from a database that claims copyright over its data. A tie that no source at
-    hand supports is left out: a missing relation is better than a wrong one.
+    Books and papers are the most productive of these, since a single work may document dozens of
+    relations. Names, dates, birthplaces, nationalities and identifiers derive mainly from Wikidata
+    and are corrected where a better source is available. Notes and summaries are written for the
+    project, and no material is taken from databases that claim copyright over their data. Relations
+    for which no supporting source is available are omitted.
   </p>
 
   <h3 id="criteria-neutrality">Neutrality and sensitive subjects</h3>
   <p>
-    Being on the map is not an endorsement. Notes describe a relation without judging who was right.
-    That does not extend to claims of fact that are known to be false, or to calls for persecution:
-    entries on scientific racism or the myth of a Jewish conspiracy, for example, say what is wrong
-    with them. Entries on living people are to keep to their work, public roles and public
-    statements.
+    Inclusion does not imply endorsement. Notes describe a relation without judging which party was
+    right. This does not extend to factual claims known to be false or to advocacy of persecution:
+    the entries on scientific racism and on the myth of a Jewish conspiracy, for example, state why
+    those claims are false. Entries on living people are to be confined to their work, public roles
+    and public statements.
   </p>
 
-  <h3 id="making">How entries are made</h3>
+  <h3 id="making">Preparation of entries</h3>
   <p>
-    The project's editor chooses what to cover and directs the work. Most of the research, writing
-    and programming is done by an AI assistant under that direction: it reads books and reference
-    works, proposes thinkers and relations, and writes the entries with their sources. Entries have
-    not been checked one by one by specialists, and the project has had no academic peer review.
-    Treat each as a lead to its sources, and check those before relying on it.
+    The project's editor determines what is covered and directs the work. Most of the research,
+    drafting and programming is carried out by an AI assistant under that direction, which consults
+    books and reference works, proposes thinkers and relations, and drafts entries with their
+    sources. Entries have not been individually verified by specialists, and the project has not
+    undergone academic peer review. Each entry should therefore be treated as a guide to its
+    sources, which should be consulted before it is relied upon.
   </p>
 
-  <h3 id="checks">Checks</h3>
+  <h3 id="checks">Validation</h3>
   <p>
-    A program checks the whole dataset at every change. It refuses relations without a note, source
-    or level of certainty; ties to people who are not on the map; the same relation entered twice;
-    two entries for one person, by name or Wikidata identifier; and deaths before births. It also
-    flags students born before their teachers. It cannot tell whether a source says what an entry
-    claims, which takes a reader. The full history of every entry is public in the
+    The entire dataset is validated automatically at every change. Validation rejects relations
+    without a note, source or level of certainty; relations to thinkers who are not on the map;
+    duplicate relations; duplicate entries for one person, by name or Wikidata identifier; and dates
+    of death that precede birth. Students born before their teachers are flagged for review.
+    Automatic validation cannot establish whether a source supports the claim attributed to it. The
+    complete revision history of every entry is public in the
     <a href="https://github.com/VB6Enjoyer/philosomap">project's repository</a>.
   </p>
 </section>
 
 <section id="limits">
-  <h2>Known limits</h2>
+  <h2>Current limitations</h2>
   <ul>
     <li>
-      <strong>Much still rests on Wikipedia.</strong> It is the only source for {{wikipedia-share}}
-      of all relations, and for {{documented-wikipedia-share}} of those marked “documented”. These
-      need tracing back to the works Wikipedia cites.
+      <strong>Coverage reflects access to sources.</strong> Most relations are drawn from the books
+      and papers available to the project so far. That collection is strongest in Austrian
+      economics, libertarianism, anarchism, Marxism and Argentine politics, which are accordingly
+      documented in greater depth. African, Indigenous American, Southeast Asian and Oceanian
+      thought, among others, is underrepresented because fewer sources on it have been available,
+      not because it was judged less important. Correcting this requires a wider range of sources
+      and, in time, collaboration with those who have access to them.
     </li>
     <li>
-      <strong>Coverage is uneven.</strong> It follows the books and interests of those who built it.
-      Austrian economics, libertarianism, anarchism, Marxism and Argentine politics are covered in
-      far more depth than their place in the history of philosophy would warrant, while African,
-      Indigenous American, Southeast Asian and Oceanian thought is thin.
+      <strong>Reliance on Wikipedia.</strong> Wikipedia is the only source cited for
+      {{wikipedia-share}} of all relations, and for {{documented-wikipedia-share}} of those marked
+      “documented”. These have yet to be traced to the works on which it relies.
     </li>
     <li>
-      <strong>Counts are not importance.</strong> Someone whose books were read closely for the
-      project has more relations than someone who was not, so numbers of ties, and
-      <a href="/stats/">the statistics</a>, describe the dataset before they describe history.
+      <strong>Interpretation of counts.</strong> Thinkers whose works have been examined closely
+      have more recorded relations than others. The number of relations, and the
+      <a href="/stats/">statistics</a> in general, therefore describe the dataset and should not be
+      read as measures of historical importance.
     </li>
     <li>
-      <strong>Only relations and concept links carry their own sources.</strong> Summaries, key
-      ideas, dates and membership of schools do not yet, and {{without-school}} thinkers have not
-      been placed in any school.
+      <strong>Unsourced fields.</strong> Only relations and links to concepts carry their own
+      citations. Summaries, key ideas, dates and membership of schools do not yet, and
+      {{without-school}} thinkers have not been assigned to a school.
     </li>
     <li>
-      <strong>Some parts are young.</strong> The {{concepts}} concepts are a first selection, and
-      {{unlinked}} thinkers were entered without any relation.
+      <strong>Incomplete sections.</strong> The {{concepts}} concepts are an initial selection, and
+      {{unlinked}} thinkers have no recorded relation.
     </li>
     <li>
-      <strong>Influence is hard to prove.</strong> A relation says that a source reports it, not how
-      strong it was. The place of a thinker on the network comes from a layout algorithm that draws
-      connected people together; distances on it measure nothing.
+      <strong>Nature of influence.</strong> A relation indicates that a source reports an influence,
+      not how strong it was. Positions on the network are computed by an algorithm that draws
+      connected thinkers together, and distances between them have no independent meaning.
     </li>
     <li>
-      <strong>The language is English.</strong> Names are given in the form most used in English,
-      and sources in languages the project reads less well are underused.
+      <strong>Language.</strong> The project is currently available only in English, names follow
+      common English usage, and sources in other languages are underused.
     </li>
   </ul>
 </section>
@@ -317,48 +363,44 @@
 <section id="using">
   <h2>Using and citing the data</h2>
   <p>
-    The whole dataset can be downloaded: <a href="/graph.json">graph.json</a> holds the thinkers,
-    schools, concepts and relations, and <a href="/details.json">details.json</a> their summaries,
-    notes and sources, by the same identifiers. The
-    <a href="https://github.com/VB6Enjoyer/philosomap/tree/main/data">original files</a> are plain
-    YAML and also give most thinkers' Wikidata identifiers; the
-    <a href="https://github.com/VB6Enjoyer/philosomap/blob/main/src/data/schema.ts">schema</a>
-    defines every field.
+    The complete dataset is available for download. <a href="/graph.json">graph.json</a> contains
+    the thinkers, schools, concepts and relations, and
+    <a href="/details.json">details.json</a> their summaries, notes and sources under the same
+    identifiers. The
+    <a href="https://github.com/VB6Enjoyer/philosomap/tree/main/data">original files</a>, in YAML,
+    also include Wikidata identifiers for most thinkers. Every field is defined in the
+    <a href="https://github.com/VB6Enjoyer/philosomap/blob/main/src/data/schema.ts">schema</a>.
   </p>
-  <p>To cite it, for example:</p>
+  <p>Suggested citation:</p>
   <blockquote>
-    Philosomap: a map of philosophical genealogy. Dataset. {{origin}} (accessed day month year).
+    Philosomap: A Map of Philosophical Genealogy. Dataset. {{origin}} (accessed day month year).
   </blockquote>
   <p>
-    The data changes often. For work that others should be able to repeat, also give the commit in
-    the repository that you used. For a single claim, cite the source named in the entry, once you
-    have checked it.
+    The dataset is revised frequently. Work intended to be reproducible should also cite the commit
+    of the repository that was used. For an individual claim, the source named in the entry should
+    be consulted and cited directly.
   </p>
 </section>
 
 <section id="open-data">
-  <h2>Open data and corrections</h2>
+  <h2>Open data and contributions</h2>
   <p>
     The code and the dataset are released into the public domain under
-    <a href="https://unlicense.org/">the Unlicense</a>: use, copy, change and share them however you
-    like. Most portraits are public domain or CC0. Photos of modern thinkers are often under
-    Creative Commons Attribution (CC BY) or Attribution-ShareAlike (CC BY-SA) licences instead:
-    those keep their own licence, which is named and linked, with the artist and source, under each
-    portrait.
+    <a href="https://unlicense.org/">the Unlicense</a> and may be used, copied, modified and
+    distributed without restriction. Most portraits are in the public domain or under CC0. Others,
+    chiefly photographs of modern thinkers, remain under Creative Commons Attribution (CC BY) or
+    Attribution-ShareAlike (CC BY-SA) licences, which are identified beneath each portrait together
+    with its author and source.
   </p>
   <p>
-    The dataset is a folder of plain YAML files, one per thinker, in the
-    <a href="https://github.com/VB6Enjoyer/philosomap">project's repository</a>. Corrections and new
-    thinkers are welcome; the
+    Corrections, additions and sources are welcome, particularly for the traditions and regions
+    identified above as underrepresented. The
     <a href="https://github.com/VB6Enjoyer/philosomap/blob/main/CONTRIBUTING.md"
       >contributing guide</a
     >
-    explains the format and the sourcing rules.
-  </p>
-  <p>
-    You can also suggest a missing relation or thinker without an account: open “Suggest an
-    addition” under the title on the map, or “Suggest a relation” in a thinker's details. Each
-    suggestion becomes a public pull request on GitHub and reaches the map only once it has been
-    reviewed, so please give your sources.
+    describes the format and the sourcing requirements. Relations and thinkers can also be proposed
+    without an account, through “Suggest an addition” on the map or “Suggest a relation” in a
+    thinker's entry. Each proposal is published as a pull request on GitHub and is reviewed before
+    it is added, so sources should be included.
   </p>
 </section>

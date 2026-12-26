@@ -42,6 +42,29 @@ rests on is one of the most useful corrections there is.
 The public account of these criteria, and of where the data falls short of them, is the methodology
 in `pages/about.html`. Change both together.
 
+## Rank
+
+`tier` sets a thinker's size on the map and how far out they can be seen. Judge it by their part in the
+history of thought, not by their fame:
+
+| Tier | For                                                                                                                 |
+| ---- | ------------------------------------------------------------------------------------------------------------------- |
+| 1    | Those whose own ideas shaped whole traditions, or whom many of the map's relations meet at. About a hundred in all. |
+| 2    | Major figures of a school, field or period                                                                          |
+| 3    | Everyone else with a distinct contribution; most rulers, artists and public figures                                 |
+| 4    | Minor figures, students and commentators known mainly through someone else                                          |
+
+Tier 1 is all that shows when the map opens, so raising someone to it means asking whether they should
+be seen before everyone in tier 2. A ruler belongs there only as a thinker in their own right.
+
+## Origin and country
+
+`origin` is the birthplace: its `place`, the `modern_country` it lies in today and its `coordinates`.
+When the birthplace isn't known, leave `origin` out and give the `country` alone, as it is called today:
+the thinker's nationality or, before there were nations, where they lived and worked. Counts by nation use
+either. Leave `country` out too when it isn't known or is disputed, and never use it beside a
+`modern_country`.
+
 ## Tours
 
 A guided tour walks from thinker to thinker, opening each in the drawer while the tour panel shows a
@@ -175,7 +198,7 @@ source that claims copyright over it:
 ## Filling in gaps
 
 Optional fields are often left out when a thinker is first added. `npm run report:missing` lists
-every thinker still lacking a Wikidata ID, a portrait, a native name, an origin or its coordinates,
+every thinker still lacking a Wikidata ID, a portrait, a native name, an origin or its coordinates, a country,
 dates or key ideas, and every thinker with no relation to or from anyone (`relations`).
 Pass a field to narrow it down, e.g. `npm run report:missing -- wikidata`. Works are not checked,
 because many ancient thinkers wrote nothing.

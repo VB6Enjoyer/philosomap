@@ -3,6 +3,7 @@
  * tied to no one by a relation, so they can be added by hand later. Computed from
  * the data rather than recorded in it, so the list can never go stale.
  */
+import { countryOf } from './country.ts';
 import type { Thinker } from './schema.ts';
 
 /** What a check may need to know about the rest of the dataset. */
@@ -16,6 +17,7 @@ export const METADATA_CHECKS = {
   image: (thinker: Thinker) => thinker.image !== undefined,
   native_name: (thinker: Thinker) => thinker.native_name !== undefined,
   origin: (thinker: Thinker) => thinker.origin !== undefined,
+  country: (thinker: Thinker) => countryOf(thinker) !== undefined,
   // Asked of a known origin only: without one there is nothing to locate.
   coordinates: (thinker: Thinker) => !thinker.origin || thinker.origin.coordinates !== undefined,
   dates: (thinker: Thinker) =>

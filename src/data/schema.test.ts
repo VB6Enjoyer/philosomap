@@ -158,6 +158,22 @@ describe('thinkerSchema origin', () => {
   });
 });
 
+describe('thinkerSchema country', () => {
+  it('accepts a country without a birthplace', () => {
+    expect(parseThinker({ country: 'India' }).success).toBe(true);
+  });
+
+  it('accepts a country beside a birthplace in no known country', () => {
+    expect(parseThinker({ origin: { place: 'Oddiyana' }, country: 'Pakistan' }).success).toBe(true);
+  });
+
+  it('rejects a country when the birthplace already gives one', () => {
+    const origin = { place: 'Stagira', modern_country: 'Greece' };
+
+    expect(parseThinker({ origin, country: 'Greece' }).success).toBe(false);
+  });
+});
+
 describe('tourSchema', () => {
   it('accepts a tour of two steps', () => {
     expect(tourSchema.safeParse(minimalTour).success).toBe(true);

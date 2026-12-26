@@ -9,7 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- The About page sets out the project's goal and uses, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).
+- Thinkers whose birthplace isn't known can carry a `country`, their nationality or, for the ancients, where they lived and worked (`src/data/schema.ts`, `src/data/country.ts`). 670 thinkers get one, shown in the drawer and on their pages and counted in every figure by nation on the Stats page.
+- The Stats page lists every nation with how many thinkers it has and which of them has the most connections (`scripts/pages/renderStats.ts`).
+- The About page sets out the project's purpose and long-term goals, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).
 - A Stats page at `/stats/` (`scripts/pages/renderStats.ts`): totals, connections by type and certainty, what they rest on, and who or what comes first, with a top ten each, from the most students and critics to the commonest surname, the city with the most thinkers, the nations and schools most at odds or in debt to each other, and the longest line of teachers and students. It is worked out from the data at every build and linked from the menu (`src/Controls.tsx`) and the text pages.
 - The All thinkers page has an index of its sections that stays in view and marks the one being read, and every section folds (`scripts/pages/render.ts`, `public/thinkers-index.js`, `public/pages.css`). Sections start folded, each with how many it lists; a link such as `/thinkers/#era-medieval` opens its section.
 - A progress bar shows how much of the map has loaded, and then that it is being drawn (`src/loading/`, `index.html`). It appears at once, before the app's code arrives.
@@ -220,6 +222,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Branch deployments on Vercel leave out the link-preview images, which only the live site’s address is ever used for (`scripts/previews/needed.ts`).
+- Link-preview images are less than half the size, with every pixel the same, and are drawn on all of the machine’s cores, so builds finish sooner (`scripts/previews/drawCards.ts`, `scripts/previews/indexedPng.ts`).
+- Ranks follow a thinker's part in the history of thought, not their fame (`tier` in `data/thinkers/`, rule in `CONTRIBUTING.md`). Rulers and artists such as Franklin D. Roosevelt, Eva Perón, Ferdinand II of Aragon and Francesc Pi i Margall no longer show on the map as it opens, and 70 thinkers such as David Ricardo, José Ortega y Gasset, Cicero, Zhu Xi and Avicenna now do. 444 ranks change in all.
 - The map opens much sooner, above all on slow connections: it loads a portrait only once its thinker is in view (`src/map/portraitsInView.ts`), instead of all 5,210 at the start. Until a portrait arrives its thinker is a plain disc.
 - Dragging and zooming are smoother when zoomed in (`src/map/MapCanvas.tsx`, `src/map/nodeLabels.ts`): each frame works out only what changed and the names on screen.
 - The map's data is a quarter smaller to download (`public/graph.json`, `src/data/compile.ts`): who made each portrait and under what terms now comes with the drawer's text, in `public/details.json`.

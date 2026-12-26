@@ -2,11 +2,11 @@
  * Draws the image link previews show for every thinker, school and concept page, and one
  * for the site, into public/previews/, from the graph.json and details.json that
  * `npm run build:data` wrote. Part of `npm run build`; the dev server does not
- * need the images.
+ * need the images, and neither do branch deployments on Vercel (previews/needed.ts).
  *
  * Usage: node scripts/build-previews.ts
  */
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { readFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import type { Details, Graph } from '../src/data/schema.ts';
 import {
@@ -16,17 +16,22 @@ import {
   thinkerPreviewPath,
 } from './pages/render.ts';
 import {
-  cardSvg,
   conceptCard,
   schoolCard,
   siteCard,
   thinkerCard,
   type PreviewCard,
 } from './previews/card.ts';
-import { svgToPng } from './previews/png.ts';
+import { drawCards } from './previews/drawCards.ts';
+import { needsPreviewImages } from './previews/needed.ts';
 
 const PUBLIC_DIR = path.resolve(import.meta.dirname, '..', 'public');
 const PREVIEWS_DIR = path.join(PUBLIC_DIR, 'previews');
+
+if (!needsPreviewImages()) {
+  console.log('Drew no preview images: pages use those of the live site.');
+  process.exit();
+}
 
 const site = {
   graph: JSON.parse(await readFile(path.join(PUBLIC_DIR, 'graph.json'), 'utf8')) as Graph,
@@ -50,11 +55,7 @@ const cards: [string, PreviewCard][] = [
 ];
 
 await rm(PREVIEWS_DIR, { recursive: true, force: true });
-for (const [urlPath, card] of cards) {
-  const file = path.join(PUBLIC_DIR, urlPath);
-  await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, svgToPng(cardSvg(card)));
-}
+await drawCards(cards.map(([urlPath, card]) => ({ file: path.join(PUBLIC_DIR, urlPath), card })));
 console.log(
   `Wrote ${cards.length} preview images to ${path.relative(process.cwd(), PREVIEWS_DIR)}.`,
 );

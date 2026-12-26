@@ -16,6 +16,7 @@ import {
   longestTeachingLine,
   mostAliveYear,
   mutualCritics,
+  nations,
   reachAcrossTime,
   relationsBetweenPeople,
   relationsPerPair,
@@ -284,5 +285,43 @@ describe('countriesInfluenced', () => {
     );
 
     expect(countriesInfluenced(graph)).toEqual([{ key: 'marx', count: 2 }]);
+  });
+});
+
+describe('nations', () => {
+  const people = [
+    makeThinker('marx', { origin: { place: 'Trier', modern_country: 'Germany' } }),
+    makeThinker('engels', { origin: { place: 'Barmen', modern_country: 'Germany' } }),
+    makeThinker('nagarjuna', { country: 'India' }),
+    makeThinker('stranger'),
+  ];
+
+  it('counts thinkers by birthplace, or by nationality without one', () => {
+    expect(nations(people, []).map(({ name, thinkers }) => [name, thinkers])).toEqual([
+      ['Germany', 2],
+      ['India', 1],
+    ]);
+  });
+
+  it('names the thinker with the most connections in each', () => {
+    const [germany] = nations(people, [
+      { key: 'marx', count: 5 },
+      { key: 'engels', count: 3 },
+    ]);
+
+    expect(germany).toMatchObject({ mostConnected: ['marx'], connections: 5 });
+  });
+
+  it('names everyone who ties', () => {
+    const [germany] = nations(people, [
+      { key: 'marx', count: 5 },
+      { key: 'engels', count: 5 },
+    ]);
+
+    expect(germany!.mostConnected).toEqual(['marx', 'engels']);
+  });
+
+  it('names no one where nobody has a connection', () => {
+    expect(nations(people, [])[0]!.mostConnected).toEqual([]);
   });
 });

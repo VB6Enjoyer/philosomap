@@ -403,18 +403,57 @@ main > section .figures dd {
   font-size: 0.85rem;
 }
 
-.record summary {
+.record summary,
+.more-nations summary {
   width: max-content;
   color: var(--text-muted);
   font-size: 0.85rem;
   cursor: pointer;
 }
 
-.record summary:hover {
+.record summary:hover,
+.more-nations summary:hover {
   color: var(--link);
 }
 
 .record ol {
   margin: 0.5rem 0 0.25rem;
   padding-left: 2rem;
+}
+
+/* Fixed widths, so the folded rows line up with the ones above them. */
+.nations {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.nations th,
+.nations td {
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--panel-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.nations th {
+  font-weight: normal;
+}
+
+.nations thead th {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.nations th:first-child {
+  width: 30%;
+}
+
+.nations th:nth-child(2) {
+  width: 5rem;
+}
+
+.more-nations summary {
+  margin: 0.75rem 0;
 }

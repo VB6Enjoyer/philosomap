@@ -2,7 +2,7 @@
 import type { Graph } from '../../src/data/schema.ts';
 import { escapeMarkup } from '../markup.ts';
 import { entityLink } from './render.ts';
-import type { PairTally, Tally } from './stats.ts';
+import type { Nation, PairTally, Tally } from './stats.ts';
 
 const TOP_COUNT = 10;
 /** More joint winners than this are only counted, not all named. */
@@ -99,12 +99,7 @@ export function rankingList(rankings: Ranking[]): string {
 
 function rankingBlock({ question, note, entries }: Ranking): string {
   const best = entries[0]!;
-  const winners = entries.filter(({ value }) => value === best.value);
-  const named = winners.slice(0, MAX_WINNERS_NAMED).map(({ markup }) => markup());
-  const others = winners.length - named.length;
-  const answer = [...named, ...(others > 0 ? [plural(others, 'other')] : [])].join(
-    ' <span class="joint">and</span> ',
-  );
+  const answer = winnerMarkup(entries.filter(({ value }) => value === best.value));
   const top = entries.slice(0, TOP_COUNT);
   return `<div class="record"><h3>${escapeMarkup(question)}</h3><p class="record-answer">${answer} <span class="record-value">${best.detail}</span></p>${note ? `<p class="record-note">${escapeMarkup(note)}</p>` : ''}${
     top.length > 1
@@ -117,6 +112,38 @@ function rankingBlock({ question, note, entries }: Ranking): string {
           .join('')}</ol></details>`
       : ''
   }</div>`;
+}
+
+/** Names those who tie for first place, or as many as there is room for. */
+function winnerMarkup(winners: readonly Pick<Entry, 'markup'>[]): string {
+  const named = winners.slice(0, MAX_WINNERS_NAMED).map(({ markup }) => markup());
+  const others = winners.length - named.length;
+  return [...named, ...(others > 0 ? [plural(others, 'other')] : [])].join(
+    ' <span class="joint">and</span> ',
+  );
+}
+
+/** Every nation with how many thinkers it has and its most connected; all but the first are folded. */
+export function nationTable(graph: Graph, nations: Nation[]): string {
+  const others = nations.slice(TOP_COUNT);
+  return (
+    nationRows(graph, nations.slice(0, TOP_COUNT)) +
+    (others.length > 0
+      ? `<details class="more-nations"><summary>The other ${formatCount(others.length)}</summary>${nationRows(graph, others)}</details>`
+      : '')
+  );
+}
+
+function nationRows(graph: Graph, nations: Nation[]): string {
+  const rows = nations.map(({ name, thinkers, mostConnected, connections }) => {
+    const winners = mostConnected.map((id) => ({ markup: () => entityLink(graph, id) }));
+    const best =
+      winners.length > 0
+        ? `${winnerMarkup(winners)} <span class="record-value">${plural(connections, 'connection')}</span>`
+        : 'No connections yet';
+    return `<tr><th scope="row">${escapeMarkup(name)}</th><td>${formatCount(thinkers)}</td><td>${best}</td></tr>`;
+  });
+  return `<table class="nations"><thead><tr><th scope="col">Nation</th><th scope="col">Thinkers</th><th scope="col">Most connected</th></tr></thead><tbody>${rows.join('')}</tbody></table>`;
 }
 
 export function figure(label: string, value: number | string): Figure {
