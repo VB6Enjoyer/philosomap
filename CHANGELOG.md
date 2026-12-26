@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- The About page sets out the project's goal and uses, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).
+- The About page sets out the project's purpose and long-term goals, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).
 - A Stats page at `/stats/` (`scripts/pages/renderStats.ts`): totals, connections by type and certainty, what they rest on, and who or what comes first, with a top ten each, from the most students and critics to the commonest surname, the city with the most thinkers, the nations and schools most at odds or in debt to each other, and the longest line of teachers and students. It is worked out from the data at every build and linked from the menu (`src/Controls.tsx`) and the text pages.
 - The All thinkers page has an index of its sections that stays in view and marks the one being read, and every section folds (`scripts/pages/render.ts`, `public/thinkers-index.js`, `public/pages.css`). Sections start folded, each with how many it lists; a link such as `/thinkers/#era-medieval` opens its section.
 - A progress bar shows how much of the map has loaded, and then that it is being drawn (`src/loading/`, `index.html`). It appears at once, before the app's code arrives.

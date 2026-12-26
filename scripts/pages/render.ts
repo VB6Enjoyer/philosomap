@@ -42,7 +42,7 @@ const SITE_NAME = 'Philosomap';
 const MAP_DESCRIPTION =
   'An interactive map of human thought: who taught, influenced and criticized whom, from the Presocratics to today, with sources for every link.';
 const ABOUT_DESCRIPTION =
-  'What Philosomap is for, what it covers, how its thinkers, relations and sources are chosen, its known limits, and how to use and cite its data.';
+  'The purpose, long-term goals and scope of Philosomap, how its thinkers, relations and sources are chosen, its known limits, and how to use and cite its data.';
 
 /** Where `build:previews` writes each page's link-preview image. */
 export function thinkerPreviewPath(id: string): string {
