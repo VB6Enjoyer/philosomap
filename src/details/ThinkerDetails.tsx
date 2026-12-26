@@ -14,6 +14,7 @@ import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
+import { SourcingNote } from './SourcingNote.tsx';
 import type { DetailsState } from './useDetails.ts';
 
 interface ThinkerDetailsProps {
@@ -108,6 +109,11 @@ export function ThinkerDetails({
 
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}
+      <SourcingNote
+        index={index}
+        entry={{ kind: 'thinker', id: thinker.id, name: thinker.name }}
+        details={details}
+      />
 
       {text && text.key_ideas.length > 0 && (
         <section>

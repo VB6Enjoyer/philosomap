@@ -4,6 +4,7 @@ import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupConceptLinks } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
 import { EntryActions } from './EntryActions.tsx';
+import { SourcingNote } from './SourcingNote.tsx';
 import type { DetailsState } from './useDetails.ts';
 
 interface ConceptDetailsProps {
@@ -40,6 +41,11 @@ export function ConceptDetails({ index, concept, details }: ConceptDetailsProps)
 
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}
+      <SourcingNote
+        index={index}
+        entry={{ kind: 'concept', id: concept.id, name: concept.name }}
+        details={details}
+      />
 
       <ConceptLinkList index={index} title="Thinkers" groups={groups} details={details} />
     </article>

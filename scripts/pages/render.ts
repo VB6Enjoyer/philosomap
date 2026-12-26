@@ -14,6 +14,7 @@ import {
 } from '../../src/details/conceptLinks.ts';
 import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imageLicense.ts';
 import { groupRelations } from '../../src/details/relations.ts';
+import { sourcingOf } from '../../src/details/sourcing.ts';
 import type { Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
@@ -145,7 +146,7 @@ ${thinker.native_name ? `${nativeName(thinker, thinker.native_name)}\n` : ''}${l
 ${entryActions('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
+${sourcingNote(site, 'thinker', thinker.id, thinker.name)}${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
 }
 
@@ -176,7 +177,7 @@ export function renderSchoolPage(site: Site, id: string): string {
 ${mapLink('school', school.id, school.name)}
 ${entryActions('school', school.id, school.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${members.length > 0 ? section('Members', `<ul class="columns">${members.map((member) => `<li>${entityLink(graph, member.id)}</li>`).join('')}</ul>`) : ''}${relations(site, id)}</article>`,
+${sourcingNote(site, 'school', school.id, school.name)}${members.length > 0 ? section('Members', `<ul class="columns">${members.map((member) => `<li>${entityLink(graph, member.id)}</li>`).join('')}</ul>`) : ''}${relations(site, id)}</article>`,
   });
 }
 
@@ -199,7 +200,7 @@ export function renderConceptPage(site: Site, id: string): string {
 ${concept.alt_names.length > 0 ? `<p class="native-name">Also ${escapeMarkup(concept.alt_names.join(', '))}</p>\n` : ''}${mapLink('concept', concept.id, concept.name)}
 ${entryActions('concept', concept.id, concept.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
+${sourcingNote(site, 'concept', concept.id, concept.name)}${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
 }
 
@@ -452,6 +453,23 @@ function entryActions(kind: EntityKind, id: string, name: string): string {
   const button = (report: ReportKind) =>
     `<button type="button" class="link-button" data-report="${report}" aria-haspopup="dialog">${REPORT_TITLES[report]}</button>`;
   return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden><button type="button" class="favorite-button" data-favorite aria-pressed="false">Favorite</button><button type="button" class="link-button" data-cite aria-haspopup="dialog">Cite</button>${button('addition')}${button('problem')}</div>`;
+}
+
+/** What the entry's connections rest on; see src/details/SourcingNote.tsx. */
+function sourcingNote(
+  { graph, details }: Site,
+  kind: EntityKind,
+  id: string,
+  name: string,
+): string {
+  const { edges, conceptLinks } = lookupOf(graph);
+  const sourcing = sourcingOf(id, edges.get(id) ?? [], conceptLinks.get(id) ?? [], details);
+  if (!sourcing) return '';
+  const improve =
+    sourcing.share < 1
+      ? ' <button type="button" class="link-button" data-report="addition" aria-haspopup="dialog" data-needs-script hidden>Suggest a better source</button>'
+      : '';
+  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}</p>\n`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

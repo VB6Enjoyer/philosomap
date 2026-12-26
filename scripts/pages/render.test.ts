@@ -209,6 +209,24 @@ describe('entry pages', () => {
       /data-entry="school\/academy"[^>]*>.*<button[^>]* data-cite [^>]*>Cite</,
     );
   });
+
+  it('ask for better sources only where some connections rest on Wikipedia', () => {
+    const pageCiting = (...sources: string[]) =>
+      renderThinkerPage(
+        siteOf(
+          makeDataset({
+            thinkers: [
+              makeThinker('x', { relations: [makeRelation('influenced_by', 'y', { sources })] }),
+              makeThinker('y'),
+            ],
+          }),
+        ),
+        'x',
+      );
+    expect(pageCiting('Wikipedia, X')).toContain('Suggest a better source');
+    expect(pageCiting('X, Letters')).not.toContain('Suggest a better source');
+    expect(pageCiting('X, Letters')).toContain('class="sourcing"');
+  });
 });
 
 describe('every page', () => {

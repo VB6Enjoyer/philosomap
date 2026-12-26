@@ -482,6 +482,30 @@ pre.citation-text {
   font-size: 0.8rem;
 }
 
+/* What an entry's connections rest on: see src/details/sourcing.ts */
+.sourcing {
+  margin: 0.75rem 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.sourcing-share {
+  display: inline-block;
+  width: 3rem;
+  height: 0.4rem;
+  margin-right: 0.5rem;
+  overflow: hidden;
+  border: 1px solid var(--text-muted);
+  border-radius: 999px;
+  vertical-align: 0.08em;
+}
+
+.sourcing-share > span {
+  display: block;
+  height: 100%;
+  background: var(--text-muted);
+}
+
 /* The star is drawn here, so that screen readers hear only "Favorite, pressed". */
 .favorite-button {
   padding: 0.2rem 0.7rem;
