@@ -21,6 +21,12 @@ describe('chooseNodeLabels', () => {
     ]);
   });
 
+  it('leaves out more labels in a larger font', () => {
+    const nodes = [node('plato', 100, 100), node('aristotle', 100, 130)];
+    const font = { family: 'serif', size: 40 };
+    expect(chooseNodeLabels(nodes, { minRadius: 0, viewport: VIEWPORT, font }).size).toBe(1);
+  });
+
   it('gives a contested spot to the more important tier', () => {
     const nodes = [node('speusippus', 100, 100, { tier: 3 }), node('plato', 110, 105, { tier: 1 })];
     expect(choose(nodes)).toEqual(['plato']);

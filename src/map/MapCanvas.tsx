@@ -18,21 +18,28 @@ import type { ConceptOverlay } from '../explore/concepts.ts';
 import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
-import type { MapEdgeAttributes, MapGraph, MapNodeAttributes } from './buildMapGraph.ts';
+import { animationMs } from '../display/current.ts';
+import {
+  restyleMapGraph,
+  type MapEdgeAttributes,
+  type MapGraph,
+  type MapNodeAttributes,
+} from './buildMapGraph.ts';
 import {
   OPENING_PIXELS_PER_UNIT as GEOGRAPHY_PIXELS_PER_UNIT,
   UNITS_PER_DEGREE,
   type Place,
 } from './geography.ts';
 import { hiddenByZoom, maxTierShown } from './levelOfDetail.ts';
-import { chooseNodeLabels, discBox, labelBox, type LabelledNode } from './nodeLabels.ts';
+import type { MapLook } from './look.ts';
 import {
-  DIMMED_OPACITY,
-  LABEL_COLOR,
-  NODE_LABEL_FONT_FAMILY,
-  NODE_LABEL_SIZE,
-  TIMELINE_NODE_SCALE,
-} from './theme.ts';
+  chooseNodeLabels,
+  discBox,
+  labelBox,
+  type LabelFont,
+  type LabelledNode,
+} from './nodeLabels.ts';
+import { DIMMED_OPACITY, TIMELINE_NODE_SCALE } from './theme.ts';
 import { placeLabels, type Box } from './labelPlacement.ts';
 import { portraitsInView, type DrawnNode } from './portraitsInView.ts';
 import { textWidth } from './textWidth.ts';
@@ -48,6 +55,8 @@ import { inset, visibleArea, type Rect } from './visibleArea.ts';
 
 interface MapCanvasProps {
   graph: MapGraph;
+  /** Colours, portraits and lettering, as the reader's display options have them. */
+  look: MapLook;
   /** Thinker whose neighbourhood stays lit, or null for none. */
   selectedId: string | null;
   onSelect: (thinkerId: string | null) => void;
@@ -179,12 +188,12 @@ const LAYOUT_ANIMATION_MS = 700;
 const PORTRAIT_DELAY_MS = 150;
 /** Least distance between century gridlines, so their year labels never touch. */
 const MIN_TICK_SPACING = 64;
-/** Lane labels as styled by `.timeline-lane`: 0.8rem italic serif, ending 1.5rem left of the lane. */
-const LANE_LABEL_FONT = "italic 12.8px Georgia, 'Times New Roman', serif";
+/** Lane labels as styled by `.timeline-lane`, at standard text size: 0.8rem italic serif, ending 1.5rem left of the lane. */
+const LANE_LABEL_SIZE = 12.8;
 const LANE_LABEL_OFFSET = 24;
 const LANE_LABEL_HEIGHT = 18;
-/** Place labels as styled by `.place-label`: 10px semibold sans, upper case, 0.1em apart. */
-const PLACE_LABEL_FONT = "600 10px system-ui, -apple-system, 'Segoe UI', sans-serif";
+/** Place labels as styled by `.place-label`, at standard text size: 10px semibold sans, upper case, 0.1em apart. */
+const PLACE_LABEL_SIZE = 10;
 const PLACE_LABEL_LETTER_SPACING = 1;
 const PLACE_LABEL_HEIGHT = 12;
 /** Pixels between a place's lowest thinker and its label. */
@@ -200,6 +209,7 @@ const MIN_PLACE_LABEL_PIXELS_PER_DEGREE = 12;
 /** The WebGL map. Sigma owns the canvas; React creates it, feeds it state and tears it down. */
 export function MapCanvas({
   graph,
+  look,
   selectedId,
   onSelect,
   obstacleRefs,
@@ -226,6 +236,8 @@ export function MapCanvas({
   const [renderer, setRenderer] = useState<{ graph: MapGraph; sigma: MapSigma } | null>(null);
   const sigma = renderer?.graph === graph ? renderer.sigma : null;
   const hoveredRef = useRef<string | null>(null);
+  const lookRef = useRef(look);
+  lookRef.current = look;
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const onDrawnRef = useRef(onDrawn);
@@ -276,6 +288,7 @@ export function MapCanvas({
       keepsNodeSize,
       litCentre: highlightCentre(hoveredRef.current, path, selectedId),
       panels: obstacleRects(obstacleRefs),
+      font: look.label,
     });
     if (hiddenCount === hiddenCountRef.current) return;
     hiddenCountRef.current = hiddenCount;
@@ -309,7 +322,7 @@ export function MapCanvas({
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-    const instance = createSigma(graph, container);
+    const instance = createSigma(graph, container, lookRef.current);
     // Measured now rather than on the first render, which would then have to process the whole graph again.
     layoutRatioRef.current = ratioAtScale(instance, layoutScale);
     instance.on('enterNode', ({ node }) => {
@@ -347,6 +360,15 @@ export function MapCanvas({
     highlightRef.current();
   }, [sigma, graph, drawn, path, selectedId]);
 
+  // The graph is built, and sigma created, with the look at the time; this follows its changes.
+  const drawnLookRef = useRef(look);
+  useEffect(() => {
+    if (!sigma || drawnLookRef.current === look) return;
+    drawnLookRef.current = look;
+    restyleMapGraph(graph, look);
+    sigma.setStyles(mapStyles(look));
+  }, [sigma, graph, look]);
+
   const frameKey = frameIds.join(' ');
   useEffect(() => {
     if (sigma && frameKey) frameRef.current(sigma);
@@ -369,7 +391,7 @@ export function MapCanvas({
       return target !== undefined && target.size !== attributes.size;
     });
     if (!moves && !resizes) return;
-    return animateNodes(graph, targets, { duration: LAYOUT_ANIMATION_MS }, () => {
+    return animateNodes(graph, targets, { duration: animationMs(LAYOUT_ANIMATION_MS) }, () => {
       // Process the final positions now, so the camera fits where nodes ended up.
       sigma.refresh();
       // Only resized: the camera stays where the reader left it.
@@ -382,7 +404,7 @@ export function MapCanvas({
           obstacleRects(obstacleRefs),
           OPENING_PIXELS_PER_UNIT,
         );
-      } else void sigma.getCamera().reset({ duration: CAMERA_ANIMATION_MS });
+      } else void sigma.getCamera().reset({ duration: animationMs(CAMERA_ANIMATION_MS) });
     });
   }, [sigma, graph, positions, sizes, nodeScale, obstacleRefs]);
 
@@ -406,20 +428,22 @@ export function MapCanvas({
 
   useEffect(() => {
     updateDetailRef.current();
-  }, [sigma, graph, drawn, visible, drawsRows, keepsNodeSize, path, selectedId]);
+  }, [sigma, graph, look, drawn, visible, drawsRows, keepsNodeSize, path, selectedId]);
 
   return (
     <>
       {/* Before the canvas, so gridlines and labels are drawn behind the nodes. */}
-      {sigma && timeline && <TimelineAxis sigma={sigma} timeline={timeline} year={year} />}
+      {sigma && timeline && (
+        <TimelineAxis sigma={sigma} timeline={timeline} year={year} look={look} />
+      )}
       {sigma && land && <LandOutline sigma={sigma} path={land} />}
-      {sigma && places && <PlaceLabels sigma={sigma} places={places} />}
+      {sigma && places && <PlaceLabels sigma={sigma} places={places} look={look} />}
       <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
     </>
   );
 }
 
-function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
+function createSigma(graph: MapGraph, container: HTMLElement, look: MapLook): MapSigma {
   return new Sigma<
     MapNodeAttributes,
     MapEdgeAttributes,
@@ -435,49 +459,63 @@ function createSigma(graph: MapGraph, container: HTMLElement): MapSigma {
       itemSizesReference: 'screen',
       stagePadding: 60,
     },
-    styles: {
-      nodes: [
-        DEFAULT_STYLES.nodes,
-        {
-          image: (attributes, state) => (state.hasPortrait ? attributes.image : ''),
-          shape: { attribute: 'shape' },
-          labelColor: LABEL_COLOR,
-          labelFont: NODE_LABEL_FONT_FAMILY,
-          labelSize: NODE_LABEL_SIZE,
-          backdropColor: '#1b2230',
-          backdropShadowColor: 'rgba(0, 0, 0, 0.6)',
-          cursor: 'pointer',
-          opacity: (_attributes, state, graphState) =>
-            graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 1,
-          visibility: (_attributes, state) =>
-            state.isHidden || (state.isZoomHidden && !state.isHighlighted) ? 'hidden' : 'visible',
-          // Labels are chosen by updateDetail, not by sigma's own grid, so that none overlap.
-          labelVisibility: (_attributes, state, graphState) => {
-            if (state.isHovered) return 'visible';
-            if (graphState.hasHighlighted) {
-              return state.isHighlighted && state.hasLabelRoom ? 'visible' : 'hidden';
-            }
-            return state.hasLabelRoom ? 'visible' : 'hidden';
-          },
-        },
-      ],
-      edges: [
-        DEFAULT_STYLES.edges,
-        {
-          head: { attribute: 'head' },
-          dashSize: { attribute: 'dashSize' },
-          gapSize: { attribute: 'gapSize' },
-          parallelPath: CURVED.name,
-          size: (attributes, state) =>
-            state.isHighlighted ? attributes.size * HIGHLIGHTED_EDGE_SIZE_FACTOR : attributes.size,
-          opacity: (_attributes, state, graphState) =>
-            graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 0.85,
-          visibility: (_attributes, state) =>
-            state.isHidden || (state.isZoomHidden && !state.isHighlighted) ? 'hidden' : 'visible',
-        },
-      ],
-    },
+    styles: mapStyles(look),
   });
+}
+
+/** Pixels around a name that its background covers. */
+const LABEL_BACKGROUND_PADDING = 2;
+
+/** What nodes, names and lines look like in each state. */
+function mapStyles({
+  palette,
+  label,
+  hasLabelBackground,
+}: MapLook): Parameters<MapSigma['setStyles']>[0] {
+  return {
+    nodes: [
+      DEFAULT_STYLES.nodes,
+      {
+        image: (attributes, state) => (state.hasPortrait ? attributes.image : ''),
+        shape: { attribute: 'shape' },
+        labelColor: palette.label,
+        labelFont: label.family,
+        labelSize: label.size,
+        labelBackgroundColor: hasLabelBackground ? palette.labelBackground : '',
+        labelBackgroundPadding: LABEL_BACKGROUND_PADDING,
+        backdropColor: palette.labelBackdrop,
+        backdropShadowColor: palette.labelShadow,
+        cursor: 'pointer',
+        opacity: (_attributes, state, graphState) =>
+          graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 1,
+        visibility: (_attributes, state) =>
+          state.isHidden || (state.isZoomHidden && !state.isHighlighted) ? 'hidden' : 'visible',
+        // Labels are chosen by updateDetail, not by sigma's own grid, so that none overlap.
+        labelVisibility: (_attributes, state, graphState) => {
+          if (state.isHovered) return 'visible';
+          if (graphState.hasHighlighted) {
+            return state.isHighlighted && state.hasLabelRoom ? 'visible' : 'hidden';
+          }
+          return state.hasLabelRoom ? 'visible' : 'hidden';
+        },
+      },
+    ],
+    edges: [
+      DEFAULT_STYLES.edges,
+      {
+        head: { attribute: 'head' },
+        dashSize: { attribute: 'dashSize' },
+        gapSize: { attribute: 'gapSize' },
+        parallelPath: CURVED.name,
+        size: (attributes, state) =>
+          state.isHighlighted ? attributes.size * HIGHLIGHTED_EDGE_SIZE_FACTOR : attributes.size,
+        opacity: (_attributes, state, graphState) =>
+          graphState.hasHighlighted && !state.isHighlighted ? DIMMED_OPACITY : 0.85,
+        visibility: (_attributes, state) =>
+          state.isHidden || (state.isZoomHidden && !state.isHighlighted) ? 'hidden' : 'visible',
+      },
+    ],
+  };
 }
 
 /** The tiers left out at a zoom, kept until the zoom changes them: thousands of nodes and edges depend on it. */
@@ -510,6 +548,7 @@ interface LabelOptions {
   litCentre: string | null;
   /** Panels drawn over the map (drawer, controls, legend, time bar), in page coordinates. */
   panels: readonly (DOMRect | null)[];
+  font: LabelFont;
 }
 
 /**
@@ -524,7 +563,7 @@ function updateLabels(
   sigma: MapSigma,
   graph: MapGraph,
   drawn: Drawn,
-  { zoomHidden, keepsNodeSize, litCentre, panels }: LabelOptions,
+  { zoomHidden, keepsNodeSize, litCentre, panels, font }: LabelOptions,
 ): number {
   const onScreen: LabelledNode[] = [];
   const lit: LabelledNode[] = [];
@@ -547,11 +586,13 @@ function updateLabels(
           viewport,
           obstacles,
           kept: new Set(litCentre ? [litCentre] : []),
+          font,
         })
       : chooseNodeLabels(onScreen, {
           minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
           viewport,
           obstacles,
+          font,
         });
   syncNodeState(sigma, graph, 'hasLabelRoom', (id) => labelled.has(id));
 
@@ -796,7 +837,7 @@ function moveCamera(sigma: MapSigma, middle: Position, ratio: number, area: Rect
   const targetInGraph = sigma.viewportToFramedGraph(target, { cameraState: centred });
   void camera.animate(
     { x: 2 * middle.x - targetInGraph.x, y: 2 * middle.y - targetInGraph.y, ratio },
-    { duration: CAMERA_ANIMATION_MS },
+    { duration: animationMs(CAMERA_ANIMATION_MS) },
   );
 }
 
@@ -805,10 +846,12 @@ function TimelineAxis({
   sigma,
   timeline,
   year,
+  look,
 }: {
   sigma: MapSigma;
   timeline: TimelineLayout;
   year: number | null;
+  look: MapLook;
 }) {
   const [, redraw] = useState(0);
   useEffect(() => {
@@ -832,7 +875,7 @@ function TimelineAxis({
     // School lanes before the catch-all "No school" ones.
     [...lanes]
       .sort((left, right) => Number(isUnaffiliated(left.id)) - Number(isUnaffiliated(right.id)))
-      .map((lane) => ({ id: lane.id, box: laneLabelBox(lane.label, lane.anchor) })),
+      .map((lane) => ({ id: lane.id, box: laneLabelBox(lane.label, lane.anchor, look) })),
   );
   return (
     <div className="timeline-axis" aria-hidden="true">
@@ -904,7 +947,15 @@ function LandOutline({ sigma, path }: { sigma: MapSigma; path: string }) {
  * would overlap a thinker, a thinker's name, or the label of a place where more
  * of the thinkers shown were born.
  */
-function PlaceLabels({ sigma, places }: { sigma: MapSigma; places: readonly Place[] }) {
+function PlaceLabels({
+  sigma,
+  places,
+  look,
+}: {
+  sigma: MapSigma;
+  places: readonly Place[];
+  look: MapLook;
+}) {
   const [, redraw] = useState(0);
   useEffect(() => {
     const onRender = () => redraw((count) => count + 1);
@@ -923,7 +974,7 @@ function PlaceLabels({ sigma, places }: { sigma: MapSigma; places: readonly Plac
   const thinkerBoxes: Box[] = [];
   const labels: { id: string; name: string; box: Box }[] = [];
   for (const place of places) {
-    const drawn = place.thinkers.flatMap((id) => drawnThinker(sigma, id) ?? []);
+    const drawn = place.thinkers.flatMap((id) => drawnThinker(sigma, id, look.label) ?? []);
     if (drawn.length === 0) continue;
     for (const thinker of drawn) {
       thinkerBoxes.push(thinker.disc);
@@ -932,6 +983,7 @@ function PlaceLabels({ sigma, places }: { sigma: MapSigma; places: readonly Plac
     const box = placeLabelBox(
       place.name,
       drawn.map(({ disc }) => disc),
+      look,
     );
     const onScreen =
       box.right > 0 && box.left < viewport.width && box.bottom > 0 && box.top < viewport.height;
@@ -955,7 +1007,11 @@ function PlaceLabels({ sigma, places }: { sigma: MapSigma; places: readonly Plac
  * The screen boxes of a thinker's circle and, when drawn, their name; null when
  * the thinker is not drawn at this zoom.
  */
-function drawnThinker(sigma: MapSigma, id: string): { disc: Box; name: Box | null } | null {
+function drawnThinker(
+  sigma: MapSigma,
+  id: string,
+  font: LabelFont,
+): { disc: Box; name: Box | null } | null {
   const state = sigma.getNodeState(id);
   if (state.isZoomHidden && !state.isHighlighted) return null;
   const data = sigma.getNodeDisplayData(id);
@@ -967,13 +1023,18 @@ function drawnThinker(sigma: MapSigma, id: string): { disc: Box; name: Box | nul
   };
   // Generous: a name that may be drawn, hovered or lit up, keeps its room.
   const named = state.hasLabelRoom || state.isHighlighted || state.isHovered;
-  return { disc: discBox(node), name: named ? labelBox(node) : null };
+  return { disc: discBox(node), name: named ? labelBox(node, font) : null };
 }
 
 /** Where a place label is drawn: centred under the thinkers born there. */
-function placeLabelBox(name: string, thinkers: readonly Box[]): Box {
+function placeLabelBox(
+  name: string,
+  thinkers: readonly Box[],
+  { sansFamily, textScale }: MapLook,
+): Box {
   const text = name.toUpperCase();
-  const width = textWidth(text, PLACE_LABEL_FONT) + PLACE_LABEL_LETTER_SPACING * text.length;
+  const font = `600 ${PLACE_LABEL_SIZE * textScale}px ${sansFamily}`;
+  const width = textWidth(text, font) + PLACE_LABEL_LETTER_SPACING * textScale * text.length;
   const middle =
     (Math.min(...thinkers.map(({ left }) => left)) +
       Math.max(...thinkers.map(({ right }) => right))) /
@@ -983,7 +1044,7 @@ function placeLabelBox(name: string, thinkers: readonly Box[]): Box {
     left: middle - width / 2,
     top,
     right: middle + width / 2,
-    bottom: top + PLACE_LABEL_HEIGHT,
+    bottom: top + PLACE_LABEL_HEIGHT * textScale,
   };
 }
 
@@ -992,11 +1053,12 @@ function isUnaffiliated(laneId: string): boolean {
 }
 
 /** Where a lane label is drawn: to the left of its anchor, centred on it (see `.timeline-lane`). */
-function laneLabelBox(label: string, anchor: Position): Box {
-  const right = anchor.x - LANE_LABEL_OFFSET;
-  const halfHeight = LANE_LABEL_HEIGHT / 2;
+function laneLabelBox(name: string, anchor: Position, { label, textScale }: MapLook): Box {
+  const right = anchor.x - LANE_LABEL_OFFSET * textScale;
+  const halfHeight = (LANE_LABEL_HEIGHT * textScale) / 2;
+  const font = `italic ${LANE_LABEL_SIZE * textScale}px ${label.family}`;
   return {
-    left: right - textWidth(label, LANE_LABEL_FONT),
+    left: right - textWidth(name, font),
     top: anchor.y - halfHeight,
     right,
     bottom: anchor.y + halfHeight,

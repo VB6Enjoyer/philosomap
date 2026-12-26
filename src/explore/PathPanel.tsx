@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { EntityLink } from '../details/EntityLink.tsx';
-import { RELATION_STYLES } from '../map/theme.ts';
+import { usePalette } from '../display/useDisplay.ts';
 import type { EntityKind } from '../route.ts';
 import { describeStep, type PathStep } from './path.ts';
 import { SearchBox } from './SearchBox.tsx';
@@ -99,6 +99,7 @@ function PathResult({
   path: PathStep[] | null | undefined;
   narrowed: boolean;
 }) {
+  const palette = usePalette();
   if (path === undefined) {
     return <p className="panel-hint">Pick two thinkers to see how they are connected.</p>;
   }
@@ -121,7 +122,7 @@ function PathResult({
           <li className="path-relation">
             <span
               className="relation-swatch"
-              style={{ backgroundColor: RELATION_STYLES[step.edge.type].color }}
+              style={{ backgroundColor: palette.relations[step.edge.type] }}
             />
             {describeStep(step)}
             <span className="confidence">{step.edge.confidence}</span>

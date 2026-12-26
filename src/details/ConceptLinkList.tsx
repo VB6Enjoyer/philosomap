@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
-import { CONCEPT_ROLE_STYLES, CONFIDENCE_STYLES } from '../map/theme.ts';
+import { usePalette } from '../display/useDisplay.ts';
+import { CONFIDENCE_STYLES } from '../map/theme.ts';
 import type { ConceptLinkGroup } from './conceptLinks.ts';
 import { EntityLink } from './EntityLink.tsx';
 import type { DetailsState } from './useDetails.ts';
@@ -14,6 +15,7 @@ interface ConceptLinkListProps {
 
 /** Links between thinkers and concepts, grouped by role, laid out like the relation list. */
 export function ConceptLinkList({ index, title, groups, details }: ConceptLinkListProps) {
+  const palette = usePalette();
   const texts = details.status === 'loaded' ? details.details.conceptLinks : {};
   if (groups.length === 0) return null;
 
@@ -29,7 +31,7 @@ export function ConceptLinkList({ index, title, groups, details }: ConceptLinkLi
                 <div className="relation-heading">
                   <span
                     className="relation-swatch"
-                    style={{ backgroundColor: CONCEPT_ROLE_STYLES[link.role].color }}
+                    style={{ backgroundColor: palette.roles[link.role] }}
                     aria-hidden="true"
                   />
                   <EntityLink index={index} id={otherId} />

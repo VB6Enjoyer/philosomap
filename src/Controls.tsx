@@ -140,6 +140,10 @@ export function Controls(props: ControlsProps) {
       >
         Suggest an addition
       </button>
+      {/* display/boot.ts opens the dialog. */}
+      <button type="button" className="link-button" data-display-options aria-haspopup="dialog">
+        Accessibility
+      </button>
     </>
   );
 

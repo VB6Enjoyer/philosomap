@@ -1,15 +1,4 @@
-:root {
-  --background: #0e1117;
-  --panel: #161b24;
-  --panel-translucent: rgba(22, 27, 36, 0.98);
-  --panel-border: #262e3b;
-  --text: #e8e6e1;
-  --text-muted: #9aa0aa;
-  --link: #e0b84f;
-  --serif: Georgia, 'Times New Roman', serif;
-  --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: dark;
-}
+/* Colours, fonts and the display options come from public/display.css. */
 
 * {
   box-sizing: border-box;
@@ -99,11 +88,9 @@ a:focus-visible {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .loading-bar::after {
-    animation: none;
-    opacity: 0;
-  }
+/* Without its motion it would be a blot on the bar. */
+[data-motion='reduced'] .loading-bar::after {
+  display: none;
 }
 
 .map-unavailable {
@@ -147,11 +134,13 @@ a:focus-visible {
 
 .search-row {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
 }
 
+/* With large text on a phone, the buttons move below rather than squeeze it. */
 .search-row .search {
-  flex: 1;
+  flex: 1 1 10rem;
 }
 
 /* Above phone width the menu is only a wrapper: when open, its tools sit in the
@@ -184,11 +173,6 @@ a:focus-visible {
   font-size: 0.9rem;
 }
 
-.search input:focus-visible {
-  outline: 2px solid var(--link);
-  outline-offset: 1px;
-}
-
 .search-results {
   position: absolute;
   z-index: 3;
@@ -201,7 +185,7 @@ a:focus-visible {
   background: var(--panel);
   border: 1px solid var(--panel-border);
   border-radius: 8px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 8px 24px var(--shadow);
 }
 
 .search-results li {
@@ -469,8 +453,8 @@ a:focus-visible {
 }
 
 .land-outline path {
-  fill: rgba(154, 160, 170, 0.07);
-  stroke: rgba(154, 160, 170, 0.3);
+  fill: var(--land);
+  stroke: var(--land-outline);
   stroke-width: 1;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
@@ -489,10 +473,10 @@ a:focus-visible {
   position: absolute;
   color: var(--text-muted);
   font-family: var(--sans);
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  line-height: 12px;
+  line-height: 0.75rem;
   text-transform: uppercase;
   white-space: nowrap;
   opacity: 0.75;
@@ -511,7 +495,7 @@ a:focus-visible {
   position: absolute;
   top: 0;
   bottom: 0;
-  border-left: 1px solid rgba(154, 160, 170, 0.14);
+  border-left: 1px solid var(--grid-line);
 }
 
 .timeline-tick span {
@@ -567,7 +551,8 @@ a:focus-visible {
 
 .site-links {
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
   margin-top: 0.3rem;
   font-size: 0.8rem;
   pointer-events: auto;
@@ -681,7 +666,7 @@ a:focus-visible {
 
 .suggest-error {
   margin: 0.75rem 0 0;
-  color: #e0605a;
+  color: var(--error);
 }
 
 .suggest-submit {
@@ -707,7 +692,7 @@ a:focus-visible {
   bottom: 1rem;
   max-width: 15rem;
   padding: 0.6rem 0.9rem;
-  background: rgba(22, 27, 36, 0.92);
+  background: var(--panel-translucent);
   border: 1px solid var(--panel-border);
   border-radius: 8px;
   font-size: 0.8rem;
@@ -778,7 +763,7 @@ a:focus-visible {
      being drawn. */
   background: var(--panel-translucent);
   border-left: 1px solid var(--panel-border);
-  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+  box-shadow: -8px 0 24px var(--shadow);
 }
 
 .drawer-close {
@@ -905,7 +890,7 @@ a:focus-visible {
 .ideas dd {
   margin: 0.2rem 0 0;
   line-height: 1.5;
-  color: #cfccc6;
+  color: var(--text-soft);
 }
 
 .works,
@@ -1061,7 +1046,7 @@ a:focus-visible {
     padding: 1rem 1.25rem 1.25rem;
     border-bottom: 1px solid var(--panel-border);
     background: var(--panel);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px var(--shadow);
   }
 
   .map-menu-head {
@@ -1134,7 +1119,7 @@ a:focus-visible {
     left: 0.75rem;
     max-height: 45vh;
     background: var(--panel);
-    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 -4px 16px var(--shadow);
   }
 
   .app:has(.time-bar) .tour-step {

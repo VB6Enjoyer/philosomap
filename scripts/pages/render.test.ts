@@ -106,6 +106,12 @@ describe('renderThinkerPage', () => {
     expect(page).toContain('<title>Plato (c. 428 – c. 348 BCE) · Philosomap</title>');
   });
 
+  it('loads a portrait only when shown, so that turning images off saves the download', () => {
+    expect(renderThinkerPage(site, 'confucius')).toMatch(
+      /<img src="\/images\/[^>]* loading="lazy">/,
+    );
+  });
+
   it('describes the page with the summary, for search results and link previews', () => {
     expect(page).toContain('<meta name="description" content="Wrote philosophy as dialogues.">');
     expect(page).toContain(
@@ -178,6 +184,19 @@ describe('renderThinkerPage', () => {
 
   it('fails clearly for an unknown thinker', () => {
     expect(() => renderThinkerPage(site, 'nobody')).toThrow('nobody');
+  });
+});
+
+describe('every page', () => {
+  const page = renderAboutPage(site, '<h1>About</h1>');
+
+  it('applies the display options before its styles, so it is never drawn without them', () => {
+    expect(page.indexOf('/display-options.js')).toBeGreaterThan(0);
+    expect(page.indexOf('/display-options.js')).toBeLessThan(page.indexOf('rel="stylesheet"'));
+  });
+
+  it('has a hidden button for the display options, which their script shows', () => {
+    expect(page).toMatch(/<button[^>]* data-display-options[^>]* hidden>/);
   });
 });
 

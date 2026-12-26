@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- An Accessibility button on the map and on every page opens display options (`src/display/`, `public/display.css`): dark or light theme, high contrast, larger text, a sans-serif or dyslexia-friendly font (OpenDyslexic, `public/fonts/`), colours for red-green and blue-yellow colour blindness or grayscale (`src/map/palettes.ts`), no images at all, and reduced motion. They are saved in the browser. Contrast and motion follow the device unless set.
+- Display options can be set in the address of any page, e.g. `/?images=off` or `/thinkers/plato/?theme=light&font=dyslexic`. They then last for the visit without replacing the reader's own, and Copy link in the dialog writes such an address (`src/display/store.ts`). The About page lists them all.
 - Thinkers whose birthplace isn't known can carry a `country`, their nationality or, for the ancients, where they lived and worked (`src/data/schema.ts`, `src/data/country.ts`). 670 thinkers get one, shown in the drawer and on their pages and counted in every figure by nation on the Stats page.
 - The Stats page lists every nation with how many thinkers it has and which of them has the most connections (`scripts/pages/renderStats.ts`).
 - The About page sets out the project's purpose and long-term goals, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).

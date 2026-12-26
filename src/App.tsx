@@ -28,6 +28,7 @@ import { lineageLayout } from './map/lineageLayout.ts';
 import { MapCanvas } from './map/MapCanvas.tsx';
 import { MapUnavailable } from './MapUnavailable.tsx';
 import { useLandPath } from './map/useLandPath.ts';
+import { useMapLook } from './map/useMapLook.ts';
 import { conceptBand, estimatedBirthYear, timelineLayout } from './map/timeline.ts';
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
@@ -95,7 +96,10 @@ async function loadGraph(onChange: (state: LoadState) => void): Promise<void> {
 }
 
 function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void }) {
-  const mapGraph = useMemo(() => buildMapGraph(index.graph), [index]);
+  const look = useMapLook();
+  // Built once, with the look it opens in: MapCanvas restyles it when that changes.
+  const openingLook = useRef(look);
+  const mapGraph = useMemo(() => buildMapGraph(index.graph, openingLook.current), [index]);
   const timeline = useMemo(() => timelineLayout(index.graph), [index]);
   const geography = useMemo(() => geographyLayout(index.graph.thinkers), [index]);
   const birthYears = useMemo(
@@ -296,6 +300,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     <div className="app">
       <MapCanvas
         graph={mapGraph}
+        look={look}
         // The lineage is lit as a whole, not just the selected thinker's neighbours.
         selectedId={lineageOf ? null : (selectedThinker ?? selectedConcept)}
         onSelect={selectNode}

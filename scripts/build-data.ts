@@ -1,7 +1,8 @@
 /**
  * Validates the YAML files under data/ and compiles them into public/graph.json
  * (what the map needs) and public/details.json (the drawer's text), writes a static
- * page per thinker and school with an index and an About page (scripts/pages/), copying the portraits that published thinkers use from data/images/ to public/images/.
+ * page per thinker and school with an index and an About page (scripts/pages/), builds the display options script (scripts/displayScript.ts) and
+ * copies the portraits that published thinkers use from data/images/ to public/images/.
  *
  * Usage: node scripts/build-data.ts [--check]
  *   --check  validate only; write nothing (used in CI)
@@ -15,6 +16,8 @@ import { checkIntegrity } from '../src/data/integrity.ts';
 import { isDraft, type Graph } from '../src/data/schema.ts';
 import { SMALL_IMAGES_FOLDER } from '../src/map/portrait.ts';
 import { loadDataset } from './data/load.ts';
+import { buildDisplayScript } from './displayScript.ts';
+import { DISPLAY_SCRIPT_PATH } from './pages/render.ts';
 import { siteOrigin } from './pages/siteOrigin.ts';
 import { writePages } from './pages/write.ts';
 
@@ -67,6 +70,9 @@ if (checkOnly) {
     await readFile(ABOUT_FILE, 'utf8'),
   );
   console.log(`Wrote ${pageCount} static pages under ${path.relative(ROOT_DIR, PUBLIC_DIR)}.`);
+  const displayScript = path.join(PUBLIC_DIR, DISPLAY_SCRIPT_PATH);
+  await buildDisplayScript(displayScript);
+  console.log(`Wrote ${path.relative(ROOT_DIR, displayScript)}.`);
   const imageCount = await copyImages(graph.thinkers);
   console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
 }

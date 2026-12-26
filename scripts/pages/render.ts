@@ -63,6 +63,9 @@ export const SITE_PREVIEW_PATH = '/previews/site.png';
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
+/** Applies the reader's display options; `build:data` writes it to `public/` (scripts/displayScript.ts). */
+export const DISPLAY_SCRIPT_PATH = '/display-options.js';
+
 /** The page of one thinker: everything the drawer shows, with links to related pages. */
 export function renderThinkerPage(site: Site, id: string): string {
   const { graph, details } = site;
@@ -122,7 +125,7 @@ export function renderThinkerPage(site: Site, id: string): string {
       : '';
   const portrait =
     thinker.image && text.portrait
-      ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(text.portrait.credit)}, ${licenseMarkup(text.portrait.license)} (<a href="${escapeMarkup(text.portrait.source)}">source</a>)</figcaption></figure>`
+      ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160" loading="lazy"><figcaption>${escapeMarkup(text.portrait.credit)}, ${licenseMarkup(text.portrait.license)} (<a href="${escapeMarkup(text.portrait.source)}">source</a>)</figcaption></figure>`
       : '';
 
   return layout(site, {
@@ -343,16 +346,30 @@ export function layout(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeMarkup(`${title} · ${SITE_NAME}`)}</title>
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
+<script src="${DISPLAY_SCRIPT_PATH}"></script>
+<link rel="stylesheet" href="/display.css">
 <link rel="stylesheet" href="/pages.css">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a><nav><a href="${INDEX_PAGE_PATH}">All thinkers</a><a href="${STATS_PAGE_PATH}">Stats</a><a href="${ABOUT_PAGE_PATH}">About</a></nav></header>
+<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav()}</header>
 <main>
 ${main}
 </main>
 </body>
 </html>
 `;
+}
+
+const NAV_LINKS = [
+  { path: INDEX_PAGE_PATH, label: 'All thinkers' },
+  { path: STATS_PAGE_PATH, label: 'Stats' },
+  { path: ABOUT_PAGE_PATH, label: 'About' },
+];
+
+/** The links atop every page. The button opens the display options, and stays hidden without their script. */
+function siteNav(): string {
+  const links = NAV_LINKS.map(({ path, label }) => `<a href="${path}">${label}</a>`);
+  return `<nav>${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button></nav>`;
 }
 
 interface PreviewInfo {

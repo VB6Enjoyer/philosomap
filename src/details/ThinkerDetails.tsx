@@ -1,10 +1,11 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapThinker } from '../data/schema.ts';
+import { useDisplay } from '../display/useDisplay.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { kindLabel } from '../format/kind.ts';
 import { formatNobel } from '../format/nobel.ts';
 import { portraitUrl } from '../map/portrait.ts';
-import { eraColor } from '../map/theme.ts';
+import { eraColorIn, paletteOf } from '../map/palettes.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupThinkerConcepts } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
@@ -28,13 +29,15 @@ export function ThinkerDetails({
 }: ThinkerDetailsProps) {
   const text = details.status === 'loaded' ? details.details.thinkers[thinker.id] : undefined;
   const lifespan = formatLifespan(thinker);
-  const color = eraColor(index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
+  const display = useDisplay();
+  const color = eraColorIn(paletteOf(display), index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
+  const image = display.images === 'on' ? thinker.image : undefined;
   const eraNames = thinker.eras.map((era) => index.eras.get(era)?.name ?? era);
 
   return (
     <article className="details">
       <header className="details-header">
-        <img className="portrait" src={portraitUrl(thinker, color)} alt="" />
+        <img className="portrait" src={portraitUrl({ name: thinker.name, image }, color)} alt="" />
         <div>
           <h2>{thinker.name}</h2>
           {thinker.native_name && <p className="native-name">{thinker.native_name}</p>}
@@ -142,7 +145,7 @@ export function ThinkerDetails({
         </button>
       </p>
 
-      {text?.portrait && <PortraitCredit portrait={text.portrait} />}
+      {image && text?.portrait && <PortraitCredit portrait={text.portrait} />}
     </article>
   );
 }

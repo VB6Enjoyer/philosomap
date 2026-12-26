@@ -8,8 +8,12 @@ import {
   makeSchool,
   makeThinker,
 } from '../data/testing/factories.ts';
-import { buildMapGraph } from './buildMapGraph.ts';
+import { DEFAULT_DISPLAY } from '../display/current.ts';
+import { buildMapGraph, restyleMapGraph } from './buildMapGraph.ts';
+import { mapLook } from './look.ts';
 import { CONCEPT_ROLE_STYLES, CONFIDENCE_STYLES } from './theme.ts';
+
+const LOOK = mapLook(DEFAULT_DISPLAY);
 
 function compiled(): Graph {
   return compileGraph(
@@ -35,7 +39,7 @@ function compiled(): Graph {
 }
 
 function edgeEnds(id: GraphEdge['id']) {
-  const mapGraph = buildMapGraph(compiled());
+  const mapGraph = buildMapGraph(compiled(), LOOK);
   return {
     source: mapGraph.source(id),
     target: mapGraph.target(id),
@@ -46,7 +50,7 @@ function edgeEnds(id: GraphEdge['id']) {
 describe('buildMapGraph', () => {
   it('adds one node per thinker, sized by tier, at its compiled position', () => {
     const graph = compiled();
-    const mapGraph = buildMapGraph(graph);
+    const mapGraph = buildMapGraph(graph, LOOK);
 
     expect(mapGraph.order).toBe(4);
     expect(mapGraph.getNodeAttributes('plato')).toMatchObject({
@@ -59,12 +63,12 @@ describe('buildMapGraph', () => {
   });
 
   it("records each thinker's tier, which decides when the map draws it", () => {
-    const mapGraph = buildMapGraph(compiled());
+    const mapGraph = buildMapGraph(compiled(), LOOK);
     expect(mapGraph.getNodeAttribute('protagoras', 'tier')).toBe(3);
   });
 
   it('leaves out relations that involve a school', () => {
-    expect(buildMapGraph(compiled()).size).toBe(3);
+    expect(buildMapGraph(compiled(), LOOK).size).toBe(3);
   });
 
   it('draws teaching from teacher to student', () => {
@@ -83,7 +87,7 @@ describe('buildMapGraph', () => {
   });
 
   it('draws symmetric relations without direction or arrowhead', () => {
-    const mapGraph = buildMapGraph(compiled());
+    const mapGraph = buildMapGraph(compiled(), LOOK);
     const id = 'aristotle:collaborated:plato';
 
     expect(mapGraph.isDirected(id)).toBe(false);
@@ -91,7 +95,7 @@ describe('buildMapGraph', () => {
   });
 
   it('gives documented and contested relations different line styles', () => {
-    const mapGraph = buildMapGraph(compiled());
+    const mapGraph = buildMapGraph(compiled(), LOOK);
     const lineStyle = (id: string) => [
       mapGraph.getEdgeAttribute(id, 'dashSize'),
       mapGraph.getEdgeAttribute(id, 'gapSize'),
@@ -108,14 +112,14 @@ describe('buildMapGraph', () => {
   });
 
   it('draws thinkers as circles', () => {
-    expect(buildMapGraph(compiled()).getNodeAttribute('plato', 'shape')).toBe('circle');
+    expect(buildMapGraph(compiled(), LOOK).getNodeAttribute('plato', 'shape')).toBe('circle');
   });
 
   it('fails clearly when a thinker has no position', () => {
     const graph = compiled();
     delete graph.positions.plato;
 
-    expect(() => buildMapGraph(graph)).toThrow('no position for thinker "plato"');
+    expect(() => buildMapGraph(graph, LOOK)).toThrow('no position for thinker "plato"');
   });
 });
 
@@ -144,7 +148,7 @@ describe('buildMapGraph concepts', () => {
 
   it('draws each concept as a square at its compiled position, named', () => {
     const graph = withConcepts();
-    const mapGraph = buildMapGraph(graph);
+    const mapGraph = buildMapGraph(graph, LOOK);
 
     expect(mapGraph.getNodeAttributes('natural-law')).toMatchObject({
       ...graph.positions['natural-law'],
@@ -154,11 +158,11 @@ describe('buildMapGraph concepts', () => {
   });
 
   it('draws concepts at every zoom, ahead of any tier of thinker', () => {
-    expect(buildMapGraph(withConcepts()).getNodeAttribute('natural-law', 'tier')).toBe(0);
+    expect(buildMapGraph(withConcepts(), LOOK).getNodeAttribute('natural-law', 'tier')).toBe(0);
   });
 
   it('links each concept to its thinkers without arrowheads, coloured by their part in it', () => {
-    const mapGraph = buildMapGraph(withConcepts());
+    const mapGraph = buildMapGraph(withConcepts(), LOOK);
 
     expect(mapGraph.hasEdge('concept:natural-law:aquinas')).toBe(true);
     expect(mapGraph.isDirected('concept:natural-law:aquinas')).toBe(false);
@@ -166,5 +170,45 @@ describe('buildMapGraph concepts', () => {
       head: 'none',
       color: CONCEPT_ROLE_STYLES.critiqued.color,
     });
+  });
+});
+
+describe('restyleMapGraph', () => {
+  const portrait = {
+    file: 'plato.jpg',
+    source: 'https://commons.wikimedia.org/wiki/File:Plato.jpg',
+    license: 'public-domain' as const,
+    credit: 'Unknown sculptor',
+  };
+
+  function platoGraph() {
+    const plato = makeThinker('plato', {
+      image: portrait,
+      relations: [makeRelation('studied_under', 'socrates')],
+    });
+    const thinkers = [makeThinker('socrates'), plato];
+    return buildMapGraph(compileGraph(makeDataset({ thinkers })), LOOK);
+  }
+
+  it('swaps portraits for initials when images are turned off, and back', () => {
+    const mapGraph = platoGraph();
+    restyleMapGraph(mapGraph, mapLook({ ...DEFAULT_DISPLAY, images: 'off' }));
+    expect(mapGraph.getNodeAttribute('plato', 'image')).toMatch(/^data:/);
+    restyleMapGraph(mapGraph, LOOK);
+    expect(mapGraph.getNodeAttribute('plato', 'image')).toContain(portrait.file);
+  });
+
+  it('recolours thinkers and relations, leaving thinkers where they are', () => {
+    const mapGraph = platoGraph();
+    mapGraph.setNodeAttribute('plato', 'x', 7);
+    const look = mapLook({ ...DEFAULT_DISPLAY, theme: 'light', colors: 'red-green' });
+    restyleMapGraph(mapGraph, look);
+    expect(mapGraph.getNodeAttributes('plato')).toMatchObject({
+      x: 7,
+      color: look.palette.eras[0],
+    });
+    expect(mapGraph.getEdgeAttribute('plato:studied_under:socrates', 'color')).toBe(
+      look.palette.relations.studied_under,
+    );
   });
 });
