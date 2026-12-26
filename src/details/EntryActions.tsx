@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { currentDisplay } from '../display/current.ts';
+import { ListenButton } from '../listen/ListenButton.tsx';
 import { mapLook } from '../map/look.ts';
 import { openPictureDialog } from '../picture/dialog.ts';
 import type { DetailsState } from './useDetails.ts';
@@ -24,6 +25,7 @@ export function EntryActions({ index, details, kind, id, name, onCompare }: Entr
   return (
     <div className="entry-actions">
       <FavoriteButton id={id} />
+      <ListenButton entry={{ kind, id, name }} details={details} />
       {onCompare && (
         <button type="button" className="link-button" onClick={onCompare}>
           Compare

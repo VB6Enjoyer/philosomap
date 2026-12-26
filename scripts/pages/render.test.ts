@@ -194,6 +194,10 @@ describe('entry pages', () => {
     );
   });
 
+  it('keep the Listen button hidden until the browser proves able to read aloud', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(/<button[^>]* data-listen hidden>Listen</);
+  });
+
   it('offer to add to the entry and to report a problem in it', () => {
     const page = renderThinkerPage(
       siteOf(makeDataset({ thinkers: [makeThinker('x', { name: 'A "B" C' })] })),

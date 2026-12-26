@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A Listen button under the name of every thinker, school and concept, in the drawer and on its page, reads the summary and key ideas aloud with the voice of the browser (`src/listen/`).
 - Ctrl+K, or ⌘K on a Mac, goes to the search box of the map from anywhere on it (`src/explore/searchShortcut.ts`).
 - Buttons at the corner of the map zoom in, zoom out and show the whole map (`src/map/ZoomButtons.tsx`).
 - "Save as image" in the menu of the map draws a picture of what is on screen or of the whole map (`src/picture/mapPicture.ts`), in any layout and with the current filters, with a legend and the credits of the portraits. The whole map is drawn far larger than any screen, with its major thinkers named.
