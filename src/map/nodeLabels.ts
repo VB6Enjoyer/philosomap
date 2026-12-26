@@ -33,6 +33,11 @@ export interface NodeLabelOptions {
    * thinker; the others make room for them.
    */
   kept?: ReadonlySet<string>;
+  /**
+   * Nodes labelled before the others, at any size and even over other nodes,
+   * such as the reader's favorites; only their own labels must not overlap.
+   */
+  preferred?: ReadonlySet<string>;
   font?: LabelFont;
 }
 
@@ -44,20 +49,27 @@ const LABEL_LEADING = 4;
 const LABEL_GAP = 4;
 
 /**
- * Picks the nodes whose label to draw: any kept ones, then the more important
+ * Picks the nodes whose label to draw: any kept ones, then preferred ones, then the more important
  * tier first, then the larger node. A label is left out when it would overlap
  * one already chosen, an obstacle or any drawn node, labelled or not, since a
  * name over a disc is unreadable.
  */
 export function chooseNodeLabels(
   nodes: readonly LabelledNode[],
-  { minRadius, viewport, obstacles = [], kept = new Set(), font = STANDARD_FONT }: NodeLabelOptions,
+  {
+    minRadius,
+    viewport,
+    obstacles = [],
+    kept = new Set(),
+    preferred = new Set(),
+    font = STANDARD_FONT,
+  }: NodeLabelOptions,
 ): Set<string> {
   const keptNodes = nodes.filter((node) => kept.has(node.id));
   // Only what is on screen is sorted and compared: zoomed in, that is a few of
   // thousands of nodes, and this runs on every frame.
   const candidates = nodes
-    .filter((node) => node.radius >= minRadius && !kept.has(node.id))
+    .filter((node) => (node.radius >= minRadius || preferred.has(node.id)) && !kept.has(node.id))
     .map((node) => ({ id: node.id, node, box: labelBox(node, font) }))
     .filter(({ box }) => isOnScreen(box, viewport))
     .sort(
@@ -66,10 +78,16 @@ export function chooseNodeLabels(
     );
   const reach = boundsOf(candidates.map(({ box }) => box));
   const discs = nodes.map(discBox).filter((disc) => touches(disc, reach, LABEL_GAP));
-  const placed = placeLabels(candidates, {
-    gap: LABEL_GAP,
-    obstacles: [...obstacles, ...discs, ...keptNodes.map((node) => labelBox(node, font))],
-  });
+  const taken = [...obstacles, ...keptNodes.map((node) => labelBox(node, font))];
+  const isPreferred = ({ id }: { id: string }) => preferred.has(id);
+  const first = candidates.filter(isPreferred);
+  const placed = placeLabels(first, { gap: LABEL_GAP, obstacles: taken });
+  const firstBoxes = first.filter(({ id }) => placed.has(id)).map(({ box }) => box);
+  const rest = placeLabels(
+    candidates.filter((candidate) => !isPreferred(candidate)),
+    { gap: LABEL_GAP, obstacles: [...taken, ...discs, ...firstBoxes] },
+  );
+  for (const id of rest) placed.add(id);
   for (const node of keptNodes) placed.add(node.id);
   return placed;
 }

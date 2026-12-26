@@ -7,6 +7,7 @@ import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import { TourPanel } from './explore/TourPanel.tsx';
+import { FavoritesPanel } from './favorites/FavoritesPanel.tsx';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
 import { openReportDialog } from './report/dialog.ts';
 import type { Selection } from './route.ts';
@@ -83,6 +84,11 @@ interface ControlsProps {
   hiddenByZoom: number;
   /** Thinkers the geography layout leaves out because their birthplace is not known. */
   unplacedCount: number;
+  /** The reader's starred entries, in the order they were added. */
+  favoriteIds: readonly string[];
+  /** Whether every other thinker is left off the map. */
+  onlyFavorites: boolean;
+  onOnlyFavoritesChange: (onlyFavorites: boolean) => void;
   /** Every guided tour, in the order to list them. */
   tours: readonly Tour[];
   tour: TourPosition | null;
@@ -178,6 +184,7 @@ export function Controls(props: ControlsProps) {
         {props.conceptsLeftOut && (
           <p className="zoom-hint">Concepts show on the network and the timeline</p>
         )}
+        {props.onlyFavorites && <p className="zoom-hint">Only your favorites are shown</p>}
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
@@ -270,6 +277,14 @@ export function Controls(props: ControlsProps) {
           <button
             type="button"
             className="tool-button"
+            aria-expanded={panel === 'favorites'}
+            onClick={() => togglePanel('favorites')}
+          >
+            Favorites{props.favoriteIds.length > 0 && ` (${props.favoriteIds.length})`}
+          </button>
+          <button
+            type="button"
+            className="tool-button"
             aria-expanded={panel === 'path'}
             onClick={() => togglePanel('path')}
           >
@@ -355,6 +370,14 @@ export function Controls(props: ControlsProps) {
           filters={filters}
           onChange={props.onFiltersChange}
           shownCount={props.shownCount}
+        />
+      )}
+      {panel === 'favorites' && (
+        <FavoritesPanel
+          index={index}
+          ids={props.favoriteIds}
+          onlyFavorites={props.onlyFavorites}
+          onOnlyFavoritesChange={props.onOnlyFavoritesChange}
         />
       )}
       {panel === 'path' && (

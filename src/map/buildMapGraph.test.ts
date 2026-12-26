@@ -9,7 +9,7 @@ import {
   makeThinker,
 } from '../data/testing/factories.ts';
 import { DEFAULT_DISPLAY } from '../display/current.ts';
-import { buildMapGraph, restyleMapGraph } from './buildMapGraph.ts';
+import { buildMapGraph, markFavorites, restyleMapGraph } from './buildMapGraph.ts';
 import { mapLook } from './look.ts';
 import { CONCEPT_ROLE_STYLES, CONFIDENCE_STYLES } from './theme.ts';
 
@@ -210,5 +210,32 @@ describe('restyleMapGraph', () => {
     expect(mapGraph.getEdgeAttribute('plato:studied_under:socrates', 'color')).toBe(
       look.palette.relations.studied_under,
     );
+  });
+});
+
+describe('markFavorites', () => {
+  const label = (mapGraph: ReturnType<typeof buildMapGraph>, id: string) =>
+    mapGraph.getNodeAttribute(id, 'label');
+
+  it('puts a star before the names of favorites and takes it away again', () => {
+    const mapGraph = buildMapGraph(compiled(), LOOK);
+    markFavorites(mapGraph, new Set(['plato']));
+    expect([label(mapGraph, 'plato'), label(mapGraph, 'socrates')]).toEqual([
+      '★ plato',
+      'socrates',
+    ]);
+    markFavorites(mapGraph, new Set(['socrates']));
+    expect([label(mapGraph, 'plato'), label(mapGraph, 'socrates')]).toEqual([
+      'plato',
+      '★ socrates',
+    ]);
+  });
+
+  it('leaves the initials in the circle as they are', () => {
+    const mapGraph = buildMapGraph(compiled(), LOOK);
+    const initials = mapGraph.getNodeAttribute('plato', 'image');
+    markFavorites(mapGraph, new Set(['plato']));
+    restyleMapGraph(mapGraph, LOOK);
+    expect(mapGraph.getNodeAttribute('plato', 'image')).toBe(initials);
   });
 });

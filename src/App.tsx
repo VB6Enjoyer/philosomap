@@ -17,6 +17,8 @@ import { bornBy, latestBorn } from './explore/yearSlider.ts';
 import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
+import { onlyFavorites, withProminentFavorites } from './favorites/onMap.ts';
+import { useFavorites } from './favorites/useFavorites.ts';
 import { Legend } from './Legend.tsx';
 import { useLegendMaxHeight } from './legendFit.ts';
 import { afterPaint } from './loading/afterPaint.ts';
@@ -43,6 +45,8 @@ const CONCEPT_LAYOUTS: ReadonlySet<LayoutMode> = new Set(['constellation', 'time
 
 /** How many of the most recently born thinkers the timeline keeps in view while the slider moves. */
 const TIMELINE_FOLLOW_COUNT = 6;
+
+const NONE: ReadonlySet<string> = new Set();
 
 type LoadState =
   LoadingStage | { stage: 'loaded'; index: GraphIndex } | { stage: 'failed'; message: string };
@@ -144,7 +148,25 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     setView((current) => ({ ...current, ...changes }));
   const [hiddenByZoom, setHiddenByZoom] = useState(0);
 
-  const filtered = useMemo(() => applyFilters(index.graph, filters), [index, filters]);
+  const favorites = useFavorites();
+  // An entry starred long ago may have left the data since.
+  const favoriteIds = useMemo(
+    () =>
+      favorites.ids.filter(
+        (id) => index.thinkers.has(id) || index.schools.has(id) || index.concepts.has(id),
+      ),
+    [favorites, index],
+  );
+  const favoriteSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);
+  const alwaysShown = favorites.alwaysShown ? favoriteSet : NONE;
+  const [wantsOnlyFavorites, setWantsOnlyFavorites] = useState(false);
+  // Without a favorite thinker, the map would be empty.
+  const showsOnlyFavorites = wantsOnlyFavorites && favoriteIds.some((id) => index.thinkers.has(id));
+
+  const filtered = useMemo(() => {
+    const passing = applyFilters(index.graph, filters);
+    return showsOnlyFavorites ? onlyFavorites(passing, favoriteSet) : passing;
+  }, [index, filters, showsOnlyFavorites, favoriteSet]);
   const shownThinker =
     selectedThinker && filtered.thinkers.has(selectedThinker) ? selectedThinker : null;
   // The lineage layout is of the selected thinker; with none, the network stands in.
@@ -221,8 +243,12 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     [shownLayout, geography, visible],
   );
   const sizes = useMemo(
-    () => (sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null),
-    [sizing, visible],
+    () =>
+      withProminentFavorites(
+        sizing === 'influence' ? influenceSizes(visible.thinkers, visible.edges) : null,
+        [...alwaysShown].flatMap((id) => index.thinkers.get(id) ?? []),
+      ),
+    [sizing, visible, alwaysShown, index],
   );
   const path = useMemo(() => {
     if (panel !== 'path' || !pathEnds.fromId || !pathEnds.toId) return undefined;
@@ -259,13 +285,22 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         : null,
     [selectedConcept, conceptOverlay],
   );
-  const frameIds = useMemo(
-    () =>
-      framedConcept && !path?.length
-        ? framedConcept
-        : cameraTargets(path, shownLineage || focusId ? arranged : null, framedThinker),
-    [framedConcept, path, shownLineage, focusId, arranged, framedThinker],
-  );
+  const frameIds = useMemo(() => {
+    if (framedConcept && !path?.length) return framedConcept;
+    const targets = cameraTargets(path, shownLineage || focusId ? arranged : null, framedThinker);
+    // Favorites alone may be scattered far apart, or hidden under the panels.
+    if (targets.length === 0 && showsOnlyFavorites) return [...mappable.thinkers].sort();
+    return targets;
+  }, [
+    framedConcept,
+    path,
+    shownLineage,
+    focusId,
+    arranged,
+    framedThinker,
+    showsOnlyFavorites,
+    mappable,
+  ]);
 
   const tours = useMemo(
     () => toursInOrder(index.graph.tours, (id) => birthYears.get(id)),
@@ -316,6 +351,8 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         onSelect={selectNode}
         obstacleRefs={obstacleRefs}
         visible={drawnVisible}
+        favorites={favoriteSet}
+        alwaysShown={alwaysShown}
         concepts={drawnConcepts}
         path={path ?? null}
         positions={
@@ -371,12 +408,16 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         path={path}
         narrowed={
           countActiveFilters(filters) > 0 ||
+          showsOnlyFavorites ||
           focusId !== null ||
           lineageOf !== null ||
           unplacedCount > 0
         }
         hiddenByZoom={hiddenByZoom}
         unplacedCount={unplacedCount}
+        favoriteIds={favoriteIds}
+        onlyFavorites={showsOnlyFavorites}
+        onOnlyFavoritesChange={setWantsOnlyFavorites}
         tours={tours}
         tour={tour}
         onTourStart={(next) => goTo(startTour(view, next))}

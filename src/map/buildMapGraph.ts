@@ -20,6 +20,8 @@ export interface MapNodeAttributes {
   size: number;
   /** Radius in the network layout, from the thinker's tier. */
   baseSize: number;
+  name: string;
+  /** What is written beside the node: the name, after a star for a favorite. */
   label: string;
   /**
    * 1 = canonical … 4 = minor; zoomed out, the network draws only the lower
@@ -76,7 +78,7 @@ export function buildMapGraph(graph: Graph, look: GraphLook): MapGraph {
     const position = graph.positions[thinker.id];
     if (!position) throw new Error(`graph.json has no position for thinker "${thinker.id}"`);
     const identity = {
-      label: thinker.name,
+      name: thinker.name,
       portrait: thinker.image,
       eraIndex: eraIndex.get(thinker.eras[0] ?? '') ?? 0,
     };
@@ -85,6 +87,7 @@ export function buildMapGraph(graph: Graph, look: GraphLook): MapGraph {
       size: nodeSize(thinker.tier),
       baseSize: nodeSize(thinker.tier),
       tier: thinker.tier,
+      label: thinker.name,
       ...identity,
       ...nodeColoring(identity, look),
       shape: 'circle',
@@ -94,12 +97,13 @@ export function buildMapGraph(graph: Graph, look: GraphLook): MapGraph {
   for (const concept of graph.concepts) {
     const position = graph.positions[concept.id];
     if (!position) continue;
-    const identity = { label: concept.name, portrait: undefined, eraIndex: null };
+    const identity = { name: concept.name, portrait: undefined, eraIndex: null };
     mapGraph.addNode(concept.id, {
       ...position,
       size: CONCEPT_NODE_SIZE,
       baseSize: CONCEPT_NODE_SIZE,
       tier: CONCEPT_TIER,
+      label: concept.name,
       ...identity,
       ...nodeColoring(identity, look),
       shape: 'square',
@@ -131,14 +135,24 @@ export function restyleMapGraph(mapGraph: MapGraph, look: GraphLook): void {
   );
 }
 
+const FAVORITE_MARK = '★ ';
+
+/** Puts a star before the names of `favorites`, and takes it from the others. */
+export function markFavorites(mapGraph: MapGraph, favorites: ReadonlySet<string>): void {
+  mapGraph.forEachNode((id, { name, label }) => {
+    const marked = favorites.has(id) ? FAVORITE_MARK + name : name;
+    if (label !== marked) mapGraph.setNodeAttribute(id, 'label', marked);
+  });
+}
+
 function nodeColoring(
-  { label, portrait, eraIndex }: Pick<MapNodeAttributes, 'label' | 'portrait' | 'eraIndex'>,
+  { name, portrait, eraIndex }: Pick<MapNodeAttributes, 'name' | 'portrait' | 'eraIndex'>,
   { palette, portraits }: GraphLook,
 ): Pick<MapNodeAttributes, 'color' | 'image'> {
   if (eraIndex === null) return { color: palette.concept, image: '' };
   const color = eraColorIn(palette, eraIndex);
   const image = portraits ? portrait : undefined;
-  return { color, image: mapPortraitUrl({ name: label, image }, color) };
+  return { color, image: mapPortraitUrl({ name, image }, color) };
 }
 
 function addEdge(mapGraph: MapGraph, edge: GraphEdge, palette: Palette): void {

@@ -562,6 +562,31 @@ a:focus-visible {
   pointer-events: auto;
 }
 
+/* Favorites */
+
+.favorites-option {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.favorites-list {
+  margin: 0.6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.favorites-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.favorites-list a {
+  color: var(--link);
+}
+
 /* Suggestion form */
 
 .link-button {

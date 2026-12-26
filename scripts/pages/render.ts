@@ -203,7 +203,7 @@ ${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.
   });
 }
 
-/** Every thinker by era, from the earliest born, then every school and concept. */
+/** Every thinker by era, from the earliest born, then every school and concept. src/pageTools.ts fills in the reader's favorites. */
 export function renderIndexPage(site: Site): string {
   const { graph } = site;
   const eras = graph.eras
@@ -241,6 +241,7 @@ export function renderIndexPage(site: Site): string {
     bodyClass: 'index-page',
     main: `<h1>All thinkers</h1>
 <p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
+<section data-favorites hidden><h2>Your favorites</h2><ul class="columns"></ul></section>
 <div class="index-layout">
 <nav class="section-links" aria-label="Sections"><ul>${sections
       .map(({ id, title }) => `<li><a href="#${id}">${escapeMarkup(title)}</a></li>`)
@@ -450,7 +451,7 @@ function fact(term: string, html: string): string {
 function entryActions(kind: EntityKind, id: string, name: string): string {
   const button = (report: ReportKind) =>
     `<button type="button" class="link-button" data-report="${report}" aria-haspopup="dialog">${REPORT_TITLES[report]}</button>`;
-  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden>${button('addition')}${button('problem')}</div>`;
+  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden><button type="button" class="favorite-button" data-favorite aria-pressed="false">Favorite</button>${button('addition')}${button('problem')}</div>`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

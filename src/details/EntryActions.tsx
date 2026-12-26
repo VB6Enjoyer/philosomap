@@ -1,3 +1,4 @@
+import { FavoriteButton } from '../favorites/FavoriteButton.tsx';
 import { openReportDialog } from '../report/dialog.ts';
 import type { ReportKind, ReportedEntry } from '../report/report.ts';
 import { REPORT_TITLES } from '../report/report.ts';
@@ -8,6 +9,7 @@ const ENTRY_REPORTS: readonly ReportKind[] = ['addition', 'problem'];
 export function EntryActions({ kind, id, name }: ReportedEntry) {
   return (
     <div className="entry-actions">
+      <FavoriteButton id={id} />
       {ENTRY_REPORTS.map((report) => (
         <button
           key={report}

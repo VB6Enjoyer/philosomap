@@ -188,6 +188,12 @@ describe('renderThinkerPage', () => {
 });
 
 describe('entry pages', () => {
+  it('have a star the reader can press', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(
+      /data-entry="school\/academy"[^>]*><button[^>]* data-favorite aria-pressed="false">/,
+    );
+  });
+
   it('offer to add to the entry and to report a problem in it', () => {
     const page = renderThinkerPage(
       siteOf(makeDataset({ thinkers: [makeThinker('x', { name: 'A "B" C' })] })),

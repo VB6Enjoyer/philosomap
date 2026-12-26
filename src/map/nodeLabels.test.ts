@@ -49,6 +49,19 @@ describe('chooseNodeLabels', () => {
     expect(choose([node('crates', 100, 100, { radius: 6 })], 10)).toEqual([]);
   });
 
+  it('labels preferred nodes first and at any size', () => {
+    const nodes = [node('plato', 100, 100, { tier: 1 }), node('bion', 110, 105, { radius: 5 })];
+    const preferred = new Set(['bion']);
+    const chosen = chooseNodeLabels(nodes, { minRadius: 10, viewport: VIEWPORT, preferred });
+    expect([...chosen]).toEqual(['bion']);
+  });
+
+  it('labels a preferred node over another node, but not over another preferred label', () => {
+    const nodes = [node('bion', 100, 100), node('plato', 130, 100), node('crates', 105, 108)];
+    const options = { minRadius: 0, viewport: VIEWPORT, preferred: new Set(['bion', 'crates']) };
+    expect([...chooseNodeLabels(nodes, options)]).toEqual(['bion', 'plato']);
+  });
+
   it('leaves out nodes whose label is off screen', () => {
     expect(choose([node('arcesilaus', 100, -100), node('carneades', 1200, 100)])).toEqual([]);
   });

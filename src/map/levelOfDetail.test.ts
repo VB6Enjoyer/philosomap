@@ -38,6 +38,10 @@ describe('hiddenByZoom', () => {
     expect([...hiddenByZoom(thinkers, 3)]).toEqual(['eudoxus']);
   });
 
+  it('keeps those always shown, whatever their tier', () => {
+    expect([...hiddenByZoom(thinkers, 1, new Set(['eudoxus']))]).toEqual(['speusippus']);
+  });
+
   it('hides nobody when every tier is shown', () => {
     expect(hiddenByZoom(thinkers, 4).size).toBe(0);
   });

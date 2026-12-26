@@ -18,7 +18,7 @@ import {
 
 export const LAYOUT_MODES = ['constellation', 'timeline', 'lineage', 'geography'] as const;
 export type LayoutMode = (typeof LAYOUT_MODES)[number];
-export type OpenPanel = 'filters' | 'path' | 'tours' | 'suggest' | null;
+export type OpenPanel = 'filters' | 'path' | 'tours' | 'favorites' | 'suggest' | null;
 
 /** What a thinker's circle size shows: their tier, or how many thinkers shown they taught or influenced. */
 export const NODE_SIZINGS = ['rank', 'influence'] as const;

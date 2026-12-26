@@ -20,6 +20,7 @@ import type { PathStep } from '../explore/path.ts';
 import { formatDate } from '../format/dates.ts';
 import { animationMs } from '../display/current.ts';
 import {
+  markFavorites,
   restyleMapGraph,
   type MapEdgeAttributes,
   type MapGraph,
@@ -65,6 +66,10 @@ interface MapCanvasProps {
   obstacleRefs: readonly RefObject<HTMLElement | null>[];
   /** Thinkers and relations to draw; the rest are hidden. */
   visible: Visible;
+  /** The reader's starred thinkers and concepts, marked with a star before their names. */
+  favorites: ReadonlySet<string>;
+  /** Those of them drawn, and named first, however far out the map is zoomed. */
+  alwaysShown: ReadonlySet<string>;
   /** Concepts to draw among the thinkers, with their links; null for none. */
   concepts: ConceptOverlay | null;
   /** A chain of relations to light up instead of the selection's neighbourhood. */
@@ -217,6 +222,8 @@ export function MapCanvas({
   onSelect,
   obstacleRefs,
   visible,
+  favorites,
+  alwaysShown,
   concepts,
   path,
   positions,
@@ -282,12 +289,15 @@ export function MapCanvas({
       : maxTierShown(relativeZoom, visible.thinkers.size);
     const previousCut = zoomCutRef.current;
     const zoomCut =
-      previousCut?.sigma === sigma && previousCut.maxTier === maxTier
+      previousCut?.sigma === sigma &&
+      previousCut.maxTier === maxTier &&
+      previousCut.alwaysShown === alwaysShown
         ? previousCut
-        : cutByZoom(sigma, graph, maxTier);
+        : cutByZoom(sigma, graph, maxTier, alwaysShown);
     zoomCutRef.current = zoomCut;
     const hiddenCount = updateLabels(sigma, graph, drawn, {
       zoomHidden: zoomCut.hidden,
+      preferred: alwaysShown,
       keepsNodeSize,
       litCentre: highlightCentre(hoveredRef.current, path, selectedId),
       panels: obstacleRects(obstacleRefs),
@@ -363,6 +373,10 @@ export function MapCanvas({
     highlightRef.current();
   }, [sigma, graph, drawn, path, selectedId]);
 
+  useEffect(() => {
+    markFavorites(graph, favorites);
+  }, [graph, favorites]);
+
   // The graph is built, and sigma created, with the look at the time; this follows its changes.
   const drawnLookRef = useRef(look);
   useEffect(() => {
@@ -431,7 +445,7 @@ export function MapCanvas({
 
   useEffect(() => {
     updateDetailRef.current();
-  }, [sigma, graph, look, drawn, visible, drawsRows, keepsNodeSize, path, selectedId]);
+  }, [sigma, graph, look, drawn, visible, alwaysShown, drawsRows, keepsNodeSize, path, selectedId]);
 
   return (
     <>
@@ -560,27 +574,36 @@ function mapStyles({
 interface ZoomCut {
   sigma: MapSigma;
   maxTier: number;
-  /** Nodes whose tier is above `maxTier`. */
+  alwaysShown: ReadonlySet<string>;
+  /** Nodes whose tier is above `maxTier`, but for those always shown. */
   hidden: ReadonlySet<string>;
 }
 
-/** Leaves out thinkers above `maxTier`, and their relations. */
-function cutByZoom(sigma: MapSigma, graph: MapGraph, maxTier: number): ZoomCut {
+/** Leaves out thinkers above `maxTier` but those in `alwaysShown`, and their relations. */
+function cutByZoom(
+  sigma: MapSigma,
+  graph: MapGraph,
+  maxTier: number,
+  alwaysShown: ReadonlySet<string>,
+): ZoomCut {
   const hidden = hiddenByZoom(
     graph.mapNodes((id, attributes) => ({ id, tier: attributes.tier })),
     maxTier,
+    alwaysShown,
   );
   syncNodeState(sigma, graph, 'isZoomHidden', (id) => hidden.has(id));
   syncEdgeState(sigma, graph, 'isZoomHidden', (id) => {
     const [source, target] = graph.extremities(id);
     return hidden.has(source) || hidden.has(target);
   });
-  return { sigma, maxTier, hidden };
+  return { sigma, maxTier, alwaysShown, hidden };
 }
 
 interface LabelOptions {
   /** Nodes left out at the current zoom. */
   zoomHidden: ReadonlySet<string>;
+  /** Nodes named before the others and at any size. */
+  preferred: ReadonlySet<string>;
   keepsNodeSize: boolean;
   /** The hovered or selected node whose neighbourhood is lit, if any. */
   litCentre: string | null;
@@ -601,7 +624,7 @@ function updateLabels(
   sigma: MapSigma,
   graph: MapGraph,
   drawn: Drawn,
-  { zoomHidden, keepsNodeSize, litCentre, panels, font }: LabelOptions,
+  { zoomHidden, preferred, keepsNodeSize, litCentre, panels, font }: LabelOptions,
 ): number {
   const onScreen: LabelledNode[] = [];
   const lit: LabelledNode[] = [];
@@ -628,6 +651,7 @@ function updateLabels(
         })
       : chooseNodeLabels(onScreen, {
           minRadius: keepsNodeSize ? 0 : NETWORK_LABEL_SIZE_THRESHOLD,
+          preferred,
           viewport,
           obstacles,
           font,
