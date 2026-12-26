@@ -1,6 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { usePalette } from '../display/useDisplay.ts';
-import { CONFIDENCE_STYLES } from '../map/theme.ts';
+import { ConfidenceTag } from './ConfidenceTag.tsx';
 import type { ConceptLinkGroup } from './conceptLinks.ts';
 import { EntityLink } from './EntityLink.tsx';
 import type { DetailsState } from './useDetails.ts';
@@ -35,9 +35,7 @@ export function ConceptLinkList({ index, title, groups, details }: ConceptLinkLi
                     aria-hidden="true"
                   />
                   <EntityLink index={index} id={otherId} />
-                  <span className={`confidence confidence-${link.confidence}`}>
-                    {CONFIDENCE_STYLES[link.confidence].label}
-                  </span>
+                  <ConfidenceTag confidence={link.confidence} />
                 </div>
                 {texts[link.id] && (
                   <>

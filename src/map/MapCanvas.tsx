@@ -1,5 +1,5 @@
 import { layerImage } from '@sigma/node-image';
-import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type RefObject } from 'react';
 import type { Attributes } from 'graphology-types';
 import Sigma, { DEFAULT_STYLES } from 'sigma';
 import type { PrimitivesDeclaration } from 'sigma/types';
@@ -31,6 +31,7 @@ import {
   type Place,
 } from './geography.ts';
 import { hiddenByZoom, maxTierShown } from './levelOfDetail.ts';
+import { cameraKey } from './cameraKeys.ts';
 import type { MapLook } from './look.ts';
 import {
   chooseNodeLabels,
@@ -181,6 +182,8 @@ const LAYOUT_RATIO_TOLERANCE = 0.01;
  */
 const FIT_MARGINS = { top: 60, right: 150, bottom: 60, left: 60 };
 const CAMERA_ANIMATION_MS = 500;
+/** Short, so that holding a key moves the map steadily. */
+const KEY_ANIMATION_MS = 120;
 /** Network nodes drawn smaller than this, in pixels, have no label until hovered. */
 const NETWORK_LABEL_SIZE_THRESHOLD = 10;
 const LAYOUT_ANIMATION_MS = 700;
@@ -438,9 +441,44 @@ export function MapCanvas({
       )}
       {sigma && land && <LandOutline sigma={sigma} path={land} />}
       {sigma && places && <PlaceLabels sigma={sigma} places={places} look={look} />}
-      <div ref={containerRef} className="map-canvas" aria-label="Map of thinkers" />
+      {/* An application, so that screen readers pass on the arrow keys. */}
+      <div
+        ref={containerRef}
+        className="map-canvas"
+        role="application"
+        tabIndex={0}
+        aria-label="Map of thinkers"
+        aria-describedby={HELP_ID}
+        onKeyDown={(event) => {
+          if (sigma && moveByKey(sigma, event)) event.preventDefault();
+        }}
+      />
+      <p id={HELP_ID} className="visually-hidden">
+        Arrow keys move the map, plus and minus zoom, and zero shows all of it. The map itself is
+        drawn, not written: to reach a thinker, use the search box or the All thinkers page.
+      </p>
     </>
   );
+}
+
+const HELP_ID = 'map-help';
+
+/** @returns whether the key was one that moves the map. */
+function moveByKey(sigma: MapSigma, event: KeyboardEvent): boolean {
+  // Left to the browser: Ctrl and + zoom the page.
+  if (event.ctrlKey || event.metaKey || event.altKey) return false;
+  const move = cameraKey(event.key);
+  if (!move) return false;
+  const camera = sigma.getCamera();
+  const options = { duration: animationMs(KEY_ANIMATION_MS) };
+  if (move === 'reset') void camera.reset(options);
+  else {
+    const { width, height } = sigma.getDimensions();
+    const middle = { x: width / 2 + move.right, y: height / 2 + move.down };
+    const ratio = camera.getBoundedRatio(camera.ratio * move.zoom);
+    void camera.animate({ ...sigma.viewportToFramedGraph(middle), ratio }, options);
+  }
+  return true;
 }
 
 function createSigma(graph: MapGraph, container: HTMLElement, look: MapLook): MapSigma {

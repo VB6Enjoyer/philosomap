@@ -6,6 +6,7 @@ import { Controls } from './Controls.tsx';
 import { randomThinker } from './explore/random.ts';
 import { Drawer } from './details/Drawer.tsx';
 import { useDetails } from './details/useDetails.ts';
+import { useDrawerFocus } from './details/useDrawerFocus.ts';
 import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
 import { conceptsWithoutConnections, withoutConnections } from './explore/connections.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
@@ -33,6 +34,7 @@ import { conceptBand, estimatedBirthYear, timelineLayout } from './map/timeline.
 import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
 import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
+import { INDEX_PAGE_PATH } from './textPages.ts';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel } from './view.ts';
 
@@ -290,6 +292,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
     updateView({ panel: 'suggest' });
   };
   const drawerRef = useRef<HTMLElement>(null);
+  const announcement = useDrawerFocus(drawerRef, selection && `${selection.kind}/${selection.id}`);
   const controlsRef = useRef<HTMLDivElement>(null);
   const legendRef = useRef<HTMLDetailsElement>(null);
   const timeBarRef = useRef<HTMLElement>(null);
@@ -297,7 +300,14 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   const legendHeight = useLegendMaxHeight(controlsRef, legendRef);
 
   return (
-    <div className="app">
+    <main className="app">
+      <a className="skip-link" href={INDEX_PAGE_PATH}>
+        Read the map as text
+      </a>
+      {/* Always there, since screen readers only announce changes to a region they know. */}
+      <p className="visually-hidden" role="status">
+        {announcement}
+      </p>
       <MapCanvas
         graph={mapGraph}
         look={look}
@@ -403,7 +413,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
           onSuggestRelation={suggestRelation}
         />
       )}
-    </div>
+    </main>
   );
 }
 

@@ -75,6 +75,9 @@ export function SearchBox({
         autoComplete="off"
         spellCheck={false}
       />
+      <p className="visually-hidden" role="status">
+        {open && query.trim() !== '' && countText(results.length)}
+      </p>
       {showList && (
         <ul id={listId} role="listbox" className="search-results">
           {results.map((result, position) => (
@@ -100,4 +103,9 @@ export function SearchBox({
       )}
     </div>
   );
+}
+
+function countText(count: number): string {
+  if (count === 0) return 'No matches';
+  return count === 1 ? '1 match' : `${count} matches`;
 }

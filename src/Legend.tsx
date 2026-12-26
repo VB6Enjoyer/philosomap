@@ -37,7 +37,7 @@ export function Legend({
       style={maxHeight ? { maxHeight } : undefined}
     >
       <summary>Legend</summary>
-      <h4>Relations</h4>
+      <h2>Relations</h2>
       <ul>
         {Object.entries(RELATION_STYLES).map(([type, style]) => (
           <li key={type}>
@@ -48,7 +48,7 @@ export function Legend({
       </ul>
       {concepts && (
         <>
-          <h4>Concepts</h4>
+          <h2>Concepts</h2>
           <ul>
             <li>
               <span className="concept-square" style={{ backgroundColor: palette.concept }} />
@@ -63,7 +63,7 @@ export function Legend({
           </ul>
         </>
       )}
-      <h4>Certainty</h4>
+      <h2>Certainty</h2>
       <ul>
         {CONFIDENCE_LEGEND.map((style) => (
           <li key={style.label}>
@@ -72,9 +72,9 @@ export function Legend({
           </li>
         ))}
       </ul>
-      <h4>Size</h4>
+      <h2>Size</h2>
       <p className="legend-note">{SIZE_MEANINGS[sizing]}</p>
-      <h4>Era</h4>
+      <h2>Era</h2>
       <ul>
         {eras.map((era, position) => (
           <li key={era.id}>

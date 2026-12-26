@@ -198,6 +198,37 @@ describe('every page', () => {
   it('has a hidden button for the display options, which their script shows', () => {
     expect(page).toMatch(/<button[^>]* data-display-options[^>]* hidden>/);
   });
+
+  it('marks its own link in the navigation', () => {
+    expect(page).toContain('<a href="/about/" aria-current="page">');
+    expect(page.match(/aria-current/g)).toHaveLength(1);
+  });
+
+  it('lets keyboard users skip the navigation', () => {
+    expect(page).toContain('href="#content"');
+    expect(page).toContain('<main id="content"');
+  });
+});
+
+describe('renderThinkerPage for screen readers', () => {
+  const graph = makeDataset({
+    thinkers: [
+      makeThinker('plato', {
+        native_name: 'Πλάτων',
+        relations: [makeRelation('studied_under', 'socrates')],
+      }),
+      makeThinker('socrates'),
+    ],
+  });
+  const page = renderThinkerPage(siteOf(graph), 'plato');
+
+  it('gives the language of the native name', () => {
+    expect(page).toContain('<p class="native-name" lang="el">Πλάτων</p>');
+  });
+
+  it('says what the word beside a relation means', () => {
+    expect(page).toContain('certainty: </span>');
+  });
 });
 
 describe('renderSchoolPage', () => {

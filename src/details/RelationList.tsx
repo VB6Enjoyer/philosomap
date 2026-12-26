@@ -1,6 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { usePalette } from '../display/useDisplay.ts';
-import { CONFIDENCE_STYLES } from '../map/theme.ts';
+import { ConfidenceTag } from './ConfidenceTag.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { groupRelations } from './relations.ts';
 import type { DetailsState } from './useDetails.ts';
@@ -35,9 +35,7 @@ export function RelationList({ index, entityId, details }: RelationListProps) {
                     aria-hidden="true"
                   />
                   <EntityLink index={index} id={otherId} />
-                  <span className={`confidence confidence-${edge.confidence}`}>
-                    {CONFIDENCE_STYLES[edge.confidence].label}
-                  </span>
+                  <ConfidenceTag confidence={edge.confidence} />
                 </div>
                 {texts[edge.id] && (
                   <>

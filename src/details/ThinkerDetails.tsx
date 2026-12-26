@@ -3,6 +3,7 @@ import type { MapThinker } from '../data/schema.ts';
 import { useDisplay } from '../display/useDisplay.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { kindLabel } from '../format/kind.ts';
+import { nativeLanguage } from '../format/nativeLanguage.ts';
 import { formatNobel } from '../format/nobel.ts';
 import { portraitUrl } from '../map/portrait.ts';
 import { eraColorIn, paletteOf } from '../map/palettes.ts';
@@ -40,7 +41,11 @@ export function ThinkerDetails({
         <img className="portrait" src={portraitUrl({ name: thinker.name, image }, color)} alt="" />
         <div>
           <h2>{thinker.name}</h2>
-          {thinker.native_name && <p className="native-name">{thinker.native_name}</p>}
+          {thinker.native_name && (
+            <p className="native-name" lang={nativeLanguage(thinker)}>
+              {thinker.native_name}
+            </p>
+          )}
           {lifespan && <p className="lifespan">{lifespan}</p>}
         </div>
       </header>

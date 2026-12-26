@@ -225,6 +225,38 @@
   outline-offset: 2px;
 }
 
+/* Focused by the page to be read out, not reached with Tab. */
+[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
+/* Read out by screen readers but not shown. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The first thing Tab reaches, shown only then. */
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  background: var(--link);
+  color: var(--background);
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(-200%);
+}
+
 /* The display options. */
 
 .display-dialog {

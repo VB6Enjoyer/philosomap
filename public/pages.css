@@ -13,6 +13,14 @@ a {
   text-decoration: none;
 }
 
+/* In a sentence or a table, colour alone would not tell a link from the words around it. */
+p a,
+td a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
 a:hover,
 a:focus-visible {
   text-decoration: underline;
@@ -39,6 +47,10 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.25rem;
+}
+
+.site-header [aria-current] {
+  color: var(--text);
 }
 
 .link-button {

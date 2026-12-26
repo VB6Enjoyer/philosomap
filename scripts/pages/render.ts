@@ -14,9 +14,10 @@ import {
 } from '../../src/details/conceptLinks.ts';
 import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imageLicense.ts';
 import { groupRelations } from '../../src/details/relations.ts';
-import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import type { Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
+import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
 import { formatNobel } from '../../src/format/nobel.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
@@ -136,11 +137,16 @@ export function renderThinkerPage(site: Site, id: string): string {
     type: 'article',
     main: `<article>
 ${portrait}<h1>${escapeMarkup(thinker.name)}</h1>
-${thinker.native_name ? `<p class="native-name">${escapeMarkup(thinker.native_name)}</p>\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
+${thinker.native_name ? `${nativeName(thinker, thinker.native_name)}\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
 ${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
+}
+
+function nativeName(thinker: MapThinker, name: string): string {
+  const language = nativeLanguage(thinker);
+  return `<p class="native-name"${language ? ` lang="${language}"` : ''}>${escapeMarkup(name)}</p>`;
 }
 
 /** The page of one school: its summary, members and relations. */
@@ -278,7 +284,7 @@ function relations({ graph, details }: Site, id: string): string {
           `<h3>${escapeMarkup(group.label)}</h3><ul class="relations">${group.entries
             .map(({ otherId, edge }) => {
               const text = details.edges[edge.id];
-              return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[edge.confidence].label}</span>${
+              return `<li>${entityLink(graph, otherId)} ${confidenceTag(edge.confidence)}${
                 text
                   ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
                   : ''
@@ -288,6 +294,11 @@ function relations({ graph, details }: Site, id: string): string {
       )
       .join(''),
   );
+}
+
+/** How sure a link is; the hidden part is for screen readers, since the word alone would run on from the name. */
+function confidenceTag(confidence: Confidence): string {
+  return `<span class="confidence"><span class="visually-hidden">, certainty: </span>${CONFIDENCE_STYLES[confidence].label}</span>`;
 }
 
 function conceptLinks(
@@ -304,7 +315,7 @@ function conceptLinks(
           `<h3>${escapeMarkup(group.label)}</h3><ul class="relations">${group.entries
             .map(({ otherId, link }) => {
               const text = details.conceptLinks[link.id];
-              return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[link.confidence].label}</span>${
+              return `<li>${entityLink(graph, otherId)} ${confidenceTag(link.confidence)}${
                 text
                   ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
                   : ''
@@ -351,8 +362,9 @@ ${previewTags({ origin, path: pagePath, image, title, description, type })}
 <link rel="stylesheet" href="/pages.css">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav()}</header>
-<main>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav(pagePath)}</header>
+<main id="content" tabindex="-1">
 ${main}
 </main>
 </body>
@@ -367,9 +379,12 @@ const NAV_LINKS = [
 ];
 
 /** The links atop every page. The button opens the display options, and stays hidden without their script. */
-function siteNav(): string {
-  const links = NAV_LINKS.map(({ path, label }) => `<a href="${path}">${label}</a>`);
-  return `<nav>${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button></nav>`;
+function siteNav(currentPath: string): string {
+  const links = NAV_LINKS.map(
+    ({ path, label }) =>
+      `<a href="${path}"${path === currentPath ? ' aria-current="page"' : ''}>${label}</a>`,
+  );
+  return `<nav aria-label="Site">${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button></nav>`;
 }
 
 interface PreviewInfo {
