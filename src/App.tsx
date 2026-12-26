@@ -40,6 +40,8 @@ import { supportsWebGl2 } from './map/webgl.ts';
 import { parseHash } from './route.ts';
 import type { SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import { INDEX_PAGE_PATH } from './textPages.ts';
+import { findEntry } from './namedEntry.ts';
+import { recent } from './recent/recent.ts';
 import { useMapLocation } from './useMapLocation.ts';
 import type { LayoutMode, MapViewState, OpenPanel, PathEnds } from './view.ts';
 
@@ -148,6 +150,9 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   useEffect(() => {
     document.title = pageTitle(index, selection);
   }, [index, selection]);
+  useEffect(() => {
+    if (selection && findEntry(index, selection.id)) recent.add(selection.id);
+  }, [index, selection]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
   const selectedConcept = selection?.kind === 'concept' ? selection.id : null;
 
@@ -172,10 +177,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   const favorites = useFavorites();
   // An entry starred long ago may have left the data since.
   const favoriteIds = useMemo(
-    () =>
-      favorites.ids.filter(
-        (id) => index.thinkers.has(id) || index.schools.has(id) || index.concepts.has(id),
-      ),
+    () => favorites.ids.filter((id) => findEntry(index, id)),
     [favorites, index],
   );
   const favoriteSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);

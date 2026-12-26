@@ -6,11 +6,13 @@
 import { removeBrokenPortraits } from './brokenPortraits.ts';
 import { enableCitationButtons } from './cite/buttons.ts';
 import { enableFavorites } from './favorites/pageFavorites.ts';
+import { enableRecent } from './recent/pageRecent.ts';
 import { enableReportButtons } from './report/buttons.ts';
 
 removeBrokenPortraits();
 enableCitationButtons();
 enableFavorites();
+enableRecent();
 enableReportButtons();
 for (const hidden of document.querySelectorAll<HTMLElement>('[data-needs-script]')) {
   hidden.hidden = false;

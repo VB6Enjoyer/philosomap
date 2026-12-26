@@ -12,6 +12,7 @@ import { indexTexts } from './explore/textIndex.ts';
 import { TourPanel } from './explore/TourPanel.tsx';
 import { FavoritesPanel } from './favorites/FavoritesPanel.tsx';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
+import { RecentPanel } from './recent/RecentPanel.tsx';
 import { openReportDialog } from './report/dialog.ts';
 import type { Selection } from './route.ts';
 import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
@@ -298,6 +299,15 @@ export function Controls(props: ControlsProps) {
           <button
             type="button"
             className="tool-button"
+            title="The entries you opened last"
+            aria-expanded={panel === 'recent'}
+            onClick={() => togglePanel('recent')}
+          >
+            Recent
+          </button>
+          <button
+            type="button"
+            className="tool-button"
             aria-expanded={panel === 'path'}
             onClick={() => togglePanel('path')}
           >
@@ -402,6 +412,7 @@ export function Controls(props: ControlsProps) {
           onOnlyFavoritesChange={props.onOnlyFavoritesChange}
         />
       )}
+      {panel === 'recent' && <RecentPanel index={index} />}
       {panel === 'path' && (
         <PathPanel
           index={index}

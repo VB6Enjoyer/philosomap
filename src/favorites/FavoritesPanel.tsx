@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { EntityLink } from '../details/EntityLink.tsx';
+import { findEntry } from '../namedEntry.ts';
 import { favorites } from './favorites.ts';
 import { useFavorites } from './useFavorites.ts';
 
@@ -47,14 +48,14 @@ export function FavoritesPanel({
         />
         Show only favorite thinkers
       </label>
-      <ul className="favorites-list">
+      <ul className="entry-list">
         {ids.map((id) => (
           <li key={id}>
             <EntityLink index={index} id={id} />
             <button
               type="button"
               className="text-button"
-              aria-label={`Remove ${nameOf(index, id)} from favorites`}
+              aria-label={`Remove ${findEntry(index, id)?.name ?? id} from favorites`}
               onClick={() => favorites.toggle(id)}
             >
               ×
@@ -65,8 +66,4 @@ export function FavoritesPanel({
       <p className="panel-hint">Saved in this browser only.</p>
     </section>
   );
-}
-
-function nameOf({ thinkers, schools, concepts }: GraphIndex, id: string): string {
-  return (thinkers.get(id) ?? schools.get(id) ?? concepts.get(id))?.name ?? id;
 }

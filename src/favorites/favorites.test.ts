@@ -1,11 +1,7 @@
-import { describe, expect, it, vi } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import type { GraphEdge } from '../data/schema.ts';
 import { nodeSize } from '../data/nodeSize.ts';
 import { onlyFavorites, withProminentFavorites } from './onMap.ts';
-
-// The page's own store reads the browser's storage when it loads.
-vi.stubGlobal('window', { addEventListener: () => {}, localStorage: { getItem: () => null } });
-const { entryId } = await import('./pageFavorites.ts');
 
 function edge(source: string, target: string): GraphEdge {
   return { id: `${source}-${target}`, source, target } as GraphEdge;
@@ -45,17 +41,5 @@ describe('withProminentFavorites', () => {
 
   it('changes nothing without favorites', () => {
     expect(withProminentFavorites(null, [])).toBeNull();
-  });
-});
-
-describe('entryId', () => {
-  it('reads the ID from an entry or the address of its page', () => {
-    expect(entryId('thinker/plato')).toBe('plato');
-    expect(entryId('/schools/stoic/')).toBe('stoic');
-  });
-
-  it('finds none in other addresses', () => {
-    expect(entryId('/thinkers/')).toBeUndefined();
-    expect(entryId(undefined)).toBeUndefined();
   });
 });

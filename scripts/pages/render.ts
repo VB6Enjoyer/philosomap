@@ -204,7 +204,7 @@ ${sourcingNote(site, 'concept', concept.id, concept.name)}${conceptLinks(site, '
   });
 }
 
-/** Every thinker by era, from the earliest born, then every school and concept. src/pageTools.ts fills in the reader's favorites. */
+/** Every thinker by era, from the earliest born, then every school and concept. src/pageTools.ts fills in the reader's favorites and what they viewed last. */
 export function renderIndexPage(site: Site): string {
   const { graph } = site;
   const eras = graph.eras
@@ -243,6 +243,7 @@ export function renderIndexPage(site: Site): string {
     main: `<h1>All thinkers</h1>
 <p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
 <section data-favorites hidden><h2>Your favorites</h2><ul class="columns"></ul></section>
+<section data-recent hidden><h2>Recently viewed</h2><ul class="columns"></ul><p><button type="button" class="link-button" data-clear-recent>Clear this list</button></p></section>
 <div class="index-layout">
 <nav class="section-links" aria-label="Sections"><ul>${sections
       .map(({ id, title }) => `<li><a href="#${id}">${escapeMarkup(title)}</a></li>`)
