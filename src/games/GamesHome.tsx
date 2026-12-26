@@ -50,7 +50,10 @@ export function GamesHome({ takesFocus }: { takesFocus: boolean }) {
       {GAMES.map((game) => (
         <GameCard key={game} game={game} difficulty={difficulty} scores={scores} />
       ))}
-      <p className="games-note">Scores are saved in this browser only.</p>
+      <p className="games-note">
+        Answers are what the map records, so a connection it lacks counts as none. Scores are saved
+        in this browser only.
+      </p>
     </>
   );
 }

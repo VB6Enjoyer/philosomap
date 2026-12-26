@@ -267,15 +267,15 @@ Done:
   (`api/suggest.ts`) checks it against the schema and opens a pull request, a new thinker as a
   draft, with a honeypot, a per-visitor rate limit and a cap on open suggestions instead of a
   CAPTCHA.
-- **Games** at `/games/` (`src/games/`), a second entry of the Vite build: connect two thinkers, and
-  guess a thinker from clues. Four difficulties limit the thinkers by tier. A challenge is a game, a
-  difficulty and a seed, all in the address, so a link or a date gives everyone the same one. Scores
-  stay in the browser.
+- **Games** at `/games/` (`src/games/`), a second entry of the Vite build: connect two thinkers,
+  guess a thinker from clues, put thinkers in order of birth, answer a quiz, and guess the connection
+  between two. Four difficulties limit the thinkers by tier. A challenge is a game, a difficulty and
+  a seed, all in the address, so a link or a date gives everyone the same one. Scores stay in the
+  browser.
 
 Still to do:
 
-- More games: put thinkers in order of birth, guess the connection between two, quizzes, name as many
-  as you can, and place birthplaces on a world map.
+- More games: name as many thinkers as you can, and place birthplaces on a world map.
 - Performance budget: smooth panning at 3,000 nodes on a mid-range laptop.
 - Optional bilingual content (English/Spanish).
 - Optional desktop build (Tauri) for offline use.

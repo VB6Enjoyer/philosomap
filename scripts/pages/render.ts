@@ -456,7 +456,7 @@ export function gamesPreviewTags(origin: string): string {
     image: SITE_PREVIEW_PATH,
     title: 'Games',
     description:
-      'Connect two thinkers through the people between them, or guess who they are from a few clues, with a new challenge every day.',
+      'Connect two thinkers, guess who they are from a few clues, put them in order, or take a quiz, with a new challenge every day.',
     type: 'website',
   });
 }

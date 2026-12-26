@@ -18,6 +18,21 @@ export const GAME_INFO: Record<GameId, GameInfo> = {
     rules:
       'Guess five thinkers from clues about their time, country, ideas, works and connections. The fewer clues you need, the more points.',
   },
+  order: {
+    title: 'Put them in order',
+    rules:
+      'Drag five thinkers into the order they were born, three times over. Every two of them the right way round earn points.',
+  },
+  quiz: {
+    title: 'Quiz',
+    rules:
+      'Ten questions on who taught, influenced or criticized whom, and on countries, schools, works and ideas. Half of them have answers to choose from. The others, where you type a name, earn more.',
+  },
+  connection: {
+    title: 'Guess the connection',
+    rules:
+      'See two thinkers, ten times over, and say what they had to do with each other, if anything. You have one try for each.',
+  },
 };
 
 /** "Easy, 26 December 2026" for a daily challenge, or just "Easy". */

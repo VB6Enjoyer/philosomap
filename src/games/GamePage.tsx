@@ -1,12 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { Details } from '../data/schema.ts';
-import { dayOf, type Challenge } from './challenge.ts';
+import { dayOf, type Challenge, type GameId } from './challenge.ts';
 import { ConnectGame } from './connect/ConnectGame.tsx';
+import { ConnectionGame } from './connection/ConnectionGame.tsx';
 import { loadDetails, loadIndex } from './gameData.ts';
 import { GAME_INFO, challengeLabel } from './gameInfo.ts';
+import { OrderGame } from './order/OrderGame.tsx';
 import { PageHeading } from './PageHeading.tsx';
 import { playerScores } from './playerScores.ts';
+import { QuizGame } from './quiz/QuizGame.tsx';
 import { ResultView } from './ResultView.tsx';
 import type { GameResult } from './result.ts';
 import { gameWorld } from './world.ts';
@@ -31,10 +34,21 @@ export function GamePage({ challenge, takesFocus }: GamePageProps) {
   );
 }
 
+const NO_TEXTS: Details = {
+  thinkers: {},
+  schools: {},
+  edges: {},
+  concepts: {},
+  conceptLinks: {},
+};
+
+/** Games that ask about what the texts say, or explain their answers with them. */
+const GAMES_WITH_TEXTS: ReadonlySet<GameId> = new Set(['who-am-i', 'quiz', 'connection']);
+
 interface GameData {
   index: GraphIndex;
-  /** Only for games that ask about what the texts say. */
-  details: Details | null;
+  /** Empty for the games that do without. */
+  details: Details;
 }
 
 type LoadState =
@@ -43,11 +57,11 @@ type LoadState =
 function LoadedGame({ challenge }: { challenge: Challenge }) {
   const [state, setState] = useState<LoadState>({ status: 'loading' });
   const [result, setResult] = useState<GameResult | null>(null);
-  const needsTexts = challenge.game === 'who-am-i';
+  const needsTexts = GAMES_WITH_TEXTS.has(challenge.game);
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([loadIndex(), needsTexts ? loadDetails() : null]).then(
+    Promise.all([loadIndex(), needsTexts ? loadDetails() : NO_TEXTS]).then(
       ([index, details]) => {
         if (!cancelled) setState({ status: 'loaded', data: { index, details } });
       },
@@ -93,15 +107,17 @@ interface GameProps {
 
 function Game({ challenge, data: { index, details }, onFinish }: GameProps) {
   const world = useMemo(() => gameWorld(index, challenge.difficulty), [index, challenge]);
-  if (challenge.game === 'connect') {
-    return <ConnectGame world={world} challenge={challenge} onFinish={onFinish} />;
+  const shared = { world, challenge, onFinish };
+  switch (challenge.game) {
+    case 'connect':
+      return <ConnectGame {...shared} />;
+    case 'who-am-i':
+      return <WhoAmIGame {...shared} texts={details.thinkers} />;
+    case 'order':
+      return <OrderGame {...shared} />;
+    case 'quiz':
+      return <QuizGame {...shared} details={details} />;
+    case 'connection':
+      return <ConnectionGame {...shared} texts={details.edges} />;
   }
-  return (
-    <WhoAmIGame
-      world={world}
-      texts={details?.thinkers ?? {}}
-      challenge={challenge}
-      onFinish={onFinish}
-    />
-  );
 }
