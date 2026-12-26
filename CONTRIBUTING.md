@@ -42,6 +42,21 @@ rests on is one of the most useful corrections there is.
 The public account of these criteria, and of where the data falls short of them, is the methodology
 in `pages/about.html`. Change both together.
 
+## Rank
+
+`tier` sets a thinker's size on the map and how far out they can be seen. Judge it by their part in the
+history of thought, not by their fame:
+
+| Tier | For                                                                                                                 |
+| ---- | ------------------------------------------------------------------------------------------------------------------- |
+| 1    | Those whose own ideas shaped whole traditions, or whom many of the map's relations meet at. About a hundred in all. |
+| 2    | Major figures of a school, field or period                                                                          |
+| 3    | Everyone else with a distinct contribution; most rulers, artists and public figures                                 |
+| 4    | Minor figures, students and commentators known mainly through someone else                                          |
+
+Tier 1 is all that shows when the map opens, so raising someone to it means asking whether they should
+be seen before everyone in tier 2. A ruler belongs there only as a thinker in their own right.
+
 ## Tours
 
 A guided tour walks from thinker to thinker, opening each in the drawer while the tour panel shows a
