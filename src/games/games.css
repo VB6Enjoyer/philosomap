@@ -145,7 +145,7 @@ main .thinker-card .portrait {
   margin: 0;
 }
 
-.connect-filter {
+.games-input {
   width: 100%;
   padding: 0.5rem 0.75rem;
   border: 1px solid var(--panel-border);
@@ -359,4 +359,167 @@ main .answer .portrait {
 .result-rows li > span:not(.faces) {
   display: flex;
   flex-direction: column;
+}
+
+.countdown {
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-bar {
+  display: block;
+  height: 4px;
+  margin-top: 0.35rem;
+  border-radius: 2px;
+  background: var(--link);
+}
+
+.quick-fire-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* As tall empty as with a message, so that nothing below jumps. */
+.quick-fire-message {
+  min-height: 1.5em;
+}
+
+.named {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.named li {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+}
+
+.world-map {
+  position: relative;
+  margin: 1rem 0;
+}
+
+.world-map-view {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2.2;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: var(--panel);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+
+.world-map-view[role='img'] {
+  cursor: grab;
+}
+
+/* Room to look around in once zoomed in, on a narrow page. */
+@media (max-width: 40rem) {
+  .world-map-view {
+    aspect-ratio: 1.15;
+  }
+}
+
+.world-map svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.world-map path {
+  vector-effect: non-scaling-stroke;
+}
+
+.world-land {
+  fill: var(--land);
+  stroke: var(--text-muted);
+  stroke-width: 1;
+}
+
+.world-borders {
+  fill: none;
+  stroke: var(--land-outline);
+  stroke-width: 1;
+}
+
+.world-miss {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-dasharray: 6 5;
+}
+
+.world-pin {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.world-pin::before {
+  position: absolute;
+  top: -0.5rem;
+  left: -0.5rem;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid var(--background);
+  border-radius: 50%;
+  background: var(--link);
+  box-shadow: 0 0 0 2px var(--link);
+  content: '';
+}
+
+/* A square, to tell them apart without colour. */
+.world-pin-answer::before {
+  border-radius: 2px;
+  background: var(--text);
+  box-shadow: 0 0 0 2px var(--text);
+}
+
+.world-pin > span {
+  position: absolute;
+  top: -0.8rem;
+  left: 0.9rem;
+  padding: 0 0.4rem;
+  border-radius: 4px;
+  background: var(--background);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.world-pin.is-label-left > span {
+  right: 0.9rem;
+  left: auto;
+}
+
+.world-map-zoom {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.world-map-zoom button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.world-map-zoom button:hover {
+  border-color: var(--link);
 }

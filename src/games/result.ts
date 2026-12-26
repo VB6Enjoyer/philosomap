@@ -23,6 +23,8 @@ export interface ResultRow {
 
 export interface ResultSection {
   heading: string;
+  /** What was asked for, where knowing it ahead is an advantage. Its rows are then all of the answer. */
+  topic?: string;
   /** Whether each row leads to the next, as in a route. */
   isRoute: boolean;
   rows: ResultRow[];
@@ -30,8 +32,10 @@ export interface ResultSection {
 
 export interface GameResult {
   points: number;
-  /** The most points there were to win. */
-  maxPoints: number;
+  /** The most points there were to win; null where there is no end to them. */
+  maxPoints: number | null;
+  /** Why the score is not kept, such as "without a clock". */
+  unrankedBecause?: string;
   sections: ResultSection[];
 }
 
@@ -44,15 +48,17 @@ export function countOf(count: number, one: string): string {
   return `${count} ${one}${count === 1 ? '' : 's'}`;
 }
 
-export function pointsText({ points, maxPoints }: GameResult): string {
-  return `${points} of ${countOf(maxPoints, 'point')}`;
+export function pointsText({ points, maxPoints, unrankedBecause }: GameResult): string {
+  const text =
+    maxPoints === null ? countOf(points, 'point') : `${points} of ${countOf(maxPoints, 'point')}`;
+  return unrankedBecause ? `${text}, ${unrankedBecause}` : text;
 }
 
 /** The same result for someone who has yet to play, with the answers hidden. */
 export function withoutAnswers(result: GameResult): GameResult {
-  const sections = result.sections.map((section) => ({
+  const sections = result.sections.map(({ topic, ...section }) => ({
     ...section,
-    rows: section.rows.map((row) => {
+    rows: (topic ? [] : section.rows).map((row) => {
       const { secret: _secret, ...open } = row;
       // In a route, how anyone relates to a hidden thinker is a hint of who that is.
       const shown = section.isRoute ? { ...open, note: '' } : open;
@@ -89,11 +95,19 @@ export function resultText(
 
 /** The section as a row of coloured squares, or null where rows have no marks. */
 function marksLine({ heading, rows }: ResultSection): string | null {
+  if (rows.length === 0) return heading;
   if (!rows.every(({ mark }) => mark)) return null;
   return `${heading}: ${rows.map(({ mark }) => mark && MARK_SIGNS[mark]).join('')}`;
 }
 
-function sectionLines({ heading, isRoute, rows }: ResultSection, isOneOfMany: boolean): string[] {
+function sectionLines(
+  { heading, topic, isRoute, rows }: ResultSection,
+  isOneOfMany: boolean,
+): string[] {
+  if (topic) {
+    const names = rows.map(({ name }) => name).join(', ');
+    return [`${heading}. ${topic}${names && `: ${names}`}`];
+  }
   if (isRoute) return [`${heading}: ${rows.map(({ name }) => name).join(' → ')}`];
   const lines = rows.map((row, index) => {
     const separator = row.name.endsWith('?') && row.secret ? '' : ':';

@@ -37,6 +37,9 @@ export function ResultView({ index, challenge, result }: ResultViewProps) {
       <PageHeading level={2} takesFocus>
         {pointsText(result)}
       </PageHeading>
+      {result.unrankedBecause && (
+        <p>Played {result.unrankedBecause}, so the score is not kept among your best.</p>
+      )}
       <div className="result-sections">
         {result.sections.map((section) => (
           <Section key={section.heading} index={index} section={section} />
@@ -84,6 +87,7 @@ function Section({ index, section }: { index: GraphIndex; section: ResultSection
   return (
     <section>
       <h3>{section.heading}</h3>
+      {section.topic && <p>{section.topic}</p>}
       <ResultRows index={index} rows={section.rows} isRoute={section.isRoute} />
     </section>
   );

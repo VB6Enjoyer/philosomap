@@ -28,10 +28,20 @@ export const GAME_INFO: Record<GameId, GameInfo> = {
     rules:
       'Ten questions on who taught, influenced or criticized whom, and on countries, schools, works and ideas. Half of them have answers to choose from. The others, where you type a name, earn more.',
   },
+  'quick-fire': {
+    title: 'Quick-fire',
+    rules:
+      'Name as many thinkers as you can in a minute: from a country, of a school, or influenced or criticized by someone. There are three rounds, and anyone on the map counts, whatever the difficulty.',
+  },
   connection: {
     title: 'Guess the connection',
     rules:
       'See two thinkers, ten times over, and say what they had to do with each other, if anything. You have one try for each.',
+  },
+  guessr: {
+    title: 'PhilosoGuessr',
+    rules:
+      'Ten times over, get only a name and a face, and put a pin on the world map where the thinker was born. The closer the pin, the more points.',
   },
 };
 

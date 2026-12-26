@@ -3,6 +3,7 @@ import { countryOf } from '../../data/country.ts';
 import type { GraphIndex } from '../../data/graphIndex.ts';
 import type { Details, GraphEdge, MapThinker, RelationType } from '../../data/schema.ts';
 import { normalizeForSearch } from '../../explore/words.ts';
+import { withArticle } from '../countries.ts';
 import { neighboursOf, thinkersByDistance, type Neighbours } from '../connections.ts';
 import { pickOne, shuffled, type Random } from '../random.ts';
 import { namesThinker, withoutName } from '../whoami/redact.ts';
@@ -144,17 +145,12 @@ function answersIn(
   return [];
 }
 
-/** Countries that take "the". */
-const ARTICLE_PATTERN =
-  /^(United|Netherlands|Philippines|U\.S\.|Czech Republic|Democratic Republic|Dominican Republic)/;
-
 function countryTopic(source: QuizSource): Question | null {
   return groupTopic(
     source,
     source.world.graph.thinkers,
     ({ origin }) => (origin?.modern_country ? [origin.modern_country] : []),
     (country, members) => {
-      const place = ARTICLE_PATTERN.test(country) ? `the ${country}` : country;
       const answer = pickOne(members, source.random)!;
       const choiceIds = choicesFor(source, answer.id, {
         isWrong: (thinker) => thinker.origin !== undefined && countryOf(thinker) !== country,
@@ -163,7 +159,7 @@ function countryTopic(source: QuizSource): Question | null {
       const right = source.world.graph.thinkers.filter((thinker) => countryOf(thinker) === country);
       return (
         choiceIds && {
-          prompt: `Who was born in what is now ${place}?`,
+          prompt: `Who was born in what is now ${withArticle(country)}?`,
           short: `Born in today’s ${country}`,
           rightIds: idsOf(right),
           choiceIds,

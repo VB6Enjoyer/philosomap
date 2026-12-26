@@ -268,14 +268,13 @@ Done:
   draft, with a honeypot, a per-visitor rate limit and a cap on open suggestions instead of a
   CAPTCHA.
 - **Games** at `/games/` (`src/games/`), a second entry of the Vite build: connect two thinkers,
-  guess a thinker from clues, put thinkers in order of birth, answer a quiz, and guess the connection
-  between two. Four difficulties limit the thinkers by tier. A challenge is a game, a difficulty and
+  guess a thinker from clues, put thinkers in order of birth, answer a quiz, name as many thinkers as
+  you can in a minute, guess the connection between two, and pin birthplaces on a world map. Four difficulties limit the thinkers by tier. A challenge is a game, a difficulty and
   a seed, all in the address, so a link or a date gives everyone the same one. Scores stay in the
   browser.
 
 Still to do:
 
-- More games: name as many thinkers as you can, and place birthplaces on a world map.
 - Performance budget: smooth panning at 3,000 nodes on a mid-range laptop.
 - Optional bilingual content (English/Spanish).
 - Optional desktop build (Tauri) for offline use.

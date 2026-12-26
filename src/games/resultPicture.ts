@@ -35,6 +35,8 @@ const COLUMN_WIDTH = 330;
 const SINGLE_COLUMN_WIDTH = 540;
 const HEAD_HEIGHT = 130;
 const SECTION_HEAD_HEIGHT = 44;
+/** Room for two lines of what a section asked for. */
+const TOPIC_HEIGHT = 40;
 const ROW_HEIGHT = 84;
 const FACE_RADIUS = 29;
 /** How far the second of two faces stands to the right of the first, which it partly covers. */
@@ -80,7 +82,8 @@ export async function drawResult(
   const columnsWidth = result.sections.length * columnWidth;
   const width = Math.max(columnsWidth, textWidth(address, FOOT_FONT)) + 2 * PICTURE_MARGIN;
   const longest = Math.max(...result.sections.map(({ rows }) => rows.length));
-  const bodyHeight = HEAD_HEIGHT + SECTION_HEAD_HEIGHT + longest * ROW_HEIGHT;
+  const topicHeight = result.sections.some(({ topic }) => topic) ? TOPIC_HEIGHT : 0;
+  const bodyHeight = HEAD_HEIGHT + SECTION_HEAD_HEIGHT + topicHeight + longest * ROW_HEIGHT;
   const foot = layoutFoot(
     {
       title: 'Play it on Philosomap',
@@ -144,7 +147,7 @@ function paintHead(
 
 function paintSection(
   context: CanvasRenderingContext2D,
-  { heading, isRoute }: ResultSection,
+  { heading, topic, isRoute }: ResultSection,
   rows: readonly PlacedRow[],
   width: number,
   colors: PageColors,
@@ -155,6 +158,14 @@ function paintSection(
   context.fillStyle = colors.text;
   context.fillText(heading, 0, SECTION_HEAD_HEIGHT / 2);
   context.translate(0, SECTION_HEAD_HEIGHT);
+  if (topic) {
+    const font = `13px ${look.sansFamily}`;
+    context.font = font;
+    wrapText(topic, width - PICTURE_MARGIN, font).forEach((line, index) =>
+      context.fillText(line, 0, index * NOTE_LINE_HEIGHT),
+    );
+    context.translate(0, TOPIC_HEIGHT);
+  }
   if (isRoute) {
     context.beginPath();
     context.moveTo(FACE_RADIUS, ROW_HEIGHT / 2);

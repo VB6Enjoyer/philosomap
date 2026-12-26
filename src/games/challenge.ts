@@ -5,7 +5,15 @@
  */
 import { DIFFICULTIES, type Difficulty } from './world.ts';
 
-export const GAMES = ['connect', 'who-am-i', 'order', 'quiz', 'connection'] as const;
+export const GAMES = [
+  'connect',
+  'who-am-i',
+  'order',
+  'quiz',
+  'quick-fire',
+  'connection',
+  'guessr',
+] as const;
 export type GameId = (typeof GAMES)[number];
 
 export interface Challenge {

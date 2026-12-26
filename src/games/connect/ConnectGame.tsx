@@ -121,7 +121,7 @@ function Connections({ world, here, isFirst, onPick }: ConnectionsProps) {
       {all.length > MIN_CONNECTIONS_TO_FILTER && (
         <input
           type="search"
-          className="connect-filter"
+          className="games-input"
           aria-label={`Look among the ${all.length} connections of ${here.name}`}
           placeholder={`Look among ${all.length}…`}
           value={query}

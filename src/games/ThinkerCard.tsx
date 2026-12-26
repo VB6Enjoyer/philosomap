@@ -8,10 +8,12 @@ interface ThinkerCardProps {
   thinker: MapThinker;
   /** What the thinker is in the game, such as "From". */
   label?: string;
+  /** Whether it says when they lived, which can be a hint. */
+  hasDates?: boolean;
 }
 
 /** A thinker a game asks about: their face, name and time. */
-export function ThinkerCard({ world, thinker, label }: ThinkerCardProps) {
+export function ThinkerCard({ world, thinker, label, hasDates = true }: ThinkerCardProps) {
   const eras = thinker.eras.map((id) => world.eras.get(id)?.name).filter(Boolean);
   return (
     <div className="thinker-card">
@@ -19,8 +21,12 @@ export function ThinkerCard({ world, thinker, label }: ThinkerCardProps) {
       <div>
         {label && <span className="games-note">{label}</span>}
         <strong>{thinker.name}</strong>
-        <span className="games-note">{formatLifespan(thinker)}</span>
-        <span className="games-note">{eras.join(', ')}</span>
+        {hasDates && (
+          <>
+            <span className="games-note">{formatLifespan(thinker)}</span>
+            <span className="games-note">{eras.join(', ')}</span>
+          </>
+        )}
       </div>
     </div>
   );

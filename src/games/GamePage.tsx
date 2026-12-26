@@ -4,11 +4,14 @@ import type { Details } from '../data/schema.ts';
 import { dayOf, type Challenge, type GameId } from './challenge.ts';
 import { ConnectGame } from './connect/ConnectGame.tsx';
 import { ConnectionGame } from './connection/ConnectionGame.tsx';
-import { loadDetails, loadIndex } from './gameData.ts';
+import { loadDetails, loadIndex, loadWorldOutline } from './gameData.ts';
 import { GAME_INFO, challengeLabel } from './gameInfo.ts';
+import { GuessrGame } from './guessr/GuessrGame.tsx';
+import type { WorldOutline } from './guessr/outline.ts';
 import { OrderGame } from './order/OrderGame.tsx';
 import { PageHeading } from './PageHeading.tsx';
 import { playerScores } from './playerScores.ts';
+import { QuickFireGame } from './quickfire/QuickFireGame.tsx';
 import { QuizGame } from './quiz/QuizGame.tsx';
 import { ResultView } from './ResultView.tsx';
 import type { GameResult } from './result.ts';
@@ -42,6 +45,8 @@ const NO_TEXTS: Details = {
   conceptLinks: {},
 };
 
+const NO_OUTLINE: WorldOutline = { land: '', borders: '' };
+
 /** Games that ask about what the texts say, or explain their answers with them. */
 const GAMES_WITH_TEXTS: ReadonlySet<GameId> = new Set(['who-am-i', 'quiz', 'connection']);
 
@@ -49,6 +54,8 @@ interface GameData {
   index: GraphIndex;
   /** Empty for the games that do without. */
   details: Details;
+  /** Likewise. */
+  outline: WorldOutline;
 }
 
 type LoadState =
@@ -57,13 +64,18 @@ type LoadState =
 function LoadedGame({ challenge }: { challenge: Challenge }) {
   const [state, setState] = useState<LoadState>({ status: 'loading' });
   const [result, setResult] = useState<GameResult | null>(null);
+  const needsMap = challenge.game === 'guessr';
   const needsTexts = GAMES_WITH_TEXTS.has(challenge.game);
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([loadIndex(), needsTexts ? loadDetails() : NO_TEXTS]).then(
-      ([index, details]) => {
-        if (!cancelled) setState({ status: 'loaded', data: { index, details } });
+    Promise.all([
+      loadIndex(),
+      needsTexts ? loadDetails() : NO_TEXTS,
+      needsMap ? loadWorldOutline() : NO_OUTLINE,
+    ]).then(
+      ([index, details, outline]) => {
+        if (!cancelled) setState({ status: 'loaded', data: { index, details, outline } });
       },
       (error: unknown) => {
         console.error('Could not load the game:', error);
@@ -73,7 +85,7 @@ function LoadedGame({ challenge }: { challenge: Challenge }) {
     return () => {
       cancelled = true;
     };
-  }, [needsTexts]);
+  }, [needsTexts, needsMap]);
 
   if (state.status === 'failed') {
     return (
@@ -92,7 +104,9 @@ function LoadedGame({ challenge }: { challenge: Challenge }) {
       challenge={challenge}
       data={state.data}
       onFinish={(finished) => {
-        playerScores.record(challenge, finished.points, dayOf(new Date()));
+        if (!finished.unrankedBecause) {
+          playerScores.record(challenge, finished.points, dayOf(new Date()));
+        }
         setResult(finished);
       }}
     />
@@ -105,7 +119,7 @@ interface GameProps {
   onFinish: (result: GameResult) => void;
 }
 
-function Game({ challenge, data: { index, details }, onFinish }: GameProps) {
+function Game({ challenge, data: { index, details, outline }, onFinish }: GameProps) {
   const world = useMemo(() => gameWorld(index, challenge.difficulty), [index, challenge]);
   const shared = { world, challenge, onFinish };
   switch (challenge.game) {
@@ -117,6 +131,10 @@ function Game({ challenge, data: { index, details }, onFinish }: GameProps) {
       return <OrderGame {...shared} />;
     case 'quiz':
       return <QuizGame {...shared} details={details} />;
+    case 'quick-fire':
+      return <QuickFireGame {...shared} index={index} />;
+    case 'guessr':
+      return <GuessrGame {...shared} outline={outline} />;
     case 'connection':
       return <ConnectionGame {...shared} texts={details.edges} />;
   }
