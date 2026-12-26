@@ -1,4 +1,4 @@
-/** The keys that move the map, for readers who use no mouse or touch screen. */
+/** The keys and buttons that move the map, for readers who use no mouse wheel or touch screen. */
 
 /** Pixels an arrow key moves the map. */
 const PAN_STEP = 80;
@@ -16,6 +16,11 @@ export interface CameraMove {
 const STILL: CameraMove = { right: 0, down: 0, zoom: 1 };
 const ZOOM_IN = { ...STILL, zoom: ZOOM_STEP };
 const ZOOM_OUT = { ...STILL, zoom: 1 / ZOOM_STEP };
+
+/** What one press of a zoom button does: more than a key, which can be held down. */
+const BUTTON_ZOOM_STEP = 0.6;
+export const BUTTON_ZOOM_IN: CameraMove = { ...STILL, zoom: BUTTON_ZOOM_STEP };
+export const BUTTON_ZOOM_OUT: CameraMove = { ...STILL, zoom: 1 / BUTTON_ZOOM_STEP };
 
 const MOVES: Readonly<Record<string, CameraMove | 'reset'>> = {
   ArrowLeft: { ...STILL, right: -PAN_STEP },

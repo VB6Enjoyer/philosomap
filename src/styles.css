@@ -1091,6 +1091,48 @@ a:focus-visible {
 
 /* Time slider: a bar along the bottom, above the timeline's year labels. */
 
+.zoom-buttons {
+  position: absolute;
+  z-index: 1;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.zoom-buttons button {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: none;
+  border-bottom: 1px solid var(--panel-border);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.zoom-buttons button:last-child {
+  border-bottom: none;
+}
+
+.zoom-buttons button:hover {
+  background: var(--panel-border);
+}
+
+.zoom-buttons button:focus-visible {
+  outline-offset: -2px;
+}
+
+.app:has(.drawer) .zoom-buttons {
+  right: calc(min(26rem, 100%) + 1rem);
+}
+
 .time-bar {
   position: absolute;
   z-index: 2;
@@ -1136,6 +1178,21 @@ a:focus-visible {
   }
 
   .legend {
+    display: none;
+  }
+
+  .app:has(.drawer) .zoom-buttons {
+    right: 0.75rem;
+    bottom: calc(55% + 0.75rem);
+  }
+
+  /* Over the time bar, which is as wide as the screen. */
+  .app:has(.time-bar):not(:has(.drawer)) .zoom-buttons {
+    bottom: 6rem;
+  }
+
+  /* No room beside the narration, which is where the reader is looking. */
+  .app:has(.tour-step) .zoom-buttons {
     display: none;
   }
 

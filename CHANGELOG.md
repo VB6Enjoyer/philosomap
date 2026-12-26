@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Buttons at the corner of the map zoom in, zoom out and show the whole map (`src/map/ZoomButtons.tsx`).
 - "Save as image" in the menu of the map draws a picture of what is on screen or of the whole map (`src/picture/mapPicture.ts`), in any layout and with the current filters, with a legend and the credits of the portraits. The whole map is drawn far larger than any screen, with its major thinkers named.
 - "Save as image" under the name of a thinker, school or concept on the map draws a picture of all its connections (`src/picture/connectionsPicture.ts`): the entry in the middle and a sector for each kind of relation, with the most canonical thinkers nearest, however far apart they are on the map. It can be saved, copied or shared, follows the display options, and credits the portraits that ask for it.
 - The Favorites panel (`src/favorites/FavoritesTransfer.tsx`) copies favorites as a sentence, saves them to a file that another browser can add from, and copies a link that offers them to whoever opens it (`src/favorites/offer.ts`). The link keeps them after the `#`, so they never reach the server.

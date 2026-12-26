@@ -66,6 +66,7 @@ import { PortraitTextures } from './portraitTextures.ts';
 import { portraitsInView, type DrawnNode } from './portraitsInView.ts';
 import { OPENING_PIXELS_PER_UNIT, yearToX, type TimelineLayout } from './timeline.ts';
 import { inset, visibleArea, type Rect } from './visibleArea.ts';
+import { ZoomButtons } from './ZoomButtons.tsx';
 import { zoomLimits, type ZoomLimits } from './zoomLimits.ts';
 
 interface MapCanvasProps {
@@ -500,6 +501,7 @@ export function MapCanvas({
           if (sigma && moveByKey(sigma, event)) event.preventDefault();
         }}
       />
+      {sigma && <ZoomButtons onMove={(move) => applyMove(sigma, move)} />}
       <p id={HELP_ID} className="visually-hidden">
         Arrow keys move the map, plus and minus zoom, and zero shows all of it. The map itself is
         drawn, not written: to reach a thinker, use the search box or the All thinkers page.

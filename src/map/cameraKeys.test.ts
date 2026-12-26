@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cameraKey } from './cameraKeys.ts';
+import { BUTTON_ZOOM_IN, BUTTON_ZOOM_OUT, cameraKey } from './cameraKeys.ts';
 
 describe('cameraKey', () => {
   it('looks further in the direction of an arrow key', () => {
@@ -22,5 +22,12 @@ describe('cameraKey', () => {
   it('leaves other keys alone, including names every object has', () => {
     expect(cameraKey('Tab')).toBeNull();
     expect(cameraKey('toString')).toBeNull();
+  });
+});
+
+describe('the zoom buttons', () => {
+  it('undo each other', () => {
+    expect(BUTTON_ZOOM_IN.zoom).toBeLessThan(1);
+    expect(BUTTON_ZOOM_IN.zoom * BUTTON_ZOOM_OUT.zoom).toBeCloseTo(1);
   });
 });
