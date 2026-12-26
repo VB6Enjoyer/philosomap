@@ -2,7 +2,7 @@
  * Draws the image link previews show for every thinker, school and concept page, and one
  * for the site, into public/previews/, from the graph.json and details.json that
  * `npm run build:data` wrote. Part of `npm run build`; the dev server does not
- * need the images.
+ * need the images, and neither do branch deployments on Vercel (previews/needed.ts).
  *
  * Usage: node scripts/build-previews.ts
  */
@@ -23,9 +23,15 @@ import {
   type PreviewCard,
 } from './previews/card.ts';
 import { drawCards } from './previews/drawCards.ts';
+import { needsPreviewImages } from './previews/needed.ts';
 
 const PUBLIC_DIR = path.resolve(import.meta.dirname, '..', 'public');
 const PREVIEWS_DIR = path.join(PUBLIC_DIR, 'previews');
+
+if (!needsPreviewImages()) {
+  console.log('Drew no preview images: pages use those of the live site.');
+  process.exit();
+}
 
 const site = {
   graph: JSON.parse(await readFile(path.join(PUBLIC_DIR, 'graph.json'), 'utf8')) as Graph,
