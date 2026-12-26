@@ -4,6 +4,7 @@ import type { EntityKind } from '../route.ts';
 import { isMac, useSearchShortcut } from './searchShortcut.ts';
 import { searchEntities, type SearchResult } from './search.ts';
 import type { FoundIn, TextIndex } from './textIndex.ts';
+import './search.css';
 
 const FOUND_LABELS: Record<FoundIn, string> = { work: 'Work', idea: 'Idea' };
 

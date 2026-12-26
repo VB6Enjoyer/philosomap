@@ -1,0 +1,89 @@
+/* The search box (SearchBox.tsx), on the map and in the games. */
+
+.search {
+  position: relative;
+}
+
+.search input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.search-shortcut {
+  position: absolute;
+  top: 50%;
+  right: 0.5rem;
+  padding: 0.05rem 0.35rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Of no use while typing, nor on phones, which have no such keys. */
+.search input:focus ~ .search-shortcut {
+  display: none;
+}
+
+@media (hover: none) {
+  .search-shortcut {
+    display: none;
+  }
+}
+
+.search-results {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.search-results li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.search-results li[aria-selected='true'] {
+  background: var(--panel-border);
+}
+
+.search-alias,
+.search-kind {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.search-kind {
+  margin-left: auto;
+}
+
+.search-found {
+  /* On its own line, since titles can be long. */
+  order: 1;
+  flex-basis: 100%;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-style: italic;
+}
