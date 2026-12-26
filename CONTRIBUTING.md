@@ -21,6 +21,27 @@ a link names exactly one of them.
 The full schema, with every allowed value, is in `src/data/schema.ts`. `data/thinkers/plato.yaml` is
 a complete example.
 
+## Who and what belongs
+
+A **thinker** belongs when all three hold:
+
+- They put forward, passed on, applied or opposed ideas, or became a subject of other thinkers'
+  arguments. Fame alone is not enough, and lack of it is no bar.
+- At least one tie to somebody already on the map can be sourced. If none can, add them to
+  `docs/NEEDS-SOURCES.md` instead.
+- They are not in the dataset already, under this or another name.
+
+A **school** goes by a recognised name and has at least two members on the map. Members counted
+themselves in it or are commonly counted in it; being influenced by a school is not membership.
+
+A **source** is, in order of preference: the thinkers' own works; ancient and medieval biographers,
+commentators and histories; modern scholarship and specialist encyclopedias; and only then a general
+reference work such as Wikipedia. Replacing a relation's lone Wikipedia citation with the work it
+rests on is one of the most useful corrections there is.
+
+The public account of these criteria, and of where the data falls short of them, is the methodology
+in `pages/about.html`. Change both together.
+
 ## Tours
 
 A guided tour walks from thinker to thinker, opening each in the drawer while the tour panel shows a
@@ -116,7 +137,7 @@ duplicates.
 | --------------- | -------------------------------------------------------- |
 | `studied_under` | Personally taught by, or a member of the target's circle |
 | `influenced_by` | Read and absorbed the target's ideas                     |
-| `critiqued`     | Argued against the target's ideas                        |
+| `critiqued`     | Argued against the target's ideas or public conduct      |
 | `collaborated`  | Worked together (symmetric)                              |
 | `debated`       | Had a real two-way exchange or rivalry (symmetric)       |
 

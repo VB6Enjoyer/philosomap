@@ -11,12 +11,17 @@ import {
   ageAtDeath,
   birthplaces,
   centuryOf,
+  countriesInfluenced,
+  criticisms,
   longestTeachingLine,
+  mostAliveYear,
   mutualCritics,
   reachAcrossTime,
   relationsBetweenPeople,
+  relationsPerPair,
   stepsFrom,
   tally,
+  tallyBetweenGroups,
   tallyBothWays,
   tallySide,
   yearsBetween,
@@ -216,5 +221,68 @@ describe('birthplaces', () => {
     ]);
 
     expect(places).toHaveLength(2);
+  });
+});
+
+describe('tallyBetweenGroups', () => {
+  it('counts a tie for every school at each end', () => {
+    const schools: Record<string, string[]> = {
+      mises: ['austrian'],
+      marx: ['marxist', 'hegelian'],
+    };
+    const { edges } = graphOf({ marx: [], mises: [makeRelation('critiqued', 'marx')] });
+
+    expect(tallyBetweenGroups(criticisms(edges), (id) => schools[id]!)).toEqual([
+      { from: 'austrian', to: 'hegelian', count: 1 },
+      { from: 'austrian', to: 'marxist', count: 1 },
+    ]);
+  });
+});
+
+describe('relationsPerPair', () => {
+  it('counts relations between two people whoever recorded them', () => {
+    const { edges } = graphOf({
+      kant: [],
+      herder: [makeRelation('studied_under', 'kant'), makeRelation('critiqued', 'kant')],
+      fichte: [makeRelation('influenced_by', 'kant')],
+    });
+
+    expect(relationsPerPair(edges)[0]).toEqual({ from: 'herder', to: 'kant', count: 2 });
+  });
+});
+
+describe('mostAliveYear', () => {
+  it('finds the first year with most lives overlapping, both ends included', () => {
+    const { thinkers } = graphOf(
+      { one: [], two: [], three: [] },
+      {
+        one: { born: { year: 1800 }, died: { year: 1850 } },
+        two: { born: { year: 1850 }, died: { year: 1900 } },
+        three: { born: { year: 1899 } },
+      },
+    );
+
+    expect(mostAliveYear(thinkers)).toEqual({ year: 1850, count: 2 });
+  });
+
+  it('is unknown without dates', () => {
+    expect(mostAliveYear([])).toBeUndefined();
+  });
+});
+
+describe('countriesInfluenced', () => {
+  it('counts each country once', () => {
+    const bornIn = (country: string) => ({ origin: { place: 'A town', modern_country: country } });
+    const graph = graphOf(
+      {
+        marx: [],
+        lenin: [makeRelation('influenced_by', 'marx')],
+        plekhanov: [makeRelation('influenced_by', 'marx')],
+        gramsci: [makeRelation('influenced_by', 'marx')],
+      },
+      { lenin: bornIn('Russia'), plekhanov: bornIn('Russia'), gramsci: bornIn('Italy') },
+    );
+
+    expect(countriesInfluenced(graph)).toEqual([{ key: 'marx', count: 2 }]);
   });
 });

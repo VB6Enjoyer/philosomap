@@ -3,6 +3,10 @@
 An interactive map of human thought. Each thinker is a node; edges show who taught, influenced,
 critiqued, collaborated with or debated whom, each with its sources and a confidence level.
 
+The goal is an open, sourced database of philosophical genealogy that students, teachers and
+researchers can explore, query and correct. Its scope, methodology and known limits are set out on
+the [About page](https://philosomap-seven.vercel.app/about/) (source: `pages/about.html`).
+
 Status: early development. See [the development plan](docs/PLAN.md).
 
 ## Development
