@@ -21,6 +21,8 @@ import { neighbourhood } from './explore/neighbourhood.ts';
 import { pageTitle } from './pageTitle.ts';
 import { shortestPath, type PathStep } from './explore/path.ts';
 import { onlyFavorites, withProminentFavorites } from './favorites/onMap.ts';
+import { offerFavorites } from './favorites/offer.ts';
+import { linkedFavorites } from './favorites/transfer.ts';
 import { useFavorites } from './favorites/useFavorites.ts';
 import { Legend } from './Legend.tsx';
 import { useLegendMaxHeight } from './legendFit.ts';
@@ -153,6 +155,23 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   useEffect(() => {
     if (selection && findEntry(index, selection.id)) recent.add(selection.id);
   }, [index, selection]);
+  useEffect(() => {
+    let offer: HTMLDialogElement | null = null;
+    const offerLinked = () => {
+      const linked = linkedFavorites(window.location.hash);
+      if (linked.length === 0) return;
+      offer?.close();
+      offer = offerFavorites(index, linked, () =>
+        setView((current) => ({ ...current, panel: 'favorites' })),
+      );
+    };
+    offerLinked();
+    window.addEventListener('hashchange', offerLinked);
+    return () => {
+      window.removeEventListener('hashchange', offerLinked);
+      offer?.close();
+    };
+  }, [index, setView]);
   const selectedThinker = selection?.kind === 'thinker' ? selection.id : null;
   const selectedConcept = selection?.kind === 'concept' ? selection.id : null;
 

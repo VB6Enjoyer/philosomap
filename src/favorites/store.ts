@@ -18,6 +18,8 @@ export const NO_FAVORITES: Favorites = { ids: [], alwaysShown: true };
 export interface FavoriteStore extends Omit<StoredState<Favorites>, 'change'> {
   /** Adds the entry, or removes it if it is there. */
   toggle: (id: string) => void;
+  /** Adds those that are not there yet. */
+  add: (ids: readonly string[]) => void;
   setAlwaysShown: (alwaysShown: boolean) => void;
 }
 
@@ -38,6 +40,7 @@ export function createFavoriteStore(
         ...from,
         ids: from.ids.includes(id) ? from.ids.filter((known) => known !== id) : [...from.ids, id],
       })),
+    add: (ids) => change((from) => ({ ...from, ids: [...new Set([...from.ids, ...ids])] })),
     setAlwaysShown: (alwaysShown) => change((from) => ({ ...from, alwaysShown })),
   };
 }

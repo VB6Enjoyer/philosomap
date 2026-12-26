@@ -29,6 +29,13 @@ describe('createFavoriteStore', () => {
     expect(store.current().ids).toEqual([]);
   });
 
+  it('adds several after those already there, none twice', () => {
+    const store = createFavoriteStore(memoryStorage);
+    store.toggle('plato');
+    store.add(['hayek', 'plato', 'kant']);
+    expect(store.current().ids).toEqual(['plato', 'hayek', 'kant']);
+  });
+
   it('remembers whether they are always shown', () => {
     const storage = memoryStorage();
     createFavoriteStore(() => storage).setAlwaysShown(false);

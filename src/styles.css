@@ -648,6 +648,26 @@ a:focus-visible {
   align-items: baseline;
 }
 
+.favorites-transfer h3 {
+  margin: 0.8rem 0 0.4rem;
+  font: inherit;
+  color: var(--text-muted);
+}
+
+.favorites-transfer [role='status'] {
+  overflow-wrap: anywhere;
+  color: var(--text);
+}
+
+.favorites-transfer [role='status']:empty {
+  margin: 0;
+}
+
+.offered-favorites {
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
 .entry-list a {
   color: var(--link);
 }
