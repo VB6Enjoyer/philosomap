@@ -134,7 +134,13 @@ relations:
 3. **Compile** everything into `public/graph.json`, what the map needs to draw, and
    `public/details.json`, the drawer's text and portrait credits, which the app loads once the map is up.
 
-The same validation runs in CI, so a broken data PR cannot merge.
+The same validation runs in CI, as `npm run check:data`, which fails on any error.
+
+A build is more forgiving, so that one bad file never takes the site down. It sets aside the smallest
+part at fault (a relation, a field, a portrait, or the whole file when nothing less will do), with
+whatever pointed at it, and publishes the rest. The app lists what was set aside in the browser's
+console. If more than 5% of the entries are lost, as with a broken `eras.yaml`, the build stops
+instead, and the site published before stays up (`src/data/quarantine.ts`).
 
 ---
 

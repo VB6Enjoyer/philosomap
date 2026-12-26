@@ -25,6 +25,15 @@ steps:
     text: The pupil.
 `;
 
+const PORTRAIT = `image:
+  file: socrates.webp
+  source: https://commons.wikimedia.org/wiki/File:Socrates.jpg
+  license: public-domain
+  credit: Roman copy
+`;
+/** The smallest file with a WebP image's form. */
+const WEBP_IMAGE = Buffer.from('RIFF\x04\0\0\0WEBP', 'latin1');
+
 let dataDir: string;
 
 beforeEach(async () => {
@@ -35,7 +44,7 @@ afterEach(async () => {
   await rm(dataDir, { recursive: true, force: true });
 });
 
-async function writeDataFile(relativePath: string, content: string): Promise<void> {
+async function writeDataFile(relativePath: string, content: string | Buffer): Promise<void> {
   const filePath = path.join(dataDir, relativePath);
   await mkdir(path.dirname(filePath), { recursive: true });
   await writeFile(filePath, content);
@@ -204,7 +213,7 @@ describe('loadDataset', () => {
 
   it('reports a portrait without the small copy the map draws', async () => {
     await writeDataFile('eras.yaml', ERAS);
-    await writeDataFile('images/socrates.webp', 'image');
+    await writeDataFile('images/socrates.webp', WEBP_IMAGE);
     await writeDataFile(
       'thinkers/socrates.yaml',
       `${SOCRATES}image:
@@ -225,5 +234,71 @@ describe('loadDataset', () => {
           'npm run fetch:image -- socrates downloads it',
       },
     ]);
+  });
+
+  it('leaves out a portrait that is not an image, and keeps the thinker', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('images/socrates.webp', '<html>Not found</html>');
+    await writeDataFile('images/small/socrates.webp', WEBP_IMAGE);
+    await writeDataFile('thinkers/socrates.yaml', `${SOCRATES}${PORTRAIT}`);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([
+      {
+        file: 'thinkers/socrates.yaml',
+        message: expect.stringMatching(/^image "images\/socrates.webp" is not an image/),
+      },
+    ]);
+    expect(dataset.thinkers[0]).toMatchObject({ id: 'socrates' });
+    expect(dataset.thinkers[0]).not.toHaveProperty('image');
+  });
+
+  it('keeps a sound portrait', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('images/socrates.webp', WEBP_IMAGE);
+    await writeDataFile('images/small/socrates.webp', WEBP_IMAGE);
+    await writeDataFile('thinkers/socrates.yaml', `${SOCRATES}${PORTRAIT}`);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([]);
+    expect(dataset.thinkers[0]?.image?.file).toBe('socrates.webp');
+  });
+
+  it('reports a faulty field and keeps the rest of the file', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('thinkers/socrates.yaml', `${SOCRATES}born: { year: 0 }\n`);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems).toEqual([
+      { file: 'thinkers/socrates.yaml', message: expect.stringContaining('year zero') },
+    ]);
+    expect(dataset.thinkers.map((thinker) => thinker.id)).toEqual(['socrates']);
+  });
+
+  it('reports a file that is not text, or a folder in its place, and keeps loading the rest', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('thinkers/latin.yaml', Buffer.from([0x6e, 0xe9, 0x65]));
+    await writeDataFile('thinkers/plato.yaml/notes.txt', 'A folder named like a file.');
+    await writeDataFile('thinkers/socrates.yaml', SOCRATES);
+
+    const { dataset, problems } = await loadDataset(dataDir);
+
+    expect(problems.map(({ file }) => file)).toEqual([
+      'thinkers/latin.yaml',
+      'thinkers/plato.yaml',
+    ]);
+    expect(dataset.thinkers.map((thinker) => thinker.id)).toEqual(['socrates']);
+  });
+
+  it('counts every file, sound or not, but not the eras', async () => {
+    await writeDataFile('eras.yaml', ERAS);
+    await writeDataFile('thinkers/plato.yaml', 'name: [unclosed\n');
+    await writeDataFile('thinkers/socrates.yaml', SOCRATES);
+    await writeDataFile('tours/socratics.yaml', TOUR);
+
+    expect((await loadDataset(dataDir)).fileCount).toBe(3);
   });
 });

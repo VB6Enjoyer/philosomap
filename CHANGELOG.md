@@ -233,6 +233,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- A mistake in the data no longer keeps the whole site from being published: `npm run build:data` sets the faulty part aside (`src/data/quarantine.ts`, `scripts/data/salvage.ts`), builds the rest, and the app lists what was left out in the browser's console. It still stops when more than 5% of the entries are lost, and `npm run check:data` still fails on any error.
+- `npm run check:data` also reports portraits that are not images, are cut short, or are named as another format (`scripts/images/fault.ts`).
 - Branch deployments on Vercel leave out the link-preview images, which only the live site’s address is ever used for (`scripts/previews/needed.ts`).
 - Link-preview images are less than half the size, with every pixel the same, and are drawn on all of the machine’s cores, so builds finish sooner (`scripts/previews/drawCards.ts`, `scripts/previews/indexedPng.ts`).
 - Ranks follow a thinker's part in the history of thought, not their fame (`tier` in `data/thinkers/`, rule in `CONTRIBUTING.md`). Rulers and artists such as Franklin D. Roosevelt, Eva Perón, Ferdinand II of Aragon and Francesc Pi i Margall no longer show on the map as it opens, and 70 thinkers such as David Ricardo, José Ortega y Gasset, Cicero, Zhu Xi and Avicenna now do. 444 ranks change in all.
