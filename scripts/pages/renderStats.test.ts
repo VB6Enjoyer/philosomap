@@ -91,6 +91,24 @@ describe('renderStatsPage', () => {
     );
   });
 
+  it('says how many citations were checked by AI', () => {
+    const checked = { text: 'Phaedo', checked: { by: 'AI assistant', on: '2026-12-26' } };
+    const page = pageOf(
+      makeDataset({
+        thinkers: [
+          makeThinker('socrates'),
+          makeThinker('plato', {
+            relations: [makeRelation('critiqued', 'socrates', { sources: ['Apology', checked] })],
+          }),
+        ],
+      }),
+    );
+
+    expect(page).toContain(
+      '<dt>Citations checked against the text by AI</dt><dd>1 <span class="share">50.0%</span></dd>',
+    );
+  });
+
   it('lists every nation with its number of thinkers and the most connected one', () => {
     const table = pageOf(
       makeDataset({

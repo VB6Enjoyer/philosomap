@@ -1,4 +1,5 @@
 /** The Stats page: counts and records of what the map holds, from the plain to the oddly specific. */
+import { citationText, countChecks } from '../../src/data/citation.ts';
 import { countryOf } from '../../src/data/country.ts';
 import type { Graph, GraphEdge, RelationType } from '../../src/data/schema.ts';
 import { kindLabel } from '../../src/format/kind.ts';
@@ -7,7 +8,7 @@ import { STATS_PAGE_PATH } from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
 import { familyName, givenName, hasFamilyNameFirst } from './names.ts';
 import { entityLink, layout, section, SITE_PREVIEW_PATH, type Site } from './render.ts';
-import { restingOnWikipedia, sourceAuthor } from './sources.ts';
+import { relationCitations, restingOnWikipedia, sourceAuthor } from './sources.ts';
 import {
   ageAtDeath,
   birthplaces,
@@ -119,20 +120,26 @@ function connectionCertainty({ edges }: Graph): Figure[] {
 function sourceNumbers({ graph, details }: Site): Figure[] {
   const texts = Object.values(details.edges);
   const wikipedia = restingOnWikipedia(graph, details);
+  const citations = relationCitations(details);
+  const checks = countChecks(citations);
   return [
-    figure('Citations', sum(texts.map(({ sources }) => sources.length))),
-    figure('Different sources cited', new Set(texts.flatMap(({ sources }) => sources)).size),
+    figure('Citations', citations.length),
+    figure('Different sources cited', new Set(citations.map(citationText)).size),
     shareFigure(
       'Connections with two sources or more',
       texts.filter(({ sources }) => sources.length > 1).length,
       texts.length,
     ),
     shareFigure('Connections resting on Wikipedia alone', wikipedia.count, wikipedia.total),
+    shareFigure('Citations checked against the text by a person', checks.person, citations.length),
+    shareFigure('Citations checked against the text by AI', checks.ai, citations.length),
   ];
 }
 
 function sourceRecords({ details }: Site): Ranking[] {
-  const authors = Object.values(details.edges).flatMap(({ sources }) => sources.map(sourceAuthor));
+  const authors = Object.values(details.edges).flatMap(({ sources }) =>
+    sources.map((source) => sourceAuthor(citationText(source))),
+  );
   return [
     {
       ...textRanking('Most cited author or reference work', tally(authors), 'citation'),

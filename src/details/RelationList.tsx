@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { usePalette } from '../display/useDisplay.ts';
+import { CitationList } from './CitationList.tsx';
 import { ConfidenceTag } from './ConfidenceTag.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { groupRelations } from './relations.ts';
@@ -40,7 +41,7 @@ export function RelationList({ index, entityId, details }: RelationListProps) {
                 {texts[edge.id] && (
                   <>
                     <p className="relation-note">{texts[edge.id]?.note}</p>
-                    <p className="relation-sources">{texts[edge.id]?.sources.join('; ')}</p>
+                    <CitationList citations={texts[edge.id]?.sources ?? []} />
                   </>
                 )}
               </li>

@@ -3,6 +3,7 @@
  * concepts, eras and tours, duplicated relations, and impossible dates. Each file has already passed
  * its own schema by the time these run.
  */
+import { citationText } from './citation.ts';
 import {
   isDraft,
   isSymmetricRelation,
@@ -275,7 +276,7 @@ function placeholderLocations(thinker: Thinker): string[] {
   if (thinker.key_ideas.some((idea) => has(idea.title) || has(idea.text))) places.push('key ideas');
   if (thinker.works.some((work) => has(work.title))) places.push('works');
   for (const relation of thinker.relations) {
-    if (has(relation.note) || relation.sources.some(has)) {
+    if (has(relation.note) || relation.sources.map(citationText).some(has)) {
       places.push(`${relation.type} ${relation.target}`);
     }
   }

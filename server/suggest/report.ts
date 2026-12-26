@@ -20,6 +20,7 @@ const KINDS: Record<Report['report'], { title: string; labels: string[] }> = {
   bug: { title: 'Bug', labels: ['bug'] },
   problem: { title: 'Problem', labels: ['data'] },
   addition: { title: 'Addition', labels: ['suggestion'] },
+  check: { title: 'Citation check', labels: ['data', 'citation-check'] },
 };
 
 export interface ReportContext {

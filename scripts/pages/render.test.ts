@@ -126,6 +126,31 @@ describe('renderThinkerPage', () => {
     expect(page).toContain('Apology 34a');
   });
 
+  it('says beside each source whether it was checked', () => {
+    const checked = { text: 'Phaedo 59b', checked: { by: '<Ana>', on: '2027-01-15' } };
+    const checkedPage = renderThinkerPage(
+      siteOf(
+        makeDataset({
+          thinkers: [
+            makeThinker('x', {
+              relations: [
+                makeRelation('influenced_by', 'y', { sources: ['Apology 34a', checked] }),
+              ],
+            }),
+            makeThinker('y'),
+          ],
+        }),
+      ),
+      'x',
+    );
+    expect(checkedPage).toContain(
+      '<cite>Apology 34a</cite> <span class="check check-unchecked">Not checked</span>',
+    );
+    expect(checkedPage).toContain(
+      '<cite>Phaedo 59b</cite> <span class="check check-person">Checked by &lt;Ana&gt;, 2027-01-15</span>',
+    );
+  });
+
   it('gives link previews the thinker\u2019s card image, at its full address', () => {
     expect(page).toContain(
       '<meta property="og:image" content="https://example.org/previews/thinkers/plato.png">',

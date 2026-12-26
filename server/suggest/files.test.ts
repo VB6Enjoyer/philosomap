@@ -17,14 +17,14 @@ import type { ThinkerSuggestion } from './request.ts';
 const PLATO_FILE = path.resolve(import.meta.dirname, '../../data/thinkers/plato.yaml');
 const THINKER_FILE = path.resolve(import.meta.dirname, '../../data/thinkers/new-thinker.yaml');
 
-const relation: Relation = {
+const relation = {
   type: 'critiqued',
   // These tests read the real plato.yaml, so the target is somebody it can never record.
   target: 'descartes',
   confidence: 'scholarly',
   note: 'Mocks his "Mind" in the Phaedo: it promised causes: but gave none — #1 complaint.',
   sources: ['Plato, Phaedo 97b–99d'],
-};
+} satisfies Relation;
 
 /** Whether `npm run format` would leave the text as it is. */
 async function isFormatted(text: string): Promise<boolean> {

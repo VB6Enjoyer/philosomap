@@ -21,8 +21,8 @@
       <a href="#methodology">Methodology</a>: <a href="#criteria-thinkers">thinkers</a>,
       <a href="#criteria-schools">schools and eras</a>, <a href="#criteria-concepts">concepts</a>,
       <a href="#criteria-relations">relations</a>, <a href="#criteria-certainty">certainty</a>,
-      <a href="#criteria-sources">sources</a>, <a href="#criteria-neutrality">neutrality</a>,
-      <a href="#making">preparation of entries</a>,
+      <a href="#criteria-sources">sources</a>, <a href="#criteria-checked">checked citations</a>,
+      <a href="#criteria-neutrality">neutrality</a>, <a href="#making">preparation of entries</a>,
       <a href="#checks">validation</a>
     </li>
     <li><a href="#limits">Current limitations</a></li>
@@ -298,6 +298,34 @@
     for which no supporting source is available are omitted.
   </p>
 
+  <h3 id="criteria-checked">Checked and unchecked citations</h3>
+  <p>
+    Every citation carries a mark stating whether it has been compared with the text it refers to:
+  </p>
+  <ul>
+    <li>
+      <strong>Not checked</strong> is the default. The reference may be sound, but no one has
+      recorded opening the text to confirm that it supports the note.
+    </li>
+    <li>
+      <strong>Checked by AI</strong> means that the AI assistant has read an excerpt from the cited
+      page, or from the first relevant one where several are cited, and found that it supports the
+      note, or the part of the note for which it is cited.
+    </li>
+    <li>
+      <strong>Checked by a person</strong>, with a name and a date, means that a reader has opened
+      the text and confirmed the same. It takes the place of a check by AI.
+    </li>
+  </ul>
+  <p>
+    Of the {{citations}} citations of relations, {{checked-by-ai}} have been checked by AI and
+    {{checked-by-person}} by a person. The checks by AI come from a first trial on 240 citations of
+    books at hand, in December 2026: the excerpt confirmed 116 of them. The other 124 were left
+    unmarked. This does not show that they are wrong, only that a longer passage has to be read.
+    Anyone with access to a text can contribute through “Check a citation”, below the summary of
+    every entry with connections.
+  </p>
+
   <h3 id="criteria-neutrality">Neutrality and sensitive subjects</h3>
   <p>
     Inclusion does not imply endorsement. Notes describe a relation without judging which party was
@@ -312,9 +340,11 @@
     The project's editor determines what is covered and directs the work. Most of the research,
     drafting and programming is carried out by an AI assistant under that direction, which consults
     books and reference works, proposes thinkers and relations, and drafts entries with their
-    sources. Entries have not been individually verified by specialists, and the project has not
-    undergone academic peer review. Each entry should therefore be treated as a guide to its
-    sources, which should be consulted before it is relied upon.
+    sources. Many citations were written from general knowledge of a work, without its text being
+    opened, and are <a href="#criteria-checked">marked as not checked</a>. Entries have not been
+    individually verified by specialists, and the project has not undergone academic peer review.
+    Each entry should therefore be treated as a guide to its sources, which should be consulted
+    before it is relied upon.
   </p>
 
   <h3 id="checks">Validation</h3>
@@ -345,6 +375,10 @@
       <strong>Reliance on Wikipedia.</strong> Wikipedia is the only source cited for
       {{wikipedia-share}} of all relations, and for {{documented-wikipedia-share}} of those marked
       “documented”. These have yet to be traced to the works on which it relies.
+    </li>
+    <li>
+      <strong>Unchecked citations.</strong> Nearly all citations have yet to be
+      <a href="#criteria-checked">compared with the text</a> they refer to.
     </li>
     <li>
       <strong>Interpretation of counts.</strong> Thinkers whose works have been examined closely

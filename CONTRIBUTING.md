@@ -177,6 +177,30 @@ Every relation needs a `confidence`, a `note` saying what the link was, and at l
 When in doubt, choose the weaker level and explain why in the note. Notes describe the relation;
 they do not judge who was right.
 
+### Checking a citation
+
+A source is a plain reference until somebody compares it with the text; the site then shows it as
+"Not checked". To check one, open the cited passage and see whether it supports the note, or the part
+of the note it is cited for. If it does, record who checked it and when:
+
+```yaml
+sources:
+  - 'Wikipedia, Plato'
+  - text: 'Plato, Phaedo 59b'
+    checked: { by: 'Ana Ruiz', on: 2027-01-15 }
+```
+
+- `by` is the name the site shows, so use the one you want to be credited with. `AI assistant` is kept
+  for the assistant that drafts most entries; a check by a person replaces it.
+- Finding both names on the page is not enough: the passage has to say what the note says.
+- If the page is wrong, correct it before marking it. If the passage does not support the note, correct
+  or remove the relation.
+- If the reference, or what the note claims, changes later, remove `checked`.
+
+Readers without a GitHub account can send a check with "Check a citation" under the summary of an
+entry. It arrives as an issue labelled `citation-check`; open the text yourself, or judge whether the
+report quotes enough of it, before adding the mark.
+
 ## Sourcing and copyright
 
 Everything in this repository except some portraits is public domain, so nothing may come from a
@@ -267,6 +291,7 @@ Before removing `status: draft`, go through the file:
       from Wikipedia or any other source.
 - [ ] **Every relation has a real source** (author, work, passage) and a note saying what the link was.
       Delete the relations you cannot source; a missing edge is better than a wrong one.
+- [ ] Sources you compared with the text are marked with `checked` (see "Checking a citation").
 - [ ] **Confidence is justified** by those sources (see the table above). Wikidata's claims default to
       `scholarly`; lower them to `traditional` or `contested` where that fits.
 - [ ] **Relations are on the right side** (the student, the one influenced, the critic) and the type
@@ -298,9 +323,9 @@ checklist under "Reviewing a draft": edit the branch as needed, or close it. Rem
 
 ### Reports from readers
 
-"Report a bug" in the menu, and "Suggest an addition" and "Report a problem" under the name of every
-thinker, school and concept, take a message in the reader's own words. The same function opens an
-issue for each, labelled `reader-report` and `bug`, `data` or `suggestion`. The message sits in a
+"Report a bug" in the menu, "Suggest an addition" and "Report a problem" under the name of every
+thinker, school and concept, and "Check a citation" under its summary, take a message in the reader's own words. The same function opens an
+issue for each, labelled `reader-report` and `bug`, `data`, `suggestion` or `citation-check`. The message sits in a
 code block, so nothing in it can notify people or load an image. The limits are those of
 suggestions, with at most 50 reports open. If the report cannot be sent, the reader gets a link to
 GitHub's form for a new issue with the text filled in.

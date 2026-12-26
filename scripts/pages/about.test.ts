@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
 import { makeDataset, makeRelation, makeThinker } from '../../src/data/testing/factories.ts';
+import { AI_CHECKER } from '../../src/data/vocabulary.ts';
 import { fillFigures } from './about.ts';
 
 const dataset = makeDataset({
@@ -24,6 +25,35 @@ const site = {
 };
 
 describe('fillFigures', () => {
+  it('counts the citations and those that were checked', () => {
+    const checked = (text: string, by: string) => ({ text, checked: { by, on: '2026-12-26' } });
+    const checkedDataset = makeDataset({
+      thinkers: [
+        makeThinker('socrates'),
+        makeThinker('plato', {
+          relations: [
+            makeRelation('studied_under', 'socrates', {
+              sources: [
+                'Phaedo 59b',
+                checked('Apology 34a', AI_CHECKER),
+                checked('Letter VII', 'Ana'),
+              ],
+            }),
+          ],
+        }),
+      ],
+    });
+    const checkedSite = {
+      ...site,
+      graph: compileGraph(checkedDataset),
+      details: compileDetails(checkedDataset),
+    };
+
+    expect(
+      fillFigures('{{citations}}: {{checked-by-ai}} AI, {{checked-by-person}} person', checkedSite),
+    ).toBe('3: 1 AI, 1 person');
+  });
+
   it('puts in figures counted from the data', () => {
     const text = '{{thinkers}} thinkers, {{unlinked}} unlinked, {{wikipedia-share}} on Wikipedia';
 

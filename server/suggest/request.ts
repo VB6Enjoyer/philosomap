@@ -97,7 +97,7 @@ export const thinkerSuggestionSchema = z.strictObject({
   ...common,
 });
 
-export const REPORT_KINDS = ['bug', 'problem', 'addition'] as const;
+export const REPORT_KINDS = ['bug', 'problem', 'addition', 'check'] as const;
 export const ENTRY_KINDS = ['thinker', 'school', 'concept'] as const;
 
 /** Something in a reader's own words, which becomes an issue rather than a change to the data. */

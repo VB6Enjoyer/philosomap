@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { usePalette } from '../display/useDisplay.ts';
+import { CitationList } from './CitationList.tsx';
 import { ConfidenceTag } from './ConfidenceTag.tsx';
 import type { ConceptLinkGroup } from './conceptLinks.ts';
 import { EntityLink } from './EntityLink.tsx';
@@ -40,7 +41,7 @@ export function ConceptLinkList({ index, title, groups, details }: ConceptLinkLi
                 {texts[link.id] && (
                   <>
                     <p className="relation-note">{texts[link.id]?.note}</p>
-                    <p className="relation-sources">{texts[link.id]?.sources.join('; ')}</p>
+                    <CitationList citations={texts[link.id]?.sources ?? []} />
                   </>
                 )}
               </li>

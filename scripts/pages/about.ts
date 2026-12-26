@@ -1,6 +1,7 @@
 /** Fills the About text with figures from the data, so that it never states an outdated one. */
+import { countChecks } from '../../src/data/citation.ts';
 import type { Site } from './render.ts';
-import { restingOnWikipedia } from './sources.ts';
+import { relationCitations, restingOnWikipedia } from './sources.ts';
 
 const PLACEHOLDER = /\{\{([a-z-]+)\}\}/g;
 
@@ -19,6 +20,8 @@ export function fillFigures(aboutHtml: string, site: Site): string {
 }
 
 function aboutFigures({ graph, details, origin }: Site): Record<string, string> {
+  const citations = relationCitations(details);
+  const checks = countChecks(citations);
   const linked = new Set(graph.edges.flatMap(({ source, target }) => [source, target]));
   return {
     origin,
@@ -29,6 +32,9 @@ function aboutFigures({ graph, details, origin }: Site): Record<string, string> 
     'without-school': formatCount(
       graph.thinkers.filter(({ schools }) => schools.length === 0).length,
     ),
+    citations: formatCount(citations.length),
+    'checked-by-ai': formatCount(checks.ai),
+    'checked-by-person': formatCount(checks.person),
     'wikipedia-share': percentOf(restingOnWikipedia(graph, details)),
     'documented-wikipedia-share': percentOf(restingOnWikipedia(graph, details, 'documented')),
   };

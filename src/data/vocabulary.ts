@@ -76,3 +76,6 @@ export const LEARNING_RELATION_TYPES = ['studied_under', 'influenced_by'] as con
 export const CONCEPT_ROLES = ['originated', 'developed', 'adopted', 'critiqued'] as const;
 
 export const CONFIDENCE_LEVELS = ['documented', 'traditional', 'scholarly', 'contested'] as const;
+
+/** Who `checked.by` names for the checks made by the AI assistant that drafts most entries. */
+export const AI_CHECKER = 'AI assistant';
