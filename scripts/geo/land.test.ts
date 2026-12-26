@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { landRings } from './land.ts';
+import { borderLines, landRings } from './land.ts';
 
 function featureCollection(...geometries: unknown[]) {
   return {
@@ -49,5 +49,23 @@ describe('landRings', () => {
 
   it('rejects anything but a collection of polygons', () => {
     expect(() => landRings({ type: 'Point', coordinates: [0, 0] })).toThrow();
+  });
+});
+
+describe('borderLines', () => {
+  it('reads single and multiple lines alike, rounded to a tenth of a degree', () => {
+    const line = SQUARE.slice(0, 2);
+    const borders = featureCollection(
+      { type: 'LineString', coordinates: line },
+      { type: 'MultiLineString', coordinates: [line, line] },
+    );
+
+    expect(borderLines(borders)).toEqual(Array(3).fill([10, 40, 11.1, 40]));
+  });
+
+  it('rejects anything but a collection of lines', () => {
+    const polygons = featureCollection({ type: 'Polygon', coordinates: [SQUARE] });
+
+    expect(() => borderLines(polygons)).toThrow();
   });
 });

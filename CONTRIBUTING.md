@@ -255,8 +255,9 @@ rather than guess. When the item names no birthplace, or a different one from th
 place's own item and pass it: `npm run fetch:coordinates -- pyrrho --place Q217667`. Check that it is
 the ancient city and not a modern district of the same name. Coordinates may also be written by hand.
 
-The coastlines are Natural Earth's 1:110m land, which is public domain. `npm run fetch:land`
-downloads it again into `data/geo/land.json`.
+The coastlines and borders are Natural Earth's 1:110m land and boundary lines, which are public
+domain. `npm run fetch:land` downloads them again into `data/geo/land.json` and
+`data/geo/borders.json`. The borders are today's, and only PhilosoGuessr draws them.
 
 ## Reviewing a draft
 
