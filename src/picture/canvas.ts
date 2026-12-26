@@ -116,8 +116,10 @@ async function loadImage(url: string): Promise<HTMLImageElement> {
 export interface LegendItem {
   label: string;
   color: string;
-  /** Lengths of the line's dash and gap, or empty for a solid one; null for a dot. */
-  dash: readonly number[] | null;
+  /** What stands before the label. */
+  sign: 'line' | 'circle' | 'square';
+  /** Lengths of the line's dash and gap; without them it is solid. */
+  dash?: readonly number[];
 }
 
 export interface Foot {
@@ -191,16 +193,16 @@ export function layoutFoot(
     for (const item of items) {
       const y = legendTop + (item.row + 0.5) * ROW_HEIGHT;
       const signWidth = signWidthOf(item);
-      if (item.dash) {
+      if (item.sign === 'line') {
         context.beginPath();
-        context.setLineDash(item.dash);
+        context.setLineDash(item.dash ?? []);
         context.strokeStyle = item.color;
         context.moveTo(item.left, y);
         context.lineTo(item.left + signWidth, y);
         context.stroke();
       } else {
         const radius = signWidth / 2;
-        drawShape(context, { ...item, x: item.left + radius, y, radius, shape: 'circle' });
+        drawShape(context, { ...item, x: item.left + radius, y, radius, shape: item.sign });
       }
       write(item.label, item.left + signWidth + LEGEND_GAP / 2, y, font, colors.muted);
     }
@@ -213,8 +215,8 @@ export function layoutFoot(
   return { height, draw };
 }
 
-function signWidthOf({ dash }: LegendItem): number {
-  return dash ? LEGEND_LINE : LEGEND_DOT;
+function signWidthOf({ sign }: LegendItem): number {
+  return sign === 'line' ? LEGEND_LINE : LEGEND_DOT;
 }
 
 /** Twice the size it is laid out at, so that it stays sharp when zoomed or printed. */

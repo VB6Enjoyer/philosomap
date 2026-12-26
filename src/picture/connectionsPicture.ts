@@ -86,6 +86,7 @@ export async function drawConnections(
       legend: CONFIDENCE_LEGEND.map(({ label, dash, gap }) => ({
         label,
         color: colors.muted,
+        sign: 'line' as const,
         dash: [dash, gap],
       })),
       credits: creditText(portraits),

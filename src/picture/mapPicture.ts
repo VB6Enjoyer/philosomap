@@ -85,13 +85,16 @@ export async function drawMap(
         ...Object.entries(RELATION_STYLES).map(([type, { label }]) => ({
           label,
           color: look.palette.relations[type as keyof typeof RELATION_STYLES],
-          dash: [],
+          sign: 'line' as const,
         })),
         ...eras.map(({ name }, position) => ({
           label: name,
           color: eraColorIn(look.palette, position),
-          dash: null,
+          sign: 'circle' as const,
         })),
+        ...(scene.nodes.some(({ shape }) => shape === 'square')
+          ? [{ label: 'Concept', color: look.palette.concept, sign: 'square' as const }]
+          : []),
       ],
       credits: creditText(shown.map(({ node, source }) => ({ name: node.name, portrait: source }))),
     },
