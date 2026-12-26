@@ -205,7 +205,7 @@ export function Controls(props: ControlsProps) {
           index={index}
           texts={texts}
           label="Search thinkers, works, ideas, schools and concepts"
-          placeholder="Search names, works and ideas…"
+          placeholder="Names, works, ideas…"
           onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
         />
         <button
