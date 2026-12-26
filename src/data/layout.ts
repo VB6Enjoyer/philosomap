@@ -7,13 +7,20 @@
  * at a time and then placed side by side. Laid out together, the largest group
  * pushes the smaller ones outward against ForceAtlas2's gravity, crushing them.
  * Finally, nodes that would overlap when drawn are pushed apart, each pair as far
- * as it needs at the zoom where the map first draws both. Zoom is measured from
+ * as it needs at the zoom where the map first draws both. Concepts join in then, each
+ * from the middle of its thinkers, so the crowd makes room for them. Zoom is measured from
  * one scale, set before the push and returned with the positions, which the map
  * draws by.
  */
 import Graph from 'graphology';
 import forceAtlas2 from 'graphology-layout-forceatlas2';
-import { CONCEPT_NODE_SIZE, fittedUnitsPerPixel, nodeSize, spacingFactor } from './nodeSize.ts';
+import {
+  CONCEPT_NODE_SIZE,
+  CONCEPT_TIER,
+  fittedUnitsPerPixel,
+  nodeSize,
+  spacingFactor,
+} from './nodeSize.ts';
 import type { GraphEdge, Position, Thinker } from './schema.ts';
 
 /** Enough for ForceAtlas2 to settle a graph of a few hundred nodes. */
@@ -56,8 +63,21 @@ const SEPARATION_SLACK = 1.001;
 const SPREAD_BEFORE_PUSHING = 1.3;
 /** Pushes overlapping nodes further than needed, since their neighbours soon push back. */
 const PUSH_STRENGTH = 1.5;
+/**
+ * Index = tier, with concepts at CONCEPT_TIER. The heavier of two nodes gives way
+ * less. Were all as light as minor thinkers, the crowd of these would squeeze the
+ * larger nodes out to the edge of the map, far from those they are linked to. More
+ * weight keeps them nearer still, but takes the build many more passes.
+ */
+const WEIGHT_BY_TIER = [20, 5, 1, 1, 1] as const;
 
 type LayoutThinker = Pick<Thinker, 'id' | 'tier' | 'born' | 'floruit' | 'died'>;
+
+/** A concept to place, with the thinkers linked to it. */
+export interface LayoutConcept {
+  id: string;
+  thinkers: readonly string[];
+}
 
 interface Box {
   left: number;
@@ -71,7 +91,7 @@ export interface NetworkLayout {
   /**
    * Screen pixels per layout unit at which the layout is made to be seen: at this
    * scale, and at the zooms measured from it where each tier is drawn, no two
-   * thinkers drawn overlap. It is the scale at which the map, before its nodes
+   * nodes drawn overlap. It is the scale at which the map, before its nodes
    * were pushed apart, fitted into FIT_AREA, so a crowded map fits a little
    * further out and shows its minor tiers a little later.
    */
@@ -79,13 +99,15 @@ export interface NetworkLayout {
 }
 
 /**
- * Returns a position for every thinker and the scale they were spaced for.
- * Deterministic: the same thinkers and edges always produce the same layout.
+ * Returns a position for every thinker, and every concept linked to one, and the
+ * scale they were spaced for.
+ * Deterministic: the same thinkers, edges and concepts always produce the same layout.
  * Relations involving schools are ignored, because schools are not drawn as nodes.
  */
 export function computeLayout(
   thinkers: LayoutThinker[],
   edges: Pick<GraphEdge, 'source' | 'target'>[],
+  concepts: readonly LayoutConcept[] = [],
 ): NetworkLayout {
   const graph = new Graph({ type: 'undirected' });
   for (const thinker of thinkers) {
@@ -96,22 +118,35 @@ export function computeLayout(
   }
 
   const groups = connectedGroups(graph).map((ids) => layOutGroup(graph, ids));
-  const tiers = new Map(thinkers.map((thinker) => [thinker.id, thinker.tier]));
+  const tiers = new Map<string, number>(thinkers.map(({ id, tier }) => [id, tier]));
   const packed = packGroups(groups);
   const unitsPerPixel = fittedUnitsPerPixel(Object.values(packed));
-  const spread = removeOverlaps(packed, tiers, unitsPerPixel);
+  const enlarged = enlargeBeforePushing(packed);
+  const conceptSpots = placeConcepts(concepts, enlarged, tiers, unitsPerPixel);
+  for (const id of Object.keys(conceptSpots)) tiers.set(id, CONCEPT_TIER);
+  const spaced = removeOverlaps({ ...enlarged, ...conceptSpots }, tiers, unitsPerPixel);
   const positions: Record<string, Position> = {};
-  for (const [id, { x, y }] of Object.entries(spread)) {
+  for (const [id, { x, y }] of Object.entries(spaced)) {
     positions[id] = { x: round(x), y: round(y) };
   }
   return { positions, pixelsPerUnit: 1 / unitsPerPixel };
 }
 
+/** The positions with the room SPREAD_BEFORE_PUSHING gives them. */
+function enlargeBeforePushing(positions: Record<string, Position>): Record<string, Position> {
+  return Object.fromEntries(
+    Object.entries(positions).map(([id, { x, y }]) => [
+      id,
+      { x: x * SPREAD_BEFORE_PUSHING, y: y * SPREAD_BEFORE_PUSHING },
+    ]),
+  );
+}
+
 /**
  * Pushes apart nodes that would overlap on screen, given each node's drawn radius,
  * at the zoom where the map first draws both of them (see spacingFactor). Each
- * overlapping pair moves apart along the line between them, each as far as the other,
- * until no pair overlaps. Deterministic: pairs are visited in ID order.
+ * overlapping pair moves apart along the line between them, the heavier one less (see
+ * WEIGHT_BY_TIER), until no pair overlaps. Deterministic: pairs are visited in ID order.
  *
  * Room is measured at a fixed `unitsPerPixel`, not against the map's size as it
  * grows: measured that way, a map dense to its edges needs more room the further
@@ -123,9 +158,10 @@ function removeOverlaps(
   unitsPerPixel: number,
 ): Record<string, Position> {
   const ids = Object.keys(positions).sort();
-  const x = Float64Array.from(ids, (id) => positions[id]!.x * SPREAD_BEFORE_PUSHING);
-  const y = Float64Array.from(ids, (id) => positions[id]!.y * SPREAD_BEFORE_PUSHING);
-  const tier = ids.map((id) => tiers.get(id) ?? 0);
+  const x = Float64Array.from(ids, (id) => positions[id]!.x);
+  const y = Float64Array.from(ids, (id) => positions[id]!.y);
+  const tier = ids.map((id) => tiers.get(id)!);
+  const weight = tier.map((nodeTier) => WEIGHT_BY_TIER[nodeTier]!);
   const roomByTiers = roomNeededByTiers(tier, unitsPerPixel);
   const mostRoomByTier = roomByTiers.map((room) => Math.max(...room));
 
@@ -150,11 +186,13 @@ function removeOverlaps(
         // Nodes on the very same spot are separated along x.
         const unitX = distance > 0 ? dx / distance : 1;
         const unitY = distance > 0 ? dy / distance : 0;
-        const push = ((needed * SEPARATION_SLACK - distance) / 2) * PUSH_STRENGTH;
-        x[first]! -= unitX * push;
-        y[first]! -= unitY * push;
-        x[second]! += unitX * push;
-        y[second]! += unitY * push;
+        const push = (needed * SEPARATION_SLACK - distance) * PUSH_STRENGTH;
+        const firstPush = (push * weight[second]!) / (weight[first]! + weight[second]!);
+        const secondPush = push - firstPush;
+        x[first]! -= unitX * firstPush;
+        y[first]! -= unitY * firstPush;
+        x[second]! += unitX * secondPush;
+        y[second]! += unitY * secondPush;
         grid.update(first);
         grid.update(second);
         moved = true;
@@ -259,23 +297,23 @@ function roomNeededByTiers(tiers: readonly number[], unitsPerPixel: number): num
 }
 
 /**
- * Pairs of thinkers whose circles overlap at the zoom where the map first draws
+ * Pairs of nodes that overlap at the zoom where the map first draws
  * both, measured from `pixelsPerUnit` (see NetworkLayout): the promise
- * removeOverlaps keeps, margin aside. Each pair is listed by ID, in ID order.
+ * removeOverlaps keeps, margin aside. Concepts take CONCEPT_TIER. Each pair is listed by ID, in ID order.
  */
 export function overlappingPairs(
   positions: Readonly<Record<string, Position>>,
-  thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
+  nodes: readonly { id: string; tier: number }[],
   pixelsPerUnit: number,
 ): [string, string][] {
-  const nodes = thinkers
+  const placed = nodes
     .filter(({ id }) => positions[id])
     .map(({ id, tier }) => ({ ...(positions[id] as Position), id, tier }))
     .sort((first, second) => first.id.localeCompare(second.id));
   const unitsPerPixel = 1 / pixelsPerUnit;
   const pairs: [string, string][] = [];
-  for (const [index, first] of nodes.entries()) {
-    for (const second of nodes.slice(index + 1)) {
+  for (const [index, first] of placed.entries()) {
+    for (const second of placed.slice(index + 1)) {
       const needed =
         (nodeSize(first.tier) + nodeSize(second.tier)) *
         spacingFactor(first.tier, second.tier) *
@@ -288,37 +326,37 @@ export function overlappingPairs(
   return pairs;
 }
 
+/** The tier drawn at every zoom, as concepts are. */
+const CANONICAL_TIER = 1;
 /** Spreads candidate spots evenly round a centre, as seeds sit in a sunflower. */
 const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
 /** Spots tried round a concept's centre before giving up on a clear one; far more than needed. */
 const MAX_CONCEPT_SPOTS = 5000;
 
 /**
- * Places each concept at the middle of the thinkers linked to it or, when that
- * spot would overlap a thinker or a concept placed before it, at the nearest
- * clear spot on a spiral round it. Thinkers do not move, so turning concepts on
- * leaves the map of people as it was. Room is measured at `pixelsPerUnit`, the
- * scale the thinkers were spaced for. Deterministic: concepts go in ID order.
+ * Finds each concept a spot to be spaced from: the middle of the thinkers linked to
+ * it or, where that would overlap a canonical thinker or a concept placed before it,
+ * the nearest clear spot on a spiral round it. "Clear" is only not touching at the
+ * scale of the layout: spots with all the room a concept is to have, or clear of the
+ * minor thinkers too, are found only past the edge of the map. The rest make room.
+ * Deterministic: concepts go in ID order.
  */
-export function placeConcepts(
-  concepts: readonly { id: string; thinkers: readonly string[] }[],
-  thinkers: readonly Pick<LayoutThinker, 'id' | 'tier'>[],
+function placeConcepts(
+  concepts: readonly LayoutConcept[],
   positions: Readonly<Record<string, Position>>,
-  pixelsPerUnit: number,
+  tiers: ReadonlyMap<string, number>,
+  unitsPerPixel: number,
 ): Record<string, Position> {
-  const unitsPerPixel = 1 / pixelsPerUnit;
-  const placed = thinkers.flatMap(({ id, tier }) => {
-    const position = positions[id];
-    return position ? [{ ...position, radius: nodeSize(tier) }] : [];
-  });
+  const roomFrom = (tier: number) =>
+    (nodeSize(tier) + CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel;
+  const placed = Object.entries(positions)
+    .filter(([id]) => tiers.get(id) === CANONICAL_TIER)
+    .map(([, position]) => ({ ...position, room: roomFrom(CANONICAL_TIER) }));
   const isClear = (spot: Position) =>
-    placed.every(
-      (node) =>
-        Math.hypot(node.x - spot.x, node.y - spot.y) >=
-        (node.radius + CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel,
-    );
+    placed.every((node) => Math.hypot(node.x - spot.x, node.y - spot.y) >= node.room);
 
-  const conceptPositions: Record<string, Position> = {};
+  const step = (CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel;
+  const spots: Record<string, Position> = {};
   for (const concept of [...concepts].sort((left, right) => (left.id < right.id ? -1 : 1))) {
     const linked = concept.thinkers.flatMap((id) => positions[id] ?? []);
     if (linked.length === 0) continue;
@@ -326,7 +364,6 @@ export function placeConcepts(
       x: linked.reduce((sum, { x }) => sum + x, 0) / linked.length,
       y: linked.reduce((sum, { y }) => sum + y, 0) / linked.length,
     };
-    const step = (CONCEPT_NODE_SIZE + NODE_MARGIN_PX) * unitsPerPixel;
     let spot = centre;
     for (let index = 1; index < MAX_CONCEPT_SPOTS && !isClear(spot); index++) {
       const radius = step * Math.sqrt(index);
@@ -335,10 +372,10 @@ export function placeConcepts(
         y: centre.y + radius * Math.sin(index * GOLDEN_ANGLE),
       };
     }
-    conceptPositions[concept.id] = { x: round(spot.x), y: round(spot.y) };
-    placed.push({ ...spot, radius: CONCEPT_NODE_SIZE });
+    spots[concept.id] = spot;
+    placed.push({ ...spot, room: roomFrom(CONCEPT_TIER) });
   }
-  return conceptPositions;
+  return spots;
 }
 
 /** Groups of thinkers linked by relations, largest first; ties go to the smallest ID. */

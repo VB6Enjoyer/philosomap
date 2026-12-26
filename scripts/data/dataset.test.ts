@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { compileGraph } from '../../src/data/compile.ts';
 import { checkIntegrity } from '../../src/data/integrity.ts';
 import { overlappingPairs } from '../../src/data/layout.ts';
-import { tierShownAtZoom } from '../../src/data/nodeSize.ts';
+import { CONCEPT_TIER, tierShownAtZoom } from '../../src/data/nodeSize.ts';
 import type { Graph } from '../../src/data/schema.ts';
 import { eraColor } from '../../src/map/theme.ts';
 import { loadDataset } from './load.ts';
@@ -39,10 +39,12 @@ describe('the repository dataset', () => {
   // The layout can only keep its promise while the thinkers drawn at each zoom fit
   // on the screen; past that, nodes overlap. Fewer major tiers, or larger
   // thresholds in src/data/nodeSize.ts, make room again.
-  it('lays out every thinker clear of the others at the zoom where both are drawn', () => {
+  it('lays out every thinker and concept clear of the others at the zoom where both are drawn', () => {
     const graph = repositoryGraph();
+    const concepts = graph.concepts.map(({ id }) => ({ id, tier: CONCEPT_TIER }));
+    const nodes = [...graph.thinkers, ...concepts];
 
-    expect(overlappingPairs(graph.positions, graph.thinkers, graph.layoutScale)).toEqual([]);
+    expect(overlappingPairs(graph.positions, nodes, graph.layoutScale)).toEqual([]);
   }, 60_000);
 
   // Canonical thinkers are drawn at every zoom, but kept clear only out to the zoom

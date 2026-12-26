@@ -244,6 +244,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Concepts sit among their thinkers on the network map, clear of everyone, instead of piling up round its edge. Canonical thinkers and concepts now give way less than minor thinkers when crowded nodes are pushed apart (`src/data/layout.ts`), so most thinkers have moved a little.
 - A mistake in the data no longer keeps the whole site from being published: `npm run build:data` sets the faulty part aside (`src/data/quarantine.ts`, `scripts/data/salvage.ts`), builds the rest, and the app lists what was left out in the browser's console. It still stops when more than 5% of the entries are lost, and `npm run check:data` still fails on any error.
 - `npm run check:data` also reports portraits that are not images, are cut short, or are named as another format (`scripts/images/fault.ts`).
 - Branch deployments on Vercel leave out the link-preview images, which only the live site’s address is ever used for (`scripts/previews/needed.ts`).
