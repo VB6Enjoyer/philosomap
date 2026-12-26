@@ -6,7 +6,7 @@
  *
  * Usage: node scripts/build-previews.ts
  */
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { readFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import type { Details, Graph } from '../src/data/schema.ts';
 import {
@@ -16,14 +16,13 @@ import {
   thinkerPreviewPath,
 } from './pages/render.ts';
 import {
-  cardSvg,
   conceptCard,
   schoolCard,
   siteCard,
   thinkerCard,
   type PreviewCard,
 } from './previews/card.ts';
-import { svgToPng } from './previews/png.ts';
+import { drawCards } from './previews/drawCards.ts';
 
 const PUBLIC_DIR = path.resolve(import.meta.dirname, '..', 'public');
 const PREVIEWS_DIR = path.join(PUBLIC_DIR, 'previews');
@@ -50,11 +49,7 @@ const cards: [string, PreviewCard][] = [
 ];
 
 await rm(PREVIEWS_DIR, { recursive: true, force: true });
-for (const [urlPath, card] of cards) {
-  const file = path.join(PUBLIC_DIR, urlPath);
-  await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, svgToPng(cardSvg(card)));
-}
+await drawCards(cards.map(([urlPath, card]) => ({ file: path.join(PUBLIC_DIR, urlPath), card })));
 console.log(
   `Wrote ${cards.length} preview images to ${path.relative(process.cwd(), PREVIEWS_DIR)}.`,
 );
