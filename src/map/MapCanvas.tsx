@@ -54,6 +54,7 @@ import {
   type TimelineLayout,
 } from './timeline.ts';
 import { inset, visibleArea, type Rect } from './visibleArea.ts';
+import { zoomLimits, type ZoomLimits } from './zoomLimits.ts';
 
 interface MapCanvasProps {
   graph: MapGraph;
@@ -172,13 +173,6 @@ type MapSigma = Sigma<
 >;
 
 const HIGHLIGHTED_EDGE_SIZE_FACTOR = 1.8;
-/**
- * Zoom when focusing on one thinker; groups get whatever zoom fits them, within
- * bounds. In the network these are relative to the scale its layout is made for.
- */
-const SINGLE_NODE_RATIO = 0.6;
-const MIN_GROUP_RATIO = 0.3;
-const MAX_GROUP_RATIO = 1.2;
 /** Change in the layout's scale on screen, as a share, below which node sizes are not redrawn. */
 const LAYOUT_RATIO_TOLERANCE = 0.01;
 /**
@@ -317,11 +311,10 @@ export function MapCanvas({
     const scale = timeline ? OPENING_PIXELS_PER_UNIT : geography ? GEOGRAPHY_PIXELS_PER_UNIT : null;
     if (scale !== null && ids.length === 1) openAtScale(instance, ids, obstacles, scale);
     else {
-      const unit = keepsNodeSize ? 1 : layoutRatioRef.current;
+      const limits = zoomLimits(keepsNodeSize ? 1 : layoutRatioRef.current);
       fitCamera(instance, ids, obstacles, {
-        single: SINGLE_NODE_RATIO * unit,
-        min: geography ? ratioAtScale(instance, GEOGRAPHY_PIXELS_PER_UNIT) : MIN_GROUP_RATIO * unit,
-        max: MAX_GROUP_RATIO * unit,
+        ...limits,
+        ...(geography && { min: ratioAtScale(instance, GEOGRAPHY_PIXELS_PER_UNIT) }),
       });
     }
   };
@@ -828,7 +821,7 @@ function fitCamera(
   sigma: MapSigma,
   nodeIds: readonly string[],
   obstacles: readonly (DOMRect | null)[],
-  ratios: { single: number; min: number; max: number },
+  ratios: ZoomLimits,
 ): void {
   const points = nodeIds.flatMap((id) => sigma.getNodeDisplayData(id) ?? []);
   if (points.length === 0) return;
