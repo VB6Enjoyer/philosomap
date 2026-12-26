@@ -1,4 +1,5 @@
-import { useEffect, useState, type Ref } from 'react';
+import { useEffect, useMemo, useState, type Ref } from 'react';
+import type { DetailsState } from './details/useDetails.ts';
 import type { GraphIndex } from './data/graphIndex.ts';
 import type { Tour } from './data/schema.ts';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
@@ -6,6 +7,7 @@ import { FilterPanel } from './explore/FilterPanel.tsx';
 import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
+import { indexTexts } from './explore/textIndex.ts';
 import { TourPanel } from './explore/TourPanel.tsx';
 import { FavoritesPanel } from './favorites/FavoritesPanel.tsx';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
@@ -40,6 +42,8 @@ const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
 interface ControlsProps {
   ref?: Ref<HTMLDivElement>;
   index: GraphIndex;
+  /** The entries' text, whose works and key ideas the search covers once loaded. */
+  details: DetailsState;
   onSelect: (selection: Selection) => void;
   layout: LayoutMode;
   onLayoutChange: (layout: LayoutMode) => void;
@@ -115,7 +119,11 @@ export function closesMenu(target: EventTarget | null): boolean {
  * also holds the page links.
  */
 export function Controls(props: ControlsProps) {
-  const { index, panel, onPanelChange, filters } = props;
+  const { index, details, panel, onPanelChange, filters } = props;
+  const texts = useMemo(
+    () => (details.status === 'loaded' ? indexTexts(details.details.thinkers) : undefined),
+    [details],
+  );
   const filterCount = countActiveFilters(filters);
   const togglePanel = (name: Exclude<OpenPanel, null>) =>
     onPanelChange(panel === name ? null : name);
@@ -195,8 +203,9 @@ export function Controls(props: ControlsProps) {
       <div className="search-row">
         <SearchBox
           index={index}
-          label="Search thinkers, schools and concepts"
-          placeholder="Search thinkers, schools and concepts…"
+          texts={texts}
+          label="Search thinkers, works, ideas, schools and concepts"
+          placeholder="Search names, works and ideas…"
           onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
         />
         <button

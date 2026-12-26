@@ -16,7 +16,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { formatYaml } from './data/formatYaml.ts';
 import { idSchema, type Thinker } from '../src/data/schema.ts';
-import { normalizeForSearch } from '../src/explore/search.ts';
+import { normalizeForSearch } from '../src/explore/words.ts';
 import { loadDataset } from './data/load.ts';
 import { fetchEntity } from './wikidata/client.ts';
 import { buildDraft, guessEra, renderDraft, slugify } from './wikidata/draft.ts';

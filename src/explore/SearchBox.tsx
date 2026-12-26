@@ -2,6 +2,9 @@ import { useId, useMemo, useState, type KeyboardEvent } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { EntityKind } from '../route.ts';
 import { searchEntities, type SearchResult } from './search.ts';
+import type { FoundIn, TextIndex } from './textIndex.ts';
+
+const FOUND_LABELS: Record<FoundIn, string> = { work: 'Work', idea: 'Idea' };
 
 interface SearchBoxProps {
   index: GraphIndex;
@@ -9,24 +12,30 @@ interface SearchBoxProps {
   placeholder: string;
   onPick: (result: SearchResult) => void;
   kinds?: readonly EntityKind[];
+  /** Thinkers' works and key ideas, to search those too. */
+  texts?: TextIndex;
   /** Keeps the picked name in the box (for pickers) instead of clearing it (for search). */
   keepPickedName?: boolean;
 }
 
-/** A text box that suggests thinkers and schools as you type (ARIA combobox pattern). */
+/** A text box that suggests thinkers, schools and concepts as you type (ARIA combobox pattern). */
 export function SearchBox({
   index,
   label,
   placeholder,
   onPick,
   kinds,
+  texts,
   keepPickedName = false,
 }: SearchBoxProps) {
   const listId = useId();
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
-  const results = useMemo(() => searchEntities(index, query, { kinds }), [index, query, kinds]);
+  const results = useMemo(
+    () => searchEntities(index, query, { kinds, texts }),
+    [index, query, kinds, texts],
+  );
   const showList = open && results.length > 0;
 
   const pick = (result: SearchResult) => {
@@ -95,6 +104,12 @@ export function SearchBox({
             >
               <span>{result.name}</span>
               {result.matchedAlias && <span className="search-alias">{result.matchedAlias}</span>}
+              {result.found && (
+                <>
+                  <span className="search-found">{result.found.title}</span>
+                  <span className="search-kind">{FOUND_LABELS[result.found.in]}</span>
+                </>
+              )}
               {result.kind === 'school' && <span className="search-kind">School</span>}
               {result.kind === 'concept' && <span className="search-kind">Concept</span>}
             </li>

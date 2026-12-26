@@ -377,6 +377,7 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
       <Controls
         ref={controlsRef}
         index={index}
+        details={details}
         onSelect={select}
         layout={shownLayout}
         canShowLineage={selectedThinker !== null}
