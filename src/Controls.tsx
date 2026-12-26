@@ -213,6 +213,7 @@ export function Controls(props: ControlsProps) {
           texts={texts}
           label="Search thinkers, works, ideas, schools and concepts"
           placeholder="Names, works, ideas…"
+          hasShortcut
           onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
         />
         <button

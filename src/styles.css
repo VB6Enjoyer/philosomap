@@ -177,6 +177,31 @@ a:focus-visible {
   font-size: 0.9rem;
 }
 
+.search-shortcut {
+  position: absolute;
+  top: 50%;
+  right: 0.5rem;
+  padding: 0.05rem 0.35rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Of no use while typing, nor on phones, which have no such keys. */
+.search input:focus ~ .search-shortcut {
+  display: none;
+}
+
+@media (hover: none) {
+  .search-shortcut {
+    display: none;
+  }
+}
+
 .search-results {
   position: absolute;
   z-index: 3;

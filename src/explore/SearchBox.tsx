@@ -1,6 +1,7 @@
-import { useId, useMemo, useState, type KeyboardEvent } from 'react';
+import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { EntityKind } from '../route.ts';
+import { isMac, useSearchShortcut } from './searchShortcut.ts';
 import { searchEntities, type SearchResult } from './search.ts';
 import type { FoundIn, TextIndex } from './textIndex.ts';
 
@@ -16,6 +17,8 @@ interface SearchBoxProps {
   texts?: TextIndex;
   /** Keeps the picked name in the box (for pickers) instead of clearing it (for search). */
   keepPickedName?: boolean;
+  /** Whether Ctrl+K, or ⌘K on a Mac, goes to this box from anywhere on the page. */
+  hasShortcut?: boolean;
 }
 
 /** A text box that suggests thinkers, schools and concepts as you type (ARIA combobox pattern). */
@@ -27,6 +30,7 @@ export function SearchBox({
   kinds,
   texts,
   keepPickedName = false,
+  hasShortcut = false,
 }: SearchBoxProps) {
   const listId = useId();
   const [query, setQuery] = useState('');
@@ -36,6 +40,8 @@ export function SearchBox({
     () => searchEntities(index, query, { kinds, texts }),
     [index, query, kinds, texts],
   );
+  const input = useRef<HTMLInputElement>(null);
+  useSearchShortcut(input, hasShortcut);
   const showList = open && results.length > 0;
 
   const pick = (result: SearchResult) => {
@@ -64,7 +70,9 @@ export function SearchBox({
   return (
     <div className="search">
       <input
+        ref={input}
         type="search"
+        aria-keyshortcuts={hasShortcut ? 'Control+K Meta+K' : undefined}
         role="combobox"
         aria-label={label}
         aria-expanded={showList}
@@ -84,6 +92,11 @@ export function SearchBox({
         autoComplete="off"
         spellCheck={false}
       />
+      {hasShortcut && query === '' && (
+        <kbd className="search-shortcut" aria-hidden="true">
+          {isMac() ? '⌘K' : 'Ctrl K'}
+        </kbd>
+      )}
       <p className="visually-hidden" role="status">
         {open && query.trim() !== '' && countText(results.length)}
       </p>
