@@ -35,6 +35,21 @@ describe('drawCards', () => {
     );
   });
 
+  it('draws the others when one card holds a character no image may, and names it', async () => {
+    const [good, bad] = ['good.png', 'bad.png'].map((name) => path.join(folder, name)) as [
+      string,
+      string,
+    ];
+
+    const failures = await drawCards([
+      { file: bad, card: card('Pla\u0001to') },
+      { file: good, card: card('Plato') },
+    ]);
+
+    expect(failures).toEqual([{ file: bad, message: expect.any(String) }]);
+    expect((await readFile(good)).toString('hex', 0, 8)).toBe(PNG_SIGNATURE);
+  });
+
   it('fails when an image cannot be written', async () => {
     const blocked = path.join(folder, 'not-a-folder');
     await writeFile(blocked, '');

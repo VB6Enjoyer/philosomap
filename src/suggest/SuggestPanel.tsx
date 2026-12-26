@@ -4,6 +4,7 @@ import { CONFIDENCE_LEVELS, RELATION_TYPES, THINKER_KINDS } from '../data/vocabu
 import { SearchBox } from '../explore/SearchBox.tsx';
 import { kindLabel } from '../format/kind.ts';
 import { CONFIDENCE_STYLES } from '../map/theme.ts';
+import { openReportDialog } from '../report/dialog.ts';
 import type { EntityKind } from '../route.ts';
 import {
   CONFIDENCE_HINTS,
@@ -128,6 +129,17 @@ export function SuggestPanel({
           <p className="panel-hint">
             Each suggestion opens a pull request on GitHub, public and reviewed before it reaches
             the map. Please cite sources, in your own words.
+          </p>
+          <p className="panel-hint">
+            Missing something else, such as a school or a work?{' '}
+            <button
+              type="button"
+              className="link-button"
+              aria-haspopup="dialog"
+              onClick={() => openReportDialog({ kind: 'addition', entry: null })}
+            >
+              Describe it
+            </button>
           </p>
           <div className="segmented suggest-kind" role="group" aria-label="What to suggest">
             <button

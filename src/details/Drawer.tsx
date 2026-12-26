@@ -1,6 +1,8 @@
 import { useEffect, type Ref } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
+import { ErrorBoundary } from '../ErrorBoundary.tsx';
 import type { Selection } from '../route.ts';
+import { textPagePath } from '../textPages.ts';
 import { ConceptDetails } from './ConceptDetails.tsx';
 import { SchoolDetails } from './SchoolDetails.tsx';
 import { ThinkerDetails } from './ThinkerDetails.tsx';
@@ -13,6 +15,8 @@ interface DrawerProps {
   onClose: () => void;
   /** Opens the suggestion form for a new relation of this thinker. */
   onSuggestRelation: (thinker: string) => void;
+  /** Opens the comparison of this thinker with another, yet to be picked. */
+  onCompare: (thinker: string) => void;
   ref?: Ref<HTMLElement>;
 }
 
@@ -23,6 +27,7 @@ export function Drawer({
   details,
   onClose,
   onSuggestRelation,
+  onCompare,
   ref,
 }: DrawerProps) {
   useEffect(() => {
@@ -38,12 +43,22 @@ export function Drawer({
       <button type="button" className="drawer-close" onClick={onClose} aria-label="Close details">
         ×
       </button>
-      <DrawerContent
-        index={index}
-        selection={selection}
-        details={details}
-        onSuggestRelation={onSuggestRelation}
-      />
+      <ErrorBoundary
+        key={`${selection.kind}/${selection.id}`}
+        fallback={
+          <p className="details-notice" role="alert">
+            This entry can’t be shown here. Try <a href={textPagePath(selection)}>its text page</a>.
+          </p>
+        }
+      >
+        <DrawerContent
+          index={index}
+          selection={selection}
+          details={details}
+          onSuggestRelation={onSuggestRelation}
+          onCompare={onCompare}
+        />
+      </ErrorBoundary>
     </aside>
   );
 }
@@ -53,6 +68,7 @@ function DrawerContent({
   selection,
   details,
   onSuggestRelation,
+  onCompare,
 }: Omit<DrawerProps, 'onClose' | 'ref'>) {
   if (selection.kind === 'thinker') {
     const thinker = index.thinkers.get(selection.id);
@@ -64,6 +80,7 @@ function DrawerContent({
           thinker={thinker}
           details={details}
           onSuggestRelation={() => onSuggestRelation(thinker.id)}
+          onCompare={() => onCompare(thinker.id)}
         />
       );
   } else if (selection.kind === 'school') {

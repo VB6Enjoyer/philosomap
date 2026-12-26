@@ -64,6 +64,18 @@ describe('handleSuggestion', () => {
     expect(github.proposals[0]?.branch).toBe('suggestion/relation-plato-critiqued-descartes-k1');
   });
 
+  it('opens an issue for a report and answers with its address', async () => {
+    const { github, deps } = dependencies();
+    const report = { suggestion: 'report', report: 'bug', message: 'The map is blank.' };
+
+    expect(await answer(post(report), deps)).toEqual({
+      status: 201,
+      body: { ok: true, url: 'https://github.com/example/issues/1' },
+    });
+    expect(github.issues[0]?.title).toBe('Bug: The map is blank.');
+    expect(github.proposals).toEqual([]);
+  });
+
   it('only accepts POST', async () => {
     const { deps } = dependencies();
 

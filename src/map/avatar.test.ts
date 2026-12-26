@@ -27,6 +27,11 @@ describe('avatarDataUrl', () => {
     expect(decodeURIComponent(url)).toContain('>ZE</text>');
   });
 
+  it('writes in white, or in black where white would not be readable', () => {
+    expect(decodeURIComponent(avatarDataUrl('ZE', '#3f7cc4'))).toContain('fill="#ffffff"');
+    expect(decodeURIComponent(avatarDataUrl('ZE', '#fafafa'))).toContain('fill="#000000"');
+  });
+
   it('escapes markup in the text', () => {
     expect(decodeURIComponent(avatarDataUrl('<&', '#000'))).toContain('&lt;&amp;');
   });

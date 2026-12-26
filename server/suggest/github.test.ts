@@ -138,4 +138,24 @@ describe('createGitHubClient', () => {
       'suggestion/a',
     ]);
   });
+
+  it('opens an issue and returns its address', async () => {
+    const url = 'https://github.com/someone/philosomap/issues/8';
+    const { fetchImpl, calls } = fakeFetch({ [`POST ${REPO}/issues`]: [201, { html_url: url }] });
+    const issue = { title: 'Bug: blank', body: 'It is blank.', labels: ['bug'] };
+
+    const client = createGitHubClient(repository, 'token', fetchImpl);
+
+    expect(await client.openIssue(issue)).toEqual({ url });
+    expect(calls[0]?.body).toEqual(issue);
+  });
+
+  it('counts the open issues with a label', async () => {
+    const { fetchImpl } = fakeFetch({
+      [`GET ${REPO}/issues?state=open&per_page=100&labels=reader-report`]: [200, [{}, {}]],
+    });
+    const client = createGitHubClient(repository, 'token', fetchImpl);
+
+    expect(await client.openIssueCount('reader-report')).toBe(2);
+  });
 });

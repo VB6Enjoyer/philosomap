@@ -46,7 +46,7 @@ export function placeLabels(
   return placed;
 }
 
-function grow(box: Box, margin: number): Box {
+export function grow(box: Box, margin: number): Box {
   return {
     left: box.left - margin,
     top: box.top - margin,
@@ -65,7 +65,7 @@ function overlaps(first: Box, second: Box): boolean {
 }
 
 /** Boxes bucketed by the cells they cover, so a lookup only checks nearby boxes. */
-class SpatialGrid {
+export class SpatialGrid {
   private readonly cells = new Map<string, Box[]>();
 
   add(box: Box): void {

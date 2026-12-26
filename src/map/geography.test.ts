@@ -5,6 +5,7 @@ import type { Coordinates } from '../data/schema.ts';
 import {
   geographyLayout,
   landPath,
+  linePath,
   placedOnly,
   project,
   shownPlaces,
@@ -163,5 +164,11 @@ describe('landPath', () => {
 
   it('is empty for no land', () => {
     expect(landPath([])).toBe('');
+  });
+});
+
+describe('linePath', () => {
+  it('leaves the line open', () => {
+    expect(linePath([0, 0, 1, 0])).toBe(`M0 0L${UNITS_PER_DEGREE} 0`);
   });
 });

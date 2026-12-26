@@ -283,6 +283,15 @@ export interface Graph {
   layoutScale: number;
   /** Guided tours, kept here rather than in `Details` so a link to one opens at once. */
   tours: Tour[];
+  /** What was wrong with the parts the build set aside; absent when nothing was. */
+  problems?: DataProblem[];
+}
+
+/** A fault in the data files, told to whoever opens the browser's console. */
+export interface DataProblem {
+  /** The file, or the ID of the entry, the fault is in. */
+  where: string;
+  message: string;
 }
 
 /** The compiled `public/details.json`: the drawer's text, by thinker, school, concept and link ID. */

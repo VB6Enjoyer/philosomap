@@ -21,6 +21,7 @@ export function useDetails(): DetailsState {
       },
       (error: unknown) => {
         if (cancelled) return;
+        console.error('Could not load the descriptions:', error);
         setState({
           status: 'failed',
           message: error instanceof Error ? error.message : String(error),

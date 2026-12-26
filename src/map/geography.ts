@@ -106,17 +106,18 @@ export function placedOnly(visible: Visible, placed: ReadonlySet<string>): Visib
  * `[lon, lat, lon, lat, …]` rings.
  */
 export function landPath(rings: readonly (readonly number[])[]): string {
-  return rings
-    .map((ring) => {
-      const points: string[] = [];
-      for (let index = 0; index + 1 < ring.length; index += 2) {
-        const { x, y } = project({ lon: ring[index]!, lat: ring[index + 1]! });
-        // Whole map units are far finer than a pixel at any zoom, and keep the path short.
-        points.push(`${Math.round(x)} ${Math.round(y)}`);
-      }
-      return `M${points.join('L')}Z`;
-    })
-    .join('');
+  return rings.map((ring) => `${linePath(ring)}Z`).join('');
+}
+
+/** The same for one line that is left open, such as a border. */
+export function linePath(line: readonly number[]): string {
+  const points: string[] = [];
+  for (let index = 0; index + 1 < line.length; index += 2) {
+    const { x, y } = project({ lon: line[index]!, lat: line[index + 1]! });
+    // Whole map units are far finer than a pixel at any zoom, and keep the path short.
+    points.push(`${Math.round(x)} ${Math.round(y)}`);
+  }
+  return `M${points.join('L')}`;
 }
 
 /**

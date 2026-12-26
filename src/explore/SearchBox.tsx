@@ -1,7 +1,12 @@
-import { useId, useMemo, useState, type KeyboardEvent } from 'react';
+import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { EntityKind } from '../route.ts';
+import { isMac, useSearchShortcut } from './searchShortcut.ts';
 import { searchEntities, type SearchResult } from './search.ts';
+import type { FoundIn, TextIndex } from './textIndex.ts';
+import './search.css';
+
+const FOUND_LABELS: Record<FoundIn, string> = { work: 'Work', idea: 'Idea' };
 
 interface SearchBoxProps {
   index: GraphIndex;
@@ -9,24 +14,35 @@ interface SearchBoxProps {
   placeholder: string;
   onPick: (result: SearchResult) => void;
   kinds?: readonly EntityKind[];
+  /** Thinkers' works and key ideas, to search those too. */
+  texts?: TextIndex;
   /** Keeps the picked name in the box (for pickers) instead of clearing it (for search). */
   keepPickedName?: boolean;
+  /** Whether Ctrl+K, or ⌘K on a Mac, goes to this box from anywhere on the page. */
+  hasShortcut?: boolean;
 }
 
-/** A text box that suggests thinkers and schools as you type (ARIA combobox pattern). */
+/** A text box that suggests thinkers, schools and concepts as you type (ARIA combobox pattern). */
 export function SearchBox({
   index,
   label,
   placeholder,
   onPick,
   kinds,
+  texts,
   keepPickedName = false,
+  hasShortcut = false,
 }: SearchBoxProps) {
   const listId = useId();
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
-  const results = useMemo(() => searchEntities(index, query, { kinds }), [index, query, kinds]);
+  const results = useMemo(
+    () => searchEntities(index, query, { kinds, texts }),
+    [index, query, kinds, texts],
+  );
+  const input = useRef<HTMLInputElement>(null);
+  useSearchShortcut(input, hasShortcut);
   const showList = open && results.length > 0;
 
   const pick = (result: SearchResult) => {
@@ -55,7 +71,9 @@ export function SearchBox({
   return (
     <div className="search">
       <input
+        ref={input}
         type="search"
+        aria-keyshortcuts={hasShortcut ? 'Control+K Meta+K' : undefined}
         role="combobox"
         aria-label={label}
         aria-expanded={showList}
@@ -75,6 +93,14 @@ export function SearchBox({
         autoComplete="off"
         spellCheck={false}
       />
+      {hasShortcut && query === '' && (
+        <kbd className="search-shortcut" aria-hidden="true">
+          {isMac() ? '⌘K' : 'Ctrl K'}
+        </kbd>
+      )}
+      <p className="visually-hidden" role="status">
+        {open && query.trim() !== '' && countText(results.length)}
+      </p>
       {showList && (
         <ul id={listId} role="listbox" className="search-results">
           {results.map((result, position) => (
@@ -92,6 +118,12 @@ export function SearchBox({
             >
               <span>{result.name}</span>
               {result.matchedAlias && <span className="search-alias">{result.matchedAlias}</span>}
+              {result.found && (
+                <>
+                  <span className="search-found">{result.found.title}</span>
+                  <span className="search-kind">{FOUND_LABELS[result.found.in]}</span>
+                </>
+              )}
               {result.kind === 'school' && <span className="search-kind">School</span>}
               {result.kind === 'concept' && <span className="search-kind">Concept</span>}
             </li>
@@ -100,4 +132,9 @@ export function SearchBox({
       )}
     </div>
   );
+}
+
+function countText(count: number): string {
+  if (count === 0) return 'No matches';
+  return count === 1 ? '1 match' : `${count} matches`;
 }

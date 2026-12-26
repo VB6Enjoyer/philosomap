@@ -8,8 +8,6 @@ export const LABEL_COLOR = '#e8e6e1';
 export const DIMMED_OPACITY = 0.12;
 export const NODE_LABEL_FONT_FAMILY = "Georgia, 'Times New Roman', serif";
 export const NODE_LABEL_SIZE = 14;
-/** The same, as a CSS font shorthand for measuring labels. */
-export const NODE_LABEL_FONT = `${NODE_LABEL_SIZE}px ${NODE_LABEL_FONT_FAMILY}`;
 
 /**
  * One colour per era, in chronological order. Eras beyond the list reuse it from

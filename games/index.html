@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games · Philosomap</title>
+    <!-- The reader's display options, before anything is drawn; see src/display/boot.ts. -->
+    <script src="/display-options.js"></script>
+    <script defer src="/page-tools.js"></script>
+    <link rel="stylesheet" href="/display.css" />
+    <link rel="stylesheet" href="/pages.css" />
+  </head>
+  <body>
+    <!-- vite.config.ts puts the header of the text pages here. -->
+    <main id="content" tabindex="-1">
+      <h1>Games</h1>
+      <noscript><p>The games need JavaScript.</p></noscript>
+    </main>
+    <script type="module" src="/src/games/main.tsx"></script>
+  </body>
+</html>

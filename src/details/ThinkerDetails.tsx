@@ -1,16 +1,20 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapThinker } from '../data/schema.ts';
+import { useDisplay } from '../display/useDisplay.ts';
 import { formatDate, formatLifespan } from '../format/dates.ts';
 import { kindLabel } from '../format/kind.ts';
+import { nativeLanguage } from '../format/nativeLanguage.ts';
 import { formatNobel } from '../format/nobel.ts';
-import { portraitUrl } from '../map/portrait.ts';
-import { eraColor } from '../map/theme.ts';
+import { eraColorIn, paletteOf } from '../map/palettes.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupThinkerConcepts } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
+import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
+import { Portrait } from './Portrait.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
+import { SourcingNote } from './SourcingNote.tsx';
 import type { DetailsState } from './useDetails.ts';
 
 interface ThinkerDetailsProps {
@@ -18,6 +22,7 @@ interface ThinkerDetailsProps {
   thinker: MapThinker;
   details: DetailsState;
   onSuggestRelation: () => void;
+  onCompare: () => void;
 }
 
 export function ThinkerDetails({
@@ -25,22 +30,38 @@ export function ThinkerDetails({
   thinker,
   details,
   onSuggestRelation,
+  onCompare,
 }: ThinkerDetailsProps) {
   const text = details.status === 'loaded' ? details.details.thinkers[thinker.id] : undefined;
   const lifespan = formatLifespan(thinker);
-  const color = eraColor(index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
+  const display = useDisplay();
+  const color = eraColorIn(paletteOf(display), index.eraOrder.get(thinker.eras[0] ?? '') ?? 0);
+  const image = display.images === 'on' ? thinker.image : undefined;
   const eraNames = thinker.eras.map((era) => index.eras.get(era)?.name ?? era);
 
   return (
     <article className="details">
       <header className="details-header">
-        <img className="portrait" src={portraitUrl(thinker, color)} alt="" />
+        <Portrait thinker={{ name: thinker.name, image }} color={color} />
         <div>
           <h2>{thinker.name}</h2>
-          {thinker.native_name && <p className="native-name">{thinker.native_name}</p>}
+          {thinker.native_name && (
+            <p className="native-name" lang={nativeLanguage(thinker)}>
+              {thinker.native_name}
+            </p>
+          )}
           {lifespan && <p className="lifespan">{lifespan}</p>}
         </div>
       </header>
+
+      <EntryActions
+        index={index}
+        details={details}
+        kind="thinker"
+        id={thinker.id}
+        name={thinker.name}
+        onCompare={onCompare}
+      />
 
       <dl className="facts">
         {thinker.origin && (
@@ -97,6 +118,11 @@ export function ThinkerDetails({
 
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}
+      <SourcingNote
+        index={index}
+        entry={{ kind: 'thinker', id: thinker.id, name: thinker.name }}
+        details={details}
+      />
 
       {text && text.key_ideas.length > 0 && (
         <section>
@@ -142,7 +168,7 @@ export function ThinkerDetails({
         </button>
       </p>
 
-      {text?.portrait && <PortraitCredit portrait={text.portrait} />}
+      {image && text?.portrait && <PortraitCredit portrait={text.portrait} />}
     </article>
   );
 }

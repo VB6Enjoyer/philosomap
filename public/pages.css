@@ -1,14 +1,4 @@
-/* Styles for the static pages under /thinkers/, /schools/, /concepts/, /stats/ and /about/ (see scripts/pages/). */
-:root {
-  --background: #0e1117;
-  --panel-border: #262e3b;
-  --text: #e8e6e1;
-  --text-muted: #9aa0aa;
-  --link: #e0b84f;
-  --serif: Georgia, 'Times New Roman', serif;
-  --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: dark;
-}
+/* Styles for the static pages under /thinkers/, /schools/, /concepts/, /stats/ and /about/ (see scripts/pages/). Colours and fonts come from display.css. */
 
 body {
   margin: 0;
@@ -21,6 +11,17 @@ body {
 a {
   color: var(--link);
   text-decoration: none;
+}
+
+/* In sentences, tables and lists, colour alone would not tell a link from the words around it. */
+p a,
+figcaption a,
+td a,
+main > section li:not(.relations li, .columns li) a,
+main > section dl:not(.figures) dd a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 a:hover,
@@ -47,7 +48,25 @@ a:focus-visible {
 
 .site-header nav {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.site-header [aria-current] {
+  color: var(--text);
+}
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  text-decoration: underline;
 }
 
 main {
@@ -175,6 +194,11 @@ main > section dl dd {
   float: right;
   margin: 1.5rem 0 1rem 1.5rem;
   max-width: 160px;
+}
+
+/* Never shown, a lazy image is never downloaded either. */
+[data-images='off'] .portrait {
+  display: none;
 }
 
 .portrait img {

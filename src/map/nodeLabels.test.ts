@@ -21,6 +21,12 @@ describe('chooseNodeLabels', () => {
     ]);
   });
 
+  it('leaves out more labels in a larger font', () => {
+    const nodes = [node('plato', 100, 100), node('aristotle', 100, 130)];
+    const font = { family: 'serif', size: 40 };
+    expect(chooseNodeLabels(nodes, { minRadius: 0, viewport: VIEWPORT, font }).size).toBe(1);
+  });
+
   it('gives a contested spot to the more important tier', () => {
     const nodes = [node('speusippus', 100, 100, { tier: 3 }), node('plato', 110, 105, { tier: 1 })];
     expect(choose(nodes)).toEqual(['plato']);
@@ -41,6 +47,19 @@ describe('chooseNodeLabels', () => {
 
   it('leaves out nodes drawn smaller than the minimum', () => {
     expect(choose([node('crates', 100, 100, { radius: 6 })], 10)).toEqual([]);
+  });
+
+  it('labels preferred nodes first and at any size', () => {
+    const nodes = [node('plato', 100, 100, { tier: 1 }), node('bion', 110, 105, { radius: 5 })];
+    const preferred = new Set(['bion']);
+    const chosen = chooseNodeLabels(nodes, { minRadius: 10, viewport: VIEWPORT, preferred });
+    expect([...chosen]).toEqual(['bion']);
+  });
+
+  it('labels a preferred node over another node, but not over another preferred label', () => {
+    const nodes = [node('bion', 100, 100), node('plato', 130, 100), node('crates', 105, 108)];
+    const options = { minRadius: 0, viewport: VIEWPORT, preferred: new Set(['bion', 'crates']) };
+    expect([...chooseNodeLabels(nodes, options)]).toEqual(['bion', 'plato']);
   });
 
   it('leaves out nodes whose label is off screen', () => {

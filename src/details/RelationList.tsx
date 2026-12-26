@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
-import { CONFIDENCE_STYLES, RELATION_STYLES } from '../map/theme.ts';
+import { usePalette } from '../display/useDisplay.ts';
+import { ConfidenceTag } from './ConfidenceTag.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { groupRelations } from './relations.ts';
 import type { DetailsState } from './useDetails.ts';
@@ -13,6 +14,7 @@ interface RelationListProps {
 
 /** Every relation of one thinker or school, grouped and described from its side. */
 export function RelationList({ index, entityId, details }: RelationListProps) {
+  const palette = usePalette();
   const groups = groupRelations(index.graph.edges, entityId);
   const texts = details.status === 'loaded' ? details.details.edges : {};
   if (groups.length === 0) return null;
@@ -29,13 +31,11 @@ export function RelationList({ index, entityId, details }: RelationListProps) {
                 <div className="relation-heading">
                   <span
                     className="relation-swatch"
-                    style={{ backgroundColor: RELATION_STYLES[edge.type].color }}
+                    style={{ backgroundColor: palette.relations[edge.type] }}
                     aria-hidden="true"
                   />
                   <EntityLink index={index} id={otherId} />
-                  <span className={`confidence confidence-${edge.confidence}`}>
-                    {CONFIDENCE_STYLES[edge.confidence].label}
-                  </span>
+                  <ConfidenceTag confidence={edge.confidence} />
                 </div>
                 {texts[edge.id] && (
                   <>

@@ -1,8 +1,10 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapSchool } from '../data/schema.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
+import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { RelationList } from './RelationList.tsx';
+import { SourcingNote } from './SourcingNote.tsx';
 import type { DetailsState } from './useDetails.ts';
 
 interface SchoolDetailsProps {
@@ -26,8 +28,21 @@ export function SchoolDetails({ index, school, details }: SchoolDetailsProps) {
         </div>
       </header>
 
+      <EntryActions
+        index={index}
+        details={details}
+        kind="school"
+        id={school.id}
+        name={school.name}
+      />
+
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}
+      <SourcingNote
+        index={index}
+        entry={{ kind: 'school', id: school.id, name: school.name }}
+        details={details}
+      />
 
       {members.length > 0 && (
         <section>

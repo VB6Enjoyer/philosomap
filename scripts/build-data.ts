@@ -1,20 +1,27 @@
 /**
- * Validates the YAML files under data/ and compiles them into public/graph.json
+ * Checks the YAML files under data/ and compiles them into public/graph.json
  * (what the map needs) and public/details.json (the drawer's text), writes a static
- * page per thinker and school with an index and an About page (scripts/pages/), copying the portraits that published thinkers use from data/images/ to public/images/.
+ * page per thinker and school with an index and an About page (scripts/pages/), builds the pages' plain scripts (scripts/browserScripts.ts) and
+ * copies the portraits that published thinkers use from data/images/ to public/images/.
  *
  * Usage: node scripts/build-data.ts [--check]
  *   --check  validate only; write nothing (used in CI)
  *
- * Exits with status 1 if any file is invalid or the dataset is inconsistent.
+ * Faulty parts are set aside (src/data/quarantine.ts) and the site is built from the
+ * rest; the app lists them in the browser's console. Exits with status 1 when too much
+ * is faulty for that, so that the site published before stays up. With --check, any
+ * error does, so that none goes unseen in CI.
  */
 import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { compileDetails, compileGraph } from '../src/data/compile.ts';
 import { checkIntegrity } from '../src/data/integrity.ts';
-import { isDraft, type Graph } from '../src/data/schema.ts';
+import { isTooMuchSetAside, quarantine } from '../src/data/quarantine.ts';
+import { isDraft, type DataProblem, type Dataset, type Graph } from '../src/data/schema.ts';
 import { SMALL_IMAGES_FOLDER } from '../src/map/portrait.ts';
 import { loadDataset } from './data/load.ts';
+import { buildDisplayScript, buildPageToolsScript } from './browserScripts.ts';
+import { DISPLAY_SCRIPT_PATH, PAGE_TOOLS_SCRIPT_PATH } from './pages/render.ts';
 import { siteOrigin } from './pages/siteOrigin.ts';
 import { writePages } from './pages/write.ts';
 
@@ -29,20 +36,30 @@ const OUTPUT_IMAGES_DIR = path.join(PUBLIC_DIR, 'images');
 
 const checkOnly = process.argv.includes('--check');
 
-const { dataset, problems } = await loadDataset(DATA_DIR);
-for (const problem of problems) {
-  console.error(`error  data/${problem.file}: ${problem.message}`);
+const loaded = await loadDataset(DATA_DIR);
+const { dataset, issues } = quarantine(loaded.dataset);
+const problems: DataProblem[] = [
+  ...loaded.problems.map(({ file, message }) => ({ where: `data/${file}`, message })),
+  ...issues.map(({ entity, message }) => ({ where: entity, message })),
+];
+for (const { where, message } of problems) console.error(`error  ${where}: ${message}`);
+for (const { entity, message } of checkIntegrity(dataset)) {
+  console.error(`warning ${entity}: ${message}`);
 }
 
-const issues = checkIntegrity(dataset);
-for (const issue of issues) {
-  console.error(`${issue.level.padEnd(7)}${issue.entity}: ${issue.message}`);
-}
-
-const errorCount = problems.length + issues.filter((issue) => issue.level === 'error').length;
-if (errorCount > 0) {
-  console.error(`\n${errorCount} error(s); graph.json was not written.`);
-  process.exit(1);
+if (problems.length > 0) {
+  if (checkOnly) {
+    console.error(`\n${problems.length} error(s).`);
+    process.exit(1);
+  }
+  const keptEntries = countEntries(dataset);
+  if (isTooMuchSetAside(keptEntries, loaded.fileCount)) {
+    console.error(
+      `\nOnly ${keptEntries} of ${loaded.fileCount} entries are sound; nothing was written.`,
+    );
+    process.exit(1);
+  }
+  console.error(`\n${problems.length} error(s); the parts at fault are left out of the site.`);
 }
 
 const drafts = dataset.thinkers.filter(isDraft).map((thinker) => thinker.id);
@@ -50,7 +67,7 @@ if (drafts.length > 0) {
   console.log(`${drafts.length} draft(s) awaiting review, left off the map: ${drafts.join(', ')}.`);
 }
 
-const graph = compileGraph(dataset);
+const graph: Graph = { ...compileGraph(dataset), ...(problems.length > 0 && { problems }) };
 const summary = `${graph.thinkers.length} thinkers, ${graph.schools.length} schools, ${graph.edges.length} relations, ${graph.concepts.length} concepts, ${graph.tours.length} tours`;
 if (checkOnly) {
   console.log(`Data is valid: ${summary}.`);
@@ -67,6 +84,13 @@ if (checkOnly) {
     await readFile(ABOUT_FILE, 'utf8'),
   );
   console.log(`Wrote ${pageCount} static pages under ${path.relative(ROOT_DIR, PUBLIC_DIR)}.`);
+  const displayScript = path.join(PUBLIC_DIR, DISPLAY_SCRIPT_PATH);
+  await buildDisplayScript(displayScript);
+  const pageToolsScript = path.join(PUBLIC_DIR, PAGE_TOOLS_SCRIPT_PATH);
+  await buildPageToolsScript(pageToolsScript);
+  console.log(
+    `Wrote ${path.relative(ROOT_DIR, displayScript)} and ${path.relative(ROOT_DIR, pageToolsScript)}.`,
+  );
   const imageCount = await copyImages(graph.thinkers);
   console.log(`Copied ${imageCount} portrait(s) to ${path.relative(ROOT_DIR, OUTPUT_IMAGES_DIR)}.`);
 }
@@ -84,4 +108,8 @@ async function copyImages(thinkers: Graph['thinkers']): Promise<number> {
     files.map((file) => copyFile(path.join(IMAGES_DIR, file), path.join(OUTPUT_IMAGES_DIR, file))),
   );
   return portraits.length;
+}
+
+function countEntries({ thinkers, schools, concepts, tours }: Dataset): number {
+  return thinkers.length + schools.length + concepts.length + tours.length;
 }

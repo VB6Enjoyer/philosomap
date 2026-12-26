@@ -82,6 +82,12 @@ describe('viewQuery', () => {
     expect(viewQuery(view)).toBe('');
   });
 
+  it('writes the two thinkers compared while their panel is open', () => {
+    const compared = { fromId: 'plato', toId: 'euclid' };
+    expect(viewQuery(viewWith({ panel: 'compare', compared }))).toBe('compare=plato,euclid');
+    expect(viewQuery(viewWith({ panel: null, compared }))).toBe('');
+  });
+
   it('leaves out a path with only one end', () => {
     const view = viewWith({ panel: 'path', pathEnds: { fromId: 'plato', toId: null } });
 
@@ -167,6 +173,12 @@ describe('parseView', () => {
     });
   });
 
+  it('opens the comparison a link names', () => {
+    expect(parseView('compare=plato,euclid')).toEqual(
+      viewWith({ panel: 'compare', compared: { fromId: 'plato', toId: 'euclid' } }),
+    );
+  });
+
   it('ignores a path without two valid ends', () => {
     expect(parseView('path=plato')).toEqual(DEFAULT_VIEW);
   });
@@ -208,6 +220,11 @@ describe('keepKnownView', () => {
     const view = viewWith({ panel: 'path', pathEnds: { fromId: 'plato', toId: 'euclid' } });
 
     expect(keepKnownView(view, graph)).toEqual(view);
+  });
+
+  it('drops a comparison with an unknown thinker and closes the panel', () => {
+    const view = viewWith({ panel: 'compare', compared: { fromId: 'plato', toId: 'nobody' } });
+    expect(keepKnownView(view, graph)).toEqual(DEFAULT_VIEW);
   });
 
   it('drops a path to an unknown thinker and closes the panel', () => {

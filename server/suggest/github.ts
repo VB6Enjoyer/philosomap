@@ -40,6 +40,16 @@ export interface GitHubClient {
   openPullHeads(): Promise<string[]>;
   /** Commits one file on a new branch from the base and opens a pull request for it. */
   proposeFile(proposal: FileProposal): Promise<PullRequest>;
+  /** How many issues with this label are open, counting no further than one page of them. */
+  openIssueCount(label: string): Promise<number>;
+  /** Opens an issue. The token needs "Issues" set to read and write. */
+  openIssue(issue: IssueDraft): Promise<{ url: string }>;
+}
+
+export interface IssueDraft {
+  title: string;
+  body: string;
+  labels: string[];
 }
 
 export interface FileProposal {
@@ -142,6 +152,25 @@ export function createGitHubClient(
         );
         throw error;
       }
+    },
+
+    async openIssueCount(label) {
+      const issues = await json<unknown[]>(
+        'list issues',
+        'GET',
+        `${repoPath}/issues?state=open&per_page=100&labels=${encodeURIComponent(label)}`,
+      );
+      return issues.length;
+    },
+
+    async openIssue(issue) {
+      const opened = await json<{ html_url: string }>(
+        'open an issue',
+        'POST',
+        `${repoPath}/issues`,
+        issue,
+      );
+      return { url: opened.html_url };
     },
   };
 }

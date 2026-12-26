@@ -44,7 +44,7 @@
   <ul>
     <li>
       <strong>Education:</strong> situating a thinker among their teachers, students, allies and
-      critics, tracing the path between two thinkers, and following guided tours.
+      critics, tracing the path between two thinkers or comparing them, and following guided tours.
     </li>
     <li>
       <strong>Research:</strong> identifying intermediaries, critics from other traditions, and the
@@ -141,8 +141,13 @@
       born.
     </li>
     <li>
-      Selecting a thinker opens their entry. Search, filters, focus mode and the path finder narrow
-      the map to a particular question.
+      Selecting a thinker opens their entry. Search covers names, works and key ideas; filters,
+      focus mode and the path finder narrow the map to a particular question.
+    </li>
+    <li>
+      <em>Compare</em> sets two thinkers side by side, with those they both learned from, influenced
+      or criticized. The line under each entry's summary says how many of its connections cite a
+      work other than Wikipedia.
     </li>
     <li>
       <em>Concepts</em> adds ideas, such as natural law or emptiness, as squares linked to the
@@ -151,6 +156,14 @@
     <li>
       <em>Tours</em> lists guided sequences of thinkers with a short commentary, such as from
       Socrates to the Stoics.
+    </li>
+    <li>
+      <em>Save as image</em> draws the map, or all the connections of one entry, as a picture with
+      its legend and the credits of its portraits.
+    </li>
+    <li>
+      The <a href="/games/">games</a> ask what you know of the thinkers and their connections, at
+      four levels of difficulty and with a new challenge every day.
     </li>
   </ul>
 </section>
@@ -371,7 +384,10 @@
     also include Wikidata identifiers for most thinkers. Every field is defined in the
     <a href="https://github.com/VB6Enjoyer/philosomap/blob/main/src/data/schema.ts">schema</a>.
   </p>
-  <p>Suggested citation:</p>
+  <p>
+    The <em>Cite</em> button under the name of each entry gives its citation in APA, MLA, Chicago
+    and BibTeX form. For the dataset as a whole, the suggested citation is:
+  </p>
   <blockquote>
     Philosomap: A Map of Philosophical Genealogy. Dataset. {{origin}} (accessed day month year).
   </blockquote>
@@ -379,6 +395,49 @@
     The dataset is revised frequently. Work intended to be reproducible should also cite the commit
     of the repository that was used. For an individual claim, the source named in the entry should
     be consulted and cited directly.
+  </p>
+</section>
+
+<section id="accessibility">
+  <h2>Accessibility</h2>
+  <p>
+    The Accessibility button, on the map and at the top of every page, opens a list of display
+    options. They are saved in the browser and apply to the whole site.
+  </p>
+  <p>
+    Options can also be set in a page's address, in which case they last for the visit and do not
+    replace the reader's own. For example, <a href="/?images=off">/?images=off</a> opens the map
+    without images, and
+    <a href="/thinkers/?theme=light&amp;text=large">/thinkers/?theme=light&amp;text=large</a>
+    opens the list of thinkers in the light theme with large text. The address accepts the
+    following:
+  </p>
+  <dl>
+    <dt>theme</dt>
+    <dd>dark (default), light, or auto to match the device</dd>
+    <dt>contrast</dt>
+    <dd>auto (default), standard or high</dd>
+    <dt>text</dt>
+    <dd>standard (default), large or largest</dd>
+    <dt>font</dt>
+    <dd>
+      standard (default), sans, or dyslexic for
+      <a href="https://opendyslexic.org/">OpenDyslexic</a>
+    </dd>
+    <dt>colors</dt>
+    <dd>
+      standard (default), or colours for red-green or blue-yellow colour blindness, or grayscale
+    </dd>
+    <dt>images</dt>
+    <dd>on (default), or off, which downloads no portraits</dd>
+    <dt>motion</dt>
+    <dd>auto (default), full or reduced</dd>
+  </dl>
+  <p>
+    The map is a drawing and cannot be read aloud. Everything on it is also available as text: the
+    <a href="/thinkers/">list of thinkers</a> links to a page for each thinker, school and concept,
+    written for screen readers and text-to-speech. On the map itself, the arrow keys move the view,
+    plus and minus zoom, and zero shows the whole map.
   </p>
 </section>
 
@@ -401,6 +460,8 @@
     describes the format and the sourcing requirements. Relations and thinkers can also be proposed
     without an account, through “Suggest an addition” on the map or “Suggest a relation” in a
     thinker's entry. Each proposal is published as a pull request on GitHub and is reviewed before
-    it is added, so sources should be included.
+    it is added, so sources should be included. “Suggest an addition” and “Report a problem”, under
+    the name of every entry, and “Report a bug” in the menu take a message in the reader's own words
+    and publish it as an issue on GitHub.
   </p>
 </section>

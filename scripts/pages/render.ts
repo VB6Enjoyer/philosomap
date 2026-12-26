@@ -14,14 +14,18 @@ import {
 } from '../../src/details/conceptLinks.ts';
 import { licenseLabel, licenseUrl, type ImageLicense } from '../../src/data/imageLicense.ts';
 import { groupRelations } from '../../src/details/relations.ts';
-import type { Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import { sourcingOf } from '../../src/details/sourcing.ts';
+import type { Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
+import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
 import { formatNobel } from '../../src/format/nobel.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
+import { REPORT_TITLES, type ReportKind } from '../../src/report/report.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
+  GAMES_PAGE_PATH,
   INDEX_PAGE_PATH,
   STATS_PAGE_PATH,
   conceptPagePath,
@@ -62,6 +66,12 @@ export function conceptPreviewPath(id: string): string {
 export const SITE_PREVIEW_PATH = '/previews/site.png';
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
+
+/** Applies the reader's display options; `build:data` writes it to `public/` (scripts/browserScripts.ts). */
+export const DISPLAY_SCRIPT_PATH = '/display-options.js';
+
+/** Makes the buttons on these pages work (src/pageTools.ts); built like the one above. */
+export const PAGE_TOOLS_SCRIPT_PATH = '/page-tools.js';
 
 /** The page of one thinker: everything the drawer shows, with links to related pages. */
 export function renderThinkerPage(site: Site, id: string): string {
@@ -122,7 +132,7 @@ export function renderThinkerPage(site: Site, id: string): string {
       : '';
   const portrait =
     thinker.image && text.portrait
-      ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160"><figcaption>${escapeMarkup(text.portrait.credit)}, ${licenseMarkup(text.portrait.license)} (<a href="${escapeMarkup(text.portrait.source)}">source</a>)</figcaption></figure>`
+      ? `<figure class="portrait"><img src="/images/${escapeMarkup(thinker.image.file)}" alt="Portrait of ${escapeMarkup(thinker.name)}" width="160" loading="lazy"><figcaption>${escapeMarkup(text.portrait.credit)}, ${licenseMarkup(text.portrait.license)} (<a href="${escapeMarkup(text.portrait.source)}">source</a>)</figcaption></figure>`
       : '';
 
   return layout(site, {
@@ -133,11 +143,17 @@ export function renderThinkerPage(site: Site, id: string): string {
     type: 'article',
     main: `<article>
 ${portrait}<h1>${escapeMarkup(thinker.name)}</h1>
-${thinker.native_name ? `<p class="native-name">${escapeMarkup(thinker.native_name)}</p>\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
+${thinker.native_name ? `${nativeName(thinker, thinker.native_name)}\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
+${entryActions('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
+${sourcingNote(site, 'thinker', thinker.id, thinker.name)}${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
+}
+
+function nativeName(thinker: MapThinker, name: string): string {
+  const language = nativeLanguage(thinker);
+  return `<p class="native-name"${language ? ` lang="${language}"` : ''}>${escapeMarkup(name)}</p>`;
 }
 
 /** The page of one school: its summary, members and relations. */
@@ -160,8 +176,9 @@ export function renderSchoolPage(site: Site, id: string): string {
 <h1>${escapeMarkup(school.name)}</h1>
 <p class="lifespan">${escapeMarkup(eraNames.join(', '))}</p>
 ${mapLink('school', school.id, school.name)}
+${entryActions('school', school.id, school.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${members.length > 0 ? section('Members', `<ul class="columns">${members.map((member) => `<li>${entityLink(graph, member.id)}</li>`).join('')}</ul>`) : ''}${relations(site, id)}</article>`,
+${sourcingNote(site, 'school', school.id, school.name)}${members.length > 0 ? section('Members', `<ul class="columns">${members.map((member) => `<li>${entityLink(graph, member.id)}</li>`).join('')}</ul>`) : ''}${relations(site, id)}</article>`,
   });
 }
 
@@ -182,12 +199,13 @@ export function renderConceptPage(site: Site, id: string): string {
 <p class="eyebrow">Concept</p>
 <h1>${escapeMarkup(concept.name)}</h1>
 ${concept.alt_names.length > 0 ? `<p class="native-name">Also ${escapeMarkup(concept.alt_names.join(', '))}</p>\n` : ''}${mapLink('concept', concept.id, concept.name)}
+${entryActions('concept', concept.id, concept.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
-${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
+${sourcingNote(site, 'concept', concept.id, concept.name)}${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
 }
 
-/** Every thinker by era, from the earliest born, then every school and concept. */
+/** Every thinker by era, from the earliest born, then every school and concept. src/pageTools.ts fills in the reader's favorites and what they viewed last. */
 export function renderIndexPage(site: Site): string {
   const { graph } = site;
   const eras = graph.eras
@@ -225,6 +243,8 @@ export function renderIndexPage(site: Site): string {
     bodyClass: 'index-page',
     main: `<h1>All thinkers</h1>
 <p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
+<section data-favorites hidden><h2>Your favorites</h2><ul class="columns"></ul></section>
+<section data-recent hidden><h2>Recently viewed</h2><ul class="columns"></ul><p><button type="button" class="link-button" data-clear-recent>Clear this list</button></p></section>
 <div class="index-layout">
 <nav class="section-links" aria-label="Sections"><ul>${sections
       .map(({ id, title }) => `<li><a href="#${id}">${escapeMarkup(title)}</a></li>`)
@@ -275,7 +295,7 @@ function relations({ graph, details }: Site, id: string): string {
           `<h3>${escapeMarkup(group.label)}</h3><ul class="relations">${group.entries
             .map(({ otherId, edge }) => {
               const text = details.edges[edge.id];
-              return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[edge.confidence].label}</span>${
+              return `<li>${entityLink(graph, otherId)} ${confidenceTag(edge.confidence)}${
                 text
                   ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
                   : ''
@@ -285,6 +305,11 @@ function relations({ graph, details }: Site, id: string): string {
       )
       .join(''),
   );
+}
+
+/** How sure a link is; the hidden part is for screen readers, since the word alone would run on from the name. */
+function confidenceTag(confidence: Confidence): string {
+  return `<span class="confidence"><span class="visually-hidden">, certainty: </span>${CONFIDENCE_STYLES[confidence].label}</span>`;
 }
 
 function conceptLinks(
@@ -301,7 +326,7 @@ function conceptLinks(
           `<h3>${escapeMarkup(group.label)}</h3><ul class="relations">${group.entries
             .map(({ otherId, link }) => {
               const text = details.conceptLinks[link.id];
-              return `<li>${entityLink(graph, otherId)} <span class="confidence">${CONFIDENCE_STYLES[link.confidence].label}</span>${
+              return `<li>${entityLink(graph, otherId)} ${confidenceTag(link.confidence)}${
                 text
                   ? `<p>${escapeMarkup(text.note)}</p><p class="sources">${escapeMarkup(text.sources.join('; '))}</p>`
                   : ''
@@ -343,16 +368,41 @@ export function layout(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeMarkup(`${title} · ${SITE_NAME}`)}</title>
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
+<script src="${DISPLAY_SCRIPT_PATH}"></script>
+<script defer src="${PAGE_TOOLS_SCRIPT_PATH}"></script>
+<link rel="stylesheet" href="/display.css">
 <link rel="stylesheet" href="/pages.css">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a><nav><a href="${INDEX_PAGE_PATH}">All thinkers</a><a href="${STATS_PAGE_PATH}">Stats</a><a href="${ABOUT_PAGE_PATH}">About</a></nav></header>
-<main>
+${siteHeader(pagePath)}
+<main id="content" tabindex="-1">
 ${main}
 </main>
 </body>
 </html>
 `;
+}
+
+/** What stands atop the page at `currentPath`. */
+export function siteHeader(currentPath: string): string {
+  return `<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav(currentPath)}</header>`;
+}
+
+const NAV_LINKS = [
+  { path: INDEX_PAGE_PATH, label: 'All thinkers' },
+  { path: STATS_PAGE_PATH, label: 'Stats' },
+  { path: GAMES_PAGE_PATH, label: 'Games' },
+  { path: ABOUT_PAGE_PATH, label: 'About' },
+];
+
+/** The links atop every page. The buttons open dialogs, and stay hidden without their scripts. */
+function siteNav(currentPath: string): string {
+  const links = NAV_LINKS.map(
+    ({ path, label }) =>
+      `<a href="${path}"${path === currentPath ? ' aria-current="page"' : ''}>${label}</a>`,
+  );
+  return `<nav aria-label="Site">${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button><button type="button" class="link-button" data-report="bug" aria-haspopup="dialog" data-needs-script hidden>Report a bug</button></nav>`;
 }
 
 interface PreviewInfo {
@@ -398,12 +448,49 @@ export function mapPreviewTags(origin: string): string {
   });
 }
 
+/** The same tags for the games, added to games/index.html by vite.config.ts. */
+export function gamesPreviewTags(origin: string): string {
+  return previewTags({
+    origin,
+    path: GAMES_PAGE_PATH,
+    image: SITE_PREVIEW_PATH,
+    title: 'Games',
+    description:
+      'Connect two thinkers, guess who they are from a few clues, put them in order, pin their birthplaces on a map or take a quiz, with a new challenge every day.',
+    type: 'website',
+  });
+}
+
 export function section(heading: string, body: string): string {
   return `<section><h2>${escapeMarkup(heading)}</h2>${body}</section>\n`;
 }
 
 function fact(term: string, html: string): string {
   return `<dt>${term}</dt><dd>${html}</dd>`;
+}
+
+/** What a reader can do with an entry. The buttons need src/pageTools.ts, so they are hidden until it runs. */
+function entryActions(kind: EntityKind, id: string, name: string): string {
+  const button = (report: ReportKind) =>
+    `<button type="button" class="link-button" data-report="${report}" aria-haspopup="dialog">${REPORT_TITLES[report]}</button>`;
+  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden><button type="button" class="favorite-button" data-favorite aria-pressed="false">Favorite</button><button type="button" class="link-button" data-listen hidden>Listen</button><button type="button" class="link-button" data-cite aria-haspopup="dialog">Cite</button>${button('addition')}${button('problem')}</div>`;
+}
+
+/** What the entry's connections rest on; see src/details/SourcingNote.tsx. */
+function sourcingNote(
+  { graph, details }: Site,
+  kind: EntityKind,
+  id: string,
+  name: string,
+): string {
+  const { edges, conceptLinks } = lookupOf(graph);
+  const sourcing = sourcingOf(id, edges.get(id) ?? [], conceptLinks.get(id) ?? [], details);
+  if (!sourcing) return '';
+  const improve =
+    sourcing.share < 1
+      ? ' <button type="button" class="link-button" data-report="addition" aria-haspopup="dialog" data-needs-script hidden>Suggest a better source</button>'
+      : '';
+  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}</p>\n`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

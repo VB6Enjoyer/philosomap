@@ -1,0 +1,583 @@
+/*
+ * What the map and the text pages share: colours, fonts, the reader's display
+ * options and their dialog. The options are `data-` attributes that
+ * /display-options.js (src/display/) sets on the root element. The map's own
+ * colours are in src/map/palettes.ts.
+ */
+
+/* Drawn smaller than other fonts: its letters are so large and wide that menus would not fit. */
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-latin-400-normal.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 700;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-latin-700-normal.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-extra-400-normal.woff2') format('woff2');
+  unicode-range:
+    U+100-12B, U+12E-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-19A, U+19D,
+    U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1E1, U+1E3-1EF, U+1F1-1F5, U+1F8-1FB,
+    U+1FE-1FF, U+218-21B, U+21F, U+226-22B, U+237, U+23D, U+242-245, U+24B-24C, U+250-276,
+    U+278-27B, U+27D-27E, U+280-284, U+288-292, U+294-295, U+298-299, U+29B-2AD, U+2B0, U+2B2,
+    U+2B7, U+2B9-2BA, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E1,
+    U+2E5-2E9, U+2EC-2ED, U+2F3, U+302, U+305-307, U+30A-30C, U+30F, U+312-314, U+318-320,
+    U+324-328, U+32A, U+32C-32D, U+330-332, U+334-335, U+339-33D, U+342-344, U+346-34E, U+35C,
+    U+361-362, U+462-463, U+46A-46B, U+472-475, U+486, U+492-4AF, U+4B2-4F9, U+4FC-4FD, U+510-513,
+    U+51C-51D, U+524-527, U+E3F, U+1D6C-1D76, U+1DC4-1DC9, U+1E00, U+1E03-1E05, U+1E0A-1E0F,
+    U+1E12-1E13, U+1E15, U+1E17, U+1E1A, U+1E1E-1E21, U+1E24-1E25, U+1E28-1E29, U+1E2E-1E2F,
+    U+1E36-1E37, U+1E3C-1E42, U+1E44-1E47, U+1E4A-1E4D, U+1E4F-1E53, U+1E56-1E57, U+1E5A-1E5B,
+    U+1E60-1E67, U+1E6A-1E72, U+1E74, U+1E7C-1E7D, U+1E80-1E85, U+1E90-1E93, U+1E9E, U+1EA0-1EF9,
+    U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D,
+    U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4,
+    U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F-2021,
+    U+2023-2025, U+2027, U+202F-2030, U+2034-2038, U+203B-203F, U+2042, U+2047-2049, U+2052, U+205F,
+    U+2070, U+2074-2079, U+207F-2089, U+208D-208E, U+20A1-20A2, U+20A4, U+20A6-20AB, U+20AE,
+    U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2100-2101, U+2103, U+2105-2106, U+2109,
+    U+2113, U+211E, U+2121, U+212E, U+213B, U+2153-215E, U+2160-217F, U+2190, U+2192, U+2194-2199,
+    U+21D0-21D5, U+2202, U+2205-2206, U+220F-2211, U+221A, U+221E, U+222B, U+2236, U+2248, U+2260,
+    U+2264-2265, U+2549, U+25A0-25A1, U+25AA-25AF, U+25B2-25C5, U+25CA-25CC, U+25CF, U+25D8-25D9,
+    U+25E6, U+25EF, U+25FE, U+2605-2606, U+263A-263C, U+2640, U+2642, U+2660-2667, U+2669-266F,
+    U+2713, U+2720, U+272A, U+273D, U+274F, U+2759, U+2794, U+27A4, U+27B2, U+27E8-27E9, U+2C62,
+    U+2C64, U+2C6D, U+2C72-2C73, U+2E32, U+3000, U+A71B-A71C, U+A78B-A78D, U+A7AA, U+AB53,
+    U+FB00-FB04, U+FB06;
+}
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 700;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-extra-700-normal.woff2') format('woff2');
+  unicode-range:
+    U+100-12B, U+12E-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-19A, U+19D,
+    U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1E1, U+1E3-1EF, U+1F1-1F5, U+1F8-1FB,
+    U+1FE-1FF, U+218-21B, U+21F, U+226-22B, U+237, U+23D, U+242-245, U+24B-24C, U+250-276,
+    U+278-27B, U+27D-27E, U+280-284, U+288-292, U+294-295, U+298-299, U+29B-2AD, U+2B0, U+2B2,
+    U+2B7, U+2B9-2BA, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E1,
+    U+2E5-2E9, U+2EC-2ED, U+2F3, U+302, U+305-307, U+30A-30C, U+30F, U+312-314, U+318-320,
+    U+324-328, U+32A, U+32C-32D, U+330-332, U+334-335, U+339-33D, U+342-344, U+346-34E, U+35C,
+    U+361-362, U+462-463, U+46A-46B, U+472-475, U+486, U+492-4AF, U+4B2-4F9, U+4FC-4FD, U+510-513,
+    U+51C-51D, U+524-527, U+E3F, U+1D6C-1D76, U+1DC4-1DC9, U+1E00, U+1E03-1E05, U+1E0A-1E0F,
+    U+1E12-1E13, U+1E15, U+1E17, U+1E1A, U+1E1E-1E21, U+1E24-1E25, U+1E28-1E29, U+1E2E-1E2F,
+    U+1E36-1E37, U+1E3C-1E42, U+1E44-1E47, U+1E4A-1E4D, U+1E4F-1E53, U+1E56-1E57, U+1E5A-1E5B,
+    U+1E60-1E67, U+1E6A-1E72, U+1E74, U+1E7C-1E7D, U+1E80-1E85, U+1E90-1E93, U+1E9E, U+1EA0-1EF9,
+    U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D,
+    U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4,
+    U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F-2021,
+    U+2023-2025, U+2027, U+202F-2030, U+2034-2038, U+203B-203F, U+2042, U+2047-2049, U+2052, U+205F,
+    U+2070, U+2074-2079, U+207F-2089, U+208D-208E, U+20A1-20A2, U+20A4, U+20A6-20AB, U+20AE,
+    U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2100-2101, U+2103, U+2105-2106, U+2109,
+    U+2113, U+211E, U+2121, U+212E, U+213B, U+2153-215E, U+2160-217F, U+2190, U+2192, U+2194-2199,
+    U+21D0-21D5, U+2202, U+2205-2206, U+220F-2211, U+221A, U+221E, U+222B, U+2236, U+2248, U+2260,
+    U+2264-2265, U+2549, U+25A0-25A1, U+25AA-25AF, U+25B2-25C5, U+25CA-25CC, U+25CF, U+25D8-25D9,
+    U+25E6, U+25EF, U+25FE, U+2605-2606, U+263A-263C, U+2640, U+2642, U+2660-2667, U+2669-266F,
+    U+2713, U+2720, U+272A, U+273D, U+274F, U+2759, U+2794, U+27A4, U+27B2, U+27E8-27E9, U+2C62,
+    U+2C64, U+2C6D, U+2C72-2C73, U+2E32, U+3000, U+A71B-A71C, U+A78B-A78D, U+A7AA, U+AB53,
+    U+FB00-FB04, U+FB06;
+}
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-greek-400-normal.woff2') format('woff2');
+  unicode-range:
+    U+20, U+A0, U+370-377, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3D1, U+3D5-3E1,
+    U+3F7-3F8, U+3FA-3FB;
+}
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 85%;
+  src: url('/fonts/opendyslexic-cyrillic-400-normal.woff2') format('woff2');
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+:root {
+  --background: #0e1117;
+  --panel: #161b24;
+  /* Never fully opaque, in any theme: see `.drawer` in src/styles.css. */
+  --panel-translucent: rgba(22, 27, 36, 0.98);
+  --panel-border: #262e3b;
+  --text: #e8e6e1;
+  --text-soft: #cfccc6;
+  --text-muted: #9aa0aa;
+  --link: #e0b84f;
+  --error: #e0605a;
+  --shadow: rgba(0, 0, 0, 0.4);
+  --land: rgba(154, 160, 170, 0.07);
+  --land-outline: rgba(154, 160, 170, 0.3);
+  --grid-line: rgba(154, 160, 170, 0.14);
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --background: #faf8f3;
+  --panel: #ffffff;
+  --panel-translucent: rgba(255, 255, 255, 0.98);
+  --panel-border: #dad5c9;
+  --text: #1f2328;
+  --text-soft: #3a3f46;
+  --text-muted: #5c636d;
+  --link: #855600;
+  --error: #b3261e;
+  --shadow: rgba(60, 50, 30, 0.18);
+  --land: rgba(92, 99, 109, 0.08);
+  --land-outline: rgba(92, 99, 109, 0.4);
+  --grid-line: rgba(92, 99, 109, 0.2);
+  color-scheme: light;
+}
+
+:root[data-contrast='high'] {
+  --background: #000000;
+  --panel: #000000;
+  --panel-translucent: rgba(0, 0, 0, 0.98);
+  --panel-border: #ffffff;
+  --text: #ffffff;
+  --text-soft: #ffffff;
+  --text-muted: #e6e6e6;
+  --link: #ffd75e;
+  --error: #ff9d97;
+  --land: rgba(255, 255, 255, 0.1);
+  --land-outline: rgba(255, 255, 255, 0.7);
+  --grid-line: rgba(255, 255, 255, 0.4);
+}
+
+:root[data-theme='light'][data-contrast='high'] {
+  --background: #ffffff;
+  --panel: #ffffff;
+  --panel-translucent: rgba(255, 255, 255, 0.98);
+  --panel-border: #000000;
+  --text: #000000;
+  --text-soft: #000000;
+  --text-muted: #2b2b2b;
+  --link: #003f9e;
+  --error: #9c0006;
+  --land: rgba(0, 0, 0, 0.07);
+  --land-outline: rgba(0, 0, 0, 0.7);
+  --grid-line: rgba(0, 0, 0, 0.4);
+}
+
+/* Everything is sized in rem, so this enlarges it all; src/map/look.ts does the same for names on the map. */
+:root[data-text='large'] {
+  font-size: 125%;
+}
+
+:root[data-text='largest'] {
+  font-size: 150%;
+}
+
+:root[data-font='sans'] {
+  --serif: var(--sans);
+}
+
+:root[data-font='dyslexic'] {
+  --serif: OpenDyslexic, sans-serif;
+  --sans: OpenDyslexic, sans-serif;
+}
+
+/* Slanted letters and runs of capitals are harder to tell apart. */
+:root[data-font='dyslexic'] * {
+  font-style: normal !important;
+  text-transform: none !important;
+}
+
+/* Colour alone does not mark a link for everyone. */
+:root[data-contrast='high'] :is(a, .link-button),
+:root[data-colors]:not([data-colors='standard']) :is(a, .link-button) {
+  text-decoration: underline;
+}
+
+:root[data-motion='reduced'] *,
+:root[data-motion='reduced'] *::before,
+:root[data-motion='reduced'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+/* Focused by the page to be read out, not reached with Tab. */
+[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
+/* Read out by screen readers but not shown. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The first thing Tab reaches, shown only then. */
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  background: var(--link);
+  color: var(--background);
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(-200%);
+}
+
+/* The display options. */
+
+.display-dialog {
+  width: min(34rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem 0;
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.display-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.display-dialog h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: normal;
+}
+
+.display-dialog p {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.display-dialog fieldset {
+  min-width: 0;
+  margin: 1rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.display-dialog legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.display-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.display-values label {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Under its label rather than gone, so it can still be focused and pressed. */
+.display-values input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.display-values span,
+.display-actions button,
+.picture-choices button {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.display-values input:checked + span,
+.display-actions .display-done {
+  border-color: var(--link);
+  background: var(--link);
+  color: var(--background);
+}
+
+.display-values input:focus-visible + span {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.display-dialog .display-status {
+  min-height: 1.2rem;
+  margin-top: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+/* In reach however long the list is. */
+.display-actions {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 0 1rem;
+  border-top: 1px solid var(--panel-border);
+  background: var(--panel);
+}
+
+.display-actions .display-done {
+  margin-left: auto;
+}
+
+/* Reports: see src/report/dialog.ts */
+
+.report-field {
+  margin-top: 1rem;
+}
+
+.report-field label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.report-field textarea,
+.report-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  /* At least 16px, so phones do not zoom in when a field is focused. */
+  font-size: max(1rem, 16px);
+}
+
+.report-field textarea {
+  resize: vertical;
+}
+
+.report-seen {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}
+
+.report-seen span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Off screen rather than display: none, which some bots check for. */
+.report-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.report-dialog .report-status {
+  min-height: 1.2rem;
+  margin: 0.75rem 0;
+  color: var(--text);
+}
+
+.report-dialog a {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+/* Pictures to save: see src/picture/dialog.ts */
+
+.picture-dialog {
+  width: min(64rem, calc(100vw - 1.5rem));
+}
+
+.picture-choices,
+.picture-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.picture-choices {
+  margin-top: 0.75rem;
+}
+
+.picture-choices [aria-pressed='true'] {
+  border-color: var(--link);
+  background: var(--link);
+  color: var(--background);
+}
+
+.picture-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 65dvh;
+  margin: 0.75rem auto 0;
+  border: 1px solid var(--panel-border);
+}
+
+/* Citations: see src/cite/dialog.ts */
+
+.citation {
+  margin-top: 1rem;
+}
+
+.citation-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.citation-heading h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.display-dialog .citation-text {
+  margin: 0.3rem 0 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+pre.citation-text {
+  white-space: pre-wrap;
+}
+
+/* An entry's buttons, in the map's drawer and on the text pages */
+
+.entry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  align-items: center;
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
+}
+
+/* What an entry's connections rest on: see src/details/sourcing.ts */
+.sourcing {
+  margin: 0.75rem 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.sourcing-share {
+  display: inline-block;
+  width: 3rem;
+  height: 0.4rem;
+  margin-right: 0.5rem;
+  overflow: hidden;
+  border: 1px solid var(--text-muted);
+  border-radius: 999px;
+  vertical-align: 0.08em;
+}
+
+.sourcing-share > span {
+  display: block;
+  height: 100%;
+  background: var(--text-muted);
+}
+
+/* The star is drawn here, so that screen readers hear only "Favorite, pressed". */
+.favorite-button {
+  padding: 0.2rem 0.7rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.favorite-button::before {
+  content: '☆' / '';
+  margin-right: 0.35rem;
+  color: var(--link);
+}
+
+.favorite-button[aria-pressed='true']::before {
+  content: '★' / '';
+}
+
+.favorite-button[aria-pressed='true'],
+.favorite-button:hover {
+  border-color: var(--link);
+}
+
+.entry-actions[hidden] {
+  display: none;
+}
+
+/* Windows' contrast themes replace backgrounds, which would hide what is chosen and what colours mean. */
+@media (forced-colors: active) {
+  .display-values input:checked + span,
+  [aria-pressed='true'] {
+    outline: 3px solid Highlight;
+  }
+
+  .relation-swatch,
+  .era-dot,
+  .concept-square {
+    forced-color-adjust: none;
+  }
+}

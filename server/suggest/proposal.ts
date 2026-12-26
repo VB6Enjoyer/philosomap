@@ -9,7 +9,7 @@ import type { Relation, RelationType } from '../../src/data/schema.ts';
 import { slugify } from '../../scripts/wikidata/draft.ts';
 import { DuplicateRelationError, draftThinkerFile, isDraftFile, withRelation } from './files.ts';
 import type { FileProposal, GitHubClient } from './github.ts';
-import type { RelationSuggestion, Suggestion, ThinkerSuggestion } from './request.ts';
+import type { RelationSuggestion, ThinkerSuggestion } from './request.ts';
 
 export const SUGGESTION_BRANCH_PREFIX = 'suggestion/';
 /** `skip-changelog`: a reader's suggestion is data; the reviewer adds an entry if one is wanted. */
@@ -47,7 +47,7 @@ export interface ProposalContext {
 }
 
 export function proposeSuggestion(
-  suggestion: Suggestion,
+  suggestion: RelationSuggestion | ThinkerSuggestion,
   context: ProposalContext,
 ): Promise<FileProposal> {
   return suggestion.suggestion === 'relation'
@@ -167,7 +167,8 @@ async function requireEra(github: GitHubClient, era: string): Promise<void> {
   if (!known) throw new SuggestionError(400, `There is no era "${era}".`);
 }
 
-function nameIn(yamlText: string): string | undefined {
+/** The `name` recorded in a data file. */
+export function nameIn(yamlText: string): string | undefined {
   const data: unknown = parse(yamlText);
   return typeof data === 'object' &&
     data !== null &&

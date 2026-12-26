@@ -1,15 +1,4 @@
-:root {
-  --background: #0e1117;
-  --panel: #161b24;
-  --panel-translucent: rgba(22, 27, 36, 0.98);
-  --panel-border: #262e3b;
-  --text: #e8e6e1;
-  --text-muted: #9aa0aa;
-  --link: #e0b84f;
-  --serif: Georgia, 'Times New Roman', serif;
-  --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: dark;
-}
+/* Colours, fonts and the display options come from public/display.css. */
 
 * {
   box-sizing: border-box;
@@ -99,11 +88,9 @@ a:focus-visible {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .loading-bar::after {
-    animation: none;
-    opacity: 0;
-  }
+/* Without its motion it would be a blot on the bar. */
+[data-motion='reduced'] .loading-bar::after {
+  display: none;
 }
 
 .map-unavailable {
@@ -120,6 +107,10 @@ a:focus-visible {
 .map-canvas {
   position: absolute;
   inset: 0;
+}
+
+.map-canvas:focus-visible {
+  outline-offset: -3px;
 }
 
 /* Controls: title, search, toolbar and tool panels, stacked top left over the map. */
@@ -141,17 +132,15 @@ a:focus-visible {
   pointer-events: auto;
 }
 
-.search {
-  position: relative;
-}
-
 .search-row {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
 }
 
+/* With large text on a phone, the buttons move below rather than squeeze it. */
 .search-row .search {
-  flex: 1;
+  flex: 1 1 10rem;
 }
 
 /* Above phone width the menu is only a wrapper: when open, its tools sit in the
@@ -171,60 +160,6 @@ a:focus-visible {
 .map-menu-head,
 .menu-links {
   display: none;
-}
-
-.search input {
-  width: 100%;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid var(--panel-border);
-  border-radius: 8px;
-  background: var(--panel);
-  color: var(--text);
-  font: inherit;
-  font-size: 0.9rem;
-}
-
-.search input:focus-visible {
-  outline: 2px solid var(--link);
-  outline-offset: 1px;
-}
-
-.search-results {
-  position: absolute;
-  z-index: 3;
-  top: calc(100% + 0.25rem);
-  left: 0;
-  right: 0;
-  margin: 0;
-  padding: 0.25rem 0;
-  list-style: none;
-  background: var(--panel);
-  border: 1px solid var(--panel-border);
-  border-radius: 8px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-}
-
-.search-results li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.4rem 0.75rem;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.search-results li[aria-selected='true'] {
-  background: var(--panel-border);
-}
-
-.search-alias,
-.search-kind {
-  color: var(--text-muted);
-  font-size: 0.75rem;
-}
-
-.search-kind {
-  margin-left: auto;
 }
 
 .toolbar {
@@ -347,7 +282,7 @@ a:focus-visible {
 
 .path-end {
   display: grid;
-  grid-template-columns: 3rem 1fr;
+  grid-template-columns: 3.75rem 1fr;
   align-items: center;
 }
 
@@ -360,6 +295,61 @@ a:focus-visible {
   align-items: center;
   font-family: var(--serif);
   font-size: 1rem;
+}
+
+.compare-table {
+  width: 100%;
+  margin-top: 0.75rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  line-height: 1.4;
+}
+
+.compare-table thead th {
+  padding: 0 0.5rem 0.2rem 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: normal;
+  text-align: left;
+}
+
+.compare-table tbody th,
+.compare-common h2 {
+  padding: 0.55rem 0 0.1rem;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.compare-table td {
+  padding: 0 0.5rem 0 0;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+.compare-table ul,
+.compare-common ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.compare-common {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--panel-border);
+  line-height: 1.5;
+}
+
+.compare-common h2,
+.compare-common p {
+  margin: 0;
+}
+
+.compare-note {
+  color: var(--text-muted);
 }
 
 .path-steps {
@@ -469,8 +459,8 @@ a:focus-visible {
 }
 
 .land-outline path {
-  fill: rgba(154, 160, 170, 0.07);
-  stroke: rgba(154, 160, 170, 0.3);
+  fill: var(--land);
+  stroke: var(--land-outline);
   stroke-width: 1;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
@@ -489,10 +479,10 @@ a:focus-visible {
   position: absolute;
   color: var(--text-muted);
   font-family: var(--sans);
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  line-height: 12px;
+  line-height: 0.75rem;
   text-transform: uppercase;
   white-space: nowrap;
   opacity: 0.75;
@@ -511,7 +501,7 @@ a:focus-visible {
   position: absolute;
   top: 0;
   bottom: 0;
-  border-left: 1px solid rgba(154, 160, 170, 0.14);
+  border-left: 1px solid var(--grid-line);
 }
 
 .timeline-tick span {
@@ -567,10 +557,56 @@ a:focus-visible {
 
 .site-links {
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
   margin-top: 0.3rem;
   font-size: 0.8rem;
   pointer-events: auto;
+}
+
+/* Favorites */
+
+.favorites-option {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.entry-list {
+  margin: 0.6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.favorites-transfer h3 {
+  margin: 0.8rem 0 0.4rem;
+  font: inherit;
+  color: var(--text-muted);
+}
+
+.favorites-transfer [role='status'] {
+  overflow-wrap: anywhere;
+  color: var(--text);
+}
+
+.favorites-transfer [role='status']:empty {
+  margin: 0;
+}
+
+.offered-favorites {
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.entry-list a {
+  color: var(--link);
 }
 
 /* Suggestion form */
@@ -681,7 +717,7 @@ a:focus-visible {
 
 .suggest-error {
   margin: 0.75rem 0 0;
-  color: #e0605a;
+  color: var(--error);
 }
 
 .suggest-submit {
@@ -707,7 +743,7 @@ a:focus-visible {
   bottom: 1rem;
   max-width: 15rem;
   padding: 0.6rem 0.9rem;
-  background: rgba(22, 27, 36, 0.92);
+  background: var(--panel-translucent);
   border: 1px solid var(--panel-border);
   border-radius: 8px;
   font-size: 0.8rem;
@@ -721,7 +757,7 @@ a:focus-visible {
   font-size: 0.95rem;
 }
 
-.legend h4 {
+.legend h2 {
   margin: 0.6rem 0 0.25rem;
   color: var(--text-muted);
   font-weight: normal;
@@ -778,7 +814,7 @@ a:focus-visible {
      being drawn. */
   background: var(--panel-translucent);
   border-left: 1px solid var(--panel-border);
-  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+  box-shadow: -8px 0 24px var(--shadow);
 }
 
 .drawer-close {
@@ -905,7 +941,7 @@ a:focus-visible {
 .ideas dd {
   margin: 0.2rem 0 0;
   line-height: 1.5;
-  color: #cfccc6;
+  color: var(--text-soft);
 }
 
 .works,
@@ -992,6 +1028,48 @@ a:focus-visible {
 
 /* Time slider: a bar along the bottom, above the timeline's year labels. */
 
+.zoom-buttons {
+  position: absolute;
+  z-index: 1;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.zoom-buttons button {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: none;
+  border-bottom: 1px solid var(--panel-border);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.zoom-buttons button:last-child {
+  border-bottom: none;
+}
+
+.zoom-buttons button:hover {
+  background: var(--panel-border);
+}
+
+.zoom-buttons button:focus-visible {
+  outline-offset: -2px;
+}
+
+.app:has(.drawer) .zoom-buttons {
+  right: calc(min(26rem, 100%) + 1rem);
+}
+
 .time-bar {
   position: absolute;
   z-index: 2;
@@ -1040,6 +1118,21 @@ a:focus-visible {
     display: none;
   }
 
+  .app:has(.drawer) .zoom-buttons {
+    right: 0.75rem;
+    bottom: calc(55% + 0.75rem);
+  }
+
+  /* Over the time bar, which is as wide as the screen. */
+  .app:has(.time-bar):not(:has(.drawer)) .zoom-buttons {
+    bottom: 6rem;
+  }
+
+  /* No room beside the narration, which is where the reader is looking. */
+  .app:has(.tour-step) .zoom-buttons {
+    display: none;
+  }
+
   /* Buttons are hard to hit and cover the map on a touch screen, so the tools
      and page links fold into a menu beside the search, which opens as a sheet
      over the top of the map. */
@@ -1061,7 +1154,7 @@ a:focus-visible {
     padding: 1rem 1.25rem 1.25rem;
     border-bottom: 1px solid var(--panel-border);
     background: var(--panel);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px var(--shadow);
   }
 
   .map-menu-head {
@@ -1134,7 +1227,7 @@ a:focus-visible {
     left: 0.75rem;
     max-height: 45vh;
     background: var(--panel);
-    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 -4px 16px var(--shadow);
   }
 
   .app:has(.time-bar) .tour-step {

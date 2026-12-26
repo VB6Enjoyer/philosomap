@@ -16,6 +16,7 @@ import {
   renderConceptPage,
   renderIndexPage,
   renderSchoolPage,
+  siteHeader,
   renderThinkerPage,
 } from './render.ts';
 
@@ -106,6 +107,12 @@ describe('renderThinkerPage', () => {
     expect(page).toContain('<title>Plato (c. 428 – c. 348 BCE) · Philosomap</title>');
   });
 
+  it('loads a portrait only when shown, so that turning images off saves the download', () => {
+    expect(renderThinkerPage(site, 'confucius')).toMatch(
+      /<img src="\/images\/[^>]* loading="lazy">/,
+    );
+  });
+
   it('describes the page with the summary, for search results and link previews', () => {
     expect(page).toContain('<meta name="description" content="Wrote philosophy as dialogues.">');
     expect(page).toContain(
@@ -178,6 +185,101 @@ describe('renderThinkerPage', () => {
 
   it('fails clearly for an unknown thinker', () => {
     expect(() => renderThinkerPage(site, 'nobody')).toThrow('nobody');
+  });
+});
+
+describe('entry pages', () => {
+  it('have a star the reader can press', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(
+      /data-entry="school\/academy"[^>]*><button[^>]* data-favorite aria-pressed="false">/,
+    );
+  });
+
+  it('keep the Listen button hidden until the browser proves able to read aloud', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(/<button[^>]* data-listen hidden>Listen</);
+  });
+
+  it('offer to add to the entry and to report a problem in it', () => {
+    const page = renderThinkerPage(
+      siteOf(makeDataset({ thinkers: [makeThinker('x', { name: 'A "B" C' })] })),
+      'x',
+    );
+    expect(page).toContain('data-entry="thinker/x" data-entry-name="A &quot;B&quot; C"');
+    expect(page).toMatch(/data-report="addition"[^>]*>Suggest an addition</);
+    expect(page).toMatch(/data-report="problem"[^>]*>Report a problem</);
+  });
+
+  it('have a button that shows how to cite them', () => {
+    expect(renderSchoolPage(site, 'academy')).toMatch(
+      /data-entry="school\/academy"[^>]*>.*<button[^>]* data-cite [^>]*>Cite</,
+    );
+  });
+
+  it('ask for better sources only where some connections rest on Wikipedia', () => {
+    const pageCiting = (...sources: string[]) =>
+      renderThinkerPage(
+        siteOf(
+          makeDataset({
+            thinkers: [
+              makeThinker('x', { relations: [makeRelation('influenced_by', 'y', { sources })] }),
+              makeThinker('y'),
+            ],
+          }),
+        ),
+        'x',
+      );
+    expect(pageCiting('Wikipedia, X')).toContain('Suggest a better source');
+    expect(pageCiting('X, Letters')).not.toContain('Suggest a better source');
+    expect(pageCiting('X, Letters')).toContain('class="sourcing"');
+  });
+});
+
+describe('every page', () => {
+  const page = renderAboutPage(site, '<h1>About</h1>');
+
+  it('applies the display options before its styles, so it is never drawn without them', () => {
+    expect(page.indexOf('/display-options.js')).toBeGreaterThan(0);
+    expect(page.indexOf('/display-options.js')).toBeLessThan(page.indexOf('rel="stylesheet"'));
+  });
+
+  it('has a hidden button for the display options, which their script shows', () => {
+    expect(page).toMatch(/<button[^>]* data-display-options[^>]* hidden>/);
+  });
+
+  it('has a hidden button to report a bug, which its script shows', () => {
+    expect(page).toContain('<script defer src="/page-tools.js">');
+    expect(page).toMatch(/<button[^>]* data-report="bug"[^>]* data-needs-script hidden>/);
+  });
+
+  it('marks its own link in the navigation', () => {
+    expect(page).toContain('<a href="/about/" aria-current="page">');
+    expect(page.match(/aria-current/g)).toHaveLength(1);
+  });
+
+  it('lets keyboard users skip the navigation', () => {
+    expect(page).toContain('href="#content"');
+    expect(page).toContain('<main id="content"');
+  });
+});
+
+describe('renderThinkerPage for screen readers', () => {
+  const graph = makeDataset({
+    thinkers: [
+      makeThinker('plato', {
+        native_name: 'Πλάτων',
+        relations: [makeRelation('studied_under', 'socrates')],
+      }),
+      makeThinker('socrates'),
+    ],
+  });
+  const page = renderThinkerPage(siteOf(graph), 'plato');
+
+  it('gives the language of the native name', () => {
+    expect(page).toContain('<p class="native-name" lang="el">Πλάτων</p>');
+  });
+
+  it('says what the word beside a relation means', () => {
+    expect(page).toContain('certainty: </span>');
   });
 });
 
@@ -302,5 +404,12 @@ describe('mapPreviewTags', () => {
     );
     expect(tags).toContain('<link rel="canonical" href="https://example.org/">');
     expect(tags).toContain('<meta property="og:title" content="Philosomap">');
+  });
+});
+
+describe('siteHeader', () => {
+  it('links to the games from every page, and says so on their own', () => {
+    expect(siteHeader('/stats/')).toContain('<a href="/games/">Games</a>');
+    expect(siteHeader('/games/')).toContain('<a href="/games/" aria-current="page">Games</a>');
   });
 });

@@ -134,7 +134,13 @@ relations:
 3. **Compile** everything into `public/graph.json`, what the map needs to draw, and
    `public/details.json`, the drawer's text and portrait credits, which the app loads once the map is up.
 
-The same validation runs in CI, so a broken data PR cannot merge.
+The same validation runs in CI, as `npm run check:data`, which fails on any error.
+
+A build is more forgiving, so that one bad file never takes the site down. It sets aside the smallest
+part at fault (a relation, a field, a portrait, or the whole file when nothing less will do), with
+whatever pointed at it, and publishes the rest. The app lists what was set aside in the browser's
+console. If more than 5% of the entries are lost, as with a broken `eras.yaml`, the build stops
+instead, and the site published before stays up (`src/data/quarantine.ts`).
 
 ---
 
@@ -261,6 +267,11 @@ Done:
   (`api/suggest.ts`) checks it against the schema and opens a pull request, a new thinker as a
   draft, with a honeypot, a per-visitor rate limit and a cap on open suggestions instead of a
   CAPTCHA.
+- **Games** at `/games/` (`src/games/`), a second entry of the Vite build: connect two thinkers,
+  guess a thinker from clues, put thinkers in order of birth, answer a quiz, name as many thinkers as
+  you can in a minute, guess the connection between two, and pin birthplaces on a world map. Four difficulties limit the thinkers by tier. A challenge is a game, a difficulty and
+  a seed, all in the address, so a link or a date gives everyone the same one. Scores stay in the
+  browser.
 
 Still to do:
 

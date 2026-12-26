@@ -6,9 +6,14 @@
 import {
   isDraft,
   isSymmetricRelation,
+  type Concept,
   type Dataset,
+  type Era,
   type Relation,
+  type School,
   type Thinker,
+  type Tour,
+  type TourStep,
 } from './schema.ts';
 
 export interface Issue {
@@ -18,8 +23,26 @@ export interface Issue {
   message: string;
 }
 
+/** The smallest part of the dataset that can go for the rest to be sound; `record` is the very object. */
+export type FaultyPart =
+  | { part: 'entry'; record: Era | Thinker | School | Concept | Tour }
+  | { part: 'link'; record: Relation | Concept['thinkers'][number] | TourStep }
+  | { part: 'era' | 'school'; record: Thinker | School; id: string }
+  | { part: 'dates'; record: Thinker };
+
+export interface Fault {
+  issue: Issue;
+  /** Left out for a warning, which nothing has to go for. */
+  culprit?: FaultyPart;
+}
+
 /** Returns every problem found; an empty array means the dataset is consistent. */
 export function checkIntegrity(dataset: Dataset): Issue[] {
+  return findFaults(dataset).map(({ issue }) => issue);
+}
+
+/** Like {@link checkIntegrity}, with the part at fault for each problem (see quarantine.ts). */
+export function findFaults(dataset: Dataset): Fault[] {
   return [
     ...checkUniqueIds(dataset),
     ...checkUniquePeople(dataset.thinkers),
@@ -34,29 +57,33 @@ export function checkIntegrity(dataset: Dataset): Issue[] {
   ];
 }
 
-function checkUniqueIds({ eras, thinkers, schools, concepts }: Dataset): Issue[] {
-  const issues: Issue[] = [];
+function fault(entity: string, message: string, culprit: FaultyPart): Fault {
+  return { issue: { level: 'error', entity, message }, culprit };
+}
+
+function checkUniqueIds({ eras, thinkers, schools, concepts }: Dataset): Fault[] {
+  const faults: Fault[] = [];
   const seenEras = new Set<string>();
   for (const era of eras) {
     if (seenEras.has(era.id)) {
-      issues.push({ level: 'error', entity: era.id, message: `era "${era.id}" is defined twice` });
+      faults.push(
+        fault(era.id, `era "${era.id}" is defined twice`, { part: 'entry', record: era }),
+      );
     }
     seenEras.add(era.id);
   }
   // Thinkers and schools share one namespace because relations can target
   // either; concepts join it because the map draws them among the thinkers.
   const seenNodes = new Set<string>();
-  for (const { id } of [...thinkers, ...schools, ...concepts]) {
+  for (const record of [...thinkers, ...schools, ...concepts]) {
+    const { id } = record;
     if (seenNodes.has(id)) {
-      issues.push({
-        level: 'error',
-        entity: id,
-        message: `ID "${id}" is used by more than one thinker, school or concept`,
-      });
+      const message = `ID "${id}" is used by more than one thinker, school or concept`;
+      faults.push(fault(id, message, { part: 'entry', record }));
     }
     seenNodes.add(id);
   }
-  return issues;
+  return faults;
 }
 
 /**
@@ -64,13 +91,14 @@ function checkUniqueIds({ eras, thinkers, schools, concepts }: Dataset): Issue[]
  * match any name of another thinker; two alternative names may match, since
  * different people do share nicknames.
  */
-function checkUniquePeople(thinkers: Thinker[]): Issue[] {
+function checkUniquePeople(thinkers: Thinker[]): Fault[] {
   const idByWikidata = new Map<string, string>();
   const idByMainName = new Map<string, string>();
   const idByAnyName = new Map<string, string>();
-  const issues: Issue[] = [];
+  const faults: Fault[] = [];
 
-  for (const { id, name, alt_names, wikidata } of thinkers) {
+  for (const thinker of thinkers) {
+    const { id, name, alt_names, wikidata } = thinker;
     const mainName = comparableName(name);
     const altNames = alt_names.map(comparableName);
     const sameItem = wikidata && idByWikidata.get(wikidata);
@@ -79,24 +107,18 @@ function checkUniquePeople(thinkers: Thinker[]): Issue[] {
       altNames.map((altName) => idByMainName.get(altName)).find((match) => match !== undefined);
 
     if (sameItem) {
-      issues.push({
-        level: 'error',
-        entity: id,
-        message: `has the same Wikidata ID (${wikidata}) as "${sameItem}"; merge the two files`,
-      });
+      const message = `has the same Wikidata ID (${wikidata}) as "${sameItem}"; merge the two files`;
+      faults.push(fault(id, message, { part: 'entry', record: thinker }));
     } else if (namesake) {
-      issues.push({
-        level: 'error',
-        entity: id,
-        message: `has the same name as "${namesake}"; merge the two files, or tell the two people apart in \`name\``,
-      });
+      const message = `has the same name as "${namesake}"; merge the two files, or tell the two people apart in \`name\``;
+      faults.push(fault(id, message, { part: 'entry', record: thinker }));
     }
 
     if (wikidata) idByWikidata.set(wikidata, id);
     idByMainName.set(mainName, id);
     for (const anyName of [mainName, ...altNames]) idByAnyName.set(anyName, id);
   }
-  return issues;
+  return faults;
 }
 
 /** Drops case, accents, hyphens and punctuation, which vary between spellings of one name. */
@@ -109,81 +131,72 @@ function comparableName(name: string): string {
     .trim();
 }
 
-function checkEraReferences({ eras, thinkers, schools }: Dataset): Issue[] {
+function checkEraReferences({ eras, thinkers, schools }: Dataset): Fault[] {
   const eraIds = new Set(eras.map((era) => era.id));
   return [...thinkers, ...schools].flatMap((entity) =>
     entity.eras
       .filter((era) => !eraIds.has(era))
-      .map((era): Issue => ({
-        level: 'error',
-        entity: entity.id,
-        message: `unknown era "${era}"`,
-      })),
+      .map((era) =>
+        fault(entity.id, `unknown era "${era}"`, { part: 'era', record: entity, id: era }),
+      ),
   );
 }
 
-function checkSchoolReferences({ thinkers, schools }: Dataset): Issue[] {
+function checkSchoolReferences({ thinkers, schools }: Dataset): Fault[] {
   const schoolIds = new Set(schools.map((school) => school.id));
   return thinkers.flatMap((thinker) =>
     thinker.schools
       .filter((school) => !schoolIds.has(school))
-      .map((school): Issue => ({
-        level: 'error',
-        entity: thinker.id,
-        message: `unknown school "${school}"`,
-      })),
+      .map((school) =>
+        fault(thinker.id, `unknown school "${school}"`, {
+          part: 'school',
+          record: thinker,
+          id: school,
+        }),
+      ),
   );
 }
 
-function checkRelations({ thinkers, schools }: Dataset): Issue[] {
-  const issues: Issue[] = [];
+function checkRelations({ thinkers, schools }: Dataset): Fault[] {
+  const faults: Fault[] = [];
   const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
   const nodeIds = new Set([...thinkersById.keys(), ...schools.map((school) => school.id)]);
   const seenRelations = new Set<string>();
 
   for (const entity of [...thinkers, ...schools]) {
     for (const relation of entity.relations) {
-      const targetIssue = checkTarget(entity.id, relation, nodeIds);
-      if (targetIssue) {
-        issues.push(targetIssue);
+      const culprit: FaultyPart = { part: 'link', record: relation };
+      const targetProblem = checkTarget(entity.id, relation, nodeIds);
+      if (targetProblem) {
+        faults.push(fault(entity.id, targetProblem, culprit));
         continue;
       }
       const key = relationKey(entity.id, relation);
       if (seenRelations.has(key)) {
-        issues.push(duplicateIssue(entity.id, relation));
+        faults.push(fault(entity.id, describeDuplicate(relation), culprit));
         continue;
       }
       seenRelations.add(key);
       const ageIssue = checkTeacherAge(thinkersById.get(entity.id), relation, thinkersById);
-      if (ageIssue) issues.push(ageIssue);
+      if (ageIssue) faults.push({ issue: ageIssue });
     }
   }
-  return issues;
+  return faults;
 }
 
-function checkTarget(source: string, relation: Relation, nodeIds: Set<string>): Issue | undefined {
-  if (relation.target === source) {
-    return { level: 'error', entity: source, message: `${relation.type} relation targets itself` };
-  }
+function checkTarget(source: string, relation: Relation, nodeIds: Set<string>): string | undefined {
+  if (relation.target === source) return `${relation.type} relation targets itself`;
   if (!nodeIds.has(relation.target)) {
-    return {
-      level: 'error',
-      entity: source,
-      message: `${relation.type} relation targets unknown ID "${relation.target}"`,
-    };
+    return `${relation.type} relation targets unknown ID "${relation.target}"`;
   }
   return undefined;
 }
 
-function duplicateIssue(source: string, relation: Relation): Issue {
+function describeDuplicate(relation: Relation): string {
   const where = isSymmetricRelation(relation.type)
     ? 'is recorded more than once (symmetric relations belong on one side only)'
     : 'is recorded more than once';
-  return {
-    level: 'error',
-    entity: source,
-    message: `${relation.type} relation with "${relation.target}" ${where}`,
-  };
+  return `${relation.type} relation with "${relation.target}" ${where}`;
 }
 
 /** Symmetric relations get the same key whichever side recorded them. */
@@ -211,28 +224,31 @@ function checkTeacherAge(
   };
 }
 
-function checkLifespans(thinkers: Thinker[]): Issue[] {
+function checkLifespans(thinkers: Thinker[]): Fault[] {
   return thinkers
     .filter((thinker) => thinker.born && thinker.died && thinker.died.year < thinker.born.year)
-    .map((thinker): Issue => ({
-      level: 'error',
-      entity: thinker.id,
-      message: `died (${thinker.died?.year}) before being born (${thinker.born?.year})`,
-    }));
+    .map((thinker) =>
+      fault(thinker.id, `died (${thinker.died?.year}) before being born (${thinker.born?.year})`, {
+        part: 'dates',
+        record: thinker,
+      }),
+    );
 }
 
 /** A published file must not point at a draft: the relation would vanish from the map unnoticed. */
-function checkLinksToDrafts({ thinkers, schools }: Dataset): Issue[] {
+function checkLinksToDrafts({ thinkers, schools }: Dataset): Fault[] {
   const draftIds = new Set(thinkers.filter(isDraft).map((thinker) => thinker.id));
   const published = [...thinkers.filter((thinker) => !isDraft(thinker)), ...schools];
   return published.flatMap((entity) =>
     entity.relations
       .filter((relation) => draftIds.has(relation.target))
-      .map((relation): Issue => ({
-        level: 'error',
-        entity: entity.id,
-        message: `${relation.type} relation targets the draft "${relation.target}"; review and publish it first`,
-      })),
+      .map((relation) =>
+        fault(
+          entity.id,
+          `${relation.type} relation targets the draft "${relation.target}"; review and publish it first`,
+          { part: 'link', record: relation },
+        ),
+      ),
   );
 }
 
@@ -241,19 +257,14 @@ export const PLACEHOLDER = 'TODO';
 const PLACEHOLDER_PATTERN = new RegExp(`\\b${PLACEHOLDER}\\b`);
 
 /** Published thinkers must have every placeholder replaced; drafts may keep them. */
-function checkPlaceholders(thinkers: Thinker[]): Issue[] {
+function checkPlaceholders(thinkers: Thinker[]): Fault[] {
   return thinkers
     .filter((thinker) => !isDraft(thinker))
-    .flatMap((thinker): Issue[] => {
+    .flatMap((thinker) => {
       const places = placeholderLocations(thinker);
       if (places.length === 0) return [];
-      return [
-        {
-          level: 'error',
-          entity: thinker.id,
-          message: `still has ${PLACEHOLDER} placeholders in ${places.join(', ')}; finish the review or mark it \`status: draft\``,
-        },
-      ];
+      const message = `still has ${PLACEHOLDER} placeholders in ${places.join(', ')}; finish the review or mark it \`status: draft\``;
+      return [fault(thinker.id, message, { part: 'entry', record: thinker })];
     });
 }
 
@@ -272,48 +283,37 @@ function placeholderLocations(thinker: Thinker): string[] {
 }
 
 /** A tour step must open a thinker the map shows, or the tour would stop on nothing. */
-function checkTourSteps({ thinkers, tours }: Dataset): Issue[] {
+function checkTourSteps({ thinkers, tours }: Dataset): Fault[] {
   const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
   return tours.flatMap((tour) =>
-    tour.steps.flatMap((step, index): Issue[] => {
+    tour.steps.flatMap((step, index) => {
       const thinker = thinkersById.get(step.thinker);
-      const stepNumber = index + 1;
-      if (!thinker) {
-        return [
-          {
-            level: 'error',
-            entity: tour.id,
-            message: `step ${stepNumber} names unknown thinker "${step.thinker}"`,
-          },
-        ];
-      }
-      if (!isDraft(thinker)) return [];
-      return [
-        {
-          level: 'error',
-          entity: tour.id,
-          message: `step ${stepNumber} names the draft "${step.thinker}"; review and publish it first`,
-        },
-      ];
+      if (thinker && !isDraft(thinker)) return [];
+      const problem = thinker
+        ? `names the draft "${step.thinker}"; review and publish it first`
+        : `names unknown thinker "${step.thinker}"`;
+      return [fault(tour.id, `step ${index + 1} ${problem}`, { part: 'link', record: step })];
     }),
   );
 }
 
 /** A concept's links must name published thinkers, each once. */
-function checkConceptLinks({ thinkers, concepts }: Dataset): Issue[] {
+function checkConceptLinks({ thinkers, concepts }: Dataset): Fault[] {
   const thinkersById = new Map(thinkers.map((thinker) => [thinker.id, thinker]));
   return concepts.flatMap((concept) => {
-    const issues: Issue[] = [];
+    const faults: Fault[] = [];
     const seen = new Set<string>();
-    for (const { thinker: thinkerId } of concept.thinkers) {
-      const issue = (message: string): Issue => ({ level: 'error', entity: concept.id, message });
+    for (const link of concept.thinkers) {
+      const { thinker: thinkerId } = link;
+      const report = (message: string) =>
+        faults.push(fault(concept.id, message, { part: 'link', record: link }));
       const thinker = thinkersById.get(thinkerId);
-      if (!thinker) issues.push(issue(`links to unknown thinker "${thinkerId}"`));
+      if (!thinker) report(`links to unknown thinker "${thinkerId}"`);
       else if (isDraft(thinker)) {
-        issues.push(issue(`links to the draft "${thinkerId}"; review and publish it first`));
-      } else if (seen.has(thinkerId)) issues.push(issue(`links to "${thinkerId}" more than once`));
+        report(`links to the draft "${thinkerId}"; review and publish it first`);
+      } else if (seen.has(thinkerId)) report(`links to "${thinkerId}" more than once`);
       seen.add(thinkerId);
     }
-    return issues;
+    return faults;
   });
 }

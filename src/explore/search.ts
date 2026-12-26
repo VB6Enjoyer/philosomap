@@ -1,6 +1,18 @@
-/** Name search over thinkers, schools and concepts, forgiving about case and accents. */
+/**
+ * Search over the names of thinkers, schools and concepts, and over thinkers'
+ * works and key ideas, forgiving about case and accents.
+ */
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { EntityKind } from '../route.ts';
+import {
+  TEXT_MATCH,
+  bestText,
+  textQuery,
+  type FoundText,
+  type TextIndex,
+  type TextMatch,
+} from './textIndex.ts';
+import { normalizeForSearch, splitWords } from './words.ts';
 
 export interface SearchResult {
   kind: EntityKind;
@@ -8,6 +20,8 @@ export interface SearchResult {
   name: string;
   /** The alternate or native name that matched, when it was not the main name. */
   matchedAlias?: string;
+  /** The thinker's work or key idea that matched, when no name of theirs did better. */
+  found?: FoundText;
 }
 
 const DEFAULT_LIMIT = 8;
@@ -17,65 +31,54 @@ export interface SearchOptions {
   limit?: number;
   /** Kinds of entity to include; all by default. */
   kinds?: readonly EntityKind[];
+  /** Thinkers' works and key ideas, to find them by those too. */
+  texts?: TextIndex;
 }
 
-/** How well a name matched; lower is better. */
-const MATCH_RANK = { namePrefix: 0, wordPrefix: 1, everyWordPrefix: 2, substring: 3 } as const;
-
-/** Runs of anything but letters and digits: spaces, hyphens, periods, commas. */
-const WORD_SEPARATOR = /[^\p{L}\p{N}]+/u;
-
-/**
- * Lowercases and strips accents and breathing marks, so "Diogenes Laertius"
- * finds "Diogenes Laërtius" and "διογενης" finds "Διογένης".
- */
-export function normalizeForSearch(text: string): string {
-  return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replaceAll('ς', 'σ').trim();
-}
+/** How well a result matched; lower is better. */
+const NAME_RANK = { prefix: 0, wordPrefix: 1, everyWordPrefix: 3, substring: 6 } as const;
+const TEXT_RANK: Record<TextMatch, number> = {
+  [TEXT_MATCH.title]: 2,
+  [TEXT_MATCH.titleStart]: 4,
+  [TEXT_MATCH.inTitle]: 5,
+  [TEXT_MATCH.inBody]: 7,
+};
 
 /**
  * Thinkers, schools and concepts whose name, alternate names or native name
  * contain the query. Names that start with it come first, then names with a word that
  * starts with it, then names where every word of the query starts some word of the name
  * (so "David Beito" finds "David T. Beito"), then other matches; ties go to more
- * canonical thinkers.
+ * canonical thinkers. Given `texts`, thinkers are also found by a work or key idea: one whose
+ * title is the query comes right after names with a word like it, and other titles before names
+ * that only contain it. No one is listed twice.
  */
 export function searchEntities(
   index: GraphIndex,
   query: string,
-  { limit = DEFAULT_LIMIT, kinds = ['thinker', 'school', 'concept'] }: SearchOptions = {},
+  { limit = DEFAULT_LIMIT, kinds = ['thinker', 'school', 'concept'], texts }: SearchOptions = {},
 ): SearchResult[] {
   const needle = normalizeForSearch(query);
   if (!needle) return [];
   const needleWords = splitWords(needle);
+  const wanted = texts ? textQuery(query) : null;
 
-  const candidates = [
-    ...index.graph.thinkers.map((thinker) => ({
-      result: { kind: 'thinker' as const, id: thinker.id, name: thinker.name },
-      aliases: [...thinker.alt_names, ...(thinker.native_name ? [thinker.native_name] : [])],
-      tier: thinker.tier,
-    })),
-    ...index.graph.schools.map((school) => ({
-      result: { kind: 'school' as const, id: school.id, name: school.name },
-      aliases: [],
-      tier: Number.POSITIVE_INFINITY,
-    })),
-    ...index.graph.concepts.map((concept) => ({
-      result: { kind: 'concept' as const, id: concept.id, name: concept.name },
-      aliases: concept.alt_names,
-      tier: Number.POSITIVE_INFINITY,
-    })),
-  ];
-
-  const matches = candidates.flatMap(({ result, aliases, tier }) => {
+  const matches = candidatesOf(index).flatMap(({ result, names, tier }) => {
     if (!kinds.includes(result.kind)) return [];
-    const best = [result.name, ...aliases]
-      .map((name) => ({ name, rank: rankMatch(normalizeForSearch(name), needle, needleWords) }))
+    const byName = names
+      .map((name) => ({ name: name.text, rank: rankMatch(name, needle, needleWords) }))
       .filter((match): match is { name: string; rank: number } => match.rank !== undefined)
       .sort((left, right) => left.rank - right.rank)[0];
-    if (!best) return [];
-    const matchedAlias = best.name === result.name ? undefined : best.name;
-    return [{ result: matchedAlias ? { ...result, matchedAlias } : result, rank: best.rank, tier }];
+    const text =
+      wanted && result.kind === 'thinker' ? bestText(texts?.get(result.id) ?? [], wanted) : null;
+    if (text && (!byName || TEXT_RANK[text.match] < byName.rank)) {
+      return [{ result: { ...result, found: text.found }, rank: TEXT_RANK[text.match], tier }];
+    }
+    if (!byName) return [];
+    const matchedAlias = byName.name === result.name ? undefined : byName.name;
+    return [
+      { result: matchedAlias ? { ...result, matchedAlias } : result, rank: byName.rank, tier },
+    ];
   });
 
   return matches
@@ -89,20 +92,66 @@ export function searchEntities(
     .map((match) => match.result);
 }
 
-function rankMatch(name: string, needle: string, needleWords: string[]): number | undefined {
-  if (name.startsWith(needle)) return MATCH_RANK.namePrefix;
-  const nameWords = splitWords(name);
-  if (nameWords.some((word) => word.startsWith(needle))) return MATCH_RANK.wordPrefix;
-  if (
-    needleWords.length > 0 &&
-    needleWords.every((needleWord) => nameWords.some((word) => word.startsWith(needleWord)))
-  ) {
-    return MATCH_RANK.everyWordPrefix;
-  }
-  if (name.includes(needle)) return MATCH_RANK.substring;
-  return undefined;
+interface SearchableName {
+  text: string;
+  normalized: string;
+  words: string[];
 }
 
-function splitWords(text: string): string[] {
-  return text.split(WORD_SEPARATOR).filter(Boolean);
+interface Candidate {
+  result: SearchResult;
+  names: SearchableName[];
+  tier: number;
+}
+
+/** Each graph's names, prepared once: doing it at every key pressed would be felt on a phone. */
+const preparedCandidates = new WeakMap<GraphIndex, Candidate[]>();
+
+function candidatesOf(index: GraphIndex): Candidate[] {
+  const prepared = preparedCandidates.get(index);
+  if (prepared) return prepared;
+  const candidates = [
+    ...index.graph.thinkers.map((thinker) =>
+      candidate(
+        { kind: 'thinker', id: thinker.id, name: thinker.name },
+        [...thinker.alt_names, ...(thinker.native_name ? [thinker.native_name] : [])],
+        thinker.tier,
+      ),
+    ),
+    ...index.graph.schools.map(({ id, name }) => candidate({ kind: 'school', id, name }, [])),
+    ...index.graph.concepts.map(({ id, name, alt_names }) =>
+      candidate({ kind: 'concept', id, name }, alt_names),
+    ),
+  ];
+  preparedCandidates.set(index, candidates);
+  return candidates;
+}
+
+function candidate(
+  result: SearchResult,
+  aliases: readonly string[],
+  tier = Number.POSITIVE_INFINITY,
+): Candidate {
+  const names = [result.name, ...aliases].map((text) => {
+    const normalized = normalizeForSearch(text);
+    return { text, normalized, words: splitWords(normalized) };
+  });
+  return { result, names, tier };
+}
+
+function rankMatch(
+  { normalized, words }: SearchableName,
+  needle: string,
+  needleWords: string[],
+): number | undefined {
+  if (normalized.startsWith(needle)) return NAME_RANK.prefix;
+  if (words.some((word) => word.startsWith(needle))) return NAME_RANK.wordPrefix;
+  if (
+    needleWords.length > 0 &&
+    needleWords.every((needleWord) => words.some((word) => word.startsWith(needleWord)))
+  ) {
+    return NAME_RANK.everyWordPrefix;
+  }
+  if (normalized.includes(needle)) return NAME_RANK.substring;
+  return undefined;
 }

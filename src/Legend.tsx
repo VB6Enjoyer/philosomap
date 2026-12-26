@@ -1,12 +1,8 @@
 import type { Ref } from 'react';
-import type { Era } from './data/schema.ts';
-import {
-  CONCEPT_COLOR,
-  CONCEPT_ROLE_STYLES,
-  CONFIDENCE_LEGEND,
-  RELATION_STYLES,
-  eraColor,
-} from './map/theme.ts';
+import type { ConceptRole, Era, RelationType } from './data/schema.ts';
+import { usePalette } from './display/useDisplay.ts';
+import { eraColorIn } from './map/palettes.ts';
+import { CONCEPT_ROLE_STYLES, CONFIDENCE_LEGEND, RELATION_STYLES } from './map/theme.ts';
 import type { NodeSizing } from './view.ts';
 
 const LINE_LENGTH = 28;
@@ -31,6 +27,7 @@ export function Legend({
   maxHeight: number | null | undefined;
   ref?: Ref<HTMLDetailsElement>;
 }) {
+  const palette = usePalette();
   return (
     <details
       ref={ref}
@@ -40,48 +37,48 @@ export function Legend({
       style={maxHeight ? { maxHeight } : undefined}
     >
       <summary>Legend</summary>
-      <h4>Relations</h4>
+      <h2>Relations</h2>
       <ul>
         {Object.entries(RELATION_STYLES).map(([type, style]) => (
           <li key={type}>
-            <LineSample color={style.color} />
+            <LineSample color={palette.relations[type as RelationType]} />
             {style.label}
           </li>
         ))}
       </ul>
       {concepts && (
         <>
-          <h4>Concepts</h4>
+          <h2>Concepts</h2>
           <ul>
             <li>
-              <span className="concept-square" style={{ backgroundColor: CONCEPT_COLOR }} />
+              <span className="concept-square" style={{ backgroundColor: palette.concept }} />
               An idea, among its thinkers
             </li>
             {Object.entries(CONCEPT_ROLE_STYLES).map(([role, style]) => (
               <li key={role}>
-                <LineSample color={style.color} />
+                <LineSample color={palette.roles[role as ConceptRole]} />
                 {style.label}
               </li>
             ))}
           </ul>
         </>
       )}
-      <h4>Certainty</h4>
+      <h2>Certainty</h2>
       <ul>
         {CONFIDENCE_LEGEND.map((style) => (
           <li key={style.label}>
-            <LineSample color="#c9c6bf" dash={style.dash} gap={style.gap} />
+            <LineSample color="var(--text-soft)" dash={style.dash} gap={style.gap} />
             {style.label}
           </li>
         ))}
       </ul>
-      <h4>Size</h4>
+      <h2>Size</h2>
       <p className="legend-note">{SIZE_MEANINGS[sizing]}</p>
-      <h4>Era</h4>
+      <h2>Era</h2>
       <ul>
         {eras.map((era, position) => (
           <li key={era.id}>
-            <span className="era-dot" style={{ backgroundColor: eraColor(position) }} />
+            <span className="era-dot" style={{ backgroundColor: eraColorIn(palette, position) }} />
             {era.name}
           </li>
         ))}

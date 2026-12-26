@@ -6,7 +6,7 @@
  *
  * Usage: node scripts/build-previews.ts
  */
-import { readFile, rm } from 'node:fs/promises';
+import { copyFile, readFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import type { Details, Graph } from '../src/data/schema.ts';
 import {
@@ -55,7 +55,16 @@ const cards: [string, PreviewCard][] = [
 ];
 
 await rm(PREVIEWS_DIR, { recursive: true, force: true });
-await drawCards(cards.map(([urlPath, card]) => ({ file: path.join(PUBLIC_DIR, urlPath), card })));
+const failures = await drawCards(
+  cards.map(([urlPath, card]) => ({ file: path.join(PUBLIC_DIR, urlPath), card })),
+);
+const siteImage = path.join(PUBLIC_DIR, SITE_PREVIEW_PATH);
+for (const { file, message } of failures) {
+  console.error(`error  ${path.relative(PUBLIC_DIR, file)}: ${message}`);
+  if (file === siteImage) process.exit(1);
+  // The page names this image already; the site's own stands in for it.
+  await copyFile(siteImage, file);
+}
 console.log(
   `Wrote ${cards.length} preview images to ${path.relative(process.cwd(), PREVIEWS_DIR)}.`,
 );

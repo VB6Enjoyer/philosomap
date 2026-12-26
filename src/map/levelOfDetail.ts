@@ -25,12 +25,13 @@ export function maxTierShown(relativeZoom: number, shownCount: number): number {
   return maxTier;
 }
 
-/** IDs of the thinkers whose tier is above `maxTier`. */
+/** IDs of the thinkers whose tier is above `maxTier`, but for those in `alwaysShown`. */
 export function hiddenByZoom(
   thinkers: Iterable<{ id: string; tier: number }>,
   maxTier: number,
+  alwaysShown: ReadonlySet<string> = new Set(),
 ): Set<string> {
   const hidden = new Set<string>();
-  for (const { id, tier } of thinkers) if (tier > maxTier) hidden.add(id);
+  for (const { id, tier } of thinkers) if (tier > maxTier && !alwaysShown.has(id)) hidden.add(id);
   return hidden;
 }

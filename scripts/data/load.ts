@@ -1,12 +1,13 @@
 /**
  * Reads the YAML files under a data directory and checks each one against its
- * schema. Files that fail are reported and left out of the returned dataset, so
- * one bad file does not hide problems in the others.
+ * schema. What fails is reported and left out of the returned dataset, whether a
+ * whole file, a field of it or a portrait, so one bad file does not hide problems
+ * in the others.
  */
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { parse, YAMLParseError } from 'yaml';
+import { parse } from 'yaml';
 import { prettifyError, type z } from 'zod';
 import {
   conceptSchema,
@@ -18,6 +19,8 @@ import {
   type Thinker,
 } from '../../src/data/schema.ts';
 import { SMALL_IMAGES_FOLDER } from '../../src/map/portrait.ts';
+import { imageFault } from '../images/fault.ts';
+import { salvage } from './salvage.ts';
 
 export interface LoadProblem {
   /** Path relative to the data directory. */
@@ -28,19 +31,37 @@ export interface LoadProblem {
 export interface LoadResult {
   dataset: Dataset;
   problems: LoadProblem[];
+  /** How many entries there should be: one for each file, sound or not. */
+  fileCount: number;
 }
 
 const YAML_EXTENSION = '.yaml';
+/** Fails on bytes that are not UTF-8, which would otherwise show as question marks. */
+const UTF8 = new TextDecoder('utf-8', { fatal: true });
 
 export async function loadDataset(dataDir: string): Promise<LoadResult> {
   const problems: LoadProblem[] = [];
+  const fileCounts = await Promise.all(
+    ['thinkers', 'schools', 'concepts', 'tours'].map(
+      async (dirName) => (await listFiles(path.join(dataDir, dirName))).length,
+    ),
+  );
   const eras = (await loadFile(dataDir, 'eras.yaml', erasFileSchema, problems)) ?? [];
   const thinkers = await loadEntityDir(dataDir, 'thinkers', thinkerSchema, problems);
   const schools = await loadEntityDir(dataDir, 'schools', schoolSchema, problems);
   const concepts = await loadEntityDir(dataDir, 'concepts', conceptSchema, problems);
   const tours = await loadEntityDir(dataDir, 'tours', tourSchema, problems);
-  problems.push(...findMissingImages(dataDir, thinkers));
-  return { dataset: { eras, thinkers, schools, concepts, tours }, problems };
+  return {
+    dataset: {
+      eras,
+      thinkers: thinkers.map((thinker) => withSoundImage(dataDir, thinker, problems)),
+      schools,
+      concepts,
+      tours,
+    },
+    problems,
+    fileCount: fileCounts.reduce((total, count) => total + count, 0),
+  };
 }
 
 /** Loads every file in a directory of one-entity-per-file records. */
@@ -80,18 +101,17 @@ async function loadFile<Output>(
 ): Promise<Output | undefined> {
   let raw: unknown;
   try {
-    raw = parse(await readFile(path.join(dataDir, relativePath), 'utf8'));
+    raw = parse(UTF8.decode(await readFile(path.join(dataDir, relativePath))));
   } catch (error) {
-    if (!(error instanceof YAMLParseError) && !isFileNotFound(error)) throw error;
-    problems.push({ file: relativePath, message: error.message });
+    // Whatever is wrong with one file (its YAML, its encoding, a folder in its place) stays its own.
+    const message = error instanceof Error ? error.message : String(error);
+    problems.push({ file: relativePath, message });
     return undefined;
   }
   const result = schema.safeParse(raw);
-  if (!result.success) {
-    problems.push({ file: relativePath, message: prettifyError(result.error) });
-    return undefined;
-  }
-  return result.data;
+  if (result.success) return result.data;
+  problems.push({ file: relativePath, message: prettifyError(result.error) });
+  return salvage(raw, schema, result.error.issues);
 }
 
 /** A missing directory means "no entries yet": git does not keep empty directories. */
@@ -104,21 +124,32 @@ async function listFiles(dir: string): Promise<string[]> {
   }
 }
 
-/** Each portrait needs its full size and the small copy the map draws. */
-function findMissingImages(dataDir: string, thinkers: Thinker[]): LoadProblem[] {
-  return thinkers.flatMap((thinker) => {
-    if (!thinker.image) return [];
-    const expected = [
-      `images/${thinker.image.file}`,
-      `images/${SMALL_IMAGES_FOLDER}/${thinker.image.file}`,
-    ];
-    return expected
-      .filter((file) => !existsSync(path.join(dataDir, file)))
-      .map((file) => ({
-        file: `thinkers/${thinker.id}${YAML_EXTENSION}`,
-        message: `image "${file}" does not exist; npm run fetch:image -- ${thinker.id} downloads it`,
-      }));
+/** The thinker without their portrait when it, or the small copy the map draws, cannot be shown. */
+function withSoundImage(dataDir: string, thinker: Thinker, problems: LoadProblem[]): Thinker {
+  const { image, ...withoutImage } = thinker;
+  if (!image) return thinker;
+  const files = [`images/${image.file}`, `images/${SMALL_IMAGES_FOLDER}/${image.file}`];
+  const faults = files.flatMap((file) => {
+    const fault = findImageFault(path.join(dataDir, file));
+    return fault ? [`image "${file}" ${fault}`] : [];
   });
+  if (faults.length === 0) return thinker;
+  problems.push(
+    ...faults.map((fault) => ({
+      file: `thinkers/${thinker.id}${YAML_EXTENSION}`,
+      message: `${fault}; npm run fetch:image -- ${thinker.id} downloads it`,
+    })),
+  );
+  return withoutImage;
+}
+
+function findImageFault(filePath: string): string | undefined {
+  if (!existsSync(filePath)) return 'does not exist';
+  try {
+    return imageFault(filePath, readFileSync(filePath));
+  } catch (error) {
+    return `cannot be read (${error instanceof Error ? error.message : String(error)})`;
+  }
 }
 
 function isFileNotFound(error: unknown): error is NodeJS.ErrnoException {

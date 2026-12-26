@@ -1,13 +1,19 @@
-import { useEffect, useState, type Ref } from 'react';
+import { useEffect, useMemo, useState, type Ref } from 'react';
+import type { DetailsState } from './details/useDetails.ts';
 import type { GraphIndex } from './data/graphIndex.ts';
 import type { Tour } from './data/schema.ts';
+import { ComparePanel } from './explore/ComparePanel.tsx';
 import { countActiveFilters, type Filters } from './explore/filters.ts';
 import { FilterPanel } from './explore/FilterPanel.tsx';
 import type { PathStep } from './explore/path.ts';
 import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
+import { indexTexts } from './explore/textIndex.ts';
 import { TourPanel } from './explore/TourPanel.tsx';
+import { FavoritesPanel } from './favorites/FavoritesPanel.tsx';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
+import { RecentPanel } from './recent/RecentPanel.tsx';
+import { openReportDialog } from './report/dialog.ts';
 import type { Selection } from './route.ts';
 import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import {
@@ -16,6 +22,7 @@ import {
   type LayoutMode,
   type NodeSizing,
   type OpenPanel,
+  type PathEnds,
   type TourPosition,
 } from './view.ts';
 
@@ -38,6 +45,8 @@ const SIZINGS: { sizing: NodeSizing; label: string; description: string }[] = [
 interface ControlsProps {
   ref?: Ref<HTMLDivElement>;
   index: GraphIndex;
+  /** The entries' text, whose works and key ideas the search covers once loaded. */
+  details: DetailsState;
   onSelect: (selection: Selection) => void;
   layout: LayoutMode;
   onLayoutChange: (layout: LayoutMode) => void;
@@ -73,21 +82,30 @@ interface ControlsProps {
   onFocusDepthChange: (depth: number) => void;
   /** Focus mode needs a selected thinker to centre on. */
   canFocus: boolean;
-  pathEnds: { fromId: string | null; toId: string | null };
+  pathEnds: PathEnds;
   onPathEndsChange: (fromId: string | null, toId: string | null) => void;
   path: PathStep[] | null | undefined;
+  compared: PathEnds;
+  onComparedChange: (compared: PathEnds) => void;
   /** Whether filters or focus mode hide part of the map. */
   narrowed: boolean;
   /** Visible thinkers the network leaves out until the camera zooms in. */
   hiddenByZoom: number;
   /** Thinkers the geography layout leaves out because their birthplace is not known. */
   unplacedCount: number;
+  /** The reader's starred entries, in the order they were added. */
+  favoriteIds: readonly string[];
+  /** Whether every other thinker is left off the map. */
+  onlyFavorites: boolean;
+  onOnlyFavoritesChange: (onlyFavorites: boolean) => void;
   /** Every guided tour, in the order to list them. */
   tours: readonly Tour[];
   tour: TourPosition | null;
   onTourStart: (tour: Tour) => void;
   onTourStep: (step: number) => void;
   onTourLeave: () => void;
+  /** Offers a picture of the map. */
+  onSaveImage: () => void;
   /** Opens a random thinker among those the filters leave on the map. */
   onRandom: () => void;
 }
@@ -108,7 +126,11 @@ export function closesMenu(target: EventTarget | null): boolean {
  * also holds the page links.
  */
 export function Controls(props: ControlsProps) {
-  const { index, panel, onPanelChange, filters } = props;
+  const { index, details, panel, onPanelChange, filters } = props;
+  const texts = useMemo(
+    () => (details.status === 'loaded' ? indexTexts(details.details.thinkers) : undefined),
+    [details],
+  );
   const filterCount = countActiveFilters(filters);
   const togglePanel = (name: Exclude<OpenPanel, null>) =>
     onPanelChange(panel === name ? null : name);
@@ -131,6 +153,7 @@ export function Controls(props: ControlsProps) {
     <>
       <a href="/thinkers/">All thinkers</a>
       <a href="/stats/">Stats</a>
+      <a href="/games/">Games</a>
       <a href="/about/">About</a>
       <button
         type="button"
@@ -139,6 +162,18 @@ export function Controls(props: ControlsProps) {
         onClick={() => togglePanel('suggest')}
       >
         Suggest an addition
+      </button>
+      {/* display/boot.ts opens the dialog. */}
+      <button type="button" className="link-button" data-display-options aria-haspopup="dialog">
+        Accessibility
+      </button>
+      <button
+        type="button"
+        className="link-button"
+        aria-haspopup="dialog"
+        onClick={() => openReportDialog({ kind: 'bug', entry: null })}
+      >
+        Report a bug
       </button>
     </>
   );
@@ -165,6 +200,7 @@ export function Controls(props: ControlsProps) {
         {props.conceptsLeftOut && (
           <p className="zoom-hint">Concepts show on the network and the timeline</p>
         )}
+        {props.onlyFavorites && <p className="zoom-hint">Only your favorites are shown</p>}
         {props.hiddenByZoom > 0 && (
           <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
         )}
@@ -175,8 +211,10 @@ export function Controls(props: ControlsProps) {
       <div className="search-row">
         <SearchBox
           index={index}
-          label="Search thinkers, schools and concepts"
-          placeholder="Search thinkers, schools and concepts…"
+          texts={texts}
+          label="Search thinkers, works, ideas, schools and concepts"
+          placeholder="Names, works, ideas…"
+          hasShortcut
           onPick={(result) => props.onSelect({ kind: result.kind, id: result.id })}
         />
         <button
@@ -257,10 +295,36 @@ export function Controls(props: ControlsProps) {
           <button
             type="button"
             className="tool-button"
+            aria-expanded={panel === 'favorites'}
+            onClick={() => togglePanel('favorites')}
+          >
+            Favorites{props.favoriteIds.length > 0 && ` (${props.favoriteIds.length})`}
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="The entries you opened last"
+            aria-expanded={panel === 'recent'}
+            onClick={() => togglePanel('recent')}
+          >
+            Recent
+          </button>
+          <button
+            type="button"
+            className="tool-button"
             aria-expanded={panel === 'path'}
             onClick={() => togglePanel('path')}
           >
             Path
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="Set two thinkers side by side"
+            aria-expanded={panel === 'compare'}
+            onClick={() => togglePanel('compare')}
+          >
+            Compare
           </button>
           <button
             type="button"
@@ -295,6 +359,15 @@ export function Controls(props: ControlsProps) {
             onClick={() => togglePanel('tours')}
           >
             Tours
+          </button>
+          <button
+            type="button"
+            className="tool-button"
+            title="Make a picture of the map"
+            aria-haspopup="dialog"
+            onClick={props.onSaveImage}
+          >
+            Save as image
           </button>
           {props.layout === 'lineage' ? (
             <div className="segmented" role="group" aria-label="Generations shown each way">
@@ -344,6 +417,15 @@ export function Controls(props: ControlsProps) {
           shownCount={props.shownCount}
         />
       )}
+      {panel === 'favorites' && (
+        <FavoritesPanel
+          index={index}
+          ids={props.favoriteIds}
+          onlyFavorites={props.onlyFavorites}
+          onOnlyFavoritesChange={props.onOnlyFavoritesChange}
+        />
+      )}
+      {panel === 'recent' && <RecentPanel index={index} />}
       {panel === 'path' && (
         <PathPanel
           index={index}
@@ -352,6 +434,18 @@ export function Controls(props: ControlsProps) {
           onChangeEnds={props.onPathEndsChange}
           path={props.path}
           narrowed={props.narrowed}
+        />
+      )}
+      {panel === 'compare' && (
+        <ComparePanel
+          index={index}
+          details={details}
+          compared={props.compared}
+          onChange={props.onComparedChange}
+          onFindPath={() => {
+            props.onPathEndsChange(props.compared.fromId, props.compared.toId);
+            onPanelChange('path');
+          }}
         />
       )}
       {panel === 'tours' && (

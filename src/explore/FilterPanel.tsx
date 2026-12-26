@@ -75,7 +75,9 @@ export function FilterPanel({ index, filters, onChange, shownCount }: FilterPane
   return (
     <section className="panel filter-panel" aria-label="Filters">
       <p className="panel-status">
-        Showing {shownCount} of {graph.thinkers.length} thinkers
+        <span role="status">
+          Showing {shownCount} of {graph.thinkers.length} thinkers
+        </span>
         <button type="button" className="text-button" onClick={() => onChange(NO_FILTERS)}>
           Reset
         </button>

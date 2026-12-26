@@ -1,6 +1,7 @@
 /**
- * Turns Natural Earth's land polygons (public domain, naturalearthdata.com)
- * into the compact outline the geography layout draws behind the thinkers.
+ * Turns Natural Earth's land polygons and borders (public domain,
+ * naturalearthdata.com) into the compact outlines that the geography layout and
+ * the games draw.
  */
 import { z } from 'zod';
 
@@ -13,6 +14,19 @@ const geometrySchema = z.discriminatedUnion('type', [
 const landSchema = z.object({
   type: z.literal('FeatureCollection'),
   features: z.array(z.object({ geometry: geometrySchema })),
+});
+
+const lineSchema = z.array(pointSchema);
+const bordersSchema = z.object({
+  type: z.literal('FeatureCollection'),
+  features: z.array(
+    z.object({
+      geometry: z.discriminatedUnion('type', [
+        z.object({ type: z.literal('LineString'), coordinates: lineSchema }),
+        z.object({ type: z.literal('MultiLineString'), coordinates: z.array(lineSchema) }),
+      ]),
+    }),
+  ),
 });
 
 /** A tenth of a degree, about 10 km: finer than a coastline drawn a few pixels wide needs. */
@@ -33,6 +47,20 @@ export function landRings(geoJson: unknown): number[][] {
       geometry.type === 'Polygon' ? geometry.coordinates : geometry.coordinates.flat(),
     )
     .filter((ring) => ring.some(([, lat]) => lat > SOUTHERNMOST_LATITUDE))
+    .map(flattenRounded);
+}
+
+/**
+ * Every border as a flat list `[lon, lat, lon, lat, …]`, rounded to a tenth of a degree.
+ *
+ * @throws ZodError when the input is not a GeoJSON collection of lines.
+ */
+export function borderLines(geoJson: unknown): number[][] {
+  const borders = bordersSchema.parse(geoJson);
+  return borders.features
+    .flatMap(({ geometry }) =>
+      geometry.type === 'LineString' ? [geometry.coordinates] : geometry.coordinates,
+    )
     .map(flattenRounded);
 }
 
