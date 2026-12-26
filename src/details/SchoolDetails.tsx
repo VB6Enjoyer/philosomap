@@ -28,7 +28,13 @@ export function SchoolDetails({ index, school, details }: SchoolDetailsProps) {
         </div>
       </header>
 
-      <EntryActions kind="school" id={school.id} name={school.name} />
+      <EntryActions
+        index={index}
+        details={details}
+        kind="school"
+        id={school.id}
+        name={school.name}
+      />
 
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}

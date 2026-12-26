@@ -29,7 +29,13 @@ export function ConceptDetails({ index, concept, details }: ConceptDetailsProps)
         </div>
       </header>
 
-      <EntryActions kind="concept" id={concept.id} name={concept.name} />
+      <EntryActions
+        index={index}
+        details={details}
+        kind="concept"
+        id={concept.id}
+        name={concept.name}
+      />
 
       {concept.fields.length > 0 && (
         <ul className="tags" aria-label="Fields">

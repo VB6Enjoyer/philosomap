@@ -54,7 +54,14 @@ export function ThinkerDetails({
         </div>
       </header>
 
-      <EntryActions kind="thinker" id={thinker.id} name={thinker.name} onCompare={onCompare} />
+      <EntryActions
+        index={index}
+        details={details}
+        kind="thinker"
+        id={thinker.id}
+        name={thinker.name}
+        onCompare={onCompare}
+      />
 
       <dl className="facts">
         {thinker.origin && (

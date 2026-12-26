@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- "Save as image" under the name of a thinker, school or concept on the map draws a picture of all its connections (`src/picture/connectionsPicture.ts`): the entry in the middle and a sector for each kind of relation, with the most canonical thinkers nearest, however far apart they are on the map. It can be saved, copied or shared, follows the display options, and credits the portraits that ask for it.
 - The Favorites panel (`src/favorites/FavoritesTransfer.tsx`) copies favorites as a sentence, saves them to a file that another browser can add from, and copies a link that offers them to whoever opens it (`src/favorites/offer.ts`). The link keeps them after the `#`, so they never reach the server.
 - A Recent panel beside Favorites (`src/recent/RecentPanel.tsx`) lists the last 30 entries opened on the map or as pages, and the All thinkers page shows them too (`src/recent/pageRecent.ts`). They are remembered in the browser only, and can be cleared.
 - A Compare panel (`src/explore/ComparePanel.tsx`), also opened from the drawer of any thinker, sets two thinkers side by side: their dates, schools, fields, key ideas and works, then whom both learned from, influenced, criticized or debated, whom one followed and the other criticized, and the concepts they share. The map lights those they have in common, or the shortest path between them when there are none, and the link carries the comparison (`src/view.ts`).

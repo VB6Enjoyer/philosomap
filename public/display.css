@@ -437,6 +437,20 @@
   text-decoration: underline;
 }
 
+/* Pictures to save: see src/picture/dialog.ts */
+
+.picture-dialog {
+  width: min(64rem, calc(100vw - 1.5rem));
+}
+
+.picture-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 65dvh;
+  margin: 0.75rem auto 0;
+  border: 1px solid var(--panel-border);
+}
+
 /* Citations: see src/cite/dialog.ts */
 
 .citation {

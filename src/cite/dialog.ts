@@ -1,6 +1,7 @@
 /** The dialog that shows how to cite an entry. Plain DOM, since the text pages open it too. */
 import { button, element, openDialog } from '../dom.ts';
 import type { NamedEntry } from '../namedEntry.ts';
+import { siteOrigin } from '../siteOrigin.ts';
 import { textPagePath } from '../textPages.ts';
 import { citationText, citationsOf, type Citation } from './citations.ts';
 
@@ -48,10 +49,4 @@ function citationBlock(citation: Citation, say: (message: string) => void): HTML
       ),
     ),
   ]);
-}
-
-/** Where the site lives, which on a copy of it is not the address in the bar. */
-function siteOrigin(): string {
-  const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-  return canonical ? new URL(canonical.href).origin : window.location.origin;
 }
