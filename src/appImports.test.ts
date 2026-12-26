@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
-/** Where the browser app starts (see index.html). */
-const APP_ENTRY = resolve(import.meta.dirname, 'main.tsx');
+/** Where the map and the games start (see index.html and games/index.html). */
+const APP_ENTRIES = ['main.tsx', 'games/main.tsx'];
 
 /**
  * Packages the build scripts use that the browser must not download. Zod alone
@@ -16,8 +16,8 @@ const BUILD_ONLY_PACKAGES = ['zod', 'yaml'];
 const IMPORT_PATTERN = /(?:^|\n)\s*(import|export)\s+([^;]*?)\s+from\s+['"]([^'"]+)['"]/g;
 
 describe('the browser app', () => {
-  it('never loads packages only the build scripts need', () => {
-    const loaded = packagesLoadedFrom(APP_ENTRY);
+  it.each(APP_ENTRIES)('never loads packages only the build scripts need from %s', (entry) => {
+    const loaded = packagesLoadedFrom(resolve(import.meta.dirname, entry));
     for (const name of BUILD_ONLY_PACKAGES) expect(loaded).not.toContain(name);
   });
 });

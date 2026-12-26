@@ -16,6 +16,7 @@ import {
   renderConceptPage,
   renderIndexPage,
   renderSchoolPage,
+  siteHeader,
   renderThinkerPage,
 } from './render.ts';
 
@@ -403,5 +404,12 @@ describe('mapPreviewTags', () => {
     );
     expect(tags).toContain('<link rel="canonical" href="https://example.org/">');
     expect(tags).toContain('<meta property="og:title" content="Philosomap">');
+  });
+});
+
+describe('siteHeader', () => {
+  it('links to the games from every page, and says so on their own', () => {
+    expect(siteHeader('/stats/')).toContain('<a href="/games/">Games</a>');
+    expect(siteHeader('/games/')).toContain('<a href="/games/" aria-current="page">Games</a>');
   });
 });

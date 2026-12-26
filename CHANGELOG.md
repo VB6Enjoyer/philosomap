@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Games at `/games/` (`src/games/`), linked from the menu of the map and of every page. "Connect two thinkers" asks for a way from one thinker to another through the people between them, and compares it with a shortest route. "Who am I?" gives clues, one at a time, to guess five thinkers. Both come in four difficulties, from the best-known thinkers to every thinker on the map, with a new challenge every day and as many other games as you like.
+- Game results can be copied as text or saved as an image, with or without the answers, and carry a link to the same game (`src/games/result.ts`, `src/games/resultPicture.ts`). The best scores are kept in the browser (`src/games/scores.ts`).
 - A Listen button under the name of every thinker, school and concept, in the drawer and on its page, reads the summary and key ideas aloud with the voice of the browser (`src/listen/`).
 - Ctrl+K, or ⌘K on a Mac, goes to the search box of the map from anywhere on it (`src/explore/searchShortcut.ts`).
 - Buttons at the corner of the map zoom in, zoom out and show the whole map (`src/map/ZoomButtons.tsx`).

@@ -25,6 +25,7 @@ import { REPORT_TITLES, type ReportKind } from '../../src/report/report.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
+  GAMES_PAGE_PATH,
   INDEX_PAGE_PATH,
   STATS_PAGE_PATH,
   conceptPagePath,
@@ -373,8 +374,7 @@ ${previewTags({ origin, path: pagePath, image, title, description, type })}
 <link rel="stylesheet" href="/pages.css">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-<a class="skip-link" href="#content">Skip to content</a>
-<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav(pagePath)}</header>
+${siteHeader(pagePath)}
 <main id="content" tabindex="-1">
 ${main}
 </main>
@@ -383,9 +383,16 @@ ${main}
 `;
 }
 
+/** What stands atop the page at `currentPath`. */
+export function siteHeader(currentPath: string): string {
+  return `<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header"><a class="site-name" href="/">${SITE_NAME}</a>${siteNav(currentPath)}</header>`;
+}
+
 const NAV_LINKS = [
   { path: INDEX_PAGE_PATH, label: 'All thinkers' },
   { path: STATS_PAGE_PATH, label: 'Stats' },
+  { path: GAMES_PAGE_PATH, label: 'Games' },
   { path: ABOUT_PAGE_PATH, label: 'About' },
 ];
 
@@ -437,6 +444,19 @@ export function mapPreviewTags(origin: string): string {
     image: SITE_PREVIEW_PATH,
     title: SITE_NAME,
     description: MAP_DESCRIPTION,
+    type: 'website',
+  });
+}
+
+/** The same tags for the games, added to games/index.html by vite.config.ts. */
+export function gamesPreviewTags(origin: string): string {
+  return previewTags({
+    origin,
+    path: GAMES_PAGE_PATH,
+    image: SITE_PREVIEW_PATH,
+    title: 'Games',
+    description:
+      'Connect two thinkers through the people between them, or guess who they are from a few clues, with a new challenge every day.',
     type: 'website',
   });
 }

@@ -153,6 +153,7 @@ export function Controls(props: ControlsProps) {
     <>
       <a href="/thinkers/">All thinkers</a>
       <a href="/stats/">Stats</a>
+      <a href="/games/">Games</a>
       <a href="/about/">About</a>
       <button
         type="button"

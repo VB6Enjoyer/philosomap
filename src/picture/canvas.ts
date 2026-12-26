@@ -131,6 +131,8 @@ export interface Foot {
 }
 
 const FOOT_SIZE = 14;
+/** Of the address too, which is not wrapped: a picture must be wide enough for it. */
+export const FOOT_FONT = `${FOOT_SIZE}px system-ui, sans-serif`;
 const CREDIT_SIZE = 9;
 const CREDIT_LINE_HEIGHT = 12;
 const LEGEND_LINE = 28;
@@ -154,7 +156,6 @@ export function layoutFoot(
 ): PlacedFoot {
   const inner = width - 2 * PICTURE_MARGIN;
   const titleFont = `600 ${FOOT_SIZE}px system-ui, sans-serif`;
-  const font = `${FOOT_SIZE}px system-ui, sans-serif`;
   const creditFont = `${CREDIT_SIZE}px system-ui, sans-serif`;
   const titles = wrapText(title, inner, titleFont);
   const creditLines = wrapText(credits, inner, creditFont);
@@ -162,7 +163,7 @@ export function layoutFoot(
   let left = 0;
   let row = 0;
   const items = legend.map((item) => {
-    const itemWidth = signWidthOf(item) + LEGEND_GAP / 2 + textWidth(item.label, font);
+    const itemWidth = signWidthOf(item) + LEGEND_GAP / 2 + textWidth(item.label, FOOT_FONT);
     if (left > 0 && left + itemWidth > inner) {
       left = 0;
       row++;
@@ -188,7 +189,7 @@ export function layoutFoot(
     titles.forEach((line, index) =>
       write(line, 0, (index + 0.5) * ROW_HEIGHT, titleFont, colors.text),
     );
-    write(address, 0, (titles.length + 0.5) * ROW_HEIGHT, font, colors.muted);
+    write(address, 0, (titles.length + 0.5) * ROW_HEIGHT, FOOT_FONT, colors.muted);
     context.lineWidth = 2;
     for (const item of items) {
       const y = legendTop + (item.row + 0.5) * ROW_HEIGHT;
@@ -204,7 +205,7 @@ export function layoutFoot(
         const radius = signWidth / 2;
         drawShape(context, { ...item, x: item.left + radius, y, radius, shape: item.sign });
       }
-      write(item.label, item.left + signWidth + LEGEND_GAP / 2, y, font, colors.muted);
+      write(item.label, item.left + signWidth + LEGEND_GAP / 2, y, FOOT_FONT, colors.muted);
     }
     context.setLineDash([]);
     creditLines.forEach((line, index) =>
