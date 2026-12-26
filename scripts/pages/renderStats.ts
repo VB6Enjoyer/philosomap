@@ -1,4 +1,5 @@
 /** The Stats page: counts and records of what the map holds, from the plain to the oddly specific. */
+import { countryOf } from '../../src/data/country.ts';
 import type { Graph, GraphEdge, RelationType } from '../../src/data/schema.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
@@ -17,6 +18,7 @@ import {
   longestTeachingLine,
   mostAliveYear,
   mutualCritics,
+  nations,
   reachAcrossTime,
   relationsBetweenPeople,
   relationsPerPair,
@@ -33,6 +35,7 @@ import {
   figure,
   figureGrid,
   formatCount,
+  nationTable,
   pairRanking,
   plural,
   rankingList,
@@ -61,6 +64,9 @@ const JOHNS: ReadonlySet<string> = new Set([
   'Yahya',
 ]);
 
+const NATIONS_NOTE =
+  '<p>How many thinkers each country has, and which of them has the most connections. Thinkers count where they were born, in the country the place belongs to today, even if it has changed hands since or they made their name elsewhere; those whose birthplace is unknown count by nationality.</p>';
+
 const RELATION_NAMES: Record<RelationType, string> = {
   influenced_by: 'Influence',
   critiqued: 'Criticism',
@@ -80,20 +86,19 @@ export function renderStatsPage(site: Site): string {
     type: 'website',
     main: `<h1>Stats</h1>
 <p>Figures from the <a href="/">map</a>, from the plain to the oddly specific, just for the sake of it. They count what has been entered so far, so they say as much about the map as about history.</p>
-${section('The big numbers', figureGrid(bigNumbers(site)))}${section('Connections by type', figureGrid(connectionTypes(graph)))}${section('Connections by certainty', figureGrid(connectionCertainty(graph)))}${section('Sources', figureGrid(sourceNumbers(site)) + rankingList(sourceRecords(site)))}${section('The network', figureGrid(networkNumbers(graph, relations)))}${section('Records', rankingList(connectionRecords(graph, relations)))}${section('Names', rankingList(nameRecords(graph)))}${section('Places', rankingList(placeRecords(graph, relations)))}${section('Times and lives', rankingList(timeRecords(graph)))}${section('Schools and ideas', rankingList(ideaRecords(graph, relations)))}${section('Oddly specific', rankingList(oddRecords(graph, relations)) + figureGrid(oddNumbers(graph, relations)) + teachingLine(graph, relations))}`,
+${section('The big numbers', figureGrid(bigNumbers(site)))}${section('Connections by type', figureGrid(connectionTypes(graph)))}${section('Connections by certainty', figureGrid(connectionCertainty(graph)))}${section('Sources', figureGrid(sourceNumbers(site)) + rankingList(sourceRecords(site)))}${section('The network', figureGrid(networkNumbers(graph, relations)))}${section('Records', rankingList(connectionRecords(graph, relations)))}${section('Names', rankingList(nameRecords(graph)))}${section('Places', rankingList(placeRecords(graph, relations)))}${section('Nations', NATIONS_NOTE + nationTable(graph, nations(graph.thinkers, connectionTally(relations))))}${section('Times and lives', rankingList(timeRecords(graph)))}${section('Schools and ideas', rankingList(ideaRecords(graph, relations)))}${section('Oddly specific', rankingList(oddRecords(graph, relations)) + figureGrid(oddNumbers(graph, relations)) + teachingLine(graph, relations))}`,
   });
 }
 
 function bigNumbers({ graph }: Site): Figure[] {
   const { thinkers } = graph;
-  const countries = thinkers.map(({ origin }) => origin?.modern_country);
   return [
     figure('Thinkers', thinkers.length),
     figure('Schools', graph.schools.length),
     figure('Concepts', graph.concepts.length),
     figure('Connections', graph.edges.length),
     figure('Eras', graph.eras.length),
-    figure('Countries of birth, as they are today', tally(countries).length),
+    figure('Countries, as they are today', tally(thinkers.map(countryOf)).length),
     figure('Birthplaces', birthplaces(thinkers).length),
     figure('Portraits', thinkers.filter(({ image }) => image).length),
   ];
@@ -245,12 +250,8 @@ function placeRecords(graph: Graph, relations: GraphEdge[]): Ranking[] {
       'thinker',
     ),
     {
-      ...textRanking(
-        'Nation with the most thinkers',
-        tally(thinkers.map(({ origin }) => origin?.modern_country)),
-        'thinker',
-      ),
-      note: 'By birthplace, in the country it is part of today.',
+      ...textRanking('Nation with the most thinkers', tally(thinkers.map(countryOf)), 'thinker'),
+      note: 'By the country the birthplace is part of today, or by nationality where the birthplace is unknown.',
     },
     pairRanking(
       'Nation that influenced another the most',
@@ -492,7 +493,7 @@ function criticSurplus(relations: GraphEdge[]): Tally[] {
 }
 
 function countriesOf({ thinkers }: Graph): (id: string) => string[] {
-  const countries = new Map(thinkers.map(({ id, origin }) => [id, origin?.modern_country]));
+  const countries = new Map(thinkers.map((thinker) => [thinker.id, countryOf(thinker)]));
   return (id) => {
     const country = countries.get(id);
     return country ? [country] : [];

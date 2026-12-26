@@ -1,4 +1,5 @@
 /** Works out the figures and rankings of the Stats page from the compiled graph. */
+import { countryOf } from '../../src/data/country.ts';
 import type { Graph, GraphEdge, MapThinker, RelationType } from '../../src/data/schema.ts';
 
 /** Something counted, such as a thinker's ID or a city, and how many times. */
@@ -296,15 +297,45 @@ export function mostAliveYear(
   return most;
 }
 
-/** How many different countries the people each thinker influenced were born in. */
+/** How many different countries the people each thinker influenced were from. */
 export function countriesInfluenced(graph: Graph): Tally[] {
-  const countryOf = new Map(
-    graph.thinkers.map(({ id, origin }) => [id, origin?.modern_country] as const),
+  const countries = new Map(
+    graph.thinkers.map((thinker) => [thinker.id, countryOf(thinker)] as const),
   );
   const reached = new Map<string, Set<string>>();
   for (const [from, to] of influences(relationsBetweenPeople(graph))) {
-    const country = countryOf.get(to);
+    const country = countries.get(to);
     if (country) reached.set(from, (reached.get(from) ?? new Set()).add(country));
   }
-  return tally([...reached].flatMap(([id, countries]) => [...countries].map(() => id)));
+  return tally([...reached].flatMap(([id, nations]) => [...nations].map(() => id)));
+}
+
+/** A country's thinkers in numbers. */
+export interface Nation {
+  name: string;
+  thinkers: number;
+  /** IDs of those with the most connections: several when they tie, none when nobody has any. */
+  mostConnected: string[];
+  /** How many connections each of `mostConnected` has. */
+  connections: number;
+}
+
+/** Every country with a thinker, those with the most first, given each thinker's connections. */
+export function nations(thinkers: readonly MapThinker[], connections: readonly Tally[]): Nation[] {
+  const connectionsOf = new Map(connections.map(({ key, count }) => [key, count]));
+  const people = new Map<string, string[]>();
+  for (const thinker of thinkers) {
+    const country = countryOf(thinker);
+    if (country) people.set(country, [...(people.get(country) ?? []), thinker.id]);
+  }
+  return tally(thinkers.map(countryOf)).map(({ key: name, count }) => {
+    const own = people.get(name)!;
+    const most = Math.max(...own.map((id) => connectionsOf.get(id) ?? 0));
+    return {
+      name,
+      thinkers: count,
+      mostConnected: most > 0 ? own.filter((id) => connectionsOf.get(id) === most) : [],
+      connections: most,
+    };
+  });
 }

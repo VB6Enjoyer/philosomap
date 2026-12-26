@@ -1,11 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { makeThinker } from '../../src/data/testing/factories.ts';
-import { familyName, givenName } from './names.ts';
+import { familyName, givenName, hasFamilyNameFirst } from './names.ts';
 
 const named = (name: string, overrides: Parameters<typeof makeThinker>[1] = {}) =>
   makeThinker('someone', { name, ...overrides });
 const bornIn = (name: string, country: string) =>
   named(name, { origin: { place: 'Somewhere', modern_country: country } });
+
+describe('hasFamilyNameFirst', () => {
+  it('goes by nationality when the birthplace is unknown', () => {
+    expect(hasFamilyNameFirst(named('Kim Yongok', { country: 'South Korea' }))).toBe(true);
+  });
+});
 
 describe('givenName', () => {
   it('takes the first word of a name', () => {

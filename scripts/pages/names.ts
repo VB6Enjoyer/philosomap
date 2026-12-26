@@ -1,8 +1,9 @@
 /** Reads given and family names out of thinkers' names, for the Stats page's counts. */
+import { countryOf } from '../../src/data/country.ts';
 import type { MapThinker } from '../../src/data/schema.ts';
 
 /** What the name parts are read from. */
-type Named = Pick<MapThinker, 'name' | 'kind' | 'eras' | 'origin'>;
+type Named = Pick<MapThinker, 'name' | 'kind' | 'eras' | 'origin' | 'country'>;
 
 /** Words before a name that are not part of it. */
 const TITLES: ReadonlySet<string> = new Set([
@@ -55,9 +56,10 @@ const FAMILY_NAME_FIRST_ERAS: ReadonlySet<string> = new Set([
 ]);
 
 /** Whether a thinker's name is written with the family name first, as in Chinese and Korean. */
-export function hasFamilyNameFirst({ eras, origin }: Named): boolean {
-  if (origin?.modern_country) return FAMILY_NAME_FIRST_COUNTRIES.has(origin.modern_country);
-  return eras.some((era) => FAMILY_NAME_FIRST_ERAS.has(era));
+export function hasFamilyNameFirst(thinker: Named): boolean {
+  const country = countryOf(thinker);
+  if (country) return FAMILY_NAME_FIRST_COUNTRIES.has(country);
+  return thinker.eras.some((era) => FAMILY_NAME_FIRST_ERAS.has(era));
 }
 
 /**
@@ -88,6 +90,6 @@ export function familyName(thinker: Named): string | undefined {
   return REGNAL_NUMBER.test(name) ? undefined : words.at(-1);
 }
 
-function isJapanese({ origin }: Named): boolean {
-  return origin?.modern_country === JAPAN;
+function isJapanese(thinker: Named): boolean {
+  return countryOf(thinker) === JAPAN;
 }

@@ -89,47 +89,57 @@ export const nobelRecordSchema = z
     'a prize that was won must not be listed under `nominated` too',
   );
 
-export const thinkerSchema = z.strictObject({
-  id: idSchema,
-  /**
-   * `draft` marks a file that still needs a human review (e.g. fresh from the
-   * Wikidata importer). Drafts are validated but left off the map.
-   */
-  status: z.literal('draft').optional(),
-  name: nonEmptyText,
-  native_name: nonEmptyText.optional(),
-  alt_names: z.array(nonEmptyText).default([]),
-  kind: z.enum(THINKER_KINDS),
-  /** 1 = canonical … 4 = minor. Drives node size and zoom-level visibility. */
-  tier: z.number().int().min(1).max(4),
-  born: historicalDateSchema.optional(),
-  died: historicalDateSchema.optional(),
-  /** Peak of activity, for thinkers whose birth and death are unknown. */
-  floruit: historicalDateSchema.optional(),
-  origin: z
-    .strictObject({
-      place: nonEmptyText,
-      modern_country: nonEmptyText.optional(),
-      /** Where `place` is, for the geography layout: from Wikidata (CC0) or by hand. */
-      coordinates: coordinatesSchema.optional(),
-    })
-    .optional(),
-  eras: z.array(idSchema).min(1),
-  schools: z.array(idSchema).default([]),
-  fields: z.array(z.enum(FIELDS)).default([]),
-  wikidata: z
-    .string()
-    .regex(/^Q\d+$/, 'must be a Wikidata item ID such as Q868')
-    .optional(),
-  summary: nonEmptyText,
-  key_ideas: z.array(z.strictObject({ title: nonEmptyText, text: nonEmptyText })).default([]),
-  works: z
-    .array(z.strictObject({ title: nonEmptyText, date: historicalDateSchema.optional() }))
-    .default([]),
-  nobel: nobelRecordSchema.optional(),
-  image: imageSchema.optional(),
-  relations: z.array(relationSchema).default([]),
-});
+export const thinkerSchema = z
+  .strictObject({
+    id: idSchema,
+    /**
+     * `draft` marks a file that still needs a human review (e.g. fresh from the
+     * Wikidata importer). Drafts are validated but left off the map.
+     */
+    status: z.literal('draft').optional(),
+    name: nonEmptyText,
+    native_name: nonEmptyText.optional(),
+    alt_names: z.array(nonEmptyText).default([]),
+    kind: z.enum(THINKER_KINDS),
+    /** 1 = canonical … 4 = minor. Drives node size and zoom-level visibility. */
+    tier: z.number().int().min(1).max(4),
+    born: historicalDateSchema.optional(),
+    died: historicalDateSchema.optional(),
+    /** Peak of activity, for thinkers whose birth and death are unknown. */
+    floruit: historicalDateSchema.optional(),
+    origin: z
+      .strictObject({
+        place: nonEmptyText,
+        modern_country: nonEmptyText.optional(),
+        /** Where `place` is, for the geography layout: from Wikidata (CC0) or by hand. */
+        coordinates: coordinatesSchema.optional(),
+      })
+      .optional(),
+    /**
+     * The country, as it is today, of a thinker whose country of birth isn't known:
+     * their nationality or, before there were nations, where they lived and worked.
+     */
+    country: nonEmptyText.optional(),
+    eras: z.array(idSchema).min(1),
+    schools: z.array(idSchema).default([]),
+    fields: z.array(z.enum(FIELDS)).default([]),
+    wikidata: z
+      .string()
+      .regex(/^Q\d+$/, 'must be a Wikidata item ID such as Q868')
+      .optional(),
+    summary: nonEmptyText,
+    key_ideas: z.array(z.strictObject({ title: nonEmptyText, text: nonEmptyText })).default([]),
+    works: z
+      .array(z.strictObject({ title: nonEmptyText, date: historicalDateSchema.optional() }))
+      .default([]),
+    nobel: nobelRecordSchema.optional(),
+    image: imageSchema.optional(),
+    relations: z.array(relationSchema).default([]),
+  })
+  .refine(({ origin, country }) => !(origin?.modern_country && country), {
+    path: ['country'],
+    message: 'must be left out when `origin.modern_country` is known',
+  });
 
 export const schoolSchema = z.strictObject({
   id: idSchema,

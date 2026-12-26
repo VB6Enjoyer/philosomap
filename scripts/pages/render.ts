@@ -82,6 +82,7 @@ export function renderThinkerPage(site: Site, id: string): string {
             (thinker.origin.modern_country ? ` (today ${thinker.origin.modern_country})` : ''),
         ),
       ),
+    thinker.country && fact('Country', escapeMarkup(thinker.country)),
     fact('Era', escapeMarkup(eraNames.join(', '))),
     thinker.schools.length > 0 &&
       fact(

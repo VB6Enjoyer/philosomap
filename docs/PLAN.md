@@ -90,7 +90,7 @@ kind: philosopher # philosopher | scientist | mathematician | economist | writer
 tier: 1 # 1 = canonical … 4 = minor; drives size and zoom-level visibility
 born: { year: -384 } # negative = BCE, no year zero; add `circa: true` when uncertain
 died: { year: -322 }
-origin: { place: Stagira, modern_country: Greece }
+origin: { place: Stagira, modern_country: Greece } # or only `country: Greece` when the birthplace is unknown
 eras: [classical-greek]
 schools: [peripatetic]
 fields: [metaphysics, logic, ethics, politics, biology]

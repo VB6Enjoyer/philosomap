@@ -94,6 +94,14 @@ describe('renderThinkerPage', () => {
     );
   });
 
+  it('gives the country of a thinker whose birthplace is unknown', () => {
+    const indian = siteOf(
+      makeDataset({ thinkers: [makeThinker('nagarjuna', { country: 'India' })] }),
+    );
+
+    expect(renderThinkerPage(indian, 'nagarjuna')).toContain('<dt>Country</dt><dd>India</dd>');
+  });
+
   it('titles the page with the thinker\u2019s name and dates', () => {
     expect(page).toContain('<title>Plato (c. 428 – c. 348 BCE) · Philosomap</title>');
   });

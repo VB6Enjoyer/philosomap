@@ -91,6 +91,32 @@ describe('renderStatsPage', () => {
     );
   });
 
+  it('lists every nation with its number of thinkers and the most connected one', () => {
+    const table = pageOf(
+      makeDataset({
+        thinkers: [
+          makeThinker('nagarjuna', { name: 'Nagarjuna', country: 'India' }),
+          makeThinker('aryadeva', {
+            country: 'Sri Lanka',
+            relations: [makeRelation('studied_under', 'nagarjuna')],
+          }),
+        ],
+      }),
+    );
+
+    expect(table).toContain(
+      '<tr><th scope="row">India</th><td>1</td><td><a href="/thinkers/nagarjuna/">Nagarjuna</a> <span class="record-value">1 connection</span></td></tr>',
+    );
+  });
+
+  it('folds the nations after the tenth', () => {
+    const thinkers = Array.from({ length: 12 }, (_, index) =>
+      makeThinker(`person-${index}`, { country: `Country ${index}` }),
+    );
+
+    expect(pageOf(makeDataset({ thinkers }))).toContain('<summary>The other 2</summary>');
+  });
+
   it('escapes names', () => {
     expect(page).toContain('Xenophon &lt;the Athenian&gt;');
     expect(page).not.toContain('<the Athenian>');

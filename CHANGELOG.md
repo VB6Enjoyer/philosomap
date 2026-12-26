@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Thinkers whose birthplace isn't known can carry a `country`, their nationality or, for the ancients, where they lived and worked (`src/data/schema.ts`, `src/data/country.ts`). 670 thinkers get one, shown in the drawer and on their pages and counted in every figure by nation on the Stats page.
+- The Stats page lists every nation with how many thinkers it has and which of them has the most connections (`scripts/pages/renderStats.ts`).
 - The About page sets out the project's purpose and long-term goals, its scope, the criteria for thinkers, schools, concepts, relations, certainty and sources, how entries are made and checked, the known limits, and how to download and cite the data (`pages/about.html`). Its figures are filled in from the data at every build (`scripts/pages/about.ts`).
 - A Stats page at `/stats/` (`scripts/pages/renderStats.ts`): totals, connections by type and certainty, what they rest on, and who or what comes first, with a top ten each, from the most students and critics to the commonest surname, the city with the most thinkers, the nations and schools most at odds or in debt to each other, and the longest line of teachers and students. It is worked out from the data at every build and linked from the menu (`src/Controls.tsx`) and the text pages.
 - The All thinkers page has an index of its sections that stays in view and marks the one being read, and every section folds (`scripts/pages/render.ts`, `public/thinkers-index.js`, `public/pages.css`). Sections start folded, each with how many it lists; a link such as `/thinkers/#era-medieval` opens its section.

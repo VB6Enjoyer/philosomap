@@ -11,7 +11,11 @@ const COMPLETE = {
     credit: 'Roman copy',
   },
   native_name: 'Ἀριστοτέλης',
-  origin: { place: 'Stagira', coordinates: { lat: 40.53, lon: 23.75 } },
+  origin: {
+    place: 'Stagira',
+    modern_country: 'Greece',
+    coordinates: { lat: 40.53, lon: 23.75 },
+  },
   born: { year: -384 },
   key_ideas: [{ title: 'Hylomorphism', text: 'Matter and form.' }],
   works: [{ title: 'Metaphysics' }],
@@ -32,7 +36,10 @@ describe('findMissingMetadata', () => {
   });
 
   it('reports coordinates as missing when the origin has none', () => {
-    const thinker = makeThinker('aristotle', { ...COMPLETE, origin: { place: 'Stagira' } });
+    const thinker = makeThinker('aristotle', {
+      ...COMPLETE,
+      origin: { place: 'Stagira', modern_country: 'Greece' },
+    });
 
     expect(findMissingMetadata([thinker])).toEqual([
       { id: 'aristotle', name: 'aristotle', missing: ['coordinates'] },
@@ -40,10 +47,23 @@ describe('findMissingMetadata', () => {
   });
 
   it('reports only the origin as missing when there is none, not its coordinates too', () => {
-    const thinker = makeThinker('aristotle', { ...COMPLETE, origin: undefined });
+    const thinker = makeThinker('aristotle', {
+      ...COMPLETE,
+      origin: undefined,
+      country: 'Greece',
+    });
 
     expect(findMissingMetadata([thinker])).toEqual([
       { id: 'aristotle', name: 'aristotle', missing: ['origin'] },
+    ]);
+  });
+
+  it('reports the country as missing when neither a birthplace nor a nationality gives it', () => {
+    const { modern_country: _country, ...origin } = COMPLETE.origin;
+    const thinker = makeThinker('aristotle', { ...COMPLETE, origin });
+
+    expect(findMissingMetadata([thinker])).toEqual([
+      { id: 'aristotle', name: 'aristotle', missing: ['country'] },
     ]);
   });
 
