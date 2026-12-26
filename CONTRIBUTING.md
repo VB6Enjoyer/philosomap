@@ -295,13 +295,24 @@ Conventional Commits form the checks expect. Review it like any other data chang
 checklist under "Reviewing a draft": edit the branch as needed, or close it. Remove
 `skip-changelog` and add an entry if the change is worth one.
 
+### Reports from readers
+
+"Report a bug" in the menu, and "Suggest an addition" and "Report a problem" under the name of every
+thinker, school and concept, take a message in the reader's own words. The same function opens an
+issue for each, labelled `reader-report` and `bug`, `data` or `suggestion`. The message sits in a
+code block, so nothing in it can notify people or load an image. The limits are those of
+suggestions, with at most 50 reports open. If the report cannot be sent, the reader gets a link to
+GitHub's form for a new issue with the text filled in.
+
 ### Setting it up
 
-The function needs a GitHub token to open pull requests, which open under the token owner's name.
+The function needs a GitHub token to open pull requests and issues, which open under the token
+owner's name.
 
 1. On GitHub, create a fine-grained personal access token (Settings → Developer settings →
-   Personal access tokens → Fine-grained tokens) limited to this repository, with **Contents** and
-   **Pull requests** set to read and write, and an expiry date you will remember to renew.
+   Personal access tokens → Fine-grained tokens) limited to this repository, with **Contents**,
+   **Issues** and **Pull requests** set to read and write, and an expiry date you will remember to
+   renew. The permissions of a token already in use can be edited on GitHub; its value stays the same.
 2. In Vercel (Project → Settings → Environment Variables), add it as `SUGGESTIONS_GITHUB_TOKEN` for
    Production, and for Preview to try the form on a preview deployment. Redeploy for it to take
    effect.

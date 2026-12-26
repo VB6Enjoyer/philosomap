@@ -1,6 +1,7 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import type { MapSchool } from '../data/schema.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
+import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { RelationList } from './RelationList.tsx';
 import type { DetailsState } from './useDetails.ts';
@@ -25,6 +26,8 @@ export function SchoolDetails({ index, school, details }: SchoolDetailsProps) {
           <p className="lifespan">{eraNames.join(', ')}</p>
         </div>
       </header>
+
+      <EntryActions kind="school" id={school.id} name={school.name} />
 
       <DetailsNotice details={details} />
       {text && <p className="summary">{text.summary}</p>}

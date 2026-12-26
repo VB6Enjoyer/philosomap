@@ -187,6 +187,18 @@ describe('renderThinkerPage', () => {
   });
 });
 
+describe('entry pages', () => {
+  it('offer to add to the entry and to report a problem in it', () => {
+    const page = renderThinkerPage(
+      siteOf(makeDataset({ thinkers: [makeThinker('x', { name: 'A "B" C' })] })),
+      'x',
+    );
+    expect(page).toContain('data-entry="thinker/x" data-entry-name="A &quot;B&quot; C"');
+    expect(page).toMatch(/data-report="addition"[^>]*>Suggest an addition</);
+    expect(page).toMatch(/data-report="problem"[^>]*>Report a problem</);
+  });
+});
+
 describe('every page', () => {
   const page = renderAboutPage(site, '<h1>About</h1>');
 
@@ -197,6 +209,11 @@ describe('every page', () => {
 
   it('has a hidden button for the display options, which their script shows', () => {
     expect(page).toMatch(/<button[^>]* data-display-options[^>]* hidden>/);
+  });
+
+  it('has a hidden button to report a bug, which its script shows', () => {
+    expect(page).toContain('<script defer src="/page-tools.js">');
+    expect(page).toMatch(/<button[^>]* data-report="bug"[^>]* data-needs-script hidden>/);
   });
 
   it('marks its own link in the navigation', () => {

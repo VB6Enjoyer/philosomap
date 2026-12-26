@@ -8,6 +8,7 @@ import { PathPanel } from './explore/PathPanel.tsx';
 import { SearchBox } from './explore/SearchBox.tsx';
 import { TourPanel } from './explore/TourPanel.tsx';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
+import { openReportDialog } from './report/dialog.ts';
 import type { Selection } from './route.ts';
 import { SuggestPanel, type SuggestPrefill } from './suggest/SuggestPanel.tsx';
 import {
@@ -143,6 +144,14 @@ export function Controls(props: ControlsProps) {
       {/* display/boot.ts opens the dialog. */}
       <button type="button" className="link-button" data-display-options aria-haspopup="dialog">
         Accessibility
+      </button>
+      <button
+        type="button"
+        className="link-button"
+        aria-haspopup="dialog"
+        onClick={() => openReportDialog({ kind: 'bug', entry: null })}
+      >
+        Report a bug
       </button>
     </>
   );

@@ -10,6 +10,7 @@ import { eraColorIn, paletteOf } from '../map/palettes.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupThinkerConcepts } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
+import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
@@ -49,6 +50,8 @@ export function ThinkerDetails({
           {lifespan && <p className="lifespan">{lifespan}</p>}
         </div>
       </header>
+
+      <EntryActions kind="thinker" id={thinker.id} name={thinker.name} />
 
       <dl className="facts">
         {thinker.origin && (

@@ -1,10 +1,11 @@
 /**
  * The suggestion endpoint: checks a request from the form and, if it passes,
- * opens a pull request proposing it. Every answer is JSON, `{ ok: true, url }`
+ * opens a pull request proposing it, or an issue for a report. Every answer is JSON, `{ ok: true, url }`
  * or `{ ok: false, error }`, with an error a reader can act on.
  */
 import { GitHubError, type GitHubClient } from './github.ts';
 import { SUGGESTION_BRANCH_PREFIX, SuggestionError, proposeSuggestion } from './proposal.ts';
+import { fileReport } from './report.ts';
 import { suggestionSchema } from './request.ts';
 
 /** Far more than the longest honest suggestion; anything bigger is refused unread. */
@@ -75,10 +76,15 @@ async function respond(request: Request, dependencies: SuggestionDependencies): 
   }
 
   if (!dependencies.allowVisitor(visitorOf(request))) {
-    return failure(429, 'You have sent several suggestions already. Please try again in an hour.');
+    return failure(429, 'You have sent several of these already. Please try again in an hour.');
   }
   const { github } = dependencies;
-  if (!github) return failure(503, 'Suggestions are not set up on this copy of the site.');
+  if (!github) return failure(503, 'This form is not set up on this copy of the site.');
+
+  if (parsed.data.suggestion === 'report') {
+    const issue = await fileReport(parsed.data, { github, site: new URL(request.url).origin });
+    return success(201, issue.url);
+  }
 
   const openHeads = await github.openPullHeads();
   const waiting = openHeads.filter((head) => head.startsWith(SUGGESTION_BRANCH_PREFIX)).length;

@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { expect, it } from 'vitest';
-import { buildDisplayScript } from './displayScript.ts';
+import { buildDisplayScript } from './browserScripts.ts';
 
 it('builds a plain script that sets the options of the address on the page', async () => {
   const folder = await mkdtemp(path.join(tmpdir(), 'display-script-'));

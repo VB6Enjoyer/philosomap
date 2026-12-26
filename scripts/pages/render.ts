@@ -20,6 +20,7 @@ import { kindLabel } from '../../src/format/kind.ts';
 import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
 import { formatNobel } from '../../src/format/nobel.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
+import { REPORT_TITLES, type ReportKind } from '../../src/report/report.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
@@ -64,8 +65,11 @@ export const SITE_PREVIEW_PATH = '/previews/site.png';
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
-/** Applies the reader's display options; `build:data` writes it to `public/` (scripts/displayScript.ts). */
+/** Applies the reader's display options; `build:data` writes it to `public/` (scripts/browserScripts.ts). */
 export const DISPLAY_SCRIPT_PATH = '/display-options.js';
+
+/** Makes the buttons on these pages work (src/pageTools.ts); built like the one above. */
+export const PAGE_TOOLS_SCRIPT_PATH = '/page-tools.js';
 
 /** The page of one thinker: everything the drawer shows, with links to related pages. */
 export function renderThinkerPage(site: Site, id: string): string {
@@ -138,6 +142,7 @@ export function renderThinkerPage(site: Site, id: string): string {
     main: `<article>
 ${portrait}<h1>${escapeMarkup(thinker.name)}</h1>
 ${thinker.native_name ? `${nativeName(thinker, thinker.native_name)}\n` : ''}${lifespan ? `<p class="lifespan">${escapeMarkup(lifespan)}</p>\n` : ''}${mapLink('thinker', thinker.id, thinker.name)}
+${entryActions('thinker', thinker.id, thinker.name)}
 <dl class="facts">${facts.join('')}</dl>
 <p class="summary">${escapeMarkup(text.summary)}</p>
 ${keyIdeas}${works}${relations(site, id)}${conceptLinks(site, 'Concepts', groupThinkerConcepts(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
@@ -169,6 +174,7 @@ export function renderSchoolPage(site: Site, id: string): string {
 <h1>${escapeMarkup(school.name)}</h1>
 <p class="lifespan">${escapeMarkup(eraNames.join(', '))}</p>
 ${mapLink('school', school.id, school.name)}
+${entryActions('school', school.id, school.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
 ${members.length > 0 ? section('Members', `<ul class="columns">${members.map((member) => `<li>${entityLink(graph, member.id)}</li>`).join('')}</ul>`) : ''}${relations(site, id)}</article>`,
   });
@@ -191,6 +197,7 @@ export function renderConceptPage(site: Site, id: string): string {
 <p class="eyebrow">Concept</p>
 <h1>${escapeMarkup(concept.name)}</h1>
 ${concept.alt_names.length > 0 ? `<p class="native-name">Also ${escapeMarkup(concept.alt_names.join(', '))}</p>\n` : ''}${mapLink('concept', concept.id, concept.name)}
+${entryActions('concept', concept.id, concept.name)}
 <p class="summary">${escapeMarkup(text.summary)}</p>
 ${conceptLinks(site, 'Thinkers', groupConceptLinks(lookupOf(graph).conceptLinks.get(id) ?? [], id))}</article>`,
   });
@@ -358,6 +365,7 @@ export function layout(
 <title>${escapeMarkup(`${title} · ${SITE_NAME}`)}</title>
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
 <script src="${DISPLAY_SCRIPT_PATH}"></script>
+<script defer src="${PAGE_TOOLS_SCRIPT_PATH}"></script>
 <link rel="stylesheet" href="/display.css">
 <link rel="stylesheet" href="/pages.css">
 </head>
@@ -378,13 +386,13 @@ const NAV_LINKS = [
   { path: ABOUT_PAGE_PATH, label: 'About' },
 ];
 
-/** The links atop every page. The button opens the display options, and stays hidden without their script. */
+/** The links atop every page. The buttons open dialogs, and stay hidden without their scripts. */
 function siteNav(currentPath: string): string {
   const links = NAV_LINKS.map(
     ({ path, label }) =>
       `<a href="${path}"${path === currentPath ? ' aria-current="page"' : ''}>${label}</a>`,
   );
-  return `<nav aria-label="Site">${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button></nav>`;
+  return `<nav aria-label="Site">${links.join('')}<button type="button" class="link-button" data-display-options aria-haspopup="dialog" hidden>Accessibility</button><button type="button" class="link-button" data-report="bug" aria-haspopup="dialog" data-needs-script hidden>Report a bug</button></nav>`;
 }
 
 interface PreviewInfo {
@@ -436,6 +444,13 @@ export function section(heading: string, body: string): string {
 
 function fact(term: string, html: string): string {
   return `<dt>${term}</dt><dd>${html}</dd>`;
+}
+
+/** What a reader can do with an entry. The buttons need src/pageTools.ts, so they are hidden until it runs. */
+function entryActions(kind: EntityKind, id: string, name: string): string {
+  const button = (report: ReportKind) =>
+    `<button type="button" class="link-button" data-report="${report}" aria-haspopup="dialog">${REPORT_TITLES[report]}</button>`;
+  return `<div class="entry-actions" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}" data-needs-script hidden>${button('addition')}${button('problem')}</div>`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

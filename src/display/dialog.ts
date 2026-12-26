@@ -2,6 +2,7 @@
  * The display options dialog, built with plain DOM calls because the text pages
  * open it too, and they load no framework.
  */
+import { button, element } from '../dom.ts';
 import { DISPLAY_OPTIONS, type Choices, type OptionName } from './options.ts';
 import type { DisplayStore } from './store.ts';
 
@@ -143,20 +144,4 @@ async function copyLink(link: string): Promise<string> {
     // No permission, or no secure connection: the link can still be copied by hand.
     return `Copy this link: ${link}`;
   }
-}
-
-function button(label: string, onClick: () => void): HTMLButtonElement {
-  const made = element('button', { type: 'button', textContent: label });
-  made.addEventListener('click', onClick);
-  return made;
-}
-
-function element<Tag extends keyof HTMLElementTagNameMap>(
-  tag: Tag,
-  properties: Partial<HTMLElementTagNameMap[Tag]>,
-  children: Node[] = [],
-): HTMLElementTagNameMap[Tag] {
-  const made = Object.assign(document.createElement(tag), properties);
-  made.append(...children);
-  return made;
 }

@@ -3,6 +3,7 @@ import type { MapConcept } from '../data/schema.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupConceptLinks } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
+import { EntryActions } from './EntryActions.tsx';
 import type { DetailsState } from './useDetails.ts';
 
 interface ConceptDetailsProps {
@@ -26,6 +27,8 @@ export function ConceptDetails({ index, concept, details }: ConceptDetailsProps)
           )}
         </div>
       </header>
+
+      <EntryActions kind="concept" id={concept.id} name={concept.name} />
 
       {concept.fields.length > 0 && (
         <ul className="tags" aria-label="Fields">

@@ -1,7 +1,7 @@
 /**
  * Applies the reader's display choices and opens their dialog. Every page, map
  * and text alike, loads this first and waits for it, as `/display-options.js`
- * (built by scripts/displayScript.ts), so nothing is drawn in the wrong theme
+ * (built by scripts/browserScripts.ts), so nothing is drawn in the wrong theme
  * and no image is fetched for a reader who wants none.
  *
  * Any button with a `data-display-options` attribute opens the dialog.

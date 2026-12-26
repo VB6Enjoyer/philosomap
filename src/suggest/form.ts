@@ -16,6 +16,9 @@ export const FORM_LIMITS = {
   summary: 1500,
   credit: 80,
   relations: 5,
+  message: 2000,
+  page: 500,
+  browser: 300,
 } as const;
 
 /** How the form reads each relation, from the side of the thinker who records it. */

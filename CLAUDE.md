@@ -10,7 +10,7 @@ hand-written YAML under `data/`, compiled to `public/graph.json` (the map) and `
 - Install: `npm install`
 - Dev server: `npm run dev`
 - Build: `npm run build` (compiles data, draws the link-preview images with `npm run build:previews`, then builds the app into `dist/`)
-- Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`, `public/details.json`, `public/display-options.js` (from `src/display/`) and the static pages from `scripts/pages/`; the About text is `pages/about.html`)
+- Data: `npm run check:data` (validate only) or `npm run build:data` (write `public/graph.json`, `public/details.json`, `public/display-options.js` (from `src/display/`), `public/page-tools.js` (from `src/pageTools.ts`) and the static pages from `scripts/pages/`; the About text is `pages/about.html`)
 - Missing metadata: `npm run report:missing [field]` lists thinkers lacking a Wikidata ID, portrait, etc.
 - Authoring: `npm run import -- <Q-id>` writes a draft thinker from Wikidata; `npm run fetch:image -- <id>` adds a public-domain portrait from Commons; `npm run fetch:coordinates [-- <id>]` records birthplace coordinates from Wikidata
 - Test: `npm test`

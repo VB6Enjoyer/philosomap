@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Readers can report a bug from the menu of the map and of every page, and every thinker, school and concept has "Suggest an addition" and "Report a problem" under its name, in the drawer and on its page (`src/report/`, `src/details/EntryActions.tsx`, `scripts/pages/render.ts`). Each report opens an issue on GitHub, without an account (`server/suggest/report.ts`), or links to GitHub's own form where the site cannot send it. It needs the "Issues" permission on the GitHub token; see "Reports from readers" in `CONTRIBUTING.md`.
 - An Accessibility button on the map and on every page opens display options (`src/display/`, `public/display.css`): dark or light theme, high contrast, larger text, a sans-serif or dyslexia-friendly font (OpenDyslexic, `public/fonts/`), colours for red-green and blue-yellow colour blindness or grayscale (`src/map/palettes.ts`), no images at all, and reduced motion. They are saved in the browser. Contrast and motion follow the device unless set.
 - Display options can be set in the address of any page, e.g. `/?images=off` or `/thinkers/plato/?theme=light&font=dyslexic`. They then last for the visit without replacing the reader's own, and Copy link in the dialog writes such an address (`src/display/store.ts`). The About page lists them all.
 - The map answers to the keyboard: arrow keys move it, plus and minus zoom, zero shows all of it (`src/map/cameraKeys.ts`).
