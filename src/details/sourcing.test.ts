@@ -48,6 +48,13 @@ describe('sourcingOf', () => {
     expect(sourcing('forms')?.share).toBe(1);
   });
 
+  it('leaves out connections whose text is missing', () => {
+    const { 'aristotle:influenced_by:plato': _missing, ...edges } = details.edges;
+    const incomplete = { ...details, edges };
+
+    expect(sourcingOf('plato', graph.edges, graph.conceptLinks, incomplete)?.share).toBe(1);
+  });
+
   it('has nothing to say of an entry without connections', () => {
     expect(sourcing('hermit')).toBeNull();
   });

@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchJson } from './data/fetchJson.ts';
 import { indexGraph, type GraphIndex } from './data/graphIndex.ts';
+import { logDataProblems } from './data/problemLog.ts';
 import type { Graph } from './data/schema.ts';
+import { ErrorBoundary } from './ErrorBoundary.tsx';
 import { Controls } from './Controls.tsx';
 import { randomThinker } from './explore/random.ts';
 import { Drawer } from './details/Drawer.tsx';
@@ -66,28 +68,44 @@ export function App() {
     const report = (next: LoadState) => {
       if (!cancelled) setState(next);
     };
-    loadGraph(report).catch((error: unknown) =>
-      report({ stage: 'failed', message: error instanceof Error ? error.message : String(error) }),
-    );
+    loadGraph(report).catch((error: unknown) => {
+      console.error('Could not load the map:', error);
+      report({ stage: 'failed', message: error instanceof Error ? error.message : String(error) });
+    });
     return () => {
       cancelled = true;
     };
   }, [canDrawMap]);
 
-  if (!canDrawMap) return <MapUnavailable selection={parseHash(window.location.hash)} />;
+  const linked = parseHash(window.location.hash);
+  if (!canDrawMap) {
+    return (
+      <MapUnavailable selection={linked}>
+        The map needs WebGL 2, which this browser is not providing. It may be switched off in the
+        browser’s settings, blocked by a privacy setting or extension, or unavailable while hardware
+        acceleration is off.
+      </MapUnavailable>
+    );
+  }
   if (state.stage === 'failed') {
     return (
-      <p className="status" role="alert">
+      <MapUnavailable selection={linked} canRetry>
         Could not load the map: {state.message}
-      </p>
+      </MapUnavailable>
     );
   }
   const loading: LoadingStage = state.stage === 'loaded' ? { stage: 'drawing' } : state;
   return (
-    <>
+    <ErrorBoundary
+      fallback={
+        <MapUnavailable selection={linked} canRetry>
+          Something in the map broke, and it can’t be shown.
+        </MapUnavailable>
+      }
+    >
       {state.stage === 'loaded' && <MapView index={state.index} onDrawn={onDrawn} />}
       {!isDrawn && <LoadingScreen loading={loading} />}
-    </>
+    </ErrorBoundary>
   );
 }
 
@@ -96,6 +114,7 @@ async function loadGraph(onChange: (state: LoadState) => void): Promise<void> {
     expectedBytes: __GRAPH_BYTES__,
     onProgress: (share) => onChange({ stage: 'downloading', share }),
   });
+  logDataProblems(graph.problems);
   onChange({ stage: 'drawing' });
   // Building the map blocks the page, so let it show the last step first.
   await afterPaint();
@@ -393,63 +412,74 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
         onHiddenByZoomChange={setHiddenByZoom}
         onDrawn={onDrawn}
       />
-      <Controls
-        ref={controlsRef}
-        index={index}
-        details={details}
-        onSelect={select}
-        layout={shownLayout}
-        canShowLineage={selectedThinker !== null}
-        lineageName={lineageOf ? (index.thinkers.get(lineageOf)?.name ?? lineageOf) : null}
-        generations={generations}
-        onGenerationsChange={(next) => updateView({ generations: next })}
-        onLayoutChange={(next) => updateView({ layout: next })}
-        sizing={sizing}
-        onSizingChange={(next) => updateView({ sizing: next })}
-        conceptsShown={concepts}
-        onConceptsToggle={() => updateView({ concepts: !concepts })}
-        conceptsLeftOut={concepts && !CONCEPT_LAYOUTS.has(shownLayout)}
-        connectionsHidden={connectionsHidden}
-        onConnectionsToggle={() => updateView({ connectionsHidden: !connectionsHidden })}
-        timeShown={year !== null}
-        onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
-        panel={panel}
-        onPanelChange={openPanel}
-        selectedThinker={selectedThinker}
-        suggestPrefill={suggestPrefill}
-        filters={filters}
-        onFiltersChange={(next) => updateView({ filters: next })}
-        shownCount={visible.thinkers.size}
-        focusDepth={focusDepth}
-        onFocusDepthChange={(depth) => updateView({ focusDepth: depth })}
-        canFocus={selectedThinker !== null}
-        pathEnds={pathEnds}
-        onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
-        path={path}
-        compared={compared}
-        onComparedChange={compare}
-        narrowed={
-          countActiveFilters(filters) > 0 ||
-          showsOnlyFavorites ||
-          focusId !== null ||
-          lineageOf !== null ||
-          unplacedCount > 0
+      <ErrorBoundary
+        fallback={
+          <div className="controls">
+            <p role="alert">
+              The menu broke, and can’t be shown. The map still works, and so does{' '}
+              <a href={INDEX_PAGE_PATH}>the list of all thinkers</a>.
+            </p>
+          </div>
         }
-        hiddenByZoom={hiddenByZoom}
-        unplacedCount={unplacedCount}
-        favoriteIds={favoriteIds}
-        onlyFavorites={showsOnlyFavorites}
-        onOnlyFavoritesChange={setWantsOnlyFavorites}
-        tours={tours}
-        tour={tour}
-        onTourStart={(next) => goTo(startTour(view, next))}
-        onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
-        onTourLeave={() => updateView({ tour: null })}
-        onRandom={() => {
-          const id = randomThinker(mappable.thinkers, selectedThinker);
-          if (id) select({ kind: 'thinker', id });
-        }}
-      />
+      >
+        <Controls
+          ref={controlsRef}
+          index={index}
+          details={details}
+          onSelect={select}
+          layout={shownLayout}
+          canShowLineage={selectedThinker !== null}
+          lineageName={lineageOf ? (index.thinkers.get(lineageOf)?.name ?? lineageOf) : null}
+          generations={generations}
+          onGenerationsChange={(next) => updateView({ generations: next })}
+          onLayoutChange={(next) => updateView({ layout: next })}
+          sizing={sizing}
+          onSizingChange={(next) => updateView({ sizing: next })}
+          conceptsShown={concepts}
+          onConceptsToggle={() => updateView({ concepts: !concepts })}
+          conceptsLeftOut={concepts && !CONCEPT_LAYOUTS.has(shownLayout)}
+          connectionsHidden={connectionsHidden}
+          onConnectionsToggle={() => updateView({ connectionsHidden: !connectionsHidden })}
+          timeShown={year !== null}
+          onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}
+          panel={panel}
+          onPanelChange={openPanel}
+          selectedThinker={selectedThinker}
+          suggestPrefill={suggestPrefill}
+          filters={filters}
+          onFiltersChange={(next) => updateView({ filters: next })}
+          shownCount={visible.thinkers.size}
+          focusDepth={focusDepth}
+          onFocusDepthChange={(depth) => updateView({ focusDepth: depth })}
+          canFocus={selectedThinker !== null}
+          pathEnds={pathEnds}
+          onPathEndsChange={(fromId, toId) => updateView({ pathEnds: { fromId, toId } })}
+          path={path}
+          compared={compared}
+          onComparedChange={compare}
+          narrowed={
+            countActiveFilters(filters) > 0 ||
+            showsOnlyFavorites ||
+            focusId !== null ||
+            lineageOf !== null ||
+            unplacedCount > 0
+          }
+          hiddenByZoom={hiddenByZoom}
+          unplacedCount={unplacedCount}
+          favoriteIds={favoriteIds}
+          onlyFavorites={showsOnlyFavorites}
+          onOnlyFavoritesChange={setWantsOnlyFavorites}
+          tours={tours}
+          tour={tour}
+          onTourStart={(next) => goTo(startTour(view, next))}
+          onTourStep={(step) => activeTour && goTo(tourStep(view, activeTour, step))}
+          onTourLeave={() => updateView({ tour: null })}
+          onRandom={() => {
+            const id = randomThinker(mappable.thinkers, selectedThinker);
+            if (id) select({ kind: 'thinker', id });
+          }}
+        />
+      </ErrorBoundary>
       <Legend
         ref={legendRef}
         eras={index.graph.eras}

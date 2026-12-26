@@ -135,6 +135,19 @@ export function restyleMapGraph(mapGraph: MapGraph, look: GraphLook): void {
   );
 }
 
+/** Gives the thinkers whose portrait at `imageUrl` cannot be shown their initials, for good. */
+export function replaceBrokenPortrait(mapGraph: MapGraph, imageUrl: string): void {
+  const broken = mapGraph.filterNodes((_id, { image }) => image === imageUrl);
+  for (const id of broken) {
+    mapGraph.updateNodeAttributes(id, (attributes) => ({
+      ...attributes,
+      // Without it, restyling the map leaves the initials in place too.
+      portrait: undefined,
+      image: mapPortraitUrl({ name: attributes.name }, attributes.color),
+    }));
+  }
+}
+
 const FAVORITE_MARK = '★ ';
 
 /** Puts a star before the names of `favorites`, and takes it from the others. */

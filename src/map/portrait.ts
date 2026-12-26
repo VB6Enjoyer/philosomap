@@ -23,3 +23,8 @@ export function mapPortraitUrl(thinker: Pick<MapThinker, 'name' | 'image'>, colo
   if (thinker.image) return `${IMAGES_PATH}${SMALL_IMAGES_FOLDER}/${thinker.image.file}`;
   return avatarDataUrl(initials(thinker.name), color);
 }
+
+/** Tells whoever opens the console that a portrait could not be shown. */
+export function reportBrokenPortrait(url: string): void {
+  console.warn(`Philosomap: the portrait ${url} could not be shown`);
+}

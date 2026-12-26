@@ -249,6 +249,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- An error in one entry no longer leaves a blank page: the drawer, the menu and the map each fail on their own, with a way to the text pages (`src/ErrorBoundary.tsx`, `src/MapUnavailable.tsx`).
+- A portrait that cannot be shown gives way to the thinker's initials on the map and in the drawer, disappears from the text page, and is named in the browser's console (`src/map/portraitTextures.ts`, `src/details/Portrait.tsx`, `src/brokenPortraits.ts`).
 - A character no image can hold in a name or summary no longer stops the build of the link previews (`scripts/previews/drawCards.ts`).
 - A traced path, a concept with its thinkers or any other group spread across the map is shown whole, where the camera used to cut off its ends (`src/map/zoomLimits.ts`).
 - The country of birth of seven thinkers: H. H. Wilson and Abul Kalam Azad had India instead of the United Kingdom and Saudi Arabia, and Virgil, Aung San Suu Kyi, Grigorii Maksimov, Camille Pissarro and Ho Kai had a former or differently written name instead of today's country (`data/thinkers/`).

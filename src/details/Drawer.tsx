@@ -1,6 +1,8 @@
 import { useEffect, type Ref } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
+import { ErrorBoundary } from '../ErrorBoundary.tsx';
 import type { Selection } from '../route.ts';
+import { textPagePath } from '../textPages.ts';
 import { ConceptDetails } from './ConceptDetails.tsx';
 import { SchoolDetails } from './SchoolDetails.tsx';
 import { ThinkerDetails } from './ThinkerDetails.tsx';
@@ -41,13 +43,22 @@ export function Drawer({
       <button type="button" className="drawer-close" onClick={onClose} aria-label="Close details">
         ×
       </button>
-      <DrawerContent
-        index={index}
-        selection={selection}
-        details={details}
-        onSuggestRelation={onSuggestRelation}
-        onCompare={onCompare}
-      />
+      <ErrorBoundary
+        key={`${selection.kind}/${selection.id}`}
+        fallback={
+          <p className="details-notice" role="alert">
+            This entry can’t be shown here. Try <a href={textPagePath(selection)}>its text page</a>.
+          </p>
+        }
+      >
+        <DrawerContent
+          index={index}
+          selection={selection}
+          details={details}
+          onSuggestRelation={onSuggestRelation}
+          onCompare={onCompare}
+        />
+      </ErrorBoundary>
     </aside>
   );
 }

@@ -25,15 +25,21 @@ export function sourcingOf(
   const sources = [
     ...edges
       .filter(({ source, target }) => source === id || target === id)
-      .map((edge) => details.edges[edge.id]!.sources),
+      .flatMap((edge) => sourcesIn(details.edges, edge.id)),
     ...conceptLinks
       .filter(({ thinker, concept }) => thinker === id || concept === id)
-      .map((link) => details.conceptLinks[link.id]!.sources),
+      .flatMap((link) => sourcesIn(details.conceptLinks, link.id)),
   ];
   const total = sources.length;
   if (total === 0) return null;
   const onWikipedia = sources.filter(restsOnWikipedia).length;
   return { share: (total - onWikipedia) / total, text: describe(total, onWikipedia) };
+}
+
+/** None when the text is missing, as when it was updated between loading the map and the drawer's text. */
+function sourcesIn(texts: Details['edges'], id: string): string[][] {
+  const text = texts[id];
+  return text ? [text.sources] : [];
 }
 
 function describe(total: number, onWikipedia: number): string {

@@ -9,7 +9,12 @@ import {
   makeThinker,
 } from '../data/testing/factories.ts';
 import { DEFAULT_DISPLAY } from '../display/current.ts';
-import { buildMapGraph, markFavorites, restyleMapGraph } from './buildMapGraph.ts';
+import {
+  buildMapGraph,
+  markFavorites,
+  replaceBrokenPortrait,
+  restyleMapGraph,
+} from './buildMapGraph.ts';
 import { mapLook } from './look.ts';
 import { CONCEPT_ROLE_STYLES, CONFIDENCE_STYLES } from './theme.ts';
 
@@ -210,6 +215,34 @@ describe('restyleMapGraph', () => {
     expect(mapGraph.getEdgeAttribute('plato:studied_under:socrates', 'color')).toBe(
       look.palette.relations.studied_under,
     );
+  });
+});
+
+describe('replaceBrokenPortrait', () => {
+  const withPortraits = () => {
+    const graph = compiled();
+    for (const thinker of graph.thinkers) thinker.image = { file: `${thinker.id}.jpg` };
+    return buildMapGraph(graph, LOOK);
+  };
+  const image = (mapGraph: ReturnType<typeof buildMapGraph>, id: string) =>
+    mapGraph.getNodeAttribute(id, 'image');
+
+  it('gives initials to the thinker whose portrait is broken, and to no other', () => {
+    const mapGraph = withPortraits();
+
+    replaceBrokenPortrait(mapGraph, '/images/small/plato.jpg');
+
+    expect(image(mapGraph, 'plato')).toMatch(/^data:image\/svg/);
+    expect(image(mapGraph, 'socrates')).toBe('/images/small/socrates.jpg');
+  });
+
+  it('does not bring the broken portrait back when the map is restyled', () => {
+    const mapGraph = withPortraits();
+
+    replaceBrokenPortrait(mapGraph, '/images/small/plato.jpg');
+    restyleMapGraph(mapGraph, LOOK);
+
+    expect(image(mapGraph, 'plato')).toMatch(/^data:image\/svg/);
   });
 });
 

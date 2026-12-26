@@ -5,13 +5,13 @@ import { formatDate, formatLifespan } from '../format/dates.ts';
 import { kindLabel } from '../format/kind.ts';
 import { nativeLanguage } from '../format/nativeLanguage.ts';
 import { formatNobel } from '../format/nobel.ts';
-import { portraitUrl } from '../map/portrait.ts';
 import { eraColorIn, paletteOf } from '../map/palettes.ts';
 import { ConceptLinkList } from './ConceptLinkList.tsx';
 import { groupThinkerConcepts } from './conceptLinks.ts';
 import { DetailsNotice } from './DetailsNotice.tsx';
 import { EntryActions } from './EntryActions.tsx';
 import { EntityLink } from './EntityLink.tsx';
+import { Portrait } from './Portrait.tsx';
 import { PortraitCredit } from './PortraitCredit.tsx';
 import { RelationList } from './RelationList.tsx';
 import { SourcingNote } from './SourcingNote.tsx';
@@ -42,7 +42,7 @@ export function ThinkerDetails({
   return (
     <article className="details">
       <header className="details-header">
-        <img className="portrait" src={portraitUrl({ name: thinker.name, image }, color)} alt="" />
+        <Portrait thinker={{ name: thinker.name, image }} color={color} />
         <div>
           <h2>{thinker.name}</h2>
           {thinker.native_name && (

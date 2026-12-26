@@ -21,6 +21,7 @@ import { formatDate } from '../format/dates.ts';
 import { animationMs } from '../display/current.ts';
 import {
   markFavorites,
+  replaceBrokenPortrait,
   restyleMapGraph,
   type MapEdgeAttributes,
   type MapGraph,
@@ -43,6 +44,8 @@ import {
 } from './nodeLabels.ts';
 import { DIMMED_OPACITY, TIMELINE_NODE_SCALE } from './theme.ts';
 import { placeLabels, type Box } from './labelPlacement.ts';
+import { reportBrokenPortrait } from './portrait.ts';
+import { PortraitTextures } from './portraitTextures.ts';
 import { portraitsInView, type DrawnNode } from './portraitsInView.ts';
 import { textWidth } from './textWidth.ts';
 import {
@@ -103,8 +106,7 @@ interface MapCanvasProps {
 
 /** Rounding of a concept square's corners, as a share of its half-width. */
 const CONCEPT_CORNER_RADIUS = 0.12;
-/** Largest a portrait is drawn into the map's texture: a circle at its biggest needs no more. */
-const MAP_TEXTURE_SIZE_PX = 128;
+const PORTRAIT_TEXTURES = new PortraitTextures();
 
 const ARROW = extremityArrow();
 const CURVED = pathCurved();
@@ -116,15 +118,7 @@ const PRIMITIVES = {
   nodes: {
     // Thinkers are circles; concepts, squares with softened corners.
     shapes: [sdfCircle(), sdfSquare({ cornerRadius: CONCEPT_CORNER_RADIUS })],
-    layers: [
-      layerFill(),
-      layerImage({
-        drawingMode: 'image',
-        // Every portrait shares one texture; at the default 512 px each, a few
-        // hundred need several 4096-pixel textures, too much memory for phones.
-        textureManagerOptions: { size: { mode: 'max', value: MAP_TEXTURE_SIZE_PX } },
-      }),
-    ],
+    layers: [layerFill(), layerImage({ drawingMode: 'image', textureManager: PORTRAIT_TEXTURES })],
     variables: { image: { type: 'string' as const, default: '' } },
   },
   edges: {
@@ -365,6 +359,15 @@ export function MapCanvas({
       highlight(sigma, graph, drawn, hoveredRef.current, path, selectedId);
     highlightRef.current();
   }, [sigma, graph, drawn, path, selectedId]);
+
+  useEffect(
+    () =>
+      PORTRAIT_TEXTURES.onFailure((imageUrl) => {
+        reportBrokenPortrait(imageUrl);
+        replaceBrokenPortrait(graph, imageUrl);
+      }),
+    [graph],
+  );
 
   useEffect(() => {
     markFavorites(graph, favorites);
