@@ -42,6 +42,11 @@ Readers can also suggest a relation or a thinker through the form on the site, w
 request for review. It needs a GitHub token set in Vercel; see "Suggestions from readers" in
 CONTRIBUTING.md and `.env.example`.
 
+## Contact
+
+VB6Enjoyer, seasons2cycles@gmail.com. Corrections can also go through the forms on the site or an
+issue here.
+
 ## License
 
 Both are in the public domain: the dataset in `data/` under [CC0 1.0](data/LICENSE), the code under
