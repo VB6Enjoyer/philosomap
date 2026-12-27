@@ -44,6 +44,7 @@ export function SearchBox({
   const input = useRef<HTMLInputElement>(null);
   useSearchShortcut(input, hasShortcut);
   const showList = open && results.length > 0;
+  const hasNoMatches = open && query.trim() !== '' && results.length === 0;
 
   const pick = (result: SearchResult) => {
     onPick(result);
@@ -101,6 +102,12 @@ export function SearchBox({
       <p className="visually-hidden" role="status">
         {open && query.trim() !== '' && countText(results.length)}
       </p>
+      {hasNoMatches && (
+        // The status above already reads this out.
+        <p className="search-results search-empty" aria-hidden="true">
+          No matches{texts && '. Try a single name, work or idea.'}
+        </p>
+      )}
       {showList && (
         <ul id={listId} role="listbox" className="search-results">
           {results.map((result, position) => (

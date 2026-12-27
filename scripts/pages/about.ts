@@ -1,5 +1,6 @@
 /** Fills the About text with figures from the data, so that it never states an outdated one. */
 import { countChecks } from '../../src/data/citation.ts';
+import { formatCount } from '../../src/format/count.ts';
 import type { Site } from './render.ts';
 import { relationCitations, restingOnWikipedia } from './sources.ts';
 
@@ -38,10 +39,6 @@ function aboutFigures({ graph, details, origin }: Site): Record<string, string> 
     'wikipedia-share': percentOf(restingOnWikipedia(graph, details)),
     'documented-wikipedia-share': percentOf(restingOnWikipedia(graph, details, 'documented')),
   };
-}
-
-function formatCount(count: number): string {
-  return count.toLocaleString('en');
 }
 
 function percentOf({ count, total }: { count: number; total: number }): string {

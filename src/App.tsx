@@ -11,7 +11,11 @@ import { useDetails } from './details/useDetails.ts';
 import { useDrawerFocus } from './details/useDrawerFocus.ts';
 import { comparisonSteps } from './explore/compare.ts';
 import { conceptYear, shownConcepts, type ConceptOverlay } from './explore/concepts.ts';
-import { conceptsWithoutConnections, withoutConnections } from './explore/connections.ts';
+import {
+  areConnectionsCrowded,
+  conceptsWithoutConnections,
+  withoutConnections,
+} from './explore/connections.ts';
 import { applyFilters, countActiveFilters, type Visible } from './explore/filters.ts';
 import { lineage } from './explore/lineage.ts';
 import { TimeBar } from './explore/TimeBar.tsx';
@@ -312,16 +316,18 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
   const traced = path ?? comparison;
   // Hidden connections still show the selection's, so a click shows whom a thinker is tied to.
   const connectedId = selectedThinker ?? selectedConcept;
+  const connectionsCrowded = areConnectionsCrowded(shownLayout, visible.edges.length);
+  const connectionsLeftOut = connectionsHidden || connectionsCrowded;
   const drawnVisible = useMemo(
-    () => (connectionsHidden ? withoutConnections(visible, connectedId, traced ?? null) : visible),
-    [connectionsHidden, visible, connectedId, traced],
+    () => (connectionsLeftOut ? withoutConnections(visible, connectedId, traced ?? null) : visible),
+    [connectionsLeftOut, visible, connectedId, traced],
   );
   const drawnConcepts = useMemo(
     () =>
-      connectionsHidden && conceptOverlay
+      connectionsLeftOut && conceptOverlay
         ? conceptsWithoutConnections(conceptOverlay, connectedId)
         : conceptOverlay,
-    [connectionsHidden, conceptOverlay, connectedId],
+    [connectionsLeftOut, conceptOverlay, connectedId],
   );
   // A thinker the geography layout cannot place has nowhere for the camera to go.
   const framedThinker =
@@ -466,7 +472,8 @@ function MapView({ index, onDrawn }: { index: GraphIndex; onDrawn: () => void })
           conceptsShown={concepts}
           onConceptsToggle={() => updateView({ concepts: !concepts })}
           conceptsLeftOut={concepts && !CONCEPT_LAYOUTS.has(shownLayout)}
-          connectionsHidden={connectionsHidden}
+          connectionsHidden={connectionsLeftOut}
+          connectionsCrowded={connectionsCrowded}
           onConnectionsToggle={() => updateView({ connectionsHidden: !connectionsHidden })}
           timeShown={year !== null}
           onTimeToggle={() => updateView({ year: year === null ? timeline.yearRange.last : null })}

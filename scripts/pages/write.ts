@@ -10,9 +10,11 @@ import {
   thinkerPagePath,
 } from '../../src/textPages.ts';
 import {
+  NOT_FOUND_FILE,
   renderAboutPage,
   renderConceptPage,
   renderIndexPage,
+  renderNotFoundPage,
   renderSchoolPage,
   renderThinkerPage,
   type Site,
@@ -50,6 +52,7 @@ export async function writePages(
       renderConceptPage(site, id),
     ]),
   ];
+  await writeFile(path.join(publicDir, NOT_FOUND_FILE), renderNotFoundPage(site));
   await Promise.all(
     pages.map(async ([urlPath, html]) => {
       const folder = path.join(publicDir, urlPath);

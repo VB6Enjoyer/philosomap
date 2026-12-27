@@ -2,9 +2,21 @@
  * The map with its connections turned off: every thinker stays, but only the
  * relations of the thinker or concept selected, and those of a traced path, are drawn.
  */
+import type { LayoutMode } from '../view.ts';
 import type { ConceptOverlay } from './concepts.ts';
 import type { Visible } from './filters.ts';
 import type { PathStep } from './path.ts';
+
+/**
+ * The most relations the timeline draws at once. Its lanes are far apart, so each
+ * line crosses the whole screen, and more of them hide the thinkers.
+ */
+const MAX_TIMELINE_CONNECTIONS = 300;
+
+/** Whether a layout has too many relations to show them before a thinker is selected. */
+export function areConnectionsCrowded(layout: LayoutMode, edgeCount: number): boolean {
+  return layout === 'timeline' && edgeCount > MAX_TIMELINE_CONNECTIONS;
+}
 
 /**
  * `visible` keeping only the relations that touch `keptId` or lie on `path`.

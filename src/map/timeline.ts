@@ -208,11 +208,15 @@ function latestEraMembers(
   return latest?.members ?? [];
 }
 
-/** Whole centuries from just before `first` to just after `last`, skipping the missing year 0. */
+/**
+ * Whole centuries from just before `first` to just after `last`, skipping the missing
+ * year 0 and those from REFERENCE_YEAR on, which have no place on the axis.
+ */
 export function centuryTicks(first: number, last: number): number[] {
   const ticks: number[] = [];
   for (let century = Math.floor(first / 100); century <= Math.ceil(last / 100); century++) {
-    ticks.push(century === 0 ? 1 : century * 100);
+    const year = century === 0 ? 1 : century * 100;
+    if (year < REFERENCE_YEAR) ticks.push(year);
   }
   return ticks;
 }

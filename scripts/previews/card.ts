@@ -3,13 +3,13 @@
  * era colour beside their name, dates and summary. Drawn as SVG here and
  * turned into PNG by `render.ts`, since link previews do not show SVG.
  */
-import { formatCount } from '../pages/statsBlocks.ts';
 import type { Site } from '../pages/render.ts';
 import type { ConceptRole } from '../../src/data/schema.ts';
 
 /** What a card is drawn from; cards need no address. */
 type SiteData = Pick<Site, 'graph' | 'details'>;
 import { escapeMarkup } from '../markup.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { formatLifespan } from '../../src/format/dates.ts';
 import { initials } from '../../src/map/avatar.ts';
 import { BACKGROUND_COLOR, CONCEPT_COLOR, LABEL_COLOR, eraColor } from '../../src/map/theme.ts';

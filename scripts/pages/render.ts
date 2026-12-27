@@ -17,6 +17,7 @@ import { groupRelations } from '../../src/details/relations.ts';
 import { sourcingOf } from '../../src/details/sourcing.ts';
 import { checkMark, citationText } from '../../src/data/citation.ts';
 import type { Citation, Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
@@ -254,11 +255,11 @@ export function renderIndexPage(site: Site): string {
     path: INDEX_PAGE_PATH,
     image: sitePreviewImage(site.graph),
     title: 'All thinkers',
-    description: `The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
+    description: `The ${formatCount(graph.thinkers.length)} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
     type: 'website',
     bodyClass: 'index-page',
     main: `<h1>All thinkers</h1>
-<p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
+<p>The ${formatCount(graph.thinkers.length)} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
 <section data-favorites hidden><h2>Your favorites</h2><ul class="columns"></ul></section>
 <section data-recent hidden><h2>Recently viewed</h2><ul class="columns"></ul><p><button type="button" class="link-button" data-clear-recent>Clear this list</button></p></section>
 <div class="index-layout">
@@ -271,6 +272,22 @@ ${sections.map(collapsibleSection).join('\n')}
 </div>
 </div>
 <script type="module" src="${INDEX_SCRIPT_PATH}"></script>`,
+  });
+}
+
+/** Vercel serves this file for an address where there is no page. */
+export const NOT_FOUND_FILE = '404.html';
+
+export function renderNotFoundPage(site: Site): string {
+  return layout(site, {
+    path: `/${NOT_FOUND_FILE}`,
+    image: sitePreviewImage(site.graph),
+    title: 'Page not found',
+    description: 'There is no page at this address on Philosomap.',
+    type: 'website',
+    main: `<h1>Page not found</h1>
+<p>There is no page at this address. The entry may have been renamed, or the link may be cut short.</p>
+<p>Look for it among <a href="${INDEX_PAGE_PATH}">all thinkers, schools and concepts</a>, or <a href="/">open the map</a>.</p>`,
   });
 }
 
@@ -512,7 +529,7 @@ function sourcingNote(
     sourcing.share < 1
       ? ' <button type="button" class="link-button" data-report="addition" aria-haspopup="dialog" data-needs-script hidden>Suggest a better source</button>'
       : '';
-  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}<br>${escapeMarkup(sourcing.checks)} <button type="button" class="link-button" data-report="check" aria-haspopup="dialog" data-needs-script hidden>${REPORT_TITLES.check}</button> <a href="${ABOUT_PAGE_PATH}#criteria-checked">What this means</a></p>\n`;
+  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}<br>${escapeMarkup(sourcing.checks)} <button type="button" class="link-button" data-report="check" aria-haspopup="dialog" data-needs-script hidden>${REPORT_TITLES.check}</button> · <a href="${ABOUT_PAGE_PATH}#criteria-checked">What this means</a></p>\n`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

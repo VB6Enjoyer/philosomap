@@ -2,6 +2,7 @@
 import { citationText, countChecks } from '../../src/data/citation.ts';
 import { countryOf } from '../../src/data/country.ts';
 import type { Graph, GraphEdge, RelationType } from '../../src/data/schema.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { STATS_PAGE_PATH } from '../../src/textPages.ts';
@@ -35,7 +36,6 @@ import {
   entityRanking,
   figure,
   figureGrid,
-  formatCount,
   nationTable,
   pairRanking,
   plural,

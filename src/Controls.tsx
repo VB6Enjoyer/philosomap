@@ -11,6 +11,7 @@ import { SearchBox } from './explore/SearchBox.tsx';
 import { indexTexts } from './explore/textIndex.ts';
 import { TourPanel } from './explore/TourPanel.tsx';
 import { FavoritesPanel } from './favorites/FavoritesPanel.tsx';
+import { formatCount } from './format/count.ts';
 import { menuIsSheet, menuStartsOpen } from './menu.ts';
 import { RecentPanel } from './recent/RecentPanel.tsx';
 import { openReportDialog } from './report/dialog.ts';
@@ -65,6 +66,8 @@ interface ControlsProps {
   conceptsLeftOut: boolean;
   /** Whether relations are left off the map, but for the selection's and a traced path's. */
   connectionsHidden: boolean;
+  /** Whether they are left out because the layout has too many to draw, whatever the reader chose. */
+  connectionsCrowded: boolean;
   onConnectionsToggle: () => void;
   /** Whether the time slider is open. */
   timeShown: boolean;
@@ -182,9 +185,12 @@ export function Controls(props: ControlsProps) {
     <div ref={props.ref} className="controls">
       <header className="app-header">
         <h1>Philosomap</h1>
+        <p className="tagline">Who taught, influenced and criticized whom</p>
         <p>
-          {index.graph.thinkers.length} thinkers · {index.graph.edges.length} relations
-          {index.graph.concepts.length > 0 && ` · ${index.graph.concepts.length} concepts`}
+          {formatCount(index.graph.thinkers.length)} thinkers ·{' '}
+          {formatCount(index.graph.edges.length)} relations
+          {index.graph.concepts.length > 0 &&
+            ` · ${formatCount(index.graph.concepts.length)} concepts`}
         </p>
         {props.lineageName && (
           <p className="zoom-hint">
@@ -200,9 +206,12 @@ export function Controls(props: ControlsProps) {
         {props.conceptsLeftOut && (
           <p className="zoom-hint">Concepts show on the network and the timeline</p>
         )}
+        {props.connectionsCrowded && (
+          <p className="zoom-hint">Select a thinker to see their connections</p>
+        )}
         {props.onlyFavorites && <p className="zoom-hint">Only your favorites are shown</p>}
         {props.hiddenByZoom > 0 && (
-          <p className="zoom-hint">Zoom in to see {props.hiddenByZoom} more</p>
+          <p className="zoom-hint">Zoom in to see {formatCount(props.hiddenByZoom)} more</p>
         )}
         <nav className="site-links" aria-label="Pages">
           {siteLinks}
@@ -348,6 +357,7 @@ export function Controls(props: ControlsProps) {
             className="tool-button"
             title="Leave relations off the map, except those of the thinker selected"
             aria-pressed={props.connectionsHidden}
+            disabled={props.connectionsCrowded}
             onClick={props.onConnectionsToggle}
           >
             Hide connections

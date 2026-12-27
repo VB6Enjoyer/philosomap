@@ -16,6 +16,7 @@ import {
   renderAboutPage,
   renderConceptPage,
   renderIndexPage,
+  renderNotFoundPage,
   renderSchoolPage,
   siteHeader,
   sitePreviewImage,
@@ -407,6 +408,16 @@ describe('renderIndexPage', () => {
     const script = page.match(/<script type="module" src="([^"]+)">/)?.[1];
 
     expect(existsSync(resolve(import.meta.dirname, `../../public${script}`))).toBe(true);
+  });
+});
+
+describe('renderNotFoundPage', () => {
+  it('leads to the index and the map', () => {
+    const page = renderNotFoundPage(site);
+
+    expect(page).toContain('<h1>Page not found</h1>');
+    expect(page).toContain('<a href="/thinkers/">all thinkers, schools and concepts</a>');
+    expect(page).toContain('<a href="/">open the map</a>');
   });
 });
 

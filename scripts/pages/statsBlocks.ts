@@ -1,5 +1,6 @@
 /** The building blocks of the Stats page: figures under a label, and rankings with their top places. */
 import type { Graph } from '../../src/data/schema.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { escapeMarkup } from '../markup.ts';
 import { entityLink } from './render.ts';
 import type { Nation, PairTally, Tally } from './stats.ts';
@@ -157,8 +158,4 @@ export function shareFigure(label: string, count: number, total: number): Figure
 
 export function plural(count: number, noun: string, nouns = `${noun}s`): string {
   return `${formatCount(count)} ${count === 1 ? noun : nouns}`;
-}
-
-export function formatCount(count: number): string {
-  return count.toLocaleString('en');
 }

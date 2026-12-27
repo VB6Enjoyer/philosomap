@@ -44,7 +44,8 @@ export function SourcingNote({ index, entry, details }: SourcingNoteProps) {
         onClick={() => openReportDialog({ kind: 'check', entry })}
       >
         Check a citation
-      </button>{' '}
+      </button>
+      {' · '}
       <a href="/about/#criteria-checked">What this means</a>
     </p>
   );

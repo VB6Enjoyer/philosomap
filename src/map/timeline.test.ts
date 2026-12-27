@@ -214,6 +214,13 @@ describe('centuryTicks', () => {
   it('labels the start of the era as year 1, since there is no year 0', () => {
     expect(centuryTicks(-50, 50)).toEqual([-100, 1, 100]);
   });
+
+  it('gives only years that have a place on the axis', () => {
+    const ticks = centuryTicks(1950, 2004);
+
+    expect(ticks).toEqual([1900, 2000]);
+    expect(ticks.map(yearToX).every(Number.isFinite)).toBe(true);
+  });
 });
 
 describe('spacedTicks', () => {
