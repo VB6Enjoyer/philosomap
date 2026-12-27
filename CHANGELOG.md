@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A worked example of research with the map at `/studies/greek-teachers/` (`pages/studies/greek-teachers.html`), linked from the About page: how many of the 95 teacher–student ties among early Greek thinkers rest on Diogenes Laërtius alone, with the method, the results, the limits and how to repeat it.
 - The map says what it is under its name: "Who taught, influenced and criticized whom" (`src/Controls.tsx`).
 - An address with no page shows a "Page not found" page that leads to the map and the index, instead of the host's bare message (`renderNotFoundPage` in `scripts/pages/render.ts`).
 - Who edits Philosomap and how to write to them: a Contact section on the About page (`/about/#contact`) and in `README.md`.

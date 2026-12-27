@@ -27,6 +27,7 @@ import { REPORT_TITLES, type ReportKind } from '../../src/report/report.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
+  GREEK_TEACHERS_PAGE_PATH,
   GAMES_PAGE_PATH,
   INDEX_PAGE_PATH,
   STATS_PAGE_PATH,
@@ -272,6 +273,18 @@ ${sections.map(collapsibleSection).join('\n')}
 </div>
 </div>
 <script type="module" src="${INDEX_SCRIPT_PATH}"></script>`,
+  });
+}
+
+export function renderGreekTeachersPage(site: Site, studyHtml: string): string {
+  return layout(site, {
+    path: GREEK_TEACHERS_PAGE_PATH,
+    image: sitePreviewImage(site.graph),
+    title: 'Who says who taught whom?',
+    description:
+      'How many teacher–student ties among the early Greek philosophers rest on Diogenes Laërtius alone: an example of research with Philosomap.',
+    type: 'article',
+    main: studyHtml,
   });
 }
 

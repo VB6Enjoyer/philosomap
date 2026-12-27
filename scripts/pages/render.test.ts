@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
@@ -15,6 +15,7 @@ import {
   mapPreviewTags,
   renderAboutPage,
   renderConceptPage,
+  renderGreekTeachersPage,
   renderIndexPage,
   renderNotFoundPage,
   renderSchoolPage,
@@ -408,6 +409,26 @@ describe('renderIndexPage', () => {
     const script = page.match(/<script type="module" src="([^"]+)">/)?.[1];
 
     expect(existsSync(resolve(import.meta.dirname, `../../public${script}`))).toBe(true);
+  });
+});
+
+describe('renderGreekTeachersPage', () => {
+  it('wraps the study in the site’s page, with its own address', () => {
+    const page = renderGreekTeachersPage(site, '<h1>Who taught whom?</h1>');
+
+    expect(page).toContain('<h1>Who taught whom?</h1>');
+    expect(page).toContain('https://example.org/studies/greek-teachers/');
+  });
+
+  it('links only to thinkers the map has', () => {
+    const root = resolve(import.meta.dirname, '../..');
+    const study = readFileSync(resolve(root, 'pages/studies/greek-teachers.html'), 'utf8');
+    const linked = [...study.matchAll(/href="\/thinkers\/([^/"]+)\/"/g)].map((match) => match[1]);
+
+    expect(linked.length).toBeGreaterThan(0);
+    expect(linked.filter((id) => !existsSync(resolve(root, `data/thinkers/${id}.yaml`)))).toEqual(
+      [],
+    );
   });
 });
 
