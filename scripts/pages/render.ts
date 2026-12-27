@@ -17,6 +17,7 @@ import { groupRelations } from '../../src/details/relations.ts';
 import { sourcingOf } from '../../src/details/sourcing.ts';
 import { checkMark, citationText } from '../../src/data/citation.ts';
 import type { Citation, Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { nativeLanguage } from '../../src/format/nativeLanguage.ts';
@@ -26,6 +27,7 @@ import { REPORT_TITLES, type ReportKind } from '../../src/report/report.ts';
 import { toHash, type EntityKind } from '../../src/route.ts';
 import {
   ABOUT_PAGE_PATH,
+  GREEK_TEACHERS_PAGE_PATH,
   GAMES_PAGE_PATH,
   INDEX_PAGE_PATH,
   STATS_PAGE_PATH,
@@ -63,8 +65,23 @@ export function conceptPreviewPath(id: string): string {
   return `/previews/concepts/${id}.png`;
 }
 
-/** The preview image of the index, the About page and the map itself. */
+/** Where `build:previews` writes the preview image of the map and of the pages about the whole site. */
 export const SITE_PREVIEW_PATH = '/previews/site.png';
+
+/**
+ * The address pages give for that image. It changes with the counts the image
+ * shows, because chat apps and social networks keep the copy they first
+ * fetched from an address.
+ */
+export function sitePreviewImage({ thinkers, edges }: Graph): string {
+  return `${SITE_PREVIEW_PATH}?v=${thinkers.length}-${edges.length}`;
+}
+
+/** The site's icon, in `public/`: the .ico for browsers without SVG icons, the PNG for iOS home screens. */
+export const ICON_TAGS = `<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">`;
+
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
@@ -237,13 +254,13 @@ export function renderIndexPage(site: Site): string {
 
   return layout(site, {
     path: INDEX_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(site.graph),
     title: 'All thinkers',
-    description: `The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
+    description: `The ${formatCount(graph.thinkers.length)} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
     type: 'website',
     bodyClass: 'index-page',
     main: `<h1>All thinkers</h1>
-<p>The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
+<p>The ${formatCount(graph.thinkers.length)} thinkers and ${graph.schools.length} schools on the <a href="/">map</a>, by era, from the earliest born.</p>
 <section data-favorites hidden><h2>Your favorites</h2><ul class="columns"></ul></section>
 <section data-recent hidden><h2>Recently viewed</h2><ul class="columns"></ul><p><button type="button" class="link-button" data-clear-recent>Clear this list</button></p></section>
 <div class="index-layout">
@@ -256,6 +273,34 @@ ${sections.map(collapsibleSection).join('\n')}
 </div>
 </div>
 <script type="module" src="${INDEX_SCRIPT_PATH}"></script>`,
+  });
+}
+
+export function renderGreekTeachersPage(site: Site, studyHtml: string): string {
+  return layout(site, {
+    path: GREEK_TEACHERS_PAGE_PATH,
+    image: sitePreviewImage(site.graph),
+    title: 'Who says who taught whom?',
+    description:
+      'How many teacher–student ties among the early Greek philosophers rest on Diogenes Laërtius alone: an example of research with Philosomap.',
+    type: 'article',
+    main: studyHtml,
+  });
+}
+
+/** Vercel serves this file for an address where there is no page. */
+export const NOT_FOUND_FILE = '404.html';
+
+export function renderNotFoundPage(site: Site): string {
+  return layout(site, {
+    path: `/${NOT_FOUND_FILE}`,
+    image: sitePreviewImage(site.graph),
+    title: 'Page not found',
+    description: 'There is no page at this address on Philosomap.',
+    type: 'website',
+    main: `<h1>Page not found</h1>
+<p>There is no page at this address. The entry may have been renamed, or the link may be cut short.</p>
+<p>Look for it among <a href="${INDEX_PAGE_PATH}">all thinkers, schools and concepts</a>, or <a href="/">open the map</a>.</p>`,
   });
 }
 
@@ -277,7 +322,7 @@ function collapsibleSection({ id, title, items }: IndexSection): string {
 export function renderAboutPage(site: Site, aboutHtml: string): string {
   return layout(site, {
     path: ABOUT_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(site.graph),
     title: 'About',
     description: ABOUT_DESCRIPTION,
     type: 'website',
@@ -374,6 +419,7 @@ export function layout(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeMarkup(`${title} · ${SITE_NAME}`)}</title>
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
+${ICON_TAGS}
 <script src="${DISPLAY_SCRIPT_PATH}"></script>
 <script defer src="${PAGE_TOOLS_SCRIPT_PATH}"></script>
 <link rel="stylesheet" href="/display.css">
@@ -443,11 +489,11 @@ function previewTags({
 }
 
 /** The same tags for the map itself, added to its index.html by vite.config.ts. */
-export function mapPreviewTags(origin: string): string {
+export function mapPreviewTags(origin: string, graph: Graph): string {
   return previewTags({
     origin,
     path: '/',
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(graph),
     title: SITE_NAME,
     description: MAP_DESCRIPTION,
     type: 'website',
@@ -455,11 +501,11 @@ export function mapPreviewTags(origin: string): string {
 }
 
 /** The same tags for the games, added to games/index.html by vite.config.ts. */
-export function gamesPreviewTags(origin: string): string {
+export function gamesPreviewTags(origin: string, graph: Graph): string {
   return previewTags({
     origin,
     path: GAMES_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(graph),
     title: 'Games',
     description:
       'Connect two thinkers, guess who they are from a few clues, put them in order, pin their birthplaces on a map or take a quiz, with a new challenge every day.',
@@ -496,7 +542,7 @@ function sourcingNote(
     sourcing.share < 1
       ? ' <button type="button" class="link-button" data-report="addition" aria-haspopup="dialog" data-needs-script hidden>Suggest a better source</button>'
       : '';
-  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}<br>${escapeMarkup(sourcing.checks)} <button type="button" class="link-button" data-report="check" aria-haspopup="dialog" data-needs-script hidden>${REPORT_TITLES.check}</button> <a href="${ABOUT_PAGE_PATH}#criteria-checked">What this means</a></p>\n`;
+  return `<p class="sourcing" data-entry="${kind}/${id}" data-entry-name="${escapeMarkup(name)}"><span class="sourcing-share" aria-hidden="true"><span style="width:${Math.round(sourcing.share * 100)}%"></span></span>${escapeMarkup(sourcing.text)}${improve}<br>${escapeMarkup(sourcing.checks)} <button type="button" class="link-button" data-report="check" aria-haspopup="dialog" data-needs-script hidden>${REPORT_TITLES.check}</button> · <a href="${ABOUT_PAGE_PATH}#criteria-checked">What this means</a></p>\n`;
 }
 
 function mapLink(kind: EntityKind, id: string, name: string): string {

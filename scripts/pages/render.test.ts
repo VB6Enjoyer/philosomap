@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileDetails, compileGraph } from '../../src/data/compile.ts';
@@ -11,12 +11,16 @@ import {
 } from '../../src/data/testing/factories.ts';
 import type { Dataset } from '../../src/data/schema.ts';
 import {
+  ICON_TAGS,
   mapPreviewTags,
   renderAboutPage,
   renderConceptPage,
+  renderGreekTeachersPage,
   renderIndexPage,
+  renderNotFoundPage,
   renderSchoolPage,
   siteHeader,
+  sitePreviewImage,
   renderThinkerPage,
 } from './render.ts';
 
@@ -408,24 +412,78 @@ describe('renderIndexPage', () => {
   });
 });
 
+describe('renderGreekTeachersPage', () => {
+  it('wraps the study in the site’s page, with its own address', () => {
+    const page = renderGreekTeachersPage(site, '<h1>Who taught whom?</h1>');
+
+    expect(page).toContain('<h1>Who taught whom?</h1>');
+    expect(page).toContain('https://example.org/studies/greek-teachers/');
+  });
+
+  it('links only to thinkers the map has', () => {
+    const root = resolve(import.meta.dirname, '../..');
+    const study = readFileSync(resolve(root, 'pages/studies/greek-teachers.html'), 'utf8');
+    const linked = [...study.matchAll(/href="\/thinkers\/([^/"]+)\/"/g)].map((match) => match[1]);
+
+    expect(linked.length).toBeGreaterThan(0);
+    expect(linked.filter((id) => !existsSync(resolve(root, `data/thinkers/${id}.yaml`)))).toEqual(
+      [],
+    );
+  });
+});
+
+describe('renderNotFoundPage', () => {
+  it('leads to the index and the map', () => {
+    const page = renderNotFoundPage(site);
+
+    expect(page).toContain('<h1>Page not found</h1>');
+    expect(page).toContain('<a href="/thinkers/">all thinkers, schools and concepts</a>');
+    expect(page).toContain('<a href="/">open the map</a>');
+  });
+});
+
 describe('renderAboutPage', () => {
   it('wraps the About text in the site\u2019s page', () => {
     const page = renderAboutPage(site, '<h1>About</h1><p>Open data.</p>');
 
     expect(page).toContain('<title>About · Philosomap</title>');
     expect(page).toContain(
-      '<meta property="og:image" content="https://example.org/previews/site.png">',
+      `<meta property="og:image" content="https://example.org${sitePreviewImage(site.graph)}">`,
     );
     expect(page).toContain('<p>Open data.</p>');
   });
 });
 
+describe('sitePreviewImage', () => {
+  it('changes when the map grows, so that a kept copy is not shown for the new image', () => {
+    const [thinker] = site.graph.thinkers;
+    const grown = { ...site.graph, thinkers: [...site.graph.thinkers, thinker!] };
+
+    expect(sitePreviewImage(grown)).not.toBe(sitePreviewImage(site.graph));
+  });
+});
+
+describe('ICON_TAGS', () => {
+  it('names icons that exist', () => {
+    const icons = [...ICON_TAGS.matchAll(/href="([^"]+)"/g)].map(([, href]) => href);
+
+    expect(icons).toHaveLength(3);
+    for (const icon of icons) {
+      expect(existsSync(resolve(import.meta.dirname, `../../public${icon}`))).toBe(true);
+    }
+  });
+
+  it('is on the generated pages', () => {
+    expect(renderAboutPage(site, '<h1>About</h1>')).toContain(ICON_TAGS);
+  });
+});
+
 describe('mapPreviewTags', () => {
   it('gives the map\u2019s own page the site card and its full address', () => {
-    const tags = mapPreviewTags('https://example.org');
+    const tags = mapPreviewTags('https://example.org', site.graph);
 
     expect(tags).toContain(
-      '<meta property="og:image" content="https://example.org/previews/site.png">',
+      `<meta property="og:image" content="https://example.org${sitePreviewImage(site.graph)}">`,
     );
     expect(tags).toContain('<link rel="canonical" href="https://example.org/">');
     expect(tags).toContain('<meta property="og:title" content="Philosomap">');

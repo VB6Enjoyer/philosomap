@@ -112,6 +112,14 @@ describe('siteCard', () => {
   it('counts the thinkers and relations on the map', () => {
     expect(siteCard(site).text).toContain('1 thinkers');
   });
+
+  it('rounds large counts down, so a copy kept elsewhere stays true', () => {
+    const thinkers = Array.from({ length: 1299 }, () => site.graph.thinkers[0]!);
+
+    expect(siteCard({ ...site, graph: { ...site.graph, thinkers } }).text).toContain(
+      '1,200+ thinkers',
+    );
+  });
 });
 
 describe('cardSvg', () => {

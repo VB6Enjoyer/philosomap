@@ -31,6 +31,7 @@ const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const OUTPUT_FILE = path.join(PUBLIC_DIR, 'graph.json');
 const DETAILS_FILE = path.join(PUBLIC_DIR, 'details.json');
 const ABOUT_FILE = path.join(ROOT_DIR, 'pages', 'about.html');
+const GREEK_TEACHERS_FILE = path.join(ROOT_DIR, 'pages', 'studies', 'greek-teachers.html');
 const IMAGES_DIR = path.join(DATA_DIR, 'images');
 const OUTPUT_IMAGES_DIR = path.join(PUBLIC_DIR, 'images');
 
@@ -78,11 +79,10 @@ if (checkOnly) {
   const details = compileDetails(dataset);
   await writeFile(DETAILS_FILE, `${JSON.stringify(details)}\n`);
   console.log(`Wrote ${path.relative(ROOT_DIR, DETAILS_FILE)}.`);
-  const pageCount = await writePages(
-    { graph, details, origin: siteOrigin() },
-    PUBLIC_DIR,
-    await readFile(ABOUT_FILE, 'utf8'),
-  );
+  const pageCount = await writePages({ graph, details, origin: siteOrigin() }, PUBLIC_DIR, {
+    about: await readFile(ABOUT_FILE, 'utf8'),
+    greekTeachers: await readFile(GREEK_TEACHERS_FILE, 'utf8'),
+  });
   console.log(`Wrote ${pageCount} static pages under ${path.relative(ROOT_DIR, PUBLIC_DIR)}.`);
   const displayScript = path.join(PUBLIC_DIR, DISPLAY_SCRIPT_PATH);
   await buildDisplayScript(displayScript);

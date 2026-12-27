@@ -476,3 +476,37 @@ main > section .figures dd {
 .more-nations summary {
   margin: 0.75rem 0;
 }
+
+/* Tables and code in the studies. */
+.table-scroll {
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
+.table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-scroll caption {
+  padding-bottom: 0.4rem;
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.table-scroll th,
+.table-scroll td {
+  padding: 0.35rem 0.75rem 0.35rem 0;
+  border-bottom: 1px solid var(--panel-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+main pre {
+  padding: 0.75rem;
+  overflow-x: auto;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  font-size: 0.8rem;
+}

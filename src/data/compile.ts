@@ -44,8 +44,14 @@ export function compileGraph(dataset: Dataset): Graph {
         works: _works,
         wikidata: _wikidata,
         image,
+        native_name: nativeName,
         ...thinker
-      }) => ({ ...thinker, ...(image && { image: { file: image.file } }) }),
+      }) => ({
+        ...thinker,
+        // Many thinkers' own name is the one the map uses, and need not be shown twice.
+        ...(nativeName && nativeName !== thinker.name && { native_name: nativeName }),
+        ...(image && { image: { file: image.file } }),
+      }),
     ),
   );
   const sortedEdges = sortById(edges);

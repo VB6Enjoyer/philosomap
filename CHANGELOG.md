@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- A worked example of research with the map at `/studies/greek-teachers/` (`pages/studies/greek-teachers.html`), linked from the About page: how many of the 95 teacher–student ties among early Greek thinkers rest on Diogenes Laërtius alone, with the method, the results, the limits and how to repeat it.
+- The map says what it is under its name: "Who taught, influenced and criticized whom" (`src/Controls.tsx`).
+- An address with no page shows a "Page not found" page that leads to the map and the index, instead of the host's bare message (`renderNotFoundPage` in `scripts/pages/render.ts`).
+- Who edits Philosomap and how to write to them: a Contact section on the About page (`/about/#contact`) and in `README.md`.
+- An icon for the browser tab, bookmarks and phone home screens: a white Φ on a blue disc, as on the link-preview image (`public/favicon.svg`, `public/favicon.ico`, `public/apple-touch-icon.png`).
 - Every citation says whether it was compared with the text: "Not checked", "Checked by AI" or "Checked by" a named person, with the date (`src/details/CitationList.tsx`, `scripts/pages/render.ts`). 640 are marked as checked by AI so far. Entries say how many of their citations are checked, the Stats page counts them all, the About page explains the marks (`/about/#criteria-checked`), and "Checking a citation" in `CONTRIBUTING.md` says how to record one.
 - "Check a citation" under the summary of every entry with connections sends what a reader found in the text, with their name if they want the credit (`src/report/`, `server/suggest/report.ts`).
 - 219 more thinkers (`data/thinkers/`) for the schools that had few, 120 of them with a portrait. 56 schools grow, among them Middle Platonism, New Confucianism, negritude, Hasidism, Ismailism, the narodniks, the Cambridge Platonists, the idéologues, materialist feminism, the ethics of care, transhumanism, dependency theory, French epistemology and Gestalt psychology. Another 22 thinkers already on the map now belong to a school they were missing from, and the newcomers are linked to 35 concepts (`data/concepts/`).
@@ -248,6 +253,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- 30 teacher–student ties of early Greek thinkers that cited only Diogenes Laërtius now also cite Cicero, Strabo, Clement, Eusebius or another ancient text that reports them (`data/thinkers/`). The tie of Theodorus the Atheist to Aristippus the Younger is lowered to traditional, since the Suda names other teachers.
+- Counts on the map and the All thinkers page have separators, "7,909" (`src/format/count.ts`).
+- The timeline opens without connections, whose thousands of lines hid the thinkers: selecting a thinker or tracing a path shows theirs, and a timeline filtered down to 300 relations or fewer shows them all (`areConnectionsCrowded` in `src/explore/connections.ts`).
+- The dataset is released under CC0 1.0 (`data/LICENSE`, `data/README.md`) instead of the Unlicense, which was written for software. It stays in the public domain. The code keeps the Unlicense, and CC BY and CC BY-SA portraits their own licences.
 - The citations between Presocratic and classical Greek thinkers (`data/thinkers/`) are checked from end to end: 539 of them, on 475 relations. Most now name the exact passage, 23 that rested on Wikipedia cite an ancient text instead, and 23 notes say more closely what the text says. Philip II of Macedon is shown as influenced by Epaminondas, no longer as his student. The About page gives the result (`/about/#criteria-checked`).
 - In `public/details.json`, a citation that was checked is an object with `text` and `checked` (`by`, `on`) instead of a plain string (`src/data/schema.ts`). Each citation is on a line of its own in the drawer and on the pages.
 - Concepts sit among their thinkers on the network map, clear of everyone, instead of piling up round its edge. Canonical thinkers and concepts now give way less than minor thinkers when crowded nodes are pushed apart (`src/data/layout.ts`), so most thinkers have moved a little.
@@ -267,6 +276,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- A thinker's name is not repeated below itself when their native name is the same, as with Immanuel Kant (`src/data/compile.ts`).
+- A search that finds nothing says so on screen, not only to screen readers (`src/explore/SearchBox.tsx`).
+- The timeline no longer has a stray "2100" at its left edge (`centuryTicks` in `src/map/timeline.ts`).
+- Tall portraits no longer lose the top of the head: they are cut to a circle or square nearer their top, on the map, in the drawer and in saved pictures (`portraitCrop` in `src/map/portrait.ts`).
+- Links shared to the map, the index, Stats, Games and About no longer show a preview image with old numbers: its address changes with the counts (`sitePreviewImage` in `scripts/pages/render.ts`), and the image rounds them down, "7,900+ thinkers", so that a kept copy stays true (`scripts/previews/card.ts`).
 - An error in one entry no longer leaves a blank page: the drawer, the menu and the map each fail on their own, with a way to the text pages (`src/ErrorBoundary.tsx`, `src/MapUnavailable.tsx`).
 - A portrait that cannot be shown gives way to the thinker's initials on the map and in the drawer, disappears from the text page, and is named in the browser's console (`src/map/portraitTextures.ts`, `src/details/Portrait.tsx`, `src/brokenPortraits.ts`).
 - A character no image can hold in a name or summary no longer stops the build of the link previews (`scripts/previews/drawCards.ts`).

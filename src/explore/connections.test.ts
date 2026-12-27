@@ -2,7 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { compileGraph } from '../data/compile.ts';
 import { makeConcept, makeDataset, makeRelation, makeThinker } from '../data/testing/factories.ts';
 import { shownConcepts } from './concepts.ts';
-import { conceptsWithoutConnections, withoutConnections } from './connections.ts';
+import {
+  areConnectionsCrowded,
+  conceptsWithoutConnections,
+  withoutConnections,
+} from './connections.ts';
 import { applyFilters, NO_FILTERS } from './filters.ts';
 import { shortestPath } from './path.ts';
 
@@ -21,6 +25,20 @@ const graph = compileGraph(
 const everything = applyFilters(graph, NO_FILTERS);
 const pairs = (edges: readonly { source: string; target: string }[]) =>
   edges.map(({ source, target }) => `${source}>${target}`).sort();
+
+describe('areConnectionsCrowded', () => {
+  it('leaves out the relations of a full timeline', () => {
+    expect(areConnectionsCrowded('timeline', 20_000)).toBe(true);
+  });
+
+  it('keeps those of a timeline filtered down to a few', () => {
+    expect(areConnectionsCrowded('timeline', 40)).toBe(false);
+  });
+
+  it('keeps those of the other layouts, however many', () => {
+    expect(areConnectionsCrowded('constellation', 20_000)).toBe(false);
+  });
+});
 
 describe('withoutConnections', () => {
   it('keeps every thinker but no relation when nothing is selected', () => {

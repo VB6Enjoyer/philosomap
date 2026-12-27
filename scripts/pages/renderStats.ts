@@ -2,12 +2,13 @@
 import { citationText, countChecks } from '../../src/data/citation.ts';
 import { countryOf } from '../../src/data/country.ts';
 import type { Graph, GraphEdge, RelationType } from '../../src/data/schema.ts';
+import { formatCount } from '../../src/format/count.ts';
 import { kindLabel } from '../../src/format/kind.ts';
 import { CONFIDENCE_STYLES } from '../../src/map/theme.ts';
 import { STATS_PAGE_PATH } from '../../src/textPages.ts';
 import { escapeMarkup } from '../markup.ts';
 import { familyName, givenName, hasFamilyNameFirst } from './names.ts';
-import { entityLink, layout, section, SITE_PREVIEW_PATH, type Site } from './render.ts';
+import { entityLink, layout, section, sitePreviewImage, type Site } from './render.ts';
 import { relationCitations, restingOnWikipedia, sourceAuthor } from './sources.ts';
 import {
   ageAtDeath,
@@ -35,7 +36,6 @@ import {
   entityRanking,
   figure,
   figureGrid,
-  formatCount,
   nationTable,
   pairRanking,
   plural,
@@ -81,7 +81,7 @@ export function renderStatsPage(site: Site): string {
   const relations = relationsBetweenPeople(graph);
   return layout(site, {
     path: STATS_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(graph),
     title: 'Stats',
     description: `Who taught, influenced and criticized the most, the commonest names, the cities with the most thinkers and other figures from Philosomap’s ${formatCount(graph.thinkers.length)} thinkers.`,
     type: 'website',

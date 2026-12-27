@@ -24,6 +24,21 @@ export function mapPortraitUrl(thinker: Pick<MapThinker, 'name' | 'image'>, colo
   return avatarDataUrl(initials(thinker.name), color);
 }
 
+/**
+ * How far down a tall portrait its square is cut, from 0 (the top) to 1; heads
+ * are near the top. The drawer's `object-position` in styles.css says the same.
+ */
+const TALL_CROP_POSITION = 0.2;
+
+/** The square of a portrait that its disc shows, in the portrait's own pixels. */
+export function portraitCrop(
+  width: number,
+  height: number,
+): { left: number; top: number; side: number } {
+  const side = Math.min(width, height);
+  return { left: (width - side) / 2, top: (height - side) * TALL_CROP_POSITION, side };
+}
+
 /** Tells whoever opens the console that a portrait could not be shown. */
 export function reportBrokenPortrait(url: string): void {
   console.warn(`Philosomap: the portrait ${url} could not be shown`);

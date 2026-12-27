@@ -4,6 +4,8 @@ import type { Selection } from './route.ts';
 export const INDEX_PAGE_PATH = '/thinkers/';
 export const STATS_PAGE_PATH = '/stats/';
 export const ABOUT_PAGE_PATH = '/about/';
+/** A question answered with the map, as an example of research with it. */
+export const GREEK_TEACHERS_PAGE_PATH = '/studies/greek-teachers/';
 /** Not one of them: games/index.html, which looks like them. */
 export const GAMES_PAGE_PATH = '/games/';
 

@@ -73,6 +73,20 @@ describe('compileGraph', () => {
     }
   });
 
+  it('gives a native name only when it differs from the name on the map', () => {
+    const dataset = makeDataset({
+      thinkers: [
+        makeThinker('kant', { name: 'Immanuel Kant', native_name: 'Immanuel Kant' }),
+        makeThinker('plato', { name: 'Plato', native_name: 'Πλάτων' }),
+      ],
+    });
+
+    expect(compileGraph(dataset).thinkers.map((thinker) => thinker.native_name)).toEqual([
+      undefined,
+      'Πλάτων',
+    ]);
+  });
+
   it('leaves the text only the drawer shows out of the map data', () => {
     const dataset = makeDataset({
       thinkers: [

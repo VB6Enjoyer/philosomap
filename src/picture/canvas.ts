@@ -1,6 +1,6 @@
 /** Drawing shared by the site's pictures: discs, names, the foot with its credits, and the image file itself. */
 import { initials, textColorOn } from '../map/avatar.ts';
-import { reportBrokenPortrait } from '../map/portrait.ts';
+import { portraitCrop, reportBrokenPortrait } from '../map/portrait.ts';
 import { textWidth } from '../map/textWidth.ts';
 import { wrapText } from './text.ts';
 
@@ -67,10 +67,7 @@ export function drawShape(
     return;
   }
   context.clip();
-  // Covers the disc, cut off evenly at both ends, as on the map.
-  const side = Math.min(image.naturalWidth, image.naturalHeight);
-  const left = (image.naturalWidth - side) / 2;
-  const top = (image.naturalHeight - side) / 2;
+  const { left, top, side } = portraitCrop(image.naturalWidth, image.naturalHeight);
   context.drawImage(image, left, top, side, side, x - radius, y - radius, 2 * radius, 2 * radius);
   context.restore();
 }

@@ -42,10 +42,15 @@ Readers can also suggest a relation or a thinker through the form on the site, w
 request for review. It needs a GitHub token set in Vercel; see "Suggestions from readers" in
 CONTRIBUTING.md and `.env.example`.
 
+## Contact
+
+VB6Enjoyer (Juani), seasons2cycles@gmail.com. Corrections can also go through the forms on the site or an
+issue here.
+
 ## License
 
-Code and data are released into the public domain under [the Unlicense](UNLICENSE). Contributions
-must be free of copyright claims too; see CONTRIBUTING.md.
+Both are in the public domain: the dataset in `data/` under [CC0 1.0](data/LICENSE), the code under
+[the Unlicense](UNLICENSE). Contributions must be free of copyright claims too; see CONTRIBUTING.md.
 
 The exception is portraits under CC BY or CC BY-SA in `data/images/`: they keep their own licence,
 recorded with the artist and source in each thinker's file and shown with every portrait. Most
