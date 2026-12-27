@@ -2,7 +2,7 @@
  * The licences a portrait may have, and how to name and link them in its
  * credit. Public-domain and CC0 portraits carry no conditions; CC BY and
  * CC BY-SA ones must be credited with their licence, and keep it: they are not
- * covered by the Unlicense the rest of the dataset is released under. No zod
+ * covered by the CC0 the rest of the dataset is released under. No zod
  * here, so the browser app can use it.
  */
 

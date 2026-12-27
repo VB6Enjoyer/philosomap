@@ -44,8 +44,8 @@ CONTRIBUTING.md and `.env.example`.
 
 ## License
 
-Code and data are released into the public domain under [the Unlicense](UNLICENSE). Contributions
-must be free of copyright claims too; see CONTRIBUTING.md.
+Both are in the public domain: the dataset in `data/` under [CC0 1.0](data/LICENSE), the code under
+[the Unlicense](UNLICENSE). Contributions must be free of copyright claims too; see CONTRIBUTING.md.
 
 The exception is portraits under CC BY or CC BY-SA in `data/images/`: they keep their own licence,
 recorded with the artist and source in each thinker's file and shown with every portrait. Most

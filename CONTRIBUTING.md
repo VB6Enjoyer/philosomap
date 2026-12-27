@@ -203,8 +203,9 @@ report quotes enough of it, before adding the mark.
 
 ## Sourcing and copyright
 
-Everything in this repository except some portraits is public domain, so nothing may come from a
-source that claims copyright over it:
+The dataset is released under [CC0 1.0](data/LICENSE) and the code under the
+[Unlicense](UNLICENSE), and so is whatever you contribute to them. Only some portraits keep a licence
+of their own. Nothing may come from a source that claims copyright over it:
 
 - **Write summaries, key ideas and notes in your own words.** Do not paste text from Wikipedia,
   the Stanford Encyclopedia of Philosophy, books or other websites.
@@ -213,7 +214,7 @@ source that claims copyright over it:
   with the version, e.g. `cc-by-4.0` or `cc-by-sa-3.0-de`), with the original page in
   `image.source` and the artist or object in `image.credit`. Prefer public-domain or CC0 images:
   ancient busts and old paintings usually qualify. Photos of modern thinkers are mostly CC BY or
-  CC BY-SA; those portraits keep their own licence, are not covered by the Unlicense, and are shown
+  CC BY-SA; those portraits keep their own licence, are not covered by CC0, and are shown
   with their credit and licence wherever they appear. Never use a licence that forbids commercial
   use or changes (NC, ND). Leave `image` out if there is no usable portrait; the map will fall back
   to the thinker's initials.

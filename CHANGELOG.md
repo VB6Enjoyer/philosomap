@@ -249,6 +249,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The dataset is released under CC0 1.0 (`data/LICENSE`, `data/README.md`) instead of the Unlicense, which was written for software. It stays in the public domain. The code keeps the Unlicense, and CC BY and CC BY-SA portraits their own licences.
 - The citations between Presocratic and classical Greek thinkers (`data/thinkers/`) are checked from end to end: 539 of them, on 475 relations. Most now name the exact passage, 23 that rested on Wikipedia cite an ancient text instead, and 23 notes say more closely what the text says. Philip II of Macedon is shown as influenced by Epaminondas, no longer as his student. The About page gives the result (`/about/#criteria-checked`).
 - In `public/details.json`, a citation that was checked is an object with `text` and `checked` (`by`, `on`) instead of a plain string (`src/data/schema.ts`). Each citation is on a line of its own in the drawer and on the pages.
 - Concepts sit among their thinkers on the network map, clear of everyone, instead of piling up round its edge. Canonical thinkers and concepts now give way less than minor thinkers when crowded nodes are pushed apart (`src/data/layout.ts`), so most thinkers have moved a little.

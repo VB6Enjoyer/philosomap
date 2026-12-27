@@ -378,7 +378,7 @@ School-level relation: Stoicism `debated` Epicureanism (rival Athenian schools, 
 
 1. **Renderer:** Sigma.js.
 2. **Language:** English only; translations may come later.
-3. **License:** code and data are public domain under the Unlicense. Nothing may be taken from a
+3. **License:** code is public domain under the Unlicense, data under CC0 1.0. Nothing may be taken from a
    source that claims copyright: summaries are written in our own words. Portraits are public
    domain or CC0 where possible; CC BY and CC BY-SA portraits are allowed, keep their own licence
    and are shown with their credit and licence.
