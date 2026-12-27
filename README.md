@@ -44,7 +44,7 @@ CONTRIBUTING.md and `.env.example`.
 
 ## Contact
 
-VB6Enjoyer, seasons2cycles@gmail.com. Corrections can also go through the forms on the site or an
+VB6Enjoyer (Juani), seasons2cycles@gmail.com. Corrections can also go through the forms on the site or an
 issue here.
 
 ## License
