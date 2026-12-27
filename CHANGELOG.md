@@ -252,6 +252,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- 30 teacher–student ties of early Greek thinkers that cited only Diogenes Laërtius now also cite Cicero, Strabo, Clement, Eusebius or another ancient text that reports them (`data/thinkers/`). The tie of Theodorus the Atheist to Aristippus the Younger is lowered to traditional, since the Suda names other teachers.
 - Counts on the map and the All thinkers page have separators, "7,909" (`src/format/count.ts`).
 - The timeline opens without connections, whose thousands of lines hid the thinkers: selecting a thinker or tracing a path shows theirs, and a timeline filtered down to 300 relations or fewer shows them all (`areConnectionsCrowded` in `src/explore/connections.ts`).
 - The dataset is released under CC0 1.0 (`data/LICENSE`, `data/README.md`) instead of the Unlicense, which was written for software. It stays in the public domain. The code keeps the Unlicense, and CC BY and CC BY-SA portraits their own licences.
