@@ -11,6 +11,7 @@ import {
 } from '../../src/data/testing/factories.ts';
 import type { Dataset } from '../../src/data/schema.ts';
 import {
+  ICON_TAGS,
   mapPreviewTags,
   renderAboutPage,
   renderConceptPage,
@@ -427,6 +428,21 @@ describe('sitePreviewImage', () => {
     const grown = { ...site.graph, thinkers: [...site.graph.thinkers, thinker!] };
 
     expect(sitePreviewImage(grown)).not.toBe(sitePreviewImage(site.graph));
+  });
+});
+
+describe('ICON_TAGS', () => {
+  it('names icons that exist', () => {
+    const icons = [...ICON_TAGS.matchAll(/href="([^"]+)"/g)].map(([, href]) => href);
+
+    expect(icons).toHaveLength(3);
+    for (const icon of icons) {
+      expect(existsSync(resolve(import.meta.dirname, `../../public${icon}`))).toBe(true);
+    }
+  });
+
+  it('is on the generated pages', () => {
+    expect(renderAboutPage(site, '<h1>About</h1>')).toContain(ICON_TAGS);
   });
 });
 

@@ -75,6 +75,11 @@ export function sitePreviewImage({ thinkers, edges }: Graph): string {
   return `${SITE_PREVIEW_PATH}?v=${thinkers.length}-${edges.length}`;
 }
 
+/** The site's icon, in `public/`: the .ico for browsers without SVG icons, the PNG for iOS home screens. */
+export const ICON_TAGS = `<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">`;
+
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
@@ -384,6 +389,7 @@ export function layout(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeMarkup(`${title} · ${SITE_NAME}`)}</title>
 ${previewTags({ origin, path: pagePath, image, title, description, type })}
+${ICON_TAGS}
 <script src="${DISPLAY_SCRIPT_PATH}"></script>
 <script defer src="${PAGE_TOOLS_SCRIPT_PATH}"></script>
 <link rel="stylesheet" href="/display.css">

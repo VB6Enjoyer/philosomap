@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- An icon for the browser tab, bookmarks and phone home screens: a white Φ on a blue disc, as on the link-preview image (`public/favicon.svg`, `public/favicon.ico`, `public/apple-touch-icon.png`).
 - Every citation says whether it was compared with the text: "Not checked", "Checked by AI" or "Checked by" a named person, with the date (`src/details/CitationList.tsx`, `scripts/pages/render.ts`). 640 are marked as checked by AI so far. Entries say how many of their citations are checked, the Stats page counts them all, the About page explains the marks (`/about/#criteria-checked`), and "Checking a citation" in `CONTRIBUTING.md` says how to record one.
 - "Check a citation" under the summary of every entry with connections sends what a reader found in the text, with their name if they want the credit (`src/report/`, `server/suggest/report.ts`).
 - 219 more thinkers (`data/thinkers/`) for the schools that had few, 120 of them with a portrait. 56 schools grow, among them Middle Platonism, New Confucianism, negritude, Hasidism, Ismailism, the narodniks, the Cambridge Platonists, the idéologues, materialist feminism, the ethics of care, transhumanism, dependency theory, French epistemology and Gestalt psychology. Another 22 thinkers already on the map now belong to a school they were missing from, and the newcomers are linked to 35 concepts (`data/concepts/`).
