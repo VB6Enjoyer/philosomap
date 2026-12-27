@@ -871,6 +871,8 @@ a:focus-visible {
 
 .portrait-credit {
   margin: 1.5rem 0 0;
+  /* Heads are near the top of tall portraits; as portraitCrop in map/portrait.ts. */
+  object-position: 50% 20%;
   color: var(--text-muted);
   font-size: 0.75rem;
 }

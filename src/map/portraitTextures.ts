@@ -1,4 +1,5 @@
 import { TextureManager } from '@sigma/node-image';
+import { portraitCrop } from './portrait.ts';
 
 /** Largest a portrait is drawn into the map's texture: a circle at its biggest needs no more. */
 const MAP_TEXTURE_SIZE_PX = 128;
@@ -15,7 +16,13 @@ export class PortraitTextures extends TextureManager {
   constructor() {
     // Every portrait shares one texture; at the default 512 px each, a few
     // hundred need several 4096-pixel textures, too much memory for phones.
-    super({ size: { mode: 'max', value: MAP_TEXTURE_SIZE_PX } });
+    // `correctCentering` asks the corrector below which part of an image to show.
+    super({ size: { mode: 'max', value: MAP_TEXTURE_SIZE_PX }, correctCentering: true });
+    // Private, like `imageStates` below; without it tall portraits lose the top of the head.
+    this['corrector'].getCorrectionOffset = ({ width, height }: HTMLImageElement) => {
+      const { left, top } = portraitCrop(width, height);
+      return { x: left, y: top };
+    };
   }
 
   /** @returns a function that stops the listener. */

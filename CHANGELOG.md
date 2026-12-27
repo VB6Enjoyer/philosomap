@@ -270,6 +270,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Tall portraits no longer lose the top of the head: they are cut to a circle or square nearer their top, on the map, in the drawer and in saved pictures (`portraitCrop` in `src/map/portrait.ts`).
 - Links shared to the map, the index, Stats, Games and About no longer show a preview image with old numbers: its address changes with the counts (`sitePreviewImage` in `scripts/pages/render.ts`), and the image rounds them down, "7,900+ thinkers", so that a kept copy stays true (`scripts/previews/card.ts`).
 - An error in one entry no longer leaves a blank page: the drawer, the menu and the map each fail on their own, with a way to the text pages (`src/ErrorBoundary.tsx`, `src/MapUnavailable.tsx`).
 - A portrait that cannot be shown gives way to the thinker's initials on the map and in the drawer, disappears from the text page, and is named in the browser's console (`src/map/portraitTextures.ts`, `src/details/Portrait.tsx`, `src/brokenPortraits.ts`).
