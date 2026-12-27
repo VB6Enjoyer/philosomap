@@ -3,6 +3,7 @@
  * era colour beside their name, dates and summary. Drawn as SVG here and
  * turned into PNG by `render.ts`, since link previews do not show SVG.
  */
+import { formatCount } from '../pages/statsBlocks.ts';
 import type { Site } from '../pages/render.ts';
 import type { ConceptRole } from '../../src/data/schema.ts';
 
@@ -102,13 +103,21 @@ export function conceptCard({ graph, details }: SiteData, id: string): PreviewCa
   };
 }
 
+/** Counts on the site's card are rounded down to this, so a copy kept elsewhere stays true as the map grows. */
+const COUNT_STEP = 100;
+
+function roundedCount(count: number): string {
+  if (count < COUNT_STEP) return String(count);
+  return `${formatCount(Math.floor(count / COUNT_STEP) * COUNT_STEP)}+`;
+}
+
 /** The card for the map itself, the index and the About page. */
 export function siteCard({ graph }: SiteData): PreviewCard {
   return {
     title: 'Philosomap',
     subtitle: 'A map of human thought',
     meta: 'Who taught, influenced and criticized whom',
-    text: `${graph.thinkers.length} thinkers and ${graph.edges.length} relations, from the Presocratics to today, with notes and sources for every link.`,
+    text: `${roundedCount(graph.thinkers.length)} thinkers and ${roundedCount(graph.edges.length)} relations, from the Presocratics to today, with notes and sources for every link.`,
     badge: 'Φ',
     color: eraColor(1),
   };

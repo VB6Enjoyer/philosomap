@@ -17,6 +17,7 @@ import {
   renderIndexPage,
   renderSchoolPage,
   siteHeader,
+  sitePreviewImage,
   renderThinkerPage,
 } from './render.ts';
 
@@ -414,18 +415,27 @@ describe('renderAboutPage', () => {
 
     expect(page).toContain('<title>About · Philosomap</title>');
     expect(page).toContain(
-      '<meta property="og:image" content="https://example.org/previews/site.png">',
+      `<meta property="og:image" content="https://example.org${sitePreviewImage(site.graph)}">`,
     );
     expect(page).toContain('<p>Open data.</p>');
   });
 });
 
+describe('sitePreviewImage', () => {
+  it('changes when the map grows, so that a kept copy is not shown for the new image', () => {
+    const [thinker] = site.graph.thinkers;
+    const grown = { ...site.graph, thinkers: [...site.graph.thinkers, thinker!] };
+
+    expect(sitePreviewImage(grown)).not.toBe(sitePreviewImage(site.graph));
+  });
+});
+
 describe('mapPreviewTags', () => {
   it('gives the map\u2019s own page the site card and its full address', () => {
-    const tags = mapPreviewTags('https://example.org');
+    const tags = mapPreviewTags('https://example.org', site.graph);
 
     expect(tags).toContain(
-      '<meta property="og:image" content="https://example.org/previews/site.png">',
+      `<meta property="og:image" content="https://example.org${sitePreviewImage(site.graph)}">`,
     );
     expect(tags).toContain('<link rel="canonical" href="https://example.org/">');
     expect(tags).toContain('<meta property="og:title" content="Philosomap">');

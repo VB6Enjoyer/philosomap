@@ -63,8 +63,18 @@ export function conceptPreviewPath(id: string): string {
   return `/previews/concepts/${id}.png`;
 }
 
-/** The preview image of the index, the About page and the map itself. */
+/** Where `build:previews` writes the preview image of the map and of the pages about the whole site. */
 export const SITE_PREVIEW_PATH = '/previews/site.png';
+
+/**
+ * The address pages give for that image. It changes with the counts the image
+ * shows, because chat apps and social networks keep the copy they first
+ * fetched from an address.
+ */
+export function sitePreviewImage({ thinkers, edges }: Graph): string {
+  return `${SITE_PREVIEW_PATH}?v=${thinkers.length}-${edges.length}`;
+}
+
 /** The All thinkers page's script, in `public/`. */
 const INDEX_SCRIPT_PATH = '/thinkers-index.js';
 
@@ -237,7 +247,7 @@ export function renderIndexPage(site: Site): string {
 
   return layout(site, {
     path: INDEX_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(site.graph),
     title: 'All thinkers',
     description: `The ${graph.thinkers.length} thinkers and ${graph.schools.length} schools on Philosomap, a map of who taught, influenced and criticized whom.`,
     type: 'website',
@@ -277,7 +287,7 @@ function collapsibleSection({ id, title, items }: IndexSection): string {
 export function renderAboutPage(site: Site, aboutHtml: string): string {
   return layout(site, {
     path: ABOUT_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(site.graph),
     title: 'About',
     description: ABOUT_DESCRIPTION,
     type: 'website',
@@ -443,11 +453,11 @@ function previewTags({
 }
 
 /** The same tags for the map itself, added to its index.html by vite.config.ts. */
-export function mapPreviewTags(origin: string): string {
+export function mapPreviewTags(origin: string, graph: Graph): string {
   return previewTags({
     origin,
     path: '/',
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(graph),
     title: SITE_NAME,
     description: MAP_DESCRIPTION,
     type: 'website',
@@ -455,11 +465,11 @@ export function mapPreviewTags(origin: string): string {
 }
 
 /** The same tags for the games, added to games/index.html by vite.config.ts. */
-export function gamesPreviewTags(origin: string): string {
+export function gamesPreviewTags(origin: string, graph: Graph): string {
   return previewTags({
     origin,
     path: GAMES_PAGE_PATH,
-    image: SITE_PREVIEW_PATH,
+    image: sitePreviewImage(graph),
     title: 'Games',
     description:
       'Connect two thinkers, guess who they are from a few clues, put them in order, pin their birthplaces on a map or take a quiz, with a new challenge every day.',
