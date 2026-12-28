@@ -253,6 +253,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The connections of Juan Bautista Yofre (`data/thinkers/juan-bautista-yofre.yaml`) are the first with citations checked by a person. The one with Fidel Castro now cites the pages that make the claim, in place of two that did not.
 - 30 teacher–student ties of early Greek thinkers that cited only Diogenes Laërtius now also cite Cicero, Strabo, Clement, Eusebius or another ancient text that reports them (`data/thinkers/`). The tie of Theodorus the Atheist to Aristippus the Younger is lowered to traditional, since the Suda names other teachers.
 - Counts on the map and the All thinkers page have separators, "7,909" (`src/format/count.ts`).
 - The timeline opens without connections, whose thousands of lines hid the thinkers: selecting a thinker or tracing a path shows theirs, and a timeline filtered down to 300 relations or fewer shows them all (`areConnectionsCrowded` in `src/explore/connections.ts`).
