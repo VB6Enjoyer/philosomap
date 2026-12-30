@@ -55,3 +55,7 @@ Both are in the public domain: the dataset in `data/` under [CC0 1.0](data/LICEN
 The exception is portraits under CC BY or CC BY-SA in `data/images/`: they keep their own licence,
 recorded with the artist and source in each thinker's file and shown with every portrait. Most
 portraits are public domain or CC0.
+
+Passages quoted from the sources are kept apart in `quotations/` and are not under CC0: some come from
+works in copyright. [quotations/README.md](quotations/README.md) says which, and how to have one
+removed.

@@ -8,6 +8,7 @@ const pageOf = (dataset: Dataset) =>
   renderStatsPage({
     graph: compileGraph(dataset),
     details: compileDetails(dataset),
+    quotations: {},
     origin: 'https://example.org',
   });
 

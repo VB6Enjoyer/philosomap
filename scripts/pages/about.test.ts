@@ -21,6 +21,7 @@ const dataset = makeDataset({
 const site = {
   graph: compileGraph(dataset),
   details: compileDetails(dataset),
+  quotations: {},
   origin: 'https://example.org',
 };
 

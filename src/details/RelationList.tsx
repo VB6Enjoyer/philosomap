@@ -1,5 +1,6 @@
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { usePalette } from '../display/useDisplay.ts';
+import { useQuotations } from '../quotations/useQuotations.ts';
 import { CitationList } from './CitationList.tsx';
 import { ConfidenceTag } from './ConfidenceTag.tsx';
 import { EntityLink } from './EntityLink.tsx';
@@ -16,6 +17,7 @@ interface RelationListProps {
 /** Every relation of one thinker or school, grouped and described from its side. */
 export function RelationList({ index, entityId, details }: RelationListProps) {
   const palette = usePalette();
+  const quotations = useQuotations();
   const groups = groupRelations(index.graph.edges, entityId);
   const texts = details.status === 'loaded' ? details.details.edges : {};
   if (groups.length === 0) return null;
@@ -41,7 +43,11 @@ export function RelationList({ index, entityId, details }: RelationListProps) {
                 {texts[edge.id] && (
                   <>
                     <p className="relation-note">{texts[edge.id]?.note}</p>
-                    <CitationList citations={texts[edge.id]?.sources ?? []} />
+                    <CitationList
+                      linkId={edge.id}
+                      citations={texts[edge.id]?.sources ?? []}
+                      passages={quotations[edge.id]}
+                    />
                   </>
                 )}
               </li>

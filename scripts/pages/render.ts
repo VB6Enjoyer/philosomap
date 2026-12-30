@@ -17,6 +17,13 @@ import { groupRelations } from '../../src/details/relations.ts';
 import { sourcingOf } from '../../src/details/sourcing.ts';
 import { checkMark, citationText } from '../../src/data/citation.ts';
 import type { Citation, Confidence, Details, Graph, MapThinker } from '../../src/data/schema.ts';
+import type { Quotation, Quotations } from '../../src/quotations/compile.ts';
+import {
+  CONTEXT_LINK_LABEL,
+  SHOW_PASSAGE_LABEL,
+  creditOf,
+  passageId,
+} from '../../src/quotations/show.ts';
 import { formatCount } from '../../src/format/count.ts';
 import { formatDate, formatLifespan } from '../../src/format/dates.ts';
 import { kindLabel } from '../../src/format/kind.ts';
@@ -42,6 +49,7 @@ import { lookupOf } from './lookup.ts';
 export interface Site {
   graph: Graph;
   details: Details;
+  quotations: Quotations;
   /** Where the site is served, e.g. `https://example.org`: link previews need full addresses. */
   origin: string;
 }
@@ -330,7 +338,7 @@ export function renderAboutPage(site: Site, aboutHtml: string): string {
   });
 }
 
-function relations({ graph, details }: Site, id: string): string {
+function relations({ graph, details, quotations }: Site, id: string): string {
   const groups = groupRelations(lookupOf(graph).edges.get(id) ?? [], id);
   if (groups.length === 0) return '';
   return section(
@@ -342,7 +350,9 @@ function relations({ graph, details }: Site, id: string): string {
             .map(({ otherId, edge }) => {
               const text = details.edges[edge.id];
               return `<li>${entityLink(graph, otherId)} ${confidenceTag(edge.confidence)}${
-                text ? `<p>${escapeMarkup(text.note)}</p>${citations(text.sources)}` : ''
+                text
+                  ? `<p>${escapeMarkup(text.note)}</p>${citations(edge.id, text.sources, quotations[edge.id])}`
+                  : ''
               }</li>`;
             })
             .join('')}</ul>`,
@@ -352,12 +362,38 @@ function relations({ graph, details }: Site, id: string): string {
 }
 
 /** A connection's sources, each with whether it was compared with the text; see src/details/CitationList.tsx. */
-function citations(sources: readonly Citation[]): string {
-  const items = sources.map((source) => {
+function citations(
+  linkId: string,
+  sources: readonly Citation[],
+  passages: Quotations[string] = {},
+): string {
+  const items = sources.map((source, index) => {
     const { status, label } = checkMark(source);
-    return `<li><cite>${escapeMarkup(citationText(source))}</cite> <span class="check check-${status}">${escapeMarkup(label)}</span></li>`;
+    const text = citationText(source);
+    const quoted = passages[text];
+    const citation = quoted
+      ? quotedCitation(passageId(linkId, index), text, quoted)
+      : `<cite>${escapeMarkup(text)}</cite>`;
+    return `<li>${citation} <span class="check check-${status}">${escapeMarkup(label)}</span></li>`;
   });
   return `<ul class="citations">${items.join('')}</ul>`;
+}
+
+/** A citation that opens the passages it refers to; see src/quotations/QuotedCitation.tsx. */
+function quotedCitation(id: string, citation: string, passages: readonly Quotation[]): string {
+  const target = escapeMarkup(id);
+  const source = escapeMarkup(citation);
+  return `<button type="button" class="passage-button" popovertarget="${target}"><cite>${source}</cite><span class="passage-mark" aria-hidden="true">❞</span><span class="visually-hidden">, ${SHOW_PASSAGE_LABEL}</span></button><div id="${target}" popover class="passage" role="group" aria-label="${source}"><p class="passage-source">${source}</p>${passages.map(passageText).join('')}</div>`;
+}
+
+function passageText(passage: Quotation): string {
+  const { text, translation, language, place, link } = passage;
+  const original = `<blockquote lang="${escapeMarkup(language)}"${translation ? ' class="passage-original"' : ''}>${escapeMarkup(text)}</blockquote>`;
+  const caption = [
+    ...[place, creditOf(passage)].filter(Boolean).map(escapeMarkup),
+    ...(link ? [`<a href="${escapeMarkup(link)}">${CONTEXT_LINK_LABEL}</a>`] : []),
+  ].join(' · ');
+  return `<figure>${translation ? `<blockquote>${escapeMarkup(translation)}</blockquote>` : ''}${original}<figcaption>${caption}</figcaption></figure>`;
 }
 
 /** How sure a link is; the hidden part is for screen readers, since the word alone would run on from the name. */
@@ -380,7 +416,7 @@ function conceptLinks(
             .map(({ otherId, link }) => {
               const text = details.conceptLinks[link.id];
               return `<li>${entityLink(graph, otherId)} ${confidenceTag(link.confidence)}${
-                text ? `<p>${escapeMarkup(text.note)}</p>${citations(text.sources)}` : ''
+                text ? `<p>${escapeMarkup(text.note)}</p>${citations(link.id, text.sources)}` : ''
               }</li>`;
             })
             .join('')}</ul>`,

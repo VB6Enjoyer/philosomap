@@ -41,7 +41,7 @@ export function ConceptLinkList({ index, title, groups, details }: ConceptLinkLi
                 {texts[link.id] && (
                   <>
                     <p className="relation-note">{texts[link.id]?.note}</p>
-                    <CitationList citations={texts[link.id]?.sources ?? []} />
+                    <CitationList linkId={link.id} citations={texts[link.id]?.sources ?? []} />
                   </>
                 )}
               </li>

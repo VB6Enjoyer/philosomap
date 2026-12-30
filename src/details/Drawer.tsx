@@ -1,6 +1,7 @@
 import { useEffect, type Ref } from 'react';
 import type { GraphIndex } from '../data/graphIndex.ts';
 import { ErrorBoundary } from '../ErrorBoundary.tsx';
+import { isPassageOpen } from '../quotations/openPassage.ts';
 import type { Selection } from '../route.ts';
 import { textPagePath } from '../textPages.ts';
 import { ConceptDetails } from './ConceptDetails.tsx';
@@ -32,7 +33,7 @@ export function Drawer({
 }: DrawerProps) {
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === 'Escape' && !isPassageOpen()) onClose();
     };
     window.addEventListener('keydown', closeOnEscape);
     return () => window.removeEventListener('keydown', closeOnEscape);

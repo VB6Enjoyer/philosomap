@@ -28,6 +28,7 @@ function siteOf(dataset: Dataset) {
   return {
     graph: compileGraph(dataset),
     details: compileDetails(dataset),
+    quotations: {},
     origin: 'https://example.org',
   };
 }
@@ -494,5 +495,46 @@ describe('siteHeader', () => {
   it('links to the games from every page, and says so on their own', () => {
     expect(siteHeader('/stats/')).toContain('<a href="/games/">Games</a>');
     expect(siteHeader('/games/')).toContain('<a href="/games/" aria-current="page">Games</a>');
+  });
+});
+
+describe('quoted passages on the pages', () => {
+  const TIE = 'plato:studied_under:socrates';
+  const quotation = {
+    place: '34a',
+    text: 'Πλάτων <οὑτοσί>',
+    language: 'grc',
+    copyrighted: false,
+    translation: 'Plato is here',
+    translator: 'Benjamin Jowett',
+    link: 'https://example.org/apology',
+  };
+  const quotedSite = { ...site, quotations: { [TIE]: { 'Apology 34a': [quotation] } } };
+
+  it('opens the passage from its citation without a script', () => {
+    const page = renderThinkerPage(quotedSite, 'plato');
+    const id = `passage-${TIE}-0`;
+
+    expect(page).toContain(`popovertarget="${id}"><cite>Apology 34a</cite>`);
+    expect(page).toContain(`<div id="${id}" popover `);
+  });
+
+  it('shows the translation, the original with its language, and where to read on', () => {
+    const page = renderThinkerPage(quotedSite, 'plato');
+
+    expect(page).toContain('<blockquote>Plato is here</blockquote>');
+    expect(page).toContain('<blockquote lang="grc" class="passage-original">');
+    expect(page).toContain('34a · Translation: Benjamin Jowett · <a href="https://example.org/');
+  });
+
+  it('escapes what is quoted', () => {
+    expect(renderThinkerPage(quotedSite, 'plato')).toContain('Πλάτων &lt;οὑτοσί&gt;');
+  });
+
+  it('leaves a citation without passages as plain text', () => {
+    const page = renderThinkerPage(site, 'plato');
+
+    expect(page).toContain('<cite>Apology 34a</cite>');
+    expect(page).not.toContain('popovertarget');
   });
 });
