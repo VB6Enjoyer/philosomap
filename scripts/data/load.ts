@@ -65,7 +65,7 @@ export async function loadDataset(dataDir: string): Promise<LoadResult> {
 }
 
 /** Loads every file in a directory of one-entity-per-file records. */
-async function loadEntityDir<Entity extends { id: string }>(
+export async function loadEntityDir<Entity extends { id: string }>(
   dataDir: string,
   dirName: string,
   schema: z.ZodType<Entity, unknown>,

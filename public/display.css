@@ -503,6 +503,118 @@ pre.citation-text {
   white-space: pre-wrap;
 }
 
+/* Quoted passages behind citations: see src/quotations/ */
+
+.passage-button {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.passage-button:hover,
+.passage-button:has(+ .passage:popover-open) {
+  text-decoration-style: solid;
+}
+
+.passage-mark {
+  display: inline-block;
+  margin-inline-start: 0.2em;
+  color: var(--link);
+}
+
+.passage {
+  width: min(26rem, calc(100vw - 1.5rem));
+  max-height: min(28rem, calc(100dvh - 1.5rem));
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 6px 24px var(--shadow);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Beside its citation where the browser can place it, in the middle of the window elsewhere. */
+@supports (position-area: bottom) {
+  .passage {
+    inset: auto;
+    margin: 0.35rem 0;
+    position-area: bottom span-right;
+    position-try-fallbacks:
+      top span-right,
+      bottom span-left,
+      top span-left,
+      --passage-centred;
+  }
+
+  @position-try --passage-centred {
+    inset: 0;
+    margin: auto;
+    position-area: none;
+  }
+}
+
+.passage .passage-source {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.passage figure {
+  margin: 0.6rem 0 0;
+}
+
+.passage figure + figure {
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--panel-border);
+}
+
+.passage blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--serif);
+  font-size: 1rem;
+}
+
+.passage .passage-original {
+  margin-top: 0.45rem;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.passage figcaption {
+  margin-top: 0.45rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* On phones it rises from the bottom edge, under the thumb and as wide as the screen. */
+@media (max-width: 640px) {
+  .passage {
+    position-area: none;
+    position-try-fallbacks: none;
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 70dvh;
+    margin: 0;
+    border-width: 1px 0 0;
+    border-radius: 12px 12px 0 0;
+  }
+}
+
 /* An entry's buttons, in the map's drawer and on the text pages */
 
 .entry-actions {

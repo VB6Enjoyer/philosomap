@@ -218,7 +218,42 @@ of their own. Nothing may come from a source that claims copyright over it:
   with their credit and licence wherever they appear. Never use a licence that forbids commercial
   use or changes (NC, ND). Leave `image` out if there is no usable portrait; the map will fall back
   to the thinker's initials.
-- Cite sources as references (author, work, passage), not as quotations.
+- In `data/`, cite sources as references (author, work, passage), not as quotations. Passages go in
+  `quotations/`, which is not under CC0.
+
+## Quoting a passage
+
+A connection can show the words it rests on. Each file in `quotations/works/` holds the passages of one
+work; the site shows them when the citation is clicked. One passage may serve several connections:
+
+```yaml
+id: plato-phaedo # same as the file name
+work: Plato, Phaedo # how the citations of the work begin
+rights: public-domain # or copyrighted
+language: grc # ISO 639 code of the passages
+edition: John Burnet (1903) # when `work` does not name the edition
+translator: Benjamin Jowett # required with translations; ours are by "AI assistant"
+passages:
+  - relations: ['simmias:studied_under:socrates'] # source:type:target
+    place: 59c # written as in the citation
+    text: … # copied exactly, with […] where words are left out
+    translation: … # into English
+    link: https://… # optional, where it can be read in context
+```
+
+`npm run check:data` refuses a passage whose connection does not exist or does not cite that place of
+that work.
+
+- **Quote only what shows the claim**, copied from the text itself and never from memory. Read what
+  comes before and after: a passage must not say less, or something else, out of its context.
+- **Public domain** here means published before 1931, with the author, editor and translator dead for
+  more than 70 years. A modern translation of an ancient text is copyrighted: use an old one, or
+  translate the original and name the translator.
+- **Copyrighted works** are held to 50 words a passage and 300 a work. The law gives no number; these
+  are our own limits, and shorter is better.
+- Texts under a licence that forbids commercial use or changes are left out.
+
+`quotations/README.md` says what may be reused and how a passage is removed.
 
 ## Filling in gaps
 

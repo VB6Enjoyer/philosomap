@@ -1,14 +1,17 @@
 import path from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { compileGraph } from '../../src/data/compile.ts';
+import { compileDetails, compileGraph } from '../../src/data/compile.ts';
 import { checkIntegrity } from '../../src/data/integrity.ts';
 import { overlappingPairs } from '../../src/data/layout.ts';
 import { CONCEPT_TIER, tierShownAtZoom } from '../../src/data/nodeSize.ts';
 import type { Graph } from '../../src/data/schema.ts';
 import { eraColor } from '../../src/map/theme.ts';
+import { compileQuotations } from '../../src/quotations/compile.ts';
 import { loadDataset } from './load.ts';
+import { loadQuotedWorks } from './loadQuotations.ts';
 
 const REPO_DATA_DIR = path.resolve(import.meta.dirname, '../../data');
+const REPO_QUOTATIONS_DIR = path.resolve(import.meta.dirname, '../../quotations');
 /** The narrowest phones in common use; the map opens with all of it fitted across one. */
 const SMALL_PHONE_WIDTH_PX = 320;
 /** Reading thousands of YAML files takes seconds, and longer on a busy machine. */
@@ -34,6 +37,14 @@ describe('the repository dataset', () => {
 
   it('has no integrity errors or warnings', () => {
     expect(checkIntegrity(loaded.dataset)).toEqual([]);
+  });
+
+  it('has a citation of the same place for every quoted passage', async () => {
+    const { works, problems } = await loadQuotedWorks(REPO_QUOTATIONS_DIR);
+    const { edges } = compileDetails(loaded.dataset);
+
+    expect(problems).toEqual([]);
+    expect(compileQuotations(works, edges).problems).toEqual([]);
   });
 
   // The layout can only keep its promise while the thinkers drawn at each zoom fit
