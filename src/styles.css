@@ -1030,13 +1030,44 @@ a:focus-visible {
   font-style: italic;
 }
 
-/* Time slider: a bar along the bottom, above the timeline's year labels. */
+/* The corner of the map: the link to Ko-fi beside the zoom buttons. */
 
-.zoom-buttons {
+.map-corner {
   position: absolute;
   z-index: 1;
   right: 1rem;
   bottom: 1rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.support-link {
+  display: flex;
+  padding: 0.35rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text-muted);
+}
+
+.support-link:hover {
+  background: var(--panel-border);
+}
+
+.support-link svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.support-link .support-cup {
+  fill: #9ef9ff;
+}
+
+.zoom-buttons {
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -1070,9 +1101,11 @@ a:focus-visible {
   outline-offset: -2px;
 }
 
-.app:has(.drawer) .zoom-buttons {
+.app:has(.drawer) .map-corner {
   right: calc(min(26rem, 100%) + 1rem);
 }
+
+/* Time slider: a bar along the bottom, above the timeline's year labels. */
 
 .time-bar {
   position: absolute;
@@ -1122,18 +1155,18 @@ a:focus-visible {
     display: none;
   }
 
-  .app:has(.drawer) .zoom-buttons {
+  .app:has(.drawer) .map-corner {
     right: 0.75rem;
     bottom: calc(55% + 0.75rem);
   }
 
   /* Over the time bar, which is as wide as the screen. */
-  .app:has(.time-bar):not(:has(.drawer)) .zoom-buttons {
+  .app:has(.time-bar):not(:has(.drawer)) .map-corner {
     bottom: 6rem;
   }
 
   /* No room beside the narration, which is where the reader is looking. */
-  .app:has(.tour-step) .zoom-buttons {
+  .app:has(.tour-step) .map-corner {
     display: none;
   }
 
