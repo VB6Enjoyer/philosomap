@@ -44,9 +44,14 @@ relations:
   - type: critiqued
     target: eratosthenes
     confidence: documented
-    note: 'Wrote against his geography for its want of measurements.'
+    note: 'Wrote against his geography, holding that places must be fixed by the stars and eclipses.'
     sources:
-      - 'Strabo, Geography I.2.2; II.1'
+      - text: 'Strabo, Geography I.1.12'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+      - text: 'Strabo, Geography I.2.2'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+      - text: 'Strabo, Geography II.1.41'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: influenced_by
     target: apollonius-of-perga
     confidence: scholarly

@@ -41,9 +41,10 @@ relations:
   - type: studied_under
     target: crates-of-mallus
     confidence: documented
-    note: 'Heard him at Pergamon.'
+    note: 'Said that he had been his pupil.'
     sources:
-      - 'Strabo, Geography XIV.5.16'
+      - text: 'Strabo, Geography XIV.5.16'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: collaborated
     target: polybius
     confidence: documented

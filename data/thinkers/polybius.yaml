@@ -53,7 +53,8 @@ relations:
     confidence: documented
     note: 'Asks how a private man, and a poor one, could have sailed so far.'
     sources:
-      - 'Strabo, Geography II.4.1–2'
+      - text: 'Strabo, Geography II.4.1–2'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: critiqued
     target: timaeus
     confidence: documented
@@ -110,3 +111,17 @@ relations:
     note: 'Credits him with seeing by reason that a constitution should mix kingship, aristocracy and democracy.'
     sources:
       - 'Polybius, Histories VI.3 and VI.10'
+  - type: critiqued
+    target: eratosthenes
+    confidence: documented
+    note: 'Asks how he could believe Pytheas on Britain and Iberia.'
+    sources:
+      - text: 'Strabo, Geography II.4.2'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+  - type: critiqued
+    target: dicaearchus
+    confidence: documented
+    note: 'Rejects his distance from the Strait of Messina to the Pillars of Heracles.'
+    sources:
+      - text: 'Strabo, Geography II.4.2'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
