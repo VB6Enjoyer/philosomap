@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Citations marked ❞ open the passage they refer to, in the original language and in English, with the edition, the translator and a link to read it in context where there is one (`src/quotations/`, `scripts/pages/render.ts`). The first 66 passages show what 64 connections rest on: the teachers and pupils of the early Greek philosophers, from Diogenes Laërtius and Plato in editions and translations in the public domain, and what Juan B. Yofre writes of others in _Fue Cuba_. They are kept in `quotations/`, apart from the CC0 dataset, with one file per work so that a work can be taken down, and published as `/quotations.json`. "Quoting a passage" in `CONTRIBUTING.md` gives the rules.
+- A small cup at the corner of the map, and a line on the About page, lead to the editor's Ko-fi page (`src/SupportLink.tsx`). It is a plain link: nothing is loaded from Ko-fi until it is followed.
+- Citations marked ❞ open the passage they refer to, in the original language and in English, with the edition, the translator and a link to read it in context where there is one (`src/quotations/`, `scripts/pages/render.ts`). The first 486 passages show what 410 connections rest on: who taught, influenced, answered, fought and mocked whom among the Greeks and Romans, from Diogenes Laërtius, Herodotus, Thucydides, five works of Xenophon, nineteen of Plato, fourteen of Aristotle and thirty-four of Plutarch's _Lives_ in editions and translations in the public domain, and what Juan B. Yofre writes of others in _Fue Cuba_. They are kept in `quotations/`, apart from the CC0 dataset, with one file per work so that a work can be taken down, and published as `/quotations.json`. "Quoting a passage" in `CONTRIBUTING.md` gives the rules.
 - A worked example of research with the map at `/studies/greek-teachers/` (`pages/studies/greek-teachers.html`), linked from the About page: how many of the 95 teacher–student ties among early Greek thinkers rest on Diogenes Laërtius alone, with the method, the results, the limits and how to repeat it.
 - The map says what it is under its name: "Who taught, influenced and criticized whom" (`src/Controls.tsx`).
 - An address with no page shows a "Page not found" page that leads to the map and the index, instead of the host's bare message (`renderNotFoundPage` in `scripts/pages/render.ts`).
@@ -278,6 +279,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Xenophon is no longer said to call Critias the most violent of the Thirty: those are the words of Socrates's accuser, which he reports (`data/thinkers/xenophon.yaml`). Lysander's tie to Critias cites the chapter where Lysander helps the Thirty, in place of two about the time after Critias's death (`data/thinkers/lysander.yaml`).
+- Aristotle is no longer said to mock Eurytus for counting with pebbles, which he only reports before denying that numbers make things what they are, nor to fault Gorgias for meeting earnest with jest, which he approves (`data/thinkers/aristotle.yaml`, `data/thinkers/eurytus.yaml`).
+- Agis IV is no longer shown as influenced by Solon, since the chapter of Plutarch given for it names only Lycurgus (`data/thinkers/agis-iv.yaml`), and Cato the Elder's complaint about Critolaus also cites Gellius, who names him where Plutarch does not (`data/thinkers/cato-the-elder.yaml`).
 - A thinker's name is not repeated below itself when their native name is the same, as with Immanuel Kant (`src/data/compile.ts`).
 - A search that finds nothing says so on screen, not only to screen readers (`src/explore/SearchBox.tsx`).
 - The timeline no longer has a stray "2100" at its left edge (`centuryTicks` in `src/map/timeline.ts`).

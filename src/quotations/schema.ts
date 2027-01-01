@@ -25,6 +25,8 @@ export const passageSchema = z.strictObject({
   text: nonEmptyText,
   /** In English; left out when `text` is. */
   translation: nonEmptyText.optional(),
+  /** Whose the translation is, when it is not by the translator of the work. */
+  translator: nonEmptyText.optional(),
   /** Where the passage can be read in context. */
   link: z.url({ protocol: /^https$/ }).optional(),
 });
@@ -44,7 +46,10 @@ export const quotedWorkSchema = z
     passages: z.array(passageSchema).min(1),
   })
   .refine(
-    ({ translator, passages }) => translator || !passages.some(({ translation }) => translation),
+    (work) =>
+      work.passages.every(
+        ({ translation, translator }) => !translation || translator || work.translator,
+      ),
     { path: ['translator'], message: 'must be named when a passage has a translation' },
   )
   .refine(

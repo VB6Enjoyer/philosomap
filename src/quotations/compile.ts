@@ -75,14 +75,73 @@ function findCitation(
     .find((text) => text.startsWith(work) && namesPlace(text.slice(work.length), place));
 }
 
-/** Whether a place stands on its own in the rest of a citation: II.6 is not in "II.60" nor in "VII.6". */
+/**
+ * Whether a place is named in the rest of a citation, on its own or within a range:
+ * II.6 is not in "II.60" nor in "VII.6", and 483b is in "482c–527e".
+ */
 function namesPlace(rest: string, place: string): boolean {
-  return rest.split(/[^\p{L}\p{N}.:]+/u).includes(place);
+  return (
+    rest.split(/[^\p{L}\p{N}.:]+/u).includes(place) ||
+    [...rest.matchAll(RANGE)].some(([, start = '', end = '']) => isWithin(place, start, end))
+  );
+}
+
+const RANGE = /([\p{L}\p{N}.:]+)–([\p{L}\p{N}.:]+)/gu;
+
+/** A place such as VIII.54 or 482c, taken apart so that two of them can be compared. */
+interface PlaceParts {
+  /** What the number counts within, such as "VIII."; empty for a page of Plato. */
+  division: string;
+  number: number;
+  /** The part of a page, "a" to "e"; empty when the whole page is meant. */
+  letter: string;
+}
+
+const PLACE = /^(?<division>.*?)(?<number>\d+)(?<letter>[a-e]?)$/;
+const PAGE_PART = /^[a-e]$/;
+
+function partsOf(place: string): PlaceParts | undefined {
+  const groups = PLACE.exec(place)?.groups;
+  if (!groups) return undefined;
+  return {
+    division: groups['division'] ?? '',
+    number: Number(groups['number']),
+    letter: groups['letter'] ?? '',
+  };
+}
+
+/** The end of a range, which leaves out what it shares with the start: "568a–c", "VIII.54–56". */
+function endOf(end: string, start: PlaceParts): PlaceParts | undefined {
+  if (PAGE_PART.test(end)) return { ...start, letter: end };
+  const parts = partsOf(end);
+  return parts && { ...parts, division: parts.division || start.division };
+}
+
+function isWithin(place: string, start: string, end: string): boolean {
+  const placeParts = partsOf(place);
+  const startParts = partsOf(start);
+  const endParts = startParts && endOf(end, startParts);
+  if (!placeParts || !startParts || !endParts) return false;
+  const sameDivision =
+    placeParts.division === startParts.division && placeParts.division === endParts.division;
+  return sameDivision && !isBefore(placeParts, startParts) && !isAfter(placeParts, endParts);
+}
+
+function isBefore(place: PlaceParts, start: PlaceParts): boolean {
+  return (
+    place.number < start.number || (place.number === start.number && place.letter < start.letter)
+  );
+}
+
+function isAfter(place: PlaceParts, end: PlaceParts): boolean {
+  if (place.number !== end.number) return place.number > end.number;
+  // A range that ends with a whole page takes in every part of that page.
+  return end.letter !== '' && place.letter > end.letter;
 }
 
 function quotationOf(
-  { rights, language, translator, edition }: QuotedWork,
-  { place, text, translation, link }: Passage,
+  { rights, language, translator: translatorOfWork, edition }: QuotedWork,
+  { place, text, translation, translator = translatorOfWork, link }: Passage,
 ): Quotation {
   return {
     place,

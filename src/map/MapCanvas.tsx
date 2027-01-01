@@ -26,6 +26,7 @@ import type { Position } from '../data/schema.ts';
 import type { ConceptOverlay } from '../explore/concepts.ts';
 import type { Visible } from '../explore/filters.ts';
 import type { PathStep } from '../explore/path.ts';
+import { SupportLink } from '../SupportLink.tsx';
 import { animationMs } from '../display/current.ts';
 import {
   markFavorites,
@@ -501,7 +502,10 @@ export function MapCanvas({
           if (sigma && moveByKey(sigma, event)) event.preventDefault();
         }}
       />
-      {sigma && <ZoomButtons onMove={(move) => applyMove(sigma, move)} />}
+      <div className="map-corner">
+        <SupportLink />
+        {sigma && <ZoomButtons onMove={(move) => applyMove(sigma, move)} />}
+      </div>
       <p id={HELP_ID} className="visually-hidden">
         Arrow keys move the map, plus and minus zoom, and zero shows all of it. The map itself is
         drawn, not written: to reach a thinker, use the search box or the All thinkers page.

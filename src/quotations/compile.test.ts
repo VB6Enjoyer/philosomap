@@ -56,6 +56,23 @@ describe('compileQuotations', () => {
     ]);
   });
 
+  it('names the translator of the passage before that of the work', () => {
+    const passage = { relations: [TIE], place: '34a', text: 'one', translation: 'I see' };
+    const { quotations } = compileQuotations(
+      [
+        makeQuotedWork([passage, { ...passage, translator: 'Ana Ruiz' }], {
+          translator: 'Benjamin Jowett',
+        }),
+      ],
+      relationsCiting('Plato, Apology 34a'),
+    );
+
+    expect(quotations[TIE]?.['Plato, Apology 34a']?.map(({ translator }) => translator)).toEqual([
+      'Benjamin Jowett',
+      'Ana Ruiz',
+    ]);
+  });
+
   it('reports and leaves out a passage whose place is no longer cited', () => {
     const { quotations, problems } = compileQuotations(
       [makeQuotedWork([{ relations: [TIE], place: '34a', text: 'one' }])],
@@ -74,6 +91,38 @@ describe('compileQuotations', () => {
   it.each(['II.60', 'VII.6'])('does not take II.6 for %s', (cited) => {
     const { problems } = compileQuotations(
       [makeQuotedWork([{ relations: [TIE], place: 'II.6', text: 'one' }])],
+      relationsCiting(`Plato, Apology ${cited}`),
+    );
+
+    expect(problems).toHaveLength(1);
+  });
+
+  it.each([
+    ['483b', '482c–527e'],
+    ['482c', '482c–527e'],
+    ['483d', '482c–527'],
+    ['568b', '568a–c'],
+    ['VIII.55', 'VIII.54–56'],
+    ['2.47.3', '2.47.1–4'],
+    ['338c', '331d and 336b–354c'],
+  ])('finds %s within the cited range %s', (place, cited) => {
+    const { problems } = compileQuotations(
+      [makeQuotedWork([{ relations: [TIE], place, text: 'one' }])],
+      relationsCiting(`Plato, Apology ${cited}`),
+    );
+
+    expect(problems).toEqual([]);
+  });
+
+  it.each([
+    ['482b', '482c–527e'],
+    ['568d', '568a–c'],
+    ['VIII.57', 'VIII.54–56'],
+    ['IX.55', 'VIII.54–56'],
+    ['340a', '331d and 341b–354c'],
+  ])('reports %s as outside the cited range %s', (place, cited) => {
+    const { problems } = compileQuotations(
+      [makeQuotedWork([{ relations: [TIE], place, text: 'one' }])],
       relationsCiting(`Plato, Apology ${cited}`),
     );
 

@@ -44,4 +44,11 @@ describe('quotedWorkSchema', () => {
     expect(parseWork([], { passages }).success).toBe(false);
     expect(parseWork([], { passages, translator: 'Ana Ruiz' }).success).toBe(true);
   });
+
+  it('accepts a work without a translator when each translation names its own', () => {
+    const passage = { relations: ['a:critiqued:b'], place: '14', text: 'uno', translation: 'one' };
+    const named = { ...passage, translator: 'Ana Ruiz' };
+    expect(parseWork([], { passages: [named] }).success).toBe(true);
+    expect(parseWork([], { passages: [named, passage] }).success).toBe(false);
+  });
 });

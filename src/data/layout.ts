@@ -158,6 +158,7 @@ function removeOverlaps(
   unitsPerPixel: number,
 ): Record<string, Position> {
   const ids = Object.keys(positions).sort();
+  if (ids.length === 0) return {};
   const x = Float64Array.from(ids, (id) => positions[id]!.x);
   const y = Float64Array.from(ids, (id) => positions[id]!.y);
   const tier = ids.map((id) => tiers.get(id)!);
@@ -214,39 +215,68 @@ function insertInOrder(list: number[], value: number): void {
   list[place] = value;
 }
 
-/** A prime far above the rows a map has. Cells sharing a key cost time only: callers check distances. */
-const CELL_KEY_STRIDE = 8191;
+/**
+ * Empty room round the grid for the map to grow into as its nodes are pushed apart, as a
+ * share of its size. Nodes that still leave it are kept in the cells at the edge, which
+ * costs time only: callers check distances.
+ */
+const GRID_MARGIN_RATIO = 0.5;
+
+/** The cells along one axis, numbered from 0. */
+class GridAxis {
+  readonly cellCount: number;
+  private readonly firstCell: number;
+  private readonly cellSize: number;
+
+  constructor(coordinates: Float64Array, cellSize: number) {
+    const lowest = Math.min(...coordinates);
+    const highest = Math.max(...coordinates);
+    const margin = (highest - lowest) * GRID_MARGIN_RATIO;
+    this.cellSize = cellSize;
+    this.firstCell = Math.floor((lowest - margin) / cellSize);
+    this.cellCount = Math.floor((highest + margin) / cellSize) - this.firstCell + 1;
+  }
+
+  cellAt(coordinate: number): number {
+    const cell = Math.floor(coordinate / this.cellSize) - this.firstCell;
+    return Math.min(Math.max(cell, 0), this.cellCount - 1);
+  }
+}
 
 /** Nodes sorted into square cells, to find those near a node without trying them all. */
 class NodeGrid {
   private readonly x: Float64Array;
   private readonly y: Float64Array;
-  private readonly cellSize: number;
-  private readonly cells = new Map<number, number[]>();
-  /** The key of the cell each node is in. */
-  private readonly keys: number[] = [];
+  private readonly columns: GridAxis;
+  private readonly rows: GridAxis;
+  /** The nodes in each cell, column after column: much faster to read than a Map of cells. */
+  private readonly cells: number[][];
+  /** The index in `cells` of the cell each node is in. */
+  private readonly cellOfNode: number[] = [];
 
   /** `x` and `y` are read again on every update, so the caller may change them in place. */
   constructor(x: Float64Array, y: Float64Array, cellSize: number) {
     this.x = x;
     this.y = y;
-    this.cellSize = cellSize;
-    x.forEach((nodeX, node) => {
-      const key = this.keyAt(this.cellAlong(nodeX), this.cellAlong(y[node]!));
-      this.keys.push(key);
-      this.addToCell(key, node);
+    this.columns = new GridAxis(x, cellSize);
+    this.rows = new GridAxis(y, cellSize);
+    this.cells = Array.from({ length: this.columns.cellCount * this.rows.cellCount }, () => []);
+    x.forEach((_nodeX, node) => {
+      const cell = this.cellHolding(node);
+      this.cellOfNode.push(cell);
+      this.cells[cell]!.push(node);
     });
   }
 
   /** Moves a node to the cell it is in now. */
   update(node: number): void {
-    const key = this.keyAt(this.cellAlong(this.x[node]!), this.cellAlong(this.y[node]!));
-    const oldKey = this.keys[node]!;
-    if (key === oldKey) return;
-    const oldCell = this.cells.get(oldKey)!;
-    oldCell.splice(oldCell.indexOf(node), 1);
-    this.keys[node] = key;
-    this.addToCell(key, node);
+    const cell = this.cellHolding(node);
+    const oldCell = this.cellOfNode[node]!;
+    if (cell === oldCell) return;
+    const oldNeighbours = this.cells[oldCell]!;
+    oldNeighbours.splice(oldNeighbours.indexOf(node), 1);
+    this.cellOfNode[node] = cell;
+    this.cells[cell]!.push(node);
   }
 
   /**
@@ -255,30 +285,27 @@ class NodeGrid {
    */
   listLaterNodes(node: number, distance: number, found: number[]): void {
     found.length = 0;
-    const lastColumn = this.cellAlong(this.x[node]! + distance);
-    const lastRow = this.cellAlong(this.y[node]! + distance);
-    for (let column = this.cellAlong(this.x[node]! - distance); column <= lastColumn; column++) {
-      for (let row = this.cellAlong(this.y[node]! - distance); row <= lastRow; row++) {
-        const cell = this.cells.get(this.keyAt(column, row));
-        if (!cell) continue;
-        for (const other of cell) if (other > node) insertInOrder(found, other);
+    const lastColumn = this.columns.cellAt(this.x[node]! + distance);
+    const firstRow = this.rows.cellAt(this.y[node]! - distance);
+    const lastRow = this.rows.cellAt(this.y[node]! + distance);
+    for (
+      let column = this.columns.cellAt(this.x[node]! - distance);
+      column <= lastColumn;
+      column++
+    ) {
+      const columnStart = column * this.rows.cellCount;
+      for (let row = firstRow; row <= lastRow; row++) {
+        for (const other of this.cells[columnStart + row]!) {
+          if (other > node) insertInOrder(found, other);
+        }
       }
     }
   }
 
-  private cellAlong(coordinate: number): number {
-    return Math.floor(coordinate / this.cellSize);
-  }
-
-  /** Kept to a small integer, which Map looks up fastest. */
-  private keyAt(column: number, row: number): number {
-    return (column * CELL_KEY_STRIDE + row) | 0;
-  }
-
-  private addToCell(key: number, node: number): void {
-    const cell = this.cells.get(key);
-    if (cell) cell.push(node);
-    else this.cells.set(key, [node]);
+  private cellHolding(node: number): number {
+    return (
+      this.columns.cellAt(this.x[node]!) * this.rows.cellCount + this.rows.cellAt(this.y[node]!)
+    );
   }
 }
 
