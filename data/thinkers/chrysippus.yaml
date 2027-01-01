@@ -58,9 +58,12 @@ relations:
   - type: critiqued
     target: aristo-of-chios
     confidence: documented
-    note: 'Blamed him for making indifference to everything between virtue and vice the end of life.'
+    note: 'Blamed him for treating the virtues as states of a single one, and for making indifference the end of life.'
     sources:
-      - 'Plutarch, On Stoic Self-Contradictions 1034d; On Common Conceptions 1071f'
+      - text: 'Plutarch, On Stoic Self-Contradictions 1034d'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+      - text: 'Plutarch, On Common Conceptions 1071f'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: influenced_by
     target: zeno-of-citium
     confidence: documented
@@ -72,19 +75,24 @@ relations:
     confidence: documented
     note: 'Wrote against his account of justice.'
     sources:
-      - 'Plutarch, On Stoic Self-Contradictions 1040a–1041b'
+      - text: 'Plutarch, On Stoic Self-Contradictions 1040a–1041b'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: critiqued
     target: epicurus
     confidence: documented
-    note: 'Attacked him at length, over pleasure and over atoms that swerve without a cause.'
+    note: "Called Archestratus' poem on good eating the mother city of his philosophy, and argued against motion without a cause, probably with him in mind."
     sources:
-      - 'Plutarch, On Stoic Self-Contradictions 1045b–c'
+      - text: 'Athenaeus, The Learned Banqueters III, 104b'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+      - text: 'Plutarch, On Stoic Self-Contradictions 1045b–c'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: critiqued
     target: aristotle
     confidence: documented
-    note: 'Held that he destroyed justice by counting pleasure as a good.'
+    note: 'Wrote against him on justice: if pleasure were the end, justice would go, but not every other virtue with it.'
     sources:
-      - 'Plutarch, On Stoic Self-Contradictions 1040e'
+      - text: 'Plutarch, On Stoic Self-Contradictions 1040e'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: influenced_by
     target: euripides
     confidence: documented
