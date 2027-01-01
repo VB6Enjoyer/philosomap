@@ -248,7 +248,8 @@ that work.
   comes before and after: a passage must not say less, or something else, out of its context.
 - **Public domain** here means published more than 95 years ago, with the author, editor and translator dead for
   more than 70 years. A modern translation of an ancient text is copyrighted: use an old one, or
-  translate the original and name the translator.
+  translate the original and name the translator. A website can show a later revision under the old
+  name, so compare its wording with a scan of the printed book.
 - **Copyrighted works** are held to 50 words a passage and 300 a work. The law gives no number; these
   are our own limits, and shorter is better.
 - Texts under a licence that forbids commercial use or changes are left out.
