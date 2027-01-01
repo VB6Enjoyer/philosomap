@@ -231,7 +231,7 @@ id: plato-phaedo # same as the file name
 work: Plato, Phaedo # how the citations of the work begin
 rights: public-domain # or copyrighted
 language: grc # ISO 639 code of the passages
-edition: John Burnet (1903) # when `work` does not name the edition
+edition: John Burnet (1900–1907) # when `work` does not name the edition
 translator: Benjamin Jowett # required with translations; ours are by "AI assistant"
 passages:
   - relations: ['simmias:studied_under:socrates'] # source:type:target
