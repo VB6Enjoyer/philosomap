@@ -235,7 +235,7 @@ edition: John Burnet (1903) # when `work` does not name the edition
 translator: Benjamin Jowett # required with translations; ours are by "AI assistant"
 passages:
   - relations: ['simmias:studied_under:socrates'] # source:type:target
-    place: 59c # written as in the citation
+    place: 59c # as in the citation, or within its range: 483b for "482c–527e"
     text: … # copied exactly, with […] where words are left out
     translation: … # into English
     link: https://… # optional, where it can be read in context
@@ -246,7 +246,7 @@ that work.
 
 - **Quote only what shows the claim**, copied from the text itself and never from memory. Read what
   comes before and after: a passage must not say less, or something else, out of its context.
-- **Public domain** here means published before 1931, with the author, editor and translator dead for
+- **Public domain** here means published more than 95 years ago, with the author, editor and translator dead for
   more than 70 years. A modern translation of an ancient text is copyrighted: use an old one, or
   translate the original and name the translator.
 - **Copyrighted works** are held to 50 words a passage and 300 a work. The law gives no number; these

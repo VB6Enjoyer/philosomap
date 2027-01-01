@@ -80,6 +80,38 @@ describe('compileQuotations', () => {
     expect(problems).toHaveLength(1);
   });
 
+  it.each([
+    ['483b', '482c–527e'],
+    ['482c', '482c–527e'],
+    ['483d', '482c–527'],
+    ['568b', '568a–c'],
+    ['VIII.55', 'VIII.54–56'],
+    ['2.47.3', '2.47.1–4'],
+    ['338c', '331d and 336b–354c'],
+  ])('finds %s within the cited range %s', (place, cited) => {
+    const { problems } = compileQuotations(
+      [makeQuotedWork([{ relations: [TIE], place, text: 'one' }])],
+      relationsCiting(`Plato, Apology ${cited}`),
+    );
+
+    expect(problems).toEqual([]);
+  });
+
+  it.each([
+    ['482b', '482c–527e'],
+    ['568d', '568a–c'],
+    ['VIII.57', 'VIII.54–56'],
+    ['IX.55', 'VIII.54–56'],
+    ['340a', '331d and 341b–354c'],
+  ])('reports %s as outside the cited range %s', (place, cited) => {
+    const { problems } = compileQuotations(
+      [makeQuotedWork([{ relations: [TIE], place, text: 'one' }])],
+      relationsCiting(`Plato, Apology ${cited}`),
+    );
+
+    expect(problems).toHaveLength(1);
+  });
+
   it('reports a second file for the same work, which would get round the word limit', () => {
     const passages = [{ relations: [TIE], place: '34a', text: 'one' }];
     const { problems } = compileQuotations(
