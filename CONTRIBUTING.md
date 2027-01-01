@@ -238,6 +238,7 @@ passages:
     place: 59c # as in the citation, or within its range: 483b for "482c–527e"
     text: … # copied exactly, with […] where words are left out
     translation: … # into English
+    translator: … # only when it is not the translator named above
     link: https://… # optional, where it can be read in context
 ```
 

@@ -140,8 +140,8 @@ function isAfter(place: PlaceParts, end: PlaceParts): boolean {
 }
 
 function quotationOf(
-  { rights, language, translator, edition }: QuotedWork,
-  { place, text, translation, link }: Passage,
+  { rights, language, translator: translatorOfWork, edition }: QuotedWork,
+  { place, text, translation, translator = translatorOfWork, link }: Passage,
 ): Quotation {
   return {
     place,

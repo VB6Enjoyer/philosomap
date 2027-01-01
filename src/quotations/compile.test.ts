@@ -56,6 +56,23 @@ describe('compileQuotations', () => {
     ]);
   });
 
+  it('names the translator of the passage before that of the work', () => {
+    const passage = { relations: [TIE], place: '34a', text: 'one', translation: 'I see' };
+    const { quotations } = compileQuotations(
+      [
+        makeQuotedWork([passage, { ...passage, translator: 'Ana Ruiz' }], {
+          translator: 'Benjamin Jowett',
+        }),
+      ],
+      relationsCiting('Plato, Apology 34a'),
+    );
+
+    expect(quotations[TIE]?.['Plato, Apology 34a']?.map(({ translator }) => translator)).toEqual([
+      'Benjamin Jowett',
+      'Ana Ruiz',
+    ]);
+  });
+
   it('reports and leaves out a passage whose place is no longer cited', () => {
     const { quotations, problems } = compileQuotations(
       [makeQuotedWork([{ relations: [TIE], place: '34a', text: 'one' }])],
