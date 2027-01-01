@@ -279,6 +279,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Agis IV is no longer shown as influenced by Solon, since the chapter of Plutarch given for it names only Lycurgus (`data/thinkers/agis-iv.yaml`), and Cato the Elder's complaint about Critolaus also cites Gellius, who names him where Plutarch does not (`data/thinkers/cato-the-elder.yaml`).
 - A thinker's name is not repeated below itself when their native name is the same, as with Immanuel Kant (`src/data/compile.ts`).
 - A search that finds nothing says so on screen, not only to screen readers (`src/explore/SearchBox.tsx`).
 - The timeline no longer has a stray "2100" at its left edge (`centuryTicks` in `src/map/timeline.ts`).
