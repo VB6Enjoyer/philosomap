@@ -1,7 +1,8 @@
+import { existsSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { SUPPORT_URL, SupportLink } from './SupportLink.tsx';
+import { KOFI_LOGO, SUPPORT_URL, SupportLink } from './SupportLink.tsx';
 
 describe('SupportLink', () => {
   const markup = renderToStaticMarkup(createElement(SupportLink));
@@ -12,6 +13,12 @@ describe('SupportLink', () => {
   });
 
   it('loads nothing from Ko-fi until it is followed', () => {
-    expect(markup).not.toMatch(/<(script|img|link|iframe)/);
+    const addresses = [...markup.matchAll(/(?:src|href)="([^"]*)"/g)].map(([, address]) => address);
+    expect(new Set(addresses)).toEqual(new Set([KOFI_LOGO, SUPPORT_URL]));
+    expect(markup).not.toMatch(/<(script|iframe)/);
+  });
+
+  it("shows Ko-fi's logo from the site's own files", () => {
+    expect(existsSync(`public${KOFI_LOGO}`)).toBe(true);
   });
 });
