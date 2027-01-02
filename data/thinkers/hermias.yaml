@@ -20,6 +20,8 @@ relations:
     sources:
       - text: 'Diogenes Laërtius, Lives of the Eminent Philosophers V.3–7'
         checked: { by: 'AI assistant', on: 2026-12-26 }
+      - text: 'Strabo, Geography XIII.1.57'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
   - type: collaborated
     target: xenocrates
     confidence: documented
@@ -27,3 +29,12 @@ relations:
     sources:
       - text: 'Strabo, Geography XIII.1.57'
         checked: { by: 'AI assistant', on: 2026-12-26 }
+  - type: studied_under
+    target: plato
+    confidence: contested
+    note: "Strabo says that he heard him at Athens; the Sixth Letter under Plato's name says that they had not met."
+    sources:
+      - text: 'Strabo, Geography XIII.1.57'
+        checked: { by: 'AI assistant', on: 2027-01-01 }
+      - text: 'Plato, Letters VI, 322e–323a'
+        checked: { by: 'AI assistant', on: 2027-01-01 }

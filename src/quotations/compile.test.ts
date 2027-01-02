@@ -105,6 +105,8 @@ describe('compileQuotations', () => {
     ['VIII.55', 'VIII.54–56'],
     ['2.47.3', '2.47.1–4'],
     ['338c', '331d and 336b–354c'],
+    ['1115c', '1114f–1116e'],
+    ['1121f', '1121e–1122a'],
   ])('finds %s within the cited range %s', (place, cited) => {
     const { problems } = compileQuotations(
       [makeQuotedWork([{ relations: [TIE], place, text: 'one' }])],

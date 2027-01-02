@@ -93,12 +93,12 @@ interface PlaceParts {
   /** What the number counts within, such as "VIII."; empty for a page of Plato. */
   division: string;
   number: number;
-  /** The part of a page, "a" to "e"; empty when the whole page is meant. */
+  /** The part of a page, "a" to "e" in Plato and to "f" in Plutarch; empty for the whole page. */
   letter: string;
 }
 
-const PLACE = /^(?<division>.*?)(?<number>\d+)(?<letter>[a-e]?)$/;
-const PAGE_PART = /^[a-e]$/;
+const PLACE = /^(?<division>.*?)(?<number>\d+)(?<letter>[a-f]?)$/;
+const PAGE_PART = /^[a-f]$/;
 
 function partsOf(place: string): PlaceParts | undefined {
   const groups = PLACE.exec(place)?.groups;
