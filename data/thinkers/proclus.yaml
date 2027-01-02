@@ -28,48 +28,56 @@ relations:
     confidence: documented
     note: Names Plotinus first among those who revealed Plato's theology.
     sources:
-      - Proclus, Platonic Theology I.1
+      - text: 'Proclus, Platonic Theology I.1'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: iamblichus
     confidence: documented
-    note: Follows Iamblichus on theurgy and the reading order of Plato's dialogues, and calls him "divine".
+    note: 'Calls him divine, and follows him in holding that the Timaeus and the Parmenides contain the whole of Plato’s thought.'
     sources:
-      - Proclus, Platonic Theology I.1
+      - text: 'Proclus, Platonic Theology I.1'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+      - text: 'Proclus, Commentary on the Timaeus I.13'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: euclid
     confidence: documented
     note: Wrote a commentary on the first book of Euclid's Elements, our main source on early Greek geometry.
     sources:
-      - Proclus, Commentary on the First Book of Euclid's Elements
+      - text: "Proclus, Commentary on the First Book of Euclid's Elements, p. 69 (Friedlein)"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: orpheus
-    confidence: scholarly
-    note: 'Took the Orphic poems for revealed theology in harmony with Plato.'
+    confidence: documented
+    note: 'Held that all Greek theology descends from the Orphic mysteries, through Pythagoras to Plato.'
     sources:
-      - 'Proclus, Platonic Theology I'
+      - text: 'Proclus, Platonic Theology I.5'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: hippias
     confidence: documented
-    note: 'Names him as the finder of the curve that divides an angle in three.'
+    note: 'Cites him on an early geometer, and mentions his quadratrix, the curve with which some divided an angle in three.'
     sources:
-      - "Proclus, Commentary on the First Book of Euclid's Elements, on proposition 9"
+      - text: "Proclus, Commentary on the First Book of Euclid's Elements, pp. 65 and 272 (Friedlein)"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: eudemus
-    confidence: scholarly
-    note: 'Took his account of the early geometers from his history.'
+    confidence: documented
+    note: 'Cites his history for who found what in geometry; the sketch of the geometers before Euclid is thought to come from it too.'
     sources:
-      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
-      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
+      - text: "Proclus, Commentary on the First Book of Euclid's Elements, pp. 333 and 352 (Friedlein)"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: geminus
     confidence: documented
-    note: 'Draws on him for the classes of mathematics.'
+    note: 'Sets out his division of mathematics into eight sciences, and cites him throughout the commentary.'
     sources:
-      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue"
-      - "Proclus, Commentary on the First Book of Euclid's Elements, prologue I"
+      - text: "Proclus, Commentary on the First Book of Euclid's Elements, p. 38 (Friedlein)"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: critiqued
     target: aristotle
-    confidence: scholarly
-    note: "Defended Plato's physics and theology against his criticisms."
+    confidence: documented
+    note: 'Defended Plato’s account of the world against him, and wrote a separate treatise to do it.'
     sources:
-      - 'Proclus, Commentary on the Timaeus'
+      - text: 'Proclus, Commentary on the Timaeus I.404'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
