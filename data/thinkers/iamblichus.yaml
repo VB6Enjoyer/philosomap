@@ -32,16 +32,37 @@ relations:
     confidence: traditional
     note: Eunapius says he studied with Porphyry, whose views he later challenged.
     sources:
-      - Eunapius, Lives of the Philosophers and Sophists
+      - text: 'Eunapius, Lives of the Philosophers and Sophists 457–458'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: critiqued
     target: porphyry
     confidence: documented
     note: Wrote On the Mysteries as a reply to Porphyry's doubts about ritual and divination.
     sources:
-      - Iamblichus, On the Mysteries
+      - text: 'Iamblichus, On the Mysteries I.1'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: pythagoras
     confidence: documented
     note: Presented Pythagoras as the founder of true philosophy in a ten-book work on Pythagoreanism.
     sources:
-      - Iamblichus, On the Pythagorean Life
+      - text: 'Iamblichus, On the Pythagorean Life 1'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+      - text: 'Iamblichus, On the Mysteries I.2'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Took the whole of his theory to be held in the Timaeus and the Parmenides, and traced it to the pillars of Hermes.'
+    sources:
+      - text: 'Iamblichus, On the Mysteries I.2'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+      - text: 'Proclus, Commentary on the Timaeus I.13'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: critiqued
+    target: plotinus
+    confidence: documented
+    note: 'Denied that a part of the soul stays above, untouched and always thinking. Proclus takes his side.'
+    sources:
+      - text: 'Proclus, Commentary on the Timaeus III.333 and III.334'
+        checked: { by: 'AI assistant', on: 2027-01-02 }

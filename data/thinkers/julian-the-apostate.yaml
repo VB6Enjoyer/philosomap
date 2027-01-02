@@ -37,12 +37,21 @@ relations:
   - type: influenced_by
     target: iamblichus
     confidence: documented
-    note: 'Learned his Neoplatonism from teachers who followed Iamblichus.'
+    note: 'Says that the writings of Iamblichus initiated him into philosophy, and ranks him with Plato.'
     sources:
       - 'Wikipedia, Julian (emperor)'
+      - text: 'Julian, Hymn to King Helios 146a and 150d'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: marcus-aurelius
     confidence: documented
     note: 'Looked up to him as an ideal ruler.'
     sources:
       - 'Wikipedia, Julian (emperor)'
+  - type: influenced_by
+    target: plato
+    confidence: documented
+    note: 'Calls him the great, and follows him in speaking of the world as made in time only to show the size of the work.'
+    sources:
+      - text: 'Julian, Hymn to King Helios 146a'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
