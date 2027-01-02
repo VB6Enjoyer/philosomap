@@ -285,7 +285,7 @@ every missing Wikidata ID, portrait, origin, coordinates, dates or key ideas.
     the _Persians_ and the _Clouds_; the ancient notes on Pindar's second Olympian, on the _Clouds_
     and on _Iliad_ XX; the testimonies on Eupolis's _Baptae_ and his fragment 386; the _Life of
     Sophocles_; Marcellinus; Soranus; Didymus; Agathemerus; Alexander on the _Prior Analytics_;
-    Simplicius on Eudemus; Porphyry on Socrates; Sextus's _Against the Logicians_; the _Theology of
+    Porphyry on Socrates; Sextus's _Against the Logicians_; the _Theology of
     Arithmetic_; Dionysius, _On Isaeus_ 1 and 2; Hypereides, _Against Demosthenes_; the inscription
     from Delphi (SIG³ 275); Guthrie; and Jaeger. In Demosthenes's _On the False Embassy_ no exact
     passage has been picked out.
