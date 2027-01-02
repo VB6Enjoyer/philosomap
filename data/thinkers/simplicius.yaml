@@ -24,31 +24,37 @@ relations:
     confidence: documented
     note: Wrote detailed commentaries on Aristotle, reading him as in harmony with Plato.
     sources:
-      - Simplicius, Commentary on Aristotle's Physics
+      - text: "Simplicius, On Aristotle's Categories 7.29"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: critiqued
     target: john-philoponus
     confidence: documented
-    note: Attacked Philoponus at length for denying the eternity of the world and the heavens' special nature.
+    note: >-
+      Attacked him at length for denying the eternity of the world and the heavens' special nature, without naming him: only "the Grammarian".
     sources:
-      - Simplicius, Commentary on Aristotle's On the Heavens
+      - text: "Simplicius, On Aristotle's On the Heavens 119.7"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: diogenes-of-apollonia
     confidence: documented
     note: 'Had his book and saved most of what we have of it.'
     sources:
-      - "Simplicius, On Aristotle's Physics 151–153"
+      - text: "Simplicius, On Aristotle's Physics 151.28"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: eudemus
     confidence: documented
     note: 'Quotes his history on the lunes of Hippocrates.'
     sources:
-      - "Simplicius, On Aristotle's Physics 60–68"
+      - text: "Simplicius, On Aristotle's Physics 60.27"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: hippocrates-of-chios
     confidence: documented
     note: 'Copies out his work on the lunes from Eudemus.'
     sources:
-      - "Simplicius, On Aristotle's Physics 60–68"
+      - text: "Simplicius, On Aristotle's Physics 60.22"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: studied_under
     target: damascius
     confidence: documented
@@ -57,6 +63,8 @@ relations:
       - 'Wikipedia, Simplicius of Cilicia'
       - 'Wikipedia, Damascius'
       - 'Stanford Encyclopedia of Philosophy, "Simplicius"'
+      - text: "Simplicius, On Aristotle's Physics 775.31"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: studied_under
     target: ammonius-hermiae
     confidence: documented
@@ -65,3 +73,26 @@ relations:
       - 'Wikipedia, Simplicius of Cilicia'
       - 'Wikipedia, Ammonius Hermiae'
       - 'Stanford Encyclopedia of Philosophy, "Simplicius"'
+      - text: "Simplicius, On Aristotle's On the Heavens 462.20"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: influenced_by
+    target: iamblichus
+    confidence: documented
+    note: 'Wrote out his commentary on the Categories as the base of his own, often in his very words.'
+    sources:
+      - text: "Simplicius, On Aristotle's Categories 3.2"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: influenced_by
+    target: alexander-of-aphrodisias
+    confidence: documented
+    note: "Calls him the truest of Aristotle's interpreters, and quotes him at length."
+    sources:
+      - text: "Simplicius, On Aristotle's Physics 258.14"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: influenced_by
+    target: parmenides
+    confidence: documented
+    note: 'Copied out his verses on being because the book had become rare, and so saved them.'
+    sources:
+      - text: "Simplicius, On Aristotle's Physics 144.25"
+        checked: { by: 'AI assistant', on: 2027-01-02 }
