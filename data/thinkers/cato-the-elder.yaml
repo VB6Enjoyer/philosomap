@@ -32,9 +32,10 @@ relations:
   - type: critiqued
     target: carneades
     confidence: documented
-    note: 'Urged the senate to send him home, since he found his ideas dangerous.'
+    note: 'Urged the senate to send him home, since his arguments made it hard to tell what was true.'
     sources:
-      - 'Wikipedia, Cato the Elder'
+      - text: 'Pliny the Elder, Natural History VII.112'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: collaborated
     target: polybius
     confidence: documented
