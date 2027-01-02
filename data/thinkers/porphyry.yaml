@@ -64,7 +64,8 @@ relations:
     confidence: documented
     note: 'Called him the most truthful writer on the ancient history of the Jews and Phoenicians.'
     sources:
-      - 'Eusebius, Preparation for the Gospel I.9'
+      - text: 'Eusebius, Preparation for the Gospel I.9.21'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: critiqued
     target: daniel
     confidence: documented
@@ -77,3 +78,18 @@ relations:
     note: 'Took from him what he tells of the Brahmans.'
     sources:
       - 'Porphyry, On Abstinence IV.17'
+  - type: critiqued
+    target: origen
+    confidence: documented
+    note: 'Attacked him for reading Greek ideas into the Jewish scriptures.'
+    sources:
+      - text: 'Eusebius, Ecclesiastical History VI.19.2, VI.19.7 and VI.19.8'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+  - type: influenced_by
+    target: theophrastus
+    confidence: documented
+    note: 'Copies him at length against the sacrifice of animals.'
+    sources:
+      - text: 'Eusebius, Preparation for the Gospel I.9.12'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
+      - 'Porphyry, On Abstinence II.5–32'

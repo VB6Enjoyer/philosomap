@@ -36,22 +36,33 @@ relations:
     confidence: contested
     note: Eusebius makes him Clement's pupil and successor at Alexandria; many historians doubt the link, since Origen never names Clement.
     sources:
-      - Eusebius, Church History 6.6
+      - text: 'Eusebius, Ecclesiastical History VI.6'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: studied_under
     target: ammonius-saccas
     confidence: contested
     note: Porphyry, quoted by Eusebius, says Origen heard Ammonius; whether this is the Christian Origen or a pagan namesake is still debated.
     sources:
-      - Porphyry, Against the Christians, in Eusebius, Church History 6.19
+      - text: 'Eusebius, Ecclesiastical History VI.19.6 (quoting Porphyry)'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: influenced_by
     target: plato
     confidence: documented
     note: Built his account of God, the fall of souls and their return on a Platonic frame, which Celsus and later critics recognized.
     sources:
       - Origen, De principiis
+      - text: 'Eusebius, Ecclesiastical History VI.19.8 (quoting Porphyry)'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
   - type: critiqued
     target: celsus
     confidence: documented
     note: 'Answered his True Word point by point in eight books, some seventy years after it was written.'
     sources:
       - 'Origen, Against Celsus (248)'
+  - type: influenced_by
+    target: numenius-of-apamea
+    confidence: documented
+    note: 'Studied his books, and learned from him and others to read stories as figures, says Porphyry.'
+    sources:
+      - text: 'Eusebius, Ecclesiastical History VI.19.8 (quoting Porphyry)'
+        checked: { by: 'AI assistant', on: 2027-01-02 }
